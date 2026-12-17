@@ -1,0 +1,56 @@
+{
+ "id": "nurs-virus-replication",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Viruses",
+ "title": "How a virus replicates",
+ "caption": "A virus can only copy itself inside a host cell, which is why antibiotics don't work on viruses. Some viruses stay latent after infection and reactivate later.",
+ "alt": "A cycle of four steps: the virus attaches to a host cell; enters it; uses the cell's machinery to make copies; and releases new viruses, often damaging the cell, which go on to infect other cells.",
+ "description": [
+  "Attach to a host cell.",
+  "Enter the cell.",
+  "Use the cell's machinery to make copies.",
+  "Release new viruses, often damaging the cell.",
+  "Some become latent and reactivate later: herpes simplex as cold sores, varicella zoster as shingles."
+ ],
+ "terms": [
+  "attaches",
+  "host cell",
+  "enters",
+  "machinery",
+  "copies",
+  "releases",
+  "latent",
+  "herpes simplex",
+  "shingles",
+  "Antibiotics do not treat viruses"
+ ],
+ "kind": "cycle",
+ "loop": true,
+ "centre": "antibiotics can't reach this",
+ "expect": [
+  "Attach",
+  "Enter",
+  "Copy",
+  "Release"
+ ],
+ "steps": [
+  {
+   "label": "Attach",
+   "note": "to a host cell"
+  },
+  {
+   "label": "Enter",
+   "note": "the cell"
+  },
+  {
+   "label": "Copy",
+   "note": "with the cell's machinery"
+  },
+  {
+   "label": "Release",
+   "note": "new viruses; cell damaged"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "nurs-bbv-compare",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Bloodborne viruses",
+ "title": "Hepatitis B, hepatitis C and HIV compared",
+ "caption": "The three differ in how infectious they are after a needlestick and in what protects against them. The quoted risks assume an infected source; the real risk depends on the injury and the source's viral load.",
+ "alt": "A table with three columns, HBV, HCV and HIV, and three rows. What it infects: the liver for HBV and HCV, immune cells for HIV. Protection and treatment: an effective vaccine for HBV; no vaccine but cure with direct-acting antivirals for HCV; antiretrovirals giving a normal life expectancy, and undetectable equals untransmittable, for HIV. Needlestick risk from an infected source: about 1 in 3, 1 in 30 and 1 in 300.",
+ "description": [
+  "Hepatitis B: infects the liver; acute or chronic; highly infectious in blood; effective vaccine. Needlestick risk about 1 in 3 (non-immune recipient, highly infectious source).",
+  "Hepatitis C: infects the liver; often chronic and unnoticed; curable in most with direct-acting antivirals; no vaccine. About 1 in 30.",
+  "HIV: infects immune cells; antiretrovirals allow a normal life expectancy; undetectable = untransmittable sexually. About 1 in 300."
+ ],
+ "terms": [
+  "Hepatitis B",
+  "liver",
+  "vaccine",
+  "Hepatitis C",
+  "direct-acting antiviral",
+  "No vaccine",
+  "HIV",
+  "immune cells",
+  "antiretroviral",
+  "undetectable",
+  "untransmittable",
+  "1 in 3",
+  "1 in 30",
+  "1 in 300",
+  "viral load"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "HBV",
+   "col": 0,
+   "row": 0,
+   "note": "liver; acute or chronic",
+   "colour": "a3"
+  },
+  {
+   "label": "HCV",
+   "col": 1,
+   "row": 0,
+   "note": "liver; often silent for years",
+   "colour": "a4"
+  },
+  {
+   "label": "HIV",
+   "col": 2,
+   "row": 0,
+   "note": "immune cells",
+   "colour": "a5"
+  },
+  {
+   "label": "Vaccine",
+   "col": 0,
+   "row": 1,
+   "note": "staff check their antibody response",
+   "colour": "good"
+  },
+  {
+   "label": "No vaccine; curable",
+   "col": 1,
+   "row": 1,
+   "note": "direct-acting antivirals",
+   "colour": "a1"
+  },
+  {
+   "label": "Antiretrovirals",
+   "col": 2,
+   "row": 1,
+   "note": "normal life expectancy; U = U",
+   "colour": "a1"
+  },
+  {
+   "label": "About 1 in 3",
+   "col": 0,
+   "row": 2,
+   "note": "needlestick, infected source",
+   "colour": "bad"
+  },
+  {
+   "label": "About 1 in 30",
+   "col": 1,
+   "row": 2,
+   "note": "needlestick, infected source",
+   "colour": "a3"
+  },
+  {
+   "label": "About 1 in 300",
+   "col": 2,
+   "row": 2,
+   "note": "needlestick, infected source",
+   "colour": "a4"
+  }
+ ],
+ "narrowGrid": true,
+ "narrowRowH": 84
+}

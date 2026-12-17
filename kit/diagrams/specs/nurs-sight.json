@@ -1,0 +1,70 @@
+{
+ "id": "nurs-sight",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Clostridioides difficile",
+ "title": "SIGHT: suspected C. difficile",
+ "caption": "Act on suspicion: isolate and test without waiting for results. Alcohol rub doesn't kill the spores, so hands are washed with soap and water.",
+ "alt": "Five boxes: Suspect an infective cause where there is no clear alternative cause for diarrhoea; Isolate and consult the infection prevention team; Gloves and aprons for all contact; Hand washing with soap and water before and after each contact; Test the stool for toxin by sending a specimen immediately.",
+ "description": [
+  "S: suspect that a case may be infective where there is no clear alternative cause for diarrhoea.",
+  "I: isolate the patient and consult the infection prevention team.",
+  "G: gloves and aprons for all contact with the patient and environment.",
+  "H: hand washing with soap and water before and after each contact.",
+  "T: test the stool for toxin by sending a specimen immediately."
+ ],
+ "terms": [
+  "SIGHT",
+  "Suspect",
+  "Isolate",
+  "infection prevention team",
+  "Gloves and aprons",
+  "Hand washing",
+  "soap and water",
+  "Test",
+  "toxin",
+  "specimen immediately"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "S: suspect",
+   "col": 0,
+   "row": 0,
+   "note": "diarrhoea with no clear other cause",
+   "colour": "a1"
+  },
+  {
+   "label": "I: isolate",
+   "col": 1,
+   "row": 0,
+   "note": "and call the IPC team",
+   "colour": "a3"
+  },
+  {
+   "label": "G: gloves, aprons",
+   "col": 2,
+   "row": 0,
+   "note": "all contact",
+   "colour": "a5"
+  },
+  {
+   "label": "H: hand washing",
+   "col": 3,
+   "row": 0,
+   "note": "soap and water, not rub",
+   "colour": "a4"
+  },
+  {
+   "label": "T: test",
+   "col": 4,
+   "row": 0,
+   "note": "stool for toxin, now",
+   "colour": "bad"
+  }
+ ]
+}

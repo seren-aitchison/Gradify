@@ -102,5 +102,12 @@
   }
  ],
  "narrowGrid": true,
- "narrowRowH": 64
+ "narrowRowH": 64,
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "PPE",
+   "unit": "u08"
+  }
+ ]
 }

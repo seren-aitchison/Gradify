@@ -1,0 +1,60 @@
+{
+ "id": "nurs-surveillance-cycle",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Infection surveillance",
+ "title": "The surveillance cycle",
+ "caption": "Surveillance is only useful if it leads to action. Better detection can make rates appear to rise, so compare like with like and use run charts to see whether a change is real.",
+ "alt": "A cycle of five steps: collect data (reports, specimens, documentation); analyse against the baseline to spot changes and outbreaks; feed back to clinical teams; act; and evaluate whether interventions worked, which leads back to collecting data.",
+ "description": [
+  "Collect: report infections and clusters, take good specimens, document accurately.",
+  "Analyse: against baseline rates; detect outbreaks and resistant organisms.",
+  "Feed back to clinical teams.",
+  "Act: make changes.",
+  "Evaluate: whether interventions work, with run charts or statistical process control charts."
+ ],
+ "terms": [
+  "baseline rates",
+  "outbreaks",
+  "Feedback",
+  "interventions",
+  "Run charts",
+  "statistical process control",
+  "better detection",
+  "specimens",
+  "Document accurately"
+ ],
+ "kind": "cycle",
+ "loop": true,
+ "centre": "only useful if it leads to action",
+ "expect": [
+  "Collect",
+  "Analyse",
+  "Feed back",
+  "Act",
+  "Evaluate"
+ ],
+ "steps": [
+  {
+   "label": "Collect",
+   "note": "reports, specimens, records"
+  },
+  {
+   "label": "Analyse",
+   "note": "against the baseline"
+  },
+  {
+   "label": "Feed back",
+   "note": "to clinical teams"
+  },
+  {
+   "label": "Act",
+   "note": "make changes"
+  },
+  {
+   "label": "Evaluate",
+   "note": "run charts: is it real?"
+  }
+ ]
+}

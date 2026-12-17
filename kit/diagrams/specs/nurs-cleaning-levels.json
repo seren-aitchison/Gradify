@@ -1,0 +1,53 @@
+{
+ "id": "nurs-cleaning-levels",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Cleaning",
+ "title": "Routine, enhanced and terminal cleaning",
+ "caption": "Organisms such as MRSA, C. difficile and norovirus survive on surfaces for days to months, and the next patient in a room is at higher risk. The level of cleaning rises with the risk.",
+ "alt": "Three boxes: routine cleaning to the National Standards of Healthcare Cleanliness, with risk-based frequencies; enhanced cleaning during outbreaks, more often and with disinfectant; and terminal cleaning after a patient with an infection leaves, with disinfectant or sporicidal agents, sometimes hydrogen peroxide vapour or UV.",
+ "description": [
+  "Routine: to the National Standards of Healthcare Cleanliness 2021: functional risk categories, frequencies, audit; high-touch surfaces near the patient.",
+  "Enhanced: more frequent, with disinfectant, during outbreaks.",
+  "Terminal: thorough cleaning after a patient with an infection leaves: disinfectant or sporicidal agent, sometimes hydrogen peroxide vapour or UV."
+ ],
+ "terms": [
+  "National Standards of Healthcare Cleanliness 2021",
+  "functional risk categories",
+  "high-touch surfaces",
+  "Enhanced cleaning",
+  "outbreaks",
+  "Terminal cleaning",
+  "sporicidal",
+  "hydrogen peroxide vapour",
+  "UV"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Routine",
+   "col": 0,
+   "row": 0,
+   "note": "national standards: risk-based frequency; high-touch surfaces",
+   "colour": "a1"
+  },
+  {
+   "label": "Enhanced",
+   "col": 1,
+   "row": 0,
+   "note": "during outbreaks: more often, with disinfectant",
+   "colour": "a4"
+  },
+  {
+   "label": "Terminal",
+   "col": 2,
+   "row": 0,
+   "note": "after an infected patient leaves: sporicidal; sometimes peroxide vapour or UV",
+   "colour": "a3"
+  }
+ ]
+}

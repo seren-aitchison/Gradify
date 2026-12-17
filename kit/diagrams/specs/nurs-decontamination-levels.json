@@ -1,0 +1,58 @@
+{
+ "id": "nurs-decontamination-levels",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Disinfection",
+ "title": "From cleaning to sterilisation",
+ "caption": "Each level kills more, but cleaning always comes first: organic matter inactivates many disinfectants. Only sterilisation reliably kills large numbers of spores.",
+ "alt": "A stack of four levels, each killing more: cleaning (removes dirt and many organisms; always first); disinfection (reduces organisms to a safe level); high-level disinfection (kills most organisms except large numbers of spores); sterilisation (kills all organisms, including spores).",
+ "description": [
+  "Cleaning: removes dirt and many organisms; always the first step.",
+  "Disinfection: reduces organisms to a safe level.",
+  "High-level disinfection: kills most organisms except large numbers of spores.",
+  "Sterilisation: kills all organisms, including spores."
+ ],
+ "terms": [
+  "Cleaning",
+  "first step",
+  "organic matter",
+  "Disinfection",
+  "safe level",
+  "High-level disinfection",
+  "spores",
+  "Sterilisation",
+  "all organisms"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "kills more",
+ "expect": [
+  "Cleaning",
+  "Disinfection",
+  "High-level disinfection",
+  "Sterilisation"
+ ],
+ "items": [
+  {
+   "label": "Cleaning",
+   "detail": "removes dirt and many organisms; always first",
+   "colour": "a1"
+  },
+  {
+   "label": "Disinfection",
+   "detail": "reduces organisms to a safe level",
+   "colour": "a5"
+  },
+  {
+   "label": "High-level disinfection",
+   "detail": "most organisms, not large numbers of spores",
+   "colour": "a4"
+  },
+  {
+   "label": "Sterilisation",
+   "detail": "all organisms, including spores",
+   "colour": "a3"
+  }
+ ]
+}

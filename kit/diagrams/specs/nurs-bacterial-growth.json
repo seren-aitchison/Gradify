@@ -1,0 +1,148 @@
+{
+ "id": "nurs-bacterial-growth",
+ "renderer": "graph",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Bacteria",
+ "title": "How fast bacteria multiply",
+ "caption": "Dividing every 20 minutes, one bacterium becomes 8 after an hour, about 4,000 after four hours and over 260,000 after six. This is why damp equipment, standing water, wounds and devices become reservoirs so quickly.",
+ "alt": "A graph of the number of bacteria, in thousands, against time in hours, starting from one bacterium that divides every 20 minutes. The curve stays near zero for about three hours and then climbs steeply, passing about 4,000 at four hours, 33,000 at five and 262,000 at six.",
+ "description": [
+  "Binary fission: one cell divides into two.",
+  "In ideal conditions some bacteria divide every 20 minutes: three doublings an hour.",
+  "After 1 hour: 2³ = 8. After 4 hours: 2¹² = 4,096. After 6 hours: 2¹⁸ = 262,144.",
+  "Warmth, moisture and nutrients provide those conditions."
+ ],
+ "terms": [
+  "binary fission",
+  "every 20 minutes",
+  "warmth",
+  "moisture",
+  "nutrients",
+  "damp equipment",
+  "standing water",
+  "reservoirs"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   6.3
+  ],
+  "y": [
+   0,
+   300
+  ]
+ },
+ "ticks": [
+  [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  [
+   50,
+   100,
+   150,
+   200,
+   250
+  ]
+ ],
+ "height": [
+  330,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "time (hours), one division every 20 minutes",
+  "bacteria (thousands)"
+ ],
+ "curves": [
+  {
+   "expr": "2^(3*x)/1000",
+   "colour": "a3",
+   "label": "from a single bacterium",
+   "labelAt": [
+    0.3,
+    200
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 4,
+   "y": 4.096
+  },
+  {
+   "x": 5,
+   "y": 32.768
+  },
+  {
+   "x": 6,
+   "y": 262.144,
+   "label": "6 h: 262,144",
+   "dx": -110,
+   "dy": 4
+  }
+ ],
+ "arrows": [
+  {
+   "from": [
+    3.1,
+    62
+   ],
+   "to": [
+    3.93,
+    9
+   ],
+   "label": "4 h: 4,096",
+   "labelAt": [
+    2.2,
+    72
+   ],
+   "colour": "ink"
+  },
+  {
+   "from": [
+    4.25,
+    108
+   ],
+   "to": [
+    4.93,
+    40
+   ],
+   "label": "5 h: 32,768",
+   "labelAt": [
+    3.45,
+    118
+   ],
+   "colour": "ink"
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "2^(3*x)/1000",
+   "x": 1,
+   "y": 0.008,
+   "name": "after 1 hour (3 doublings) there are 8 bacteria"
+  },
+  {
+   "type": "point",
+   "expr": "2^(3*x)/1000",
+   "x": 4,
+   "y": 4.096,
+   "name": "after 4 hours (12 doublings) there are 4,096"
+  },
+  {
+   "type": "point",
+   "expr": "2^(3*x)/1000",
+   "x": 6,
+   "y": 262.144,
+   "name": "after 6 hours (18 doublings) there are 262,144"
+  }
+ ]
+}

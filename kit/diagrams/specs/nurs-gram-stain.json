@@ -1,0 +1,82 @@
+{
+ "id": "nurs-gram-stain",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Bacteria",
+ "title": "Gram-positive and Gram-negative bacteria",
+ "caption": "The Gram stain sorts bacteria by their cell wall. The outer membrane of Gram-negative bacteria makes many of them naturally more resistant to some antibiotics.",
+ "alt": "Two columns. Gram-positive: a thick cell wall, stains purple; examples staphylococci and streptococci. Gram-negative: a thinner wall with an outer membrane, stains pink; example E. coli; naturally more resistant to some antibiotics.",
+ "description": [
+  "Gram-positive: thick cell wall; stains purple; staphylococci (clusters), streptococci (chains).",
+  "Gram-negative: thinner wall plus an outer membrane; stains pink; E. coli.",
+  "The outer membrane makes many Gram-negative bacteria naturally more resistant to some antibiotics.",
+  "Shapes: cocci (spheres), bacilli (rods), spirals."
+ ],
+ "terms": [
+  "Gram stain",
+  "Gram-positive",
+  "thick cell wall",
+  "purple",
+  "Gram-negative",
+  "outer membrane",
+  "pink",
+  "resistant",
+  "cocci",
+  "staphylococci",
+  "streptococci",
+  "bacilli",
+  "E. coli",
+  "spirals"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "blocks": [
+  {
+   "label": "Gram-positive",
+   "col": 0,
+   "row": 0,
+   "note": "stains purple",
+   "colour": "a5"
+  },
+  {
+   "label": "Thick cell wall",
+   "col": 0,
+   "row": 1,
+   "note": "no outer membrane",
+   "colour": "a5"
+  },
+  {
+   "label": "Staphylococci, streptococci",
+   "col": 0,
+   "row": 2,
+   "note": "cocci in clusters and chains",
+   "colour": "a5"
+  },
+  {
+   "label": "Gram-negative",
+   "col": 1,
+   "row": 0,
+   "note": "stains pink",
+   "colour": "a3"
+  },
+  {
+   "label": "Thin wall + outer membrane",
+   "col": 1,
+   "row": 1,
+   "note": "often more antibiotic-resistant",
+   "colour": "a3"
+  },
+  {
+   "label": "E. coli",
+   "col": 1,
+   "row": 2,
+   "note": "a bacillus (rod)",
+   "colour": "a3"
+  }
+ ],
+ "narrowGrid": true,
+ "narrowRowH": 74
+}

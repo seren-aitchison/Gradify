@@ -1,0 +1,51 @@
+{
+ "id": "nurs-cough-hygiene",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Respiratory infections",
+ "title": "Respiratory and cough hygiene",
+ "caption": "Simple, and effective for everyone: staff, patients and visitors. Offer tissues, bins and masks to symptomatic people.",
+ "alt": "A chain of four steps: cover the nose and mouth with a disposable tissue; dispose of it promptly; clean hands; keep a distance from others where possible.",
+ "description": [
+  "Cover the nose and mouth with a disposable tissue when coughing or sneezing.",
+  "Dispose of it promptly.",
+  "Clean hands.",
+  "Keep a distance from others where possible.",
+  "Offer tissues, bins and masks to symptomatic patients and visitors."
+ ],
+ "terms": [
+  "Cover the nose and mouth",
+  "disposable tissue",
+  "dispose",
+  "clean hands",
+  "distance",
+  "tissues, bins and masks",
+  "symptomatic"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Cover",
+  "Bin it",
+  "Clean hands",
+  "Distance"
+ ],
+ "steps": [
+  {
+   "label": "Cover",
+   "note": "a tissue over nose and mouth"
+  },
+  {
+   "label": "Bin it",
+   "note": "promptly"
+  },
+  {
+   "label": "Clean hands",
+   "note": "straight after"
+  },
+  {
+   "label": "Distance",
+   "note": "from others where possible"
+  }
+ ]
+}

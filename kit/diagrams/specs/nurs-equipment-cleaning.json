@@ -1,0 +1,60 @@
+{
+ "id": "nurs-equipment-cleaning",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Cleaning",
+ "title": "Cleaning patient care equipment",
+ "caption": "Nurses usually clean care equipment; the cleaning responsibilities framework sets out who cleans what. Equipment that is cracked or torn can't be cleaned properly: report it.",
+ "alt": "A chain of five steps: between every patient and when soiled; use the product in local policy; work clean to dirty and top to bottom; allow to dry; label it clean.",
+ "description": [
+  "Clean between every patient, and when visibly soiled.",
+  "Use the product in local policy: usually a detergent wipe or combined detergent and disinfectant.",
+  "Work from clean to dirty and top to bottom.",
+  "Allow surfaces to dry.",
+  "Label clean equipment ('I am clean' tape or tags).",
+  "Report damaged equipment."
+ ],
+ "terms": [
+  "between every patient",
+  "visibly soiled",
+  "detergent wipe",
+  "combined detergent and disinfectant",
+  "clean to dirty",
+  "top to bottom",
+  "dry",
+  "I am clean",
+  "damaged equipment",
+  "cleaning responsibilities framework"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Every patient",
+  "Right product",
+  "Clean to dirty",
+  "Dry",
+  "Label clean"
+ ],
+ "steps": [
+  {
+   "label": "Every patient",
+   "note": "and when visibly soiled"
+  },
+  {
+   "label": "Right product",
+   "note": "detergent, or detergent-disinfectant"
+  },
+  {
+   "label": "Clean to dirty",
+   "note": "top to bottom"
+  },
+  {
+   "label": "Dry",
+   "note": "let surfaces dry"
+  },
+  {
+   "label": "Label clean",
+   "note": "'I am clean' tag; report damage"
+  }
+ ]
+}

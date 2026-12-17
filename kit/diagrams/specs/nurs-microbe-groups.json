@@ -1,0 +1,76 @@
+{
+ "id": "nurs-microbe-groups",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Microorganisms",
+ "title": "Five groups of microorganisms",
+ "caption": "The groups differ in how they live and reproduce, which decides how they are treated and how hard they are to remove. Prions aren't living at all, yet resist standard decontamination.",
+ "alt": "Five boxes: bacteria (single-celled, no nucleus, reproduce rapidly); viruses (not cells; must enter host cells to reproduce); fungi (yeasts and moulds, closer to human cells, harder to treat); parasites (protozoa, worms, ectoparasites); prions (misfolded proteins that resist standard decontamination).",
+ "description": [
+  "Bacteria: single-celled, without a nucleus; live independently, reproduce rapidly.",
+  "Viruses: not cells; genetic material in a protein coat; must enter host cells to reproduce.",
+  "Fungi: yeasts and moulds; closer to human cells, so harder to treat.",
+  "Parasites: protozoa, worms, ectoparasites such as lice and scabies mites.",
+  "Prions: misfolded proteins, not living; cause Creutzfeldt-Jakob disease; resist standard decontamination."
+ ],
+ "terms": [
+  "Bacteria",
+  "without a nucleus",
+  "Viruses",
+  "not cells",
+  "protein coat",
+  "host cells",
+  "Fungi",
+  "yeasts",
+  "moulds",
+  "Parasites",
+  "protozoa",
+  "ectoparasites",
+  "Prions",
+  "misfolded proteins",
+  "Creutzfeldt-Jakob disease",
+  "standard decontamination"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Bacteria",
+   "col": 0,
+   "row": 0,
+   "note": "single cells, no nucleus; reproduce fast",
+   "colour": "a1"
+  },
+  {
+   "label": "Viruses",
+   "col": 1,
+   "row": 0,
+   "note": "not cells; need a host cell to copy",
+   "colour": "a3"
+  },
+  {
+   "label": "Fungi",
+   "col": 2,
+   "row": 0,
+   "note": "yeasts, moulds; close to human cells, harder to treat",
+   "colour": "a4"
+  },
+  {
+   "label": "Parasites",
+   "col": 3,
+   "row": 0,
+   "note": "protozoa, worms, lice and mites",
+   "colour": "a5"
+  },
+  {
+   "label": "Prions",
+   "col": 4,
+   "row": 0,
+   "note": "misfolded proteins; resist decontamination",
+   "colour": "bad"
+  }
+ ]
+}

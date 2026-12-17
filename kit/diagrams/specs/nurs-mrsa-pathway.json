@@ -1,0 +1,58 @@
+{
+ "id": "nurs-mrsa-pathway",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "MRSA",
+ "title": "From MRSA carriage to bacteraemia",
+ "caption": "Carrying S. aureus is common and harmless, and isn't a sign of poor hygiene. The danger comes when it reaches the blood through a device, wound or procedure, so prevention targets that route.",
+ "alt": "A chain of four steps: colonisation on the skin or in the nose (about a third of people carry S. aureus); a route in through a vascular device, wound or invasive procedure; infection of skin, soft tissue, bone, joint or lung; and bloodstream infection. Screening and decolonisation act at the first step; aseptic device care and prompt removal at the second.",
+ "description": [
+  "Colonisation: S. aureus lives on the skin and in the nose of about a third of people.",
+  "A route in: vascular devices, wounds, invasive procedures.",
+  "Infection: skin and soft tissue, wounds, bone and joint, pneumonia.",
+  "Bacteraemia: bloodstream infection, serious.",
+  "Prevent with screening and decolonisation (antiseptic body wash, nasal mupirocin), aseptic device care and prompt removal."
+ ],
+ "terms": [
+  "colonisation",
+  "S. aureus",
+  "about a third",
+  "vascular devices",
+  "wounds",
+  "invasive procedures",
+  "bloodstream infection",
+  "bacteraemia",
+  "Screening",
+  "Decolonisation",
+  "mupirocin",
+  "body wash",
+  "device care"
+ ],
+ "kind": "chain",
+ "end": "screen and decolonise; aseptic device care; remove devices promptly",
+ "expect": [
+  "Carriage",
+  "A route in",
+  "Infection",
+  "Bacteraemia"
+ ],
+ "steps": [
+  {
+   "label": "Carriage",
+   "note": "skin, nose: about a third of people"
+  },
+  {
+   "label": "A route in",
+   "note": "device, wound, procedure"
+  },
+  {
+   "label": "Infection",
+   "note": "skin, wound, bone, lung"
+  },
+  {
+   "label": "Bacteraemia",
+   "note": "bloodstream: serious"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "nurs-scabies",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Parasites",
+ "title": "Classic and crusted scabies",
+ "caption": "Crusted scabies is easily missed because it may not itch, yet it involves huge numbers of mites and is highly infectious. Treat the person and their close contacts at the same time.",
+ "alt": "Two columns. Classic scabies: intense itching worse at night, rash between the fingers, at the wrists and around the waist; spread mainly by prolonged skin-to-skin contact. Crusted scabies: in older, immunosuppressed or frail people, huge numbers of mites, crusted rash that may not itch, also spread via bedding and clothing. Below: treat the person and contacts together, launder bedding and clothing, involve the infection prevention team in outbreaks.",
+ "description": [
+  "Classic: intense itching, worse at night; rash between the fingers, at the wrists, around the waist; prolonged skin-to-skin contact.",
+  "Crusted: older, immunosuppressed or frail people; huge numbers of mites; crusted rather than itchy; spreads via bedding and clothing too.",
+  "Management: treat the person and close contacts at the same time; launder bedding and clothing; outbreaks need the infection prevention or health protection team."
+ ],
+ "terms": [
+  "itching",
+  "worse at night",
+  "between the fingers",
+  "wrists",
+  "waist",
+  "skin-to-skin",
+  "Crusted scabies",
+  "immunosuppressed",
+  "frail",
+  "highly infectious",
+  "bedding",
+  "close contacts at the same time",
+  "launder",
+  "health protection team"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Classic scabies",
+   "col": 0,
+   "row": 0,
+   "note": "itchy, worse at night; fingers, wrists, waist; skin-to-skin spread",
+   "colour": "a4"
+  },
+  {
+   "label": "Crusted scabies",
+   "col": 1,
+   "row": 0,
+   "note": "frail or immunosuppressed; huge numbers of mites; may not itch; bedding spreads it",
+   "colour": "bad"
+  },
+  {
+   "label": "Treat together",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "note": "the person and close contacts at the same time; launder bedding and clothing; outbreaks: infection prevention team",
+   "colour": "a1"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "nurs-waste-streams",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Waste management",
+ "title": "Healthcare waste streams (typical UK colour codes)",
+ "caption": "Segregate at the point of use. Incineration is costly and carbon-intensive, so non-infectious waste in an infectious stream wastes money and adds emissions. Always check local labels: systems vary.",
+ "alt": "Six boxes, each a waste stream with its colour: orange, infectious waste for alternative treatment; yellow, infectious waste for incineration, including anatomical and medicine-contaminated waste; tiger stripe, offensive non-infectious waste such as pads; black or clear, domestic waste; blue, medicines; purple, cytotoxic and cytostatic waste.",
+ "description": [
+  "Orange: infectious, treatable: PPE and dressings from a patient with known or suspected infection.",
+  "Yellow: infectious, for incineration: anatomical waste and waste contaminated with medicines or chemicals.",
+  "Tiger (yellow and black stripes): offensive or hygiene waste, non-infectious: incontinence pads, PPE from patients without infection.",
+  "Black or clear: domestic waste.",
+  "Blue: pharmaceutical waste.",
+  "Purple: cytotoxic and cytostatic waste.",
+  "Bags no more than three-quarters full; sealed and labelled with the source."
+ ],
+ "terms": [
+  "Orange",
+  "infectious",
+  "Yellow",
+  "incineration",
+  "anatomical",
+  "Tiger",
+  "offensive",
+  "non-infectious",
+  "incontinence pads",
+  "Black or clear",
+  "domestic",
+  "Blue",
+  "pharmaceutical",
+  "purple",
+  "cytotoxic",
+  "three-quarters",
+  "HTM 07-01"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Orange",
+   "col": 0,
+   "row": 0,
+   "note": "infectious, treatable: PPE, dressings with known or suspected infection",
+   "colour": "a4"
+  },
+  {
+   "label": "Yellow",
+   "col": 1,
+   "row": 0,
+   "note": "infectious, incinerated: anatomical, medicine-contaminated",
+   "colour": "a3"
+  },
+  {
+   "label": "Tiger stripe",
+   "col": 2,
+   "row": 0,
+   "note": "offensive, non-infectious: pads, PPE without infection",
+   "colour": "a2"
+  },
+  {
+   "label": "Black or clear",
+   "col": 0,
+   "row": 1,
+   "note": "domestic: packaging, paper towels",
+   "colour": "a1"
+  },
+  {
+   "label": "Blue",
+   "col": 1,
+   "row": 1,
+   "note": "medicines",
+   "colour": "a5"
+  },
+  {
+   "label": "Purple",
+   "col": 2,
+   "row": 1,
+   "note": "cytotoxic and cytostatic",
+   "colour": "bad"
+  }
+ ]
+}

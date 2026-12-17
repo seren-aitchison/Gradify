@@ -1,0 +1,81 @@
+{
+ "id": "nurs-hcai-risks",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Healthcare-associated infections",
+ "title": "Three levels of HCAI risk, and what reduces them",
+ "caption": "HCAI risk comes from the patient, their devices and the system around them. Prevention has to work at all three levels.",
+ "alt": "Three columns. Patient risks (age, immunosuppression, diabetes, malnutrition, wounds, reduced mobility). Device and procedure risks (catheters, lines, ventilators, surgery), reduced by device bundles. System risks (overcrowding, bed moves, staffing, cleaning, isolation facilities, antimicrobial overuse), reduced by stewardship, surveillance and leadership.",
+ "description": [
+  "Patient: age, immunosuppression, diabetes, malnutrition, wounds, reduced mobility.",
+  "Devices and procedures: catheters, lines, ventilators, surgery: device bundles: insert only when needed, aseptically, review daily, remove promptly.",
+  "System: overcrowding, bed moves, staffing shortages, poor cleaning, inadequate isolation, antimicrobial overuse: stewardship, surveillance (mandatory reporting), post-infection review, leadership."
+ ],
+ "terms": [
+  "Patient",
+  "immunosuppression",
+  "malnutrition",
+  "Devices and procedures",
+  "catheters",
+  "ventilators",
+  "Device bundles",
+  "daily review",
+  "System",
+  "overcrowding",
+  "bed moves",
+  "staffing",
+  "Antimicrobial stewardship",
+  "Surveillance",
+  "mandatory reporting",
+  "Post-infection review"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Patient",
+   "col": 0,
+   "row": 0,
+   "note": "age, immunosuppression, diabetes, malnutrition, wounds",
+   "colour": "a1"
+  },
+  {
+   "label": "Devices, procedures",
+   "col": 1,
+   "row": 0,
+   "note": "catheters, lines, ventilators, surgery",
+   "colour": "a4"
+  },
+  {
+   "label": "System",
+   "col": 2,
+   "row": 0,
+   "note": "overcrowding, bed moves, staffing, cleaning, overuse of antimicrobials",
+   "colour": "a3"
+  },
+  {
+   "label": "Precautions",
+   "col": 0,
+   "row": 1,
+   "note": "standard and transmission-based",
+   "colour": "good"
+  },
+  {
+   "label": "Device bundles",
+   "col": 1,
+   "row": 1,
+   "note": "only when needed, aseptic, daily review, prompt removal",
+   "colour": "good"
+  },
+  {
+   "label": "Stewardship, surveillance",
+   "col": 2,
+   "row": 1,
+   "note": "mandatory reporting, post-infection review, leadership",
+   "colour": "good"
+  }
+ ]
+}

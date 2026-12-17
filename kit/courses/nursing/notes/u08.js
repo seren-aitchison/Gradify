@@ -18,6 +18,7 @@ H: Main groups
 - **Fungi**: yeasts and moulds, with cell structures closer to human cells, which makes them harder to treat.
 - **Parasites**: protozoa (single-celled) and larger organisms such as worms and ectoparasites (lice, scabies mites).
 - **Prions**: misfolded proteins (not living organisms) that cause rare, fatal brain diseases such as Creutzfeldt-Jakob disease and resist standard decontamination.
+D: nurs-microbe-groups
 H: Colonisation, infection and disease
 - **Colonisation**: organisms live on or in the body without causing harm (for example, MRSA in the nose).
 - **Infection**: organisms invade tissues and multiply, provoking an immune response.
@@ -29,6 +30,7 @@ H: Will exposure cause infection?
 - **Portal of entry**: broken skin, devices, mucous membranes.
 - **Host susceptibility**: age, immunity, nutrition, chronic disease, invasive devices, surgery and medicines.
 P: Healthcare settings concentrate susceptible people, invasive devices and organisms, which is why infection prevention and control is a core part of every nurse's practice.
+D: nurs-infection-factors
 K: Most microorganisms are harmless; infection depends on the organism, the dose, the route and the person's susceptibility.
 !: Treating colonisation as infection. A positive swab without signs of infection doesn't always need treatment, though it may need precautions.
 T: Colonisation | The presence of microorganisms on or in the body without causing tissue damage or illness
@@ -56,8 +58,10 @@ H: Structure and classification
 - **Shape**: cocci (spheres, such as staphylococci in clusters and streptococci in chains), bacilli (rods, such as *E. coli*) and spirals.
 - **Gram stain**: **Gram-positive** bacteria have a thick cell wall and stain purple; **Gram-negative** bacteria have a thinner wall with an outer membrane and stain pink. The outer membrane makes many Gram-negative bacteria naturally more resistant to some antibiotics.
 - **Oxygen needs**: aerobic, anaerobic or both.
+D: nurs-gram-stain
 H: Growth
 P: Bacteria divide by binary fission, some as often as every 20 minutes in ideal conditions. They thrive in warmth, moisture and nutrients, which is why damp equipment, standing water, wounds and devices can become reservoirs.
+D: nurs-bacterial-growth
 H: Spores, toxins and biofilms
 - **Spores**: some bacteria (*Clostridioides difficile*, *Bacillus*) form tough, dormant spores that survive drying, heat and alcohol, persisting in the environment for months.
 - **Toxins**: some bacteria release toxins that cause disease (*C. difficile* toxins damage the gut; some *Staphylococcus aureus* strains cause toxic shock).
@@ -66,6 +70,7 @@ H: Implications for practice
 - Spore-forming organisms need **soap and water** for hands and **sporicidal** (often chlorine-based) cleaning.
 - Remove invasive devices as soon as they are no longer needed to reduce biofilm infections.
 - Keep equipment clean and dry.
+D: nurs-spores-toxins-biofilms
 K: Bacteria are classified by shape and Gram stain; spores, toxins and biofilms explain why some are hard to remove and why devices are a major infection risk.
 !: Using alcohol products alone where spore-forming bacteria are involved. Spores survive alcohol.
 T: Gram stain | A staining method dividing bacteria into Gram-positive (thick wall) and Gram-negative (thin wall with outer membrane)
@@ -94,9 +99,11 @@ H: Structure and replication
 - To replicate, a virus attaches to a host cell, enters, uses the cell's machinery to make copies, and releases new viruses, often damaging the cell.
 - Some viruses become **latent** and reactivate later (herpes simplex as cold sores; varicella zoster as shingles).
 - RNA viruses such as influenza mutate rapidly, which is why flu vaccines are updated each year.
+D: nurs-virus-replication
 H: Enveloped and non-enveloped
 - **Enveloped viruses** (influenza, SARS-CoV-2, HIV, hepatitis B and C, RSV) are generally more easily inactivated by alcohol, detergents and drying.
 - **Non-enveloped viruses** (norovirus, rotavirus, adenovirus, hepatitis A) are tougher: they survive longer on surfaces and resist alcohol more, so **soap and water** and appropriate disinfectants (often chlorine-based) are needed.
+D: nurs-enveloped-viruses
 H: Prevention and treatment
 - **Vaccination** (influenza, COVID-19, hepatitis B, MMR, RSV for some groups).
 - **Standard and transmission-based precautions**, matched to the route of spread.
@@ -134,6 +141,7 @@ H: Yeasts and moulds
 H: Common and invasive infections
 - **Superficial**: oral thrush, vaginal candidiasis, nappy rash, skin and nail infections (tinea).
 - **Invasive**: candidaemia (bloodstream infection), often linked to central lines; invasive aspergillosis of the lungs in severely immunosuppressed people.
+D: nurs-fungi-infections
 H: Who is at risk
 - People on **broad-spectrum antibiotics** (which disrupt normal bacteria, letting *Candida* overgrow).
 - **Immunosuppressed** people: chemotherapy, transplant recipients, high-dose steroids, advanced HIV.
@@ -145,6 +153,7 @@ H: Prevention
 - Careful line care and prompt removal of devices.
 - Controlling dust during building work near immunosuppressed patients, to reduce *Aspergillus* exposure.
 - *Candida auris* is an emerging, often drug-resistant yeast that spreads between patients in healthcare settings and persists on surfaces; it needs isolation, screening and enhanced cleaning according to UKHSA guidance and local policy.
+D: nurs-fungal-risk
 K: Yeasts like Candida and moulds like Aspergillus are usually harmless but cause serious invasive infection in vulnerable people; prevention relies on stewardship, device care and, for C. auris, strict control measures.
 !: Ignoring oral thrush as trivial. It causes discomfort, affects eating and can signal immunosuppression or antibiotic effects.
 T: Yeast | A single-celled fungus, such as Candida
@@ -172,11 +181,13 @@ H: Types
 - **Protozoa**: single-celled; examples include *Plasmodium* (malaria), *Giardia* and *Cryptosporidium* (diarrhoea), and *Toxoplasma*.
 - **Helminths** (worms): threadworms (common in children in the UK), roundworms, tapeworms.
 - **Ectoparasites**: live on the skin or hair: scabies mites, head and body lice, bed bugs.
+D: nurs-parasite-types
 H: Scabies
 - Caused by a mite that burrows into the skin, causing intense itching (worse at night) and a rash, often between the fingers, at the wrists and around the waist.
 - **Crusted scabies** in older, immunosuppressed or frail people involves huge numbers of mites and is highly infectious; rash may be crusted rather than itchy.
 - Spread is mainly by prolonged skin-to-skin contact; crusted scabies can also spread via bedding and clothing.
 - Management: treat the person and their close contacts at the same time, launder bedding and clothing, follow local policy; outbreaks in care homes need the infection prevention or health protection team.
+D: nurs-scabies
 H: Head lice
 - Spread by head-to-head contact; common in children.
 - Diagnosed by finding live lice with detection combing; treated by wet combing or approved products.
@@ -222,6 +233,7 @@ H: Matching precautions to routes
 - Airborne: respirators, single rooms ideally with negative pressure or good ventilation.
 - Faecal-oral: hand washing with soap and water, food hygiene, environmental cleaning.
 - Bloodborne: sharps safety, PPE for splash risk, vaccination against hepatitis B.
+D: nurs-routes-precautions
 K: Identify the route, then choose the precautions that break it; many organisms have more than one route.
 !: Assuming every respiratory infection needs the same precautions. Precautions depend on the organism, the route and whether aerosol-generating procedures are performed.
 T: Fomite | An object or surface that can carry infectious organisms
@@ -338,6 +350,7 @@ H: Skin flora
 - **Resident flora** live deeper in the skin; they are less often harmful but matter in surgery, which is why **surgical hand antisepsis** is more thorough.
 - **Alcohol-based hand rub** kills most bacteria and enveloped viruses rapidly and is gentler on skin than repeated washing; it doesn't reliably act on spores or some non-enveloped viruses.
 - **Soap and water** removes organisms mechanically, including spores, which is why it is used for visible soiling and for *C. difficile* and norovirus.
+D: nurs-rub-or-wash
 H: Why compliance falls short
 - Workload, staffing and interruptions.
 - Lack of products at the point of care.
@@ -351,6 +364,7 @@ H: Improving compliance: the WHO multimodal strategy
 - **Reminders** in the workplace.
 - **Institutional safety climate**: leadership commitment and patient involvement.
 P: Patients and families may be invited to ask staff whether they have cleaned their hands; a positive response from staff supports a safety culture.
+D: nurs-who-multimodal
 K: Hand hygiene removes the transient flora that cause cross-infection; improvement needs a multimodal approach, not just reminders.
 !: Wearing gloves instead of cleaning hands. Gloves can be contaminated and have micro-perforations; clean hands before and after.
 T: Transient flora | Organisms picked up on the skin surface from the environment and others, easily removed and transferred
@@ -380,12 +394,14 @@ H: Legal framework
 - Employees must use PPE as trained and report defects.
 H: The hierarchy of controls
 P: PPE is the **last line of defence**. Before it come **elimination** (for example, removing an unnecessary device), **substitution**, **engineering controls** (ventilation, safety-engineered sharps, single rooms) and **administrative controls** (policies, training, vaccination, cohorting). PPE works only if it is chosen correctly, fits, and is put on and removed correctly.
+D: nurs-hierarchy-of-controls
 H: Selection by risk
 - **Gloves**: when contact with blood, body fluids, non-intact skin, mucous membranes or hazardous drugs is anticipated.
 - **Aprons or gowns**: when clothing may be contaminated; long-sleeved fluid-repellent gowns where there is a risk of extensive splashing.
 - **Eye and face protection**: when splashing to the face is possible.
 - **Fluid-resistant surgical masks (FRSM)**: for droplet precautions and splash protection.
 - **Respirators** (FFP3, or FFP2 where guidance allows): for airborne precautions and aerosol-generating procedures on patients with relevant infections. Respirators must be **fit-tested** for the wearer and **fit-checked** each time they are put on.
+D: nurs-ppe-by-exposure
 H: Misuse and its harms
 - **Glove overuse**: wearing gloves when not needed, or between patients, spreads organisms, wastes resources and increases waste and skin damage. Campaigns such as "Gloves Off" aim to reduce unnecessary use.
 - **Touching the face or surroundings** while wearing contaminated PPE.
@@ -421,6 +437,7 @@ H: Types of isolation
 - **Protective isolation**: protecting a highly vulnerable person, such as someone with severe neutropenia, from organisms in the environment.
 - **Cohorting**: grouping people with the same infection together in a bay with dedicated staff, used when single rooms are insufficient, such as in norovirus outbreaks.
 - **Negative pressure rooms** draw air in to contain airborne organisms (TB, measles); **positive pressure** rooms protect immunosuppressed patients.
+D: nurs-isolation-types
 H: Prioritising single rooms
 - Single rooms are limited, so organisations use a priority system based on the organism, how easily it spreads, symptoms (such as diarrhoea or cough) and the vulnerability of other patients.
 - Typically high priority: diarrhoea or vomiting of possible infective origin, suspected or confirmed airborne infections, multidrug-resistant organisms with high transmission risk.
@@ -433,6 +450,7 @@ H: Running isolation
 - Review the need for isolation regularly, and stop it when no longer required.
 H: The harms of isolation
 P: Isolated patients receive fewer visits from staff, have more falls, pressure ulcers and adverse events in some studies, and experience anxiety, depression, loneliness and stigma. Explain why isolation is needed, visit regularly, maintain communication, make sure call bells are in reach, support visitors with the right precautions, and include the person's mental health in assessment.
+D: nurs-isolation-harms
 K: Isolate on suspicion using a risk-based priority system, run isolation well, review it regularly and actively reduce its harms.
 !: Waiting for laboratory confirmation before isolating a patient with diarrhoea. Isolate on suspicion.
 T: Source isolation | Separating a person with an infection to prevent spread to others
@@ -542,12 +560,14 @@ H: The decontamination spectrum
 - **Cleaning** removes dirt and many organisms; it is always the first step, because organic matter inactivates many disinfectants.
 - **Disinfection** reduces organisms to a safe level; **high-level disinfection** kills most organisms except large numbers of spores.
 - **Sterilisation** kills all organisms, including spores.
+D: nurs-decontamination-levels
 H: Common disinfectants
 - **Chlorine-releasing agents** (such as sodium hypochlorite or sodium dichloroisocyanurate): broad-spectrum and **sporicidal** at the right concentration; used for blood spills, *C. difficile* and norovirus. Corrosive to some surfaces and can irritate skin and lungs.
 - **Alcohol** (70%): rapid action on many bacteria and enveloped viruses, for clean, hard surfaces and skin; not sporicidal; flammable.
 - **Hydrogen peroxide** (liquid, wipes or vapour): broad-spectrum, used for some surfaces and whole-room decontamination.
 - **Chlorhexidine**: a skin antiseptic (for line care and surgical preparation), not a surface disinfectant.
 - **Combined detergent-disinfectant** wipes and products are widely used for equipment.
+D: nurs-disinfectants
 H: Using them correctly
 - Follow the manufacturer's instructions for **concentration**, **contact time** and compatible surfaces.
 - Make up solutions fresh as directed and label them.
@@ -593,8 +613,10 @@ H: Cleaning care equipment
 - Allow surfaces to dry.
 - Label clean equipment (for example, with "I am clean" tape or tags) so others know it is ready to use.
 - Report damaged equipment, because cracks and tears can't be cleaned properly.
+D: nurs-equipment-cleaning
 H: Enhanced and terminal cleaning
 P: **Terminal cleaning** is thorough cleaning of a room after a patient with an infection leaves, often with a disinfectant or sporicidal agent and sometimes with hydrogen peroxide vapour or UV systems. **Enhanced cleaning** (more frequent, with disinfectant) is used during outbreaks.
+D: nurs-cleaning-levels
 K: The environment and equipment harbour organisms; clean equipment between every patient, follow the cleaning responsibilities framework and use the right level of cleaning.
 !: Assuming someone else has cleaned shared equipment. Clean it before and after use unless it is clearly labelled as clean.
 T: High-touch surface | A surface frequently touched by patients or staff, often contaminated, such as bed rails
@@ -626,10 +648,12 @@ H: Common types
 - **Surgical site infection**.
 - **Bloodstream infection**, often linked to vascular devices.
 - **Gastrointestinal infection**, including *C. difficile* and norovirus.
+D: nurs-hcai-types
 H: Risk factors
 - **Patient**: age, immunosuppression, diabetes, malnutrition, wounds, reduced mobility.
 - **Devices and procedures**: catheters, lines, ventilators, surgery.
 - **System**: overcrowding, bed moves, staffing shortages, poor cleaning, inadequate isolation facilities, antimicrobial overuse.
+D: nurs-hcai-risks
 H: Reducing HCAI
 - Standard and transmission-based precautions.
 - **Device bundles**: insertion only when needed, aseptic insertion, daily review, prompt removal.
@@ -676,6 +700,7 @@ H: Precautions
 - Explain to the person what MRSA means: colonisation isn't a sign of poor hygiene, and they shouldn't be stigmatised.
 H: MRSA bacteraemia
 P: MRSA bloodstream infection is serious and often linked to vascular devices, wounds or invasive procedures. National targets, mandatory reporting and post-infection review have substantially reduced MRSA bacteraemia in England since the mid-2000s. Prevention depends on screening and decolonisation where indicated, aseptic device care and prompt device removal.
+D: nurs-mrsa-pathway
 K: MRSA is S. aureus resistant to beta-lactams; screen and decolonise as policy directs, use contact precautions by risk, and prevent bacteraemia through device care.
 !: Treating a person with MRSA colonisation as dirty or dangerous. Explain calmly; it is common and manageable.
 T: MRSA | Meticillin-resistant Staphylococcus aureus, resistant to beta-lactam antibiotics
@@ -703,6 +728,7 @@ H: How infection develops
 - Antibiotics (especially broad-spectrum ones such as clindamycin, cephalosporins, co-amoxiclav and quinolones) disrupt normal gut bacteria.
 - *C. difficile* spores, swallowed from the environment or hands, germinate and produce **toxins** that damage the colon.
 - Proton pump inhibitors, older age, recent hospital stay and serious illness also increase risk.
+D: nurs-cdiff-pathway
 H: Recognition
 - Diarrhoea (often watery and offensive), abdominal pain, fever, raised white cell count.
 - **Severe** disease: very high white cell count, rising creatinine, high temperature, signs of colitis; **life-threatening** disease includes hypotension, ileus or toxic megacolon.
@@ -714,6 +740,7 @@ H: SIGHT
 - **G**loves and aprons for all contact with the patient and environment.
 - **H**and washing with soap and water before and after each contact.
 - **T**est the stool for toxin by sending a specimen immediately.
+D: nurs-sight
 H: Control and treatment
 - Sporicidal (chlorine-based) cleaning, including terminal cleaning.
 - Antibiotic review: stop the causing antibiotic where possible; review PPIs.
@@ -755,6 +782,7 @@ H: Transmission
 H: Occupational risk
 - Approximate risk after a needlestick injury from an infected source is often quoted as about **1 in 3** for HBV (if the recipient isn't immune and the source is highly infectious), about **1 in 30** for HCV and about **1 in 300** for HIV; actual risk depends on the injury and the source's viral load.
 - Hollow-bore needles with visible blood and deep injuries carry the highest risk.
+D: nurs-bbv-compare
 H: Prevention
 - **Hepatitis B vaccination** for healthcare workers at risk, with antibody testing to confirm response.
 - Standard precautions, safe sharps practice and PPE for splash risk.
@@ -796,11 +824,13 @@ H: Respiratory and cough hygiene
 - Cover the nose and mouth with a disposable tissue when coughing or sneezing, dispose of it promptly and clean hands.
 - Offer tissues, bins and masks to symptomatic patients and visitors where appropriate.
 - Encourage symptomatic people to keep a distance from others where possible.
+D: nurs-cough-hygiene
 H: Precautions
 - Assess every admission for respiratory symptoms and isolate on suspicion.
 - Droplet or airborne precautions according to the organism and national guidance.
 - Keep the door closed for airborne infections; ensure good ventilation.
 - Plan aerosol-generating procedures carefully, with the right PPE.
+D: nurs-resp-infection-precautions
 H: Vaccination and staff health
 P: Annual influenza vaccination and COVID-19 vaccination of eligible staff protect patients, reduce staff sickness and limit outbreaks. RSV vaccination is now offered to some older adults and in pregnancy in the UK. Staff with symptoms of respiratory infection should follow occupational health guidance on whether to work, to avoid spreading infection to vulnerable patients.
 K: Assess for respiratory symptoms, isolate on suspicion, use respiratory hygiene and the right precautions, and vaccinate to protect patients and staff.
@@ -922,6 +952,7 @@ H: Principles
 H: Start Smart then Focus (England)
 - **Start smart**: don't start antimicrobials without clinical evidence of bacterial infection; take relevant cultures before starting (where this won't delay urgent treatment); document the indication, drug, dose, route and review or stop date on the prescription; start promptly in life-threatening infection.
 - **Then focus**: at 48–72 hours, review the diagnosis and results and make a clear decision: **stop**, **switch** route, **change** (often to narrower spectrum), **continue** with a review date, or refer to outpatient therapy.
+D: nurs-start-smart
 H: Nursing contributions
 - Obtain good-quality specimens before antimicrobials where possible.
 - Give antimicrobials **on time**, especially first doses in sepsis.
@@ -930,6 +961,7 @@ H: Nursing contributions
 - Recognise when IV-to-oral switch may be possible and raise it.
 - Question prescriptions that seem unclear or inconsistent with guidelines.
 - Record and challenge unclear **penicillin allergy** labels: many people labelled allergic aren't, and the label pushes prescribers to broader-spectrum alternatives.
+D: nurs-nurse-stewardship
 H: Patients and the public
 P: Explain that antibiotics don't work for colds and most coughs and sore throats, how to take prescribed antibiotics, and what to do with leftovers (return them to a pharmacy, don't save or share them). Campaigns such as **Antibiotic Guardian** invite everyone, including staff, to pledge to use antibiotics wisely.
 K: Start smart then focus: prescribe only when needed, document the plan, and review at 48–72 hours; nurses support stewardship at every step.
@@ -966,6 +998,7 @@ H: Stages
 - **Control**: put measures in place immediately, before all results are back.
 - **Communicate**: staff, patients, visitors, the public and external agencies.
 - **Declare the end** when no new cases have occurred for a defined period (often two incubation periods), and review lessons learned.
+D: nurs-outbreak-stages
 H: The outbreak control team
 P: Usually led by the infection prevention team, with representatives from clinical areas, microbiology, estates, facilities, communications and management, and the local health protection team when needed. It meets regularly, decides actions and records decisions.
 H: Control measures
@@ -976,6 +1009,7 @@ H: Control measures
 - Restricting visiting appropriately, with exceptions for end-of-life care and essential carers.
 - Staff exclusion: for norovirus, staff with symptoms usually stay off until **48 hours** after symptoms stop.
 - Screening of contacts for some organisms.
+D: nurs-outbreak-controls
 K: Report clusters early, act on control measures straight away, and let the outbreak control team coordinate investigation and communication.
 !: Waiting for laboratory confirmation before acting on a suspected outbreak. Start control measures on suspicion.
 T: Outbreak | Two or more linked cases of the same infection, or more cases than expected, in a time and place
@@ -1009,6 +1043,7 @@ H: Categories and colour coding (typical UK system)
 - **Sharps bins**: lids colour-coded by content (for example, orange-lidded for sharps not contaminated with medicines; yellow-lidded for sharps contaminated with medicines; purple-lidded for cytotoxic or cytostatic contamination).
 - **Blue**: pharmaceutical waste (medicines) for incineration; **purple**: cytotoxic and cytostatic waste.
 - **Red**: anatomical waste in some systems; always check local labels.
+D: nurs-waste-streams
 H: Good practice
 - Segregate at the point of use, following local signage and colour codes.
 - Don't overfill bags (usually no more than three-quarters full); seal and label them with the source.
@@ -1049,6 +1084,7 @@ H: Safe practice
 - **The user disposes** of their own sharps at the point of use.
 - Don't disassemble needles and syringes; dispose of them as one unit.
 - Take a sharps bin to the point of use.
+D: nurs-sharps-rules
 H: Sharps containers
 - Assemble correctly and label with the date and source.
 - Use the **temporary closure** when not in use.
@@ -1096,11 +1132,13 @@ H: Report and assess
 - Complete an **incident report**.
 - A risk assessment considers the type of injury, the body fluid, and the **source patient**'s risk; the source may be asked to consent to testing for bloodborne viruses by someone other than the injured person.
 - Some injuries must be reported to the Health and Safety Executive under **RIDDOR** (for example, when the source is known to be infected).
+D: nurs-exposure-first-aid
 H: Post-exposure management
 - **Hepatitis B**: depending on the worker's immunity and the source, a booster vaccine or hepatitis B immunoglobulin may be given.
 - **HIV**: **post-exposure prophylaxis (PEP)** is recommended after significant exposure to a source with HIV and a detectable viral load, ideally started within hours and no later than 72 hours.
 - **Hepatitis C**: no PEP, but follow-up testing allows early treatment if infection occurs.
 - Follow-up blood tests, support and counselling are provided; worry is common and needs addressing.
+D: nurs-pep
 K: Bleed, wash, cover and report immediately; post-exposure management depends on rapid risk assessment and works best when started quickly.
 !: Delaying reporting until the end of the shift. HIV PEP is most effective when started as soon as possible.
 T: Post-exposure prophylaxis | Treatment given after exposure to reduce the chance of infection developing, such as HIV PEP
@@ -1137,12 +1175,14 @@ H: Types
 - **Point prevalence surveys**: a snapshot of infection and antimicrobial use on a given day.
 - **Notifiable diseases**: registered medical practitioners must notify suspected cases of specified diseases (such as measles, TB and meningitis) to the health protection team.
 - **Syndromic surveillance**: monitoring patterns of symptoms in the population.
+D: nurs-surveillance-types
 H: The nurse's role
 - Recognise and report potential infections and clusters promptly.
 - Take good-quality specimens with complete request information.
 - Document accurately (such as stool charts, wound assessments, device insertion and removal dates).
 - Take part in audits and post-infection reviews.
 - Use feedback on your ward's data to make changes.
+D: nurs-surveillance-cycle
 H: Using data well
 P: Surveillance is only useful if it leads to action. Run charts and statistical process control charts help teams see whether changes are real improvements. Compare like with like, and remember that better detection can make rates appear to rise.
 K: Surveillance collects and feeds back infection data to detect problems early, evaluate interventions and drive improvement; nurses supply much of the data and act on the results.

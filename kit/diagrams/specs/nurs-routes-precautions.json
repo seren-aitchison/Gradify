@@ -1,0 +1,109 @@
+{
+ "id": "nurs-routes-precautions",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Transmission routes",
+ "title": "Transmission routes and the precautions that break them",
+ "caption": "Identify the route, then choose the precautions that break it. Many organisms have more than one route.",
+ "alt": "A table of five routes and their precautions. Contact (MRSA): hand hygiene, gloves and aprons, cleaning. Droplet (influenza, pertussis): masks, spatial separation, respiratory hygiene. Airborne (TB, measles, chickenpox): respirators, single rooms with negative pressure or good ventilation. Faecal-oral (norovirus, C. difficile): soap and water, food hygiene, cleaning. Bloodborne (hepatitis B and C, HIV): sharps safety, splash PPE, hepatitis B vaccination.",
+ "description": [
+  "Contact, direct or via fomites (MRSA): hand hygiene, gloves and aprons, cleaning equipment and environment.",
+  "Droplet (influenza, pertussis): masks, spatial separation, respiratory hygiene.",
+  "Airborne (tuberculosis, measles, chickenpox): respirators, single rooms with negative pressure or good ventilation.",
+  "Faecal-oral (norovirus, C. difficile, hepatitis A): soap and water, food hygiene, environmental cleaning.",
+  "Bloodborne (hepatitis B and C, HIV): sharps safety, PPE for splash risk, hepatitis B vaccination."
+ ],
+ "terms": [
+  "Contact",
+  "fomites",
+  "MRSA",
+  "Droplet",
+  "influenza",
+  "pertussis",
+  "Airborne",
+  "tuberculosis",
+  "measles",
+  "chickenpox",
+  "negative pressure",
+  "Faecal-oral",
+  "norovirus",
+  "Bloodborne",
+  "sharps safety",
+  "hepatitis B"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 64,
+ "blocks": [
+  {
+   "label": "Contact",
+   "col": 0,
+   "row": 0,
+   "note": "MRSA; via hands and fomites",
+   "colour": "a1"
+  },
+  {
+   "label": "Hands, gloves and aprons, cleaning",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Droplet",
+   "col": 0,
+   "row": 1,
+   "note": "influenza, pertussis",
+   "colour": "a5"
+  },
+  {
+   "label": "Masks, distance, respiratory hygiene",
+   "col": 1,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Airborne",
+   "col": 0,
+   "row": 2,
+   "note": "TB, measles, chickenpox",
+   "colour": "bad"
+  },
+  {
+   "label": "FFP3 respirators, single room, ventilation",
+   "col": 1,
+   "row": 2,
+   "note": "negative pressure ideally",
+   "colour": "good"
+  },
+  {
+   "label": "Faecal-oral",
+   "col": 0,
+   "row": 3,
+   "note": "norovirus, C. difficile, hepatitis A",
+   "colour": "a4"
+  },
+  {
+   "label": "Soap and water, food hygiene, cleaning",
+   "col": 1,
+   "row": 3,
+   "colour": "good"
+  },
+  {
+   "label": "Bloodborne",
+   "col": 0,
+   "row": 4,
+   "note": "hepatitis B and C, HIV",
+   "colour": "a3"
+  },
+  {
+   "label": "Sharps safety, splash PPE, hep B vaccine",
+   "col": 1,
+   "row": 4,
+   "colour": "good"
+  }
+ ],
+ "narrowGrid": true,
+ "narrowRowH": 72
+}

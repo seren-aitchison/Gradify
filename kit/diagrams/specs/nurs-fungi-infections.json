@@ -1,0 +1,85 @@
+{
+ "id": "nurs-fungi-infections",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Fungi",
+ "title": "Yeasts and moulds: superficial and invasive",
+ "caption": "Both are usually harmless, but cause serious invasive infection in vulnerable people. Candida auris is the exception: often drug-resistant and spread between patients, it needs isolation, screening and enhanced cleaning.",
+ "alt": "A table with two columns, yeasts (Candida) and moulds (Aspergillus), and two rows. Superficial: oral thrush, vaginal candidiasis, nappy rash for yeasts; skin and nail tinea. Invasive: candidaemia linked to central lines; invasive aspergillosis of the lungs in severely immunosuppressed people.",
+ "description": [
+  "Yeasts: single-celled; Candida is part of the normal flora.",
+  "Moulds: branching filaments; Aspergillus spores in air, soil and dust.",
+  "Superficial: oral thrush, vaginal candidiasis, nappy rash, tinea of skin and nails.",
+  "Invasive: candidaemia, often linked to central lines; invasive aspergillosis in severe immunosuppression.",
+  "Candida auris: emerging, often drug-resistant, spreads between patients: isolation, screening, enhanced cleaning."
+ ],
+ "terms": [
+  "Yeasts",
+  "Candida",
+  "normal flora",
+  "Moulds",
+  "Aspergillus",
+  "dust",
+  "oral thrush",
+  "vaginal candidiasis",
+  "tinea",
+  "candidaemia",
+  "central lines",
+  "invasive aspergillosis",
+  "Candida auris",
+  "isolation",
+  "screening",
+  "enhanced cleaning"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Yeasts: Candida",
+   "col": 0,
+   "row": 0,
+   "note": "single cells; normal flora",
+   "colour": "a4"
+  },
+  {
+   "label": "Moulds: Aspergillus",
+   "col": 1,
+   "row": 0,
+   "note": "filaments; spores in air, soil, dust",
+   "colour": "a5"
+  },
+  {
+   "label": "Superficial",
+   "col": 0,
+   "row": 1,
+   "note": "oral thrush, vaginal candidiasis, nappy rash",
+   "colour": "a4"
+  },
+  {
+   "label": "Superficial",
+   "col": 1,
+   "row": 1,
+   "note": "tinea of skin and nails",
+   "colour": "a5"
+  },
+  {
+   "label": "Invasive: candidaemia",
+   "col": 0,
+   "row": 2,
+   "note": "often from central lines",
+   "colour": "bad"
+  },
+  {
+   "label": "Invasive aspergillosis",
+   "col": 1,
+   "row": 2,
+   "note": "lungs, in severe immunosuppression",
+   "colour": "bad"
+  }
+ ],
+ "narrowGrid": true,
+ "narrowRowH": 80
+}

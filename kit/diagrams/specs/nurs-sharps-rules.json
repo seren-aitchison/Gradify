@@ -1,0 +1,79 @@
+{
+ "id": "nurs-sharps-rules",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Sharps safety",
+ "title": "Safe sharps practice",
+ "caption": "The Sharp Instruments in Healthcare Regulations 2013 require safer sharps, ban recapping and put sharps bins close to where sharps are used. Gloves reduce but don't prevent injury.",
+ "alt": "Six boxes: use safety-engineered devices and activate them straight away; never re-sheath; don't pass sharps hand to hand, use a tray; the user disposes of their own sharps at the point of use; don't disassemble needle and syringe; take the bin to the point of use and fill only to the line.",
+ "description": [
+  "Use safety-engineered devices; activate the safety mechanism immediately after use.",
+  "Never re-sheath a used needle.",
+  "Don't pass sharps hand to hand; use a tray.",
+  "The user disposes of their own sharps at the point of use.",
+  "Don't disassemble needles and syringes.",
+  "Take a sharps bin to the point of use; fill no more than the marked line; use the temporary closure."
+ ],
+ "terms": [
+  "safety-engineered devices",
+  "Never re-sheath",
+  "hand to hand",
+  "tray",
+  "user disposes",
+  "point of use",
+  "disassemble",
+  "marked line",
+  "temporary closure",
+  "Sharp Instruments in Healthcare",
+  "recapping"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Safety devices",
+   "col": 0,
+   "row": 0,
+   "note": "activate straight after use",
+   "colour": "good"
+  },
+  {
+   "label": "Never re-sheath",
+   "col": 1,
+   "row": 0,
+   "note": "recapping is prohibited",
+   "colour": "bad"
+  },
+  {
+   "label": "Use a tray",
+   "col": 2,
+   "row": 0,
+   "note": "never hand to hand",
+   "colour": "a4"
+  },
+  {
+   "label": "User disposes",
+   "col": 0,
+   "row": 1,
+   "note": "their own sharps, at the point of use",
+   "colour": "a1"
+  },
+  {
+   "label": "One unit",
+   "col": 1,
+   "row": 1,
+   "note": "don't take needle and syringe apart",
+   "colour": "a5"
+  },
+  {
+   "label": "Bin to the bedside",
+   "col": 2,
+   "row": 1,
+   "note": "fill only to the line; temporary closure",
+   "colour": "a2"
+  }
+ ]
+}

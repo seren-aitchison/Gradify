@@ -1,0 +1,80 @@
+{
+ "id": "nurs-isolation-harms",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Isolation precautions",
+ "title": "The harms of isolation, and how to reduce them",
+ "caption": "Isolation protects others but can harm the person isolated. Review it regularly and stop it when no longer needed.",
+ "alt": "Two columns. Harms: fewer staff visits; more falls, pressure ulcers and adverse events; anxiety, depression, loneliness and stigma. Reducing them: explain why, visit regularly and keep communicating; call bell in reach; support visitors with the right precautions; include mental health in assessment; review and stop isolation when not needed.",
+ "description": [
+  "Harms: fewer visits from staff; more falls, pressure ulcers and adverse events; anxiety, depression, loneliness and stigma.",
+  "Reduce them: explain why; visit regularly; keep communicating; call bells in reach; support visitors; include mental health in assessment.",
+  "Review the need regularly and stop isolation when no longer required."
+ ],
+ "terms": [
+  "fewer visits",
+  "falls",
+  "pressure ulcers",
+  "adverse events",
+  "anxiety",
+  "depression",
+  "loneliness",
+  "stigma",
+  "Explain",
+  "visit regularly",
+  "call bells",
+  "visitors",
+  "mental health",
+  "Review the need"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "blocks": [
+  {
+   "label": "Fewer staff visits",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Visit regularly; explain why",
+   "col": 1,
+   "row": 0,
+   "note": "keep communicating",
+   "colour": "good"
+  },
+  {
+   "label": "Falls, pressure ulcers",
+   "col": 0,
+   "row": 1,
+   "note": "and other adverse events",
+   "colour": "bad"
+  },
+  {
+   "label": "Call bell in reach",
+   "col": 1,
+   "row": 1,
+   "note": "usual safety care",
+   "colour": "good"
+  },
+  {
+   "label": "Anxiety, loneliness, stigma",
+   "col": 0,
+   "row": 2,
+   "note": "and depression",
+   "colour": "bad"
+  },
+  {
+   "label": "Visitors, mental health",
+   "col": 1,
+   "row": 2,
+   "note": "support both; review the need",
+   "colour": "good"
+  }
+ ],
+ "narrowGrid": true,
+ "narrowRowH": 70
+}

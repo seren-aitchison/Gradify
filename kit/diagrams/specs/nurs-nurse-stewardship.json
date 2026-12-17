@@ -1,0 +1,80 @@
+{
+ "id": "nurs-nurse-stewardship",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Antimicrobial stewardship",
+ "title": "How nurses support antimicrobial stewardship",
+ "caption": "Nurses are involved at every step of an antibiotic course, so they can make stewardship happen.",
+ "alt": "Six boxes: good specimens before antimicrobials; first doses on time, especially in sepsis; monitoring response, side effects and drug levels; prompting the 48–72 hour review and IV-to-oral switch; questioning unclear prescriptions; and challenging unclear penicillin allergy labels.",
+ "description": [
+  "Obtain good-quality specimens before antimicrobials where possible.",
+  "Give antimicrobials on time, especially first doses in sepsis.",
+  "Monitor response, side effects and drug levels (gentamicin, vancomycin).",
+  "Check the indication and review date are documented; prompt the 48–72 hour review; raise IV-to-oral switch.",
+  "Question unclear prescriptions.",
+  "Record and challenge unclear penicillin allergy labels: they push prescribers to broader-spectrum alternatives."
+ ],
+ "terms": [
+  "specimens",
+  "on time",
+  "first doses in sepsis",
+  "side effects",
+  "drug levels",
+  "gentamicin",
+  "vancomycin",
+  "48–72 hour review",
+  "IV-to-oral switch",
+  "Question prescriptions",
+  "penicillin allergy",
+  "broader-spectrum"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Specimens first",
+   "col": 0,
+   "row": 0,
+   "note": "good quality, before antimicrobials",
+   "colour": "a1"
+  },
+  {
+   "label": "On time",
+   "col": 1,
+   "row": 0,
+   "note": "first doses in sepsis",
+   "colour": "bad"
+  },
+  {
+   "label": "Monitor",
+   "col": 2,
+   "row": 0,
+   "note": "response, side effects, gentamicin and vancomycin levels",
+   "colour": "a5"
+  },
+  {
+   "label": "Prompt the review",
+   "col": 0,
+   "row": 1,
+   "note": "at 48–72 hours; raise IV-to-oral switch",
+   "colour": "a4"
+  },
+  {
+   "label": "Question",
+   "col": 1,
+   "row": 1,
+   "note": "unclear prescriptions",
+   "colour": "a2"
+  },
+  {
+   "label": "Penicillin allergy labels",
+   "col": 2,
+   "row": 1,
+   "note": "many are wrong; they force broader-spectrum drugs",
+   "colour": "a3"
+  }
+ ]
+}

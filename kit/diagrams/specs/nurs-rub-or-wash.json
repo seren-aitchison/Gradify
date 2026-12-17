@@ -1,0 +1,52 @@
+{
+ "id": "nurs-rub-or-wash",
+ "renderer": "decision-tree",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Hand hygiene",
+ "title": "Alcohol rub or soap and water?",
+ "caption": "Alcohol rub kills most bacteria and enveloped viruses quickly and is gentler on skin, so it is the default at the point of care. It doesn't reliably act on spores or some non-enveloped viruses, and can't remove visible soiling.",
+ "alt": "A decision: are hands free of visible soiling? If not, soap and water. If they are, are C. difficile and norovirus ruled out? If not, soap and water, which removes spores and tough viruses mechanically. If they are, alcohol-based hand rub.",
+ "description": [
+  "Visible soiling: soap and water.",
+  "C. difficile (spores) or norovirus (non-enveloped): soap and water removes them mechanically.",
+  "Otherwise: alcohol-based hand rub, which kills most bacteria and enveloped viruses rapidly and is gentler on skin."
+ ],
+ "terms": [
+  "Alcohol-based hand rub",
+  "Soap and water",
+  "visible soiling",
+  "spores",
+  "non-enveloped",
+  "C. difficile",
+  "norovirus",
+  "mechanically",
+  "enveloped viruses",
+  "gentler on skin"
+ ],
+ "start": "soil",
+ "nodes": {
+  "soil": {
+   "q": "Are hands free of visible soiling?",
+   "yes": "cdiff",
+   "no": "wash1"
+  },
+  "wash1": {
+   "outcome": "Soap and water",
+   "tone": "warn"
+  },
+  "cdiff": {
+   "q": "Are C. difficile and norovirus ruled out?",
+   "yes": "rub",
+   "no": "wash2"
+  },
+  "wash2": {
+   "outcome": "Soap and water: removes spores and tough viruses",
+   "tone": "warn"
+  },
+  "rub": {
+   "outcome": "Alcohol-based hand rub at the point of care",
+   "tone": "good"
+  }
+ }
+}

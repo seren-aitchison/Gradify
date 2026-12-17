@@ -1,0 +1,69 @@
+{
+ "id": "nurs-disinfectants",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Disinfection",
+ "title": "Common disinfectants and their limits",
+ "caption": "Match the product to the organism and the surface. Alcohol won't kill spores; chlorine will, at the right concentration and contact time. Chlorhexidine is for skin, not surfaces.",
+ "alt": "Four boxes: chlorine-releasing agents (broad-spectrum and sporicidal; blood spills, C. difficile, norovirus; corrosive, irritant); alcohol 70% (fast on many bacteria and enveloped viruses; clean hard surfaces and skin; not sporicidal; flammable); hydrogen peroxide (broad-spectrum; surfaces and whole-room decontamination); chlorhexidine (a skin antiseptic for line care and surgical preparation, not a surface disinfectant).",
+ "description": [
+  "Chlorine-releasing agents: broad-spectrum and sporicidal at the right concentration; blood spills, C. difficile, norovirus; corrosive, can irritate skin and lungs.",
+  "Alcohol 70%: rapid on many bacteria and enveloped viruses; clean hard surfaces and skin; not sporicidal; flammable.",
+  "Hydrogen peroxide: broad-spectrum; surfaces and whole-room decontamination.",
+  "Chlorhexidine: a skin antiseptic, not a surface disinfectant.",
+  "Follow concentration, contact time and compatible surfaces; COSHH assessment for PPE."
+ ],
+ "terms": [
+  "Chlorine-releasing agents",
+  "sporicidal",
+  "blood spills",
+  "C. difficile",
+  "norovirus",
+  "Corrosive",
+  "Alcohol",
+  "70%",
+  "enveloped viruses",
+  "not sporicidal",
+  "flammable",
+  "Hydrogen peroxide",
+  "whole-room",
+  "Chlorhexidine",
+  "skin antiseptic",
+  "contact time"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Chlorine-releasing",
+   "col": 0,
+   "row": 0,
+   "note": "sporicidal: blood spills, C. difficile, norovirus; corrosive",
+   "colour": "a1"
+  },
+  {
+   "label": "Alcohol 70%",
+   "col": 1,
+   "row": 0,
+   "note": "fast on bacteria and enveloped viruses; not sporicidal; flammable",
+   "colour": "a4"
+  },
+  {
+   "label": "Hydrogen peroxide",
+   "col": 2,
+   "row": 0,
+   "note": "broad-spectrum; whole-room decontamination",
+   "colour": "a5"
+  },
+  {
+   "label": "Chlorhexidine",
+   "col": 3,
+   "row": 0,
+   "note": "skin antiseptic only: line care, surgical prep",
+   "colour": "a2"
+  }
+ ]
+}

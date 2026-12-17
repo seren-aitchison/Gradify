@@ -1,0 +1,59 @@
+{
+ "id": "nurs-parasite-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Parasites",
+ "title": "Three kinds of parasite",
+ "caption": "Parasites range from single cells to worms and mites. Fever after travel to a malaria area, even months earlier, is a medical emergency.",
+ "alt": "Three boxes: protozoa (single-celled: Plasmodium causing malaria, Giardia, Cryptosporidium, Toxoplasma); helminths or worms (threadworms, roundworms, tapeworms); ectoparasites on the skin or hair (scabies mites, head and body lice, bed bugs).",
+ "description": [
+  "Protozoa: single-celled: Plasmodium (malaria), Giardia and Cryptosporidium (diarrhoea), Toxoplasma.",
+  "Helminths (worms): threadworms, common in UK children; roundworms; tapeworms.",
+  "Ectoparasites: scabies mites, head and body lice, bed bugs.",
+  "Malaria: an emergency in anyone with fever after travel to an endemic area."
+ ],
+ "terms": [
+  "Protozoa",
+  "Plasmodium",
+  "malaria",
+  "Giardia",
+  "Cryptosporidium",
+  "Toxoplasma",
+  "Helminths",
+  "threadworms",
+  "tapeworms",
+  "Ectoparasites",
+  "scabies mites",
+  "lice",
+  "bed bugs",
+  "travel history"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Protozoa",
+   "col": 0,
+   "row": 0,
+   "note": "single cells: Plasmodium (malaria), Giardia, Cryptosporidium, Toxoplasma",
+   "colour": "bad"
+  },
+  {
+   "label": "Helminths (worms)",
+   "col": 1,
+   "row": 0,
+   "note": "threadworms, roundworms, tapeworms",
+   "colour": "a4"
+  },
+  {
+   "label": "Ectoparasites",
+   "col": 2,
+   "row": 0,
+   "note": "scabies mites, lice, bed bugs",
+   "colour": "a5"
+  }
+ ]
+}

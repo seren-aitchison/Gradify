@@ -1,0 +1,58 @@
+{
+ "id": "nurs-pep",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Occupational exposure",
+ "title": "Post-exposure management by virus",
+ "caption": "What happens next depends on a rapid risk assessment of the injury, the body fluid and the source patient, who may be asked to consent to testing by someone other than the injured person.",
+ "alt": "Three boxes: hepatitis B, a booster vaccine or hepatitis B immunoglobulin depending on the worker's immunity and the source; HIV, post-exposure prophylaxis after significant exposure to a source with a detectable viral load, ideally within hours and no later than 72 hours; hepatitis C, no PEP, but follow-up testing allows early treatment.",
+ "description": [
+  "Hepatitis B: a booster vaccine or hepatitis B immunoglobulin, depending on the worker's immunity and the source.",
+  "HIV: post-exposure prophylaxis (PEP) after significant exposure to a source with a detectable viral load, ideally within hours, no later than 72 hours.",
+  "Hepatitis C: no PEP; follow-up testing allows early treatment.",
+  "Follow-up blood tests, support and counselling."
+ ],
+ "terms": [
+  "Hepatitis B",
+  "booster",
+  "immunoglobulin",
+  "immunity",
+  "HIV",
+  "post-exposure prophylaxis",
+  "PEP",
+  "detectable viral load",
+  "72 hours",
+  "Hepatitis C",
+  "no PEP",
+  "follow-up testing",
+  "source patient"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Hepatitis B",
+   "col": 0,
+   "row": 0,
+   "note": "booster or immunoglobulin, by immunity and source",
+   "colour": "a3"
+  },
+  {
+   "label": "HIV",
+   "col": 1,
+   "row": 0,
+   "note": "PEP if source viral load detectable: within hours, by 72 hours",
+   "colour": "bad"
+  },
+  {
+   "label": "Hepatitis C",
+   "col": 2,
+   "row": 0,
+   "note": "no PEP; follow-up tests allow early treatment",
+   "colour": "a4"
+  }
+ ]
+}

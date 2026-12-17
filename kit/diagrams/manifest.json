@@ -130585,7 +130585,13 @@
   ],
   "course": "nursing",
   "lesson": "Personal protective equipment",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "PPE",
+    "unit": "u08"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -130598,6 +130604,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: PPE",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -131936,6 +131947,2090 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-bacterial-growth": {
+  "title": "How fast bacteria multiply",
+  "caption": "Dividing every 20 minutes, one bacterium becomes 8 after an hour, about 4,000 after four hours and over 260,000 after six. This is why damp equipment, standing water, wounds and devices become reservoirs so quickly.",
+  "alt": "A graph of the number of bacteria, in thousands, against time in hours, starting from one bacterium that divides every 20 minutes. The curve stays near zero for about three hours and then climbs steeply, passing about 4,000 at four hours, 33,000 at five and 262,000 at six.",
+  "description": [
+   "Binary fission: one cell divides into two.",
+   "In ideal conditions some bacteria divide every 20 minutes: three doublings an hour.",
+   "After 1 hour: 2³ = 8. After 4 hours: 2¹² = 4,096. After 6 hours: 2¹⁸ = 262,144.",
+   "Warmth, moisture and nutrients provide those conditions."
+  ],
+  "course": "nursing",
+  "lesson": "Bacteria",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Bacteria"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "after 1 hour (3 doublings) there are 8 bacteria",
+    "ok": true,
+    "detail": "y(1) = 0.008"
+   },
+   {
+    "name": "after 4 hours (12 doublings) there are 4,096",
+    "ok": true,
+    "detail": "y(4) = 4.096"
+   },
+   {
+    "name": "after 6 hours (18 doublings) there are 262,144",
+    "ok": true,
+    "detail": "y(6) = 262.144"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "nurs-enveloped-viruses": {
+  "title": "Enveloped and non-enveloped viruses",
+  "caption": "The envelope is a lipid layer that alcohol and detergents destroy. Viruses without one are tougher, which is why norovirus needs soap and water and chlorine-based disinfectants.",
+  "alt": "Two columns. Enveloped: influenza, SARS-CoV-2, HIV, hepatitis B and C, RSV; inactivated more easily by alcohol, detergents and drying. Non-enveloped: norovirus, rotavirus, adenovirus, hepatitis A; survive longer on surfaces and resist alcohol; soap and water and chlorine-based disinfectants.",
+  "description": [
+   "Enveloped: influenza, SARS-CoV-2, HIV, hepatitis B and C, RSV: more easily inactivated by alcohol, detergents and drying.",
+   "Non-enveloped: norovirus, rotavirus, adenovirus, hepatitis A: survive longer on surfaces, resist alcohol more: soap and water, chlorine-based disinfectants."
+  ],
+  "course": "nursing",
+  "lesson": "Viruses",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Viruses"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "15 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-fungal-risk": {
+  "title": "Who is at risk of fungal infection, and prevention",
+  "caption": "Each risk factor has a matching prevention measure: stewardship for antibiotics, line care for devices, oral care for inhaled steroids, and dust control for Aspergillus.",
+  "alt": "Four boxes of people at risk: those on broad-spectrum antibiotics; immunosuppressed people; people with central venous catheters, parenteral nutrition or diabetes, or in intensive care; and premature babies. Below, prevention: antimicrobial stewardship, line care and prompt removal, oral care, and dust control during building work.",
+  "description": [
+   "Broad-spectrum antibiotics disrupt normal bacteria, letting Candida overgrow.",
+   "Immunosuppressed: chemotherapy, transplant recipients, high-dose steroids, advanced HIV.",
+   "Central venous catheters, parenteral nutrition, diabetes, intensive care.",
+   "Babies born prematurely.",
+   "Prevention: antimicrobial stewardship; careful line care and prompt removal; good oral care; dust control during building work near immunosuppressed patients."
+  ],
+  "course": "nursing",
+  "lesson": "Fungi",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Fungi"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-fungi-infections": {
+  "title": "Yeasts and moulds: superficial and invasive",
+  "caption": "Both are usually harmless, but cause serious invasive infection in vulnerable people. Candida auris is the exception: often drug-resistant and spread between patients, it needs isolation, screening and enhanced cleaning.",
+  "alt": "A table with two columns, yeasts (Candida) and moulds (Aspergillus), and two rows. Superficial: oral thrush, vaginal candidiasis, nappy rash for yeasts; skin and nail tinea. Invasive: candidaemia linked to central lines; invasive aspergillosis of the lungs in severely immunosuppressed people.",
+  "description": [
+   "Yeasts: single-celled; Candida is part of the normal flora.",
+   "Moulds: branching filaments; Aspergillus spores in air, soil and dust.",
+   "Superficial: oral thrush, vaginal candidiasis, nappy rash, tinea of skin and nails.",
+   "Invasive: candidaemia, often linked to central lines; invasive aspergillosis in severe immunosuppression.",
+   "Candida auris: emerging, often drug-resistant, spreads between patients: isolation, screening, enhanced cleaning."
+  ],
+  "course": "nursing",
+  "lesson": "Fungi",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Fungi"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "16 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-gram-stain": {
+  "title": "Gram-positive and Gram-negative bacteria",
+  "caption": "The Gram stain sorts bacteria by their cell wall. The outer membrane of Gram-negative bacteria makes many of them naturally more resistant to some antibiotics.",
+  "alt": "Two columns. Gram-positive: a thick cell wall, stains purple; examples staphylococci and streptococci. Gram-negative: a thinner wall with an outer membrane, stains pink; example E. coli; naturally more resistant to some antibiotics.",
+  "description": [
+   "Gram-positive: thick cell wall; stains purple; staphylococci (clusters), streptococci (chains).",
+   "Gram-negative: thinner wall plus an outer membrane; stains pink; E. coli.",
+   "The outer membrane makes many Gram-negative bacteria naturally more resistant to some antibiotics.",
+   "Shapes: cocci (spheres), bacilli (rods), spirals."
+  ],
+  "course": "nursing",
+  "lesson": "Bacteria",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Bacteria"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-infection-factors": {
+  "title": "Will exposure cause infection?",
+  "caption": "Most microorganisms are harmless. Whether exposure leads to infection depends on four things together, and healthcare concentrates all four.",
+  "alt": "Infection in the centre, with four factors around it: virulence of the organism; the infectious dose; the portal of entry; and host susceptibility.",
+  "description": [
+   "Virulence: how harmful the organism is, including toxins and ways of evading immunity.",
+   "Infectious dose: very few organisms for norovirus; many more for some bacteria.",
+   "Portal of entry: broken skin, devices, mucous membranes.",
+   "Host susceptibility: age, immunity, nutrition, chronic disease, invasive devices, surgery, medicines."
+  ],
+  "course": "nursing",
+  "lesson": "Microorganisms",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Microorganisms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Virulence, Infectious dose, Portal of entry, Host susceptibility"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-microbe-groups": {
+  "title": "Five groups of microorganisms",
+  "caption": "The groups differ in how they live and reproduce, which decides how they are treated and how hard they are to remove. Prions aren't living at all, yet resist standard decontamination.",
+  "alt": "Five boxes: bacteria (single-celled, no nucleus, reproduce rapidly); viruses (not cells; must enter host cells to reproduce); fungi (yeasts and moulds, closer to human cells, harder to treat); parasites (protozoa, worms, ectoparasites); prions (misfolded proteins that resist standard decontamination).",
+  "description": [
+   "Bacteria: single-celled, without a nucleus; live independently, reproduce rapidly.",
+   "Viruses: not cells; genetic material in a protein coat; must enter host cells to reproduce.",
+   "Fungi: yeasts and moulds; closer to human cells, so harder to treat.",
+   "Parasites: protozoa, worms, ectoparasites such as lice and scabies mites.",
+   "Prions: misfolded proteins, not living; cause Creutzfeldt-Jakob disease; resist standard decontamination."
+  ],
+  "course": "nursing",
+  "lesson": "Microorganisms",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Microorganisms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "16 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-parasite-types": {
+  "title": "Three kinds of parasite",
+  "caption": "Parasites range from single cells to worms and mites. Fever after travel to a malaria area, even months earlier, is a medical emergency.",
+  "alt": "Three boxes: protozoa (single-celled: Plasmodium causing malaria, Giardia, Cryptosporidium, Toxoplasma); helminths or worms (threadworms, roundworms, tapeworms); ectoparasites on the skin or hair (scabies mites, head and body lice, bed bugs).",
+  "description": [
+   "Protozoa: single-celled: Plasmodium (malaria), Giardia and Cryptosporidium (diarrhoea), Toxoplasma.",
+   "Helminths (worms): threadworms, common in UK children; roundworms; tapeworms.",
+   "Ectoparasites: scabies mites, head and body lice, bed bugs.",
+   "Malaria: an emergency in anyone with fever after travel to an endemic area."
+  ],
+  "course": "nursing",
+  "lesson": "Parasites",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Parasites"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-routes-precautions": {
+  "title": "Transmission routes and the precautions that break them",
+  "caption": "Identify the route, then choose the precautions that break it. Many organisms have more than one route.",
+  "alt": "A table of five routes and their precautions. Contact (MRSA): hand hygiene, gloves and aprons, cleaning. Droplet (influenza, pertussis): masks, spatial separation, respiratory hygiene. Airborne (TB, measles, chickenpox): respirators, single rooms with negative pressure or good ventilation. Faecal-oral (norovirus, C. difficile): soap and water, food hygiene, cleaning. Bloodborne (hepatitis B and C, HIV): sharps safety, splash PPE, hepatitis B vaccination.",
+  "description": [
+   "Contact, direct or via fomites (MRSA): hand hygiene, gloves and aprons, cleaning equipment and environment.",
+   "Droplet (influenza, pertussis): masks, spatial separation, respiratory hygiene.",
+   "Airborne (tuberculosis, measles, chickenpox): respirators, single rooms with negative pressure or good ventilation.",
+   "Faecal-oral (norovirus, C. difficile, hepatitis A): soap and water, food hygiene, environmental cleaning.",
+   "Bloodborne (hepatitis B and C, HIV): sharps safety, PPE for splash risk, hepatitis B vaccination."
+  ],
+  "course": "nursing",
+  "lesson": "Transmission routes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Transmission routes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "16 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-rub-or-wash": {
+  "title": "Alcohol rub or soap and water?",
+  "caption": "Alcohol rub kills most bacteria and enveloped viruses quickly and is gentler on skin, so it is the default at the point of care. It doesn't reliably act on spores or some non-enveloped viruses, and can't remove visible soiling.",
+  "alt": "A decision: are hands free of visible soiling? If not, soap and water. If they are, are C. difficile and norovirus ruled out? If not, soap and water, which removes spores and tough viruses mechanically. If they are, alcohol-based hand rub.",
+  "description": [
+   "Visible soiling: soap and water.",
+   "C. difficile (spores) or norovirus (non-enveloped): soap and water removes them mechanically.",
+   "Otherwise: alcohol-based hand rub, which kills most bacteria and enveloped viruses rapidly and is gentler on skin."
+  ],
+  "course": "nursing",
+  "lesson": "Hand hygiene",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Hand hygiene"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "nurs-scabies": {
+  "title": "Classic and crusted scabies",
+  "caption": "Crusted scabies is easily missed because it may not itch, yet it involves huge numbers of mites and is highly infectious. Treat the person and their close contacts at the same time.",
+  "alt": "Two columns. Classic scabies: intense itching worse at night, rash between the fingers, at the wrists and around the waist; spread mainly by prolonged skin-to-skin contact. Crusted scabies: in older, immunosuppressed or frail people, huge numbers of mites, crusted rash that may not itch, also spread via bedding and clothing. Below: treat the person and contacts together, launder bedding and clothing, involve the infection prevention team in outbreaks.",
+  "description": [
+   "Classic: intense itching, worse at night; rash between the fingers, at the wrists, around the waist; prolonged skin-to-skin contact.",
+   "Crusted: older, immunosuppressed or frail people; huge numbers of mites; crusted rather than itchy; spreads via bedding and clothing too.",
+   "Management: treat the person and close contacts at the same time; launder bedding and clothing; outbreaks need the infection prevention or health protection team."
+  ],
+  "course": "nursing",
+  "lesson": "Parasites",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Parasites"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-spores-toxins-biofilms": {
+  "title": "Spores, toxins and biofilms: what they mean for practice",
+  "caption": "These three features explain why some bacteria are hard to remove, and why devices are a major infection risk.",
+  "alt": "Three columns, each a feature with its practice point. Spores (C. difficile) survive drying, heat and alcohol: soap and water for hands, sporicidal cleaning. Toxins (C. difficile, some Staphylococcus aureus) cause disease. Biofilms on catheters, central lines and prosthetic joints protect bacteria: remove devices as soon as they aren't needed.",
+  "description": [
+   "Spores: C. difficile and Bacillus survive drying, heat and alcohol for months: soap and water, sporicidal (often chlorine-based) cleaning.",
+   "Toxins: C. difficile toxins damage the gut; some Staphylococcus aureus strains cause toxic shock.",
+   "Biofilms: on urinary catheters, central lines, prosthetic joints; protect bacteria from antibiotics and immunity: remove devices when no longer needed."
+  ],
+  "course": "nursing",
+  "lesson": "Bacteria",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Bacteria"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-virus-replication": {
+  "title": "How a virus replicates",
+  "caption": "A virus can only copy itself inside a host cell, which is why antibiotics don't work on viruses. Some viruses stay latent after infection and reactivate later.",
+  "alt": "A cycle of four steps: the virus attaches to a host cell; enters it; uses the cell's machinery to make copies; and releases new viruses, often damaging the cell, which go on to infect other cells.",
+  "description": [
+   "Attach to a host cell.",
+   "Enter the cell.",
+   "Use the cell's machinery to make copies.",
+   "Release new viruses, often damaging the cell.",
+   "Some become latent and reactivate later: herpes simplex as cold sores, varicella zoster as shingles."
+  ],
+  "course": "nursing",
+  "lesson": "Viruses",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Viruses"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Attach → Enter → Copy → Release"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Release → Attach"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-who-multimodal": {
+  "title": "The WHO multimodal hand hygiene strategy",
+  "caption": "Reminders alone don't change practice. Compliance falls short for system reasons (workload, missing products, sore skin, over-reliance on gloves, culture), so improvement works on all five at once.",
+  "alt": "Five boxes: system change (alcohol rub at the point of care, sinks where needed); training and education; evaluation and feedback (audit with feedback to teams); reminders in the workplace; and an institutional safety climate (leadership commitment and patient involvement).",
+  "description": [
+   "System change: alcohol rub at the point of care; sinks where needed.",
+   "Training and education.",
+   "Evaluation and feedback: audit with feedback to teams.",
+   "Reminders in the workplace.",
+   "Institutional safety climate: leadership commitment and patient involvement."
+  ],
+  "course": "nursing",
+  "lesson": "Hand hygiene",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Hand hygiene"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-cdiff-pathway": {
+  "title": "How C. difficile infection develops",
+  "caption": "Antibiotics clear the normal gut bacteria that keep C. difficile in check. Spores from hands or the environment then germinate and produce toxins. Stopping the causing antibiotic and sporicidal cleaning break the chain.",
+  "alt": "A chain of four steps: antibiotics (especially clindamycin, cephalosporins, co-amoxiclav and quinolones) disrupt normal gut bacteria; spores are swallowed from the environment or hands; the spores germinate and produce toxins; the toxins damage the colon, causing diarrhoea.",
+  "description": [
+   "Antibiotics disrupt normal gut bacteria: especially clindamycin, cephalosporins, co-amoxiclav and quinolones.",
+   "Spores are swallowed from the environment or hands.",
+   "They germinate and produce toxins.",
+   "The toxins damage the colon: diarrhoea, pain, fever.",
+   "PPIs, older age, recent hospital stay and serious illness add risk."
+  ],
+  "course": "nursing",
+  "lesson": "Clostridioides difficile",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Clostridioides difficile"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Antibiotics → Spores swallowed → Toxins → Colitis"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-cleaning-levels": {
+  "title": "Routine, enhanced and terminal cleaning",
+  "caption": "Organisms such as MRSA, C. difficile and norovirus survive on surfaces for days to months, and the next patient in a room is at higher risk. The level of cleaning rises with the risk.",
+  "alt": "Three boxes: routine cleaning to the National Standards of Healthcare Cleanliness, with risk-based frequencies; enhanced cleaning during outbreaks, more often and with disinfectant; and terminal cleaning after a patient with an infection leaves, with disinfectant or sporicidal agents, sometimes hydrogen peroxide vapour or UV.",
+  "description": [
+   "Routine: to the National Standards of Healthcare Cleanliness 2021: functional risk categories, frequencies, audit; high-touch surfaces near the patient.",
+   "Enhanced: more frequent, with disinfectant, during outbreaks.",
+   "Terminal: thorough cleaning after a patient with an infection leaves: disinfectant or sporicidal agent, sometimes hydrogen peroxide vapour or UV."
+  ],
+  "course": "nursing",
+  "lesson": "Cleaning",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Cleaning"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-decontamination-levels": {
+  "title": "From cleaning to sterilisation",
+  "caption": "Each level kills more, but cleaning always comes first: organic matter inactivates many disinfectants. Only sterilisation reliably kills large numbers of spores.",
+  "alt": "A stack of four levels, each killing more: cleaning (removes dirt and many organisms; always first); disinfection (reduces organisms to a safe level); high-level disinfection (kills most organisms except large numbers of spores); sterilisation (kills all organisms, including spores).",
+  "description": [
+   "Cleaning: removes dirt and many organisms; always the first step.",
+   "Disinfection: reduces organisms to a safe level.",
+   "High-level disinfection: kills most organisms except large numbers of spores.",
+   "Sterilisation: kills all organisms, including spores."
+  ],
+  "course": "nursing",
+  "lesson": "Disinfection",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Disinfection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Cleaning > Disinfection > High-level disinfection > Sterilisation"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-disinfectants": {
+  "title": "Common disinfectants and their limits",
+  "caption": "Match the product to the organism and the surface. Alcohol won't kill spores; chlorine will, at the right concentration and contact time. Chlorhexidine is for skin, not surfaces.",
+  "alt": "Four boxes: chlorine-releasing agents (broad-spectrum and sporicidal; blood spills, C. difficile, norovirus; corrosive, irritant); alcohol 70% (fast on many bacteria and enveloped viruses; clean hard surfaces and skin; not sporicidal; flammable); hydrogen peroxide (broad-spectrum; surfaces and whole-room decontamination); chlorhexidine (a skin antiseptic for line care and surgical preparation, not a surface disinfectant).",
+  "description": [
+   "Chlorine-releasing agents: broad-spectrum and sporicidal at the right concentration; blood spills, C. difficile, norovirus; corrosive, can irritate skin and lungs.",
+   "Alcohol 70%: rapid on many bacteria and enveloped viruses; clean hard surfaces and skin; not sporicidal; flammable.",
+   "Hydrogen peroxide: broad-spectrum; surfaces and whole-room decontamination.",
+   "Chlorhexidine: a skin antiseptic, not a surface disinfectant.",
+   "Follow concentration, contact time and compatible surfaces; COSHH assessment for PPE."
+  ],
+  "course": "nursing",
+  "lesson": "Disinfection",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Disinfection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "16 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-equipment-cleaning": {
+  "title": "Cleaning patient care equipment",
+  "caption": "Nurses usually clean care equipment; the cleaning responsibilities framework sets out who cleans what. Equipment that is cracked or torn can't be cleaned properly: report it.",
+  "alt": "A chain of five steps: between every patient and when soiled; use the product in local policy; work clean to dirty and top to bottom; allow to dry; label it clean.",
+  "description": [
+   "Clean between every patient, and when visibly soiled.",
+   "Use the product in local policy: usually a detergent wipe or combined detergent and disinfectant.",
+   "Work from clean to dirty and top to bottom.",
+   "Allow surfaces to dry.",
+   "Label clean equipment ('I am clean' tape or tags).",
+   "Report damaged equipment."
+  ],
+  "course": "nursing",
+  "lesson": "Cleaning",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Cleaning"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Every patient → Right product → Clean to dirty → Dry → Label clean"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-hcai-risks": {
+  "title": "Three levels of HCAI risk, and what reduces them",
+  "caption": "HCAI risk comes from the patient, their devices and the system around them. Prevention has to work at all three levels.",
+  "alt": "Three columns. Patient risks (age, immunosuppression, diabetes, malnutrition, wounds, reduced mobility). Device and procedure risks (catheters, lines, ventilators, surgery), reduced by device bundles. System risks (overcrowding, bed moves, staffing, cleaning, isolation facilities, antimicrobial overuse), reduced by stewardship, surveillance and leadership.",
+  "description": [
+   "Patient: age, immunosuppression, diabetes, malnutrition, wounds, reduced mobility.",
+   "Devices and procedures: catheters, lines, ventilators, surgery: device bundles: insert only when needed, aseptically, review daily, remove promptly.",
+   "System: overcrowding, bed moves, staffing shortages, poor cleaning, inadequate isolation, antimicrobial overuse: stewardship, surveillance (mandatory reporting), post-infection review, leadership."
+  ],
+  "course": "nursing",
+  "lesson": "Healthcare-associated infections",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Healthcare-associated infections"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "16 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-hcai-types": {
+  "title": "Five common healthcare-associated infections",
+  "caption": "Around one in fifteen hospital patients has an HCAI at any time. Four of the five are closely linked to devices or procedures, which is why device bundles matter.",
+  "alt": "Five boxes: pneumonia, including ventilator-associated; urinary tract infection, often catheter-associated; surgical site infection; bloodstream infection, often from vascular devices; and gastrointestinal infection, including C. difficile and norovirus.",
+  "description": [
+   "Pneumonia: hospital-acquired and ventilator-associated.",
+   "Urinary tract infection: often catheter-associated (CAUTI).",
+   "Surgical site infection.",
+   "Bloodstream infection: often linked to vascular devices.",
+   "Gastrointestinal: C. difficile and norovirus."
+  ],
+  "course": "nursing",
+  "lesson": "Healthcare-associated infections",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Healthcare-associated infections"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-hierarchy-of-controls": {
+  "title": "The hierarchy of controls",
+  "caption": "PPE is the last line of defence, not the first. The controls higher up protect everyone without relying on each person choosing, fitting and removing PPE correctly.",
+  "alt": "A stack of five controls from most to least effective: elimination (removing an unnecessary device); substitution; engineering controls (ventilation, safety-engineered sharps, single rooms); administrative controls (policies, training, vaccination, cohorting); and PPE, the last line of defence.",
+  "description": [
+   "Elimination: for example, removing an unnecessary device.",
+   "Substitution.",
+   "Engineering controls: ventilation, safety-engineered sharps, single rooms.",
+   "Administrative controls: policies, training, vaccination, cohorting.",
+   "PPE: the last line of defence; it works only if chosen correctly, fits, and is put on and removed correctly."
+  ],
+  "course": "nursing",
+  "lesson": "PPE",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: PPE"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Elimination > Substitution > Engineering controls > Administrative controls > PPE"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "5 layers"
+   },
+   {
+    "name": "the lesson names 5 layers",
+    "ok": true,
+    "detail": "5 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-isolation-harms": {
+  "title": "The harms of isolation, and how to reduce them",
+  "caption": "Isolation protects others but can harm the person isolated. Review it regularly and stop it when no longer needed.",
+  "alt": "Two columns. Harms: fewer staff visits; more falls, pressure ulcers and adverse events; anxiety, depression, loneliness and stigma. Reducing them: explain why, visit regularly and keep communicating; call bell in reach; support visitors with the right precautions; include mental health in assessment; review and stop isolation when not needed.",
+  "description": [
+   "Harms: fewer visits from staff; more falls, pressure ulcers and adverse events; anxiety, depression, loneliness and stigma.",
+   "Reduce them: explain why; visit regularly; keep communicating; call bells in reach; support visitors; include mental health in assessment.",
+   "Review the need regularly and stop isolation when no longer required."
+  ],
+  "course": "nursing",
+  "lesson": "Isolation precautions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Isolation precautions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-isolation-types": {
+  "title": "Types of isolation",
+  "caption": "Source isolation protects others from the patient; protective isolation protects the patient from others. Air pressure works the same way: negative pressure keeps organisms in, positive pressure keeps them out.",
+  "alt": "Four boxes: source isolation (protects others: C. difficile, norovirus, influenza, TB); protective isolation (protects a highly vulnerable person, such as with severe neutropenia); cohorting (people with the same infection together, with dedicated staff); and room pressure: negative pressure contains airborne organisms, positive pressure protects immunosuppressed patients.",
+  "description": [
+   "Source isolation: separates a person with a known or suspected infection to protect others.",
+   "Protective isolation: protects a highly vulnerable person, such as with severe neutropenia.",
+   "Cohorting: people with the same infection in a bay with dedicated staff, as in norovirus outbreaks.",
+   "Negative pressure rooms contain airborne organisms (TB, measles); positive pressure rooms protect immunosuppressed patients."
+  ],
+  "course": "nursing",
+  "lesson": "Isolation precautions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Isolation precautions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-mrsa-pathway": {
+  "title": "From MRSA carriage to bacteraemia",
+  "caption": "Carrying S. aureus is common and harmless, and isn't a sign of poor hygiene. The danger comes when it reaches the blood through a device, wound or procedure, so prevention targets that route.",
+  "alt": "A chain of four steps: colonisation on the skin or in the nose (about a third of people carry S. aureus); a route in through a vascular device, wound or invasive procedure; infection of skin, soft tissue, bone, joint or lung; and bloodstream infection. Screening and decolonisation act at the first step; aseptic device care and prompt removal at the second.",
+  "description": [
+   "Colonisation: S. aureus lives on the skin and in the nose of about a third of people.",
+   "A route in: vascular devices, wounds, invasive procedures.",
+   "Infection: skin and soft tissue, wounds, bone and joint, pneumonia.",
+   "Bacteraemia: bloodstream infection, serious.",
+   "Prevent with screening and decolonisation (antiseptic body wash, nasal mupirocin), aseptic device care and prompt removal."
+  ],
+  "course": "nursing",
+  "lesson": "MRSA",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: MRSA"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Carriage → A route in → Infection → Bacteraemia"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-sight": {
+  "title": "SIGHT: suspected C. difficile",
+  "caption": "Act on suspicion: isolate and test without waiting for results. Alcohol rub doesn't kill the spores, so hands are washed with soap and water.",
+  "alt": "Five boxes: Suspect an infective cause where there is no clear alternative cause for diarrhoea; Isolate and consult the infection prevention team; Gloves and aprons for all contact; Hand washing with soap and water before and after each contact; Test the stool for toxin by sending a specimen immediately.",
+  "description": [
+   "S: suspect that a case may be infective where there is no clear alternative cause for diarrhoea.",
+   "I: isolate the patient and consult the infection prevention team.",
+   "G: gloves and aprons for all contact with the patient and environment.",
+   "H: hand washing with soap and water before and after each contact.",
+   "T: test the stool for toxin by sending a specimen immediately."
+  ],
+  "course": "nursing",
+  "lesson": "Clostridioides difficile",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Clostridioides difficile"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-bbv-compare": {
+  "title": "Hepatitis B, hepatitis C and HIV compared",
+  "caption": "The three differ in how infectious they are after a needlestick and in what protects against them. The quoted risks assume an infected source; the real risk depends on the injury and the source's viral load.",
+  "alt": "A table with three columns, HBV, HCV and HIV, and three rows. What it infects: the liver for HBV and HCV, immune cells for HIV. Protection and treatment: an effective vaccine for HBV; no vaccine but cure with direct-acting antivirals for HCV; antiretrovirals giving a normal life expectancy, and undetectable equals untransmittable, for HIV. Needlestick risk from an infected source: about 1 in 3, 1 in 30 and 1 in 300.",
+  "description": [
+   "Hepatitis B: infects the liver; acute or chronic; highly infectious in blood; effective vaccine. Needlestick risk about 1 in 3 (non-immune recipient, highly infectious source).",
+   "Hepatitis C: infects the liver; often chronic and unnoticed; curable in most with direct-acting antivirals; no vaccine. About 1 in 30.",
+   "HIV: infects immune cells; antiretrovirals allow a normal life expectancy; undetectable = untransmittable sexually. About 1 in 300."
+  ],
+  "course": "nursing",
+  "lesson": "Bloodborne viruses",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Bloodborne viruses"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "15 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-cough-hygiene": {
+  "title": "Respiratory and cough hygiene",
+  "caption": "Simple, and effective for everyone: staff, patients and visitors. Offer tissues, bins and masks to symptomatic people.",
+  "alt": "A chain of four steps: cover the nose and mouth with a disposable tissue; dispose of it promptly; clean hands; keep a distance from others where possible.",
+  "description": [
+   "Cover the nose and mouth with a disposable tissue when coughing or sneezing.",
+   "Dispose of it promptly.",
+   "Clean hands.",
+   "Keep a distance from others where possible.",
+   "Offer tissues, bins and masks to symptomatic patients and visitors."
+  ],
+  "course": "nursing",
+  "lesson": "Respiratory infections",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Respiratory infections"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Cover → Bin it → Clean hands → Distance"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-exposure-first-aid": {
+  "title": "After a needlestick or splash",
+  "caption": "Report immediately: post-exposure treatment works best when started quickly. HIV PEP is ideally started within hours, and no later than 72 hours.",
+  "alt": "A chain of five steps: encourage bleeding gently, without sucking or scrubbing; wash under running water with soap, or rinse splashes to the eyes, nose or mouth with plenty of water; cover with a waterproof dressing; report immediately to the manager and occupational health or the emergency department; complete an incident report.",
+  "description": [
+   "Encourage bleeding gently; don't suck or scrub.",
+   "Wash under running water with soap; rinse eyes, nose or mouth splashes with plenty of water.",
+   "Cover with a waterproof dressing.",
+   "Report immediately to the line manager and occupational health, or the emergency department out of hours.",
+   "Complete an incident report; some injuries are RIDDOR-reportable."
+  ],
+  "course": "nursing",
+  "lesson": "Occupational exposure",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Occupational exposure"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Bleed → Wash → Cover → Report → Record"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-nurse-stewardship": {
+  "title": "How nurses support antimicrobial stewardship",
+  "caption": "Nurses are involved at every step of an antibiotic course, so they can make stewardship happen.",
+  "alt": "Six boxes: good specimens before antimicrobials; first doses on time, especially in sepsis; monitoring response, side effects and drug levels; prompting the 48–72 hour review and IV-to-oral switch; questioning unclear prescriptions; and challenging unclear penicillin allergy labels.",
+  "description": [
+   "Obtain good-quality specimens before antimicrobials where possible.",
+   "Give antimicrobials on time, especially first doses in sepsis.",
+   "Monitor response, side effects and drug levels (gentamicin, vancomycin).",
+   "Check the indication and review date are documented; prompt the 48–72 hour review; raise IV-to-oral switch.",
+   "Question unclear prescriptions.",
+   "Record and challenge unclear penicillin allergy labels: they push prescribers to broader-spectrum alternatives."
+  ],
+  "course": "nursing",
+  "lesson": "Antimicrobial stewardship",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Antimicrobial stewardship"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-outbreak-controls": {
+  "title": "Outbreak control measures",
+  "caption": "The outbreak control team, usually led by the infection prevention team, decides which measures apply. Report clusters early: ward staff are often the first to notice.",
+  "alt": "Six boxes: isolation or cohorting with dedicated staff; closing bays or wards to admissions and transfers; enhanced cleaning; soap and water hand hygiene for norovirus and C. difficile; restricted visiting with exceptions for end-of-life care and essential carers; and staff exclusion, for norovirus until 48 hours after symptoms stop.",
+  "description": [
+   "Isolation or cohorting of cases, with dedicated staff.",
+   "Closing bays or wards to admissions and transfers where needed.",
+   "Enhanced cleaning, often with disinfectant or a sporicidal agent.",
+   "Soap and water for norovirus and C. difficile.",
+   "Restricting visiting, with exceptions for end-of-life care and essential carers.",
+   "Staff exclusion: for norovirus, 48 hours after symptoms stop.",
+   "Screening of contacts for some organisms."
+  ],
+  "course": "nursing",
+  "lesson": "Outbreak management",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Outbreak management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-outbreak-stages": {
+  "title": "Managing an outbreak",
+  "caption": "An outbreak is two or more linked cases, or a rise above baseline. Control measures start straight away, before every result is back, and the end is declared only after a defined period with no new cases.",
+  "alt": "A chain of five stages: detect and confirm; investigate (case definition, case finding, epidemic curve); control, immediately; communicate with staff, patients, visitors and agencies; declare the end, often after two incubation periods with no new cases, and review lessons.",
+  "description": [
+   "Detect and confirm: is it a real outbreak, and of what?",
+   "Investigate: case definition, case finding, timeline (epidemic curve), how spread is occurring.",
+   "Control: measures in place immediately, before all results are back.",
+   "Communicate: staff, patients, visitors, the public, external agencies.",
+   "Declare the end after no new cases for a defined period (often two incubation periods); review lessons."
+  ],
+  "course": "nursing",
+  "lesson": "Outbreak management",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Outbreak management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Detect → Investigate → Control → Communicate → Declare the end"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-pep": {
+  "title": "Post-exposure management by virus",
+  "caption": "What happens next depends on a rapid risk assessment of the injury, the body fluid and the source patient, who may be asked to consent to testing by someone other than the injured person.",
+  "alt": "Three boxes: hepatitis B, a booster vaccine or hepatitis B immunoglobulin depending on the worker's immunity and the source; HIV, post-exposure prophylaxis after significant exposure to a source with a detectable viral load, ideally within hours and no later than 72 hours; hepatitis C, no PEP, but follow-up testing allows early treatment.",
+  "description": [
+   "Hepatitis B: a booster vaccine or hepatitis B immunoglobulin, depending on the worker's immunity and the source.",
+   "HIV: post-exposure prophylaxis (PEP) after significant exposure to a source with a detectable viral load, ideally within hours, no later than 72 hours.",
+   "Hepatitis C: no PEP; follow-up testing allows early treatment.",
+   "Follow-up blood tests, support and counselling."
+  ],
+  "course": "nursing",
+  "lesson": "Occupational exposure",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Occupational exposure"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-resp-infection-precautions": {
+  "title": "Respiratory infections and their precautions",
+  "caption": "Assess every admission for respiratory symptoms and isolate on suspicion. The organism decides between droplet and airborne precautions.",
+  "alt": "Two groups. Mostly droplet precautions, by organism and national guidance: influenza, COVID-19, RSV, pertussis. Airborne precautions, door closed and good ventilation: tuberculosis, measles, chickenpox. Below: respiratory hygiene and vaccination for all.",
+  "description": [
+   "Influenza: droplets, aerosols and contact; outbreaks in hospitals and care homes.",
+   "COVID-19: respiratory particles.",
+   "RSV: bronchiolitis in infants, serious illness in older adults.",
+   "Pertussis: highly transmissible.",
+   "Tuberculosis, measles and chickenpox: airborne; keep the door closed; ensure good ventilation.",
+   "Respiratory hygiene and vaccination (influenza, COVID-19, RSV) for everyone."
+  ],
+  "course": "nursing",
+  "lesson": "Respiratory infections",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Respiratory infections"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-sharps-rules": {
+  "title": "Safe sharps practice",
+  "caption": "The Sharp Instruments in Healthcare Regulations 2013 require safer sharps, ban recapping and put sharps bins close to where sharps are used. Gloves reduce but don't prevent injury.",
+  "alt": "Six boxes: use safety-engineered devices and activate them straight away; never re-sheath; don't pass sharps hand to hand, use a tray; the user disposes of their own sharps at the point of use; don't disassemble needle and syringe; take the bin to the point of use and fill only to the line.",
+  "description": [
+   "Use safety-engineered devices; activate the safety mechanism immediately after use.",
+   "Never re-sheath a used needle.",
+   "Don't pass sharps hand to hand; use a tray.",
+   "The user disposes of their own sharps at the point of use.",
+   "Don't disassemble needles and syringes.",
+   "Take a sharps bin to the point of use; fill no more than the marked line; use the temporary closure."
+  ],
+  "course": "nursing",
+  "lesson": "Sharps safety",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Sharps safety"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-start-smart": {
+  "title": "Start Smart then Focus",
+  "caption": "Antibiotics are started promptly when infection is likely, then reviewed with the results. The 48–72 hour review must end in a clear decision, and nurses can prompt it.",
+  "alt": "Top: start smart: only with clinical evidence of bacterial infection; cultures first where this won't delay treatment; document the indication, drug, dose, route and review or stop date; start promptly in life-threatening infection. Middle: then focus: review at 48 to 72 hours. Bottom, five decisions: stop, switch route (IV to oral), change (often narrower), continue with a review date, or outpatient therapy.",
+  "description": [
+   "Start smart: only with clinical evidence of bacterial infection; take cultures first where this won't delay urgent treatment; document indication, drug, dose, route and review or stop date; start promptly in life-threatening infection.",
+   "Then focus: at 48–72 hours, review the diagnosis and results.",
+   "Decide: stop, switch route, change (often to narrower spectrum), continue with a review date, or outpatient therapy."
+  ],
+  "course": "nursing",
+  "lesson": "Antimicrobial stewardship",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Antimicrobial stewardship"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "15 of 15 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-surveillance-cycle": {
+  "title": "The surveillance cycle",
+  "caption": "Surveillance is only useful if it leads to action. Better detection can make rates appear to rise, so compare like with like and use run charts to see whether a change is real.",
+  "alt": "A cycle of five steps: collect data (reports, specimens, documentation); analyse against the baseline to spot changes and outbreaks; feed back to clinical teams; act; and evaluate whether interventions worked, which leads back to collecting data.",
+  "description": [
+   "Collect: report infections and clusters, take good specimens, document accurately.",
+   "Analyse: against baseline rates; detect outbreaks and resistant organisms.",
+   "Feed back to clinical teams.",
+   "Act: make changes.",
+   "Evaluate: whether interventions work, with run charts or statistical process control charts."
+  ],
+  "course": "nursing",
+  "lesson": "Infection surveillance",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Infection surveillance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Collect → Analyse → Feed back → Act → Evaluate"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Evaluate → Collect"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-surveillance-types": {
+  "title": "Five types of infection surveillance",
+  "caption": "Each type answers a different question, from national trends to an organism that needs action today.",
+  "alt": "Five boxes: mandatory national surveillance (MRSA, MSSA, E. coli, Klebsiella and Pseudomonas bacteraemia, C. difficile, orthopaedic surgical site infection); alert organism surveillance (CPE, norovirus) for immediate action; point prevalence surveys (a one-day snapshot); notifiable diseases (measles, TB, meningitis, notified by doctors); and syndromic surveillance (symptom patterns in the population).",
+  "description": [
+   "Mandatory national surveillance: MRSA and MSSA bacteraemia, E. coli, Klebsiella and Pseudomonas aeruginosa bacteraemia, C. difficile, orthopaedic surgical site infection.",
+   "Alert organisms and conditions: CPE, norovirus, for immediate action.",
+   "Point prevalence surveys: a snapshot of infection and antimicrobial use on one day.",
+   "Notifiable diseases: measles, TB, meningitis, notified to the health protection team.",
+   "Syndromic surveillance: patterns of symptoms in the population."
+  ],
+  "course": "nursing",
+  "lesson": "Infection surveillance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Infection surveillance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-waste-streams": {
+  "title": "Healthcare waste streams (typical UK colour codes)",
+  "caption": "Segregate at the point of use. Incineration is costly and carbon-intensive, so non-infectious waste in an infectious stream wastes money and adds emissions. Always check local labels: systems vary.",
+  "alt": "Six boxes, each a waste stream with its colour: orange, infectious waste for alternative treatment; yellow, infectious waste for incineration, including anatomical and medicine-contaminated waste; tiger stripe, offensive non-infectious waste such as pads; black or clear, domestic waste; blue, medicines; purple, cytotoxic and cytostatic waste.",
+  "description": [
+   "Orange: infectious, treatable: PPE and dressings from a patient with known or suspected infection.",
+   "Yellow: infectious, for incineration: anatomical waste and waste contaminated with medicines or chemicals.",
+   "Tiger (yellow and black stripes): offensive or hygiene waste, non-infectious: incontinence pads, PPE from patients without infection.",
+   "Black or clear: domestic waste.",
+   "Blue: pharmaceutical waste.",
+   "Purple: cytotoxic and cytostatic waste.",
+   "Bags no more than three-quarters full; sealed and labelled with the source."
+  ],
+  "course": "nursing",
+  "lesson": "Waste management",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u08.js: Waste management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "17 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

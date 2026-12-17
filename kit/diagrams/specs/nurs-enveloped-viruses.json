@@ -1,0 +1,67 @@
+{
+ "id": "nurs-enveloped-viruses",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Viruses",
+ "title": "Enveloped and non-enveloped viruses",
+ "caption": "The envelope is a lipid layer that alcohol and detergents destroy. Viruses without one are tougher, which is why norovirus needs soap and water and chlorine-based disinfectants.",
+ "alt": "Two columns. Enveloped: influenza, SARS-CoV-2, HIV, hepatitis B and C, RSV; inactivated more easily by alcohol, detergents and drying. Non-enveloped: norovirus, rotavirus, adenovirus, hepatitis A; survive longer on surfaces and resist alcohol; soap and water and chlorine-based disinfectants.",
+ "description": [
+  "Enveloped: influenza, SARS-CoV-2, HIV, hepatitis B and C, RSV: more easily inactivated by alcohol, detergents and drying.",
+  "Non-enveloped: norovirus, rotavirus, adenovirus, hepatitis A: survive longer on surfaces, resist alcohol more: soap and water, chlorine-based disinfectants."
+ ],
+ "terms": [
+  "Enveloped",
+  "influenza",
+  "SARS-CoV-2",
+  "HIV",
+  "RSV",
+  "alcohol",
+  "detergents",
+  "drying",
+  "Non-enveloped",
+  "norovirus",
+  "rotavirus",
+  "adenovirus",
+  "hepatitis A",
+  "soap and water",
+  "chlorine-based"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Enveloped",
+   "col": 0,
+   "row": 0,
+   "note": "influenza, SARS-CoV-2, HIV, hepatitis B and C, RSV",
+   "colour": "a1"
+  },
+  {
+   "label": "Non-enveloped",
+   "col": 1,
+   "row": 0,
+   "note": "norovirus, rotavirus, adenovirus, hepatitis A",
+   "colour": "a3"
+  },
+  {
+   "label": "Easier to inactivate",
+   "col": 0,
+   "row": 1,
+   "note": "alcohol, detergents, drying",
+   "colour": "good"
+  },
+  {
+   "label": "Tougher",
+   "col": 1,
+   "row": 1,
+   "note": "survive on surfaces; soap and water, chlorine-based disinfectant",
+   "colour": "bad"
+  }
+ ],
+ "narrowGrid": true,
+ "narrowRowH": 96
+}

@@ -1,0 +1,58 @@
+{
+ "id": "nurs-infection-factors",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Microorganisms",
+ "title": "Will exposure cause infection?",
+ "caption": "Most microorganisms are harmless. Whether exposure leads to infection depends on four things together, and healthcare concentrates all four.",
+ "alt": "Infection in the centre, with four factors around it: virulence of the organism; the infectious dose; the portal of entry; and host susceptibility.",
+ "description": [
+  "Virulence: how harmful the organism is, including toxins and ways of evading immunity.",
+  "Infectious dose: very few organisms for norovirus; many more for some bacteria.",
+  "Portal of entry: broken skin, devices, mucous membranes.",
+  "Host susceptibility: age, immunity, nutrition, chronic disease, invasive devices, surgery, medicines."
+ ],
+ "terms": [
+  "Virulence",
+  "toxins",
+  "Infectious dose",
+  "norovirus",
+  "Portal of entry",
+  "broken skin",
+  "devices",
+  "mucous membranes",
+  "Host susceptibility",
+  "immunity",
+  "nutrition",
+  "Colonisation"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Infection?",
+  "note": "depends on all four"
+ },
+ "arms": [
+  {
+   "label": "Virulence",
+   "note": "toxins, evading immunity",
+   "dir": "top"
+  },
+  {
+   "label": "Infectious dose",
+   "note": "tiny for norovirus",
+   "dir": "right"
+  },
+  {
+   "label": "Portal of entry",
+   "note": "broken skin, devices, mucosa",
+   "dir": "bottom"
+  },
+  {
+   "label": "Host susceptibility",
+   "note": "age, immunity, devices, medicines",
+   "dir": "left"
+  }
+ ]
+}

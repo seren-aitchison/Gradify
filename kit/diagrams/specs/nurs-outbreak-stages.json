@@ -1,0 +1,62 @@
+{
+ "id": "nurs-outbreak-stages",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Outbreak management",
+ "title": "Managing an outbreak",
+ "caption": "An outbreak is two or more linked cases, or a rise above baseline. Control measures start straight away, before every result is back, and the end is declared only after a defined period with no new cases.",
+ "alt": "A chain of five stages: detect and confirm; investigate (case definition, case finding, epidemic curve); control, immediately; communicate with staff, patients, visitors and agencies; declare the end, often after two incubation periods with no new cases, and review lessons.",
+ "description": [
+  "Detect and confirm: is it a real outbreak, and of what?",
+  "Investigate: case definition, case finding, timeline (epidemic curve), how spread is occurring.",
+  "Control: measures in place immediately, before all results are back.",
+  "Communicate: staff, patients, visitors, the public, external agencies.",
+  "Declare the end after no new cases for a defined period (often two incubation periods); review lessons."
+ ],
+ "terms": [
+  "Two or more linked cases",
+  "baseline",
+  "Detect and confirm",
+  "Investigate",
+  "case definition",
+  "case finding",
+  "epidemic curve",
+  "Control",
+  "immediately",
+  "Communicate",
+  "Declare the end",
+  "two incubation periods",
+  "lessons learned"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Detect",
+  "Investigate",
+  "Control",
+  "Communicate",
+  "Declare the end"
+ ],
+ "steps": [
+  {
+   "label": "Detect",
+   "note": "and confirm: real, and of what?"
+  },
+  {
+   "label": "Investigate",
+   "note": "case definition, epidemic curve"
+  },
+  {
+   "label": "Control",
+   "note": "now, before all results"
+  },
+  {
+   "label": "Communicate",
+   "note": "staff, patients, visitors, agencies"
+  },
+  {
+   "label": "Declare the end",
+   "note": "often two incubation periods; lessons"
+  }
+ ]
+}

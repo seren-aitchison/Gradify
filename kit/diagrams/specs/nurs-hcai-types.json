@@ -1,0 +1,71 @@
+{
+ "id": "nurs-hcai-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Healthcare-associated infections",
+ "title": "Five common healthcare-associated infections",
+ "caption": "Around one in fifteen hospital patients has an HCAI at any time. Four of the five are closely linked to devices or procedures, which is why device bundles matter.",
+ "alt": "Five boxes: pneumonia, including ventilator-associated; urinary tract infection, often catheter-associated; surgical site infection; bloodstream infection, often from vascular devices; and gastrointestinal infection, including C. difficile and norovirus.",
+ "description": [
+  "Pneumonia: hospital-acquired and ventilator-associated.",
+  "Urinary tract infection: often catheter-associated (CAUTI).",
+  "Surgical site infection.",
+  "Bloodstream infection: often linked to vascular devices.",
+  "Gastrointestinal: C. difficile and norovirus."
+ ],
+ "terms": [
+  "Pneumonia",
+  "ventilator-associated",
+  "Urinary tract infection",
+  "CAUTI",
+  "Surgical site infection",
+  "Bloodstream infection",
+  "vascular devices",
+  "Gastrointestinal",
+  "C. difficile",
+  "norovirus",
+  "one in fifteen"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Pneumonia",
+   "col": 0,
+   "row": 0,
+   "note": "incl. ventilator-associated",
+   "colour": "a1"
+  },
+  {
+   "label": "UTI",
+   "col": 1,
+   "row": 0,
+   "note": "often catheter-associated",
+   "colour": "a4"
+  },
+  {
+   "label": "Surgical site",
+   "col": 2,
+   "row": 0,
+   "note": "after surgery",
+   "colour": "a5"
+  },
+  {
+   "label": "Bloodstream",
+   "col": 3,
+   "row": 0,
+   "note": "often from vascular devices",
+   "colour": "bad"
+  },
+  {
+   "label": "Gastrointestinal",
+   "col": 4,
+   "row": 0,
+   "note": "C. difficile, norovirus",
+   "colour": "a3"
+  }
+ ]
+}

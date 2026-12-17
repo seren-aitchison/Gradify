@@ -1,0 +1,73 @@
+{
+ "id": "nurs-fungal-risk",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Fungi",
+ "title": "Who is at risk of fungal infection, and prevention",
+ "caption": "Each risk factor has a matching prevention measure: stewardship for antibiotics, line care for devices, oral care for inhaled steroids, and dust control for Aspergillus.",
+ "alt": "Four boxes of people at risk: those on broad-spectrum antibiotics; immunosuppressed people; people with central venous catheters, parenteral nutrition or diabetes, or in intensive care; and premature babies. Below, prevention: antimicrobial stewardship, line care and prompt removal, oral care, and dust control during building work.",
+ "description": [
+  "Broad-spectrum antibiotics disrupt normal bacteria, letting Candida overgrow.",
+  "Immunosuppressed: chemotherapy, transplant recipients, high-dose steroids, advanced HIV.",
+  "Central venous catheters, parenteral nutrition, diabetes, intensive care.",
+  "Babies born prematurely.",
+  "Prevention: antimicrobial stewardship; careful line care and prompt removal; good oral care; dust control during building work near immunosuppressed patients."
+ ],
+ "terms": [
+  "broad-spectrum antibiotics",
+  "Immunosuppressed",
+  "chemotherapy",
+  "transplant",
+  "high-dose steroids",
+  "central venous catheters",
+  "parenteral nutrition",
+  "intensive care",
+  "prematurely",
+  "Antimicrobial stewardship",
+  "line care",
+  "oral care",
+  "dust"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 92,
+ "blocks": [
+  {
+   "label": "Broad-spectrum antibiotics",
+   "col": 0,
+   "row": 0,
+   "note": "Candida overgrows",
+   "colour": "a4"
+  },
+  {
+   "label": "Immunosuppressed",
+   "col": 1,
+   "row": 0,
+   "note": "chemotherapy, transplant, steroids, HIV",
+   "colour": "a3"
+  },
+  {
+   "label": "Lines, PN, ICU",
+   "col": 2,
+   "row": 0,
+   "note": "central lines, parenteral nutrition, diabetes",
+   "colour": "a5"
+  },
+  {
+   "label": "Premature babies",
+   "col": 3,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Prevention",
+   "col": 0,
+   "row": 1,
+   "cs": 4,
+   "note": "stewardship; line care and prompt removal; oral care; dust control during building work",
+   "colour": "good"
+  }
+ ]
+}

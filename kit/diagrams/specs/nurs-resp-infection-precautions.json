@@ -1,0 +1,82 @@
+{
+ "id": "nurs-resp-infection-precautions",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Respiratory infections",
+ "title": "Respiratory infections and their precautions",
+ "caption": "Assess every admission for respiratory symptoms and isolate on suspicion. The organism decides between droplet and airborne precautions.",
+ "alt": "Two groups. Mostly droplet precautions, by organism and national guidance: influenza, COVID-19, RSV, pertussis. Airborne precautions, door closed and good ventilation: tuberculosis, measles, chickenpox. Below: respiratory hygiene and vaccination for all.",
+ "description": [
+  "Influenza: droplets, aerosols and contact; outbreaks in hospitals and care homes.",
+  "COVID-19: respiratory particles.",
+  "RSV: bronchiolitis in infants, serious illness in older adults.",
+  "Pertussis: highly transmissible.",
+  "Tuberculosis, measles and chickenpox: airborne; keep the door closed; ensure good ventilation.",
+  "Respiratory hygiene and vaccination (influenza, COVID-19, RSV) for everyone."
+ ],
+ "terms": [
+  "Influenza",
+  "COVID-19",
+  "RSV",
+  "bronchiolitis",
+  "Pertussis",
+  "Tuberculosis",
+  "measles",
+  "chickenpox",
+  "airborne",
+  "Droplet",
+  "door closed",
+  "ventilation",
+  "isolate on suspicion",
+  "vaccination"
+ ],
+ "cols": 4,
+ "rows": 3,
+ "cover": true,
+ "rowH": 76,
+ "blocks": [
+  {
+   "label": "Droplet, by guidance",
+   "col": 0,
+   "row": 0,
+   "cs": 4,
+   "note": "masks, distance, respiratory hygiene; isolate on suspicion",
+   "colour": "a5"
+  },
+  {
+   "label": "Influenza",
+   "col": 0,
+   "row": 1,
+   "note": "winter outbreaks",
+   "colour": "a5"
+  },
+  {
+   "label": "COVID-19",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "RSV",
+   "col": 2,
+   "row": 1,
+   "note": "infants, older adults",
+   "colour": "a5"
+  },
+  {
+   "label": "Pertussis",
+   "col": 3,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "Airborne: TB, measles, chickenpox",
+   "col": 0,
+   "row": 2,
+   "cs": 4,
+   "note": "respirator, door closed, good ventilation",
+   "colour": "bad"
+  }
+ ]
+}

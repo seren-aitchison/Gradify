@@ -1,0 +1,56 @@
+{
+ "id": "nurs-cdiff-pathway",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Clostridioides difficile",
+ "title": "How C. difficile infection develops",
+ "caption": "Antibiotics clear the normal gut bacteria that keep C. difficile in check. Spores from hands or the environment then germinate and produce toxins. Stopping the causing antibiotic and sporicidal cleaning break the chain.",
+ "alt": "A chain of four steps: antibiotics (especially clindamycin, cephalosporins, co-amoxiclav and quinolones) disrupt normal gut bacteria; spores are swallowed from the environment or hands; the spores germinate and produce toxins; the toxins damage the colon, causing diarrhoea.",
+ "description": [
+  "Antibiotics disrupt normal gut bacteria: especially clindamycin, cephalosporins, co-amoxiclav and quinolones.",
+  "Spores are swallowed from the environment or hands.",
+  "They germinate and produce toxins.",
+  "The toxins damage the colon: diarrhoea, pain, fever.",
+  "PPIs, older age, recent hospital stay and serious illness add risk."
+ ],
+ "terms": [
+  "Antibiotics",
+  "clindamycin",
+  "cephalosporins",
+  "co-amoxiclav",
+  "quinolones",
+  "normal gut bacteria",
+  "spores",
+  "germinate",
+  "toxins",
+  "colon",
+  "Proton pump inhibitors"
+ ],
+ "kind": "chain",
+ "end": "stop the causing antibiotic; review PPIs; sporicidal cleaning",
+ "expect": [
+  "Antibiotics",
+  "Spores swallowed",
+  "Toxins",
+  "Colitis"
+ ],
+ "steps": [
+  {
+   "label": "Antibiotics",
+   "note": "gut flora disrupted"
+  },
+  {
+   "label": "Spores swallowed",
+   "note": "from hands or surfaces"
+  },
+  {
+   "label": "Toxins",
+   "note": "spores germinate"
+  },
+  {
+   "label": "Colitis",
+   "note": "diarrhoea, pain, fever"
+  }
+ ]
+}

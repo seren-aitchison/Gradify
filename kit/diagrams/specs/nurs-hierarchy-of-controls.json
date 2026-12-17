@@ -1,0 +1,68 @@
+{
+ "id": "nurs-hierarchy-of-controls",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "PPE",
+ "title": "The hierarchy of controls",
+ "caption": "PPE is the last line of defence, not the first. The controls higher up protect everyone without relying on each person choosing, fitting and removing PPE correctly.",
+ "alt": "A stack of five controls from most to least effective: elimination (removing an unnecessary device); substitution; engineering controls (ventilation, safety-engineered sharps, single rooms); administrative controls (policies, training, vaccination, cohorting); and PPE, the last line of defence.",
+ "description": [
+  "Elimination: for example, removing an unnecessary device.",
+  "Substitution.",
+  "Engineering controls: ventilation, safety-engineered sharps, single rooms.",
+  "Administrative controls: policies, training, vaccination, cohorting.",
+  "PPE: the last line of defence; it works only if chosen correctly, fits, and is put on and removed correctly."
+ ],
+ "terms": [
+  "hierarchy of controls",
+  "elimination",
+  "unnecessary device",
+  "substitution",
+  "engineering controls",
+  "ventilation",
+  "safety-engineered sharps",
+  "single rooms",
+  "administrative controls",
+  "vaccination",
+  "cohorting",
+  "last line of defence"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "arrowLabel": "less effective",
+ "expect": [
+  "Elimination",
+  "Substitution",
+  "Engineering controls",
+  "Administrative controls",
+  "PPE"
+ ],
+ "items": [
+  {
+   "label": "Elimination",
+   "detail": "remove the hazard: an unnecessary device",
+   "colour": "good"
+  },
+  {
+   "label": "Substitution",
+   "detail": "a safer alternative",
+   "colour": "good"
+  },
+  {
+   "label": "Engineering controls",
+   "detail": "ventilation, safety sharps, single rooms",
+   "colour": "a1"
+  },
+  {
+   "label": "Administrative controls",
+   "detail": "policies, training, vaccination, cohorting",
+   "colour": "a5"
+  },
+  {
+   "label": "PPE",
+   "detail": "the last line of defence",
+   "colour": "a3"
+  }
+ ]
+}

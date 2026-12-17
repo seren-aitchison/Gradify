@@ -1,0 +1,82 @@
+{
+ "id": "nurs-outbreak-controls",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Outbreak management",
+ "title": "Outbreak control measures",
+ "caption": "The outbreak control team, usually led by the infection prevention team, decides which measures apply. Report clusters early: ward staff are often the first to notice.",
+ "alt": "Six boxes: isolation or cohorting with dedicated staff; closing bays or wards to admissions and transfers; enhanced cleaning; soap and water hand hygiene for norovirus and C. difficile; restricted visiting with exceptions for end-of-life care and essential carers; and staff exclusion, for norovirus until 48 hours after symptoms stop.",
+ "description": [
+  "Isolation or cohorting of cases, with dedicated staff.",
+  "Closing bays or wards to admissions and transfers where needed.",
+  "Enhanced cleaning, often with disinfectant or a sporicidal agent.",
+  "Soap and water for norovirus and C. difficile.",
+  "Restricting visiting, with exceptions for end-of-life care and essential carers.",
+  "Staff exclusion: for norovirus, 48 hours after symptoms stop.",
+  "Screening of contacts for some organisms."
+ ],
+ "terms": [
+  "Isolation",
+  "cohorting",
+  "dedicated staff",
+  "Closing bays",
+  "admissions and transfers",
+  "Enhanced cleaning",
+  "sporicidal",
+  "soap and water",
+  "Restricting visiting",
+  "end-of-life care",
+  "essential carers",
+  "Staff exclusion",
+  "48 hours"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Isolate or cohort",
+   "col": 0,
+   "row": 0,
+   "note": "with dedicated staff",
+   "colour": "a3"
+  },
+  {
+   "label": "Close bays or wards",
+   "col": 1,
+   "row": 0,
+   "note": "to admissions and transfers",
+   "colour": "bad"
+  },
+  {
+   "label": "Enhanced cleaning",
+   "col": 2,
+   "row": 0,
+   "note": "disinfectant or sporicidal",
+   "colour": "a1"
+  },
+  {
+   "label": "Soap and water",
+   "col": 0,
+   "row": 1,
+   "note": "for norovirus, C. difficile",
+   "colour": "a4"
+  },
+  {
+   "label": "Restrict visiting",
+   "col": 1,
+   "row": 1,
+   "note": "except end of life, essential carers",
+   "colour": "a5"
+  },
+  {
+   "label": "Exclude ill staff",
+   "col": 2,
+   "row": 1,
+   "note": "norovirus: until 48 hours symptom-free",
+   "colour": "a2"
+  }
+ ]
+}

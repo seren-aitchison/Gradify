@@ -1,0 +1,70 @@
+{
+ "id": "nurs-who-multimodal",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Hand hygiene",
+ "title": "The WHO multimodal hand hygiene strategy",
+ "caption": "Reminders alone don't change practice. Compliance falls short for system reasons (workload, missing products, sore skin, over-reliance on gloves, culture), so improvement works on all five at once.",
+ "alt": "Five boxes: system change (alcohol rub at the point of care, sinks where needed); training and education; evaluation and feedback (audit with feedback to teams); reminders in the workplace; and an institutional safety climate (leadership commitment and patient involvement).",
+ "description": [
+  "System change: alcohol rub at the point of care; sinks where needed.",
+  "Training and education.",
+  "Evaluation and feedback: audit with feedback to teams.",
+  "Reminders in the workplace.",
+  "Institutional safety climate: leadership commitment and patient involvement."
+ ],
+ "terms": [
+  "multimodal",
+  "System change",
+  "point of care",
+  "Training and education",
+  "Evaluation and feedback",
+  "audit",
+  "Reminders",
+  "safety climate",
+  "leadership",
+  "patient involvement"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "System change",
+   "col": 0,
+   "row": 0,
+   "note": "rub at the point of care; sinks",
+   "colour": "a1"
+  },
+  {
+   "label": "Training",
+   "col": 1,
+   "row": 0,
+   "note": "and education",
+   "colour": "a5"
+  },
+  {
+   "label": "Audit and feedback",
+   "col": 2,
+   "row": 0,
+   "note": "results back to teams",
+   "colour": "a4"
+  },
+  {
+   "label": "Reminders",
+   "col": 3,
+   "row": 0,
+   "note": "in the workplace",
+   "colour": "a2"
+  },
+  {
+   "label": "Safety climate",
+   "col": 4,
+   "row": 0,
+   "note": "leaders model it; patients may ask",
+   "colour": "good"
+  }
+ ]
+}

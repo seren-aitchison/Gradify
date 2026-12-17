@@ -1,0 +1,89 @@
+{
+ "id": "nurs-start-smart",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Antimicrobial stewardship",
+ "title": "Start Smart then Focus",
+ "caption": "Antibiotics are started promptly when infection is likely, then reviewed with the results. The 48–72 hour review must end in a clear decision, and nurses can prompt it.",
+ "alt": "Top: start smart: only with clinical evidence of bacterial infection; cultures first where this won't delay treatment; document the indication, drug, dose, route and review or stop date; start promptly in life-threatening infection. Middle: then focus: review at 48 to 72 hours. Bottom, five decisions: stop, switch route (IV to oral), change (often narrower), continue with a review date, or outpatient therapy.",
+ "description": [
+  "Start smart: only with clinical evidence of bacterial infection; take cultures first where this won't delay urgent treatment; document indication, drug, dose, route and review or stop date; start promptly in life-threatening infection.",
+  "Then focus: at 48–72 hours, review the diagnosis and results.",
+  "Decide: stop, switch route, change (often to narrower spectrum), continue with a review date, or outpatient therapy."
+ ],
+ "terms": [
+  "Start smart",
+  "bacterial infection",
+  "cultures",
+  "indication",
+  "review or stop date",
+  "life-threatening",
+  "Then focus",
+  "48–72 hours",
+  "stop",
+  "switch",
+  "change",
+  "narrower spectrum",
+  "continue",
+  "outpatient"
+ ],
+ "cols": 5,
+ "rows": 3,
+ "cover": true,
+ "rowH": 76,
+ "blocks": [
+  {
+   "label": "Start smart",
+   "col": 0,
+   "row": 0,
+   "cs": 5,
+   "note": "evidence of bacterial infection; cultures first; document indication and review date; prompt if life-threatening",
+   "colour": "a1"
+  },
+  {
+   "label": "Then focus: review at 48–72 hours",
+   "col": 0,
+   "row": 1,
+   "cs": 5,
+   "note": "diagnosis and results: make a clear decision",
+   "colour": "a5"
+  },
+  {
+   "label": "Stop",
+   "col": 0,
+   "row": 2,
+   "colour": "good"
+  },
+  {
+   "label": "Switch",
+   "col": 1,
+   "row": 2,
+   "note": "IV to oral",
+   "colour": "a4"
+  },
+  {
+   "label": "Change",
+   "col": 2,
+   "row": 2,
+   "note": "often narrower",
+   "colour": "a4"
+  },
+  {
+   "label": "Continue",
+   "col": 3,
+   "row": 2,
+   "note": "review date",
+   "colour": "a2"
+  },
+  {
+   "label": "Outpatient",
+   "col": 4,
+   "row": 2,
+   "note": "therapy",
+   "colour": "a2"
+  }
+ ],
+ "narrowGrid": true,
+ "narrowRowH": 80
+}

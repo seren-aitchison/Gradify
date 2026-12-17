@@ -1,0 +1,73 @@
+{
+ "id": "nurs-surveillance-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Infection surveillance",
+ "title": "Five types of infection surveillance",
+ "caption": "Each type answers a different question, from national trends to an organism that needs action today.",
+ "alt": "Five boxes: mandatory national surveillance (MRSA, MSSA, E. coli, Klebsiella and Pseudomonas bacteraemia, C. difficile, orthopaedic surgical site infection); alert organism surveillance (CPE, norovirus) for immediate action; point prevalence surveys (a one-day snapshot); notifiable diseases (measles, TB, meningitis, notified by doctors); and syndromic surveillance (symptom patterns in the population).",
+ "description": [
+  "Mandatory national surveillance: MRSA and MSSA bacteraemia, E. coli, Klebsiella and Pseudomonas aeruginosa bacteraemia, C. difficile, orthopaedic surgical site infection.",
+  "Alert organisms and conditions: CPE, norovirus, for immediate action.",
+  "Point prevalence surveys: a snapshot of infection and antimicrobial use on one day.",
+  "Notifiable diseases: measles, TB, meningitis, notified to the health protection team.",
+  "Syndromic surveillance: patterns of symptoms in the population."
+ ],
+ "terms": [
+  "Mandatory national surveillance",
+  "MRSA",
+  "MSSA",
+  "E. coli",
+  "Klebsiella",
+  "Pseudomonas aeruginosa",
+  "Alert organism",
+  "CPE",
+  "Point prevalence surveys",
+  "Notifiable diseases",
+  "measles",
+  "meningitis",
+  "Syndromic surveillance"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Mandatory",
+   "col": 0,
+   "row": 0,
+   "note": "bacteraemias, C. difficile, orthopaedic SSI",
+   "colour": "a1"
+  },
+  {
+   "label": "Alert organisms",
+   "col": 1,
+   "row": 0,
+   "note": "CPE, norovirus: act now",
+   "colour": "bad"
+  },
+  {
+   "label": "Point prevalence",
+   "col": 2,
+   "row": 0,
+   "note": "a one-day snapshot",
+   "colour": "a5"
+  },
+  {
+   "label": "Notifiable",
+   "col": 3,
+   "row": 0,
+   "note": "measles, TB, meningitis",
+   "colour": "a3"
+  },
+  {
+   "label": "Syndromic",
+   "col": 4,
+   "row": 0,
+   "note": "symptom patterns",
+   "colour": "a4"
+  }
+ ]
+}

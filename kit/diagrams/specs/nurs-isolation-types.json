@@ -1,0 +1,64 @@
+{
+ "id": "nurs-isolation-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Isolation precautions",
+ "title": "Types of isolation",
+ "caption": "Source isolation protects others from the patient; protective isolation protects the patient from others. Air pressure works the same way: negative pressure keeps organisms in, positive pressure keeps them out.",
+ "alt": "Four boxes: source isolation (protects others: C. difficile, norovirus, influenza, TB); protective isolation (protects a highly vulnerable person, such as with severe neutropenia); cohorting (people with the same infection together, with dedicated staff); and room pressure: negative pressure contains airborne organisms, positive pressure protects immunosuppressed patients.",
+ "description": [
+  "Source isolation: separates a person with a known or suspected infection to protect others.",
+  "Protective isolation: protects a highly vulnerable person, such as with severe neutropenia.",
+  "Cohorting: people with the same infection in a bay with dedicated staff, as in norovirus outbreaks.",
+  "Negative pressure rooms contain airborne organisms (TB, measles); positive pressure rooms protect immunosuppressed patients."
+ ],
+ "terms": [
+  "Source isolation",
+  "protect others",
+  "Protective isolation",
+  "neutropenia",
+  "Cohorting",
+  "dedicated staff",
+  "Negative pressure",
+  "airborne",
+  "TB",
+  "measles",
+  "positive pressure",
+  "immunosuppressed"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 104,
+ "blocks": [
+  {
+   "label": "Source isolation",
+   "col": 0,
+   "row": 0,
+   "note": "protects others: C. difficile, norovirus, influenza, TB",
+   "colour": "a3"
+  },
+  {
+   "label": "Protective isolation",
+   "col": 1,
+   "row": 0,
+   "note": "protects a vulnerable person: severe neutropenia",
+   "colour": "a1"
+  },
+  {
+   "label": "Cohorting",
+   "col": 0,
+   "row": 1,
+   "note": "same infection together, dedicated staff: norovirus outbreaks",
+   "colour": "a4"
+  },
+  {
+   "label": "Room pressure",
+   "col": 1,
+   "row": 1,
+   "note": "negative keeps airborne organisms in; positive keeps them away from the immunosuppressed",
+   "colour": "a5"
+  }
+ ]
+}

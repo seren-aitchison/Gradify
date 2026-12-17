@@ -1,0 +1,61 @@
+{
+ "id": "nurs-exposure-first-aid",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Occupational exposure",
+ "title": "After a needlestick or splash",
+ "caption": "Report immediately: post-exposure treatment works best when started quickly. HIV PEP is ideally started within hours, and no later than 72 hours.",
+ "alt": "A chain of five steps: encourage bleeding gently, without sucking or scrubbing; wash under running water with soap, or rinse splashes to the eyes, nose or mouth with plenty of water; cover with a waterproof dressing; report immediately to the manager and occupational health or the emergency department; complete an incident report.",
+ "description": [
+  "Encourage bleeding gently; don't suck or scrub.",
+  "Wash under running water with soap; rinse eyes, nose or mouth splashes with plenty of water.",
+  "Cover with a waterproof dressing.",
+  "Report immediately to the line manager and occupational health, or the emergency department out of hours.",
+  "Complete an incident report; some injuries are RIDDOR-reportable."
+ ],
+ "terms": [
+  "Encourage bleeding",
+  "don't suck",
+  "scrub",
+  "running water",
+  "soap",
+  "Rinse",
+  "waterproof dressing",
+  "Report immediately",
+  "occupational health",
+  "emergency department",
+  "incident report",
+  "RIDDOR"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Bleed",
+  "Wash",
+  "Cover",
+  "Report",
+  "Record"
+ ],
+ "steps": [
+  {
+   "label": "Bleed",
+   "note": "gently; don't suck or scrub"
+  },
+  {
+   "label": "Wash",
+   "note": "soap and running water; rinse splashes"
+  },
+  {
+   "label": "Cover",
+   "note": "waterproof dressing"
+  },
+  {
+   "label": "Report",
+   "note": "now: occupational health or ED"
+  },
+  {
+   "label": "Record",
+   "note": "incident report; RIDDOR if needed"
+  }
+ ]
+}

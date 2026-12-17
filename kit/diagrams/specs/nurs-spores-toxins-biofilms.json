@@ -1,0 +1,80 @@
+{
+ "id": "nurs-spores-toxins-biofilms",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u08",
+ "lesson": "Bacteria",
+ "title": "Spores, toxins and biofilms: what they mean for practice",
+ "caption": "These three features explain why some bacteria are hard to remove, and why devices are a major infection risk.",
+ "alt": "Three columns, each a feature with its practice point. Spores (C. difficile) survive drying, heat and alcohol: soap and water for hands, sporicidal cleaning. Toxins (C. difficile, some Staphylococcus aureus) cause disease. Biofilms on catheters, central lines and prosthetic joints protect bacteria: remove devices as soon as they aren't needed.",
+ "description": [
+  "Spores: C. difficile and Bacillus survive drying, heat and alcohol for months: soap and water, sporicidal (often chlorine-based) cleaning.",
+  "Toxins: C. difficile toxins damage the gut; some Staphylococcus aureus strains cause toxic shock.",
+  "Biofilms: on urinary catheters, central lines, prosthetic joints; protect bacteria from antibiotics and immunity: remove devices when no longer needed."
+ ],
+ "terms": [
+  "Spores",
+  "Clostridioides difficile",
+  "alcohol",
+  "soap and water",
+  "sporicidal",
+  "chlorine-based",
+  "Toxins",
+  "toxic shock",
+  "Biofilms",
+  "urinary catheters",
+  "central lines",
+  "prosthetic joints",
+  "Remove invasive devices"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Spores",
+   "col": 0,
+   "row": 0,
+   "note": "C. difficile: survive drying, heat, alcohol",
+   "colour": "a4"
+  },
+  {
+   "label": "Toxins",
+   "col": 1,
+   "row": 0,
+   "note": "C. difficile gut damage; S. aureus toxic shock",
+   "colour": "bad"
+  },
+  {
+   "label": "Biofilms",
+   "col": 2,
+   "row": 0,
+   "note": "slime on catheters, lines, joints",
+   "colour": "a5"
+  },
+  {
+   "label": "Soap and water; sporicidal clean",
+   "col": 0,
+   "row": 1,
+   "note": "alcohol rub won't kill spores",
+   "colour": "good"
+  },
+  {
+   "label": "Recognise early",
+   "col": 1,
+   "row": 1,
+   "note": "toxin disease can be severe",
+   "colour": "good"
+  },
+  {
+   "label": "Remove devices",
+   "col": 2,
+   "row": 1,
+   "note": "as soon as no longer needed",
+   "colour": "good"
+  }
+ ],
+ "narrowGrid": true,
+ "narrowRowH": 84
+}
