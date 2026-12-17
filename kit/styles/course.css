@@ -4301,3 +4301,22 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 :root:not(#gl) .course-overview .co-ov-unit[open] { box-shadow: inset 3px 0 0 var(--la, #4641ff); }
 /* a long kicker on the cover wraps as text, not as a squeezed two-line pill */
 :root:not(#gl) .ls-body .ls-cover .ls-kicker { min-height: 0; padding: 5px 10px; line-height: 1.35; white-space: normal; max-width: 100%; }
+/* the course banner's illustration tile: a 12px-family corner rather than a squircle (20px at this size reads the same as 12px on a card) */
+:root:not(#gl) .co .cx-herol > .co-heroart { border-radius: 20px; }
+:root:not(#gl) .co .cx-herol > .co-heroart > svg { border-radius: 14px; }
+/* the cover, kept readable on every site: the words sit on the harmony's ink (deep(), at least 4.5:1 with white),
+   and the sherbet colours light only the right edge (a phone: the bottom corner), where no text runs. Light brand
+   colours (JuniorGradify's lime, YouthGradify's yellow) make a near-white sherbet, so it never goes behind words. */
+:root:not(#gl) .ls-cover { --ci: #2a1f9e; --ci: color-mix(in oklch, var(--hx-sb-ink, #2a1f9e) 78%, #0a0618); background: var(--ci);
+  background: radial-gradient(34% 60% at 100% 0%, color-mix(in oklch, var(--hx-sb-sun, #ffb800) 75%, transparent), transparent 72%),
+    radial-gradient(42% 120% at 100% 100%, var(--hx-sb-warm, #ff6a1a), transparent 75%),
+    linear-gradient(in oklch 100deg, var(--ci) 0%, var(--ci) 62%, var(--hx-sb-base, #4641ff) 88%, var(--hx-sb-warm, #ff6a1a) 100%); }
+:root:not(#gl) .ls-cover::before { background: linear-gradient(105deg, transparent 48%, rgba(255, 250, 246, .12) 56%, transparent 64%); }
+:root:not(#gl) .ls-cover > :is(.ls-title, .ls-lead) { max-width: min(60ch, 64%); }
+:root:not(#gl) .ls-body .ls-cover .ls-kicker { display: inline-block; max-width: min(100%, 64%); padding: 6px 12px; line-height: 1.4; background: rgba(255, 250, 246, .96); color: var(--ci); box-shadow: none; text-shadow: none; }
+@media (max-width: 640px) {
+  :root:not(#gl) .ls-cover { padding-bottom: 64px;
+    background: radial-gradient(70% 46% at 100% 100%, color-mix(in oklch, var(--hx-sb-sun, #ffb800) 80%, transparent), transparent 75%),
+      linear-gradient(in oklch 180deg, var(--ci) 0%, var(--ci) 66%, var(--hx-sb-base, #4641ff) 90%, var(--hx-sb-warm, #ff6a1a) 100%); }
+  :root:not(#gl) .ls-cover > :is(.ls-title, .ls-lead), :root:not(#gl) .ls-body .ls-cover .ls-kicker { max-width: 100%; }
+}

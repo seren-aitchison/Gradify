@@ -404,3 +404,19 @@
 .tl-adv[open] > summary::after { transform: rotate(90deg); }
 .tl-adv > summary:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
 .tl-adv > div { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+
+/* ---------- The quiz in the sherbet finish (as the lesson answers, kit/styles/course.css): white answer sheets with a
+   fine edge, the letter in a tile that turns green or coral when marked, a progress bar in the accent and a sans
+   label. ---------- */
+.qz .qz-top .tl-k { font: 700 12px var(--sans); letter-spacing: .04em; color: color-mix(in srgb, var(--g-accent, #4641ff) 60%, var(--fg)); }
+.qz .goal-bar { height: 10px; border-radius: 12px; background: color-mix(in srgb, var(--g-accent, #4641ff) 10%, transparent); overflow: hidden; }
+.qz .goal-bar i { display: block; height: 100%; min-width: 10px; border-radius: inherit; background: var(--g-accent, #4641ff); background: linear-gradient(90deg, var(--g-accent, #4641ff), var(--ga-pink, #f055dd)); }
+.qz-opt { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 10px 14px 10px 10px; background: var(--gl-sheet, var(--panel)); border-color: color-mix(in srgb, var(--fg) 12%, transparent); box-shadow: 0 1px 2px rgba(20, 20, 43, .05); font-weight: 550; transition: border-color .15s, box-shadow .15s, background .15s; }
+.qz-opt:hover:not([disabled]) { border-color: color-mix(in srgb, var(--g-accent, #4641ff) 50%, transparent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--g-accent, #4641ff) 10%, transparent); }
+.qz-opt b { flex: none; display: grid; place-items: center; width: 30px; height: 30px; margin: 0; border-radius: 9px; font: 750 13px var(--sans); color: color-mix(in srgb, var(--g-accent, #4641ff) 60%, #15151f); background: color-mix(in srgb, var(--g-accent, #4641ff) 10%, transparent); border: 1px solid color-mix(in srgb, var(--g-accent, #4641ff) 22%, transparent); }
+.qz-opt.right { border-color: #12a37f; background: color-mix(in srgb, #12a37f 9%, var(--gl-sheet, var(--panel))); }
+.qz-opt.wrong { border-color: #e5484d; background: color-mix(in srgb, #e5484d 8%, var(--gl-sheet, var(--panel))); }
+.qz-opt.right b { color: #fff; border-color: transparent; background: linear-gradient(150deg, #3ed6a6, #0f9a76); }
+.qz-opt.wrong b { color: #fff; border-color: transparent; background: linear-gradient(150deg, #ff7a8a, #e5484d); }
+:root[data-theme="dark"] .qz-opt b { color: color-mix(in srgb, var(--g-accent, #8b87ff) 40%, #fff); }
+:root[data-theme="dark"] .qz-opt:is(.right, .wrong) b { color: #fff; }

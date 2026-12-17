@@ -960,7 +960,7 @@ a.cp-mini:hover { border-color: var(--line-strong); transform: translateY(-2px);
 .k-meta { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; color: var(--mute); flex-wrap: wrap; }
 
 /* Revision Centre */
-.seg-chips .chip small { opacity: .6; margin-left: 4px; }
+.seg-chips .chip small { opacity: 1; color: var(--mute); margin-left: 4px; }
 .r-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .r-list a { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; gap: 14px; align-items: start; padding: 16px; border-radius: 12px; border: 1px solid var(--line); background: linear-gradient(180deg, rgba(var(--ink-rgb), .04), rgba(var(--ink-rgb), .01)), var(--panel); color: var(--fg); text-decoration: none; }
 .r-list a:hover { transform: translateX(4px); }
@@ -2930,3 +2930,18 @@ html.onb .app-body main#view, html.onb body.app-body main#view { background: non
 :root:not(#gl) .wel-chip:hover, :root:not(#gl) .wel-chip[style*="--sc"]:hover { border-color: var(--sv); background: color-mix(in srgb, var(--sv) 6%, var(--gl-sheet, #fff)); }
 :root[data-theme="dark"]:not(#gl) .wel-chip[style*="--sc"] { color: var(--fg); }
 :root:not(#gl) .wel-chip[aria-pressed="true"], :root:not(#gl) .wel-chip[style*="--sc"][aria-pressed="true"] { border: 2px solid var(--sv); background: color-mix(in srgb, var(--sv) 13%, var(--gl-sheet, #fff)); }
+
+/* ---------- The study session in the sherbet finish: the answers keep their press, but on a fine 1px edge and a
+   2px ledge, each with its key in a gradient tile of its colour (--rk). The confidence buttons take colours from the
+   accent range: I know it teal, Not sure sun, No idea coral. The deck's stat tiles are white with a fine edge. ---------- */
+.study-session .sure .sure-sure { --rk: #0f9a76; --rk: light-dark(#0f9a76, #2fd4a8); }
+.study-session .sure .sure-unsure { --rk: #c46f00; --rk: light-dark(#c46f00, #ffb800); }
+.study-session .sure .sure-guess { --rk: #d93a5a; --rk: light-dark(#d93a5a, #ff6b86); }
+:root:not(#gl) .study-session :is(.sure button:not(.sure-skip), .rate4 button) { border: 1px solid color-mix(in srgb, var(--rk, var(--g-accent)) 38%, var(--fs-edge)) !important; border-top-width: 1px !important; box-shadow: 0 2px 0 color-mix(in srgb, var(--rk, var(--g-accent)) 30%, var(--fs-edge)), 0 10px 22px -18px var(--rk, var(--g-accent)) !important; background: var(--fs-paper) !important; }
+:root:not(#gl) .study-session :is(.sure button:not(.sure-skip), .rate4 button):hover { border-color: var(--rk, var(--g-accent)) !important; background: color-mix(in srgb, var(--rk, var(--g-accent)) 6%, var(--fs-paper)) !important; }
+:root:not(#gl) .study-session :is(.sure button:not(.sure-skip), .rate4 button):active { transform: translateY(2px) !important; box-shadow: none !important; }
+:root:not(#gl) .study-session .sure button:not(.sure-skip) b { color: color-mix(in srgb, var(--rk) 75%, var(--fg)); }
+:root:not(#gl) .study-session :is(.sure button:not(.sure-skip), .rate4 button) kbd { display: inline-grid !important; place-items: center; min-width: 22px; height: 22px; padding: 0 5px !important; border: 0 !important; border-radius: 7px !important; color: #fff !important; font: 750 11.5px var(--sans) !important; opacity: 1 !important; background: var(--rk, var(--g-accent)) !important; background: linear-gradient(150deg, oklch(from var(--rk, var(--g-accent)) calc(l + .1) c h), var(--rk, var(--g-accent))) !important; box-shadow: inset 0 1px 0 rgba(255, 250, 246, .4) !important; }
+:root:not(#gl) .study-session .sure-skip kbd { border-radius: 7px; }
+/* the deck's numbers: white sheets, fine edge, the figure in the accent */
+:root:not(#gl) .app-body .deck-stats > *, :root:not(#gl) .app-body .dk-stats > * { background: var(--gl-sheet, #fff) !important; border: 1px solid color-mix(in srgb, var(--fg) 10%, transparent) !important; box-shadow: 0 1px 2px rgba(20, 20, 43, .04) !important; }

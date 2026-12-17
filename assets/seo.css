@@ -1054,3 +1054,38 @@ main.seo .topic-exam .ex-from { font-size: 13px; color: rgba(var(--ink-rgb), .7)
   :root:not(#gl) main.seo figure.mindmap figcaption { font-size: 0; margin-top: 8px; }
   :root:not(#gl) main.seo figure.mindmap figcaption > button { font-size: 13px; }
 }
+
+/* ---------- Topic pages in the sherbet finish (the lessons' covers, kit/styles/course.css): the topic's summary is a
+   book cover, deep indigo with the Gradify range glowing at its right edge only, so the words always sit on ink;
+   the section marks are gradient tiles; the cards keep a fine 1px edge and a soft shadow in place of the ledge; the
+   quiz answers are white sheets with a lettered tile, the lesson numbers gradient tiles. Topic pages only
+   (main.seo:has(#glance)); every gradient has a flat colour before it. ---------- */
+:root:not(#gl) main.seo:has(#glance) .answer { color: #fff; border: 0; padding: 22px 24px; background: #2a1f9e;
+  background: radial-gradient(30% 70% at 100% 0%, rgba(255, 184, 0, .7), transparent 72%), radial-gradient(38% 120% at 100% 100%, #ff4d6d, transparent 75%),
+    linear-gradient(100deg, #241a8c 0%, #2a1f9e 60%, #6a3ff0 84%, #f055dd 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 250, 246, .3), 0 22px 40px -26px #2a1f9e; }
+:root:not(#gl) main.seo:has(#glance) .answer::before { width: auto; inset: 0; background: linear-gradient(105deg, transparent 48%, rgba(255, 250, 246, .12) 56%, transparent 64%); }
+:root:not(#gl) main.seo:has(#glance) .answer { padding-right: min(36%, 300px); }
+@media (max-width: 640px) { :root:not(#gl) main.seo:has(#glance) .answer { padding: 18px 18px 54px;
+  background: radial-gradient(70% 46% at 100% 100%, rgba(255, 184, 0, .75), transparent 75%), linear-gradient(180deg, #241a8c 0%, #2a1f9e 64%, #6a3ff0 86%, #f055dd 100%); } }
+:root[data-a-contrast="high"]:not(#gl) main.seo:has(#glance) .answer { background: #1d1570; }
+:root:not(#gl) main.seo h2[data-gs]::before, :root:not(#gl) main.seo [data-gs] > h2:first-child::before { width: .62em; height: .62em; border-radius: .2em;
+  background: var(--sk); background: linear-gradient(150deg, oklch(from var(--sk) calc(l + .12) c h), var(--sk)); box-shadow: inset 0 1px 0 rgba(255, 250, 246, .45), 0 3px 8px -3px var(--sk); }
+:root:not(#gl) main.seo [data-gs] :is(.glance dl > div, .flash, .quiz-live, .drill, .self-test, .core-rule, .pitfalls, .tool-callout, .takeaway, .note),
+:root:not(#gl) main.seo [data-gs]:is(.glance dl > div, .flash, .quiz-live, .drill, .self-test, .core-rule, .pitfalls, .tool-callout, .takeaway, .note) {
+  border: 1px solid color-mix(in srgb, var(--sk) 32%, var(--tile-edge, #e3e3ee)); box-shadow: 0 1px 2px rgba(20, 20, 43, .04), 0 12px 26px -22px color-mix(in srgb, var(--sk) 70%, transparent); }
+:root:not(#gl) main.seo .glance[data-gs] dl > div:hover { box-shadow: 0 0 0 3px color-mix(in srgb, var(--sk) 12%, transparent); }
+:root:not(#gl) main.seo #lessons[data-gs] li { border-width: 1px; }
+:root:not(#gl) main.seo #lessons[data-gs] li:hover { transform: none; box-shadow: 0 0 0 3px color-mix(in srgb, var(--sk) 12%, transparent); }
+:root:not(#gl) main.seo #lessons[data-gs] li::before { color: #fff; border-radius: 8px; background: var(--sk); background: linear-gradient(150deg, oklch(from var(--sk) calc(l + .1) c h), var(--sk)); box-shadow: inset 0 1px 0 rgba(255, 250, 246, .4); }
+/* the quiz's answers */
+:root:not(#gl) main.seo .quiz-live :has(> .opt) { counter-reset: qo; }
+:root:not(#gl) main.seo .quiz-live .opt { counter-increment: qo; display: flex; align-items: center; gap: 12px; width: 100%; min-height: 50px; padding: 9px 14px 9px 10px; background: var(--tile, #fff); border: 1px solid color-mix(in srgb, var(--fg) 12%, transparent); box-shadow: 0 1px 2px rgba(20, 20, 43, .05); font-weight: 550; transition: border-color .15s, box-shadow .15s; }
+:root:not(#gl) main.seo .quiz-live .opt::before { content: counter(qo, upper-alpha); flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 9px; font: 750 13px var(--sans); color: color-mix(in srgb, var(--sk, #4641ff) 62%, #15151f); background: color-mix(in srgb, var(--sk, #4641ff) 10%, transparent); border: 1px solid color-mix(in srgb, var(--sk, #4641ff) 24%, transparent); }
+:root:not(#gl) main.seo .quiz-live .opt:hover:not(:disabled) { border-color: color-mix(in srgb, var(--sk, #4641ff) 50%, transparent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--sk, #4641ff) 10%, transparent); }
+:root:not(#gl) main.seo .quiz-live .opt.right { border-color: #12a37f; background: color-mix(in srgb, #12a37f 9%, var(--tile, #fff)); }
+:root:not(#gl) main.seo .quiz-live .opt.wrong { border-color: #e5484d; background: color-mix(in srgb, #e5484d 8%, var(--tile, #fff)); }
+:root:not(#gl) main.seo .quiz-live .opt.right::before { color: #fff; border-color: transparent; background: linear-gradient(150deg, #3ed6a6, #0f9a76); }
+:root:not(#gl) main.seo .quiz-live .opt.wrong::before { color: #fff; border-color: transparent; background: linear-gradient(150deg, #ff7a8a, #e5484d); }
+:root[data-theme="dark"]:not(#gl) main.seo .quiz-live .opt::before { color: color-mix(in srgb, var(--sk, #8b87ff) 40%, #fff); }
+:root[data-theme="dark"]:not(#gl) main.seo .quiz-live .opt:is(.right, .wrong)::before { color: #fff; }
