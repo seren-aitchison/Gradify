@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "absolute-uncertainty": {
+    e: "A ruler marked in millimetres gives a length of 12.4 cm ± 0.1 cm; the ± 0.1 cm is the absolute uncertainty. Its percentage uncertainty is 0.1 ÷ 12.4 × 100 ≈ 0.8%.",
+    m: "Mixing absolute and percentage uncertainties when combining. Add absolute uncertainties when adding or subtracting; add percentage uncertainties when multiplying or dividing.",
+    x: "State uncertainties with the same number of decimal places as the reading, and combine them correctly in calculations.",
+    q: [["How do you find the uncertainty of a reading?", "Often half the smallest division for analogue scales, or ± 1 in the last digit for digital ones."],
+      ["What is the uncertainty of a burette reading?", "Usually ± 0.05 cm³ per reading, so ± 0.10 cm³ for a titre from two readings."]],
+  },
+  "acid-anhydride": {
+    e: "Aspirin is made industrially by reacting salicylic acid with ethanoic anhydride rather than ethanoyl chloride. The by-product is ethanoic acid instead of corrosive HCl gas.",
+    m: "Forgetting the second product. Acid anhydride reactions give a carboxylic acid as a by-product, while acyl chlorides give HCl.",
+    x: "Write equations for acid anhydrides reacting with water, alcohols, ammonia and amines, and explain why industry prefers them to acyl chlorides.",
+    q: [["Why use ethanoic anhydride instead of ethanoyl chloride?", "It's cheaper, less corrosive, reacts less violently and doesn't produce HCl."],
+      ["What does an acid anhydride form with an alcohol?", "An ester and a carboxylic acid."]],
+  },
+  "acyl-chloride": {
+    e: "Ethanoyl chloride reacts violently with water, giving ethanoic acid and steamy fumes of HCl. With ethanol it forms ethyl ethanoate quickly and irreversibly.",
+    m: "Drawing the mechanism as substitution in one step. It's nucleophilic addition-elimination: the nucleophile adds to the carbonyl carbon, then Cl⁻ leaves.",
+    x: "Draw the addition-elimination mechanism with curly arrows, and explain the reactivity: the carbonyl carbon is very electron-deficient because of both O and Cl.",
+    q: [["Why are acyl chlorides so reactive?", "Oxygen and chlorine both pull electrons from the carbonyl carbon, making it very open to nucleophiles."],
+      ["How do you make an ester from an acyl chloride?", "React it with an alcohol at room temperature; HCl is also formed."]],
+  },
+  "addition-polymerisation": {
+    e: "Thousands of ethene molecules join to form poly(ethene), used in plastic bags. The C=C double bond in each monomer opens and links to the next.",
+    m: "Drawing the repeat unit with a double bond. In the polymer, the double bond has become a single bond, and extension bonds go out of the brackets.",
+    x: "Draw the repeat unit from a monomer and the monomer from a repeat unit, and explain why addition polymers are hard to biodegrade.",
+    q: [["What is the difference between addition and condensation polymerisation?", "Addition forms only the polymer; condensation also releases a small molecule such as water."],
+      ["Why don't addition polymers biodegrade easily?", "Their C–C backbones are non-polar and strong, so microbes' enzymes can't break them down easily."]],
+  },
+  alkali: {
+    e: "Sodium hydroxide dissolves in water to give OH⁻ ions; it's an alkali. Copper oxide is a base but doesn't dissolve, so it isn't an alkali.",
+    m: "Thinking all bases are alkalis. Alkalis are only the soluble bases.",
+    x: "Write neutralisation equations, both full and ionic (H⁺ + OH⁻ → H₂O), and name salts formed.",
+    q: [["What pH do alkalis have?", "Above 7; strong alkalis such as sodium hydroxide around 13 to 14."],
+      ["Is ammonia an alkali?", "Yes, it dissolves in water and forms some OH⁻ ions, making a weak alkali."]],
+  },
+  alkane: {
+    e: "Methane (CH₄), ethane (C₂H₆) and propane (C₃H₈) are the first alkanes. Propane is bottled gas for camping stoves.",
+    m: "Forgetting alkanes are fairly unreactive. They burn and react with halogens in UV light, but don't decolourise bromine water.",
+    x: "Use the general formula, name alkanes, and explain how chain length affects boiling point, viscosity and flammability.",
+    q: [["Why are alkanes called saturated?", "Every carbon has the most hydrogens possible, with only single bonds."],
+      ["What is cracking?", "Breaking long alkanes into shorter alkanes and alkenes."]],
+  },
+  alkene: {
+    e: "Ethene decolourises orange bromine water, because bromine adds across the double bond. That's the test for an alkene.",
+    m: "Thinking the double bond makes alkenes stronger. The π bond is weaker than a σ bond, which is why alkenes are reactive.",
+    x: "Describe electrophilic addition with curly arrows, and test for alkenes with bromine water.",
+    q: [["What is the general formula of alkenes?", "CₙH₂ₙ for alkenes with one double bond."],
+      ["What are alkenes used for?", "Making polymers and chemicals such as ethanol."]],
+  },
+  anharmonicity: {
+    e: "A real chemical bond is easier to stretch than compress, unlike an ideal spring. That asymmetry means atoms sit slightly further apart on average as they vibrate more, so solids expand on heating.",
+    m: "Assuming bond vibrations are perfectly harmonic. Real energy levels get closer together at higher energies, and the bond can break.",
+    x: "Use anharmonicity to explain thermal expansion and overtones in infrared spectra. In quantum computing, explain why it lets qubits be controlled.",
+    q: [["What is a Morse potential?", "A model of a bond's potential energy that includes anharmonicity and bond breaking."],
+      ["Why do solids expand when heated?", "The potential is asymmetric, so the average atomic spacing increases as vibration increases."]],
+  },
+  anisotropy: {
+    e: "Wood is much stronger along the grain than across it. A 3D-printed part is weaker between layers than along them.",
+    m: "Assuming materials have the same properties in all directions. Many, such as crystals, composites and wood, don't.",
+    x: "Explain how anisotropy affects design: orient fibres or print direction to match the main loads.",
+    q: [["What is isotropic?", "Having the same properties in every direction."],
+      ["Why are composites anisotropic?", "Their fibres are aligned in certain directions, making them stronger that way."]],
+  },
+  anode: {
+    e: "In electrolysis of copper sulfate with copper electrodes, the copper anode loses mass as copper atoms are oxidised to Cu²⁺. In a corroding pipe, the anode is where metal dissolves.",
+    m: "Thinking the anode is always positive. It's positive in electrolysis but negative in a cell like a battery; what's constant is that oxidation happens there.",
+    x: "Use 'An Ox, Red Cat' (anode oxidation, reduction cathode), and write half-equations for each electrode.",
+    q: [["What happens at the anode in electrolysis?", "Negative ions lose electrons and are oxidised."],
+      ["How do sacrificial anodes work?", "A more reactive metal like zinc corrodes instead of the steel it's attached to."]],
+  },
+};

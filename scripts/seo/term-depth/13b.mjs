@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "elevator-pitch": {
+    e: "'I'm a final-year chemistry student who spent my placement improving a lab's testing process, cutting turnaround by a day. I'm looking for graduate roles in quality assurance; could I ask what your team looks for?'",
+    m: "Reciting your CV. A good pitch picks one or two highlights and ends with a clear ask.",
+    x: "Structure a pitch as who you are, what you've done, what you want, and practise it until it sounds natural.",
+    q: [["How long should an elevator pitch be?", "About 30 to 60 seconds, roughly the length of a lift ride."],
+      ["When do you use an elevator pitch?", "At careers fairs, networking events, interviews and when introducing yourself to new contacts."]],
+  },
+  engagement: {
+    e: "A LinkedIn post with many comments and shares has high engagement. Fund managers use engagement to push companies on climate targets. In human rights law, the court first asks whether a case engages Article 8.",
+    m: "In investing, confusing engagement with divestment. Engagement means staying invested and pushing for change.",
+    x: "In careers, explain how genuine engagement builds a professional network. In investing, evaluate engagement against divestment.",
+    q: [["What is shareholder engagement?", "Investors talking with companies to influence their decisions."],
+      ["What does it mean to engage a Convention right?", "The facts fall within its scope, so the court goes on to ask whether it's been breached."]],
+  },
+  "follow-up": {
+    e: "After meeting a recruiter at a fair, a student emails the next day: 'Thank you for explaining your graduate scheme. As you suggested, I've applied and mentioned our conversation.'",
+    m: "Leaving it too long or sending a generic message. Follow up within a day or two, and mention something specific from your conversation.",
+    x: "Draft a follow-up that thanks, refers to the conversation and gives a next step.",
+    q: [["How soon should you follow up after networking?", "Within 24 to 48 hours, while you're still remembered."],
+      ["How do you follow up after an interview?", "With a short thank-you email restating your interest."]],
+  },
+  hook: {
+    e: "A cover letter opens with a specific achievement instead of 'I am writing to apply'. In pop music, the chorus of a hit song is often a hook. A science talk might open with a surprising fact.",
+    m: "Using a gimmick unconnected to the point. A hook should lead into your main message.",
+    x: "In music, identify the hook and explain how repetition and melody make it memorable. In writing, craft openings that make the reader care.",
+    q: [["What makes a musical hook catchy?", "Short length, repetition, a memorable rhythm or melody and placement in the chorus."],
+      ["How do you start a presentation?", "With a hook such as a question, story or striking statistic linked to your point."]],
+  },
+  "hygiene-factors": {
+    e: "Poor pay or unsafe conditions make staff unhappy, but fixing them alone doesn't make staff enthusiastic. Recognition and challenging work do that, Herzberg argued.",
+    m: "Thinking pay rises motivate long-term. In Herzberg's theory, pay is a hygiene factor that prevents dissatisfaction rather than creating motivation.",
+    x: "Compare hygiene factors and motivators in Herzberg's two-factor theory, and evaluate the evidence, which came from interviews with engineers and accountants.",
+    q: [["What are motivators in Herzberg's theory?", "Achievement, recognition, the work itself, responsibility and advancement."],
+      ["When did Herzberg publish his theory?", "In 1959, in The Motivation to Work."]],
+  },
+  "plain-english": {
+    e: "Instead of 'In the event of non-payment, legal proceedings may be initiated', write 'If you don't pay, we may take you to court.'",
+    m: "Thinking plain English means dumbing down. It means making complex ideas easy to understand.",
+    x: "Rewrite jargon-heavy text using short sentences, active verbs and everyday words, and explain why plain language matters in healthcare and law.",
+    q: [["What is the Plain English Campaign?", "A UK group campaigning against jargon since 1979, awarding the Crystal Mark."],
+      ["Why use plain English in healthcare?", "Many patients have limited health literacy, so clear information is safer."]],
+  },
+  "planned-happenstance": {
+    e: "A student goes to a talk out of curiosity, asks a question afterwards and is invited to apply for an internship that wasn't advertised.",
+    m: "Thinking it means waiting for luck. It means acting in ways that create chances and being ready to use them.",
+    x: "Name Krumboltz's five skills (curiosity, persistence, flexibility, optimism and risk-taking) and apply them to career planning.",
+    q: [["Who developed planned happenstance?", "John Krumboltz, with Kathleen Mitchell and Al Levin, in 1999."],
+      ["How can you create planned happenstance?", "Go to events, talk to people, say yes to new experiences and follow up."]],
+  },
+  proofreading: {
+    e: "Before submitting a dissertation, a student reads it aloud, checks every reference against the list and uses a spellchecker, finding a missing word on page 12.",
+    m: "Proofreading on screen straight after writing. Leave time, print it or change the font, and read aloud to catch errors.",
+    x: "Distinguish proofreading from editing, and know your university's rules about others proofreading your work.",
+    q: [["What is the difference between editing and proofreading?", "Editing improves content and structure; proofreading checks surface errors."],
+      ["Can someone else proofread my essay?", "Many universities allow it with rules; check your institution's policy."]],
+  },
+  "skills-audit": {
+    e: "A student lists teamwork, data analysis and presenting, rates each from 1 to 5, gives evidence, and compares with a graduate job advert to spot gaps.",
+    m: "Rating skills without evidence. Each rating should be backed by a specific example you could use in an application or interview.",
+    x: "Complete a skills audit against a real job description, identify the biggest gaps, and turn them into a dated action plan with ways to gain evidence.",
+    q: [["What skills do employers look for?", "Communication, teamwork, problem-solving, digital skills and resilience."],
+      ["How often should you do a skills audit?", "At the start of each year or before applying for roles."]],
+  },
+  "weighted-decision-matrix": {
+    e: "A student choosing between three job offers gives salary a weight of 3, location 2 and training 5, scores each offer from 1 to 5, multiplies and adds. The highest total wins.",
+    m: "Choosing the weights after scoring to get the answer you wanted. Set and justify the weights before scoring any option.",
+    x: "Build a matrix with justified weights, show the multiplication and totals, and test how sensitive the result is to changing a weight.",
+    q: [["What is a Pugh matrix?", "A related method comparing options against a baseline."],
+      ["Why weight criteria?", "Because some matter more than others to the decision."]],
+  },
+};
