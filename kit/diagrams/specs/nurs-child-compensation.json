@@ -1,0 +1,49 @@
+{
+ "id": "nurs-child-compensation",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Introduction to paediatric nursing",
+ "title": "How a sick child compensates, then collapses",
+ "caption": "Children keep their blood pressure normal until late, so a normal blood pressure doesn't mean a child is well. Low blood pressure is a late sign, close to collapse.",
+ "alt": "A chain of four stages: early, heart rate and breathing rate rise; compensating, blood pressure is still normal and the child may look well; late, blood pressure falls; then rapid collapse. Act at the first stage.",
+ "description": [
+  "Early: heart rate and respiratory rate rise.",
+  "Compensating: blood pressure stays normal; the child may look deceptively well.",
+  "Late: blood pressure falls.",
+  "Then rapid deterioration and collapse.",
+  "Act on the early signs: low blood pressure is a late sign."
+ ],
+ "terms": [
+  "compensate well",
+  "Low blood pressure is a late sign",
+  "higher normal heart rates",
+  "deteriorate rapidly"
+ ],
+ "kind": "chain",
+ "end": "act at the first stage, not the third",
+ "expect": [
+  "Early",
+  "Compensating",
+  "Late",
+  "Collapse"
+ ],
+ "steps": [
+  {
+   "label": "Early",
+   "note": "heart rate and breathing rise"
+  },
+  {
+   "label": "Compensating",
+   "note": "BP still normal; may look well"
+  },
+  {
+   "label": "Late",
+   "note": "BP falls"
+  },
+  {
+   "label": "Collapse",
+   "note": "rapid"
+  }
+ ]
+}

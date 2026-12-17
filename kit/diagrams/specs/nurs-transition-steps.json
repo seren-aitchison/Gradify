@@ -1,0 +1,55 @@
+{
+ "id": "nurs-transition-steps",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Transition to adult services",
+ "title": "Planning transition to adult services",
+ "caption": "Poorly planned transitions lead to missed appointments and worse control. Transfer depends on readiness, not a fixed birthday.",
+ "alt": "A chain of five steps: start planning around age 13 to 14 (school year 9); build independence with a readiness programme such as Ready Steady Go; joint clinics and meeting the adult team; transfer, with information passed on and a named worker; follow up to check the young person is engaged.",
+ "description": [
+  "Start at about 13–14 (year 9), or soon after a later diagnosis.",
+  "Readiness programme (such as Ready Steady Go): knowing the condition, medicines, speaking alone.",
+  "Joint clinics; meet the adult team.",
+  "Transfer when ready, with a named worker and information shared.",
+  "After transfer: check they are engaged and know who to contact."
+ ],
+ "terms": [
+  "13–14",
+  "Ready Steady Go",
+  "Named worker",
+  "joint clinics",
+  "readiness",
+  "Mental Capacity Act from 16"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Age 13–14",
+  "Readiness",
+  "Joint clinics",
+  "Transfer",
+  "Follow up"
+ ],
+ "steps": [
+  {
+   "label": "Age 13–14",
+   "note": "start planning"
+  },
+  {
+   "label": "Readiness",
+   "note": "e.g. Ready Steady Go"
+  },
+  {
+   "label": "Joint clinics",
+   "note": "meet the adult team"
+  },
+  {
+   "label": "Transfer",
+   "note": "when ready; named worker"
+  },
+  {
+   "label": "Follow up",
+   "note": "engaged? who to call?"
+  }
+ ]
+}

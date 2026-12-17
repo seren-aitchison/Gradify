@@ -1,0 +1,65 @@
+{
+ "id": "nurs-paeds-med-safety",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Paediatric medication safety",
+ "title": "Safeguards for children's medicines",
+ "caption": "Weight-based doses make tenfold errors possible: a slipped decimal point or pounds read as kilograms. Each safeguard catches a different error.",
+ "alt": "A safe dose in the centre with six safeguards: weigh in kilograms and date it; check the BNF for Children and the maximum dose; independent double-check where policy requires; oral syringes for oral liquids; check identity and allergies; and involve parents.",
+ "description": [
+  "Weigh in kilograms; record the date.",
+  "BNF for Children; check against the maximum dose.",
+  "Independent double-check (IV and high-risk medicines).",
+  "Oral syringes for oral liquids: they can't connect to IV lines.",
+  "Check the ID band and allergies.",
+  "Involve parents."
+ ],
+ "terms": [
+  "kilograms",
+  "tenfold",
+  "BNF for Children",
+  "independently double-check",
+  "oral syringes",
+  "identity",
+  "allergies",
+  "parents"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "A safe dose",
+  "note": "beware tenfold errors"
+ },
+ "arms": [
+  {
+   "label": "Weigh in kg",
+   "note": "dated",
+   "dir": 0
+  },
+  {
+   "label": "BNFC",
+   "note": "check the maximum",
+   "dir": 60
+  },
+  {
+   "label": "Double-check",
+   "note": "independently",
+   "dir": 120
+  },
+  {
+   "label": "Oral syringes",
+   "note": "can't fit IV lines",
+   "dir": 180
+  },
+  {
+   "label": "ID and allergies",
+   "dir": 240
+  },
+  {
+   "label": "Ask parents",
+   "note": "usual medicines",
+   "dir": 300
+  }
+ ]
+}

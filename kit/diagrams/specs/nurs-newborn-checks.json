@@ -1,0 +1,56 @@
+{
+ "id": "nurs-newborn-checks",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Neonatal fundamentals",
+ "title": "A newborn's first checks",
+ "caption": "Each check has a window. Jaundice in the first 24 hours is always abnormal and needs urgent assessment.",
+ "alt": "A timeline of five checks: at birth, Apgar at 1, 5 and 10 minutes, drying and warmth, vitamin K offered; within 72 hours, the NIPE examination; newborn hearing screening; day 5, the blood spot heel prick; 6 to 8 weeks, the second NIPE.",
+ "description": [
+  "Birth: Apgar at 1, 5 and 10 minutes; dry and keep warm; vitamin K offered.",
+  "Within 72 hours: NIPE (eyes, heart, hips, testes).",
+  "Newborn hearing screening.",
+  "Day 5 (ideally): blood spot (heel prick): sickle cell, cystic fibrosis, congenital hypothyroidism, metabolic diseases.",
+  "6–8 weeks: NIPE again."
+ ],
+ "terms": [
+  "Apgar",
+  "Vitamin K",
+  "NIPE",
+  "72 hours",
+  "hearing screening",
+  "blood spot",
+  "day 5",
+  "first 24 hours"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Birth",
+  "Within 72 hours",
+  "Hearing screen",
+  "Day 5",
+  "6–8 weeks"
+ ],
+ "steps": [
+  {
+   "label": "Birth",
+   "note": "Apgar; warmth; vitamin K"
+  },
+  {
+   "label": "Within 72 hours",
+   "note": "NIPE examination"
+  },
+  {
+   "label": "Hearing screen"
+  },
+  {
+   "label": "Day 5",
+   "note": "blood spot (heel prick)"
+  },
+  {
+   "label": "6–8 weeks",
+   "note": "NIPE again"
+  }
+ ]
+}

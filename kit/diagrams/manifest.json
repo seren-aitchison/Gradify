@@ -117375,6 +117375,11 @@
     "course": "nursing",
     "lesson": "Reflective learning and case studies in adult nursing",
     "unit": "u10"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Reflective learning and case studies in children's nursing",
+    "unit": "u11"
    }
   ],
   "renderer": "process",
@@ -117394,6 +117399,11 @@
     "name": "also placed in nursing: Reflective learning and case studies in adult nursing",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u10.js"
+   },
+   {
+    "name": "also placed in nursing: Reflective learning and case studies in children's nursing",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -121668,6 +121678,11 @@
     "course": "nursing",
     "lesson": "Cancer",
     "unit": "u05"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Childhood cancer",
+    "unit": "u11"
    }
   ],
   "renderer": "blocks",
@@ -121687,6 +121702,11 @@
     "name": "also placed in nursing: Cancer",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u05.js"
+   },
+   {
+    "name": "also placed in nursing: Childhood cancer",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -122135,7 +122155,13 @@
   ],
   "course": "nursing",
   "lesson": "Child protection",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Safeguarding children",
+    "unit": "u11"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -122148,6 +122174,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Safeguarding children",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -122921,7 +122952,13 @@
   ],
   "course": "nursing",
   "lesson": "Eating disorders",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Mental health in children",
+    "unit": "u11"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -122934,6 +122971,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Mental health in children",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -137767,7 +137809,13 @@
   ],
   "course": "nursing",
   "lesson": "Age-related physiological changes",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Introduction to paediatric nursing",
+    "unit": "u11"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -137780,6 +137828,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Introduction to paediatric nursing",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -139869,7 +139922,13 @@
   ],
   "course": "nursing",
   "lesson": "Reflective learning and case studies in adult nursing",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Reflective learning and case studies in children's nursing",
+    "unit": "u11"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -139882,6 +139941,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Reflective learning and case studies in children's nursing",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -140090,7 +140154,13 @@
   ],
   "course": "nursing",
   "lesson": "Preparing for an adult nursing placement",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Preparing for a children's nursing placement",
+    "unit": "u11"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -140103,6 +140173,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Preparing for a children's nursing placement",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -140180,6 +140255,954 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-child-compensation": {
+  "title": "How a sick child compensates, then collapses",
+  "caption": "Children keep their blood pressure normal until late, so a normal blood pressure doesn't mean a child is well. Low blood pressure is a late sign, close to collapse.",
+  "alt": "A chain of four stages: early, heart rate and breathing rate rise; compensating, blood pressure is still normal and the child may look well; late, blood pressure falls; then rapid collapse. Act at the first stage.",
+  "description": [
+   "Early: heart rate and respiratory rate rise.",
+   "Compensating: blood pressure stays normal; the child may look deceptively well.",
+   "Late: blood pressure falls.",
+   "Then rapid deterioration and collapse.",
+   "Act on the early signs: low blood pressure is a late sign."
+  ],
+  "course": "nursing",
+  "lesson": "Introduction to paediatric nursing",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js: Introduction to paediatric nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Early → Compensating → Late → Collapse"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-dev-red-flags": {
+  "title": "Developmental red flags by age",
+  "caption": "These are later limits, not average ages: most children reach each milestone well before. Loss of skills already gained is a red flag at any age, and parental concern always counts.",
+  "alt": "A timeline of four red flags: not smiling by about 8 weeks; not sitting unsupported by about 9 months; not walking and no words by about 18 months; no joined words by about 2½ years. Below: loss of skills at any age.",
+  "description": [
+   "Not smiling by about 8 weeks.",
+   "Not sitting unsupported by about 9 months.",
+   "Not walking, or no words, by about 18 months.",
+   "No joined words by about 2½ years.",
+   "Regression (losing skills) at any age.",
+   "Hand preference before about 12 months."
+  ],
+  "course": "nursing",
+  "lesson": "Developmental assessment",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js: Developmental assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "8 weeks → 9 months → 18 months → 2½ years"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-family-centred": {
+  "title": "Principles of family-centred care",
+  "caption": "Families take part at the level they choose, negotiated with nurses. The child's welfare stays paramount: if a parent's wishes conflict with it, seek senior and safeguarding advice.",
+  "alt": "The child and family in the centre with four principles: respect and dignity; information sharing; participation; and collaboration.",
+  "description": [
+   "Respect and dignity: listen to and honour family perspectives.",
+   "Information sharing: complete, honest, timely.",
+   "Participation: at the level the family chooses.",
+   "Collaboration: families and professionals work together.",
+   "Casey's partnership model: care negotiated between nurse and family."
+  ],
+  "course": "nursing",
+  "lesson": "Family-centred care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js: Family-centred care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Respect and dignity, Information sharing, Participation, Collaboration"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-febrile-neutropenia": {
+  "title": "Fever in a child on chemotherapy",
+  "caption": "Febrile neutropenia is an emergency: infection can overwhelm a child with few neutrophils within hours, and the usual signs of infection may be absent.",
+  "alt": "A chain of three steps: fever, or the child is unwell, during chemotherapy; urgent assessment, with observations, cultures and line check; antibiotics within 1 hour, as the protocol sets out.",
+  "description": [
+   "Fever or unwell during chemotherapy: treat as febrile neutropenia until proved otherwise.",
+   "Urgent assessment: observations, blood cultures (including from the central line), bloods.",
+   "Antibiotics within 1 hour, per protocol."
+  ],
+  "course": "nursing",
+  "lesson": "Childhood cancer",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js: Childhood cancer"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Fever on chemotherapy → Urgent assessment → Antibiotics within 1 hour"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-four-ts": {
+  "title": "The 4Ts of type 1 diabetes",
+  "caption": "A child with any of these needs a same-day finger-prick glucose test. Delay leads to diabetic ketoacidosis.",
+  "alt": "Four boxes: Toilet, passing more urine, bedwetting, heavy nappies; Thirsty; Tired; Thinner, losing weight. Beneath: same-day finger-prick blood glucose.",
+  "description": [
+   "Toilet: more urine, bedwetting, heavy nappies.",
+   "Thirsty.",
+   "Tired.",
+   "Thinner: weight loss.",
+   "Same-day finger-prick blood glucose test."
+  ],
+  "course": "nursing",
+  "lesson": "Childhood diabetes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js: Childhood diabetes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Test glucose the same day, Thinner, Thirsty, Tired, Toilet"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-growth-flags": {
+  "title": "Growth patterns that need assessment",
+  "caption": "A single measurement says little; the pattern over time on the right chart says a lot. Correct for prematurity until about 2 years.",
+  "alt": "Four boxes. Falling across two or more centile spaces: faltering growth. Weight well below the height centile, or below the 0.4th centile. BMI at or above the 91st centile suggests overweight, 98th or above obesity. Head growth too fast or too slow.",
+  "description": [
+   "Crossing down two or more centile spaces: faltering growth (or rapid upward crossing).",
+   "Weight well below the height centile, or below the 0.4th centile.",
+   "BMI centile: 91st or above overweight; 98th or above obesity.",
+   "Abnormal head growth: too fast or too slow.",
+   "Plot by corrected age for prematurity until about 2 years."
+  ],
+  "course": "nursing",
+  "lesson": "Growth and development",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js: Growth and development"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "BMI 91st+ or 98th+, Below the 0.4th, Falls 2+ centile spaces, Head growth"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-hcp-reviews": {
+  "title": "Health visiting reviews (England)",
+  "caption": "The Healthy Child Programme offers every family the same universal reviews; extra support is added where needed.",
+  "alt": "A timeline of five reviews: antenatal; new birth; 6 to 8 weeks; 9 to 12 months; 2 to 2½ years, often using the Ages and Stages Questionnaire.",
+  "description": [
+   "Antenatal.",
+   "New birth.",
+   "6–8 weeks.",
+   "9–12 months.",
+   "2–2½ years: often with the ASQ-3, completed with parents."
+  ],
+  "course": "nursing",
+  "lesson": "Developmental assessment",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js: Developmental assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Antenatal → New birth → 6–8 weeks → 9–12 months → 2–2½ years"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-infant-hf-signs": {
+  "title": "Heart failure in an infant",
+  "caption": "In babies, feeding is exercise, so heart failure shows first at feeds. Watch weight and fluid balance closely.",
+  "alt": "Heart failure in an infant in the centre with six signs: breathlessness and sweating during feeds; poor feeding; faltering growth; fast breathing and heart rate; an enlarged liver; and recurrent chest infections.",
+  "description": [
+   "Breathlessness and sweating during feeds.",
+   "Poor feeding.",
+   "Faltering growth.",
+   "Fast breathing and heart rate.",
+   "Enlarged liver.",
+   "Recurrent chest infections."
+  ],
+  "course": "nursing",
+  "lesson": "Paediatric cardiovascular conditions",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js: Paediatric cardiovascular conditions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Sweaty, breathless feeds, Poor feeding, Faltering growth, Fast breathing and pulse, Enlarged liver, Chest infections"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-neglect-signs": {
+  "title": "Early signs children's nurses notice",
+  "caption": "Children depend on adults to bring them, so a missed appointment is recorded as \"was not brought\". A pattern of these signs is a reason to offer early help or raise a concern.",
+  "alt": "Possible neglect in the centre with five signs: repeatedly not brought to appointments; untreated dental decay; poor hygiene; missed immunisations; and frequent emergency attendances.",
+  "description": [
+   "\"Was not brought\" to appointments, repeatedly.",
+   "Untreated dental decay.",
+   "Poor hygiene.",
+   "Missed immunisations.",
+   "Frequent emergency attendances.",
+   "Respond with early help or a safeguarding referral; share information proportionately."
+  ],
+  "course": "nursing",
+  "lesson": "Safeguarding children",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js: Safeguarding children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Was not brought, Dental decay, Poor hygiene, Missed immunisations, Frequent ED visits"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-newborn-checks": {
+  "title": "A newborn's first checks",
+  "caption": "Each check has a window. Jaundice in the first 24 hours is always abnormal and needs urgent assessment.",
+  "alt": "A timeline of five checks: at birth, Apgar at 1, 5 and 10 minutes, drying and warmth, vitamin K offered; within 72 hours, the NIPE examination; newborn hearing screening; day 5, the blood spot heel prick; 6 to 8 weeks, the second NIPE.",
+  "description": [
+   "Birth: Apgar at 1, 5 and 10 minutes; dry and keep warm; vitamin K offered.",
+   "Within 72 hours: NIPE (eyes, heart, hips, testes).",
+   "Newborn hearing screening.",
+   "Day 5 (ideally): blood spot (heel prick): sickle cell, cystic fibrosis, congenital hypothyroidism, metabolic diseases.",
+   "6–8 weeks: NIPE again."
+  ],
+  "course": "nursing",
+  "lesson": "Neonatal fundamentals",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js: Neonatal fundamentals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Birth → Within 72 hours → Hearing screen → Day 5 → 6–8 weeks"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-nipe": {
+  "title": "The NIPE examination",
+  "caption": "The newborn and infant physical examination looks for four things where early treatment changes the outcome. It is done within 72 hours of birth and again at 6 to 8 weeks.",
+  "alt": "NIPE in the centre with four checks: eyes, the red reflex; heart, for congenital heart disease; hips, for developmental dysplasia; and testes, for undescended testes.",
+  "description": [
+   "Eyes: the red reflex (cataract, retinoblastoma).",
+   "Heart: murmurs, cyanosis; congenital heart disease.",
+   "Hips: developmental dysplasia (risk: breech, family history).",
+   "Testes: undescended."
+  ],
+  "course": "nursing",
+  "lesson": "Congenital conditions",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js: Congenital conditions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Eyes, Heart, Hips, Testes"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-paeds-avoid": {
+  "title": "Two medicines to avoid in children",
+  "caption": "Both are common in adults, which is why they are easy to give wrongly. Check BNFC cautions for every medicine.",
+  "alt": "Two boxes. Aspirin: not for under-16s, except on specialist advice, because of Reye's syndrome. Codeine: contraindicated under 12, and after tonsillectomy or adenoidectomy in under-18s, because of opioid toxicity in some children.",
+  "description": [
+   "Aspirin: not under 16 (except specialist advice): risk of Reye's syndrome.",
+   "Codeine: contraindicated under 12, and for pain after tonsillectomy or adenoidectomy under 18: risk of opioid toxicity."
+  ],
+  "course": "nursing",
+  "lesson": "Paediatric medication safety",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js: Paediatric medication safety"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Aspirin: not under 16, Codeine: not under 12"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-paeds-med-safety": {
+  "title": "Safeguards for children's medicines",
+  "caption": "Weight-based doses make tenfold errors possible: a slipped decimal point or pounds read as kilograms. Each safeguard catches a different error.",
+  "alt": "A safe dose in the centre with six safeguards: weigh in kilograms and date it; check the BNF for Children and the maximum dose; independent double-check where policy requires; oral syringes for oral liquids; check identity and allergies; and involve parents.",
+  "description": [
+   "Weigh in kilograms; record the date.",
+   "BNF for Children; check against the maximum dose.",
+   "Independent double-check (IV and high-risk medicines).",
+   "Oral syringes for oral liquids: they can't connect to IV lines.",
+   "Check the ID band and allergies.",
+   "Involve parents."
+  ],
+  "course": "nursing",
+  "lesson": "Paediatric medication safety",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js: Paediatric medication safety"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Weigh in kg, BNFC, Double-check, Oral syringes, ID and allergies, Ask parents"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-paeds-obs-tips": {
+  "title": "Getting children's observations right",
+  "caption": "Normal ranges fall with age, so use the age-specific PEWS chart. A falling heart rate or slowing breathing in a sick child is ominous.",
+  "alt": "Six boxes. Respiratory rate: observe before touching, for a full minute. Heart rate: apical in infants. Blood pressure: a cuff covering about two-thirds of the upper arm. Saturation: a paediatric or neonatal probe. Temperature: electronic axillary under 4 weeks. Capillary refill: press the sternum for 5 seconds; normal is under 3 seconds.",
+  "description": [
+   "Respiratory rate: observe before touching; a full minute.",
+   "Heart rate: apical (stethoscope) in infants; a full minute.",
+   "Blood pressure: cuff covering about two-thirds of the upper arm.",
+   "SpO2: paediatric or neonatal probe; good trace.",
+   "Temperature: electronic axillary thermometer under 4 weeks.",
+   "Capillary refill: sternum for 5 seconds; normal under 3 seconds."
+  ],
+  "course": "nursing",
+  "lesson": "Paediatric vital signs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js: Paediatric vital signs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Blood pressure, Breathing rate, Capillary refill, Heart rate, SpO₂, Temperature"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-self-harm-response": {
+  "title": "Responding to a young person after self-harm",
+  "caption": "Asking directly about suicidal thoughts doesn't increase risk. Risk tools alone can't predict suicide: assessment and a collaborative safety plan matter more.",
+  "alt": "A chain of four steps: respond with compassion and ask directly about suicidal thoughts; treat injuries and overdoses promptly, as paracetamol overdose can be serious even if the young person seems well; a psychosocial assessment by a trained professional; agree a safety plan, involve parents appropriately and consider safeguarding.",
+  "description": [
+   "Compassion without judgement; ask directly about suicidal thoughts.",
+   "Treat injuries and overdoses promptly: paracetamol overdose can be serious even when they seem well.",
+   "Psychosocial assessment by a trained professional for every young person who presents.",
+   "Safety plan; involve parents or carers appropriately; consider safeguarding."
+  ],
+  "course": "nursing",
+  "lesson": "Mental health in children",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js: Mental health in children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Compassion → Treat injuries → Psychosocial assessment → Safety plan"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-talking-by-age": {
+  "title": "Communicating at each age",
+  "caption": "Get down to the child's eye level and introduce yourself. Be honest: don't say it won't hurt if it will.",
+  "alt": "Four boxes. Infants: soothing voice, touch, eye contact, parents close. Toddlers and preschool: simple words just before events, choices, familiar toys. School-age: honest explanations with pictures or models, simple decisions. Adolescents: privacy, speak to them directly, time without parents.",
+  "description": [
+   "Infants: soothing voice, touch, eye contact; keep parents close.",
+   "Toddlers and preschool: simple words, short explanations just before events, choices, familiar objects.",
+   "School-age: honest explanations with pictures or models; involve them in simple decisions.",
+   "Adolescents: privacy, speak directly, time without parents, no patronising."
+  ],
+  "course": "nursing",
+  "lesson": "Communication with children",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js: Communication with children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Adolescents, Infants, School-age, Toddlers"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-transition-steps": {
+  "title": "Planning transition to adult services",
+  "caption": "Poorly planned transitions lead to missed appointments and worse control. Transfer depends on readiness, not a fixed birthday.",
+  "alt": "A chain of five steps: start planning around age 13 to 14 (school year 9); build independence with a readiness programme such as Ready Steady Go; joint clinics and meeting the adult team; transfer, with information passed on and a named worker; follow up to check the young person is engaged.",
+  "description": [
+   "Start at about 13–14 (year 9), or soon after a later diagnosis.",
+   "Readiness programme (such as Ready Steady Go): knowing the condition, medicines, speaking alone.",
+   "Joint clinics; meet the adult team.",
+   "Transfer when ready, with a named worker and information shared.",
+   "After transfer: check they are engaged and know who to contact."
+  ],
+  "course": "nursing",
+  "lesson": "Transition to adult services",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u11.js: Transition to adult services"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Age 13–14 → Readiness → Joint clinics → Transfer → Follow up"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

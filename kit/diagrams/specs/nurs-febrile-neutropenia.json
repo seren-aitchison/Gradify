@@ -1,0 +1,41 @@
+{
+ "id": "nurs-febrile-neutropenia",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Childhood cancer",
+ "title": "Fever in a child on chemotherapy",
+ "caption": "Febrile neutropenia is an emergency: infection can overwhelm a child with few neutrophils within hours, and the usual signs of infection may be absent.",
+ "alt": "A chain of three steps: fever, or the child is unwell, during chemotherapy; urgent assessment, with observations, cultures and line check; antibiotics within 1 hour, as the protocol sets out.",
+ "description": [
+  "Fever or unwell during chemotherapy: treat as febrile neutropenia until proved otherwise.",
+  "Urgent assessment: observations, blood cultures (including from the central line), bloods.",
+  "Antibiotics within 1 hour, per protocol."
+ ],
+ "terms": [
+  "Febrile neutropenia",
+  "emergency",
+  "within 1 hour",
+  "Central venous access devices"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Fever on chemotherapy",
+  "Urgent assessment",
+  "Antibiotics within 1 hour"
+ ],
+ "steps": [
+  {
+   "label": "Fever on chemotherapy",
+   "note": "or just unwell"
+  },
+  {
+   "label": "Urgent assessment",
+   "note": "obs, cultures incl. the line"
+  },
+  {
+   "label": "Antibiotics within 1 hour",
+   "note": "per protocol"
+  }
+ ]
+}

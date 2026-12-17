@@ -1,0 +1,53 @@
+{
+ "id": "nurs-nipe",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Congenital conditions",
+ "title": "The NIPE examination",
+ "caption": "The newborn and infant physical examination looks for four things where early treatment changes the outcome. It is done within 72 hours of birth and again at 6 to 8 weeks.",
+ "alt": "NIPE in the centre with four checks: eyes, the red reflex; heart, for congenital heart disease; hips, for developmental dysplasia; and testes, for undescended testes.",
+ "description": [
+  "Eyes: the red reflex (cataract, retinoblastoma).",
+  "Heart: murmurs, cyanosis; congenital heart disease.",
+  "Hips: developmental dysplasia (risk: breech, family history).",
+  "Testes: undescended."
+ ],
+ "terms": [
+  "NIPE",
+  "red reflex",
+  "heart",
+  "hips",
+  "testes",
+  "Developmental dysplasia of the hip",
+  "breech"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "NIPE",
+  "note": "within 72 hours; again at 6–8 weeks"
+ },
+ "arms": [
+  {
+   "label": "Eyes",
+   "note": "red reflex",
+   "dir": "top"
+  },
+  {
+   "label": "Heart",
+   "note": "congenital heart disease",
+   "dir": "right"
+  },
+  {
+   "label": "Hips",
+   "note": "dysplasia: breech, family history",
+   "dir": "bottom"
+  },
+  {
+   "label": "Testes",
+   "note": "undescended?",
+   "dir": "left"
+  }
+ ]
+}

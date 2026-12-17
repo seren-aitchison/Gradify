@@ -1,0 +1,67 @@
+{
+ "id": "nurs-growth-flags",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Growth and development",
+ "title": "Growth patterns that need assessment",
+ "caption": "A single measurement says little; the pattern over time on the right chart says a lot. Correct for prematurity until about 2 years.",
+ "alt": "Four boxes. Falling across two or more centile spaces: faltering growth. Weight well below the height centile, or below the 0.4th centile. BMI at or above the 91st centile suggests overweight, 98th or above obesity. Head growth too fast or too slow.",
+ "description": [
+  "Crossing down two or more centile spaces: faltering growth (or rapid upward crossing).",
+  "Weight well below the height centile, or below the 0.4th centile.",
+  "BMI centile: 91st or above overweight; 98th or above obesity.",
+  "Abnormal head growth: too fast or too slow.",
+  "Plot by corrected age for prematurity until about 2 years."
+ ],
+ "terms": [
+  "two or more centile spaces",
+  "faltering growth",
+  "0.4th centile",
+  "91st",
+  "98th",
+  "head growth",
+  "prematurity",
+  "UK-WHO growth charts"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 84,
+ "expect": [
+  "Falls 2+ centile spaces",
+  "Below the 0.4th",
+  "BMI 91st+ or 98th+",
+  "Head growth"
+ ],
+ "blocks": [
+  {
+   "label": "Falls 2+ centile spaces",
+   "col": 0,
+   "row": 0,
+   "note": "faltering growth",
+   "colour": "bad"
+  },
+  {
+   "label": "Below the 0.4th",
+   "col": 1,
+   "row": 0,
+   "note": "or weight well below height centile",
+   "colour": "a3"
+  },
+  {
+   "label": "BMI 91st+ or 98th+",
+   "col": 0,
+   "row": 1,
+   "note": "overweight or obesity",
+   "colour": "a5"
+  },
+  {
+   "label": "Head growth",
+   "col": 1,
+   "row": 1,
+   "note": "too fast or too slow",
+   "colour": "a1"
+  }
+ ]
+}

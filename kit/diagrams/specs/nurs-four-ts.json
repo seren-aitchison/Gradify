@@ -1,0 +1,73 @@
+{
+ "id": "nurs-four-ts",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Childhood diabetes",
+ "title": "The 4Ts of type 1 diabetes",
+ "caption": "A child with any of these needs a same-day finger-prick glucose test. Delay leads to diabetic ketoacidosis.",
+ "alt": "Four boxes: Toilet, passing more urine, bedwetting, heavy nappies; Thirsty; Tired; Thinner, losing weight. Beneath: same-day finger-prick blood glucose.",
+ "description": [
+  "Toilet: more urine, bedwetting, heavy nappies.",
+  "Thirsty.",
+  "Tired.",
+  "Thinner: weight loss.",
+  "Same-day finger-prick blood glucose test."
+ ],
+ "terms": [
+  "4Ts",
+  "Toilet",
+  "Thirsty",
+  "Tired",
+  "Thinner",
+  "same-day",
+  "DKA"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 70,
+ "expect": [
+  "Toilet",
+  "Thirsty",
+  "Tired",
+  "Thinner",
+  "Test glucose the same day"
+ ],
+ "blocks": [
+  {
+   "label": "Toilet",
+   "col": 0,
+   "row": 0,
+   "note": "bedwetting, heavy nappies",
+   "colour": "a1"
+  },
+  {
+   "label": "Thirsty",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Tired",
+   "col": 2,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Thinner",
+   "col": 3,
+   "row": 0,
+   "note": "weight loss",
+   "colour": "a3"
+  },
+  {
+   "label": "Test glucose the same day",
+   "col": 0,
+   "row": 1,
+   "cs": 4,
+   "note": "delay leads to DKA",
+   "colour": "bad"
+  }
+ ]
+}

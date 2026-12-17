@@ -1,0 +1,58 @@
+{
+ "id": "nurs-infant-hf-signs",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Paediatric cardiovascular conditions",
+ "title": "Heart failure in an infant",
+ "caption": "In babies, feeding is exercise, so heart failure shows first at feeds. Watch weight and fluid balance closely.",
+ "alt": "Heart failure in an infant in the centre with six signs: breathlessness and sweating during feeds; poor feeding; faltering growth; fast breathing and heart rate; an enlarged liver; and recurrent chest infections.",
+ "description": [
+  "Breathlessness and sweating during feeds.",
+  "Poor feeding.",
+  "Faltering growth.",
+  "Fast breathing and heart rate.",
+  "Enlarged liver.",
+  "Recurrent chest infections."
+ ],
+ "terms": [
+  "breathlessness and sweating during feeds",
+  "poor feeding",
+  "faltering growth",
+  "enlarged liver",
+  "recurrent chest infections"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Infant heart failure",
+  "note": "feeds are exercise"
+ },
+ "arms": [
+  {
+   "label": "Sweaty, breathless feeds",
+   "dir": 0
+  },
+  {
+   "label": "Poor feeding",
+   "dir": 60
+  },
+  {
+   "label": "Faltering growth",
+   "dir": 120
+  },
+  {
+   "label": "Fast breathing and pulse",
+   "dir": 180
+  },
+  {
+   "label": "Enlarged liver",
+   "dir": 240
+  },
+  {
+   "label": "Chest infections",
+   "note": "recurrent",
+   "dir": 300
+  }
+ ]
+}

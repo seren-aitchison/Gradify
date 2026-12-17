@@ -20,6 +20,8 @@ H: Children aren't small adults
 - **Fluids and heat**: larger surface area for size, so faster heat and fluid loss.
 - **Medicines**: doses are calculated by weight (or age or body surface area); immature liver and kidneys change how medicines are handled.
 - **Development**: understanding, communication, fears and coping depend on age and developmental stage.
+D: nurs-child-compensation
+D: nurs-children-differences
 H: Principles and rights
 - **The UN Convention on the Rights of the Child** (UNCRC) sets out rights including to the best possible health (Article 24), to be heard (Article 12) and to protection from harm. Scotland has incorporated the UNCRC into domestic law (UNCRC (Incorporation) (Scotland) Act 2024).
 - **Family-centred care**: parents and carers are partners.
@@ -107,6 +109,7 @@ H: Patterns that need assessment
 - **Faltering growth** in infants may relate to feeding problems, illness, neglect or disease; assess feeding, health and social circumstances and refer according to guidance.
 - **Obesity**: BMI centile (91st or above suggests overweight, 98th or above obesity, in UK clinical practice).
 - Abnormal head growth (too fast or too slow).
+D: nurs-growth-flags
 H: Normal patterns
 P: Breastfed babies may lose weight in the first days and usually regain birthweight by around two weeks. Some healthy children move between centiles in the first year as they settle on their genetic path. Interpretation depends on the whole picture, including parents' heights, health and development.
 K: Measure carefully, plot on the right UK-WHO chart (correcting for prematurity), and act on centile crossing, very low centiles or abnormal head growth.
@@ -137,6 +140,7 @@ H: Universal reviews
 - The **Healthy Child Programme** in England offers health visiting reviews (antenatal, new birth, 6–8 weeks, 9–12 months and 2–2½ years), with school nursing through childhood. Scotland, Wales and Northern Ireland have equivalent programmes.
 - The 2–2½-year review commonly uses the **Ages and Stages Questionnaire (ASQ-3)**, completed with parents.
 - The **newborn and infant physical examination (NIPE)** is carried out within 72 hours of birth and again at 6–8 weeks.
+D: nurs-hcp-reviews
 H: Red flags
 - **Loss of skills** already gained (regression) at any age.
 - Not smiling by around 8 weeks; not sitting unsupported by about 9 months; not walking by about 18 months.
@@ -144,6 +148,7 @@ H: Red flags
 - Persistent asymmetry of movement or hand preference before about 12 months.
 - Concerns about hearing or vision.
 - Parental concern, which should always be taken seriously.
+D: nurs-dev-red-flags
 H: Responding to concerns
 - Explain observations factually and kindly; avoid labels.
 - Refer according to local pathways (GP, community paediatrics, speech and language therapy, audiology).
@@ -181,6 +186,7 @@ H: Principles
 - **Participation**: families are encouraged and supported to take part in care and decisions at the level they choose.
 - **Collaboration**: families and professionals work together on policies, programmes and care.
 - Casey's **partnership model** of paediatric nursing describes care that families would normally give being shared and negotiated between nurse and family.
+D: nurs-family-centred
 H: Negotiating care
 - Agree with parents what they want to do (such as feeding, washing, comforting, giving some medicines) and what nurses will do.
 - Teach and support parents with new skills; never assume they want or are able to do everything.
@@ -220,6 +226,7 @@ H: Adapting to the child
 - **School-age children**: honest explanations with pictures or models, involve them in simple decisions.
 - **Adolescents**: respect privacy, speak to them directly, offer time without parents, avoid patronising language.
 - Get down to the child's eye level and introduce yourself.
+D: nurs-talking-by-age
 H: Children with additional communication needs
 - Use the child's own communication methods (signs, symbols, devices) and ask parents for their "communication passport".
 - Allow time, reduce noise and sensory overload, and use visual timetables for autistic children.
@@ -303,6 +310,7 @@ H: Early help
 - Many children and families need support before problems become serious: parenting support, housing, mental health, substance misuse services, financial help.
 - **Early help assessments** coordinate this support with the family's agreement.
 - Children's nurses are well placed to notice early signs: poor attendance at appointments, untreated dental decay, poor hygiene, missed immunisations, frequent emergency attendances.
+D: nurs-neglect-signs
 H: "Was not brought"
 P: When a child misses an appointment, describe them as **"was not brought"** rather than "did not attend": children depend on adults to bring them. Repeated missed appointments can be a sign of neglect, especially for children with long-term conditions. Follow up according to local policy, rather than simply discharging the child.
 H: Think family
@@ -311,6 +319,7 @@ H: Think family
 - Consider the needs of **unborn babies** in pregnancies where there are concerns.
 H: Information sharing
 P: Sharing information to safeguard children is lawful and necessary; the "seven golden rules" in government guidance support practitioners. Share proportionate, relevant information with the right people, record what was shared and why, and seek advice from the named nurse if unsure.
+D: nurs-child-protection-process
 K: Know your safeguarding leads and level of training, offer early help, follow up children who "were not brought", think family and share information safely.
 !: Discharging a child with a long-term condition from clinic after missed appointments without exploring why. It may be neglect; follow up.
 T: Named nurse for safeguarding | A nurse within an organisation who leads and advises on safeguarding children
@@ -392,6 +401,7 @@ H: Specific measurements
 - **Temperature**: NICE recommends an **electronic thermometer in the axilla** for babies under 4 weeks, and an electronic or chemical dot thermometer in the axilla, or an infrared tympanic thermometer, for children aged 4 weeks to 5 years. Don't use oral or rectal routes routinely in under-5s.
 - **Capillary refill**: press on the sternum for 5 seconds; normal is under 3 seconds.
 - **Consciousness**: AVPU or paediatric GCS; blood glucose if consciousness is reduced.
+D: nurs-paeds-obs-tips
 H: Interpreting
 P: A rising heart rate and respiratory rate are early signs of deterioration in children; a falling heart rate (bradycardia) or slowing breathing in a sick child is ominous and may signal imminent collapse. Fever can raise heart rate, so reassess after the temperature falls. Parents' concerns and the child's appearance must be weighed with the numbers.
 K: Measure carefully with the right equipment and method for age, plot on age-specific charts, and act on trends; bradycardia in a sick child is ominous.
@@ -429,6 +439,7 @@ H: Routine care and screening
 - **Newborn hearing screening**.
 - **Newborn blood spot** (heel prick), ideally on day 5, screening for conditions such as sickle cell disease, cystic fibrosis, congenital hypothyroidism and inherited metabolic diseases.
 - **Safe sleep** advice: on their back, in their own cot, in the parents' room for the first six months, smoke-free.
+D: nurs-newborn-checks
 H: Common problems
 - **Jaundice**: common after the first day; jaundice in the **first 24 hours** is always abnormal and needs urgent assessment. Measure bilirubin (transcutaneous or serum) and use treatment threshold graphs; phototherapy if needed.
 - **Hypoglycaemia**: risk in babies of diabetic mothers, preterm or small babies, and those who are cold or unwell; follow local neonatal hypoglycaemia guidelines.
@@ -511,6 +522,7 @@ H: Detection
 - The **NIPE** examination checks the eyes (red reflex), heart, hips and testes.
 - Newborn hearing and blood spot screening.
 - Some conditions present later, with symptoms or developmental concerns.
+D: nurs-nipe
 H: Congenital heart disease (CHD)
 - One of the most common congenital conditions.
 - Some babies are well at birth and become unwell as the ductus arteriosus closes in the first days, with **cyanosis**, breathlessness, poor feeding, or **shock** and collapse.
@@ -598,6 +610,7 @@ H: Heart failure in infants and children
 - Signs in infants: **breathlessness and sweating during feeds**, poor feeding, faltering growth, fast breathing and heart rate, an enlarged liver, and recurrent chest infections.
 - Older children may have breathlessness on exertion, fatigue and oedema.
 - Nursing care: monitoring observations, weight and fluid balance; nutrition (often high-energy feeds, sometimes tube feeding); medicines as prescribed; and family education.
+D: nurs-infant-hf-signs
 H: Congenital heart disease care
 - Children may have **target saturations below the usual range** (for example, in some cyanotic conditions), set by the cardiac team; know the child's target.
 - **Before surgery**: preparation, play, family support, nutrition.
@@ -769,10 +782,12 @@ H: Safe practice
 - Check the child's **identity** using their ID band, and allergies.
 - Involve parents, who often know the child's usual medicines and preferences.
 - Be careful with **IV fluids** in children: use appropriate fluids and volumes, and monitor sodium (hyponatraemia can be dangerous).
+D: nurs-paeds-med-safety
 H: Medicines to avoid
 - **Aspirin** isn't given to under-16s (except under specialist advice) because of the risk of **Reye's syndrome**.
 - **Codeine** is contraindicated for children under 12 and for pain relief after tonsillectomy or adenoidectomy in under-18s, because of the risk of opioid toxicity in some children.
 - Check BNFC cautions for other medicines.
+D: nurs-paeds-avoid
 H: Administration
 P: Explain to the child at their level; offer choices (such as which drink to take it with); use age-appropriate techniques (oral syringes for babies, placing medicine in the side of the mouth). Never hide medicines in food without a lawful decision. Report errors and near misses so systems can be improved.
 K: Weigh accurately, calculate carefully, double-check, use oral syringes and the BNFC, and avoid aspirin and codeine where contraindicated.
@@ -803,6 +818,7 @@ PRE: Diabetes care (School 10)
 H: Recognising type 1 diabetes
 - The **4Ts**: **Toilet** (passing more urine, bedwetting, heavy nappies), **Thirsty**, **Tired** and **Thinner** (weight loss).
 - A child with these symptoms needs a **same-day** finger-prick blood glucose test; delays lead to DKA.
+D: nurs-four-ts
 H: Diabetic ketoacidosis in children
 - Signs: vomiting, abdominal pain, dehydration, deep sighing breathing, ketone breath, drowsiness.
 - DKA is an emergency, managed with the national paediatric DKA guideline (BSPED): careful fluid replacement, insulin infusion, frequent monitoring of glucose, ketones, electrolytes and neurological status.
@@ -854,6 +870,8 @@ H: Nursing care
 - Nausea and vomiting, mucositis, nutrition (sometimes tube feeding), pain, hair loss, and fatigue.
 - **Live vaccines** are avoided during treatment; household contacts should be vaccinated; exposure to chickenpox or measles needs urgent advice.
 - Safe handling of cytotoxic drugs and body fluids.
+D: nurs-oncology-emergencies
+D: nurs-febrile-neutropenia
 H: Psychosocial support and palliative care
 P: Diagnosis is devastating for families. Provide honest information appropriate to the child's age, use play to explain treatment, support school continuity, and support siblings. Specialist nurses, social workers, psychologists and charities help. When cure isn't possible, children's palliative care and hospices support comfort, family wishes and advance care planning.
 K: Know the common childhood cancers and their warning signs, treat febrile neutropenia as an emergency, care for central lines carefully, and support the whole family.
@@ -939,9 +957,11 @@ H: Self-harm
 - All young people presenting to hospital after self-harm should have a **psychosocial assessment** by a trained professional.
 - Agree a **safety plan**, involve parents or carers appropriately (with the young person's views considered), and consider safeguarding.
 - Don't rely on risk assessment tools alone to predict future suicide.
+D: nurs-self-harm-response
 H: Eating disorders
 - Watch for weight loss, restrictive eating, excessive exercise, purging, and physical risks such as low heart rate, low blood pressure, low temperature and electrolyte problems.
 - National guidance (**Medical Emergencies in Eating Disorders**, MEED) helps identify risk and manage refeeding safely.
+D: nurs-eating-disorder-types
 H: Services and approaches
 - **Mental health support teams** in schools, **CAMHS** (child and adolescent mental health services), crisis services and inpatient units.
 - Therapies include cognitive behavioural therapy, family therapy and, for some, medication.
@@ -1027,6 +1047,7 @@ H: Principles
 - **Gradual**: joint clinics, meeting the adult team before transfer, and flexible timing based on readiness rather than a fixed birthday.
 - **Family involvement**: support parents to step back gradually while respecting the young person's wishes.
 - **Developmentally appropriate**: consider learning disabilities and the Mental Capacity Act from 16.
+D: nurs-transition-steps
 H: Building independence
 - **Readiness programmes** (such as "Ready Steady Go") help young people learn about their condition, medicines and appointments, and to speak to professionals alone.
 - Practise skills: ordering prescriptions, booking appointments, explaining their condition.
@@ -1067,6 +1088,7 @@ H: Preparation
 - Review common childhood conditions, paediatric vital sign ranges on the local PEWS chart, and drug calculation skills.
 - Learn the setting's routines, family facilities and play services.
 - Know the safeguarding leads and how to raise concerns.
+D: nurs-student-roles
 H: Learning goals
 - Agree goals at the initial interview, linked to NMC proficiencies and the practice assessment document.
 - Examples: taking accurate observations on children of different ages; assessing pain with age-appropriate tools; calculating and checking weight-based doses under supervision; communicating with children of different ages; supporting families.
@@ -1101,12 +1123,14 @@ H: Reflecting in children's nursing
 - Use a model such as **Gibbs**, **Driscoll** (What? So what? Now what?) or **Johns' model of structured reflection** (which explores influencing factors and ways of knowing).
 - Reflect on communication with children of different ages, partnership with families, safeguarding decisions, and ethical issues such as consent and best interests.
 - Emotionally difficult experiences, such as a child's death or a safeguarding case, need time, supervision and support.
+D: nurs-gibbs-cycle
 H: Writing a case study
 - **Anonymise** the child and family completely (pseudonym stated; no names, dates of birth, locations or unique details); remember that rare conditions can make children identifiable.
 - Describe the child's presentation, assessment (including PEWS, development and family context) and care.
 - Link to **evidence**: NICE guidance, national protocols and research.
 - Analyse family-centred care, communication, legal and ethical issues, and multidisciplinary working.
 - Reflect on your own learning.
+D: nurs-driscoll
 H: Example structure: a 7-month-old with bronchiolitis
 - Presentation and assessment (respiratory distress, feeding, PEWS, red flags).
 - Care (supportive oxygen to target, nasogastric feeding, monitoring, family involvement).

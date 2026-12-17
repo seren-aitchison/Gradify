@@ -1,0 +1,56 @@
+{
+ "id": "nurs-neglect-signs",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Safeguarding children",
+ "title": "Early signs children's nurses notice",
+ "caption": "Children depend on adults to bring them, so a missed appointment is recorded as \"was not brought\". A pattern of these signs is a reason to offer early help or raise a concern.",
+ "alt": "Possible neglect in the centre with five signs: repeatedly not brought to appointments; untreated dental decay; poor hygiene; missed immunisations; and frequent emergency attendances.",
+ "description": [
+  "\"Was not brought\" to appointments, repeatedly.",
+  "Untreated dental decay.",
+  "Poor hygiene.",
+  "Missed immunisations.",
+  "Frequent emergency attendances.",
+  "Respond with early help or a safeguarding referral; share information proportionately."
+ ],
+ "terms": [
+  "was not brought",
+  "untreated dental decay",
+  "poor hygiene",
+  "missed immunisations",
+  "frequent emergency attendances",
+  "Early help"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "A pattern?",
+  "note": "early help or a referral"
+ },
+ "arms": [
+  {
+   "label": "Was not brought",
+   "note": "repeated missed appointments",
+   "dir": 0
+  },
+  {
+   "label": "Dental decay",
+   "note": "untreated",
+   "dir": 72
+  },
+  {
+   "label": "Poor hygiene",
+   "dir": 144
+  },
+  {
+   "label": "Missed immunisations",
+   "dir": 216
+  },
+  {
+   "label": "Frequent ED visits",
+   "dir": 288
+  }
+ ]
+}

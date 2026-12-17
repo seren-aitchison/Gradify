@@ -1,0 +1,85 @@
+{
+ "id": "nurs-paeds-obs-tips",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Paediatric vital signs",
+ "title": "Getting children's observations right",
+ "caption": "Normal ranges fall with age, so use the age-specific PEWS chart. A falling heart rate or slowing breathing in a sick child is ominous.",
+ "alt": "Six boxes. Respiratory rate: observe before touching, for a full minute. Heart rate: apical in infants. Blood pressure: a cuff covering about two-thirds of the upper arm. Saturation: a paediatric or neonatal probe. Temperature: electronic axillary under 4 weeks. Capillary refill: press the sternum for 5 seconds; normal is under 3 seconds.",
+ "description": [
+  "Respiratory rate: observe before touching; a full minute.",
+  "Heart rate: apical (stethoscope) in infants; a full minute.",
+  "Blood pressure: cuff covering about two-thirds of the upper arm.",
+  "SpO2: paediatric or neonatal probe; good trace.",
+  "Temperature: electronic axillary thermometer under 4 weeks.",
+  "Capillary refill: sternum for 5 seconds; normal under 3 seconds."
+ ],
+ "terms": [
+  "full minute",
+  "PEWS",
+  "apical",
+  "two-thirds",
+  "neonatal probe",
+  "axilla",
+  "under 4 weeks",
+  "5 seconds",
+  "under 3 seconds"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 84,
+ "expect": [
+  "Breathing rate",
+  "Heart rate",
+  "Blood pressure",
+  "SpO₂",
+  "Temperature",
+  "Capillary refill"
+ ],
+ "blocks": [
+  {
+   "label": "Breathing rate",
+   "col": 0,
+   "row": 0,
+   "note": "watch before touching; full minute",
+   "colour": "a1"
+  },
+  {
+   "label": "Heart rate",
+   "col": 1,
+   "row": 0,
+   "note": "apical in infants; full minute",
+   "colour": "bad"
+  },
+  {
+   "label": "Blood pressure",
+   "col": 2,
+   "row": 0,
+   "note": "cuff ≈ two-thirds of upper arm",
+   "colour": "a5"
+  },
+  {
+   "label": "SpO₂",
+   "col": 0,
+   "row": 1,
+   "note": "paediatric or neonatal probe",
+   "colour": "a4"
+  },
+  {
+   "label": "Temperature",
+   "col": 1,
+   "row": 1,
+   "note": "axillary electronic under 4 weeks",
+   "colour": "a3"
+  },
+  {
+   "label": "Capillary refill",
+   "col": 2,
+   "row": 1,
+   "note": "sternum 5 s; normal < 3 s",
+   "colour": "a2"
+  }
+ ]
+}

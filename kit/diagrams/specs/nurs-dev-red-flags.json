@@ -1,0 +1,54 @@
+{
+ "id": "nurs-dev-red-flags",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Developmental assessment",
+ "title": "Developmental red flags by age",
+ "caption": "These are later limits, not average ages: most children reach each milestone well before. Loss of skills already gained is a red flag at any age, and parental concern always counts.",
+ "alt": "A timeline of four red flags: not smiling by about 8 weeks; not sitting unsupported by about 9 months; not walking and no words by about 18 months; no joined words by about 2½ years. Below: loss of skills at any age.",
+ "description": [
+  "Not smiling by about 8 weeks.",
+  "Not sitting unsupported by about 9 months.",
+  "Not walking, or no words, by about 18 months.",
+  "No joined words by about 2½ years.",
+  "Regression (losing skills) at any age.",
+  "Hand preference before about 12 months."
+ ],
+ "terms": [
+  "Not smiling",
+  "8 weeks",
+  "sitting unsupported",
+  "9 months",
+  "18 months",
+  "joined words",
+  "Loss of skills",
+  "Parental concern"
+ ],
+ "kind": "chain",
+ "end": "losing skills at any age: refer",
+ "expect": [
+  "8 weeks",
+  "9 months",
+  "18 months",
+  "2½ years"
+ ],
+ "steps": [
+  {
+   "label": "8 weeks",
+   "note": "not smiling"
+  },
+  {
+   "label": "9 months",
+   "note": "not sitting unsupported"
+  },
+  {
+   "label": "18 months",
+   "note": "not walking; no words"
+  },
+  {
+   "label": "2½ years",
+   "note": "no joined words"
+  }
+ ]
+}

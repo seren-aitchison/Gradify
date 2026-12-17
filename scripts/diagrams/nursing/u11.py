@@ -129,4 +129,189 @@ B.mk("u11-24", "nurs-child-protection-process", "process", "The child protection
             {"label": "Section 47 enquiries", "note": "may include a child protection medical"}, {"label": "Initial conference", "note": "is a plan needed?"},
             {"label": "Core group and plan", "note": "carry out the plan"}, {"label": "Review conferences", "note": "is it working?"}])
 
+B.mk("u11-01", "nurs-child-compensation", "process", "How a sick child compensates, then collapses",
+     "Children keep their blood pressure normal until late, so a normal blood pressure doesn't mean a child is well. Low blood pressure is a late sign, close to collapse.",
+     "A chain of four stages: early, heart rate and breathing rate rise; compensating, blood pressure is still normal and the child may look well; late, blood pressure falls; then rapid collapse. Act at the first stage.",
+     ["Early: heart rate and respiratory rate rise.", "Compensating: blood pressure stays normal; the child may look deceptively well.", "Late: blood pressure falls.", "Then rapid deterioration and collapse.",
+      "Act on the early signs: low blood pressure is a late sign."],
+     terms=["compensate well", "Low blood pressure is a late sign", "higher normal heart rates", "deteriorate rapidly"],
+     kind="chain", end="act at the first stage, not the third", expect=["Early", "Compensating", "Late", "Collapse"],
+     steps=[{"label": "Early", "note": "heart rate and breathing rise"}, {"label": "Compensating", "note": "BP still normal; may look well"},
+            {"label": "Late", "note": "BP falls"}, {"label": "Collapse", "note": "rapid"}])
+B.reuse("u11-01", "nurs-children-differences", "Why children are different")
+
+B.mk("u11-03", "nurs-growth-flags", "blocks", "Growth patterns that need assessment",
+     "A single measurement says little; the pattern over time on the right chart says a lot. Correct for prematurity until about 2 years.",
+     "Four boxes. Falling across two or more centile spaces: faltering growth. Weight well below the height centile, or below the 0.4th centile. BMI at or above the 91st centile suggests overweight, 98th or above obesity. Head growth too fast or too slow.",
+     ["Crossing down two or more centile spaces: faltering growth (or rapid upward crossing).", "Weight well below the height centile, or below the 0.4th centile.", "BMI centile: 91st or above overweight; 98th or above obesity.",
+      "Abnormal head growth: too fast or too slow.", "Plot by corrected age for prematurity until about 2 years."],
+     terms=["two or more centile spaces", "faltering growth", "0.4th centile", "91st", "98th", "head growth", "prematurity", "UK-WHO growth charts"],
+     cols=2, rows=2, cover=True, rowH=84, expect=["Falls 2+ centile spaces", "Below the 0.4th", "BMI 91st+ or 98th+", "Head growth"],
+     blocks=[{"label": "Falls 2+ centile spaces", "col": 0, "row": 0, "note": "faltering growth", "colour": "bad"},
+             {"label": "Below the 0.4th", "col": 1, "row": 0, "note": "or weight well below height centile", "colour": "a3"},
+             {"label": "BMI 91st+ or 98th+", "col": 0, "row": 1, "note": "overweight or obesity", "colour": "a5"},
+             {"label": "Head growth", "col": 1, "row": 1, "note": "too fast or too slow", "colour": "a1"}])
+
+B.mk("u11-04", "nurs-dev-red-flags", "process", "Developmental red flags by age",
+     "These are later limits, not average ages: most children reach each milestone well before. Loss of skills already gained is a red flag at any age, and parental concern always counts.",
+     "A timeline of four red flags: not smiling by about 8 weeks; not sitting unsupported by about 9 months; not walking and no words by about 18 months; no joined words by about 2½ years. Below: loss of skills at any age.",
+     ["Not smiling by about 8 weeks.", "Not sitting unsupported by about 9 months.", "Not walking, or no words, by about 18 months.", "No joined words by about 2½ years.", "Regression (losing skills) at any age.", "Hand preference before about 12 months."],
+     terms=["Not smiling", "8 weeks", "sitting unsupported", "9 months", "18 months", "joined words", "Loss of skills", "Parental concern"],
+     kind="chain", end="losing skills at any age: refer", expect=["8 weeks", "9 months", "18 months", "2½ years"],
+     steps=[{"label": "8 weeks", "note": "not smiling"}, {"label": "9 months", "note": "not sitting unsupported"},
+            {"label": "18 months", "note": "not walking; no words"}, {"label": "2½ years", "note": "no joined words"}])
+
+B.mk("u11-04", "nurs-hcp-reviews", "process", "Health visiting reviews (England)",
+     "The Healthy Child Programme offers every family the same universal reviews; extra support is added where needed.",
+     "A timeline of five reviews: antenatal; new birth; 6 to 8 weeks; 9 to 12 months; 2 to 2½ years, often using the Ages and Stages Questionnaire.",
+     ["Antenatal.", "New birth.", "6–8 weeks.", "9–12 months.", "2–2½ years: often with the ASQ-3, completed with parents."],
+     terms=["Healthy Child Programme", "antenatal", "new birth", "6–8 weeks", "9–12 months", "2–2½ years", "ASQ-3"],
+     kind="chain", expect=["Antenatal", "New birth", "6–8 weeks", "9–12 months", "2–2½ years"],
+     steps=[{"label": "Antenatal"}, {"label": "New birth"}, {"label": "6–8 weeks"}, {"label": "9–12 months"}, {"label": "2–2½ years", "note": "ASQ-3"}])
+
+B.mk("u11-05", "nurs-family-centred", "radial", "Principles of family-centred care",
+     "Families take part at the level they choose, negotiated with nurses. The child's welfare stays paramount: if a parent's wishes conflict with it, seek senior and safeguarding advice.",
+     "The child and family in the centre with four principles: respect and dignity; information sharing; participation; and collaboration.",
+     ["Respect and dignity: listen to and honour family perspectives.", "Information sharing: complete, honest, timely.", "Participation: at the level the family chooses.", "Collaboration: families and professionals work together.",
+      "Casey's partnership model: care negotiated between nurse and family."],
+     terms=["Respect and dignity", "Information sharing", "Participation", "Collaboration", "partnership model", "paramount"],
+     count=5, inward=True,
+     centre={"label": "Child and family", "note": "the child's welfare is paramount"},
+     arms=[{"label": "Respect and dignity", "dir": "top"}, {"label": "Information sharing", "note": "honest, timely", "dir": "right"},
+           {"label": "Participation", "note": "at the level they choose", "dir": "bottom"}, {"label": "Collaboration", "note": "negotiated care", "dir": "left"}])
+
+B.mk("u11-06", "nurs-talking-by-age", "blocks", "Communicating at each age",
+     "Get down to the child's eye level and introduce yourself. Be honest: don't say it won't hurt if it will.",
+     "Four boxes. Infants: soothing voice, touch, eye contact, parents close. Toddlers and preschool: simple words just before events, choices, familiar toys. School-age: honest explanations with pictures or models, simple decisions. Adolescents: privacy, speak to them directly, time without parents.",
+     ["Infants: soothing voice, touch, eye contact; keep parents close.", "Toddlers and preschool: simple words, short explanations just before events, choices, familiar objects.",
+      "School-age: honest explanations with pictures or models; involve them in simple decisions.", "Adolescents: privacy, speak directly, time without parents, no patronising."],
+     terms=["Infants", "Toddlers", "School-age", "Adolescents", "eye level", "play specialists", "Distraction"],
+     cols=4, rows=1, cover=True, rowH=110, expect=["Infants", "Toddlers", "School-age", "Adolescents"],
+     blocks=[{"label": "Infants", "col": 0, "row": 0, "note": "soothing voice, touch; parents close", "colour": "a4"},
+             {"label": "Toddlers", "col": 1, "row": 0, "note": "simple words just before; choices", "colour": "a3"},
+             {"label": "School-age", "col": 2, "row": 0, "note": "honest; pictures and models", "colour": "a1"},
+             {"label": "Adolescents", "col": 3, "row": 0, "note": "privacy; time without parents", "colour": "a5"}])
+
+B.mk("u11-08", "nurs-neglect-signs", "radial", "Early signs children's nurses notice",
+     "Children depend on adults to bring them, so a missed appointment is recorded as \"was not brought\". A pattern of these signs is a reason to offer early help or raise a concern.",
+     "Possible neglect in the centre with five signs: repeatedly not brought to appointments; untreated dental decay; poor hygiene; missed immunisations; and frequent emergency attendances.",
+     ["\"Was not brought\" to appointments, repeatedly.", "Untreated dental decay.", "Poor hygiene.", "Missed immunisations.", "Frequent emergency attendances.", "Respond with early help or a safeguarding referral; share information proportionately."],
+     terms=["was not brought", "untreated dental decay", "poor hygiene", "missed immunisations", "frequent emergency attendances", "Early help"],
+     count=6, inward=True,
+     centre={"label": "A pattern?", "note": "early help or a referral"},
+     arms=[{"label": "Was not brought", "note": "repeated missed appointments", "dir": 0}, {"label": "Dental decay", "note": "untreated", "dir": 72},
+           {"label": "Poor hygiene", "dir": 144}, {"label": "Missed immunisations", "dir": 216}, {"label": "Frequent ED visits", "dir": 288}])
+B.reuse("u11-08", "nurs-child-protection-process", "The child protection process (England)")
+
+B.mk("u11-10", "nurs-paeds-obs-tips", "blocks", "Getting children's observations right",
+     "Normal ranges fall with age, so use the age-specific PEWS chart. A falling heart rate or slowing breathing in a sick child is ominous.",
+     "Six boxes. Respiratory rate: observe before touching, for a full minute. Heart rate: apical in infants. Blood pressure: a cuff covering about two-thirds of the upper arm. Saturation: a paediatric or neonatal probe. Temperature: electronic axillary under 4 weeks. Capillary refill: press the sternum for 5 seconds; normal is under 3 seconds.",
+     ["Respiratory rate: observe before touching; a full minute.", "Heart rate: apical (stethoscope) in infants; a full minute.", "Blood pressure: cuff covering about two-thirds of the upper arm.", "SpO2: paediatric or neonatal probe; good trace.",
+      "Temperature: electronic axillary thermometer under 4 weeks.", "Capillary refill: sternum for 5 seconds; normal under 3 seconds."],
+     terms=["full minute", "PEWS", "apical", "two-thirds", "neonatal probe", "axilla", "under 4 weeks", "5 seconds", "under 3 seconds"],
+     cols=3, rows=2, cover=True, rowH=84, expect=["Breathing rate", "Heart rate", "Blood pressure", "SpO₂", "Temperature", "Capillary refill"],
+     blocks=[{"label": "Breathing rate", "col": 0, "row": 0, "note": "watch before touching; full minute", "colour": "a1"},
+             {"label": "Heart rate", "col": 1, "row": 0, "note": "apical in infants; full minute", "colour": "bad"},
+             {"label": "Blood pressure", "col": 2, "row": 0, "note": "cuff ≈ two-thirds of upper arm", "colour": "a5"},
+             {"label": "SpO₂", "col": 0, "row": 1, "note": "paediatric or neonatal probe", "colour": "a4"},
+             {"label": "Temperature", "col": 1, "row": 1, "note": "axillary electronic under 4 weeks", "colour": "a3"},
+             {"label": "Capillary refill", "col": 2, "row": 1, "note": "sternum 5 s; normal < 3 s", "colour": "a2"}])
+
+B.mk("u11-11", "nurs-newborn-checks", "process", "A newborn's first checks",
+     "Each check has a window. Jaundice in the first 24 hours is always abnormal and needs urgent assessment.",
+     "A timeline of five checks: at birth, Apgar at 1, 5 and 10 minutes, drying and warmth, vitamin K offered; within 72 hours, the NIPE examination; newborn hearing screening; day 5, the blood spot heel prick; 6 to 8 weeks, the second NIPE.",
+     ["Birth: Apgar at 1, 5 and 10 minutes; dry and keep warm; vitamin K offered.", "Within 72 hours: NIPE (eyes, heart, hips, testes).", "Newborn hearing screening.",
+      "Day 5 (ideally): blood spot (heel prick): sickle cell, cystic fibrosis, congenital hypothyroidism, metabolic diseases.", "6–8 weeks: NIPE again."],
+     terms=["Apgar", "Vitamin K", "NIPE", "72 hours", "hearing screening", "blood spot", "day 5", "first 24 hours"],
+     kind="chain", expect=["Birth", "Within 72 hours", "Hearing screen", "Day 5", "6–8 weeks"],
+     steps=[{"label": "Birth", "note": "Apgar; warmth; vitamin K"}, {"label": "Within 72 hours", "note": "NIPE examination"},
+            {"label": "Hearing screen"}, {"label": "Day 5", "note": "blood spot (heel prick)"}, {"label": "6–8 weeks", "note": "NIPE again"}])
+
+B.mk("u11-13", "nurs-nipe", "radial", "The NIPE examination",
+     "The newborn and infant physical examination looks for four things where early treatment changes the outcome. It is done within 72 hours of birth and again at 6 to 8 weeks.",
+     "NIPE in the centre with four checks: eyes, the red reflex; heart, for congenital heart disease; hips, for developmental dysplasia; and testes, for undescended testes.",
+     ["Eyes: the red reflex (cataract, retinoblastoma).", "Heart: murmurs, cyanosis; congenital heart disease.", "Hips: developmental dysplasia (risk: breech, family history).", "Testes: undescended."],
+     terms=["NIPE", "red reflex", "heart", "hips", "testes", "Developmental dysplasia of the hip", "breech"],
+     count=5, inward=True,
+     centre={"label": "NIPE", "note": "within 72 hours; again at 6–8 weeks"},
+     arms=[{"label": "Eyes", "note": "red reflex", "dir": "top"}, {"label": "Heart", "note": "congenital heart disease", "dir": "right"},
+           {"label": "Hips", "note": "dysplasia: breech, family history", "dir": "bottom"}, {"label": "Testes", "note": "undescended?", "dir": "left"}])
+
+B.mk("u11-15", "nurs-infant-hf-signs", "radial", "Heart failure in an infant",
+     "In babies, feeding is exercise, so heart failure shows first at feeds. Watch weight and fluid balance closely.",
+     "Heart failure in an infant in the centre with six signs: breathlessness and sweating during feeds; poor feeding; faltering growth; fast breathing and heart rate; an enlarged liver; and recurrent chest infections.",
+     ["Breathlessness and sweating during feeds.", "Poor feeding.", "Faltering growth.", "Fast breathing and heart rate.", "Enlarged liver.", "Recurrent chest infections."],
+     terms=["breathlessness and sweating during feeds", "poor feeding", "faltering growth", "enlarged liver", "recurrent chest infections"],
+     count=7, inward=True,
+     centre={"label": "Infant heart failure", "note": "feeds are exercise"},
+     arms=[{"label": "Sweaty, breathless feeds", "dir": 0}, {"label": "Poor feeding", "dir": 60}, {"label": "Faltering growth", "dir": 120},
+           {"label": "Fast breathing and pulse", "dir": 180}, {"label": "Enlarged liver", "dir": 240}, {"label": "Chest infections", "note": "recurrent", "dir": 300}])
+
+B.mk("u11-19", "nurs-paeds-med-safety", "radial", "Safeguards for children's medicines",
+     "Weight-based doses make tenfold errors possible: a slipped decimal point or pounds read as kilograms. Each safeguard catches a different error.",
+     "A safe dose in the centre with six safeguards: weigh in kilograms and date it; check the BNF for Children and the maximum dose; independent double-check where policy requires; oral syringes for oral liquids; check identity and allergies; and involve parents.",
+     ["Weigh in kilograms; record the date.", "BNF for Children; check against the maximum dose.", "Independent double-check (IV and high-risk medicines).", "Oral syringes for oral liquids: they can't connect to IV lines.",
+      "Check the ID band and allergies.", "Involve parents."],
+     terms=["kilograms", "tenfold", "BNF for Children", "independently double-check", "oral syringes", "identity", "allergies", "parents"],
+     count=7, inward=True,
+     centre={"label": "A safe dose", "note": "beware tenfold errors"},
+     arms=[{"label": "Weigh in kg", "note": "dated", "dir": 0}, {"label": "BNFC", "note": "check the maximum", "dir": 60},
+           {"label": "Double-check", "note": "independently", "dir": 120}, {"label": "Oral syringes", "note": "can't fit IV lines", "dir": 180},
+           {"label": "ID and allergies", "dir": 240}, {"label": "Ask parents", "note": "usual medicines", "dir": 300}])
+
+B.mk("u11-19", "nurs-paeds-avoid", "blocks", "Two medicines to avoid in children",
+     "Both are common in adults, which is why they are easy to give wrongly. Check BNFC cautions for every medicine.",
+     "Two boxes. Aspirin: not for under-16s, except on specialist advice, because of Reye's syndrome. Codeine: contraindicated under 12, and after tonsillectomy or adenoidectomy in under-18s, because of opioid toxicity in some children.",
+     ["Aspirin: not under 16 (except specialist advice): risk of Reye's syndrome.", "Codeine: contraindicated under 12, and for pain after tonsillectomy or adenoidectomy under 18: risk of opioid toxicity."],
+     terms=["Aspirin", "under-16s", "Reye's syndrome", "Codeine", "under 12", "tonsillectomy", "opioid toxicity"],
+     cols=2, rows=1, cover=True, rowH=96, expect=["Aspirin: not under 16", "Codeine: not under 12"],
+     blocks=[{"label": "Aspirin: not under 16", "col": 0, "row": 0, "note": "risk of Reye's syndrome (unless specialist advice)", "colour": "bad"},
+             {"label": "Codeine: not under 12", "col": 1, "row": 0, "note": "nor after tonsillectomy under 18: opioid toxicity", "colour": "bad"}])
+
+B.mk("u11-20", "nurs-four-ts", "blocks", "The 4Ts of type 1 diabetes",
+     "A child with any of these needs a same-day finger-prick glucose test. Delay leads to diabetic ketoacidosis.",
+     "Four boxes: Toilet, passing more urine, bedwetting, heavy nappies; Thirsty; Tired; Thinner, losing weight. Beneath: same-day finger-prick blood glucose.",
+     ["Toilet: more urine, bedwetting, heavy nappies.", "Thirsty.", "Tired.", "Thinner: weight loss.", "Same-day finger-prick blood glucose test."],
+     terms=["4Ts", "Toilet", "Thirsty", "Tired", "Thinner", "same-day", "DKA"],
+     cols=4, rows=2, cover=True, rowH=70, expect=["Toilet", "Thirsty", "Tired", "Thinner", "Test glucose the same day"],
+     blocks=[{"label": "Toilet", "col": 0, "row": 0, "note": "bedwetting, heavy nappies", "colour": "a1"}, {"label": "Thirsty", "col": 1, "row": 0, "colour": "a4"},
+             {"label": "Tired", "col": 2, "row": 0, "colour": "a5"}, {"label": "Thinner", "col": 3, "row": 0, "note": "weight loss", "colour": "a3"},
+             {"label": "Test glucose the same day", "col": 0, "row": 1, "cs": 4, "note": "delay leads to DKA", "colour": "bad"}])
+
+B.mk("u11-21", "nurs-febrile-neutropenia", "process", "Fever in a child on chemotherapy",
+     "Febrile neutropenia is an emergency: infection can overwhelm a child with few neutrophils within hours, and the usual signs of infection may be absent.",
+     "A chain of three steps: fever, or the child is unwell, during chemotherapy; urgent assessment, with observations, cultures and line check; antibiotics within 1 hour, as the protocol sets out.",
+     ["Fever or unwell during chemotherapy: treat as febrile neutropenia until proved otherwise.", "Urgent assessment: observations, blood cultures (including from the central line), bloods.", "Antibiotics within 1 hour, per protocol."],
+     terms=["Febrile neutropenia", "emergency", "within 1 hour", "Central venous access devices"],
+     kind="chain", expect=["Fever on chemotherapy", "Urgent assessment", "Antibiotics within 1 hour"],
+     steps=[{"label": "Fever on chemotherapy", "note": "or just unwell"}, {"label": "Urgent assessment", "note": "obs, cultures incl. the line"},
+            {"label": "Antibiotics within 1 hour", "note": "per protocol"}])
+B.reuse("u11-21", "nurs-oncology-emergencies", "Oncological emergencies")
+
+B.mk("u11-23", "nurs-self-harm-response", "process", "Responding to a young person after self-harm",
+     "Asking directly about suicidal thoughts doesn't increase risk. Risk tools alone can't predict suicide: assessment and a collaborative safety plan matter more.",
+     "A chain of four steps: respond with compassion and ask directly about suicidal thoughts; treat injuries and overdoses promptly, as paracetamol overdose can be serious even if the young person seems well; a psychosocial assessment by a trained professional; agree a safety plan, involve parents appropriately and consider safeguarding.",
+     ["Compassion without judgement; ask directly about suicidal thoughts.", "Treat injuries and overdoses promptly: paracetamol overdose can be serious even when they seem well.",
+      "Psychosocial assessment by a trained professional for every young person who presents.", "Safety plan; involve parents or carers appropriately; consider safeguarding."],
+     terms=["compassion", "ask directly", "paracetamol overdose", "psychosocial assessment", "safety plan", "safeguarding"],
+     kind="chain", expect=["Compassion", "Treat injuries", "Psychosocial assessment", "Safety plan"],
+     steps=[{"label": "Compassion", "note": "ask directly about suicide"}, {"label": "Treat injuries", "note": "paracetamol: serious even if well"},
+            {"label": "Psychosocial assessment", "note": "trained professional"}, {"label": "Safety plan", "note": "family; safeguarding"}])
+B.reuse("u11-23", "nurs-eating-disorder-types", "Types of eating disorder")
+
+B.mk("u11-25", "nurs-transition-steps", "process", "Planning transition to adult services",
+     "Poorly planned transitions lead to missed appointments and worse control. Transfer depends on readiness, not a fixed birthday.",
+     "A chain of five steps: start planning around age 13 to 14 (school year 9); build independence with a readiness programme such as Ready Steady Go; joint clinics and meeting the adult team; transfer, with information passed on and a named worker; follow up to check the young person is engaged.",
+     ["Start at about 13–14 (year 9), or soon after a later diagnosis.", "Readiness programme (such as Ready Steady Go): knowing the condition, medicines, speaking alone.", "Joint clinics; meet the adult team.",
+      "Transfer when ready, with a named worker and information shared.", "After transfer: check they are engaged and know who to contact."],
+     terms=["13–14", "Ready Steady Go", "Named worker", "joint clinics", "readiness", "Mental Capacity Act from 16"],
+     kind="chain", expect=["Age 13–14", "Readiness", "Joint clinics", "Transfer", "Follow up"],
+     steps=[{"label": "Age 13–14", "note": "start planning"}, {"label": "Readiness", "note": "e.g. Ready Steady Go"},
+            {"label": "Joint clinics", "note": "meet the adult team"}, {"label": "Transfer", "note": "when ready; named worker"},
+            {"label": "Follow up", "note": "engaged? who to call?"}])
+
+B.reuse("u11-26", "nurs-student-roles", "Who supports a student on placement")
+B.reuse("u11-27", "nurs-gibbs-cycle", "Gibbs' reflective cycle")
+B.reuse("u11-27", "nurs-driscoll", "Driscoll's model: What? So what? Now what?")
+
 B.save()

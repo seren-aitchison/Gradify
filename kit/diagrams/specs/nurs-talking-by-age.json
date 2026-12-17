@@ -1,0 +1,65 @@
+{
+ "id": "nurs-talking-by-age",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Communication with children",
+ "title": "Communicating at each age",
+ "caption": "Get down to the child's eye level and introduce yourself. Be honest: don't say it won't hurt if it will.",
+ "alt": "Four boxes. Infants: soothing voice, touch, eye contact, parents close. Toddlers and preschool: simple words just before events, choices, familiar toys. School-age: honest explanations with pictures or models, simple decisions. Adolescents: privacy, speak to them directly, time without parents.",
+ "description": [
+  "Infants: soothing voice, touch, eye contact; keep parents close.",
+  "Toddlers and preschool: simple words, short explanations just before events, choices, familiar objects.",
+  "School-age: honest explanations with pictures or models; involve them in simple decisions.",
+  "Adolescents: privacy, speak directly, time without parents, no patronising."
+ ],
+ "terms": [
+  "Infants",
+  "Toddlers",
+  "School-age",
+  "Adolescents",
+  "eye level",
+  "play specialists",
+  "Distraction"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "expect": [
+  "Infants",
+  "Toddlers",
+  "School-age",
+  "Adolescents"
+ ],
+ "blocks": [
+  {
+   "label": "Infants",
+   "col": 0,
+   "row": 0,
+   "note": "soothing voice, touch; parents close",
+   "colour": "a4"
+  },
+  {
+   "label": "Toddlers",
+   "col": 1,
+   "row": 0,
+   "note": "simple words just before; choices",
+   "colour": "a3"
+  },
+  {
+   "label": "School-age",
+   "col": 2,
+   "row": 0,
+   "note": "honest; pictures and models",
+   "colour": "a1"
+  },
+  {
+   "label": "Adolescents",
+   "col": 3,
+   "row": 0,
+   "note": "privacy; time without parents",
+   "colour": "a5"
+  }
+ ]
+}

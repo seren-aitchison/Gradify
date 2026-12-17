@@ -1,0 +1,47 @@
+{
+ "id": "nurs-paeds-avoid",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Paediatric medication safety",
+ "title": "Two medicines to avoid in children",
+ "caption": "Both are common in adults, which is why they are easy to give wrongly. Check BNFC cautions for every medicine.",
+ "alt": "Two boxes. Aspirin: not for under-16s, except on specialist advice, because of Reye's syndrome. Codeine: contraindicated under 12, and after tonsillectomy or adenoidectomy in under-18s, because of opioid toxicity in some children.",
+ "description": [
+  "Aspirin: not under 16 (except specialist advice): risk of Reye's syndrome.",
+  "Codeine: contraindicated under 12, and for pain after tonsillectomy or adenoidectomy under 18: risk of opioid toxicity."
+ ],
+ "terms": [
+  "Aspirin",
+  "under-16s",
+  "Reye's syndrome",
+  "Codeine",
+  "under 12",
+  "tonsillectomy",
+  "opioid toxicity"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 96,
+ "expect": [
+  "Aspirin: not under 16",
+  "Codeine: not under 12"
+ ],
+ "blocks": [
+  {
+   "label": "Aspirin: not under 16",
+   "col": 0,
+   "row": 0,
+   "note": "risk of Reye's syndrome (unless specialist advice)",
+   "colour": "bad"
+  },
+  {
+   "label": "Codeine: not under 12",
+   "col": 1,
+   "row": 0,
+   "note": "nor after tonsillectomy under 18: opioid toxicity",
+   "colour": "bad"
+  }
+ ]
+}

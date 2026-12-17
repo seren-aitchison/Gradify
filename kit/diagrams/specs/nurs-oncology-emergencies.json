@@ -72,6 +72,11 @@
    "course": "nursing",
    "lesson": "Cancer",
    "unit": "u05"
+  },
+  {
+   "course": "nursing",
+   "lesson": "Childhood cancer",
+   "unit": "u11"
   }
  ]
 }

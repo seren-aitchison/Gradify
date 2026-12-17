@@ -1,0 +1,49 @@
+{
+ "id": "nurs-self-harm-response",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Mental health in children",
+ "title": "Responding to a young person after self-harm",
+ "caption": "Asking directly about suicidal thoughts doesn't increase risk. Risk tools alone can't predict suicide: assessment and a collaborative safety plan matter more.",
+ "alt": "A chain of four steps: respond with compassion and ask directly about suicidal thoughts; treat injuries and overdoses promptly, as paracetamol overdose can be serious even if the young person seems well; a psychosocial assessment by a trained professional; agree a safety plan, involve parents appropriately and consider safeguarding.",
+ "description": [
+  "Compassion without judgement; ask directly about suicidal thoughts.",
+  "Treat injuries and overdoses promptly: paracetamol overdose can be serious even when they seem well.",
+  "Psychosocial assessment by a trained professional for every young person who presents.",
+  "Safety plan; involve parents or carers appropriately; consider safeguarding."
+ ],
+ "terms": [
+  "compassion",
+  "ask directly",
+  "paracetamol overdose",
+  "psychosocial assessment",
+  "safety plan",
+  "safeguarding"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Compassion",
+  "Treat injuries",
+  "Psychosocial assessment",
+  "Safety plan"
+ ],
+ "steps": [
+  {
+   "label": "Compassion",
+   "note": "ask directly about suicide"
+  },
+  {
+   "label": "Treat injuries",
+   "note": "paracetamol: serious even if well"
+  },
+  {
+   "label": "Psychosocial assessment",
+   "note": "trained professional"
+  },
+  {
+   "label": "Safety plan",
+   "note": "family; safeguarding"
+  }
+ ]
+}

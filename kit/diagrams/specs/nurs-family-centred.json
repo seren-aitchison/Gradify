@@ -1,0 +1,52 @@
+{
+ "id": "nurs-family-centred",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Family-centred care",
+ "title": "Principles of family-centred care",
+ "caption": "Families take part at the level they choose, negotiated with nurses. The child's welfare stays paramount: if a parent's wishes conflict with it, seek senior and safeguarding advice.",
+ "alt": "The child and family in the centre with four principles: respect and dignity; information sharing; participation; and collaboration.",
+ "description": [
+  "Respect and dignity: listen to and honour family perspectives.",
+  "Information sharing: complete, honest, timely.",
+  "Participation: at the level the family chooses.",
+  "Collaboration: families and professionals work together.",
+  "Casey's partnership model: care negotiated between nurse and family."
+ ],
+ "terms": [
+  "Respect and dignity",
+  "Information sharing",
+  "Participation",
+  "Collaboration",
+  "partnership model",
+  "paramount"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Child and family",
+  "note": "the child's welfare is paramount"
+ },
+ "arms": [
+  {
+   "label": "Respect and dignity",
+   "dir": "top"
+  },
+  {
+   "label": "Information sharing",
+   "note": "honest, timely",
+   "dir": "right"
+  },
+  {
+   "label": "Participation",
+   "note": "at the level they choose",
+   "dir": "bottom"
+  },
+  {
+   "label": "Collaboration",
+   "note": "negotiated care",
+   "dir": "left"
+  }
+ ]
+}
