@@ -19,6 +19,7 @@ H: Three domains
 - **Health improvement**: lifestyles, inequalities, education, housing, employment and communities.
 - **Health protection**: infectious diseases, chemicals, radiation, emergency response and environmental hazards.
 - **Healthcare public health**: planning, quality and equitable access to health services.
+D: nurs-ph-domains
 H: Organisation in the UK
 - **England**: local authorities lead public health locally (directors of public health); the **UK Health Security Agency (UKHSA)** leads health protection; the **Office for Health Improvement and Disparities (OHID)** in the Department of Health and Social Care leads health improvement; NHS England and integrated care systems commission services.
 - **Scotland**: **Public Health Scotland**.
@@ -71,6 +72,7 @@ H: The Dahlgren and Whitehead model
 - **Social and community networks**.
 - **Living and working conditions**: education, work, unemployment, water and sanitation, health care, housing, agriculture and food.
 - **General socioeconomic, cultural and environmental conditions**.
+D: nurs-dahlgren-whitehead
 H: Key determinants
 - **Income and poverty**: affect diet, housing, heating, stress and access to opportunities.
 - **Housing**: cold, damp and overcrowded homes cause respiratory illness and harm mental health.
@@ -337,6 +339,7 @@ H: Test accuracy
 - **Specificity**: the proportion of people **without** the condition who test negative (few false positives).
 - **Positive predictive value**: the proportion of positive results that are true positives; it depends on how common the condition is (prevalence).
 - In low-prevalence populations, even a good test produces many false positives.
+D: nurs-screening-ppv
 H: Benefits and harms
 - **Benefits**: earlier diagnosis and treatment, reduced deaths.
 - **Harms**: false positives (anxiety, further tests), false negatives (false reassurance), **overdiagnosis** (finding conditions that would never have caused harm) and **overtreatment**.
@@ -389,6 +392,7 @@ H: Types of vaccine
 - **Toxoid** (such as tetanus and diphtheria).
 - **Conjugate** (such as pneumococcal, Hib, MenACWY).
 - **mRNA** and **viral vector** vaccines (such as some COVID-19 vaccines).
+D: nurs-vaccine-types
 H: Safe practice
 - **Legal authority**: a prescription, **patient group direction (PGD)**, **patient specific direction**, or national protocol.
 - **Consent**: informed, voluntary, from a person with capacity or someone with parental responsibility.
@@ -439,6 +443,7 @@ H: Types of immunity
 - **Active immunity**: the body produces its own antibodies and memory, after infection or vaccination; usually long-lasting.
 - **Passive immunity**: antibodies are given or transferred (such as from mother to baby across the placenta, or by immunoglobulin); immediate but temporary.
 - Maternal vaccination (such as pertussis and RSV in pregnancy) protects newborns through passive immunity.
+D: nurs-immunity-types
 H: Herd immunity
 - When enough of a population is immune, transmission falls, protecting people who can't be vaccinated or don't respond (babies, immunosuppressed people).
 - The threshold depends on how infectious a disease is: for **measles**, very high coverage (around 95%) is needed.
@@ -698,6 +703,7 @@ H: Low-risk drinking guidelines
 - The UK Chief Medical Officers advise that, to keep health risks low, it is safest for men and women **not to drink more than 14 units a week** on a regular basis, spread over **three or more days**, with several drink-free days.
 - There is no completely safe level; the safest approach in **pregnancy** is not to drink at all.
 - **Units**: one unit is 10 mL (8 g) of pure alcohol; units = strength (ABV %) × volume (mL) ÷ 1,000. For example, a 175 mL glass of 12% wine is about 2.1 units.
+D: nurs-alcohol-units
 H: Identification and brief advice
 - Use **AUDIT-C** to screen, then full **AUDIT** if positive.
 - **Brief advice** (a few minutes): give feedback on the score, information on risks, and support to cut down, using motivational techniques.
@@ -801,6 +807,7 @@ H: The guidelines (UK Chief Medical Officers, 2019)
 - **Under-5s**: active play throughout the day, with specific advice by age.
 - **Pregnancy and after birth**: regular moderate activity is recommended.
 - **Some activity is better than none**; more is better.
+D: nurs-activity-guidelines
 H: Benefits
 - Lower risk of heart disease, stroke, type 2 diabetes, some cancers, depression and dementia.
 - Better mood, sleep, weight management, bone health and independence.
@@ -1059,6 +1066,7 @@ H: The four pillars
 - **The places and communities we live in**.
 - **An integrated health and care system**.
 - Improving health requires action across all four.
+D: nurs-four-pillars
 H: Population health management
 - Using **linked data** from health and care services to understand the population's needs.
 - **Segmentation**: grouping people with similar needs (such as healthy, long-term conditions, frailty, end of life).
@@ -1166,6 +1174,7 @@ H: Approaches
 - **Empowerment**: helping people identify and act on their own priorities.
 - **Peer education**: people from the same community or with lived experience teaching others.
 - **Digital education**: apps and online courses, mindful of digital exclusion.
+D: nurs-health-ed-approaches
 H: Teaching groups
 - Apply **adult learning principles** (Knowles' andragogy): adults bring experience, want relevance, are problem-centred and motivated by internal factors.
 - Set clear learning outcomes; use interactive methods; check understanding; evaluate.

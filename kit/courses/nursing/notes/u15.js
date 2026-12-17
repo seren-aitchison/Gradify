@@ -54,6 +54,7 @@ PRE: Frailty (School 10)
 H: Two models
 - **Frailty phenotype** (Fried and colleagues, 2001): frailty is present with three or more of five criteria: **unintentional weight loss**, **self-reported exhaustion**, **weakness** (low grip strength), **slow walking speed** and **low physical activity**. One or two criteria indicate "pre-frailty".
 - **Cumulative deficit model** (Rockwood): frailty reflects the accumulation of health deficits (symptoms, conditions, disabilities); the **frailty index** is the proportion of deficits present. The **electronic Frailty Index (eFI)** in English primary care uses this approach.
+D: nurs-frailty-models
 H: Screening and assessment
 - **Clinical Frailty Scale** in acute settings.
 - **eFI** for population identification in primary care.
@@ -100,6 +101,7 @@ H: Multifactorial assessment
 - Falls history, gait, balance and strength, medicines review, vision, cognition, continence, feet and footwear, home hazards, and fear of falling.
 - **Lying and standing blood pressure**: a fall in systolic of 20 mmHg or more, or diastolic of 10 mmHg or more, within 3 minutes of standing (or a symptomatic drop) suggests orthostatic hypotension.
 - In hospital, follow national guidance on multifactorial assessment for inpatients aged 65 and over (and younger people judged at higher risk).
+D: nurs-orthostatic-bp
 H: Consequences
 - **Injury**: fractures (especially hip, wrist, vertebrae) and head injury, particularly in people on anticoagulants.
 - **The long lie**: lying on the floor for a long time causes pressure damage, dehydration, hypothermia, pneumonia and rhabdomyolysis; teach people how to get up or summon help, and consider telecare (pendant alarms).
@@ -139,6 +141,7 @@ H: Types
 - **Frontotemporal dementia**: often younger onset; changes in personality, behaviour or language.
 - **Mixed dementia** and dementia in Parkinson's disease.
 - **Young-onset dementia** (before 65) has particular impacts on work and families.
+D: nurs-dementia-types
 H: Diagnosis and treatment
 - Assessment by memory services: history from the person and someone who knows them, cognitive testing, physical examination, blood tests (to exclude reversible causes) and imaging.
 - **Acetylcholinesterase inhibitors** (donepezil, rivastigmine, galantamine) and **memantine** for some types; they may slow symptom progression.
@@ -555,6 +558,7 @@ H: The process
 - Voluntary and person-led; it may happen over several conversations.
 - Explores values, beliefs, priorities, fears, preferred places of care and death, and who should be involved.
 - Can lead to: an **advance statement**, an **advance decision to refuse treatment**, a **lasting power of attorney**, a **ReSPECT** plan or **DNACPR** decision, and organ donation wishes.
+D: nurs-acp-outputs
 H: When to start
 - Ideally early, when the person is well enough to think and talk: after a diagnosis of a progressive condition, with frailty, at care home admission, or when the "surprise question" suggests the person may be in their last year of life.
 - Triggers include changes in health, repeated admissions, or the person raising it.
@@ -595,6 +599,7 @@ H: Illness trajectories
 - **Long-term limitations with intermittent serious episodes** (such as heart failure and COPD): gradual decline with acute exacerbations, any of which could be fatal; harder to predict.
 - **Prolonged dwindling** (frailty and dementia): slow, steady decline from a low baseline over a long time.
 - Recognising the trajectory helps plan care, though uncertainty is common.
+D: nurs-illness-trajectories
 H: Services
 - **Generalist palliative care** by GPs, district nurses, ward teams and care homes for most people.
 - **Specialist palliative care** for complex needs: hospital and community specialist teams, **hospices** (inpatient, day, community and hospice at home), and palliative care consultants and clinical nurse specialists.
@@ -684,6 +689,7 @@ H: Principles of analgesia
 - The **WHO analgesic ladder** approach: non-opioids, then weak opioids, then strong opioids, with adjuvants at any step; in practice, many people go straight to a low-dose strong opioid.
 - Give analgesia **regularly** ("by the clock") for persistent pain, with **breakthrough doses** available (commonly around one-tenth to one-sixth of the total 24-hour regular opioid dose, as prescribed).
 - **Adjuvants**: such as gabapentinoids or antidepressants for neuropathic pain, steroids for some pain, and radiotherapy for bone pain.
+D: nurs-analgesic-ladder
 H: Opioid safety
 - Start low and titrate; review breakthrough use daily to adjust the regular dose.
 - **Routes and conversions**: when changing route (such as oral to subcutaneous), doses change (subcutaneous morphine is roughly half the oral dose); conversions must be checked against current guidance and a prescriber's calculation.
@@ -725,6 +731,7 @@ H: SPIKES
 - **K**nowledge: give information clearly, in small chunks, avoiding jargon; give a warning shot.
 - **E**motions: respond with empathy; allow silence.
 - **S**trategy and summary: agree next steps and check understanding.
+D: nurs-spikes
 H: Responding to emotions and questions
 - Acknowledge feelings ("This is a lot to take in").
 - Use "ask-tell-ask" to tailor information.
@@ -767,6 +774,7 @@ H: The five priorities (One Chance to Get it Right, 2014)
 - **Involve**: the dying person, and those important to them, are involved in decisions about treatment and care to the extent that the dying person wants.
 - **Support**: the needs of families and others important to the dying person are actively explored, respected and met as far as possible.
 - **Plan and do**: an individual plan of care, which includes food and drink, symptom control and psychological, social and spiritual support, is agreed, coordinated and delivered with compassion.
+D: nurs-five-priorities
 H: Individualised care
 - Review and stop unnecessary medicines, observations and interventions.
 - **Anticipatory medicines** for pain, breathlessness, nausea, agitation and secretions.
@@ -804,6 +812,7 @@ H: Models of grief
 - **Dual process model** (Stroebe and Schut): people oscillate between **loss-oriented** coping (focusing on the loss) and **restoration-oriented** coping (adjusting to life changes).
 - **Continuing bonds**: maintaining a connection with the person who has died is normal and can be healthy.
 - Grief is individual, shaped by relationship, circumstances of death, culture and support.
+D: nurs-dual-process-grief
 H: Support around the time of death
 - Compassionate communication, time with the person who has died, respect for rituals and wishes.
 - Practical information: death certificates and the medical examiner process, registering the death, funeral arrangements, "Tell Us Once" services, and bereavement leaflets.
@@ -812,6 +821,7 @@ H: A three-component model of bereavement support
 - **Component 1**: most people manage with support from family, friends and information.
 - **Component 2**: some benefit from more structured support (such as volunteer bereavement services and support groups).
 - **Component 3**: a smaller number need specialist help (such as counselling or psychological therapy).
+D: nurs-bereavement-support
 H: Prolonged grief
 P: **Prolonged grief disorder** (recognised in ICD-11) involves intense longing or preoccupation with the deceased, with emotional pain, persisting well beyond expected norms (often around 6 months or more) and affecting daily life. Risk factors include sudden or traumatic deaths, lack of support and previous mental health problems. Refer for specialist support and watch for depression and suicide risk.
 H: Staff grief
@@ -888,6 +898,7 @@ H: The four quadrants approach
 - **Quality of life**: the person's own view of their quality of life and how treatment would affect it.
 - **Contextual features**: family, resources, law, culture and professional guidance.
 - Considering all four helps structure discussion and balance principles.
+D: nurs-four-quadrants
 H: Withholding, withdrawing and ceilings of care
 - There is no ethical or legal obligation to provide treatment that isn't clinically indicated or isn't in a person's best interests.
 - **Withholding** and **withdrawing** treatment are ethically and legally equivalent in UK guidance, though withdrawing can feel harder.

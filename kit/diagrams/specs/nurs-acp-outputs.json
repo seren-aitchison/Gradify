@@ -1,0 +1,51 @@
+{
+ "id": "nurs-acp-outputs",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Advanced care planning",
+ "title": "What advance care planning can lead to",
+ "caption": "The conversation comes first and may take several sittings. These are the ways its results can be recorded so they are known and followed when the person can't speak for themselves.",
+ "alt": "Advance care planning conversations in the centre, leading to an advance statement, an advance decision to refuse treatment, a lasting power of attorney, a ReSPECT plan or DNACPR decision, and organ donation wishes.",
+ "description": [
+  "Advance care planning is voluntary and person-led, often over several conversations.",
+  "It can lead to an advance statement, an advance decision to refuse treatment, a lasting power of attorney, a ReSPECT plan or DNACPR decision, and organ donation wishes."
+ ],
+ "terms": [
+  "advance statement",
+  "advance decision to refuse treatment",
+  "lasting power of attorney",
+  "ReSPECT",
+  "DNACPR",
+  "organ donation"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "ACP conversations",
+  "note": "voluntary, person-led"
+ },
+ "arms": [
+  {
+   "label": "Advance statement",
+   "note": "wishes and preferences",
+   "dir": 0
+  },
+  {
+   "label": "Advance decision to refuse treatment",
+   "dir": 72
+  },
+  {
+   "label": "Lasting power of attorney",
+   "dir": 144
+  },
+  {
+   "label": "ReSPECT or DNACPR",
+   "dir": 216
+  },
+  {
+   "label": "Organ donation wishes",
+   "dir": 288
+  }
+ ]
+}

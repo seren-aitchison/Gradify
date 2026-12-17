@@ -1,0 +1,51 @@
+{
+ "id": "nurs-frailty-models",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Frailty",
+ "title": "Two models of frailty",
+ "caption": "The phenotype model counts physical signs in one person; the deficit model counts everything that has gone wrong. The electronic Frailty Index used in primary care is built on the second.",
+ "alt": "Two boxes. The frailty phenotype (Fried, 2001): frail with three or more of unintentional weight loss, self-reported exhaustion, weakness, slow walking speed and low physical activity. The cumulative deficit model (Rockwood): the frailty index is the proportion of health deficits present; the eFI is based on it.",
+ "description": [
+  "Frailty phenotype (Fried and colleagues, 2001): three or more of unintentional weight loss, self-reported exhaustion, weakness (low grip strength), slow walking speed and low physical activity.",
+  "Cumulative deficit model (Rockwood): frailty reflects accumulated health deficits; the frailty index is the proportion present. The electronic Frailty Index (eFI) is used in English primary care."
+ ],
+ "terms": [
+  "Frailty phenotype",
+  "Fried",
+  "three or more",
+  "unintentional weight loss",
+  "exhaustion",
+  "weakness",
+  "slow walking speed",
+  "Cumulative deficit model",
+  "Rockwood",
+  "frailty index",
+  "electronic Frailty Index"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "expect": [
+  "Frailty phenotype (Fried)",
+  "Cumulative deficits (Rockwood)"
+ ],
+ "blocks": [
+  {
+   "label": "Frailty phenotype (Fried)",
+   "col": 0,
+   "row": 0,
+   "note": "3 or more of 5: weight loss, exhaustion, weakness, slow walking, low activity",
+   "colour": "a1"
+  },
+  {
+   "label": "Cumulative deficits (Rockwood)",
+   "col": 1,
+   "row": 0,
+   "note": "frailty index = proportion of deficits present; basis of the eFI",
+   "colour": "a5"
+  }
+ ]
+}

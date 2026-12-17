@@ -1,0 +1,56 @@
+{
+ "id": "nurs-five-priorities",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Last days of life",
+ "title": "The five priorities for care of the dying person",
+ "caption": "From One Chance to Get it Right (2014). They put the dying person and those important to them at the centre of every decision in the last days of life.",
+ "alt": "A chain of five priorities: recognise that the person may die within days or hours; communicate sensitively; involve the person and those important to them; support the family; plan and do an individual plan of care.",
+ "description": [
+  "Recognise: the possibility of dying within the next few days or hours is recognised and communicated clearly.",
+  "Communicate: sensitive communication between staff, the dying person and those important to them.",
+  "Involve: the dying person and those important to them are involved in decisions, to the extent the person wants.",
+  "Support: the needs of families and others are explored, respected and met.",
+  "Plan and do: an individual plan of care, including food and drink, symptom control and psychological, social and spiritual support."
+ ],
+ "terms": [
+  "Recognise",
+  "Communicate",
+  "Involve",
+  "Support",
+  "Plan and do",
+  "individual plan of care",
+  "One Chance to Get it Right"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Recognise",
+  "Communicate",
+  "Involve",
+  "Support",
+  "Plan and do"
+ ],
+ "steps": [
+  {
+   "label": "Recognise",
+   "note": "may die within days or hours"
+  },
+  {
+   "label": "Communicate",
+   "note": "sensitively, with the person and family"
+  },
+  {
+   "label": "Involve",
+   "note": "in decisions, as much as they want"
+  },
+  {
+   "label": "Support",
+   "note": "families' needs explored and met"
+  },
+  {
+   "label": "Plan and do",
+   "note": "an individual plan of care"
+  }
+ ]
+}

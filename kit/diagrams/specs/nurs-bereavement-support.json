@@ -1,0 +1,48 @@
+{
+ "id": "nurs-bereavement-support",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Bereavement support",
+ "title": "Three components of bereavement support",
+ "caption": "Most grieving people need no professional help; a smaller group benefits from structured support, and a few need specialist therapy. Matching support to need avoids both neglect and over-treatment.",
+ "alt": "A pyramid of three components: at the base, most people manage with support from family, friends and information; in the middle, some benefit from structured support such as volunteer services and groups; at the top, a smaller number need specialist help such as counselling or psychological therapy.",
+ "description": [
+  "Component 1: most people manage with support from family, friends and information.",
+  "Component 2: some benefit from more structured support, such as volunteer bereavement services and support groups.",
+  "Component 3: a smaller number need specialist help, such as counselling or psychological therapy."
+ ],
+ "terms": [
+  "Component 1",
+  "Component 2",
+  "Component 3",
+  "family, friends and information",
+  "structured support",
+  "specialist help",
+  "counselling"
+ ],
+ "shape": "pyramid",
+ "count": 3,
+ "expect": [
+  "Component 3: specialist",
+  "Component 2: structured",
+  "Component 1: family, friends, information"
+ ],
+ "items": [
+  {
+   "label": "Component 3: specialist",
+   "detail": "a few: counselling, psychological therapy",
+   "colour": "a3"
+  },
+  {
+   "label": "Component 2: structured",
+   "detail": "some: volunteer services, support groups",
+   "colour": "a5"
+  },
+  {
+   "label": "Component 1: family, friends, information",
+   "detail": "most people",
+   "colour": "good"
+  }
+ ]
+}

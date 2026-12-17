@@ -1,0 +1,49 @@
+{
+ "id": "nurs-analgesic-ladder",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Pain management",
+ "title": "The WHO analgesic ladder",
+ "caption": "Step up as pain demands, give analgesia regularly by the clock with breakthrough doses available, and add adjuvants at any step. In practice many people go straight to a low-dose strong opioid.",
+ "alt": "Three steps, from the top: strong opioids; weak opioids; non-opioids at the bottom. Adjuvants can be added at any step.",
+ "description": [
+  "The WHO analgesic ladder: non-opioids, then weak opioids, then strong opioids, with adjuvants at any step.",
+  "Give analgesia regularly for persistent pain, with breakthrough doses available.",
+  "Adjuvants: gabapentinoids or antidepressants for neuropathic pain, steroids, radiotherapy for bone pain."
+ ],
+ "terms": [
+  "WHO analgesic ladder",
+  "non-opioids",
+  "weak opioids",
+  "strong opioids",
+  "adjuvants",
+  "regularly",
+  "breakthrough doses"
+ ],
+ "shape": "pyramid",
+ "count": 3,
+ "expect": [
+  "Step 3: strong opioids",
+  "Step 2: weak opioids",
+  "Step 1: non-opioids"
+ ],
+ "arrowLabel": "adjuvants at any step",
+ "items": [
+  {
+   "label": "Step 3: strong opioids",
+   "detail": "with breakthrough doses",
+   "colour": "bad"
+  },
+  {
+   "label": "Step 2: weak opioids",
+   "detail": "plus non-opioids",
+   "colour": "a3"
+  },
+  {
+   "label": "Step 1: non-opioids",
+   "detail": "given regularly, by the clock",
+   "colour": "good"
+  }
+ ]
+}

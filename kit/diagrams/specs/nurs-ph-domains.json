@@ -1,0 +1,55 @@
+{
+ "id": "nurs-ph-domains",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Public health foundations",
+ "title": "The three domains of public health",
+ "caption": "Most public health work sits in one of these domains, and nurses contribute to all three: improving health, protecting it from hazards, and shaping fair, high-quality services.",
+ "alt": "Three boxes: health improvement (lifestyles, inequalities, education, housing, employment, communities); health protection (infectious diseases, chemicals, radiation, emergency response, environmental hazards); healthcare public health (planning, quality and equitable access to services).",
+ "description": [
+  "Health improvement: lifestyles, inequalities, education, housing, employment and communities.",
+  "Health protection: infectious diseases, chemicals, radiation, emergency response and environmental hazards.",
+  "Healthcare public health: planning, quality and equitable access to health services."
+ ],
+ "terms": [
+  "Health improvement",
+  "Health protection",
+  "Healthcare public health",
+  "infectious diseases",
+  "emergency response",
+  "equitable access"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "expect": [
+  "Health improvement",
+  "Health protection",
+  "Healthcare public health"
+ ],
+ "blocks": [
+  {
+   "label": "Health improvement",
+   "col": 0,
+   "row": 0,
+   "note": "lifestyles, inequalities, education, housing, work, communities",
+   "colour": "good"
+  },
+  {
+   "label": "Health protection",
+   "col": 1,
+   "row": 0,
+   "note": "infectious disease, chemicals, radiation, emergencies, environment",
+   "colour": "a3"
+  },
+  {
+   "label": "Healthcare public health",
+   "col": 2,
+   "row": 0,
+   "note": "planning, quality and fair access to services",
+   "colour": "a1"
+  }
+ ]
+}

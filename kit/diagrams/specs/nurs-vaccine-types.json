@@ -1,0 +1,73 @@
+{
+ "id": "nurs-vaccine-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Vaccination",
+ "title": "Types of vaccine",
+ "caption": "How a vaccine is made decides who can safely have it: live attenuated vaccines are generally avoided in pregnancy and significant immunosuppression.",
+ "alt": "Five boxes: live attenuated (MMR, rotavirus, BCG); inactivated or subunit (inactivated influenza, pertussis, HPV, hepatitis B); toxoid (tetanus, diphtheria); conjugate (pneumococcal, Hib, MenACWY); mRNA and viral vector (some COVID-19 vaccines).",
+ "description": [
+  "Live attenuated, such as MMR, rotavirus, nasal influenza for children and BCG: generally avoided in pregnancy and significant immunosuppression.",
+  "Inactivated or subunit, such as inactivated influenza, pertussis, HPV and hepatitis B.",
+  "Toxoid, such as tetanus and diphtheria.",
+  "Conjugate, such as pneumococcal, Hib and MenACWY.",
+  "mRNA and viral vector vaccines, such as some COVID-19 vaccines."
+ ],
+ "terms": [
+  "Live attenuated",
+  "MMR",
+  "BCG",
+  "pregnancy",
+  "immunosuppression",
+  "Inactivated",
+  "subunit",
+  "Toxoid",
+  "Conjugate",
+  "Hib",
+  "mRNA",
+  "viral vector"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Live attenuated",
+   "col": 0,
+   "row": 0,
+   "note": "MMR, rotavirus, BCG: avoid in pregnancy, immunosuppression",
+   "colour": "bad"
+  },
+  {
+   "label": "Inactivated or subunit",
+   "col": 1,
+   "row": 0,
+   "note": "flu injection, pertussis, HPV, hepatitis B",
+   "colour": "a1"
+  },
+  {
+   "label": "Toxoid",
+   "col": 2,
+   "row": 0,
+   "note": "tetanus, diphtheria",
+   "colour": "a5"
+  },
+  {
+   "label": "Conjugate",
+   "col": 0,
+   "row": 1,
+   "note": "pneumococcal, Hib, MenACWY",
+   "colour": "a4"
+  },
+  {
+   "label": "mRNA and viral vector",
+   "col": 1,
+   "row": 1,
+   "note": "some COVID-19 vaccines",
+   "colour": "a2",
+   "cs": 2
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "id": "nurs-illness-trajectories",
+ "renderer": "graph",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Palliative care",
+ "title": "Three typical illness trajectories",
+ "caption": "The shape of decline differs by condition. Recognising which trajectory a person is on helps plan care and conversations, though any individual course is uncertain.",
+ "alt": "A graph of function against time with three curves. Cancer: function maintained for a long time, then a fairly predictable decline over weeks or months. Organ failure such as heart failure or COPD: gradual decline with acute exacerbations, any of which could be fatal. Frailty and dementia: prolonged dwindling from a low baseline.",
+ "description": [
+  "Short period of evident decline, typical of cancer: function is maintained for a long time, then declines fairly predictably over weeks or months.",
+  "Long-term limitations with intermittent serious episodes, such as heart failure and COPD: gradual decline with acute exacerbations, any of which could be fatal; harder to predict.",
+  "Prolonged dwindling, in frailty and dementia: slow, steady decline from a low baseline over a long time."
+ ],
+ "terms": [
+  "Short period of evident decline",
+  "cancer",
+  "intermittent serious episodes",
+  "heart failure",
+  "COPD",
+  "exacerbations",
+  "Prolonged dwindling",
+  "frailty",
+  "dementia",
+  "low baseline"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   10
+  ],
+  "y": [
+   0,
+   100
+  ]
+ },
+ "ticks": [
+  [],
+  []
+ ],
+ "height": [
+  360,
+  340
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "time",
+  "function"
+ ],
+ "curves": [
+  {
+   "expr": "85-65*(x/10)^8",
+   "colour": "a1",
+   "label": "cancer",
+   "labelAt": [
+    0.3,
+    93
+   ]
+  },
+  {
+   "expr": "70-3*x-25*exp(-(x-3)^2/0.08)-30*exp(-(x-7)^2/0.08)-35*exp(-(x-9.7)^2/0.08)",
+   "colour": "a3",
+   "domain": [
+    0,
+    9.7
+   ],
+   "label": "organ failure (heart failure, COPD)",
+   "labelAt": [
+    3.6,
+    63
+   ]
+  },
+  {
+   "expr": "35-2.8*x",
+   "colour": "a5",
+   "label": "frailty and dementia",
+   "labelAt": [
+    0.3,
+    15
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "85-65*(x/10)^8",
+   "x": 5,
+   "between": [
+    84,
+    85
+   ],
+   "name": "cancer: function is maintained for a long time"
+  },
+  {
+   "type": "value",
+   "expr": "85-65*(x/10)^8",
+   "x": 10,
+   "between": [
+    19.9,
+    20.1
+   ],
+   "name": "cancer: then declines over a short period"
+  },
+  {
+   "type": "value",
+   "expr": "70-3*x-25*exp(-(x-3)^2/0.08)-30*exp(-(x-7)^2/0.08)-35*exp(-(x-9.7)^2/0.08)",
+   "x": 3,
+   "between": [
+    35,
+    37
+   ],
+   "name": "organ failure: an acute exacerbation is a sharp dip"
+  },
+  {
+   "type": "value",
+   "expr": "70-3*x-25*exp(-(x-3)^2/0.08)-30*exp(-(x-7)^2/0.08)-35*exp(-(x-9.7)^2/0.08)",
+   "x": 4,
+   "between": [
+    57,
+    59
+   ],
+   "name": "organ failure: partial recovery, to a lower level than before"
+  },
+  {
+   "type": "value",
+   "expr": "35-2.8*x",
+   "x": 0,
+   "between": [
+    34.9,
+    35.1
+   ],
+   "name": "frailty: starts from a low baseline"
+  },
+  {
+   "type": "value",
+   "expr": "35-2.8*x",
+   "x": 10,
+   "between": [
+    6.9,
+    7.1
+   ],
+   "name": "frailty: slow, steady decline"
+  }
+ ]
+}

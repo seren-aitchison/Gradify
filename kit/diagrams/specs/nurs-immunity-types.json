@@ -1,0 +1,50 @@
+{
+ "id": "nurs-immunity-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Immunisation",
+ "title": "Active and passive immunity",
+ "caption": "Active immunity takes time but lasts; passive immunity is immediate but fades. Vaccinating mothers in pregnancy uses passive immunity to protect newborns before they can be vaccinated themselves.",
+ "alt": "Two boxes. Active immunity: the body makes its own antibodies and memory after infection or vaccination; usually long-lasting. Passive immunity: antibodies are transferred, across the placenta or as immunoglobulin; immediate but temporary.",
+ "description": [
+  "Active immunity: the body produces its own antibodies and memory after infection or vaccination; usually long-lasting.",
+  "Passive immunity: antibodies are given or transferred, across the placenta or by immunoglobulin; immediate but temporary.",
+  "Maternal vaccination (pertussis and RSV in pregnancy) protects newborns through passive immunity."
+ ],
+ "terms": [
+  "Active immunity",
+  "antibodies",
+  "memory",
+  "long-lasting",
+  "Passive immunity",
+  "placenta",
+  "immunoglobulin",
+  "temporary",
+  "Maternal vaccination"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "expect": [
+  "Active",
+  "Passive"
+ ],
+ "blocks": [
+  {
+   "label": "Active",
+   "col": 0,
+   "row": 0,
+   "note": "own antibodies and memory, after infection or vaccination: long-lasting",
+   "colour": "good"
+  },
+  {
+   "label": "Passive",
+   "col": 1,
+   "row": 0,
+   "note": "antibodies transferred (placenta, immunoglobulin): immediate but temporary",
+   "colour": "a1"
+  }
+ ]
+}

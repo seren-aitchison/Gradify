@@ -1,0 +1,49 @@
+{
+ "id": "nurs-four-pillars",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Population health",
+ "title": "The four pillars of population health",
+ "caption": "The King's Fund's point is that the pillars interact: health care alone can't make up for poor housing, low income or unhealthy places, so action is needed on all four.",
+ "alt": "Population health in the centre with four pillars around it: the wider determinants of health; our behaviours and lifestyles; the places and communities we live in; an integrated health and care system.",
+ "description": [
+  "The wider determinants of health: income, housing, education, environment.",
+  "Our behaviours and lifestyles.",
+  "The places and communities we live in.",
+  "An integrated health and care system.",
+  "Improving health requires action across all four."
+ ],
+ "terms": [
+  "four interconnected pillars",
+  "wider determinants of health",
+  "behaviours and lifestyles",
+  "places and communities",
+  "integrated health and care system"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Population health",
+  "note": "act on all four"
+ },
+ "arms": [
+  {
+   "label": "Wider determinants",
+   "note": "income, housing, education",
+   "dir": "top"
+  },
+  {
+   "label": "Behaviours and lifestyles",
+   "dir": "right"
+  },
+  {
+   "label": "Places and communities",
+   "dir": "bottom"
+  },
+  {
+   "label": "Integrated health and care",
+   "dir": "left"
+  }
+ ]
+}

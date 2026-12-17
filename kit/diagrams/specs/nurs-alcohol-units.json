@@ -1,0 +1,52 @@
+{
+ "id": "nurs-alcohol-units",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Alcohol and substance use",
+ "title": "Working out alcohol units",
+ "caption": "Units = strength (ABV %) × volume (mL) ÷ 1,000. A large glass of wine is over 2 units, so the weekly 14 can be reached in fewer drinks than people expect.",
+ "alt": "A worked chain for a 175 mL glass of 12% wine: 12 multiplied by 175 is 2,100; divided by 1,000 is 2.1 units. The low-risk guideline is no more than 14 units a week, spread over three or more days.",
+ "description": [
+  "One unit is 10 mL (8 g) of pure alcohol.",
+  "Units = strength (ABV %) × volume (mL) ÷ 1,000.",
+  "A 175 mL glass of 12% wine: 12 × 175 = 2,100; ÷ 1,000 = 2.1 units.",
+  "Low-risk: no more than 14 units a week, spread over three or more days."
+ ],
+ "terms": [
+  "units",
+  "ABV",
+  "1,000",
+  "175 mL",
+  "12%",
+  "2.1 units",
+  "14 units a week",
+  "three or more days"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Strength: 12% ABV",
+  "× volume: 175 mL",
+  "÷ 1,000",
+  "= 2.1 units"
+ ],
+ "steps": [
+  {
+   "label": "Strength: 12% ABV",
+   "note": "a glass of wine"
+  },
+  {
+   "label": "× volume: 175 mL",
+   "note": "12 × 175 = 2,100"
+  },
+  {
+   "label": "÷ 1,000",
+   "note": "2,100 ÷ 1,000"
+  },
+  {
+   "label": "= 2.1 units",
+   "note": "about 21 mL of pure alcohol"
+  }
+ ],
+ "end": "Low-risk: no more than 14 units a week, over three or more days"
+}

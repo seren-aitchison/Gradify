@@ -1,0 +1,67 @@
+{
+ "id": "nurs-health-ed-approaches",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Health education",
+ "title": "Approaches to health education",
+ "caption": "Information alone rarely changes behaviour. Skills practice and empowerment usually do more, and peer educators bring credibility that professionals can't.",
+ "alt": "Five boxes: information-giving; skills-based; empowerment; peer education; digital education.",
+ "description": [
+  "Information-giving: leaflets, websites, talks.",
+  "Skills-based: demonstrations and practice, such as inhaler technique or cooking.",
+  "Empowerment: helping people identify and act on their own priorities.",
+  "Peer education: people from the same community or with lived experience teaching others.",
+  "Digital education: apps and online courses, mindful of digital exclusion."
+ ],
+ "terms": [
+  "Information-giving",
+  "Skills-based",
+  "Empowerment",
+  "Peer education",
+  "Digital education",
+  "digital exclusion"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 92,
+ "blocks": [
+  {
+   "label": "Information-giving",
+   "col": 0,
+   "row": 0,
+   "note": "leaflets, websites, talks",
+   "colour": "a1"
+  },
+  {
+   "label": "Skills-based",
+   "col": 1,
+   "row": 0,
+   "note": "demonstrate and practise: inhalers, cooking",
+   "colour": "a5"
+  },
+  {
+   "label": "Empowerment",
+   "col": 2,
+   "row": 0,
+   "note": "people act on their own priorities",
+   "colour": "good"
+  },
+  {
+   "label": "Peer education",
+   "col": 0,
+   "row": 1,
+   "note": "lived experience teaches others",
+   "colour": "a4"
+  },
+  {
+   "label": "Digital education",
+   "col": 1,
+   "row": 1,
+   "note": "apps, online courses; watch for digital exclusion",
+   "colour": "a2",
+   "cs": 2
+  }
+ ]
+}

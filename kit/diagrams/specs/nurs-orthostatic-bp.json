@@ -1,0 +1,37 @@
+{
+ "id": "nurs-orthostatic-bp",
+ "renderer": "decision-tree",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Falls",
+ "title": "Lying and standing blood pressure",
+ "caption": "Measure after lying, then within 3 minutes of standing. Orthostatic hypotension is a common, treatable cause of falls, often from medicines.",
+ "alt": "A decision. Within 3 minutes of standing, does systolic pressure fall by 20 mmHg or more, or diastolic by 10 mmHg or more, or is there a symptomatic drop? If yes, this suggests orthostatic hypotension: review medicines and causes. If no, it is not shown on this measurement.",
+ "description": [
+  "Lying and standing blood pressure: a fall in systolic of 20 mmHg or more, or diastolic of 10 mmHg or more, within 3 minutes of standing, or a symptomatic drop, suggests orthostatic hypotension."
+ ],
+ "terms": [
+  "Lying and standing blood pressure",
+  "20 mmHg",
+  "10 mmHg",
+  "3 minutes",
+  "symptomatic drop",
+  "orthostatic hypotension"
+ ],
+ "start": "q",
+ "nodes": {
+  "q": {
+   "q": "Within 3 minutes of standing: systolic down ≥ 20 mmHg, diastolic down ≥ 10 mmHg, or a symptomatic drop?",
+   "yes": "oh",
+   "no": "not"
+  },
+  "oh": {
+   "outcome": "Suggests orthostatic hypotension: review medicines and causes",
+   "tone": "warn"
+  },
+  "not": {
+   "outcome": "Not shown on this measurement",
+   "tone": "good"
+  }
+ }
+}

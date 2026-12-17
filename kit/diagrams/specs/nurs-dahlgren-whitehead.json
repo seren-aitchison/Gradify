@@ -1,0 +1,62 @@
+{
+ "id": "nurs-dahlgren-whitehead",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Social determinants of health",
+ "title": "The Dahlgren and Whitehead rainbow",
+ "caption": "Health is shaped by layers of influence around the person. The inner layer is fixed; each outer layer is wider, harder for one person to change, and the target of policy.",
+ "alt": "Five layers from the individual outwards: age, sex and constitutional factors (fixed); individual lifestyle factors; social and community networks; living and working conditions; general socioeconomic, cultural and environmental conditions.",
+ "description": [
+  "Age, sex and constitutional factors (fixed).",
+  "Individual lifestyle factors: smoking, diet, activity.",
+  "Social and community networks.",
+  "Living and working conditions: education, work, unemployment, water and sanitation, health care, housing, agriculture and food.",
+  "General socioeconomic, cultural and environmental conditions."
+ ],
+ "terms": [
+  "Dahlgren and Whitehead",
+  "Age, sex and constitutional factors",
+  "Individual lifestyle factors",
+  "Social and community networks",
+  "Living and working conditions",
+  "socioeconomic, cultural and environmental conditions"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "arrowLabel": "from the person outwards",
+ "expect": [
+  "Age, sex, constitution",
+  "Individual lifestyle",
+  "Social and community networks",
+  "Living and working conditions",
+  "Socioeconomic, cultural, environmental"
+ ],
+ "items": [
+  {
+   "label": "Age, sex, constitution",
+   "detail": "fixed",
+   "colour": "a2"
+  },
+  {
+   "label": "Individual lifestyle",
+   "detail": "smoking, diet, activity",
+   "colour": "a1"
+  },
+  {
+   "label": "Social and community networks",
+   "detail": "family, friends, community",
+   "colour": "a5"
+  },
+  {
+   "label": "Living and working conditions",
+   "detail": "education, work, housing, food, water, health care",
+   "colour": "a4"
+  },
+  {
+   "label": "Socioeconomic, cultural, environmental",
+   "detail": "the general conditions of society",
+   "colour": "a3"
+  }
+ ]
+}

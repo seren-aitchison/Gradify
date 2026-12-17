@@ -1,0 +1,69 @@
+{
+ "id": "nurs-activity-guidelines",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Physical activity",
+ "title": "UK physical activity guidelines (2019)",
+ "caption": "Some activity is better than none, and more is better. Each group's guideline adds what matters most at that age: balance for older adults, daily activity for children.",
+ "alt": "Four boxes: adults (150 minutes moderate or 75 minutes vigorous a week, plus muscle-strengthening on two days); older adults (the same, plus balance and flexibility); children and young people 5 to 18 (an average of 60 minutes a day); under-5s (active play throughout the day).",
+ "description": [
+  "Adults: at least 150 minutes of moderate or 75 minutes of vigorous activity a week, or a combination; muscle-strengthening on at least two days; reduce sitting.",
+  "Older adults: as for adults, plus activities to improve balance and flexibility.",
+  "Children and young people (5–18): an average of at least 60 minutes of moderate to vigorous activity a day.",
+  "Under-5s: active play throughout the day.",
+  "Some activity is better than none."
+ ],
+ "terms": [
+  "150 minutes",
+  "moderate",
+  "75 minutes",
+  "vigorous",
+  "muscle-strengthening",
+  "two days",
+  "balance and flexibility",
+  "60 minutes",
+  "Under-5s",
+  "Some activity is better than none"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "expect": [
+  "Adults",
+  "Older adults",
+  "5 to 18",
+  "Under 5"
+ ],
+ "blocks": [
+  {
+   "label": "Adults",
+   "col": 0,
+   "row": 0,
+   "note": "150 min moderate or 75 min vigorous a week; strength on 2 days",
+   "colour": "a1"
+  },
+  {
+   "label": "Older adults",
+   "col": 1,
+   "row": 0,
+   "note": "as adults, plus balance and flexibility",
+   "colour": "a5"
+  },
+  {
+   "label": "5 to 18",
+   "col": 2,
+   "row": 0,
+   "note": "average 60 min a day, moderate to vigorous",
+   "colour": "a4"
+  },
+  {
+   "label": "Under 5",
+   "col": 3,
+   "row": 0,
+   "note": "active play throughout the day",
+   "colour": "good"
+  }
+ ]
+}

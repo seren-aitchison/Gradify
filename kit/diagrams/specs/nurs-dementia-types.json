@@ -1,0 +1,68 @@
+{
+ "id": "nurs-dementia-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Dementia",
+ "title": "Types of dementia",
+ "caption": "The type shapes the first symptoms and some risks. In dementia with Lewy bodies, antipsychotics can cause severe and dangerous reactions.",
+ "alt": "Four boxes: Alzheimer's disease (gradual memory loss, then language, orientation and function); vascular dementia (cerebrovascular, may progress in steps); dementia with Lewy bodies (fluctuating cognition, visual hallucinations, parkinsonism, severe antipsychotic sensitivity); frontotemporal dementia (often younger onset, personality, behaviour or language change).",
+ "description": [
+  "Alzheimer's disease: the most common; gradual memory loss, then language, orientation and function.",
+  "Vascular dementia: related to cerebrovascular disease; may progress in steps.",
+  "Dementia with Lewy bodies: fluctuating cognition, visual hallucinations, parkinsonism, REM sleep behaviour disorder; severe sensitivity to antipsychotics.",
+  "Frontotemporal dementia: often younger onset; changes in personality, behaviour or language."
+ ],
+ "terms": [
+  "Alzheimer's disease",
+  "most common",
+  "Vascular dementia",
+  "steps",
+  "Dementia with Lewy bodies",
+  "visual hallucinations",
+  "parkinsonism",
+  "antipsychotics",
+  "Frontotemporal dementia",
+  "personality"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 160,
+ "expect": [
+  "Alzheimer's disease",
+  "Vascular dementia",
+  "Lewy bodies",
+  "Frontotemporal"
+ ],
+ "blocks": [
+  {
+   "label": "Alzheimer's disease",
+   "col": 0,
+   "row": 0,
+   "note": "most common; memory first, then language, orientation, function",
+   "colour": "a1"
+  },
+  {
+   "label": "Vascular dementia",
+   "col": 1,
+   "row": 0,
+   "note": "cerebrovascular disease; may decline in steps",
+   "colour": "a5"
+  },
+  {
+   "label": "Lewy bodies",
+   "col": 2,
+   "row": 0,
+   "note": "fluctuation, visual hallucinations, parkinsonism; antipsychotic danger",
+   "colour": "bad"
+  },
+  {
+   "label": "Frontotemporal",
+   "col": 3,
+   "row": 0,
+   "note": "often younger; personality, behaviour or language",
+   "colour": "a4"
+  }
+ ]
+}

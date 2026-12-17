@@ -1,0 +1,65 @@
+{
+ "id": "nurs-four-quadrants",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Ethical decision-making",
+ "title": "The four quadrants of clinical ethics",
+ "caption": "Working through all four stops one consideration, usually the medical facts, from crowding out the others, and gives a shared structure when people disagree.",
+ "alt": "Four quadrants: medical indications; patient preferences; quality of life; contextual features.",
+ "description": [
+  "Medical indications: diagnosis, prognosis, treatment options and their likely benefits and burdens.",
+  "Patient preferences: wishes, values and capacity; advance decisions or statements.",
+  "Quality of life: the person's own view and how treatment would affect it.",
+  "Contextual features: family, resources, law, culture and professional guidance."
+ ],
+ "terms": [
+  "Medical indications",
+  "Patient preferences",
+  "Quality of life",
+  "Contextual features",
+  "prognosis",
+  "capacity",
+  "advance decisions"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "expect": [
+  "Medical indications",
+  "Patient preferences",
+  "Quality of life",
+  "Contextual features"
+ ],
+ "blocks": [
+  {
+   "label": "Medical indications",
+   "col": 0,
+   "row": 0,
+   "note": "diagnosis, prognosis, options, benefits and burdens",
+   "colour": "a1"
+  },
+  {
+   "label": "Patient preferences",
+   "col": 1,
+   "row": 0,
+   "note": "wishes, values, capacity, advance decisions",
+   "colour": "a5"
+  },
+  {
+   "label": "Quality of life",
+   "col": 0,
+   "row": 1,
+   "note": "in the person's own view",
+   "colour": "a4"
+  },
+  {
+   "label": "Contextual features",
+   "col": 1,
+   "row": 1,
+   "note": "family, resources, law, culture, guidance",
+   "colour": "a3"
+  }
+ ]
+}

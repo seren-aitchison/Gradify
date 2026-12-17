@@ -123989,5 +123989,1129 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "nurs-acp-outputs": {
+  "title": "What advance care planning can lead to",
+  "caption": "The conversation comes first and may take several sittings. These are the ways its results can be recorded so they are known and followed when the person can't speak for themselves.",
+  "alt": "Advance care planning conversations in the centre, leading to an advance statement, an advance decision to refuse treatment, a lasting power of attorney, a ReSPECT plan or DNACPR decision, and organ donation wishes.",
+  "description": [
+   "Advance care planning is voluntary and person-led, often over several conversations.",
+   "It can lead to an advance statement, an advance decision to refuse treatment, a lasting power of attorney, a ReSPECT plan or DNACPR decision, and organ donation wishes."
+  ],
+  "course": "nursing",
+  "lesson": "Advanced care planning",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Advanced care planning"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Advance statement, Advance decision to refuse treatment, Lasting power of attorney, ReSPECT or DNACPR, Organ donation wishes"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-activity-guidelines": {
+  "title": "UK physical activity guidelines (2019)",
+  "caption": "Some activity is better than none, and more is better. Each group's guideline adds what matters most at that age: balance for older adults, daily activity for children.",
+  "alt": "Four boxes: adults (150 minutes moderate or 75 minutes vigorous a week, plus muscle-strengthening on two days); older adults (the same, plus balance and flexibility); children and young people 5 to 18 (an average of 60 minutes a day); under-5s (active play throughout the day).",
+  "description": [
+   "Adults: at least 150 minutes of moderate or 75 minutes of vigorous activity a week, or a combination; muscle-strengthening on at least two days; reduce sitting.",
+   "Older adults: as for adults, plus activities to improve balance and flexibility.",
+   "Children and young people (5–18): an average of at least 60 minutes of moderate to vigorous activity a day.",
+   "Under-5s: active play throughout the day.",
+   "Some activity is better than none."
+  ],
+  "course": "nursing",
+  "lesson": "Physical activity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Physical activity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "5 to 18, Adults, Older adults, Under 5"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-alcohol-units": {
+  "title": "Working out alcohol units",
+  "caption": "Units = strength (ABV %) × volume (mL) ÷ 1,000. A large glass of wine is over 2 units, so the weekly 14 can be reached in fewer drinks than people expect.",
+  "alt": "A worked chain for a 175 mL glass of 12% wine: 12 multiplied by 175 is 2,100; divided by 1,000 is 2.1 units. The low-risk guideline is no more than 14 units a week, spread over three or more days.",
+  "description": [
+   "One unit is 10 mL (8 g) of pure alcohol.",
+   "Units = strength (ABV %) × volume (mL) ÷ 1,000.",
+   "A 175 mL glass of 12% wine: 12 × 175 = 2,100; ÷ 1,000 = 2.1 units.",
+   "Low-risk: no more than 14 units a week, spread over three or more days."
+  ],
+  "course": "nursing",
+  "lesson": "Alcohol and substance use",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Alcohol and substance use"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Strength: 12% ABV → × volume: 175 mL → ÷ 1,000 → = 2.1 units"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-analgesic-ladder": {
+  "title": "The WHO analgesic ladder",
+  "caption": "Step up as pain demands, give analgesia regularly by the clock with breakthrough doses available, and add adjuvants at any step. In practice many people go straight to a low-dose strong opioid.",
+  "alt": "Three steps, from the top: strong opioids; weak opioids; non-opioids at the bottom. Adjuvants can be added at any step.",
+  "description": [
+   "The WHO analgesic ladder: non-opioids, then weak opioids, then strong opioids, with adjuvants at any step.",
+   "Give analgesia regularly for persistent pain, with breakthrough doses available.",
+   "Adjuvants: gabapentinoids or antidepressants for neuropathic pain, steroids, radiotherapy for bone pain."
+  ],
+  "course": "nursing",
+  "lesson": "Pain management",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Pain management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Step 3: strong opioids > Step 2: weak opioids > Step 1: non-opioids"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-bereavement-support": {
+  "title": "Three components of bereavement support",
+  "caption": "Most grieving people need no professional help; a smaller group benefits from structured support, and a few need specialist therapy. Matching support to need avoids both neglect and over-treatment.",
+  "alt": "A pyramid of three components: at the base, most people manage with support from family, friends and information; in the middle, some benefit from structured support such as volunteer services and groups; at the top, a smaller number need specialist help such as counselling or psychological therapy.",
+  "description": [
+   "Component 1: most people manage with support from family, friends and information.",
+   "Component 2: some benefit from more structured support, such as volunteer bereavement services and support groups.",
+   "Component 3: a smaller number need specialist help, such as counselling or psychological therapy."
+  ],
+  "course": "nursing",
+  "lesson": "Bereavement support",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Bereavement support"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Component 3: specialist > Component 2: structured > Component 1: family, friends, information"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-dahlgren-whitehead": {
+  "title": "The Dahlgren and Whitehead rainbow",
+  "caption": "Health is shaped by layers of influence around the person. The inner layer is fixed; each outer layer is wider, harder for one person to change, and the target of policy.",
+  "alt": "Five layers from the individual outwards: age, sex and constitutional factors (fixed); individual lifestyle factors; social and community networks; living and working conditions; general socioeconomic, cultural and environmental conditions.",
+  "description": [
+   "Age, sex and constitutional factors (fixed).",
+   "Individual lifestyle factors: smoking, diet, activity.",
+   "Social and community networks.",
+   "Living and working conditions: education, work, unemployment, water and sanitation, health care, housing, agriculture and food.",
+   "General socioeconomic, cultural and environmental conditions."
+  ],
+  "course": "nursing",
+  "lesson": "Social determinants of health",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Social determinants of health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Age, sex, constitution > Individual lifestyle > Social and community networks > Living and working conditions > Socioeconomic, cultural, environmental"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "5 layers"
+   },
+   {
+    "name": "the lesson names 5 layers",
+    "ok": true,
+    "detail": "5 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-dementia-types": {
+  "title": "Types of dementia",
+  "caption": "The type shapes the first symptoms and some risks. In dementia with Lewy bodies, antipsychotics can cause severe and dangerous reactions.",
+  "alt": "Four boxes: Alzheimer's disease (gradual memory loss, then language, orientation and function); vascular dementia (cerebrovascular, may progress in steps); dementia with Lewy bodies (fluctuating cognition, visual hallucinations, parkinsonism, severe antipsychotic sensitivity); frontotemporal dementia (often younger onset, personality, behaviour or language change).",
+  "description": [
+   "Alzheimer's disease: the most common; gradual memory loss, then language, orientation and function.",
+   "Vascular dementia: related to cerebrovascular disease; may progress in steps.",
+   "Dementia with Lewy bodies: fluctuating cognition, visual hallucinations, parkinsonism, REM sleep behaviour disorder; severe sensitivity to antipsychotics.",
+   "Frontotemporal dementia: often younger onset; changes in personality, behaviour or language."
+  ],
+  "course": "nursing",
+  "lesson": "Dementia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Dementia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Alzheimer's disease, Frontotemporal, Lewy bodies, Vascular dementia"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-dual-process-grief": {
+  "title": "The dual process model of grief",
+  "caption": "Stroebe and Schut describe healthy grieving as moving back and forth between the two, not completing one and then the other. Time away from grief is part of coping, not avoidance.",
+  "alt": "Two boxes with oscillation between them: loss-oriented coping, focusing on the loss; restoration-oriented coping, adjusting to life changes.",
+  "description": [
+   "Dual process model (Stroebe and Schut): people oscillate between loss-oriented coping (focusing on the loss) and restoration-oriented coping (adjusting to life changes).",
+   "Continuing bonds with the person who has died are normal and can be healthy."
+  ],
+  "course": "nursing",
+  "lesson": "Bereavement support",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Bereavement support"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Loss-oriented, Restoration-oriented"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-five-priorities": {
+  "title": "The five priorities for care of the dying person",
+  "caption": "From One Chance to Get it Right (2014). They put the dying person and those important to them at the centre of every decision in the last days of life.",
+  "alt": "A chain of five priorities: recognise that the person may die within days or hours; communicate sensitively; involve the person and those important to them; support the family; plan and do an individual plan of care.",
+  "description": [
+   "Recognise: the possibility of dying within the next few days or hours is recognised and communicated clearly.",
+   "Communicate: sensitive communication between staff, the dying person and those important to them.",
+   "Involve: the dying person and those important to them are involved in decisions, to the extent the person wants.",
+   "Support: the needs of families and others are explored, respected and met.",
+   "Plan and do: an individual plan of care, including food and drink, symptom control and psychological, social and spiritual support."
+  ],
+  "course": "nursing",
+  "lesson": "Last days of life",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Last days of life"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Recognise → Communicate → Involve → Support → Plan and do"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-four-pillars": {
+  "title": "The four pillars of population health",
+  "caption": "The King's Fund's point is that the pillars interact: health care alone can't make up for poor housing, low income or unhealthy places, so action is needed on all four.",
+  "alt": "Population health in the centre with four pillars around it: the wider determinants of health; our behaviours and lifestyles; the places and communities we live in; an integrated health and care system.",
+  "description": [
+   "The wider determinants of health: income, housing, education, environment.",
+   "Our behaviours and lifestyles.",
+   "The places and communities we live in.",
+   "An integrated health and care system.",
+   "Improving health requires action across all four."
+  ],
+  "course": "nursing",
+  "lesson": "Population health",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Population health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Wider determinants, Behaviours and lifestyles, Places and communities, Integrated health and care"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-four-quadrants": {
+  "title": "The four quadrants of clinical ethics",
+  "caption": "Working through all four stops one consideration, usually the medical facts, from crowding out the others, and gives a shared structure when people disagree.",
+  "alt": "Four quadrants: medical indications; patient preferences; quality of life; contextual features.",
+  "description": [
+   "Medical indications: diagnosis, prognosis, treatment options and their likely benefits and burdens.",
+   "Patient preferences: wishes, values and capacity; advance decisions or statements.",
+   "Quality of life: the person's own view and how treatment would affect it.",
+   "Contextual features: family, resources, law, culture and professional guidance."
+  ],
+  "course": "nursing",
+  "lesson": "Ethical decision-making",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Ethical decision-making"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Contextual features, Medical indications, Patient preferences, Quality of life"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-frailty-models": {
+  "title": "Two models of frailty",
+  "caption": "The phenotype model counts physical signs in one person; the deficit model counts everything that has gone wrong. The electronic Frailty Index used in primary care is built on the second.",
+  "alt": "Two boxes. The frailty phenotype (Fried, 2001): frail with three or more of unintentional weight loss, self-reported exhaustion, weakness, slow walking speed and low physical activity. The cumulative deficit model (Rockwood): the frailty index is the proportion of health deficits present; the eFI is based on it.",
+  "description": [
+   "Frailty phenotype (Fried and colleagues, 2001): three or more of unintentional weight loss, self-reported exhaustion, weakness (low grip strength), slow walking speed and low physical activity.",
+   "Cumulative deficit model (Rockwood): frailty reflects accumulated health deficits; the frailty index is the proportion present. The electronic Frailty Index (eFI) is used in English primary care."
+  ],
+  "course": "nursing",
+  "lesson": "Frailty",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Frailty"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Cumulative deficits (Rockwood), Frailty phenotype (Fried)"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-health-ed-approaches": {
+  "title": "Approaches to health education",
+  "caption": "Information alone rarely changes behaviour. Skills practice and empowerment usually do more, and peer educators bring credibility that professionals can't.",
+  "alt": "Five boxes: information-giving; skills-based; empowerment; peer education; digital education.",
+  "description": [
+   "Information-giving: leaflets, websites, talks.",
+   "Skills-based: demonstrations and practice, such as inhaler technique or cooking.",
+   "Empowerment: helping people identify and act on their own priorities.",
+   "Peer education: people from the same community or with lived experience teaching others.",
+   "Digital education: apps and online courses, mindful of digital exclusion."
+  ],
+  "course": "nursing",
+  "lesson": "Health education",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Health education"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-illness-trajectories": {
+  "title": "Three typical illness trajectories",
+  "caption": "The shape of decline differs by condition. Recognising which trajectory a person is on helps plan care and conversations, though any individual course is uncertain.",
+  "alt": "A graph of function against time with three curves. Cancer: function maintained for a long time, then a fairly predictable decline over weeks or months. Organ failure such as heart failure or COPD: gradual decline with acute exacerbations, any of which could be fatal. Frailty and dementia: prolonged dwindling from a low baseline.",
+  "description": [
+   "Short period of evident decline, typical of cancer: function is maintained for a long time, then declines fairly predictably over weeks or months.",
+   "Long-term limitations with intermittent serious episodes, such as heart failure and COPD: gradual decline with acute exacerbations, any of which could be fatal; harder to predict.",
+   "Prolonged dwindling, in frailty and dementia: slow, steady decline from a low baseline over a long time."
+  ],
+  "course": "nursing",
+  "lesson": "Palliative care",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Palliative care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "cancer: function is maintained for a long time",
+    "ok": true,
+    "detail": "85-65*(x/10)^8 at 5 = 84.75; expected 84–85"
+   },
+   {
+    "name": "cancer: then declines over a short period",
+    "ok": true,
+    "detail": "85-65*(x/10)^8 at 10 = 20; expected 19.9–20.1"
+   },
+   {
+    "name": "organ failure: an acute exacerbation is a sharp dip",
+    "ok": true,
+    "detail": "70-3*x-25*exp(-(x-3)^2/0.08)-30*exp(-(x-7)^2/0.08)-35*exp(-(x-9.7)^2/0.08) at 3 = 36; expected 35–37"
+   },
+   {
+    "name": "organ failure: partial recovery, to a lower level than before",
+    "ok": true,
+    "detail": "70-3*x-25*exp(-(x-3)^2/0.08)-30*exp(-(x-7)^2/0.08)-35*exp(-(x-9.7)^2/0.08) at 4 = 58; expected 57–59"
+   },
+   {
+    "name": "frailty: starts from a low baseline",
+    "ok": true,
+    "detail": "35-2.8*x at 0 = 35; expected 34.9–35.1"
+   },
+   {
+    "name": "frailty: slow, steady decline",
+    "ok": true,
+    "detail": "35-2.8*x at 10 = 7; expected 6.9–7.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "nurs-immunity-types": {
+  "title": "Active and passive immunity",
+  "caption": "Active immunity takes time but lasts; passive immunity is immediate but fades. Vaccinating mothers in pregnancy uses passive immunity to protect newborns before they can be vaccinated themselves.",
+  "alt": "Two boxes. Active immunity: the body makes its own antibodies and memory after infection or vaccination; usually long-lasting. Passive immunity: antibodies are transferred, across the placenta or as immunoglobulin; immediate but temporary.",
+  "description": [
+   "Active immunity: the body produces its own antibodies and memory after infection or vaccination; usually long-lasting.",
+   "Passive immunity: antibodies are given or transferred, across the placenta or by immunoglobulin; immediate but temporary.",
+   "Maternal vaccination (pertussis and RSV in pregnancy) protects newborns through passive immunity."
+  ],
+  "course": "nursing",
+  "lesson": "Immunisation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Immunisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Active, Passive"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-orthostatic-bp": {
+  "title": "Lying and standing blood pressure",
+  "caption": "Measure after lying, then within 3 minutes of standing. Orthostatic hypotension is a common, treatable cause of falls, often from medicines.",
+  "alt": "A decision. Within 3 minutes of standing, does systolic pressure fall by 20 mmHg or more, or diastolic by 10 mmHg or more, or is there a symptomatic drop? If yes, this suggests orthostatic hypotension: review medicines and causes. If no, it is not shown on this measurement.",
+  "description": [
+   "Lying and standing blood pressure: a fall in systolic of 20 mmHg or more, or diastolic of 10 mmHg or more, within 3 minutes of standing, or a symptomatic drop, suggests orthostatic hypotension."
+  ],
+  "course": "nursing",
+  "lesson": "Falls",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Falls"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "nurs-ph-domains": {
+  "title": "The three domains of public health",
+  "caption": "Most public health work sits in one of these domains, and nurses contribute to all three: improving health, protecting it from hazards, and shaping fair, high-quality services.",
+  "alt": "Three boxes: health improvement (lifestyles, inequalities, education, housing, employment, communities); health protection (infectious diseases, chemicals, radiation, emergency response, environmental hazards); healthcare public health (planning, quality and equitable access to services).",
+  "description": [
+   "Health improvement: lifestyles, inequalities, education, housing, employment and communities.",
+   "Health protection: infectious diseases, chemicals, radiation, emergency response and environmental hazards.",
+   "Healthcare public health: planning, quality and equitable access to health services."
+  ],
+  "course": "nursing",
+  "lesson": "Public health foundations",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Public health foundations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Health improvement, Health protection, Healthcare public health"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-screening-ppv": {
+  "title": "Why a good test still gives false positives",
+  "caption": "A worked example: screen 1,000 people when 2% have the condition, with a test that is 90% sensitive and 95% specific. Most positive results are false, because so many more people don't have the condition.",
+  "alt": "A two by two table for 1,000 people, 20 with the condition. True positives 18 and false negatives 2 (sensitivity 18 of 20, 90%). False positives 49 and true negatives 931 (specificity 931 of 980, 95%). Positive predictive value: 18 of the 67 positives, about 27%.",
+  "description": [
+   "Sensitivity: the proportion of people with the condition who test positive. Here 18 of 20, 90%.",
+   "Specificity: the proportion without the condition who test negative. Here 931 of 980, 95%.",
+   "Positive predictive value: the proportion of positive results that are true positives. Here 18 of 67, about 27%.",
+   "In low-prevalence populations, even a good test produces many false positives."
+  ],
+  "course": "nursing",
+  "lesson": "Screening",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Screening"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "False negatives: 2, False positives: 49, PPV = 18 ÷ 67 ≈ 27%, True negatives: 931, True positives: 18"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-spikes": {
+  "title": "SPIKES: breaking bad news",
+  "caption": "Find out what the person knows and wants to know before you tell them anything, give a warning shot, and leave room for silence and emotion before planning next steps.",
+  "alt": "A chain of six steps: setting; perception; invitation; knowledge; emotions; strategy and summary.",
+  "description": [
+   "Setting: private, uninterrupted, seated, with chosen people present.",
+   "Perception: find out what the person already understands.",
+   "Invitation: ask how much they want to know.",
+   "Knowledge: give information clearly in small chunks, with a warning shot.",
+   "Emotions: respond with empathy; allow silence.",
+   "Strategy and summary: agree next steps and check understanding."
+  ],
+  "course": "nursing",
+  "lesson": "End-of-life communication",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: End-of-life communication"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Setting → Perception → Invitation → Knowledge → Emotions → Strategy"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-vaccine-types": {
+  "title": "Types of vaccine",
+  "caption": "How a vaccine is made decides who can safely have it: live attenuated vaccines are generally avoided in pregnancy and significant immunosuppression.",
+  "alt": "Five boxes: live attenuated (MMR, rotavirus, BCG); inactivated or subunit (inactivated influenza, pertussis, HPV, hepatitis B); toxoid (tetanus, diphtheria); conjugate (pneumococcal, Hib, MenACWY); mRNA and viral vector (some COVID-19 vaccines).",
+  "description": [
+   "Live attenuated, such as MMR, rotavirus, nasal influenza for children and BCG: generally avoided in pregnancy and significant immunosuppression.",
+   "Inactivated or subunit, such as inactivated influenza, pertussis, HPV and hepatitis B.",
+   "Toxoid, such as tetanus and diphtheria.",
+   "Conjugate, such as pneumococcal, Hib and MenACWY.",
+   "mRNA and viral vector vaccines, such as some COVID-19 vaccines."
+  ],
+  "course": "nursing",
+  "lesson": "Vaccination",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u14.js: Vaccination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

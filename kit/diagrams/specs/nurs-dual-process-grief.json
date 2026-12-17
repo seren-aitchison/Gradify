@@ -1,0 +1,46 @@
+{
+ "id": "nurs-dual-process-grief",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Bereavement support",
+ "title": "The dual process model of grief",
+ "caption": "Stroebe and Schut describe healthy grieving as moving back and forth between the two, not completing one and then the other. Time away from grief is part of coping, not avoidance.",
+ "alt": "Two boxes with oscillation between them: loss-oriented coping, focusing on the loss; restoration-oriented coping, adjusting to life changes.",
+ "description": [
+  "Dual process model (Stroebe and Schut): people oscillate between loss-oriented coping (focusing on the loss) and restoration-oriented coping (adjusting to life changes).",
+  "Continuing bonds with the person who has died are normal and can be healthy."
+ ],
+ "terms": [
+  "Dual process model",
+  "Stroebe and Schut",
+  "oscillate",
+  "loss-oriented",
+  "restoration-oriented",
+  "Continuing bonds"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "expect": [
+  "Loss-oriented",
+  "Restoration-oriented"
+ ],
+ "blocks": [
+  {
+   "label": "Loss-oriented",
+   "col": 0,
+   "row": 0,
+   "note": "focusing on the loss: grief work, memories",
+   "colour": "a1"
+  },
+  {
+   "label": "Restoration-oriented",
+   "col": 1,
+   "row": 0,
+   "note": "adjusting to life changes: new roles, time off from grief",
+   "colour": "a5"
+  }
+ ]
+}

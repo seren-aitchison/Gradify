@@ -1,0 +1,63 @@
+{
+ "id": "nurs-spikes",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "End-of-life communication",
+ "title": "SPIKES: breaking bad news",
+ "caption": "Find out what the person knows and wants to know before you tell them anything, give a warning shot, and leave room for silence and emotion before planning next steps.",
+ "alt": "A chain of six steps: setting; perception; invitation; knowledge; emotions; strategy and summary.",
+ "description": [
+  "Setting: private, uninterrupted, seated, with chosen people present.",
+  "Perception: find out what the person already understands.",
+  "Invitation: ask how much they want to know.",
+  "Knowledge: give information clearly in small chunks, with a warning shot.",
+  "Emotions: respond with empathy; allow silence.",
+  "Strategy and summary: agree next steps and check understanding."
+ ],
+ "terms": [
+  "SPIKES",
+  "Setting",
+  "Perception",
+  "Invitation",
+  "Knowledge",
+  "warning shot",
+  "Emotions",
+  "Strategy and summary"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Setting",
+  "Perception",
+  "Invitation",
+  "Knowledge",
+  "Emotions",
+  "Strategy"
+ ],
+ "steps": [
+  {
+   "label": "Setting",
+   "note": "private, seated, the right people"
+  },
+  {
+   "label": "Perception",
+   "note": "\"What have you been told so far?\""
+  },
+  {
+   "label": "Invitation",
+   "note": "how much do they want to know?"
+  },
+  {
+   "label": "Knowledge",
+   "note": "warning shot; small chunks; no jargon"
+  },
+  {
+   "label": "Emotions",
+   "note": "empathy; allow silence"
+  },
+  {
+   "label": "Strategy",
+   "note": "next steps; check understanding"
+  }
+ ]
+}

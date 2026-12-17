@@ -1,0 +1,73 @@
+{
+ "id": "nurs-screening-ppv",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u14",
+ "lesson": "Screening",
+ "title": "Why a good test still gives false positives",
+ "caption": "A worked example: screen 1,000 people when 2% have the condition, with a test that is 90% sensitive and 95% specific. Most positive results are false, because so many more people don't have the condition.",
+ "alt": "A two by two table for 1,000 people, 20 with the condition. True positives 18 and false negatives 2 (sensitivity 18 of 20, 90%). False positives 49 and true negatives 931 (specificity 931 of 980, 95%). Positive predictive value: 18 of the 67 positives, about 27%.",
+ "description": [
+  "Sensitivity: the proportion of people with the condition who test positive. Here 18 of 20, 90%.",
+  "Specificity: the proportion without the condition who test negative. Here 931 of 980, 95%.",
+  "Positive predictive value: the proportion of positive results that are true positives. Here 18 of 67, about 27%.",
+  "In low-prevalence populations, even a good test produces many false positives."
+ ],
+ "terms": [
+  "Sensitivity",
+  "Specificity",
+  "Positive predictive value",
+  "prevalence",
+  "false positives",
+  "false negatives"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 86,
+ "expect": [
+  "True positives: 18",
+  "False positives: 49",
+  "False negatives: 2",
+  "True negatives: 931",
+  "PPV = 18 ÷ 67 ≈ 27%"
+ ],
+ "blocks": [
+  {
+   "label": "True positives: 18",
+   "col": 0,
+   "row": 0,
+   "note": "have it (20), test positive: sensitivity 18/20 = 90%",
+   "colour": "good"
+  },
+  {
+   "label": "False positives: 49",
+   "col": 1,
+   "row": 0,
+   "note": "don't have it (980), test positive",
+   "colour": "bad"
+  },
+  {
+   "label": "False negatives: 2",
+   "col": 0,
+   "row": 1,
+   "note": "have it, test negative",
+   "colour": "a3"
+  },
+  {
+   "label": "True negatives: 931",
+   "col": 1,
+   "row": 1,
+   "note": "don't have it, test negative: specificity 931/980 = 95%",
+   "colour": "a1"
+  },
+  {
+   "label": "PPV = 18 ÷ 67 ≈ 27%",
+   "col": 0,
+   "row": 2,
+   "note": "only about 1 positive in 4 has the condition",
+   "colour": "a5",
+   "cs": 2
+  }
+ ]
+}
