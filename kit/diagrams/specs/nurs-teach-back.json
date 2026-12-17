@@ -1,0 +1,52 @@
+{
+ "id": "nurs-teach-back",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u07",
+ "lesson": "Patient education",
+ "title": "Chunk, check and teach-back",
+ "caption": "Teach-back tests the explanation, not the person. If they can't explain it back, explain it differently and check again, before the misunderstanding causes harm at home.",
+ "alt": "A cycle of four steps: give a small chunk of information; ask the person to explain or show it in their own words; clarify anything missed, explaining differently; check again. When understood, move to the next chunk and record what was taught.",
+ "description": [
+  "Chunk: two or three key messages, in plain language; demonstrate skills.",
+  "Ask: \"Can you tell me how you'll take this at home?\"",
+  "Clarify: explain differently anything missed.",
+  "Check again until it is right; then the next chunk.",
+  "Record what was taught and understood."
+ ],
+ "terms": [
+  "chunk and check",
+  "teach-back",
+  "own words",
+  "demonstrate",
+  "plain language",
+  "Record what was taught"
+ ],
+ "kind": "cycle",
+ "loop": true,
+ "centre": "checks your explanation, not their intelligence",
+ "expect": [
+  "Chunk",
+  "Ask",
+  "Clarify",
+  "Check again"
+ ],
+ "steps": [
+  {
+   "label": "Chunk",
+   "note": "2–3 key messages; show and do"
+  },
+  {
+   "label": "Ask",
+   "note": "\"tell me how you'll take it\""
+  },
+  {
+   "label": "Clarify",
+   "note": "explain it differently"
+  },
+  {
+   "label": "Check again",
+   "note": "then the next chunk"
+  }
+ ]
+}

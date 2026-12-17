@@ -1,0 +1,45 @@
+{
+ "id": "nurs-very-brief-advice",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u07",
+ "lesson": "Health promotion",
+ "title": "Very brief advice on smoking",
+ "caption": "Very brief advice takes under a minute and doubles as Making Every Contact Count in practice. Offering support works better than lecturing about the harm.",
+ "alt": "A chain of three steps: Ask about smoking and record it; Advise that the best way to stop is with support; Act by offering referral to a stop smoking service or treatment.",
+ "description": [
+  "Ask: about smoking, and record the answer.",
+  "Advise: the best way of stopping is with support and treatment.",
+  "Act: offer referral or treatment, and respect the choice.",
+  "It takes under a minute and is non-judgemental."
+ ],
+ "terms": [
+  "Very brief advice",
+  "Ask, Advise, Act",
+  "under a minute",
+  "referral",
+  "non-judgemental",
+  "MECC"
+ ],
+ "kind": "chain",
+ "end": "under a minute; non-judgemental",
+ "expect": [
+  "Ask",
+  "Advise",
+  "Act"
+ ],
+ "steps": [
+  {
+   "label": "Ask",
+   "note": "do you smoke? record it"
+  },
+  {
+   "label": "Advise",
+   "note": "best way to stop is with support"
+  },
+  {
+   "label": "Act",
+   "note": "offer referral or treatment"
+  }
+ ]
+}

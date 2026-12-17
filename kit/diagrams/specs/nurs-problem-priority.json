@@ -1,0 +1,46 @@
+{
+ "id": "nurs-problem-priority",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u07",
+ "lesson": "Nursing diagnoses and problem identification",
+ "title": "Prioritising nursing problems",
+ "caption": "Problems that threaten life come first, then those that could quickly become serious. Below that, the person's own priorities carry real weight in deciding the order.",
+ "alt": "A pyramid of three levels, top to bottom: life-threatening problems (airway, breathing, circulation); problems that could quickly become serious; then comfort, function and wellbeing, ordered with the person's own priorities.",
+ "description": [
+  "First: life-threatening problems: airway, breathing, circulation.",
+  "Then: problems that could quickly become serious, such as a high risk of falls or pressure damage.",
+  "Then: comfort, function and wellbeing: here the person's own priorities can change the order."
+ ],
+ "terms": [
+  "Life-threatening",
+  "airway, breathing, circulation",
+  "quickly become serious",
+  "comfort, function and wellbeing",
+  "person's own priorities"
+ ],
+ "shape": "pyramid",
+ "count": 3,
+ "expect": [
+  "Life-threatening",
+  "Could quickly become serious",
+  "Comfort, function, wellbeing"
+ ],
+ "items": [
+  {
+   "label": "Life-threatening",
+   "detail": "airway, breathing, circulation",
+   "colour": "bad"
+  },
+  {
+   "label": "Could quickly become serious",
+   "detail": "such as high falls or pressure risk",
+   "colour": "a2"
+  },
+  {
+   "label": "Comfort, function, wellbeing",
+   "detail": "ordered with the person's priorities",
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "nurs-safe-discharge",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u07",
+ "lesson": "Discharge planning",
+ "title": "Elements of a safe discharge",
+ "caption": "Discharge planning starts on admission, with an expected date reviewed daily. Each element can delay or derail discharge if it is left until the last day.",
+ "alt": "A safe discharge in the centre, with six elements: ready, medically and functionally; medicines reconciled, explained and supplied; information to the GP and the person; follow-up arranged; practical arrangements; and carers involved.",
+ "description": [
+  "Ready: medically and functionally, with the person's views heard.",
+  "Medicines: reconciled, explained, supplied; changes sent to the GP and pharmacy.",
+  "Information: a discharge letter; written warning signs and who to contact.",
+  "Follow-up: appointments, community nursing, therapy, tests.",
+  "Practical: transport, keys, heating, food, equipment working.",
+  "Carers: involved, informed, offered a carer's assessment."
+ ],
+ "terms": [
+  "expected date of discharge",
+  "Medicines",
+  "discharge letter",
+  "Follow-up",
+  "transport",
+  "keys",
+  "Carers",
+  "carer's assessment"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Safe discharge",
+  "note": "planned from admission"
+ },
+ "arms": [
+  {
+   "label": "Ready",
+   "note": "medically and functionally",
+   "dir": 0
+  },
+  {
+   "label": "Medicines",
+   "note": "reconciled, explained, supplied",
+   "dir": 60
+  },
+  {
+   "label": "Information",
+   "note": "GP letter; warning signs",
+   "dir": 120
+  },
+  {
+   "label": "Follow-up",
+   "note": "appointments, referrals",
+   "dir": 180
+  },
+  {
+   "label": "Practical",
+   "note": "transport, keys, heating, food",
+   "dir": 240
+  },
+  {
+   "label": "Carers",
+   "note": "involved; carer's assessment",
+   "dir": 300
+  }
+ ]
+}

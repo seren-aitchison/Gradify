@@ -1,0 +1,60 @@
+{
+ "id": "nurs-coordination-loop",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u07",
+ "lesson": "Care coordination",
+ "title": "Coordinating care",
+ "caption": "Coordination isn't finished when a referral is sent: the coordinator checks it arrived, was acted on, and closes any gap.",
+ "alt": "A cycle of five steps around a named coordinator: assess needs and who should be involved; arrange services, referrals and appointments; share information appropriately; monitor that actions happen; close gaps, then reassess.",
+ "description": [
+  "Assess needs and who should be involved.",
+  "Arrange and sequence services, referrals and appointments.",
+  "Share information appropriately and promptly.",
+  "Monitor that agreed actions happen.",
+  "Close gaps; reassess.",
+  "A named nurse, key worker or care coordinator is the single point of contact."
+ ],
+ "terms": [
+  "Assessing needs",
+  "Arranging",
+  "information is shared",
+  "Monitoring",
+  "closing gaps",
+  "single point of contact",
+  "care coordinator",
+  "key worker"
+ ],
+ "kind": "cycle",
+ "loop": true,
+ "centre": "one named coordinator",
+ "expect": [
+  "Assess",
+  "Arrange",
+  "Share",
+  "Monitor",
+  "Close gaps"
+ ],
+ "steps": [
+  {
+   "label": "Assess",
+   "note": "needs; who's involved"
+  },
+  {
+   "label": "Arrange",
+   "note": "referrals, appointments"
+  },
+  {
+   "label": "Share",
+   "note": "information, with consent"
+  },
+  {
+   "label": "Monitor",
+   "note": "did it happen?"
+  },
+  {
+   "label": "Close gaps",
+   "note": "chase; reassess"
+  }
+ ]
+}

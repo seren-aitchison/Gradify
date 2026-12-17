@@ -60,5 +60,12 @@
    "label": "Relapse",
    "note": "part of recovery, not failure"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Health promotion",
+   "unit": "u07"
+  }
  ]
 }

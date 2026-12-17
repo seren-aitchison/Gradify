@@ -55,6 +55,7 @@ H: Sources and types of data
 - **Subjective data**: what the person tells you (symptoms, feelings, history, preferences).
 - **Objective data**: what you observe or measure (observations, wound appearance, weight, blood results).
 - **Primary source**: the person themselves. **Secondary sources**: family and carers, records, other professionals; check with the person, with consent, where possible.
+D: nurs-assessment-data
 H: Types of assessment
 - **Initial (admission) assessment**: comprehensive, establishing a baseline.
 - **Focused assessment**: on a particular problem, such as pain or breathlessness.
@@ -98,6 +99,7 @@ H: Writing a problem statement
 - State the **cause or related factors**: "related to reduced mobility and incontinence".
 - State the **evidence**: "Waterlow score 18, unable to reposition independently".
 - Some organisations use formal classifications such as **NANDA-I**; most UK documentation uses plain-language problem statements.
+D: nurs-problem-statement
 H: Types of problem
 - **Actual**: present now (pain, constipation).
 - **Risk**: likely without action (falls, pressure damage, malnutrition).
@@ -106,6 +108,7 @@ H: Prioritising
 - **Life-threatening** problems first (airway, breathing, circulation).
 - Then problems that could quickly become serious, then those affecting comfort, function and wellbeing.
 - Maslow's hierarchy of needs is one way to think about priorities, but the **person's own priorities** matter too: a person may value getting home for a family event over a less urgent problem.
+D: nurs-problem-priority
 K: Nursing problems describe the person's response to illness that nurses can address; write them specifically, with cause and evidence, and prioritise by risk and the person's priorities.
 !: Writing a medical diagnosis, such as "COPD", as a nursing problem. Describe the person's response, such as breathlessness limiting self-care.
 T: Nursing diagnosis | A clinical judgement about a person's response to a health problem that nurses can address
@@ -136,6 +139,7 @@ H: Components
 - The **rationale**: why each intervention is used, ideally evidence-based.
 - **Evaluation**: when and how progress will be checked, and the outcome.
 - Signatures, dates and times, in line with local policy and the NMC Code.
+D: nurs-care-plan-parts
 H: Partnership
 P: Plans work best when the person and, with their consent, their family or carers help write them. Use the person's words for goals where you can ("to walk to the garden to see my grandchildren"). Respect their right to decline parts of the plan; where capacity is in doubt, follow the relevant mental capacity law and best-interests processes.
 H: Standardised and individualised plans
@@ -212,6 +216,7 @@ H: Types of intervention
 - **Independent**: nurses decide and act within their own scope (repositioning, mouth care, health education, emotional support).
 - **Interdependent** (collaborative): carried out with other professionals (a mobility plan with physiotherapy, a nutrition plan with a dietitian).
 - **Dependent**: require a prescription or instruction from another professional (giving a prescribed medicine), though the nurse remains accountable for how they are carried out.
+D: nurs-intervention-types
 H: Direct and indirect care
 - **Direct**: with the person: personal care, clinical procedures, monitoring, teaching, psychological support.
 - **Indirect**: on behalf of the person: coordinating care, referrals, documentation, handover, advocacy.
@@ -301,6 +306,7 @@ H: Deciding what next
 - **Partly met**: continue, perhaps adjusting the intervention or timeframe.
 - **Not met**: find out why. Was the assessment incomplete, the goal unrealistic, the intervention wrong or not carried out, or has the situation changed?
 - Any **deterioration** found during evaluation must be escalated, not just recorded.
+D: nurs-evaluation-outcomes
 H: Writing an evaluation
 P: A good evaluation is specific and dated: "Pain 2 out of 10 on movement after regular paracetamol; sat out for lunch and tea. Goal met. Continue analgesia, review tomorrow." Avoid vague entries such as "care continues" or "no change", which give the next nurse nothing to act on.
 K: Evaluate against the goal's measures and the person's own view, decide to continue, change or stop, and record it specifically.
@@ -328,6 +334,7 @@ O: Apply person-centred principles in everyday nursing interactions
 PRE: The NMC Code (School 1)
 H: What it means
 P: The Health Foundation describes four principles: affording people **dignity, compassion and respect**; offering **coordinated** care; offering **personalised** care; and **enabling** people to recognise and develop their own strengths and abilities to live an independent and fulfilling life. The person is an expert in their own life.
+D: nurs-person-centred-principles
 H: In policy and standards
 - The **NMC Code** begins with "Prioritise people": treat people as individuals, uphold their dignity, listen and respond to their preferences, and make sure their physical, social and psychological needs are assessed and responded to.
 - The **NHS Constitution** for England and equivalent commitments in Scotland, Wales and Northern Ireland set out people's rights to be involved in decisions.
@@ -370,6 +377,7 @@ H: Dimensions
 - **Social**: relationships, family and carers, housing, money, work, isolation.
 - **Spiritual**: meaning, purpose, faith, beliefs and values, which may or may not be religious.
 - **Cultural**: language, customs, diet, beliefs about illness and care.
+D: nurs-holistic-dimensions
 H: How they interact
 P: Pain worsens anxiety and sleep; anxiety worsens breathlessness; money worries can stop someone filling prescriptions or heating their home; loneliness affects mental and physical health. Addressing one dimension often helps others. People with serious mental illness, for example, have much higher rates of physical illness and shorter life expectancy, so mental and physical health must be considered together.
 H: Assessing the whole person
@@ -415,6 +423,7 @@ H: Tools that help
 - Read them, use them and keep them with the person.
 H: Equity and diversity
 P: Treating everyone the same can be unfair, because people start from different places. Equity means giving people what they need to achieve good outcomes. Be aware of unconscious bias and health inequalities affecting people from minority ethnic groups, people with disabilities, LGBTQ+ people and those living in deprivation.
+D: nurs-equality-equity
 K: Individualised care adapts evidence-based care to the person, using reasonable adjustments, passports and their own preferences.
 !: Believing equal treatment means identical treatment. Equity means adjusting care so everyone can achieve good outcomes.
 T: Reasonable adjustment | A change to how a service is delivered so a disabled person isn't at a disadvantage
@@ -450,6 +459,7 @@ H: A practical approach
 - **Option talk**: describe the options, their benefits, risks and consequences.
 - **Decision talk**: explore what matters to the person and help them decide.
 - The **BRAN** questions help people ask: what are the **B**enefits, **R**isks and **A**lternatives, and what if I do **N**othing?
+D: nurs-three-talk
 H: Communicating risk
 - Use **absolute numbers** ("3 in 100 people") rather than only relative risk ("a 50% increase").
 - Use pictures or **decision aids** where available, such as NICE patient decision aids.
@@ -492,6 +502,7 @@ H: Teaching well
 - Involve family or carers with the person's agreement.
 H: Teach-back
 P: Ask the person to explain or show in their own words: "Just so I know I've explained it well, can you tell me how you'll take this at home?" This checks your explanation, not their intelligence, and lets you correct misunderstandings before they cause harm.
+D: nurs-teach-back
 H: Self-management and evaluation
 P: For long-term conditions, education supports self-management: recognising warning signs, adjusting treatment where agreed, and knowing when and how to seek help. Structured programmes exist for conditions such as diabetes. Evaluate learning by observing skills, using teach-back, and checking outcomes at follow-up. Record what was taught, the person's understanding and any written information given.
 K: Assess readiness and health literacy, teach simply with demonstration, check with teach-back, and record what was taught and understood.
@@ -520,6 +531,7 @@ O: Recognise the wider determinants of health and how they shape behaviour
 PRE: Patient education
 H: What health promotion is
 P: The World Health Organization's **Ottawa Charter (1986)** defines health promotion as enabling people to increase control over, and to improve, their health. It covers more than individual advice: healthy public policy, supportive environments, community action, personal skills and reorienting health services.
+D: nurs-ottawa-charter
 H: Approaches
 - **Medical or preventive**: screening and vaccination.
 - **Behaviour change**: supporting individuals to change, for example to stop smoking.
@@ -530,10 +542,12 @@ H: Making Every Contact Count
 - **MECC** encourages staff to use everyday conversations to support healthier lives, in a way that is brief and non-judgemental.
 - **Very brief advice** (such as Ask, Advise, Act for smoking) takes under a minute: ask about smoking, advise that the best way to stop is with support, and act by offering referral or treatment.
 - Use open questions and listen; respect people's choices.
+D: nurs-very-brief-advice
 H: Models of behaviour change
 - The **transtheoretical (stages of change)** model: precontemplation, contemplation, preparation, action and maintenance; match support to the stage.
 - **COM-B**: behaviour depends on Capability, Opportunity and Motivation.
 - **Motivational interviewing** uses open questions, affirmations, reflections and summaries to strengthen the person's own reasons to change.
+D: nurs-cycle-of-change
 H: Wider determinants
 P: Health is shaped by income, housing, education, employment, environment and discrimination as well as individual choices. Advice that ignores these, such as telling someone to eat fresh vegetables when they can't afford them, may be ineffective or stigmatising. Signpost to practical help as well as giving advice.
 K: Health promotion empowers people to improve their health; use every contact for brief, respectful advice that recognises the wider determinants of health.
@@ -614,6 +628,7 @@ H: The nurse's role
 - Promote **motivation** and hope, while being honest about expected recovery.
 H: Deconditioning
 P: Many older people lose muscle strength and function quickly when kept in bed. Campaigns such as **"End PJ paralysis"** encourage people to get up, dressed and moving. Prolonged bed rest also increases the risk of pressure ulcers, venous thromboembolism, pneumonia, constipation and delirium.
+D: nurs-bed-rest-harms
 K: Rehabilitation is early, goal-centred and multidisciplinary; nurses deliver it through everyday care and by preventing deconditioning.
 !: Doing everything for a patient to save time. It removes opportunities to regain independence and can increase deconditioning.
 T: Rehabilitation | A process helping people regain, maintain or adapt function and independence after illness or injury
@@ -649,10 +664,12 @@ H: Elements of a safe discharge
 - **Follow-up**: appointments, community nursing referrals, therapy, tests.
 - **Practical arrangements**: transport, keys, heating, food, equipment delivered and working.
 - **Carers**: involved in planning, given information and offered a carer's assessment.
+D: nurs-safe-discharge
 H: Approaches and legislation
 - **Discharge to assess** (England's "home first" approach): when people no longer need acute care, they go home (or to an interim setting) and their longer-term needs are assessed there.
 - Care Act 2014 duties apply in England for adult social care needs and carers; Scotland, Wales and Northern Ireland have their own legislation.
 - People who lack capacity to decide where to live need decisions made under mental capacity law, in their best interests.
+D: nurs-discharge-pathways
 H: Higher-risk discharges
 P: Older people living alone, people with dementia, those with complex medicines, homelessness, safeguarding concerns or limited support are at greater risk. Involve social work, discharge coordinators, therapists and community teams early. Never discharge someone you believe is unsafe without raising it.
 K: Plan discharge from admission: medicines, information, follow-up, practical arrangements and carers, with the person at the centre.
@@ -683,6 +700,7 @@ H: Types of continuity
 - **Relational**: an ongoing relationship with the same professional or small team (such as a named nurse or GP).
 - **Informational**: information about the person follows them, so each professional knows their history and preferences.
 - **Management**: care from different providers is coordinated and consistent, following a shared plan.
+D: nurs-continuity-types
 H: Transitions are risky
 P: Risks are highest when people move between shifts, wards, hospitals, services or into the community. Common errors include medicines changes lost between hospital and GP, test results not followed up, and preferences not passed on. People with complex needs, communication difficulties or many providers are especially vulnerable.
 H: Reducing the risk
@@ -729,6 +747,7 @@ H: Approaches
 - **Comprehensive geriatric assessment** for older people with frailty.
 - **Structured medication review** to reduce inappropriate medicines and treatment burden.
 - **Treatment burden**: the work of being a patient (appointments, tests, medicines). Reducing it can improve quality of life.
+D: nurs-multimorbidity-approach
 H: Prioritisation and coordination
 P: When guidelines for different conditions conflict, or the person can't manage everything, ask what matters most to them and agree priorities. Identify a **lead professional or care coordinator**, share a single plan, and make sure everyone knows who is responsible for what.
 H: The nurse's contribution
@@ -765,6 +784,7 @@ H: Who is in the team
 - **Pharmacists** and pharmacy technicians.
 - **Social workers**, psychologists, chaplains, and specialist nurses.
 - The **person and their family or carers** are central members, not just recipients.
+D: nurs-mdt
 H: Effective teamwork
 - **Shared goals** agreed with the person.
 - **Clear roles** and responsibilities, so nothing falls between people.
@@ -808,6 +828,7 @@ H: What coordination involves
 - Making sure information is shared appropriately and promptly.
 - Monitoring that agreed actions happen and closing gaps.
 - Being a **single point of contact** for the person and family.
+D: nurs-coordination-loop
 H: Named roles
 - **Named nurse** on a ward; **key worker** or **care coordinator** in community and mental health services (for example, under the Care Programme Approach and its successors in community mental health care).
 - **Case managers** or **community matrons** for people with complex long-term conditions.
@@ -850,6 +871,7 @@ H: Steps
 - **Plan** proportionate actions to reduce the risk.
 - **Communicate** the risk and plan to the person and team, and record it.
 - **Review** regularly and after any change.
+D: nurs-risk-steps
 H: Common tools
 - **NEWS2** (deterioration), **MUST** (malnutrition), **Waterlow**, **Braden** or **Purpose T** (pressure ulcers), falls risk assessments, **4AT** (delirium), VTE risk assessment, moving and handling assessments.
 - Mental health risk is assessed through structured professional judgement and a collaborative safety plan; NICE advises against using risk tools or scales alone to predict suicide or decide who receives care.
@@ -1013,11 +1035,13 @@ H: Advocacy in nursing
 - Making sure they have the information they need.
 - Raising concerns about care that isn't in their interests.
 P: Advocacy means representing the person's views, not substituting your own. If you disagree with their choice, you can say so, but you still help their voice be heard.
+D: nurs-advocacy-types
 H: Statutory advocacy
 - **Independent Mental Capacity Advocate (IMCA)**: under the Mental Capacity Act 2005 (England and Wales), for people who lack capacity for certain serious decisions and have no one else appropriate to consult.
 - **Independent Mental Health Advocate (IMHA)**: for people detained or subject to certain provisions of the Mental Health Act 1983; Scotland and Northern Ireland have equivalent rights.
 - **Care Act advocates** (England): for people with substantial difficulty taking part in care assessments and planning, with no appropriate person to support them.
 - **NHS complaints advocacy** helps people make complaints.
+D: nurs-statutory-advocates
 H: Barriers and challenges
 P: Advocacy can be difficult when it means challenging colleagues, hierarchy or organisational pressures. Use evidence, the person's own words and proper channels. Be aware of power imbalances: people who are unwell, have communication difficulties, learning disabilities, dementia or mental illness may struggle to be heard. Recognise the limits of your role and involve independent advocates when needed.
 K: Advocacy amplifies the person's own voice and protects their rights; know when to refer to statutory independent advocates.
@@ -1054,12 +1078,15 @@ H: Care in the last days
 - Stop unnecessary observations and interventions that don't benefit the person.
 - **Psychological, social and spiritual support**, including faith and cultural practices.
 - An individualised care plan, such as the approach in the Priorities for Care of the Dying Person.
+D: nurs-anticipatory-medicines
+D: nurs-five-priorities
 H: Advance care planning
 - Conversations about future wishes, values and preferences, including preferred place of care and death.
 - **Advance statements** (wishes, not legally binding but must be considered).
 - **Advance decisions to refuse treatment** (legally binding if valid and applicable, under the Mental Capacity Act in England and Wales; Scotland and Northern Ireland have their own law).
 - **Lasting power of attorney** for health and welfare.
 - **DNACPR** decisions and **ReSPECT** plans record recommendations about emergency treatment.
+D: nurs-acp-outputs
 H: Families and after death
 P: Keep families informed, offer them the chance to be present and involved in care, and support them through grief. After death, provide care after death (last offices) with dignity, following local policy, cultural and religious wishes, and legal requirements. Look after yourself and colleagues too: caring for dying people affects staff.
 K: Recognise dying, focus on comfort and the person's wishes, use advance care planning, and support families before and after death.

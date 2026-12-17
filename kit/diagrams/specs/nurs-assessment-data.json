@@ -1,0 +1,87 @@
+{
+ "id": "nurs-assessment-data",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u07",
+ "lesson": "Assessment",
+ "title": "Where assessment data comes from",
+ "caption": "Assessment combines two kinds of data from two kinds of source. What the person says and what you measure check each other, and secondary sources fill gaps but should be confirmed with the person where possible.",
+ "alt": "A two-by-two grid. Columns: subjective data (what the person tells you) and objective data (what you observe or measure). Rows: primary source, the person themselves, and secondary sources such as family, records and other professionals. Each cell has an example.",
+ "description": [
+  "Subjective, primary: the person describes their pain or breathlessness.",
+  "Objective, primary: you measure their observations, weight or wound size.",
+  "Subjective, secondary: a family member reports the person has been more confused.",
+  "Objective, secondary: blood results or a previous admission's records.",
+  "Confirm secondary information with the person, with consent, where possible."
+ ],
+ "terms": [
+  "Subjective data",
+  "Objective data",
+  "Primary source",
+  "Secondary sources",
+  "family and carers",
+  "records",
+  "blood results",
+  "weight"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": false,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 100,
+ "blocks": [
+  {
+   "label": "Subjective",
+   "col": 1,
+   "row": 0,
+   "note": "what the person tells you",
+   "colour": "a1"
+  },
+  {
+   "label": "Objective",
+   "col": 2,
+   "row": 0,
+   "note": "what you observe or measure",
+   "colour": "a4"
+  },
+  {
+   "label": "Primary",
+   "col": 0,
+   "row": 1,
+   "note": "the person",
+   "colour": "a5"
+  },
+  {
+   "label": "\"It hurts when I breathe in\"",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Respiratory rate 24, SpO₂ 93%",
+   "col": 2,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Secondary",
+   "col": 0,
+   "row": 2,
+   "note": "family, records, other professionals",
+   "colour": "a3"
+  },
+  {
+   "label": "Daughter: \"more confused since Monday\"",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Blood results; last discharge letter",
+   "col": 2,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

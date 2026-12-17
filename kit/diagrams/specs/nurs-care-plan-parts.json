@@ -1,0 +1,57 @@
+{
+ "id": "nurs-care-plan-parts",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u07",
+ "lesson": "Care planning",
+ "title": "The parts of a care plan",
+ "caption": "Each part depends on the one before: the goal answers the problem, the interventions serve the goal, the rationale justifies them, and evaluation checks whether they worked.",
+ "alt": "A chain of five boxes: problem or need, with cause and evidence; goal, an outcome for the person; interventions, what, by whom and how often; rationale, why, ideally from evidence; evaluation, when and how progress is checked.",
+ "description": [
+  "Problem or need, with cause and evidence.",
+  "Goal: an outcome for the person, often SMART.",
+  "Interventions: what will be done, by whom, how often.",
+  "Rationale: why each intervention is used, ideally evidence-based.",
+  "Evaluation: when and how progress will be checked.",
+  "Write it with the person and individualise any standard plan."
+ ],
+ "terms": [
+  "problem or need",
+  "goal",
+  "interventions",
+  "rationale",
+  "Evaluation",
+  "evidence-based",
+  "individualised"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Problem",
+  "Goal",
+  "Interventions",
+  "Rationale",
+  "Evaluation"
+ ],
+ "steps": [
+  {
+   "label": "Problem",
+   "note": "with cause and evidence"
+  },
+  {
+   "label": "Goal",
+   "note": "an outcome for the person"
+  },
+  {
+   "label": "Interventions",
+   "note": "what, by whom, how often"
+  },
+  {
+   "label": "Rationale",
+   "note": "why: ideally evidence"
+  },
+  {
+   "label": "Evaluation",
+   "note": "when and how checked"
+  }
+ ]
+}

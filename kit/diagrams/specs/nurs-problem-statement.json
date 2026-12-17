@@ -1,0 +1,44 @@
+{
+ "id": "nurs-problem-statement",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u07",
+ "lesson": "Nursing diagnoses and problem identification",
+ "title": "Building a nursing problem statement",
+ "caption": "A useful problem statement has three parts, so the next nurse knows what the problem is, why it is happening and how you know. The cause points to the interventions; the evidence gives a baseline for evaluation.",
+ "alt": "Three linked boxes building one statement: the problem (risk of pressure damage to sacrum and heels), related to its cause (reduced mobility and incontinence), evidenced by (Waterlow score 18, unable to reposition independently).",
+ "description": [
+  "Problem: risk of pressure damage to sacrum and heels.",
+  "Related to: reduced mobility and incontinence.",
+  "Evidenced by: Waterlow score 18; unable to reposition independently.",
+  "Write the person's response, not a medical diagnosis: \"breathlessness limiting washing\", not \"COPD\"."
+ ],
+ "terms": [
+  "problem",
+  "cause or related factors",
+  "evidence",
+  "Waterlow score 18",
+  "reduced mobility and incontinence",
+  "medical diagnosis"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Problem",
+  "Related to",
+  "Evidenced by"
+ ],
+ "steps": [
+  {
+   "label": "Problem",
+   "note": "risk of pressure damage to sacrum and heels"
+  },
+  {
+   "label": "Related to",
+   "note": "reduced mobility and incontinence"
+  },
+  {
+   "label": "Evidenced by",
+   "note": "Waterlow 18; can't reposition alone"
+  }
+ ]
+}

@@ -501,12 +501,20 @@ function radial(spec, W, narrow) {
     for (const b of bs) s += b.s;
     return { s: s + Hh.s, H: cy + R * 0.62 + 80 };
   }
+  // Phones: a branch layout, not a stack. A spine runs down from the hub and each arm hangs off it, so the
+  // arms read as parallel spokes of one hub rather than a sequence of steps.
   let y = y0;
-  const Hh = hub(W / 2, y, W - 120); y += Hh.h + 26;
-  const placed = arms.map((a, i) => { const b = arm(a, W / 2, y, W - 30, i); y += b.h + 22; return b; });
-  for (const b of placed) s += inward ? arrow(b.cx, b.cy - b.h / 2 - 2, b.cx, b.cy - b.h / 2 - 20, { stroke: C.a2, w: 2.4, head: 9 }) : arrow(b.cx, b.cy - b.h / 2 - 20, b.cx, b.cy - b.h / 2 - 2, { stroke: C.a2, w: 2.4, head: 9 });
+  const Hh = hub(W / 2, y, W - 120); y += Hh.h + 18;
+  const sx = 22, ax = sx + 22, aw = W - 8 - ax;
+  const placed = arms.map((a, i) => { const b = arm(a, ax + aw / 2, y, aw, i); y += b.h + 12; return b; });
+  const last = placed[placed.length - 1], st = { stroke: C.a2, w: 2.2, head: 8 };
+  s += `<line x1="${sx}" y1="${Hh.cy + Hh.h / 2}" x2="${sx}" y2="${last.cy}" stroke="${C.a2}" stroke-width="2.2"/>`;
+  s += `<line x1="${sx}" y1="${Hh.cy + Hh.h / 2}" x2="${sx}" y2="${Hh.cy}" stroke="${C.a2}" stroke-width="2.2"/>`;
+  if (inward) s += arrow(sx, Hh.cy, Hh.cx - Hh.w / 2 - 2, Hh.cy, st);
+  else s += `<line x1="${sx}" y1="${Hh.cy}" x2="${Hh.cx - Hh.w / 2}" y2="${Hh.cy}" stroke="${C.a2}" stroke-width="2.2"/>`;
+  for (const b of placed) s += inward ? `<line x1="${ax}" y1="${b.cy}" x2="${sx}" y2="${b.cy}" stroke="${C.a2}" stroke-width="2.2"/>` : arrow(sx, b.cy, ax - 2, b.cy, st);
   for (const b of placed) s += b.s;
-  return { s: s + Hh.s, H: y };
+  return { s: s + Hh.s, H: y + 2 };
 }
 function radialChecks(spec, lessonText) {
   const out = [], labels = spec.arms.map((a) => a.label);

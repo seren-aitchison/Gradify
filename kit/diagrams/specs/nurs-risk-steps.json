@@ -1,0 +1,62 @@
+{
+ "id": "nurs-risk-steps",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u07",
+ "lesson": "Risk assessment",
+ "title": "Assessing a clinical risk",
+ "caption": "Tools such as NEWS2, MUST and Waterlow help with the assess step, but judgement decides the plan. Choose the least restrictive measure, and review after any change.",
+ "alt": "A cycle of five steps: identify the risk; assess likelihood and severity with tools and judgement; plan proportionate, least restrictive actions; communicate and record; review regularly and after any change.",
+ "description": [
+  "Identify the hazard: falls, pressure damage, malnutrition, self-harm, deterioration.",
+  "Assess likelihood and severity, using tools and judgement.",
+  "Plan proportionate actions; least restrictive; positive risk-taking agreed with the person.",
+  "Communicate to the person and team; record it.",
+  "Review regularly and after any change."
+ ],
+ "terms": [
+  "Identify",
+  "Assess",
+  "Plan",
+  "Communicate",
+  "Review",
+  "likelihood and severity",
+  "least restrictive",
+  "Positive risk-taking",
+  "NEWS2",
+  "MUST",
+  "Waterlow"
+ ],
+ "kind": "cycle",
+ "loop": true,
+ "centre": "tools support, judgement decides",
+ "expect": [
+  "Identify",
+  "Assess",
+  "Plan",
+  "Communicate",
+  "Review"
+ ],
+ "steps": [
+  {
+   "label": "Identify",
+   "note": "falls, pressure, nutrition, deterioration"
+  },
+  {
+   "label": "Assess",
+   "note": "likelihood and severity"
+  },
+  {
+   "label": "Plan",
+   "note": "proportionate; least restrictive"
+  },
+  {
+   "label": "Communicate",
+   "note": "person, team, record"
+  },
+  {
+   "label": "Review",
+   "note": "regularly; after change"
+  }
+ ]
+}

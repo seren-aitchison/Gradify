@@ -1,0 +1,48 @@
+{
+ "id": "nurs-three-talk",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u07",
+ "lesson": "Shared decision-making",
+ "title": "Three-talk shared decision-making",
+ "caption": "Each stage needs both kinds of expertise: the professional's evidence and the person's knowledge of their own life and values. Doing nothing is always one of the options where that is reasonable.",
+ "alt": "A chain of three steps: choice talk, saying there is a choice; option talk, describing options including doing nothing, with benefits and risks in absolute numbers; decision talk, exploring what matters and deciding together. Below: the BRAN questions.",
+ "description": [
+  "Choice talk: explain that there is a choice to be made.",
+  "Option talk: describe the options, including doing nothing, with benefits and material risks in absolute numbers.",
+  "Decision talk: explore what matters to the person and decide together.",
+  "BRAN: Benefits, Risks, Alternatives, what if I do Nothing?",
+  "Check understanding with teach-back; respect a capacitous decision you disagree with."
+ ],
+ "terms": [
+  "Choice talk",
+  "Option talk",
+  "Decision talk",
+  "doing nothing",
+  "absolute numbers",
+  "material risks",
+  "BRAN",
+  "teach-back"
+ ],
+ "kind": "chain",
+ "end": "BRAN: Benefits, Risks, Alternatives, Nothing?",
+ "expect": [
+  "Choice talk",
+  "Option talk",
+  "Decision talk"
+ ],
+ "steps": [
+  {
+   "label": "Choice talk",
+   "note": "there is a choice to make"
+  },
+  {
+   "label": "Option talk",
+   "note": "options incl. doing nothing; risks as \"3 in 100\""
+  },
+  {
+   "label": "Decision talk",
+   "note": "what matters to you? decide together"
+  }
+ ]
+}

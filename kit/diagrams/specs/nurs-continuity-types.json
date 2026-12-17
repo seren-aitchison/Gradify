@@ -1,0 +1,57 @@
+{
+ "id": "nurs-continuity-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u07",
+ "lesson": "Continuity of care",
+ "title": "Three kinds of continuity",
+ "caption": "Continuity is lost most often at transitions: between shifts, wards, hospitals and services. Each kind is protected in a different way.",
+ "alt": "Three columns. Relational: an ongoing relationship with the same professional, protected by a named nurse or key worker. Informational: information follows the person, protected by structured handover, good records and medicines reconciliation. Management: care is coordinated across providers, protected by a shared plan.",
+ "description": [
+  "Relational: an ongoing relationship: a named nurse, GP or key worker.",
+  "Informational: the person's history and preferences follow them: structured handover, records, medicines reconciliation, care passports.",
+  "Management: different providers follow one coordinated plan.",
+  "The person and carers are often the only constant across settings."
+ ],
+ "terms": [
+  "Relational",
+  "Informational",
+  "Management",
+  "named nurse",
+  "Structured handover",
+  "Medicines reconciliation",
+  "care passports"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "expect": [
+  "Relational",
+  "Informational",
+  "Management"
+ ],
+ "blocks": [
+  {
+   "label": "Relational",
+   "col": 0,
+   "row": 0,
+   "note": "the same professional or small team: a named nurse or key worker",
+   "colour": "a1"
+  },
+  {
+   "label": "Informational",
+   "col": 1,
+   "row": 0,
+   "note": "information follows the person: handover, records, reconciliation",
+   "colour": "a4"
+  },
+  {
+   "label": "Management",
+   "col": 2,
+   "row": 0,
+   "note": "providers follow one shared, coordinated plan",
+   "colour": "a5"
+  }
+ ]
+}

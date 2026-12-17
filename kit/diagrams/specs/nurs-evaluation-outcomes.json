@@ -1,0 +1,59 @@
+{
+ "id": "nurs-evaluation-outcomes",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u07",
+ "lesson": "Evaluation of outcomes",
+ "title": "What an evaluation leads to",
+ "caption": "Every evaluation ends in a decision. A goal not met is a question to answer, not a failure to record: something in the assessment, goal or intervention needs to change.",
+ "alt": "Three boxes. Goal met: stop the intervention or set a new goal. Partly met: continue, perhaps adjusting the intervention or timeframe. Not met: find out why: incomplete assessment, unrealistic goal, wrong intervention, not carried out, or a changed situation. A bar beneath: escalate any deterioration found.",
+ "description": [
+  "Met: stop the intervention or set a new goal.",
+  "Partly met: continue, adjusting the intervention or timeframe.",
+  "Not met: ask why: assessment incomplete, goal unrealistic, intervention wrong or not done, or the situation changed.",
+  "Any deterioration found is escalated, not just recorded."
+ ],
+ "terms": [
+  "Goal met",
+  "Partly met",
+  "Not met",
+  "deterioration",
+  "escalated",
+  "unrealistic",
+  "timeframe"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Met",
+   "col": 0,
+   "row": 0,
+   "note": "stop, or set a new goal",
+   "colour": "good"
+  },
+  {
+   "label": "Partly met",
+   "col": 1,
+   "row": 0,
+   "note": "continue; adjust intervention or timeframe",
+   "colour": "a2"
+  },
+  {
+   "label": "Not met",
+   "col": 2,
+   "row": 0,
+   "note": "ask why: assessment, goal, intervention, or changed situation",
+   "colour": "a3"
+  },
+  {
+   "label": "Deterioration found: escalate, don't just record",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "bad"
+  }
+ ]
+}

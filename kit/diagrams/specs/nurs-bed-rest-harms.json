@@ -1,0 +1,63 @@
+{
+ "id": "nurs-bed-rest-harms",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u07",
+ "lesson": "Rehabilitation",
+ "title": "What bed rest does",
+ "caption": "Older people can lose muscle strength quickly in bed. Getting people up, dressed and moving prevents a cascade of complications.",
+ "alt": "Prolonged bed rest in the centre, with six harms around it: deconditioning and lost muscle strength; pressure ulcers; venous thromboembolism; pneumonia; constipation; and delirium.",
+ "description": [
+  "Deconditioning: lost muscle strength and function.",
+  "Pressure ulcers.",
+  "Venous thromboembolism.",
+  "Pneumonia.",
+  "Constipation.",
+  "Delirium.",
+  "Prevention: \"End PJ paralysis\": up, dressed and moving; \"doing with, not for\"."
+ ],
+ "terms": [
+  "Deconditioning",
+  "pressure ulcers",
+  "venous thromboembolism",
+  "pneumonia",
+  "constipation",
+  "delirium",
+  "End PJ paralysis",
+  "doing with, not for"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "Prolonged bed rest",
+  "note": "\"End PJ paralysis\""
+ },
+ "arms": [
+  {
+   "label": "Deconditioning",
+   "note": "muscle strength lost",
+   "dir": 0
+  },
+  {
+   "label": "Pressure ulcers",
+   "dir": 60
+  },
+  {
+   "label": "VTE",
+   "note": "clots in leg veins",
+   "dir": 120
+  },
+  {
+   "label": "Pneumonia",
+   "dir": 180
+  },
+  {
+   "label": "Constipation",
+   "dir": 240
+  },
+  {
+   "label": "Delirium",
+   "dir": 300
+  }
+ ]
+}

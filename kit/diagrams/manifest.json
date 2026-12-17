@@ -120215,7 +120215,13 @@
   ],
   "course": "nursing",
   "lesson": "Addiction",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Health promotion",
+    "unit": "u07"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -120228,6 +120234,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Health promotion",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -123615,7 +123626,13 @@
   ],
   "course": "nursing",
   "lesson": "Advocacy",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Patient advocacy",
+    "unit": "u07"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -123628,6 +123645,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Patient advocacy",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -124063,7 +124085,13 @@
   ],
   "course": "nursing",
   "lesson": "Advocacy",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Patient advocacy",
+    "unit": "u07"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -124076,6 +124104,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Patient advocacy",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -124118,7 +124151,13 @@
   ],
   "course": "nursing",
   "lesson": "Advanced care planning",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "End-of-life care",
+    "unit": "u07"
+   }
+  ],
   "renderer": "radial",
   "status": "validated",
   "review": null,
@@ -124131,6 +124170,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: End-of-life care",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -124573,6 +124617,11 @@
     "course": "nursing",
     "lesson": "Palliative and end-of-life conditions",
     "unit": "u05"
+   },
+   {
+    "course": "nursing",
+    "lesson": "End-of-life care",
+    "unit": "u07"
    }
   ],
   "renderer": "process",
@@ -124592,6 +124641,11 @@
     "name": "also placed in nursing: Palliative and end-of-life conditions",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u05.js"
+   },
+   {
+    "name": "also placed in nursing: End-of-life care",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -129508,7 +129562,13 @@
   ],
   "course": "nursing",
   "lesson": "Multimorbidity",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Complex care",
+    "unit": "u07"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -129521,6 +129581,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Complex care",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -134031,6 +134096,1012 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "17 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-assessment-data": {
+  "title": "Where assessment data comes from",
+  "caption": "Assessment combines two kinds of data from two kinds of source. What the person says and what you measure check each other, and secondary sources fill gaps but should be confirmed with the person where possible.",
+  "alt": "A two-by-two grid. Columns: subjective data (what the person tells you) and objective data (what you observe or measure). Rows: primary source, the person themselves, and secondary sources such as family, records and other professionals. Each cell has an example.",
+  "description": [
+   "Subjective, primary: the person describes their pain or breathlessness.",
+   "Objective, primary: you measure their observations, weight or wound size.",
+   "Subjective, secondary: a family member reports the person has been more confused.",
+   "Objective, secondary: blood results or a previous admission's records.",
+   "Confirm secondary information with the person, with consent, where possible."
+  ],
+  "course": "nursing",
+  "lesson": "Assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js: Assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-bed-rest-harms": {
+  "title": "What bed rest does",
+  "caption": "Older people can lose muscle strength quickly in bed. Getting people up, dressed and moving prevents a cascade of complications.",
+  "alt": "Prolonged bed rest in the centre, with six harms around it: deconditioning and lost muscle strength; pressure ulcers; venous thromboembolism; pneumonia; constipation; and delirium.",
+  "description": [
+   "Deconditioning: lost muscle strength and function.",
+   "Pressure ulcers.",
+   "Venous thromboembolism.",
+   "Pneumonia.",
+   "Constipation.",
+   "Delirium.",
+   "Prevention: \"End PJ paralysis\": up, dressed and moving; \"doing with, not for\"."
+  ],
+  "course": "nursing",
+  "lesson": "Rehabilitation",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js: Rehabilitation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Deconditioning, Pressure ulcers, VTE, Pneumonia, Constipation, Delirium"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-care-plan-parts": {
+  "title": "The parts of a care plan",
+  "caption": "Each part depends on the one before: the goal answers the problem, the interventions serve the goal, the rationale justifies them, and evaluation checks whether they worked.",
+  "alt": "A chain of five boxes: problem or need, with cause and evidence; goal, an outcome for the person; interventions, what, by whom and how often; rationale, why, ideally from evidence; evaluation, when and how progress is checked.",
+  "description": [
+   "Problem or need, with cause and evidence.",
+   "Goal: an outcome for the person, often SMART.",
+   "Interventions: what will be done, by whom, how often.",
+   "Rationale: why each intervention is used, ideally evidence-based.",
+   "Evaluation: when and how progress will be checked.",
+   "Write it with the person and individualise any standard plan."
+  ],
+  "course": "nursing",
+  "lesson": "Care planning",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js: Care planning"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Problem → Goal → Interventions → Rationale → Evaluation"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-continuity-types": {
+  "title": "Three kinds of continuity",
+  "caption": "Continuity is lost most often at transitions: between shifts, wards, hospitals and services. Each kind is protected in a different way.",
+  "alt": "Three columns. Relational: an ongoing relationship with the same professional, protected by a named nurse or key worker. Informational: information follows the person, protected by structured handover, good records and medicines reconciliation. Management: care is coordinated across providers, protected by a shared plan.",
+  "description": [
+   "Relational: an ongoing relationship: a named nurse, GP or key worker.",
+   "Informational: the person's history and preferences follow them: structured handover, records, medicines reconciliation, care passports.",
+   "Management: different providers follow one coordinated plan.",
+   "The person and carers are often the only constant across settings."
+  ],
+  "course": "nursing",
+  "lesson": "Continuity of care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js: Continuity of care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Informational, Management, Relational"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-coordination-loop": {
+  "title": "Coordinating care",
+  "caption": "Coordination isn't finished when a referral is sent: the coordinator checks it arrived, was acted on, and closes any gap.",
+  "alt": "A cycle of five steps around a named coordinator: assess needs and who should be involved; arrange services, referrals and appointments; share information appropriately; monitor that actions happen; close gaps, then reassess.",
+  "description": [
+   "Assess needs and who should be involved.",
+   "Arrange and sequence services, referrals and appointments.",
+   "Share information appropriately and promptly.",
+   "Monitor that agreed actions happen.",
+   "Close gaps; reassess.",
+   "A named nurse, key worker or care coordinator is the single point of contact."
+  ],
+  "course": "nursing",
+  "lesson": "Care coordination",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js: Care coordination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Assess → Arrange → Share → Monitor → Close gaps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Close gaps → Assess"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-equality-equity": {
+  "title": "Equality and equity",
+  "caption": "People start from different places, so identical care can give unequal results. Reasonable adjustments are how services give people what they need to reach the same outcome.",
+  "alt": "Two boxes compared. Equality: everyone gets the same, such as the same appointment length and standard written leaflet; people who start with more barriers still fall behind. Equity: each person gets what they need, such as a longer appointment, a quiet room, easy-read information or a BSL interpreter, so everyone can achieve good outcomes.",
+  "description": [
+   "Equality: identical treatment: the same appointment, the same leaflet.",
+   "Equity: adjusted treatment so everyone can achieve good outcomes.",
+   "Reasonable adjustments: longer appointments, a quiet room, a familiar carer, easy-read information, BSL interpreters, flexible visiting.",
+   "Equality Act 2010 and the Accessible Information Standard (England) require them."
+  ],
+  "course": "nursing",
+  "lesson": "Individualised care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js: Individualised care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Equality: the same for everyone, Equity: what each person needs"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-evaluation-outcomes": {
+  "title": "What an evaluation leads to",
+  "caption": "Every evaluation ends in a decision. A goal not met is a question to answer, not a failure to record: something in the assessment, goal or intervention needs to change.",
+  "alt": "Three boxes. Goal met: stop the intervention or set a new goal. Partly met: continue, perhaps adjusting the intervention or timeframe. Not met: find out why: incomplete assessment, unrealistic goal, wrong intervention, not carried out, or a changed situation. A bar beneath: escalate any deterioration found.",
+  "description": [
+   "Met: stop the intervention or set a new goal.",
+   "Partly met: continue, adjusting the intervention or timeframe.",
+   "Not met: ask why: assessment incomplete, goal unrealistic, intervention wrong or not done, or the situation changed.",
+   "Any deterioration found is escalated, not just recorded."
+  ],
+  "course": "nursing",
+  "lesson": "Evaluation of outcomes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js: Evaluation of outcomes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-holistic-dimensions": {
+  "title": "The dimensions of holistic care",
+  "caption": "The dimensions interact: pain worsens anxiety and sleep, money worries can stop someone heating their home, and loneliness harms physical health. Helping in one often helps others.",
+  "alt": "The whole person in the centre, with five dimensions around them: physical, psychological, social, spiritual and cultural, each with examples.",
+  "description": [
+   "Physical: symptoms, function, nutrition, sleep.",
+   "Psychological: mood, anxiety, cognition, coping.",
+   "Social: family, carers, housing, money, isolation.",
+   "Spiritual: meaning, purpose, faith, values, religious or not.",
+   "Cultural: language, customs, diet, beliefs about illness."
+  ],
+  "course": "nursing",
+  "lesson": "Holistic care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js: Holistic care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Physical, Psychological, Social, Spiritual, Cultural"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-intervention-types": {
+  "title": "Three types of nursing intervention",
+  "caption": "The types differ in who decides, not in who is accountable: a nurse giving a prescribed medicine is still accountable for checking and giving it safely.",
+  "alt": "Three columns. Independent: the nurse decides, such as repositioning, mouth care or health education. Interdependent: with other professionals, such as a mobility plan with physiotherapy. Dependent: needs a prescription or instruction, such as giving a prescribed medicine, with the nurse still accountable.",
+  "description": [
+   "Independent: nurses decide and act within their scope: repositioning, mouth care, health education, emotional support.",
+   "Interdependent: with other professionals: a mobility plan with physiotherapy, a nutrition plan with a dietitian.",
+   "Dependent: needs a prescription or instruction: giving a prescribed medicine. The nurse remains accountable for how it is done."
+  ],
+  "course": "nursing",
+  "lesson": "Nursing interventions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js: Nursing interventions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Dependent, Independent, Interdependent"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-mdt": {
+  "title": "The multidisciplinary team",
+  "caption": "The person and their family are central members of the team, not recipients of its decisions. The nurse brings a 24-hour view and often coordinates.",
+  "alt": "The person and family in the centre, with six groups around them: nurses and nursing associates; doctors; allied health professionals; pharmacists; healthcare assistants; and social workers, psychologists and chaplains.",
+  "description": [
+   "Nurses and nursing associates: continuous assessment, care, coordination, advocacy.",
+   "Doctors: diagnosis and medical treatment.",
+   "Allied health professionals: physiotherapy, occupational therapy, speech and language therapy, dietetics and more.",
+   "Pharmacists and pharmacy technicians.",
+   "Healthcare assistants and support workers.",
+   "Social workers, psychologists, chaplains and specialist nurses.",
+   "Effective teams: shared goals, clear roles, good communication, mutual respect."
+  ],
+  "course": "nursing",
+  "lesson": "Multidisciplinary care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js: Multidisciplinary care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Nurses, Doctors, Allied health, Pharmacists, Social care, Healthcare assistants"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-person-centred-principles": {
+  "title": "Four principles of person-centred care",
+  "caption": "The Health Foundation's four principles describe care built around the person, who is the expert in their own life.",
+  "alt": "The person in the centre, with four principles around them: dignity, compassion and respect; coordinated care; personalised care; and enabling people to use their own strengths.",
+  "description": [
+   "Dignity, compassion and respect.",
+   "Coordinated care.",
+   "Personalised care.",
+   "Enabling: helping people recognise and develop their own strengths and abilities."
+  ],
+  "course": "nursing",
+  "lesson": "Person-centred care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js: Person-centred care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Dignity, compassion, respect, Coordinated, Personalised, Enabling"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-problem-priority": {
+  "title": "Prioritising nursing problems",
+  "caption": "Problems that threaten life come first, then those that could quickly become serious. Below that, the person's own priorities carry real weight in deciding the order.",
+  "alt": "A pyramid of three levels, top to bottom: life-threatening problems (airway, breathing, circulation); problems that could quickly become serious; then comfort, function and wellbeing, ordered with the person's own priorities.",
+  "description": [
+   "First: life-threatening problems: airway, breathing, circulation.",
+   "Then: problems that could quickly become serious, such as a high risk of falls or pressure damage.",
+   "Then: comfort, function and wellbeing: here the person's own priorities can change the order."
+  ],
+  "course": "nursing",
+  "lesson": "Nursing diagnoses and problem identification",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js: Nursing diagnoses and problem identification"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Life-threatening > Could quickly become serious > Comfort, function, wellbeing"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-problem-statement": {
+  "title": "Building a nursing problem statement",
+  "caption": "A useful problem statement has three parts, so the next nurse knows what the problem is, why it is happening and how you know. The cause points to the interventions; the evidence gives a baseline for evaluation.",
+  "alt": "Three linked boxes building one statement: the problem (risk of pressure damage to sacrum and heels), related to its cause (reduced mobility and incontinence), evidenced by (Waterlow score 18, unable to reposition independently).",
+  "description": [
+   "Problem: risk of pressure damage to sacrum and heels.",
+   "Related to: reduced mobility and incontinence.",
+   "Evidenced by: Waterlow score 18; unable to reposition independently.",
+   "Write the person's response, not a medical diagnosis: \"breathlessness limiting washing\", not \"COPD\"."
+  ],
+  "course": "nursing",
+  "lesson": "Nursing diagnoses and problem identification",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js: Nursing diagnoses and problem identification"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Problem → Related to → Evidenced by"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-risk-steps": {
+  "title": "Assessing a clinical risk",
+  "caption": "Tools such as NEWS2, MUST and Waterlow help with the assess step, but judgement decides the plan. Choose the least restrictive measure, and review after any change.",
+  "alt": "A cycle of five steps: identify the risk; assess likelihood and severity with tools and judgement; plan proportionate, least restrictive actions; communicate and record; review regularly and after any change.",
+  "description": [
+   "Identify the hazard: falls, pressure damage, malnutrition, self-harm, deterioration.",
+   "Assess likelihood and severity, using tools and judgement.",
+   "Plan proportionate actions; least restrictive; positive risk-taking agreed with the person.",
+   "Communicate to the person and team; record it.",
+   "Review regularly and after any change."
+  ],
+  "course": "nursing",
+  "lesson": "Risk assessment",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js: Risk assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Identify → Assess → Plan → Communicate → Review"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Review → Identify"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-safe-discharge": {
+  "title": "Elements of a safe discharge",
+  "caption": "Discharge planning starts on admission, with an expected date reviewed daily. Each element can delay or derail discharge if it is left until the last day.",
+  "alt": "A safe discharge in the centre, with six elements: ready, medically and functionally; medicines reconciled, explained and supplied; information to the GP and the person; follow-up arranged; practical arrangements; and carers involved.",
+  "description": [
+   "Ready: medically and functionally, with the person's views heard.",
+   "Medicines: reconciled, explained, supplied; changes sent to the GP and pharmacy.",
+   "Information: a discharge letter; written warning signs and who to contact.",
+   "Follow-up: appointments, community nursing, therapy, tests.",
+   "Practical: transport, keys, heating, food, equipment working.",
+   "Carers: involved, informed, offered a carer's assessment."
+  ],
+  "course": "nursing",
+  "lesson": "Discharge planning",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js: Discharge planning"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Ready, Medicines, Information, Follow-up, Practical, Carers"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-teach-back": {
+  "title": "Chunk, check and teach-back",
+  "caption": "Teach-back tests the explanation, not the person. If they can't explain it back, explain it differently and check again, before the misunderstanding causes harm at home.",
+  "alt": "A cycle of four steps: give a small chunk of information; ask the person to explain or show it in their own words; clarify anything missed, explaining differently; check again. When understood, move to the next chunk and record what was taught.",
+  "description": [
+   "Chunk: two or three key messages, in plain language; demonstrate skills.",
+   "Ask: \"Can you tell me how you'll take this at home?\"",
+   "Clarify: explain differently anything missed.",
+   "Check again until it is right; then the next chunk.",
+   "Record what was taught and understood."
+  ],
+  "course": "nursing",
+  "lesson": "Patient education",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js: Patient education"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Chunk → Ask → Clarify → Check again"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Check again → Chunk"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-three-talk": {
+  "title": "Three-talk shared decision-making",
+  "caption": "Each stage needs both kinds of expertise: the professional's evidence and the person's knowledge of their own life and values. Doing nothing is always one of the options where that is reasonable.",
+  "alt": "A chain of three steps: choice talk, saying there is a choice; option talk, describing options including doing nothing, with benefits and risks in absolute numbers; decision talk, exploring what matters and deciding together. Below: the BRAN questions.",
+  "description": [
+   "Choice talk: explain that there is a choice to be made.",
+   "Option talk: describe the options, including doing nothing, with benefits and material risks in absolute numbers.",
+   "Decision talk: explore what matters to the person and decide together.",
+   "BRAN: Benefits, Risks, Alternatives, what if I do Nothing?",
+   "Check understanding with teach-back; respect a capacitous decision you disagree with."
+  ],
+  "course": "nursing",
+  "lesson": "Shared decision-making",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js: Shared decision-making"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Choice talk → Option talk → Decision talk"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-very-brief-advice": {
+  "title": "Very brief advice on smoking",
+  "caption": "Very brief advice takes under a minute and doubles as Making Every Contact Count in practice. Offering support works better than lecturing about the harm.",
+  "alt": "A chain of three steps: Ask about smoking and record it; Advise that the best way to stop is with support; Act by offering referral to a stop smoking service or treatment.",
+  "description": [
+   "Ask: about smoking, and record the answer.",
+   "Advise: the best way of stopping is with support and treatment.",
+   "Act: offer referral or treatment, and respect the choice.",
+   "It takes under a minute and is non-judgemental."
+  ],
+  "course": "nursing",
+  "lesson": "Health promotion",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u07.js: Health promotion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Ask → Advise → Act"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

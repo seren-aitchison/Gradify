@@ -1,0 +1,58 @@
+{
+ "id": "nurs-intervention-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u07",
+ "lesson": "Nursing interventions",
+ "title": "Three types of nursing intervention",
+ "caption": "The types differ in who decides, not in who is accountable: a nurse giving a prescribed medicine is still accountable for checking and giving it safely.",
+ "alt": "Three columns. Independent: the nurse decides, such as repositioning, mouth care or health education. Interdependent: with other professionals, such as a mobility plan with physiotherapy. Dependent: needs a prescription or instruction, such as giving a prescribed medicine, with the nurse still accountable.",
+ "description": [
+  "Independent: nurses decide and act within their scope: repositioning, mouth care, health education, emotional support.",
+  "Interdependent: with other professionals: a mobility plan with physiotherapy, a nutrition plan with a dietitian.",
+  "Dependent: needs a prescription or instruction: giving a prescribed medicine. The nurse remains accountable for how it is done."
+ ],
+ "terms": [
+  "Independent",
+  "Interdependent",
+  "Dependent",
+  "repositioning",
+  "mouth care",
+  "physiotherapy",
+  "dietitian",
+  "prescribed medicine",
+  "accountable"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "expect": [
+  "Independent",
+  "Interdependent",
+  "Dependent"
+ ],
+ "blocks": [
+  {
+   "label": "Independent",
+   "col": 0,
+   "row": 0,
+   "note": "nurse decides: repositioning, mouth care, health education",
+   "colour": "a4"
+  },
+  {
+   "label": "Interdependent",
+   "col": 1,
+   "row": 0,
+   "note": "with others: mobility plan with physiotherapy, nutrition with a dietitian",
+   "colour": "a1"
+  },
+  {
+   "label": "Dependent",
+   "col": 2,
+   "row": 0,
+   "note": "needs a prescription: giving a medicine; nurse still accountable",
+   "colour": "a2"
+  }
+ ]
+}

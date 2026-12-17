@@ -50,5 +50,12 @@
    "label": "Agree a plan",
    "note": "one named coordinator, one shared record"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Complex care",
+   "unit": "u07"
+  }
  ]
 }

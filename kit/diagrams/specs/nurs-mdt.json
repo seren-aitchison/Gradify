@@ -1,0 +1,68 @@
+{
+ "id": "nurs-mdt",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u07",
+ "lesson": "Multidisciplinary care",
+ "title": "The multidisciplinary team",
+ "caption": "The person and their family are central members of the team, not recipients of its decisions. The nurse brings a 24-hour view and often coordinates.",
+ "alt": "The person and family in the centre, with six groups around them: nurses and nursing associates; doctors; allied health professionals; pharmacists; healthcare assistants; and social workers, psychologists and chaplains.",
+ "description": [
+  "Nurses and nursing associates: continuous assessment, care, coordination, advocacy.",
+  "Doctors: diagnosis and medical treatment.",
+  "Allied health professionals: physiotherapy, occupational therapy, speech and language therapy, dietetics and more.",
+  "Pharmacists and pharmacy technicians.",
+  "Healthcare assistants and support workers.",
+  "Social workers, psychologists, chaplains and specialist nurses.",
+  "Effective teams: shared goals, clear roles, good communication, mutual respect."
+ ],
+ "terms": [
+  "Nurses",
+  "Doctors",
+  "Allied health professionals",
+  "Pharmacists",
+  "Healthcare assistants",
+  "Social workers",
+  "family or carers",
+  "Shared goals",
+  "Clear roles"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Person and family",
+  "note": "central members"
+ },
+ "arms": [
+  {
+   "label": "Nurses",
+   "note": "24-hour view; coordinate",
+   "dir": 0
+  },
+  {
+   "label": "Doctors",
+   "note": "diagnosis, treatment",
+   "dir": 60
+  },
+  {
+   "label": "Allied health",
+   "note": "physio, OT, SLT, dietitians",
+   "dir": 120
+  },
+  {
+   "label": "Pharmacists",
+   "note": "medicines",
+   "dir": 180
+  },
+  {
+   "label": "Social care",
+   "note": "social workers, psychology, chaplains",
+   "dir": 240
+  },
+  {
+   "label": "Healthcare assistants",
+   "note": "support workers",
+   "dir": 300
+  }
+ ]
+}

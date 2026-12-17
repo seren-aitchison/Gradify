@@ -47,5 +47,12 @@
    "label": "Organ donation wishes",
    "dir": 288
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "End-of-life care",
+   "unit": "u07"
+  }
  ]
 }

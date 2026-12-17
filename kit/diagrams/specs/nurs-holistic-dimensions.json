@@ -1,0 +1,61 @@
+{
+ "id": "nurs-holistic-dimensions",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u07",
+ "lesson": "Holistic care",
+ "title": "The dimensions of holistic care",
+ "caption": "The dimensions interact: pain worsens anxiety and sleep, money worries can stop someone heating their home, and loneliness harms physical health. Helping in one often helps others.",
+ "alt": "The whole person in the centre, with five dimensions around them: physical, psychological, social, spiritual and cultural, each with examples.",
+ "description": [
+  "Physical: symptoms, function, nutrition, sleep.",
+  "Psychological: mood, anxiety, cognition, coping.",
+  "Social: family, carers, housing, money, isolation.",
+  "Spiritual: meaning, purpose, faith, values, religious or not.",
+  "Cultural: language, customs, diet, beliefs about illness."
+ ],
+ "terms": [
+  "Physical",
+  "Psychological",
+  "Social",
+  "Spiritual",
+  "Cultural",
+  "housing",
+  "money",
+  "meaning",
+  "language"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "The whole person",
+  "note": "dimensions interact"
+ },
+ "arms": [
+  {
+   "label": "Physical",
+   "note": "symptoms, sleep, nutrition",
+   "dir": 0
+  },
+  {
+   "label": "Psychological",
+   "note": "mood, anxiety, coping",
+   "dir": 72
+  },
+  {
+   "label": "Social",
+   "note": "carers, housing, money",
+   "dir": 144
+  },
+  {
+   "label": "Spiritual",
+   "note": "meaning, values, faith",
+   "dir": 216
+  },
+  {
+   "label": "Cultural",
+   "note": "language, diet, customs",
+   "dir": 288
+  }
+ ]
+}

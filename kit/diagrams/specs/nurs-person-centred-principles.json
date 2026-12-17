@@ -1,0 +1,51 @@
+{
+ "id": "nurs-person-centred-principles",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u07",
+ "lesson": "Person-centred care",
+ "title": "Four principles of person-centred care",
+ "caption": "The Health Foundation's four principles describe care built around the person, who is the expert in their own life.",
+ "alt": "The person in the centre, with four principles around them: dignity, compassion and respect; coordinated care; personalised care; and enabling people to use their own strengths.",
+ "description": [
+  "Dignity, compassion and respect.",
+  "Coordinated care.",
+  "Personalised care.",
+  "Enabling: helping people recognise and develop their own strengths and abilities."
+ ],
+ "terms": [
+  "dignity, compassion and respect",
+  "coordinated",
+  "personalised",
+  "enabling",
+  "strengths",
+  "expert in their own life"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "The person",
+  "note": "expert in their own life"
+ },
+ "arms": [
+  {
+   "label": "Dignity, compassion, respect",
+   "dir": "top"
+  },
+  {
+   "label": "Coordinated",
+   "note": "care fits together",
+   "dir": "right"
+  },
+  {
+   "label": "Personalised",
+   "note": "fitted to them",
+   "dir": "bottom"
+  },
+  {
+   "label": "Enabling",
+   "note": "builds their own strengths",
+   "dir": "left"
+  }
+ ]
+}
