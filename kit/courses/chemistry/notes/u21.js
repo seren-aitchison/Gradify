@@ -115,9 +115,11 @@ LV: GCSE · Foundation and Higher
 O: Describe what a mixture is, and explain how it differs from a compound
 O: Describe filtration, crystallisation, simple and fractional distillation and chromatography, and explain how each one works
 O: Choose a suitable method to separate or purify a mixture from information about the substances in it
+O: Use the key words of solutions and separations correctly
 REQ: aqa-gcse-chemistry:4.1.1.2.a @1
 REQ: aqa-gcse-chemistry:4.1.1.2.b @2
 REQ: aqa-gcse-chemistry:4.1.1.2.c @2,3
+REQ: ccea-gcse-chemistry:3.1.160 @4
 PRE: Atoms, elements and compounds
 H: What a mixture is @1
 HOOK: Sea water tastes salty, yet the water you get by boiling it and cooling the steam tastes of nothing at all. Where did the salt go, and how could you get it back?
@@ -180,6 +182,15 @@ X: A student has a mixture of water, dissolved copper sulfate and sand. Suggest 
 M2@3: A liquid dye is a mixture of three coloured substances dissolved in water. Which method would show how many coloured substances it contains? | Chromatography | Filtration | Crystallisation | Fractional distillation | Chromatography separates dissolved substances into separate spots, so you can count them. Filtration removes only insoluble solids, crystallisation gives back the dissolved solids all together, and fractional distillation separates liquids by boiling point.
 M3@3: Propanone boils at 56 °C and water at 100 °C. The two liquids mix completely. Which method separates them? | Fractional distillation | Filtration through paper | Paper chromatography | Crystallisation by cooling | They are two liquids that mix, with different boiling points, so fractional distillation separates them: propanone distils over first. Filtration and crystallisation are for solids, and chromatography separates small amounts of dissolved substances.
 K: Choose by the property that differs: particle size and solubility (filtration, crystallisation), boiling point (distillation) or attraction to solvent and paper (chromatography); many mixtures need several steps.
+H: The language of solutions and separations @4
+HOOK: Oil floats on water however hard you stir, yet ethanol mixes into water completely. Before you read on, think: what words would you use to describe that difference?
+P: A substance that dissolves is **soluble**, and one that does not is **insoluble**. The substance that dissolves is the **solute**, the liquid it dissolves in is the **solvent**, and together they make a **solution**.
+P: In filtration, the solid left in the filter paper is the **residue** and the liquid that passes through is the **filtrate**. In distillation, the liquid collected after condensing is the **distillate**. **Evaporation** turns a liquid into a gas, and **condensation** turns a gas back into a liquid.
+- Two liquids that mix completely, like ethanol and water, are **miscible**. Two that form separate layers, like oil and water, are **immiscible**, and can be separated with a separating funnel.
+D: chem-filtration
+!: "Residue and filtrate are the same thing." The residue is the solid trapped by the paper; the filtrate is the liquid that has passed through.
+M1@4: Oil and water form two separate layers. What word describes them? | Immiscible | Miscible | Soluble | Distillate | Liquids that do not mix and form layers are immiscible. Miscible liquids mix completely.
+K: Solute + solvent = solution; the **residue** stays in the filter, the **filtrate** passes through, the **distillate** is collected by distillation; **miscible** liquids mix, **immiscible** ones form layers.
 EXAM2#chemistry-u21-02-e1@1: Give two ways in which a mixture, such as air, is different from a compound. | 2 | In a mixture the substances are not chemically bonded together, but in a compound the elements are chemically combined. A mixture can have its substances in any proportions, but a compound always has a fixed ratio of elements. | Mixture: substances not chemically bonded (compound: chemically combined) ; Mixture: any proportions (compound: fixed proportions) | Saying a compound cannot be separated at all, rather than only by a chemical reaction ; Giving one difference twice, in different words ; Describing only the mixture, with nothing about compounds |  | Each mark is for one clear difference, so state both sides of the comparison. Other creditable differences are that each substance in a mixture keeps its properties, and that a mixture can be separated by physical methods.
 EXAM4#chemistry-u21-02-e2@2,3: Describe how you would obtain pure, dry crystals of salt from a mixture of salt and sand. | 4 | Add the mixture to water and stir, so the salt dissolves but the sand does not. Filter the mixture: the sand stays on the filter paper and the salt solution passes through. Heat the salt solution in an evaporating basin to evaporate some of the water, then leave it to cool so that salt crystals form. Filter off the crystals and dry them. | Add water and stir (salt dissolves, sand does not) ; Filter: sand stays on the paper (salt solution passes through) ; Heat the solution to evaporate some of the water (then leave to cool) ; Crystals form: filter them off and dry them | Filtering the dry mixture before adding water ; Saying the salt is collected on the filter paper ; Missing out the drying step when pure, dry crystals are asked for |  | The marks follow the order you would really work in: dissolve, filter, evaporate and crystallise, dry. Name the method at each step and say what happens to each substance; an answer that just lists the words filtration and crystallisation scores fewer marks.
 EXAM3#chemistry-u21-02-e3@2: Explain how simple distillation produces pure water from sea water. | 3 | The sea water is heated, and the water boils off as steam while the dissolved salts stay in the flask, because they have much higher boiling points. The steam passes into a condenser, where it is cooled and condenses back into liquid water. The water is collected as the distillate, with no salt in it. | Water boils (evaporates) but the salts do not ; → because the salts have much higher boiling points (stay in the flask) ; Steam is cooled in a condenser and condenses back to liquid water | Saying the salt evaporates and condenses too ; Describing filtration of the sea water instead ; Leaving out the condenser, so the water vapour is never turned back into liquid |  | Explain means give the reasons: why the water leaves the flask and the salt does not (boiling points), and how the vapour becomes liquid again (cooling in the condenser). The link between boiling point and which substance leaves the flask is the mark most often missed.
@@ -193,6 +204,10 @@ T: Crystallisation | Getting a dissolved solid back as crystals by evaporating s
 T: Distillation | Separating a liquid from a mixture by boiling it and condensing the vapour
 T: Fractional distillation | Separating liquids that mix, using their different boiling points and a fractionating column
 T: Chromatography | Separating the dissolved substances in a mixture by how far a solvent carries each one through paper
+T: Miscible | Describes liquids that mix completely
+T: Immiscible | Describes liquids that do not mix and form separate layers
+T: Distillate | The liquid collected after its vapour is condensed in distillation
+T: Solute | The substance that dissolves in a solvent
 Q: What is a mixture? | Two or more substances that are together but not chemically bonded, each keeping its own properties.
 Q: Why can mixtures be separated by physical methods? | Their substances are not chemically bonded, so no bonds need breaking and no chemical reaction is needed.
 Q: Which method separates sand from water? | Filtration: the sand stays on the paper as the residue.
@@ -201,12 +216,14 @@ Q: Which method gets pure water from salty water? | Simple distillation.
 Q: What does a fractionating column do in fractional distillation? | It separates liquids with different boiling points: the one with the lowest boiling point reaches the top and distils over first.
 Q: Why is the start line in chromatography drawn in pencil? | Graphite does not dissolve in the solvent, so the line does not run.
 Q: A mixture is a dissolved dye. Which method shows how many colours it contains? | Chromatography.
+Q: What is the difference between a residue and a filtrate? | The residue stays in the filter paper; the filtrate is the liquid that passes through.
 SUM: A mixture has substances that are not chemically bonded, in any proportions, and each keeps its own chemical properties.
 SUM: Separating a mixture is a physical process: no chemical reaction happens and no new substance is made.
 SUM: Filtration separates an insoluble solid from a liquid; crystallisation recovers a dissolved solid.
 SUM: Simple distillation collects a liquid from a solution; fractional distillation separates mixed liquids with different boiling points.
 SUM: Chromatography separates dissolved substances, which travel different distances with the solvent.
 SUM: Choose a method from the property that differs between the substances; many mixtures need several steps in turn.
+SUM: Clear separation words describe what dissolves, what mixes and what is left or collected in each technique.
 SRC: AQA, GCSE Chemistry (8462) specification, section 4.1.1.2 "Mixtures" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF
 SRC: OpenStax, Chemistry 2e, section 1.2 "Phases and Classification of Matter": pure substances and mixtures, and how mixtures are separated by physical means | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter
 
@@ -947,6 +964,131 @@ SUM: Transition elements and their compounds are often catalysts, which speed up
 SRC: AQA, GCSE Chemistry (8462) specification, sections 4.1.3.1 "Comparison with Group 1 elements" and 4.1.3.2 "Typical properties" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF
 SRC: OpenStax, Chemistry 2e, section 19.1 "Occurrence, Preparation, and Properties of Transition Metals and Their Compounds" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/19-1-occurrence-preparation-and-properties-of-transition-metals-and-their-compounds
 
+## Nitrogen, an unreactive gas
+TIER: AI-checked
+S: Nitrogen makes up almost four-fifths of the air you breathe, yet it passes in and out of your lungs unchanged. It is a colourless, odourless gas made of N₂ molecules, and it is very unreactive. The reason is the bond holding its two atoms together: a triple covalent bond, one of the strongest bonds in chemistry, which takes a great deal of energy to break.
+LV: GCSE · Foundation and Higher
+O: Recall the physical properties of nitrogen and where it is found
+O: Explain why nitrogen is so unreactive, using the triple covalent bond in its molecules, and describe uses that depend on this
+REQ: ccea-gcse-chemistry:3.2.120 @1,2
+PRE: Covalent and metallic bonding
+H: Physical properties of nitrogen @1
+HOOK: Crisp packets are puffed up with gas before they are sealed, and the gas is not air. Before you read on, think: why would a food company fill a bag with a gas that does nothing at all?
+P: **Nitrogen** is an element in Group 5 of the periodic table. At room temperature it is a gas made of **diatomic** N₂ molecules, and it is the main gas in the air: about 78% by volume.
+P: Its **physical properties** are the ones you would expect of a small, non-polar molecule:
+- a **colourless**, **odourless** and tasteless gas
+- **very slightly soluble** in water
+- slightly **less dense** than air (air is mostly nitrogen, with denser oxygen mixed in)
+- a very **low boiling point**, −196 °C, so liquid nitrogen is extremely cold
+- it does **not burn** and does **not support burning**, and it is **neutral**: it has no effect on damp litmus paper
+DNEED: A pie chart of the composition of dry air by volume: nitrogen 78%, oxygen 21%, argon and other gases about 1%, with the nitrogen slice labelled N₂
+P: The forces between N₂ molecules are very weak, which is why the boiling point is so low. Inside each molecule, though, the atoms are held by an extremely strong bond, and that is what controls nitrogen's chemistry.
+!: "Nitrogen has a low boiling point because its bond is weak." Boiling separates whole N₂ molecules from each other; it does not break the N≡N bond. The boiling point is low because the forces between molecules are weak, even though the bond inside each molecule is very strong.
+M1@1: Which of these is a property of nitrogen gas? | It is colourless and does not support burning | It is green and has a sharp smell | It relights a glowing splint | It turns damp blue litmus paper red | Nitrogen is colourless and odourless, and a lighted splint goes out in it. Relighting a glowing splint is the test for oxygen, and nitrogen is neutral, so it has no effect on litmus.
+M2@1: Liquid nitrogen boils at −196 °C. What does this tell you about nitrogen? | The forces between N₂ molecules are very weak | The bond inside each N₂ molecule is very weak | Nitrogen atoms are very reactive | Nitrogen is denser than air | Boiling only separates whole molecules, so a very low boiling point means the forces between molecules are weak. It tells you nothing about the N≡N bond inside each molecule, which is very strong.
+K: **Nitrogen** is a colourless, odourless, neutral gas of N₂ molecules, about 78% of the air; it is slightly soluble in water, slightly less dense than air, boils at −196 °C and does not burn or support burning.
+H: The triple bond and nitrogen's lack of reactivity @2
+P: A nitrogen atom has five outer electrons and needs three more to fill its outer shell. Two nitrogen atoms each share three electrons, making three shared pairs between them: a **triple covalent bond**, written N≡N. Each atom also keeps one **lone pair**.
+DNEED: A dot and cross diagram of an N₂ molecule: two overlapping outer shells with three shared pairs (dot, cross) between the atoms and one lone pair on each nitrogen, beside the displayed formula N≡N
+DNEED: Two N₂ molecules shown far apart with the weak forces between molecules labelled "broken on boiling", and the triple bond inside each molecule labelled "very strong, not broken on boiling"
+P: A triple bond holds the two atoms together far more strongly than a single or double bond. Breaking the N≡N bond takes a very large amount of energy, so at ordinary temperatures almost nothing can supply enough to start a reaction. That makes nitrogen very **unreactive**.
+P: Nitrogen reacts only when a lot of energy is supplied:
+- In a **lightning** flash, or inside a hot car engine, nitrogen and oxygen combine to form nitrogen monoxide, NO.
+- In the **Haber process**, nitrogen reacts with hydrogen to make ammonia, NH₃, but only with an iron catalyst, a temperature of about 450 °C and a high pressure.
+P: Its lack of reactivity makes nitrogen useful wherever a substance must be kept away from oxygen:
+- **Food packaging**: filling crisp packets with nitrogen stops the fats reacting with oxygen and going stale, and cushions the crisps.
+- **Inert atmosphere**: nitrogen is flushed through oil tanks and used in chemical plants to keep out oxygen and prevent fires.
+- **Liquid nitrogen** freezes food quickly and stores samples such as blood and sperm, because it is very cold and does not react with them.
+!: "Nitrogen does not react because it has a full outer shell, like a noble gas." Single nitrogen atoms have only five outer electrons and are very reactive. Nitrogen gas is unreactive because each pair of atoms is locked together by the strong triple bond.
+MS1@2: Which statements explain why nitrogen gas is unreactive? | Each N₂ molecule has a triple covalent bond ; A lot of energy is needed to break the bond between the atoms | Nitrogen atoms have a full outer shell of eight electrons ; The forces between N₂ molecules are very strong | The two atoms share three pairs of electrons, and this triple bond needs a great deal of energy to break, so reactions rarely start. Nitrogen atoms have five outer electrons, not eight, and the forces between molecules are weak.
+SA3@2: Nitrogen and oxygen are both in the air, but only oxygen reacts when a fuel burns. Explain why nitrogen does not normally react, and describe one situation in which it does. | Nitrogen exists as N₂ molecules joined by a triple covalent bond, which is very strong. A lot of energy is needed to break it, so nitrogen does not react in an ordinary flame. In a lightning flash or a hot car engine there is enough energy, and nitrogen reacts with oxygen to form nitrogen monoxide. | Triple covalent bond in N₂ ; Very strong, so a lot of energy is needed to break it ; Reacts with high energy: lightning or car engine (forms nitrogen monoxide), or the Haber process
+K: In N₂ the atoms share three electron pairs in a **triple covalent bond**, which is very strong and needs a lot of energy to break, so nitrogen is unreactive; it reacts only with high energy (lightning, engines, the Haber process) and is used where oxygen must be kept out.
+EXAM3#chemistry-u21-135-e1@2: Explain why nitrogen is very unreactive. | 3 | Nitrogen exists as N₂ molecules in which the two atoms are joined by a triple covalent bond. This bond is very strong (it has a high bond energy). So a lot of energy is needed to break it before a reaction can happen, and nitrogen does not react with most substances. | Triple covalent bond (three shared pairs) between the atoms in N₂ ; Very strong bond (high bond energy) ; → So a lot of energy is needed to break it before a reaction can happen | Saying nitrogen has a full outer shell ; Saying the forces between molecules are strong ; Writing "strong bonds" without naming the triple bond |  | Name the triple covalent bond, say it is very strong, and link that to the energy needed to start a reaction. The link is the explaining mark.
+EXAM3#chemistry-u21-135-e2@1: Describe three physical properties of nitrogen. | 3 | Nitrogen is a colourless, odourless gas; it is only very slightly soluble in water; it has a very low boiling point, −196 °C. | Colourless (odourless) gas ; Very slightly soluble in water ; Very low boiling point (−196 °C) | Giving chemical properties, such as "does not burn", when physical ones are asked for ; Saying nitrogen is denser than air ; Saying nitrogen is very soluble |  | A physical property can be observed without a chemical reaction: colour, smell, state, solubility, density and boiling point. Not burning is a chemical property.
+EXAM2#chemistry-u21-135-e3@2: Explain why crisp packets are filled with nitrogen instead of air. | 2 | Nitrogen is unreactive, so it does not react with the food. It keeps out oxygen, which would make the crisps go stale by oxidising the fats. | Nitrogen is unreactive (does not react with the food) ; → It keeps out oxygen, which would make the crisps go stale (oxidise the fats) | Saying nitrogen kills bacteria ; Saying nitrogen is used because it is cheaper, with no link to reactivity ; Saying nitrogen preserves food without saying why |  | Two linked ideas: nitrogen does nothing, and it replaces the oxygen that would spoil the food.
+EV: established | Nitrogen is a colourless, odourless, unreactive gas that makes up about 78% of dry air.
+EV: established | The N≡N triple bond is one of the strongest covalent bonds, so reactions of nitrogen need a large input of energy.
+T: Triple covalent bond | Three shared pairs of electrons between two atoms, as in N₂
+T: Bond energy | The energy needed to break a particular covalent bond
+T: Inert atmosphere | A gas, such as nitrogen, used to surround a substance so that oxygen cannot react with it
+T: Physical property | A property that can be observed without a chemical change, such as colour, solubility or boiling point
+Q: What percentage of the air is nitrogen? | About 78% by volume.
+Q: What bond joins the atoms in a nitrogen molecule? | A triple covalent bond: three shared pairs of electrons.
+Q: Why is nitrogen unreactive? | Its triple bond is very strong, so a lot of energy is needed to break it.
+Q: Why is the boiling point of nitrogen so low? | The forces between N₂ molecules are very weak.
+Q: Give two uses of nitrogen that depend on its being unreactive. | Filling food packets, and providing an inert atmosphere to stop fires or oxidation.
+SUM: Nitrogen is a colourless, odourless, neutral gas of N₂ molecules and makes up about 78% of the air.
+SUM: It is slightly soluble in water, slightly less dense than air, boils at −196 °C, and does not burn or support burning.
+SUM: The atoms in N₂ are joined by a very strong triple covalent bond, which needs a lot of energy to break, so nitrogen is very unreactive.
+SUM: Nitrogen reacts only with a large energy input, as in lightning and the Haber process, and is used in food packaging, inert atmospheres and as liquid nitrogen.
+SRC: CCEA, GCSE Chemistry specification, unit 2.1 "Further chemical reactions, rates and equilibrium, calculations and organic chemistry", nitrogen and ammonia | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Chemistry%20%282017%29/GCSE%20Chemistry%20%282017%29-specification-Standard_0.pdf
+SRC: OpenStax, Chemistry 2e, section 18.9 "Occurrence, Preparation, and Properties of Nitrogen" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-9-occurrence-preparation-and-properties-of-nitrogen
+
+## Properties of alpha, beta and gamma radiation
+TIER: AI-checked
+S: Unstable nuclei give out radiation as they decay, and the three common kinds behave very differently. Alpha particles are heavy and positive, beta particles are light and negative, and gamma rays carry no charge at all. These differences decide how each kind bends in an electric or magnetic field and how far it travels through matter. Knowing them lets you identify a type of radiation from simple experiments and choose safe shielding.
+LV: A level · AS and A level
+O: Describe the nature, charge and relative mass of alpha, beta and gamma radiation
+O: Explain how alpha, beta and gamma radiation behave in electric and magnetic fields
+O: Compare the penetrating power and ionising ability of alpha, beta and gamma radiation
+REQ: eduqas-a-level-chemistry:c1.2.6 @1,2,3
+H: What the three radiations are @1
+HOOK: A smoke alarm holds a tiny alpha source, yet it is safe to fix to your ceiling. Before you read on, think: what must be true about alpha particles for that to be safe?
+P: A level only: An unstable nucleus becomes more stable by emitting radiation. The three common types are very different things:
+- **Alpha (α) particle**: two protons and two neutrons, the same as a helium-4 nucleus, ⁴₂He. It has a relative mass of 4 and a charge of +2.
+- **Beta (β⁻) particle**: a fast-moving electron, ⁰₋₁e, made when a neutron in the nucleus changes into a proton. Its mass is tiny (about 1/1840 of a proton) and its charge is −1.
+- **Gamma (γ) ray**: high-energy electromagnetic radiation. It has no mass and no charge, and it often follows an alpha or beta emission as the nucleus loses excess energy.
+P: Emitting an alpha particle lowers the mass number by 4 and the atomic number by 2. Emitting a beta particle leaves the mass number unchanged and raises the atomic number by 1. Emitting gamma changes neither number.
+DNEED: Three labelled particles side by side: an alpha particle drawn as 2 protons and 2 neutrons (+2, mass 4), a beta particle as a single electron (−1, tiny mass), and a gamma ray as a wavy arrow (no charge, no mass).
+!: "A beta particle is an electron from the atom's outer shells." It is made in the nucleus, when a neutron turns into a proton and an electron, and the electron is then ejected at high speed.
+M1@1: Which describes an alpha particle? | Two protons and two neutrons, with a charge of +2 | A single fast electron, with a charge of −1 | Electromagnetic radiation, with no charge | One proton and one neutron, with a charge of +1 | An alpha particle is a helium-4 nucleus: 2 protons and 2 neutrons, relative mass 4, charge +2. A beta particle is an electron and gamma is electromagnetic radiation.
+MS1@1: Which statements are correct? | Gamma rays have no charge ; A beta particle has a charge of −1 ; Alpha emission lowers the mass number by 4 | Gamma rays have a mass of 4 ; Beta emission lowers the atomic number by 1 ; An alpha particle is an electron | Gamma is uncharged electromagnetic radiation, a beta particle is an electron (−1), and an alpha particle carries away 2 protons and 2 neutrons, so the mass number falls by 4.
+K: **Alpha** is a helium nucleus (mass 4, charge +2), **beta** is a fast electron from the nucleus (tiny mass, charge −1) and **gamma** is electromagnetic radiation with no mass or charge.
+H: Behaviour in electric and magnetic fields @2
+P: A level only: Charged particles are pushed sideways by an **electric field** or a **magnetic field**, and uncharged radiation is not. Between two charged plates, alpha particles bend towards the negative plate and beta particles bend towards the positive plate. Gamma rays pass straight through.
+P: In a magnetic field, alpha and beta also curve in opposite directions, because their charges have opposite signs. Gamma is again not deflected. In both kinds of field, beta is bent much more than alpha: although its charge is only half as big, its mass is about 7000 times smaller, so the same kind of force changes its path far more easily.
+DNEED: A beam of mixed radiation passing between a positive plate (top) and a negative plate (bottom): alpha curves slightly towards the negative plate, beta curves sharply towards the positive plate, and gamma continues straight; each path labelled.
+X: A beam containing all three radiations passes between a positive and a negative plate. Predict what happens to each part of the beam.
+> Alpha is positive, so it is attracted to the negative plate. It is heavy, so it is bent only slightly.
+> Beta is negative, so it is attracted to the positive plate. It is very light, so it is bent strongly.
+> Gamma has no charge, so it continues in a straight line.
+!: "Alpha is bent more because it has the bigger charge." The deflection depends on charge and mass together. Beta's very small mass means it is deflected far more than alpha.
+M2@2: Which radiation is deflected most strongly by an electric field? | Beta, because its mass is very small | Alpha, because its charge is +2 | Gamma, because it has the most energy | All three are deflected equally | Beta has a charge of −1 but a tiny mass, so it bends far more than the heavy alpha particle. Gamma carries no charge and is not deflected.
+SA2@2: Explain why gamma rays are not deflected by a magnetic field but alpha and beta particles are deflected in opposite directions. | Gamma rays are uncharged electromagnetic radiation, so the field exerts no force on them. Alpha particles are positive and beta particles are negative, so the field pushes them in opposite directions. | Gamma has no charge, so no force acts on it ; Alpha is positive and beta is negative, so the forces are in opposite directions
+K: In an **electric** or **magnetic field**, alpha and beta bend in opposite directions, beta much more strongly because of its tiny mass, and gamma is not deflected.
+H: Penetrating power and ionisation @3
+P: A level only: As radiation passes through matter it knocks electrons off atoms, forming ions, and it loses energy each time. The more strongly a radiation ionises, the sooner it runs out of energy, so the less far it gets. This gives the order of **penetrating power**:
+- **Alpha**: the most ionising, so the least penetrating. It travels only a few centimetres in air and is absorbed by a sheet of paper or the outer layer of skin.
+- **Beta**: moderately ionising. It travels about a metre in air and is absorbed by a few millimetres of aluminium.
+- **Gamma**: the least ionising, so the most penetrating. It is never fully stopped, but its intensity is greatly reduced by several centimetres of lead or a thick wall of concrete.
+DNEED: A source on the left firing alpha, beta and gamma at three barriers in a row (paper, a few mm of aluminium, several cm of lead): alpha stops at the paper, beta stops at the aluminium, and gamma passes through the aluminium and is weakened by the lead.
+P: These properties explain how each source is handled. An alpha source is harmless outside the body because skin stops it, but very damaging if swallowed or breathed in. Gamma needs thick lead or concrete shielding, which is why it is used where radiation must pass through material, for example to sterilise packaged equipment.
+!: "Gamma is the most dangerous because it is the most penetrating." Inside the body alpha is the most harmful, because it causes so much ionisation in a small region.
+M2@3: A source's count rate falls to background when a sheet of paper is placed in front of it. What does it emit? | Alpha only | Beta only | Gamma only | Beta and gamma | Only alpha is absorbed by paper. Beta would need a few millimetres of aluminium, and gamma would still be detected through thick material.
+MS1@3: Which statements about penetrating power are correct? | Alpha is the most strongly ionising ; A few millimetres of aluminium absorbs beta ; Gamma is reduced by thick lead | Gamma is absorbed by a sheet of paper ; Beta is more penetrating than gamma ; Alpha travels several metres in air | Alpha ionises most and penetrates least, beta is stopped by a few millimetres of aluminium, and gamma needs thick lead or concrete to reduce it.
+K: The more strongly a radiation ionises, the less it penetrates: **alpha** is stopped by paper, **beta** by a few millimetres of aluminium, and **gamma** is only reduced by thick lead or concrete.
+EXAM3#chemistry-u21-140-e1@2: Describe and explain the path of each type of radiation when a mixture of alpha, beta and gamma radiation passes between two oppositely charged plates. | 3 | Alpha particles are positive, so they bend towards the negative plate, but only slightly because of their large mass. Beta particles are negative, so they bend towards the positive plate, and much more strongly because their mass is very small. Gamma rays have no charge, so they pass straight through. | Alpha bends slightly towards the negative plate because it is positive and heavy ; Beta bends strongly towards the positive plate because it is negative and very light ; Gamma is undeflected because it has no charge | Saying alpha bends more than beta ; Saying gamma is deflected ; Sending alpha towards the positive plate |  | Each mark needs the direction and the reason: the sign of the charge gives the direction, and the mass explains how much the path bends.
+EXAM3#chemistry-u21-140-e2@3: Explain why alpha radiation is the least penetrating of the three types but the most harmful if a source is swallowed. | 3 | Alpha particles ionise atoms very strongly, so they lose their energy quickly and are absorbed by a few centimetres of air or a sheet of paper. Outside the body they are stopped by the outer layer of skin. Inside the body, all of that ionisation happens in a small volume of living cells, causing serious damage. | Alpha is strongly ionising, so it loses energy quickly ; It is absorbed by paper, a few cm of air or skin ; Inside the body all its ionisation is concentrated in nearby cells, so it does the most damage | Saying alpha is the most penetrating ; Confusing ionising and penetrating ; Saying alpha is harmless in all cases |  | Link the high ionisation to both facts: it explains the short range and the concentrated damage inside the body.
+EXAM3#chemistry-u21-140-e3@1: State the nature, relative mass and charge of a beta particle, and explain how the atomic number changes when a nucleus emits one. | 3 | A beta particle is a fast-moving electron emitted from the nucleus, with a very small mass (about 1/1840 of a proton) and a charge of −1. It forms when a neutron changes into a proton, so the atomic number rises by 1 and the mass number stays the same. | A fast-moving electron from the nucleus ; Negligible mass and a charge of −1 ; A neutron becomes a proton, so the atomic number rises by 1 | Saying the electron comes from an outer shell ; Giving the charge as +1 ; Saying the atomic number falls |  | Name the particle, give its mass and charge, and then link the neutron-to-proton change to the atomic number.
+EV: established | Alpha, beta and gamma radiation differ in mass and charge, which explains their different deflection in electric and magnetic fields.
+EV: established | Strongly ionising radiation loses energy quickly, so alpha penetrates least and gamma most.
+T: Alpha particle | A helium-4 nucleus, two protons and two neutrons, with a charge of +2
+T: Beta particle | A fast-moving electron emitted from the nucleus, with a charge of −1
+T: Gamma ray | High-energy electromagnetic radiation with no mass or charge
+T: Penetrating power | How far radiation travels through matter before it is absorbed
+T: Ionising | Able to remove electrons from atoms to form ions
+Q: What is an alpha particle? | A helium-4 nucleus: 2 protons and 2 neutrons, charge +2.
+Q: Which way does beta bend between charged plates? | Towards the positive plate, strongly, because it is negative and very light.
+Q: Why is gamma not deflected by electric or magnetic fields? | It has no charge.
+Q: What absorbs alpha, beta and gamma? | Paper stops alpha, a few mm of aluminium stops beta, and thick lead or concrete reduces gamma.
+Q: Which radiation is the most ionising? | Alpha, which is also the least penetrating.
+SUM: Alpha is a helium nucleus (+2), beta is a fast electron (−1) and gamma is uncharged electromagnetic radiation.
+SUM: In electric and magnetic fields alpha and beta bend opposite ways, beta more strongly, and gamma goes straight on.
+SUM: Alpha is stopped by paper, beta by a few millimetres of aluminium, and gamma is only reduced by thick lead or concrete.
+SUM: The more strongly a radiation ionises, the less it penetrates.
+SRC: Eduqas, A level Chemistry specification, section 1.2 "Basic ideas about atoms" | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
+SRC: OpenStax, Chemistry 2e, section 21.3 "Radioactive Decay" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay
+
 ## Types of chemical bonding
 TIER: AI-checked
 S: The particles in every substance are held together by chemical bonds, and there are three strong kinds: ionic, covalent and metallic. Which kind forms depends on whether the atoms involved are metals or non-metals. In each kind the bond is an electrostatic attraction, between oppositely charged ions or between nuclei and shared electrons. Knowing the type of bonding helps you predict a substance's formula and its properties.
@@ -1259,6 +1401,230 @@ SUM: A metal is a giant structure of atoms in a regular pattern with outer elect
 SUM: Metallic bonding is the strong attraction between positive ions and the delocalised electrons.
 SRC: AQA, GCSE Chemistry (8462) specification, section 4.2.1.4 "Covalent bonding" and section 4.2.1.5 "Metallic bonding" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF
 SRC: OpenStax, Chemistry 2e, section 7.2 "Covalent Bonding" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding
+
+## Hexagonal and cubic boron nitride
+TIER: AI-checked
+S: Boron nitride, BN, has the same number of electrons per pair of atoms as two carbon atoms, so it can build the same kinds of giant structure as carbon. Hexagonal boron nitride is layered like graphite and cubic boron nitride is a three-dimensional network like diamond. Comparing them with graphite and diamond shows how bonding and structure decide properties and uses, and also where boron nitride behaves differently.
+LV: A level · Year 1
+O: Describe the bonding and structure of hexagonal boron nitride and relate them to its properties and uses
+O: Describe the bonding and structure of cubic boron nitride and relate them to its properties and uses
+REQ: eduqas-a-level-chemistry:topic-pi2.8 @1,2
+H: Hexagonal boron nitride @1
+HOOK: A white powder used in cosmetics and as a high-temperature lubricant has a structure almost identical to graphite, yet it does not conduct electricity. What is different about its electrons?
+P: In **hexagonal boron nitride** each boron atom is covalently bonded to three nitrogen atoms and each nitrogen atom to three boron atoms, giving flat layers of hexagonal rings in which B and N alternate. Each B–N bond is polar, because nitrogen is more electronegative than boron. The layers are held together by weak van der Waals forces, and they stack so that a boron atom in one layer sits over a nitrogen atom in the next.
+D: chem-solid-types
+P: Because the layers can slide over each other, hexagonal boron nitride is soft and slippery and is used as a lubricant, including at high temperatures where graphite would oxidise. The strong covalent bonds within the layers give it a very high melting point. Unlike graphite, it is an electrical insulator: the lone pair on each nitrogen atom is held strongly by the electronegative nitrogen, so the electrons are not free to move along the layers.
+X: Explain why graphite conducts electricity but hexagonal boron nitride does not, even though both have layered structures.
+> In graphite each carbon atom uses three electrons in bonds and the fourth is delocalised over the layer, so it can move and carry charge.
+> In boron nitride the extra electron density sits as a lone pair on nitrogen, which is more electronegative than boron.
+> These electrons are held on the nitrogen atoms and are not delocalised, so there are no mobile charge carriers and boron nitride is an insulator.
+!: "Hexagonal boron nitride conducts because it has the same structure as graphite." The structures are similar, but the electrons in boron nitride are localised on nitrogen, so it does not conduct.
+DNEED: Two stacked layers of hexagonal boron nitride beside two layers of graphite: alternating B and N atoms in each hexagon, B of one layer directly above N of the next, weak forces labelled between layers
+M1@1: Which forces hold the layers of hexagonal boron nitride together? | Weak van der Waals forces | Strong covalent bonds | Ionic bonds between B³⁺ and N³⁻ ions | Metallic bonding | Within a layer the B–N bonds are covalent, but only weak van der Waals forces act between layers, which is why the layers slide.
+M2@1: Which property of hexagonal boron nitride is different from graphite? | It does not conduct electricity | It has a layered structure | It is soft and slippery | It has a high melting point | Both are layered, slippery solids with high melting points. Boron nitride has no delocalised electrons, so it is an insulator.
+K: **Hexagonal boron nitride** has graphite-like layers of B–N hexagons held by weak forces, so it is slippery with a high melting point, but its electrons are localised so it is an **insulator**.
+H: Cubic boron nitride @2
+P: In **cubic boron nitride** each boron atom is covalently bonded to four nitrogen atoms, and each nitrogen atom to four boron atoms, arranged tetrahedrally in a three-dimensional network like diamond. One of the four bonds around each boron can be thought of as a dative bond, from a nitrogen lone pair into boron's empty orbital.
+D: chem-diamond-cell
+P: To scratch or melt cubic boron nitride, many strong covalent bonds in every direction must be broken, so it is extremely hard, second only to diamond, with a very high melting point. It is used as an abrasive and on the tips of cutting tools for steel. It is better than diamond for cutting iron and steel because diamond's carbon reacts with iron at high temperatures, while cubic boron nitride stays stable. It does not conduct electricity, because all its electrons are held in bonds.
+X: Suggest why cubic boron nitride is preferred to diamond for grinding hardened steel.
+> Both are giant covalent networks with every atom bonded tetrahedrally to four others, so both are extremely hard.
+> Grinding makes the tool very hot, and at high temperature the carbon in diamond reacts with iron.
+> Cubic boron nitride does not react with iron and is stable in air at higher temperatures, so it lasts longer.
+!: "Cubic boron nitride is made of BN molecules." There are no separate molecules: it is a continuous network of covalent bonds.
+M2@2: What is the arrangement of bonds around each boron atom in cubic boron nitride? | Four bonds to nitrogen atoms, arranged tetrahedrally | Three bonds to nitrogen atoms in a flat layer | Two bonds to nitrogen atoms in a straight line | Four bonds to other boron atoms in a square | In the cubic form each boron bonds to four nitrogens tetrahedrally, as in diamond. Three bonds in a flat layer describes the hexagonal form.
+M3@2: Why does cubic boron nitride last longer than diamond as a tool for cutting steel? | Diamond's carbon reacts with iron at high temperature, but boron nitride does not | Cubic boron nitride is harder than diamond | Cubic boron nitride conducts heat away through delocalised electrons | Diamond has weak forces between its layers | Diamond is the harder material, but when hot its carbon reacts with iron, so diamond tools wear quickly on steel; cubic boron nitride stays stable.
+SA2@2: Explain why cubic boron nitride does not conduct electricity. | All the outer electrons are held in localised covalent bonds between boron and nitrogen atoms, so there are no delocalised electrons or ions free to move and carry charge. | Electrons held in localised covalent bonds ; No delocalised electrons or ions free to move
+K: **Cubic boron nitride** is a diamond-like network of tetrahedral B–N bonds, so it is extremely **hard** and used in **cutting tools** and abrasives, especially for steel.
+EXAM4#chemistry-u21-136-e1@1: Describe the structure of hexagonal boron nitride and explain why it can be used as a lubricant. | 4 | Each boron atom is covalently bonded to three nitrogen atoms, forming flat layers of hexagonal rings with boron and nitrogen alternating. The layers are held together only by weak van der Waals forces. Little energy is needed to overcome these forces, so the layers slide over each other easily, which makes it a lubricant. | Each B bonded covalently to three N (and each N to three B) ; Flat layers of hexagonal rings ; Weak forces between layers ; → Layers slide easily, so it is slippery | Saying covalent bonds join the layers ; Saying it has delocalised electrons |  | The structure marks come first, then the link from weak forces between layers to sliding. Do not say the covalent bonds break when the layers slide.
+EXAM3#chemistry-u21-136-e2@2: Explain why cubic boron nitride is very hard. | 3 | Cubic boron nitride has a giant covalent structure. Every boron atom is bonded to four nitrogen atoms in a tetrahedral network that extends in three dimensions. A large amount of energy is needed to break these many strong covalent bonds, so it is very hard. | Giant covalent structure ; Each atom bonded to four others in a 3D tetrahedral network ; → Many strong covalent bonds must be broken, needing a lot of energy | Mentioning intermolecular forces ; Describing ionic bonding |  | The same reasoning as for diamond: a three-dimensional network of strong covalent bonds with no weak points.
+EXAM3#chemistry-u21-136-e3@1: Explain why graphite conducts electricity but hexagonal boron nitride does not. | 3 | In graphite each carbon atom has one delocalised electron that can move along the layers and carry charge. In boron nitride the electrons are localised as lone pairs on nitrogen atoms, because nitrogen is much more electronegative than boron. So boron nitride has no mobile electrons and cannot conduct. | Graphite has delocalised electrons that move along the layers ; In BN electrons are localised (as lone pairs) on nitrogen ; Because N is more electronegative than B, so no mobile charge carriers | Saying boron nitride has no layers ; Saying ions carry charge in graphite |  | Both halves are needed: why graphite does conduct and why boron nitride does not. Electronegativity explains where the electrons are held.
+EV: established | Hexagonal boron nitride has a layered structure like graphite and is a slippery, high-melting insulator used as a lubricant.
+EV: established | Cubic boron nitride has a tetrahedral network like diamond and is extremely hard, so it is used as an abrasive and in cutting tools.
+T: Hexagonal boron nitride | A form of BN with flat layers of B–N hexagons, like graphite
+T: Cubic boron nitride | A form of BN with a tetrahedral three-dimensional network, like diamond
+T: Giant covalent structure | A continuous network of atoms all joined by covalent bonds, with no separate molecules
+T: Electronegativity | The power of an atom to attract the bonding electrons in a covalent bond
+T: Abrasive | A very hard material used to grind, cut or polish other materials
+T: Lubricant | A substance that reduces friction between surfaces
+Q: How is each boron bonded in hexagonal boron nitride? | Covalently to three nitrogen atoms in a flat hexagonal layer.
+Q: Why does hexagonal boron nitride not conduct? | Its electrons are localised on the electronegative nitrogen atoms, so none are free to move.
+Q: How is each boron bonded in cubic boron nitride? | Covalently to four nitrogen atoms, arranged tetrahedrally.
+Q: Give a use of cubic boron nitride. | Cutting tools or abrasives, especially for steel.
+SUM: Hexagonal boron nitride has layers of hexagonal B–N rings, with weak forces between the layers, like graphite.
+SUM: Its layers slide easily, so it is used as a lubricant, but its electrons are localised on nitrogen so it is an insulator.
+SUM: Cubic boron nitride is a three-dimensional tetrahedral network like diamond, so it is extremely hard.
+SUM: It is used in abrasives and cutting tools, and is preferred to diamond for steel because it does not react with iron.
+SRC: Eduqas, A level Chemistry specification, topic PI2.8 "Bonding and structure" | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
+SRC: Wikipedia, "Boron nitride" | secondary | 2026-12-16 | https://en.wikipedia.org/wiki/Boron_nitride
+
+## Tectonic plate boundaries
+TIER: AI-checked
+S: The Earth's outer layer is broken into huge slabs called tectonic plates, which move a few centimetres a year. Most earthquakes and volcanoes happen where plates meet, and what happens there depends on whether the plates are moving apart, moving together or sliding past each other.
+LV: GCSE · Foundation and Higher
+O: Describe tectonic plates and the processes at constructive boundaries, where plates move apart
+O: Describe the processes at destructive and conservative boundaries, where plates meet or slide past each other
+REQ: wjec-gcse-chemistry:1.4.7 @1,2
+H: Plates and constructive boundaries @1
+HOOK: Iceland is slowly getting wider, the Andes contain active volcanoes, and San Francisco shakes with earthquakes but has no volcanoes. All three sit on plate edges. Why do they behave so differently?
+P: The **lithosphere**, the crust and the top of the mantle, is split into **tectonic plates**. Convection currents in the mantle below slowly move the plates. The edge where two plates meet is a **plate boundary**, and there are three main types.
+P: At a **constructive boundary** two plates move away from each other. Hot magma rises from the mantle into the gap, cools and forms new crust, so these boundaries build new rock. The Mid-Atlantic Ridge, which runs through Iceland, is an example; volcanoes there produce runny basalt lava and earthquakes are usually small.
+DNEED: Cross-section of a constructive boundary: two plates with arrows pointing apart, magma rising from the mantle through the gap, and new crust forming at the ridge
+!: "New crust forms wherever two plates meet." New crust forms only where plates move apart and magma rises to fill the gap.
+M1@1: What happens at a constructive plate boundary? | Plates move apart and magma rises to form new crust | Plates move together and one sinks into the mantle | Plates slide past each other without making crust | Plates stop moving and crust melts | At a constructive boundary the plates separate, and rising magma cools in the gap to make new crust.
+MS1@1: Which statements about constructive boundaries are correct? | Plates move away from each other ; New crust forms as magma cools | One plate sinks under the other ; Crust is destroyed | At constructive boundaries the plates separate and rising magma solidifies into new crust. Sinking and destruction of crust happen at destructive boundaries.
+K: Tectonic plates are moved by mantle **convection currents**; at **constructive** boundaries they move **apart** and magma forms **new crust**.
+H: Destructive and conservative boundaries @2
+P: At a **destructive boundary** two plates move towards each other. Where dense oceanic plate meets lighter continental plate, the oceanic plate is forced down into the mantle (subduction) and melts. The magma rises to form explosive volcanoes, and the plates sticking and jerking cause strong earthquakes. Crust is destroyed here, as on the west coast of South America.
+P: At a **conservative boundary** two plates slide past each other side by side. Crust is neither made nor destroyed, so there are no volcanoes, but the plates lock together, stress builds up and is released suddenly as a powerful earthquake. The San Andreas Fault in California is an example.
+DNEED: Cross-section of a destructive boundary, showing a dense oceanic plate subducting beneath a continental plate, melting, and magma rising to a volcano
+DNEED: Map view of a conservative boundary: two plates with arrows pointing in opposite directions along the fault line, with an earthquake focus marked where they lock
+X: At a boundary, crust is being destroyed and there are explosive volcanoes. Identify the type of boundary and explain what is happening.
+> Crust being destroyed means the plates are moving towards each other, so it is a destructive boundary.
+> The denser oceanic plate sinks below the other plate into the mantle and melts.
+> The magma formed rises through the crust and erupts, giving explosive volcanoes.
+!: "Volcanoes happen at every plate boundary." There are no volcanoes at conservative boundaries, because no magma is produced where plates slide past each other.
+M2@2: At which type of boundary do plates slide past each other with no volcanoes? | Conservative | Constructive | Destructive | Subduction | At a conservative boundary plates slide side by side, so crust is neither formed nor destroyed and there is no magma. Constructive and destructive boundaries both have volcanoes.
+M3@2: Why does the oceanic plate, not the continental plate, sink at a destructive boundary? | Oceanic plate is denser than continental plate | Oceanic plate is thicker than continental plate | Oceanic plate is hotter than continental plate | Oceanic plate moves faster than continental plate | Oceanic crust is denser, so where the two meet it is the oceanic plate that is forced down into the mantle.
+SA2@2: Explain why there are volcanoes at destructive boundaries. | The denser oceanic plate is forced down into the mantle, where it melts. The magma formed rises through the crust and erupts as volcanoes. | Oceanic plate sinks (subducts) and melts ; Magma rises and erupts
+K: At **destructive** boundaries plates move **together** (subduction, volcanoes and earthquakes); at **conservative** boundaries they slide **past each other** (earthquakes only).
+EXAM3#chemistry-u21-137-e1@1: Describe what happens at a constructive plate boundary. | 3 | The two plates move away from each other. Magma rises from the mantle into the gap. The magma cools and solidifies to form new crust. | Plates move apart ; Magma rises from the mantle ; → Magma cools to form new crust | Saying one plate sinks below the other ; Saying crust is destroyed |  | Follow the sequence: plates separate, magma fills the gap, new rock forms. Constructive means crust is built.
+EXAM3#chemistry-u21-137-e2@2: Explain why earthquakes happen at a conservative plate boundary but volcanoes do not. | 3 | At a conservative boundary the plates slide past each other. They stick, and stress builds up until it is released suddenly, causing an earthquake. No crust is destroyed and no magma is formed, so there are no volcanoes. | Plates slide past each other ; Plates stick, stress builds and is released suddenly as an earthquake ; No magma produced (no subduction), so no volcanoes | Saying the plates move apart ; Saying magma rises at the boundary |  | Explain both halves: the sticking and sudden slip for earthquakes, and the lack of magma for the absence of volcanoes.
+EXAM4#chemistry-u21-137-e3@1,2: Compare what happens at destructive and constructive plate boundaries. | 4 | At a destructive boundary plates move towards each other, and at a constructive boundary they move apart. At a destructive boundary the denser oceanic plate sinks into the mantle and melts, so crust is destroyed. At a constructive boundary rising magma cools to make new crust. Both have volcanoes, but those at destructive boundaries are more explosive. | Destructive: plates move together; constructive: plates move apart ; Destructive: one plate subducts and melts, crust destroyed ; Constructive: magma rises and forms new crust ; Both have volcanoes (destructive more explosive) | Describing plates sliding past each other ; Saying no volcanoes form at constructive boundaries |  | A comparison must give each boundary's direction of movement and what happens to crust, then a similarity or difference such as the volcanoes.
+EV: established | Plates move apart at constructive boundaries, together at destructive boundaries and past each other at conservative boundaries.
+T: Tectonic plate | A large slab of the lithosphere that moves slowly over the mantle
+T: Lithosphere | The crust together with the top of the mantle
+T: Plate boundary | The place where two tectonic plates meet
+T: Constructive boundary | A boundary where plates move apart and new crust forms
+T: Destructive boundary | A boundary where plates move together and crust is destroyed
+T: Conservative boundary | A boundary where plates slide past each other
+T: Subduction | The sinking of one plate beneath another into the mantle
+Q: What happens at a constructive boundary? | Plates move apart and rising magma forms new crust.
+Q: What happens at a destructive boundary? | Plates move together and one sinks into the mantle and melts.
+Q: What happens at a conservative boundary? | Plates slide past each other, causing earthquakes but no volcanoes.
+Q: What moves tectonic plates? | Convection currents in the mantle.
+SUM: The lithosphere is split into tectonic plates moved by convection currents in the mantle.
+SUM: At constructive boundaries plates move apart and magma rises to form new crust.
+SUM: At destructive boundaries plates move together, one is subducted and melts, giving volcanoes and earthquakes.
+SUM: At conservative boundaries plates slide past each other, causing earthquakes but no volcanoes.
+SRC: WJEC, GCSE Chemistry specification, section 1.4 "The Earth and its atmosphere" | standard | 2026-12-16 | https://www.wjec.co.uk/media/akxk1j4u/wjec-gcse-chemistry-spec-from-2016.pdf
+SRC: Wikipedia, "Plate tectonics" | secondary | 2026-12-16 | https://en.wikipedia.org/wiki/Plate_tectonics
+
+## The layers of the Earth
+TIER: AI-checked
+S: The Earth is built in layers, like a giant peach. At the centre is a core of iron and nickel, solid on the inside and liquid on the outside. Around it is the thick, hot mantle, and on top is a thin, rocky crust where we live. Nobody has drilled further than about 12 km down, so this picture comes from studying how earthquake waves travel through the planet.
+LV: GCSE · Foundation and Higher
+O: Describe the four main layers of the Earth and what each is made of
+O: Explain how earthquake waves give evidence for the Earth's layered structure
+REQ: wjec-gcse-chemistry:1.4.5 @1
+H: Core, mantle and crust @1
+HOOK: The deepest hole ever drilled reached about 12 km, yet the centre of the Earth is about 6400 km down. Before you read on, think: how could scientists know what is down there without ever going?
+P: From the centre outwards, the Earth has four main layers:
+- **Inner core**: a solid ball made mostly of iron, with some nickel. It is extremely hot, but the huge pressure keeps it solid.
+- **Outer core**: a layer of liquid (molten) iron and nickel. Its movement is thought to produce the Earth's magnetic field.
+- **Mantle**: the thickest layer, about 2900 km deep, made of hot rock. It is mostly solid, but it can flow very slowly, like extremely thick putty.
+- **Crust**: the thin, solid, rocky outer layer, from about 5 km thick under oceans to about 70 km under mountains.
+P: The layers get denser towards the centre. The average density of the whole Earth is far higher than that of the rocks in the crust, which tells us the inside must contain much denser material, such as iron.
+DNEED: A bar chart of approximate density in g/cm³ for "crust" (about 2.7), "mantle" (about 4.5), "outer core" (about 11) and "inner core" (about 13), with a dashed line at 5.5 labelled "average for the whole Earth".
+DNEED: A cut-away of the Earth showing four labelled layers from the centre: "inner core: solid iron and nickel", "outer core: liquid iron and nickel", "mantle: hot rock that flows slowly", "crust: thin solid rock", with approximate thicknesses.
+!: "The mantle is a sea of runny liquid rock." The mantle is almost all solid. It can flow only very slowly over millions of years. The liquid layer is the outer core.
+M1@1: Which is the thickest layer of the Earth? | Mantle | Crust | Inner core | Outer core | The mantle is about 2900 km thick. The crust is only 5 to 70 km thick, and the core is split into two layers.
+M1@1: Which layer of the Earth is made of liquid iron and nickel? | Outer core | Inner core | Mantle | Crust | The outer core is molten. The inner core is solid because of the great pressure, and the mantle and crust are rock.
+MS1@1: Which statements about the Earth's structure are correct? | The inner core is solid ; The crust is the thinnest layer ; The mantle is mostly solid but can flow slowly | The outer core is solid rock ; The crust is denser than the core | The inner core is solid, the crust is thinnest and the mantle flows very slowly. The outer core is liquid metal, and the core is much denser than the crust.
+K: The Earth has a solid iron-nickel **inner core**, a liquid iron-nickel **outer core**, a thick, slowly flowing rocky **mantle**, and a thin solid **crust**.
+H: Evidence from earthquake waves @2
+P: An earthquake sends **seismic waves** through the Earth, and stations around the world record when they arrive. **P-waves** can pass through solids and liquids. **S-waves** can only pass through solids.
+P: On the far side of the Earth from an earthquake, S-waves are never detected. This shadow zone shows there is a liquid layer that stops them: the outer core. Waves also bend and change speed as they cross from one layer to the next, which lets scientists work out where each boundary lies and how deep the layers are.
+DNEED: A cross-section of the Earth with an earthquake marked at the top; P-wave paths (solid lines) curving through all layers including the core, S-wave paths (dashed lines) stopping at the outer core, and a shaded region on the opposite side labelled "S-wave shadow zone: no S-waves detected".
+X: Explain how S-waves show that the outer core is liquid.
+> S-waves can travel through solids but not through liquids.
+> After an earthquake, S-waves are not detected in a large region on the opposite side of the Earth.
+> They must have been stopped by a liquid layer deep inside, which is the outer core.
+!: "Scientists know the core is iron because they have taken samples of it." No samples exist. The evidence is indirect: seismic waves, the Earth's high average density and its magnetic field, together with iron-rich meteorites thought to be like the material the planet formed from.
+M1@2: Why are S-waves not detected on the far side of the Earth from an earthquake? | The liquid outer core stops them | The solid inner core reflects all waves | The crust absorbs them | They travel too slowly to arrive | S-waves cannot travel through liquids, so the liquid outer core blocks them and leaves a shadow zone.
+SA2@2: Give two pieces of evidence that the core of the Earth contains dense metal. | The average density of the Earth is much greater than the density of crust rocks, so the inside must be denser. The Earth has a magnetic field, which a moving liquid metal core could produce. | Earth's average density is greater than crust rocks ; Magnetic field suggests molten iron (or iron meteorites)
+K: **Seismic waves** reveal the layers: S-waves cannot pass through liquid, so their shadow zone shows the **outer core** is liquid.
+EXAM4#chemistry-u21-138-e10@1: Name the four layers of the Earth, starting from the centre, and state whether each is solid or liquid. | 4 | Inner core, which is solid iron and nickel. Outer core, which is liquid iron and nickel. Mantle, which is mostly solid rock that can flow slowly. Crust, which is solid rock. | Inner core: solid ; Outer core: liquid ; Mantle: (mostly) solid, flows slowly ; Crust: solid | Describing the mantle as liquid ; Listing the layers in the wrong order ; Saying the inner core is liquid |  | One mark per layer, with both the name in the right order and the correct state.
+EXAM2#chemistry-u21-138-e11@2: Explain why S-waves are not detected on the side of the Earth opposite an earthquake. | 2 | S-waves cannot travel through liquids. The outer core is liquid, so it stops them reaching the far side. | S-waves cannot pass through liquids ; The outer core is liquid and blocks them | Saying the inner core is liquid ; Saying the waves are too weak to reach |  | Both marks need the property of S-waves and the liquid outer core.
+EXAM3#chemistry-u21-138-e12@1,2: Explain what the densities below suggest about the Earth's interior. The average density of the Earth is about 5.5 g/cm³, but crust rocks have a density of about 2.7 g/cm³. | 3 | The Earth's average density is greater than the crust's, about twice as much. So the inside must be made of much denser material than crust rock. This fits a core of dense metal such as iron and nickel. | Earth's average density is greater than the crust's ; Interior must be much denser than the crust ; Suggests a dense metal core, such as iron (and nickel) | Saying the core is rock ; Only repeating the two numbers ; Saying the crust is denser |  | The final mark needs a link to a metal core. Quoting the numbers without a conclusion gains no marks.
+EV: established | The Earth has a solid inner core and a liquid outer core of iron and nickel, a mantle and a crust.
+EV: established | The behaviour of seismic waves, especially the S-wave shadow zone, shows the outer core is liquid.
+T: Crust | The thin, solid rocky outer layer of the Earth
+T: Mantle | The thick layer of hot rock below the crust, which flows very slowly
+T: Outer core | The layer of liquid iron and nickel around the inner core
+T: Inner core | The solid centre of the Earth, made mostly of iron and nickel
+T: Seismic wave | A wave that travels through the Earth from an earthquake
+T: Density | The mass of a material per unit volume
+Q: What are the four layers of the Earth, from the centre? | Inner core, outer core, mantle, crust.
+Q: What is the core made of? | Mostly iron, with some nickel.
+Q: Which part of the core is liquid? | The outer core.
+Q: Why is the inner core solid even though it is so hot? | The enormous pressure keeps it solid.
+Q: Which waves cannot travel through liquids? | S-waves.
+Q: Which is the thinnest layer of the Earth? | The crust.
+SUM: The Earth has a solid iron-nickel inner core, a liquid outer core, a thick slowly flowing mantle and a thin rocky crust.
+SUM: Seismic waves, the Earth's high average density and its magnetic field are evidence for this layered structure.
+SRC: WJEC, GCSE Chemistry specification, section 1.4 "The ever-changing Earth" | standard | 2026-12-16 | https://www.wjec.co.uk/media/akxk1j4u/wjec-gcse-chemistry-spec-from-2016.pdf
+SRC: USGS, This Dynamic Earth, "Inside the Earth" | secondary | 2026-12-16 | https://pubs.usgs.gov/gip/dynamic/inside.html
+
+## Continental drift and plate tectonics
+TIER: AI-checked
+S: Look at a world map and the coasts of South America and Africa seem to fit like puzzle pieces. In 1912 Alfred Wegener used this and other clues to suggest that the continents had once been joined and had slowly drifted apart. Most scientists rejected his idea, because he could not explain what moved the continents. Fifty years later, new evidence from the sea floor showed how it happens, and his idea grew into the theory of plate tectonics.
+LV: GCSE · Foundation and Higher
+O: Describe Wegener's idea of continental drift, his evidence, and why it was not accepted at first
+O: Describe the theory of plate tectonics and explain how new evidence led scientists to accept it
+REQ: wjec-gcse-chemistry:1.4.6 @1
+REQ: wjec-gcse-chemistry:1.4.6 @2
+H: Wegener and continental drift @1
+HOOK: Fossils of the same small freshwater reptile have been found in both Brazil and South Africa, thousands of kilometres apart across an ocean. Before you read on, think: how could it have got to both places?
+P: Alfred Wegener, a German scientist, proposed **continental drift**: all the continents were once joined in a single supercontinent, which he called **Pangaea**, and they have since moved slowly apart. His evidence included:
+DNEED: A map of Pangaea with South America and Africa fitted together; matching shaded bands across both continents labelled "Mesosaurus fossils" and "matching rock types", and an arrow to a modern world map showing the continents now apart.
+- The coastlines of South America and Africa fit together like jigsaw pieces
+- The same fossils, such as the reptile *Mesosaurus*, are found on continents now separated by oceans
+- Matching rock types and layers, and mountain ranges that line up across oceans
+- Signs of past climates in the wrong places, such as coal (from tropical forests) in Antarctica
+P: Most geologists rejected his idea for decades. Wegener could not give a convincing **mechanism**: he could not explain what force was strong enough to push whole continents. Many scientists preferred older explanations, such as land bridges that had since sunk, and Wegener was a weather scientist, not a geologist, so his ideas were not taken seriously.
+!: "Wegener's idea was rejected because he had no evidence." He had plenty of evidence that the continents had moved. What he lacked was an explanation of how they moved.
+M1@1: What did Wegener call the single supercontinent he said once existed? | Pangaea | Gondwana | Atlantis | Laurasia | Wegener named it Pangaea, meaning "all lands". The other names are not what he used for the single original supercontinent.
+M1@1: What was the main reason scientists did not accept continental drift at first? | Wegener could not explain what made the continents move | Wegener had no fossil evidence | The continents' coastlines did not match at all | Scientists already knew the plates were fixed | Wegener had good evidence that continents had moved, but no convincing mechanism for how, so most scientists doubted him.
+K: **Continental drift** said the continents were once joined as **Pangaea** and drifted apart; the evidence was strong, but with no **mechanism** most scientists rejected it.
+H: The theory of plate tectonics @2
+P: In the 1950s and 1960s, scientists mapped the ocean floor. They found long mid-ocean ridges where new rock forms from magma, and stripes of rock with alternating magnetic patterns that match on each side of a ridge. This showed that the sea floor is spreading apart, carrying the continents with it.
+DNEED: A mid-ocean ridge seen from above, with magma rising at the centre and stripes of rock either side alternately shaded "normal" and "reversed" magnetism, matching in width as mirror images, and arrows pointing away from the ridge labelled "sea floor spreads".
+P: This led to the theory of **plate tectonics**. The crust and the top part of the mantle are broken into large pieces called **tectonic plates**. **Convection currents** in the mantle, caused by heat from radioactive decay deep in the Earth, move the plates a few centimetres each year. Where plates meet, at **plate boundaries**, earthquakes and volcanoes are common and mountains can form.
+DNEED: A cross-section of crust and mantle with two plates above; looping arrows in the mantle labelled "convection currents" rise under a ridge and sink at a boundary, carrying the plates apart at the ridge, with a volcano and an earthquake symbol at the boundary.
+P: Plate tectonics kept Wegener's evidence and added the missing mechanism, so it explained far more. This is how science often works: an idea is tested against new evidence, and when it explains the observations well it becomes widely accepted.
+X: Explain how evidence from the ocean floor helped scientists accept that continents move.
+> Mid-ocean ridges were found where hot magma rises and forms new sea floor.
+> The magnetic stripes in the rock are symmetrical on each side of a ridge, so the sea floor must be spreading outwards from it.
+> If the sea floor spreads, the continents on the plates move too, which gave the mechanism that Wegener's idea lacked.
+!: "The continents float on a liquid mantle." The mantle is mostly solid rock that flows very slowly. The plates are carried by slow convection currents in it.
+M1@2: What causes tectonic plates to move? | Convection currents in the mantle | Tides caused by the Moon | Winds blowing across the oceans | The Earth spinning on its axis | Heat from inside the Earth drives slow convection currents in the mantle rock, which carry the plates.
+MS1@2: Which statements about plate tectonics are correct? | The crust and upper mantle are split into plates ; Convection currents in the mantle move the plates ; Plates move a few centimetres a year | Plates move several metres every year ; Earthquakes happen mostly in the middle of plates | Plates are pieces of crust and upper mantle moved slowly by convection currents. They move only centimetres a year, and earthquakes happen mainly at boundaries.
+SA2@2: Explain what causes tectonic plates to move. | Heat from deep inside the Earth, from radioactive decay, sets up convection currents in the mantle. The slowly moving mantle rock drags the plates above it. | Heat from radioactive decay causes convection currents in the mantle ; Moving mantle carries (drags) the plates
+K: In **plate tectonics**, the crust and upper mantle form **tectonic plates** moved by **convection currents** in the mantle; sea-floor spreading supplied the mechanism that made the idea accepted.
+EXAM3#chemistry-u21-139-e13@1: Give three pieces of evidence that Wegener used to support continental drift. | 3 | The coastlines of South America and Africa fit together. The same fossils are found on continents separated by ocean. Matching rock layers are found on different continents. | Coastlines (South America and Africa) fit together ; Same fossils on separated continents ; Matching rock layers on different continents | Giving sea-floor spreading, which was found later ; Giving convection currents as Wegener's evidence ; Vague answers such as "the continents look similar" |  | Any three distinct pieces of evidence that Wegener used. Evidence found after his time does not count.
+EXAM4#chemistry-u21-139-e14@2: Explain why the theory of plate tectonics was accepted when Wegener's earlier idea of continental drift was not. | 4 | Wegener could not explain how the continents moved. Later, mapping of the sea floor found ridges and symmetrical magnetic stripes. These showed that the sea floor is spreading. Convection currents in the mantle gave a mechanism that moves the plates, so the theory explained the evidence. | Wegener had no mechanism for movement ; Sea-floor spreading / magnetic stripes found ; Convection currents in the mantle move the plates ; New theory explained the evidence, so it was accepted | Saying Wegener had no evidence ; Saying the mantle is liquid ; Not mentioning new evidence |  | The answer must compare the two ideas. The key link is that new evidence supplied the missing mechanism.
+EXAM2#chemistry-u21-139-e15@2: State two things that commonly happen at plate boundaries. | 2 | Earthquakes happen at plate boundaries. Volcanoes form there too. | Earthquakes ; Volcanoes (or mountain building) | Giving floods or hurricanes ; Giving only one effect twice |  | One mark each. Mountain building is accepted in place of either.
+EV: established | The Earth's crust and upper mantle are divided into tectonic plates moved by mantle convection currents.
+EV: established | Continental drift was widely rejected until sea-floor spreading evidence in the 1960s supplied a mechanism.
+T: Continental drift | Wegener's idea that the continents were once joined and have slowly moved apart
+T: Pangaea | The single supercontinent that Wegener said all the continents once formed
+T: Plate tectonics | The theory that the Earth's surface is made of moving plates
+T: Tectonic plate | A large piece of the crust and upper mantle that moves slowly
+T: Convection current | A flow in a fluid caused by heating, which in the mantle moves the plates
+T: Plate boundary | The place where two tectonic plates meet
+T: Mechanism | An explanation of how something happens
+Q: Who proposed continental drift, and when? | Alfred Wegener, in 1912.
+Q: Name two pieces of Wegener's evidence. | Matching coastlines and the same fossils on different continents.
+Q: Why was Wegener's idea rejected at first? | He could not explain how the continents moved.
+Q: What moves tectonic plates? | Convection currents in the mantle.
+Q: What evidence from the sea floor supported moving continents? | Spreading ridges with matching magnetic stripes on each side.
+Q: Where do most earthquakes and volcanoes happen? | At plate boundaries.
+SUM: Wegener's continental drift used matching coastlines, fossils, rocks and climate clues, but was rejected because it had no mechanism.
+SUM: Sea-floor spreading evidence led to plate tectonics: plates of crust and upper mantle moved by convection currents in the mantle.
+SUM: Earthquakes, volcanoes and mountains form mainly at plate boundaries.
+SRC: WJEC, GCSE Chemistry specification, section 1.4 "The ever-changing Earth" | standard | 2026-12-16 | https://www.wjec.co.uk/media/akxk1j4u/wjec-gcse-chemistry-spec-from-2016.pdf
+SRC: USGS, This Dynamic Earth, "Historical perspective" | secondary | 2026-12-16 | https://pubs.usgs.gov/gip/dynamic/historical.html
 
 ## States of matter and changes of state
 TIER: Expert-reviewed

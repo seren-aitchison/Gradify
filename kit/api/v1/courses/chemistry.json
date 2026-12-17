@@ -2895,6 +2895,16 @@
      "module": "Atomic structure and the periodic table"
     },
     {
+     "id": "u21-135",
+     "title": "Nitrogen, an unreactive gas",
+     "module": "Atomic structure and the periodic table"
+    },
+    {
+     "id": "u21-140",
+     "title": "Properties of alpha, beta and gamma radiation",
+     "module": "Atomic structure and the periodic table"
+    },
+    {
      "id": "u21-11",
      "title": "Types of chemical bonding",
      "module": "Bonding, structure, and the properties of matter"
@@ -2907,6 +2917,26 @@
     {
      "id": "u21-13",
      "title": "Covalent and metallic bonding",
+     "module": "Bonding, structure, and the properties of matter"
+    },
+    {
+     "id": "u21-136",
+     "title": "Hexagonal and cubic boron nitride",
+     "module": "Bonding, structure, and the properties of matter"
+    },
+    {
+     "id": "u21-137",
+     "title": "Tectonic plate boundaries",
+     "module": "Bonding, structure, and the properties of matter"
+    },
+    {
+     "id": "u21-138",
+     "title": "The layers of the Earth",
+     "module": "Bonding, structure, and the properties of matter"
+    },
+    {
+     "id": "u21-139",
+     "title": "Continental drift and plate tectonics",
      "module": "Bonding, structure, and the properties of matter"
     },
     {
