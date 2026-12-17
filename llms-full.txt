@@ -2131,6 +2131,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Algorithmic bias: Systematic unfairness produced by data-driven decision tools (https://getgradify.com/terms/algorithmic-bias/)
 - Aliasing: The misrepresentation of high-frequency signals as lower frequencies due to insufficient sampling (https://getgradify.com/terms/aliasing/)
 - Alloy: A mixture of a metal with other elements (https://getgradify.com/terms/alloy/)
+- Alpha particle: A positively charged particle, used to probe atoms in the scattering experiment (https://getgradify.com/terms/alpha-particle/)
 - Alt text: A short text alternative for an image, read by screen readers and shown if the image fails to load (https://getgradify.com/terms/alt-text/)
 - Alveoli: Tiny air sacs in the lungs where gas exchange happens (https://getgradify.com/terms/alveoli/)
 - Amino acid: The monomer of proteins: an amine group, a carboxyl group and an R group on a central carbon (https://getgradify.com/terms/amino-acid/)
