@@ -138,3 +138,11 @@ failures with their reasons.
 `tests/ai-controls.test.mjs` (the database rules, in a real temporary PostgreSQL: who may claim, testers, allowances
 and resets, failed and abandoned requests, subscription changes, conversations, rate limits, caps, prices, the cache,
 the owner's view) and `tests/ai-flow.test.mjs` (the functions' request flow, including against the real ledger).
+
+## Google Docs, Slides and Sheets by link (`drive-import`)
+
+"Bring your notes" can add a Google Doc, Slides deck or Sheet as a source. It works only for files shared as "Anyone with the link" (Viewer): Gradify never asks for a Google sign-in and can't see anyone's Drive. The `drive-import` Edge Function needs a Gradify sign-in, only fetches `docs.google.com` export URLs built from a validated id, and keeps nothing. Deploy it like the others (`supabase functions deploy drive-import`). It uses no AI and no secrets. If Google starts refusing server requests the learner gets "can't open that file" and can paste the text instead.
+
+## Mock exams: timer and grade
+
+The practice exam (Gradify AI → Practice exam) has an optional timer (about a mark a minute; it checks the answers when it reaches zero) and a "Turn my marks into a grade" panel. The learner pastes the exam board's own grade boundaries for the paper (and what the real paper is out of, so a shorter mock is scaled). Gradify carries no boundaries of its own: they change every series and differ by paper, and guessing them would mislead.

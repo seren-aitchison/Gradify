@@ -127,6 +127,17 @@ export class Game {
   }
   /** The questions the most players got wrong, worst first. */
   hardest(n = 3) { return this.questions.map((q, i) => ({ prompt: q.prompt, answer: q.options[q.answer], pct: this.tally[i].asked ? Math.round((this.tally[i].right / this.tally[i].asked) * 100) : null })).filter((x) => x.pct !== null).sort((a, b) => a.pct - b.pct).slice(0, n); }
+  /** The results as a CSV a teacher can open in Excel or Sheets: one row per player (rank, name, score, right, then each question ✓ ✗ or –),
+   *  and a last row with the share of players who got each question right. Nicknames only: nothing else is held. */
+  resultsCsv() {
+    const q = (v) => { v = String(v); if (/^[=+\-@\t\r]/.test(v)) v = `'${v}`; return /[",\n\r]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v; };   // quoted, and never read as a formula
+    const head = ["Rank", "Name", "Score", "Correct", ...this.questions.map((_, i) => `Q${i + 1}`)];
+    const byName = new Map([...this.players.values()].map((p) => [p.name, p]));
+    const rows = this.board().map((r) => { const p = byName.get(r.name); return [r.rank, r.name, r.score, `${r.correct}/${this.total}`, ...this.questions.map((_, i) => (p.results[i] ? (p.results[i].right ? "✓" : "✗") : "–"))]; });
+    const pct = ["", "Share right", "", "", ...this.tally.map((t) => (t.asked ? `${Math.round((t.right / t.asked) * 100)}%` : ""))];
+    const qs = ["", "Question", "", "", ...this.questions.map((x) => x.prompt)];
+    return [head, ...rows, pct, qs].map((r) => r.map(q).join(",")).join("\r\n");
+  }
   /** What a player is told when a question opens: the question and its options, never the answer. */
   publicQuestion() { const q = this.current; return q ? { t: "q", i: this.q, total: this.total, prompt: q.prompt, options: q.options, limitMs: this.limitMs } : null; }
 }

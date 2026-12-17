@@ -39,3 +39,9 @@ Teams, power-ups, background music, true/false and typed-answer questions, and s
 ## Look, QR and sounds
 
 The screens use Gradify's own look (indigo, soft tiles, the brand tints for the answer shapes, light and dark), not game-show colours. The host's lobby shows a QR code of the join link (made on the device by `kit/wallet/qr.js`) beside the game code. The answer screen shows a drawing from `kit/ui/art.js` under the result: a tick for right, a flame for a streak, a target for wrong or too slow. Sounds are short Web Audio tones (`kit/live/sounds.js`, no files); they are on by default with a Sound on/off button on every game screen, remembered on that device, and browsers only play them after a first tap.
+
+## For teachers, and for sharing
+
+- **Results:** on the host's game-over screen, "Download results (CSV)" gives one row per player (rank, nickname, score, right, then a tick or cross for each question) and a last row with the share of players who got each question right. Nicknames only: nothing else is held. Nicknames that start with `=`, `+`, `-` or `@` are defused so a spreadsheet can't run them as formulas.
+- **Revise the hardest:** "Make a revision set from the hardest" saves the five questions the room got wrong most as a flashcard set in the host's own library, to go over together or set as homework.
+- **Share my result:** a player's finish screen can make a 1080 × 1350 picture (nickname, rank, score, a Gradify link) and share it with the phone's share sheet, or save it as an image. Only what the player already showed in the game is on it.

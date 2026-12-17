@@ -8,6 +8,7 @@
 import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
 import { upgradeLink } from "../data/functions.js";
+import { parseBoundaries, gradeFor, minutesFor, clock } from "../ai/grades.js";
 import { TOOLS, summarise, predict, makeExam, podcast, rewrite, gaps, markExam, examHtml, notesMarkdown, planIcs, speechTurns } from "../ai/tools.js";
 import { canListen, canSpeak, Podcast, LectureRecorder, VoiceQuiz, stopSpeaking } from "../ai/voice.js";
 
@@ -79,13 +80,28 @@ function renderHub(view) {
 }
 
 function drawExam(out, exam) {
-  const answers = {};
-  out.innerHTML = `<h3>${esc(exam.title)}</h3><p class="sub">${exam.questions.length} questions · ${exam.totalMarks} marks</p><ol>${exam.questions.map((q, i) => `<li><p><b>${esc(q.question)}</b> <small>[${q.marks}]</small></p>${q.options?.length ? q.options.map((o) => `<label style="display:block"><input type="radio" name="q${i}" value="${esc(o)}"> ${esc(o)}</label>`).join("") : `<textarea rows="${q.kind === "extended" ? 6 : 3}" style="width:100%" data-w="${i}" placeholder="Write your answer"></textarea>`}<div class="mark" data-m="${i}" hidden></div></li>`).join("")}</ol><p>${btn("Check my answers", 'data-act="check"', true)} ${btn("Print the test", 'data-act="print"')} ${btn("Print with mark scheme", 'data-act="printms"')}</p><div id="score" aria-live="polite"></div>`;
+  const answers = {}; let lastGot = null, timer = null;
+  out.innerHTML = `<h3>${esc(exam.title)}</h3><p class="sub">${exam.questions.length} questions · ${exam.totalMarks} marks</p><p class="ex-time"><label><input type="checkbox" id="ex-timed"> Time it: ${minutesFor(exam.totalMarks)} minutes (about a mark a minute)</label> <b id="ex-clock" aria-live="off"></b></p><ol>${exam.questions.map((q, i) => `<li><p><b>${esc(q.question)}</b> <small>[${q.marks}]</small></p>${q.options?.length ? q.options.map((o) => `<label style="display:block"><input type="radio" name="q${i}" value="${esc(o)}"> ${esc(o)}</label>`).join("") : `<textarea rows="${q.kind === "extended" ? 6 : 3}" style="width:100%" data-w="${i}" placeholder="Write your answer"></textarea>`}<div class="mark" data-m="${i}" hidden></div></li>`).join("")}</ol><p>${btn("Check my answers", 'data-act="check"', true)} ${btn("Print the test", 'data-act="print"')} ${btn("Print with mark scheme", 'data-act="printms"')}</p><div id="score" aria-live="polite"></div><details class="ex-grade"><summary>Turn my marks into a grade</summary><p class="sub">Paste your exam board's grade boundaries for the paper you're practising, e.g. <code>9: 168, 8: 150, 7: 132</code>, and what the real paper is out of. Gradify doesn't guess boundaries: they change every year.</p><label>Boundaries <input id="ex-bounds" placeholder="9: 168, 8: 150, 7: 132, 6: 114, 5: 96, 4: 78"></label> <label>Real paper marks <input id="ex-total" type="number" min="1" value="" style="width:5em"></label><div id="ex-grade" aria-live="polite"></div></details>`;
   const pr = (ms) => { const w = window.open("", "_blank"); if (w) { w.document.write(`<!doctype html><title>${esc(exam.title)}</title><body style="font:15px system-ui;max-width:720px;margin:24px auto">${examHtml(exam, { markScheme: ms })}`); w.document.close(); w.print(); } };
+  const showGrade = () => {
+    const box = out.querySelector("#ex-grade"); if (!box || lastGot == null) return;
+    const b = parseBoundaries(out.querySelector("#ex-bounds").value), g = gradeFor(b, lastGot, { total: Number(out.querySelector("#ex-total").value) || 0, of: exam.totalMarks });
+    box.innerHTML = !b.length ? "" : `<p><b>Likely grade: ${esc(g.grade)}</b>${g.next ? ` · ${g.next.marks} more mark${g.next.marks === 1 ? "" : "s"} for a ${esc(g.next.grade)}` : " · top grade"}${g.scaled ? `<br><small>Boundaries scaled from a ${esc(out.querySelector("#ex-total").value)}-mark paper to this ${exam.totalMarks}-mark mock.</small>` : ""}</p><p class="sub">A guide only: a mock isn't a real paper and you marked it yourself.</p>`;
+  };
+  out.addEventListener("input", (ev) => { if (ev.target.id === "ex-bounds" || ev.target.id === "ex-total") showGrade(); });
+  // the optional timer: counts down, and checks the answers when it reaches zero
+  out.addEventListener("change", (ev) => {
+    if (ev.target.id !== "ex-timed") return;
+    clearInterval(timer); const el = out.querySelector("#ex-clock"); if (!ev.target.checked) { el.textContent = ""; return; }
+    const end = Date.now() + minutesFor(exam.totalMarks) * 60000;
+    timer = setInterval(() => { const left = (end - Date.now()) / 1000; el.textContent = clock(left); el.classList.toggle("low", left < 300);
+      if (left <= 0) { clearInterval(timer); el.textContent = "Time's up"; out.querySelector('[data-act="check"]')?.click(); } }, 500);
+  });
   out.addEventListener("click", (e) => {
     const act = e.target.closest("[data-act]")?.dataset.act;
     if (act === "print") pr(false); if (act === "printms") pr(true);
     if (act === "check") {
+      clearInterval(timer);
       exam.questions.forEach((q, i) => { if (q.kind === "multiple_choice") answers[i] = out.querySelector(`input[name=q${i}]:checked`)?.value ?? ""; });
       // free-text answers are marked by the learner against the mark scheme (never guessed at by the app)
       exam.questions.forEach((q, i) => {
@@ -93,7 +109,7 @@ function drawExam(out, exam) {
         if (q.kind === "multiple_choice") box.innerHTML = answers[i] && answers[i].toLowerCase() === q.answer.toLowerCase() ? `✓ Correct. ${esc(q.explanation)}` : `✗ The answer is ${esc(q.answer)}. ${esc(q.explanation)}`;
         else if (!box.dataset.set) { box.dataset.set = "1"; box.innerHTML = `<p><b>Mark scheme</b></p>${list(q.mark_scheme)}<label>Marks you'd give yourself (0–${q.marks}): <input type="number" min="0" max="${q.marks}" value="0" data-self="${i}" style="width:4em"></label>`; }
       });
-      const tally = () => { exam.questions.forEach((q, i) => { if (q.kind !== "multiple_choice") answers[i] = out.querySelector(`[data-self="${i}"]`)?.value ?? 0; }); const r = markExam(exam, answers); out.querySelector("#score").innerHTML = `<h4>${r.got} / ${r.total} (${r.percent}%)</h4>`; };
+      const tally = () => { exam.questions.forEach((q, i) => { if (q.kind !== "multiple_choice") answers[i] = out.querySelector(`[data-self="${i}"]`)?.value ?? 0; }); const r = markExam(exam, answers); out.querySelector("#score").innerHTML = `<h4>${r.got} / ${r.total} (${r.percent}%)</h4>`; lastGot = r.got; showGrade(); };
       tally(); out.addEventListener("input", (ev) => { if (ev.target.dataset.self != null) tally(); });
     }
   });

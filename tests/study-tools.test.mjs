@@ -132,3 +132,16 @@ test("in the database: the new modes count against their own allowance, on Sonne
 test("the migration passes the safety allowlist", async () => {
   assert.deepEqual(destructive(await readFile(new URL("../supabase/migrations/20261231120000_study_tools.sql", import.meta.url), "utf8")), []);
 });
+
+test("mock grades: boundaries are read from pasted text, a mark earns its grade, a shorter mock scales them, nothing is guessed", async () => {
+  const { parseBoundaries, gradeFor, minutesFor, clock } = await import("../kit/ai/grades.js");
+  const b = parseBoundaries("9: 168, 8: 150\n7=132; 6 114, 5-96, 4: 78, junk, A*: 240");
+  assert.deepEqual(b.map((x) => x.grade), ["A*", "9", "8", "7", "6", "5", "4"].sort((x, y) => b.find((z) => z.grade === y).min - b.find((z) => z.grade === x).min));
+  assert.equal(parseBoundaries("9: 168, 9: 100").length, 1, "a grade twice counts once");
+  const g = gradeFor(parseBoundaries("9: 168, 8: 150, 7: 132, 4: 78"), 140);
+  assert.equal(g.grade, "7"); assert.deepEqual(g.next, { grade: "8", marks: 10 });
+  assert.equal(gradeFor(parseBoundaries("9: 168, 4: 78"), 20).grade, "U", "below the lowest boundary");
+  assert.equal(gradeFor(parseBoundaries("9: 168, 8: 150"), 170).next, null, "top grade has nothing above it");
+  const s = gradeFor(parseBoundaries("9: 100, 8: 80"), 40, { total: 100, of: 50 }); assert.equal(s.grade, "8"); assert.equal(s.scaled, true, "a 50-mark mock halves a 100-mark paper's boundaries");
+  assert.equal(gradeFor([], 5), null); assert.equal(minutesFor(0), 5); assert.equal(minutesFor(40), 40); assert.equal(clock(125), "2:05");
+});

@@ -130,7 +130,7 @@ export function runHost(view, c, { game, code, transport }) {
     } else {
       const top = host.status().board, hard = game.hardest();
       view.innerHTML = `${CSS}<section class="sup live">${head("Game over", "", "#/live")}<div class="panel glass"><div class="lg-hero">${art("done", { gleam: true })}</div><div class="lg-spec"></div><h2>${top[0] ? `${esc(top[0].name)} wins with ${top[0].score}` : "Finished"}</h2>${podium(top)}<ol class="lg-board">${top.slice(3, 10).map((b) => `<li data-rank="${b.rank}"><span><i class="lg-rank">${b.rank}</i>${esc(b.name)}</span><b>${b.score} <small>(${b.correct}/${st.total})</small></b></li>`).join("")}</ol>
-        ${hard.length ? `<h3>Hardest questions</h3><ul>${hard.map((h) => `<li>${esc(h.prompt)} → <b>${esc(h.answer)}</b> (${h.pct}% right)</li>`).join("")}</ul><p class="sub">These are the ones to go over together.</p>` : ""}<p>${btn("Play again", 'data-act="again"', true)} ${btn("Close", 'data-act="end"')}</p></div></section>`;
+        ${hard.length ? `<h3>Hardest questions</h3><ul>${hard.map((h) => `<li>${esc(h.prompt)} → <b>${esc(h.answer)}</b> (${h.pct}% right)</li>`).join("")}</ul><p class="sub">These are the ones to go over together.</p>` : ""}<p>${btn("Play again", 'data-act="again"', true)} ${btn("Download results (CSV)", 'data-act="csv"')} ${hard.length && c?.store ? btn("Make a revision set from the hardest", 'data-act="revise"') : ""} ${btn("Close", 'data-act="end"')}</p><p class="sub" id="lg-note" aria-live="polite"></p></div></section>`;
     }
   };
   host = startHost({ game, transport, code, onChange: draw });
@@ -145,6 +145,14 @@ export function runHost(view, c, { game, code, transport }) {
     else if (a === "copy") navigator.clipboard?.writeText(joinLink(code));
     else if (a === "end") { stop(); location.hash = "#/live"; }
     else if (a === "again") { stop(); renderHostSetup(view, c); }
+    else if (a === "csv") { import("../ui/quick-actions.js").then(({ download }) => download(`gradify-live-${code}.csv`, `\ufeff${game.resultsCsv()}`, "text/csv")); }
+    else if (a === "revise") {   // the questions most of the room got wrong, as a set to go over together or set as homework
+      const hard = game.hardest(5), note = $("#lg-note");
+      c.store.addDocument({ title: `Live quiz ${code}: to revise`, site: "", file_name: null, pages: null, text: hard.map((h) => `${h.prompt} - ${h.answer}`).join("\n") })
+        .then((doc) => c.store.addCards(hard.map((h) => ({ document_id: doc.id, topic: "Live quiz", front: h.prompt, back: h.answer, kind: "fact", source_quote: null, source_page: null, grounded: "yes" })))
+          .then(() => { note.innerHTML = `Saved ${hard.length} cards: <a href="#/deck/${esc(doc.id)}">open the set</a>`; }))
+        .catch(() => { note.textContent = "Couldn't save that set. Try again."; });
+    }
   };
   draw();
 }
@@ -179,7 +187,7 @@ export function drawPlayer(view, player, s) {
       if (!r) return wrap(`<p class="lg-big">Time's up</p><p>The answer was <span class="lg-answer">${esc(s.options?.[s.answer] ?? "")}</span></p><div class="lg-hero">${art("target")}</div>`);
       if (r.right) return wrap(`<p class="lg-big">Correct!</p><p class="lg-gain">+${r.gain}</p>${r.streak > 1 ? `<p><span class="lg-flame">${art("streak")}${r.streak} in a row</span></p>` : ""}${rank}<div class="lg-spec"></div><div class="lg-hero">${art(r.streak > 1 ? "streak" : "done", { gleam: true })}</div>`);
       return wrap(`<p class="lg-big">${r.picked == null ? "Too slow" : "Not this time"}</p><p>The answer was <span class="lg-answer">${esc(s.options?.[s.answer] ?? "")}</span></p>${rank}<div class="lg-hero">${art("target")}</div>`); }
-    case "done": { const r = s.result; return wrap(`<div class="lg-spec"></div><p class="lg-big">${r ? `You finished ${ordinal(r.rank)}!` : "That's the game"}</p>${r ? `<p>${r.score} points · ${r.correct} of ${s.total} right</p>` : ""}<ol class="lg-board">${(s.board || []).slice(0, 5).map((b) => `<li data-rank="${b.rank}"><span><i class="lg-rank">${b.rank}</i>${esc(b.name)}</span><b>${b.score}</b></li>`).join("")}</ol><div class="lg-hero">${art("done", { gleam: true })}</div><p><a class="btn btn-primary pp-btn" href="#/live">Done</a></p>`); }
+    case "done": { const r = s.result; return wrap(`<div class="lg-spec"></div><p class="lg-big">${r ? `You finished ${ordinal(r.rank)}!` : "That's the game"}</p>${r ? `<p>${r.score} points · ${r.correct} of ${s.total} right</p>` : ""}<ol class="lg-board">${(s.board || []).slice(0, 5).map((b) => `<li data-rank="${b.rank}"><span><i class="lg-rank">${b.rank}</i>${esc(b.name)}</span><b>${b.score}</b></li>`).join("")}</ol><div class="lg-hero">${art("done", { gleam: true })}</div><p>${r ? btn("Share my result", "data-share") + " " : ""}<a class="btn btn-primary pp-btn" href="#/live">Done</a></p><p class="sub" id="lg-share-note" aria-live="polite"></p>`); }
     case "ended": return wrap(`<p class="lg-big">${esc(s.reason)}</p>${s.canRejoin ? `<p>${btn("I'm still playing: rejoin", 'data-rejoin')}</p>` : ""}<p><a href="#/live">Leave</a></p>`);
   }
 }
@@ -187,6 +195,9 @@ const ordinal = (n) => { const s = ["th", "st", "nd", "rd"], v = n % 100; return
 
 // the player's taps (one listener on the page: the screen is redrawn on every message)
 document.addEventListener("click", (e) => {
+  const sh = e.target.closest?.("[data-share]");
+  if (sh) { const p = globalThis.__gradifyPlayer, st = p?.state; const r = st?.result; if (!r) return;
+    import("../live/share.js").then(({ shareResult }) => shareResult({ name: st.name, rank: r.rank, score: r.score, correct: r.correct, total: st.total })).then((o) => { const n = document.getElementById("lg-share-note"); if (n) n.textContent = o === "saved" ? "Saved as a picture: share it from your photos." : o === "failed" ? "Couldn't share from this browser." : ""; }); return; }
   const snd = e.target.closest?.("[data-sound]");
   if (snd) { setMuted(!isMuted()); snd.textContent = isMuted() ? "Sound off" : "Sound on"; snd.setAttribute("aria-pressed", String(!isMuted())); cue("tap"); return; }
   const pick = e.target.closest?.("[data-pick]"), re = e.target.closest?.("[data-rejoin]");

@@ -43,3 +43,16 @@ test("the screen wires it up: several files, photos, a YouTube link, and the ser
   assert.match(fn, /const sendPdf = hasPdf;/);
   assert.match(readFileSync(new URL("../kit/notes/engine.js", import.meta.url), "utf8"), /images: images\.length \? images : undefined/);
 });
+
+test("Google links: only docs.google.com document, slides and sheets with a real id; spreadsheets become one line per row", async () => {
+  const { driveRef, exportUrl, csvNotes, titleFrom } = await import("../supabase/functions/_shared/drive.js");
+  const id = "1AbCdEfGhIjKlMnOpQrStUvWxYz0123456789";
+  assert.deepEqual(driveRef(`https://docs.google.com/document/d/${id}/edit?usp=sharing`), { kind: "document", id, gid: null });
+  assert.equal(exportUrl(driveRef(`https://docs.google.com/presentation/d/${id}/edit`)), `https://docs.google.com/presentation/d/${id}/export?format=txt`);
+  assert.equal(exportUrl(driveRef(`docs.google.com/spreadsheets/d/${id}/edit#gid=42`)), `https://docs.google.com/spreadsheets/d/${id}/export?format=csv&gid=42`);
+  for (const bad of ["", "https://evil.com/document/d/" + id, `http://docs.google.com/document/d/${id}`, "https://docs.google.com/document/d/short", `https://docs.google.com.evil.com/document/d/${id}`, `https://docs.google.com/forms/d/${id}`, "javascript:alert(1)"]) assert.equal(driveRef(bad), null, bad);
+  assert.equal(driveRef(`https://docs.google.com/spreadsheets/d/${id}/edit#gid=1;rm`).gid, "1", "only digits are kept");
+  assert.equal(csvNotes('Mitosis,"cell division, two cells"\n\nMeiosis,"halves the chromosomes"\r\n'), 'Mitosis - cell division, two cells\nMeiosis - halves the chromosomes');
+  assert.equal(titleFrom(`attachment; filename*=UTF-8''Cell%20biology.txt`, "x"), "Cell biology"); assert.equal(titleFrom("", "Google Doc"), "Google Doc");
+  const { isGoogleLink } = await import("../kit/notes/sources.js"); assert.ok(isGoogleLink(`https://docs.google.com/document/d/${id}/edit`)); assert.ok(!isGoogleLink("https://youtu.be/dQw4w9WgXcQ"));
+});

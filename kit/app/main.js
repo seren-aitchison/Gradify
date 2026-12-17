@@ -780,7 +780,7 @@ async function renderNew(arg) {
       ${needsSetup(profile) ? "" : `<p class="sub new-ctx">${icon("book")}<span>For <b>${esc(subjectOf(profile.site || s.n))}</b>${profile.level ? ` · ${esc((ONB_LEVELS.find(([v]) => v === profile.level) || [, ""])[1])}` : ""}: the questions are pitched to it. <a href="#/account">Change</a></span></p>`}
       <label class="dropzone" id="drop"><input type="file" id="file" accept=".pdf,.pptx,.txt,.md,.jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp,application/pdf,application/vnd.openxmlformats-officedocument.presentationml.presentation,text/plain" multiple><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop files here or choose them</span><span class="dz-touch">Choose files or take a photo</span></b><em>PDFs, PowerPoints, text files and photos of notes · several at once</em></span></label>
       <ul class="src-list" id="srcs" hidden aria-label="Sources added"></ul><p class="sub" id="srcs-sum" aria-live="polite"></p>
-      <div class="yt-add"><label class="sr-only" for="yt-url">YouTube link</label><input id="yt-url" type="url" inputmode="url" placeholder="…or add a YouTube link" autocomplete="off"><button type="button" class="btn btn-ghost" id="yt-go"><span>Add video</span></button></div>
+      <div class="yt-add"><label class="sr-only" for="yt-url">YouTube or Google Docs link</label><input id="yt-url" type="url" inputmode="url" placeholder="…or add a YouTube or Google Docs link" autocomplete="off"><button type="button" class="btn btn-ghost" id="yt-go"><span>Add link</span></button></div>
       <label class="sr-only" for="text">Or paste your notes</label>
       <textarea id="text" name="text" rows="8" placeholder="…or paste your notes here"></textarea>
       <label class="title-field"><span>Title</span><input id="title" name="title" placeholder="e.g. Cardiac cycle, lecture 4" maxlength="120"></label>
@@ -829,6 +829,16 @@ async function renderNew(arg) {
   // a YouTube link: its captions come through the youtube-notes function (as in Tools → YouTube to notes)
   $("#yt-go").addEventListener("click", async () => {
     const url = $("#yt-url").value.trim(); if (!url) return;
+    if (SRC.isGoogleLink(url)) {   // a Google Doc, Slides deck or Sheet shared as "anyone with the link" (supabase/functions/drive-import)
+      status.textContent = "Reading the Google file…";
+      try {
+        const { callFunction } = await import("../data/functions.js"), d = await callFunction(store, "drive-import", { url }, { fallback: "Couldn't read that Google file." });
+        const src = { id: ++serial, kind: "text", name: d.title, key: `g:${url}`, text: d.text, note: `Google ${d.kind === "spreadsheets" ? "Sheet" : d.kind === "presentation" ? "Slides" : "Doc"} · ${d.text.split(/\s+/).length.toLocaleString("en-GB")} words${d.truncated ? " (the first part)" : ""}` };
+        const why = SRC.whyNot(sources, src); if (why) { status.textContent = why; return; }
+        sources.push(src); $("#yt-url").value = ""; paintSources(); status.textContent = `${SRC.summary(sources)} ready.`;
+      } catch (err) { status.textContent = err.message || "Couldn't read that Google file."; }
+      return;
+    }
     status.textContent = "Reading the video…";
     try {
       const { fetchCaptions } = await import("../tools/youtube.js"), d = await fetchCaptions(url), text = SRC.transcriptText(d);

@@ -35,3 +35,16 @@ Show the Today/Plan screens updating after a revision session ("it schedules wha
 - Every screen shown exists in the app today.
 - No claim about another company that isn't on its own site. If you want to show a competitor's card, capture it yourself and keep the claim to what's on screen.
 - Add the ad disclosure if it's paid.
+
+
+## New features: short scripts (17 December 2026)
+
+**1. "Photo to flashcards" (15 s).** *Hook:* "Your teacher's handwriting, turned into flashcards." Film a page of notes on a desk, tap Add notes, take the photo, press Make my study pack, show the checked cards. *On screen:* "Every card matched to the line it came from". Caption: UK revision, not American AP.
+
+**2. "Five sources, one pack" (20 s).** *Hook:* "I dumped my whole week into one study pack." Drop two PDFs, a photo, a YouTube lesson and a Google Doc into one list; press the button. *On screen:* "12 sources → 1 pack".
+
+**3. "Live quiz in my classroom" (20 s, for teachers).** *Hook:* "Kahoot, but it makes itself from your flashcards." Show the QR on the board, phones joining, confetti on the podium, then Download results (CSV). *On screen:* "No accounts. Nicknames only."
+
+**4. "What grade would I get?" (15 s).** *Hook:* "Timed mock. Real boundaries. Your grade." Start the mock with the timer, mark it, paste the board's boundaries, show "7, and 4 more marks for an 8".
+
+**5. Duet / stitch bait:** post the result card after a class quiz ("2nd, 8240 points") with the text "beat me at getgradify.com".

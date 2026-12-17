@@ -246,3 +246,23 @@ test("the game-over screen shows a podium, the correct screen is rich, and every
   assert.match(src, /podium\(top\)/); assert.match(src, /confetti\(/);
   const { PALETTE } = await import("../kit/live/confetti.js"); for (const c of ["#4641ff", "#ec3f8c", "#ff7a1a", "#12b5a5"]) assert.ok(PALETTE.includes(c), c);
 });
+
+test("teacher results: a CSV with one row per player, a share-right row, and nothing a spreadsheet would run as a formula", () => {
+  const cards = ["a", "b", "c", "d", "e"].map((x, i) => ({ id: `c${i}`, front: `Q ${x}`, back: `A ${x}`, topic: "T" }));
+  const { questions } = buildQuestions(cards, { count: 2 }); let t = 0; const g = new Game({ questions, limitMs: 20000, now: () => t });
+  g.join("player-1", "=cmd|' /C calc'!A0"); g.join("player-2", "Bo, the \"Great\""); g.start();
+  g.answer("player-1", 0, questions[0].answer); g.answer("player-2", 0, (questions[0].answer + 1) % 4); g.close(); g.next(); g.close();
+  const csv = g.resultsCsv(), lines = csv.split("\r\n");
+  assert.equal(lines[0], "Rank,Name,Score,Correct,Q1,Q2"); assert.equal(lines.length, 5, "header, two players, share row, question row");
+  assert.ok(!csv.includes(",=cmd") && csv.includes("'=cmd"), "a formula-looking nickname is defused");
+  assert.ok(csv.includes('"Bo, the Great"'), "a comma in a nickname is quoted");
+  assert.match(lines[3], /^,Share right,,,50%,0%$/);
+});
+
+test("the share card: words say the rank and link to Gradify; no canvas means no picture and no crash", async () => {
+  const { shareText, cardBlob } = await import("../kit/live/share.js");
+  assert.match(shareText({ rank: 1, total: 10, score: 8200 }), /^I won a live quiz on Gradify with 8200 points/);
+  assert.match(shareText({ rank: 22, total: 5, score: 10 }), /I finished 22nd/); assert.match(shareText({ rank: 3, total: 5, score: 10 }), /3rd/);
+  assert.ok(shareText({ rank: 2, total: 5, score: 1 }).includes("https://getgradify.com"));
+  const keep = globalThis.document; globalThis.document = undefined; assert.equal(await cardBlob({ name: "A", rank: 1, score: 1, correct: 1, total: 1 }), null); globalThis.document = keep;
+});

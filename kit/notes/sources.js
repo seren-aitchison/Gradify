@@ -59,3 +59,6 @@ export async function fitImage(file, { max = 1600, quality = 0.85 } = {}) {
   const url = cv.toDataURL("image/jpeg", quality);
   return { type: "image/jpeg", data: url.slice(url.indexOf(",") + 1), url };
 }
+
+/** whether a link is a Google Docs, Slides or Sheets one (the server checks it properly) */
+export const isGoogleLink = (url) => /^(https?:\/\/)?(docs|drive)\.google\.com\/(document|presentation|spreadsheets)\/d\//i.test(String(url || "").trim());
