@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "fragment-ion": {
+    e: "In the mass spectrum of ethanol, a peak at m/z = 31 is CH₂OH⁺, formed when the molecular ion breaks between the two carbons. A peak at 29 is C₂H₅⁺.",
+    m: "Thinking the uncharged fragment shows up. Only positive ions are detected; radicals aren't.",
+    x: "Use fragment peaks to identify structural features, and distinguish them from the molecular ion peak, which gives the relative molecular mass.",
+    q: [["What is the M+ peak?", "The molecular ion peak, at the molecule's relative molecular mass."],
+      ["What does a peak at m/z = 15 suggest?", "A CH₃⁺ fragment, a methyl group in the molecule."]],
+  },
+  "fuel-cell": {
+    e: "In a hydrogen fuel cell, hydrogen is oxidised at one electrode and oxygen reduced at the other. The only product is water, and buses using them emit no exhaust gases.",
+    m: "Claiming fuel cells are completely green. Hydrogen is often made from natural gas, which releases CO₂.",
+    x: "Write half-equations in acid or alkali, and evaluate fuel cells against batteries.",
+    q: [["What is the overall reaction in a hydrogen fuel cell?", "2H₂ + O₂ → 2H₂O, releasing electrical energy."],
+      ["Why aren't fuel cell cars common?", "Hydrogen is costly to make, store and transport, and there are few filling stations."]],
+  },
+  "general-formula": {
+    e: "Alkanes have the general formula CₙH₂ₙ₊₂, so an alkane with 5 carbons has 12 hydrogens: C₅H₁₂, pentane.",
+    m: "Applying the alkene formula CₙH₂ₙ to cycloalkanes and assuming they're alkenes. Cycloalkanes share it but have no double bond.",
+    x: "Use general formulae to work out molecular formulae and identify homologous series.",
+    q: [["What is the general formula of alcohols?", "CₙH₂ₙ₊₁OH, such as C₂H₅OH for ethanol."],
+      ["What is a homologous series?", "A family of compounds with the same general formula and functional group, differing by CH₂."]],
+  },
+  graphene: {
+    e: "Andre Geim and Konstantin Novoselov first isolated graphene at Manchester in 2004, peeling layers off graphite with sticky tape. They won the 2010 Nobel Prize in Physics.",
+    m: "Thinking graphene and graphite are different elements. Both are carbon; graphene is one layer of graphite.",
+    x: "Explain graphene's properties (strong, conducts electricity, nearly transparent) using its structure and delocalised electrons.",
+    q: [["Why does graphene conduct electricity?", "Each carbon has one delocalised electron free to move across the sheet."],
+      ["What is graphene used for?", "Research into electronics, composites, sensors and batteries."]],
+  },
+  hamiltonian: {
+    e: "For a particle in a box, the Hamiltonian is kinetic energy only inside the box. Solving Hψ = Eψ gives allowed energies proportional to n².",
+    m: "Thinking the Hamiltonian is a single number. It's an operator; its eigenvalues are the allowed energies.",
+    x: "Write the Hamiltonian for simple systems and use Hamilton's equations in classical mechanics.",
+    q: [["What is the Schrödinger equation?", "Hψ = Eψ in its time-independent form."],
+      ["Who was the Hamiltonian named after?", "William Rowan Hamilton, the Irish mathematician."]],
+  },
+  "hesss-law": {
+    e: "You can't measure the enthalpy of forming methane from carbon and hydrogen directly. But using combustion enthalpies of carbon, hydrogen and methane in a Hess cycle, you can calculate it.",
+    m: "Getting arrows the wrong way. If you go against an arrow in the cycle, reverse the sign of its ΔH.",
+    x: "Draw Hess cycles using formation or combustion data and calculate unknown enthalpy changes.",
+    q: [["Why does Hess's law work?", "Energy is conserved, so the overall change depends only on start and end."],
+      ["Who stated Hess's law?", "Germain Hess, a Swiss-born Russian chemist, in 1840."]],
+  },
+  hydroxynitrile: {
+    e: "Ethanal reacts with HCN, generated from KCN and dilute acid, to form 2-hydroxypropanenitrile. Because the carbonyl group is planar, the cyanide ion can attack from either side, giving a racemic mixture.",
+    m: "Forgetting why the product is racemic. The planar C=O can be attacked equally from above or below, so both enantiomers form in equal amounts.",
+    x: "Draw the nucleophilic addition mechanism with curly arrows from CN⁻ to the carbonyl carbon, then protonation of the oxygen, and explain why the product mixture doesn't rotate polarised light.",
+    q: [["Why is KCN used rather than HCN?", "HCN is a highly toxic gas, so it's generated in small amounts from KCN and acid, though KCN is also toxic."],
+      ["What is the nucleophile in this reaction?", "The cyanide ion, CN⁻, which attacks the δ+ carbonyl carbon."]],
+  },
+  "ideal-gas": {
+    e: "At room temperature and normal pressure, oxygen and nitrogen behave very nearly ideally. One mole of an ideal gas at 273 K and 100 kPa occupies about 22.7 dm³.",
+    m: "Using °C, cm³ or kPa in pV = nRT. Temperature must be in kelvin, pressure in pascals and volume in m³.",
+    x: "Use pV = nRT in calculations with unit conversions, and explain when real gases deviate: at high pressure and low temperature, when particle volume and attractions matter.",
+    q: [["Why do real gases deviate from ideal behaviour?", "Their particles take up some space and attract each other, which the ideal model ignores."],
+      ["What is the gas constant R?", "8.31 J K⁻¹ mol⁻¹, the same for every ideal gas."]],
+  },
+  "inert-atmosphere": {
+    e: "Old filament light bulbs were filled with argon so the hot tungsten wouldn't burn. Reactive substances such as some organometallic compounds are handled under dry nitrogen or argon.",
+    m: "Thinking nitrogen is always inert. It's unreactive in most cases but reacts with lithium and magnesium, so argon is used when that matters.",
+    x: "Explain when and why an inert atmosphere is used (to stop oxidation or reaction with water vapour) and why noble gases are unreactive.",
+    q: [["Why is argon used in welding?", "It shields the hot molten metal from oxygen and nitrogen in the air."],
+      ["Why are noble gases unreactive?", "They have full outer shells of electrons, so they don't easily gain, lose or share electrons."]],
+  },
+  "inert-electrode": {
+    e: "Platinum is used in the standard hydrogen electrode because it conducts but doesn't react. In electrolysis of brine, graphite or coated titanium electrodes carry current without taking part.",
+    m: "Assuming every electrode is inert. A copper anode in copper sulfate solution dissolves, which is the basis of copper purification.",
+    x: "Predict electrode products with inert and active electrodes, and explain why inert electrodes are needed when the electrode itself must not change.",
+    q: [["Why is platinum used as an inert electrode?", "It conducts electricity well and resists oxidation and corrosion."],
+      ["Is graphite completely inert?", "Not when oxygen forms at a graphite anode, as in aluminium extraction; it slowly burns to carbon dioxide."]],
+  },
+};

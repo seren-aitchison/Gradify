@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "enthalpy-of-formation": {
+    e: "The standard enthalpy of formation of water is −286 kJ mol⁻¹: H₂(g) + ½O₂(g) → H₂O(l). For any element in its standard state, such as O₂(g), it's zero by definition.",
+    m: "Writing equations that make more than one mole of product. The definition is per mole of compound, so fractions such as ½O₂ are often needed.",
+    x: "Use ΔH reaction = Σ ΔfH products − Σ ΔfH reactants, and draw Hess cycles with formation arrows from elements.",
+    q: [["Why is ΔfH of an element zero?", "Forming an element from itself in its standard state involves no change."],
+      ["Can ΔfH be positive?", "Yes, for compounds such as benzene, which take in energy as they form from their elements."]],
+  },
+  "equivalence-point": {
+    e: "In titrating 25.0 cm³ of 0.100 mol dm⁻³ NaOH with 0.100 mol dm⁻³ HCl, the equivalence point is at 25.0 cm³ of acid. For a strong acid with a strong base, the pH there is 7.",
+    m: "Assuming the pH at the equivalence point is always 7. For a weak acid with a strong base it's above 7; for a strong acid with a weak base it's below 7.",
+    x: "Read the equivalence point from the steep part of a pH curve and choose an indicator whose colour change falls in that range.",
+    q: [["What is the difference between equivalence point and end point?", "The equivalence point is when exact amounts have reacted; the end point is when the indicator changes colour."],
+      ["Which indicator for a weak acid and strong base?", "Phenolphthalein, which changes colour around pH 8 to 10."]],
+  },
+  ester: {
+    e: "Ethanol and ethanoic acid, with a few drops of concentrated sulfuric acid, form ethyl ethanoate, a solvent in nail varnish remover with a sweet smell.",
+    m: "Naming esters the wrong way round. The alcohol part comes first (ethyl), then the acid part (ethanoate).",
+    x: "Name and draw esters, write esterification and hydrolysis equations, and explain uses in flavourings, perfumes and solvents.",
+    q: [["What catalyst is used to make esters?", "Concentrated sulfuric acid."],
+      ["What are fats chemically?", "Triesters of glycerol and fatty acids."]],
+  },
+  feasible: {
+    e: "Diamond turning into graphite is feasible (ΔG is negative) but so slow that diamonds last for billions of years. In research, a feasible question can be answered with the time and resources available.",
+    m: "Thinking feasible means fast. Thermodynamic feasibility says nothing about rate, which depends on activation energy.",
+    x: "Use ΔG = ΔH − TΔS to find the temperature above or below which a reaction becomes feasible.",
+    q: [["When is a reaction feasible?", "When ΔG is zero or negative."],
+      ["Why might a feasible reaction not happen?", "Its activation energy is too high, so it's very slow at room temperature."]],
+  },
+  "fehlings-solution": {
+    e: "Warm propanal with Fehling's solution and the blue solution forms a brick-red precipitate of copper(I) oxide. Propanone gives no change, showing it's a ketone.",
+    m: "Thinking ketones react with Fehling's. They can't easily be oxidised, so they don't.",
+    x: "Use Fehling's or Tollens' reagent to distinguish aldehydes from ketones, and explain the result with oxidation.",
+    q: [["What is Tollens' reagent?", "Ammoniacal silver nitrate, which forms a silver mirror with aldehydes."],
+      ["Why does Fehling's change colour?", "Copper(II) is reduced to copper(I) oxide as the aldehyde is oxidised."]],
+  },
+  filtrate: {
+    e: "When sand and salt water are filtered, the salt solution passing through is the filtrate, and the sand left on the paper is the residue.",
+    m: "Mixing up filtrate and residue. The filtrate passes through; the residue stays behind.",
+    x: "Use correct terms in separation methods, and plan how to get a pure dry salt from a reaction mixture.",
+    q: [["What is the residue?", "The solid left on the filter paper."],
+      ["What is the filtrate in the kidney?", "The fluid filtered from blood into the Bowman's capsule."]],
+  },
+  "fingerprint-region": {
+    e: "Two alcohols both show a broad O–H peak, but their patterns below 1500 cm⁻¹ differ. Matching that region to a database identifies which alcohol it is.",
+    m: "Trying to assign every peak in the fingerprint region. It's used for matching to known spectra, not for identifying groups.",
+    x: "Identify functional groups from peaks above 1500 cm⁻¹, and use the fingerprint region to confirm identity by comparison.",
+    q: [["Why is it called the fingerprint region?", "Its pattern is unique to each compound, like a fingerprint."],
+      ["Which peaks are useful outside the fingerprint region?", "O–H, C=O and C–H stretches."]],
+  },
+  "first-law": {
+    e: "Gas in a cylinder absorbs 500 J of heat and does 200 J of work pushing a piston. Its internal energy rises by 300 J.",
+    m: "Mixing up sign conventions. Chemists often write ΔU = q + w (work done on the system); engineers often write ΔU = Q − W (work done by it).",
+    x: "Apply the first law to engines, compressions and expansions, checking which convention your course uses.",
+    q: [["What does the first law say?", "Energy can't be created or destroyed, only transferred."],
+      ["What is internal energy?", "The total kinetic and potential energy of the particles in a system."]],
+  },
+  formula: {
+    e: "The formula CO₂ shows one carbon and two oxygen atoms. In physics, v = u + at is a formula relating velocity, acceleration and time.",
+    m: "Confusing empirical and molecular formulae. Empirical is the simplest ratio (CH₂O for glucose); molecular is the actual number (C₆H₁₂O₆).",
+    x: "Work out formulae from ion charges, find empirical formulae from masses, and rearrange formulae in maths and physics.",
+    q: [["What is an empirical formula?", "The simplest whole-number ratio of atoms in a compound."],
+      ["How do you rearrange a formula?", "Do the same operation to both sides until the subject is alone."]],
+  },
+  fraction: {
+    e: "In fractional distillation of crude oil, the kerosene fraction condenses partway up the column and is used for jet fuel. In chromatography, separate portions of eluent are collected as fractions.",
+    m: "Thinking each fraction is a pure substance. It's a mixture of molecules with similar boiling points.",
+    x: "Explain how chain length affects boiling point and how fractions are separated in the column.",
+    q: [["Which fraction has the lowest boiling point?", "Refinery gases, collected at the top of the column."],
+      ["What is bitumen used for?", "Road surfaces and roofing."]],
+  },
+};
