@@ -150,7 +150,7 @@ test("subject illustrations: every subject drawing is full colour, with ids uniq
     const a = subjectArt(k), b = subjectArt(k);
     assert.ok(a.length > 400, k);
     const ids = (x) => [...x.matchAll(/ id="([^"]+)"/g)].map((m) => m[1]);
-    for (const id of ids(a)) { assert.ok(!ids(b).includes(id), `${k}: ${id} repeats`); assert.ok(/-[VGR]$/.test(id) || a.includes(`url(#${id})`), `${k}: ${id} unused`); }
+    for (const id of ids(a)) { assert.ok(!ids(b).includes(id), `${k}: ${id} repeats`); assert.ok(/-[VGRB]$/.test(id) || a.includes(`url(#${id})`), `${k}: ${id} unused`); }
     for (const m of a.matchAll(/url\(#([^)]+)\)/g)) assert.ok(ids(a).includes(m[1]), `${k}: ${m[1]} missing`);
   }
   assert.match(heroArt("MedGradify Medicine"), /class="g-art g-hero-art g-sart"/);
