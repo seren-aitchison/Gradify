@@ -3085,6 +3085,11 @@
      "module": "Chemical changes"
     },
     {
+     "id": "u21-163",
+     "title": "Limestone, quicklime and slaked lime",
+     "module": "Chemical changes"
+    },
+    {
      "id": "u21-168",
      "title": "Hard and soft water",
      "module": "Chemical changes"
@@ -3132,6 +3137,16 @@
     {
      "id": "u21-207",
      "title": "Treating skin exposed to harmful pH and removing warts",
+     "module": "Chemical changes"
+    },
+    {
+     "id": "u21-211",
+     "title": "Titration results and measurement uncertainty",
+     "module": "Chemical changes"
+    },
+    {
+     "id": "u21-212",
+     "title": "Preparing a transition metal complex",
      "module": "Chemical changes"
     },
     {
@@ -3282,11 +3297,6 @@
     {
      "id": "u21-149",
      "title": "Oxidising alkenes to diols",
-     "module": "Chemical analysis"
-    },
-    {
-     "id": "u21-163",
-     "title": "Limestone, quicklime and slaked lime",
      "module": "Chemical analysis"
     },
     {
@@ -3795,11 +3805,6 @@
      "module": "Aromatic chemistry"
     },
     {
-     "id": "u21-203",
-     "title": "Phenol and activated aromatic rings",
-     "module": "Aromatic chemistry"
-    },
-    {
      "id": "u21-125",
      "title": "Preparing amines and their basic properties",
      "module": "Amines"
@@ -3837,6 +3842,11 @@
     {
      "id": "u21-202",
      "title": "Oxidising methanoic and ethanedioic acids, and acid strength",
+     "module": "Amines"
+    },
+    {
+     "id": "u21-203",
+     "title": "Phenol and activated aromatic rings",
      "module": "Amines"
     },
     {

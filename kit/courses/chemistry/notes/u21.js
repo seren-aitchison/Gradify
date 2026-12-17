@@ -4085,6 +4085,100 @@ SUM: The result is only an estimate because it assumes a perfect monolayer and u
 SRC: Pearson Edexcel, GCSE Chemistry (1CH0) specification, Topic 1 "Key concepts in chemistry" | standard | 2026-12-16 | https://qualifications.pearson.com/content/dam/pdf/GCSE/Science/2016/Specification/gcse-chemistry-spec.pdf
 SRC: OpenStax, Chemistry 2e, section 1.4 "Measurements" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/1-4-measurements
 
+## Limestone, quicklime and slaked lime
+TIER: AI-checked
+S: Limestone is a rock made mostly of calcium carbonate, and it is one of the most useful raw materials there is. Heating it strongly makes quicklime, and adding water to quicklime makes slaked lime. These reactions link up into a loop, the limestone cycle, which ends with calcium carbonate again. Limestone and its products are also the starting point for cement and concrete, the materials most buildings stand on.
+LV: GCSE · Foundation and Higher
+O: Give the chemical names of limestone, quicklime and slaked lime, and describe how quicklime is made by heating limestone
+O: Describe the limestone cycle, including the reaction of quicklime with water and the test reaction of limewater with carbon dioxide
+O: Describe how limestone is used to make cement and concrete
+O: Describe the trend in thermal stability of metal carbonates and how to compare it by experiment
+REQ: wjec-gcse-chemistry:1.6.7 @1
+REQ: wjec-gcse-chemistry:1.6.8 @2
+REQ: wjec-gcse-chemistry:1.6.6 @4
+REQ: wjec-gcse-chemistry:1.6.11 @4
+H: Limestone and quicklime @1
+HOOK: Old lime kilns still stand beside many farms and harbours. Farmers once burned lumps of rock in them for days and spread the white powder on their fields. Before you read on, think: what could heating a rock do to change it?
+P: **Limestone** is mostly **calcium carbonate**, CaCO₃. When it is heated strongly, at around 1000 °C in a kiln, it breaks down into calcium oxide and carbon dioxide. A reaction in which heat breaks one substance into simpler ones is called **thermal decomposition**:
+- calcium carbonate → calcium oxide + carbon dioxide
+- CaCO₃(s) → CaO(s) + CO₂(g)
+P: Calcium oxide is known as **quicklime**. It is a white solid, and it is a base, so it can neutralise acids. Farmers have long used lime to reduce the acidity of soil. In the lab you can see the change by heating a small lump of limestone strongly in a roaring Bunsen flame for several minutes: the lump looks much the same, but it is now calcium oxide.
+DNEED: A lump of limestone held in tongs at the tip of the blue cone of a roaring Bunsen flame, labelled "calcium carbonate heated strongly", with an arrow to the cooled lump labelled "calcium oxide (quicklime)" and a wavy arrow showing "carbon dioxide gas escapes".
+!: "The limestone melts when it is heated." It stays solid. It decomposes: carbon dioxide gas escapes and solid calcium oxide is left, so the lump becomes lighter.
+NUM2@1: 100 g of calcium carbonate is fully decomposed to give 56 g of calcium oxide. What mass of carbon dioxide is given off? | 44 | 0 | g | Mass is conserved, so the carbon dioxide has a mass of 100 − 56 = 44 g. It escapes into the air, which is why the solid loses mass.
+M1@1: What is the chemical name of quicklime? | Calcium oxide | Calcium carbonate | Calcium hydroxide | Calcium chloride | Quicklime is calcium oxide, CaO, made by heating limestone. Calcium carbonate is limestone itself and calcium hydroxide is slaked lime.
+K: **Limestone** (calcium carbonate) undergoes **thermal decomposition** when heated strongly, forming **quicklime** (calcium oxide) and carbon dioxide.
+H: The limestone cycle @2
+P: Add a few drops of water to quicklime and it hisses, crumbles and gives out a lot of heat, enough to turn some of the water to steam. The reaction is **exothermic**. The white powder made is calcium hydroxide, called **slaked lime**:
+- calcium oxide + water → calcium hydroxide
+- CaO(s) + H₂O(l) → Ca(OH)₂(s)
+P: Slaked lime dissolves a little in water. Filtering the mixture gives a clear solution of calcium hydroxide, which is **limewater**. Calcium hydroxide is an alkali, so this solution turns universal indicator blue or purple.
+P: Bubble carbon dioxide through limewater and it turns cloudy, because a solid of calcium carbonate forms. This is the test for carbon dioxide, and it brings the cycle back to where it started:
+- calcium hydroxide + carbon dioxide → calcium carbonate + water
+- Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)
+D: chem-qualitative-tests
+DNEED: A loop of four boxes joined by arrows: "limestone, CaCO₃" → heat → "quicklime, CaO" (+ CO₂ given off) → add water, heat given out → "slaked lime, Ca(OH)₂" → add more water and filter → "limewater, Ca(OH)₂(aq)" → add CO₂ → back to "limestone, CaCO₃".
+X: A student heats limestone, adds water to the solid, filters the mixture and then bubbles carbon dioxide through the filtrate. Name the substance made at each step.
+> Heating limestone (calcium carbonate) strongly gives calcium oxide, quicklime, and carbon dioxide.
+> Water reacts with calcium oxide, giving out heat, to form calcium hydroxide, slaked lime.
+> The filtrate is limewater. Carbon dioxide turns it cloudy as calcium carbonate forms, so the cycle ends with limestone's compound again.
+!: "Slaked lime and limewater are different compounds." Both are calcium hydroxide. Slaked lime is the solid, and limewater is its solution in water.
+M1@2: What do you observe when water is dripped onto quicklime? | It hisses and gets very hot | It fizzes and gives off carbon dioxide | It turns blue | It goes cold and dissolves | The reaction of calcium oxide with water is strongly exothermic, so it gets hot and steam may hiss off. No carbon dioxide is made in this step.
+MS1@2: Which statements about the limestone cycle are correct? | Heating calcium carbonate gives calcium oxide ; Calcium oxide and water give calcium hydroxide ; Limewater and carbon dioxide give calcium carbonate | Calcium hydroxide decomposes to give limestone ; Adding water to quicklime takes in heat | Each step in the cycle is shown correctly in the first three. Calcium hydroxide reacts with carbon dioxide, it does not decompose to limestone, and quicklime gives out heat with water.
+K: In the **limestone cycle**, calcium carbonate → calcium oxide (heat) → calcium hydroxide (water, **exothermic**) → calcium carbonate again (carbon dioxide bubbled through **limewater**).
+H: Cement and concrete @3
+P: **Cement** is made by heating powdered limestone with clay in a kiln, then grinding the product to a fine grey powder. Mixed with water, cement sets hard over a few hours as new compounds form. **Mortar**, which holds bricks together, is cement mixed with sand and water.
+P: **Concrete** is cement mixed with sand, small stones (called aggregate) and water. It can be poured into moulds of any shape before it sets, and it is very strong when squashed, so it is used for foundations, bridges, roads and buildings. Steel rods can be set inside it to make **reinforced concrete**, which is also strong when stretched or bent.
+DNEED: Three labelled piles joined by plus signs, "cement (powder)" + "sand" + "aggregate (small stones)" + "water", with an arrow to a grey block labelled "concrete sets hard"; a second panel shows steel rods inside a concrete beam labelled "reinforced concrete".
+P: Slaked lime has uses of its own: it neutralises acidic soil and acidic lakes, and it was mixed with sand to make lime mortar for older buildings. Making all these products starts with quarrying limestone, which gives jobs and materials but also brings noise, dust and scarred landscapes.
+!: "Cement and concrete are the same thing." Cement is the grey powder that acts as the glue. Concrete is cement with sand, stones and water, and it is the material that sets into a solid block.
+SA2@3: Describe how concrete is made from limestone. | Limestone is heated with clay to make cement. The cement is then mixed with sand, small stones (aggregate) and water, and the mixture sets hard to form concrete. | Limestone heated with clay makes cement ; Cement mixed with sand, aggregate and water makes concrete
+K: **Cement** is made by heating limestone with clay, and **concrete** is cement mixed with sand, aggregate and water, which sets hard.
+H: How stable are different carbonates? @4
+P: Many metal carbonates break down when heated to give the **metal oxide** and **carbon dioxide**. Some do this easily, while others hardly change at all in a Bunsen flame:
+- **copper(II) carbonate** decomposes quickly, turning from green to black copper(II) oxide: CuCO₃ → CuO + CO₂;
+- **calcium carbonate** needs strong heating for some time: CaCO₃ → CaO + CO₂;
+- **sodium carbonate** does not decompose in a Bunsen flame.
+P: The more reactive the metal, the more **thermally stable** its carbonate. Sodium is more reactive than calcium, which is more reactive than copper.
+P: To compare them, heat the same mass of each carbonate in a boiling tube with a delivery tube bubbling into limewater. Time how long it takes for the limewater to turn milky; a shorter time means the carbonate is less stable.
+X: Predict whether zinc carbonate decomposes more or less easily than calcium carbonate. Explain.
+> Zinc is less reactive than calcium.
+> Carbonates of less reactive metals are less stable.
+> So zinc carbonate should decompose more easily, turning limewater milky sooner.
+!: "Every carbonate gives off carbon dioxide when heated in a school lab." Sodium and potassium carbonates are too stable to break down in a Bunsen flame.
+M1@4: Which carbonate turns limewater milky fastest when heated? | Copper(II) carbonate | Calcium carbonate | Sodium carbonate | They all take the same time | Copper is the least reactive of the three metals, so its carbonate is the least stable and releases CO₂ first.
+D: chem-qualitative-tests
+K: Carbonates **decompose** to an oxide and CO₂ when heated; the more reactive the metal, the more **thermally stable** the carbonate (CuCO₃ least, Na₂CO₃ most).
+EXAM3#chemistry-u21-163-e1@1: Describe what happens when limestone is heated strongly. Include a word equation. | 3 | Limestone is calcium carbonate. When heated strongly it undergoes thermal decomposition. It forms calcium oxide (quicklime) and carbon dioxide: calcium carbonate → calcium oxide + carbon dioxide. | Limestone is calcium carbonate ; It undergoes thermal decomposition ; Word equation: calcium carbonate → calcium oxide + carbon dioxide | Saying limestone melts ; Giving calcium hydroxide as the product ; Leaving carbon dioxide out of the equation |  | One mark names the compound in limestone, one names the type of reaction, and one is the complete word equation.
+EXAM4#chemistry-u21-163-e2@2: Calcium oxide is added to water, the mixture is filtered, and carbon dioxide is bubbled through the solution. Describe and explain what is seen at each stage. | 4 | The calcium oxide reacts with water and gets hot, because the reaction is exothermic. Calcium hydroxide (slaked lime) forms. The filtered solution is limewater. Carbon dioxide turns it cloudy because insoluble calcium carbonate forms. | Mixture gets hot / steam, as the reaction is exothermic ; Calcium hydroxide (slaked lime) forms ; Limewater turns cloudy (milky) with carbon dioxide ; Because insoluble calcium carbonate forms | Saying the mixture gets cold ; Saying the limewater turns blue or colourless ; Naming the precipitate calcium oxide |  | Two marks are for the first step and two for the carbon dioxide test. Each observation needs its explanation for full credit.
+EXAM3#chemistry-u21-163-e3@3: Explain why concrete is used for the foundations of a building, and describe what it is made from. | 3 | Concrete is made by mixing cement, sand, aggregate (small stones) and water. It can be poured into the foundation trench and then sets hard. It is very strong under compression, so it can support the weight of the building. | Made of cement, sand, aggregate and water ; Can be poured before it sets hard ; Strong under compression, so it supports the building's weight | Saying concrete is the same as cement ; Leaving out water ; Saying it is strong without saying how it is used |  | One mark is the mixture and two are for properties linked to the use. "Strong" alone is not enough: link it to supporting weight.
+EV: established | Heating calcium carbonate strongly decomposes it into calcium oxide and carbon dioxide.
+EV: established | Calcium oxide reacts exothermically with water to form calcium hydroxide, whose solution turns cloudy with carbon dioxide as calcium carbonate forms.
+T: Limestone | A rock made mainly of calcium carbonate, CaCO₃
+T: Quicklime | Calcium oxide, CaO, made by heating limestone
+T: Slaked lime | Calcium hydroxide, Ca(OH)₂, made by adding water to quicklime
+T: Thermal decomposition | Breaking a substance down into simpler substances by heating it
+T: Exothermic | A reaction that gives out heat energy to the surroundings
+T: Limestone cycle | The loop of reactions from calcium carbonate to calcium oxide, calcium hydroxide and back to calcium carbonate
+T: Cement | A powder made by heating limestone with clay, which sets hard with water
+T: Concrete | A mixture of cement, sand, aggregate and water that sets into a strong solid
+T: Thermal stability | How well a substance resists breaking down when heated
+Q: What are the chemical names of limestone, quicklime and slaked lime? | Calcium carbonate, calcium oxide and calcium hydroxide.
+Q: What happens when limestone is heated strongly? | It decomposes into calcium oxide and carbon dioxide.
+Q: What is seen when water is added to quicklime? | It hisses and gets very hot, as the reaction is exothermic.
+Q: What is limewater? | A solution of calcium hydroxide in water.
+Q: Why does limewater turn cloudy with carbon dioxide? | Insoluble calcium carbonate forms.
+Q: How is cement made? | By heating limestone with clay, then grinding the product.
+Q: What is concrete made from? | Cement, sand, aggregate (small stones) and water.
+Q: What gas do metal carbonates give off when they decompose? | Carbon dioxide, which turns limewater milky.
+SUM: Limestone is calcium carbonate, quicklime is calcium oxide and slaked lime is calcium hydroxide.
+SUM: Heating limestone strongly decomposes it into quicklime and carbon dioxide.
+SUM: Quicklime reacts with water, giving out heat, to form slaked lime; its solution is limewater, which carbon dioxide turns cloudy, completing the cycle.
+SUM: Cement is made from limestone and clay, and concrete is cement with sand, aggregate and water.
+SUM: Carbonates of more reactive metals are more stable, so copper(II) carbonate decomposes easily and sodium carbonate not at all in a Bunsen flame.
+SRC: WJEC, GCSE Chemistry specification, section 1.6 "Limestone" | standard | 2026-12-16 | https://www.wjec.co.uk/media/akxk1j4u/wjec-gcse-chemistry-spec-from-2016.pdf
+SRC: OpenStax, Chemistry 2e, section 18.2 "Occurrence and Preparation of the Representative Metals" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-2-occurrence-and-preparation-of-the-representative-metals
+
 ## Hard and soft water
 TIER: AI-checked
 S: Some tap water lathers easily with soap and leaves no crust in a kettle, while other tap water makes a grey scum and coats heating elements with white scale. The difference is hardness, caused by calcium and magnesium ions that dissolve as rain water trickles through rocks. Hard water has some health benefits but also costs money, and how hard a sample is can be measured by adding soap solution until a lasting lather forms.
@@ -4787,6 +4881,159 @@ SUM: Warts are removed with corrosive chemicals: salicylic acid breaks down kera
 SUM: The surrounding healthy skin is protected, for example with petroleum jelly, because these chemicals attack any tissue.
 SRC: CCEA, GCE Chemistry specification, section 5.11 | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCE/GCE%20Chemistry%20%282016%29/GCE%20Chemistry%20%282016%29-specification-Standard_2.pdf
 SRC: OpenStax, Chemistry 2e, section 14.2 "pH and pOH" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh
+
+## Titration results and measurement uncertainty
+TIER: AI-checked
+S: A titration gives a list of burette readings, and not all of them deserve to be averaged. Choosing which titres to trust, and leaving out the rough run and any result that disagrees with the rest, gives a mean that reflects the true reacting volume. Every reading also carries an uncertainty set by the apparatus, and when several measurements feed one calculated answer their uncertainties add up. Working out which measurement contributes most tells you how to improve the experiment.
+LV: A level · AS and A level
+O: Pick out concordant titres, reject the rough titre and any outlier, and calculate a mean titre
+O: State the uncertainty of a reading from a burette, pipette, balance or thermometer and calculate a percentage uncertainty
+O: Combine the uncertainties of several measurements for a calculated result, and identify the measurement that limits its precision
+REQ: eduqas-a-level-chemistry:c2.3.38 @1,2,3
+REQ: wjec-a-level-chemistry:3.5.22 @1,2,3
+H: Choosing which titres to average @1
+HOOK: Four students each report a mean titre from the same flask of acid, and one of them is clearly out of line with the others. Before you read on, think: which results should go into a mean, and which should be left out?
+P: The first run of a titration is a **rough titre**: you add the solution quickly to find roughly where the end point lies, so it almost always overshoots. It is never included in the mean. Later runs are done carefully, adding drop by drop near the end point, and repeated until you have **concordant** titres, usually ones that agree within 0.10 cm³ of each other.
+P: So before any calculation, select which titration data you trust; the identification of outliers comes first, in order that the mean reflects only careful, matching runs. A titre that lies well away from the others is an **outlier** (an anomalous result). It usually comes from a mistake such as overshooting the end point, an air bubble in the burette tip, or misreading the scale. Leave it out of the mean, and say why. Only the concordant titres are averaged, and the mean is given to two decimal places, the same as the readings.
+X: A student records these titres: rough 24.10 cm³, then 23.45, 23.85, 23.40 and 23.50 cm³. Calculate the mean titre.
+> The rough titre, 24.10 cm³, is left out.
+> 23.85 cm³ is more than 0.10 cm³ away from the others, so it is an outlier and is left out.
+> 23.45, 23.40 and 23.50 cm³ all lie within 0.10 cm³ of each other, so they are concordant.
+> Mean = (23.45 + 23.40 + 23.50) ÷ 3 = 70.35 ÷ 3 = 23.45 cm³.
+!: "Average every titre to make the result more reliable." Averaging in the rough titre or an outlier drags the mean away from the true value. Only results that agree closely should be averaged.
+M1@1: Titres of 22.60 (rough), 22.10, 22.35, 22.05 and 22.15 cm³ are recorded. Which titres should be used for the mean? | 22.10, 22.05 and 22.15 cm³ | All five titres | 22.60, 22.35 and 22.15 cm³ | 22.10, 22.35 and 22.05 cm³ | The rough titre is never averaged, and 22.35 cm³ differs from the others by more than 0.10 cm³, so it is an outlier. The remaining three agree within 0.10 cm³ and are concordant.
+SA2@1: Explain why the rough titre and an outlier are left out when a mean titre is calculated. | The rough titre is done quickly to find the approximate end point, so it overshoots and is too large. An outlier differs from the other results because of a mistake, such as overshooting or an air bubble. Including either would move the mean away from the true reacting volume, so only concordant titres are averaged. | Rough titre is done quickly and overshoots the end point ; An outlier comes from a mistake and does not agree with the others ; Including them moves the mean away from the true value, so only concordant titres are averaged
+DNEED: A table of five burette results (rough 24.10, then 23.45, 23.85, 23.40, 23.50 cm³) with the rough titre and the 23.85 cm³ outlier crossed out and the three concordant titres ticked, and the mean 23.45 cm³ shown below
+K: Leave out the **rough titre** and any **outlier**, and take the mean of the **concordant** titres, those within 0.10 cm³ of each other.
+H: Uncertainty in a single measurement @2
+P: Every piece of apparatus has an **uncertainty**, the range within which the true value is likely to lie. For a scale you read by eye, this is normally half the smallest division; for glassware made to one volume, it is printed on the item. Typical values are:
+- **Burette**: ±0.05 cm³ per reading; a titre is the difference of two readings, so its uncertainty is ±0.10 cm³
+- **Pipette** (25.0 cm³): about ±0.06 cm³
+- **Volumetric flask** (250 cm³): about ±0.3 cm³
+- **Balance** reading to 0.01 g: ±0.005 g per reading, so ±0.01 g for a mass found by difference
+- **Thermometer** reading to 1 °C: ±0.5 °C per reading, so ±1 °C for a temperature change
+P: The **percentage uncertainty** compares the uncertainty with the size of the measurement: percentage uncertainty = (uncertainty ÷ measured value) × 100. The same apparatus gives a smaller percentage uncertainty for a larger measurement, which is why a large titre or a large mass is more precise than a small one.
+X: Calculate the percentage uncertainty in a mean titre of 23.45 cm³ measured with a burette whose readings are each ±0.05 cm³.
+> The titre is the difference of two readings, so its uncertainty is 2 × 0.05 = ±0.10 cm³.
+> Percentage uncertainty = 0.10 ÷ 23.45 × 100 = 0.43%.
+DNEED: A close-up of a burette scale between 23.40 and 23.50 cm³ with the meniscus at 23.45 cm³, showing the eye level with the bottom of the meniscus and the ±0.05 cm³ reading uncertainty marked as half of one 0.10 cm³ division
+!: "A titre has an uncertainty of ±0.05 cm³." That is the uncertainty of one reading. A titre uses a start and a finish reading, so its uncertainty is twice as large, ±0.10 cm³.
+NUM2@2: A sample's mass is found by difference on a balance that reads to 0.01 g, giving 0.50 g. Calculate the percentage uncertainty in the mass. | 2.0 | 0.1 | % | Each reading is ±0.005 g and two readings are used, so the mass is ±0.01 g. Percentage uncertainty = 0.01 ÷ 0.50 × 100 = 2.0%.
+K: **Percentage uncertainty** = uncertainty ÷ measured value × 100; a quantity found from two readings carries twice the uncertainty of one reading.
+H: Combining uncertainties @3
+P: Most results are calculated from several measurements, and each brings its own uncertainty. Two simple rules determine the uncertainty in the answer:
+- **Adding or subtracting** measurements: add their absolute uncertainties, as for a titre or a mass by difference
+- **Multiplying or dividing** measurements: add their percentage uncertainties, as for a concentration found from a titre and a pipette volume
+P: The total percentage uncertainty can then be turned back into an absolute one by multiplying it by the answer. Comparing the separate percentages shows which measurement limits the result. To improve the experiment, change that one: use a larger mass, a larger titre or a thermometer with finer divisions.
+X: A concentration of 0.0850 mol dm⁻³ is calculated from a titre of 23.45 cm³ (±0.10 cm³) and a pipette volume of 25.0 cm³ (±0.06 cm³). Find the uncertainty in the concentration.
+> Titre: 0.10 ÷ 23.45 × 100 = 0.43%. Pipette: 0.06 ÷ 25.0 × 100 = 0.24%.
+> The concentration comes from dividing, so add the percentages: 0.43 + 0.24 = 0.67%.
+> Absolute uncertainty = 0.67 ÷ 100 × 0.0850 = 0.00057, so the concentration is 0.0850 ± 0.0006 mol dm⁻³.
+X: In a calorimetry experiment the temperature rises by 8.0 °C, read on a thermometer to ±0.5 °C, and the 50.0 cm³ of solution is measured in a measuring cylinder to ±0.5 cm³. Which measurement limits the precision?
+> Temperature change: two readings, so ±1.0 °C, and 1.0 ÷ 8.0 × 100 = 12.5%.
+> Volume: 0.5 ÷ 50.0 × 100 = 1.0%.
+> The temperature change has by far the larger percentage uncertainty, so a more precise thermometer, or a larger temperature rise, would improve the result most.
+DNEED: A horizontal bar chart of percentage uncertainty for the calorimetry example, with bars for mass 0.67%, volume 0.50% and temperature change 16.7%, the temperature bar labelled as the limiting measurement
+!: "Add the absolute uncertainties of a titre and a pipette volume to get the uncertainty in a concentration." Those quantities are divided, not added, and they have different units, so it is their percentage uncertainties that are added.
+M2@3: A result is calculated by dividing a mass (percentage uncertainty 0.8%) by a volume (percentage uncertainty 0.4%). What is the percentage uncertainty in the result? | 1.2% | 0.4% | 0.8% | 2.0% | When quantities are multiplied or divided, their percentage uncertainties are added: 0.8 + 0.4 = 1.2%. Subtracting them or taking only the larger one underestimates the uncertainty.
+K: Add **absolute** uncertainties when measurements are added or subtracted, add **percentage** uncertainties when they are multiplied or divided, and improve the measurement with the largest percentage uncertainty.
+EXAM3#chemistry-u21-211-e1@1: Calculate the mean titre from these results, explaining which ones you use: a student records titres of 25.30 (rough), 24.85, 24.60, 24.65 and 24.55 cm³. | 3 | The rough titre of 25.30 cm³ is left out because it was done quickly and overshoots. 24.85 cm³ is more than 0.10 cm³ from the other results, so it is an outlier and is also left out. The concordant titres 24.60, 24.65 and 24.55 cm³ give a mean of 73.80 ÷ 3 = 24.60 cm³. | Rough titre (25.30 cm³) is not used ; 24.85 cm³ is an outlier, not within 0.10 cm³ of the others, so is not used ; Mean of 24.60, 24.65 and 24.55 = 24.60 cm³ | Including the rough titre in the mean ; Averaging all four accurate titres to give 24.66 cm³ ; Giving the mean to only one decimal place |  | One mark each for rejecting the rough titre, rejecting the outlier with a reason, and the correct mean of the concordant titres.
+EXAM2#chemistry-u21-211-e2@2: Calculate the percentage uncertainty in a mean titre of 12.40 cm³ measured with a burette that reads to ±0.05 cm³, and suggest how the experiment could be changed to reduce it. | 2 | The titre comes from two readings, so its uncertainty is ±0.10 cm³ and the percentage uncertainty is 0.10 ÷ 12.40 × 100 = 0.81%. Using a more dilute solution in the burette, or a larger volume in the conical flask, would give a larger titre and so a smaller percentage uncertainty. | 0.10 ÷ 12.40 × 100 = 0.81% ; Use a more dilute titrant or a larger pipetted volume, so the titre is larger | Using ±0.05 cm³ and giving 0.40% ; Suggesting more repeats, which does not change the uncertainty of each reading ; Suggesting a more concentrated titrant, which makes the titre smaller |  | The first mark needs the doubled uncertainty of two readings. The second needs a change that makes the titre itself larger.
+EXAM3#chemistry-u21-211-e3@3: Calculate the total percentage uncertainty in an enthalpy change found from a mass of solid of 1.50 g (±0.01 g), a volume of water of 100.0 cm³ (±0.5 cm³) and a temperature change of 6.0 °C (±1.0 °C), and identify the measurement that limits its precision. | 3 | Mass: 0.01 ÷ 1.50 × 100 = 0.67%. Volume: 0.5 ÷ 100.0 × 100 = 0.50%. Temperature change: 1.0 ÷ 6.0 × 100 = 16.7%. The enthalpy change is found by multiplying and dividing, so the percentages add and the total = 17.9% (about 18%). The temperature change limits the precision because it has by far the largest percentage uncertainty. | Percentage uncertainties 0.67%, 0.50% and 16.7% ; Total = 17.9% (about 18%) ; Temperature change limits the precision, as it has the largest percentage uncertainty | Adding the absolute uncertainties 0.01 + 0.5 + 1.0 ; Using ±0.5 °C for a temperature change from two readings ; Naming the mass as the limiting measurement because it is the smallest number |  | Work out each percentage first, add them because the values are multiplied and divided, then compare. A small number is not the same as a large percentage uncertainty.
+EV: established | Only concordant titres are averaged, and the rough titre and outliers are left out of the mean.
+EV: established | Percentage uncertainties add when measurements are multiplied or divided, and absolute uncertainties add when they are added or subtracted.
+T: Rough titre | A first, quick titration that finds the approximate end point and is not included in the mean
+T: Concordant | Describes titres that agree closely, usually within 0.10 cm³
+T: Outlier | A result that does not fit the pattern of the others and is left out of the mean
+T: Mean titre | The average of the concordant titres
+T: Uncertainty | The range either side of a measurement within which the true value is likely to lie
+T: Percentage uncertainty | The uncertainty divided by the measured value, multiplied by 100
+T: Limiting measurement | The measurement with the largest percentage uncertainty, which controls the precision of a result
+Q: Which titres go into the mean? | Only the concordant titres, within 0.10 cm³ of each other; never the rough titre or an outlier.
+Q: What is the uncertainty in a titre from a burette read to ±0.05 cm³? | ±0.10 cm³, because the titre uses two readings.
+Q: How is percentage uncertainty calculated? | Uncertainty ÷ measured value × 100.
+Q: How are uncertainties combined when values are multiplied or divided? | Add the percentage uncertainties.
+Q: How can the percentage uncertainty of a titre be reduced? | Make the titre larger, for example with a more dilute titrant or a larger volume in the flask.
+SUM: The rough titre and any outlier are left out, and the mean is taken of the concordant titres.
+SUM: Uncertainty is about half the smallest scale division for a reading, and doubles for a value found from two readings.
+SUM: Percentage uncertainty is the uncertainty divided by the measured value, times 100, and is smaller for larger measurements.
+SUM: Add absolute uncertainties for sums and differences, and percentage uncertainties for products and quotients.
+SUM: The measurement with the largest percentage uncertainty limits the result, so improving it improves the experiment most.
+SRC: Eduqas, AS and A level Chemistry specification, "Practical skills and techniques" and the specified practical work on titrations | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
+SRC: WJEC, AS and A level Chemistry specification, "Practical skills" and the specified practical work on titrations | standard | 2026-12-16 | https://www.wjec.co.uk/media/akbbkvwh/wjec-gce-chemistry-spec-from-2015.pdf
+
+## Preparing a transition metal complex
+TIER: AI-checked
+S: Many coloured transition metal compounds are complex salts, and they can be made in the laboratory by swapping the ligands around a metal ion and then making the new complex crystallise out. Making deep blue crystals of tetraamminecopper(II) sulfate uses ligand substitution, careful isolation of the solid and a percentage yield calculation. The same practical skills, together with a colorimeter, can follow how fast a reaction goes, showing the odd rate pattern of a reaction catalysed by one of its own products.
+LV: A level · AS and A level
+O: Describe how to prepare crystals of a transition metal complex by ligand substitution
+O: Describe how to isolate, wash and dry the complex, and calculate its percentage yield
+O: Explain how a colorimeter shows that Mn²⁺ ions autocatalyse the reaction of MnO₄⁻ with C₂O₄²⁻ ions
+REQ: pearson-a-level-chemistry-9ch0:topic-15b.16 @1,3
+H: Making tetraamminecopper(II) sulfate @1
+HOOK: Pale blue copper(II) sulfate solution turns an intense royal blue when ammonia is added, yet nothing has been oxidised or reduced. Before you read on, think: what has changed around the copper ion, and how could you get that blue compound out of the solution as a solid?
+P: A level only: copper(II) sulfate pentahydrate is dissolved in the smallest volume of water, giving pale blue [Cu(H₂O)₆]²⁺. Concentrated ammonia is added in a fume cupboard. At first a pale blue precipitate of copper(II) hydroxide forms, because ammonia acts as a base; with more ammonia the precipitate dissolves to a deep blue solution, as four ammonia ligands replace four water ligands:
+- [Cu(H₂O)₆]²⁺ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 4H₂O
+P: A level only: the complex is very soluble in water, so ethanol is added. The complex salt is much less soluble in the mixture of water and ethanol, so dark blue crystals of tetraamminecopper(II) sulfate, [Cu(NH₃)₄]SO₄·H₂O, separate out on cooling in ice.
+D: chem-transition-ions
+X: Explain each colour change seen as concentrated ammonia is added a little at a time to copper(II) sulfate solution.
+> The pale blue solution contains [Cu(H₂O)₆]²⁺.
+> A little ammonia removes H⁺ from the water ligands, giving a pale blue precipitate of copper(II) hydroxide, [Cu(H₂O)₄(OH)₂].
+> Excess ammonia substitutes four water ligands, giving the deep blue solution of [Cu(NH₃)₄(H₂O)₂]²⁺, and the precipitate dissolves.
+!: "The deep blue colour means copper has been oxidised." Copper stays in the +2 state throughout; only the ligands change, and a change of ligand changes the colour.
+M2@1: Why is ethanol added to the deep blue solution when preparing tetraamminecopper(II) sulfate? | The complex is less soluble in aqueous ethanol | Ethanol acts as a ligand and replaces the ammonia | Ethanol oxidises the copper(II) ions to copper(III) | Ethanol neutralises the excess ammonia in the solution | The complex is very soluble in water but much less soluble once ethanol is mixed in, so crystals form. Ethanol is not a ligand here and does not change the oxidation state.
+K: Excess ammonia **substitutes** four water ligands in [Cu(H₂O)₆]²⁺ to give deep blue [Cu(NH₃)₄(H₂O)₂]²⁺, and adding **ethanol** lowers its solubility so the complex salt crystallises.
+H: Isolating the complex and finding the yield @2
+P: A level only: the crystals are collected by **filtration under reduced pressure** with a Büchner funnel, which is quick and leaves the solid fairly dry. They are washed with a little cold ethanol, which removes the solution clinging to them without dissolving much of the complex, and then dried between filter papers or in a desiccator. They are not heated, because the complex loses ammonia when warmed.
+P: Percentage yield compares the mass made with the maximum possible. One mole of CuSO₄·5H₂O (Mr 249.7) can give at most one mole of [Cu(NH₃)₄]SO₄·H₂O (Mr 245.6). Some product is always lost, as some stays dissolved and some sticks to the apparatus.
+D: chem-concentration
+X: A student uses 2.50 g of CuSO₄·5H₂O and obtains 1.85 g of [Cu(NH₃)₄]SO₄·H₂O. Calculate the percentage yield.
+> Moles of CuSO₄·5H₂O = 2.50 ÷ 249.7 = 0.01001 mol.
+> The ratio is 1 : 1, so the maximum mass of complex = 0.01001 × 245.6 = 2.459 g.
+> Percentage yield = 1.85 ÷ 2.459 × 100 = 75.2%.
+!: "Washing the crystals with water gives the purest product." The complex is very soluble in water, so washing with water would dissolve much of it; cold ethanol is used instead.
+NUM2@2: 3.00 g of CuSO₄·5H₂O (Mr 249.7) gives 2.21 g of [Cu(NH₃)₄]SO₄·H₂O (Mr 245.6). Calculate the percentage yield. | 75.0 | 0.5 | % | Moles = 3.00 ÷ 249.7 = 0.01201 mol, so the maximum mass = 0.01201 × 245.6 = 2.951 g. Yield = 2.21 ÷ 2.951 × 100 = 74.9%, about 75.0%.
+SA2@2: Explain why the crystals of the complex are washed with cold ethanol and not heated to dry them. | The complex is very soluble in water but only slightly soluble in cold ethanol, so ethanol washes off the solution without dissolving much product. Heating would make the complex lose ammonia ligands and decompose. | Cold ethanol removes the solution without dissolving much of the complex ; Heating makes the complex lose ammonia (decompose)
+K: The complex is filtered under **reduced pressure**, washed with cold ethanol and dried without heating; **percentage yield** = mass obtained ÷ maximum mass × 100, using the 1 : 1 ratio of copper sulfate to complex.
+H: Following an autocatalysed reaction @3
+HOOK: Add purple manganate(VII) to warm acidified ethanedioate and for a while almost nothing happens; then the colour vanishes in seconds. Before you read on, think: what would a graph of the purple colour against time look like?
+P: A level only: the reaction 2MnO₄⁻ + 16H⁺ + 5C₂O₄²⁻ → 2Mn²⁺ + 10CO₂ + 8H₂O is catalysed by Mn²⁺, one of its own products, so Mn²⁺ ions **autocatalyse** it. Because only MnO₄⁻ is coloured, its concentration can be followed with a **colorimeter**: the absorbance is read at intervals, using a filter of the complementary colour (green), and absorbance is proportional to the MnO₄⁻ concentration.
+P: A level only: a plot of MnO₄⁻ concentration against time has an S-shape, unlike the steady curve of most reactions:
+- **Slow start**: there is no Mn²⁺ at first, and the two negative ions repel each other.
+- **Fast middle**: as Mn²⁺ builds up, the catalysed route takes over and the rate rises steeply.
+- **Slow finish**: the reactants are being used up, so the rate falls again.
+P: A level only: repeating the run with a little manganese(II) sulfate added at the start removes the slow start, which confirms that Mn²⁺ is the catalyst.
+D: chem-mn-oxidation-states
+X: Two runs of the MnO₄⁻ and C₂O₄²⁻ reaction are followed with a colorimeter, one with Mn²⁺ added at the start. Describe and explain how the two graphs differ.
+> Without added Mn²⁺, the absorbance stays almost level at first, then falls steeply, then levels off: an S-shaped curve.
+> With Mn²⁺ added, the absorbance falls steeply from the very start, with no slow period.
+> This shows the slow start is due to the lack of Mn²⁺, the catalyst, which is otherwise only made as the reaction goes on.
+!: "The reaction is fastest at the start because the reactants are most concentrated then." In an autocatalysed reaction the catalyst is absent at the start, so the rate is low until enough Mn²⁺ has formed.
+M1@3: What shape is a graph of MnO₄⁻ concentration against time for its reaction with ethanedioate ions? | An S-shape: slow fall, then steep, then levelling off | A straight line falling at a steady rate | A curve that is steepest at the very start | A horizontal line, as no reaction takes place | The rate is low until the catalyst Mn²⁺ forms, then high, then low again as reactants run out, giving an S-shaped curve.
+MS2@3: Which observations support the idea that Mn²⁺ ions autocatalyse the reaction? | The rate increases after a slow start ; Adding Mn²⁺ at the start removes the slow start | The rate is highest at the very start ; Adding Mn²⁺ makes no difference to the rate | A product that speeds up the reaction makes it slow at first and then fast, and supplying that product at the start removes the slow period.
+K: Mn²⁺ ions **autocatalyse** the reaction of MnO₄⁻ with C₂O₄²⁻, so a **colorimeter** trace of MnO₄⁻ against time is S-shaped, and adding Mn²⁺ at the start removes the slow start.
+EXAM4#chemistry-u21-212-e1@1: Describe how to prepare a sample of tetraamminecopper(II) sulfate crystals from copper(II) sulfate pentahydrate. | 4 | Dissolve the copper(II) sulfate in the minimum volume of water. In a fume cupboard add concentrated ammonia until the pale blue precipitate first formed dissolves to a deep blue solution. Add ethanol and cool in ice so that crystals form. Filter under reduced pressure, wash with a little cold ethanol and dry between filter papers. | Dissolve in minimum water ; Add excess concentrated ammonia (in a fume cupboard) until deep blue ; Add ethanol (and cool) to crystallise ; Filter under reduced pressure, wash with cold ethanol and dry | Washing the crystals with water ; Heating the crystals to dry them ; Adding only a little ammonia so the precipitate remains |  | Give the steps in order and say why each is done: excess ammonia for substitution, ethanol to lower solubility, cold ethanol to wash without dissolving the product.
+EXAM3#chemistry-u21-212-e2@2: Calculate the percentage yield when 5.00 g of CuSO₄·5H₂O (Mr 249.7) gives 3.80 g of [Cu(NH₃)₄]SO₄·H₂O (Mr 245.6). | 3 | Moles of CuSO₄·5H₂O = 5.00 ÷ 249.7 = 0.02002 mol. Maximum mass of complex = 0.02002 × 245.6 = 4.918 g. Percentage yield = 3.80 ÷ 4.918 × 100 = 77.3%. | Moles of CuSO₄·5H₂O = 0.02002 mol ; Maximum mass = 4.92 g (1 : 1 ratio) ; Yield = 77.3% | Using the mass ratio instead of moles ; Dividing the maximum by the actual mass |  | Work in moles: the copper salt and the complex are in a 1 : 1 ratio, so convert to moles, then back to the maximum mass of complex.
+EXAM3#chemistry-u21-212-e3@3: Explain the shape of a graph of MnO₄⁻ concentration against time for the reaction 2MnO₄⁻ + 16H⁺ + 5C₂O₄²⁻ → 2Mn²⁺ + 10CO₂ + 8H₂O. | 3 | The curve falls slowly at first because there is no Mn²⁺ catalyst and the negative ions repel each other. It then falls steeply as Mn²⁺ forms and autocatalyses the reaction. Finally it levels off as the reactants are used up. | Slow at first: no Mn²⁺ present (ions repel) ; → Then fast as Mn²⁺ forms and catalyses the reaction ; Levels off as reactants are used up | Saying the rate is fastest at the start ; Naming MnO₄⁻ as the catalyst |  | Link each part of the S-shape to a cause: no catalyst, then catalyst produced, then reactants running out.
+EV: established | Ammonia substitutes water ligands in hexaaquacopper(II), giving deep blue [Cu(NH₃)₄(H₂O)₂]²⁺, which can be crystallised as a sulfate salt by adding ethanol.
+EV: established | The reaction of manganate(VII) with ethanedioate is autocatalysed by Mn²⁺, giving an S-shaped concentration–time curve.
+T: Complex salt | An ionic solid containing a complex ion, such as [Cu(NH₃)₄]SO₄·H₂O
+T: Ligand substitution | A reaction in which one ligand around a metal ion is replaced by another
+T: Filtration under reduced pressure | Filtering with a Büchner funnel and a vacuum, which is fast and leaves crystals fairly dry
+T: Percentage yield | The mass of product made as a percentage of the maximum possible mass
+T: Autocatalysis | Catalysis of a reaction by one of its own products
+T: Colorimeter | An instrument that measures how much light of a chosen colour a solution absorbs
+Q: What is seen when excess ammonia is added to copper(II) sulfate solution? | A pale blue precipitate forms, then dissolves to a deep blue solution.
+Q: Why is ethanol added when preparing tetraamminecopper(II) sulfate? | It lowers the solubility of the complex salt so it crystallises.
+Q: Why are the crystals washed with cold ethanol rather than water? | The complex dissolves readily in water.
+Q: Which ion autocatalyses the reaction of MnO₄⁻ with C₂O₄²⁻? | Mn²⁺.
+Q: What shape is the concentration–time graph of an autocatalysed reaction? | S-shaped.
+SUM: Excess ammonia replaces four water ligands around copper(II), giving deep blue [Cu(NH₃)₄(H₂O)₂]²⁺.
+SUM: Adding ethanol makes the complex salt crystallise; it is filtered under reduced pressure, washed with cold ethanol and dried without heat.
+SUM: Percentage yield uses the 1 : 1 mole ratio between copper(II) sulfate and the complex.
+SUM: Mn²⁺ autocatalyses the MnO₄⁻–C₂O₄²⁻ reaction, so a colorimeter shows an S-shaped curve, and adding Mn²⁺ at the start removes the slow start.
+SRC: Pearson Edexcel, A level Chemistry (9CH0) specification, topic 15B "Transition metals and their chemistry" | standard | 2026-12-16 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chemistry/2015/Specification%20and%20sample%20assessments/a-level-chemistry-2015-specification.pdf
+SRC: OpenStax, Chemistry 2e, section 19.2 "Coordination Chemistry of Transition Metals" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals
 
 ## The reactivity series of metals
 TIER: AI-checked
@@ -6900,16 +7147,18 @@ SRC: AQA, GCSE Chemistry (8462) specification, sections 4.6.2.5 "The effect of c
 SRC: OpenStax, Chemistry 2e, section 13.3 "Shifting Equilibria: Le Châtelier's Principle" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle
 
 ## Crude oil, hydrocarbons and alkanes
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Petrol, diesel, the gas in a camping stove and the tar on a road all begin with crude oil, a dark liquid that is pumped out of rocks deep underground. Crude oil is a mixture, and the bulk of it is hydrocarbons, compounds built from nothing but carbon and hydrogen. The largest family of hydrocarbons in it is the alkanes, whose molecules all follow one simple formula. In this lesson you find out where crude oil comes from, what alkanes are and how to spot one from its formula.
 LV: GCSE · Foundation and Higher
 O: Explain how crude oil formed, why it is a finite resource and why it counts as a mixture of hydrocarbons
 O: State the general formula of the alkanes and name the first four members of the series
 O: Recognise alkanes from their molecular and displayed formulae, and work out an alkane's formula from its number of carbon atoms
+O: Recall the formulae of methane, ethane, propane and butane and draw their structures showing every covalent bond
 REQ: aqa-gcse-chemistry:4.7.1.1.a @1
 REQ: aqa-gcse-chemistry:4.7.1.1.b @2
 REQ: aqa-gcse-chemistry:4.7.1.1.c @3
 REQ: aqa-gcse-chemistry:4.7.1.1.d @2
+REQ: pearson-gcse-chemistry-1ch0:topic-9.3.i @4
 H: Where crude oil comes from @1
 HOOK: The petrol in a car's tank began as living things that drifted in a sea millions of years ago. How can a layer of dead sea creatures, buried in mud, end up driving a car down the motorway?
 P: Crude oil formed from the remains of **plankton**, tiny living things that drifted in ancient seas. This ancient **biomass** died, sank to the sea floor and was covered by layer after layer of mud. Over millions of years, heat and pressure changed the buried remains into oil, which soaks into the pores of certain rocks like water in a sponge. We drill down into those rocks to reach it.
@@ -6952,6 +7201,20 @@ M2@3: In the displayed formula of an alkane, how many bonds does each carbon ato
 M3@3: Which of these is the formula of an alkane? | C₉H₂₀ | C₉H₁₈ | C₉H₁₆ | C₉H₂₂ | With 9 carbons an alkane has 2 × 9 + 2 = 20 hydrogens. C₉H₁₈ and C₉H₁₆ have too few, and C₉H₂₂ has too many, so only C₉H₂₀ fits CₙH₂ₙ₊₂.
 MS1@3: Which of these hydrocarbons are alkanes? | C₃H₈ ; C₄H₁₀ | C₃H₆ ; C₄H₈ | Check each against 2n + 2: C₃H₈ has 8 = 2 × 3 + 2 and C₄H₁₀ has 10 = 2 × 4 + 2, so both are alkanes. C₃H₆ and C₄H₈ have two hydrogens too few, so they are not.
 K: Check a formula against **CₙH₂ₙ₊₂** (and, in a **displayed formula**, look for only single bonds) to recognise an alkane.
+H: Drawing the first four alkanes @4
+P: A **displayed formula** shows every atom and every covalent bond as a line. Each carbon atom makes four bonds and each hydrogen atom makes one.
+- **Methane**, CH₄: one carbon with four hydrogens around it.
+- **Ethane**, C₂H₆: two carbons joined by a single bond, each with three hydrogens.
+- **Propane**, C₃H₈: a chain of three carbons; the end carbons have three hydrogens, the middle one has two.
+- **Butane**, C₄H₁₀: a chain of four carbons; the end carbons have three hydrogens, the two middle ones have two.
+X: Draw the displayed formula of propane and check it.
+> Draw three carbon atoms in a row, joined by single lines: C–C–C.
+> Add hydrogens until each carbon has four bonds: 3 + 2 + 3 = 8 hydrogens.
+> C₃H₈ fits CₙH₂ₙ₊₂ with n = 3, so the structure is correct.
+!: "A displayed formula can leave out the C–H bonds." It must show every bond; a formula that hides bonds is a different kind, such as CH₃CH₂CH₃.
+M1@4: How many covalent bonds are there in one molecule of ethane? | 7 | 6 | 8 | 4 | Six C–H bonds plus one C–C bond make seven.
+D: chem-alkanes-series
+K: Methane **CH₄**, ethane **C₂H₆**, propane **C₃H₈** and butane **C₄H₁₀**: in a displayed formula every carbon has **four bonds** and every hydrogen one.
 EXAM3#chemistry-u21-45-e1@1: Describe how crude oil was formed. | 3 | Crude oil formed from the remains of plankton, an ancient biomass. The dead plankton were buried in mud, and over millions of years heat and pressure changed the remains into crude oil. | Formed from the remains of plankton (ancient biomass) ; Buried in mud ; Over millions of years, with heat and pressure | Saying crude oil came from dinosaurs ; Saying it formed in a few years ; Saying it formed from trees or coal |  | One mark each for what it formed from, how it was buried and how long it took. Plankton in mud is the key idea, and a description with no mention of time loses the last mark.
 EXAM2#chemistry-u21-45-e2@2: Calculate the number of hydrogen atoms in one molecule of an alkane that has 12 carbon atoms. | 2 | Using the general formula CₙH₂ₙ₊₂ with n = 12, the number of hydrogen atoms is 2 × 12 + 2 = 26, so the molecule is C₁₂H₂₆. | Uses CₙH₂ₙ₊₂ with n = 12 ; 26 hydrogen atoms (C₁₂H₂₆) | Using 2n instead of 2n + 2, giving 24 ; Giving 12 + 2 = 14 ; Writing the formula with the numbers the wrong way round |  | One mark for using the general formula with n = 12 and one for the answer: 2 × 12 = 24, and 24 + 2 = 26.
 EXAM3#chemistry-u21-45-e3@1: Explain why crude oil is described as a finite resource. | 3 | Crude oil formed over millions of years. We use it much faster than it forms. So it cannot be replaced and it will eventually run out. | Crude oil forms over millions of years ; It is used much faster than it forms ; → So it cannot be replaced and will run out | Saying it will run out without giving a reason ; Saying crude oil is a renewable resource ; Saying it is finite because it is a mixture |  | An explain question needs linked reasons. The slow formation and the fast use are the two causes, and the last mark is for the link to the supply running out.
@@ -6974,12 +7237,14 @@ Q: Give the formulae of the first four alkanes. | CH₄, C₂H₆, C₃H₈ and 
 Q: How many hydrogen atoms are in an alkane with 5 carbon atoms? | 12, because 2 × 5 + 2 = 12.
 Q: How can you tell that C₃H₆ is not an alkane? | An alkane with 3 carbons has 2 × 3 + 2 = 8 hydrogens, but C₃H₆ has only 6.
 Q: Why is crude oil a finite resource? | It formed over millions of years, so it cannot be replaced as fast as we use it.
+Q: What is the molecular formula of butane? | C₄H₁₀.
 SUM: Crude oil formed over millions of years from the buried remains of plankton, an ancient biomass.
 SUM: It is a finite resource, because we use it much faster than it forms.
 SUM: It is a mixture holding a huge variety of compounds, mostly hydrocarbons, which have only hydrogen and carbon atoms.
 SUM: Most of the hydrocarbons are alkanes, a homologous series with the general formula CₙH₂ₙ₊₂.
 SUM: The first four alkanes are methane CH₄, ethane C₂H₆, propane C₃H₈ and butane C₄H₁₀.
 SUM: To recognise an alkane, check that the hydrogen atoms number twice the carbon atoms plus two, with only single bonds.
+SUM: The first four alkanes are CH₄, C₂H₆, C₃H₈ and C₄H₁₀, drawn with each carbon making four single covalent bonds.
 SRC: AQA, GCSE Chemistry (8462) specification, section 4.7.1.1 "Crude oil, hydrocarbons and alkanes" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
@@ -6991,6 +7256,7 @@ O: Explain how fractional distillation separates crude oil into fractions, in te
 O: Name the main fuels obtained from crude oil and say what the fractions are used for
 O: Describe the useful materials made by the petrochemical industry and explain why carbon forms so many compounds
 O: Describe how to distil synthetic crude oil in the laboratory and compare how easily the fractions ignite and how viscous they are
+O: Describe the importance of the oil industry to economies and politics, and its effects on people and the environment
 REQ: aqa-gcse-chemistry:4.7.1.2.a @1
 REQ: aqa-gcse-chemistry:4.7.1.2.b @2,3
 REQ: aqa-gcse-chemistry:4.7.1.2.c @2
@@ -6998,6 +7264,7 @@ REQ: aqa-gcse-chemistry:4.7.1.2.d @3
 REQ: aqa-gcse-chemistry:4.7.1.2.e @3
 REQ: aqa-gcse-chemistry:4.7.1.2.f @1
 REQ: pearson-gcse-chemistry-1ch0:8.2.17 @4
+REQ: wjec-gcse-chemistry:2.5.8 @5
 H: Fractions of crude oil @1
 P: Crude oil is a mixture, and a mixture can be separated without any chemical reaction, because its parts are not joined together. Refineries split it into **fractions**. A fraction is a mixture of hydrocarbons whose molecules are close in size, with similar carbon atom counts, and so a similar range of boiling points. The method is **fractional distillation**.
 P: It works because hydrocarbon molecules of different sizes boil at different temperatures: the larger the molecule, the higher its boiling point. So the molecules can be sorted by size just by heating them up and then cooling them down again.
@@ -7056,6 +7323,18 @@ P: Both trends follow molecule size: larger molecules have stronger forces betwe
 D: chem-fractionating-column
 M1@4: Which fraction from synthetic crude oil is the most viscous? | The one collected above 200 °C | The one collected below 100 °C | The one collected between 100 °C and 150 °C | They are all equally viscous | Fractions that boil at high temperatures contain the largest molecules, which have the strongest forces between them, so they flow least easily.
 K: Distilling **synthetic crude oil** gives fractions in which the higher-boiling ones, with larger molecules, are **harder to ignite** and **more viscous**.
+H: Oil, money, power and the planet @5
+HOOK: When the price of a barrel of crude oil jumps, the cost of a bus ticket, a loaf of bread and a parcel delivery often rises a few weeks later. Before you read on, think: why should the price of oil change the price of bread?
+P: Crude oil is the source of nearly all transport fuels and of the feedstock for plastics, medicines, fertilisers and detergents. Because almost everything we buy is made with oil or moved using oil, its price feeds into the cost of food, goods and travel all over the world.
+P: The oil reserves are spread very unevenly, with large amounts in only a few regions. This has big effects:
+- **Economic**: countries that export oil earn huge sums and taxes from it, while countries that must import it are exposed to sudden changes in price.
+- **Political**: control of oil gives a country influence over others, and groups of producing countries can raise prices by agreeing to pump less. Securing supplies has played a part in international tensions and wars.
+- **Social**: the industry provides many jobs and tax money for schools and hospitals, but the wealth is not always shared fairly, and local people can lose land or suffer pollution.
+- **Environmental**: spills from tankers and pipelines coat seabirds and beaches in oil, drilling damages habitats, and burning the fuels releases carbon dioxide, which adds to climate change, and other pollutants.
+P: Crude oil is also finite, so supplies will run out. This is why many countries are developing renewable energy, biofuels and the recycling of plastics, to rely less on oil.
+M2@5: Why can a rise in the price of crude oil make food more expensive? | Oil is used to make fertilisers and to fuel the transport of food | Food is made directly from crude oil fractions | Farmers must pay a tax on every barrel of oil | Crude oil is needed to make plants photosynthesise | Fertilisers are made from petrochemical feedstock and food is moved by lorries and ships burning fuels, so costs rise along the chain.
+MS1@5: Which of these are environmental effects of the oil industry? | Oil spills harm seabirds ; Burning fuels adds carbon dioxide to the air | Oil exports earn money for a country ; Oil companies provide jobs | Spills and carbon dioxide from burning fuels damage the environment. Export income and jobs are economic and social effects.
+K: Oil supplies most **fuels** and **feedstock**, so its price affects the cost of almost everything; uneven reserves bring wealth and **political influence** to producers, and the industry brings jobs but also **oil spills**, habitat damage and climate change.
 EXAM3#chemistry-u21-46-e1@2: Name three fuels produced from crude oil. | 3 | Three fuels from crude oil are petrol, diesel oil and kerosene. | Petrol ; Diesel oil ; Kerosene | Naming plastics, which are materials and not fuels ; Naming crude oil itself ; Naming a fraction that is not a fuel, such as a detergent |  | LPG and heavy fuel oil also count as fuels from crude oil, so any three of the five fuels score the marks. Polymers and detergents are materials, not fuels.
 EXAM2#chemistry-u21-46-e2@1: Define the term fraction as used in the fractional distillation of crude oil. | 2 | A fraction is a mixture of hydrocarbons whose molecules are close in size, with similar carbon atom counts, so they have similar boiling points. | A mixture of hydrocarbons ; Close in size, with similar carbon atom counts (similar boiling points) | Saying a fraction is a single pure compound ; Saying a fraction contains every hydrocarbon in crude oil ; Saying it is a mixture, with no mention of carbon atoms or boiling points |  | One mark for a mixture of hydrocarbons and one for the similar size of molecule, shown by carbon atoms or boiling points.
 EXAM4#chemistry-u21-46-e3@1: Explain how fractional distillation separates crude oil into fractions. | 4 | The crude oil is heated until it evaporates, and the vapour enters the column. The column is hot at the bottom and cooler at the top. The vapours rise and each one condenses when the temperature falls below its boiling point. Large molecules, with high boiling points, condense near the bottom and small molecules, with low boiling points, rise to the top, so each fraction contains molecules of similar size. | Crude oil is heated so it evaporates (turns to vapour) ; The column is hot at the bottom and cooler at the top ; Vapours rise and condense when the temperature falls below their boiling point ; → Large molecules (high boiling point) condense near the bottom and small molecules (low boiling point) near the top | Saying the oil boils and the fractions are broken apart by a chemical reaction ; Saying the molecules are separated by size with a filter ; Saying the column is hottest at the top |  | Use evaporation and condensation in your answer. The first three marks are the steps, and the last mark links boiling point to where each fraction condenses.
@@ -7071,6 +7350,7 @@ T: Feedstock | A raw material that is chemically changed to make other products
 T: Petrochemical industry | The industry that makes useful materials from fractions of crude oil
 T: Polymer | A substance made of very long molecules, such as the plastic in a bottle
 T: Viscosity | How thick a liquid is, or how slowly it flows
+T: Oil reserves | The amount of crude oil known to be in the ground that could be extracted
 Q: What is a fraction of crude oil? | A mixture of hydrocarbons whose molecules are close in size, with similar boiling points.
 Q: What two changes of state happen in fractional distillation? | Evaporation of the crude oil, then condensation of each fraction as it cools.
 Q: Where in the column do the largest molecules condense? | Near the bottom, where it is hottest, because they have the highest boiling points.
@@ -7080,6 +7360,7 @@ Q: What is feedstock? | A raw material, such as a fraction of crude oil, that is
 Q: Name four types of material made by the petrochemical industry. | Solvents, lubricants, polymers and detergents.
 Q: Why does carbon form so many compounds? | Carbon atoms bond to each other in chains and rings and to other atoms, forming families of similar compounds.
 Q: How does the viscosity of a fraction change as its boiling range rises? | It increases, because the molecules are larger.
+Q: Give one environmental impact of the oil industry. | Oil spills harm wildlife (or burning fuels releases CO₂, adding to climate change).
 SUM: Fractional distillation separates crude oil into fractions, each made of molecules close in size.
 SUM: Crude oil evaporates, its vapours rise up a column that is cooler at the top, and each fraction condenses at the height where it is below its boiling point.
 SUM: Large molecules have high boiling points and condense low down; small molecules stay as a gas to the top.
@@ -7087,6 +7368,7 @@ SUM: Fractions are used as fuels such as LPG, petrol, kerosene, diesel oil and h
 SUM: The petrochemical industry makes solvents, lubricants, polymers and detergents from the feedstock.
 SUM: Carbon atoms bond in chains and rings, so carbon forms many families of similar compounds, both natural and made.
 SUM: Fractions of synthetic crude oil with larger molecules boil higher, ignite less easily and are more viscous.
+SUM: Oil is vital to the world economy, gives producing countries wealth and political power, provides jobs, and causes oil spills, habitat damage and climate change.
 SRC: AQA, GCSE Chemistry (8462) specification, section 4.7.1.2 "Fractional distillation and petrochemicals" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
@@ -7301,7 +7583,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.7.1.4 "Cracking and alk
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
 ## Structure and reactions of alkenes
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Alkenes contain a carbon–carbon double bond, and that bond makes them far more reactive than the alkanes. They share one general formula, and the smallest is ethene. Since the double bond is where reactions happen, every alkene burns and adds atoms in much the same way. You will learn what hydrogen, steam and the halogens do to alkenes, and draw the products.
 LV: GCSE · Foundation and Higher
 O: Describe the structure and general formula of alkenes, name the first four members and write them as formulae
@@ -7315,6 +7597,7 @@ REQ: aqa-gcse-chemistry:4.7.2.2.b @2
 REQ: aqa-gcse-chemistry:4.7.2.2.c @2
 REQ: aqa-gcse-chemistry:4.7.2.2.d @3
 REQ: aqa-gcse-chemistry:4.7.2.2.e @3
+REQ: wjec-gcse-chemistry:2.5.15 @1
 H: Structure and formulae of alkenes @1
 HOOK: Methane, CH₄, is the simplest alkane, with a single carbon atom. Before you read on, think: if there were a simplest alkene with just one carbon atom, what would its formula have to be, and what is wrong with the idea?
 P: **Alkenes** are hydrocarbons that contain a **carbon–carbon double bond**, written C=C. A double bond is two shared pairs of electrons between the same two carbon atoms, and it counts as two of the four bonds that every carbon atom makes.
@@ -7959,79 +8242,6 @@ SUM: The purple solution turns colourless, which shows a C=C double bond is pres
 SRC: Cambridge International AS & A Level Chemistry (9701) syllabus, section 14.2 "Alkenes" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
-## Limestone, quicklime and slaked lime
-TIER: AI-checked
-S: Limestone is a rock made mostly of calcium carbonate, and it is one of the most useful raw materials there is. Heating it strongly makes quicklime, and adding water to quicklime makes slaked lime. These reactions link up into a loop, the limestone cycle, which ends with calcium carbonate again. Limestone and its products are also the starting point for cement and concrete, the materials most buildings stand on.
-LV: GCSE · Foundation and Higher
-O: Give the chemical names of limestone, quicklime and slaked lime, and describe how quicklime is made by heating limestone
-O: Describe the limestone cycle, including the reaction of quicklime with water and the test reaction of limewater with carbon dioxide
-O: Describe how limestone is used to make cement and concrete
-REQ: wjec-gcse-chemistry:1.6.7 @1
-REQ: wjec-gcse-chemistry:1.6.8 @2
-H: Limestone and quicklime @1
-HOOK: Old lime kilns still stand beside many farms and harbours. Farmers once burned lumps of rock in them for days and spread the white powder on their fields. Before you read on, think: what could heating a rock do to change it?
-P: **Limestone** is mostly **calcium carbonate**, CaCO₃. When it is heated strongly, at around 1000 °C in a kiln, it breaks down into calcium oxide and carbon dioxide. A reaction in which heat breaks one substance into simpler ones is called **thermal decomposition**:
-- calcium carbonate → calcium oxide + carbon dioxide
-- CaCO₃(s) → CaO(s) + CO₂(g)
-P: Calcium oxide is known as **quicklime**. It is a white solid, and it is a base, so it can neutralise acids. Farmers have long used lime to reduce the acidity of soil. In the lab you can see the change by heating a small lump of limestone strongly in a roaring Bunsen flame for several minutes: the lump looks much the same, but it is now calcium oxide.
-DNEED: A lump of limestone held in tongs at the tip of the blue cone of a roaring Bunsen flame, labelled "calcium carbonate heated strongly", with an arrow to the cooled lump labelled "calcium oxide (quicklime)" and a wavy arrow showing "carbon dioxide gas escapes".
-!: "The limestone melts when it is heated." It stays solid. It decomposes: carbon dioxide gas escapes and solid calcium oxide is left, so the lump becomes lighter.
-NUM2@1: 100 g of calcium carbonate is fully decomposed to give 56 g of calcium oxide. What mass of carbon dioxide is given off? | 44 | 0 | g | Mass is conserved, so the carbon dioxide has a mass of 100 − 56 = 44 g. It escapes into the air, which is why the solid loses mass.
-M1@1: What is the chemical name of quicklime? | Calcium oxide | Calcium carbonate | Calcium hydroxide | Calcium chloride | Quicklime is calcium oxide, CaO, made by heating limestone. Calcium carbonate is limestone itself and calcium hydroxide is slaked lime.
-K: **Limestone** (calcium carbonate) undergoes **thermal decomposition** when heated strongly, forming **quicklime** (calcium oxide) and carbon dioxide.
-H: The limestone cycle @2
-P: Add a few drops of water to quicklime and it hisses, crumbles and gives out a lot of heat, enough to turn some of the water to steam. The reaction is **exothermic**. The white powder made is calcium hydroxide, called **slaked lime**:
-- calcium oxide + water → calcium hydroxide
-- CaO(s) + H₂O(l) → Ca(OH)₂(s)
-P: Slaked lime dissolves a little in water. Filtering the mixture gives a clear solution of calcium hydroxide, which is **limewater**. Calcium hydroxide is an alkali, so this solution turns universal indicator blue or purple.
-P: Bubble carbon dioxide through limewater and it turns cloudy, because a solid of calcium carbonate forms. This is the test for carbon dioxide, and it brings the cycle back to where it started:
-- calcium hydroxide + carbon dioxide → calcium carbonate + water
-- Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l)
-D: chem-qualitative-tests
-DNEED: A loop of four boxes joined by arrows: "limestone, CaCO₃" → heat → "quicklime, CaO" (+ CO₂ given off) → add water, heat given out → "slaked lime, Ca(OH)₂" → add more water and filter → "limewater, Ca(OH)₂(aq)" → add CO₂ → back to "limestone, CaCO₃".
-X: A student heats limestone, adds water to the solid, filters the mixture and then bubbles carbon dioxide through the filtrate. Name the substance made at each step.
-> Heating limestone (calcium carbonate) strongly gives calcium oxide, quicklime, and carbon dioxide.
-> Water reacts with calcium oxide, giving out heat, to form calcium hydroxide, slaked lime.
-> The filtrate is limewater. Carbon dioxide turns it cloudy as calcium carbonate forms, so the cycle ends with limestone's compound again.
-!: "Slaked lime and limewater are different compounds." Both are calcium hydroxide. Slaked lime is the solid, and limewater is its solution in water.
-M1@2: What do you observe when water is dripped onto quicklime? | It hisses and gets very hot | It fizzes and gives off carbon dioxide | It turns blue | It goes cold and dissolves | The reaction of calcium oxide with water is strongly exothermic, so it gets hot and steam may hiss off. No carbon dioxide is made in this step.
-MS1@2: Which statements about the limestone cycle are correct? | Heating calcium carbonate gives calcium oxide ; Calcium oxide and water give calcium hydroxide ; Limewater and carbon dioxide give calcium carbonate | Calcium hydroxide decomposes to give limestone ; Adding water to quicklime takes in heat | Each step in the cycle is shown correctly in the first three. Calcium hydroxide reacts with carbon dioxide, it does not decompose to limestone, and quicklime gives out heat with water.
-K: In the **limestone cycle**, calcium carbonate → calcium oxide (heat) → calcium hydroxide (water, **exothermic**) → calcium carbonate again (carbon dioxide bubbled through **limewater**).
-H: Cement and concrete @3
-P: **Cement** is made by heating powdered limestone with clay in a kiln, then grinding the product to a fine grey powder. Mixed with water, cement sets hard over a few hours as new compounds form. **Mortar**, which holds bricks together, is cement mixed with sand and water.
-P: **Concrete** is cement mixed with sand, small stones (called aggregate) and water. It can be poured into moulds of any shape before it sets, and it is very strong when squashed, so it is used for foundations, bridges, roads and buildings. Steel rods can be set inside it to make **reinforced concrete**, which is also strong when stretched or bent.
-DNEED: Three labelled piles joined by plus signs, "cement (powder)" + "sand" + "aggregate (small stones)" + "water", with an arrow to a grey block labelled "concrete sets hard"; a second panel shows steel rods inside a concrete beam labelled "reinforced concrete".
-P: Slaked lime has uses of its own: it neutralises acidic soil and acidic lakes, and it was mixed with sand to make lime mortar for older buildings. Making all these products starts with quarrying limestone, which gives jobs and materials but also brings noise, dust and scarred landscapes.
-!: "Cement and concrete are the same thing." Cement is the grey powder that acts as the glue. Concrete is cement with sand, stones and water, and it is the material that sets into a solid block.
-SA2@3: Describe how concrete is made from limestone. | Limestone is heated with clay to make cement. The cement is then mixed with sand, small stones (aggregate) and water, and the mixture sets hard to form concrete. | Limestone heated with clay makes cement ; Cement mixed with sand, aggregate and water makes concrete
-K: **Cement** is made by heating limestone with clay, and **concrete** is cement mixed with sand, aggregate and water, which sets hard.
-EXAM3#chemistry-u21-163-e1@1: Describe what happens when limestone is heated strongly. Include a word equation. | 3 | Limestone is calcium carbonate. When heated strongly it undergoes thermal decomposition. It forms calcium oxide (quicklime) and carbon dioxide: calcium carbonate → calcium oxide + carbon dioxide. | Limestone is calcium carbonate ; It undergoes thermal decomposition ; Word equation: calcium carbonate → calcium oxide + carbon dioxide | Saying limestone melts ; Giving calcium hydroxide as the product ; Leaving carbon dioxide out of the equation |  | One mark names the compound in limestone, one names the type of reaction, and one is the complete word equation.
-EXAM4#chemistry-u21-163-e2@2: Calcium oxide is added to water, the mixture is filtered, and carbon dioxide is bubbled through the solution. Describe and explain what is seen at each stage. | 4 | The calcium oxide reacts with water and gets hot, because the reaction is exothermic. Calcium hydroxide (slaked lime) forms. The filtered solution is limewater. Carbon dioxide turns it cloudy because insoluble calcium carbonate forms. | Mixture gets hot / steam, as the reaction is exothermic ; Calcium hydroxide (slaked lime) forms ; Limewater turns cloudy (milky) with carbon dioxide ; Because insoluble calcium carbonate forms | Saying the mixture gets cold ; Saying the limewater turns blue or colourless ; Naming the precipitate calcium oxide |  | Two marks are for the first step and two for the carbon dioxide test. Each observation needs its explanation for full credit.
-EXAM3#chemistry-u21-163-e3@3: Explain why concrete is used for the foundations of a building, and describe what it is made from. | 3 | Concrete is made by mixing cement, sand, aggregate (small stones) and water. It can be poured into the foundation trench and then sets hard. It is very strong under compression, so it can support the weight of the building. | Made of cement, sand, aggregate and water ; Can be poured before it sets hard ; Strong under compression, so it supports the building's weight | Saying concrete is the same as cement ; Leaving out water ; Saying it is strong without saying how it is used |  | One mark is the mixture and two are for properties linked to the use. "Strong" alone is not enough: link it to supporting weight.
-EV: established | Heating calcium carbonate strongly decomposes it into calcium oxide and carbon dioxide.
-EV: established | Calcium oxide reacts exothermically with water to form calcium hydroxide, whose solution turns cloudy with carbon dioxide as calcium carbonate forms.
-T: Limestone | A rock made mainly of calcium carbonate, CaCO₃
-T: Quicklime | Calcium oxide, CaO, made by heating limestone
-T: Slaked lime | Calcium hydroxide, Ca(OH)₂, made by adding water to quicklime
-T: Thermal decomposition | Breaking a substance down into simpler substances by heating it
-T: Exothermic | A reaction that gives out heat energy to the surroundings
-T: Limestone cycle | The loop of reactions from calcium carbonate to calcium oxide, calcium hydroxide and back to calcium carbonate
-T: Cement | A powder made by heating limestone with clay, which sets hard with water
-T: Concrete | A mixture of cement, sand, aggregate and water that sets into a strong solid
-Q: What are the chemical names of limestone, quicklime and slaked lime? | Calcium carbonate, calcium oxide and calcium hydroxide.
-Q: What happens when limestone is heated strongly? | It decomposes into calcium oxide and carbon dioxide.
-Q: What is seen when water is added to quicklime? | It hisses and gets very hot, as the reaction is exothermic.
-Q: What is limewater? | A solution of calcium hydroxide in water.
-Q: Why does limewater turn cloudy with carbon dioxide? | Insoluble calcium carbonate forms.
-Q: How is cement made? | By heating limestone with clay, then grinding the product.
-Q: What is concrete made from? | Cement, sand, aggregate (small stones) and water.
-SUM: Limestone is calcium carbonate, quicklime is calcium oxide and slaked lime is calcium hydroxide.
-SUM: Heating limestone strongly decomposes it into quicklime and carbon dioxide.
-SUM: Quicklime reacts with water, giving out heat, to form slaked lime; its solution is limewater, which carbon dioxide turns cloudy, completing the cycle.
-SUM: Cement is made from limestone and clay, and concrete is cement with sand, aggregate and water.
-SRC: WJEC, GCSE Chemistry specification, section 1.6 "Limestone" | standard | 2026-12-16 | https://www.wjec.co.uk/media/akxk1j4u/wjec-gcse-chemistry-spec-from-2016.pdf
-SRC: OpenStax, Chemistry 2e, section 18.2 "Occurrence and Preparation of the Representative Metals" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-2-occurrence-and-preparation-of-the-representative-metals
-
 ## Testing for nitrate ions
 TIER: AI-checked
 S: Nitrate ions give no precipitate with any common reagent, so they cannot be identified the way halides or sulfates are. Instead the nitrate is reduced all the way to ammonia, using aluminium foil in warm sodium hydroxide, and the ammonia is detected with damp red litmus paper. Because ammonium ions also release ammonia with warm alkali, the test must be done in the right order.
@@ -8381,6 +8591,7 @@ O: Use flame tests to identify lithium, sodium, potassium, calcium and copper io
 O: Describe what happens when sodium hydroxide solution is added to solutions of aluminium, calcium, magnesium, copper(II) and iron ions
 O: Write balanced equations for the formation of insoluble metal hydroxides and combine test results to identify an ion
 O: Use sodium hydroxide solution and ammonia solution to identify zinc, chromium(III) and other metal ions from their precipitates and whether these dissolve in excess
+O: Identify barium ions with a flame test, and identify chloride, bromide and iodide ions with silver nitrate solution, writing ionic equations for the precipitates
 REQ: aqa-gcse-chemistry:4.8.3.1.a @1
 REQ: aqa-gcse-chemistry:4.8.3.1.b @1
 REQ: aqa-gcse-chemistry:4.8.3.1.c @1,3
@@ -8394,6 +8605,7 @@ REQ: ccea-gcse-chemistry:3.1.175 @4
 REQ: cambridge-igcse-chemistry-9-1-0971:12.5.11 @4
 REQ: cambridge-igcse-chemistry-0620:12.5.11 @4
 REQ: cambridge-o-level-chemistry-5070:12.5.11 @4
+REQ: wjec-gcse-chemistry:1.2.27 @5
 H: Flame tests @1
 HOOK: A firework maker needs red, green and yellow sparks without painting anything. Before you read on, think: which part of a metal compound do you think decides the colour, the metal itself or the other part of the compound?
 P: A **flame test** is a quick way to find out which metal ion (cation) a compound contains. First a wire loop made of an unreactive metal is cleaned by dipping it in dilute hydrochloric acid and heating it in a hot flame until it gives out no colour. The clean loop is then dipped into the sample and held in the edge of a blue Bunsen flame, and you note the colour. The heat makes the metal ions give out light, and each metal gives out its own colour.
@@ -8463,6 +8675,17 @@ D: chem-qualitative-tests
 !: "A white precipitate with sodium hydroxide must be aluminium." Zinc, magnesium and calcium ions also give white precipitates; adding excess of each reagent is needed to tell them apart.
 M1@4: A solution gives a white precipitate with a few drops of ammonia solution, and the precipitate dissolves in excess ammonia. Which ion is present? | Zn²⁺ | Al³⁺ | Mg²⁺ | Fe²⁺ | Only zinc hydroxide dissolves in excess ammonia solution. Aluminium hydroxide dissolves in excess sodium hydroxide but not ammonia, and Fe²⁺ gives a green precipitate.
 K: **Ammonia solution** gives the same hydroxide precipitates; in excess, Zn²⁺ redissolves in both reagents, Al³⁺ and Cr³⁺ (grey-green) only in sodium hydroxide, and Cu²⁺ only in ammonia (deep blue).
+H: Barium flames and testing for halide ions @5
+P: Some specifications add a sixth flame colour. **Barium** ions (Ba²⁺) turn the flame **apple green**, a paler, yellowish green than the bright green of copper. As with the other colours, a clean loop and a fresh sample matter, because a trace of sodium can swamp a pale colour.
+P: Flame tests find the positive ion. To find a **halide ion** (Cl⁻, Br⁻ or I⁻), dissolve the sample in water, add a few drops of dilute nitric acid, then add **silver nitrate solution**. The acid removes carbonate ions, which would otherwise also give a precipitate and confuse the result. Each halide forms a silver halide that does not dissolve, and the colour tells you which one is there:
+- **Chloride** (Cl⁻): white precipitate of silver chloride
+- **Bromide** (Br⁻): cream precipitate of silver bromide
+- **Iodide** (I⁻): yellow precipitate of silver iodide
+P: An **ionic equation** shows only the ions that actually react. The nitrate ions and the metal ions from the sample stay dissolved and unchanged, so they are left out. For a chloride: Ag⁺(aq) + Cl⁻(aq) → AgCl(s). The bromide and iodide equations follow the same pattern, giving AgBr(s) and AgI(s).
+!: "Hydrochloric acid can be used to acidify the sample." It would add chloride ions of its own, so every sample would give a white precipitate. Use dilute nitric acid.
+D: chem-qualitative-tests
+M1@5: A solution is acidified with dilute nitric acid and silver nitrate solution is added. A cream precipitate forms. Which ion is present? | Bromide | Chloride | Iodide | Barium | Silver bromide is cream. Silver chloride is white and silver iodide is yellow.
+K: **Barium** ions give an apple-green flame; with nitric acid then **silver nitrate**, chloride gives a white, bromide a cream and iodide a yellow precipitate, for example Ag⁺(aq) + I⁻(aq) → AgI(s).
 EXAM3#chemistry-u21-57-e1@1: Describe how to carry out a flame test on a solid compound of copper, and say what you would see. | 3 | Clean a wire loop with dilute hydrochloric acid and heat it in the flame until it gives no colour. Dip the clean loop in the solid sample and hold it in the Bunsen flame. A copper compound makes the flame green. | Clean the wire loop (in acid, then heat until no colour) ; Put the sample on the loop into the flame ; The flame is green for copper | Using a dirty loop that still gives a colour ; Saying the flame turns yellow or blue ; Forgetting to put the sample into the flame |  | Each mark is a stage: cleaning, testing and the result. The loop must be clean, or traces of earlier samples, especially sodium, would change the colour.
 EXAM3#chemistry-u21-57-e2@2: Explain how sodium hydroxide solution can be used to tell a solution of aluminium ions from a solution of magnesium ions. | 3 | Both solutions give a white precipitate of the insoluble hydroxide when sodium hydroxide is added. Adding more sodium hydroxide until it is in excess then separates them. The aluminium hydroxide precipitate dissolves to give a colourless solution, but the magnesium hydroxide precipitate stays. | Both ions form a white precipitate with sodium hydroxide ; Add excess sodium hydroxide ; → The aluminium precipitate dissolves (colourless solution) but the magnesium precipitate does not | Saying the two precipitates are different colours ; Saying that magnesium hydroxide dissolves in excess ; Not mentioning excess sodium hydroxide |  | Both give a white precipitate, so the first result cannot separate them. The difference only appears with excess alkali, and the last mark is for the link between the added excess and the different results.
 EXAM2#chemistry-u21-57-e3@3: Give a balanced symbol equation, with state symbols, for iron(III) chloride solution reacting with sodium hydroxide solution to make iron(III) hydroxide. | 2 | The correct formulae are FeCl₃, NaOH, Fe(OH)₃ and NaCl. The balanced equation with state symbols is: FeCl₃(aq) + 3NaOH(aq) → Fe(OH)₃(s) + 3NaCl(aq). | Correct formulae: FeCl₃, NaOH, Fe(OH)₃ and NaCl ; Balanced equation with state symbols | Writing the hydroxide as Fe(OH) or FeOH₃ ; Balancing by changing a formula ; Leaving out the state symbols |  | One mark is for the correct formulae and one for balancing and state symbols. Iron(III) has a 3+ charge, so three OH⁻ are needed, and the precipitate is the only solid, so it is (s).
@@ -8477,6 +8700,8 @@ T: Excess | More of a reactant than is needed to react completely with the other
 T: Crimson | The deep red flame colour of lithium compounds
 T: Insoluble | Does not dissolve in a solvent such as water
 T: Ammonia solution | A solution of ammonia in water that contains hydroxide ions and is used to test for metal ions
+T: Halide ion | A negative ion formed by a halogen atom, such as chloride (Cl⁻), bromide (Br⁻) or iodide (I⁻)
+T: Ionic equation | An equation that shows only the ions that take part in a reaction, leaving out spectator ions
 Q: What flame colour do sodium, potassium and calcium compounds give? | Sodium yellow, potassium lilac and calcium orange-red.
 Q: What flame colour do lithium and copper compounds give? | Lithium crimson and copper green.
 Q: Why can a flame test miss a metal in a mixture? | A strong colour from another metal, such as sodium's yellow, can mask a weaker one.
@@ -8486,12 +8711,14 @@ Q: What colour is the precipitate for each of copper(II) and the two iron ions? 
 Q: Balance: CuSO₄ + NaOH → Cu(OH)₂ + Na₂SO₄. | CuSO₄(aq) + 2NaOH(aq) → Cu(OH)₂(s) + Na₂SO₄(aq).
 Q: How can you tell calcium from magnesium? | Do a flame test: calcium gives an orange-red flame and magnesium gives no distinctive colour.
 Q: How do ammonia solution and sodium hydroxide tell Al³⁺ from Zn²⁺? | Both give white precipitates; zinc's dissolves in excess ammonia, aluminium's does not.
+Q: What colour precipitates do chloride, bromide and iodide ions give with acidified silver nitrate solution? | Chloride white, bromide cream and iodide yellow.
 SUM: A flame test shows the metal ion: lithium crimson, sodium yellow, potassium lilac, calcium orange-red and copper green.
 SUM: A strong flame colour can mask a weaker one in a mixture, and many metal ions give no useful flame colour.
 SUM: Sodium hydroxide solution gives white precipitates with aluminium, calcium and magnesium ions, but only aluminium hydroxide dissolves in excess.
 SUM: Copper(II) hydroxide is blue, iron(II) hydroxide green and iron(III) hydroxide brown.
 SUM: The equation for a precipitate has the metal salt and sodium hydroxide on the left and the insoluble metal hydroxide (s) on the right, balanced with numbers in front of formulae.
 SUM: Ammonia solution gives the same precipitates as sodium hydroxide, and which ones dissolve in excess of each identifies Zn²⁺, Al³⁺, Cr³⁺ and Cu²⁺.
+SUM: Barium ions give an apple-green flame; acidified silver nitrate gives white silver chloride, cream silver bromide and yellow silver iodide precipitates.
 SRC: AQA, GCSE Chemistry (8462) specification, sections 4.8.3.1 "Flame tests" and 4.8.3.2 "Metal hydroxides" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF
 SRC: OpenStax, Chemistry 2e, section 4.2 "Classifying Chemical Reactions" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions
 
@@ -9314,10 +9541,12 @@ LV: GCSE · Foundation and Higher
 O: Describe how water from natural sources comes to contain dissolved metal compounds
 O: Give examples of metal compounds in water that provide essential minerals for living things
 O: Give examples of toxic metal compounds, say where they come from and explain why their levels must be controlled
+O: Describe the other substances found in natural water: dissolved gases, ions, microorganisms and pollutants
 REQ: cambridge-o-level-chemistry-5070:10.1.11 @2
 REQ: cambridge-igcse-chemistry-9-1-0971:10.1.11 @3
 REQ: cambridge-igcse-chemistry-0620:10.1.11 @3
 REQ: cambridge-o-level-chemistry-5070:10.1.13 @3
+REQ: wjec-gcse-chemistry:1.3.31 @4
 H: Dissolved substances in natural water @1
 HOOK: Bottled mineral water has a label listing calcium, magnesium and sodium. Nobody added these metals to the spring, so where did they come from?
 P: Rain falls on the land and soaks through soil and rock before it reaches rivers, lakes and underground stores. On the way, water dissolves small amounts of the **minerals** in the rock. So water from natural sources contains dissolved **metal compounds**, present as ions such as Ca²⁺, Mg²⁺, Na⁺, K⁺ and Fe²⁺.
@@ -9359,6 +9588,16 @@ X: A river near an old mine contains a low concentration of mercury compounds. E
 M2@3: Why were lead water pipes in old houses replaced? | Lead compounds can dissolve into the water and are toxic | Lead pipes add essential minerals to the water | Lead makes the water hard | Lead pipes are too reactive to hold water | Lead compounds dissolve slowly into the water and damage the brain and nerves, especially in children, so the pipes are replaced to keep lead out of drinking water.
 SA2@3: Explain why the level of toxic metal compounds in drinking water must be kept very low. | Toxic metal compounds such as lead and mercury damage the body even in small amounts, and they build up in the body over time. | Toxic in small amounts / damage organs such as nerves or kidneys ; Build up (accumulate) in the body or food chain over time
 K: Some metal compounds, such as those of **lead**, **mercury** and **cadmium**, are **toxic** and build up in the body, so their levels in water are kept very low.
+H: Gases, microbes and pollutants in natural water @4
+P: Metal compounds are only part of what is in a river, lake or well. Water from natural sources also holds:
+- **Dissolved gases**: oxygen, which fish and other water life need to breathe, nitrogen, and carbon dioxide, which makes the water slightly acidic
+- **Dissolved ions**: such as calcium, magnesium, sodium, chloride, sulfate and hydrogencarbonate ions picked up from rocks and soil
+- **Microorganisms**: bacteria, viruses and other microbes, some of which cause diseases such as cholera
+- **Pollutants**: for example nitrates and phosphates washed off farmland in fertilisers, pesticides, sewage, oil and waste from industry
+P: Because of these, natural water is not safe to drink straight away. Solids are filtered out and the water is treated, usually with chlorine, to kill harmful microorganisms before it reaches our taps. Too much fertiliser in a lake can make algae grow fast; when they die and rot, bacteria use up the dissolved oxygen and fish die.
+D: chem-dissolving
+M1@4: Which substance in natural water is a living thing rather than a dissolved chemical? | Bacteria | Oxygen | Nitrate ions | Calcium ions | Bacteria are microorganisms. Oxygen is a dissolved gas, and nitrate and calcium ions are dissolved ions.
+K: Natural water also contains **dissolved gases** (oxygen, nitrogen, carbon dioxide), dissolved **ions**, **microorganisms** and **pollutants** such as fertilisers and sewage, so it is treated before we drink it.
 EXAM2#chemistry-u21-160-e1@1: Explain why rainwater that has passed through limestone contains calcium compounds. | 2 | As the water passes through the limestone it dissolves small amounts of calcium compounds. These stay in the water as dissolved calcium ions. | Water dissolves minerals/calcium compounds from the rock ; They are present as dissolved ions (Ca²⁺) | Saying the water reacts to form calcium metal ; Saying calcium is part of the water molecule ; Saying the calcium was added at treatment works |  | One mark for dissolving from the rock and one for the dissolved ions remaining in the water.
 EXAM3#chemistry-u21-160-e2@2,3: Give one metal compound in natural water that provides an essential mineral, with its use in the body, and one that is toxic, with its effect. | 3 | Calcium compounds provide an essential mineral. Calcium is needed for strong bones and teeth. → Lead compounds are toxic and damage the nervous system, especially in children. | Calcium compounds provide an essential mineral ; Calcium is needed for strong bones and teeth ; Lead compounds are toxic and damage the nervous system | Giving lead or mercury as essential ; Giving calcium as toxic ; Naming a metal without a use or effect |  | One mark for naming the essential compound, one for its use, and one for a toxic compound with a correct effect.
 EXAM3#chemistry-u21-160-e3@3: Explain why mercury compounds in a lake can be more dangerous to people who eat fish from the lake than to people who drink the water. | 3 | Mercury compounds are toxic and are not easily removed from the body, so they build up. They become more concentrated along the food chain, because each fish eats many smaller organisms. → So the fish contain much more mercury than the water, and eating them gives a larger dose. | Mercury compounds are toxic and not easily removed (accumulate) ; Concentration increases along the food chain ; Fish contain more mercury than the water, giving a larger dose | Saying fish make mercury ; Saying the mercury is destroyed by cooking ; Saying mercury is an essential mineral |  | The key idea is build-up: toxic compounds accumulate in organisms and become more concentrated at each step of the food chain.
@@ -9370,15 +9609,19 @@ T: Essential mineral | A substance, such as a calcium or iron compound, that liv
 T: Toxic | Harmful or poisonous to living things
 T: Heavy metal | A dense metal, such as lead, mercury or cadmium, whose compounds are often toxic
 T: Haemoglobin | The iron-containing substance in red blood cells that carries oxygen
+T: Microorganism | A living thing too small to see without a microscope, such as a bacterium or virus
+T: Pollutant | A substance that harms living things or the environment when it gets into air, water or soil
 Q: Where do dissolved metal compounds in natural water come from? | Minerals in the soil and rocks the water flows through.
 Q: Why does the body need calcium compounds? | To build strong bones and teeth.
 Q: Why does the body need iron compounds? | To make haemoglobin, which carries oxygen in the blood.
 Q: Name two metals whose compounds are toxic. | Lead and mercury (also cadmium).
 Q: Why are toxic metal compounds dangerous even in low concentrations? | They build up in the body and along food chains.
+Q: Name four kinds of substance found in natural water besides metal compounds. | Dissolved gases, dissolved ions, microorganisms and pollutants.
 SUM: Natural water contains dissolved metal compounds from the soil and rocks it passes through.
 SUM: Some metal compounds, such as those of calcium, iron and magnesium, provide essential minerals for life.
 SUM: Some metal compounds, such as those of lead, mercury and cadmium, are toxic and build up in living things.
 SUM: Drinking water is tested so that toxic metal compounds are kept below safe limits.
+SUM: Natural water carries dissolved gases, ions, microorganisms and pollutants, which is why it is filtered and treated before drinking.
 SRC: Cambridge, IGCSE Chemistry (0620) syllabus, section 10.1 "Water" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/697205-2026-2028-syllabus.pdf
 SRC: Cambridge, O Level Chemistry (5070) syllabus, section 10.1 "Water" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/697326-2026-2028-syllabus.pdf
 
@@ -13438,6 +13681,7 @@ REQ: pearson-a-level-chemistry-9ch0:topic-16.9 @5
 REQ: pearson-a-level-chemistry-9ch0:topic-16.17 @4
 REQ: pearson-a-level-chemistry-9ch0:topic-16.12 @6
 REQ: pearson-a-level-chemistry-9ch0:topic-16.13 @6
+REQ: eduqas-a-level-chemistry:topic-pi3.5 @4
 H: Rate equations and orders @1
 HOOK: Add a little acid to a solution of propanone and iodine and the brown colour fades. Start again with half as much iodine and the colour fades at exactly the same rate. Before you read on, think: how can a reactant be used up and yet have no say in how fast the reaction goes?
 P: A level only: the **rate of reaction** is how quickly a concentration changes, measured in mol dm⁻³ s⁻¹. For a reaction of A with B it is tied to the concentrations by a **rate equation**: Rate = k[A]ᵐ[B]ⁿ. The square brackets mean concentration in mol dm⁻³, and the powers m and n are called the **orders**.
@@ -13509,6 +13753,8 @@ H: Methods for following a reaction @4
 HOOK: In a clock reaction a colourless mixture stays colourless for a while and then turns blue-black in an instant. Nothing sudden is happening to the reaction itself. What do you predict the sudden colour change is really timing?
 P: To find a rate you need a property that changes as the reaction goes on and can be measured without stopping it, or a way of stopping samples. The choice depends on the reaction. If a gas forms, collect it in a gas syringe and record the **volume of gas** against time, or stand the flask on a balance and record the **mass loss**. If a reactant or product is coloured, a **colorimeter** measures how much light the solution absorbs, which is proportional to the concentration of the coloured species.
 P: When nothing convenient changes, take samples at timed intervals, **quench** each one (for example by adding sodium hydrogencarbonate to stop an acid-catalysed reaction) and titrate. In the reaction of iodine with propanone in acid, each quenched sample is titrated with sodium thiosulfate to find how much iodine is left. A reaction that forms a precipitate, such as thiosulfate with acid, can be timed until a cross under the flask disappears.
+P: The principles underlying sampling are simple, but sampling only gives a true rate if each sample is handled the same way. Take a fixed volume each time with a pipette, so the titres can be compared directly. Record the time at the moment the sample is quenched, not when it is titrated, because that is when its composition is frozen. The quench must act at once: plunging the sample into ice-cold water both cools and dilutes it, and removing a catalyst or a reactant, such as neutralising the acid catalyst with sodium hydrogencarbonate, stops the reaction almost completely. Each titre is then proportional to the concentration remaining at that time, so a plot of titre against time has the same shape as a concentration–time graph.
+!: "The time to record is when you finish titrating the sample." The reaction stops when the sample is quenched, so that is the time that matches the concentration you measure; titrating later does not change it.
 - **Clock reactions** time how long a fixed small amount of product takes to form. In an iodine clock, hydrogen peroxide oxidises iodide ions in acid; a little thiosulfate removes the iodine as it forms, and once it is used up free iodine turns starch blue-black. The initial rate is proportional to 1/t, so repeating with different starting concentrations of H₂O₂ or I⁻ gives the order for each.
 D: chem-initial-rates
 !: "Colorimetry works for any reaction." It only works when one species in the mixture is coloured, and the absorbance must be turned into concentration with a calibration curve made from known solutions.
@@ -13563,6 +13809,7 @@ Q: What does the Arrhenius equation say about k and temperature? | k = Ae^(−Ea
 Q: What are the gradient and intercept of a graph of ln k against 1/T? | The gradient is −Ea/R and the intercept is ln A.
 Q: How can you tell from a concentration–time graph that a reaction is first order? | Successive half-lives are all equal.
 Q: Why is the iodination of propanone zero order in iodine? | Iodine reacts only in a fast step after the rate-determining step.
+Q: Why is the time of quenching, not the time of titration, recorded for each sample? | Quenching stops the reaction, so the sample's composition at that moment is what the titration measures.
 SUM: A rate equation, Rate = k[A]ᵐ[B]ⁿ, links the rate to concentrations, with orders m and n of 0, 1 or 2 and a rate constant k.
 SUM: The order is the power of a concentration in the rate equation, and the units of k depend on the overall order.
 SUM: The rate equation is found by experiment, using tangents on concentration–time graphs, initial rates or rate–concentration graphs.
@@ -14137,6 +14384,7 @@ O: Carry out titration calculations from experimental results and describe how p
 O: Sketch and explain the pH curves for strong and weak acid–base titrations, and choose a suitable indicator
 O: Explain how acidic and basic buffers work and calculate the pH of an acidic buffer
 O: Explain the pH of salt solutions and the effect of dilution, the approximations in Ka and buffer calculations, and how carbonic acid and hydrogencarbonate control blood pH
+O: Explain why buffer solutions matter in living things and in industry
 REQ: aqa-a-level-chemistry:3.1.12.4.a @1
 REQ: aqa-a-level-chemistry:3.1.12.4.b @1
 REQ: aqa-a-level-chemistry:3.1.12.5.a @2
@@ -14153,6 +14401,7 @@ REQ: ocr-a-level-chemistry-a-h032-h432-2:5.1.3.22 @5
 REQ: pearson-a-level-chemistry-9ch0:topic-12.18 @5
 REQ: pearson-a-level-chemistry-9ch0:topic-12.28 @5
 REQ: wjec-a-level-chemistry:3.5.18 @5
+REQ: eduqas-a-level-chemistry:topic-pi5.19 @6
 H: Weak acids and Ka @1
 HOOK: A solution of hydrochloric acid and one of ethanoic acid can have exactly the same concentration, yet one has a pH of 1.0 and the other of about 2.9. Before you read on, think: if the two contain the same number of acid molecules, where does the difference in hydrogen ions come from?
 P: A level only: Hydrochloric acid is fully ionised, but a weak acid HA ionises only to a small extent: HA ⇌ H⁺ + A⁻. Most of it stays as HA molecules, and weak bases such as ammonia accept protons only slightly in the same way. "Weak" describes how far the ionisation goes, not how concentrated the solution is.
@@ -14238,6 +14487,20 @@ D: chem-speciation
 !: "All salts dissolve to give neutral solutions." Only salts of a strong acid with a strong base are neutral; the ion from a weak acid or weak base reacts with water and shifts the pH.
 M1@5: Which 0.1 mol dm⁻³ solution has the highest pH? | Sodium ethanoate | Sodium chloride | Ammonium chloride | Ethanoic acid | Sodium ethanoate is the salt of a weak acid and a strong base, so the ethanoate ion accepts H⁺ from water and the solution is alkaline. NaCl is neutral and the other two are acidic.
 K: Salts of a weak acid and strong base are alkaline and of a strong acid and weak base acidic; Ka calculations assume [H⁺] = [A⁻] and little ionisation, which fails for 'stronger' weak acids, and **HCO₃⁻/H₂CO₃** buffers blood, with CO₂ breathed out.
+H: Buffers in living systems and industry @6
+P: A level only: Many processes only work well within a narrow pH range, so buffers are used to hold the pH steady when small amounts of acid or alkali are added.
+- **Blood** is kept at about pH 7.4 by the carbonic acid–hydrogencarbonate system; a change of a few tenths of a unit can stop enzymes and other proteins working properly.
+- Inside cells, phosphate ions (H₂PO₄⁻ / HPO₄²⁻) and proteins also act as buffers.
+- In **industry**, buffers keep the pH right for fermentation and enzyme reactions, dyeing fabrics, electroplating, and making medicines, cosmetics and foods; shampoos and eye drops are buffered so they do not irritate.
+- Buffers of known pH are used to **calibrate pH meters**.
+X: Explain why a fermentation tank making a product with an enzyme is often buffered.
+> An enzyme works best over a narrow range of pH.
+> The reaction may produce or use up acids, which would shift the pH.
+> A buffer resists these changes, keeping the enzyme active and the yield high.
+!: "A buffer keeps the pH completely constant." It keeps the pH nearly constant only for small additions; a large amount of acid or alkali uses up the buffer.
+M1@6: Which ions buffer the pH of blood? | Hydrogencarbonate ions with carbonic acid | Chloride ions with hydrochloric acid | Sodium ions with sodium hydroxide | Sulfate ions with sulfuric acid | Blood is buffered by the weak acid H₂CO₃ and its conjugate base HCO₃⁻; strong acids and bases cannot form buffers.
+D: chem-speciation
+K: Buffers hold the pH steady in **blood** (about pH 7.4, via H₂CO₃/HCO₃⁻) and cells, and in **industry** for fermentation, dyeing, medicines, cosmetics and **pH meter calibration**.
 EXAM3#chemistry-u21-97-e1@1: Calculate the pH of 0.050 mol dm⁻³ methanoic acid, HCOOH, Ka = 1.78 × 10⁻⁴ mol dm⁻³. | 3 | Ka = [H⁺][HCOO⁻] ÷ [HCOOH], and assuming [H⁺] = [HCOO⁻] and [HCOOH] ≈ 0.050 mol dm⁻³, [H⁺]² = 1.78 × 10⁻⁴ × 0.050 = 8.9 × 10⁻⁶, so [H⁺] = 2.98 × 10⁻³ mol dm⁻³. pH = −log₁₀(2.98 × 10⁻³) = 2.53. | Ka = [H⁺][HCOO⁻] ÷ [HCOOH] ; Assumes [H⁺] = [HCOO⁻] and [HCOOH] ≈ 0.050 mol dm⁻³, so [H⁺] = 2.98 × 10⁻³ mol dm⁻³ ; pH = 2.53 | Treating the acid as strong and giving the pH as 1.30 ; Forgetting the square root of Ka × c ; Using −log₁₀Ka as the pH |  | The method mark is the Ka expression, the second is for the stated assumptions and [H⁺] = √(Ka × c), and the third is the pH. A weak acid is not fully ionised, so [H⁺] is much smaller than the acid concentration.
 EXAM4#chemistry-u21-97-e2@3: Explain why phenolphthalein, but not methyl orange, is suitable for the titration of ethanoic acid with sodium hydroxide. | 4 | The equivalence point is above pH 7, at about 8.7, because the ethanoate ion is a weak base. The steep section of the curve runs from about pH 7 to 10. Phenolphthalein changes colour at about pH 8 to 10, inside the steep section, so it gives a sharp colour change at the end point. → Methyl orange changes colour at about pH 3.1 to 4.4, in the buffer region before equivalence, so the change is gradual and too early. | Equivalence point is above pH 7 (about 8.7) because the ethanoate ion is a weak base ; The steep section of the curve runs from about pH 7 to 10 ; Phenolphthalein changes colour at about pH 8 to 10, inside the steep section, giving a sharp colour change ; → Methyl orange changes colour at about pH 3.1 to 4.4, in the buffer region before equivalence, so the change is gradual and too early | Saying equivalence is at pH 7 for this titration ; Describing methyl orange as unsuitable with no reason ; Giving the indicator colours but not the pH ranges |  | A four-mark explanation links the curve to the indicator: where the steep section is, where each indicator changes colour, and what that does to the end point. The arrow marks the final linked reason for rejecting methyl orange.
 EXAM4#chemistry-u21-97-e3@4: Explain how a buffer solution of ethanoic acid and sodium ethanoate resists a change in pH when a small amount of sodium hydroxide is added. | 4 | Ethanoic acid is only partly ionised, CH₃COOH ⇌ H⁺ + CH₃COO⁻, and sodium ethanoate supplies a large reservoir of CH₃COO⁻, so both are present in quantity. Added OH⁻ reacts with H⁺ to form water. → The equilibrium shifts to the right, as CH₃COOH ionises to replace the H⁺. The ratio [CH₃COOH] ÷ [CH₃COO⁻] changes only slightly, so [H⁺] and the pH stay almost constant. | Partly ionised acid, CH₃COOH ⇌ H⁺ + CH₃COO⁻, with a large reservoir of CH₃COO⁻ from the salt ; Added OH⁻ reacts with H⁺ to form water ; → The equilibrium shifts to the right and CH₃COOH ionises to replace the H⁺ ; The ratio [CH₃COOH] ÷ [CH₃COO⁻] changes only slightly, so [H⁺] and pH almost constant | Saying the buffer neutralises the alkali completely ; Saying the pH stays at exactly 7 ; Giving the equilibrium without saying which way it shifts |  | An explain question needs linked steps: what is present, what the added OH⁻ does, how the equilibrium responds, and why the pH barely changes. The arrow marks the shift in equilibrium that links the second step to the last.
@@ -14263,6 +14526,7 @@ Q: What does an acidic buffer contain? | A weak acid and one of its salts.
 Q: How does an acidic buffer deal with added alkali? | OH⁻ reacts with H⁺ and the weak acid ionises more to replace it, so [H⁺] and the pH change little.
 Q: How do you calculate the pH of an acidic buffer? | [H⁺] = Ka × [HA] ÷ [A⁻], then pH = −log₁₀[H⁺].
 Q: How does the blood buffer remove extra H⁺ ions? | H⁺ reacts with HCO₃⁻ to form H₂CO₃, which breaks down to CO₂ and water; the CO₂ is breathed out.
+Q: Give one industrial use of a buffer solution. | For example, keeping the pH steady in fermentation, or calibrating a pH meter.
 SUM: A weak acid ionises only slightly, with Ka = [H⁺][A⁻] ÷ [HA] and pKa = −log₁₀Ka; its pH comes from [H⁺] = √(Ka × c).
 SUM: Titration calculations use n = c × V and the ratio in the balanced equation, and Required practical 9 follows pH with a calibrated pH meter.
 SUM: The curve for a weak acid with a strong base has a buffer region, pH = pKa at half-equivalence and equivalence above 7.
@@ -14270,6 +14534,7 @@ SUM: Choose an indicator whose colour-change range lies inside the steep section
 SUM: An acidic buffer contains a weak acid and one of its salts; added acid or alkali shifts the equilibrium so that [HA] ÷ [A⁻] hardly changes.
 SUM: The pH of an acidic buffer is found from [H⁺] = Ka × [HA] ÷ [A⁻], and a buffer works best when pH = pKa.
 SUM: Salts can be acidic, neutral or alkaline, Ka and buffer calculations rely on approximations that fail for stronger weak acids, and carbonic acid with hydrogencarbonate keeps blood near pH 7.4.
+SUM: Buffers keep pH steady where it matters, from blood and cells to fermentation, cosmetics and pH meter calibration.
 SRC: AQA, A-level Chemistry (7405) specification, sections 3.1.12.4 "Weak acids and bases Ka for weak acids", 3.1.12.5 "pH curves, titrations and indicators" and 3.1.12.6 "Buffer action" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7404-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 14.6 "Buffers" and section 14.7 "Acid-Base Titrations" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/14-6-buffers
 
@@ -14395,6 +14660,7 @@ O: Describe how the solubilities of the hydroxides and sulfates change, and the 
 O: Carry out and explain the sulfate test with acidified barium chloride solution
 O: Describe the reactions of Group 2 metals with oxygen and dilute acids, why Group 1 and 2 metal oxides and hydroxides act as bases, and the pH of their solutions
 O: Explain the use of magnesium oxide and carbonates as antacids, and of calcium carbonate in toothpaste
+O: Describe the reactions of the Group 2 metals with chlorine and the chlorides formed
 REQ: aqa-a-level-chemistry:3.2.2.a @1,2,3
 REQ: aqa-a-level-chemistry:3.2.2.b @3
 REQ: aqa-a-level-chemistry:3.2.2.c @3
@@ -14409,6 +14675,8 @@ REQ: eduqas-a-level-chemistry:c1.6.16 @5
 REQ: ocr-a-level-chemistry-a-h032-h432-2:3.1.2.10 @5
 REQ: ccea-a-level-chemistry:2.11.6 @6
 REQ: ccea-a-level-chemistry:5.11.2 @6
+REQ: pearson-a-level-chemistry-9ch0:topic-4a.3 @7
+REQ: pearson-a-level-chemistry-as-8ch0:topic-4a.3 @7
 H: Trends down Group 2 @1
 HOOK: A strip of magnesium sits safely in a tin on the laboratory shelf, but barium has to be stored under oil. Both lose two electrons to form a 2+ ion, so what changes as you go down the group to make barium so much more reactive?
 P: The Group 2 elements are in the s block: each atom has two electrons in its outer s sub-shell (magnesium 3s², calcium 4s², strontium 5s², barium 6s²). Going down, each element has one more full electron shell than the one above it, so the **atomic radius** increases from magnesium to barium.
@@ -14478,6 +14746,17 @@ P: These compounds are insoluble or only sparingly soluble, so they neutralise a
 D: chem-group2-solubility
 M1@6: Why can calcium carbonate cause wind when it is taken as an antacid? | It reacts with stomach acid to give carbon dioxide | It reacts with water to give hydrogen | It is too soluble and makes the stomach alkaline | It decomposes at body temperature to give oxygen | CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂, and the carbon dioxide gas causes wind. Calcium carbonate is insoluble and stable at body temperature.
 K: **Antacids** such as magnesium oxide and calcium carbonate neutralise excess stomach acid, and **calcium carbonate** in toothpaste acts as a mild abrasive and neutralises mouth acids.
+H: Reactions with chlorine @7
+P: A level only: All the Group 2 metals from magnesium to barium burn when heated in chlorine gas, forming white ionic solid chlorides with the formula MCl₂. For example: Mg(s) + Cl₂(g) → MgCl₂(s) and Ba(s) + Cl₂(g) → BaCl₂(s).
+P: A level only: In each reaction the metal is oxidised, its oxidation number going from 0 to +2, and chlorine is reduced from 0 to −1. The reaction becomes more vigorous down the group, because the outer two electrons are lost more easily as the atoms get larger.
+- The chlorides dissolve in water to give colourless solutions containing M²⁺ and Cl⁻ ions.
+X: Write an equation for calcium reacting with chlorine and give the oxidation number changes.
+> Ca(s) + Cl₂(g) → CaCl₂(s).
+> Calcium goes from 0 to +2, so it is oxidised.
+> Each chlorine atom goes from 0 to −1, so chlorine is reduced.
+!: "Group 2 chlorides have the formula MCl." Each Group 2 ion carries a 2+ charge, so two chloride ions are needed: MCl₂.
+M1@7: What is the product when strontium burns in chlorine? | SrCl₂ | SrCl | Sr₂Cl | SrCl₃ | Strontium forms Sr²⁺ ions, so two Cl⁻ ions balance the charge.
+K: Group 2 metals burn in **chlorine** to give white ionic chlorides, **MCl₂**; the metal is oxidised from 0 to +2 and the reaction is more vigorous down the group.
 EXAM3#chemistry-u21-99-e1@1: Explain why the first ionisation energy decreases down Group 2 from magnesium to barium. | 3 | The atoms get larger because each element has an extra electron shell, so the outer electrons are further from the nucleus. There is also more shielding from the inner shells, which outweighs the increased nuclear charge, so the attraction is weaker and less energy is needed to remove the outer electron. | Atomic radius increases (extra shell), so outer electron is further from the nucleus ; More shielding by inner shells (outweighs the increased nuclear charge) ; → Weaker attraction, so less energy needed to remove the outer electron | Saying the nuclear charge decreases ; Saying the atoms lose electron shells ; Describing bonds between atoms breaking |  | Give the distance, then the shielding, then link them to a weaker attraction and a lower energy. The extra protons must be mentioned as outweighed, not ignored.
 EXAM3#chemistry-u21-99-e2@4: Explain why a solution is acidified before barium chloride is added in the test for sulfate ions. | 3 | Barium ions react with sulfate ions to form a white precipitate of insoluble barium sulfate. Carbonate ions would also form a white precipitate, barium carbonate, which could be mistaken for sulfate. The acid, dilute hydrochloric acid and not sulfuric acid, reacts with carbonate ions and removes them, so a white precipitate shows that sulfate is present. | Barium ions form a white precipitate of barium sulfate (insoluble) ; Carbonate ions would also give a white precipitate (barium carbonate), a false positive ; → Acid (not sulfuric) removes the carbonate ions, so only sulfate gives the precipitate | Saying the acid dissolves barium sulfate ; Using sulfuric acid to acidify the sample ; Saying the acid makes barium chloride react faster |  | The precipitate is barium sulfate, the problem is carbonate, and the acid is the solution. The last mark is for linking the acid's removal of carbonate to a reliable result.
 EXAM3#chemistry-u21-99-e3@3: Explain why barium sulfate can be swallowed in a barium meal, even though soluble barium compounds are poisonous. | 3 | Barium sulfate is insoluble in water, so it does not dissolve in the digestive fluids. Barium ions are therefore not released and absorbed into the body, so it passes through harmlessly. Barium atoms absorb X-rays strongly, so the gut shows up clearly on the scan. | Barium sulfate is insoluble in water or digestive fluids ; No barium ions released or absorbed, so it is not toxic ; → Barium absorbs X-rays, so the gut is visible on the scan | Saying barium sulfate is soluble and harmless ; Saying barium is not toxic ; Giving the sulfate test as the reason |  | Link the insolubility to the safety, and then give the reason the compound is useful. Without the X-ray point you have explained only why it is safe, not why it is used.
@@ -14504,6 +14783,7 @@ Q: How does the solubility of the sulfates change down Group 2? | It decreases, 
 Q: Why is the sample acidified in the sulfate test? | To remove carbonate ions, which would otherwise give a white precipitate of barium carbonate.
 Q: How does the pH of the solution change down Group 2 when the oxides are added to water? | It increases, because the hydroxides become more soluble.
 Q: Why is calcium carbonate added to toothpaste? | It is a mild abrasive and neutralises acids in the mouth.
+Q: Give the equation for magnesium reacting with chlorine. | Mg + Cl₂ → MgCl₂.
 SUM: Down Group 2 the atoms get larger, first ionisation energy falls and melting point generally falls, because the outer electrons are further away and more shielded.
 SUM: Reactivity with water increases down the group: magnesium reacts slowly with cold water and burns in steam to give MgO, and calcium to barium form M(OH)₂ and hydrogen.
 SUM: Magnesium reduces TiCl₄ to titanium under argon: TiCl₄ + 2Mg → Ti + 2MgCl₂.
@@ -14512,6 +14792,7 @@ SUM: Sulfates become less soluble down the group, and insoluble BaSO₄ is safe 
 SUM: Acidified barium chloride gives a white BaSO₄ precipitate with sulfate; the acid removes carbonate and must not be sulfuric acid.
 SUM: Group 1 and 2 oxides and hydroxides are basic, and Group 2 oxides give more alkaline solutions down the group.
 SUM: Magnesium oxide and carbonates are antacids, and calcium carbonate is used in toothpaste.
+SUM: Group 2 metals react with chlorine to form white ionic chlorides, MCl₂, more vigorously down the group.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.2.2 "Group 2, the alkaline earth metals" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 18.2 "Occurrence and Preparation of the Representative Metals" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/18-2-occurrence-and-preparation-of-the-representative-metals
 
@@ -15265,6 +15546,7 @@ O: Describe monodentate ligands, and explain why swapping water and ammonia liga
 O: Explain why replacing water by chloride ions can change the co-ordination number
 O: Describe bidentate and multidentate ligands, and explain how haem in haemoglobin carries oxygen and why carbon monoxide poisons
 O: Use entropy and enthalpy changes to explain the chelate effect
+O: Write expressions for the stability constant of a complex and use Kstab values to compare complexes
 REQ: aqa-a-level-chemistry:3.2.5.2.a @1
 REQ: aqa-a-level-chemistry:3.2.5.2.b @1
 REQ: aqa-a-level-chemistry:3.2.5.2.c @1
@@ -15279,6 +15561,7 @@ REQ: aqa-a-level-chemistry:3.2.5.2.k @4
 REQ: aqa-a-level-chemistry:3.2.5.2.l @4
 REQ: eduqas-a-level-chemistry:topic-pi2.23 @2
 REQ: ocr-a-level-chemistry-a-h032-h432-2:i.21 @3
+REQ: cambridge-cambridge-a-level-chemistry-9701:28.5.1.i @5
 H: Monodentate ligands and ligand exchange @1
 HOOK: Pale blue copper(II) sulfate solution turns a deep, inky blue the moment ammonia solution is added, yet no new metal has been put in. Before you read on, think: what could have changed inside the copper ion's surroundings to alter its colour so much?
 P: A **ligand** is a molecule or ion with a lone pair of electrons that it donates to a metal ion, forming a **coordinate (dative covalent) bond**. A metal ion together with its ligands is a **complex ion**, and the number of coordinate bonds made to the central metal ion is its **co-ordination number**. A ligand that donates one lone pair, so that it makes only one bond to the metal, is **monodentate**. A level only: you must know three of them, water (H₂O), ammonia (NH₃) and the chloride ion (Cl⁻), which donate from a lone pair on oxygen, nitrogen and chlorine respectively. (In plain text these are written H2O, NH3 and Cl-.) Exchange between H2O and NH3 can occur because of their similarity, described next.
@@ -15346,6 +15629,18 @@ M3@4: Why is the substitution [Ni(NH₃)₆]²⁺ + 3H₂NCH₂CH₂NH₂ → [N
 NUM2@4: A chelate substitution has ΔH = -12 kJ mol⁻¹ and ΔS = +180 J K⁻¹ mol⁻¹. Calculate ΔG at 298 K, in kJ mol⁻¹. | -65.6 | 0.1 | kJ mol⁻¹ | TΔS = 298 × 180 = 53640 J mol⁻¹, which is 53.64 kJ mol⁻¹. ΔG = ΔH - TΔS = -12 - 53.64 = -65.64 kJ mol⁻¹, so the reaction is feasible.
 SA2@4: Explain why [Cu(H₂O)₆]²⁺ + EDTA⁴⁻ → [Cu(EDTA)]²⁻ + 6H₂O goes almost to completion. | There are 2 particles on the left and 7 on the right, so entropy increases a lot, while the enthalpy change is small. ΔG = ΔH - TΔS is therefore negative, so the reaction is feasible. | Number of particles increases (2 to 7), so entropy increases ; Enthalpy change is small (similar bonds broken and made) ; ΔG = ΔH - TΔS is negative so reaction is feasible
 K: In the **chelate effect** a bidentate or multidentate ligand replaces monodentate ligands because the number of free particles rises, ΔS is positive and ΔH is near zero, so ΔG = ΔH - TΔS is negative.
+H: Stability constants @5
+P: A level only: The formation of a complex in solution is an equilibrium, so it has an equilibrium constant, the **stability constant**, Kstab. It is written for the complex forming from the aqueous metal ion and the incoming ligands. Water is the solvent, so its concentration is left out.
+P: A level only: For Cu²⁺(aq) + 4NH₃(aq) ⇌ [Cu(NH₃)₄]²⁺(aq):
+- Kstab = [[Cu(NH₃)₄]²⁺] ÷ ([Cu²⁺] × [NH₃]⁴), with units of mol⁻⁴ dm¹².
+P: A level only: The larger Kstab, the more stable the complex. A ligand that forms a complex with a larger Kstab will replace one that gives a smaller value, and Kstab values are often quoted as lg Kstab because they are so large.
+X: Kstab for [Cu(NH₃)₄]²⁺ is 1.2 × 10¹³ mol⁻⁴ dm¹², and for [CuCl₄]²⁻ it is 4.2 × 10⁵ mol⁻⁴ dm¹². Which complex is more stable, and what happens if ammonia is added to [CuCl₄]²⁻?
+> [Cu(NH₃)₄]²⁺ has the larger Kstab, so it is more stable.
+> Ammonia therefore replaces the chloride ligands.
+> [CuCl₄]²⁻ + 4NH₃ → [Cu(NH₃)₄]²⁺ + 4Cl⁻, with the colour changing from yellow-green to deep blue.
+!: "Water is included in the Kstab expression." Water is the solvent and its concentration is almost constant, so it is left out.
+M1@5: What does a very large Kstab tell you about a complex? | It is very stable and forms readily | It is coloured | It has a high co-ordination number | It reacts quickly | Kstab measures the position of equilibrium for forming the complex, not its colour, shape or rate.
+K: The **stability constant**, Kstab, is the equilibrium constant for forming a complex from the aqueous metal ion and ligands (water left out); a ligand giving a larger Kstab replaces one giving a smaller Kstab.
 EXAM3#chemistry-u21-104-e1@1,2: Explain why replacing the water ligands in [Co(H₂O)₆]²⁺ by ammonia leaves the co-ordination number at 6, but replacing them by chloride ions changes it to 4. | 3 | Ammonia and water are similar in size and both uncharged. So six ammonia molecules fit around the cobalt ion just as six water molecules did, and the co-ordination number stays at 6. The chloride ion is larger, so only four can fit around the cobalt ion, giving [CoCl₄]²⁻ with co-ordination number 4. | NH₃ and H₂O are similar in size (and uncharged) ; → So six ammonia ligands fit round the ion and the co-ordination number stays 6 ; Cl⁻ is larger, so only four fit (co-ordination number 4) | Saying the number of ligands is fixed at six for all ligands ; Explaining the change by the colour alone ; Stating that chloride is smaller than water |  | An explain question needs a reason, not just a statement. Compare the sizes of the ligands, then link that to how many can fit round the metal ion. Use the correct comparison: chloride is larger than water and ammonia.
 EXAM3#chemistry-u21-104-e2@3: Explain why carbon monoxide is toxic. | 3 | Haemoglobin contains haem, an iron(II) complex, and oxygen is carried by forming a coordinate bond to the Fe²⁺ ion. Carbon monoxide also forms a coordinate bond to the Fe²⁺, and it binds more strongly than oxygen, so it is not released. The iron sites are therefore blocked, so oxygen cannot be transported and the tissues are starved of oxygen. | Oxygen is carried by a coordinate bond to Fe²⁺ in haemoglobin ; Carbon monoxide bonds more strongly to the iron (and is not easily released) ; → So oxygen cannot be carried (tissues are starved of oxygen) | Saying carbon monoxide reacts with oxygen in the blood ; Saying carbon monoxide destroys the haemoglobin ; Giving the effect without the bonding to iron |  | Name the metal ion in haem (Fe²⁺), say what kind of bond oxygen makes to it, and then show why carbon monoxide stops that happening. The final mark is for the link to oxygen not being transported.
 EXAM4#chemistry-u21-104-e3@4: Explain, in terms of enthalpy and entropy, why [Ni(NH₃)₆]²⁺ reacts with ethane-1,2-diamine to form [Ni(H₂NCH₂CH₂NH₂)₃]²⁺. | 4 | The enthalpy change is close to zero because six nickel-nitrogen coordinate bonds are broken and six of the same type are made. The number of particles increases from 4 (one complex and three diamine molecules) to 7 (one complex and six ammonia molecules), so the entropy increases. ΔG = ΔH - TΔS is therefore negative, so the reaction is feasible and the equilibrium lies on the right. | Enthalpy change close to zero (same number and type of bonds broken and made) ; Number of particles increases from 4 to 7 ; → So the entropy increases (ΔS positive) ; ΔG = ΔH - TΔS is negative so the reaction is feasible | Saying the new bonds are stronger ; Saying the co-ordination number changes ; Using the number of ligands rather than the number of particles |  | Four marks need four separate points: the small enthalpy change and why, the particle count, the entropy rise, and the sign of ΔG. Count particles carefully, because the complex itself counts as one.
@@ -15360,6 +15655,7 @@ T: Multidentate | A ligand that forms more than two coordinate bonds to the meta
 T: Incomplete substitution | A ligand exchange in which only some of the original ligands are replaced
 T: Haem | An iron(II) complex of a multidentate porphyrin ligand, the oxygen-carrying part of haemoglobin
 T: Chelate effect | The tendency of bidentate and multidentate ligands to replace monodentate ligands because the entropy increases
+T: Stability constant | The equilibrium constant for the formation of a complex ion from its metal ion and ligands in solution
 Q: Why can NH₃ replace H₂O in a complex without changing the co-ordination number? | They are similar in size and both uncharged, so the same number fit round the metal ion.
 Q: What happens to the co-ordination number when water is replaced by chloride ions in a copper(II) complex? | It falls from 6 to 4, because the chloride ion is larger and fewer fit: [CuCl₄]²⁻.
 Q: What is incomplete substitution? | A ligand exchange that replaces only some of the ligands, as in [Cu(NH₃)₄(H₂O)₂]²⁺.
@@ -15368,12 +15664,14 @@ Q: How many coordinate bonds does EDTA⁴⁻ form? | Six, so it is a multidentat
 Q: How does haemoglobin carry oxygen? | Oxygen forms a reversible coordinate bond to the iron(II) ion in haem.
 Q: Why is carbon monoxide toxic? | It binds more strongly than oxygen to the Fe²⁺ in haemoglobin, so oxygen cannot be carried.
 Q: Why does the chelate effect happen? | Replacing monodentate ligands by bidentate or multidentate ligands increases the number of particles, so entropy increases while ΔH is about zero.
+Q: Write Kstab for Ni²⁺ + 6NH₃ ⇌ [Ni(NH₃)₆]²⁺. | Kstab = [[Ni(NH₃)₆]²⁺] ÷ ([Ni²⁺][NH₃]⁶).
 SUM: Ligands donate lone pairs to metal ions through coordinate bonds, and the co-ordination number counts those bonds.
 SUM: Water and ammonia are similar in size and uncharged, so they swap without changing the co-ordination number, sometimes only in part.
 SUM: Chloride is larger, so replacing water by chloride can reduce the co-ordination number from 6 to 4.
 SUM: Bidentate ligands make two coordinate bonds and multidentate ligands make more, as EDTA⁴⁻ does.
 SUM: Oxygen binds reversibly to Fe²⁺ in haem, and carbon monoxide poisons by binding more strongly at the same site.
 SUM: Chelate substitution is driven by the entropy increase, because ΔH is about zero and ΔG = ΔH - TΔS becomes negative.
+SUM: Kstab is the equilibrium constant for forming a complex; the larger it is, the more stable the complex.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.2.5.2 "Substitution reactions" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 19.2 "Co-ordination Chemistry of Transition Metals" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/19-2-co-ordination-chemistry-of-transition-metals
 
@@ -15881,8 +16179,10 @@ S: Iodine reacts quickly and completely with thiosulfate ions, and starch shows 
 LV: A level · Year 2
 O: Carry out and explain an iodine–thiosulfate titration using starch indicator
 O: Use iodine–thiosulfate titrations to find the amount of an oxidising agent, including hydrogen peroxide, iodate(V) ions and copper(II) ions
+O: Use good technique to get accurate, concordant titres in manganate(VII) and iodine–thiosulfate titrations
 REQ: ccea-a-level-chemistry:5.3.2 @1,2
 REQ: eduqas-a-level-chemistry:topic-pi1.17 @2
+REQ: ocr-a-level-chemistry-a-h032-h432-2:5.2.3.7 @3
 H: Titrating iodine with thiosulfate @1
 P: Thiosulfate ions reduce iodine to iodide ions, and are themselves oxidised to tetrathionate ions: I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻. One mole of iodine reacts with two moles of thiosulfate.
 D: chem-concentration
@@ -15910,6 +16210,21 @@ X: 25.0 cm³ of hydrogen peroxide solution is added to excess acidified KI. The 
 NUM3@2: A solution containing copper(II) ions is added to excess KI. The iodine released needs 18.00 cm³ of 0.100 mol dm⁻³ sodium thiosulfate. How many moles of Cu²⁺ were present? | 0.00180 | 0.00001 | mol | n(S₂O₃²⁻) = 0.100 × 0.01800 = 0.00180 mol. Cu²⁺ : S₂O₃²⁻ is 1 : 1, so n(Cu²⁺) = 0.00180 mol.
 M3@2: How many moles of thiosulfate are needed for the iodine released by 1 mol of iodate(V) ions? | 6 | 3 | 2 | 5 | 1 IO₃⁻ gives 3 I₂ and each I₂ needs 2 S₂O₃²⁻, so 6 mol of thiosulfate are needed.
 K: The oxidising agent releases iodine from **excess acidified KI**; mole ratios to thiosulfate are **H₂O₂ 1 : 2**, **IO₃⁻ 1 : 6** and **Cu²⁺ 1 : 1**.
+H: Getting reliable titres in redox titrations @3
+HOOK: Two students titrate the same iron(II) solution with the same manganate(VII), yet their answers differ by 5%. Neither made an arithmetic slip. Before you read on, think: where in the practical work could the difference have crept in?
+P: The calculation is only as good as the titres it uses. The same routine works for both common redox titrations, Fe²⁺ with MnO₄⁻ and I₂ with S₂O₃²⁻:
+- **Rinse first**: rinse the burette with the titrant and the pipette with the sample, so that no water left inside dilutes them.
+- **Rough titre**: do one quick run to find roughly where the end-point lies, then repeat carefully, adding the titrant drop by drop near the end.
+- **Concordant results**: repeat until two or more titres agree within 0.10 cm³, and average only those.
+- **Excess reagents**: add an excess of dilute sulfuric acid for manganate(VII), and an excess of potassium iodide when iodine is being released.
+P: Each titration also has its own snags. Manganate(VII) is so deeply purple that the bottom of the meniscus cannot be seen, so the burette is read at the top of the meniscus, the same way for both readings. Iodine is volatile and is slowly made from iodide by air in acid, so the iodine released is titrated straight away rather than being left to stand.
+X: A student's titres are 23.80 (rough), 23.25, 23.40 and 23.20 cm³. Which should be averaged, and what is the mean titre?
+> The rough titre is ignored, as it was done quickly to find the approximate end-point.
+> 23.25 and 23.20 cm³ agree within 0.10 cm³, but 23.40 cm³ differs from both by more than this.
+> Mean titre = (23.25 + 23.20) ÷ 2 = 23.225, so 23.23 cm³ (to 2 decimal places).
+!: "All the titres should be averaged, including the rough one." Only concordant titres, agreeing within 0.10 cm³, are averaged; the rough titre and any result that does not agree are left out.
+M2@3: Why is a burette containing potassium manganate(VII) read at the top of the meniscus? | Its deep colour hides the bottom of the meniscus | Manganate(VII) solutions in a burette have no meniscus at all | Reading the top always gives a larger and therefore safer titre | Light passing through the bottom of the meniscus decomposes the solution | The purple colour hides the bottom of the meniscus, so the top is read instead, the same way for both readings so the titre is still correct.
+K: Rinse the burette and pipette with their own solutions, repeat until titres are **concordant** (within 0.10 cm³), read manganate(VII) at the top of the meniscus, and titrate released iodine at once.
 EXAM3#chemistry-u21-147-e1@1: Describe how the end-point of an iodine–thiosulfate titration is found. | 3 | Thiosulfate is added from a burette until the iodine colour fades to pale yellow. Starch indicator is then added, giving a blue-black colour. Thiosulfate is added dropwise until the blue-black colour just disappears. | Titrate until pale yellow ; Add starch, giving blue-black ; → Until the blue-black colour just disappears | Adding starch at the start ; Saying the colour turns blue-black at the end-point |  | Three stages in order. Starch is added late so the end-point is sharp.
 EXAM4#chemistry-u21-147-e2@2: Calculate the percentage by mass of copper in a brass sample. 0.500 g of the brass is dissolved to give a solution of copper(II) ions, excess KI is added, and the iodine released needs 23.60 cm³ of 0.100 mol dm⁻³ sodium thiosulfate. 2Cu²⁺ + 4I⁻ → 2CuI + I₂. (Ar Cu = 63.5) | 4 | n(S₂O₃²⁻) = 0.100 × 0.02360 = 0.00236 mol. n(I₂) = 0.00118 mol, so n(Cu²⁺) = 0.00236 mol. Mass of Cu = 0.00236 × 63.5 = 0.150 g. Percentage = 0.150 ÷ 0.500 × 100 = 30.0%. | n(S₂O₃²⁻) = 0.00236 mol ; n(Cu²⁺) = 0.00236 mol (1 : 1 ratio) ; Mass of Cu = 0.150 g ; → 30.0% | Using a Cu²⁺ : S₂O₃²⁻ ratio of 2 : 1 ; Forgetting to convert cm³ to dm³ |  | Chain the two equations: two thiosulfate per iodine and two copper(II) per iodine, so copper(II) and thiosulfate match 1 : 1.
 EXAM3#chemistry-u21-147-e3@2: Explain why potassium iodide is added in excess when finding the amount of iodate(V) ions in a sample. | 3 | The iodide must be in excess so that all of the iodate(V) ions react. The amount of iodine released then depends only on the amount of iodate(V). This means the titre measures the iodate(V), because each iodate(V) ion releases iodine that needs six thiosulfate ions. | All the iodate(V) reacts ; Amount of iodine depends only on the iodate(V) ; → Titre measures the iodate(V), each needing six thiosulfate ions | Saying excess KI reacts with thiosulfate ; Saying excess iodide is needed for the starch |  | The oxidising agent must be the limiting reactant, so that the iodine released is a true measure of it.
@@ -15921,15 +16236,18 @@ T: Starch indicator | An indicator that gives a blue-black colour with iodine
 T: Oxidising agent | A substance that accepts electrons and oxidises another substance
 T: Copper(I) iodide | CuI, the white precipitate formed when copper(II) ions oxidise iodide ions
 T: End-point | The point in a titration at which the indicator changes colour
+T: Concordant titres | Titres that agree with each other within 0.10 cm³
 Q: Write the equation for iodine and thiosulfate. | I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻
 Q: When is starch added? | When the iodine colour has faded to pale yellow.
 Q: What is the end-point colour change with starch? | Blue-black to colourless.
 Q: What is the Cu²⁺ : S₂O₃²⁻ ratio? | 1 : 1.
 Q: What is the IO₃⁻ : S₂O₃²⁻ ratio? | 1 : 6.
+Q: What does concordant mean for titres? | They agree within 0.10 cm³ of each other.
 SUM: Iodine reacts with thiosulfate in a 1 : 2 ratio, forming iodide and tetrathionate ions.
 SUM: Starch is added when the solution is pale yellow, and the end-point is when the blue-black colour disappears.
 SUM: An oxidising agent is reacted with excess acidified iodide, and the iodine released is titrated with thiosulfate.
 SUM: Hydrogen peroxide reacts 1 : 2 with thiosulfate, iodate(V) 1 : 6 and copper(II) 1 : 1.
+SUM: Accurate redox titrations need rinsed glassware, concordant titres within 0.10 cm³, reading manganate(VII) at the top of the meniscus, and titrating iodine as soon as it is released.
 SRC: CCEA, GCE Chemistry specification, section 5.3 "Redox titrations" | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCE/GCE%20Chemistry%20%282016%29/GCE%20Chemistry%20%282016%29-specification-Standard_2.pdf
 SRC: Eduqas, A level Chemistry specification, topic PI1.17 "Redox titrations" | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
 
@@ -17702,16 +18020,19 @@ SRC: AQA, A-level Chemistry (7405) specification, sections 3.3.5.1 "Alcohol prod
 SRC: OpenStax, Chemistry 2e, section 20.2 "Alcohols and Ethers" and section 20.3 "Aldehydes, Ketones, Carboxylic Acids, and Esters" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers
 
 ## Eliminating water from alcohols
-TIER: Expert-reviewed
+TIER: AI-checked
 S: An alcohol can lose a molecule of water to leave an alkene, which is the reverse of hydration. This is an elimination reaction, and with an acid catalyst it runs through a short mechanism that involves a carbocation. Because ethanol can come from fermentation, alkenes made in this way can become plastics without any crude oil in the supply chain. In the laboratory the product is usually collected by distillation, the technique tested in a required practical.
 LV: A level · AS and A level
 O: Describe the acid-catalysed elimination of water from alcohols and outline its mechanism
 O: Explain how alkenes made from alcohols, including those from fermentation, can become addition polymers
 O: Describe how distillation is used to collect and purify a product from a reaction, and calculate its percentage yield
+O: Describe how steam distillation is used to extract limonene from orange peel
 REQ: aqa-a-level-chemistry:3.3.5.3.a @1
 REQ: aqa-a-level-chemistry:3.3.5.3.b @2
 REQ: aqa-a-level-chemistry:3.3.5.3.c @1
 REQ: aqa-a-level-chemistry:3.3.5.3.d @3
+REQ: pearson-a-level-chemistry-9ch0:topic-6.1 @4
+REQ: pearson-a-level-chemistry-as-8ch0:topic-6.1 @4
 H: Elimination from alcohols @1
 HOOK: Heat ethanol with a little concentrated acid and a colourless gas comes off that turns bromine water from orange to colourless, even though no gas was added. Before you read on, think: which atoms would have to leave an ethanol molecule for a C=C bond to appear?
 P: In an **elimination** reaction a small molecule is removed from a larger one, leaving a double bond behind. When the small molecule is water, the reaction is also called **dehydration**. The –OH leaves from one carbon, and a hydrogen leaves from the carbon next to it: CH₃CH₂OH → CH₂=CH₂ + H₂O.
@@ -17772,6 +18093,20 @@ NUM3@3: A student starts with 10.0 g of cyclohexanol (Mr = 100) and collects 5.7
 M2@3: Why is the thermometer bulb placed level with the side arm of the distillation head? | So that it reads the temperature of the vapour that is distilling | So that it reads the temperature of the boiling liquid | So that it heats the vapour before it reaches the condenser | So that it stops the vapour from escaping through the side arm | The boiling point of the product is found from the vapour entering the condenser. A bulb in the liquid would read the temperature of the flask contents, and a thermometer does not heat or block anything.
 SA3@3: Give two safety precautions when preparing cyclohexene by distillation, with a reason for each. | Heat with an electric heater or water bath rather than a naked flame, because cyclohexene and cyclohexanol are flammable. Do not distil to dryness, because the remaining residue could overheat or crack the flask. | Electric heater or water bath, no naked flame, because the liquids are flammable ; Do not distil to dryness (residue may overheat) ; Reason linked to each precaution
 K: In **distillation** the lower-boiling product is boiled out of the mixture and condensed (thermometer level with the side arm, water in at the bottom of the condenser), then washed, dried and redistilled; yield = actual ÷ maximum × 100.
+H: Steam distillation: limonene from orange peel @4
+P: A level only: **Limonene** is an oily hydrocarbon (C₁₀H₁₆) found in orange peel. Its boiling point is about 176 °C, and heating it that hot would start to decompose it, so it is separated by **steam distillation** instead of simple distillation.
+- Grated orange peel is placed in a flask with water and the mixture is heated (or steam is passed through it).
+- Limonene and water do not mix, so the mixture boils below 100 °C, and limonene is carried over with the steam.
+- The vapour is condensed, and the distillate is cloudy: an oily layer of limonene sits on top of water and can be separated with a separating funnel.
+P: A level only: Limonene has C=C double bonds, so a sample of the oil decolourises bromine water, which shows it is unsaturated.
+X: Explain why limonene can be collected at a temperature below 100 °C.
+> Limonene and water are immiscible, so each exerts its own vapour pressure.
+> The mixture boils when the two pressures add up to atmospheric pressure, which happens below the boiling point of either liquid.
+> Limonene distils with the steam without being heated to 176 °C, so it does not decompose.
+!: "Steam distillation works because limonene dissolves in water." It works because the two do not mix; that is also why the oil separates as a layer in the distillate.
+M1@4: Why is steam distillation used to extract limonene? | It distils limonene below 100 °C | It makes limonene react with water | It removes C=C bonds from limonene | It raises limonene's boiling point | Immiscible liquids boil together below either boiling point, so the oil is collected without heating it to the point where it breaks down.
+D: chem-distillation
+K: **Steam distillation** collects heat-sensitive, water-insoluble oils such as **limonene** below 100 °C; the oil forms a separate layer in the distillate.
 EXAM4#chemistry-u21-117-e1@1: Outline the mechanism for the dehydration of ethanol to ethene, using an acid catalyst. | 4 | A lone pair on the oxygen of the –OH group takes H⁺ from the acid to form the protonated alcohol, CH₃CH₂OH₂⁺. The C–O bond breaks, and water leaves to form the carbocation CH₃CH₂⁺. A pair of electrons from a C–H bond on the next carbon forms the C=C bond, and the H⁺ is lost, which regenerates the catalyst. | Lone pair on oxygen takes H⁺ to form the protonated alcohol ; C–O bond breaks and water leaves, forming a carbocation ; Electrons from the neighbouring C–H bond form the C=C bond ; H⁺ is lost, regenerating the catalyst | Starting a curly arrow at the H atom rather than at the bond ; Showing the OH⁻ ion leaving, rather than water after protonation ; Leaving out the loss of H⁺ at the end |  | Protonation of the –OH makes it a good leaving group. Marks go for the protonated alcohol, the carbocation, the C–H electrons forming the double bond, and the catalyst being regenerated.
 EXAM3#chemistry-u21-117-e2@2: Explain how poly(ethene) can be made without using crude oil. | 3 | Glucose from plants is fermented by yeast to make ethanol. Heating the ethanol with concentrated phosphoric acid dehydrates it to ethene, so the ethene comes from a renewable source. Ethene then undergoes addition polymerisation to make poly(ethene). | Fermentation of glucose (from plants) makes ethanol ; Dehydration (elimination of water) of ethanol with an acid catalyst gives ethene ; → Addition polymerisation of the ethene gives poly(ethene) | Starting from crude oil or from cracking ; Saying ethanol is polymerised directly ; Giving the steps in the wrong order |  | The route has three linked steps: ferment, dehydrate, polymerise. The last mark is for the link from ethene to the polymer, and each earlier step must name its chemical change.
 EXAM4#chemistry-u21-117-e3@3: Describe how distillation is used to separate cyclohexene from the reaction mixture when it is made from cyclohexanol. | 4 | The mixture is heated in a flask with anti-bumping granules, so the cyclohexene, which has the lower boiling point, vaporises first. The thermometer bulb is level with the side arm, so it reads the temperature of the vapour. The vapour condenses in a condenser, with water entering at the bottom and leaving at the top. The distillate is collected over a narrow range close to 83 °C. | Heat the mixture so the lower-boiling cyclohexene vaporises first ; Thermometer bulb level with the side arm to read the vapour temperature ; Vapour condensed in a condenser, with water in at the bottom and out at the top ; Collect the distillate over a narrow range close to 83 °C | Placing the thermometer in the liquid ; Having water enter at the top of the condenser ; Collecting everything that distils without watching the temperature |  | Marks are for the method and the reasons behind it: heating so the lowest boiling point distils first, the thermometer position, the condenser flow, and a narrow temperature range to collect the pure fraction.
@@ -17784,6 +18119,8 @@ T: Addition polymer | A long chain made by joining alkene molecules through thei
 T: Monomer | A small molecule that joins many others to form a polymer
 T: Distillation | Boiling a liquid out of a mixture and condensing the vapour to collect the lower-boiling part
 T: Percentage yield | Actual mass of product divided by the maximum possible mass, multiplied by 100
+T: Steam distillation | Distilling an immiscible substance together with water so that it boils off below 100 °C
+T: Limonene | An unsaturated hydrocarbon oil from citrus peel
 Q: What is an elimination reaction? | A reaction in which a small molecule is removed from a larger one, leaving a C=C double bond.
 Q: What reagent and condition dehydrate an alcohol? | Concentrated sulfuric or phosphoric acid, heated to about 170 °C.
 Q: What are the three steps of dehydrating an alcohol? | Protonation of –OH, loss of water to give a carbocation, then loss of H⁺ to form C=C.
@@ -17792,12 +18129,14 @@ Q: How can poly(ethene) be made without using crude oil? | Ferment glucose to et
 Q: Where is the thermometer bulb placed in distillation? | Level with the side arm of the still head, so it reads the temperature of the vapour.
 Q: Which way does the water flow through a condenser? | In at the bottom and out at the top, so the jacket stays full.
 Q: What is the formula for percentage yield? | Actual mass of product ÷ maximum mass × 100.
+Q: Why does limonene separate as a layer in the distillate? | It does not mix with water.
 SUM: Heating an alcohol with concentrated sulfuric or phosphoric acid removes water to give an alkene; this is an elimination (dehydration).
 SUM: The mechanism is protonation of the –OH, loss of water to give a carbocation, then loss of H⁺ from the next carbon to form the C=C.
 SUM: Some alcohols, such as butan-2-ol, can give more than one alkene, including E and Z isomers.
 SUM: Ethanol made by fermentation can be dehydrated to ethene, so addition polymers can be made without monomers from crude oil.
 SUM: Distillation collects the lower-boiling product, with the thermometer level with the side arm and water entering at the bottom of the condenser.
 SUM: The distillate is washed, dried and redistilled, and the percentage yield is the actual mass divided by the maximum mass, times 100.
+SUM: Limonene is extracted from orange peel by steam distillation, which lets it distil below 100 °C without decomposing.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.3.5.3 "Elimination" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" and section 20.2 "Alcohols and Ethers" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
@@ -18351,6 +18690,7 @@ O: Describe how esters, fats and oils are hydrolysed, how soap is made, and how 
 O: Explain how hydrogen bonding affects the boiling points and solubility of carboxylic acids, and compare their acidity with that of phenol
 O: Describe the reactions of carboxylic acids with bases, lithium tetrahydridoaluminate(III) and phosphorus(V) chloride
 O: Describe how vegetable oils are hardened into spreads by catalytic hydrogenation
+O: Compare biodiesel and alcohols from plants with fossil fuels as fuels
 REQ: aqa-a-level-chemistry:3.3.9.1.a @1
 REQ: aqa-a-level-chemistry:3.3.9.1.b @2
 REQ: aqa-a-level-chemistry:3.3.9.1.c @3
@@ -18366,6 +18706,8 @@ REQ: ocr-a-level-chemistry-a-h032-h432-2:6.3.1.29 @5
 REQ: ccea-a-level-chemistry:4.8.8 @6
 REQ: pearson-a-level-chemistry-9ch0:topic-17c.4 @6
 REQ: ccea-a-level-chemistry:4.9.9 @7
+REQ: pearson-a-level-chemistry-9ch0:topic-6b.7 @8
+REQ: pearson-a-level-chemistry-as-8ch0:topic-6b.7 @8
 H: Structures of carboxylic acids and esters @1
 HOOK: Vinegar stings your nose with a sharp sourness, while a ripe banana smells sweet and fruity. Yet the acid in the vinegar and the compound behind the banana smell both contain the same pair of oxygen atoms on one carbon. What small change to that group could turn a sour acid into a sweet-smelling liquid?
 P: A **carboxylic acid** contains the **carboxyl group**, –COOH: one carbon atom with a double bond to an oxygen atom (C=O) and a single bond to an –OH group. The carboxyl carbon is always at the end of the chain and counts as carbon 1, so the name is the parent alkane with the ending **-oic acid**. CH₃COOH is ethanoic acid (two carbons) and CH₃CH₂CH₂COOH is butanoic acid (four carbons).
@@ -18467,6 +18809,17 @@ P: Vegetable oils are liquid because their fatty acid chains contain C=C double 
 D: chem-esters
 M1@7: Why does hydrogenating a vegetable oil turn it into a solid spread? | Removing C=C bonds straightens the chains so they pack closer | Adding hydrogen makes the molecules ionic so they form a lattice | The nickel catalyst stays in the product and makes it solid | Hydrogen breaks the ester bonds so glycerol crystallises out | Adding H₂ across C=C bonds removes the kinks, so the chains pack closer with stronger London forces, raising the melting point. The ester links are untouched and the catalyst is filtered off.
 K: Margarines and spreads are made by **catalytic hydrogenation** of oils with H₂ and **finely divided nickel**, which removes C=C bonds so the chains pack closer and the melting point rises.
+H: Renewable fuels compared with fossil fuels @8
+P: A level only: Petrol and diesel come from crude oil, which is **non-renewable**. **Biodiesel** and **bioethanol** are **alternative fuels** derived from crops, renewable sources whose new supplies can be grown, and they can be blended with or used in place of fossil fuels. A fair comparison, a favourite exam topic, weighs up both sides:
+- **Advantages**: the carbon dioxide released on burning was taken from the air by the plants as they grew, so they are closer to **carbon neutral**; they reduce reliance on crude oil; biodiesel is biodegradable and contains little sulfur.
+- **Disadvantages**: they are not truly carbon neutral, because energy for farming, fertiliser, transport and processing often comes from fossil fuels; land used for fuel crops cannot grow food and may lead to deforestation; ethanol releases less energy per litre than petrol.
+X: A company says bioethanol is carbon neutral. Evaluate this claim.
+> Carbon dioxide taken in by the crop by photosynthesis balances the CO₂ given out when the ethanol burns.
+> But fuel is burned to plough, fertilise, harvest, ferment, distil and transport, and this adds CO₂.
+> So bioethanol is lower in carbon than petrol, but not fully carbon neutral.
+!: "Biofuels give off no carbon dioxide." They give off CO₂ when they burn; the argument is that the crop removed a similar amount while growing.
+M1@8: Which is a disadvantage of biodiesel compared with diesel from crude oil? | Land used to grow fuel crops cannot grow food | It is made from a finite resource | It contains more sulfur | It cannot be used in diesel engines | Biodiesel comes from crops, contains little sulfur and runs in diesel engines, but growing the crops competes with food for land.
+K: **Biodiesel** and **bioethanol** are renewable and closer to **carbon neutral** than fossil fuels, but farming and processing release CO₂ and fuel crops compete with food for land.
 EXAM3#chemistry-u21-122-e1@2: Explain why ethanoic acid is classed as a weak acid but still reacts with sodium carbonate to give carbon dioxide. | 3 | Ethanoic acid is a weak acid because it only partially dissociates in water, so just a small proportion of its molecules release H⁺ ions. The H⁺ ions it does supply react with carbonate ions to form carbon dioxide and water. As the H⁺ is used up, the equilibrium shifts and more acid dissociates, so the reaction continues until the carbonate is used up. | Weak acid because it only partially dissociates in water (a small proportion of molecules release H⁺ ions) ; The H⁺ ions react with carbonate ions to form carbon dioxide and water ; → As the H⁺ is used up the equilibrium shifts and more acid dissociates, so the reaction continues | Saying weak means dilute ; Saying a weak acid cannot react with carbonates ; Saying ethanoic acid is fully ionised in water |  | Weak refers to partial dissociation, not concentration. Carbonate removes H⁺ ions, which shifts the equilibrium and makes more acid dissociate. The final mark is for this linked idea.
 EXAM2#chemistry-u21-122-e2@4: Give the products formed when methyl propanoate is heated with aqueous sodium hydroxide, and write the balanced equation. | 2 | The products are sodium propanoate, CH₃CH₂COONa, as the salt of the acid part, and methanol, CH₃OH, shown in the balanced equation CH₃CH₂COOCH₃ + NaOH → CH₃CH₂COONa + CH₃OH. | Sodium propanoate, CH₃CH₂COONa, as the salt of the acid part ; Methanol, CH₃OH, in a correct balanced equation | Giving propanoic acid instead of its sodium salt ; Giving ethanol as the alcohol ; Forgetting that sodium hydroxide is used up in the equation |  | In alkaline hydrolysis the acid part forms its sodium salt, not the free acid. The alcohol part comes from the group on the singly bonded oxygen, which here is methyl, so the alcohol is methanol.
 EXAM3#chemistry-u21-122-e3@4: Describe how biodiesel is made from a vegetable oil. | 3 | A vegetable oil, which is a triglyceride and an ester of glycerol, is reacted with methanol. A catalyst such as sodium hydroxide is used. The methanol replaces the glycerol in the ester links, giving glycerol as a by-product and a mixture of methyl esters, which is the biodiesel. | A vegetable oil (a triglyceride, an ester of glycerol) is reacted with methanol ; A catalyst such as sodium hydroxide is used ; → Methanol replaces the glycerol in the ester links, giving glycerol and a mixture of methyl esters (biodiesel) | Saying the oil is hydrolysed with water to make biodiesel ; Giving ethanol as the alcohol ; Saying biodiesel is a single compound |  | Name the oil as the starting ester, methanol as the second reagent and a catalyst. The last mark links the swap of glycerol for methanol to the products. Biodiesel is a mixture, not a single compound.
@@ -18485,6 +18838,8 @@ T: Dimer | A pair of molecules held together, as in carboxylic acids joined by t
 T: Phenol | C₆H₅OH, a compound with –OH on a benzene ring, a weaker acid than carboxylic acids
 T: Lithium tetrahydridoaluminate(III) | LiAlH₄, a strong reducing agent used in dry ether
 T: Catalytic hydrogenation | Adding hydrogen across C=C bonds using a catalyst such as nickel
+T: Carbon neutral | Describes a fuel whose use adds no net carbon dioxide to the atmosphere
+T: Bioethanol | Ethanol made by fermenting sugars from plants, used as a fuel
 Q: What functional group do carboxylic acids contain? | The carboxyl group, –COOH.
 Q: How do you name an ester such as CH₃COOCH₂CH₃? | Alcohol part first, then acid part: ethyl ethanoate.
 Q: What is seen when a carboxylic acid is added to sodium carbonate? | Fizzing as carbon dioxide forms, which turns limewater cloudy.
@@ -18497,6 +18852,7 @@ Q: Why do short-chain carboxylic acids dissolve in water? | The –COOH group fo
 Q: What does phenol fail to react with that carboxylic acids do react with? | Carbonates: phenol gives no carbon dioxide.
 Q: What forms when ethanoic acid reacts with PCl₅? | Ethanoyl chloride, POCl₃ and hydrogen chloride.
 Q: What catalyst is used to harden vegetable oils? | Finely divided nickel.
+Q: Why are plant-based fuels described as renewable? | New supplies can be grown to replace what is used.
 SUM: A carboxylic acid contains –COOH; an ester contains –COO– between two chains and is named alcohol part first, then acid part.
 SUM: Carboxylic acids are weak acids but react with carbonates to give a salt, water and carbon dioxide.
 SUM: An acid and an alcohol react reversibly, with a strong acid catalyst, to make an ester and water.
@@ -18507,6 +18863,7 @@ SUM: Hydrogen bonding gives carboxylic acids high boiling temperatures, and shor
 SUM: Phenol is a weaker acid than a carboxylic acid: it reacts with sodium hydroxide but not with carbonates.
 SUM: LiAlH₄ in dry ether reduces carboxylic acids to primary alcohols, and PCl₅ turns them into acyl chlorides.
 SUM: Oils are hardened into spreads by hydrogenation with a nickel catalyst, which raises their melting point.
+SUM: Biodiesel and alcohols from plants are renewable alternatives to fossil fuels, with lower but not zero net CO₂ emissions.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.3.9.1 "Carboxylic acids and esters" | standard | 2015-09-01 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 20.3 "Aldehydes, Ketones, Carboxylic Acids, and Esters" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters
 
@@ -18781,6 +19138,7 @@ H: How substituents change the ring @6
 P: **Phenol** reacts far more easily than benzene. One lone pair on the oxygen sits in a p orbital that overlaps with the ring, feeding electron density into the π system, so the ring attracts electrophiles much more strongly. Phenol decolourises bromine water at room temperature with no catalyst, giving a white precipitate of 2,4,6-tribromophenol, while benzene needs pure bromine and a halogen carrier.
 P: A group already on the ring also controls where the next group goes. **Electron-donating groups** such as –OH and –NH₂ send the new group to the 2- and 4-positions. **Electron-withdrawing groups** such as –NO₂, and the ester group –COOCH₃, send it to the 3-position and make the ring less reactive. In a synthesis the order of steps therefore matters: to make 3-bromonitrobenzene, nitrate first and then brominate, because brominating first would put the nitro group at the 2- or 4-position.
 - Practical: methyl 3-nitrobenzoate is made by dissolving methyl benzoate in concentrated sulfuric acid, cooling in ice and adding the nitrating mixture drop by drop below about 10 °C; the mixture is poured onto crushed ice, and the solid is filtered, recrystallised from ethanol and checked by its melting point.
+- Why each step matters in this preparation: the ice bath and slow addition keep the temperature low, so only one nitro group goes on and side products are limited; pouring onto ice makes the crude ester come out as a solid; recrystallising from hot ethanol leaves soluble impurities behind; and a sharp melting point close to 78 °C shows the product is pure, because impurities lower it and spread it over a range.
 P: The ring can affect a group attached to it too. In chlorobenzene a lone pair on chlorine overlaps with the π system, giving the C–Cl bond some double-bond character, so it is shorter than in a chloroalkane. This interaction between ring and substituent raises the C–Cl bond strength compared with a chloroalkane, as chlorobenzene shows. That is why chlorobenzene is not hydrolysed by aqueous sodium hydroxide under conditions that readily hydrolyse chloroethane.
 D: chem-nitration
 !: "Every substituent makes benzene react faster." Only electron-donating groups such as –OH and –NH₂ activate the ring; electron-withdrawing groups such as –NO₂ pull electron density out of it and slow electrophilic substitution down.
@@ -18854,85 +19212,6 @@ SUM: Benzene reacts with chlorine or bromine only with a halogen carrier such as
 SUM: Substituted arenes are named with locants giving the lowest set of numbers; with a parent such as phenol or methylbenzene, its group sits on carbon 1.
 SRC: AQA, A-level Chemistry (7405) specification, sections 3.3.10.1 "Bonding" and 3.3.10.2 "Electrophilic substitution" | standard | 2015-09-01 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
-
-## Phenol and activated aromatic rings
-TIER: AI-checked
-S: Phenol, C₆H₅OH, has an –OH group bonded directly to a benzene ring, and the ring and the oxygen change each other's behaviour. A lone pair on the oxygen spreads into the ring's delocalised system, so the ring is much richer in electrons than benzene and reacts with bromine water and with dilute nitric acid without any catalyst. The –OH group on a ring also gives a violet colour with neutral iron(III) chloride, a quick test that separates phenols from alcohols. Phenylamine behaves the same way with bromine water, because the lone pair on its nitrogen is drawn into the ring too.
-LV: A level · AS and A level
-O: Use neutral iron(III) chloride solution to identify a phenol and tell it apart from an alcohol
-O: Explain why phenol reacts with bromine water far more readily than benzene, and describe how phenylamine reacts with bromine water
-O: Describe the nitration of phenol using dilute nitric acid and compare its conditions with those needed for benzene
-REQ: pearson-a-level-chemistry-9ch0:topic-18a.6 @2
-REQ: cambridge-cambridge-a-level-chemistry-9701:34.2.2 @2
-REQ: ocr-a-level-chemistry-a-h032-h432-2:6.1.1.19 @3
-REQ: ocr-a-level-chemistry-a-h032-h432-2:6.1.1.41 @3
-H: The iron(III) chloride test for phenols @1
-HOOK: Add a few drops of a pale orange solution to a colourless liquid taken from an antiseptic, and the mixture turns deep violet at once. Before you read on, think: which part of the antiseptic molecule could be reacting, and why does ethanol, which also has an –OH group, give no colour at all?
-P: A level only: In a **phenol** the –OH group is bonded directly to a carbon atom of a benzene ring, as in phenol itself, C₆H₅OH. In an alcohol the –OH group is on a carbon that is not part of the ring. Phenylmethanol, C₆H₅CH₂OH, has a benzene ring but is an alcohol, because a CH₂ group sits between the ring and the –OH group.
-P: A level only: A phenol is identified by adding a few drops of **neutral iron(III) chloride solution**, FeCl₃(aq), to the sample at room temperature:
-- a phenol gives an intense **violet (purple) colour**, from a complex formed between iron(III) ions and the phenol;
-- an alcohol, including phenylmethanol, gives no violet colour, and only the pale orange of the iron(III) chloride is seen.
-X: A compound with formula C₇H₈O gives a violet colour with neutral iron(III) chloride solution. Is it phenylmethanol or a methylphenol? Explain.
-> Both fit C₇H₈O: phenylmethanol is C₆H₅CH₂OH and a methylphenol is CH₃C₆H₄OH.
-> A violet colour shows an –OH group bonded directly to the ring, which makes the compound a phenol.
-> So it is a methylphenol; phenylmethanol is an alcohol and would give no violet colour.
-!: "Any compound with a benzene ring and an –OH group gives a violet colour with iron(III) chloride." The –OH group must be bonded to a ring carbon. In phenylmethanol it is on a CH₂ group, so the compound behaves as an alcohol and gives no colour.
-M1@1: What is seen when neutral iron(III) chloride solution is added to phenol? | A violet colour forms | A silver mirror forms | A white precipitate forms | Steamy fumes are given off | Phenols form a violet complex with iron(III) ions. A silver mirror is the Tollens' result for an aldehyde, a white precipitate forms when phenol reacts with bromine water, and steamy fumes come from an –OH group reacting with PCl₅.
-DNEED: Two test tubes side by side after adding neutral iron(III) chloride solution: the phenol tube deep violet, the phenylmethanol tube pale orange, each labelled with the structure of the compound
-K: Neutral **iron(III) chloride** solution gives a **violet colour** with a **phenol** (–OH on a ring carbon) but not with an alcohol.
-H: Bromination of phenol and phenylamine @2
-P: A level only: Benzene reacts with bromine only when a halogen carrier is present. Phenol needs no carrier: shaken with **bromine water** at room temperature, it decolourises the orange solution immediately and gives a **white precipitate** of **2,4,6-tribromophenol**, which smells of antiseptic:
-- C₆H₅OH + 3Br₂ → C₆H₂Br₃OH + 3HBr
-P: The cause is a lone pair on the oxygen atom. A p orbital holding one of its lone pairs overlaps with the π system of the ring, so the lone pair is partly **delocalised** into the ring and the **electron density** of the ring increases, most of all at carbons 2, 4 and 6. This electron-rich ring polarises an approaching Br₂ molecule strongly enough to attack it directly, so no carrier is needed, and all three activated positions are substituted.
-P: **Phenylamine**, C₆H₅NH₂, has a lone pair on its nitrogen atom that is drawn into the ring in the same way. With bromine water at room temperature it also removes the orange colour at once and gives a white precipitate of **2,4,6-tribromophenylamine**: C₆H₅NH₂ + 3Br₂ → C₆H₂Br₃NH₂ + 3HBr.
-D: chem-benzene-structure
-X: Calculate the mass of 2,4,6-tribromophenol that can form from 0.94 g of phenol (M_r of phenol = 94; M_r of 2,4,6-tribromophenol = 331).
-> Amount of phenol = 0.94 ÷ 94 = 0.010 mol.
-> One mole of phenol gives one mole of 2,4,6-tribromophenol, so 0.010 mol of product can form.
-> Mass = 0.010 × 331 = 3.31 g.
-!: "Phenol decolourises bromine water because, like an alkene, it adds bromine across a double bond." The delocalised ring is kept: hydrogen atoms on the ring are replaced by bromine atoms, a substitution, and HBr is the other product.
-M1@2: What is the organic product when phenol is shaken with excess bromine water? | 2,4,6-tribromophenol | Bromobenzene | 3-bromophenol | 1,2-dibromocyclohexanol | The activated ring is substituted at carbons 2, 4 and 6, where the electron density is highest. The –OH group is not replaced, position 3 is not activated, and the ring does not undergo addition.
-NUM2@2: Phenylamine reacts with excess bromine water. Calculate the mass, in g, of 2,4,6-tribromophenylamine formed from 0.93 g of phenylamine (M_r of phenylamine = 93; M_r of 2,4,6-tribromophenylamine = 330). | 3.30 | 0.02 | g | Amount of phenylamine = 0.93 ÷ 93 = 0.010 mol. Each mole gives one mole of product, so the mass is 0.010 × 330 = 3.30 g.
-SA2@2: Explain why phenol reacts with bromine water at room temperature but benzene does not. | A lone pair on the oxygen of phenol is partly delocalised into the ring, which increases the electron density of the ring. The ring can then polarise bromine molecules and attack them without a halogen carrier, whereas benzene's ring is not electron-rich enough. | Oxygen lone pair is partly delocalised into the ring, increasing its electron density ; The electron-rich ring polarises Br₂ and reacts with no halogen carrier
-K: A lone pair on O (phenol) or N (phenylamine) is **delocalised into the ring**, raising its electron density, so bromine water substitutes at carbons 2, 4 and 6 without a carrier, giving a **white precipitate**.
-H: Nitration of phenol @3
-P: A level only: Nitrating benzene needs concentrated nitric and sulfuric acids to make the nitronium ion, NO₂⁺. Because the ring of phenol is activated, much milder conditions work: **dilute nitric acid** at room temperature puts a single nitro group onto the ring, and two isomers form together, **2-nitrophenol** and **4-nitrophenol**:
-- C₆H₅OH + HNO₃ → C₆H₄(OH)NO₂ + H₂O
-P: The nitro group enters at carbon 2 or carbon 4 because the oxygen lone pair raises the electron density most at the carbons next to and opposite the –OH group (carbon 6 is equivalent to carbon 2). With concentrated nitric acid the reactive ring would be substituted three times, giving 2,4,6-trinitrophenol, so dilute acid is used to stop after one nitro group. The two isomers are then separated, for example by chromatography.
-D: chem-nitration
-X: Write an equation for the formation of 4-nitrophenol from phenol, and state how the conditions differ from those for nitrating benzene.
-> C₆H₅OH + HNO₃ → HOC₆H₄NO₂ + H₂O, with the NO₂ group on the carbon opposite the –OH group.
-> Phenol needs only dilute nitric acid at room temperature.
-> Benzene needs concentrated nitric acid and concentrated sulfuric acid, kept below 55 °C, to generate the nitronium ion.
-!: "Phenol needs the same nitrating mixture as benzene." The oxygen lone pair activates its ring, so dilute nitric acid alone is enough; the concentrated mixture would add three nitro groups.
-M1@3: Which conditions are used to nitrate phenol, giving 2-nitrophenol and 4-nitrophenol? | Dilute nitric acid at room temperature | Concentrated nitric and sulfuric acids at 50 °C | Nitric acid with anhydrous aluminium chloride | Sodium nitrate in aqueous sodium hydroxide | Phenol's activated ring reacts with dilute nitric acid alone. The concentrated mixture is needed for benzene and would nitrate phenol three times; AlCl₃ is not used for nitration, and nitrate ions in alkali give no NO₂⁺.
-MS1@3: Which statements about the nitration of phenol are correct? | Dilute nitric acid is enough, with no sulfuric acid ; The products are 2-nitrophenol and 4-nitrophenol | The nitro group goes mainly to carbon 3 ; A halogen carrier is needed as a catalyst | The oxygen lone pair activates carbons 2, 4 and 6, so dilute nitric acid gives a mixture of 2- and 4-nitrophenol. Carbon 3 is not activated, and no halogen carrier is involved in nitration.
-K: Phenol is nitrated by **dilute nitric acid** at room temperature, giving **2-nitrophenol** mixed with **4-nitrophenol**; benzene needs concentrated HNO₃ and H₂SO₄.
-EXAM3#chemistry-u21-203-e1@2: Explain why phenol reacts with bromine water at room temperature but benzene does not. | 3 | One of the lone pairs on the oxygen atom of phenol is partly delocalised into the π system of the ring. This increases the electron density of the ring, especially at carbons 2, 4 and 6. The ring can therefore polarise bromine molecules and attack them without a halogen carrier, which benzene cannot do. | An oxygen lone pair is partly delocalised into the ring's π system ; The electron density of the ring increases, especially at carbons 2, 4 and 6 ; → The ring polarises Br₂ and reacts with no halogen carrier, unlike benzene | Saying the –OH group itself reacts with bromine ; Saying phenol has more double bonds than benzene ; Describing addition of bromine across the ring |  | The first mark is for the source of the extra electrons, the oxygen lone pair; the second for its effect on the ring; and the last links this to bromine reacting without a carrier.
-EXAM3#chemistry-u21-203-e2@1: Describe a chemical test to distinguish phenol from phenylmethanol, C₆H₅CH₂OH. | 3 | Add a few drops of neutral iron(III) chloride solution to each compound. Phenol gives a violet colour. Phenylmethanol, an alcohol, gives no violet colour and the solution stays pale orange. | Add neutral iron(III) chloride solution to each ; Phenol gives a violet (purple) colour ; Phenylmethanol gives no violet colour, staying pale orange | Using Tollens' reagent, which reacts with neither ; Saying phenylmethanol is a phenol because it has a benzene ring ; Giving a result without naming the reagent |  | Iron(III) chloride gives a violet colour only when –OH is bonded to a ring carbon. In phenylmethanol a CH₂ group separates the –OH from the ring, so no colour forms.
-EXAM3#chemistry-u21-203-e3@3: Give the conditions and the organic products when phenol is nitrated with dilute nitric acid, and explain why these conditions are milder than those needed for benzene. | 3 | Phenol reacts with dilute nitric acid at room temperature, giving 2-nitrophenol mixed with 4-nitrophenol. A lone pair on the oxygen is partly delocalised into the ring, so the ring has a higher electron density than benzene and is attacked more easily. | Dilute nitric acid at room temperature ; Products are 2-nitrophenol and 4-nitrophenol ; Oxygen lone pair delocalised into the ring raises its electron density, so it is more reactive than benzene | Giving concentrated nitric and sulfuric acids ; Giving 3-nitrophenol as a product ; Saying the –OH group is replaced by NO₂ |  | One mark each for the conditions, the two isomers, and the reason, which is the activation of the ring by the oxygen lone pair.
-EV: established | Neutral iron(III) chloride solution gives a violet colour with phenols but not with alcohols.
-EV: established | Phenol and phenylamine react with bromine water at room temperature without a catalyst, giving white precipitates of 2,4,6-tribromo products, because a lone pair is delocalised into the ring.
-EV: established | Phenol is nitrated by dilute nitric acid at room temperature, giving 2-nitrophenol and 4-nitrophenol.
-T: Phenol | A compound with an –OH group bonded directly to a carbon atom of a benzene ring
-T: Iron(III) chloride test | Adding neutral FeCl₃(aq), which gives a violet colour with a phenol
-T: Activated ring | A benzene ring with raised electron density, from a lone pair delocalised into it, so it reacts more readily with electrophiles
-T: Phenylamine | C₆H₅NH₂, an amine whose nitrogen is bonded directly to a benzene ring
-T: 2,4,6-tribromophenol | The white precipitate formed when phenol reacts with bromine water
-Q: What colour does a phenol give with neutral iron(III) chloride solution? | Violet (purple).
-Q: Why does phenylmethanol give no colour with iron(III) chloride? | Its –OH group is on a CH₂ group, not on the ring, so it is an alcohol.
-Q: What is seen when phenol is shaken with bromine water? | The orange colour disappears and a white precipitate of 2,4,6-tribromophenol forms.
-Q: Why is the ring of phenol more reactive than benzene? | An oxygen lone pair is partly delocalised into the ring, increasing its electron density.
-Q: What forms when phenylamine reacts with bromine water? | A white precipitate of 2,4,6-tribromophenylamine, and HBr.
-Q: What products form when phenol reacts with dilute nitric acid? | 2-nitrophenol together with 4-nitrophenol.
-SUM: Neutral iron(III) chloride gives a violet colour with a phenol, whose –OH is on a ring carbon, but not with an alcohol.
-SUM: An oxygen lone pair delocalised into the ring makes phenol far more reactive towards electrophiles than benzene.
-SUM: Phenol decolourises bromine water at room temperature, giving a white precipitate of 2,4,6-tribromophenol and HBr.
-SUM: Phenylamine reacts with bromine water in the same way, giving 2,4,6-tribromophenylamine.
-SUM: Dilute nitric acid at room temperature nitrates phenol to 2-nitrophenol mixed with 4-nitrophenol.
-SRC: Pearson Edexcel, A level Chemistry (9CH0) specification, Topic 18A "Arenes – benzene" | standard | 2026-12-16 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chemistry/2015/Specification%20and%20sample%20assessments/a-level-chemistry-2015-specification.pdf
-SRC: Cambridge International AS & A Level Chemistry (9701) syllabus, section 34.2 "Phenylamine and azo compounds" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
-SRC: OCR, A level Chemistry A (H432) specification, section 6.1.1 "Aromatic compounds" | standard | 2026-12-16 | https://www.ocr.org.uk/Images/171720-specification-accredited-a-level-gce-chemistry-a-h432.pdf
 
 ## Preparing amines and their basic properties
 TIER: Expert-reviewed
@@ -19507,6 +19786,104 @@ SUM: Chlorine atoms near the COOH group stabilise the anion and make the acid st
 SRC: Cambridge International, AS and A Level Chemistry (9701) syllabus, section 33.1 | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
 SRC: OpenStax, Chemistry 2e, section 20.3 "Aldehydes, Ketones, Carboxylic Acids, and Esters" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters
 
+## Phenol and activated aromatic rings
+TIER: AI-checked
+S: Phenol, C₆H₅OH, has an –OH group bonded directly to a benzene ring, and the ring and the oxygen change each other's behaviour. A lone pair on the oxygen spreads into the ring's delocalised system, so the ring is much richer in electrons than benzene and reacts with bromine water and with dilute nitric acid without any catalyst. The –OH group on a ring also gives a violet colour with neutral iron(III) chloride, a quick test that separates phenols from alcohols. Phenylamine behaves the same way with bromine water, because the lone pair on its nitrogen is drawn into the ring too.
+LV: A level · AS and A level
+O: Use neutral iron(III) chloride solution to identify a phenol and tell it apart from an alcohol
+O: Explain why phenol reacts with bromine water far more readily than benzene, and describe how phenylamine reacts with bromine water
+O: Describe the nitration of phenol using dilute nitric acid and compare its conditions with those needed for benzene
+O: Explain why phenol is acidic and compare the acid strengths of water, phenol and ethanol
+REQ: pearson-a-level-chemistry-9ch0:topic-18a.6 @2
+REQ: cambridge-cambridge-a-level-chemistry-9701:34.2.2 @2
+REQ: ocr-a-level-chemistry-a-h032-h432-2:6.1.1.19 @3
+REQ: ocr-a-level-chemistry-a-h032-h432-2:6.1.1.41 @3
+REQ: cambridge-cambridge-a-level-chemistry-9701:32.2.7 @4
+H: The iron(III) chloride test for phenols @1
+HOOK: Add a few drops of a pale orange solution to a colourless liquid taken from an antiseptic, and the mixture turns deep violet at once. Before you read on, think: which part of the antiseptic molecule could be reacting, and why does ethanol, which also has an –OH group, give no colour at all?
+P: A level only: In a **phenol** the –OH group is bonded directly to a carbon atom of a benzene ring, as in phenol itself, C₆H₅OH. In an alcohol the –OH group is on a carbon that is not part of the ring. Phenylmethanol, C₆H₅CH₂OH, has a benzene ring but is an alcohol, because a CH₂ group sits between the ring and the –OH group.
+P: A level only: A phenol is identified by adding a few drops of **neutral iron(III) chloride solution**, FeCl₃(aq), to the sample at room temperature:
+- a phenol gives an intense **violet (purple) colour**, from a complex formed between iron(III) ions and the phenol;
+- an alcohol, including phenylmethanol, gives no violet colour, and only the pale orange of the iron(III) chloride is seen.
+X: A compound with formula C₇H₈O gives a violet colour with neutral iron(III) chloride solution. Is it phenylmethanol or a methylphenol? Explain.
+> Both fit C₇H₈O: phenylmethanol is C₆H₅CH₂OH and a methylphenol is CH₃C₆H₄OH.
+> A violet colour shows an –OH group bonded directly to the ring, which makes the compound a phenol.
+> So it is a methylphenol; phenylmethanol is an alcohol and would give no violet colour.
+!: "Any compound with a benzene ring and an –OH group gives a violet colour with iron(III) chloride." The –OH group must be bonded to a ring carbon. In phenylmethanol it is on a CH₂ group, so the compound behaves as an alcohol and gives no colour.
+M1@1: What is seen when neutral iron(III) chloride solution is added to phenol? | A violet colour forms | A silver mirror forms | A white precipitate forms | Steamy fumes are given off | Phenols form a violet complex with iron(III) ions. A silver mirror is the Tollens' result for an aldehyde, a white precipitate forms when phenol reacts with bromine water, and steamy fumes come from an –OH group reacting with PCl₅.
+DNEED: Two test tubes side by side after adding neutral iron(III) chloride solution: the phenol tube deep violet, the phenylmethanol tube pale orange, each labelled with the structure of the compound
+K: Neutral **iron(III) chloride** solution gives a **violet colour** with a **phenol** (–OH on a ring carbon) but not with an alcohol.
+H: Bromination of phenol and phenylamine @2
+P: A level only: Benzene reacts with bromine only when a halogen carrier is present. Phenol needs no carrier: shaken with **bromine water** at room temperature, it decolourises the orange solution immediately and gives a **white precipitate** of **2,4,6-tribromophenol**, which smells of antiseptic:
+- C₆H₅OH + 3Br₂ → C₆H₂Br₃OH + 3HBr
+P: The cause is a lone pair on the oxygen atom. A p orbital holding one of its lone pairs overlaps with the π system of the ring, so the lone pair is partly **delocalised** into the ring and the **electron density** of the ring increases, most of all at carbons 2, 4 and 6. This electron-rich ring polarises an approaching Br₂ molecule strongly enough to attack it directly, so no carrier is needed, and all three activated positions are substituted.
+P: **Phenylamine**, C₆H₅NH₂, has a lone pair on its nitrogen atom that is drawn into the ring in the same way. With bromine water at room temperature it also removes the orange colour at once and gives a white precipitate of **2,4,6-tribromophenylamine**: C₆H₅NH₂ + 3Br₂ → C₆H₂Br₃NH₂ + 3HBr.
+D: chem-benzene-structure
+X: Calculate the mass of 2,4,6-tribromophenol that can form from 0.94 g of phenol (M_r of phenol = 94; M_r of 2,4,6-tribromophenol = 331).
+> Amount of phenol = 0.94 ÷ 94 = 0.010 mol.
+> One mole of phenol gives one mole of 2,4,6-tribromophenol, so 0.010 mol of product can form.
+> Mass = 0.010 × 331 = 3.31 g.
+!: "Phenol decolourises bromine water because, like an alkene, it adds bromine across a double bond." The delocalised ring is kept: hydrogen atoms on the ring are replaced by bromine atoms, a substitution, and HBr is the other product.
+M1@2: What is the organic product when phenol is shaken with excess bromine water? | 2,4,6-tribromophenol | Bromobenzene | 3-bromophenol | 1,2-dibromocyclohexanol | The activated ring is substituted at carbons 2, 4 and 6, where the electron density is highest. The –OH group is not replaced, position 3 is not activated, and the ring does not undergo addition.
+NUM2@2: Phenylamine reacts with excess bromine water. Calculate the mass, in g, of 2,4,6-tribromophenylamine formed from 0.93 g of phenylamine (M_r of phenylamine = 93; M_r of 2,4,6-tribromophenylamine = 330). | 3.30 | 0.02 | g | Amount of phenylamine = 0.93 ÷ 93 = 0.010 mol. Each mole gives one mole of product, so the mass is 0.010 × 330 = 3.30 g.
+SA2@2: Explain why phenol reacts with bromine water at room temperature but benzene does not. | A lone pair on the oxygen of phenol is partly delocalised into the ring, which increases the electron density of the ring. The ring can then polarise bromine molecules and attack them without a halogen carrier, whereas benzene's ring is not electron-rich enough. | Oxygen lone pair is partly delocalised into the ring, increasing its electron density ; The electron-rich ring polarises Br₂ and reacts with no halogen carrier
+K: A lone pair on O (phenol) or N (phenylamine) is **delocalised into the ring**, raising its electron density, so bromine water substitutes at carbons 2, 4 and 6 without a carrier, giving a **white precipitate**.
+H: Nitration of phenol @3
+P: A level only: Nitrating benzene needs concentrated nitric and sulfuric acids to make the nitronium ion, NO₂⁺. Because the ring of phenol is activated, much milder conditions work: **dilute nitric acid** at room temperature puts a single nitro group onto the ring, and two isomers form together, **2-nitrophenol** and **4-nitrophenol**:
+- C₆H₅OH + HNO₃ → C₆H₄(OH)NO₂ + H₂O
+P: The nitro group enters at carbon 2 or carbon 4 because the oxygen lone pair raises the electron density most at the carbons next to and opposite the –OH group (carbon 6 is equivalent to carbon 2). With concentrated nitric acid the reactive ring would be substituted three times, giving 2,4,6-trinitrophenol, so dilute acid is used to stop after one nitro group. The two isomers are then separated, for example by chromatography.
+D: chem-nitration
+X: Write an equation for the formation of 4-nitrophenol from phenol, and state how the conditions differ from those for nitrating benzene.
+> C₆H₅OH + HNO₃ → HOC₆H₄NO₂ + H₂O, with the NO₂ group on the carbon opposite the –OH group.
+> Phenol needs only dilute nitric acid at room temperature.
+> Benzene needs concentrated nitric acid and concentrated sulfuric acid, kept below 55 °C, to generate the nitronium ion.
+!: "Phenol needs the same nitrating mixture as benzene." The oxygen lone pair activates its ring, so dilute nitric acid alone is enough; the concentrated mixture would add three nitro groups.
+M1@3: Which conditions are used to nitrate phenol, giving 2-nitrophenol and 4-nitrophenol? | Dilute nitric acid at room temperature | Concentrated nitric and sulfuric acids at 50 °C | Nitric acid with anhydrous aluminium chloride | Sodium nitrate in aqueous sodium hydroxide | Phenol's activated ring reacts with dilute nitric acid alone. The concentrated mixture is needed for benzene and would nitrate phenol three times; AlCl₃ is not used for nitration, and nitrate ions in alkali give no NO₂⁺.
+MS1@3: Which statements about the nitration of phenol are correct? | Dilute nitric acid is enough, with no sulfuric acid ; The products are 2-nitrophenol and 4-nitrophenol | The nitro group goes mainly to carbon 3 ; A halogen carrier is needed as a catalyst | The oxygen lone pair activates carbons 2, 4 and 6, so dilute nitric acid gives a mixture of 2- and 4-nitrophenol. Carbon 3 is not activated, and no halogen carrier is involved in nitration.
+K: Phenol is nitrated by **dilute nitric acid** at room temperature, giving **2-nitrophenol** mixed with **4-nitrophenol**; benzene needs concentrated HNO₃ and H₂SO₄.
+H: Acidity of phenol, water and ethanol @4
+P: A level only: Each of water, ethanol and phenol has an O–H bond that can release H⁺ ions, but they do so to very different extents. The deciding factor is how stable the negative ion left behind is: the more the charge is spread out, the more readily the H⁺ is lost.
+- **Phenol** is weakly acidic. In the **phenoxide ion**, C₆H₅O⁻, a lone pair on the oxygen is partly delocalised into the π system of the ring, so the negative charge is spread over several atoms and the ion is stabilised.
+- **Water** gives the hydroxide ion, OH⁻, where the charge stays on one oxygen atom. It is a weaker acid than phenol.
+- **Ethanol** is weaker still. The ethyl group pushes electron density towards the oxygen, which concentrates the charge on the ethoxide ion, CH₃CH₂O⁻, and makes it less stable.
+P: A level only: So the order of acid strength is phenol > water > ethanol. Phenol reacts with sodium hydroxide to give sodium phenoxide and water, while ethanol does not react with aqueous alkali; all three react with sodium metal to give hydrogen.
+X: Explain why phenol dissolves in aqueous sodium hydroxide but ethanol does not react with it.
+> Phenol is acidic enough to give H⁺ to hydroxide ions: C₆H₅OH + NaOH → C₆H₅O⁻Na⁺ + H₂O.
+> The phenoxide ion is stabilised because its charge is delocalised into the ring.
+> Ethanol is a weaker acid than water, so OH⁻ cannot remove H⁺ from it to any useful extent.
+!: "Phenol is acidic because it has an –OH group." Alcohols and water have O–H bonds too. Phenol is more acidic because the charge on its anion is spread into the ring.
+M1@4: Which list shows the compounds in order of decreasing acid strength? | Phenol, water, ethanol | Ethanol, water, phenol | Water, phenol, ethanol | Phenol, ethanol, water | The phenoxide ion is stabilised by delocalisation into the ring, the hydroxide ion is not, and the ethyl group in ethanol destabilises the ethoxide ion.
+D: chem-benzene-structure
+K: Acid strength is **phenol > water > ethanol**: the **phenoxide ion** is stabilised by delocalising its charge into the ring, while the alkyl group of ethanol concentrates charge on the ethoxide ion.
+EXAM3#chemistry-u21-203-e1@2: Explain why phenol reacts with bromine water at room temperature but benzene does not. | 3 | One of the lone pairs on the oxygen atom of phenol is partly delocalised into the π system of the ring. This increases the electron density of the ring, especially at carbons 2, 4 and 6. The ring can therefore polarise bromine molecules and attack them without a halogen carrier, which benzene cannot do. | An oxygen lone pair is partly delocalised into the ring's π system ; The electron density of the ring increases, especially at carbons 2, 4 and 6 ; → The ring polarises Br₂ and reacts with no halogen carrier, unlike benzene | Saying the –OH group itself reacts with bromine ; Saying phenol has more double bonds than benzene ; Describing addition of bromine across the ring |  | The first mark is for the source of the extra electrons, the oxygen lone pair; the second for its effect on the ring; and the last links this to bromine reacting without a carrier.
+EXAM3#chemistry-u21-203-e2@1: Describe a chemical test to distinguish phenol from phenylmethanol, C₆H₅CH₂OH. | 3 | Add a few drops of neutral iron(III) chloride solution to each compound. Phenol gives a violet colour. Phenylmethanol, an alcohol, gives no violet colour and the solution stays pale orange. | Add neutral iron(III) chloride solution to each ; Phenol gives a violet (purple) colour ; Phenylmethanol gives no violet colour, staying pale orange | Using Tollens' reagent, which reacts with neither ; Saying phenylmethanol is a phenol because it has a benzene ring ; Giving a result without naming the reagent |  | Iron(III) chloride gives a violet colour only when –OH is bonded to a ring carbon. In phenylmethanol a CH₂ group separates the –OH from the ring, so no colour forms.
+EXAM3#chemistry-u21-203-e3@3: Give the conditions and the organic products when phenol is nitrated with dilute nitric acid, and explain why these conditions are milder than those needed for benzene. | 3 | Phenol reacts with dilute nitric acid at room temperature, giving 2-nitrophenol mixed with 4-nitrophenol. A lone pair on the oxygen is partly delocalised into the ring, so the ring has a higher electron density than benzene and is attacked more easily. | Dilute nitric acid at room temperature ; Products are 2-nitrophenol and 4-nitrophenol ; Oxygen lone pair delocalised into the ring raises its electron density, so it is more reactive than benzene | Giving concentrated nitric and sulfuric acids ; Giving 3-nitrophenol as a product ; Saying the –OH group is replaced by NO₂ |  | One mark each for the conditions, the two isomers, and the reason, which is the activation of the ring by the oxygen lone pair.
+EV: established | Neutral iron(III) chloride solution gives a violet colour with phenols but not with alcohols.
+EV: established | Phenol and phenylamine react with bromine water at room temperature without a catalyst, giving white precipitates of 2,4,6-tribromo products, because a lone pair is delocalised into the ring.
+EV: established | Phenol is nitrated by dilute nitric acid at room temperature, giving 2-nitrophenol and 4-nitrophenol.
+T: Phenol | A compound with an –OH group bonded directly to a carbon atom of a benzene ring
+T: Iron(III) chloride test | Adding neutral FeCl₃(aq), which gives a violet colour with a phenol
+T: Activated ring | A benzene ring with raised electron density, from a lone pair delocalised into it, so it reacts more readily with electrophiles
+T: Phenylamine | C₆H₅NH₂, an amine whose nitrogen is bonded directly to a benzene ring
+T: 2,4,6-tribromophenol | The white precipitate formed when phenol reacts with bromine water
+T: Phenoxide ion | The ion C₆H₅O⁻, formed when phenol loses H⁺; its negative charge is partly delocalised into the benzene ring
+Q: What colour does a phenol give with neutral iron(III) chloride solution? | Violet (purple).
+Q: Why does phenylmethanol give no colour with iron(III) chloride? | Its –OH group is on a CH₂ group, not on the ring, so it is an alcohol.
+Q: What is seen when phenol is shaken with bromine water? | The orange colour disappears and a white precipitate of 2,4,6-tribromophenol forms.
+Q: Why is the ring of phenol more reactive than benzene? | An oxygen lone pair is partly delocalised into the ring, increasing its electron density.
+Q: What forms when phenylamine reacts with bromine water? | A white precipitate of 2,4,6-tribromophenylamine, and HBr.
+Q: What products form when phenol reacts with dilute nitric acid? | 2-nitrophenol together with 4-nitrophenol.
+Q: Put water, phenol and ethanol in order of acid strength, strongest first. | Phenol, then water, then ethanol.
+SUM: Neutral iron(III) chloride gives a violet colour with a phenol, whose –OH is on a ring carbon, but not with an alcohol.
+SUM: An oxygen lone pair delocalised into the ring makes phenol far more reactive towards electrophiles than benzene.
+SUM: Phenol decolourises bromine water at room temperature, giving a white precipitate of 2,4,6-tribromophenol and HBr.
+SUM: Phenylamine reacts with bromine water in the same way, giving 2,4,6-tribromophenylamine.
+SUM: Dilute nitric acid at room temperature nitrates phenol to 2-nitrophenol mixed with 4-nitrophenol.
+SUM: Phenol is a stronger acid than water, and water stronger than ethanol, because the phenoxide ion's charge is spread into the ring.
+SRC: Pearson Edexcel, A level Chemistry (9CH0) specification, Topic 18A "Arenes – benzene" | standard | 2026-12-16 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chemistry/2015/Specification%20and%20sample%20assessments/a-level-chemistry-2015-specification.pdf
+SRC: Cambridge International AS & A Level Chemistry (9701) syllabus, section 34.2 "Phenylamine and azo compounds" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
+SRC: OCR, A level Chemistry A (H432) specification, section 6.1.1 "Aromatic compounds" | standard | 2026-12-16 | https://www.ocr.org.uk/Images/171720-specification-accredited-a-level-gce-chemistry-a-h432.pdf
+
 ## Making carboxylic acids by hydrolysis and oxidation
 TIER: AI-checked
 S: Carboxylic acids can be made from compounds that already carry the right carbon atom in another form. A nitrile, with its –C≡N group, is hydrolysed by heating with dilute acid, or with dilute alkali and then a strong acid, and the nitrile carbon becomes the –COOH carbon. Amides are hydrolysed in the same way, and they are the halfway stage of nitrile hydrolysis. On a benzene ring, any alkyl side chain can be oxidised by hot alkaline potassium manganate(VII), leaving a single carbon that becomes the –COOH group of benzoic acid.
@@ -19827,6 +20204,7 @@ H: Reducing the harm from waste polymers @5
 P: Waste plastics are worth more when they are **sorted** into single polymer types, by hand using the recycling codes, by density or by infrared scanners. Sorted polymers can be melted and remade, burned in incinerators to generate electricity, or used as a **feedstock**: heating them without air cracks the long chains into smaller hydrocarbons that can be used to make new plastics and other chemicals.
 P: Burning polymers that contain chlorine, such as PVC, produces **hydrogen chloride**, a toxic and acidic gas. Incinerators remove it by passing the waste gases through a **scrubber** containing a base, such as calcium oxide or calcium carbonate: CaO + 2HCl → CaCl₂ + H₂O.
 P: Poly(alkenes) are chemically inert, so they persist for centuries in landfill. Chemists have developed **biodegradable polymers**, such as poly(lactic acid) made from plant starch, whose ester links can be hydrolysed and broken down by microorganisms. **Photodegradable polymers** contain groups such as C=O that absorb ultraviolet light, which breaks the polymer chains into smaller pieces; they need light, so they do not break down when buried.
+- In a photodegradable polymer the C=O groups take in ultraviolet energy and the C–C bonds beside them break, so long chains become short fragments that microorganisms can then digest. Sunlight is needed, so the method fails underground, and partly broken fragments can remain in the environment as microplastics.
 D: chem-polymers
 !: "Biodegradable plastics simply vanish in any landfill." They still need the right conditions, such as microorganisms, water and oxygen, and photodegradable plastics need light, so both break down slowly when buried deep.
 M1@5: How is hydrogen chloride removed from the gases made by burning PVC waste? | Reacting it with a base in a scrubber | Cooling the gases until the hydrogen chloride condenses | Passing the gases over a hot nickel catalyst | Adding more oxygen so that it burns away | Hydrogen chloride is acidic, so a base neutralises it, for example CaO + 2HCl → CaCl₂ + H₂O.
@@ -20328,10 +20706,12 @@ O: Explain why chemists aim for solvent-free processes, safer starting materials
 O: Devise a route of up to four steps to make a target organic molecule, using reactions you have met
 O: Select and justify practical procedures for organic reactions, including control measures for hazards
 O: Use Grignard reagents to lengthen a carbon chain by reacting them with carbon dioxide and with carbonyl compounds
+O: Carry out a two-step synthesis in the laboratory, purifying and checking the intermediate and the final product
 REQ: aqa-a-level-chemistry:3.3.14.a @1
 REQ: aqa-a-level-chemistry:3.3.14.b @2,3
 REQ: pearson-a-level-chemistry-9ch0:topic-18c.4 @4
 REQ: pearson-a-level-chemistry-9ch0:topic-18c.3 @5
+REQ: eduqas-a-level-chemistry:c1.6.26 @6
 H: Why one step is often not enough @1
 HOOK: You want phenylamine, an amine used to make dyes, and the only starting material you have is benzene. No reaction puts an –NH₂ group straight onto a benzene ring. Before you read on, think: what could you do in two steps to get there?
 P: A level only: A **synthesis** is a planned set of reactions that turns available starting materials into a target compound. One step is often not enough. The starting material may lack the right functional group, or its carbon chain may be too short, so the product of one step becomes the reactant for the next. Each **intermediate** is separated and purified before it is used.
@@ -20418,6 +20798,19 @@ X: Plan a two-step route from bromoethane to propanoic acid.
 M1@5: Which product forms when CH₃MgBr reacts with propanone, followed by dilute acid? | 2-methylpropan-2-ol, a tertiary alcohol | Butan-2-one, a ketone | Butanoic acid, a carboxylic acid | Propan-2-ol, a secondary alcohol | A ketone gives a tertiary alcohol. The methyl group bonds to the carbonyl carbon, so (CH₃)₂CO becomes (CH₃)₃COH, with four carbons in total.
 MS1@5: Which statements about Grignard reagents are correct? | They are made from a halogenoalkane and magnesium in dry ether ; The carbon bonded to magnesium is δ− ; With carbon dioxide they give a carboxylic acid | They are made in aqueous solution ; The carbon bonded to magnesium is δ+ ; With methanal they give a ketone | Magnesium is less electronegative than carbon, so the carbon is δ− and nucleophilic. Water destroys the reagent, and methanal gives a primary alcohol.
 K: A **Grignard reagent**, RMgX, made from a halogenoalkane and magnesium in dry ether, has a nucleophilic δ− carbon that adds to CO₂ (giving a carboxylic acid) or to carbonyl compounds (giving alcohols), lengthening the carbon chain.
+H: A two-step synthesis in the laboratory @6
+HOOK: Aspirin can be made in a school laboratory from oil of wintergreen, the minty liquid in some muscle rubs. Before you read on, think: why might you need to stop and purify the product of the first step before doing the second?
+P: A level only: a classic practical two-step synthesis turns methyl 2-hydroxybenzoate (oil of wintergreen) into aspirin, 2-ethanoyloxybenzoic acid.
+- **Step 1, hydrolysis**: heat the ester under reflux with aqueous sodium hydroxide, cool, then acidify with hydrochloric acid. 2-hydroxybenzoic acid (salicylic acid) precipitates; filter it under reduced pressure, recrystallise it from hot water and dry it.
+- **Step 2, esterification of the phenol group**: warm the dry 2-hydroxybenzoic acid with ethanoic anhydride and a few drops of concentrated phosphoric or sulfuric acid. Add cold water to destroy the excess anhydride, cool in ice, filter off the crude aspirin and recrystallise it.
+P: A level only: the intermediate is purified before step 2 because impurities carried over would react or contaminate the final product, and water must be removed because it reacts with ethanoic anhydride. Each product is checked by its **melting point**: a pure solid melts sharply at its data-book value, while an impure one melts lower and over a range. Iron(III) chloride gives a purple colour with a phenol group, so a pure aspirin sample gives no purple, but unreacted 2-hydroxybenzoic acid does.
+X: A student starts with 0.0200 mol of methyl 2-hydroxybenzoate. Step 1 gives 0.0160 mol of 2-hydroxybenzoic acid, and step 2 gives 0.0120 mol of aspirin. Find the yield of each step and the overall yield.
+> Step 1 yield = 0.0160 ÷ 0.0200 × 100 = 80%.
+> Step 2 yield = 0.0120 ÷ 0.0160 × 100 = 75%.
+> Overall yield = 0.0120 ÷ 0.0200 × 100 = 60%, the same as 0.80 × 0.75 = 0.60.
+!: "A product that melts at roughly the right temperature must be pure." An impure solid melts below its true melting point and over a range of several degrees; a pure one melts sharply within about 1–2 °C of the data-book value.
+M2@6: Why is aspirin tested with iron(III) chloride solution after the synthesis? | Purple shows leftover 2-hydroxybenzoic acid | A purple colour shows that the aspirin has successfully formed | It reacts with and removes the excess ethanoic anhydride | It dries the crystals before the melting point is measured | Iron(III) chloride turns purple with a phenol –OH group. Aspirin's phenol group has been esterified, so pure aspirin gives no purple, while leftover 2-hydroxybenzoic acid does.
+K: In a **two-step synthesis** such as wintergreen → 2-hydroxybenzoic acid → aspirin, the intermediate is isolated, purified and dried before step 2, and each product is checked by its **melting point** and by tests for leftover starting material.
 EXAM3#chemistry-u21-132-e1@2: Explain why chemists try to design syntheses with few steps and a high atom economy. | 3 | Each step has a yield below 100%, so the overall yield falls as steps are added, because the yields multiply. Every extra step also needs more energy, time and reagents, and makes more waste. A high atom economy means more of the reactant atoms end up in the product, so less waste by-product is made, which makes the process cheaper and more sustainable. | Each step has a yield below 100% so the overall yield falls as steps are added ; Every extra step needs more energy, time and reagents and makes more waste ; → High atom economy means more reactant atoms end up in the product, so less waste by-product is made | Saying a high atom economy means a high yield ; Saying more steps give more product ; Mentioning only cost with no link to waste or yield |  | There are three separate ideas: yields multiply (so fewer steps keep more product), each step costs energy and creates waste, and atom economy measures how much of the reactants becomes product. The last mark needs the link to waste.
 EXAM4#chemistry-u21-132-e2@3: Outline a two-step synthesis of butan-1-amine from 1-bromopropane. Give the reagents and conditions for each step and the name of the intermediate. | 4 | Step 1: heat 1-bromopropane under reflux with potassium cyanide, KCN, dissolved in aqueous ethanol, to make the intermediate butanenitrile, CH₃CH₂CH₂CN. Step 2: reduce the butanenitrile using LiAlH₄ in dry ether, or hydrogen with a nickel catalyst, to make butan-1-amine, CH₃CH₂CH₂CH₂NH₂. The chain has gained one carbon atom. | Step 1: KCN dissolved in aqueous ethanol, heated under reflux ; Intermediate: butanenitrile, CH₃CH₂CH₂CN ; Step 2: reduce using LiAlH₄ in dry ether (or H₂ with a nickel catalyst) ; Product: butan-1-amine, CH₃CH₂CH₂CH₂NH₂ | Using ammonia, which gives propylamine with no extra carbon ; Using NaOH to make the nitrile ; Using NaBH₄ to reduce the nitrile |  | The target has four carbons and the starting material three, so the chain must be lengthened, which needs cyanide. The nitrile is then reduced to the amine. Each mark is for one reagent, condition or compound.
 EXAM2#chemistry-u21-132-e3@1: Calculate the overall percentage yield of a three-step synthesis in which the steps have yields of 90%, 80% and 50%. | 2 | Multiply the three step yields: 0.90 × 0.80 = 0.72, then 0.72 × 0.50 = 0.36, so the overall yield is 36%. | Multiplies the three step yields together ; Overall yield 36% | Adding the yields and dividing by three to get 73% ; Giving the answer as 0.36 with no percentage ; Using only the lowest yield, 50% |  | The yields multiply and do not average. Convert each percentage to a fraction, multiply, then convert back: 0.36 is 36%.
@@ -20435,6 +20828,7 @@ T: Reflux | Heating a mixture with a vertical condenser so that vapour condenses
 T: Control measure | A step taken to reduce the risk from a particular hazard
 T: Grignard reagent | An organomagnesium compound, RMgX, made from a halogenoalkane and magnesium in dry ether
 T: Nucleophile | A species with a lone pair or negative charge that attacks an electron-poor carbon
+T: Intermediate | A compound made in one step of a synthesis and used as the starting material for the next
 Q: Why does a synthesis often need several steps? | No single reaction may link the starting material to the target, so each step builds towards it.
 Q: How is the overall yield of a multi-step synthesis found? | Multiply the yields of the steps together.
 Q: How do you get phenylamine from benzene? | Nitrate with concentrated HNO₃ and H₂SO₄ below 55 °C, then reduce the nitrobenzene with tin and concentrated HCl.
@@ -20445,6 +20839,7 @@ Q: Why do chemists try to avoid solvents? | They are often hazardous, they make 
 Q: Why are fewer steps better? | Each step costs energy and reagents, makes waste and loses product.
 Q: Why is a flammable organic liquid heated with a water bath rather than a Bunsen burner? | There is no naked flame, so the vapour cannot catch fire.
 Q: What does a Grignard reagent give with carbon dioxide, then dilute acid? | A carboxylic acid with one more carbon atom than the halogenoalkane.
+Q: How does a melting point show that a solid product is impure? | It melts lower than the data-book value and over a range of temperatures.
 SUM: A synthesis is a planned sequence of reactions in which each intermediate becomes the reactant for the next step.
 SUM: Several steps are often needed because one reaction cannot give the right functional group or carbon chain length.
 SUM: Step yields multiply, so the overall yield falls with every step added.
@@ -20453,6 +20848,7 @@ SUM: Atom economy is the Mr of the wanted product divided by the total Mr of rea
 SUM: Greener routes use no solvent, safer starting materials, few steps and high atom economy, to reduce waste, energy use and hazard.
 SUM: Each step of a synthesis needs a practical method justified by the reaction, and control measures matched to its hazards.
 SUM: Grignard reagents, made from halogenoalkanes and magnesium in dry ether, lengthen carbon chains: CO₂ gives carboxylic acids, methanal primary alcohols, other aldehydes secondary and ketones tertiary alcohols.
+SUM: In a two-step synthesis the intermediate is purified and dried before the next step, and products are checked by melting point and simple tests.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.3.14 "Organic synthesis" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 20.2 "Alcohols and Ethers" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers
 
