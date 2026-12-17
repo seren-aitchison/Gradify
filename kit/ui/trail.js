@@ -225,7 +225,7 @@ const CSS = `
 .gt-path{flex:1;min-width:0;display:flex;align-items:center;gap:2px;overflow-x:auto;scrollbar-width:none;white-space:nowrap;-webkit-mask:linear-gradient(90deg,transparent,#000 14px);mask:linear-gradient(90deg,transparent,#000 14px)}
 .gt-path::-webkit-scrollbar{display:none}
 .gt-path>svg{flex:none;width:14px;height:14px;color:color-mix(in srgb,var(--fg) 40%,transparent)}
-.gt-s{flex:none;display:inline-flex;align-items:center;gap:4px;min-height:36px;padding:0 12px;border-radius:999px;border:0;background:none;color:color-mix(in srgb,var(--fg) 72%,transparent);font:600 14px/1 var(--sans);text-decoration:none;cursor:pointer;transition:background .15s,color .15s}
+.gt-s{flex:none;display:inline-flex;align-items:center;gap:4px;min-height:36px;padding:0 12px;border-radius:12px;border:0;background:none;color:color-mix(in srgb,var(--fg) 72%,transparent);font:600 14px/1 var(--sans);text-decoration:none;cursor:pointer;transition:background .15s,color .15s}
 .gt-s:hover{background:color-mix(in srgb,var(--g-accent,#4641ff) 10%,transparent);color:var(--fg)}
 .gt-home{color:var(--g-accent,#4641ff)}
 .gt-here{color:var(--fg);font-weight:750;background:color-mix(in srgb,var(--g-accent,#4641ff) 12%,transparent)}

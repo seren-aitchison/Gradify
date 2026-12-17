@@ -146,10 +146,10 @@ const CSS = `
 .gj-cols li>a:first-child i{display:inline-block;width:8px;height:8px;margin-right:9px;border-radius:3px;vertical-align:1px;background:var(--sc)}
 .gj-cols li>a:first-child{flex:1;min-width:0;padding:6px 8px;margin-left:-8px;border-radius:8px;color:var(--fg);font:600 14.5px/1.25 var(--sans);text-decoration:none}
 .gj-cols li>a:first-child:hover,.gj-cols li>a:first-child:focus-visible{background:color-mix(in srgb,var(--sc,var(--g-accent,#4641ff)) 12%,transparent);outline:none}
-.gj-course{flex:none;padding:3px 8px;border-radius:999px;border:1px solid color-mix(in srgb,var(--g-accent,#4641ff) 30%,transparent);color:var(--g-accent,#4641ff);font:700 11.5px/1.2 var(--sans);text-decoration:none;opacity:0;transition:opacity .12s}
+.gj-course{flex:none;padding:3px 8px;border-radius:12px;border:1px solid color-mix(in srgb,var(--g-accent,#4641ff) 30%,transparent);color:var(--g-accent,#4641ff);font:700 11.5px/1.2 var(--sans);text-decoration:none;opacity:0;transition:opacity .12s}
 .gj-cols li:hover .gj-course,.gj-course:focus-visible{opacity:1}
 .gj-foot{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0;padding-top:12px;border-top:1px solid color-mix(in srgb,var(--fg) 10%,transparent)}
-.gj-foot a{padding:7px 12px;border-radius:999px;background:color-mix(in srgb,var(--g-accent,#4641ff) 9%,transparent);color:var(--g-accent,#4641ff);font:700 13.5px/1 var(--sans);text-decoration:none}
+.gj-foot a{padding:7px 12px;border-radius:12px;background:color-mix(in srgb,var(--g-accent,#4641ff) 9%,transparent);color:var(--g-accent,#4641ff);font:700 13.5px/1 var(--sans);text-decoration:none}
 .gj-wait{margin:6px 2px;color:color-mix(in srgb,var(--fg) 60%,transparent)}
 :root[data-theme="dark"] .gj-course,:root[data-theme="dark"] .gj-foot a{color:#b9b6ff}
 .hub-bar #menu:has(.gj-m[open]){max-height:calc(100dvh - 110px);overflow-y:auto;overscroll-behavior:contain}

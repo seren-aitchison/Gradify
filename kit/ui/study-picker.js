@@ -48,7 +48,7 @@ const CSS = `
 .sp h2{margin:0 0 4px;font-size:clamp(20px,4.6vw,26px);letter-spacing:-.01em}
 .sp>p{margin:0 0 12px;color:var(--mute,#666);font-size:15px}
 .sp-mine{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
-.sp-mine a{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 6px 0 14px;border-radius:999px;background:var(--a,#4641ff);color:#fff;text-decoration:none;font:600 14px var(--sans,inherit)}
+.sp-mine a{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 6px 0 14px;border-radius:12px;background:var(--a,#4641ff);color:#fff;text-decoration:none;font:600 14px var(--sans,inherit)}
 .sp-mine button{border:0;background:rgba(255,255,255,.22);color:#fff;width:28px;height:28px;border-radius:99px;cursor:pointer;font-size:15px;line-height:1}
 .sp-crumbs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 10px;font-size:14px;color:var(--mute,#666)}
 .sp-crumbs button{border:0;background:none;padding:6px 2px;color:var(--fg,#111);text-decoration:underline;cursor:pointer;font:inherit}

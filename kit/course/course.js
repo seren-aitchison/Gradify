@@ -295,8 +295,8 @@ export function mountCourse(root, cfg) {
   // settings. The daily XP goal follows the learner's daily study time until they pick one here.
   applyPrefs();
   trackView(cfg.site);
-  // a site with its own palette (harmony: true in kit/core/sites.js) colours its course from its brand colour's harmonies
-  { const site = SITES.find((x) => x.n === cfg.site); if (site?.harmony) applyHarmony(document.body, `#${site.c}`); }
+  // every site colours its course from its brand colour's harmonies (harmony: false in kit/core/sites.js opts one out)
+  { const site = SITES.find((x) => x.n === cfg.site); if (site && site.harmony !== false) applyHarmony(document.body, `#${site.c}`); }
   let prof = null;
   const GOAL_FOR = (m) => (m <= 10 ? 20 : m <= 20 ? 30 : m <= 45 ? 50 : 100);
   // "Your courses" follows a signed-in learner between devices (kit/core/studying.js); the chip redraws if it changed

@@ -33,8 +33,8 @@ export function renderHome(el, siteName) {
   const site = SITES.find((s) => s.n === siteName), c = SITES_CONTENT[siteName];
   if (!site || !c) return;
   trackView(site.n);
-  // a site with its own palette (harmony: true in kit/core/sites.js) colours its page from its brand colour's harmonies
-  if (site.harmony) applyHarmony(document.body, `#${site.c}`);
+  // every site colours its page from its brand colour's harmonies (harmony: false in kit/core/sites.js opts one out)
+  if (site.harmony !== false) applyHarmony(document.body, `#${site.c}`);
   // the footer (Privacy, Terms and the rest) is written into every page: scripts/sync-headers.mjs
   const k = KINDS[c.kind], model = modelOf(siteName);
   const who = (site.who || "learners").replace(/^./, (x) => x.toLowerCase());

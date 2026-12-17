@@ -19,7 +19,7 @@
 .sub-brand .icon { width: 38px; height: 38px; border-radius: 12px; }
 .sub-brand .icon .ico { width: 19px; height: 19px; }
 .sub-links { display: flex; gap: 4px; margin-left: 12px; }
-.sub-links a { padding: 8px 12px; border-radius: 999px; font-size: 15px; color: var(--mute); text-decoration: none; }
+.sub-links a { padding: 8px 12px; border-radius: 12px; font-size: 15px; color: var(--mute); text-decoration: none; }
 .sub-links a:hover { color: var(--fg); background: rgba(var(--ink-rgb), .06); }
 .sub-right { margin-left: auto; display: flex; align-items: center; gap: 14px; }
 .sub-right .signin { font-size: 15px; color: var(--mute); text-decoration: none; }
@@ -44,7 +44,7 @@
 @media (max-width: 1199px) { .sub-links { display: none; } .sub-nav .menu-btn { display: grid; } }
 /* "More" in the header (scripts/sync-headers.mjs): Notes, Progress, Plan and all Gradify sites, in a small menu */
 .sub-more { position: relative; }
-.sub-more > summary { list-style: none; cursor: pointer; padding: 8px 12px; border-radius: 999px; font-size: 15px; color: var(--mute); display: inline-flex; align-items: center; gap: 6px; }
+.sub-more > summary { list-style: none; cursor: pointer; padding: 8px 12px; border-radius: 12px; font-size: 15px; color: var(--mute); display: inline-flex; align-items: center; gap: 6px; }
 .sub-more > summary::-webkit-details-marker { display: none; }
 .sub-more > summary::after { content: ""; width: 6px; height: 6px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform .15s; }
 .sub-more[open] > summary::after { transform: translateY(1px) rotate(-135deg); }
@@ -57,7 +57,7 @@
 
 /* hero */
 .sub-hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 44px; align-items: center; padding: 72px 0 64px; }
-.sub-badge { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; font-size: 13.5px; font-weight: 600; color: var(--fg); text-decoration: none; background: rgba(var(--ink-rgb), .04); border: 1px solid rgba(var(--ink-rgb), .12); }
+.sub-badge { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 12px; font-size: 13.5px; font-weight: 600; color: var(--fg); text-decoration: none; background: rgba(var(--ink-rgb), .04); border: 1px solid rgba(var(--ink-rgb), .12); }
 .sub-badge i { width: 7px; height: 7px; border-radius: 50%; background: var(--spectrum); box-shadow: 0 0 8px rgba(240, 85, 221, .8); }
 .sub-badge:hover { background: rgba(var(--ink-rgb), .08); }
 .sub-hero h1 { margin: 26px 0 0; font-size: clamp(38px, 4.5vw, 72px); line-height: 1.03; letter-spacing: -.045em; font-weight: 700; }
@@ -78,7 +78,7 @@
 .sw-top i { width: 12px; height: 12px; border-radius: 50%; }
 .sw-top i:nth-child(1) { background: #ff5f57; } .sw-top i:nth-child(2) { background: #febc2e; } .sw-top i:nth-child(3) { background: #28c840; }
 .sw-file { margin-left: 12px; font: 500 14px var(--mono); color: rgba(var(--ink-rgb), .62); }
-.sw-level { margin-left: auto; padding: 4px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; color: #ffc46e; color: light-dark(#b86d00, #ffc46e); background: rgba(255, 180, 77, .1); border: 1px solid rgba(255, 180, 77, .35); }
+.sw-level { margin-left: auto; padding: 4px 12px; border-radius: 12px; font-size: 13px; font-weight: 600; color: #ffc46e; color: light-dark(#b86d00, #ffc46e); background: rgba(255, 180, 77, .1); border: 1px solid rgba(255, 180, 77, .35); }
 .sw-code { margin: 0; padding: 22px 24px; font: 400 15px/1.85 var(--mono); color: #e8e8f0; white-space: pre-wrap; }
 .sw-code .c { color: #8c8ca6; }
 .sw-code .k { color: #c792ea; color: light-dark(#6a14a3, #c792ea); }
@@ -171,7 +171,7 @@ a.sm-topic:hover .go { color: var(--fg); transform: translateX(3px); }
 .sm-next b { color: var(--fg); }
 .sm-levels { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 .sm-levels li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 18px; border-radius: 12px; font-size: 15px; }
-.sm-pill { font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+.sm-pill { font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 12px; white-space: nowrap; }
 .sm-pill.mastered { background: #4fe0a6; color: #000; }
 .sm-pill.strong { background: rgba(79, 224, 166, .16); color: #4fe0a6; color: light-dark(#0f7b47, #4fe0a6); }
 .sm-pill.fading { color: #ffb44d; color: light-dark(#8a5300, #ffb44d); border: 1px dashed #ffb44d; }
@@ -223,7 +223,7 @@ a.sm-topic:hover .go { color: var(--fg); transform: translateX(3px); }
 .map-stats span { font-size: 13px; color: var(--mute); }
 /* a site with several courses: choose which course's world the map shows */
 .map-courses { display: inline-flex; flex-wrap: wrap; gap: 6px; margin-left: 6px; vertical-align: middle; }
-.map-courses button { padding: 4px 11px; border-radius: 999px; border: 1px solid var(--line); background: none; color: var(--mute); font: 500 12.5px var(--sans); cursor: pointer; }
+.map-courses button { padding: 4px 11px; border-radius: 12px; border: 1px solid var(--line); background: none; color: var(--mute); font: 500 12.5px var(--sans); cursor: pointer; }
 .map-courses button[aria-pressed="true"] { color: var(--fg); background: rgba(var(--ink-rgb), .1); border-color: var(--line-strong); }
 .map-portals { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; margin: 14px 0 0; font-size: 14px; color: var(--faint); }
 .map-portals a { color: var(--fg); text-decoration: none; }
@@ -361,5 +361,24 @@ body.map-embedded .aurora { display: none; }
    through its analogous colours in their deep forms (white words stay readable over the scrim), the primary buttons
    use its colour at 4.5:1 for white words, and the underline and the closing panel's edge use the light harmony. */
 :root .sub-page.gx-harmony .sub-course { background: linear-gradient(120deg, var(--hx-a1-d), var(--hx-base-d) 50%, var(--hx-a2-d)); box-shadow: 0 30px 70px -35px var(--hx-base); }
+/* blended in OKLCH so neighbours stay vivid (orange into green passes through amber, not olive), with the book
+   covers' bloom from the top right and a darker foot */
+:root .sub-page.gx-harmony .sub-course { background: radial-gradient(80% 70% at 88% 0%, color-mix(in oklch, var(--hx-base) 70%, white 30%), transparent 62%), linear-gradient(in oklch 120deg, var(--hx-a1-d), var(--hx-base-d) 50%, var(--hx-a2-d)); }
+:root .sub-page.gx-harmony .sub-course::before { content: ""; position: absolute; inset: 0; z-index: 0; border-radius: inherit; pointer-events: none; background: linear-gradient(100deg, rgba(10, 8, 30, .3), transparent 60%), linear-gradient(180deg, transparent 45%, rgba(10, 8, 30, .24)); }
 :root .sub-page.gx-harmony .sub-links a::after { background: linear-gradient(90deg, var(--hx-a1), var(--hx-base), var(--hx-a2)); }
 :root .sub-page.gx-harmony .sm-cta::before { background: linear-gradient(90deg, var(--hx-a1), var(--hx-base), var(--hx-a2), var(--hx-tri1)); }
+/* the closing panel as a book cover (the course's Continue reading books): the site colour at its 4.5:1 depth running
+   into its analogous neighbour, a bloom of its triadic colour from the top right, and metallic sheen bands across */
+:root .sub-page.gx-harmony .sm-cta.glass {
+  background: linear-gradient(105deg, transparent 28%, rgba(255, 250, 246, .16) 40%, transparent 48%, rgba(255, 250, 246, .09) 58%, transparent 66%),
+    radial-gradient(70% 90% at 88% 0%, color-mix(in srgb, var(--hx-tri1) 80%, white), transparent 65%),
+    radial-gradient(60% 80% at 8% 100%, color-mix(in srgb, var(--hx-a1-d) 70%, transparent), transparent 70%),
+    linear-gradient(160deg, var(--hx-ink), color-mix(in srgb, var(--hx-a2-d) 80%, #120f2e));
+  background: linear-gradient(105deg, transparent 28%, rgba(255, 250, 246, .16) 40%, transparent 48%, rgba(255, 250, 246, .09) 58%, transparent 66%),
+    radial-gradient(70% 90% at 88% 0%, color-mix(in oklch, var(--hx-tri1) 75%, white), transparent 65%),
+    radial-gradient(60% 80% at 8% 100%, color-mix(in oklch, var(--hx-a1-d) 70%, transparent), transparent 70%),
+    linear-gradient(in oklch 160deg, var(--hx-ink), color-mix(in oklch, var(--hx-a2-d) 80%, #120f2e));
+  box-shadow: inset 0 1px 0 rgba(255, 250, 246, .4), 0 22px 50px -22px var(--hx-ink); }
+:root .sub-page.gx-harmony .sm-cta p { color: #fff; }
+:root .sub-page.gx-harmony .sm-cta h2, :root .sub-page.gx-harmony .sm-cta p { text-shadow: 0 1px 12px rgba(10, 8, 30, .35); }
+:root .sub-page.gx-harmony .sm-cta { --calm-solid: #fff; --calm-on-solid: #14142b; --gl-ink-btn: #fff; --gl-ledge: rgba(10, 8, 30, .22); }

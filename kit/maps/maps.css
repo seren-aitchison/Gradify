@@ -23,7 +23,7 @@ html:not([data-theme="dark"]) .mm-viewer { --mm-bg: #f6f6fa; --mm-fg: #14141f; -
 .mm-canvas .me-main > .me-wrapper > .me-parent > .me-tpc { display: flex; align-items: center; gap: 10px; }
 .mm-bicon { display: inline-flex; flex: none; margin: -4px 0 -4px -10px; }
 .mm-bicon .g3d, .mm-bicon .g3d-glow { animation: none; }
-.mm-canvas .tags span { font-size: 10px; letter-spacing: .02em; border-radius: 99px; padding: 1px 7px; }
+.mm-canvas .tags span { font-size: 10px; letter-spacing: .02em; border-radius: 12px; padding: 1px 7px; }
 .mm-canvas .me-tpc.selected { outline: 2.5px solid var(--glass-accent, #0a84ff); outline-offset: 3px; border-radius: 12px; }
 .mm-canvas .me-tpc.mm-hit { outline: 2.5px solid var(--mm-hit); outline-offset: 3px; border-radius: 12px; }
 .mm-error { position: absolute; inset: 40% 0 auto; text-align: center; color: var(--mm-mute); }
@@ -66,7 +66,7 @@ html:not([data-theme="dark"]) .mm-viewer { --mm-bg: #f6f6fa; --mm-fg: #14141f; -
 .mm-results span { display: block; font-size: 12px; color: var(--mm-mute); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .mm-panel .mm-links { display: flex; gap: 8px; font-size: 13px; color: var(--mm-mute); }
 .mm-panel .mm-links svg { flex: none; width: 16px; height: 16px; margin-top: 2px; fill: none; stroke: currentColor; stroke-width: 2; }
-.mm-chip { margin-left: 8px; font: inherit; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 99px; border: 1px solid var(--mm-mute); background: transparent; color: var(--mm-fg); cursor: pointer; }
+.mm-chip { margin-left: 8px; font: inherit; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 12px; border: 1px solid var(--mm-mute); background: transparent; color: var(--mm-fg); cursor: pointer; }
 .mm-chip:hover { border-color: var(--mm-hit); }
 /* export menu */
 .mm-menu { position: absolute; left: 50%; bottom: 86px; transform: translateX(-50%); width: min(320px, calc(100% - 32px)); padding: 6px; border-radius: 12px; display: grid; gap: 2px; z-index: 2; }

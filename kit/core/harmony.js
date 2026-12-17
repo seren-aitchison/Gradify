@@ -52,8 +52,11 @@ export function scale(hex) {
 /** The colour darkened (same hue and saturation) only as far as white words on it need: 3:1 by default. */
 export function deep(hex, ratio = 3) {
   const [h, s, l] = toHsl(hex);
-  for (let x = l; x > 0.05; x -= 0.01) { const c = fromHsl(h, s, x); if (contrast(c, "#ffffff") >= ratio) return c; }
-  return fromHsl(h, s, 0.05);
+  // a yellow darkened at its own hue turns olive; the eye reads a dark yellow as amber, so yellows lean towards 34°
+  // (amber) as they darken, the further the darker
+  const hue = (x) => (h > 40 && h < 75 ? h - (h - 34) * Math.min(1, (l - x) / 0.3) : h);
+  for (let x = l; x > 0.05; x -= 0.01) { const c = fromHsl(hue(x), s, x); if (contrast(c, "#ffffff") >= ratio) return c; }
+  return fromHsl(hue(0.05), s, 0.05);
 }
 
 /** Puts a site's harmony on an element as custom properties (--hx-base, --hx-a1, --hx-a2, --hx-comp, --hx-tri1, --hx-tri2,
