@@ -1,0 +1,63 @@
+{
+ "id": "nurs-child-protection-process",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Child protection",
+ "title": "The child protection process (England)",
+ "caption": "Each step is multi-agency. A nurse's referral, records and attendance at conferences feed directly into the decisions made at every stage.",
+ "alt": "A chain of six steps: referral to children's social care; assessment and, where there is reasonable cause to suspect significant harm, a strategy discussion; section 47 enquiries; an initial child protection conference; a child protection plan carried out by a core group; review conferences.",
+ "description": [
+  "Referral to children's social care, or the police in an emergency.",
+  "Assessment, and a strategy discussion between agencies where there is reasonable cause to suspect significant harm.",
+  "Section 47 enquiries, which may include a child protection medical.",
+  "An initial child protection conference decides whether a child protection plan is needed.",
+  "Core groups implement the plan; review conferences follow."
+ ],
+ "terms": [
+  "Referral",
+  "children's social care",
+  "strategy discussion",
+  "significant harm",
+  "Section 47 enquiries",
+  "initial child protection conference",
+  "child protection plan",
+  "Core groups",
+  "review conferences"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Referral",
+  "Strategy discussion",
+  "Section 47 enquiries",
+  "Initial conference",
+  "Core group and plan",
+  "Review conferences"
+ ],
+ "steps": [
+  {
+   "label": "Referral",
+   "note": "to children's social care (police in an emergency)"
+  },
+  {
+   "label": "Strategy discussion",
+   "note": "if significant harm is suspected"
+  },
+  {
+   "label": "Section 47 enquiries",
+   "note": "may include a child protection medical"
+  },
+  {
+   "label": "Initial conference",
+   "note": "is a plan needed?"
+  },
+  {
+   "label": "Core group and plan",
+   "note": "carry out the plan"
+  },
+  {
+   "label": "Review conferences",
+   "note": "is it working?"
+  }
+ ]
+}

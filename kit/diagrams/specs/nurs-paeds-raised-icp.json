@@ -1,0 +1,60 @@
+{
+ "id": "nurs-paeds-raised-icp",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Paediatric neurological conditions",
+ "title": "Raised intracranial pressure in children",
+ "caption": "The signs depend on age: an infant's skull can still expand, so the fontanelle bulges and the head grows. The late signs in every age group mean the brain is being compressed: act before they appear.",
+ "alt": "Three boxes. Infants: bulging fontanelle, increasing head circumference, irritability, vomiting, high-pitched cry, sunsetting eyes. Older children: headache worse in the morning, vomiting, drowsiness, visual disturbance. Late signs at any age: falling consciousness, pupil changes, bradycardia, raised blood pressure, irregular breathing.",
+ "description": [
+  "Infants: bulging fontanelle, increasing head circumference, irritability, vomiting, a high-pitched cry and sunsetting eyes.",
+  "Older children: headache (worse in the morning), vomiting, drowsiness and visual disturbance.",
+  "Late signs: falling consciousness, pupil changes, bradycardia, raised blood pressure and irregular breathing."
+ ],
+ "terms": [
+  "bulging fontanelle",
+  "head circumference",
+  "high-pitched cry",
+  "sunsetting",
+  "headache",
+  "worse in the morning",
+  "vomiting",
+  "Late signs",
+  "pupil changes",
+  "bradycardia",
+  "irregular breathing"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "expect": [
+  "Infants",
+  "Older children",
+  "Late signs"
+ ],
+ "blocks": [
+  {
+   "label": "Infants",
+   "col": 0,
+   "row": 0,
+   "note": "bulging fontanelle, growing head, irritable, vomiting, high-pitched cry, sunsetting eyes",
+   "colour": "a1"
+  },
+  {
+   "label": "Older children",
+   "col": 1,
+   "row": 0,
+   "note": "morning headache, vomiting, drowsiness, visual disturbance",
+   "colour": "a5"
+  },
+  {
+   "label": "Late signs",
+   "col": 2,
+   "row": 0,
+   "note": "falling consciousness, pupil changes, bradycardia, raised BP, irregular breathing",
+   "colour": "bad"
+  }
+ ]
+}

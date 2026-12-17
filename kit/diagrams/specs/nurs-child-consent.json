@@ -1,0 +1,49 @@
+{
+ "id": "nurs-child-consent",
+ "renderer": "decision-tree",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Consent and parental responsibility",
+ "title": "Who can consent to a child's treatment? (England, Wales, Northern Ireland)",
+ "caption": "Competence is judged decision by decision. In Scotland, under-16s can consent if they understand the nature and possible consequences of the treatment. A competent young person's refusal is a separate and more complex legal question.",
+ "alt": "A decision. Is the young person under 16? If not, 16- and 17-year-olds are presumed to have capacity to consent. If so, are they Gillick competent for this decision? If yes, they can consent themselves, with the Fraser guidelines applying to contraception. If no, a person with parental responsibility consents in the child's best interests.",
+ "description": [
+  "16- and 17-year-olds are presumed to have capacity to consent to treatment; the Mental Capacity Act 2005 applies to them for many purposes.",
+  "Under-16s can consent if they are Gillick competent for the decision; for contraception the Fraser guidelines apply.",
+  "If a child isn't competent, a person with parental responsibility consents in the child's best interests."
+ ],
+ "terms": [
+  "16 and 17-year-olds",
+  "presumed to have capacity",
+  "Under 16s",
+  "Gillick competent",
+  "Fraser guidelines",
+  "parental responsibility",
+  "best interests"
+ ],
+ "start": "age",
+ "nodes": {
+  "age": {
+   "q": "Is the young person under 16?",
+   "yes": "gillick",
+   "no": "16"
+  },
+  "16": {
+   "outcome": "16 or 17: presumed to have capacity to consent",
+   "tone": "good"
+  },
+  "gillick": {
+   "q": "Are they Gillick competent for this decision?",
+   "yes": "self",
+   "no": "pr"
+  },
+  "self": {
+   "outcome": "They can consent (Fraser guidelines for contraception)",
+   "tone": "good"
+  },
+  "pr": {
+   "outcome": "A person with parental responsibility consents, in the child's best interests",
+   "tone": "warn"
+  }
+ }
+}

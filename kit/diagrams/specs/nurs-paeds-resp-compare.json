@@ -1,0 +1,63 @@
+{
+ "id": "nurs-paeds-resp-compare",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Paediatric respiratory disease",
+ "title": "Bronchiolitis, croup and acute asthma",
+ "caption": "Three common causes of breathing difficulty in children, told apart by age and the main sign. Bronchiolitis is managed supportively; croup and asthma have specific treatments.",
+ "alt": "Three columns. Bronchiolitis: babies under 1, viral (often RSV), cough, wheeze or crackles, feeding difficulty, worst at days 3 to 5; supportive care. Croup: 6 months to 3 years, barking cough and stridor, worse at night; oral dexamethasone. Acute asthma: wheeze; bronchodilators via spacer and oral steroids; SpO2 below 92% or a silent chest is life-threatening.",
+ "description": [
+  "Bronchiolitis: a viral infection, often RSV, mainly in babies under 1; cough, wheeze or crackles, fast breathing and feeding difficulty, worst around days 3 to 5; care is supportive.",
+  "Croup: viral, mainly 6 months to 3 years; barking cough, stridor and hoarse voice, often worse at night; a single dose of oral dexamethasone, nebulised adrenaline if severe.",
+  "Acute asthma: inhaled bronchodilators via spacer, oral steroids and oxygen to target; SpO2 below 92%, a silent chest or exhaustion are life-threatening."
+ ],
+ "terms": [
+  "Bronchiolitis",
+  "RSV",
+  "under 1 year",
+  "days 3–5",
+  "supportive",
+  "Croup",
+  "6 months to 3 years",
+  "barking cough",
+  "stridor",
+  "oral dexamethasone",
+  "Acute asthma",
+  "spacer",
+  "SpO2 below 92%",
+  "silent chest"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 170,
+ "expect": [
+  "Bronchiolitis",
+  "Croup",
+  "Acute asthma"
+ ],
+ "blocks": [
+  {
+   "label": "Bronchiolitis",
+   "col": 0,
+   "row": 0,
+   "note": "under 1; viral (often RSV); wheeze or crackles, poor feeding; worst days 3–5; supportive care",
+   "colour": "a1"
+  },
+  {
+   "label": "Croup",
+   "col": 1,
+   "row": 0,
+   "note": "6 months–3 years; barking cough, stridor, worse at night; oral dexamethasone",
+   "colour": "a5"
+  },
+  {
+   "label": "Acute asthma",
+   "col": 2,
+   "row": 0,
+   "note": "bronchodilator via spacer, oral steroids; SpO2 < 92% or silent chest: life-threatening",
+   "colour": "a3"
+  }
+ ]
+}

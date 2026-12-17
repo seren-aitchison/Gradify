@@ -1,0 +1,50 @@
+{
+ "id": "nurs-paeds-choking",
+ "renderer": "decision-tree",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Paediatric emergencies",
+ "title": "A choking child",
+ "caption": "An effective cough clears the airway better than anything you can do, so encourage it. Thrusts differ by age: chest thrusts in infants, abdominal thrusts only over 1 year.",
+ "alt": "A decision. Is the child responsive? If not, start CPR. If so, is the cough effective? If yes, encourage coughing; if not, give back blows then chest thrusts for infants or abdominal thrusts for children over 1 year.",
+ "description": [
+  "If the cough is effective, encourage coughing.",
+  "If it is ineffective, give back blows and then chest thrusts (infants) or abdominal thrusts (children over 1 year).",
+  "If the child becomes unresponsive, start CPR."
+ ],
+ "terms": [
+  "Choking",
+  "coughing",
+  "back blows",
+  "chest thrusts",
+  "abdominal thrusts",
+  "over 1 year",
+  "CPR",
+  "unresponsive"
+ ],
+ "start": "resp",
+ "nodes": {
+  "resp": {
+   "q": "Is the child responsive?",
+   "yes": "cough",
+   "no": "cpr"
+  },
+  "cpr": {
+   "outcome": "Unresponsive: start CPR",
+   "tone": "bad"
+  },
+  "cough": {
+   "q": "Is the cough effective?",
+   "yes": "enc",
+   "no": "blows"
+  },
+  "enc": {
+   "outcome": "Encourage coughing and watch closely",
+   "tone": "good"
+  },
+  "blows": {
+   "outcome": "Back blows, then chest thrusts (infant) or abdominal thrusts (over 1 year)",
+   "tone": "warn"
+  }
+ }
+}

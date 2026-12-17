@@ -1,0 +1,54 @@
+{
+ "id": "nurs-paeds-bls",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Paediatric emergencies",
+ "title": "Paediatric basic life support (healthcare staff)",
+ "caption": "Children usually arrest because of a breathing problem, so paediatric BLS starts with five rescue breaths before compressions, and uses a 15:2 ratio.",
+ "alt": "A chain: check for danger and response and open the airway (neutral position in infants); if not breathing normally, give 5 rescue breaths; if no signs of life, chest compressions at 15 to 2, 100 to 120 a minute, at least one third of the chest depth; use an AED when available.",
+ "description": [
+  "Check for danger and response, and open the airway with head tilt and chin lift (neutral position in infants).",
+  "If not breathing normally, give 5 rescue breaths.",
+  "If no signs of life, start chest compressions at 15 compressions to 2 breaths, 100–120 per minute, at least one third of the chest's depth.",
+  "Infants: two-thumb encircling or two fingers; children: one or two hands.",
+  "Use an AED when available, with paediatric pads or attenuation."
+ ],
+ "terms": [
+  "danger",
+  "response",
+  "open the airway",
+  "neutral position",
+  "5 rescue breaths",
+  "chest compressions",
+  "15 compressions to 2 breaths",
+  "100–120 per minute",
+  "one third",
+  "AED"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Danger, response, airway",
+  "5 rescue breaths",
+  "15:2 compressions",
+  "AED"
+ ],
+ "steps": [
+  {
+   "label": "Danger, response, airway",
+   "note": "head tilt, chin lift; neutral in infants"
+  },
+  {
+   "label": "5 rescue breaths",
+   "note": "if not breathing normally"
+  },
+  {
+   "label": "15:2 compressions",
+   "note": "100–120 a minute, one third of chest depth"
+  },
+  {
+   "label": "AED",
+   "note": "paediatric pads or attenuation"
+  }
+ ]
+}

@@ -59,6 +59,7 @@ H: Theories
 - **Piaget (cognitive development)**: sensorimotor (birth to about 2), preoperational (about 2–7, egocentric and magical thinking), concrete operational (about 7–11, logical thinking about concrete things), formal operational (about 11 onwards, abstract reasoning).
 - **Erikson (psychosocial stages)**: trust versus mistrust in infancy, autonomy versus shame and doubt in toddlers, through to identity versus role confusion in adolescence.
 - **Bowlby (attachment)**: a secure attachment to a primary caregiver underpins emotional development; separation causes distress, which is why parents are encouraged to stay with children in hospital.
+D: nurs-piaget-stages
 H: Applying it to illness
 - Toddlers may fear separation and strangers more than procedures; keep parents close.
 - Preschool children may think illness is a punishment; reassure that it isn't their fault.
@@ -265,6 +266,7 @@ H: Consent by children and young people
 - **Under 16s** can consent if **Gillick competent** for the decision; for contraception, the **Fraser guidelines** apply.
 - In **Scotland**, the Age of Legal Capacity (Scotland) Act 1991 allows under-16s to consent if they understand the nature and possible consequences.
 - If a child isn't competent, a person with parental responsibility consents in the child's best interests.
+D: nurs-child-consent
 H: Refusals
 P: In England and Wales, a competent young person's refusal of treatment may in some circumstances be overridden by the court where it is in their best interests; whether a person with parental responsibility can override such a refusal is legally uncertain, and professional guidance advises seeking legal advice. Disputes between parents and clinicians about serious treatment are decided by the courts.
 H: Involving children
@@ -342,6 +344,7 @@ H: ABCDE in children
 - **Circulation**: heart rate, capillary refill time (central, abnormal if 3 seconds or more), skin colour and temperature, blood pressure (late sign), urine output or wet nappies.
 - **Disability**: AVPU or Glasgow Coma Scale (modified for young children), pupils, posture, blood glucose.
 - **Exposure**: temperature, rashes (especially non-blanching rashes), injuries.
+D: nurs-paeds-abcde
 H: Signs of serious illness
 - Grunting, severe recession, apnoea, cyanosis.
 - Mottled, ashen or pale skin; cold extremities with a prolonged capillary refill.
@@ -462,6 +465,7 @@ H: Classification
 - **Very preterm**: 28 to under 32 weeks.
 - **Extremely preterm**: before 28 weeks.
 - Causes include spontaneous preterm labour, infection, multiple pregnancy, pre-eclampsia and other maternal or fetal conditions.
+D: nurs-preterm-bands
 H: Complications
 - **Respiratory distress syndrome** from lack of surfactant; **bronchopulmonary dysplasia** (chronic lung disease).
 - **Thermoregulation** problems and **hypoglycaemia**.
@@ -562,6 +566,7 @@ H: Acute asthma
 - **Life-threatening** features include SpO2 below 92%, silent chest, poor respiratory effort, cyanosis, exhaustion, confusion or hypotension.
 - Treatment includes inhaled bronchodilators via spacer (or nebulised), oral steroids, and oxygen to target; escalate severe and life-threatening cases.
 - On discharge: personalised asthma action plan, inhaler technique, spacer use, and follow-up.
+D: nurs-paeds-resp-compare
 H: Other conditions
 P: Pneumonia, whooping cough (pertussis, dangerous in young infants), cystic fibrosis and inhaled foreign bodies also occur. A sudden onset of choking, coughing or stridor in a well toddler suggests an inhaled foreign body.
 K: Bronchiolitis care is supportive, croup is treated with dexamethasone and calm, asthma severity guides treatment, and red flags such as apnoea, grunting or a silent chest need urgent escalation.
@@ -639,6 +644,7 @@ H: Raised intracranial pressure and head injury
 - Older children: headache (worse in the morning), vomiting, drowsiness, visual disturbance.
 - Late signs: falling consciousness, pupil changes, bradycardia, raised blood pressure and irregular breathing.
 - **Head injury**: use NICE criteria for imaging; observe neurological status, and consider non-accidental injury, especially in infants.
+D: nurs-paeds-raised-icp
 H: Long-term conditions
 - **Cerebral palsy**: a group of permanent movement disorders from brain injury before, during or soon after birth; care involves physiotherapy, positioning, equipment, feeding and swallowing support, communication aids, pain and spasticity management, and attention to hip health.
 - **Hydrocephalus**: may be treated with a ventriculoperitoneal shunt; signs of **shunt blockage** (headache, vomiting, drowsiness, irritability) need urgent assessment.
@@ -716,6 +722,7 @@ H: Paediatric basic life support
 - If no signs of life, start **chest compressions** at a ratio of **15 compressions to 2 breaths** (for healthcare staff), at a rate of 100–120 per minute, depressing the chest by at least one third of its depth.
 - Infants: two-thumb encircling technique (two rescuers) or two fingers; children: one or two hands.
 - Use an AED when available, with paediatric pads or attenuation where appropriate.
+D: nurs-paeds-bls
 H: Anaphylaxis
 - Sudden airway, breathing or circulation problems, usually with skin or mucosal changes, after exposure to a trigger.
 - Give **intramuscular adrenaline** promptly (dose by age, according to Resuscitation Council UK guidance), call for help, position appropriately (lying with legs raised if hypotensive; sitting if breathing is difficult), and repeat adrenaline after 5 minutes if needed.
@@ -723,6 +730,7 @@ H: Other emergencies
 - **Choking**: encourage coughing if effective; if ineffective, give back blows and then chest thrusts (infants) or abdominal thrusts (children over 1 year); start CPR if unresponsive.
 - **Dehydration and shock**: from gastroenteritis or sepsis; assess with clinical signs (reduced urine output, dry mucous membranes, sunken eyes, tachycardia, prolonged capillary refill), and give fluids as prescribed.
 - **Diabetic ketoacidosis**, **status epilepticus**, **trauma** and **poisoning** need specialist protocols.
+D: nurs-paeds-choking
 K: Prevent arrest by recognising respiratory and circulatory failure early; in paediatric BLS give 5 rescue breaths then 15:2; give IM adrenaline promptly in anaphylaxis.
 !: Starting adult BLS on a child without rescue breaths. Children's arrests are usually respiratory, so 5 rescue breaths come first.
 T: Paediatric basic life support | The resuscitation sequence for infants and children, starting with 5 rescue breaths
@@ -887,6 +895,7 @@ H: Health issues
 H: HEEADSSS assessment
 - **H**ome, **E**ducation and employment, **E**ating, **A**ctivities, **D**rugs, **S**exuality, **S**uicide and depression, **S**afety.
 - Start with less sensitive topics; explain confidentiality and its limits first; give young people time alone without parents.
+D: nurs-heeadsss
 H: Youth-friendly care
 - Treat young people with respect, speak to them directly and involve them in decisions.
 - Explain **confidentiality**: what they say is private unless there is a risk of serious harm to them or others.
@@ -969,6 +978,7 @@ H: The process (England, broadly similar elsewhere)
 - An **initial child protection conference** decides whether a **child protection plan** is needed, under a category of abuse.
 - **Core groups** implement the plan; **review conferences** follow.
 - Children may become **looked after** if they can't safely remain at home.
+D: nurs-child-protection-process
 H: Specific concerns
 - **Bruising in non-mobile infants**: "those who don't cruise rarely bruise"; local protocols require referral and assessment.
 - **Abusive head trauma** (shaking): irritability, vomiting, seizures, reduced consciousness, often without visible injury.

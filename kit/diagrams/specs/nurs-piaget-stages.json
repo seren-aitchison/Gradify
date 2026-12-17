@@ -1,0 +1,50 @@
+{
+ "id": "nurs-piaget-stages",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Child development",
+ "title": "Piaget's stages of cognitive development",
+ "caption": "Each stage changes what a child can understand about illness and treatment, which is why explanations are pitched differently for a toddler, a school-age child and an adolescent.",
+ "alt": "A chain of four stages with approximate ages: sensorimotor (birth to about 2), preoperational (about 2 to 7, egocentric and magical thinking), concrete operational (about 7 to 11, logical thinking about concrete things) and formal operational (abstract reasoning).",
+ "description": [
+  "Sensorimotor: birth to about 2.",
+  "Preoperational: about 2 to 7, with egocentric and magical thinking; preschool children may think illness is a punishment.",
+  "Concrete operational: about 7 to 11, logical thinking about concrete things; simple explanations of body parts and procedures work.",
+  "Formal operational: abstract reasoning; adolescents want to be involved in decisions."
+ ],
+ "terms": [
+  "Piaget",
+  "sensorimotor",
+  "preoperational",
+  "egocentric",
+  "magical thinking",
+  "concrete operational",
+  "formal operational"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Sensorimotor",
+  "Preoperational",
+  "Concrete operational",
+  "Formal operational"
+ ],
+ "steps": [
+  {
+   "label": "Sensorimotor",
+   "note": "birth to about 2"
+  },
+  {
+   "label": "Preoperational",
+   "note": "about 2–7: egocentric, magical thinking"
+  },
+  {
+   "label": "Concrete operational",
+   "note": "about 7–11: logic about concrete things"
+  },
+  {
+   "label": "Formal operational",
+   "note": "abstract reasoning"
+  }
+ ]
+}

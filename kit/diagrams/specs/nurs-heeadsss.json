@@ -1,0 +1,99 @@
+{
+ "id": "nurs-heeadsss",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Adolescent health",
+ "title": "HEEADSSS: a psychosocial assessment for young people",
+ "caption": "Work from the less sensitive topics towards the more sensitive ones, after explaining confidentiality and its limits, and with time alone without parents.",
+ "alt": "Eight boxes in order: home; education and employment; eating; activities; drugs; sexuality; suicide and depression; safety.",
+ "description": [
+  "Home.",
+  "Education and employment.",
+  "Eating.",
+  "Activities.",
+  "Drugs.",
+  "Sexuality.",
+  "Suicide and depression.",
+  "Safety.",
+  "Start with less sensitive topics; explain confidentiality and its limits first; give young people time alone without parents."
+ ],
+ "terms": [
+  "HEEADSSS",
+  "Home",
+  "Education and employment",
+  "Eating",
+  "Activities",
+  "Drugs",
+  "Sexuality",
+  "Suicide and depression",
+  "Safety",
+  "confidentiality"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "expect": [
+  "H Home",
+  "E Education",
+  "E Eating",
+  "A Activities",
+  "D Drugs",
+  "S Sexuality",
+  "S Suicide",
+  "S Safety"
+ ],
+ "blocks": [
+  {
+   "label": "H Home",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "E Education",
+   "col": 1,
+   "row": 0,
+   "note": "and employment",
+   "colour": "a1"
+  },
+  {
+   "label": "E Eating",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "A Activities",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "D Drugs",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "S Sexuality",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "S Suicide",
+   "col": 2,
+   "row": 1,
+   "note": "and depression",
+   "colour": "bad"
+  },
+  {
+   "label": "S Safety",
+   "col": 3,
+   "row": 1,
+   "colour": "bad"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "nurs-preterm-bands",
+ "renderer": "bands",
+ "course": "nursing",
+ "unit": "u11",
+ "lesson": "Prematurity",
+ "title": "How preterm? Gestation at birth",
+ "caption": "Risk rises steeply the earlier a baby is born: extremely preterm babies face the most complications, from respiratory distress syndrome to chronic lung disease.",
+ "alt": "A scale of completed weeks of gestation at birth cut into four bands: before 28 weeks, extremely preterm; 28 to under 32, very preterm; 32 to under 37, moderate to late preterm; 37 weeks or more, not preterm.",
+ "description": [
+  "Preterm means born before 37 completed weeks.",
+  "Extremely preterm: before 28 weeks.",
+  "Very preterm: 28 to under 32 weeks.",
+  "Moderate to late preterm: 32 to under 37 weeks."
+ ],
+ "terms": [
+  "Preterm",
+  "37 completed weeks",
+  "Moderate to late preterm",
+  "Very preterm",
+  "Extremely preterm",
+  "28 weeks",
+  "32"
+ ],
+ "quantity": "completed weeks of gestation at birth",
+ "units": " weeks",
+ "step": 1,
+ "bands": [
+  {
+   "max": 27,
+   "label": "under 28",
+   "value": "extremely preterm",
+   "tone": "bad"
+  },
+  {
+   "min": 28,
+   "max": 31,
+   "label": "28 to under 32",
+   "value": "very preterm",
+   "tone": "a3"
+  },
+  {
+   "min": 32,
+   "max": 36,
+   "label": "32 to under 37",
+   "value": "moderate to late preterm",
+   "tone": "a1"
+  },
+  {
+   "min": 37,
+   "label": "37 or more",
+   "value": "not preterm",
+   "tone": "good"
+  }
+ ],
+ "claims": [
+  {
+   "x": 26,
+   "value": "extremely preterm"
+  },
+  {
+   "x": 30,
+   "value": "very preterm"
+  },
+  {
+   "x": 35,
+   "value": "moderate to late preterm"
+  },
+  {
+   "x": 39,
+   "value": "not preterm"
+  }
+ ]
+}
