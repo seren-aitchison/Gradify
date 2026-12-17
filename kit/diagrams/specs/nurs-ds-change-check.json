@@ -1,0 +1,52 @@
+{
+ "id": "nurs-ds-change-check",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Down syndrome",
+ "title": "A change in someone with Down syndrome: is it dementia?",
+ "caption": "Early dementia in Down syndrome often shows as changes in personality, behaviour or daily skills, or new seizures, rather than memory loss. Treatable causes come first.",
+ "alt": "A chain: notice a change in behaviour, skills or personality, or new seizures; exclude hypothyroidism; exclude depression; check hearing and vision; check for sleep apnoea; compare with the baseline assessment; only then consider dementia.",
+ "description": [
+  "Early signs: personality, behaviour, daily skills, new seizures.",
+  "Exclude hypothyroidism, depression, hearing or vision loss, sleep apnoea.",
+  "Baseline assessments in early adulthood help detect decline."
+ ],
+ "terms": [
+  "personality, behaviour, or daily skills",
+  "new seizures",
+  "hypothyroidism",
+  "depression",
+  "hearing or vision loss",
+  "sleep apnoea",
+  "Baseline"
+ ],
+ "kind": "chain",
+ "end": "then consider dementia, and plan support to maintain quality of life",
+ "steps": [
+  {
+   "label": "A change",
+   "note": "behaviour, skills, seizures"
+  },
+  {
+   "label": "Thyroid",
+   "note": "hypothyroidism?"
+  },
+  {
+   "label": "Mood",
+   "note": "depression?"
+  },
+  {
+   "label": "Hearing, vision",
+   "note": "new loss?"
+  },
+  {
+   "label": "Sleep",
+   "note": "sleep apnoea?"
+  },
+  {
+   "label": "Baseline",
+   "note": "compare with earlier skills"
+  }
+ ]
+}

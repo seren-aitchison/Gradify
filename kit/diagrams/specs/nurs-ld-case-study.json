@@ -1,0 +1,49 @@
+{
+ "id": "nurs-ld-case-study",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Reflective learning and case studies in learning disability nursing",
+ "title": "Structuring a learning disability case study",
+ "caption": "Centre the person's own voice and goals. Rare syndromes, distinctive behaviours and small services can identify people, so anonymise fully.",
+ "alt": "A chain: anonymise; the person (communication, health, support, goals); evidence and law (NICE, MCA, Equality Act, PBS, LeDeR); reasonable adjustments, capacity and multidisciplinary working; reflection on what will change in your practice.",
+ "description": [
+  "Anonymise fully.",
+  "Describe the person, their communication, health, support and goals.",
+  "Link to evidence and law.",
+  "Analyse reasonable adjustments, capacity and best interests, and multidisciplinary working.",
+  "Reflect."
+ ],
+ "terms": [
+  "Anonymise",
+  "communication",
+  "evidence and law",
+  "reasonable adjustments",
+  "capacity and best interests",
+  "multidisciplinary",
+  "Reflect"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Anonymise",
+   "note": "rare syndromes identify"
+  },
+  {
+   "label": "The person",
+   "note": "voice, communication, goals"
+  },
+  {
+   "label": "Evidence and law",
+   "note": "NICE, MCA, Equality Act"
+  },
+  {
+   "label": "Analysis",
+   "note": "adjustments, capacity, MDT"
+  },
+  {
+   "label": "Reflection",
+   "note": "what will change"
+  }
+ ]
+}

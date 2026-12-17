@@ -1,0 +1,56 @@
+{
+ "id": "nurs-accessible-promo",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Health promotion",
+ "title": "Making health promotion accessible",
+ "caption": "Much health depends on daily support: shopping, cooking and activity. Training carers and staff is part of health promotion.",
+ "alt": "Four boxes: easy read materials, pictures and real objects; annual health checks and health action plans; preparation and desensitisation for screening; involving carers and support staff.",
+ "description": [
+  "Easy read materials and videos.",
+  "Annual health checks.",
+  "Preparation and desensitisation for screening.",
+  "Involve carers and support staff."
+ ],
+ "terms": [
+  "Easy read",
+  "Annual health checks",
+  "desensitisation",
+  "carers and support staff"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Easy read",
+   "col": 0,
+   "row": 0,
+   "note": "videos, pictures, real objects",
+   "colour": "a1"
+  },
+  {
+   "label": "Annual health check",
+   "col": 1,
+   "row": 0,
+   "note": "and health action plan",
+   "colour": "a3"
+  },
+  {
+   "label": "Prepare for screening",
+   "col": 0,
+   "row": 1,
+   "note": "visits, models, practice",
+   "colour": "a5"
+  },
+  {
+   "label": "Carers and staff",
+   "col": 1,
+   "row": 1,
+   "note": "shape daily routines",
+   "colour": "a2"
+  }
+ ]
+}

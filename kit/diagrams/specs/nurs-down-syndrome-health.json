@@ -1,0 +1,78 @@
+{
+ "id": "nurs-down-syndrome-health",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Down syndrome",
+ "title": "Health conditions linked with Down syndrome",
+ "caption": "Regular surveillance catches treatable problems. Hypothyroidism is common at every age, and dementia risk rises sharply from the 40s.",
+ "alt": "Trisomy 21 in the centre with eight associated conditions: congenital heart disease (about half of babies); hearing loss; vision problems; hypothyroidism; obstructive sleep apnoea; coeliac disease and diabetes; atlanto-axial instability; early-onset dementia.",
+ "description": [
+  "Congenital heart disease.",
+  "Hearing loss.",
+  "Vision problems.",
+  "Hypothyroidism.",
+  "Obstructive sleep apnoea.",
+  "Coeliac disease, diabetes, leukaemia.",
+  "Atlanto-axial instability.",
+  "Early-onset dementia."
+ ],
+ "terms": [
+  "trisomy 21",
+  "Congenital heart disease",
+  "Hearing loss",
+  "vision problems",
+  "Hypothyroidism",
+  "sleep apnoea",
+  "coeliac disease",
+  "Atlanto-axial instability",
+  "Early-onset dementia"
+ ],
+ "count": 9,
+ "inward": false,
+ "centre": {
+  "label": "Down syndrome",
+  "note": "trisomy 21"
+ },
+ "arms": [
+  {
+   "label": "Heart disease",
+   "note": "about half of babies",
+   "dir": 0
+  },
+  {
+   "label": "Hearing loss",
+   "note": "glue ear",
+   "dir": 45
+  },
+  {
+   "label": "Vision",
+   "note": "cataracts, keratoconus",
+   "dir": 90
+  },
+  {
+   "label": "Hypothyroidism",
+   "note": "check regularly",
+   "dir": 135
+  },
+  {
+   "label": "Sleep apnoea",
+   "dir": 180
+  },
+  {
+   "label": "Coeliac, diabetes",
+   "note": "leukaemia in childhood",
+   "dir": 225
+  },
+  {
+   "label": "Atlanto-axial instability",
+   "note": "neurological signs",
+   "dir": 270
+  },
+  {
+   "label": "Early dementia",
+   "note": "risk from the 40s",
+   "dir": 315
+  }
+ ]
+}

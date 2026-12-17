@@ -1,0 +1,77 @@
+{
+ "id": "nurs-seizure-record",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Epilepsy",
+ "title": "What a seizure record captures",
+ "caption": "Seizures in people with learning disabilities can be subtle, or behaviour can be mistaken for seizures. Accurate records, and video where appropriate, help diagnosis and treatment.",
+ "alt": "Six boxes: type, time, duration, triggers, recovery and injuries. Beneath: video recordings, with consent or in best interests, help diagnosis.",
+ "description": [
+  "Type, time, duration, triggers, recovery, injuries.",
+  "Video recordings help diagnosis."
+ ],
+ "terms": [
+  "Seizure diaries",
+  "type",
+  "time",
+  "duration",
+  "triggers",
+  "recovery",
+  "injuries",
+  "video"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "blocks": [
+  {
+   "label": "Type",
+   "col": 0,
+   "row": 0,
+   "note": "what it looked like",
+   "colour": "a1"
+  },
+  {
+   "label": "Time",
+   "col": 1,
+   "row": 0,
+   "note": "day or night",
+   "colour": "a1"
+  },
+  {
+   "label": "Duration",
+   "col": 2,
+   "row": 0,
+   "note": "timed",
+   "colour": "a5"
+  },
+  {
+   "label": "Triggers",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Recovery",
+   "col": 1,
+   "row": 1,
+   "note": "how long",
+   "colour": "a3"
+  },
+  {
+   "label": "Injuries",
+   "col": 2,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Video, with consent or in best interests, helps diagnosis",
+   "col": 0,
+   "row": 2,
+   "cs": 3,
+   "colour": "good"
+  }
+ ]
+}

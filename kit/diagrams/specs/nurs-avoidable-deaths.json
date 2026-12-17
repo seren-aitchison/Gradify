@@ -1,0 +1,68 @@
+{
+ "id": "nurs-avoidable-deaths",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Foundations of learning disability nursing",
+ "title": "Why people with a learning disability die early",
+ "caption": "People with learning disabilities die on average more than 20 years earlier. LeDeR reviews find the same avoidable factors again and again.",
+ "alt": "A bar: more than 20 years earlier, many deaths avoidable (LeDeR). Below, four common factors: delays in recognising illness; diagnostic overshadowing; poor reasonable adjustments; inappropriate DNACPR decisions.",
+ "description": [
+  "Often more than 20 years earlier.",
+  "LeDeR reviews deaths in England.",
+  "Delays in recognising illness.",
+  "Diagnostic overshadowing.",
+  "Poor reasonable adjustments.",
+  "Inappropriate DNACPR decisions."
+ ],
+ "terms": [
+  "20 years earlier",
+  "LeDeR",
+  "delays in recognising illness",
+  "diagnostic overshadowing",
+  "reasonable adjustments",
+  "DNACPR"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Dying 20+ years earlier: many deaths avoidable",
+   "col": 0,
+   "row": 0,
+   "cs": 4,
+   "note": "LeDeR reviews each death to learn",
+   "colour": "bad"
+  },
+  {
+   "label": "Delayed recognition",
+   "col": 0,
+   "row": 1,
+   "note": "illness missed",
+   "colour": "a4"
+  },
+  {
+   "label": "Diagnostic overshadowing",
+   "col": 1,
+   "row": 1,
+   "note": "symptoms blamed on the disability",
+   "colour": "a4"
+  },
+  {
+   "label": "No adjustments",
+   "col": 2,
+   "row": 1,
+   "note": "care not adapted",
+   "colour": "a4"
+  },
+  {
+   "label": "Wrong DNACPR",
+   "col": 3,
+   "row": 1,
+   "note": "inappropriate decisions",
+   "colour": "a4"
+  }
+ ]
+}

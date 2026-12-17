@@ -50,5 +50,12 @@
    "note": "what followed"
   }
  ],
- "end": "The function: to get something, or to escape or avoid something"
+ "end": "The function: to get something, or to escape or avoid something",
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Challenging behaviour",
+   "unit": "u13"
+  }
+ ]
 }

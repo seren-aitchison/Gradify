@@ -1,0 +1,74 @@
+{
+ "id": "nurs-living-options",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Independent living",
+ "title": "Where people live, and who is in control",
+ "caption": "Supported living separates the tenancy from the support, which gives the person more control: they can change support without losing their home.",
+ "alt": "Five living arrangements: family home; supported living (own tenancy, separate support); Shared Lives (living with an approved carer's family); residential care home; independent living. Beneath: personal budgets and direct payments give choice and control.",
+ "description": [
+  "Family home.",
+  "Supported living: own tenancy, separate support.",
+  "Shared Lives.",
+  "Residential care homes.",
+  "Independent living.",
+  "Personal budgets and direct payments."
+ ],
+ "terms": [
+  "Family home",
+  "Supported living",
+  "Shared Lives",
+  "Residential care homes",
+  "Independent living",
+  "Personal budgets",
+  "Direct payments"
+ ],
+ "cols": 5,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Family home",
+   "col": 0,
+   "row": 0,
+   "note": "often with support",
+   "colour": "a1"
+  },
+  {
+   "label": "Supported living",
+   "col": 1,
+   "row": 0,
+   "note": "own tenancy, separate support",
+   "colour": "good"
+  },
+  {
+   "label": "Shared Lives",
+   "col": 2,
+   "row": 0,
+   "note": "with an approved carer",
+   "colour": "a3"
+  },
+  {
+   "label": "Residential care",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Independent",
+   "col": 4,
+   "row": 0,
+   "note": "little or no support",
+   "colour": "a5"
+  },
+  {
+   "label": "Choice and control: personal budgets · direct payments · person-centred planning",
+   "col": 0,
+   "row": 1,
+   "cs": 5,
+   "colour": "muted"
+  }
+ ]
+}

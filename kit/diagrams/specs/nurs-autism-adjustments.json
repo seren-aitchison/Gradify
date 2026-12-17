@@ -1,0 +1,63 @@
+{
+ "id": "nurs-autism-adjustments",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Autism",
+ "title": "Healthcare adjustments for autistic people",
+ "caption": "Small changes make care possible: preparation, a quiet space and literal language. Pain may be shown differently or not reported at all, so ask carers about usual behaviour.",
+ "alt": "Six adjustments around better care: prepare the person with visual information; reduce sensory load; clear, literal language with processing time; respect routines and special interests; use the person's communication method; observe for pain.",
+ "description": [
+  "Prepare people for appointments; use visual information.",
+  "Reduce sensory load.",
+  "Clear, literal language; allow processing time.",
+  "Respect routines and special interests.",
+  "Use the person's communication method.",
+  "Pain may be expressed differently."
+ ],
+ "terms": [
+  "Prepare people",
+  "Reduce sensory load",
+  "literal language",
+  "processing time",
+  "special interests",
+  "communication method",
+  "Pain"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Accessible care"
+ },
+ "arms": [
+  {
+   "label": "Prepare",
+   "note": "what, who, how long; visuals",
+   "dir": 0
+  },
+  {
+   "label": "Less sensory load",
+   "note": "quiet room, dim lights",
+   "dir": 60
+  },
+  {
+   "label": "Literal language",
+   "note": "and processing time",
+   "dir": 120
+  },
+  {
+   "label": "Routines",
+   "note": "special interests calm",
+   "dir": 180
+  },
+  {
+   "label": "Their communication",
+   "note": "and trusted people",
+   "dir": 240
+  },
+  {
+   "label": "Watch for pain",
+   "note": "ask carers what's usual",
+   "dir": 300
+  }
+ ]
+}

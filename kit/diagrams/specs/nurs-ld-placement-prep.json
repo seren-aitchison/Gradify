@@ -1,0 +1,57 @@
+{
+ "id": "nurs-ld-placement-prep",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Preparing for a learning disability nursing placement",
+ "title": "Preparing for a learning disability placement",
+ "caption": "Address the person you are there to support, not their support staff.",
+ "alt": "Four boxes: communication (learn methods such as Makaton and some basic signs); people's homes (respect their space, routines and choices); training (Oliver McGowan, safeguarding, PBS); and raising concerns (recognise closed cultures).",
+ "description": [
+  "Learn communication methods such as Makaton.",
+  "Respect people's homes.",
+  "Mandatory training including Oliver McGowan training.",
+  "Know how to raise concerns and recognise closed cultures."
+ ],
+ "terms": [
+  "Makaton",
+  "people's homes",
+  "Oliver McGowan training",
+  "raise concerns",
+  "closed cultures"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Communication",
+   "col": 0,
+   "row": 0,
+   "note": "learn Makaton and basic signs",
+   "colour": "a1"
+  },
+  {
+   "label": "People's homes",
+   "col": 1,
+   "row": 0,
+   "note": "respect space, routines, choices",
+   "colour": "a3"
+  },
+  {
+   "label": "Training",
+   "col": 0,
+   "row": 1,
+   "note": "Oliver McGowan, safeguarding, PBS",
+   "colour": "a5"
+  },
+  {
+   "label": "Speak up",
+   "col": 1,
+   "row": 1,
+   "note": "recognise closed cultures",
+   "colour": "a4"
+  }
+ ]
+}

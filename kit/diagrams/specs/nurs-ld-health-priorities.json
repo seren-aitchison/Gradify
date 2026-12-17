@@ -1,0 +1,66 @@
+{
+ "id": "nurs-ld-health-priorities",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Health promotion",
+ "title": "Health promotion priorities",
+ "caption": "Accessible information, annual health checks and preparation for screening close the gap, while respecting people's right to make their own lifestyle choices.",
+ "alt": "Seven priorities around health promotion: weight; oral health; cancer screening; vaccinations; sexual health and relationships; mental wellbeing, sleep and activity; smoking and alcohol.",
+ "description": [
+  "Weight.",
+  "Oral health.",
+  "Screening: cervical, breast, bowel.",
+  "Vaccinations.",
+  "Sexual health and relationships.",
+  "Mental health and wellbeing, sleep and physical activity.",
+  "Smoking, alcohol and substance use."
+ ],
+ "terms": [
+  "Weight",
+  "Oral health",
+  "Screening",
+  "Vaccinations",
+  "Sexual health",
+  "wellbeing",
+  "Smoking"
+ ],
+ "count": 8,
+ "centre": {
+  "label": "Health promotion",
+  "note": "accessible, by choice"
+ },
+ "arms": [
+  {
+   "label": "Weight",
+   "note": "obesity and underweight",
+   "dir": 0
+  },
+  {
+   "label": "Oral health",
+   "dir": 51
+  },
+  {
+   "label": "Screening",
+   "note": "uptake is lower",
+   "dir": 103
+  },
+  {
+   "label": "Vaccinations",
+   "dir": 154
+  },
+  {
+   "label": "Sexual health",
+   "dir": 206
+  },
+  {
+   "label": "Wellbeing",
+   "note": "sleep, activity",
+   "dir": 257
+  },
+  {
+   "label": "Smoking, alcohol",
+   "dir": 309
+  }
+ ]
+}

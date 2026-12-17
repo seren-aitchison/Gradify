@@ -1,0 +1,59 @@
+{
+ "id": "nurs-ld-abuse-signs",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Safeguarding",
+ "title": "Signs of abuse",
+ "caption": "People with learning disabilities may not be able to tell you, or may not be believed. Changes in behaviour are often the first sign.",
+ "alt": "Four groups of signs. Behaviour: changes in mood, sleep or eating; fear of particular people or places. Physical: unexplained injuries, unusual bruising, weight loss, poor hygiene. Financial: missing money, new friends, unusual purchases (mate crime). Sexual: sexualised behaviour, STIs, pregnancy.",
+ "description": [
+  "Behaviour, mood, sleep, eating; fear of people or places.",
+  "Unexplained injuries, bruising, weight loss, poor hygiene.",
+  "Missing money, new friends, unusual purchases.",
+  "Sexualised behaviour, STIs or pregnancy."
+ ],
+ "terms": [
+  "Changes in behaviour",
+  "fear of particular people",
+  "Unexplained injuries",
+  "Missing money",
+  "new \"friends\"",
+  "Mate crime",
+  "Sexualised behaviour"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Behaviour",
+   "col": 0,
+   "row": 0,
+   "note": "mood, sleep, eating changes; fear of people or places",
+   "colour": "a1"
+  },
+  {
+   "label": "Physical",
+   "col": 1,
+   "row": 0,
+   "note": "unexplained injuries, odd bruising, weight loss, poor hygiene",
+   "colour": "bad"
+  },
+  {
+   "label": "Financial",
+   "col": 0,
+   "row": 1,
+   "note": "missing money, new 'friends' (mate crime), purchases",
+   "colour": "a4"
+  },
+  {
+   "label": "Sexual",
+   "col": 1,
+   "row": 1,
+   "note": "sexualised behaviour, STIs, pregnancy",
+   "colour": "a5"
+  }
+ ]
+}

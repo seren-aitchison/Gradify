@@ -1,0 +1,60 @@
+{
+ "id": "nurs-closed-culture",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Safeguarding",
+ "title": "Warning signs of a closed culture",
+ "caption": "Abuse at Winterbourne View and Whorlton Hall grew in services that showed these signs. Staff who notice them must raise concerns.",
+ "alt": "A closed culture in the centre with six warning signs: poor leadership; isolation from families and community; high use of restraint; heavy use of agency staff; staff seeing residents as 'other'; and a lack of activities and advocacy.",
+ "description": [
+  "Poor leadership.",
+  "Isolation from families and the community.",
+  "High use of restraint.",
+  "Agency staff.",
+  "Staff who see residents as other.",
+  "Lack of activities and advocacy."
+ ],
+ "terms": [
+  "closed cultures",
+  "poor leadership",
+  "isolation from families",
+  "restraint",
+  "agency staff",
+  "activities and advocacy"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Closed culture",
+  "note": "harm becomes normal"
+ },
+ "arms": [
+  {
+   "label": "Poor leadership",
+   "dir": 0
+  },
+  {
+   "label": "Isolated",
+   "note": "from families, community",
+   "dir": 60
+  },
+  {
+   "label": "High restraint",
+   "dir": 120
+  },
+  {
+   "label": "Agency staff",
+   "note": "high use",
+   "dir": 180
+  },
+  {
+   "label": "Residents as 'other'",
+   "dir": 240
+  },
+  {
+   "label": "No activities",
+   "note": "or advocacy",
+   "dir": 300
+  }
+ ]
+}

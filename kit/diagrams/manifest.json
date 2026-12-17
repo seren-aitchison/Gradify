@@ -117385,6 +117385,11 @@
     "course": "nursing",
     "lesson": "Reflective learning and case studies in mental health nursing",
     "unit": "u12"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Reflective learning and case studies in learning disability nursing",
+    "unit": "u13"
    }
   ],
   "renderer": "process",
@@ -117414,6 +117419,11 @@
     "name": "also placed in nursing: Reflective learning and case studies in mental health nursing",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u12.js"
+   },
+   {
+    "name": "also placed in nursing: Reflective learning and case studies in learning disability nursing",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -123677,7 +123687,13 @@
   ],
   "course": "nursing",
   "lesson": "Positive behavioural support",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Challenging behaviour",
+    "unit": "u13"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -123690,6 +123706,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Challenging behaviour",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -123785,7 +123806,13 @@
   ],
   "course": "nursing",
   "lesson": "Reasonable adjustments",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Reflective learning and case studies in learning disability nursing",
+    "unit": "u13"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -123798,6 +123825,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Reflective learning and case studies in learning disability nursing",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -123905,7 +123937,18 @@
   ],
   "course": "nursing",
   "lesson": "Communication needs",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Neurodevelopmental conditions",
+    "unit": "u13"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Preparing for a learning disability nursing placement",
+    "unit": "u13"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -123918,6 +123961,16 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Neurodevelopmental conditions",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js"
+   },
+   {
+    "name": "also placed in nursing: Preparing for a learning disability nursing placement",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -124132,7 +124185,13 @@
   ],
   "course": "nursing",
   "lesson": "Physical health inequalities",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Foundations of learning disability nursing",
+    "unit": "u13"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -124145,6 +124204,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Foundations of learning disability nursing",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -126551,7 +126615,13 @@
   ],
   "course": "nursing",
   "lesson": "Best interests",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Mental capacity",
+    "unit": "u13"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -126564,6 +126634,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Mental capacity",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -126957,7 +127032,13 @@
   ],
   "course": "nursing",
   "lesson": "Mental Capacity Act 2005",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Mental capacity",
+    "unit": "u13"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -126970,6 +127051,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Mental capacity",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -134715,7 +134801,13 @@
   ],
   "course": "nursing",
   "lesson": "Care coordination",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Multidisciplinary care",
+    "unit": "u13"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -134728,6 +134820,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Multidisciplinary care",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -142526,6 +142623,1493 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-accessible-promo": {
+  "title": "Making health promotion accessible",
+  "caption": "Much health depends on daily support: shopping, cooking and activity. Training carers and staff is part of health promotion.",
+  "alt": "Four boxes: easy read materials, pictures and real objects; annual health checks and health action plans; preparation and desensitisation for screening; involving carers and support staff.",
+  "description": [
+   "Easy read materials and videos.",
+   "Annual health checks.",
+   "Preparation and desensitisation for screening.",
+   "Involve carers and support staff."
+  ],
+  "course": "nursing",
+  "lesson": "Health promotion",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Health promotion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-admission-prevention": {
+  "title": "Preventing crises and admissions",
+  "caption": "Specialist teams aim to keep people at home: identify risk early, support intensively, and check that any admission is really needed.",
+  "alt": "A chain: dynamic support register identifies people at risk; intensive support team gives rapid help; keyworkers for children and young people; Care (Education) and Treatment Review checks whether admission is needed and plans discharge.",
+  "description": [
+   "Dynamic support registers identify people at risk.",
+   "Intensive support teams.",
+   "Keyworkers for children and young people.",
+   "C(E)TRs check whether admission is needed and plan discharge."
+  ],
+  "course": "nursing",
+  "lesson": "Community learning disability services",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Community learning disability services"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-autism-adjustments": {
+  "title": "Healthcare adjustments for autistic people",
+  "caption": "Small changes make care possible: preparation, a quiet space and literal language. Pain may be shown differently or not reported at all, so ask carers about usual behaviour.",
+  "alt": "Six adjustments around better care: prepare the person with visual information; reduce sensory load; clear, literal language with processing time; respect routines and special interests; use the person's communication method; observe for pain.",
+  "description": [
+   "Prepare people for appointments; use visual information.",
+   "Reduce sensory load.",
+   "Clear, literal language; allow processing time.",
+   "Respect routines and special interests.",
+   "Use the person's communication method.",
+   "Pain may be expressed differently."
+  ],
+  "course": "nursing",
+  "lesson": "Autism",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Autism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Prepare, Less sensory load, Literal language, Routines, Their communication, Watch for pain"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-autism-features": {
+  "title": "What autism is",
+  "caption": "Autism is a spectrum: needs vary widely. Most autistic people do not have a learning disability, though about a third or more of people with a learning disability are autistic.",
+  "alt": "Three boxes: differences in social communication and interaction; restricted and repetitive patterns, including a need for routine; and sensory differences, over- or under-sensitive.",
+  "description": [
+   "Social communication and interaction differences.",
+   "Restricted and repetitive patterns, need for routine and predictability.",
+   "Sensory differences: over- or under-sensitivity."
+  ],
+  "course": "nursing",
+  "lesson": "Autism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Autism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-autistic-overload": {
+  "title": "Masking, overload and burnout",
+  "caption": "Meltdowns and shutdowns are responses to overload, not deliberate behaviour: reduce demands and stimulation.",
+  "alt": "Four boxes. Masking: suppressing autistic traits to fit in, which is exhausting. Meltdown: overwhelm and loss of control. Shutdown: withdrawal. Autistic burnout: exhaustion and loss of skills after prolonged stress. A bar: higher anxiety, depression and suicide risk.",
+  "description": [
+   "Masking: suppressing autistic traits to fit in.",
+   "Meltdowns: overwhelm, loss of control.",
+   "Shutdowns: withdrawal.",
+   "Autistic burnout.",
+   "Higher anxiety, depression and suicide risk."
+  ],
+  "course": "nursing",
+  "lesson": "Autism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Autism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-avoidable-deaths": {
+  "title": "Why people with a learning disability die early",
+  "caption": "People with learning disabilities die on average more than 20 years earlier. LeDeR reviews find the same avoidable factors again and again.",
+  "alt": "A bar: more than 20 years earlier, many deaths avoidable (LeDeR). Below, four common factors: delays in recognising illness; diagnostic overshadowing; poor reasonable adjustments; inappropriate DNACPR decisions.",
+  "description": [
+   "Often more than 20 years earlier.",
+   "LeDeR reviews deaths in England.",
+   "Delays in recognising illness.",
+   "Diagnostic overshadowing.",
+   "Poor reasonable adjustments.",
+   "Inappropriate DNACPR decisions."
+  ],
+  "course": "nursing",
+  "lesson": "Foundations of learning disability nursing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Foundations of learning disability nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-cldn-role": {
+  "title": "The community learning disability nurse",
+  "caption": "The role is to help people use mainstream services with adjustments, not to replace them.",
+  "alt": "Six parts of the role around access to mainstream healthcare: health assessment and health action plans; annual health checks and screening; epilepsy and physical health; positive behaviour and mental health support; training carers and staff; liaison with GPs, hospitals, schools and social care.",
+  "description": [
+   "Health assessment and health action planning.",
+   "Access to mainstream healthcare with reasonable adjustments.",
+   "Epilepsy and physical health monitoring.",
+   "Positive behaviour support and mental health support.",
+   "Training family carers and support staff.",
+   "Liaison."
+  ],
+  "course": "nursing",
+  "lesson": "Community learning disability services",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Community learning disability services"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Health action plan, Health checks, Epilepsy, PBS, mental health, Train carers, Liaison"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-closed-culture": {
+  "title": "Warning signs of a closed culture",
+  "caption": "Abuse at Winterbourne View and Whorlton Hall grew in services that showed these signs. Staff who notice them must raise concerns.",
+  "alt": "A closed culture in the centre with six warning signs: poor leadership; isolation from families and community; high use of restraint; heavy use of agency staff; staff seeing residents as 'other'; and a lack of activities and advocacy.",
+  "description": [
+   "Poor leadership.",
+   "Isolation from families and the community.",
+   "High use of restraint.",
+   "Agency staff.",
+   "Staff who see residents as other.",
+   "Lack of activities and advocacy."
+  ],
+  "course": "nursing",
+  "lesson": "Safeguarding",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Safeguarding"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Poor leadership, Isolated, High restraint, Agency staff, Residents as 'other', No activities"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-down-syndrome-health": {
+  "title": "Health conditions linked with Down syndrome",
+  "caption": "Regular surveillance catches treatable problems. Hypothyroidism is common at every age, and dementia risk rises sharply from the 40s.",
+  "alt": "Trisomy 21 in the centre with eight associated conditions: congenital heart disease (about half of babies); hearing loss; vision problems; hypothyroidism; obstructive sleep apnoea; coeliac disease and diabetes; atlanto-axial instability; early-onset dementia.",
+  "description": [
+   "Congenital heart disease.",
+   "Hearing loss.",
+   "Vision problems.",
+   "Hypothyroidism.",
+   "Obstructive sleep apnoea.",
+   "Coeliac disease, diabetes, leukaemia.",
+   "Atlanto-axial instability.",
+   "Early-onset dementia."
+  ],
+  "course": "nursing",
+  "lesson": "Down syndrome",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Down syndrome"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "9 elements including the hub",
+    "ok": true,
+    "detail": "8 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Heart disease, Hearing loss, Vision, Hypothyroidism, Sleep apnoea, Coeliac, diabetes, Atlanto-axial instability, Early dementia"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ds-change-check": {
+  "title": "A change in someone with Down syndrome: is it dementia?",
+  "caption": "Early dementia in Down syndrome often shows as changes in personality, behaviour or daily skills, or new seizures, rather than memory loss. Treatable causes come first.",
+  "alt": "A chain: notice a change in behaviour, skills or personality, or new seizures; exclude hypothyroidism; exclude depression; check hearing and vision; check for sleep apnoea; compare with the baseline assessment; only then consider dementia.",
+  "description": [
+   "Early signs: personality, behaviour, daily skills, new seizures.",
+   "Exclude hypothyroidism, depression, hearing or vision loss, sleep apnoea.",
+   "Baseline assessments in early adulthood help detect decline."
+  ],
+  "course": "nursing",
+  "lesson": "Down syndrome",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Down syndrome"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-family-partners": {
+  "title": "Working with families",
+  "caption": "Families often know the person best, but an adult with capacity makes their own decisions. Listen to both and involve independent advocacy where views differ.",
+  "alt": "Three boxes: families as experts (how the person communicates and shows pain); carers' own needs (carers' assessment, short breaks, peer support); and balancing views (the person's rights, consent, independent advocacy).",
+  "description": [
+   "Families as experts.",
+   "Carers' assessments; respite or short breaks.",
+   "Balancing views: the person's right to decide; independent advocacy."
+  ],
+  "course": "nursing",
+  "lesson": "Family and carer support",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Family and carer support"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-incident-cycle": {
+  "title": "Responding to an incident, and learning from it",
+  "caption": "Each incident is information. Reviewing what happened and why, and looking for patterns, improves the PBS plan and prevents the next one.",
+  "alt": "A cycle: during the incident stay calm, keep everyone safe and reduce demands; follow the PBS plan with the least restrictive response; afterwards check for injuries and support the person and staff; debrief and record; review patterns and update the plan.",
+  "description": [
+   "Stay calm, keep everyone safe, reduce demands and stimulation, follow the PBS plan.",
+   "Least restrictive response.",
+   "Check for injuries, support the person and staff, debrief, record.",
+   "Look for patterns to improve the plan."
+  ],
+  "course": "nursing",
+  "lesson": "Challenging behaviour",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Challenging behaviour"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Review patterns → Calm and safe"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ld-abuse-signs": {
+  "title": "Signs of abuse",
+  "caption": "People with learning disabilities may not be able to tell you, or may not be believed. Changes in behaviour are often the first sign.",
+  "alt": "Four groups of signs. Behaviour: changes in mood, sleep or eating; fear of particular people or places. Physical: unexplained injuries, unusual bruising, weight loss, poor hygiene. Financial: missing money, new friends, unusual purchases (mate crime). Sexual: sexualised behaviour, STIs, pregnancy.",
+  "description": [
+   "Behaviour, mood, sleep, eating; fear of people or places.",
+   "Unexplained injuries, bruising, weight loss, poor hygiene.",
+   "Missing money, new friends, unusual purchases.",
+   "Sexualised behaviour, STIs or pregnancy."
+  ],
+  "course": "nursing",
+  "lesson": "Safeguarding",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Safeguarding"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ld-case-study": {
+  "title": "Structuring a learning disability case study",
+  "caption": "Centre the person's own voice and goals. Rare syndromes, distinctive behaviours and small services can identify people, so anonymise fully.",
+  "alt": "A chain: anonymise; the person (communication, health, support, goals); evidence and law (NICE, MCA, Equality Act, PBS, LeDeR); reasonable adjustments, capacity and multidisciplinary working; reflection on what will change in your practice.",
+  "description": [
+   "Anonymise fully.",
+   "Describe the person, their communication, health, support and goals.",
+   "Link to evidence and law.",
+   "Analyse reasonable adjustments, capacity and best interests, and multidisciplinary working.",
+   "Reflect."
+  ],
+  "course": "nursing",
+  "lesson": "Reflective learning and case studies in learning disability nursing",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Reflective learning and case studies in learning disability nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ld-family-life": {
+  "title": "Key transitions for families",
+  "caption": "Each transition can bring stress. Future planning for housing, support, finances and legal arrangements is best done before a crisis, especially as parents age.",
+  "alt": "A chain of life transitions: diagnosis; starting school; adolescence and transition to adult services; leaving home; parents ageing; bereavement. Future planning should happen before a crisis.",
+  "description": [
+   "Diagnosis, starting school, adolescence and transition to adult services, leaving home, parents ageing, bereavement.",
+   "Future planning: housing, support, finances, legal arrangements."
+  ],
+  "course": "nursing",
+  "lesson": "Family and carer support",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Family and carer support"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ld-health-priorities": {
+  "title": "Health promotion priorities",
+  "caption": "Accessible information, annual health checks and preparation for screening close the gap, while respecting people's right to make their own lifestyle choices.",
+  "alt": "Seven priorities around health promotion: weight; oral health; cancer screening; vaccinations; sexual health and relationships; mental wellbeing, sleep and activity; smoking and alcohol.",
+  "description": [
+   "Weight.",
+   "Oral health.",
+   "Screening: cervical, breast, bowel.",
+   "Vaccinations.",
+   "Sexual health and relationships.",
+   "Mental health and wellbeing, sleep and physical activity.",
+   "Smoking, alcohol and substance use."
+  ],
+  "course": "nursing",
+  "lesson": "Health promotion",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Health promotion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "8 elements including the hub",
+    "ok": true,
+    "detail": "7 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Weight, Oral health, Screening, Vaccinations, Sexual health, Wellbeing, Smoking, alcohol"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ld-history": {
+  "title": "From institutions to community: lessons from history",
+  "caption": "Each scandal showed the same thing: closed environments, power imbalances and low expectations allow harm. Openness, advocacy and community inclusion protect people.",
+  "alt": "A timeline: long-stay institutions for much of the 20th century; closure and community living from the 1970s; Valuing People (2001) with rights, independence, choice and inclusion; Winterbourne View (2011) exposes abuse; Transforming Care; Whorlton Hall (2019); Building the Right Support to reduce admissions.",
+  "description": [
+   "Long-stay institutions.",
+   "Closure from the 1970s onwards.",
+   "Valuing People (2001).",
+   "Winterbourne View (2011) and Whorlton Hall (2019) exposed abuse.",
+   "Transforming Care and Building the Right Support."
+  ],
+  "course": "nursing",
+  "lesson": "Foundations of learning disability nursing",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Foundations of learning disability nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ld-mdt-roles": {
+  "title": "Who's who in learning disability care",
+  "caption": "Many professionals, one person-centred plan and a named coordinator, with the person and family at the centre.",
+  "alt": "Eight professional roles: learning disability nurse (health, behaviour, capacity, coordination); psychiatrist (mental health, STOMP reviews); psychologist (PBS, cognitive assessment); speech and language therapist (communication and swallowing); occupational therapist (daily living, sensory); physiotherapist (mobility, posture); dietitian (nutrition, enteral feeding); social worker (safeguarding, support). The person, family, support staff and advocates are at the centre.",
+  "description": [
+   "Learning disability nurses.",
+   "Psychiatrists: STOMP reviews.",
+   "Psychologists: PBS.",
+   "Speech and language therapists: communication and swallowing.",
+   "Occupational therapists.",
+   "Physiotherapists.",
+   "Dietitians.",
+   "Social workers.",
+   "The person, family, support staff and advocates."
+  ],
+  "course": "nursing",
+  "lesson": "Multidisciplinary care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Multidisciplinary care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ld-placement-prep": {
+  "title": "Preparing for a learning disability placement",
+  "caption": "Address the person you are there to support, not their support staff.",
+  "alt": "Four boxes: communication (learn methods such as Makaton and some basic signs); people's homes (respect their space, routines and choices); training (Oliver McGowan, safeguarding, PBS); and raising concerns (recognise closed cultures).",
+  "description": [
+   "Learn communication methods such as Makaton.",
+   "Respect people's homes.",
+   "Mandatory training including Oliver McGowan training.",
+   "Know how to raise concerns and recognise closed cultures."
+  ],
+  "course": "nursing",
+  "lesson": "Preparing for a learning disability nursing placement",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Preparing for a learning disability nursing placement"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-living-options": {
+  "title": "Where people live, and who is in control",
+  "caption": "Supported living separates the tenancy from the support, which gives the person more control: they can change support without losing their home.",
+  "alt": "Five living arrangements: family home; supported living (own tenancy, separate support); Shared Lives (living with an approved carer's family); residential care home; independent living. Beneath: personal budgets and direct payments give choice and control.",
+  "description": [
+   "Family home.",
+   "Supported living: own tenancy, separate support.",
+   "Shared Lives.",
+   "Residential care homes.",
+   "Independent living.",
+   "Personal budgets and direct payments."
+  ],
+  "course": "nursing",
+  "lesson": "Independent living",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Independent living"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-neurodev-conditions": {
+  "title": "Neurodevelopmental conditions",
+  "caption": "These conditions often occur together and can mask each other, so assess the whole person rather than attributing everything to one known diagnosis.",
+  "alt": "Six boxes: autism; ADHD (inattention, hyperactivity-impulsivity); cerebral palsy (movement and posture from early brain injury); FASD (alcohol before birth); Fragile X syndrome; tic disorders and Tourette syndrome. A bar beneath: they often co-occur with learning disability, epilepsy and sensory impairment.",
+  "description": [
+   "Autism.",
+   "ADHD: inattention and/or hyperactivity-impulsivity.",
+   "Cerebral palsy: movement and posture.",
+   "FASD: alcohol exposure before birth.",
+   "Fragile X syndrome.",
+   "Tic disorders, including Tourette syndrome.",
+   "Conditions often occur together."
+  ],
+  "course": "nursing",
+  "lesson": "Neurodevelopmental conditions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Neurodevelopmental conditions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-pmld-needs": {
+  "title": "Health needs in profound and multiple learning disabilities",
+  "caption": "People with PMLD depend on others for all care, so problems are found only by people who know them well and look.",
+  "alt": "The person in the centre with six areas of need: communication through sounds, movement and expression; dysphagia and nutrition; 24-hour postural care; epilepsy; reflux and constipation; and sensory impairments.",
+  "description": [
+   "Communication through sounds, movement, expressions and behaviour.",
+   "Dysphagia and nutrition.",
+   "Posture: scoliosis, contractures.",
+   "Epilepsy.",
+   "Reflux, constipation, respiratory problems.",
+   "Sensory impairments."
+  ],
+  "course": "nursing",
+  "lesson": "Complex needs",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Complex needs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Communication, Dysphagia, Posture, Epilepsy, Reflux, constipation, Sensory"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-restrictive-practices": {
+  "title": "Restrictive practices and STOMP",
+  "caption": "Every restrictive practice is a last resort: lawful, proportionate and the least restrictive option, with a plan to reduce it. Prone restraint should be avoided because of the risk of death.",
+  "alt": "Five boxes for the types: physical restraint, seclusion, mechanical restraint, chemical restraint and environmental restriction. Beneath: last resort, least restrictive, with a reduction plan; avoid prone restraint; STOMP: review and reduce psychotropics given without a mental illness diagnosis.",
+  "description": [
+   "Physical, seclusion, mechanical, chemical, environmental.",
+   "Last resort, lawful, proportionate, least restrictive, with plans to reduce.",
+   "Avoid prone restraint.",
+   "STOMP: review and reduce psychotropics."
+  ],
+  "course": "nursing",
+  "lesson": "Challenging behaviour",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Challenging behaviour"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-safe-eating": {
+  "title": "Safe eating and drinking with dysphagia",
+  "caption": "Follow the person's eating and drinking plan exactly. Coughing, a wet voice or repeated chest infections suggest aspiration.",
+  "alt": "Four boxes: the SLT eating and drinking plan; the right IDDSI texture; upright positioning; slow pacing with supervision. Beneath: signs of aspiration are coughing, a wet voice and chest infections.",
+  "description": [
+   "Speech and language therapy assessment and eating and drinking plan.",
+   "IDDSI textures.",
+   "Upright positioning, pacing, supervision.",
+   "Signs of aspiration: coughing, wet voice, chest infections."
+  ],
+  "course": "nursing",
+  "lesson": "Complex needs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Complex needs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-seizure-999": {
+  "title": "When to call an ambulance for a seizure",
+  "caption": "Rescue medication such as buccal midazolam is given only by trained staff, following the person's own plan.",
+  "alt": "Four reasons to call 999: a seizure lasting 5 minutes or more without a rescue plan; rescue medication doesn't work; injury; a first seizure.",
+  "description": [
+   "5 minutes or more without a rescue plan.",
+   "Rescue medication doesn't work.",
+   "After injury.",
+   "A first seizure."
+  ],
+  "course": "nursing",
+  "lesson": "Epilepsy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Epilepsy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-seizure-record": {
+  "title": "What a seizure record captures",
+  "caption": "Seizures in people with learning disabilities can be subtle, or behaviour can be mistaken for seizures. Accurate records, and video where appropriate, help diagnosis and treatment.",
+  "alt": "Six boxes: type, time, duration, triggers, recovery and injuries. Beneath: video recordings, with consent or in best interests, help diagnosis.",
+  "description": [
+   "Type, time, duration, triggers, recovery, injuries.",
+   "Video recordings help diagnosis."
+  ],
+  "course": "nursing",
+  "lesson": "Epilepsy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Epilepsy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-sudep-reduction": {
+  "title": "Reducing the risk of SUDEP",
+  "caption": "SUDEP is a leading cause of epilepsy-related death, with higher risk from uncontrolled tonic-clonic seizures, especially at night.",
+  "alt": "Reducing SUDEP risk in the centre with five measures: optimise seizure control; take medicines consistently; night-time monitoring where appropriate; safety in bathing; discuss the risks with the person and family.",
+  "description": [
+   "Optimise seizure control.",
+   "Take medicines consistently.",
+   "Night-time monitoring where appropriate.",
+   "Safety in bathing.",
+   "Discuss risks with the person and family."
+  ],
+  "course": "nursing",
+  "lesson": "Epilepsy",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Epilepsy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Seizure control, Consistent medicines, Night monitoring, Bathing safety, Talk about risk"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-supported-decision": {
+  "title": "Supporting a person to make a decision",
+  "caption": "Take all practicable steps before concluding someone lacks capacity. One verbal explanation is not enough.",
+  "alt": "A chain: the right time and place; accessible information (easy read, pictures, objects, visits); small parts, time and repetition; involve people who know the person; speech and language therapy advice; record the steps taken.",
+  "description": [
+   "Right time and place.",
+   "Accessible formats: easy read, pictures, objects, demonstrations, real experiences.",
+   "Small parts; allow time; repeat.",
+   "Involve people who know the person.",
+   "Speech and language therapy advice.",
+   "Record the steps taken."
+  ],
+  "course": "nursing",
+  "lesson": "Mental capacity",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u13.js: Mental capacity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

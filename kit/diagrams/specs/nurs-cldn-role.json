@@ -1,0 +1,63 @@
+{
+ "id": "nurs-cldn-role",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Community learning disability services",
+ "title": "The community learning disability nurse",
+ "caption": "The role is to help people use mainstream services with adjustments, not to replace them.",
+ "alt": "Six parts of the role around access to mainstream healthcare: health assessment and health action plans; annual health checks and screening; epilepsy and physical health; positive behaviour and mental health support; training carers and staff; liaison with GPs, hospitals, schools and social care.",
+ "description": [
+  "Health assessment and health action planning.",
+  "Access to mainstream healthcare with reasonable adjustments.",
+  "Epilepsy and physical health monitoring.",
+  "Positive behaviour support and mental health support.",
+  "Training family carers and support staff.",
+  "Liaison."
+ ],
+ "terms": [
+  "health action planning",
+  "mainstream healthcare",
+  "annual health checks",
+  "Epilepsy",
+  "Positive behaviour support",
+  "Training",
+  "Liaison"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "Access to mainstream care",
+  "note": "with adjustments"
+ },
+ "arms": [
+  {
+   "label": "Health action plan",
+   "dir": 0
+  },
+  {
+   "label": "Health checks",
+   "note": "screening, appointments",
+   "dir": 60
+  },
+  {
+   "label": "Epilepsy",
+   "note": "physical health",
+   "dir": 120
+  },
+  {
+   "label": "PBS, mental health",
+   "dir": 180
+  },
+  {
+   "label": "Train carers",
+   "note": "and support staff",
+   "dir": 240
+  },
+  {
+   "label": "Liaison",
+   "note": "GP, hospital, school",
+   "dir": 300
+  }
+ ]
+}

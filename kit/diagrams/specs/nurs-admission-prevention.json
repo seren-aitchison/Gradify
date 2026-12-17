@@ -1,0 +1,42 @@
+{
+ "id": "nurs-admission-prevention",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Community learning disability services",
+ "title": "Preventing crises and admissions",
+ "caption": "Specialist teams aim to keep people at home: identify risk early, support intensively, and check that any admission is really needed.",
+ "alt": "A chain: dynamic support register identifies people at risk; intensive support team gives rapid help; keyworkers for children and young people; Care (Education) and Treatment Review checks whether admission is needed and plans discharge.",
+ "description": [
+  "Dynamic support registers identify people at risk.",
+  "Intensive support teams.",
+  "Keyworkers for children and young people.",
+  "C(E)TRs check whether admission is needed and plan discharge."
+ ],
+ "terms": [
+  "Dynamic support registers",
+  "Intensive support teams",
+  "Keyworkers",
+  "Care (Education) and Treatment Reviews"
+ ],
+ "kind": "chain",
+ "end": "the aim: support in the community, not a hospital far from home",
+ "steps": [
+  {
+   "label": "Dynamic support register",
+   "note": "identify risk early"
+  },
+  {
+   "label": "Intensive support team",
+   "note": "rapid, intensive help"
+  },
+  {
+   "label": "Keyworker",
+   "note": "children and young people"
+  },
+  {
+   "label": "C(E)TR",
+   "note": "is admission needed?"
+  }
+ ]
+}

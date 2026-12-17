@@ -1,0 +1,53 @@
+{
+ "id": "nurs-supported-decision",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Mental capacity",
+ "title": "Supporting a person to make a decision",
+ "caption": "Take all practicable steps before concluding someone lacks capacity. One verbal explanation is not enough.",
+ "alt": "A chain: the right time and place; accessible information (easy read, pictures, objects, visits); small parts, time and repetition; involve people who know the person; speech and language therapy advice; record the steps taken.",
+ "description": [
+  "Right time and place.",
+  "Accessible formats: easy read, pictures, objects, demonstrations, real experiences.",
+  "Small parts; allow time; repeat.",
+  "Involve people who know the person.",
+  "Speech and language therapy advice.",
+  "Record the steps taken."
+ ],
+ "terms": [
+  "time and place",
+  "accessible formats",
+  "easy read",
+  "Break information into small parts",
+  "people who know the person",
+  "speech and language therapy",
+  "Record the steps"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Time and place",
+   "note": "calm, familiar"
+  },
+  {
+   "label": "Accessible info",
+   "note": "easy read, objects, visits"
+  },
+  {
+   "label": "Small parts",
+   "note": "time, repetition"
+  },
+  {
+   "label": "People who know them",
+   "note": "how they communicate"
+  },
+  {
+   "label": "SLT advice"
+  },
+  {
+   "label": "Record",
+   "note": "the steps taken"
+  }
+ ]
+}

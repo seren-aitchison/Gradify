@@ -20,11 +20,14 @@ H: History and its lessons
 - **Valuing People** (2001) set principles of rights, independence, choice and inclusion.
 - **Winterbourne View** (2011) and **Whorlton Hall** (2019) exposed abuse in hospital settings, leading to programmes such as **Transforming Care** and **Building the Right Support** to reduce inpatient admissions and develop community support.
 - The lesson: closed environments, power imbalances and low expectations allow harm; openness, advocacy and community inclusion protect people.
+D: nurs-ld-history
 H: Health inequalities
 - People with learning disabilities die, on average, **much younger** than the general population, often more than 20 years earlier, and many deaths are from causes that are treatable or preventable with good care.
 - The **LeDeR** programme (Learning from Lives and Deaths – people with a learning disability and autistic people) reviews deaths in England to identify learning and drive improvement.
 - Common factors in avoidable deaths include delays in recognising illness, diagnostic overshadowing, poor reasonable adjustments and inappropriate DNACPR decisions.
 - The **Oliver McGowan Mandatory Training** on learning disability and autism became a requirement for health and social care staff in England (Health and Care Act 2022).
+D: nurs-ld-health-conditions
+D: nurs-avoidable-deaths
 K: Learning disability nurses protect rights and health; history teaches the dangers of closed institutions, and LeDeR shows the scale of avoidable early deaths.
 !: Assuming poorer health outcomes are inevitable in learning disability. Many early deaths are avoidable with good, adjusted care.
 T: Learning disability nurse | A registered nurse in the learning disability field
@@ -120,6 +123,7 @@ H: Common conditions
 - **Cerebral palsy**: movement and posture disorders from early brain injury; may occur with learning disability, epilepsy and sensory impairment.
 - **Fetal alcohol spectrum disorder (FASD)**: effects of alcohol exposure before birth, including learning, memory, attention and behaviour difficulties.
 - **Fragile X syndrome**, **tic disorders** (including Tourette syndrome), **developmental coordination disorder** (dyspraxia) and **developmental language disorder**.
+D: nurs-neurodev-conditions
 H: Co-occurrence
 - Conditions often occur together: many people with a learning disability are also autistic or have ADHD, epilepsy or sensory impairments.
 - Co-occurring conditions can mask each other or be overlooked (diagnostic overshadowing).
@@ -131,6 +135,7 @@ H: Nursing support
 - Environmental adjustments for attention and sensory needs.
 - Monitoring of medicines (such as ADHD stimulants: appetite, sleep, growth, heart rate and blood pressure).
 - Support for families and education settings.
+D: nurs-communication-methods
 K: Neurodevelopmental conditions, including ADHD, cerebral palsy and FASD, often co-occur with learning disability; assess holistically and support strengths with adjusted environments.
 !: Attributing all difficulties to one known condition. Co-occurring conditions such as ADHD or sensory impairment may be missed.
 T: Neurodevelopmental condition | A condition affecting brain development, such as autism, ADHD or learning disability
@@ -171,6 +176,7 @@ H: What autism is
 - **Sensory differences**: over- or under-sensitivity to sound, light, touch, smell, taste, temperature or pain.
 - Autism is a spectrum; needs vary widely. Around a third or more of people with a learning disability are autistic, but most autistic people don't have a learning disability.
 - Many autistic people prefer **identity-first language** ("autistic person"); ask.
+D: nurs-autism-features
 H: Healthcare adjustments
 - Prepare people for appointments: what will happen, who they will meet, how long it will take; use visual information.
 - **Reduce sensory load**: quiet rooms, dimmed lights, fewer people, avoiding waiting in busy areas.
@@ -178,11 +184,13 @@ H: Healthcare adjustments
 - Respect routines and **special interests**, which can be calming.
 - Use the person's **communication method** and involve trusted people.
 - Pain may be expressed differently or not reported; use behavioural observation and ask carers about usual behaviour.
+D: nurs-autism-adjustments
 H: Masking, burnout and mental health
 - **Masking** (camouflaging): suppressing autistic traits to fit in, which is exhausting and linked to poor mental health.
 - **Autistic burnout**: exhaustion and loss of skills after prolonged stress.
 - **Meltdowns** (overwhelm, loss of control) and **shutdowns** (withdrawal) are responses to overload, not deliberate behaviour.
 - Anxiety, depression and suicide risk are higher in autistic people; mental health care needs adjustments.
+D: nurs-autistic-overload
 H: Law and policy
 P: The **Autism Act 2009** (England) led to a national autism strategy and statutory guidance for local services. Autistic people are protected by the Equality Act 2010, and reasonable adjustments are a legal duty.
 K: Autism involves differences in communication, sensory processing and routine; reduce sensory load, use clear language, prepare people and recognise masking and burnout.
@@ -230,6 +238,7 @@ H: Associated health conditions
 - **Obstructive sleep apnoea**, **coeliac disease**, **diabetes**, **leukaemia** (higher risk in childhood).
 - **Atlanto-axial instability** (neck): watch for neurological signs.
 - **Early-onset dementia** (Alzheimer's disease): risk rises sharply from the 40s.
+D: nurs-down-syndrome-health
 H: Health surveillance
 - Specialised **growth charts** for children with Down syndrome.
 - Regular hearing, vision, thyroid and heart checks according to national surveillance guidelines.
@@ -239,6 +248,7 @@ H: Dementia in Down syndrome
 - Early signs may be changes in personality, behaviour, or daily skills, or new seizures, rather than memory loss.
 - Exclude other causes (such as hypothyroidism, depression, hearing or vision loss, sleep apnoea) before diagnosing dementia.
 - Plan support and environments to maintain quality of life.
+D: nurs-ds-change-check
 H: Rights
 P: The **Down Syndrome Act 2022** (England) requires guidance on meeting the needs of people with Down syndrome in health, social care, education and housing.
 K: Down syndrome is usually trisomy 21; monitor heart, hearing, vision, thyroid and other risks, and watch for early-onset dementia while excluding treatable causes.
@@ -442,6 +452,7 @@ H: No assumptions
 - A learning disability doesn't mean a person lacks capacity: capacity is **decision-specific** and **time-specific**.
 - Many people with learning disabilities can make many decisions with the right support.
 - A person's unwise decision doesn't on its own show a lack of capacity.
+D: nurs-mca-principles
 H: Supported decision-making
 - Choose the right **time and place** (when the person is calm, alert, in a familiar setting).
 - Present information in **accessible formats**: easy read, pictures, objects, demonstrations, real experiences (such as visiting a new home).
@@ -449,11 +460,13 @@ H: Supported decision-making
 - Involve **people who know the person** and how they communicate.
 - Use speech and language therapy advice.
 - Record the steps taken to support the decision.
+D: nurs-supported-decision
 H: When a person lacks capacity
 - Decide in their **best interests**, using the checklist: their past and present wishes, feelings, beliefs and values; consulting family, carers and others; considering less restrictive options.
 - Involve an **IMCA** for serious medical treatment or accommodation decisions when there is no one else appropriate to consult.
 - **Deprivation of liberty**: many people with learning disabilities in care settings are under continuous supervision and control (the *Cheshire West* case concerned a man with learning disabilities); lawful authorisation is needed.
 - Young people aged 16–17 are covered by most of the MCA.
+D: nurs-best-interests-checklist
 H: Day-to-day decisions
 P: Many small decisions (what to wear, eat or do) are made every day. Support choice in these, which builds confidence and skills for bigger decisions.
 K: Never assume incapacity from a learning disability; support decisions with accessible information and time, and make best interests decisions carefully with those who know the person.
@@ -656,15 +669,18 @@ H: Definition and impact
 - Without good support, people may face exclusion, abuse, over-medication, restrictive practices and inpatient admission far from home.
 H: Contributing factors
 - Communication difficulties, sensory needs, pain and physical illness, mental health problems, trauma, boring or restrictive environments, poor support, changes in routine and staff.
+D: nurs-abc-functions
 H: Restrictive practices and medication
 - **Restrictive practices** (physical restraint, seclusion, mechanical restraint, chemical restraint, environmental restrictions) must be a last resort, lawful, proportionate and the least restrictive option, with plans to reduce them.
 - **Prone restraint** should be avoided because of the risk of death.
 - **STOMP**: antipsychotics and other psychotropics are often prescribed to people with learning disabilities without a mental illness diagnosis; they have serious side effects and should be reviewed and reduced where possible.
+D: nurs-restrictive-practices
 H: Responding to incidents
 - Stay calm, keep everyone safe, reduce demands and stimulation, follow the PBS plan.
 - Use the least restrictive response.
 - After the incident: check for injuries, support the person and staff, debrief, record, and review what happened and why.
 - Look for patterns over time to improve the plan.
+D: nurs-incident-cycle
 H: Services
 P: **Building the Right Support** aims to reduce admissions of people with learning disabilities and autistic people to specialist hospitals, using community intensive support teams, dynamic support registers and **Care (Education) and Treatment Reviews** to prevent inappropriate admission.
 K: Behaviour that challenges reflects unmet needs and challenges services; minimise restrictive practices and inappropriate medication, respond calmly and review incidents.
@@ -767,10 +783,14 @@ H: Seizure records and plans
 - **Epilepsy care plans**: individual descriptions of the person's seizures, what to do, when to call for help.
 - **Rescue medication plans**: for example, **buccal midazolam** given according to an individual protocol (such as after a seizure has lasted a set time); only trained staff should give it.
 - Call an ambulance if a seizure lasts 5 minutes or more without a rescue plan, if rescue medication doesn't work, after injury, or if it is a first seizure.
+D: nurs-seizure-response
+D: nurs-seizure-999
+D: nurs-seizure-record
 H: Reducing harm and SUDEP
 - **SUDEP** (sudden unexpected death in epilepsy) is a leading cause of epilepsy-related death; risk is higher with uncontrolled tonic-clonic seizures, especially at night.
 - Measures: optimising seizure control, taking medicines consistently, night-time monitoring where appropriate, safety in bathing, and discussing risks with the person and family.
 - Regular **medication reviews**: anti-seizure medicines can cause side effects such as sedation, mood changes and bone health problems; check for interactions.
+D: nurs-sudep-reduction
 H: Living with epilepsy
 P: Balance safety with independence: activities such as swimming can be possible with supervision and planning. Recognise the emotional impact and the risk of over-protection.
 K: Epilepsy is common in learning disability; keep accurate seizure records, follow individual rescue plans, and reduce SUDEP risk through good seizure control and monitoring.
@@ -812,11 +832,13 @@ H: Profound and multiple learning disabilities
 - People with PMLD may communicate through sounds, movement, expressions and behaviour, and depend on others for all aspects of care.
 - Health needs often include epilepsy, dysphagia, reflux, respiratory problems, scoliosis, contractures, constipation and sensory impairments.
 - Care must be person-centred and based on detailed knowledge of the individual.
+D: nurs-pmld-needs
 H: Dysphagia and nutrition
 - **Speech and language therapy** assessment; follow the person's **eating and drinking plan**.
 - **IDDSI** levels describe modified food and drink textures.
 - Safe positioning (upright), pacing, supervision and recognising signs of aspiration (coughing, wet voice, chest infections).
 - **Enteral feeding** (such as gastrostomy): stoma care, feeding regimes, medication administration via tubes, and continued oral care.
+D: nurs-safe-eating
 H: 24-hour postural care
 - People who spend long periods in fixed positions are at risk of body shape changes (such as windswept hips and scoliosis), which affect breathing, eating, comfort and pain.
 - **24-hour postural care** uses positioning equipment in lying, sitting and standing, with physiotherapy input, to protect body shape.
@@ -869,13 +891,16 @@ H: Signs
 - Unexplained injuries, bruising in unusual places, weight loss, poor hygiene.
 - Missing money or possessions, new "friends", unusual purchases.
 - Sexualised behaviour, sexually transmitted infections or pregnancy.
+D: nurs-ld-abuse-signs
 H: Responding
 - Make sure the person is safe; listen, using their communication method; don't investigate yourself or promise secrecy.
 - Report to the safeguarding lead and local authority according to local procedures; call the police if there is immediate danger or a crime.
 - Support the person to give their account (using intermediaries, such as **registered intermediaries** in the criminal justice system).
 - Record facts accurately.
+D: nurs-safeguarding-response
 H: Closed cultures
 P: Warning signs include poor leadership, isolation from families and the community, high use of restraint and agency staff, staff who see residents as "other", and a lack of activities and advocacy. The CQC defines closed cultures as those more likely to lead to harm. Nurses must speak up, using whistleblowing routes if necessary.
+D: nurs-closed-culture
 K: People with learning disabilities face higher risks of abuse including mate crime; recognise signs, respond through their communication methods and report, and challenge closed cultures.
 !: Dismissing a disclosure because the person has a learning disability. People with learning disabilities must be listened to and believed.
 T: Mate crime | Befriending a person in order to exploit or abuse them
@@ -923,9 +948,11 @@ H: Balancing views
 - Adults with learning disabilities have the right to make their own decisions where they have capacity, which can create tensions with families.
 - Listen to both, support the person's voice, and involve independent advocacy where needed.
 - Share information with families in line with consent and confidentiality.
+D: nurs-family-partners
 H: Key transitions
 - Diagnosis, starting school, adolescence and transition to adult services, leaving home, parents ageing, bereavement.
 - **Future planning**: housing, support, finances (such as trusts), and legal arrangements, ideally before a crisis.
+D: nurs-ld-family-life
 H: Parents with learning disabilities
 P: Some parents have learning disabilities themselves. With the right support (easy read information, practical teaching, ongoing help), many parent well. Services should assess support needs, not assume inability to parent.
 K: Families are expert partners with their own needs; support them, balance their views with the person's rights, and plan for transitions and the future.
@@ -972,11 +999,13 @@ H: The community learning disability nurse
 - Positive behaviour support and mental health support.
 - Training and supporting family carers and support staff.
 - Liaison with GPs, hospitals, schools and social care.
+D: nurs-cldn-role
 H: Preventing crises and admissions
 - **Intensive support teams** provide rapid, intensive help to people at risk of placement breakdown or admission.
 - **Dynamic support registers** identify people at risk of admission so support can be put in place early.
 - **Care (Education) and Treatment Reviews (C(E)TRs)** check whether admission is needed and plan discharge.
 - **Keyworkers** for children and young people at risk of admission (England).
+D: nurs-admission-prevention
 H: Working with others
 P: Good community support depends on partnership with primary care, social care, housing, education, employment services, the voluntary sector and families. Mainstream services should be accessible to people with learning disabilities, with specialist teams supporting rather than replacing them.
 K: Community learning disability teams provide specialist support, help people use mainstream services, and prevent crises through intensive support, dynamic support registers and C(E)TRs.
@@ -1074,12 +1103,14 @@ H: Priorities
 - **Sexual health and relationships**: accessible education and support.
 - **Mental health and wellbeing**, sleep and physical activity.
 - **Smoking, alcohol and substance use**, which may be less common overall but still need attention.
+D: nurs-ld-health-priorities
 H: Making it accessible
 - **Easy read** materials and videos; use pictures and real objects.
 - **Annual health checks** as a vehicle for health promotion and health action plans.
 - Preparation and desensitisation for screening (such as visits, models and practice).
 - Involve carers and support staff, who influence daily routines.
 - Health promotion groups and peer education.
+D: nurs-accessible-promo
 H: Choice and autonomy
 P: People with learning disabilities have the same right as anyone to make lifestyle choices, including unhealthy ones, where they have capacity. Provide accessible information, support and opportunities, rather than imposing restrictions. Where a person lacks capacity for a decision, best interests decisions should still respect their preferences and quality of life.
 H: The role of support staff
@@ -1129,6 +1160,7 @@ H: Choice and control
 - **Personal budgets**: an amount of money for a person's assessed care and support needs.
 - **Direct payments**: a personal budget paid to the person (or a representative) to arrange their own support.
 - **Person-centred planning**: tools such as one-page profiles and person-centred reviews.
+D: nurs-living-options
 H: Skills and opportunities
 - Daily living skills: cooking, budgeting, travel training, using technology.
 - **Employment**: supported employment (such as job coaching) helps people find and keep paid work; few people with learning disabilities are in paid work.
@@ -1181,6 +1213,7 @@ H: Who is involved
 - **Social workers**: assessment, safeguarding and support arrangements.
 - **GPs**, **pharmacists**, **dentists**, **audiologists**, **optometrists**, and **education** staff.
 - The **person**, **family**, **support staff** and **advocates**.
+D: nurs-ld-mdt-roles
 H: Working well together
 - One **person-centred plan** shared across the team, rather than separate plans.
 - A **named coordinator**.
@@ -1188,6 +1221,7 @@ H: Working well together
 - Joint assessments and reviews where possible.
 - Clear responsibility for each action.
 - Making meetings accessible so the person can take part (easy read agendas, shorter meetings, preferred settings).
+D: nurs-coordination-loop
 H: Across agencies
 P: Health, social care, education, housing and employment services all affect people's lives. Education, health and care (EHC) plans for children and young people, and integrated care arrangements for adults, help coordinate support.
 H: Challenges
@@ -1285,6 +1319,8 @@ H: Preparation
 - Understand you may be working in **people's homes**: respect their space, routines and choices.
 - Complete mandatory training, including the **Oliver McGowan training**, safeguarding and positive behaviour support or de-escalation training where required.
 - Know how to raise concerns and recognise closed cultures.
+D: nurs-communication-methods
+D: nurs-ld-placement-prep
 H: Learning goals
 - Examples: using total communication; contributing to a health action plan or annual health check; supporting a reasonable adjustment in hospital; observing a PBS functional assessment; taking part in a capacity assessment or best interests meeting; supporting epilepsy care; observing a dysphagia assessment.
 - Agree goals at the initial interview and link them to your practice assessment document.
@@ -1328,6 +1364,7 @@ H: Reflecting in learning disability nursing
 - Use models such as **Gibbs**, **Driscoll** or **Johns**, with supervision.
 - Reflect on communication, capacity and consent, reasonable adjustments, behaviour that challenges and restrictive practice, family partnership, and rights and inclusion.
 - Examine your own assumptions and attitudes about disability.
+D: nurs-gibbs-cycle
 H: The person's voice
 P: Case studies and reflections should centre the person's own perspective: what matters to them, how they communicate, their strengths and goals. Where the person uses non-verbal communication, describe how you understood their views and who helped.
 H: Writing a case study
@@ -1336,6 +1373,7 @@ H: Writing a case study
 - Link care to **evidence and law**: NICE guidance, the Mental Capacity Act, the Equality Act, PBS, LeDeR findings.
 - Analyse **reasonable adjustments**, **capacity and best interests**, and **multidisciplinary** working.
 - Reflect on what you learned and how your practice will change.
+D: nurs-ld-case-study
 H: Example structure: a man with a learning disability admitted to hospital with pneumonia
 - His communication, baseline and hospital passport.
 - Recognition of illness (soft signs, carer concern) and avoiding diagnostic overshadowing.
@@ -1343,6 +1381,7 @@ H: Example structure: a man with a learning disability admitted to hospital with
 - Dysphagia assessment and preventing further aspiration.
 - Discharge with community team and carers.
 - Reflection on advocacy and challenging assumptions.
+D: nurs-adjustments-pathway
 K: Reflect on rights, communication and adjustments, centre the person's voice, and write anonymised case studies linking care to evidence and law.
 !: Writing a case study only from the professionals' perspective. Centre the person's own voice and goals.
 T: Values-based practice | Making the values of all involved explicit to support balanced decisions

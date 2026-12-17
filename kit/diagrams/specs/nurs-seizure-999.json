@@ -1,0 +1,56 @@
+{
+ "id": "nurs-seizure-999",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Epilepsy",
+ "title": "When to call an ambulance for a seizure",
+ "caption": "Rescue medication such as buccal midazolam is given only by trained staff, following the person's own plan.",
+ "alt": "Four reasons to call 999: a seizure lasting 5 minutes or more without a rescue plan; rescue medication doesn't work; injury; a first seizure.",
+ "description": [
+  "5 minutes or more without a rescue plan.",
+  "Rescue medication doesn't work.",
+  "After injury.",
+  "A first seizure."
+ ],
+ "terms": [
+  "5 minutes",
+  "rescue plan",
+  "rescue medication doesn't work",
+  "injury",
+  "first seizure",
+  "buccal midazolam"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "5 minutes +",
+   "col": 0,
+   "row": 0,
+   "note": "and no rescue plan",
+   "colour": "bad"
+  },
+  {
+   "label": "Rescue fails",
+   "col": 1,
+   "row": 0,
+   "note": "medication hasn't worked",
+   "colour": "bad"
+  },
+  {
+   "label": "Injury",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "First seizure",
+   "col": 3,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "nurs-incident-cycle",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Challenging behaviour",
+ "title": "Responding to an incident, and learning from it",
+ "caption": "Each incident is information. Reviewing what happened and why, and looking for patterns, improves the PBS plan and prevents the next one.",
+ "alt": "A cycle: during the incident stay calm, keep everyone safe and reduce demands; follow the PBS plan with the least restrictive response; afterwards check for injuries and support the person and staff; debrief and record; review patterns and update the plan.",
+ "description": [
+  "Stay calm, keep everyone safe, reduce demands and stimulation, follow the PBS plan.",
+  "Least restrictive response.",
+  "Check for injuries, support the person and staff, debrief, record.",
+  "Look for patterns to improve the plan."
+ ],
+ "terms": [
+  "Stay calm",
+  "reduce demands",
+  "PBS plan",
+  "least restrictive",
+  "injuries",
+  "debrief",
+  "patterns"
+ ],
+ "kind": "cycle",
+ "steps": [
+  {
+   "label": "Calm and safe",
+   "note": "reduce demands"
+  },
+  {
+   "label": "PBS plan",
+   "note": "least restrictive"
+  },
+  {
+   "label": "Afterwards",
+   "note": "injuries, support"
+  },
+  {
+   "label": "Debrief, record"
+  },
+  {
+   "label": "Review patterns",
+   "note": "update the plan"
+  }
+ ]
+}

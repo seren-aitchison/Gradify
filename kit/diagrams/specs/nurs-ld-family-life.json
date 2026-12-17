@@ -1,0 +1,46 @@
+{
+ "id": "nurs-ld-family-life",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Family and carer support",
+ "title": "Key transitions for families",
+ "caption": "Each transition can bring stress. Future planning for housing, support, finances and legal arrangements is best done before a crisis, especially as parents age.",
+ "alt": "A chain of life transitions: diagnosis; starting school; adolescence and transition to adult services; leaving home; parents ageing; bereavement. Future planning should happen before a crisis.",
+ "description": [
+  "Diagnosis, starting school, adolescence and transition to adult services, leaving home, parents ageing, bereavement.",
+  "Future planning: housing, support, finances, legal arrangements."
+ ],
+ "terms": [
+  "Diagnosis",
+  "starting school",
+  "transition to adult services",
+  "leaving home",
+  "parents ageing",
+  "bereavement",
+  "Future planning"
+ ],
+ "kind": "chain",
+ "end": "future planning (housing, support, finances, legal) before a crisis",
+ "steps": [
+  {
+   "label": "Diagnosis"
+  },
+  {
+   "label": "Starting school"
+  },
+  {
+   "label": "Adult services",
+   "note": "adolescence, transition"
+  },
+  {
+   "label": "Leaving home"
+  },
+  {
+   "label": "Parents ageing"
+  },
+  {
+   "label": "Bereavement"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "nurs-neurodev-conditions",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Neurodevelopmental conditions",
+ "title": "Neurodevelopmental conditions",
+ "caption": "These conditions often occur together and can mask each other, so assess the whole person rather than attributing everything to one known diagnosis.",
+ "alt": "Six boxes: autism; ADHD (inattention, hyperactivity-impulsivity); cerebral palsy (movement and posture from early brain injury); FASD (alcohol before birth); Fragile X syndrome; tic disorders and Tourette syndrome. A bar beneath: they often co-occur with learning disability, epilepsy and sensory impairment.",
+ "description": [
+  "Autism.",
+  "ADHD: inattention and/or hyperactivity-impulsivity.",
+  "Cerebral palsy: movement and posture.",
+  "FASD: alcohol exposure before birth.",
+  "Fragile X syndrome.",
+  "Tic disorders, including Tourette syndrome.",
+  "Conditions often occur together."
+ ],
+ "terms": [
+  "Autism",
+  "ADHD",
+  "Cerebral palsy",
+  "Fetal alcohol spectrum disorder",
+  "Fragile X syndrome",
+  "Tourette syndrome",
+  "occur together"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 84,
+ "blocks": [
+  {
+   "label": "Autism",
+   "col": 0,
+   "row": 0,
+   "note": "communication, sensory, routine",
+   "colour": "a1"
+  },
+  {
+   "label": "ADHD",
+   "col": 1,
+   "row": 0,
+   "note": "inattention, hyperactivity-impulsivity",
+   "colour": "a2"
+  },
+  {
+   "label": "Cerebral palsy",
+   "col": 2,
+   "row": 0,
+   "note": "movement, posture: early brain injury",
+   "colour": "a3"
+  },
+  {
+   "label": "FASD",
+   "col": 0,
+   "row": 1,
+   "note": "alcohol exposure before birth",
+   "colour": "a4"
+  },
+  {
+   "label": "Fragile X",
+   "col": 1,
+   "row": 1,
+   "note": "a genetic cause",
+   "colour": "a5"
+  },
+  {
+   "label": "Tics, Tourette",
+   "col": 2,
+   "row": 1,
+   "note": "and dyspraxia, DLD",
+   "colour": "a1"
+  },
+  {
+   "label": "They often co-occur, with each other and with epilepsy and sensory loss",
+   "col": 0,
+   "row": 2,
+   "cs": 3,
+   "colour": "bad"
+  }
+ ]
+}

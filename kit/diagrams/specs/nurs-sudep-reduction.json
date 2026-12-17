@@ -1,0 +1,55 @@
+{
+ "id": "nurs-sudep-reduction",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Epilepsy",
+ "title": "Reducing the risk of SUDEP",
+ "caption": "SUDEP is a leading cause of epilepsy-related death, with higher risk from uncontrolled tonic-clonic seizures, especially at night.",
+ "alt": "Reducing SUDEP risk in the centre with five measures: optimise seizure control; take medicines consistently; night-time monitoring where appropriate; safety in bathing; discuss the risks with the person and family.",
+ "description": [
+  "Optimise seizure control.",
+  "Take medicines consistently.",
+  "Night-time monitoring where appropriate.",
+  "Safety in bathing.",
+  "Discuss risks with the person and family."
+ ],
+ "terms": [
+  "SUDEP",
+  "seizure control",
+  "medicines consistently",
+  "night-time monitoring",
+  "bathing",
+  "discussing risks"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "Lower SUDEP risk",
+  "note": "tonic-clonic, night"
+ },
+ "arms": [
+  {
+   "label": "Seizure control",
+   "note": "medication reviews",
+   "dir": 0
+  },
+  {
+   "label": "Consistent medicines",
+   "dir": 72
+  },
+  {
+   "label": "Night monitoring",
+   "note": "where appropriate",
+   "dir": 144
+  },
+  {
+   "label": "Bathing safety",
+   "dir": 216
+  },
+  {
+   "label": "Talk about risk",
+   "note": "person and family",
+   "dir": 288
+  }
+ ]
+}

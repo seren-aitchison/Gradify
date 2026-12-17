@@ -1,0 +1,71 @@
+{
+ "id": "nurs-restrictive-practices",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Challenging behaviour",
+ "title": "Restrictive practices and STOMP",
+ "caption": "Every restrictive practice is a last resort: lawful, proportionate and the least restrictive option, with a plan to reduce it. Prone restraint should be avoided because of the risk of death.",
+ "alt": "Five boxes for the types: physical restraint, seclusion, mechanical restraint, chemical restraint and environmental restriction. Beneath: last resort, least restrictive, with a reduction plan; avoid prone restraint; STOMP: review and reduce psychotropics given without a mental illness diagnosis.",
+ "description": [
+  "Physical, seclusion, mechanical, chemical, environmental.",
+  "Last resort, lawful, proportionate, least restrictive, with plans to reduce.",
+  "Avoid prone restraint.",
+  "STOMP: review and reduce psychotropics."
+ ],
+ "terms": [
+  "physical restraint",
+  "seclusion",
+  "mechanical restraint",
+  "chemical restraint",
+  "environmental restrictions",
+  "last resort",
+  "Prone restraint",
+  "STOMP"
+ ],
+ "cols": 5,
+ "rows": 2,
+ "cover": true,
+ "rowH": 84,
+ "blocks": [
+  {
+   "label": "Physical",
+   "col": 0,
+   "row": 0,
+   "note": "never prone",
+   "colour": "a4"
+  },
+  {
+   "label": "Seclusion",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Mechanical",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Chemical",
+   "col": 3,
+   "row": 0,
+   "note": "STOMP: review, reduce",
+   "colour": "a5"
+  },
+  {
+   "label": "Environmental",
+   "col": 4,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Last resort · lawful · proportionate · least restrictive · plan to reduce",
+   "col": 0,
+   "row": 1,
+   "cs": 5,
+   "colour": "good"
+  }
+ ]
+}

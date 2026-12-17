@@ -1,0 +1,49 @@
+{
+ "id": "nurs-family-partners",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Family and carer support",
+ "title": "Working with families",
+ "caption": "Families often know the person best, but an adult with capacity makes their own decisions. Listen to both and involve independent advocacy where views differ.",
+ "alt": "Three boxes: families as experts (how the person communicates and shows pain); carers' own needs (carers' assessment, short breaks, peer support); and balancing views (the person's rights, consent, independent advocacy).",
+ "description": [
+  "Families as experts.",
+  "Carers' assessments; respite or short breaks.",
+  "Balancing views: the person's right to decide; independent advocacy."
+ ],
+ "terms": [
+  "Families as experts",
+  "Carers' assessments",
+  "short breaks",
+  "Balancing views",
+  "independent advocacy"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Families as experts",
+   "col": 0,
+   "row": 0,
+   "note": "communication, pain, what helps",
+   "colour": "a1"
+  },
+  {
+   "label": "Carers' needs",
+   "col": 1,
+   "row": 0,
+   "note": "carers' assessment, short breaks, peer support",
+   "colour": "a3"
+  },
+  {
+   "label": "Balancing views",
+   "col": 2,
+   "row": 0,
+   "note": "the person's rights; independent advocacy",
+   "colour": "a5"
+  }
+ ]
+}

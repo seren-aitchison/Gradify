@@ -1,0 +1,54 @@
+{
+ "id": "nurs-ld-history",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Foundations of learning disability nursing",
+ "title": "From institutions to community: lessons from history",
+ "caption": "Each scandal showed the same thing: closed environments, power imbalances and low expectations allow harm. Openness, advocacy and community inclusion protect people.",
+ "alt": "A timeline: long-stay institutions for much of the 20th century; closure and community living from the 1970s; Valuing People (2001) with rights, independence, choice and inclusion; Winterbourne View (2011) exposes abuse; Transforming Care; Whorlton Hall (2019); Building the Right Support to reduce admissions.",
+ "description": [
+  "Long-stay institutions.",
+  "Closure from the 1970s onwards.",
+  "Valuing People (2001).",
+  "Winterbourne View (2011) and Whorlton Hall (2019) exposed abuse.",
+  "Transforming Care and Building the Right Support."
+ ],
+ "terms": [
+  "long-stay institutions",
+  "1970s",
+  "Valuing People",
+  "Winterbourne View",
+  "Whorlton Hall",
+  "Transforming Care",
+  "Building the Right Support"
+ ],
+ "kind": "chain",
+ "end": "closed environments allow harm; openness, advocacy and inclusion protect",
+ "steps": [
+  {
+   "label": "Long-stay institutions",
+   "note": "large, isolated"
+  },
+  {
+   "label": "1970s onwards",
+   "note": "closure, community living"
+  },
+  {
+   "label": "Valuing People",
+   "note": "2001: rights, choice, inclusion"
+  },
+  {
+   "label": "Winterbourne View",
+   "note": "2011: abuse exposed"
+  },
+  {
+   "label": "Whorlton Hall",
+   "note": "2019"
+  },
+  {
+   "label": "Building the Right Support",
+   "note": "fewer admissions"
+  }
+ ]
+}

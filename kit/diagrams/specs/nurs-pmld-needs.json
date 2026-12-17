@@ -1,0 +1,65 @@
+{
+ "id": "nurs-pmld-needs",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Complex needs",
+ "title": "Health needs in profound and multiple learning disabilities",
+ "caption": "People with PMLD depend on others for all care, so problems are found only by people who know them well and look.",
+ "alt": "The person in the centre with six areas of need: communication through sounds, movement and expression; dysphagia and nutrition; 24-hour postural care; epilepsy; reflux and constipation; and sensory impairments.",
+ "description": [
+  "Communication through sounds, movement, expressions and behaviour.",
+  "Dysphagia and nutrition.",
+  "Posture: scoliosis, contractures.",
+  "Epilepsy.",
+  "Reflux, constipation, respiratory problems.",
+  "Sensory impairments."
+ ],
+ "terms": [
+  "PMLD",
+  "communicate through sounds",
+  "dysphagia",
+  "scoliosis",
+  "epilepsy",
+  "reflux",
+  "constipation",
+  "sensory impairments"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "The person",
+  "note": "detailed knowledge of them"
+ },
+ "arms": [
+  {
+   "label": "Communication",
+   "note": "sounds, movement, expression",
+   "dir": 0
+  },
+  {
+   "label": "Dysphagia",
+   "note": "eating and drinking plan",
+   "dir": 60
+  },
+  {
+   "label": "Posture",
+   "note": "24-hour postural care",
+   "dir": 120
+  },
+  {
+   "label": "Epilepsy",
+   "dir": 180
+  },
+  {
+   "label": "Reflux, constipation",
+   "note": "chest infections",
+   "dir": 240
+  },
+  {
+   "label": "Sensory",
+   "note": "hearing, vision checks",
+   "dir": 300
+  }
+ ]
+}

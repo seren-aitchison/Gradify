@@ -80,5 +80,17 @@
    "colour": "a2",
    "cs": 2
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Neurodevelopmental conditions",
+   "unit": "u13"
+  },
+  {
+   "course": "nursing",
+   "lesson": "Preparing for a learning disability nursing placement",
+   "unit": "u13"
+  }
  ]
 }

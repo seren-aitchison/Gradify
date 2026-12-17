@@ -1,0 +1,65 @@
+{
+ "id": "nurs-autistic-overload",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Autism",
+ "title": "Masking, overload and burnout",
+ "caption": "Meltdowns and shutdowns are responses to overload, not deliberate behaviour: reduce demands and stimulation.",
+ "alt": "Four boxes. Masking: suppressing autistic traits to fit in, which is exhausting. Meltdown: overwhelm and loss of control. Shutdown: withdrawal. Autistic burnout: exhaustion and loss of skills after prolonged stress. A bar: higher anxiety, depression and suicide risk.",
+ "description": [
+  "Masking: suppressing autistic traits to fit in.",
+  "Meltdowns: overwhelm, loss of control.",
+  "Shutdowns: withdrawal.",
+  "Autistic burnout.",
+  "Higher anxiety, depression and suicide risk."
+ ],
+ "terms": [
+  "Masking",
+  "Meltdowns",
+  "shutdowns",
+  "Autistic burnout",
+  "not deliberate"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Masking",
+   "col": 0,
+   "row": 0,
+   "note": "hiding traits to fit in: exhausting",
+   "colour": "a1"
+  },
+  {
+   "label": "Meltdown",
+   "col": 1,
+   "row": 0,
+   "note": "overwhelm, loss of control",
+   "colour": "a4"
+  },
+  {
+   "label": "Shutdown",
+   "col": 2,
+   "row": 0,
+   "note": "withdrawal",
+   "colour": "a2"
+  },
+  {
+   "label": "Burnout",
+   "col": 3,
+   "row": 0,
+   "note": "exhaustion, loss of skills",
+   "colour": "a5"
+  },
+  {
+   "label": "Responses to overload, not deliberate: reduce demands and stimulation",
+   "col": 0,
+   "row": 1,
+   "cs": 4,
+   "colour": "good"
+  }
+ ]
+}

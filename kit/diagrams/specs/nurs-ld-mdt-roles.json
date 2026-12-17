@@ -1,0 +1,101 @@
+{
+ "id": "nurs-ld-mdt-roles",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Multidisciplinary care",
+ "title": "Who's who in learning disability care",
+ "caption": "Many professionals, one person-centred plan and a named coordinator, with the person and family at the centre.",
+ "alt": "Eight professional roles: learning disability nurse (health, behaviour, capacity, coordination); psychiatrist (mental health, STOMP reviews); psychologist (PBS, cognitive assessment); speech and language therapist (communication and swallowing); occupational therapist (daily living, sensory); physiotherapist (mobility, posture); dietitian (nutrition, enteral feeding); social worker (safeguarding, support). The person, family, support staff and advocates are at the centre.",
+ "description": [
+  "Learning disability nurses.",
+  "Psychiatrists: STOMP reviews.",
+  "Psychologists: PBS.",
+  "Speech and language therapists: communication and swallowing.",
+  "Occupational therapists.",
+  "Physiotherapists.",
+  "Dietitians.",
+  "Social workers.",
+  "The person, family, support staff and advocates."
+ ],
+ "terms": [
+  "Learning disability nurses",
+  "Psychiatrists",
+  "Psychologists",
+  "Speech and language therapists",
+  "Occupational therapists",
+  "Physiotherapists",
+  "Dietitians",
+  "Social workers",
+  "named coordinator"
+ ],
+ "cols": 4,
+ "rows": 3,
+ "cover": true,
+ "rowH": 84,
+ "blocks": [
+  {
+   "label": "LD nurse",
+   "col": 0,
+   "row": 0,
+   "note": "health, capacity, coordination",
+   "colour": "a1"
+  },
+  {
+   "label": "Psychiatrist",
+   "col": 1,
+   "row": 0,
+   "note": "mental health, STOMP",
+   "colour": "a2"
+  },
+  {
+   "label": "Psychologist",
+   "col": 2,
+   "row": 0,
+   "note": "PBS, cognition",
+   "colour": "a2"
+  },
+  {
+   "label": "SLT",
+   "col": 3,
+   "row": 0,
+   "note": "communication, swallowing",
+   "colour": "a3"
+  },
+  {
+   "label": "OT",
+   "col": 0,
+   "row": 1,
+   "note": "daily living, sensory",
+   "colour": "a3"
+  },
+  {
+   "label": "Physio",
+   "col": 1,
+   "row": 1,
+   "note": "mobility, posture",
+   "colour": "a4"
+  },
+  {
+   "label": "Dietitian",
+   "col": 2,
+   "row": 1,
+   "note": "nutrition, tube feeding",
+   "colour": "a4"
+  },
+  {
+   "label": "Social worker",
+   "col": 3,
+   "row": 1,
+   "note": "safeguarding, support",
+   "colour": "a5"
+  },
+  {
+   "label": "One plan, a named coordinator: the person, family and advocates at the centre",
+   "col": 0,
+   "row": 2,
+   "cs": 4,
+   "colour": "good"
+  }
+ ]
+}
