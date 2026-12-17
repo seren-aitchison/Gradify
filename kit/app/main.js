@@ -1370,7 +1370,7 @@ async function renderStudy(arg) {
     profile = await store.getProfile();
     const s = await stats();
     const right = answered - results.again;
-    complete("Session complete", { sub: `${answered} ${answered === 1 ? "card" : "cards"}${document.documentElement.dataset.aGame === "hide" ? "" : ` · +${Math.min(xp, 500)} XP`}` });   // no points when they're hidden
+    haptic("complete");   // the end screen below is the confirmation: no "Done" sheet over it as well
     setTimeout(() => offerInstall({ reason: "Your next reviews will be ready tomorrow. Get the Gradify app for iPhone, iPad and Mac." }), 1900);
     view.innerHTML = `<section class="done-screen">
       <div class="done-burst">${icon("check")}</div>

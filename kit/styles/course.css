@@ -4123,3 +4123,67 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
 :root:not(#gl) .ls-card .ls-ob { background: color-mix(in srgb, var(--la, var(--g-accent, #4641ff)) 14%, transparent); color: color-mix(in srgb, var(--la, var(--g-accent, #4641ff)) 55%, #15151f); font-weight: 750; }
 :root[data-theme="dark"]:not(#gl) .ls-body .ls-kicker, :root[data-theme="dark"]:not(#gl) .ls-card .ls-ob { color: color-mix(in srgb, var(--la, #8b87ff) 45%, #fff); }
 :root[data-theme="dark"]:not(#gl) .ls-body .ls-meta > span { color: color-mix(in srgb, var(--pc, #e8590c) 40%, #fff); }
+
+/* ---------- Quizzes and reviews are focus screens (viewQuiz, the target test run, viewReview) ----------
+   While a quiz, target test or card review is running, the course's title, notice, tabs, outline, side widgets and
+   phone dock fold away: a close button, the progress bar, the question and its answers. One question box (no box
+   inside a box); the answers are large lettered rows; after answering, the result shows as a coloured banner and the
+   next button sits at the bottom of the screen in the result's colour, under the thumb on a phone. */
+.co:has(:is(.co-quiz, .co-revsess)) :is(.co-head, .co-notice, .co-tabs, .co-side, .cx-tree, .cx-dock, .co-hud) { display: none !important; }
+:root:not(#gl) .co:has(:is(.co-quiz, .co-revsess)) .co-body { display: block; max-width: 740px; margin: 8px auto 0; }
+:root:has(:is(.co-quiz, .co-revsess)) :is(.qd, .card-fab, .ai-orb, .gx-orb) { display: none !important; }
+:root:not(#gl) :is(.co-quiz, .co-revsess) > .co-crumbs { align-items: center; padding: 10px 0 0; }
+:root:not(#gl) :is(.co-quiz, .co-revsess) > .co-crumbs a { display: inline-flex; align-items: center; min-height: 40px; max-width: 70%; padding: 0 14px; border-radius: 12px; background: color-mix(in srgb, var(--fg) 6%, transparent); font-weight: 600; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+:root:not(#gl) :is(.co-quiz, .co-revsess) > .co-crumbs a:hover { background: color-mix(in srgb, var(--fg) 11%, transparent); }
+:root:not(#gl) :is(.co-quiz, .co-revsess) > .co-crumbs > span { color: var(--fg); font-weight: 700; font-variant-numeric: tabular-nums; }
+:root:not(#gl) :is(.co-quiz, .co-revsess) .co-qbar { height: 14px; margin: 10px 0 18px; border-radius: 99px; }
+:root:not(#gl) :is(.co-quiz, .co-revsess) .co-qbar i { min-width: 14px; border-radius: 99px; }
+/* one box: the panel holds the question; the question itself has no second frame */
+:root:not(#gl) .co-quiz > .co-panel { padding: clamp(18px, 3vw, 28px); border: 1.5px solid color-mix(in srgb, var(--a, var(--g-accent, #4641ff)) 30%, var(--line)); background: var(--g-tile, var(--bg)); }
+:root:not(#gl) .co-quiz .co-panel > .aq { margin: 0; padding: 0; border: 0; background: none; }
+:root:not(#gl) .co-quiz .aq-q { margin: 0 0 18px; font-size: clamp(19px, 2.4vw, 23px); font-weight: 650; line-height: 1.35; letter-spacing: -.01em; }
+:root:not(#gl) .co-quiz .aq-q small { display: block; margin-top: 8px; font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: color-mix(in srgb, var(--a, var(--g-accent, #4641ff)) 55%, var(--fg)); }
+:root:not(#gl) .co-quiz .aq-opts { counter-reset: opt; gap: 10px; }
+:root:not(#gl) .co-quiz .aq-opts > button { counter-increment: opt; position: relative; min-height: 56px; padding: 12px 16px 12px 12px; gap: 14px; border-radius: 12px; border: 2px solid var(--line); background: var(--bg); color: var(--fg); font-size: 16px; font-weight: 550; box-shadow: 0 3px 0 var(--line); transition: border-color .15s, background .15s, transform .1s, box-shadow .1s; }
+:root:not(#gl) .co-quiz .aq-opts > button::before { content: counter(opt, upper-alpha); flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 9px; border: 1.5px solid var(--line); color: color-mix(in srgb, var(--fg) 70%, transparent); font-size: 13px; font-weight: 750; }
+:root:not(#gl) .co-quiz .aq-opts > button:hover:not(:disabled) { border-color: color-mix(in srgb, var(--a, #4641ff) 55%, var(--line)); background: color-mix(in srgb, var(--a, #4641ff) 6%, var(--bg)); }
+:root:not(#gl) .co-quiz .aq-opts > button:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 0 0 transparent; }
+:root:not(#gl) .co-quiz .aq-opts > button:disabled { opacity: 1; cursor: default; }
+:root:not(#gl) .co-quiz .aq-opts > button:disabled:not(.right, .wrong) { color: color-mix(in srgb, var(--fg) 55%, transparent); box-shadow: none; }
+:root:not(#gl) .co-quiz .aq-opts > button.right { border-color: #12a37f !important; background: color-mix(in srgb, #12a37f 12%, var(--bg)) !important; box-shadow: 0 3px 0 #12a37f; }
+:root:not(#gl) .co-quiz .aq-opts > button.wrong { border-color: #e5484d !important; background: color-mix(in srgb, #e5484d 10%, var(--bg)) !important; box-shadow: 0 3px 0 #e5484d; }
+:root:not(#gl) .co-quiz .aq-opts > button.right::before { content: "✓"; border-color: #12a37f; background: #12a37f; color: #fff; }
+:root:not(#gl) .co-quiz .aq-opts > button.wrong::before { content: "✕"; border-color: #e5484d; background: #e5484d; color: #fff; }
+:root:not(#gl) .co-quiz .aq-result:not(:empty) { display: flex; align-items: center; gap: 8px; margin: 16px 0 0; padding: 12px 16px; border-radius: 12px; font-size: 16px; font-weight: 700; }
+:root:not(#gl) .co-quiz .aq-result.ok { background: color-mix(in srgb, #12a37f 13%, var(--bg)); color: #0b7a5e; }
+:root:not(#gl) .co-quiz .aq-result.no { background: color-mix(in srgb, #e5484d 11%, var(--bg)); color: #b42318; }
+:root[data-theme="dark"]:not(#gl) .co-quiz .aq-result.ok { color: #5fe0b8; }
+:root[data-theme="dark"]:not(#gl) .co-quiz .aq-result.no { color: #ff8f8a; }
+:root:not(#gl) .co-quiz .aq-why:not([hidden]) { margin: 10px 0 0; padding: 12px 16px; border-radius: 12px; background: color-mix(in srgb, var(--fg) 4%, transparent); color: var(--fg); line-height: 1.5; }
+:root:not(#gl) .co-quiz .co-from { margin: 16px 0 0; font-size: 13.5px; color: var(--mute); }
+:root:not(#gl) .co-quiz .co-nextq { display: flex; justify-content: center; width: 100%; min-height: 54px; margin-top: 18px; border-radius: 12px; font-size: 16.5px; font-weight: 700; color: #fff; background: var(--g-accent, #4641ff); border: 0; box-shadow: 0 4px 0 color-mix(in srgb, var(--g-accent, #4641ff) 60%, #000); }
+:root:not(#gl) .co-quiz .co-nextq[hidden] { display: none; }
+:root:not(#gl) .co-quiz:has(.aq-result.ok) .co-nextq { background: #0b7a5e; box-shadow: 0 4px 0 #075240; }
+:root:not(#gl) .co-quiz:has(.aq-result.no) .co-nextq { background: #c42b31; box-shadow: 0 4px 0 #8f1d22; }
+:root:not(#gl) .co-quiz .co-nextq:active { transform: translateY(4px); box-shadow: none; }
+@media (max-width: 760px) {
+  :root:not(#gl) .co:has(:is(.co-quiz, .co-revsess)) .co-body { margin-top: 0; }
+  :root:not(#gl) :is(.co-quiz, .co-revsess) .co-qbar { margin-bottom: 14px; }
+  :root:not(#gl) .co-quiz { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
+  :root:not(#gl) .co-quiz > .co-panel { padding: 18px 14px; }
+  :root:not(#gl) .co-quiz .co-nextq { position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); z-index: 20; width: auto; margin: 0; }
+}
+@media (prefers-reduced-motion: reduce) { :root:not(#gl) .co-quiz .aq-opts > button { transition: none; } :root:not(#gl) .co-quiz .aq-opts > button:active { transform: none; } }
+/* the course's card review on a phone: the answers pinned at the bottom, as in the app's study session (app.css) */
+@media (max-width: 760px) {
+  :root:not(#gl) .co-revsess { padding-bottom: calc(150px + env(safe-area-inset-bottom, 0px)); }
+  :root:not(#gl) .co-revsess .flash-card .fc-icon { display: none; }
+  :root:not(#gl) .co-revsess :is(.sure, .rate4) { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; margin: 0 !important; padding: 18px 12px calc(12px + env(safe-area-inset-bottom, 0px)); background: linear-gradient(transparent, var(--bg) 22%); }
+  :root:not(#gl) .co-revsess .sure { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  :root:not(#gl) .co-revsess .sure .sure-q { grid-column: 1 / -1; margin: 0; text-align: center; font-size: 13px; font-weight: 600; }
+  :root:not(#gl) .co-revsess .sure .sure-skip { grid-column: 1 / -1; min-height: 44px; border-radius: 12px; }
+  :root:not(#gl) .co-revsess :is(.sure, .rate4) kbd { display: none; }
+  :root:not(#gl) .co-revsess .rate4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  :root:not(#gl) .co-revsess .rate4 button { min-height: 64px; padding: 6px 2px !important; }
+  :root:not(#gl) .co-revsess .rate4 > p { grid-column: 1 / -1; order: -1; margin: 0 0 2px; text-align: center; font-size: 12px; }
+}

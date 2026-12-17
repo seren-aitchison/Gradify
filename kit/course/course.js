@@ -2640,7 +2640,9 @@ export function mountCourse(root, cfg) {
         score += res.score; record(it, "quiz", u.id, res, meta); if (res.score < 0.7) missed.push(it);
         assessState(`${U} ${u.n} quiz`, "quiz", { state: "in-progress", answered: k + 1, total: qs.length });
         box.querySelectorAll("button:not(.co-nextq), input, select, textarea").forEach((x) => { x.disabled = true; });
-        main.querySelector(".co-nextq").hidden = false; main.querySelector(".co-nextq").focus();
+        main.querySelector(".co-nextq").hidden = false; main.querySelector(".co-nextq").focus({ preventScroll: true });
+        // the result and why: brought into view (on a phone the next button is pinned over the bottom of the screen)
+        box.querySelector(".aq-result")?.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
       });
       main.querySelector(".co-nextq").addEventListener("click", () => { k++; step(); });
     };
@@ -2912,7 +2914,7 @@ export function mountCourse(root, cfg) {
         if (res.score >= 0.7) { right++; run++; best = Math.max(best, run); if ([3, 5, 8].includes(run)) comboPop(run); } else run = 0;
         box.querySelectorAll("button:not(.co-nextq), input, select, textarea").forEach((x) => { x.disabled = true; });
         main.querySelector(".co-from").hidden = false;
-        const nb = main.querySelector(".co-nextq"); nb.hidden = false; nb.focus();
+        const nb = main.querySelector(".co-nextq"); nb.hidden = false; nb.focus({ preventScroll: true }); box.querySelector(".aq-result")?.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
       });
       main.querySelector(".co-nextq").addEventListener("click", () => { k++; step(); });
     };

@@ -107,3 +107,13 @@ test("the pages people are sent to share Gradify's header", () => {
     assert.doesNotMatch(html, /<header class="top">/, f);
   }
 });
+
+test("an answer option's text is one inline run, so powers (10<sup>-23</sup>) stay in the line", () => {
+  assert.match(readFileSync(new URL("../kit/assess/types.js", import.meta.url), "utf8"), /aria-pressed="false"><span class="aq-ot">\$\{inline\(o\.text\)\}<\/span><\/button>/);
+});
+
+test("quizzes and study sessions are focus screens: the chrome folds away while a question is on screen", () => {
+  const app = readFileSync(new URL("../kit/app/app.css", import.meta.url), "utf8"), course = readFileSync(new URL("../kit/styles/course.css", import.meta.url), "utf8");
+  assert.match(app, /:root:has\(\.study-session\) :is\(\.lo-side, \.app-bar, \.tabbar/);
+  assert.match(course, /\.co:has\(:is\(\.co-quiz, \.co-revsess\)\) :is\(\.co-head, \.co-notice, \.co-tabs, \.co-side/);
+});

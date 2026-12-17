@@ -153,6 +153,14 @@ white, white on black), with a glint that runs round it, still when motion is re
   `kit/ui/jump.js`, loaded by `kit/core/subheader.js`), with the site you're on outlined. The pages people are sent
   to (a shared pack, a proof or credential check, a household or school page, the community policy) carry Gradify's
   header and footer (`HUB_PAGES` in `scripts/sync-headers.mjs`); a page action from their old bar keeps its own row.
+- *Quizzes and study sessions are focus screens.* While a flashcard session (app), a unit quiz, a target test or a
+  course card review is on screen, the bars, sidebar, tabs, outline, side widgets, dock and quick tools fold away:
+  a close button, a thick progress bar, the question and its answers. Quiz answers are large lettered rows (A–D)
+  that turn green or red with a tick or cross; the result is a coloured banner with the explanation under it, and
+  the next button takes the result's colour. On a phone the answer buttons (How sure, the four ratings, Next) are
+  pinned at the bottom above the home indicator, and the result scrolls into view. An option's text is one inline
+  run (`.aq-ot`), so powers like 10<sup>-23</sup> stay in the line. The session's end screen is its own
+  confirmation (no "Done" sheet over it).
 - *Site map.* Each section's pages are a grid of tinted 12px links in the section's colour (`ul.sm-list`).
 - *Set-up on a phone.* A shorter question bubble, less air above it, and both skip links on one row, so the first
   choices sit above Continue rather than behind it. Sites built after the icon sets borrow the closest set

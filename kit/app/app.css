@@ -2854,3 +2854,43 @@ html.onb .app-body main#view, html.onb body.app-body main#view { background: non
   :root:not(#gl) .onb-foot { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 4px; padding-top: 22px; }
   :root:not(#gl) .onb-foot .onb-go { flex: 1 0 100%; min-height: 52px; margin-bottom: 4px; }
 }
+
+/* ---------- A study session is a focus screen (kit/app/main.js renderStudy) ----------
+   While cards are on screen the app's bars, sidebar, screen tabs, Pin row, tab bar and quick-tools button fold away
+   (as in set-up): the card, the progress bar and the answers are all there is. On a phone the answer buttons are
+   pinned to the bottom of the screen, above the home indicator, so they're always under your thumb. */
+:root:has(.study-session) :is(.lo-side, .app-bar, .tabbar, .sec-screens, .lo-tabs, .lo-crumbs, .qd, .card-fab) { display: none !important; }
+:root:has(.study-session) .lo-shell { display: flow-root; }
+:root:not(#gl):has(.study-session) main#view { max-width: none; background: none; border: 0; box-shadow: none; }
+:root:not(#gl) .study-session { padding-top: 10px; }
+:root:not(#gl) .study-session .sess-top { padding: 10px 0; }
+:root:not(#gl) .study-session .sess-top .back { min-height: 40px; padding: 0 14px; border-radius: 12px; background: color-mix(in srgb, var(--fg) 6%, transparent); color: var(--fg); text-decoration: none; font-size: 14px; }
+:root:not(#gl) .study-session .sess-top .back:hover { background: color-mix(in srgb, var(--fg) 11%, transparent); }
+:root:not(#gl) .study-session .sess-top .sub { font-weight: 700; font-variant-numeric: tabular-nums; color: var(--fg); }
+:root:not(#gl) .study-session .sess-top .goal-bar { border-radius: 99px; }
+:root:not(#gl) .study-session .sess-top .goal-bar i { min-width: 16px; border-radius: 99px; }
+@media (max-width: 760px) {
+  :root:not(#gl) .study-session { padding: 0 2px calc(150px + env(safe-area-inset-bottom, 0px)); }
+  :root:not(#gl) .study-session .sess-top { grid-template-columns: auto 1fr auto; gap: 10px; }
+  :root:not(#gl) .study-session .sess-top .sub { font-size: 13px; max-width: 34vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  :root:not(#gl) .study-session .flash-card { padding: 22px 16px !important; min-height: 0 !important; }
+  :root:not(#gl) .study-session .flash-card .fc-icon { display: none; }
+  :root:not(#gl) .study-session .flash-card .fc-front { font-size: 24px !important; }
+  :root:not(#gl) .study-session :is(.sure, .rate4) { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; margin: 0 !important; padding: 18px 12px calc(12px + env(safe-area-inset-bottom, 0px)); background: linear-gradient(transparent, var(--bg) 22%); }
+  :root:not(#gl) .study-session .sure { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  :root:not(#gl) .study-session .sure .sure-q { grid-column: 1 / -1; margin: 0; text-align: center; font-size: 13px; font-weight: 600; }
+  :root:not(#gl) .study-session .sure button:not(.sure-skip) { min-height: 54px; padding: 6px 4px !important; }
+  :root:not(#gl) .study-session .sure .sure-skip { grid-column: 1 / -1; min-height: 44px; border-radius: 12px; }
+  :root:not(#gl) .study-session :is(.sure, .rate4) kbd { display: none; }
+  :root:not(#gl) .study-session .rate4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  :root:not(#gl) .study-session .rate4 button { min-height: 64px; padding: 6px 2px !important; }
+  :root:not(#gl) .study-session .rate4 button b { font-size: 14px; }
+  :root:not(#gl) .study-session .rate4 button :is(span, small) { font-size: 11.5px; }
+}
+/* the screen at the end: the same focus, then the app comes back with Back to Today */
+:root:not(#gl) .done-screen { padding: 24px 0 32px; }
+:root:not(#gl) .done-screen .rate-sum { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; width: 100%; max-width: 480px; }
+:root:not(#gl) .done-screen .rate-sum span { display: grid; gap: 2px; padding: 10px 6px; border-radius: 12px; background: color-mix(in srgb, currentColor 9%, transparent); font-size: 13px; font-weight: 600; text-transform: capitalize; }
+:root:not(#gl) .done-screen .rate-sum b { font-size: 22px; }
+@media (max-width: 560px) { :root:not(#gl) .done-screen .deck-stats { grid-template-columns: 1fr 1fr; gap: 8px; } :root:not(#gl) .done-screen .row-actions { display: grid; width: 100%; gap: 8px; } :root:not(#gl) .done-screen .row-actions .btn { justify-content: center; } }
+@media (max-width: 760px) { :root:not(#gl) .study-session .rate4 .suggest-note { grid-column: 1 / -1; order: -1; margin: 0 0 2px; text-align: center; font-size: 12px; } }
