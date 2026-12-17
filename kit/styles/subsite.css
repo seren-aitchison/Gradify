@@ -356,29 +356,32 @@ body.map-embedded .aurora { display: none; }
 .sub-course::after { background: radial-gradient(55% 90% at 90% 0%, rgba(255, 250, 246, .32), transparent 70%), linear-gradient(105deg, transparent 40%, rgba(255, 250, 246, .12) 48%, transparent 56%); pointer-events: none; }
 :root[data-a-contrast="high"] .sub-course::after { display: none; }
 
-/* ---------- Site harmonies (kit/core/harmony.js): a site with its own palette (harmony: true in kit/core/sites.js)
-   paints its page from its brand colour's harmonies instead of Gradify's indigo-to-orange. The course banner runs
-   through its analogous colours in their deep forms (white words stay readable over the scrim), the primary buttons
-   use its colour at 4.5:1 for white words, and the underline and the closing panel's edge use the light harmony. */
-:root .sub-page.gx-harmony .sub-course { background: linear-gradient(120deg, var(--hx-a1-d), var(--hx-base-d) 50%, var(--hx-a2-d)); box-shadow: 0 30px 70px -35px var(--hx-base); }
-/* blended in OKLCH so neighbours stay vivid (orange into green passes through amber, not olive), with the book
-   covers' bloom from the top right and a darker foot */
-:root .sub-page.gx-harmony .sub-course { background: radial-gradient(80% 70% at 88% 0%, color-mix(in oklch, var(--hx-base) 70%, white 30%), transparent 62%), linear-gradient(in oklch 120deg, var(--hx-a1-d), var(--hx-base-d) 50%, var(--hx-a2-d)); }
-:root .sub-page.gx-harmony .sub-course::before { content: ""; position: absolute; inset: 0; z-index: 0; border-radius: inherit; pointer-events: none; background: linear-gradient(100deg, rgba(10, 8, 30, .3), transparent 60%), linear-gradient(180deg, transparent 45%, rgba(10, 8, 30, .24)); }
-:root .sub-page.gx-harmony .sub-links a::after { background: linear-gradient(90deg, var(--hx-a1), var(--hx-base), var(--hx-a2)); }
-:root .sub-page.gx-harmony .sm-cta::before { background: linear-gradient(90deg, var(--hx-a1), var(--hx-base), var(--hx-a2), var(--hx-tri1)); }
-/* the closing panel as a book cover (the course's Continue reading books): the site colour at its 4.5:1 depth running
-   into its analogous neighbour, a bloom of its triadic colour from the top right, and metallic sheen bands across */
+/* ---------- Site harmonies (kit/core/harmony.js). Every site paints its page from its brand colour's harmonies, at
+   sherbet strength (full, zingy saturation, light-middle lightness, like the Tech course's book covers), with its
+   summer pair: of its harmonies, the one nearest coral (--hx-sb-warm) and the one nearest sunshine (--hx-sb-sun).
+   The course banner starts at the site colour's 4.5:1 depth behind the words, runs through its sherbet colour into
+   its coral partner, and glows with sunshine top right. The closing panel keeps the deep forms in its middle (white
+   words read) and its sherbet glows at the edges. Blends are in OKLCH so neighbouring hues stay vivid, not sludge. */
+:root .sub-page.gx-harmony .sub-course {
+  background: linear-gradient(120deg, var(--hx-sb-ink), var(--hx-sb-base) 55%, var(--hx-sb-warm));
+  background: linear-gradient(105deg, transparent 52%, rgba(255, 250, 246, .16) 60%, transparent 67%),
+    radial-gradient(55% 75% at 96% 0%, color-mix(in oklch, var(--hx-sb-sun) 85%, white), transparent 62%),
+    linear-gradient(in oklch 115deg, var(--hx-sb-ink) 0%, var(--hx-sb-ink) 18%, var(--hx-sb-base) 58%, var(--hx-sb-warm) 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 250, 246, .45), 0 30px 70px -35px var(--hx-sb-warm); }
+:root .sub-page.gx-harmony .sub-course::before { background: linear-gradient(100deg, color-mix(in oklch, var(--hx-sb-ink) 55%, transparent) 0%, transparent 62%); }
+:root .sub-page.gx-harmony .sub-course :is(b, strong, h2, h3, span:not(.sc-go)) { text-shadow: 0 1px 10px rgba(10, 8, 30, .28); }
+:root .sub-page.gx-harmony .sub-links a::after { background: linear-gradient(90deg, var(--hx-sb-base), var(--hx-sb-warm), var(--hx-sb-sun)); }
+:root .sub-page.gx-harmony .sm-cta::before { background: linear-gradient(90deg, var(--hx-sb-base), var(--hx-sb-warm), var(--hx-sb-sun), var(--hx-sb-a1)); }
+/* the closing panel as a book cover */
 :root .sub-page.gx-harmony .sm-cta.glass {
+  background: linear-gradient(135deg, var(--hx-sb-ink), var(--hx-sb-warm-d));
   background: linear-gradient(105deg, transparent 28%, rgba(255, 250, 246, .16) 40%, transparent 48%, rgba(255, 250, 246, .09) 58%, transparent 66%),
-    radial-gradient(70% 90% at 88% 0%, color-mix(in srgb, var(--hx-tri1) 80%, white), transparent 65%),
-    radial-gradient(60% 80% at 8% 100%, color-mix(in srgb, var(--hx-a1-d) 70%, transparent), transparent 70%),
-    linear-gradient(160deg, var(--hx-ink), color-mix(in srgb, var(--hx-a2-d) 80%, #120f2e));
-  background: linear-gradient(105deg, transparent 28%, rgba(255, 250, 246, .16) 40%, transparent 48%, rgba(255, 250, 246, .09) 58%, transparent 66%),
-    radial-gradient(70% 90% at 88% 0%, color-mix(in oklch, var(--hx-tri1) 75%, white), transparent 65%),
-    radial-gradient(60% 80% at 8% 100%, color-mix(in oklch, var(--hx-a1-d) 70%, transparent), transparent 70%),
-    linear-gradient(in oklch 160deg, var(--hx-ink), color-mix(in oklch, var(--hx-a2-d) 80%, #120f2e));
-  box-shadow: inset 0 1px 0 rgba(255, 250, 246, .4), 0 22px 50px -22px var(--hx-ink); }
+    radial-gradient(45% 75% at 100% 0%, color-mix(in oklch, var(--hx-sb-sun) 80%, white), transparent 70%),
+    radial-gradient(45% 80% at 0% 100%, var(--hx-sb-base), transparent 70%),
+    radial-gradient(40% 70% at 100% 100%, var(--hx-sb-warm), transparent 70%),
+    linear-gradient(in oklch 135deg, var(--hx-sb-ink), var(--hx-sb-warm-d));
+  box-shadow: inset 0 1px 0 rgba(255, 250, 246, .45), 0 22px 50px -22px var(--hx-sb-warm); }
 :root .sub-page.gx-harmony .sm-cta p { color: #fff; }
 :root .sub-page.gx-harmony .sm-cta h2, :root .sub-page.gx-harmony .sm-cta p { text-shadow: 0 1px 12px rgba(10, 8, 30, .35); }
 :root .sub-page.gx-harmony .sm-cta { --calm-solid: #fff; --calm-on-solid: #14142b; --gl-ink-btn: #fff; --gl-ledge: rgba(10, 8, 30, .22); }
+:root[data-a-contrast="high"] .sub-page.gx-harmony :is(.sub-course, .sm-cta.glass) { background: var(--hx-ink); }

@@ -59,6 +59,26 @@ export function deep(hex, ratio = 3) {
   return fromHsl(hue(0.05), s, 0.05);
 }
 
+/** The sherbet form of a colour: the same hue at full, zingy saturation and a light-middle lightness, the way the
+ *  Tech course's book covers are coloured (coral, amber, rose, lavender). Greys have no hue of their own, so they
+ *  take coral. */
+export function sherbet(hex) {
+  let [h, s, l] = toHsl(hex);
+  if (s < 0.12) h = 8;
+  return fromHsl(h, Math.max(s, 0.92), Math.min(0.68, Math.max(0.58, l)));
+}
+
+/** A sherbet colour's summer pair: of its own harmonies (the two analogous and the two split complementaries), the
+ *  one nearest coral (20°) and, of the rest, the one nearest sunshine (52°). A banner runs from the colour into the
+ *  first and glows with the second: blue gets coral and sunshine yellow, indigo gets orange, violet gets pink. */
+export function summer(hex) {
+  const H = harmonies(hex), pool = [H.analogous[0], H.analogous[2], H.split[1], H.split[2]];
+  const gap = (c, t) => { const d = Math.abs(toHsl(c)[0] - t) % 360; return Math.min(d, 360 - d); };
+  const near = (list, t) => list.reduce((a, c) => (gap(c, t) < gap(a, t) ? c : a));
+  const warm = near(pool, 20);
+  return [warm, near(pool.filter((c) => c !== warm), 52)];
+}
+
 /** Puts a site's harmony on an element as custom properties (--hx-base, --hx-a1, --hx-a2, --hx-comp, --hx-tri1, --hx-tri2,
  *  --hx-split1, --hx-split2, each with a -d deep form, --hx-50 … --hx-950, and --hx-ink for buttons) and marks it with
  *  the gx-harmony class. */
@@ -69,5 +89,13 @@ export function applyHarmony(el, hex) {
   for (const [k, c] of Object.entries(S)) el.style.setProperty(`--hx-${k}`, c);
   // for small white words (buttons): the base colour darkened to 4.5:1, WCAG AA for body text
   el.style.setProperty("--hx-ink", deep(hex, 4.5));
+  // the sherbet set the banners and closing panels are painted with: the site colour and its split complementaries,
+  // all at sherbet strength (for a blue: blue, coral, sunshine yellow), plus the sherbet base deep enough for white words
+  const sb = sherbet(hex), SB = harmonies(sb).split, SA = harmonies(sb).analogous;
+  const [warm, sun] = summer(sb);
+  const sweet = { base: sb, s1: SB[1], s2: SB[2], a1: SA[0], a2: SA[2], warm, sun };
+  for (const [k, c] of Object.entries(sweet)) el.style.setProperty(`--hx-sb-${k}`, c);
+  el.style.setProperty("--hx-sb-ink", deep(sb, 4.5));
+  el.style.setProperty("--hx-sb-warm-d", deep(warm, 4.5));
   el.classList.add("gx-harmony");
 }

@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Gradify: Free GCSE and A-level Courses for Your Exam Board</title>
+  <title>Gradify: One Free App for Everything You’re Learning</title>
   <!-- head-tags: canonical and link previews, added by scripts/build-seo.mjs -->
   <link rel="icon" href="/assets/icons/favicon-48.png" type="image/png" sizes="48x48">
   <meta name="robots" content="max-image-preview:large">
   <link rel="alternate" hreflang="en-GB" href="https://getgradify.com/">
   <link rel="alternate" hreflang="x-default" href="https://getgradify.com/">
-  <meta name="description" content="Your exact GCSE or A-level course for your exam board, checked against the official specification and taught step by step, with exam-style questions. Free.">
-  <meta property="og:title" content="Gradify: Free GCSE and A-level Courses for Your Exam Board">
-  <meta property="og:description" content="Your exact course for your exam board, checked against the official specification, taught step by step, with exam-style questions and flashcards. Free.">
+  <meta name="description" content="One app for everything you’re learning: courses from GCSE to university and work, your notes turned into practice, and a plan for your week. Free.">
+  <meta property="og:title" content="Gradify: One Free App for Everything You’re Learning">
+  <meta property="og:description" content="Your courses, your notes, your week: one app that adapts to what you’re learning, from school to work and life. Checked, not generated. Free.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://getgradify.com/">
   <meta property="og:site_name" content="Gradify">
@@ -20,8 +20,8 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Gradify: turn your notes into flashcards checked against what you wrote.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Gradify: Free GCSE and A-level Courses for Your Exam Board">
-  <meta name="twitter:description" content="Your exact course for your exam board, checked against the official specification, taught step by step, with exam-style questions and flashcards. Free.">
+  <meta name="twitter:title" content="Gradify: One Free App for Everything You’re Learning">
+  <meta name="twitter:description" content="Your courses, your notes, your week: one app that adapts to what you’re learning, from school to work and life. Checked, not generated. Free.">
   <meta name="twitter:image" content="https://getgradify.com/assets/og.png">
   <link rel="canonical" href="https://getgradify.com/">
   <!-- structured data: the FAQ part mirrors the visible #faq (tests/seo.test.mjs checks they match) -->
@@ -110,15 +110,15 @@
     <main id="main">
     <section class="hero hero-v2 ds-hero-sec" id="top">
       <div class="hero-copy">
-        <span class="ds-eyebrow accent">Free · GCSE, A-level and beyond · works on your phone</span>
-        <h1 class="ds-hero">Learn your exact course. <span class="ds-spectrum">Step by step, for your exam board.</span></h1>
-        <p class="ds-lead">Pick your level, subject and board. We teach it step by step, and check you as you go.</p>
+        <span class="ds-eyebrow accent">Free · school, uni, work and life · works on your phone</span>
+        <h1 class="ds-hero">One app for <span class="ds-spectrum">everything you’re learning.</span></h1>
+        <p class="ds-lead">Courses, your own notes, practice and a plan for your week, together. Learn it here, practise it here, keep it here.</p>
         <!-- What are you studying? Level → subject → exam board specification (kit/ui/study-picker.js): the hero's main
              action, so a student finds their own course on the first screen -->
         <div class="home-study" id="studying" aria-label="Find your course"><div data-study-picker><p><a href="/explore.html#/pathways">Find your course by subject, exam board or country</a></p></div></div>
         <div class="ds-actions home-start">
           <a class="btn btn-primary lg" href="/app.html"><span>Start my course, free</span> <span aria-hidden="true">→</span></a>
-          <a class="ds-more" href="app.html#/new">Got your own notes? Turn them into flashcards</a>
+          <a class="ds-more" href="app.html#/new">Got your own notes? Bring them in</a>
         </div>
         <!-- counted from the courses (kit/api/v1/stats.json, kept current by assets/proof.js) -->
         <ul class="hero-proof home-counts" aria-label="What's on Gradify">
@@ -132,7 +132,7 @@
     </section>
     <!-- Continue learning: the last lessons opened in any Gradify course on this device (kit/core/continue.js) -->
     <section class="continue-strip" id="continue" hidden></section>
-    <script type="module">import("/kit/ui/study-picker.js").then((m) => m.mountStudyPicker(document.querySelector("#studying [data-study-picker]"), { sub: "Three taps: your level, your subject, your exam board." })).catch(() => {});</script>
+    <script type="module">import("/kit/ui/study-picker.js").then((m) => m.mountStudyPicker(document.querySelector("#studying [data-study-picker]"), { sub: "Three taps and you’re in your course." })).catch(() => {});</script>
 
     <!-- For parents and teachers -->
     <aside class="home-who glass" aria-label="For parents and teachers">
@@ -265,7 +265,7 @@
     <!-- Closing call to action -->
     <section class="closing glass" aria-labelledby="closing-title">
       <h2 id="closing-title">Your exact course. <span class="grad">Free.</span></h2>
-      <p class="lede">Pick your level, subject and exam board and start your first lesson. No account needed to start.</p>
+      <p class="lede">Pick what you’re learning and start your first lesson. No account needed to start.</p>
       <div class="actions">
         <a class="btn btn-primary lg" href="/app.html"><span>Start my course, free</span> <span aria-hidden="true">→</span></a>
       </div>
@@ -276,7 +276,7 @@
     <!-- hub-footer: written by scripts/sync-headers.mjs; edit it there -->
     <footer class="hub-foot glass">
       <div class="hub-foot-cols">
-        <div class="hub-foot-brand"><b>Gradify™</b><p><b>Checked, not generated.</b> <span class="hub-foot-why">Every flashcard matched to the line of your notes it came from, every course lesson audited. Then you revise them at the right time.</span></p></div>
+        <div class="hub-foot-brand"><b>Gradify™</b><p><b>Checked, not generated.</b> <span class="hub-foot-why">One app for everything you’re learning. What you make from your notes is matched to the line it came from, and every course lesson is audited.</span></p></div>
         <nav aria-label="Gradify"><b>Gradify</b><a href="/subjects/">Subjects</a><a href="/exam-boards/">Exam boards</a><a href="/explore.html">Explore</a><a href="/pricing.html">Pricing</a><a href="/explore.html#/sites">Gradify sites</a><a href="/journey.html">Journey</a><a href="/app.html">Open Gradify</a></nav>
         <nav aria-label="Free resources"><b>Free resources</b><a href="/features/">Every feature</a><a href="/tools/">Study tools</a><a href="/guides/">Study guides</a><a href="/revision/">Topic revision hubs</a><a href="/library/">Student library</a><a href="/subjects/">All subjects</a><a href="/topics/">Revision topics</a><a href="/study-plan/">Study plans</a><a href="/checklists/">Checklists</a><a href="/questions/">Practice questions</a><a href="/exam-prep/">Exam preparation</a><a href="/exam-traps/">Exam traps</a><a href="/glossary/">Glossary</a><a href="/terms/">Key terms A–Z</a><a href="/vs/">Concept comparisons</a><a href="/research/">Research</a><a href="/templates/">Templates</a><a href="/compare/">Compare apps</a><a href="/changelog/">What's new</a></nav>
         <nav aria-label="Popular tools"><b>Popular tools</b><a href="/tools/degree-classification-calculator/">Degree calculator</a><a href="/tools/final-grade-calculator/">Final grade needed</a><a href="/tools/cram-planner/">Cram planner</a><a href="/tools/study-timer/">Study timer</a><a href="/tools/citation-helper/">Citation helper</a><a href="/pdf-to-flashcards/">PDF to flashcards</a></nav>

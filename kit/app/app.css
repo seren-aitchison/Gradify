@@ -2912,12 +2912,21 @@ html.onb .app-body main#view, html.onb body.app-body main#view { background: non
 :root:not(#gl) .app-body .engine-note.ai { background: linear-gradient(100deg, rgba(240, 85, 221, .08), var(--gl-sheet, #fff) 70%); }
 :root:not(#gl) .app-body .dropzone { border: 1.5px dashed color-mix(in srgb, var(--g-accent, #4641ff) 38%, transparent); background: color-mix(in srgb, var(--g-accent, #4641ff) 3%, transparent); }
 :root:not(#gl) .app-body .dropzone:is(:hover, .over) { border-color: var(--g-accent, #4641ff); background: color-mix(in srgb, var(--g-accent, #4641ff) 7%, transparent); }
-:root:not(#gl) .app-body .dz-ico {
-  position: relative; overflow: hidden; color: #fff;
-  background: radial-gradient(90% 60% at 85% 10%, #ff9ad5, transparent 70%), linear-gradient(160deg, #4f8dff, #4641ff 55%, #2a1f9e);
-  box-shadow: inset 0 1px 0 rgba(255, 250, 246, .45), 0 6px 14px -6px rgba(70, 65, 255, .55);
-}
-:root:not(#gl) .app-body .dz-ico::after { content: ""; position: absolute; inset: 0; background: linear-gradient(105deg, transparent 40%, rgba(255, 250, 246, .22) 50%, transparent 60%); pointer-events: none; }
 :root:not(#gl) .app-body .jt-tag span { background: var(--gl-sheet, #fff); border-color: color-mix(in srgb, var(--fg) 16%, transparent); }
 :root:not(#gl) .app-body .jt-tag input:checked + span { background: color-mix(in srgb, var(--tc) 14%, var(--gl-sheet, #fff)); border-color: color-mix(in srgb, var(--tc) 60%, transparent); }
-@media (prefers-contrast: more) { :root:not(#gl) .app-body .dz-ico { background: var(--invert-bg); color: var(--invert-fg); } :root:not(#gl) .app-body .dz-ico::after { display: none; } }
+/* the welcome cards' icons are action tiles (base.css): orange with a sunshine bloom on the upload card, pink on the
+   sample card; each card has a fine border in its colour */
+.start-icon { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; }
+.start-card.primary .start-icon { --gt: var(--ga-orange); --gt2: var(--ga-sun); }
+.start-card:not(.primary) .start-icon { --gt: var(--ga-pink); --gt2: var(--ga-sun); }
+.start-card:not(.primary) { border-color: color-mix(in srgb, var(--ga-pink) 32%, var(--line-strong)); background: var(--gl-sheet, #fff); }
+.start-card:not(.primary):hover { border-color: color-mix(in srgb, var(--ga-pink) 70%, transparent); }
+.app-body .dz-ico { --gt: var(--ga-indigo); --gt2: var(--ga-pink); }
+/* set-up subject chips: white with a fine border in the subject's colour, brought to sherbet strength (a pale or
+   grey subject colour still shows), and a small gradient mark; chosen, they fill with a tint of it */
+:root:not(#gl) .wel-chip, :root:not(#gl) .wel-chip[style*="--sc"] { --sv: color-mix(in srgb, var(--sc, #8b5cf6) 70%, #4641ff); --sv: oklch(from var(--sc, #8b5cf6) .64 max(c, .17) h);
+  background: var(--gl-sheet, #fff); border: 1px solid color-mix(in srgb, var(--sv) 45%, transparent); box-shadow: 0 2px 0 color-mix(in srgb, var(--sv) 18%, transparent); color: var(--fg); }
+:root:not(#gl) .wel-chip::before { content: ""; width: 10px; height: 10px; flex: none; border-radius: 4px; background: linear-gradient(160deg, color-mix(in oklch, var(--sv) 55%, white), var(--sv)); box-shadow: inset 0 1px 0 rgba(255, 250, 246, .6); }
+:root:not(#gl) .wel-chip:hover, :root:not(#gl) .wel-chip[style*="--sc"]:hover { border-color: var(--sv); background: color-mix(in srgb, var(--sv) 6%, var(--gl-sheet, #fff)); }
+:root[data-theme="dark"]:not(#gl) .wel-chip[style*="--sc"] { color: var(--fg); }
+:root:not(#gl) .wel-chip[aria-pressed="true"], :root:not(#gl) .wel-chip[style*="--sc"][aria-pressed="true"] { border: 2px solid var(--sv); background: color-mix(in srgb, var(--sv) 13%, var(--gl-sheet, #fff)); }

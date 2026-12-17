@@ -1142,3 +1142,75 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 /* a site with its own palette (kit/core/harmony.js, harmony: true in kit/core/sites.js): its solid buttons and their
    ledge take its colour, at 4.5:1 for white words, on its home and its course alike */
 :root .gx-harmony { --gl-ledge: var(--hx-800); --gl-ink-btn: var(--hx-ink); --calm-solid: var(--hx-ink); --calm-on-solid: #fff; --g-btn: var(--hx-ink); --g-accent: var(--hx-ink); }
+
+/* ---------- Action tiles and the Gradify accent range. The icon on something you press (upload, start, open a
+   level or a course) wears the book covers' finish in one of Gradify's colours: a light top, the colour, a deeper
+   foot, a bloom of a second colour from the top right, a top highlight and a sheen. Not the liquid-glass icons
+   (.g3d-pane), which stay glass. A tile takes its colour from --gt (and --gt2 for the bloom), else from the card's
+   own --k, else indigo. The accent range is for thin borders and tiles, never for body text. */
+:root {
+  --ga-indigo: #4641ff; --ga-orange: #ff6a1a; --ga-coral: #ff4d6d; --ga-pink: #f055dd; --ga-lime: #6fd12f;
+  --ga-sun: #ffb800; --ga-teal: #14c4a0; --ga-sky: #2fa8ff; --ga-violet: #8b5cf6;
+}
+.gx-tile, :root .sp-lv .sp-ic, :root .app-body .dz-ico, :root .start-icon, .g-sq {
+  --gt-c: var(--gt, var(--k, var(--ga-indigo))); --gt-c: oklch(from var(--gt, var(--k, var(--ga-indigo))) max(l, .6) max(c, .18) h);
+  position: relative; overflow: hidden; color: #fff;
+  background: radial-gradient(85% 60% at 88% 6%, color-mix(in oklch, var(--gt2, var(--ga-pink)) 65%, white), transparent 68%),
+    linear-gradient(165deg, color-mix(in oklch, var(--gt-c) 72%, white), var(--gt-c) 46%, color-mix(in oklch, var(--gt-c) 68%, #1a1240));
+  box-shadow: inset 0 1px 0 rgba(255, 250, 246, .55), inset 0 -1px 0 rgba(10, 8, 30, .18), 0 6px 14px -7px var(--gt-c);
+}
+.gx-tile::after, :root .sp-lv .sp-ic::after, :root .app-body .dz-ico::after, :root .start-icon::after, .g-sq::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(105deg, transparent 38%, rgba(255, 250, 246, .26) 50%, transparent 62%);
+}
+:root[data-theme="dark"] .sp-lv .sp-ic { color: #fff; }
+.gx-tile > svg, :root .sp-lv .sp-ic > svg, :root .start-icon > svg, .g-sq > svg { position: relative; z-index: 1; filter: drop-shadow(0 1px 1px rgba(10, 8, 30, .25)); }
+.gx-tile { display: inline-grid; place-items: center; width: 40px; height: 40px; flex: none; border-radius: 12px; }
+.gx-tile svg { width: 20px; height: 20px; }
+/* every choice card in the course finder gets a small arrow tile on the right, and a fine border in its colour;
+   cards without a colour of their own take the next in the range */
+:root .sp-opt { --kk: var(--k, var(--ga-indigo)); --kk: oklch(from var(--k, var(--ga-indigo)) max(l, .6) max(c, .18) h); position: relative; padding-right: 52px; border-color: color-mix(in srgb, var(--k, var(--ga-indigo)) 30%, var(--line, #ddd)); }
+:root .sp-opt:hover { border-color: color-mix(in srgb, var(--k, var(--ga-indigo)) 70%, transparent); }
+:root .sp-opt::after {
+  content: ""; position: absolute; right: 12px; top: 50%; width: 28px; height: 28px; margin-top: -14px; border-radius: 9px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h13M13 6l6 6-6 6'/%3E%3C/svg%3E") center / 15px no-repeat,
+    radial-gradient(85% 60% at 88% 6%, color-mix(in oklch, var(--ga-pink) 60%, white), transparent 68%),
+    linear-gradient(165deg, color-mix(in oklch, var(--kk) 72%, white), var(--kk) 46%, color-mix(in oklch, var(--kk) 68%, #1a1240));
+  box-shadow: inset 0 1px 0 rgba(255, 250, 246, .5), 0 4px 10px -5px var(--kk); transition: transform .15s;
+}
+:root .sp-opt:hover::after { transform: translateX(2px); }
+:root .sp-grid > .sp-opt:not([style*="--k"]):nth-child(7n+1) { --k: var(--ga-indigo); }
+:root .sp-grid > .sp-opt:not([style*="--k"]):nth-child(7n+2) { --k: var(--ga-orange); }
+:root .sp-grid > .sp-opt:not([style*="--k"]):nth-child(7n+3) { --k: var(--ga-coral); }
+:root .sp-grid > .sp-opt:not([style*="--k"]):nth-child(7n+4) { --k: #3fa514; }
+:root .sp-grid > .sp-opt:not([style*="--k"]):nth-child(7n+5) { --k: var(--ga-pink); }
+:root .sp-grid > .sp-opt:not([style*="--k"]):nth-child(7n+6) { --k: #0e9f83; }
+:root .sp-grid > .sp-opt:not([style*="--k"]):nth-child(7n+7) { --k: var(--ga-violet); }
+@media (max-width: 640px) { :root .sp-lv { padding-right: 44px; } :root .sp-opt::after { width: 24px; height: 24px; margin-top: -12px; right: 10px; border-radius: 8px; background-size: 13px auto, auto, auto; } }
+@media (prefers-contrast: more) {
+  .gx-tile, :root .sp-lv .sp-ic, :root .app-body .dz-ico, :root .start-icon, .g-sq { background: var(--gt-c); box-shadow: none; }
+  .gx-tile::after, :root .sp-lv .sp-ic::after, :root .app-body .dz-ico::after, :root .start-icon::after, .g-sq::after { display: none; }
+}
+:root[data-a-contrast="high"] :is(.gx-tile, .sp-lv .sp-ic, .start-icon, .g-sq)::after { display: none; }
+/* the shared "go" arrow on rows and cards is an action tile too: a rounded square in the card's colour (--c), else
+   the next colour in the Gradify range, with a white arrow */
+:root .go:not(.wait) {
+  --gt: var(--c, var(--ga-indigo)); --gt-c: var(--gt); --gt-c: oklch(from var(--gt) max(l, .6) max(c, .18) h);
+  border-radius: 10px; border: 0; color: #fff;
+  background: radial-gradient(85% 60% at 88% 6%, color-mix(in oklch, var(--gt2, var(--ga-pink)) 60%, white), transparent 68%),
+    linear-gradient(165deg, color-mix(in oklch, var(--gt-c) 72%, white), var(--gt-c) 46%, color-mix(in oklch, var(--gt-c) 68%, #1a1240));
+  box-shadow: inset 0 1px 0 rgba(255, 250, 246, .5), 0 4px 10px -5px var(--gt-c);
+}
+:root .go:not(.wait) svg, :root .go:not(.wait) .ico { filter: drop-shadow(0 1px 1px rgba(10, 8, 30, .25)); }
+:root :is(.row, .card.live, a):hover > .go:not(.wait), :root .row:hover .go:not(.wait), :root .card.live:hover .go:not(.wait) { color: #fff; transform: translateX(2px); }
+:root .tl-tile .go { display: grid; place-items: center; width: 30px; height: 30px; font-size: 15px; font-weight: 700; color: #fff; }
+:root .tl-grid > :nth-child(6n+1) .go { --c: var(--ga-sky); } :root .tl-grid > :nth-child(6n+2) .go { --c: var(--ga-pink); }
+:root .tl-grid > :nth-child(6n+3) .go { --c: var(--ga-teal); } :root .tl-grid > :nth-child(6n+4) .go { --c: var(--ga-coral); }
+:root .tl-grid > :nth-child(6n+5) .go { --c: var(--ga-orange); } :root .tl-grid > :nth-child(6n+6) .go { --c: var(--ga-violet); }
+@media (prefers-contrast: more) { :root .go:not(.wait) { background: var(--gt-c); } }
+/* suggestion chips (Gradify AI and the like): white, a fine border in the next colour of the range */
+:root .i-chips > :nth-child(6n+1) { --ac: var(--ga-indigo); } :root .i-chips > :nth-child(6n+2) { --ac: var(--ga-orange); }
+:root .i-chips > :nth-child(6n+3) { --ac: var(--ga-coral); } :root .i-chips > :nth-child(6n+4) { --ac: #3fa514; }
+:root .i-chips > :nth-child(6n+5) { --ac: var(--ga-pink); } :root .i-chips > :nth-child(6n+6) { --ac: #0e9f83; }
+:root .i-chips > .i-chip { background: var(--gl-sheet, #fff); border: 1px solid color-mix(in srgb, var(--ac, var(--ga-indigo)) 38%, transparent); }
+:root .i-chips > .i-chip:hover { border-color: var(--ac, var(--ga-indigo)); background: color-mix(in srgb, var(--ac, var(--ga-indigo)) 6%, var(--gl-sheet, #fff)); }

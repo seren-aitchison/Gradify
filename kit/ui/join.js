@@ -68,18 +68,18 @@ const EYE = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-w
 // the topic's mastery ring fills. Decorative (aria-hidden): the form says everything a screen reader needs.
 const CHECK = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>`;
 const DEMO = `<div class="gj-glow"></div>
-      <p class="gj-tag">Notes in.<br><span>Checked flashcards out.</span></p>
+      <p class="gj-tag">Everything you learn.<br><span>One app.</span></p>
       <div class="gj-demo">
         <div class="gj-note"><small>Your notes · Biology</small><p>Aerobic respiration happens in the <mark>mitochondria</mark>. It releases energy from glucose.</p><i></i><i></i><i></i></div>
         <div class="gj-card"><div class="gj-flip"><div class="gj-face"><small>Question</small><b>Where does aerobic respiration happen?</b></div><div class="gj-face gj-back"><small>Answer</small><b>In the mitochondria.</b></div></div>
           <span class="gj-check">${CHECK}Checked against line 1</span></div>
         <div class="gj-meter"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18"/><circle class="gj-fill" cx="22" cy="22" r="18" pathLength="100"/></svg><span><b>Cell biology</b><small>Mastery rising</small></span></div>
       </div>
-      <ul class="gj-boards"><li>GCSE</li><li>A level</li><li>Highers</li><li>IB</li><li>University</li></ul>`;
+      <ul class="gj-boards"><li>School</li><li>University</li><li>Work</li><li>Languages</li><li>Life</li></ul>`;
 
 const MODE = {
-  up: { h: "Make your free account", sub: "Keep your notes, flashcards and progress, and carry on from any device. <b>We check, we don't guess.</b>", go: "Create free account", auto: "new-password", sw: "Already have an account?", swGo: "Sign in" },
-  in: { h: "Welcome back!", sub: "Your notes and flashcards are where you left them.", go: "Sign in", auto: "current-password", sw: "New to Gradify?", swGo: "Make a free account" },
+  up: { h: "Make your free account", sub: "Your courses, notes, practice and plans in one place, on every device. <b>We check, we don't guess.</b>", go: "Create free account", auto: "new-password", sw: "Already have an account?", swGo: "Sign in" },
+  in: { h: "Welcome back!", sub: "Everything is where you left it.", go: "Sign in", auto: "current-password", sw: "New to Gradify?", swGo: "Make a free account" },
 };
 
 let open = false;
