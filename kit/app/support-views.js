@@ -1,7 +1,7 @@
 // The support cards on screen (docs/STRATEGY-BUILD-PLAN.md batch 6; strategy minutes §10, §13, §25, §26, §29):
 //   #/habits     the Starter Board: pre-loaded, pre-toggled, XP for the bare minimum, one suggestion at a time
 //   #/wellbeing  the Weather Report (one word), Alter Ego, the companion, the Study Soundscape, Reset / Quiet / Wind Down
-//   #/fitness    one recovery action when study load is high, a 10-minute walk timer, sleep before a mock
+//   #/recovery   one recovery action when study load is high, a 10-minute walk timer, sleep before a mock
 //   #/admin      Life Admin: the title is the form, a 90-day horizon, done tasks disappear, the household link
 // Triggered by load, never by diagnosis. Silent capture: nothing says "saved!". Buttons are .pp-btn (44px, 15px,
 // 12px corners). Events are consent-gated (globalThis.gradifyConsent).
@@ -186,7 +186,7 @@ export async function renderWellbeing(view, c) {
   addEventListener("hashchange", () => { if (!location.hash.startsWith("#/study")) stopSound({ fade: 1 }); }, { once: true });
 }
 
-// ---------- #/fitness ----------
+// ---------- #/recovery (the Fitness screen is kit/app/fitness-progress.js) ----------
 /** The recovery to offer now, from the study data the app already loaded. */
 export function recoveryNow(x, reviews = []) {
   const done = new Set((x.learner.fitness?.done || []).filter((d) => d.startsWith(key(Date.now()))));
@@ -202,7 +202,7 @@ function mockAt(x) {
 
 /** Today's recovery card (Today screen, kit/app/main.js), or "". */
 export const recoveryCardHtml = (r) => !r ? "" : `<article class="panel glass sup-card recovery" aria-labelledby="rec-h"><span class="kicker">${icon("dumbbell")}Recovery</span>
-  <h2 id="rec-h" class="sup-h">${esc(r.title)}</h2><p class="sup-sub">${esc(r.body)}</p><div class="sup-row">${link(esc(r.cta), r.href || "#/fitness", true)}</div></article>`;
+  <h2 id="rec-h" class="sup-h">${esc(r.title)}</h2><p class="sup-sub">${esc(r.body)}</p><div class="sup-row">${link(esc(r.cta), r.href || "#/recovery", true)}</div></article>`;
 
 export async function renderFitness(view, c) {
   const { x, store } = c, r = recoveryNow(x, c.reviews);

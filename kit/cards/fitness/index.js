@@ -51,8 +51,8 @@ export const fitnessEarned = ({ longestDayH = 0, examIn = null } = {}) => longes
 export const recoveryEvidence = (r, now = Date.now()) => ({ event: "habit_done", card: "fitness", grade: "self", ref: `recovery:${key(now)}:${r.kind}`, metrics: { duration_s: (r.mins || 0) * 60 }, detail: { title: r.kind === "sleep" ? "Protected sleep before a mock" : `${r.mins}-minute walk reset` } });
 
 export function fitnessFace({ rec = null, resets = 0 } = {}) {
-  if (rec) return face(rec.title, "#/fitness", { cta: rec.cta, why: rec.body });
-  return face(resets ? `${resets} recovery ${resets === 1 ? "reset" : "resets"} this week` : "Nothing to recover from right now", "#/fitness", { cta: "Open", why: "This card speaks up when a long study day needs a break." });
+  if (rec) return face(rec.title, "#/recovery", { cta: rec.cta, why: rec.body });
+  return face(resets ? `${resets} recovery ${resets === 1 ? "reset" : "resets"} this week` : "Nothing to recover from right now", "#/recovery", { cta: "Open", why: "This card speaks up when a long study day needs a break." });
 }
 export { fitnessFace as todayFace };
 

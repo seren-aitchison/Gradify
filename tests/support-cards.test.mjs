@@ -92,7 +92,7 @@ test("Fitness: recovery when load is high, sleep before a mock, a warm-up after 
   const e = recoveryEvidence(r, now);
   assert.equal(e.event, "habit_done"); assert.equal(e.card, "fitness"); assert.equal(e.grade, "self"); assert.equal(e.ref, `recovery:${day(0)}:stop`);
   assert.equal(hoursByDay(answers, { now: D(2026, 12, 8, 13) })[day(0)], 5);
-  assert.equal(fitnessFace({ rec: r }).href, "#/fitness");
+  assert.equal(fitnessFace({ rec: r }).href, "#/recovery");
 });
 
 test("Life Admin: the title is the form", () => {

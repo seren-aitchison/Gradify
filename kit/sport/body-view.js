@@ -62,7 +62,11 @@ function splitParts(mesh, group) {
   });
 }
 
-export async function mountBody(stage, { onSelect = () => {}, onHover = () => {} } = {}) {
+// look: "studio" (the default: the lit stage of the Body Intelligence page) or "app" (a transparent canvas with no stage
+// rings and the skeleton hidden, so the figure sits on the app's own background: the Fitness Progress screen). frame > 1
+// stands the camera further back, leaving room around the figure for floating cards.
+export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}, look = "studio", frame = 1 } = {}) {
+  const clean = look === "app";
   const canvas = document.createElement("canvas");
   canvas.className = "bi-canvas";
   canvas.setAttribute("aria-label", "Your body in 3D. Drag to turn, pinch or scroll to zoom, two fingers to pan, tap a muscle to see its data.");
@@ -70,7 +74,8 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   const pin = document.createElement("div"); pin.className = "bi-pin"; pin.hidden = true; stage.append(pin);
 
   // ---------- renderer: studio lighting, soft shadows, filmic tone mapping ----------
-  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: "high-performance" });
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: clean, powerPreference: "high-performance" });
+  if (clean) renderer.setClearColor(0x000000, 0);
   const maxDpr = () => Math.min(innerWidth < 700 ? 2 : 2.5, devicePixelRatio || 1);
   renderer.setPixelRatio(maxDpr());
   renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -79,7 +84,7 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   const scene = new THREE.Scene();
   const bg = document.createElement("canvas"); bg.width = bg.height = 512;
   { const g = bg.getContext("2d"), r = g.createRadialGradient(256, 190, 10, 256, 260, 420); r.addColorStop(0, "#34363d"); r.addColorStop(0.45, "#1a1b20"); r.addColorStop(1, "#08080a"); g.fillStyle = r; g.fillRect(0, 0, 512, 512); }
-  scene.background = new THREE.CanvasTexture(bg); scene.background.colorSpace = THREE.SRGBColorSpace;
+  if (!clean) { scene.background = new THREE.CanvasTexture(bg); scene.background.colorSpace = THREE.SRGBColorSpace; }
   const pmrem = new THREE.PMREMGenerator(renderer);
   scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture; scene.environmentIntensity = 0.25;
 
@@ -96,7 +101,7 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   const rimWarm = new THREE.SpotLight("#ffc9a3", 7, 7, Math.PI / 5, 0.6); rimWarm.position.set(1.9, 1.2, -2.0); rimWarm.target.position.set(0, 0.9, 0); scene.add(rimWarm, rimWarm.target);
   const floor = new THREE.Mesh(new THREE.CircleGeometry(1.6, 96), new THREE.ShadowMaterial({ opacity: 0.4 }));
   floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
-  for (const [r, o] of [[0.62, 0.45], [0.75, 0.18]]) { const ring = new THREE.Mesh(new THREE.RingGeometry(r, r + 0.012, 160), new THREE.MeshBasicMaterial({ color: "#7c818d", transparent: true, opacity: o })); ring.rotation.x = -Math.PI / 2; ring.position.y = 0.001; scene.add(ring); }
+  if (!clean) for (const [r, o] of [[0.62, 0.45], [0.75, 0.18]]) { const ring = new THREE.Mesh(new THREE.RingGeometry(r, r + 0.012, 160), new THREE.MeshBasicMaterial({ color: "#7c818d", transparent: true, opacity: o })); ring.rotation.x = -Math.PI / 2; ring.position.y = 0.001; scene.add(ring); }
 
   const camera = new THREE.PerspectiveCamera(28, 1, 0.01, 60);
   const controls = new OrbitControls(camera, canvas);
@@ -104,7 +109,7 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   Object.assign(controls, { enableDamping: true, dampingFactor: 0.08, minDistance: 0.25, maxDistance: 7, zoomToCursor: true, zoomSpeed: 1.15, screenSpacePanning: true, maxPolarAngle: Math.PI * 0.94, autoRotateSpeed: 1.0 });
   controls.touches = { ONE: THREE.TOUCH.ROTATE, TWO: THREE.TOUCH.DOLLY_PAN };
   // distance that fits the whole figure (1.8 m tall, about 0.8 m wide with arms) in the stage
-  const fitDistance = () => { const v = THREE.MathUtils.degToRad(camera.fov / 2), h = 2 * Math.atan(Math.tan(v) * camera.aspect) / 2; return Math.max(1.05 / Math.tan(v), 0.55 / Math.tan(h)); };
+  const fitDistance = () => { const v = THREE.MathUtils.degToRad(camera.fov / 2), h = 2 * Math.atan(Math.tan(v) * camera.aspect) / 2; return Math.max(1.05 / Math.tan(v), 0.55 / Math.tan(h)) * frame; };
   const viewPos = (name) => { const d = fitDistance(), dir = { front: [0, 0.05, 1], back: [0, 0.05, -1], left: [1, 0.05, 0], right: [-1, 0.05, 0] }[name] || [0, 0.05, 1]; return new THREE.Vector3(...dir).normalize().multiplyScalar(d).add(TARGET); };
 
   // ---------- materials ----------
@@ -146,7 +151,7 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   //              muscles (its only head structures are the skull, organs and skin), so without this
   //              the muscle figure would be headless whenever the skeleton is hidden.
   const LAYERS = ["muscles", "skeleton", "organs", "skin", "head"];
-  const shown = { muscles: true, skeleton: true, organs: false, skin: false, head: true };
+  const shown = { muscles: true, skeleton: !clean, organs: false, skin: false, head: true };
   const registry = [];   // every mesh in the figure, each with userData.layer
   const register = (mesh, layer) => { mesh.userData.layer = layer; registry.push(mesh); body.add(mesh); return mesh; };
   const meshes = {}, pickables = [], partsOf = {};

@@ -108,3 +108,19 @@ Run the new migration in the Supabase SQL editor, after the two existing ones (s
 - **Mesh grouping:** back, forearms, calves, shins, neck and the shoulder girdle are still selectable only as groups. Importing BodyParts3D's per-muscle meshes would fix that at no licence cost (`docs/ANATOMY-AUDIT.md`).
 - **Visual quality:** the asset is untextured scan geometry. The materials and lighting push it as far as a procedural approach allows. The next quality steps, without buying anything, are screen-space ambient occlusion and a subtle depth of field for close-ups. Assess a premium replacement after user testing (decision 4).
 - **Possible extensions:** workout templates and editing past workouts, and wearable or Apple Health import (needed for the iOS app).
+
+## Fitness · Progress screen (the app's Fitness layer)
+
+**Where:** `app.html#/fitness` (sidebar: Fitness › Progress). The old study-recovery card moved to `#/recovery` (Fitness › Recovery). Code: `kit/app/fitness-progress.js`, `kit/sport/ranks.js` (pure, tested in `tests/fitness-ranks.test.mjs`), styles at the end of `kit/app/app.css`.
+
+A phone-style, always-dark screen built on the same 3D model as the Body Intelligence page (`mountBody(stage, { look: "app", frame })` gives a transparent canvas, no stage rings and the skeleton hidden):
+
+- **Muscle ranks:** each muscle group is coloured by tier from its hard sets a week (the stimulus number above): grey Unranked, blue Novice (1+), purple Intermediate (6+), red Advanced (12+), gold Elite (18+). **Calculated from logged sets, never muscle size.** Tap a muscle to see its tier and what the next one needs.
+- **"N new ranks":** ranks higher than the last time the learner opened the list (`learner.fitness.ranksSeen`).
+- **Body weight and goal:** weigh-ins, goal and weekly workout target live in `learner.fitness` (synced with the account). Progress runs from the first weigh-in to the goal, in either direction.
+- **Strength · 30 days:** mean change in estimated one-rep max (Epley) on lifts logged in both the last 30 days and the 30 before; `–` until there is something to compare.
+- **Workouts this week:** distinct days logged since Monday against the weekly target (default 3).
+- **Progress photo:** stored on this device only (downscaled, localStorage `gradify.fitness.photos.v1`); never uploaded.
+- **Connect Health:** a web page can't read Apple Health or Health Connect, so the button says so and offers manual weight logging. A real connection needs the native app.
+- **Ask bar:** hands the question to Gradify AI (`#/ai/<question>`); the mic uses the browser's speech recognition where it exists.
+- **Tab bar:** Nutrition (not built yet, shown disabled), Training (the Body Intelligence page, where workouts are logged), GL (back to Today), Progress, Profile (account).

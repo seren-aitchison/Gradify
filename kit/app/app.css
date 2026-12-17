@@ -2763,3 +2763,100 @@ ul.sup-list:not(.work-list) > li::before { content: "· "; color: var(--mute); }
 
 /* Life Admin: a suggested time from the Rhythm Map (kit/intel/rhythm.js adminSlot) */
 .adm-slot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 6px; font-size: 15px; }
+
+/* ---------- Fitness · Progress (kit/app/fitness-progress.js) ----------
+   Always dark, like a phone screen: the 3D body fills the stage and the cards float over it. On a phone it fills
+   the width; on a wider screen it's a centred column. The app's own tab bar steps aside (html.fit-route) because
+   this screen has the Fitness tab bar. */
+html.fit-route .tabbar { display: none; }
+.fp { --fp-line: rgba(255,255,255,.1); --fp-card: rgba(22,22,24,.82); --fp-red: #f2553f; position: relative; max-width: 520px; margin: 0 auto; height: min(calc(100dvh - 76px), 920px); min-height: 640px; overflow: hidden; border-radius: 22px; color: #fff; background: radial-gradient(70% 45% at 50% 38%, rgba(120,24,24,.38), transparent 70%), #000; isolation: isolate; font-family: var(--sans, inherit); }
+/* below the sidebar's width the screen is the whole phone: it covers the app's top bar, like the reference, and the GL button goes home */
+@media (max-width: 1099px) { .fp { position: fixed; inset: 0; z-index: 130; width: min(100%, 520px); height: auto; min-height: 0; margin: 0 auto; border-radius: 0; } }
+@media (min-width: 521px) and (max-width: 1099px) { .fp { border-inline: 1px solid rgba(255,255,255,.08); } }
+.fp-top { position: absolute; z-index: 3; inset: 0 0 auto 0; display: flex; align-items: center; justify-content: space-between; padding: 16px 20px 0; pointer-events: none; }
+.fp-top > * { pointer-events: auto; }
+.fp-top h1 { margin: 0; font-size: 38px; line-height: 1.1; font-weight: 800; letter-spacing: -.02em; }
+.fp-brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 17px; color: #fff; text-decoration: none; }
+.fp-brand b { display: inline-grid; place-items: center; width: 30px; height: 26px; border: 2px solid #fff; border-radius: 7px; font-size: 13px; letter-spacing: -.04em; transform: skewX(-8deg); }
+.fp-ranks { position: absolute; z-index: 3; top: 76px; left: 20px; display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 999px; border: 1px solid rgba(242,85,63,.55); background: rgba(242,85,63,.1); color: #fff; font: 600 15px/1 inherit; cursor: pointer; }
+.fp-ranks[hidden] { display: none; }
+.fp-ranks i { width: 8px; height: 8px; border-radius: 50%; background: var(--fp-red); }
+.fp-ranks em { font-style: normal; color: var(--fp-red); font-weight: 700; }
+.fp-ranks .fp-i { width: 14px; height: 14px; color: rgba(255,255,255,.55); margin-left: -2px; }
+.fp-stage { position: absolute; z-index: 0; inset: 0 0 168px 0; }
+.fp-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
+.fp-stage .bi-pin { display: none; }
+.fp-loading { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; padding: 0 40px; text-align: center; color: rgba(255,255,255,.6); font-size: 14px; }
+.fp-pick { position: absolute; z-index: 2; left: 50%; bottom: 8px; transform: translateX(-50%); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: center; max-width: calc(100% - 40px); padding: 8px 14px; border-radius: 14px; background: var(--fp-card); border: 1px solid var(--fp-line); backdrop-filter: blur(14px); font-size: 13px; color: rgba(255,255,255,.75); }
+.fp-pick b { color: #fff; }
+.fp-pick[hidden] { display: none; }
+.fp-tier { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; color: #fff; }
+.fp-tier::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--t); }
+/* the four floating tiles */
+.fp-bubble, .fp-card { position: absolute; z-index: 2; border: 0; color: inherit; font: inherit; cursor: pointer; text-align: left; }
+.fp-bubble { display: grid; justify-items: center; gap: 8px; background: none; padding: 0; width: 140px; }
+.fp-ring { position: relative; display: grid; place-items: center; width: 96px; height: 96px; border-radius: 50%; background: #111113; border: 3px solid rgba(255,255,255,.14); overflow: visible; }
+.fp-ring.red { border-color: #ff3b5c; box-shadow: 0 0 0 2px rgba(255,59,92,.18), 0 0 26px rgba(255,59,92,.28); }
+.fp-ph { display: grid; place-items: center; width: 100%; height: 100%; border-radius: 50%; overflow: hidden; color: rgba(255,255,255,.6); }
+.fp-ph img { width: 100%; height: 100%; object-fit: cover; }
+.fp-ph .fp-i { width: 32px; height: 32px; }
+.fp-plus { position: absolute; right: -2px; bottom: -2px; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #e8573f; border: 3px solid #000; }
+.fp-plus.red { background: #ff3b5c; }
+.fp-plus .fp-i { width: 15px; height: 15px; stroke-width: 2.6; }
+.fp-hk { display: grid; place-items: center; width: 58px; height: 58px; border-radius: 15px; background: #fff; }
+.fp-cap { font-size: 15px; font-weight: 600; color: rgba(255,255,255,.7); }
+.fp-photo { top: 128px; left: 4px; }
+.fp-health { bottom: 192px; left: 4px; }
+@media (max-width: 560px) { .fp-photo { top: 132px; left: 0; } .fp-health { bottom: 196px; left: 0; } }
+.fp-card { display: grid; gap: 6px; width: 190px; padding: 16px 18px; border-radius: 22px; background: var(--fp-card); border: 1px solid var(--fp-line); backdrop-filter: blur(16px); }
+.fp-weight { top: 76px; right: 16px; }
+.fp-strength { bottom: 196px; right: 16px; min-height: 148px; align-content: start; }
+.fp-k { font-size: 13px; font-weight: 600; letter-spacing: .1em; color: rgba(255,255,255,.55); }
+.fp-big { font-size: 36px; font-weight: 800; line-height: 1.05; letter-spacing: -.02em; }
+.fp-big small { font-size: 18px; font-weight: 600; letter-spacing: 0; }
+.fp-big.dim { color: rgba(255,255,255,.4); }
+.fp-big.up { color: #5fd38d; } .fp-big.down { color: #ff7d6e; }
+.fp-dash { display: block; width: 18px; font-size: 34px; line-height: 1; color: rgba(255,255,255,.55); margin-top: 8px; }
+.fp-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; font-size: 15px; font-weight: 600; color: rgba(255,255,255,.85); }
+.fp-row b { font-weight: 600; color: rgba(255,255,255,.55); }
+.fp-bar { display: block; height: 7px; border-radius: 99px; background: rgba(255,255,255,.14); overflow: hidden; }
+.fp-bar i { display: block; height: 100%; border-radius: 99px; background: var(--fp-red); }
+.fp-link { margin-top: auto; padding-top: 18px; font-size: 16px; font-weight: 600; color: rgba(255,255,255,.6); }
+/* workouts this week, the Ask bar and the tab bar */
+.fp-week { position: absolute; z-index: 2; left: 0; right: 0; bottom: 148px; display: flex; align-items: center; justify-content: center; gap: 12px; font-size: 18px; color: rgba(255,255,255,.7); }
+.fp-week b { color: #fff; }
+.fp-dots { display: inline-flex; gap: 8px; }
+.fp-dots i { width: 14px; height: 14px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.4); }
+.fp-dots i.on { background: var(--fp-red); border-color: var(--fp-red); }
+.fp-ask { position: absolute; z-index: 3; left: 16px; right: 16px; bottom: 82px; display: flex; align-items: center; gap: 6px; height: 56px; padding: 0 8px; border-radius: 999px; background: #1b1b1d; border: 1px solid rgba(255,255,255,.18); }
+.fp-ask input { flex: 1; min-width: 0; height: 100%; padding: 0 6px; border: 0; outline: 0; background: none; color: #fff; font: 500 18px/1 inherit; }
+.fp-ask input::placeholder { color: rgba(255,255,255,.4); }
+.fp-ask:focus-within { border-color: rgba(242,85,63,.7); }
+.fp-ic { display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: none; color: rgba(255,255,255,.7); cursor: pointer; }
+.fp-ic[hidden] { display: none; }
+.fp-ic.on { color: var(--fp-red); }
+.fp-ic svg { width: 23px; height: 23px; }
+.fp-tabs { position: absolute; z-index: 3; inset: auto 0 0 0; display: grid; grid-template-columns: 1fr 1fr 84px 1fr 1fr; align-items: center; height: 74px; padding: 0 6px 6px; background: #0b0b0c; border-top: 1px solid rgba(255,255,255,.08); }
+.fp-tab { display: grid; justify-items: center; gap: 4px; padding: 6px 0; font-size: 13px; font-weight: 500; color: rgba(255,255,255,.4); text-decoration: none; }
+.fp-tab.on { color: #fff; font-weight: 700; }
+.fp-tab.is-soon { opacity: .6; cursor: default; }
+.fp-tab .fp-i { width: 25px; height: 25px; }
+.fp-gl { display: grid; place-items: center; width: 70px; height: 70px; margin: -22px auto 0; border-radius: 50%; background: #121214; border: 2px solid rgba(255,255,255,.22); color: #fff; font-size: 24px; font-weight: 800; text-decoration: none; letter-spacing: -.05em; }
+.fp :focus-visible { outline: 2px solid #fff; outline-offset: 3px; border-radius: 12px; }
+/* dialogs opened from this screen */
+.fp-note { color: var(--mute, #888); font-size: 13.5px; }
+.fp-rl { list-style: none; margin: 8px 0; padding: 0; display: grid; gap: 2px; }
+.fp-rl li { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding: 9px 0; border-bottom: 1px solid var(--line, rgba(128,128,128,.25)); }
+.fp-rl .fp-tier { color: inherit; }
+.fp-rl small { flex-basis: 100%; color: var(--mute, #888); }
+.fp-rl .up { color: #2f9e5f; } .fp-rl .down { color: #d4493a; }
+.fp-key { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 10px 0; }
+.fp-key .fp-tier { color: inherit; }
+.fp-form { display: grid; gap: 12px; }
+.fp-form label { display: grid; gap: 4px; font-size: 13px; font-weight: 600; }
+.fp-form input { padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line, rgba(128,128,128,.4)); background: transparent; color: inherit; font: inherit; font-size: 16px; }
+.fp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px; }
+.fp-grid figure { margin: 0; } .fp-grid img { width: 100%; aspect-ratio: 3/4; object-fit: cover; border-radius: 10px; }
+.fp-grid figcaption { display: flex; justify-content: space-between; font-size: 12px; color: var(--mute, #888); }
+.fp-grid button { border: 0; background: none; color: #d4493a; cursor: pointer; font: inherit; }
+@media (prefers-reduced-motion: reduce) { .fp * { transition: none !important; animation: none !important; } }
