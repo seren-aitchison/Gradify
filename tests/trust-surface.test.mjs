@@ -25,7 +25,7 @@ test("paper trap pages: flashcard Quiz schema aligned to the board and paper, on
     assert.ok(quiz, `${p}: a Quiz`);
     assert.ok(quiz.hasPart.length >= 6 && quiz.hasPart.every((q) => q.eduQuestionType === "Flashcard" && q.acceptedAnswer?.text), `${p}: flashcard questions with answers`);
     assert.ok(quiz.educationalAlignment.some((a) => a.educationalFramework?.startsWith("AQA")), `${p}: aligned to the board`);
-    assert.match(html, /Checked, not generated/);
+    assert.match(html, /Checked against the evidence/);
   }
   // AQA GCSE Chemistry's mapping is still only proposed: no paper pages until it's confirmed
   await assert.rejects(read("exam-traps/aqa-gcse-chemistry-paper-1/index.html"));
@@ -77,7 +77,10 @@ test("pricing's structured data offers only what's on sale, at the real price", 
   assert.equal(names.includes("Gradify Ultra"), PRO_ON_SALE);
   const pro = ld.offers.find((o) => o.name === "Gradify Pro");
   if (pro) assert.equal(Number(pro.price), PLAN_PRICES.plus.month / 100);
-  assert.match(html, /Why Gradify Pro costs £10: checked, not generated/);
+  // a Product with an Offer per plan you can buy, written from kit/data/pricing-page.js by scripts/build-pricing.mjs
+  assert.ok([].concat(ld["@type"]).includes("Product"));
+  for (const o of ld.offers) { assert.equal(o["@type"], "Offer"); assert.equal(o.availability, "https://schema.org/InStock"); assert.equal(o.priceCurrency, "GBP"); }
+  assert.match(html, /Why Gradify Pro costs £10: built with AI, checked against the evidence/);
 });
 
 test("the funnel events are consent-gated and documented", async () => {

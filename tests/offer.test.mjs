@@ -149,14 +149,17 @@ test("pricing: 'What's missing without Pro' comes from the real Free limits, and
   assert.ok(rows.every((r) => r.length === 3 && r.every((c) => typeof c === "string" && c.length)));
   assert.deepEqual(cell("Flashcards checked against your notes"), ["Flashcards checked against your notes", "Included", "Included"], "the check is never paid for");
   assert.equal(cell("Lessons")[1], `${FREE.lesson} in each course you start`);
-  assert.equal(cell("Flashcard sets")[1], `${FREE.flashcards} in all`);
-  assert.equal(cell("Mind maps")[1], `${FREE.map} in all`);
-  assert.equal(cell("Tools (search, creators, converter)")[1], `${FREE.tool} uses of each`);
+  assert.equal(cell("Flashcard sets")[1], `${FREE.flashcards} in all (doesn't reset)`);
+  assert.equal(cell("Mind maps")[1], `${FREE.map} in all (doesn't reset)`);
+  assert.equal(cell("Tools (search, creators, converter)")[1], `${FREE.tool} uses of each, in all (doesn't reset)`);
   // every Pro feature group has a row
   for (const k of Object.keys(PLUS_FEATURES)) assert.ok(rows.some((r) => ({ intelligence: /Smart Plan|Readiness/, calendar: /Calendar/, exams: /Timed exams/, sync: /all your devices/ })[k].test(r.join(" "))), k);
   assert.equal(BRAND_LINE, "Checked packs, not generated guesses.");
   const pricing = read("pricing.html");
   assert.ok(pricing.includes(`<p class="brand-line" data-brand-line>${BRAND_LINE}</p>`));
   assert.match(pricing, /<h2 id="missing-h">What's missing without Pro<\/h2>/);
-  assert.match(pricing, /withoutPro\(\)/);
+  // the rows are written into the page at build time from withoutPro() (kit/data/pricing-page.js, scripts/build-pricing.mjs;
+  // tests/pricing-page.test.mjs checks the page is current)
+  assert.match(pricing, /<tbody id="missing-rows"><!-- pricing:missing -->/);
+  assert.match(read("kit/data/pricing-page.js"), /withoutPro\(\)/);
 });

@@ -70,14 +70,15 @@
 // (data-a-game, data-a-social, data-a-tips). Kept on this device, like the theme.
 (function () {
   var KEY = "gradify.access", root = document.documentElement;
-  var FONTS = { hyperlegible: "Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400", lexend: "Lexend:wght@400;500;700" };
+  // both reading fonts are served from Gradify itself (assets/fonts/reading.css), never from Google Fonts
+  var FONTS = { hyperlegible: 1, lexend: 1 };
   function prefs() { try { return JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { return {}; } }
   function apply() {
     var p = prefs(), names = ["size", "font", "spacing", "lines", "measure", "tint", "contrast", "motion", "links", "focus", "readaloud", "density", "game", "social", "tips", "sound", "soft"];
     for (var i = 0; i < names.length; i++) { var v = p[names[i]]; if (v && v !== "default") root.setAttribute("data-a-" + names[i], v); else root.removeAttribute("data-a-" + names[i]); }
-    if (p.font && FONTS[p.font] && !document.getElementById("a-font-" + p.font)) {
-      var l = document.createElement("link"); l.rel = "stylesheet"; l.id = "a-font-" + p.font;
-      l.href = "https://fonts.googleapis.com/css2?family=" + FONTS[p.font] + "&display=swap"; document.head.appendChild(l);
+    if (p.font && FONTS[p.font] && !document.getElementById("a-fonts")) {
+      var l = document.createElement("link"); l.rel = "stylesheet"; l.id = "a-fonts";
+      l.href = "/assets/fonts/reading.css"; document.head.appendChild(l);
     }
     try { document.dispatchEvent(new CustomEvent("gradify:access", { detail: p })); } catch (e) { /* old browser */ }
   }
@@ -150,6 +151,8 @@ document.addEventListener("click", function (e) {
 (function () {
   var src = (document.currentScript && document.currentScript.src) || "";
   if (!src || !("noModule" in HTMLScriptElement.prototype)) return;
+  // none below 1100px wide (MIN_WIDTH in motifs.js): no gutters to put them in, so nothing to download or measure
+  if (window.matchMedia && matchMedia("(max-width: 1099px)").matches) return;
   var go = function () { import(src.replace(/core\/theme-boot\.js(\?.*)?$/, "ui/motifs.js")).then(function (m) { m.mountMotifs(); }).catch(function () { /* the plain page is fine */ }); };
   var later = function () { "requestIdleCallback" in window ? requestIdleCallback(go, { timeout: 2000 }) : setTimeout(go, 400); };
   if (document.readyState === "complete") later(); else addEventListener("load", later);

@@ -98,7 +98,8 @@ main.seo h2.h3 { font-size: 18px; margin: 26px 0 6px; }
 span.chip { cursor: default; display: inline-block; margin: 2px 0; font-size: 13px; padding: 3px 10px; }
 [data-cat-sec][hidden], .pinned[hidden] { display: none; }
 .resume { border: 1px solid var(--line-strong); border-radius: var(--radius); padding: 12px 16px; margin: 16px 0; background: var(--panel); }
-.resume p { margin: 4px 0; font-size: 15px; } .resume-streak { color: var(--fg) !important; font-weight: 600; }
+.resume p { margin: 4px 0; font-size: 15px; }
+.resume-back { margin: 24px 0 8px; } .resume-back p { font-size: 14px; } .resume-streak { color: var(--fg) !important; font-weight: 600; }
 .toc { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; margin: 16px 0; font-size: 14px; }
 .toc span { color: var(--faint); } .toc a { border: 1px solid var(--line); border-radius: 99px; padding: 3px 10px; text-decoration: none; }
 .takeaway { border-radius: 12px; background: var(--panel); padding: 10px 14px; margin: 14px 0; border: 1px solid var(--line); }
@@ -132,7 +133,7 @@ ul.check input { width: 20px; height: 20px; flex: none; margin-top: 3px; accent-
 /* topic pages */
 .topic-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 14px 0; }
 .glance dl { display: grid; gap: 8px; } .glance dl > div { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; background: var(--panel); }
-.glance dt { font-weight: 600; } .glance dd { margin: 0; grid-column: 1; font-size: 15px; } .glance .mini { grid-row: 1 / span 2; grid-column: 2; align-self: start; }
+.glance dt { font-weight: 600; } .glance dd { margin: 0; grid-column: 1; font-size: 15px; } .glance .glance-copy { margin: 0; grid-row: 1 / span 2; grid-column: 2; align-self: start; }   /* a <dd>: a <dl> holds only dt/dd groups */
 .flash .plain { font-size: 14px; border-top: 1px solid var(--line); padding-top: 8px; }
 .flash .card-link { margin: 0 14px 12px; }
 .flash.lit { border-color: #f055dd; }
@@ -444,6 +445,16 @@ main.seo .related li a::before { content: ""; position: absolute; inset: 0; }
 main.seo .related li a:hover { color: var(--accent); }
 main.seo .related li::after { content: "›"; position: absolute; right: 2px; top: 50%; transform: translateY(-50%); font-size: 24px; line-height: 1; color: var(--accent); }
 main.seo .related li span { color: var(--sub); margin-top: 2px; }
+/* next steps shown as cards inside a related block ("Where next?"): the cards are the tiles, so no list frame around
+   them, no list divider or "›" (that would draw over the card's arrow), and the card's own padding */
+main.seo .related ul.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 12px 0 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+main.seo .related ul.cards > li { display: flex; flex-direction: column; gap: 6px; padding: 18px 60px 18px 20px; border-top: 1px solid var(--tile-edge); }
+main.seo .related ul.cards > li::after { content: ""; top: 18px; right: 18px; transform: none; font-size: 0; }
+main.seo .related ul.cards > li a { font-size: 16px; line-height: 1.3; text-wrap: balance; }
+main.seo .related ul.cards > li span { margin: 0; font-size: 14px; line-height: 1.45; }
+main.seo .where-next { margin: 36px 0 28px; }
+main.seo .where-next h2 { margin-bottom: 0; }
+@media (max-width: 560px) { main.seo .related ul.cards { grid-template-columns: 1fr; gap: 10px; } main.seo .related ul.cards > li { padding: 16px 56px 16px 18px; } }
 /* the email opt-in: a soft wash of the brand colours, a white field and a gradient button */
 main.seo .optin { position: relative; border: 1px solid var(--tile-edge); border-radius: 12px; padding: 22px; box-shadow: var(--tile-shadow);
   background: linear-gradient(135deg, color-mix(in srgb, #4641ff 9%, var(--tile)), color-mix(in srgb, #e0409f 8%, var(--tile)) 60%, color-mix(in srgb, #ff6a2b 8%, var(--tile))); }
@@ -710,25 +721,25 @@ main.seo .lesson-page .lesson-notes .ll-sec > :is(p, ul, ol) { max-width: 72ch; 
 main.seo .lesson-page :is(.lp-goals, .lp-folds, .lp-files, .lesson-qa, section:has(> .qbank), .unit-nav, .related) { max-width: var(--ll-measure, 46rem); }
 main.seo .lesson-page .lesson-notes .ll-sec > :is(p, ul, ol) { max-width: var(--ll-measure, 46rem); }
 /* exam practice on the free lesson pages (scripts/seo/lessons.mjs) */
-main.seo .lesson-page .exambank > li::before { content: none !important; }
-main.seo .lesson-page .ex-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin: 0 0 8px; }
-main.seo .lesson-page .ex-marks { display: inline-flex; align-items: center; min-height: 26px; padding: 0 10px; border-radius: 980px; font-size: 13px; font-weight: 750; color: var(--bg); background: var(--fg); }
-main.seo .lesson-page .ex-cmd { font-size: 14px; color: rgba(var(--ink-rgb), .78); }
-main.seo .lesson-page .ex-cmd b { display: inline; color: var(--fg); font-size: 14px; }
-main.seo .lesson-page .exambank details > :not(summary) { margin: 6px 0 0; }
-main.seo .lesson-page .exambank details[open] { padding: 12px 14px 10px; margin-top: 10px; border-radius: 12px; background: var(--lp-panel, #f2f2f4); }
-main.seo .lesson-page .exambank details[open] > summary { margin-bottom: 4px; }
-main.seo .lesson-page .ex-k { font-size: 13px !important; font-weight: 650; color: rgba(var(--ink-rgb), .74); margin-top: 12px !important; }
-main.seo .lesson-page .ex-points li { font-weight: 600; }
-main.seo .lesson-page .ex-prov { font-size: 12.5px !important; color: rgba(var(--ink-rgb), .7); }
-main.seo .lesson-page .exambank details > p:not(.ex-k):not(.ex-prov) { padding: 0; background: none; }
-main.seo .lesson-page .exambank details > p { background: none !important; padding: 0 !important; border-radius: 0 !important; }
+main.seo .lesson-page .exambank > li::before, main.seo .topic-exam .exambank > li::before { content: none !important; }
+main.seo .lesson-page .ex-meta, main.seo .topic-exam .ex-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin: 0 0 8px; }
+main.seo .lesson-page .ex-marks, main.seo .topic-exam .ex-marks { display: inline-flex; align-items: center; min-height: 26px; padding: 0 10px; border-radius: 980px; font-size: 13px; font-weight: 750; color: var(--bg); background: var(--fg); }
+main.seo .lesson-page .ex-cmd, main.seo .topic-exam .ex-cmd { font-size: 14px; color: rgba(var(--ink-rgb), .78); }
+main.seo .lesson-page .ex-cmd b, main.seo .topic-exam .ex-cmd b { display: inline; color: var(--fg); font-size: 14px; }
+main.seo .lesson-page .exambank details > :not(summary), main.seo .topic-exam .exambank details > :not(summary) { margin: 6px 0 0; }
+main.seo .lesson-page .exambank details[open], main.seo .topic-exam .exambank details[open] { padding: 12px 14px 10px; margin-top: 10px; border-radius: 12px; background: var(--lp-panel, #f2f2f4); }
+main.seo .lesson-page .exambank details[open] > summary, main.seo .topic-exam .exambank details[open] > summary { margin-bottom: 4px; }
+main.seo .lesson-page .ex-k, main.seo .topic-exam .ex-k { font-size: 13px !important; font-weight: 650; color: rgba(var(--ink-rgb), .74); margin-top: 12px !important; }
+main.seo .lesson-page .ex-points li, main.seo .topic-exam .ex-points li { font-weight: 600; }
+main.seo .lesson-page .ex-prov, main.seo .topic-exam .ex-prov { font-size: 12.5px !important; color: rgba(var(--ink-rgb), .7); }
+main.seo .lesson-page .exambank details > p:not(.ex-k):not(.ex-prov), main.seo .topic-exam .exambank details > p:not(.ex-k):not(.ex-prov) { padding: 0; background: none; }
+main.seo .lesson-page .exambank details > p, main.seo .topic-exam .exambank details > p { background: none !important; padding: 0 !important; border-radius: 0 !important; }
 /* one exam question card on both pages: the answer box before the scheme, no arrows on the open scheme, a link to mark it */
-main.seo .lesson-page .exambank details > summary::after { content: none !important; }
-main.seo .lesson-page .ex-text { display: block; width: 100%; margin: 12px 0 0; padding: 12px 14px; border-radius: 8px; border: 1px solid rgba(var(--ink-rgb), .22); background: var(--bg); color: var(--fg); font: 15.5px/1.5 var(--sans, inherit); resize: vertical; }
-main.seo .lesson-page .ex-text:focus-visible { outline: 2px solid var(--fg); outline-offset: 1px; }
-main.seo .lesson-page .ex-link { font-style: normal; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 980px; color: var(--bg); background: var(--fg); margin-left: 6px; }
-main.seo .lesson-page .ex-try { display: inline-flex; margin-top: 12px; font-size: 14.5px; font-weight: 650; color: var(--accent); }
+main.seo .lesson-page .exambank details > summary::after, main.seo .topic-exam .exambank details > summary::after { content: none !important; }
+main.seo .lesson-page .ex-text, main.seo .topic-exam .ex-text { display: block; width: 100%; margin: 12px 0 0; padding: 12px 14px; border-radius: 8px; border: 1px solid rgba(var(--ink-rgb), .22); background: var(--bg); color: var(--fg); font: 15.5px/1.5 var(--sans, inherit); resize: vertical; }
+main.seo .lesson-page .ex-text:focus-visible, main.seo .topic-exam .ex-text:focus-visible { outline: 2px solid var(--fg); outline-offset: 1px; }
+main.seo .lesson-page .ex-link, main.seo .topic-exam .ex-link { font-style: normal; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 980px; color: var(--bg); background: var(--fg); margin-left: 6px; }
+main.seo .lesson-page .ex-try, main.seo .topic-exam .ex-try { display: inline-flex; margin-top: 12px; font-size: 14.5px; font-weight: 650; color: var(--accent); }
 /* full width again (lesson-layout.css "the look, restored") */
 main.seo .lesson-page :is(.lp-goals, .lp-folds, .lp-files, .lesson-qa, section:has(> .qbank), .lesson-exam, .unit-nav, .related) { max-width: none; }
 main.seo .lesson-page .lesson-notes .ll-sec > :is(p, ul, ol) { max-width: none; }
@@ -855,7 +866,7 @@ main.seo .mt-table td.hit { background: var(--fg); color: var(--bg); font-weight
 @media (max-width: 480px) { .ws-list { columns: 1; } }
 @media print { .ws-sheet { color: #000; } .ws-list { columns: 2; } }
 
-/* "Checked, not generated": the line that says where a page's content was checked (exam traps, Verified) */
+/* "Checked against the evidence": the line that says where a page's content was checked (exam traps, Verified) */
 .checked-line { border-left: 3px solid #16a34a; padding: 6px 12px; background: rgba(22, 163, 74, .08); border-radius: 0 10px 10px 0; }
 /* getgradify.com/verified/ */
 .vsteps li { margin: 6px 0; }
@@ -868,3 +879,29 @@ main.seo .mt-table td.hit { background: var(--fg); color: var(--bg); font-weight
 [data-verified-join] select { font: inherit; color: var(--fg); background: var(--inset); border: 1px solid var(--line-strong); border-radius: 10px; padding: 10px 12px; flex: 1 1 180px; }
 [data-verified-join] .optin-row + .optin-row { margin-top: 8px; }
 .table-scroll { overflow-x: auto; }
+
+/* who checked this lesson and when (data/quality/checks.json), how lessons are checked, and reporting a mistake */
+.lesson-check { margin: 28px 0 0; font-size: 14px; color: var(--mute, #6b6b75); }
+.lesson-check a { color: inherit; font-weight: 600; }
+.lesson-checked { color: var(--fg, #151826); font-weight: 600; }
+
+/* about.html: the founder's own note */
+.founder-note { margin: 12px 0 0; padding: 16px 20px; border-left: 3px solid var(--accent, #4641ff); background: var(--group, rgba(127,127,127,.06)); border-radius: 0 12px 12px 0; }
+.founder-note p { margin: 0 0 10px; line-height: 1.6; }
+.founder-note .founder-sig { margin: 0; font-weight: 600; color: var(--mute, #6b6b75); }
+main.seo .topic-exam .ex-from { font-size: 13px; color: rgba(var(--ink-rgb), .7); }
+
+/* study plans: the exam board's papers (scripts/seo/programmatic.mjs, examsBlock) */
+.exam-table th[scope="row"] { min-width: 9em; }
+.exam-table td[data-label="Length"] { white-space: nowrap; }
+/* a phone: each paper is a card, its figures labelled */
+@media (max-width: 640px) {
+  .exam-table thead { display: none; }
+  .exam-table, .exam-table tbody, .exam-table tr, .exam-table th[scope="row"], .exam-table td { display: block; }
+  .exam-table tr { padding: 10px 0; border-bottom: 1px solid var(--line, rgba(127,127,127,.2)); }
+  main.seo .exam-table th[scope="row"], main.seo .exam-table td { padding: 2px 0; border: 0; min-width: 0; }
+  .exam-table td::before { content: attr(data-label) ": "; font-weight: 600; }
+  .exam-table td:empty { display: none; }
+}
+.exam-table th[scope="row"] small { font-weight: 500; opacity: .75; }
+.exam-src { margin-top: 10px; }

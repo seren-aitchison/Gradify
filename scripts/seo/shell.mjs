@@ -8,6 +8,20 @@ import { actionCard } from "../../kit/core/action-card.js";
 
 export const ORIGIN = "https://getgradify.com";
 export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+// a term as it reads mid-sentence ("What is spaced repetition?", "What is self-efficacy?"): the first word drops its
+// capital, unless the term is a name: a person, place or other proper noun leads it ("Fourier series", "Bragg's law",
+// "Maxwell–Boltzmann distribution"), a later word is capitalised ("Glasgow Coma Scale", "Pupil Premium"), or the
+// first word's case means something (RuBisCO, X-ray). Acronyms later on don't make a name ("generative AI", "back EMF").
+const PROPER = new Set(("Arrhenius Avogadro Bohr Bolam Bonferroni Boolean Born Buckingham Casparian Cooper Coriolis Cornell Curie "
+  + "Doppler Easterlin English Fermi Feynman Fourier Froude Gantt Gibbs Gillick Gini Gram Hadley Hamiltonian Hawthorne Helicobacter "
+  + "Hilbert Lagrangian Larmor Leitner Lewis Likert London Lyapunov Meissner Metropolis Nash Okazaki Pomodoro Rayleigh Reynolds Rf "
+  + "Swiss Turing Visking Vmax").split(" "));
+export function inSentence(name) {
+  const s = String(name), words = s.split(" "), first = words[0];
+  if (!/^[A-Z][a-z]+(?:[-–][a-z0-9]+)*$/.test(first) || PROPER.has(first.split(/[-–]/)[0])) return s;
+  if (words.slice(1).some((w) => /^[A-Z][a-z]/.test(w))) return s;
+  return first[0].toLowerCase() + s.slice(1);
+}
 export const url = (path) => `${ORIGIN}/${String(path).replace(/^\//, "").replace(/(^|\/)index\.html$/, "$1")}`;
 import { orgNode } from "./entity.mjs";
 import { TERM_EXTRAS } from "./term-extras.mjs";

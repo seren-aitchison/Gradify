@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-25",
+ "generated": "2026-12-11",
  "ladder": {
   "frameworks": [
    {
@@ -7,9 +7,9 @@
     "subjects": [
      {
       "subject": "maths",
-      "stage": "not researched",
-      "found": 0,
-      "imported": 0
+      "stage": "spec imported",
+      "found": 2,
+      "imported": 2
      },
      {
       "subject": "english",
@@ -21,19 +21,19 @@
       "subject": "biology",
       "stage": "spec imported",
       "found": 21,
-      "imported": 1
+      "imported": 2
      },
      {
       "subject": "chemistry",
       "stage": "spec imported",
-      "found": 1,
-      "imported": 1
+      "found": 2,
+      "imported": 2
      },
      {
       "subject": "physics",
-      "stage": "not researched",
-      "found": 0,
-      "imported": 0
+      "stage": "spec imported",
+      "found": 2,
+      "imported": 2
      },
      {
       "subject": "science",
@@ -210,7 +210,40 @@
   ],
   "requirements": {
    "aqa-gcse-biology": {
-    "spec imported": 475,
+    "spec imported": 0,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 475,
+    "needs update": 0
+   },
+   "aqa-gcse-chemistry": {
+    "spec imported": 0,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 439,
+    "needs update": 0
+   },
+   "aqa-a-level-chemistry": {
+    "spec imported": 4,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 366,
+    "needs update": 0
+   },
+   "aqa-a-level-accounting": {
+    "spec imported": 323,
     "mapped": 0,
     "drafted": 0,
     "gates passed": 0,
@@ -220,8 +253,8 @@
     "published": 0,
     "needs update": 0
    },
-   "aqa-gcse-chemistry": {
-    "spec imported": 439,
+   "aqa-gcse-art-and-design": {
+    "spec imported": 305,
     "mapped": 0,
     "drafted": 0,
     "gates passed": 0,
@@ -230,12 +263,265 @@
     "expert-approved": 0,
     "published": 0,
     "needs update": 0
+   },
+   "aqa-a-level-art-and-design": {
+    "spec imported": 186,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-gcse-business": {
+    "spec imported": 394,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-gcse-computer-science": {
+    "spec imported": 375,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-gcse-design-and-technology": {
+    "spec imported": 442,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-a-level-design-and-technology": {
+    "spec imported": 636,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-a-level-environmental-science": {
+    "spec imported": 1441,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-gcse-engineering": {
+    "spec imported": 332,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-gcse-english-literature": {
+    "spec imported": 28,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-gcse-history": {
+    "spec imported": 358,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-a-level-law": {
+    "spec imported": 184,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-gcse-music": {
+    "spec imported": 278,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-gcse-psychology": {
+    "spec imported": 104,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-gcse-sociology": {
+    "spec imported": 189,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-gcse-physical-education": {
+    "spec imported": 527,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-a-level-physical-education": {
+    "spec imported": 188,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-gcse-spanish": {
+    "spec imported": 183,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-a-level-spanish": {
+    "spec imported": 132,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-gcse-food-preparation-and-nutrition": {
+    "spec imported": 288,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-gcse-maths": {
+    "spec imported": 97,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-a-level-maths": {
+    "spec imported": 105,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-gcse-physics": {
+    "spec imported": 372,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-a-level-physics": {
+    "spec imported": 478,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 0,
+    "needs update": 0
+   },
+   "aqa-a-level-biology": {
+    "spec imported": 11,
+    "mapped": 0,
+    "drafted": 0,
+    "gates passed": 0,
+    "AI-verified": 0,
+    "expert-required": 0,
+    "expert-approved": 0,
+    "published": 253,
+    "needs update": 0
    }
   }
  },
  "branch": "claude/determined-clarke-y76qwz",
- "commit": "bfe3b50cd",
- "dirty": false,
+ "commit": "4665527ec4",
+ "dirty": true,
  "briefs": 0,
  "drafts": 0,
  "mode": "fast",
@@ -246,8 +532,8 @@
    "frameworks": [
     "aqa-gcse-biology"
    ],
-   "topicsToWrite": 95,
-   "requirementsToWrite": 364,
+   "topicsToWrite": 0,
+   "requirementsToWrite": 0,
    "topics": {
     "filed": 0,
     "partial": 0,
@@ -263,16 +549,16 @@
     "disagreements": 0
    },
    "editedSinceChecked": [],
-   "next": "biology/eukaryotes-and-prokaryotes",
-   "mappingPending": 111
+   "next": null,
+   "mappingPending": 0
   },
   {
    "subject": "chemistry",
    "frameworks": [
     "aqa-gcse-chemistry"
    ],
-   "topicsToWrite": 119,
-   "requirementsToWrite": 309,
+   "topicsToWrite": 0,
+   "requirementsToWrite": 0,
    "topics": {
     "filed": 0,
     "partial": 0,
@@ -288,8 +574,8 @@
     "disagreements": 0
    },
    "editedSinceChecked": [],
-   "next": "chemistry/atoms-elements-and-compounds",
-   "mappingPending": 130
+   "next": null,
+   "mappingPending": 0
   }
  ],
  "approvals": {

@@ -334,8 +334,11 @@ export function layoutLesson(sections, { hostOf = (s) => s, start = 1 } = {}) {
   // printing (or saving as PDF) shows everything: every fold opens first
   if (!printing && typeof addEventListener === "function") { printing = true; addEventListener("beforeprint", () => document.querySelectorAll("details.ll-more, details.ll-working, details.lp-fold, details.cx-fold").forEach((d) => { d.open = true; })); }
   let n = start - 1;
-  for (const sec of sections) {
-    const host = hostOf(sec); if (!host || host.dataset.laid) continue; host.dataset.laid = "1"; host.classList.add("ll-sec");
+  // a section laid out already (when the page was built, scripts/seo/prerender-lesson.mjs) is left exactly as it is
+  const fresh = sections.filter((s) => { const h = hostOf(s); return h && !h.dataset.laid; });
+  if (!fresh.length) return 0;
+  for (const sec of fresh) {
+    const host = hostOf(sec); host.dataset.laid = "1"; host.classList.add("ll-sec");
     const title = clean(sec.querySelector("h2, h3")?.textContent || "");
     const blocks = [...host.children].filter((x) => x.matches(TEXT)); if (!blocks.length) continue;
     const calls = blocks.filter((b) => b.matches(CALL)), text = blocks.filter((b) => !calls.includes(b));
@@ -381,7 +384,7 @@ export function layoutLesson(sections, { hostOf = (s) => s, start = 1 } = {}) {
   // a common mistake written at the end of the notes (most are) goes under the section it is about: the one whose
   // words it shares most, so it is read with the idea it corrects
   const hosts = sections.map((s) => hostOf(s)).filter(Boolean), last = hosts.at(-1);
-  if (hosts.length > 1 && last) {
+  if (hosts.length > 1 && last && fresh.length === sections.length) {
     const STOP = new Set("that this with from have they their them than then what when where which while thinking because about there these those into only also such very much more most some many will would could should does being been were".split(" "));
     const bag = (t) => new Set((String(t).toLowerCase().match(/[a-z]{4,}/g) || []).map((w) => w.replace(/(ies)$/, "y").replace(/(es|s)$/, "")).filter((w) => !STOP.has(w)));
     const textOf = (h) => [...h.children].filter((x) => !x.matches(".ll-calls, .ll-band, details.ll-more")).map((x) => x.textContent).join(" ") + " " + [...h.querySelectorAll(":scope > details.ll-more")].map((d) => d.textContent).join(" ");
@@ -398,8 +401,8 @@ export function layoutLesson(sections, { hostOf = (s) => s, start = 1 } = {}) {
   // corner drawings on every callout
   for (const h of sections.map((s) => hostOf(s)).filter(Boolean)) h.querySelectorAll(".ll-callbox > *").forEach(calloutMini);
   // the lesson's key idea is its big picture: it opens the lesson rather than sitting under one section
-  const keys = sections.flatMap((s) => [...(hostOf(s)?.querySelectorAll(".ll-callbox > :is(.lx-key, .mv-key)") || [])]);
-  if (keys.length === 1 && sections[0]?.isConnected) {
+  const keys = fresh.flatMap((s) => [...(hostOf(s)?.querySelectorAll(".ll-callbox > :is(.lx-key, .mv-key)") || [])]);
+  if (keys.length === 1 && fresh.length === sections.length && sections[0]?.isConnected) {
     const box = keys[0].closest(".ll-callbox"), list = box.parentElement;
     box.classList.add("ll-bigidea"); sections[0].before(box);
     if (!list.children.length) list.remove();
@@ -407,7 +410,7 @@ export function layoutLesson(sections, { hostOf = (s) => s, start = 1 } = {}) {
   // the look: a section's callouts sit beside its diagram in one band of equal-height boxes (figure between two
   // callouts, or first then last in turn); a section without a diagram keeps its callouts as a row of boxes
   let turn = 0;
-  for (const h of sections.map((s) => hostOf(s)).filter(Boolean)) {
+  for (const h of fresh.map((s) => hostOf(s))) {
     const band = h.querySelector(":scope > .ll-band.ll-hasfig"), list = h.querySelector(":scope > .ll-calls");
     if (list) list.classList.add(`ll-row${Math.min(3, list.children.length)}`);
     if (!band || !list) continue;

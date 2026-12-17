@@ -5,7 +5,8 @@
 //
 //   mountCalendar(host, ctx)   ctx: { store, intel(), saveIntel(patch), toast, complete, rerender, items() (ranked work,
 //                                     for rebuilding), minutes (the learner's daily time), subjects, extraDates
-//                                     ([{ day, title, kind }]: the exam date, goals), smart (Gradify Pro planning) }
+//                                     ([{ day, title, kind }]: the exam date, goals), smart (Gradify Pro planning), peak ({ from, to } hours
+//                                     from the Rhythm Map: Gradify's sessions outside it are "Optional review") }
 //
 // Nothing moves on its own here: a drag is the learner's own move (and pins a Gradify block where they put it), and
 // every change Gradify proposes is shown first.
@@ -16,6 +17,7 @@ import { toast as say } from "../ui/feedback.js";
 import { DAY, dayKey, hhmm, minuteOf } from "../intel/memory.js";
 import { windowsFor } from "../intel/schedule.js";
 import { findDate } from "../intel/nlp.js";
+import { optionalLabel } from "../intel/pace.js";
 import { TYPES, REPEATS, withMeta, typeOf, subjectOf, sourceOf, monthCells, rangeOf, stepDay, agenda, sortBlocks, filterBlocks, facets, conflicts, clashesWith, moveTo, fitLength, freeMinutes, expandRoutine, repeatDays, routineLine, missedOf, recover, regenerate, diffLine, deadlinesAhead, prepFor, explain, syncStatus, exportRecord, parseQuick, addDays, DATES, IMPORTED, exportRange, exportable, orphansOf } from "../intel/planner.js";
 
 const VIEWS = [["day", "Day"], ["week", "Week"], ["month", "Month"], ["agenda", "Agenda"]];
@@ -47,6 +49,10 @@ export async function mountCalendar(host, ctx) {
   const intel = () => ctx.intel();
   const bmeta = () => intel().bmeta || {};
   const routines = () => intel().routines || [];
+  // Gradify's own sessions outside the learner's best window (ctx.peak, from the Rhythm Map) are "Optional review": they
+  // carry that label and never count as missed. The learner's own sessions are theirs and are never relabelled.
+  const optional = (b) => (b.auto && !b.done ? optionalLabel(b, ctx.peak || null) : null);
+  const missedNow = () => missedOf(S.all.filter((b) => !b.m.letgo && !optional(b)), Date.now());
 
   // ---------- data ----------
   // one load at a time: two at once could each make the same routine session before either records it
@@ -101,11 +107,11 @@ export async function mountCalendar(host, ctx) {
     const src = sourceOf(b), t = typeOf(b), cl = clash().get(b.id), wd = allDay(b);
     const badges = [b.m.prio ? `<span class="pc-b prio" title="Priority: never moved">${ic("flag")}</span>` : "", b.m.rule ? `<span class="pc-b" title="Part of a routine">${ic("repeat")}</span>` : "", b.m.link ? `<span class="pc-b" title="Linked to ${esc(b.m.link.title)}">${ic("link")}</span>` : "", b.m.pinned ? `<span class="pc-b" title="Pinned where you put it">${ic("pin")}</span>` : "", src === "gradify" ? `<span class="pc-b" title="Planned by Gradify">${ic("sparkles")}</span>` : "", cl ? `<span class="pc-b warn" title="Overlaps something else">${ic("alert")}</span>` : ""].join("");
     const when = wd ? "All day" : `${hhmm(b.start_min)}–${hhmm(b.end_min)}`;
-    const label = `${b.title}, ${dl(b.day, { weekday: "long", day: "numeric", month: "long" })}, ${when}${wd ? "" : `, ${mins(len(b))}`}${b.done ? ", done" : ""}${b.m.prio ? ", priority" : ""}${cl ? ", overlaps something else" : ""}`;
-    const canDone = (b.cal || "study") === "study";
+    const label = `${b.title}, ${dl(b.day, { weekday: "long", day: "numeric", month: "long" })}, ${when}${wd ? "" : `, ${mins(len(b))}`}${b.done ? ", done" : ""}${opt ? `, ${opt.toLowerCase()}` : ""}${b.m.prio ? ", priority" : ""}${cl ? ", overlaps something else" : ""}`;
+    const canDone = (b.cal || "study") === "study", opt = optional(b);
     return `<div class="pc-card src-${src} ty-${t}${b.done ? " done" : ""}${cl ? " clash" : ""}${compact ? " compact" : ""}" data-id="${esc(b.id)}" ${src === "calendar" || src === "dates" ? "" : 'draggable="true"'}>
       ${canDone ? `<button type="button" class="pc-tick" data-tick aria-pressed="${b.done}" aria-label="${b.done ? "Mark not done" : "Mark done"}: ${esc(b.title)}">${ic("check")}</button>` : ""}
-      <button type="button" class="pc-main" aria-label="${esc(label)}. Open to edit${src === "calendar" || src === "dates" ? "" : "; Alt and arrow keys move it"}"><b>${esc(b.title)}</b>${compact ? "" : `<small><span>${when}</span>${wd ? "" : `<span>${mins(len(b))}</span>`}${badges}</small>`}</button></div>`;
+      <button type="button" class="pc-main" aria-label="${esc(label)}. Open to edit${src === "calendar" || src === "dates" ? "" : "; Alt and arrow keys move it"}"><b>${esc(b.title)}</b>${compact ? "" : `<small><span>${when}</span>${wd ? "" : `<span>${mins(len(b))}</span>`}${opt ? `<span class="pc-opt" title="Outside the time your answers usually go best. Do it if it suits you; skipping it isn't a miss.">${esc(opt)}</span>` : ""}${badges}</small>`}</button></div>`;
   }
   const freeLine = (d) => { if (!windowsFor(d, intel()).length) return `<span class="pc-rest">Rest day</span>`; const f = freeMinutes(d, intel(), S.all, Date.now()); return d < today ? "" : `<span>${f ? `${mins(f)} free` : "No free time"}</span>`; };
   const planned = (list) => list.filter((b) => (b.cal || "study") === "study").reduce((a, b) => a + len(b), 0);
@@ -160,7 +166,7 @@ export async function mountCalendar(host, ctx) {
 
   // gentle notices: missed sessions (never "overdue"), deadlines, clashes
   function noticesHtml() {
-    const missed = missedOf(S.all.filter((b) => !b.m.letgo), Date.now());
+    const missed = missedNow();
     const dls = deadlinesAhead(S.all, { now: Date.now(), extra: ctx.extraDates || [] }).slice(0, 4);
     const nClash = [...clash().keys()].filter((id) => S.blocks.some((b) => b.id === id)).length;
     return `${missed.length ? `<div class="pc-note calm" role="status"><span class="pc-ni">${ic("route")}</span><div><b>${missed.length === 1 ? `“${esc(missed[0].title)}” didn't happen` : `${missed.length} sessions didn't happen`}. That's fine.</b><p>Give ${missed.length === 1 ? "it" : "them"} a new time, or let ${missed.length === 1 ? "it" : "them"} go. Nothing else in your plan changes.</p></div>
@@ -347,14 +353,14 @@ export async function mountCalendar(host, ctx) {
   }
   const row = (kind, b, extra = "") => `<li class="pc-dr ${kind}"><span class="pc-dk">${kind === "add" ? "New" : kind === "remove" ? "Replaced" : kind === "move" ? "Move" : "Keep"}</span><span><b>${esc(b.title)}</b><small>${esc(dl(b.day))}${allDay(b) ? "" : ` · ${hhmm(b.start_min)}–${hhmm(b.end_min)}`}${extra}</small>${b.m?.why ? `<small class="pc-dwhy">${esc(b.m.why)}</small>` : ""}</span></li>`;
   async function recoverFlow(tomorrow = false) {
-    const missed = missedOf(S.all.filter((b) => !b.m.letgo), Date.now());
+    const missed = missedNow();
     const r = recover(missed, { blocks: S.all, intel: intel(), minutes: ctx.minutes, now: Date.now(), tomorrow });
     const rows = r.moves.map((x) => row("move", { ...byId(x.id), ...x.to }, ` (was ${dl(x.from.day)})`));
     proposal({ title: "New times for what you missed", intro: `Each one goes in your free time${tomorrow ? " from tomorrow" : ""}, without making any day longer than you study. Nothing else moves.${r.unplaced.length ? ` ${r.unplaced.length} didn't fit this week: ${esc(r.unplaced.map((x) => x.title).join(", "))}. You can let ${r.unplaced.length === 1 ? "it" : "them"} go.` : ""}`, rows,
       apply: async () => { const undo = []; for (const x of r.moves) { const b = byId(x.id); undo.push([b, { day: b.day, start_min: b.start_min, end_min: b.end_min }]); await leaveDay(b, x.to.day); await saveRow(b, x.to); } await refresh(); say(`Moved ${r.moves.length} ${r.moves.length === 1 ? "session" : "sessions"}.`, { key: "pc", undo: async () => { for (const [b, p] of undo) await saveRow(b, p); await refresh(); } }); } });
   }
   async function letGo() {
-    const missed = missedOf(S.all.filter((b) => !b.m.letgo), Date.now());
+    const missed = missedNow();
     await setMetaMany(missed.map((b) => [b.id, { letgo: true, d: b.day }]));
     await refresh();
     say({ html: `Let go. ${missed.length === 1 ? "It's" : "They're"} still in your history, and nothing's counted against you.` }, { key: "pc", undo: async () => { await setMetaMany(missed.map((b) => [b.id, { letgo: null }])); await refresh(); } });

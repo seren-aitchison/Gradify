@@ -23,6 +23,22 @@ List each practical's method, variables, risks and sources of error from memory.
 ## Ready-made science courses
 Gradify's free biology, chemistry and physics courses come with flashcards and practice questions for every lesson, and topic pages show what each unit covers.
 
+## A worked example: a calculation as recall
+Calculate the mass of 0.25 mol of calcium carbonate, CaCO₃.
+
+- From memory, write the relationship: moles = mass ÷ Mr, so mass = moles × Mr.
+ 
+- Work out Mr from the relative atomic masses: 40 + 12 + (3 × 16) = 100.
+ 
+- Mass = 0.25 × 100 = 25 g.
+ 
+The recall is step 1: writing the relationship before you look anything up. Then mix in a different type, such as a rate or an energy change, so you practise choosing the method as well as using it.
+
+## Does retrieval work for science, or only for facts?
+It works for understanding too. In Karpicke and Blunt's 2011 study in Science, students learned from science texts either by practising retrieval or by making concept maps, a method designed for building understanding. A week later the retrieval group did better, including on questions that asked them to make inferences rather than repeat facts.
+Test yourself: How many moles are in 5.6 g of iron (relative atomic mass 56)? Reveal
+Moles = mass ÷ Ar = 5.6 ÷ 56 = 0.1 mol.
+
  Related checklists: STEM practical checklist
 Related comparisons: Accuracy vs precision
 
@@ -34,9 +50,9 @@ Draw the process from memory on a blank page, check it against your notes, corre
 
  Link (HTML): <a href="https://getgradify.com/guides/active-recall-for-science/">How to use active recall for science subjects</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). How to use active recall for science subjects. https://getgradify.com/guides/active-recall-for-science/ 
+ APA 7: Gradify. (2026, December 14). How to use active recall for science subjects. https://getgradify.com/guides/active-recall-for-science/ 
 
- Harvard: Gradify (2026) How to use active recall for science subjects. Available at: https://getgradify.com/guides/active-recall-for-science/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) How to use active recall for science subjects. Available at: https://getgradify.com/guides/active-recall-for-science/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/active-recall-for-science/
 
@@ -68,6 +84,23 @@ Only weak cards and the topics past papers exposed. No new material after two da
 - Evening: nothing, or a short review
 Print the revision timetable or the 7-day plan, and check your hours with the exam countdown.
 
+## A worked example: one topic across six weeks
+ | | When | What you do
+ | Week 6, Monday | Learn membrane transport from the lecture notes and make 20 flashcards.
+ | Week 6, Tuesday | First recall: a blank page, then the cards. You miss 6 of the 20.
+ | Week 6, Friday | Second recall: the 6 you missed, plus a fresh blank page. You miss 2.
+ | Week 5, Friday | Third recall: all 20 cards.
+ | Week 3, Friday | Fourth recall: all the cards, then two exam questions on the topic.
+ | Week 2 | A past paper includes a transport question; any mark you drop becomes a new card.
+ | Final week | Only the cards you're still getting wrong.
+
+That's six recalls on separate days, each gap longer than the one before, with the last fortnight spent on the exam's own questions. Every topic in your course runs on the same pattern, staggered by the day you first learn it.
+
+## Why the gaps grow: the research
+In a 2008 study in Psychological Science, Cepeda and colleagues taught more than a thousand people a set of facts, varied the gap between two study sessions, and tested them at delays of up to a year. The best gap depended on how long the memory had to last: for a test a week later it was about a day, and for a test a year later it was weeks. Short gaps suit a near exam; longer gaps suit material you need for months. With six weeks to go, that points to gaps of a day or two at first, growing to a week or two, as in the example above.
+Test yourself: Your exam is in ten days and you learned a topic today. Should your next recall be tomorrow or in nine days? Reveal
+Tomorrow, then a few days later, then once more before the exam. One review after nine days leaves no time to fix what you've forgotten, and a near exam suits short gaps.
+
  Related checklists: Final 48 hours checklist · Exam day checklist
 
 ## Questions
@@ -78,9 +111,9 @@ At least three times on separate days, with growing gaps, and more for topics yo
 
  Link (HTML): <a href="https://getgradify.com/guides/active-recall-schedule-before-finals/">The best active recall schedule before finals</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). The best active recall schedule before finals. https://getgradify.com/guides/active-recall-schedule-before-finals/ 
+ APA 7: Gradify. (2026, December 14). The best active recall schedule before finals. https://getgradify.com/guides/active-recall-schedule-before-finals/ 
 
- Harvard: Gradify (2026) The best active recall schedule before finals. Available at: https://getgradify.com/guides/active-recall-schedule-before-finals/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) The best active recall schedule before finals. Available at: https://getgradify.com/guides/active-recall-schedule-before-finals/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/active-recall-schedule-before-finals/
 
@@ -109,6 +142,24 @@ When one group re-reads and another practises recall for the same time, the reca
 ## Is re-reading ever useful?
 Yes: a first read to understand a topic, and a quick re-read of a card's source after you get it wrong. The mistake is using re-reading as the revision itself.
 
+## The study behind it
+In Roediger and Karpicke's 2006 study in Psychological Science, students read short prose passages and then either read them again or practised writing down everything they could remember. Tested five minutes later, the rereaders did slightly better. Tested two days or a week later, the students who had practised recall remembered more, even though the rereaders had predicted they would do better. In a 2009 survey by Karpicke, Butler and Roediger, rereading was the study strategy students reported most often, and few said they tested themselves.
+
+## A worked example: one page of notes, switched
+Notes on the causes of the First World War say: long-term causes were militarism, alliances, imperialism and nationalism (MAIN); the trigger was the assassination of Archduke Franz Ferdinand in Sarajevo on 28 June 1914. Instead of reading that again, turn it into questions:
+
+- Which four long-term causes does MAIN stand for?
+ 
+- What event triggered the war, and when?
+ 
+- How did the alliance system turn a regional crisis into a European war?
+ 
+- Which cause would you argue mattered most, and why?
+ 
+The first two check facts; the last two make you use them, which is what an essay asks. Answer all four from memory, then check the notes.
+Test yourself: You read your notes twice and score 9 out of 10 on a quiz straight afterwards. Why might that overstate what you'll remember next week? Reveal
+Straight after reading, familiarity props up your score: in the 2006 study rereading even came out ahead at five minutes. Test yourself again in a few days for an honest measure.
+
  Related checklists: Final 48 hours checklist
 Related comparisons: Active recall vs spaced repetition
 
@@ -120,9 +171,9 @@ Re-reading creates familiarity without practising retrieval, so the memory isn't
 
  Link (HTML): <a href="https://getgradify.com/guides/active-recall-vs-rereading/">Active recall vs re-reading: which actually works?</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Active recall vs re-reading: which actually works?. https://getgradify.com/guides/active-recall-vs-rereading/ 
+ APA 7: Gradify. (2026, December 14). Active recall vs re-reading: which actually works?. https://getgradify.com/guides/active-recall-vs-rereading/ 
 
- Harvard: Gradify (2026) Active recall vs re-reading: which actually works?. Available at: https://getgradify.com/guides/active-recall-vs-rereading/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Active recall vs re-reading: which actually works?. Available at: https://getgradify.com/guides/active-recall-vs-rereading/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/active-recall-vs-rereading/
 
@@ -166,6 +217,12 @@ Recall also shows you what you don't know. Re-reading makes everything look fami
 - Cramming every card the night before instead of spacing them.
 - Making cards from material you never understood: recall needs something to recall.
 
+## How strong is the evidence?
+The testing effect has been studied for more than a century, so the conclusion doesn't rest on one experiment. Rowland's 2014 meta-analysis in Psychological Bulletin pooled the published studies and found that practice tests beat restudying, with the biggest benefit when the practice asked people to recall an answer rather than recognise it. Adesope, Trevisan and Sundararajan's 2017 review in Review of Educational Research found the same advantage in real classrooms, not only laboratories, from school pupils to university students.
+Two limits are worth knowing. The benefit shows up days later, not minutes later, and it depends on checking your answers: practising a wrong answer can strengthen it.
+Test yourself: You've just re-read a chapter and feel you know it. What's the quickest honest check? Reveal
+Close the book and write everything you can on a blank page, then check it against the chapter. The gaps are what you don't yet know, however familiar the page felt.
+
  Related checklists: Final 48 hours checklist
 Related comparisons: Active recall vs spaced repetition
 
@@ -181,9 +238,9 @@ Yes: recall the argument, the key evidence and the counter-arguments for each es
 
  Link (HTML): <a href="https://getgradify.com/guides/active-recall/">The complete guide to active recall for exams</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). The complete guide to active recall for exams. https://getgradify.com/guides/active-recall/ 
+ APA 7: Gradify. (2026, December 14). The complete guide to active recall for exams. https://getgradify.com/guides/active-recall/ 
 
- Harvard: Gradify (2026) The complete guide to active recall for exams. Available at: https://getgradify.com/guides/active-recall/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) The complete guide to active recall for exams. Available at: https://getgradify.com/guides/active-recall/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/active-recall/
 
@@ -210,7 +267,7 @@ Anki is best for serious long-term memorisation, Quizlet for quick shared vocabu
 
  | Google NotebookLM | Asking questions of your own sources and generating summaries | Free tier
 
- | Gradify | Turning lecture PDFs into flashcards and mind maps checked against your notes, with a revision schedule paced to your exam; free courses in 30+ subjects | Yes, no card
+ | Gradify | Turning lecture PDFs into flashcards and mind maps checked against your notes, with a revision schedule paced to your exam; free courses in 30+ subjects | Free plan (5 flashcard sets in all); paid Pro; no card
 
 Prices and plans change; check each tool's own site. We make Gradify, so weigh our view of it accordingly.
 
@@ -225,6 +282,17 @@ Prices and plans change; check each tool's own site. We make Gradify, so weigh o
 ## What matters more than the tool
 The method. Any of these works if you test yourself and space the reviews; none works if you only re-read. Start with active recall.
 
+## A worked example: one note tool and one recall tool, for a week
+ | | When | Tool | What you do
+ | After Monday's lecture | Notion (or folders) | File the slides and your notes under the module, the same day.
+ | Monday evening | Gradify | Upload the lecture PDF, read the cards marked to check, and fix or delete any that are wrong.
+ | Tuesday to Sunday | Gradify | 10 to 20 minutes a day on the cards that are due, on your phone between lectures.
+ | Friday | Paper | One past-paper question on the week's topic, marked against the mark scheme.
+
+Two tools, each with one job. If you already use Anki, keep it as the recall tool: Gradify can export a set as a CSV with front, back and topic columns.
+Test yourself: You use five study apps and still feel behind. What do you cut? Reveal
+Keep one place for notes and one tool that tests you; drop the rest. Time spent setting up and switching apps is time not spent recalling.
+
  Related checklists: Semester reset checklist
 Related comparisons: Active recall vs spaced repetition
 
@@ -236,9 +304,9 @@ It depends on the job: Anki for memorisation, Notion for organisation, and Gradi
 
  Link (HTML): <a href="https://getgradify.com/guides/best-study-tools-for-university-students/">The 7 best study tools for university students in 2026</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). The 7 best study tools for university students in 2026. https://getgradify.com/guides/best-study-tools-for-university-students/ 
+ APA 7: Gradify. (2026, December 14). The 7 best study tools for university students in 2026. https://getgradify.com/guides/best-study-tools-for-university-students/ 
 
- Harvard: Gradify (2026) The 7 best study tools for university students in 2026. Available at: https://getgradify.com/guides/best-study-tools-for-university-students/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) The 7 best study tools for university students in 2026. Available at: https://getgradify.com/guides/best-study-tools-for-university-students/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/best-study-tools-for-university-students/
 
@@ -267,6 +335,25 @@ Blurting tests whole topics and how ideas connect; flashcards test individual fa
 Test yourself: You blurted a topic and half the page is in correction colour. What next? Reveal
 Make flashcards for the corrections, review them over the next few days, and blurt the topic again in 2 or 3 days.
 
+## A worked example: blurting the cardiac cycle
+Written from memory (10 minutes): the atria contract and push blood into the ventricles; the ventricles contract and blood leaves through the arteries; valves stop blood flowing backwards; the heart relaxes and fills again.
+Added in another colour after checking the notes:
+
+- The atrioventricular valves close when the ventricles contract (the first heart sound).
+ 
+- The semilunar valves open when pressure in the ventricles rises above pressure in the arteries, and close as it falls (the second sound).
+ 
+- Diastole: the whole heart relaxes and the atria fill from the veins.
+ 
+- At 75 beats a minute, one cycle lasts 0.8 seconds.
+ 
+The outline was right; the detail an exam asks for (which valves, and why they open and close) was missing. Those four coloured lines become four flashcards, and the topic gets blurted again in three days.
+
+## Is there research on blurting?
+Not under that name. Blurting is what researchers call free recall: writing down everything you remember without prompts. It was the practice format in Roediger and Karpicke's 2006 study, where it beat rereading a week later. The checking step matters as much as the writing: Pashler and colleagues (2005) found that being told the correct answer after a mistake greatly improved what people remembered later, while feedback on answers they'd got right made little difference. That's why you add the corrections in colour.
+Test yourself: Your second blurt of a topic has no corrections at all. What should you do with it now? Reveal
+Leave it longer, a week or more, before the next blurt, and move on to exam questions on it. Re-blurting it daily would spend time on what you already know.
+
  Related comparisons: Blurting vs flashcards
 
 ## Questions
@@ -277,9 +364,9 @@ Yes: it's a form of retrieval practice, which has strong research support. Check
 
  Link (HTML): <a href="https://getgradify.com/guides/blurting-method/">The blurting method: how to do it properly</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). The blurting method: how to do it properly. https://getgradify.com/guides/blurting-method/ 
+ APA 7: Gradify. (2026, December 14). The blurting method: how to do it properly. https://getgradify.com/guides/blurting-method/ 
 
- Harvard: Gradify (2026) The blurting method: how to do it properly. Available at: https://getgradify.com/guides/blurting-method/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) The blurting method: how to do it properly. Available at: https://getgradify.com/guides/blurting-method/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/blurting-method/
 
@@ -329,6 +416,30 @@ Take five past-paper questions, underline the command word, and write only the f
 Test yourself: What does 'compare' need that 'describe' doesn't? Reveal
 Both things in every sentence, with a linking word such as 'whereas' or 'both', so the similarity or difference is explicit.
 
+## What the exam boards say explain and evaluate mean
+ | | Board | Explain | Evaluate
+
+ | AQAGCSE sciences | "Students should make something clear, or state the reasons for something happening." | "Students should use the information supplied, as well as their knowledge and understanding, to consider evidence for and against when making a judgement."
+
+ | Pearson EdexcelA level Biology A | "An explanation requires a justification/exemplification of a point. The answer must contain some element of reasoning/justification, this can include mathematical explanations." | "Review information then bring it together to form a conclusion, drawing on evidence including strengths, weaknesses, alternative actions, relevant data or information. Come to a supported judgement of a subject's qualities and relation to its context."
+
+ | OCRGCSE Gateway Biology A | "Set out reasons and/or mechanisms to address why and/or how something happens." | "Make a qualitative judgement taking into account different factors and using available knowledge / experience / evidence."
+
+The wording differs but the demand is the same. Explain wants reasons: why or how. Evaluate wants a judgement, reached by weighing evidence on more than one side. Quoted from each board's own document, read December 2026; other subjects' lists can add words of their own.
+
+## A worked example: one topic, three command words
+The topic is antibiotic resistance. Watch how the same knowledge is used differently.
+
+- State (1 mark): "Name the process by which a population of bacteria becomes resistant to an antibiotic." Natural selection. One fact; no reasons needed.
+ 
+- Explain (3 marks): "Explain how a population of bacteria becomes resistant to an antibiotic." A random mutation makes one bacterium resistant. When the antibiotic is used, the bacteria without the mutation die but the resistant one survives, so it reproduces and passes the resistance on, and the resistant population grows. Each step is linked to the next by "so" or "but".
+ 
+- Evaluate (6 marks): "Evaluate the routine use of antibiotics in farm animals." For: fewer infections and deaths in the animals, and cheaper food. Against: it selects for resistant bacteria, which can spread to people and make infections harder to treat. Judgement: overall, routine use isn't justified, because the risk to human medicine outweighs the gain; treating only sick animals keeps most of the benefit.
+ 
+These are the kinds of points a mark scheme credits; your board's own mark schemes show the exact wording it rewards.
+Test yourself: 'Explain why the rate of photosynthesis increases as light intensity increases.' Is 'the rate goes up as the light gets brighter' enough? Reveal
+No: that describes the pattern. Explain needs the reason: light provides the energy for photosynthesis, so more light means a faster rate, until another factor such as carbon dioxide or temperature limits it.
+
  Related checklists: Final 48 hours checklist
 
 ## Questions
@@ -341,9 +452,9 @@ Discuss wants arguments on more than one side; evaluate also wants a final judge
 
  Link (HTML): <a href="https://getgradify.com/guides/command-words/">Exam command words: what each one wants</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Exam command words: what each one wants. https://getgradify.com/guides/command-words/ 
+ APA 7: Gradify. (2026, December 14). Exam command words: what each one wants. https://getgradify.com/guides/command-words/ 
 
- Harvard: Gradify (2026) Exam command words: what each one wants. Available at: https://getgradify.com/guides/command-words/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Exam command words: what each one wants. Available at: https://getgradify.com/guides/command-words/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/command-words/
 
@@ -368,6 +479,18 @@ Key takeaway: Definitions are marked on exact key terms: learn them word for wor
 Test yourself: 'Explain why a plant cell doesn't burst in pure water' (3 marks). Is a definition of osmosis enough? Reveal
 No: you need the chain: water enters by osmosis → the cell swells → the cell wall resists expansion, so pressure builds and stops further net entry.
 
+## A worked example: one question, two answers
+Question (3 marks): Explain why a red blood cell placed in pure water bursts.
+ | | Answer | Why it scores what it does
+
+ | "Water moves into the cell by osmosis, so it bursts." | Likely 1 mark: it names osmosis, but skips why water moves in and why the cell can't stop it.
+
+ | "Pure water has a higher water potential than the cytoplasm, so water moves into the cell by osmosis across the partially permeable membrane. The cell swells, and because an animal cell has no cell wall to resist the pressure, the membrane breaks." | Each step is linked to the next with "so" or "because": the difference in water potential, osmosis across the membrane, and the missing cell wall.
+
+The second answer contains the definition of osmosis, but it goes on to the consequence and the reason. That's the difference between define and explain.
+Test yourself: Define activation energy, then say how an explanation of why enzymes speed up reactions would go further. Reveal
+Definition: the minimum energy needed for a reaction to happen. An explanation adds the chain: the enzyme's active site binds the substrate, which lowers the activation energy, so more molecules have enough energy to react and the rate increases.
+
 ## Questions
 How do I learn definitions for exams?
 Make one flashcard per definition, answer it from memory word for word, and check every key term against the mark scheme or textbook.
@@ -376,9 +499,9 @@ Make one flashcard per definition, answer it from memory word for word, and chec
 
  Link (HTML): <a href="https://getgradify.com/guides/definitions-vs-explanations/">Definitions vs explanations: give the depth the marks ask for</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Definitions vs explanations: give the depth the marks ask for. https://getgradify.com/guides/definitions-vs-explanations/ 
+ APA 7: Gradify. (2026, December 14). Definitions vs explanations: give the depth the marks ask for. https://getgradify.com/guides/definitions-vs-explanations/ 
 
- Harvard: Gradify (2026) Definitions vs explanations: give the depth the marks ask for. Available at: https://getgradify.com/guides/definitions-vs-explanations/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Definitions vs explanations: give the depth the marks ask for. Available at: https://getgradify.com/guides/definitions-vs-explanations/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/definitions-vs-explanations/
 
@@ -409,6 +532,17 @@ Technique: the fix is reading command words, planning answers and timing, not mo
 ## Where can I get support?
 Your personal tutor, your university's academic skills team and its wellbeing service. If something outside your control affected the exam, ask about extenuating (mitigating) circumstances: deadlines for claims are usually strict.
 
+## A worked example: reading your own regulations first
+Sam, a second-year undergraduate at the University of Manchester, gets 22 in a 20-credit unit. Before planning anything, Sam reads the undergraduate degree regulations (version 2.8):
+
+- Can it be compensated? No: compensation needs a mark in the compensation zone, which starts at 30 (paragraphs 17 and 28).
+- So, a referral: normally in the same academic year (22). A pass will be recorded as 30 (28), so the aim is to pass, and to keep the knowledge for later units.
+- Was illness a factor? If an exam was affected by mitigating circumstances and the claim is approved, it becomes a deferral: an uncapped first sit (25, 31). That's worth knowing before the claim deadline, not after.
+- Can Sam still progress? Only if at least 40 credits at this level were passed at the first attempt (9).
+Then the method: the mistake log shows whether the 22 came from content, technique or time, and the plan targets that.
+Test yourself: Why read the regulations before making a revision plan? Reveal
+They decide what's at stake: when the resit is, whether the mark is capped, whether a mitigating-circumstances claim would make it an uncapped first sit, and whether you can still progress. That changes what to prioritise and which deadlines matter.
+
  Related checklists: Final 48 hours checklist
 
 ## Questions
@@ -419,9 +553,9 @@ Usually yes, at least once. Rules on timing, capped marks and how many attempts 
 
  Link (HTML): <a href="https://getgradify.com/guides/exam-resit-recovery/">Failed an exam? A resit recovery plan</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Failed an exam? A resit recovery plan. https://getgradify.com/guides/exam-resit-recovery/ 
+ APA 7: Gradify. (2026, December 14). Failed an exam? A resit recovery plan. https://getgradify.com/guides/exam-resit-recovery/ 
 
- Harvard: Gradify (2026) Failed an exam? A resit recovery plan. Available at: https://getgradify.com/guides/exam-resit-recovery/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Failed an exam? A resit recovery plan. Available at: https://getgradify.com/guides/exam-resit-recovery/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/exam-resit-recovery/
 
@@ -452,6 +586,19 @@ Skim the paper, then start with a question you're confident on: early marks calm
 - Names, candidate numbers and question numbers.
 - Command words: did you explain where it said explain?
 
+## A worked example: a time plan for a real paper
+AQA A-level Biology Paper 1 (7402/1) is 2 hours for 91 marks (from the June 2027 exams on the Biology study plan). Keep 5 minutes at the end to check, and you have 115 minutes for 91 marks: about 1.3 minutes a mark.
+
+- A 6-mark question: about 8 minutes.
+ 
+- A 15-mark set of questions: about 19 minutes.
+ 
+- Halfway through the time (an hour in), you should be past about 47 marks. If the paper starts at 1:30 pm, write "2:30 → 47 marks" in the margin before you begin.
+ 
+The same sum works for any paper: subtract your checking time, then divide the minutes left by the total marks.
+Test yourself: Pearson Edexcel A level Chemistry Paper 1 is 1 hour 45 minutes for 90 marks. Keeping 5 minutes to check, about how long should a 6-mark question take? Reveal
+100 minutes ÷ 90 marks ≈ 1.1 minutes a mark, so about 7 minutes.
+
  Related checklists: Exam day checklist
 
 ## Questions
@@ -462,9 +609,9 @@ Do one timed past paper, mark it with the mark scheme, and log why you dropped e
 
  Link (HTML): <a href="https://getgradify.com/guides/exam-technique/">Exam technique: how to get the marks you already know</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Exam technique: how to get the marks you already know. https://getgradify.com/guides/exam-technique/ 
+ APA 7: Gradify. (2026, December 14). Exam technique: how to get the marks you already know. https://getgradify.com/guides/exam-technique/ 
 
- Harvard: Gradify (2026) Exam technique: how to get the marks you already know. Available at: https://getgradify.com/guides/exam-technique/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Exam technique: how to get the marks you already know. Available at: https://getgradify.com/guides/exam-technique/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/exam-technique/
 
@@ -493,6 +640,13 @@ Formatting and images may not survive. Check cards with formulas, and delete dup
 Test yourself: Why paste your lecture notes alongside an exported set? Reveal
 So each card can be checked against your own course material, catching errors in old or shared sets.
 
+## A worked example: getting clean cards from an export
+An export with a tab between each term and definition, pasted straight into Gradify, makes gap-fill cards that include the term in the question, such as "Osmosis: the net movement of water… across a _____ permeable membrane". They work, but they're clumsy. Put a colon and a space between term and definition instead (find and replace in any text editor turns every tab into ": "):
+Osmosis: the net movement of water molecules from a higher to a lower water potential across a partially permeable membraneDiffusion: the net movement of particles from a higher to a lower concentration
+Gradify then asks "What is osmosis?" and "What is diffusion?", and adds a card that asks you to explain the difference between them. Pasting your lecture notes underneath lets each card be checked against them, too.
+Test yourself: Why might an old shared set give you wrong cards, and how do you catch it? Reveal
+Shared sets are written by other students and may not match your course or may simply be wrong. Paste your own lecture notes with them: cards that don't match your notes are marked to check.
+
 ## Questions
 Can I export someone else's Quizlet set?
 Export is designed for sets you created. For other people's sets, check the creator's permission and Quizlet's terms.
@@ -501,9 +655,9 @@ Export is designed for sets you created. For other people's sets, check the crea
 
  Link (HTML): <a href="https://getgradify.com/guides/export-quizlet-sets/">How to export your Quizlet sets</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). How to export your Quizlet sets. https://getgradify.com/guides/export-quizlet-sets/ 
+ APA 7: Gradify. (2026, December 14). How to export your Quizlet sets. https://getgradify.com/guides/export-quizlet-sets/ 
 
- Harvard: Gradify (2026) How to export your Quizlet sets. Available at: https://getgradify.com/guides/export-quizlet-sets/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) How to export your Quizlet sets. Available at: https://getgradify.com/guides/export-quizlet-sets/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/export-quizlet-sets/
 
@@ -521,12 +675,23 @@ Key takeaway: Try before you pay: most paid features have a free version.
 
 ## Free spaced repetition and planners
 
-- Spaced repetition: Anki (free on desktop, web and Android), Gradify (free), or the schedule generator for paper cards.
+- Spaced repetition: Anki (free on desktop, web and Android), Gradify (free plan), or the schedule generator for paper cards.
 - Planners: the cram, deadline and exam timetable planners.
 - Focus: the study timer and your phone's focus mode.
 
 ## What do paid plans actually add?
 Usually higher limits on AI features, ad removal, offline use and extra study modes. Check what the free tier of any tool limits before you subscribe, and see our honest comparisons.
+
+## A worked example: a semester on free plans
+ | | Need | Free option | What to know
+ | Cards from lecture notes | Gradify's Free plan | 5 flashcard sets and 5 mind maps in all (they don't reset). Spend them on the modules with the most to remember, and put several lectures into one set.
+ | Spaced repetition for everything else | Anki on desktop, web or Android | You type or import the cards. Gradify can export a set as a CSV (front, back, topic) from the set's ⋯ menu.
+ | Planning | The free planners on this site | Exam timetable, deadline and cram planners, with no account.
+ | Focus | Your phone's focus mode, or the study timer | Free on every phone.
+
+That's the whole loop of making cards, reviewing them, planning and focusing, at no cost. Pay for something only when a specific limit gets in your way.
+Test yourself: You have 8 modules and Gradify's Free plan gives 5 flashcard sets. How do you make them go further? Reveal
+Use one set per module for the modules with the most to memorise, with several lectures in each, and make cards for the rest yourself in a free tool like Anki.
 
 ## Questions
 What's the best free alternative to Quizlet Plus?
@@ -536,9 +701,9 @@ For shared sets, Anki's community decks; for making cards from your own notes, G
 
  Link (HTML): <a href="https://getgradify.com/guides/free-alternatives-to-paid-study-apps/">Free alternatives to paid study apps</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Free alternatives to paid study apps. https://getgradify.com/guides/free-alternatives-to-paid-study-apps/ 
+ APA 7: Gradify. (2026, December 14). Free alternatives to paid study apps. https://getgradify.com/guides/free-alternatives-to-paid-study-apps/ 
 
- Harvard: Gradify (2026) Free alternatives to paid study apps. Available at: https://getgradify.com/guides/free-alternatives-to-paid-study-apps/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Free alternatives to paid study apps. Available at: https://getgradify.com/guides/free-alternatives-to-paid-study-apps/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/free-alternatives-to-paid-study-apps/
 
@@ -562,6 +727,16 @@ At most UK universities, first-year marks don't count towards your degree classi
 Test yourself: Why make flashcards in week 1 instead of before exams? Reveal
 Spaced repetition needs time: cards made in week 1 can be reviewed many times at growing gaps before the exam, which is far more effective than cramming them in May.
 
+## A worked example: the first-week setup
+ | | Module | Credits | Assessments | Weekly review
+ | Cell biology | 20 | Lab report (week 8), exam (January) | Monday, 4–5 pm
+ | Biochemistry | 20 | Problem sheets (fortnightly), exam (January) | Wednesday, 2–3 pm
+ | Study skills | 10 | Essay (week 10) | Friday, 11–11.30 am
+
+Fill one row per module from the module handbook, put each assessment date in your calendar, and give each module a weekly slot sized roughly by its credits. In each slot, file that week's notes, make flashcards from them, and review the cards that are due.
+Test yourself: It's week 4 and one module's notes are still unfiled. What do you do in this week's slot? Reveal
+File and card this week's lecture first, so the backlog stops growing, then work back through the older ones a week or two at a time in the same slot.
+
  Related checklists: Semester reset checklist
 
 ## Questions
@@ -572,9 +747,9 @@ UK degrees assume about 10 hours of learning per credit, so a 120-credit year is
 
  Link (HTML): <a href="https://getgradify.com/guides/freshers-study-system/">A first-year study system: set it up in freshers' week</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). A first-year study system: set it up in freshers' week. https://getgradify.com/guides/freshers-study-system/ 
+ APA 7: Gradify. (2026, December 14). A first-year study system: set it up in freshers' week. https://getgradify.com/guides/freshers-study-system/ 
 
- Harvard: Gradify (2026) A first-year study system: set it up in freshers' week. Available at: https://getgradify.com/guides/freshers-study-system/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) A first-year study system: set it up in freshers' week. Available at: https://getgradify.com/guides/freshers-study-system/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/freshers-study-system/
 
@@ -591,12 +766,21 @@ Open the notebook, tap Share (or Export) and choose PDF. Handwriting needs to be
 Key takeaway: Typed or converted text works best: PDFs need selectable text. 
 
 ## How do I export from Notion?
-Open the page, click ⋯ → Export, and choose Markdown & CSV or PDF. Markdown keeps headings, which helps the mind map.
+Open the page, click ⋯ → Export, and choose Markdown & CSV or PDF. Markdown keeps your notes as text, so every line can be read and checked against.
 
 ## Then what?
 Upload to Notes Studio, check the cards marked to check, and start reviewing. See lecture notes to mind map.
-Test yourself: Why do headings in your notes help? Reveal
-They become the branches of the mind map and help group cards by topic.
+Test yourself: Why does a PDF need selectable text? Reveal
+Gradify reads the text to make the cards and checks each card against it. A scanned or handwritten page is a picture, so there's nothing to read until it's converted to text.
+
+## A worked example: what happens to the file
+
+- A typed PDF or a Notion export has selectable text. Gradify reads it and makes cards, and each card shows the line of your notes it came from, so you can check it in seconds.
+- A GoodNotes notebook of handwriting, exported as a PDF, is pictures of pages. On your device, Gradify says so instead of guessing: "This PDF has no text Gradify can read on this device (it's probably scanned or handwritten). Try a PDF with selectable text, or paste your notes in."
+- Fix: convert the handwriting to text first (Gradify's Handwriting to text tool in the app, or GoodNotes' own conversion), then paste or upload the text.
+Before you start revising, read through any cards marked to check: those are the ones Gradify couldn't match to your notes.
+Test yourself: You export a 40-page notebook and get no cards. What's the likeliest reason? Reveal
+The notebook is handwritten, so the PDF has no selectable text. Convert the handwriting to text, then try again with the text.
 
  Related comparisons: Essay outline vs mind map
 
@@ -608,9 +792,9 @@ Yes, once the handwriting is converted to text. Gradify's Handwriting to text to
 
  Link (HTML): <a href="https://getgradify.com/guides/goodnotes-notion-pdf-to-mind-map/">Turn GoodNotes or Notion notes into flashcards and mind maps</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Turn GoodNotes or Notion notes into flashcards and mind maps. https://getgradify.com/guides/goodnotes-notion-pdf-to-mind-map/ 
+ APA 7: Gradify. (2026, December 14). Turn GoodNotes or Notion notes into flashcards and mind maps. https://getgradify.com/guides/goodnotes-notion-pdf-to-mind-map/ 
 
- Harvard: Gradify (2026) Turn GoodNotes or Notion notes into flashcards and mind maps. Available at: https://getgradify.com/guides/goodnotes-notion-pdf-to-mind-map/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Turn GoodNotes or Notion notes into flashcards and mind maps. Available at: https://getgradify.com/guides/goodnotes-notion-pdf-to-mind-map/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/goodnotes-notion-pdf-to-mind-map/
 
@@ -640,6 +824,24 @@ The difference may not be significant; you can't confidently say one is higher t
 ## Correlation or cause?
 A graph showing two things rising together shows correlation. Causation needs a mechanism and a controlled comparison: see correlation vs causation.
 
+## A worked example: calculating a rate from a graph
+A graph shows the volume of gas given off (cm³) against time (s). The line is straight between 2 s, where the volume is 6.0 cm³, and 10 s, where it is 22.0 cm³.
+Rate = change in y ÷ change in x = (22.0 − 6.0) ÷ (10 − 2) = 16.0 ÷ 8 = 2.0 cm³ s⁻¹
+The slips that cost the marks:
+
+- Dividing one point's values: 22.0 ÷ 10 = 2.2, which is wrong here because the line doesn't pass through the origin. Always use a change between two points.
+ 
+- Misreading the scale: check what one small square is worth on each axis before reading a value.
+ 
+- A tiny triangle: pick points far apart on the line; reading errors matter less.
+ 
+- No units: the unit is the y unit per x unit, here cm³ s⁻¹.
+ 
+- A curve: draw a tangent at the time asked about and find the gradient of the tangent.
+ 
+Test yourself: A straight line passes through (5 s, 10 cm³) and (25 s, 50 cm³). What's the rate? Reveal
+(50 − 10) ÷ (25 − 5) = 40 ÷ 20 = 2.0 cm³ s⁻¹.
+
  Related checklists: Lab report checklist
 Related comparisons: Correlation vs causation · Accuracy vs precision
 
@@ -651,9 +853,9 @@ State the overall trend, quote specific values with units at key points (start, 
 
  Link (HTML): <a href="https://getgradify.com/guides/graph-reading/">Reading graphs and data: the 4-check scan</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Reading graphs and data: the 4-check scan. https://getgradify.com/guides/graph-reading/ 
+ APA 7: Gradify. (2026, December 14). Reading graphs and data: the 4-check scan. https://getgradify.com/guides/graph-reading/ 
 
- Harvard: Gradify (2026) Reading graphs and data: the 4-check scan. Available at: https://getgradify.com/guides/graph-reading/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Reading graphs and data: the 4-check scan. Available at: https://getgradify.com/guides/graph-reading/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/graph-reading/
 
@@ -680,6 +882,18 @@ No: it can be very valuable evidence of attitudes, intentions or propaganda, dep
 ## How do I structure the essay?
 One paragraph per source (or per theme across sources), each ending with a judgement, then a conclusion that compares them and answers the question. The essay outline helper builds the plan.
 
+## A worked example: one source, one paragraph
+Question: How valuable is this source for understanding British attitudes to the First World War in 1915?Source: Savile Lumley's 1915 recruiting poster, in which a child asks her father, "Daddy, what did YOU do in the Great War?"
+ | | Step | What you write
+ | Provenance | Made in 1915 to persuade men to volunteer, before conscription began in 1916: its purpose is persuasion, not description.
+ | Content | It plays on guilt and on how a man will be judged after the war; it shows nothing of the fighting itself.
+ | Context | Voluntary enlistment was falling by 1915, and the government was turning to stronger persuasion, which explains the pressure in the poster.
+ | Judgement | Valuable for what the authorities wanted men to feel and believed would work; limited as evidence of what most people actually felt.
+
+Each step answers the question asked, about attitudes in 1915, rather than describing the poster for its own sake. The judgement says what the source is valuable for.
+Test yourself: A diary entry by a soldier, written at the front in 1916 and never meant to be published. Name one strength and one limit for a question about soldiers' morale. Reveal
+Strength: private and written at the time, so less reason to disguise feelings than in a letter home or a published account. Limit: one soldier's view, on one day, in one place, so you can't assume it was typical without other evidence.
+
  Related checklists: Critical analysis checklist
 Related comparisons: Essay outline vs mind map
 
@@ -691,9 +905,9 @@ Where a source comes from: who made it, when, why, for whom and in what form. It
 
  Link (HTML): <a href="https://getgradify.com/guides/history-source-essays/">How to write a history source essay</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). How to write a history source essay. https://getgradify.com/guides/history-source-essays/ 
+ APA 7: Gradify. (2026, December 14). How to write a history source essay. https://getgradify.com/guides/history-source-essays/ 
 
- Harvard: Gradify (2026) How to write a history source essay. Available at: https://getgradify.com/guides/history-source-essays/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) How to write a history source essay. Available at: https://getgradify.com/guides/history-source-essays/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/history-source-essays/
 
@@ -720,6 +934,19 @@ Good flashcards test one idea each, ask a precise question with one right answer
 ## Should I make my own flashcards or use pre-made ones?
 Making cards helps you process the material, but takes time. Pre-made decks save time but may not match your course. Gradify sits in between: it makes cards from your notes and shows the line each one came from, so you get the speed without the mismatch.
 
+## A worked example: from a lecture paragraph to cards
+Notes: "Glycolysis takes place in the cytoplasm. One glucose is converted into two pyruvate, with a net gain of 2 ATP and 2 reduced NAD."
+ | | Weak card | Better cards
+
+ | Q: Glycolysis?A: (the whole paragraph) | Where in the cell does glycolysis happen? → The cytoplasm.What is one glucose converted into in glycolysis? → Two pyruvate.What is the net ATP gain from glycolysis per glucose? → 2 ATP.Besides ATP, what else does glycolysis produce per glucose? → 2 reduced NAD.
+
+Four small cards take seconds each, and when you miss one you know exactly which fact is shaky. The one big card you'd "sort of" know every time.
+
+## Why one big stack beats several small ones
+In a 2009 study in Applied Cognitive Psychology, Kornell had students learn vocabulary with flashcards, either as one large stack (so each card came round less often, with longer gaps) or as several small stacks (each card repeated in quick succession). The large stack produced better recall for most students, yet most of them believed the small stacks had worked better. Quick repetition feels easier, which is why it's easy to mistake for learning.
+Test yourself: You have 60 cards. Is it better to drill 10 at a time until each is perfect, or go through all 60 in one rotation? Reveal
+All 60 in one rotation, repeating the ones you miss: each card comes back after a longer gap, which is harder but leads to better recall later.
+
  Related comparisons: Blurting vs flashcards
 
 ## Questions
@@ -730,9 +957,9 @@ Typically 15 to 40 for a one-hour lecture: one per definition, process step or k
 
  Link (HTML): <a href="https://getgradify.com/guides/how-to-make-good-flashcards/">How to make good flashcards: 9 rules</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). How to make good flashcards: 9 rules. https://getgradify.com/guides/how-to-make-good-flashcards/ 
+ APA 7: Gradify. (2026, December 14). How to make good flashcards: 9 rules. https://getgradify.com/guides/how-to-make-good-flashcards/ 
 
- Harvard: Gradify (2026) How to make good flashcards: 9 rules. Available at: https://getgradify.com/guides/how-to-make-good-flashcards/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) How to make good flashcards: 9 rules. Available at: https://getgradify.com/guides/how-to-make-good-flashcards/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/how-to-make-good-flashcards/
 
@@ -759,6 +986,25 @@ Review weak cards only. Go to bed at a normal time.
 ## How many hours do you actually have?
 Check with the exam countdown: at 5 hours a day with one rest day, two weeks is about 60 hours. That's enough for a lot, if every hour is recall.
 
+## A worked example: triaging eight topics
+An example for a GCSE Biology paper, after checking three past papers:
+ | | Topic | Came up | How well you know it | Decision
+ | Genetics | 3 of 3 papers | Red | Days 2–3, first
+ | Enzymes | 3 of 3 | Amber | Day 4
+ | Homeostasis | 2 of 3 | Amber | Day 5
+ | Ecology | 2 of 3 | Red | Days 6–7
+ | Plant transport | 2 of 3 | Green | Reviews only
+ | Cells | 3 of 3 | Green | Reviews only
+ | Evolution | 1 of 3 | Amber | Day 8 if on track
+ | Immunity | 1 of 3 | Red | Skip unless time is left
+
+The rule: frequent and weak first, frequent and strong as reviews only, rare and weak last. Skipping a topic is a decision you make on day 1, not something that happens to you on day 13.
+
+## What two weeks can and can't do
+Spacing still works over a short horizon. In Cepeda and colleagues' 2008 study, for a test a week away the best gap between study sessions was about a day, so even in a fortnight each topic should come back on two or three separate days rather than in one long session. What two weeks can't give you is long-lasting memory: material learned in a rush fades faster after the exam than material spaced over months. If a later exam or module builds on this one, plan to review it again afterwards.
+Test yourself: It's day 9. Two red topics that each came up once in three papers are still untouched. Start them, or do a past paper? Reveal
+Do the past paper. Practising the topics that come up most, under exam conditions, is worth more marks than starting rare topics this late.
+
  Related checklists: Final 48 hours checklist
 
 ## Questions
@@ -769,9 +1015,9 @@ For most single exams, yes, if you prioritise the most likely topics and spend t
 
  Link (HTML): <a href="https://getgradify.com/guides/how-to-revise-in-two-weeks/">How to revise in two weeks</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). How to revise in two weeks. https://getgradify.com/guides/how-to-revise-in-two-weeks/ 
+ APA 7: Gradify. (2026, December 14). How to revise in two weeks. https://getgradify.com/guides/how-to-revise-in-two-weeks/ 
 
- Harvard: Gradify (2026) How to revise in two weeks. Available at: https://getgradify.com/guides/how-to-revise-in-two-weeks/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) How to revise in two weeks. Available at: https://getgradify.com/guides/how-to-revise-in-two-weeks/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/how-to-revise-in-two-weeks/
 
@@ -797,6 +1043,14 @@ Levels marking rewards a linked, logical chain that answers the question; unlink
 ## How long should a 6-mark answer be?
 Usually 120 to 200 words, or about 7 to 9 minutes. Use the lines given as a guide, not a target.
 
+## A worked example: planning a 6-mark answer
+Explain how blood glucose concentration returns to normal after a meal. (6 marks)
+The 60-second plan: glucose absorbed → blood glucose rises → pancreas detects it → releases insulin → liver and muscle cells take up glucose → liver stores it as glycogen → concentration falls → negative feedback.
+A strong answer: After a meal, glucose is absorbed from the small intestine into the blood, so the blood glucose concentration rises. The pancreas detects the rise and releases insulin into the blood. Insulin causes cells, especially in the liver and muscles, to take up glucose from the blood. In the liver, the glucose is converted to glycogen and stored. As a result the blood glucose concentration falls back towards normal, and as it does, less insulin is released. This is negative feedback.
+A weaker answer: Insulin is a hormone made by the pancreas. Glucagon raises blood glucose. Diabetes is when you can't control blood sugar. Every sentence is true, but none is linked to the next, glucagon doesn't answer this question, and the key steps are missing: on a typical levels mark scheme it stays in the lowest level.
+Test yourself: Your answer mentions insulin and glycogen but never says what makes the pancreas release insulin. What's missing? Reveal
+The first link in the chain: the pancreas detects the rise in blood glucose. Without it the explanation starts halfway through.
+
  Related checklists: Critical analysis checklist
 Related comparisons: Essay outline vs mind map
 
@@ -808,9 +1062,9 @@ There's no fixed number in levels-marked questions; what matters is a correct, l
 
  Link (HTML): <a href="https://getgradify.com/guides/long-answer-questions/">How to answer 6-mark and 8-mark questions</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). How to answer 6-mark and 8-mark questions. https://getgradify.com/guides/long-answer-questions/ 
+ APA 7: Gradify. (2026, December 14). How to answer 6-mark and 8-mark questions. https://getgradify.com/guides/long-answer-questions/ 
 
- Harvard: Gradify (2026) How to answer 6-mark and 8-mark questions. Available at: https://getgradify.com/guides/long-answer-questions/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) How to answer 6-mark and 8-mark questions. Available at: https://getgradify.com/guides/long-answer-questions/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/long-answer-questions/
 
@@ -844,6 +1098,24 @@ A unit conversion by a factor of 1,000, such as cm³ to dm³ or mg to g.
 - Check each remaining option for one of the four traps.
 - If you guessed, mark it and log it: a lucky guess is still a gap.
 
+## A worked example: four options, three traps
+Why does the rate of an enzyme-controlled reaction fall above the optimum temperature?
+
+- Enzymes are proteins made of amino acids. Trap 1: true, but it doesn't answer the question.
+ 
+- The active site changes shape, so fewer enzyme–substrate complexes form. Correct.
+ 
+- Enzymes are always destroyed by heat. Trap 3: an absolute, and "destroyed" isn't what happens; the enzyme is denatured.
+ 
+- Fewer enzyme–substrate complexes form, which makes the active site change shape. Trap 2: the right words with cause and effect reversed.
+ 
+Answer it before you read the options, and B is the only one that matches what you'd have written.
+
+## Can practising multiple-choice questions backfire?
+A little, if you never check your answers. Roediger and Marsh (2005) found that students who took a multiple-choice test on passages they'd read answered more questions correctly on a later test, but they also sometimes gave a wrong option they had seen as their answer, and more often when the questions had more options. Butler and Roediger (2008) then showed that giving the correct answer straight after the test removed most of that cost. So mark every practice question as soon as you finish, and make a card for each one you got wrong.
+Test yourself: Which trap is the option 'Smoking is caused by lung cancer'? Reveal
+Reversed cause and effect: the right words in the wrong order. Smoking causes lung cancer.
+
 ## Questions
 Is it better to guess on multiple choice?
 If there's no negative marking, never leave one blank: eliminate what you can and guess. Then treat every guess as a gap to revise, even if it was right.
@@ -852,9 +1124,9 @@ If there's no negative marking, never leave one blank: eliminate what you can an
 
  Link (HTML): <a href="https://getgradify.com/guides/mcq-traps/">Multiple-choice traps: how distractors are built</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Multiple-choice traps: how distractors are built. https://getgradify.com/guides/mcq-traps/ 
+ APA 7: Gradify. (2026, December 14). Multiple-choice traps: how distractors are built. https://getgradify.com/guides/mcq-traps/ 
 
- Harvard: Gradify (2026) Multiple-choice traps: how distractors are built. Available at: https://getgradify.com/guides/mcq-traps/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Multiple-choice traps: how distractors are built. Available at: https://getgradify.com/guides/mcq-traps/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/mcq-traps/
 
@@ -881,6 +1153,13 @@ One card per drug class: mechanism, uses, key adverse effects, monitoring. Group
 Test yourself: What four things should a drug-class flashcard cover? Reveal
 Mechanism of action, main uses, key adverse effects or cautions, and monitoring or interactions.
 
+## A worked example: the calculations to do before the lab
+Dilution: you need 100 cm³ of 0.050 mol dm⁻³ solution from a 1.00 mol dm⁻³ stock. c₁V₁ = c₂V₂, so V₁ = (0.050 × 100) ÷ 1.00 = 5.0 cm³ of stock, made up to 100 cm³ in a volumetric flask.
+Percentage yield: 2.00 g of salicylic acid (M = 138.12 g mol⁻¹) makes aspirin (M = 180.16 g mol⁻¹) one-to-one. Moles = 2.00 ÷ 138.12 = 0.01448 mol, so the theoretical yield is 0.01448 × 180.16 = 2.61 g. You recover 1.95 g: 1.95 ÷ 2.61 × 100 = 74.7%.
+Both go in your lab book before you start, so in the lab you're checking numbers against a plan, not working them out with gloves on.
+Test yourself: Write the four parts of a flashcard for ACE inhibitors. Reveal
+Mechanism: block angiotensin-converting enzyme, so less angiotensin II forms. Uses: hypertension and heart failure. Adverse effects: dry cough, hyperkalaemia, low blood pressure after the first dose, and rarely angioedema. Monitoring: kidney function and potassium.
+
  Related checklists: Lab report checklist · STEM practical checklist
 Related comparisons: Accuracy vs precision
 
@@ -892,9 +1171,9 @@ Answer the aim, explain how you controlled variables, present data with units an
 
  Link (HTML): <a href="https://getgradify.com/guides/medicinal-chemistry-labs-survival/">Surviving first-year medicinal chemistry and pharmacology labs</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Surviving first-year medicinal chemistry and pharmacology labs. https://getgradify.com/guides/medicinal-chemistry-labs-survival/ 
+ APA 7: Gradify. (2026, December 14). Surviving first-year medicinal chemistry and pharmacology labs. https://getgradify.com/guides/medicinal-chemistry-labs-survival/ 
 
- Harvard: Gradify (2026) Surviving first-year medicinal chemistry and pharmacology labs. Available at: https://getgradify.com/guides/medicinal-chemistry-labs-survival/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Surviving first-year medicinal chemistry and pharmacology labs. Available at: https://getgradify.com/guides/medicinal-chemistry-labs-survival/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/medicinal-chemistry-labs-survival/
 
@@ -920,6 +1199,21 @@ On any tool page, press Embed under the tool to copy its code, or copy the page 
 Test yourself: Which Notion command embeds a web tool? Reveal
 /embed, then paste the link.
 
+## A worked example: a countdown for one exam
+Your Biochemistry exam is on 15 January 2027. On the exam countdown, enter the date, a label, 3 hours a day and 1 rest day a week. On 14 December 2026 it shows 32 days to go: 28 study days and 84 hours of revision. The tool's link carries the exam with it:
+https://getgradify.com/tools/exam-countdown/?date=2027-01-15&label=Biochemistry
+Paste that into Notion's /embed block, or press Embed on the tool for a compact version made for embedding. It counts down by itself each day, so the dashboard never needs updating by hand.
+Test yourself: Your exam moves from 15 to 22 January. What do you change in Notion? Reveal
+Only the date in the link (date=2027-01-22), or make a new embed from the countdown. The days and hours are worked out each time the page opens.
+
+## A worked example: one row of the active-recall tracker
+ | | Topic | Last tested | Score | Next review
+ | Enzyme kinetics | 9 Dec | 11 / 20 cards | 10 Dec
+ | Enzyme kinetics | 10 Dec | 17 / 20 | 13 Dec
+ | Enzyme kinetics | 13 Dec | 19 / 20 | 20 Dec
+
+A low score brings the next review closer and a high one pushes it further away. If your cards are in Gradify, it keeps this schedule for you; the tracker is then for topics you test on paper.
+
  Related checklists: Semester reset checklist
 
 ## Questions
@@ -930,9 +1224,9 @@ Yes. Download it as Markdown and import it into any Notion workspace.
 
  Link (HTML): <a href="https://getgradify.com/guides/notion-study-template/">Free Notion study template</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Free Notion study template. https://getgradify.com/guides/notion-study-template/ 
+ APA 7: Gradify. (2026, December 14). Free Notion study template. https://getgradify.com/guides/notion-study-template/ 
 
- Harvard: Gradify (2026) Free Notion study template. Available at: https://getgradify.com/guides/notion-study-template/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Free Notion study template. Available at: https://getgradify.com/guides/notion-study-template/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/notion-study-template/
 
@@ -960,6 +1254,18 @@ Where to find each worked example and formula fast (page numbers or file names),
 ## Take-home exams: what changes?
 Over 24 or 48 hours, time management and referencing matter more. Plan the hours (the deadline planner works for this), cite sources properly, and follow your university's rules on collaboration and AI tools.
 
+## What the research says about expecting an open book
+In a 2011 study in Memory, Agarwal and Roediger told some students to expect an open-book test and others a closed-book one. On a later closed-book test, the students who had expected the open book remembered less than those who had expected a closed one. Expecting your notes to be there can lower how much you learn, so revise for an open-book exam as you would for any other.
+
+## A worked example: one index entry
+ | | Topic | Formula or definition | Worked example | Where
+
+ | Present value | PV = FV ÷ (1 + r)ⁿ | £1,000 in 3 years at 5%: £863.84 | Lecture 4 PDF, p. 12; seminar 2, Q3
+
+One line like this per topic sends you straight to the page in seconds. Build the index while you revise, not the night before, and test it with one timed past paper: any time you spend searching shows you an entry that's missing.
+Test yourself: You have a 3-hour open-book paper with 4 questions. How do you split the time? Reveal
+About 40 minutes a question, leaving 20 minutes to read the paper and check. Read all four first and note which index pages each needs, so lookups take seconds rather than minutes.
+
  Related checklists: Exam day checklist
 
 ## Questions
@@ -970,9 +1276,9 @@ Usually not: they're designed so looking things up doesn't give you the answer. 
 
  Link (HTML): <a href="https://getgradify.com/guides/open-book-exams/">Open-book and take-home exams: how to prepare</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Open-book and take-home exams: how to prepare. https://getgradify.com/guides/open-book-exams/ 
+ APA 7: Gradify. (2026, December 14). Open-book and take-home exams: how to prepare. https://getgradify.com/guides/open-book-exams/ 
 
- Harvard: Gradify (2026) Open-book and take-home exams: how to prepare. Available at: https://getgradify.com/guides/open-book-exams/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Open-book and take-home exams: how to prepare. Available at: https://getgradify.com/guides/open-book-exams/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/open-book-exams/
 
@@ -1002,6 +1308,16 @@ Blank page, name the reaction, draw the mechanism with every arrow and charge, t
 Test yourself: In SN2, why does the nucleophile attack from the side opposite the leaving group? Reveal
 The C–X σ* orbital is on the far side, and the leaving group blocks the front: backside attack gives inversion of configuration.
 
+## A worked example: HBr adding to propene
+
+- The C=C double bond is electron-rich, and the H in H–Br is δ+. Curly arrow: from the π bond to the H.
+- At the same time the H–Br bond breaks heterolytically: curly arrow from the bond to the Br, which leaves as Br⁻.
+- The H can join either carbon. Joining the end carbon leaves a secondary carbocation (the positive carbon has two alkyl groups pushing electron density towards it), which is more stable than the primary one, so it forms faster.
+- Br⁻ uses a lone pair to attack the positive carbon: curly arrow from the lone pair to the C⁺.
+Major product: 2-bromopropane. Every arrow followed from asking "where are the electrons, and what can accept them?", and the major product followed from carbocation stability. That's the electron logic doing the work memorising would otherwise have to.
+Test yourself: Cyanide ions react with ethanal. Which atom does CN⁻ attack, what's the product, and why is it a racemic mixture? Reveal
+CN⁻ attacks the δ+ carbon of the C=O, and the oxygen then picks up H⁺ to give 2-hydroxypropanenitrile. The carbonyl group is planar, so CN⁻ attacks from above and below equally, giving equal amounts of the two enantiomers.
+
 ## Questions
 How do you remember organic chemistry reactions?
 Understand the electron flow rather than memorising: identify nucleophile and electrophile, draw arrows from electron-rich to electron-poor, and practise from a blank page with spaced reviews.
@@ -1010,9 +1326,9 @@ Understand the electron flow rather than memorising: identify nucleophile and el
 
  Link (HTML): <a href="https://getgradify.com/guides/organic-mechanisms-revision/">How to revise organic mechanisms without rote learning</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). How to revise organic mechanisms without rote learning. https://getgradify.com/guides/organic-mechanisms-revision/ 
+ APA 7: Gradify. (2026, December 14). How to revise organic mechanisms without rote learning. https://getgradify.com/guides/organic-mechanisms-revision/ 
 
- Harvard: Gradify (2026) How to revise organic mechanisms without rote learning. Available at: https://getgradify.com/guides/organic-mechanisms-revision/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) How to revise organic mechanisms without rote learning. Available at: https://getgradify.com/guides/organic-mechanisms-revision/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/organic-mechanisms-revision/
 
@@ -1044,6 +1360,16 @@ How: for example 'use a thermostatic water bath at 25 °C'. Naming a control wit
 ## How do I answer 'evaluate the claim'?
 Skeleton: what supports the claim (with evidence) → what limits it (sample, method, alternative explanation) → judgement with a reason. End with a sentence that starts "Overall…" and answers the question.
 
+## A worked example: 'suggest why'
+Question (2 marks): The rate of photosynthesis stops increasing at high light intensity. Suggest why.
+
+- Principle: limiting factors. The rate is limited by whichever factor is in shortest supply.
+- This context: at high light intensity, light is no longer in short supply; another factor, such as carbon dioxide concentration or temperature, now limits the rate.
+- Consequence: so increasing the light intensity further doesn't increase the rate.
+The question didn't say which factor, so naming a plausible one and explaining its effect earns the marks.
+Test yourself: In a titration, the first (rough) titre is 1.5 cm³ higher than the others. Account for the anomaly. Reveal
+The rough titration is done quickly to find the approximate end point, so it's easy to add too much solution and overshoot the colour change, giving a titre that's too high. That's why it's left out of the mean.
+
  Related checklists: STEM practical checklist
 
 ## Questions
@@ -1054,9 +1380,9 @@ The opening phrase of an exam question that sets the task, such as 'suggest why'
 
  Link (HTML): <a href="https://getgradify.com/guides/question-stems/">Exam question stems and the answer skeleton for each</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Exam question stems and the answer skeleton for each. https://getgradify.com/guides/question-stems/ 
+ APA 7: Gradify. (2026, December 14). Exam question stems and the answer skeleton for each. https://getgradify.com/guides/question-stems/ 
 
- Harvard: Gradify (2026) Exam question stems and the answer skeleton for each. Available at: https://getgradify.com/guides/question-stems/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Exam question stems and the answer skeleton for each. Available at: https://getgradify.com/guides/question-stems/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/question-stems/
 
@@ -1064,13 +1390,13 @@ Source: https://getgradify.com/guides/question-stems/
 
 # Resits, capped marks and compensation, explained
 By the Gradify team · Updated for the 2026–27 academic year
-At most UK universities, a failed module can be resat, but the resit mark is often capped at the pass mark (usually 40% for undergraduates). Some universities also compensate or condone a narrowly failed module if your other marks are strong. The rules differ a lot between universities, so treat this as a guide to the questions to ask, and check your own regulations.
+At most UK universities, a failed module can be resat, but the resit mark is often capped: at the pass mark at many universities, and lower at some (the University of Manchester caps undergraduate referral marks at 30). Some universities also compensate or condone a narrowly failed module if your other marks are strong. The rules differ a lot between universities, so treat this as a guide to the questions to ask, and check your own regulations.
 
- Core rule: A resit often counts as 40% however well you do: a first sit is usually uncapped.
+ Core rule: A resit mark is often capped however well you do: a first sit is usually uncapped.
 
 ## What is a capped resit mark?
-If you pass a resit, the module mark recorded is often capped at the pass mark (for example 40%), even if you scored higher. A first sit (granted when extenuating circumstances are accepted) is usually uncapped.
-Key takeaway: A resit often counts as 40% however well you do: a first sit is usually uncapped. 
+If you pass a resit, the module mark recorded is often capped, for example at the pass mark, even if you scored higher. The cap varies: Manchester's undergraduate regulations cap a passed referral at 30. A first sit (granted when extenuating circumstances are accepted) is usually uncapped.
+Key takeaway: A resit mark is often capped however well you do: a first sit is usually uncapped. 
 
 ## What are compensation and condonement?
 Compensation lets a narrowly failed module (for example 30–39%) pass on the strength of your other marks, usually with limits on how many credits. Condonement is similar: the fail stands but you're awarded the credit. Not every university uses them, and professional degrees (medicine, nursing, pharmacy) often don't allow them for core modules.
@@ -1082,20 +1408,35 @@ Compensation lets a narrowly failed module (for example 30–39%) pass on the st
 - When is the resit, and is it the same format?
 - Does it affect progression or my classification?
 - Can I submit extenuating circumstances, and by when?
-Test yourself: Your resit is capped at 40%. Why does how well you do still matter? Reveal
+Test yourself: Your resit mark will be capped. Why does how well you do still matter? Reveal
 You still need to pass, and the knowledge carries into later modules and exams that do count.
+
+## One university's rules in full: Manchester
+Here's how the University of Manchester's undergraduate degree regulations (version 2.8, October 2022) handle it, as an example of the detail to look for in your own. Paragraph numbers are the regulations' own.
+ | | Question | Manchester's answer
+ | Can a failed unit be compensated? | Yes, if its mark is in the compensation zone, for up to 40 credits a level at levels 4 and 5 (usually years 1 and 2). The unit keeps its original mark, which counts in your average (17–19). The Examination Board decides, and a school can make a unit non-compensatable (21).
+ | Below the zone? | You can be reassessed, called a referral, normally in the same academic year, in up to 80 credits a level (22, 27).
+ | Is a passed referral capped? | Yes, at 30, the lowest compensatable mark, unless your first mark was already in the compensation zone, in which case that mark stands (28).
+ | Fail the referral? | Your first mark stands (29). At levels 4 and 5, the board may let you take the whole unit again, in attendance, once, with the mark capped (26, 34): three attempts in all.
+ | Mitigating circumstances? | An approved claim gives a deferral: a first sit, uncapped. Your original mark is annulled and the new one counts, higher or lower (25, 31).
+ | Final year? | No reassessment, unless a professional, statutory or regulatory body requires it (30).
+ | To progress a year? | You must pass at least 40 credits at the first attempt at each level (9).
+
+The regulations also say that a faculty's approved variations, set out in programme handbooks, take precedence, for example where a professional body sets the rules. So check your own programme handbook as well.
+Test yourself: At Manchester, you score 22 in a 20-credit second-year unit, then pass the referral with 55. What mark is recorded? Reveal
+30. 22 is below the compensation zone, so the referral's pass mark is capped at the lowest compensatable mark, 30 (paragraph 28). It would be 55 only if the resit had been a deferral for approved mitigating circumstances.
 
 ## Questions
 Is a resit capped at 40%?
-Often, for undergraduates at UK universities, but not always: it depends on your university's regulations and whether extenuating circumstances were accepted.
+Often a resit is capped, but not always at 40%: the University of Manchester, for example, caps undergraduate referral marks at 30, and a resit taken as a first sit because of accepted mitigating circumstances is uncapped. Check your own university's regulations.
 
  Cite this page
 
  Link (HTML): <a href="https://getgradify.com/guides/resits-and-compensation/">Resits, capped marks and compensation, explained</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Resits, capped marks and compensation, explained. https://getgradify.com/guides/resits-and-compensation/ 
+ APA 7: Gradify. (2026, December 14). Resits, capped marks and compensation, explained. https://getgradify.com/guides/resits-and-compensation/ 
 
- Harvard: Gradify (2026) Resits, capped marks and compensation, explained. Available at: https://getgradify.com/guides/resits-and-compensation/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Resits, capped marks and compensation, explained. Available at: https://getgradify.com/guides/resits-and-compensation/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/resits-and-compensation/
 
@@ -1124,6 +1465,32 @@ Yes, and you should: for example Pomodoro blocks, each spent on blurting a topic
 Test yourself: Is Pomodoro an alternative to active recall? Reveal
 No: Pomodoro organises time; active recall is what you do inside the time. Use both.
 
+## What the research rates highest
+In 2013 Dunlosky and colleagues reviewed the evidence on ten common study techniques for Psychological Science in the Public Interest and rated how useful each is:
+ | | Rating | Techniques
+
+ | High | Practice testing (active recall); distributed practice (spacing)
+
+ | Moderate | Elaborative interrogation; self-explanation; interleaved practice
+
+ | Low | Summarising; highlighting and underlining; the keyword mnemonic; imagery for learning text; rereading
+
+Low means the evidence was limited or the benefit narrow, not that these never help. The methods in the table above are mostly ways of doing the two high-rated techniques.
+
+## A worked example: one evening, three methods
+
+- Pomodoro 1 (25 min): blurt the cardiac cycle on a blank page for 15 minutes, then check it against your notes in another colour.
+ 
+- Break (5 min), away from your phone.
+ 
+- Pomodoro 2: make flashcards from the parts you wrote in colour, then answer the cards due today.
+ 
+- Pomodoro 3: two past-paper questions on the topic, marked straight away.
+ 
+Each method does one job: Pomodoro organises the time, blurting and flashcards are the recall, and the spacing happens when the cards come back on later days.
+Test yourself: A friend highlights and rereads for three hours before each exam. Using the 2013 ratings, what single change would help most? Reveal
+Swap the rereading for testing themselves, spread over several days: practice testing and distributed practice were the two techniques rated highly useful.
+
  Related comparisons: Pomodoro vs time-blocking · Blurting vs flashcards
 
 ## Questions
@@ -1134,9 +1501,9 @@ Practice testing (active recall) and distributed practice (spaced repetition) ha
 
  Link (HTML): <a href="https://getgradify.com/guides/study-methods/">Study methods compared: which fits your workload?</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Study methods compared: which fits your workload?. https://getgradify.com/guides/study-methods/ 
+ APA 7: Gradify. (2026, December 14). Study methods compared: which fits your workload?. https://getgradify.com/guides/study-methods/ 
 
- Harvard: Gradify (2026) Study methods compared: which fits your workload?. Available at: https://getgradify.com/guides/study-methods/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Study methods compared: which fits your workload?. Available at: https://getgradify.com/guides/study-methods/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/study-methods/
 
@@ -1173,6 +1540,24 @@ An hour of testing yourself beats three hours of re-reading. Count recall, not h
 Test yourself: Which two techniques did the 2013 Dunlosky review rate as high utility? Reveal
 Practice testing (retrieval practice) and distributed practice (spacing).
 
+## The research behind myth 3
+In 2008, Pashler, McDaniel, Rohrer and Bjork reviewed the evidence for learning styles in Psychological Science in the Public Interest. To support the idea, a study would need to show that people taught in their preferred style learn better, and those taught in a different style learn worse. They found very few studies designed to test that, and the ones that were didn't support it. What does help, for everyone, is matching the method to the material: diagrams for structures, worked problems for calculations.
+
+## A worked example: a revision evening, before and after
+ | | Before | After
+
+ | Re-read lecture 5 and highlight (1 hour) | Blank page on lecture 5, then check it against the notes (20 minutes)
+
+ | Phone on the desk, checking messages | Phone in another room; 25-minute timer
+
+ | Watch a summary video (30 minutes) | Turn the gaps from the blank page into flashcards (15 minutes)
+
+ | Feel ready | Two past-paper questions on lecture 5 (25 minutes)
+
+The "after" evening is shorter, and every part of it makes you retrieve something or shows you what you don't know.
+Test yourself: A friend says they're a visual learner, so they only watch videos. What would you suggest? Reveal
+Keep the videos if they help with understanding, but follow each one with a blank-page recall or questions. The evidence doesn't support learning styles, and testing yourself helps everyone.
+
  Related comparisons: Active recall vs spaced repetition
 
 ## Questions
@@ -1183,9 +1568,9 @@ On its own, no: research rates it low utility. It's fine as a first step if you 
 
  Link (HTML): <a href="https://getgradify.com/guides/study-myths/">Seven study myths that waste revision time</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Seven study myths that waste revision time. https://getgradify.com/guides/study-myths/ 
+ APA 7: Gradify. (2026, December 14). Seven study myths that waste revision time. https://getgradify.com/guides/study-myths/ 
 
- Harvard: Gradify (2026) Seven study myths that waste revision time. Available at: https://getgradify.com/guides/study-myths/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Seven study myths that waste revision time. Available at: https://getgradify.com/guides/study-myths/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/study-myths/
 
@@ -1212,6 +1597,20 @@ Write the units on every line of working, not just the answer. Convert everythin
 Test yourself: 25.0 cm³ of 0.100 mol dm⁻³ NaOH: how many moles? Reveal
 25.0 ÷ 1,000 = 0.0250 dm³; 0.0250 × 0.100 = 0.00250 mol (2.50 mmol).
 
+## A worked example: the ideal gas equation
+A question gives 250 cm³ of gas at 25 °C and 101 kPa and asks how many moles. pV = nRT needs SI units, so convert every value before substituting.
+ | | Quantity | As given | In the units pV = nRT needs
+ | Volume | 250 cm³ | 250 × 10⁻⁶ m³ = 2.50 × 10⁻⁴ m³ (1 m³ = 1,000,000 cm³)
+ | Pressure | 101 kPa | 101,000 Pa
+ | Temperature | 25 °C | 25 + 273 = 298 K
+
+n = pV ÷ RT = (101,000 × 2.50 × 10⁻⁴) ÷ (8.31 × 298) = 25.25 ÷ 2,476 = 0.0102 mol. Sense check: one mole of gas at room conditions fills about 24 dm³, and 0.25 dm³ is about a hundredth of that. Leaving the volume in cm³ would have given 10,200 mol, which fails that check at once.
+Test yourself: 50.0 g of water warms by 6.0 °C when 0.0250 mol of acid is neutralised (c = 4.18 J g⁻¹ K⁻¹). What is ΔH in kJ mol⁻¹? Reveal
+q = 50.0 × 4.18 × 6.0 = 1,254 J = 1.254 kJ. 1.254 ÷ 0.0250 = 50.2, and the water warmed, so the reaction gave out heat: ΔH = −50.2 kJ mol⁻¹. Joules to kilojoules, and the sign, are where the marks go.
+
+## Doses: the same trap with higher stakes
+A prescription is for 250 µg and the tablets are 0.5 mg. Convert to one unit first: 250 µg = 0.25 mg, so the dose is half a tablet. Read 250 µg as 250 mg and you'd give 500 tablets' worth, which is why healthcare courses drill this conversion until it's automatic.
+
  Related checklists: STEM practical checklist
 Related comparisons: Accuracy vs precision
 
@@ -1223,9 +1622,9 @@ Divide by 1,000. 1 dm³ = 1,000 cm³ = 1 litre.
 
  Link (HTML): <a href="https://getgradify.com/guides/unit-conversion/">Unit conversion traps in science exams</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Unit conversion traps in science exams. https://getgradify.com/guides/unit-conversion/ 
+ APA 7: Gradify. (2026, December 14). Unit conversion traps in science exams. https://getgradify.com/guides/unit-conversion/ 
 
- Harvard: Gradify (2026) Unit conversion traps in science exams. Available at: https://getgradify.com/guides/unit-conversion/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Unit conversion traps in science exams. Available at: https://getgradify.com/guides/unit-conversion/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/unit-conversion/
 
@@ -1257,6 +1656,31 @@ Keep the lamp at a fixed, measured distance (e.g. 20 cm) and use the same bulb; 
 ## What's a control group?
 A control group (or control experiment) is identical except it doesn't get the independent variable, for example boiled enzyme or a placebo. It shows that the effect is caused by the independent variable and not something else.
 
+## How AQA defines the three variables
+From AQA's GCSE science vocabulary:
+
+- Independent variable: "the variable for which values are changed or selected by the investigator."
+ 
+- Dependent variable: "the variable of which the value is measured for each and every change in the independent variable."
+ 
+- Control variable: "one which may, in addition to the independent variable, affect the outcome of the investigation and therefore has to be kept constant or at least monitored."
+ 
+The same document defines a fair test as "one in which only the independent variable has been allowed to affect the dependent variable".
+
+## A worked example: planning the photosynthesis practical
+Investigate the effect of light intensity on the rate of photosynthesis in pondweed.
+
+- Independent: the distance of the lamp from the pondweed, at 10, 20, 30, 40 and 50 cm. Light intensity falls as the distance increases.
+ 
+- Dependent: the volume of oxygen collected in 5 minutes, or the bubbles counted per minute.
+ 
+- Controls, and how: temperature, by standing the beaker in a water bath and checking it with a thermometer; carbon dioxide, by using the same concentration of sodium hydrogencarbonate solution throughout; the same piece of pondweed; and the same 5 minutes to adjust at each new distance before measuring.
+ 
+- Repeats: three readings at each distance, a mean, and any anomalous reading repeated rather than included.
+ 
+Test yourself: The lamp warms the water as you move it closer. Which variable is no longer controlled, and how would you fix it? Reveal
+Temperature, a control variable. Put a water bath or a clear tank of water between the lamp and the beaker, or use an LED lamp that gives off little heat, and monitor the temperature with a thermometer.
+
  Related checklists: STEM practical checklist · Lab report checklist
 Related comparisons: Validity vs reliability
 
@@ -1268,9 +1692,9 @@ A variable kept the same throughout an experiment so it can't affect the results
 
  Link (HTML): <a href="https://getgradify.com/guides/variables-and-controls/">Variables and controls: naming vs controlling</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). Variables and controls: naming vs controlling. https://getgradify.com/guides/variables-and-controls/ 
+ APA 7: Gradify. (2026, December 14). Variables and controls: naming vs controlling. https://getgradify.com/guides/variables-and-controls/ 
 
- Harvard: Gradify (2026) Variables and controls: naming vs controlling. Available at: https://getgradify.com/guides/variables-and-controls/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) Variables and controls: naming vs controlling. Available at: https://getgradify.com/guides/variables-and-controls/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/variables-and-controls/
 
@@ -1294,6 +1718,16 @@ Two 50-minute blocks: one on your weakest topic, one on timed past-paper questio
 Test yourself: You have 30 days until a January exam. Roughly how many should be focus days? Reveal
 About the last 40%: 12 or so, after rest days and light days.
 
+## A worked example: 30 days to a January exam
+ | | Days | Type | What you do
+ | 1–4 | Rest | No revision. Sleep, see people, do something that isn't work.
+ | 5–18 | Light | 20 minutes of due flashcards a day. Christmas Day and Boxing Day off without guilt.
+ | 19–30 | Focus | Two 50-minute blocks: weakest topic first, then timed past-paper questions. Then flashcards.
+
+That's 12 focus days, about 40% of the break, with the term's material kept alive before them. If you have two exams, split the focus days by date: the nearer exam gets the earlier ones.
+Test yourself: You missed six light days over the holidays. Do you need to start again? Reveal
+No. Do the flashcards that are due now, which catch up on what you've forgotten most, and carry on. Missing a few days costs some extra reviews, not the whole plan.
+
  Related checklists: Semester reset checklist
 
 ## Questions
@@ -1304,9 +1738,9 @@ For January exams, a common pattern is very little in the first week, 20 to 30 m
 
  Link (HTML): <a href="https://getgradify.com/guides/winter-revision-plan/">A winter break revision plan for January exams</a> (Gradify) 
 
- APA 7: Gradify. (2026, November 23). A winter break revision plan for January exams. https://getgradify.com/guides/winter-revision-plan/ 
+ APA 7: Gradify. (2026, December 14). A winter break revision plan for January exams. https://getgradify.com/guides/winter-revision-plan/ 
 
- Harvard: Gradify (2026) A winter break revision plan for January exams. Available at: https://getgradify.com/guides/winter-revision-plan/ (Accessed: 23 November 2026).
+ Harvard: Gradify (2026) A winter break revision plan for January exams. Available at: https://getgradify.com/guides/winter-revision-plan/ (Accessed: 14 December 2026).
 
 Source: https://getgradify.com/guides/winter-revision-plan/
 
@@ -2818,7 +3252,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Linkage: The tendency of genes on the same chromosome to be inherited together (https://getgradify.com/terms/linkage/)
 - Lipase: An enzyme that hydrolyses triglycerides (https://getgradify.com/terms/lipase/)
 - Lithium toxicity: Harmful high lithium levels causing tremor, vomiting, confusion and ataxia (https://getgradify.com/terms/lithium-toxicity/)
-- Lithosphere: Earth's rigid outer shell of crust and upper mantle, and the soils derived from it (https://getgradify.com/terms/lithosphere/)
+- Lithosphere: The crust together with the top of the mantle (https://getgradify.com/terms/lithosphere/)
 - Locus: The position of a gene on a chromosome (https://getgradify.com/terms/locus/)
 - Logarithmic decrement: The natural logarithm of the ratio of successive peak amplitudes (https://getgradify.com/terms/logarithmic-decrement/)
 - Logistic growth: S-shaped growth levelling at carrying capacity (https://getgradify.com/terms/logistic-growth/)

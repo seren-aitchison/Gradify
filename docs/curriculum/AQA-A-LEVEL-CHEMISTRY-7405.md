@@ -68,7 +68,7 @@ A lesson proposed for many statements is either central to the specification or 
 |---|---|---|---|
 
 
-530 of 594 Chemistry lessons aren't proposed for any statement (the matcher's proposals only; AI-checked links are listed statement by statement below).
+536 of 600 Chemistry lessons aren't proposed for any statement (the matcher's proposals only; AI-checked links are listed statement by statement below).
 
 ## Statement by statement
 

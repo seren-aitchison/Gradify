@@ -1,8 +1,14 @@
 {
+ "checkedBy": {
+  "units": 501,
+  "checked": 0,
+  "latest": null,
+  "by": "Seren Aitchison"
+ },
  "api": 1,
  "about": "Gradify's quality audit: structural scores for every written lesson (scripts/quality-audit.mjs). Not proof that students learn; see docs/QUALITY-CONSTITUTION.md.",
  "at": "2026-12-06",
- "lessons": 10811,
+ "lessons": 10818,
  "reviewed": 0,
  "overall": 83,
  "dims": {
@@ -11,7 +17,7 @@
   "clarity": 97,
   "progression": 59,
   "application": 89,
-  "assessment": 87,
+  "assessment": 89,
   "accessibility": 98,
   "engagement": 77,
   "retention": 82
@@ -34,7 +40,7 @@
     "clarity": 97,
     "progression": 43,
     "application": 100,
-    "assessment": 90,
+    "assessment": 94,
     "accessibility": 94,
     "engagement": 80,
     "retention": 86
@@ -49,7 +55,7 @@
   {
    "slug": "biology",
    "name": "Biology",
-   "lessons": 956,
+   "lessons": 957,
    "overall": 83,
    "dims": {
     "accuracy": 59,
@@ -57,7 +63,7 @@
     "clarity": 96,
     "progression": 66,
     "application": 76,
-    "assessment": 93,
+    "assessment": 95,
     "accessibility": 98,
     "engagement": 68,
     "retention": 89
@@ -80,7 +86,7 @@
     "clarity": 98,
     "progression": 99,
     "application": 100,
-    "assessment": 92,
+    "assessment": 94,
     "accessibility": 100,
     "engagement": 82,
     "retention": 91
@@ -103,7 +109,7 @@
     "clarity": 94,
     "progression": 71,
     "application": 100,
-    "assessment": 93,
+    "assessment": 94,
     "accessibility": 96,
     "engagement": 80,
     "retention": 83
@@ -118,7 +124,7 @@
   {
    "slug": "chemistry",
    "name": "Chemistry",
-   "lessons": 594,
+   "lessons": 600,
    "overall": 82,
    "dims": {
     "accuracy": 59,
@@ -126,10 +132,10 @@
     "clarity": 95,
     "progression": 35,
     "application": 99,
-    "assessment": 93,
+    "assessment": 95,
     "accessibility": 99,
-    "engagement": 81,
-    "retention": 81
+    "engagement": 80,
+    "retention": 82
    },
    "serves": [
     {
@@ -149,7 +155,7 @@
     "clarity": 96,
     "progression": 35,
     "application": 100,
-    "assessment": 93,
+    "assessment": 94,
     "accessibility": 99,
     "engagement": 83,
     "retention": 79
@@ -173,14 +179,14 @@
    "slug": "dentistry",
    "name": "Dentistry",
    "lessons": 200,
-   "overall": 84,
+   "overall": 85,
    "dims": {
     "accuracy": 60,
     "completeness": 98,
     "clarity": 93,
     "progression": 53,
     "application": 100,
-    "assessment": 92,
+    "assessment": 94,
     "accessibility": 97,
     "engagement": 81,
     "retention": 86
@@ -196,14 +202,14 @@
    "slug": "design",
    "name": "Design Thinking and Creativity",
    "lessons": 173,
-   "overall": 82,
+   "overall": 83,
    "dims": {
     "accuracy": 60,
     "completeness": 96,
     "clarity": 95,
     "progression": 40,
     "application": 100,
-    "assessment": 92,
+    "assessment": 94,
     "accessibility": 99,
     "engagement": 81,
     "retention": 77
@@ -219,14 +225,14 @@
    "slug": "ecology",
    "name": "Ecology and Environmental Science",
    "lessons": 198,
-   "overall": 90,
+   "overall": 91,
    "dims": {
     "accuracy": 60,
     "completeness": 97,
     "clarity": 97,
     "progression": 100,
     "application": 100,
-    "assessment": 92,
+    "assessment": 94,
     "accessibility": 97,
     "engagement": 83,
     "retention": 88
@@ -249,7 +255,7 @@
     "clarity": 94,
     "progression": 96,
     "application": 100,
-    "assessment": 92,
+    "assessment": 94,
     "accessibility": 94,
     "engagement": 93,
     "retention": 83
@@ -272,7 +278,7 @@
     "clarity": 96,
     "progression": 99,
     "application": 100,
-    "assessment": 93,
+    "assessment": 94,
     "accessibility": 98,
     "engagement": 84,
     "retention": 79
@@ -295,7 +301,7 @@
     "clarity": 95,
     "progression": 59,
     "application": 100,
-    "assessment": 91,
+    "assessment": 94,
     "accessibility": 96,
     "engagement": 79,
     "retention": 89
@@ -318,7 +324,7 @@
     "clarity": 96,
     "progression": 97,
     "application": 100,
-    "assessment": 92,
+    "assessment": 94,
     "accessibility": 99,
     "engagement": 81,
     "retention": 88
@@ -341,7 +347,7 @@
     "clarity": 96,
     "progression": 34,
     "application": 100,
-    "assessment": 92,
+    "assessment": 94,
     "accessibility": 100,
     "engagement": 81,
     "retention": 94
@@ -364,7 +370,7 @@
     "clarity": 95,
     "progression": 51,
     "application": 100,
-    "assessment": 90,
+    "assessment": 94,
     "accessibility": 92,
     "engagement": 85,
     "retention": 77
@@ -387,7 +393,7 @@
     "clarity": 93,
     "progression": 35,
     "application": 100,
-    "assessment": 93,
+    "assessment": 94,
     "accessibility": 100,
     "engagement": 80,
     "retention": 75
@@ -410,7 +416,7 @@
     "clarity": 94,
     "progression": 3,
     "application": 37,
-    "assessment": 68,
+    "assessment": 69,
     "accessibility": 100,
     "engagement": 55,
     "retention": 93
@@ -437,7 +443,7 @@
     "clarity": 97,
     "progression": 93,
     "application": 100,
-    "assessment": 92,
+    "assessment": 94,
     "accessibility": 99,
     "engagement": 79,
     "retention": 83
@@ -460,7 +466,7 @@
     "clarity": 100,
     "progression": 2,
     "application": 99,
-    "assessment": 96,
+    "assessment": 98,
     "accessibility": 100,
     "engagement": 83,
     "retention": 83
@@ -491,7 +497,7 @@
     "clarity": 96,
     "progression": 95,
     "application": 100,
-    "assessment": 92,
+    "assessment": 94,
     "accessibility": 97,
     "engagement": 82,
     "retention": 82
@@ -518,7 +524,7 @@
     "clarity": 97,
     "progression": 83,
     "application": 100,
-    "assessment": 92,
+    "assessment": 94,
     "accessibility": 95,
     "engagement": 81,
     "retention": 84
@@ -534,14 +540,14 @@
    "slug": "nursing",
    "name": "Nursing",
    "lessons": 497,
-   "overall": 74,
+   "overall": 75,
    "dims": {
     "accuracy": 49,
     "completeness": 98,
     "clarity": 98,
     "progression": 47,
     "application": 50,
-    "assessment": 89,
+    "assessment": 91,
     "accessibility": 100,
     "engagement": 56,
     "retention": 83
@@ -568,7 +574,7 @@
     "clarity": 99,
     "progression": 8,
     "application": 68,
-    "assessment": 81,
+    "assessment": 83,
     "accessibility": 100,
     "engagement": 65,
     "retention": 85
@@ -591,7 +597,7 @@
     "clarity": 98,
     "progression": 100,
     "application": 82,
-    "assessment": 60,
+    "assessment": 64,
     "accessibility": 100,
     "engagement": 84,
     "retention": 78
@@ -614,7 +620,7 @@
     "clarity": 97,
     "progression": 35,
     "application": 100,
-    "assessment": 94,
+    "assessment": 95,
     "accessibility": 93,
     "engagement": 80,
     "retention": 75
@@ -637,7 +643,7 @@
     "clarity": 95,
     "progression": 75,
     "application": 100,
-    "assessment": 93,
+    "assessment": 94,
     "accessibility": 96,
     "engagement": 76,
     "retention": 75
@@ -683,7 +689,7 @@
     "clarity": 97,
     "progression": 43,
     "application": 100,
-    "assessment": 92,
+    "assessment": 94,
     "accessibility": 100,
     "engagement": 80,
     "retention": 75
@@ -729,7 +735,7 @@
     "clarity": 92,
     "progression": 35,
     "application": 100,
-    "assessment": 93,
+    "assessment": 94,
     "accessibility": 99,
     "engagement": 80,
     "retention": 83
@@ -745,14 +751,14 @@
    "slug": "sport",
    "name": "Sport and Exercise Science",
    "lessons": 205,
-   "overall": 84,
+   "overall": 85,
    "dims": {
     "accuracy": 60,
     "completeness": 97,
     "clarity": 97,
     "progression": 55,
     "application": 100,
-    "assessment": 92,
+    "assessment": 94,
     "accessibility": 96,
     "engagement": 80,
     "retention": 81
@@ -775,7 +781,7 @@
     "clarity": 95,
     "progression": 81,
     "application": 100,
-    "assessment": 93,
+    "assessment": 94,
     "accessibility": 91,
     "engagement": 76,
     "retention": 79
@@ -798,7 +804,7 @@
     "clarity": 97,
     "progression": 75,
     "application": 100,
-    "assessment": 92,
+    "assessment": 94,
     "accessibility": 99,
     "engagement": 80,
     "retention": 75
@@ -821,7 +827,7 @@
     "clarity": 92,
     "progression": 64,
     "application": 100,
-    "assessment": 93,
+    "assessment": 94,
     "accessibility": 98,
     "engagement": 82,
     "retention": 75

@@ -3,11 +3,20 @@
 // Facts come from the exam boards' own pages, checked on CHECKED: every specification link resolved to the named
 // qualification, and every exam date is from the board's final June 2027 timetable (data/subjects/exams-2027.json).
 // Gradify's courses are its own curriculum (kit/curriculum/coverage.js): the hubs say so, and never claim a board.
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
 import { faq, esc, ORG, longDate } from "./shell.mjs";
 import { SHEETS } from "./ws6.mjs";
+import { actionCard } from "../../kit/core/action-card.js";
 
 const CHECKED = "2026-12-07";
+// the Gradify course a hub's topics come from (its most-used course), from the live catalogue: the hub offers it as the
+// way to revise, said plainly to be Gradify's own curriculum rather than any board's
+const CATALOGUE = JSON.parse(readFileSync(new URL("../../kit/api/v1/catalogue.json", import.meta.url), "utf8")).courses;
+function hubCourse(units) {
+  const n = {}; for (const [t] of units) if (t !== "gcse") n[t] = (n[t] || 0) + 1;
+  const slug = Object.entries(n).sort((a, b) => b[1] - a[1])[0]?.[0], c = CATALOGUE.find((x) => x.slug === slug && ["live", "beta"].includes(x.status) && x.page?.startsWith("/"));
+  return c ? { slug, name: c.name, page: c.page } : null;
+}
 const { meta: EXAM_META, exams: EXAMS } = JSON.parse(readFileSync(new URL("../../data/subjects/exams-2027.json", import.meta.url), "utf8"));
 
 const PAST = {
@@ -105,6 +114,7 @@ function hub(slug, s, lv) {
   }).join("");
   const examRows = d.boards.flatMap((bd) => examsOf(bd).map(([paper, date, sess, len]) => `<tr><td>${esc(bd.board)} ${esc(bd.code)}</td><td>${esc(paper)}</td><td>${esc(day(date))} ${sess}</td><td>${esc(len)}</td></tr>`)).join("");
   const tools = T[s.tools || s.topic] || [];
+  const course = hubCourse(d.units);
   const other = lv === "gcse" ? `/a-level/${slug}/` : `/gcse/${slug}/`, otherName = `${lv === "gcse" ? "A level" : "GCSE"} ${s.name}`;
   const newSpecs = d.boards.map((bd) => NEW_SPEC[`${bd.board} ${bd.code}`]).filter(Boolean);
   const boardsList = [...new Set(d.boards.map((x) => x.board))];
@@ -115,28 +125,39 @@ function hub(slug, s, lv) {
     [`How are ${name} grades worked out?`, `${L.name}s are graded ${L.grades}. Grade boundaries, the marks needed for each grade, are set after each exam series by the board, so they change every year. <a href="/tools/grade-boundaries/">See how grade boundaries work</a>.`],
   ];
   const f = faq(qs);
-  const title = [`${name}: Past Papers, Specs and 2027 Exam Dates`, `${name}: Past Papers and 2027 Exam Dates`].find((t) => t.length <= 60) || `${name}: Past Papers and Exam Dates`;
+  // title and h1 say the same thing: what students search with the subject (past papers, mark schemes, exam dates)
+  const title = [`${name} Past Papers, Mark Schemes and 2027 Exam Dates`, `${name} Past Papers, Mark Schemes and Exam Dates`, `${name} Past Papers and Mark Schemes`].find((t) => t.length <= 60);
+  const h1 = title.replace(/ (Past Papers|Mark Schemes|Exam Dates)/g, (m) => m.toLowerCase());
+  const codes = d.boards.map((bd) => `${bd.board.replace("Pearson ", "")} ${bd.code}`);
+  const codeList = codes.length > 1 ? `${codes.slice(0, -1).join(", ")} and ${codes[codes.length - 1]}` : codes[0];
   return {
     path, title, updated: CHECKED,
-    description: `${name} by exam board (${boardsList.join(", ").replace("Pearson ", "")}): specifications, past papers, every 2027 exam date and paper length, and free revision.`,
+    ...(course ? { cta: { title: `Start revising ${name} today`, why: `Gradify's free ${course.name} course teaches each topic one step at a time, with flashcards and exam-style questions, and plans your revision around your exam date.`,
+      actions: [{ label: "Start the course", icon: "book", href: course.page, attrs: 'data-cta="hub-course"' }, { label: "Make a revision timetable", icon: "calendar", href: "/tools/revision-timetable-generator/", soft: true }] } } : {}),
+    description: [`${name} past papers and mark schemes for ${codeList}: the specifications, every 2027 exam date and paper length, and free revision.`, `${name} past papers and mark schemes for ${codeList}, with every 2027 exam date.`, `${name} past papers, mark schemes and 2027 exam dates for ${codeList}.`].find((t) => t.length <= 155) || `${name} past papers, mark schemes and 2027 exam dates by exam board.`,
     crumbs: [[L.name, `${L.dir}/`], [s.name, `${L.dir}/${slug}/`]],
-    body: `<h1>${esc(name)}</h1>
+    body: `<h1>${esc(h1)}</h1>
     <p class="answer">${esc(name)} is set by ${boardsList.length > 1 ? `${boardsList.length} exam boards in England (${esc(boardsList.join(", "))})` : esc(boardsList[0])}, each with its own specification. In 2027 the written exams run from <b>${esc(longDate(first))}</b> to <b>${esc(longDate(last))}</b>. Below: each board's specification and past papers, every 2027 paper with its date and length, and free ${esc(s.name.toLowerCase())} revision on Gradify.</p>
-    <h2 id="boards">Specifications and past papers by board</h2>
+    <h2 id="boards">Where are the ${esc(name)} past papers and mark schemes?</h2>
+    <p>Free on each exam board's website: choose your specification code (${esc(codeList)}) in the board's past paper finder, which lists each paper with its mark scheme. Your specification code is printed on the front of any past paper or mock your school gave you.</p>
     <div class="table-wrap" tabindex="0" role="region" aria-label="${esc(name)} specifications by exam board"><table><thead><tr><th scope="col">Board</th><th scope="col">Specification</th><th scope="col">Exams</th><th scope="col">Past papers</th></tr></thead><tbody>${boardRows}</tbody></table></div>
     ${d.noEdexcel ? `<p class="small">${esc(d.noEdexcel)}</p>` : ""}
     ${newSpecs.length ? `<p class="small">New specifications: ${newSpecs.map(([t, u]) => `<a href="${u}" rel="noopener">${esc(t)}</a>`).join("; ")}.</p>` : ""}
-    <h2 id="dates">2027 exam dates and lengths</h2>
+    <h2 id="dates">When are the ${esc(name)} exams in 2027?</h2>
     <p>From each board's final June 2027 timetable. Foundation and Higher tier papers, and optional papers, are sat at the same time, so each appears once. am papers start at 9:00, pm at 1:30, unless your school says otherwise.</p>
     <div class="table-wrap" tabindex="0" role="region" aria-label="${esc(name)} 2027 exam dates"><table><thead><tr><th scope="col">Board</th><th scope="col">Paper</th><th scope="col">Date</th><th scope="col">Length</th></tr></thead><tbody>${examRows}</tbody></table></div>
     <p><a class="btn" href="/tools/${L.countdown}/">Count down to your exams</a> <a class="btn btn-ghost" href="/tools/revision-timetable-generator/">Make a revision timetable</a></p>
-    <h2 id="revise">Revise ${esc(s.name.toLowerCase())} on Gradify</h2>
+    <h2 id="revise">How do I revise ${esc(name)}?</h2>
+    <p>Test yourself rather than re-reading: answer past paper questions and mark them with the mark scheme, and learn key terms with flashcards spaced over weeks.${lv === "gcse" && existsSync(new URL(`../../how-to-revise/gcse-${slug}/index.html`, import.meta.url)) ? ` A six-week plan: <a href="/how-to-revise/gcse-${slug}/">how to revise for ${esc(name)}</a>.` : ""}</p>
     <p>Free notes, key terms and flashcards for each topic. Gradify's ${esc(s.name.toLowerCase())} course is its own curriculum, not written to any one board's specification, so use your specification to check what you need and skip what you don't.</p>
     <ul class="link-list">${units.map(([t, u, ti]) => `<li><a href="/topics/${t}/${u}/">${esc(ti)}</a></li>`).join("")}</ul>
+    ${course ? actionCard({ kicker: "Revise it with Gradify", title: `The free ${course.name} course: notes, flashcards and exam-style questions`, why: "Learn each topic one step at a time and check yourself as you go. It's Gradify's own curriculum, so match it to your specification. No account needed.", art: false, cls: "compact",
+      actions: [{ label: "Start the course", icon: "book", href: course.page, attrs: 'data-cta="hub-course"' }, { label: "Make flashcards from my notes", icon: "upload", href: "/app.html#/new", soft: true, attrs: 'data-cta="hub-notes"' }] }) : ""}
     ${(SHEETS[`${L.dir}/${slug}`] || []).map(([h, t]) => `<p><b><a href="${h}">${esc(t)}</a></b></p>`).join("")}
-    <p>Or <a href="/pdf-to-flashcards/">turn your own notes into flashcards</a>: free, no sign-up.</p>
+    <p>Or turn your own notes into flashcards: <a href="/pdf-to-flashcards/">from a PDF</a>, <a href="/notes-to-flashcards/">from typed notes</a>, or a <a href="/study-guide-maker/">one-page study guide</a>. Free to try, no sign-up.</p>
     ${tools.length ? `<h2 id="tools">Free ${esc(s.name.toLowerCase())} tools</h2><ul class="link-list">${tools.map(([t, n]) => `<li><a href="/tools/${t}/">${esc(n)}</a></li>`).join("")}</ul>` : ""}
     ${f.html}
+    ${slug === "english-literature" ? `<p>Set texts and poems: <a href="/set-texts/">key quotes from each set text</a> · <a href="/poems/">anthology poems explained</a></p>` : ""}
     <p>Also: <a href="${other}">${esc(otherName)}</a> · <a href="/${L.dir}/">every ${esc(L.name)} subject</a> · <a href="/tools/grade-boundaries/">grade boundaries</a></p>
     <h2>Sources</h2><ul class="small">${boardsList.map((x) => `<li><a href="${EXAM_META.sources[x][0]}" rel="noopener">${esc(x)}: ${esc(EXAM_META.sources[x][1])}</a></li>`).join("")}<li>Specification pages linked above, each checked on ${esc(longDate(CHECKED))}.</li></ul>`,
     schema: [article(title, `${name} specifications, past papers and 2027 exam dates by board.`), f.schema],
@@ -157,7 +178,8 @@ function index(lv) {
     body: `<h1>${esc(L.name)} subjects</h1>
     <p class="answer">Pick your subject for its specifications and past papers by exam board, the date and length of every 2027 paper, and free revision. Dates are from the boards' final June 2027 timetables, checked ${esc(longDate(CHECKED))}.</p>
     <ul class="link-list">${rows}</ul>
-    <p>Also: <a href="/${lv === "gcse" ? "a-level" : "gcse"}/">${lv === "gcse" ? "A level" : "GCSE"} subjects</a> · <a href="/exam-boards/">exam boards explained</a> · <a href="/gcse/grade-boundaries/">grade boundaries</a> · <a href="/${lv}/results-day/">${lv === "gcse" ? "GCSE" : "A level"} results day 2027</a>${lv === "a-level" ? ` · <a href="/a-level/clearing/">Clearing 2027</a>` : ""}</p>`,
+    <p>Also: <a href="/${lv === "gcse" ? "a-level" : "gcse"}/">${lv === "gcse" ? "A level" : "GCSE"} subjects</a> · <a href="/exam-boards/">exam boards explained</a> · <a href="/gcse/grade-boundaries/">grade boundaries</a> · <a href="/${lv}/results-day/">${lv === "gcse" ? "GCSE" : "A level"} results day 2027</a>${lv === "a-level" ? ` · <a href="/a-level/clearing/">Clearing 2027</a>` : ""}</p>
+    <p>Turn your own class notes into flashcards: <a href="/pdf-to-flashcards/">PDF to flashcards</a> · <a href="/notes-to-flashcards/">notes to flashcards</a> · <a href="/study-guide-maker/">study guide maker</a></p>`,
     schema: [{ "@type": "CollectionPage", name: title, dateModified: CHECKED, publisher: ORG }],
   };
 }

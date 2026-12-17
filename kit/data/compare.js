@@ -9,9 +9,9 @@ import { PLUS_FEATURES } from "./plan.js";
 /** [what, on Free, with Gradify Pro, the PLUS_FEATURES key it belongs to (or null: a Free limit)] */
 export const WITHOUT_PRO = [
   ["Lessons", `${FREE.lesson} in each course you start`, "Every lesson in every course", null],
-  ["Flashcard sets", `${FREE.flashcards} in all`, "Every set", null],
-  ["Mind maps", `${FREE.map} in all`, "Every map", null],
-  ["Tools (search, creators, converter)", `${FREE.tool} uses of each`, "As often as you like", null],
+  ["Flashcard sets", `${FREE.flashcards} in all (doesn't reset)`, "Every set", null],
+  ["Mind maps", `${FREE.map} in all (doesn't reset)`, "Every map", null],
+  ["Tools (search, creators, converter)", `${FREE.tool} uses of each, in all (doesn't reset)`, "As often as you like", null],
   ["Study planning", "Manual: you plan your own week", "Smart Plan autopilot plans and keeps your week on track", "intelligence"],
   ["Readiness forecasts", "Not included", "How ready you are for your exam", "intelligence"],
   ["Order of your cards", "Due cards", "Ordered by what matters most and is fading first", "intelligence"],

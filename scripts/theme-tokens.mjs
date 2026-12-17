@@ -14,7 +14,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 
 export const FILES = ["kit/styles/base.css", "kit/styles/body.css", "kit/styles/components.css", "kit/styles/course.css", "kit/styles/game.css", "kit/styles/labs.css",
-  "kit/styles/maths-labs.css", "kit/styles/model.css", "kit/styles/social-labs.css", "kit/styles/subsite.css", "kit/styles/ui.css", "kit/app/app.css", "assets/styles.css"];
+  "kit/styles/maths-labs.css", "kit/styles/model.css", "kit/styles/social-labs.css", "kit/styles/subsite.css", "kit/styles/ui.css", "kit/app/app.css", "kit/app/life.css", "assets/styles.css"];
 // the glass diagrams (.gd) and the Plus banner (.lim-) are drawn on their own coloured glass, like the icons, and the
 // teaching diagram cards (.vx, .vx-full) are white glass in both themes
 const SKIP_SEL = /g3d|\.gd\b|\.gd-|\.lim-|\.vx\b|\.vx-full|aurora|theme-tokens-skip|:root|\[data-theme/;

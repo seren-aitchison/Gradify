@@ -4,15 +4,15 @@ Made by `node scripts/map-gaps.mjs` from the mind map engine. An objective is li
 summary in its own lesson shares enough of its key words to answer it. Each is a prompt to improve the lesson, not
 necessarily an error.
 
-**231 objectives in 223 of 10811 lessons.**
+**231 objectives in 223 of 10818 lessons.**
 
 | Subject | Lessons | With a gap | Objectives |
 |---|---:|---:|---:|
 | art | 183 | 2 | 2 |
-| biology | 956 | 2 | 2 |
+| biology | 957 | 2 | 2 |
 | business | 178 | 7 | 7 |
 | careers | 145 | 2 | 2 |
-| chemistry | 594 | 0 | 0 |
+| chemistry | 600 | 0 | 0 |
 | computing | 179 | 5 | 5 |
 | dentistry | 200 | 2 | 2 |
 | design | 173 | 1 | 1 |

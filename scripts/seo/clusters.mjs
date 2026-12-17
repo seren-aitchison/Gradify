@@ -263,6 +263,12 @@ function clusterIndex() {
     body: `<h1>Topic revision hubs</h1><p class="answer">Each hub brings everything together in one place: free calculators that show the working, the key ideas and formulae, a worked example, the mistakes that cost marks, practice questions with answers, and the lessons that teach it. Turn any question set into flashcards in one tap.</p>
     ${SUBJECT_FIRST}
     <ul class="cards">${PUBLISHED().map((c) => `<li><a href="/revision/${c.slug}/">${esc(c.h1)}</a><span>${esc(c.subject)} · ${c.tools.length} calculators · ${c.questions.length} practice questions</span></li>`).join("")}</ul>
+    ${(() => {
+      // the other ways in to revision, each a section of its own (only those that are built)
+      const more = [["how-to-revise/", "How to revise each GCSE subject", "methods and a six-week plan"], ["how-to-memorise/", "How to memorise lists", "cranial nerves, amino acids, the periodic table"], ["how-to-take-notes/", "How to take notes", "in lectures and from textbooks"], ["set-texts/", "GCSE English set texts", "key quotes by theme"], ["poems/", "GCSE poetry", "anthology poems explained"], ["reference/", "Reference charts", "periodic table, unit circle, z-table"], ["times-tables/", "Times tables", "and the Year 4 check"], ["ks2/", "KS2 SATs", "arithmetic practice and past papers"], ["worksheets/", "Printable worksheets", "maths and spelling"], ["ap/", "AP exams", "subjects, formulas and the score calculator"], ["test-prep/", "SAT, ACT, MCAT, NCLEX and TEAS", "what each test covers"]]
+        .filter(([h]) => existsSync(new URL(`../../${h}index.html`, import.meta.url)));
+      return more.length ? `<h2>More ways to revise</h2><ul class="cards">${more.map(([h, l, d]) => `<li><a href="/${h}">${esc(l)}</a><span>${esc(d)}</span></li>`).join("")}</ul>` : "";
+    })()}
     <p>Looking for something else? Browse <a href="/subjects/">every subject</a>, the <a href="/tools/">free study tools</a> or <a href="/exam-prep/">exam preparation</a>.</p>`,
   };
 }

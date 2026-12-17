@@ -12,9 +12,10 @@ are worth showing and have been checked.
 
 ## The example mind map
 
-`assets/example-map.svg` is the SVG export of a real lesson's first map (chemistry, "Matter and its classification"),
-made by the viewer's own Export menu. It links to the live, interactive map. To refresh it after the engine changes,
-export that map again (Export, Vector) and replace the file.
+`assets/screens/mind-map.jpg` and `.webp` are a screenshot of the live mind map viewer on a real lesson's first map
+(chemistry, "Matter and its classification", `scigradify/chemistry/#/lesson/u01-02/map/1`), taken at 1376×860 with
+device scale 2 after rejecting the cookie banner. The figure links to the live, interactive map. When the viewer
+changes, take the screenshot again the same way and replace both files.
 
 ## Learner quotes
 

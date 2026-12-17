@@ -13,15 +13,16 @@
 //   node scripts/build-seo.mjs           rewrite them all
 //   node scripts/build-seo.mjs --check   exit 1 if any is out of date (CI and tests/seo.test.mjs)
 import { readFile, writeFile, mkdir, rm, readdir } from "node:fs/promises";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { dirname } from "node:path";
-import { page, esc } from "./seo/shell.mjs";
+import { page, esc, related } from "./seo/shell.mjs";
 import { toolPages, TOOLS, LANDINGS, landingPages } from "./seo/tools.mjs";
 import { guidePages, GUIDES } from "./seo/guides.mjs";
 import { comparePages, COMPARE, glossaryPages, TERMS, templatePages, TEMPLATES, aboutPages } from "./seo/pages.mjs";
-import { programmaticPages, courses as courseData } from "./seo/programmatic.mjs";
+import { programmaticPages, courses as courseData, examsByBoard } from "./seo/programmatic.mjs";
 import { coursePageOutputs, coursePagePaths } from "./seo/coursepages.mjs";
 import { lessonPages } from "./seo/lessons.mjs";
+import { prerenderLesson } from "./seo/prerender-lesson.mjs";
 import { TOOLS2, tools2Pages } from "./seo/tools2.mjs";
 import { CHECKLISTS, checklistPages } from "./seo/checklists.mjs";
 import { GUIDES2, GROUPS, VS, ALTS, guides2Pages } from "./seo/guides2.mjs";
@@ -51,13 +52,32 @@ import { verifiedPages } from "./seo/verified.mjs";
 import { SEO_FOLDERS, SEO_FILES, SEO_SUBSITE_FILES, INDEXNOW_KEY } from "./seo/folders.mjs";
 export { SEO_FOLDERS, SEO_FILES, SEO_SUBSITE_FILES, INDEXNOW_KEY };
 
+// Pages under the same breadcrumb parent (the AP subjects, the test-prep guides, the set texts' quotes, a topic's
+// lessons…) link to each other: a "More in <section>" block lists the siblings a page doesn't already link to. Only for
+// sections of 2 to 12 indexable pages, so it's a short list of close relatives, never a wall of links.
+const SIBLINGS_MAX = 12;
+export function linkSiblings(specs) {
+  const href = (p) => p.replace(/(^|\/)index\.html$/, "$1");
+  const groups = new Map();
+  for (const s of specs) {
+    if (s.raw || s.noindex || !s.body || !(s.crumbs?.length >= 2)) continue;
+    const parent = s.crumbs.at(-2);
+    if (!groups.has(parent[1])) groups.set(parent[1], { name: parent[0], pages: [] });
+    groups.get(parent[1]).pages.push(s);
+  }
+  for (const { name, pages } of groups.values()) {
+    if (pages.length < 2 || pages.length > SIBLINGS_MAX) continue;
+    for (const s of pages) {
+      const missing = pages.filter((x) => x !== s && !s.body.includes(`href="/${href(x.path)}"`));
+      if (missing.length) s.body += related(`More in ${name}`, missing.map((x) => [href(x.path), x.crumbs.at(-1)[0], ""]));
+    }
+  }
+}
 function siteMapPage(pages, courses) {
   const list = (items) => `<ul>${items.map(([h, l]) => `<li><a href="/${h}">${esc(l)}</a></li>`).join("")}</ul>`;
   const live = SITES.filter((s) => ["live", "beta"].includes(s.status) && s.built);
-  return page({
-    path: "site-map.html", title: "Site Map: Every Gradify Page · Gradify", description: "Every part of Gradify on one page: the app, every subject site, free study tools, guides, comparisons, the glossary, templates, topics and study plans.", crumbs: [["Site map", "site-map.html"]], ogType: "website", share: false, cta: false,
-    body: `<h1>Site map</h1>
-    <h2>Gradify</h2>${list([["", "Home"], ["app.html", "The Gradify app"], ["explore.html", "Explore"], ["journey.html", "Journey"], ["pricing.html", "Pricing"], ["about.html", "About"], ["quality.html", "Quality and coverage"], ["ambassadors.html", "Campus ambassadors"], ["privacy.html", "Privacy"], ["terms.html", "Terms"]])}
+  const body0 = `<h1>Site map</h1>
+    <h2>Gradify</h2>${list([["", "Home"], ["app.html", "The Gradify app"], ["explore.html", "Explore"], ["journey.html", "Journey"], ["pricing.html", "Pricing"], ["about.html", "About"], ["quality.html", "Quality and coverage"], ["ambassadors.html", "Campus ambassadors"], ["library/rules/", "Library rules and reporting"], ["privacy.html", "Privacy"], ["terms.html", "Terms"]])}
     <h2>Features</h2>${list([["features/", "Every Gradify feature"], ...FEATURES.filter((f) => FEATURE_PAGES[featureSlug(f)] && f.plan !== "pro").map((f) => [`features/${featureSlug(f)}/`, f.n])])}
     <h2>Subject sites</h2>${list(live.map((s) => [`${slugOf(s)}/`, s.n]))}
     <h2>Free study tools</h2>${list([...TOOLS.map((t) => [`tools/${t.slug}/`, t.name]), ...TOOLS2.map((t) => [`tools/${t.slug}/`, t.name]), ["tools/bookmarklet/", "Send to Gradify bookmarklet"], ["investorgradify/tools/", "Compound interest and fund fee calculator"], ...LANDINGS.map((l) => [`${l.slug}/`, l.name])])}
@@ -69,11 +89,30 @@ function siteMapPage(pages, courses) {
     <h2>Glossary</h2>${list(TERMS.map(([s, n]) => [`glossary/${s}/`, n]))}
     <h2>Templates</h2>${list(TEMPLATES.map(([s, n]) => [`templates/${s}/`, n]))}
     <h2>Topics by subject</h2>${list(courses.map((p) => [p.path.replace(/index\.html$/, ""), p.title.replace(/ Revision( Notes)?\b.*$/, "")]))}
-    <h2>Study plans</h2>${list([["study-plan/", "All study plans"]])}`,
+    <h2>Study plans</h2>${list([["study-plan/", "All study plans"]])}`;
+  return page({
+    path: "site-map.html", title: "Site Map: Every Gradify Page · Gradify", description: "Every part of Gradify on one page: the app, every subject site, free study tools, guides, comparisons, the glossary, templates, topics and study plans.", crumbs: [["Site map", "site-map.html"]], ogType: "website", share: false, cta: false,
+    body: `${body0}
+    ${(() => {
+      // every section's front page this map doesn't already list (GCSE and A level subjects, AP, test prep, set texts,
+      // poems, reference charts, worksheets…), so no section is more than two clicks from the homepage
+      const listed = new Set([...body0.matchAll(/href="\/([^"#?]*)"/g)].map((m) => m[1]));
+      const hubs = pages.filter((p) => /^[^/]+\/index\.html$/.test(p.path) && !p.noindex && !listed.has(p.path.replace(/index\.html$/, "")))
+        .map((p) => [p.path.replace(/index\.html$/, ""), (p.crumbs?.at(-1)?.[0]) || p.title.replace(/ [·|:].*$/, "")]).sort((x, y) => x[1].localeCompare(y[1]));
+      return hubs.length ? `<h2>More revision</h2>${list(hubs)}` : "";
+    })()}
+    ${(() => {
+      // each subject site's 3D page (and Sport's muscle map), linked from nowhere else that a crawler can follow
+      const shots = live.flatMap((x) => ["3d.html", "body.html"].map((f) => `${slugOf(x)}/${f}`)).filter((f) => existsSync(new URL(f, root)));
+      const name = (f) => readFileSync(new URL(f, root), "utf8").match(/<title>([^<]*)<\/title>/)?.[1].replace(/ [·|:].*$/, "").replace(/&amp;/g, "&") || f;
+      return shots.length ? `<h2>3D models by subject</h2>${list(shots.map((f) => [f, name(f)]))}` : "";
+    })()}`,
   });
 }
 
-// llms.txt (llmstxt.org): a plain map of the site for AI assistants
+// llms.txt (llmstxt.org): a plain map of the site for AI assistants; the study plans with real exam dates are listed
+// board by board, since that's how a student asks ("AQA GCSE Biology exam dates")
+const shortDay = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", timeZone: "UTC" });
 function llmsTxt(courses) {
   const l = (h, n, d) => `- [${n}](https://getgradify.com/${h})${d ? `: ${d}` : ""}`;
   return `# Gradify
@@ -90,6 +129,9 @@ ${l("notes-to-cheat-sheet/", "Notes to cheat sheet", "a one-page revision sheet 
 ${l("pricing.html", "Pricing", "Free, Gradify Pro and Gradify Ultra")}
 ${l("quality.html", "Quality and coverage", "how lessons are audited and which qualifications are covered")}
 ${l("about.html", "About Gradify", "who builds it and how content is checked")}
+
+${examsByBoard().map(({ board, list }) => `## ${board}: June 2027 exams
+${list.map((x) => l(`study-plan/${x.plan}/#exams`, x.qualification, `${x.sittings} exam${x.sittings === 1 ? "" : "s"}${x.last !== x.first ? ` between ${shortDay(x.first)} and ${shortDay(x.last)}` : ` on ${shortDay(x.first)}`} 2027, each paper's date and length, with a week-by-week study plan`)).join("\n")}`).join("\n\n")}
 
 ## Features
 ${l("features/", "Every Gradify feature", "what each one does, how to use it and what's free")}
@@ -162,7 +204,10 @@ export function withHeadTags(html, href) {
     [/rel="icon"[^>]*image\/png/, '<link rel="icon" href="/assets/icons/favicon-48.png" type="image/png" sizes="48x48">'],
   ].filter(([re, tag]) => tag && !re.test(html)).map(([, tag]) => tag);
   if (!want.length) return html;
-  return html.replace(/(\n?)(\s*)<title>[^<]*<\/title>/, (m, nl, sp) => `${m}\n${sp.replace(/^\n/, "") || "  "}<!-- head-tags: canonical and link previews, added by scripts/build-seo.mjs -->\n${want.map((t) => `${sp.replace(/^\n/, "") || "  "}${t}`).join("\n")}`);
+  // the marker comment goes in once: a page that already has it (from an earlier run) gets the new tags without another
+  const MARK = "<!-- head-tags: canonical and link previews, added by scripts/build-seo.mjs -->";
+  const marked = html.includes(MARK);
+  return html.replace(/(\n?)(\s*)<title>[^<]*<\/title>/, (m, nl, sp) => `${m}\n${marked ? "" : `${sp.replace(/^\n/, "") || "  "}${MARK}\n`}${want.map((t) => `${sp.replace(/^\n/, "") || "  "}${t}`).join("\n")}`);
 }
 const COURSE_PAGES = new Set(coursePagePaths());
 async function headTagged() {
@@ -244,6 +289,7 @@ export async function outputs() {
   const prog = await programmaticPages();
   const lessons = await lessonPages();
   const specs = [...lessons, ...featurePages(), ...hubPages(), ...ws3Pages(), ...ws5Pages(), ...ws6Pages(), ...ws7Pages(), ...ws8Pages(), ...ws9Pages(), ...ws10Pages(), ...ws11Pages(), ...ws13Pages(), ...clusterPages(), libraryIndex(), libraryRules(), ...toolPages(), ...tools2Pages(), ...landingPages(), ...checklistPages(), ...guidePages(), ...guides2Pages(), ...comparePages(), ...glossaryPages(), ...templatePages(), ...aboutPages(), ...(await verifiedPages()), ...prog];
+  linkSiblings(specs);
   const files = new Map(specs.map((s) => [s.path, s.raw ? s.html : page(s)]));
   const courses = prog.filter((p) => /^topics\/[^/]+\/index\.html$/.test(p.path));
   files.set("site-map.html", siteMapPage(specs, courses));
@@ -261,6 +307,8 @@ export async function outputs() {
   }
   for (const [p, html] of files) if (p.endsWith(".html") && html.includes("<main")) files.set(p, headingIds(html));
   for (const [p, html] of files) if (/^(guides|topics|vs|checklists|terms|compare)\/.+\.html$/.test(p) && !html.startsWith("<!doctype html>\n<html lang=\"en-GB\"><head><meta charset")) files.set(p, autoLink(html, `/${p.replace(/index\.html$/, "")}`));
+  // revision-note lessons arrive folded and laid out, as the browser would leave them, so nothing moves as they load
+  for (const [p, html] of files) if (/^lessons\/.+\/index\.html$/.test(p)) files.set(p, await prerenderLesson(html));
   // each page lists the modules it loads, like every other page (scripts/preload-modules.mjs)
   for (const [p, html] of files) if (p.endsWith(".html")) files.set(p, withPreloads(fileURLToPath(new URL(p, root)), html));
   for (const [from, to, name] of FEATURE_MOVES) files.set(`features/${from}/index.html`, movedPage(to, name));

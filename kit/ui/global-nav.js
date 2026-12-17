@@ -85,7 +85,7 @@ function actions(site) {
     { type: "action", t: "Open the study app", k: "Your notes, flashcards and plan", href: app },
     { type: "action", t: "Review flashcards", k: "The cards that are due", href: `${app}#/study` },
     { type: "action", t: "Your Journey", k: "Level, quests and personal bests", href: "/journey.html" },
-    { type: "action", t: "Every Gradify site", k: "Browse the family", href: "/#find" },
+    { type: "action", t: "Every Gradify site", k: "Browse the family", href: "/explore.html#/sites" },
     { type: "action", t: "Keyboard shortcuts", k: "Press ? on any page", run: () => import("./keys.js").then((m) => m.showShortcuts()) },
   ];
 }

@@ -4,7 +4,7 @@
 //     Embed (?embed=1), pin to the tools page; the tool's own code lives in the module named by data-mod
 //   - embed mode, focus mode, recently used pages, the study streak and "(2 due)" in the tab title
 //   - copy buttons ([data-copy]), privacy-first counts of views and actions, and Microsoft Clarity when configured
-import { remember, togglePin, pins, studied, badgeTitle, resumeHtml } from "./memory.js";
+import { remember, togglePin, pins, studied, badgeTitle, resumeHtml, backHtml } from "./memory.js";
 import { esc } from "../kit/core/text.js";
 
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -33,52 +33,10 @@ if (document.querySelector("[data-primary]")) import("/assets/primary.js").catch
 // The page is written in full (search engines and no-script readers get everything); here the goals, the "Questions
 // this page answers" flashcards, the summary and key terms, and the sources fold into grouped accordions, styled in
 // assets/seo.css ("Lessons, Apple-style"). A link to a question (#q-…) opens it.
-function foldLessonPage(page) {
-  const fold = (title, sub, nodes, { open = false, id = "" } = {}) => {
-    const d = document.createElement("details"); d.className = "lp-fold"; d.open = open; if (id) d.id = id;
-    d.innerHTML = `<summary><span class="lp-ft"><b>${esc(title)}</b>${sub ? `<small>${esc(sub)}</small>` : ""}</span><i class="lp-chev" aria-hidden="true"></i></summary><div class="lp-fb"></div>`;
-    d.querySelector(".lp-fb").append(...nodes); return d;
-  };
-  const group = (cls = "") => { const g = document.createElement("div"); g.className = `lp-folds ${cls}`.trim(); return g; };
-  const n = (k, w) => `${k} ${w}${k === 1 ? "" : "s"}`;
-  // the header: kicker, title, answer and the course button on one dark tile
-  const h1 = page.querySelector(":scope > h1");
-  if (h1) {
-    const hero = document.createElement("header"); hero.className = "lp-hero";
-    const parts = [page.querySelector(":scope > .lesson-kicker"), h1, page.querySelector(":scope > .answer"), page.querySelector(":scope > p:has(> .btn)")].filter(Boolean);
-    parts[0].before(hero); hero.append(...parts);
-  }
-  // the goals (open) and what to know first (folded)
-  const top = page.querySelector(":scope > .co-frame:not(.co-end):not(.co-refs)");
-  if (top) {
-    const g = group("lp-goals");
-    [...top.querySelectorAll(":scope > section")].forEach((s, i) => {
-      const h = s.querySelector("h2, h3"), t = h?.textContent.trim() || "Before you start", li = s.querySelectorAll("li").length; h?.remove();
-      g.append(fold(t, i ? `${n(li, "thing")} to know first` : n(li, "goal"), [...s.childNodes], { open: i === 0 }));
-    });
-    top.replaceWith(g);
-  }
-  // questions this page answers: each one a row you open to check yourself (and, as pairs, the flashcards file)
-  const qa = page.querySelector(".lesson-qa");
-  const cards = qa ? [...qa.querySelectorAll(":scope > h3")].map((h) => { let a = ""; for (let x = h.nextElementSibling; x && x.tagName !== "H3"; x = x.nextElementSibling) a += ` ${x.textContent}`; return [h.textContent, a]; }) : [];
-  if (qa) {
-    const hs = [...qa.querySelectorAll(":scope > h3")];
-    if (hs.length) {
-      const g = group();
-      hs.forEach((h) => {
-        const body = []; for (let x = h.nextElementSibling; x && x.tagName !== "H3"; x = x.nextElementSibling) body.push(x);
-        const d = fold(h.textContent.trim(), "", body, { id: h.id }); h.remove(); g.append(d);
-      });
-      qa.append(g);
-    }
-  }
-  // the summary, key terms and sources, folded together near the end
-  const end = page.querySelector(":scope > .co-end"), refs = page.querySelector(":scope > .co-refs");
-  if (end || refs) {
-    const g = group(); (end || refs).before(g);
-    if (end) { const names = [...end.querySelectorAll(":scope > section > h2")].map((h) => h.textContent.trim()); g.append(fold(names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names.at(-1).toLowerCase()}` : names[0] || "Summary", "The lesson in a few lines", [end])); }
-    if (refs) g.append(fold("Sources and further reading", "", [refs]));
-  }
+function lessonPage(page, { foldLessonPage, lessonCards }) {
+  // folded when the page was built (scripts/seo/prerender-lesson.mjs); a page that wasn't is folded here
+  if (!page.dataset.folded) foldLessonPage(page);
+  const cards = lessonCards(page);
   // the notes as varied, figure-led sections (kit/course/layout.js), loaded when needed
   const notes = page.querySelector(".lesson-notes");
   if (notes) import("/kit/course/layout.js").then((m) => {
@@ -91,7 +49,8 @@ function foldLessonPage(page) {
   const openHash = () => { const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (!el) return; for (let d = el.closest("details"); d; d = d.parentElement?.closest("details")) d.open = true; el.scrollIntoView(); };
   openHash(); addEventListener("hashchange", openHash);
 }
-{ const page = document.querySelector("article.lesson-page"); if (page) foldLessonPage(page); }
+// loaded only on lesson pages, so the thousands of other free pages don't preload it
+{ const page = document.querySelector("article.lesson-page"); if (page) import("/kit/course/lesson-page.js").then((m) => lessonPage(page, m)).catch(() => {}); }
 import("/kit/core/vitals.js").then((m) => m.watchVitals("Gradify")).catch(() => {});
 import("/kit/core/attribution.js").then((m) => m.captureFirstTouch()).catch(() => {});
 
@@ -259,8 +218,27 @@ for (const b of $$("[data-pin]")) {
   sync(pins().some((x) => x.path === path));
   b.addEventListener("click", () => sync(togglePin(path, title())));
 }
+// read before this page is remembered, so "where you left off" is the page before this one
+const resumers = $$("[data-resume]");
+for (const el of resumers) el.innerHTML = resumeHtml(esc, location.pathname);
+// every other free page: a small "pick up where you left off", for returning visitors only. It goes before the first
+// section heading below the screen (else before the page's own next steps), so it's met early but nothing the visitor
+// can already see moves.
+if (!resumers.length && !html.classList.contains("embed")) {
+  const h = backHtml(esc, location.pathname);
+  const fold = innerHeight || 800, top = (el) => el.getBoundingClientRect().top;
+  const below = h && $$("main h2").find((el) => top(el) > fold && !el.closest("details, .related, aside, .where-next"));
+  const at = (below && (below.parentElement.matches("section") ? below.parentElement : below))
+    || document.querySelector("main .where-next, main section.related, main .g-cta, main .hub-back");
+  if (h && at) at.insertAdjacentHTML("beforebegin", h);
+}
+// which kind of next step a visitor follows (Google Analytics, with consent): kit/core/analytics.js "next_click"
+document.addEventListener("click", (e) => {
+  const a = e.target.closest?.("main a[href^='/']"); if (!a) return;
+  const block = a.closest(".resume") ? "resume" : a.closest(".where-next") ? "where_next" : a.closest("nav.crumbs") ? "crumbs" : a.closest("section.related") ? "related" : "";
+  if (block) counts().then((m) => m?.track("next_click", "Gradify", { page_type: pageType, block }));
+});
 if (!html.classList.contains("embed")) remember(location.pathname, title());
-for (const el of $$("[data-resume]")) el.innerHTML = resumeHtml(esc, location.pathname);
 badgeTitle();
 
 // ---------- topic pages ----------

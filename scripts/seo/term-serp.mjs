@@ -6,6 +6,8 @@
 // Rules (tests/term-serp.test.mjs): title ≤ 60, description 70–155, no < > &, and `first` must be one of the page's
 // subjects.
 export const TERM_SERP = {
+  soler: { title: "What Does Soler Mean in Spanish? Meaning and Examples",
+    desc: "Soler means to usually do something: suelo cenar a las nueve, I usually have dinner at nine. A Spanish verb for habits, with examples and a memory tip." },
   "just-culture": { title: "What Is a Just Culture? Meaning and Examples in Healthcare", first: "Nursing",
     desc: "A just culture lets people report errors without blame, while reckless behaviour is still not tolerated. What it means in nursing and engineering." },
   interpretation: { title: "Interpretation Meaning: Art, History and English Literature",

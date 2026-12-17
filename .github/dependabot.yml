@@ -1,0 +1,15 @@
+# Weekly update pull requests for the dev dependencies (package.json) and the GitHub Actions the workflows use.
+# Security updates for known vulnerabilities come as soon as they're published, if Dependabot security updates
+# are switched on (Settings → Code security).
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5

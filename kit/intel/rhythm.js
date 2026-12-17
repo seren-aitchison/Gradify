@@ -42,6 +42,18 @@ export function rhythmMap({ reviews = [], now = Date.now() } = {}) {
   return { overall, bands, weak: weakest ? weakest.w : null, days: days.size };
 }
 
+/** The learner's best window, for the planner's "Optional review" label (kit/intel/pace.js optionalLabel): the sharp
+ *  band with the most answers, joined with sharp bands next to it. { from, to } in hours, or null (no rhythm or no
+ *  sharp band: then nothing is labelled). */
+export function peakWindow(rhythm) {
+  const bands = rhythm?.bands || [], top = bands.filter((b) => b.status === "sharp").sort((p, q) => q.n - p.n)[0];
+  if (!top) return null;
+  let i = bands.indexOf(top), j = i;
+  while (bands[i - 1]?.status === "sharp") i--;
+  while (bands[j + 1]?.status === "sharp") j++;
+  return { from: bands[i].from, to: bands[j].to };
+}
+
 /** The learner's usual evening band start (minutes), for the Opportunity Window, or null. */
 export function eveningMinute(rhythm) {
   const b = rhythm?.bands.filter((x) => x.from >= 16 && x.from <= 20 && x.status !== "quiet" && x.status !== "sharp").sort((p, q) => q.days - p.days)[0];

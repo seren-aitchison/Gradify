@@ -168,6 +168,8 @@ details.gx-acc[open] > summary::after { transform: rotate(-135deg); }
 .gx-yhead { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
 .gx-yhead h2 { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 17px; letter-spacing: -.01em; }
 .gx-yhead h2 i { width: 8px; height: 8px; border-radius: 50%; background: var(--gx-ok); box-shadow: 0 0 10px var(--gx-ok); }
+.gx-yhead .gx-link { flex: none; white-space: nowrap; }
+.gx-yhead h2 i { flex: none; }
 .gx-pins { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; padding: 0; list-style: none; }
 .gx-pins li { display: flex; align-items: center; border-radius: 12px; border: 1px solid var(--line); background: rgba(var(--surface-rgb), .55); }
 .gx-pins li.drag { opacity: .5; }

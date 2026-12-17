@@ -3,7 +3,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { sitemapXml, sitemapUrls } from "../scripts/build-sitemap.mjs";
-import { analyticsAllowed, eventRow, EVENTS } from "../kit/core/analytics.js";
+import { analyticsAllowed, eventRow, EVENTS, track } from "../kit/core/analytics.js";
 import { scoreSite, WEIGHTS, pageChecks, gaps } from "../scripts/qa-audit.mjs";
 
 const read = (f) => readFile(new URL(`../${f}`, import.meta.url), "utf8");
@@ -86,4 +86,15 @@ test("QA scores: weights total 100, each area is capped, and unproven things sco
   assert.equal(unbuilt.total, 2);
   assert.equal(gaps(best.scores)[0][0], "backend");
   assert.equal(pageChecks(`<meta name="viewport" content="width=device-width, user-scalable=no">`, "y").zoom, false);
+});
+
+test("a blocked count stops the rest for the visit, so the console doesn't fill with failed requests", async () => {
+  const realFetch = globalThis.fetch; let calls = 0;
+  globalThis.fetch = () => { calls++; return Promise.reject(new TypeError("Failed to fetch")); };
+  try {
+    track("view", "Gradify");
+    await new Promise((r) => setTimeout(r, 10));
+    track("lesson_complete", "Gradify"); track("view", "Gradify");
+    assert.equal(calls, 1, "only the first count is tried once one has been refused");
+  } finally { globalThis.fetch = realFetch; }
 });

@@ -529,5 +529,138 @@
   "reason": "Snippet defects across indexed pages: 187 descriptions cut off with an ellipsis mid-phrase, 9 cut mid-word, 28 titles with two colons, 'University finalss' and 'Study Study Plan'. Descriptions now end at the last whole clause; the rest are hand-written in scripts/seo/page-serp.mjs. The exam countdown title drops '& ... · Free · Gradify' clutter. Generators changed: fitDesc in scripts/seo/shell.mjs (cut at the last whole clause), the glossary, set-text quotes and library descriptions (no longer sliced mid-word), the countdown descriptions, and topic and study-plan titles in scripts/seo/programmatic.mjs.",
   "evidence": "Site-wide scan of built pages, 2026-12-13: ellipsis 187 to 0, mid-word cuts 9 to 0, double-colon titles 28 to 0, typos 2 to 0",
   "override": "formatting defects, not a wording test: descriptions cut off mid-phrase or mid-word and typos, fixed wherever they occur even inside the 28-day window"
+ },
+ {
+  "date": "2026-12-13",
+  "pages": [
+   "index.html"
+  ],
+  "field": "title and description",
+  "reason": "one promise across the homepage's title, H1 and link previews: the visitor's exact course for their exam board, checked against the official specification; the old title sold a flashcard maker the H1 no longer leads with",
+  "evidence": "brand query \"gradify\": 123 impressions, 1 click (GSC 3 months to 2026-11-29); the title promised a flashcard maker while the H1 promised the visitor's exact course",
+  "override": "owner asked on 2026-12-13 to lock one promise across the title, H1 and OG tags now, inside the 28-day window"
+ },
+ {
+  "date": "2026-12-14",
+  "pages": [
+   "ambassadors.html",
+   "checklists/critical-analysis/index.html",
+   "checklists/peer-review/index.html",
+   "compare/gradify-vs-quizlet/index.html",
+   "compare/quizlet-alternatives/index.html",
+   "compare/turbolearn-studyfetch-alternatives/index.html",
+   "features/3d-visuals-on-demand/index.html",
+   "features/confidence-ratings/index.html",
+   "features/story-posters/index.html",
+   "glossary/index.html",
+   "guides/active-recall-schedule-before-finals/index.html",
+   "guides/active-recall-vs-rereading/index.html",
+   "guides/active-recall/index.html",
+   "guides/best-study-tools-for-university-students/index.html",
+   "guides/exam-technique/index.html",
+   "guides/free-alternatives-to-paid-study-apps/index.html",
+   "guides/how-to-make-good-flashcards/index.html",
+   "guides/how-to-revise-in-two-weeks/index.html",
+   "guides/index.html",
+   "guides/mcq-traps/index.html",
+   "guides/medicinal-chemistry-labs-survival/index.html",
+   "guides/open-book-exams/index.html",
+   "guides/organic-mechanisms-revision/index.html",
+   "guides/study-methods/index.html",
+   "guides/study-myths/index.html",
+   "guides/variables-and-controls/index.html",
+   "tools/chi-squared-calculator/index.html",
+   "tools/drug-calculation-practice/index.html",
+   "tools/empirical-formula-calculator/index.html",
+   "tools/essay-outline-helper/index.html",
+   "tools/exam-countdown/index.html",
+   "tools/final-grade-calculator/index.html",
+   "tools/gpa-calculator/index.html",
+   "tools/group-project-planner/index.html",
+   "tools/lincoln-index-calculator/index.html",
+   "tools/quadratic-equation-solver/index.html",
+   "tools/seminar-prep-helper/index.html",
+   "tools/spaced-repetition-schedule/index.html",
+   "tools/standard-deviation-calculator/index.html",
+   "tools/study-timer/index.html",
+   "tools/titration-calculator/index.html",
+   "tools/topic-prioritiser/index.html",
+   "tools/weighted-grade-calculator/index.html",
+   "vs/aerobic-vs-anaerobic-respiration/index.html",
+   "vs/index.html",
+   "vs/mitosis-vs-meiosis/index.html",
+   "vs/molarity-vs-molality/index.html"
+  ],
+  "field": "description",
+  "reason": "Owner request (SEO playbook, 2026-12-14): every description shown whole in search results. Same facts, shortened to fit.",
+  "evidence": "data/growth/serp-snapshot.json: each of these 47 pages' published description ended in '…', cut mid-phrase by fitDesc (scripts/seo/shell.mjs) because the written text was over 155 characters. 190 indexable pages were cut site-wide (the rest are study plans and other content pages). The new descriptions are 138 to 155 characters and whole; tests/seo.test.mjs now fails on any cut description.",
+  "override": "a defect, not a wording test: the descriptions in search were cut off mid-phrase, so the previous change's text was never shown whole to measure"
+ },
+ {
+  "date": "2026-12-14",
+  "pages": [
+   "lecture-notes-to-mind-map/index.html",
+   "notes-to-cheat-sheet/index.html",
+   "notes-to-flashcards/index.html",
+   "pdf-to-flashcards/index.html",
+   "powerpoint-to-flashcards/index.html",
+   "study-guide-maker/index.html"
+  ],
+  "field": "title and description",
+  "reason": "Owner request (SEO playbook, 2026-12-14): state the Free plan's real limit in the snippet so searchers know what they get, with titles kept to 60 characters and matched to the page's h1.",
+  "evidence": "kit/data/limits.js FREE gives 5 flashcard sets and 5 uses of each tool (the notes converter behind the study guide, mind map and cheat sheet pages is gated in kit/tools/tools.js), but the descriptions said 'free' with no limit; the mind map page's FAQ said it was free outright. Two titles were 66 and 67 characters with ' · Gradify', over the audit's 65. The PDF page keeps its title (changed 2026-11-30).",
+  "override": "factual accuracy: the PDF to flashcards description, changed 2026-11-30, said 'free, with no sign-up' without the 5-set Free limit that applies while Pro is on sale (PLUS_ON_SALE in kit/data/billing.js)"
+ },
+ {
+  "date": "2026-12-14",
+  "pages": [
+   "compare/gizmo-alternatives/index.html",
+   "compare/knowt-alternatives/index.html",
+   "compare/quizlet-plus-alternatives/index.html"
+  ],
+  "field": "description",
+  "reason": "The alternatives pages' description names the tools compared and what each is compared on, rather than only describing the competitor.",
+  "evidence": "data/growth/serp-snapshot.json: the published descriptions were only the competitor's own first sentence (92 to 136 characters, e.g. 'Gizmo turns notes into AI quizzes…'), because fitDesc dropped the page's own summary sentence when the two together passed 155 characters; nothing in the snippet said what the page compares.",
+  "override": "a defect in the generated text: the description written on 2026-11-30 never appeared whole, so there is nothing of it to measure"
+ },
+ {
+  "date": "2026-12-14",
+  "pages": [
+   "terms/fourier-series/index.html",
+   "terms/lyapunov-function/index.html",
+   "terms/conservative-force/index.html",
+   "terms/closed-system/index.html",
+   "terms/chemical-potential/index.html",
+   "terms/weak-form/index.html",
+   "terms/exchange-interaction/index.html",
+   "terms/functional-group/index.html",
+   "terms/limit-cycle/index.html",
+   "terms/partial-derivative/index.html",
+   "terms/continuity-equation/index.html",
+   "terms/transfer-function/index.html"
+  ],
+  "field": "title, description and depth",
+  "reason": "the 12 most-shown term pages that had only a one-line definition per subject, while their titles promised examples: each now has the formula or key statement, a worked example, the common mistake, how it's examined and three common questions, and a title and description that offer the worked example instead of repeating the definition",
+  "evidence": "Search Console, Performance on Search, last 3 months to 2026-12-12 (web): together 11,325 impressions at average positions 7.5 to 11.8 (for example fourier-series 2,665 impressions at 8.1, lyapunov-function 1,257 at 8.2, conservative-force 1,111 at 10.1, closed-system 1,015 at 10.0) and 1 click between them; measure CTR on these pages from 2026-12-15"
+ },
+ {
+  "date": "2026-12-14",
+  "pages": [
+   "terms/transient/index.html",
+   "terms/impulse/index.html",
+   "terms/conservation-law/index.html",
+   "terms/rate-of-reaction/index.html",
+   "terms/greenhouse-gas/index.html",
+   "terms/condensation-reaction/index.html",
+   "terms/coherence-length/index.html",
+   "terms/lagrangian/index.html",
+   "terms/cooperative-binding/index.html",
+   "terms/neutral-axis/index.html",
+   "terms/population-inversion/index.html",
+   "terms/aliasing/index.html"
+  ],
+  "field": "title, description and depth",
+  "reason": "the next 12 most-shown term pages with only a one-line definition per subject, all already on Google's first two pages: each now has a worked example, the common mistake, how it's examined and three common questions, with a title in the words people search (transient response, conservation law, reaction rate) and a description offering the worked example",
+  "evidence": "Search Console, Performance on Search, last 3 months to 2026-12-12 (web): the 12 pages average positions 9.2 to 26.8 with 0 clicks; by search query, for example conservation law 296 impressions at 8.0, transient response 260 at 7.2, condensation reaction 192 at 6.9, coherence length 143 at 10.3; measure CTR and position on these pages from 2026-12-15"
  }
 ]

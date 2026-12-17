@@ -532,8 +532,10 @@ learner is likely to act (`adminRemind` in `kit/intel/nudges.js`, a new "Life Ad
 push), and Monday mornings get softer Morning Door words; the Recalibration Engine asks "Adjust the plan, or is this
 temporary?" when study moves 3+ hours or sessions shrink to 60% for two weeks (a signals.js offer: yes moves the study
 windows and the Morning Door, or sets shorter days). Tests: `tests/rhythm-map.test.mjs`. The owner redeploys
-`push-send` for Life Admin pushes (it now reads `profiles.learner.admin`); until then they arrive while Gradify is open. "Habits at 100% vs 5 at 60%" dose comparison needs per-week habit data. The pace "optional review" label
-(`optionalLabel`) is written and tested but not drawn in the planner.
+`push-send` for Life Admin pushes (it now reads `profiles.learner.admin`); until then they arrive while Gradify is open. "Habits at 100% vs 5 at 60%" dose comparison needs per-week habit data. The pace "Optional review" label
+is drawn on Plan (12 Dec): `peakWindow` in `kit/intel/rhythm.js` gives the learner's best window from the Rhythm Map,
+and Gradify's own sessions outside it carry "Optional review" and never count in "didn't happen" (the learner's own
+sessions are never relabelled; with no Rhythm Map yet, nothing is labelled).
 
 **Flagged off or partial:**
 - Regenerating a card's explanation needs Gradify AI: Today passes `ai: false`, so the card offer shows the source line

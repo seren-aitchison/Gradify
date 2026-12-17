@@ -67,11 +67,11 @@ export const FEATURE_PAGES = {
     good: ["Seeing a process that's hard to picture from a diagram", "Practical and required-practical style questions", "Testing a prediction before you learn the answer"],
     links: [["scigradify/", "SciGradify: biology, chemistry and physics"], ["guides/active-recall-for-science/", "Active recall for science"], ["guides/variables-and-controls/", "Variables and controls"]] },
   "3d-visuals-on-demand": { title: "See Any Science Concept in 3D, on Demand", tool: "visualise", src: "kit/tools/visualise.js",
-    answer: "Visualise lets you ask to see a concept, such as benzene, an electric field or the heart, and shows the best visual Gradify already has: a 3D molecule, a labelled 3D model, a course simulation or a diagram computed from the physics.",
+    desc: "Ask to see a concept, such as benzene, an electric field or the heart, and Gradify shows its best visual: a 3D molecule or model, a simulation or diagram.", answer: "Visualise lets you ask to see a concept, such as benzene, an electric field or the heart, and shows the best visual Gradify already has: a 3D molecule, a labelled 3D model, a course simulation or a diagram computed from the physics.",
     what: "Gradify works out which concept you mean and looks through visuals that already exist and have passed their checks. Molecules are built from checked structures and rendered in Blender; computed visuals come straight from the equations. Nothing is generated on the spot without those checks. If nothing fits yet, you can request it, and the new visual goes through the same checks before anyone sees it.",
     steps: ["Open Tools in the Gradify app and choose Visualise.", "Type the concept you want to see, or pick a suggestion.", "Turn and zoom the 3D view, or open the lesson or simulation it comes from."],
     good: ["Picturing molecules and structures you only know as diagrams", "Seeing what a field or wave actually looks like", "Revising for practical and structure questions"],
-    links: [["scigradify/", "SciGradify: biology, chemistry and physics"], ["glossary/dual-coding/", "Dual coding"]] },
+    links: [["scigradify/3d.html", "The cell in 3D"], ["medgradify/3d.html", "The body in 3D"], ["pharmagradify/3d.html", "Drug targets in 3D"], ["vetgradify/3d.html", "The dog in 3D"], ["engineergradify/3d.html", "The engine in 3D"], ["site-map.html#3d-models-by-subject", "3D models for every subject"], ["glossary/dual-coding/", "Dual coding"]] },
   "chant-podcasts": { title: "Revision Chant Podcasts for Every Unit", tool: "podcast", src: "kit/tools/learn.js",
     answer: "Chant podcasts turn every unit of a Gradify course into an episode of short, repeated chants of its key facts, played back to back. You listen hands-free, on a walk or a commute.",
     what: "Each episode is built from the unit's own key terms and facts and read aloud by your device's voice, with repetition so the facts stick. Pick a course and Gradify plays its units one after another, so you can revise without looking at a screen.",
@@ -85,7 +85,7 @@ export const FEATURE_PAGES = {
     good: ["Revising while walking, cooking or travelling", "Tired eyes after a day of screens", "Practising answering out loud for orals and vivas"],
     links: [["glossary/retrieval-practice/", "Retrieval practice"], ["guides/active-recall/", "Active recall: the complete guide"]] },
   "story-posters": { title: "Revision Story Posters with Cloze Mode", tool: "poster", src: "kit/tools/learn.js",
-    answer: "Story posters tell a topic as a picture story, one panel at a time. A cloze mode hides the key words so the poster tests you, and it downloads as PNG or SVG.",
+    desc: "Story posters tell a topic as a picture story, one panel at a time. Cloze mode hides the key words so the poster tests you. Download as PNG or SVG.", answer: "Story posters tell a topic as a picture story, one panel at a time. A cloze mode hides the key words so the poster tests you, and it downloads as PNG or SVG.",
     what: "Gradify builds the poster from a lesson's sections and key terms. Read it once as a story, then switch on the cloze mode and fill in the hidden words from memory. Print it for your wall or save it to your phone.",
     steps: ["Open Tools in the Gradify app and choose Story posters.", "Pick the lesson or unit you're revising.", "Read the story, then turn on hidden key words and test yourself."],
     good: ["Visual learners", "A one-page summary for your wall", "Turning a dense topic into something you can recall as a sequence"],
@@ -157,7 +157,7 @@ export const FEATURE_PAGES = {
     good: ["Five spare minutes", "Replacing social media scrolling with revision", "Mixing subjects (interleaving)"],
     links: [["glossary/interleaving/", "Interleaving"], ["guides/how-to-make-good-flashcards/", "How to make good flashcards"]] },
   "confidence-ratings": { title: "Flashcards with Confidence Ratings (FSRS)", src: "kit/learning/srs.js",
-    answer: "After each flashcard you rate how well you knew it, and Gradify's spaced repetition (FSRS) brings the card back just before you'd forget it, paced to your exam date.",
+    desc: "Rate how well you knew each flashcard, and Gradify's spaced repetition (FSRS) brings it back just before you'd forget it, paced to your exam date.", answer: "After each flashcard you rate how well you knew it, and Gradify's spaced repetition (FSRS) brings the card back just before you'd forget it, paced to your exam date.",
     what: "Your rating changes when a card comes back: one you knew easily waits longer, one you struggled with returns soon. Gradify uses FSRS, a modern spaced repetition scheduler, and paces reviews so you've seen everything in time for your exam.",
     steps: ["Revise a deck in the Gradify app.", "Answer from memory, then reveal.", "Rate how well you knew it; Gradify schedules the next review."],
     good: ["Long courses with a lot to remember", "Not wasting time on cards you already know", "Steady revision up to an exam date"],
@@ -249,9 +249,9 @@ export const FEATURE_PAGES = {
   "gradify-ai": { title: "Gradify AI: A Study Assistant (Coming Soon)", plan: "pro", src: "kit/lifeos/assistant.js",
     answer: "Gradify AI will be an AI chat in the corner of every page that knows your progress on every Gradify site. It's part of Gradify Ultra, which isn't on sale yet.",
     what: "Until Gradify AI is switched on, Notes Studio, the notes converter and YouTube to notes all work without it: they make flashcards, maps and notes in your browser, from your own words. When it arrives, the privacy page explains what is sent to Anthropic's Claude API and why.",
-    steps: ["Use Notes Studio for flashcards from your notes today.", "Read how Gradify uses AI on the AI usage page.", "Gradify AI will appear in the app when Ultra is available."],
+    steps: ["Use Notes Studio for flashcards from your notes today.", "Read how Gradify uses AI, and what it sends, in the privacy policy.", "Gradify AI will appear in the app when Ultra is available."],
     good: ["Asking follow-up questions about a topic", "Help planning what to revise next"],
-    links: [["ai-usage.html", "How Gradify uses AI"], ["pricing.html", "Plans and pricing"]] },
+    links: [["privacy.html#ai", "How Gradify uses AI"], ["pricing.html", "Plans and pricing"]] },
   "tutors": { title: "Find a Student Tutor for Any Subject", src: "kit/app/community.js",
     answer: "In Gradify's community, learners offer to tutor in subjects they know well, and you can ask one for help inside Gradify.",
     what: "Tutors list the subjects they can help with. Requests stay inside Gradify, and safety rules are enforced by the database: no links, email addresses or phone numbers in messages, a limit on how fast messages can be sent, and reported messages are hidden. You need a free account and a community profile, and to be 13 or over.",
@@ -313,7 +313,9 @@ export function featurePages() {
   for (const [slug, f] of bySlug) {
     const p = FEATURE_PAGES[slug]; if (!p) continue;
     const cat = CATS[f.cat], live = usable(f), owned = Boolean(p.owner), href = f.href?.startsWith("#") ? "/" : `/${f.href}`;
-    const siblings = FEATURES.filter((x) => x.cat === f.cat && x !== f && FEATURE_PAGES[featureSlug(x)]).slice(0, 6).map((x) => [`features/${featureSlug(x)}/`, x.n, firstSentence(FEATURE_PAGES[featureSlug(x)].answer)]);
+    // the next six in the category, wrapping round, so every feature page is listed by six others (not just the first six)
+    const cat6 = FEATURES.filter((x) => x.cat === f.cat && FEATURE_PAGES[featureSlug(x)]), at = cat6.indexOf(f);
+    const siblings = [...cat6.slice(at + 1), ...cat6.slice(0, Math.max(0, at))].slice(0, 6).map((x) => [`features/${featureSlug(x)}/`, x.n, firstSentence(FEATURE_PAGES[featureSlug(x)].answer)]);
     const q = faq([[`Is ${f.n} free?`, availability(f, p)], [`Where can I use ${f.n}?`, `${f.n} works ${WHERE[f.where]}. One Gradify account works on every Gradify site.`]], "Questions");
     const body = `<h1>${esc(f.n)}</h1>
     <p class="answer">${esc(p.answer)}</p>
@@ -333,7 +335,7 @@ export function featurePages() {
     ${siblings.length ? related(`More ${cat.name.toLowerCase()} features`, siblings) : ""}
     <p><a href="/features/">Every Gradify feature</a></p>`;
     out.push({
-      path: `features/${slug}/index.html`, title: pageTitle(p), description: `${firstSentence(p.answer)}. ${firstSentence(availability(f, p))}.`,
+      path: `features/${slug}/index.html`, title: pageTitle(p), description: p.desc || [`${firstSentence(p.answer)}. ${firstSentence(availability(f, p))}.`, `${firstSentence(p.answer)}.`].find((d) => d.length <= 155) || `${firstSentence(p.answer)}.`,
       crumbs: [["Features", "features/"], [f.n, `features/${slug}/`]], ogType: "website", noindex: !live || owned, body,
       schema: [q.schema, { "@type": "WebPage", name: f.n, url: `${ORIGIN}/features/${slug}/`, about: { "@type": "SoftwareApplication", name: `Gradify: ${f.n}`, applicationCategory: "EducationalApplication", operatingSystem: "Web", ...(live && !f.plan ? { offers: { "@type": "Offer", price: "0", priceCurrency: "GBP" } } : {}) }, isPartOf: { "@id": `${ORIGIN}/#site` } }],
     });

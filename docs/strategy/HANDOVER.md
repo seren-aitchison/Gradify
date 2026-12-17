@@ -70,7 +70,11 @@ The backwards batches write their status into `docs/strategy/BACKWARDS.md`. They
 ## Still to do
 
 - **Combine pass across overlaps (done 12 Dec).** Pricing's "What's missing without Pro" table has one source, `withoutPro()` in `kit/data/compare.js` (main's rows, each tied to a Pro feature, with "checked flashcards: included on Free" first); `kit/data/billing.js` keeps only `BRAND_LINE`. The exam-season prompt: Today and pricing use `examSeason` (`kit/app/pro-preview.js`, within 6 weeks); the Account plan panel shows main's quieter `examSeasonLine` (within 6 months, Free plan only). Momentum has one shape (`n`, `days`, `of`) in both engines.
-- **Streak wording.** It is still in about 20 files allowed by `scripts/check-copy.mjs`, plus the features pages. Clear them, then remove them from `ALLOWED`. The test fails if an entry goes stale.
+- **Streak wording (done 12 Dec).** `scripts/check-copy.mjs` now reads words, not code names: `wordsOnly` skips
+  `.streak`, `streak: 0`, `"streak"` keys and stored ids such as `streak-30` and `s-streak`, which stay so saved data
+  keeps working (the same test as `tests/momentum.test.mjs`). With that, `ALLOWED` is empty. The constitution is skipped
+  for this rule because it names streaks as something not to optimise for. The streak-freeze in Dots (`useFreezes`)
+  still works and needs the owner's decision.
 - **Diagrams still to draw.** Some chemistry lessons mark a diagram as needed. Draw them as new chemistry diagrams.
 
 ## For the owner to set

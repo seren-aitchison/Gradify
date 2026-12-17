@@ -39,6 +39,8 @@ export const orgNode = () => ({
 /** the founder Person node; `founder` is { linkedin, bio } from scripts/seo/pages.mjs. sameAs only when a real profile is filled in. */
 export const founderNode = (founder = {}) => ({
   "@type": "Person", "@id": ID.founder, name: "Seren Aitchison", jobTitle: "Founder", worksFor: { "@id": ID.org },
+  // from the founder's own note on about.html: studied Medicinal Chemistry
+  url: `${ORIGIN}/about.html#from-the-founder`, knowsAbout: ["Medicinal chemistry", "Exam specifications"],
   ...(clean(founder.linkedin) ? { sameAs: [clean(founder.linkedin)] } : {}),
 });
 

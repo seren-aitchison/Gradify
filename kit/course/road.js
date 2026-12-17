@@ -1,4 +1,4 @@
-// The Gradify road and car (the homepage's motif, from assets/features.js), for every site: courses
+// The Gradify road and car (once the homepage's motif), for every site: courses
 // draw their learning path as this road, with the car parked at your current lesson. The ids are
 // prefixed cr- so they never clash with the homepage's copy. Put ROAD_DEFS in one <svg> per page.
 export const CAR = `

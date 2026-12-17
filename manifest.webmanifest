@@ -69,6 +69,37 @@
           "sizes": "192x192"
         }
       ]
+    },
+    {
+      "name": "Life",
+      "short_name": "Life",
+      "url": "app.html#/life",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Capture into Life",
+      "short_name": "Capture",
+      "url": "app.html#/lifeinbox",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
     }
-  ]
+  ],
+  "share_target": {
+    "action": "app.html",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  }
 }

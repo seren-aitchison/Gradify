@@ -155,7 +155,7 @@ const RULES = [
   ["cards", /\b(flashcard|cards?|recall|revis|review)/i],
   ["target", /\b(quiz|question|test|check|exam|practi[sc]e)/i],
   ["progress", /\b(progress|strength|weak|mastery|stats?|score)/i],
-  ["streak", /\b(streak|goal|mission|quest|habit|xp)/i],
+  ["streak", /\b(goal|mission|quest|habit|xp|momentum)/i],
   ["path", /\b(path|journey|road|next lesson|continue)/i],
   ["tutor", /\b(ask|tutor|ai|explain|chat)/i],
   ["search", /\b(search|find|nothing|no results|empty)/i],

@@ -1,0 +1,362 @@
+{
+ "about": "WJEC Eduqas's June 2027 exams for Gradify's study plans: dates from the WJEC/Eduqas final timetables, weightings and marks from Eduqas's specifications (scripts/exams/eduqas-exams.mjs). Check the board's own documents before the exam: timetables can change.",
+ "plans": {
+  "maths-gcse": {
+   "qualification": "WJEC Eduqas GCSE Mathematics (C300)",
+   "board": "WJEC Eduqas",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "C300U10-1",
+     "name": "Component 1 (Foundation or Higher tier)",
+     "duration": "2h 15m",
+     "date": "2027-05-14",
+     "session": "am",
+     "codes": [
+      "C300U10-1",
+      "C300UA0-1"
+     ],
+     "marks": 120,
+     "weight": "50"
+    },
+    {
+     "code": "C300U20-1",
+     "name": "Component 2 (Foundation or Higher tier)",
+     "duration": "2h 15m",
+     "date": "2027-05-27",
+     "session": "am",
+     "codes": [
+      "C300U20-1",
+      "C300UB0-1"
+     ],
+     "marks": 120,
+     "weight": "50"
+    }
+   ],
+   "sources": [
+    {
+     "what": "WJEC and Eduqas Summer 2027 final examination timetable (GCSE)",
+     "url": "https://www.eduqas.co.uk/media/1awnxucv/summer-2027-wales-and-eduqas-gcse-final-version-080726.pdf",
+     "page": "https://www.eduqas.co.uk/home/administration/key-dates-and-timetables/",
+     "read": "2026-12-14"
+    },
+    {
+     "what": "Eduqas GCSE Mathematics specification",
+     "url": "https://www.eduqas.co.uk/media/cosjcbs1/eduqas-gcse-maths-spec-from-2015-e.pdf",
+     "read": "2026-12-14"
+    }
+   ]
+  },
+  "computing-gcse": {
+   "qualification": "WJEC Eduqas GCSE Computer Science (C500)",
+   "board": "WJEC Eduqas",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "C500U10-1",
+     "name": "Component 1",
+     "duration": "1h 45m",
+     "date": "2027-05-10",
+     "session": "am",
+     "weight": "50"
+    },
+    {
+     "code": "C500U20-1",
+     "name": "Component 2",
+     "duration": "2h",
+     "date": "2027-05-19",
+     "session": "pm",
+     "weight": "50"
+    }
+   ],
+   "sources": [
+    {
+     "what": "WJEC and Eduqas Summer 2027 final examination timetable (GCSE)",
+     "url": "https://www.eduqas.co.uk/media/1awnxucv/summer-2027-wales-and-eduqas-gcse-final-version-080726.pdf",
+     "page": "https://www.eduqas.co.uk/home/administration/key-dates-and-timetables/",
+     "read": "2026-12-14"
+    },
+    {
+     "what": "Eduqas GCSE Computer Science specification",
+     "url": "https://www.eduqas.co.uk/media/tf3bvmxe/eduqas-gcse-computer-science-specification-10-02-2020.pdf",
+     "read": "2026-12-14"
+    }
+   ]
+  },
+  "biology-alevel": {
+   "qualification": "WJEC Eduqas A Level Biology (A400)",
+   "board": "WJEC Eduqas",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "A400U10-1",
+     "name": "Component 1",
+     "duration": "2h",
+     "date": "2027-06-07",
+     "session": "pm",
+     "marks": 100,
+     "weight": "33⅓"
+    },
+    {
+     "code": "A400U20-1",
+     "name": "Component 2",
+     "duration": "2h",
+     "date": "2027-06-14",
+     "session": "pm",
+     "marks": 100,
+     "weight": "33⅓"
+    },
+    {
+     "code": "A400U30-1",
+     "name": "Component 3",
+     "duration": "2h",
+     "date": "2027-06-18",
+     "session": "am",
+     "marks": 100,
+     "weight": "33⅓"
+    }
+   ],
+   "sources": [
+    {
+     "what": "WJEC and Eduqas Summer 2027 final examination timetable (GCE AS and A level)",
+     "url": "https://www.eduqas.co.uk/media/nwjexxw0/summer-2027-wales-and-eduqas-asplusa-level-final-version.pdf",
+     "page": "https://www.eduqas.co.uk/home/administration/key-dates-and-timetables/",
+     "read": "2026-12-14"
+    },
+    {
+     "what": "Eduqas A Level Biology specification",
+     "url": "https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf",
+     "read": "2026-12-14"
+    }
+   ]
+  },
+  "chemistry-alevel": {
+   "qualification": "WJEC Eduqas A Level Chemistry (A410)",
+   "board": "WJEC Eduqas",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "A410U10-1",
+     "name": "Component 1",
+     "duration": "2h 30m",
+     "date": "2027-05-28",
+     "session": "am",
+     "marks": 120,
+     "weight": "40"
+    },
+    {
+     "code": "A410U20-1",
+     "name": "Component 2",
+     "duration": "2h 30m",
+     "date": "2027-06-10",
+     "session": "am",
+     "marks": 120,
+     "weight": "40"
+    },
+    {
+     "code": "A410U30-1",
+     "name": "Component 3",
+     "duration": "1h 15m",
+     "date": "2027-06-17",
+     "session": "am",
+     "marks": 60,
+     "weight": "20"
+    }
+   ],
+   "sources": [
+    {
+     "what": "WJEC and Eduqas Summer 2027 final examination timetable (GCE AS and A level)",
+     "url": "https://www.eduqas.co.uk/media/nwjexxw0/summer-2027-wales-and-eduqas-asplusa-level-final-version.pdf",
+     "page": "https://www.eduqas.co.uk/home/administration/key-dates-and-timetables/",
+     "read": "2026-12-14"
+    },
+    {
+     "what": "Eduqas A Level Chemistry specification",
+     "url": "https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf",
+     "read": "2026-12-14"
+    }
+   ]
+  },
+  "physics-alevel": {
+   "qualification": "WJEC Eduqas A Level Physics (A420)",
+   "board": "WJEC Eduqas",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "A420U10-1",
+     "name": "Component 1",
+     "duration": "2h 15m",
+     "date": "2027-05-21",
+     "session": "am",
+     "marks": 100,
+     "weight": "31.25"
+    },
+    {
+     "code": "A420U20-1",
+     "name": "Component 2",
+     "duration": "2h",
+     "date": "2027-05-27",
+     "session": "pm",
+     "marks": 100,
+     "weight": "31.25"
+    },
+    {
+     "code": "A420U30-1",
+     "name": "Component 3",
+     "duration": "2h 15m",
+     "date": "2027-06-08",
+     "session": "am",
+     "marks": 120,
+     "weight": "37.5"
+    }
+   ],
+   "sources": [
+    {
+     "what": "WJEC and Eduqas Summer 2027 final examination timetable (GCE AS and A level)",
+     "url": "https://www.eduqas.co.uk/media/nwjexxw0/summer-2027-wales-and-eduqas-asplusa-level-final-version.pdf",
+     "page": "https://www.eduqas.co.uk/home/administration/key-dates-and-timetables/",
+     "read": "2026-12-14"
+    },
+    {
+     "what": "Eduqas A Level Physics specification",
+     "url": "https://www.eduqas.co.uk/media/1gjjlldz/eduqas-a-level-physics-spec-from-2015-e-0110.pdf",
+     "read": "2026-12-14"
+    }
+   ]
+  },
+  "computing-alevel": {
+   "qualification": "WJEC Eduqas A Level Computer Science (A500)",
+   "board": "WJEC Eduqas",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "A500U10-1",
+     "name": "Component 1",
+     "duration": "2h 45m",
+     "date": "2027-06-07",
+     "session": "pm",
+     "weight": "40"
+    },
+    {
+     "code": "A500U20-1",
+     "name": "Component 2",
+     "duration": "2h 45m",
+     "date": "2027-06-15",
+     "session": "am",
+     "weight": "40"
+    },
+    {
+     "code": "A500U30-1",
+     "name": "Programmed solution to a problem",
+     "nea": true,
+     "due": null,
+     "weight": "20"
+    }
+   ],
+   "sources": [
+    {
+     "what": "WJEC and Eduqas Summer 2027 final examination timetable (GCE AS and A level)",
+     "url": "https://www.eduqas.co.uk/media/nwjexxw0/summer-2027-wales-and-eduqas-asplusa-level-final-version.pdf",
+     "page": "https://www.eduqas.co.uk/home/administration/key-dates-and-timetables/",
+     "read": "2026-12-14"
+    },
+    {
+     "what": "Eduqas A Level Computer Science specification",
+     "url": "https://www.eduqas.co.uk/media/zhpapwjj/eduqas-a-level-computer-science-spec-from-2015-e-24-01-2020.pdf",
+     "read": "2026-12-14"
+    }
+   ]
+  },
+  "psychology-alevel": {
+   "qualification": "WJEC Eduqas A Level Psychology (A290)",
+   "board": "WJEC Eduqas",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "A290U10-1",
+     "name": "Component 1",
+     "duration": "2h 15m",
+     "date": "2027-05-18",
+     "session": "am",
+     "marks": 100,
+     "weight": "33⅓"
+    },
+    {
+     "code": "A290U20-1",
+     "name": "Component 2",
+     "duration": "2h 15m",
+     "date": "2027-05-25",
+     "session": "am",
+     "marks": 100,
+     "weight": "33⅓"
+    },
+    {
+     "code": "A290U30-1",
+     "name": "Component 3",
+     "duration": "2h 15m",
+     "date": "2027-06-09",
+     "session": "am",
+     "marks": 100,
+     "weight": "33⅓"
+    }
+   ],
+   "sources": [
+    {
+     "what": "WJEC and Eduqas Summer 2027 final examination timetable (GCE AS and A level)",
+     "url": "https://www.eduqas.co.uk/media/nwjexxw0/summer-2027-wales-and-eduqas-asplusa-level-final-version.pdf",
+     "page": "https://www.eduqas.co.uk/home/administration/key-dates-and-timetables/",
+     "read": "2026-12-14"
+    },
+    {
+     "what": "Eduqas A Level Psychology specification",
+     "url": "https://www.eduqas.co.uk/media/dl5o1p5d/a-level-psychology-specification.pdf",
+     "read": "2026-12-14"
+    }
+   ]
+  },
+  "sociology-alevel": {
+   "qualification": "WJEC Eduqas A Level Sociology (A200)",
+   "board": "WJEC Eduqas",
+   "series": "May/June 2027",
+   "papers": [
+    {
+     "code": "A200U10-1",
+     "name": "Component 1",
+     "duration": "2h 30m",
+     "date": "2027-05-14",
+     "session": "pm",
+     "weight": "40"
+    },
+    {
+     "code": "A200U20-1",
+     "name": "Component 2",
+     "duration": "1h 45m",
+     "date": "2027-05-21",
+     "session": "am",
+     "weight": "20"
+    },
+    {
+     "code": "A200U30-1",
+     "name": "Component 3",
+     "duration": "2h 30m",
+     "date": "2027-06-10",
+     "session": "am",
+     "weight": "40"
+    }
+   ],
+   "sources": [
+    {
+     "what": "WJEC and Eduqas Summer 2027 final examination timetable (GCE AS and A level)",
+     "url": "https://www.eduqas.co.uk/media/nwjexxw0/summer-2027-wales-and-eduqas-asplusa-level-final-version.pdf",
+     "page": "https://www.eduqas.co.uk/home/administration/key-dates-and-timetables/",
+     "read": "2026-12-14"
+    },
+    {
+     "what": "Eduqas A Level Sociology specification",
+     "url": "https://www.eduqas.co.uk/media/heonctwb/eduqas-a-level-sociology-spec-from-2015-e-290119.pdf",
+     "read": "2026-12-14"
+    }
+   ]
+  }
+ }
+}
