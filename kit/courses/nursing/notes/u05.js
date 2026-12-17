@@ -59,6 +59,7 @@ H: Acute inflammation
 - **Vascular changes**: vasodilation and increased capillary permeability let fluid and proteins leak into tissues (oedema).
 - **Cellular events**: neutrophils migrate to the area and engulf microbes and debris.
 - **Mediators**: histamine, prostaglandins, cytokines and others.
+D: bio-inflammation
 H: The cardinal signs
 - **Redness** (rubor), **heat** (calor), **swelling** (tumor), **pain** (dolor) and **loss of function**.
 H: Outcomes
@@ -98,6 +99,7 @@ SRC: World Health Organization, WHO guidelines on hand hygiene in health care | 
 H: The chain of infection
 - **Infectious agent** → **reservoir** → **portal of exit** → **mode of transmission** (contact, droplet, airborne, faecal-oral, blood-borne) → **portal of entry** → **susceptible host**.
 - Breaking any link prevents spread: hand hygiene, personal protective equipment, aseptic technique, cleaning, isolation, vaccination.
+D: nurs-chain-of-infection
 H: Healthcare-associated infections
 - Surgical site infection, catheter-associated urinary tract infection, central line infection, ventilator-associated pneumonia, C. difficile, MRSA, norovirus.
 - Devices are major risk factors: review the need for every catheter and line daily.
@@ -187,6 +189,7 @@ H: Aetiology and risk factors
 H: Pathophysiology: atherosclerosis
 - Damage to the arterial lining allows LDL cholesterol to enter the wall; inflammation and foam cells form fatty streaks, then plaques with a fibrous cap.
 - Plaques narrow arteries (causing ischaemia, for example angina) or rupture, triggering a clot that can block the artery (myocardial infarction, stroke).
+D: bio-gcse-narrowed-artery
 H: Prevention and treatment principles
 - Risk assessment (for example, QRISK3 in England) and lifestyle change.
 - Medicines: statins, antihypertensives, antiplatelets where indicated.
@@ -221,6 +224,7 @@ SRC: National Institute for Health and Care Excellence, Hypertension in adults: 
 H: Definition and epidemiology
 - NICE: clinic blood pressure of 140/90 mmHg or higher, confirmed by ambulatory (ABPM) or home monitoring (average 135/85 mmHg or higher). Severe hypertension: clinic systolic 180 or diastolic 120 or more.
 - Very common: affects about a third of adults in England, many undiagnosed.
+D: nurs-bp-thresholds
 H: Aetiology and risk factors
 - **Primary (essential)** hypertension in most people: age, family history, high salt intake, obesity, inactivity, alcohol, Black African or African-Caribbean heritage.
 - **Secondary** causes: kidney disease, endocrine disorders, medicines, pregnancy (pre-eclampsia).
@@ -324,6 +328,7 @@ H: Aetiology and risk factors
 H: Pathophysiology
 - **Stable angina**: fixed narrowing; oxygen demand exceeds supply on exertion, causing ischaemic pain relieved by rest or GTN.
 - **Acute coronary syndrome**: plaque rupture and clot: unstable angina, NSTEMI or STEMI (next lesson).
+D: bio-gcse-coronary-arteries
 H: Signs and symptoms
 - Central chest pain or tightness, sometimes radiating to the arm, neck or jaw, on exertion, relieved by rest or GTN within minutes. Breathlessness. Atypical presentations are more common in women, older people and people with diabetes.
 H: Investigations
@@ -476,6 +481,7 @@ H: Pathophysiology
 H: Signs and symptoms
 - **FAST**: Face drooping, Arm weakness, Speech difficulty, Time to call 999.
 - Also: sudden visual loss, leg weakness, loss of balance, severe sudden headache (haemorrhage), confusion.
+D: nurs-fast
 H: Investigations
 - Urgent brain imaging (CT, CT angiography, MRI), blood glucose (to exclude hypoglycaemia), ECG, blood tests.
 H: Treatment principles
@@ -575,6 +581,7 @@ H: Acute asthma: assessing severity
 - **Moderate**: increasing symptoms, peak flow 50–75% best or predicted.
 - **Acute severe**: peak flow 33–50%, respiratory rate 25 or more, heart rate 110 or more, can't complete sentences.
 - **Life-threatening**: peak flow below 33%, SpO2 below 92%, silent chest, cyanosis, poor respiratory effort, exhaustion, arrhythmia, hypotension, altered consciousness.
+D: nurs-asthma-severity
 H: Nursing assessment, management and monitoring
 - Peak flow (before and after treatment), respiratory rate, SpO2, heart rate, ability to speak; nebulised bronchodilators and oxygen to target as prescribed; steroids; close monitoring.
 H: Complications
@@ -705,6 +712,7 @@ H: Definition and epidemiology
 - Together, DVT and PE make up venous thromboembolism (VTE), a major cause of preventable death in hospital.
 H: Aetiology and risk factors (Virchow's triad: stasis, vessel damage, hypercoagulability)
 - Immobility, surgery (especially orthopaedic), cancer, pregnancy and the postnatal period, oestrogen-containing contraception or HRT, previous VTE, obesity, long-haul travel, thrombophilia, dehydration.
+D: nurs-virchow-triad
 H: Pathophysiology
 - The clot blocks blood flow to part of the lung, causing ventilation-perfusion mismatch and hypoxia; a large clot strains the right ventricle and can cause shock or cardiac arrest.
 H: Signs and symptoms
@@ -755,6 +763,7 @@ H: Definition and epidemiology
 - Others: gestational diabetes, monogenic diabetes, diabetes after pancreatic disease or steroids.
 - Over 4 million people in the UK have a diagnosis, with many more undiagnosed or at high risk.
 - Diagnosis (WHO/NICE): HbA1c 48 mmol/mol or above, fasting plasma glucose 7.0 mmol/L or above, or random glucose 11.1 mmol/L or above with symptoms.
+D: bio-gcse-glucose-diabetes
 H: Aetiology and risk factors
 - Type 1: genetic susceptibility and autoimmune triggers.
 - Type 2: obesity, inactivity, age, family history, South Asian, Black African and African-Caribbean heritage, previous gestational diabetes, deprivation.
@@ -897,6 +906,7 @@ H: Aetiology and risk factors
 - **Renal (intrinsic)**: acute tubular injury, nephrotoxic drugs, glomerulonephritis.
 - **Post-renal**: obstruction (retention, stones, tumours).
 - Risk: age over 65, CKD, heart failure, diabetes, liver disease, sepsis, nephrotoxic medicines (NSAIDs, ACE inhibitors and ARBs, diuretics, aminoglycosides, contrast), cognitive impairment limiting fluid intake.
+D: nurs-aki-causes
 H: Pathophysiology
 - Reduced filtration leads to retention of urea, creatinine, potassium, acid and fluid.
 H: Signs, symptoms and investigations
@@ -955,6 +965,7 @@ H: Treatment principles
 - Slow progression: blood pressure control (ACE inhibitor or ARB if albuminuria), SGLT2 inhibitors in many, diabetes control, statins, avoiding nephrotoxins.
 - Manage complications: anaemia, bone disease, fluid and diet.
 - **Kidney replacement therapy** for kidney failure: haemodialysis, peritoneal dialysis, transplantation; or conservative care.
+D: bio-gcse-kidney-failure
 H: Nursing assessment, management and monitoring
 - Blood pressure, weight, fluid status, blood results, dietary and fluid restrictions, medication review (doses adjusted for eGFR).
 - **Fistula care**: no blood pressure readings, cannulas or blood tests on the fistula arm; check for a "thrill" (buzz).
@@ -1497,6 +1508,7 @@ H: Treatment principles
 - NICE NG51 sets risk-based timeframes for antibiotics and senior review in adults (using NEWS2 in acute hospitals): for the highest-risk people, antibiotics within 1 hour. Follow your local sepsis pathway.
 - Commonly bundled actions (for example, the UK Sepsis Trust's "Sepsis Six"): oxygen to target, blood cultures, IV antibiotics, IV fluids as prescribed, lactate measurement, urine output monitoring.
 - Source control (draining abscesses, removing infected lines); critical care for septic shock.
+D: nurs-sepsis-six
 H: Nursing assessment, management and monitoring
 - Screen for sepsis in anyone with suspected infection and abnormal observations; escalate per score; frequent observations; fluid balance and hourly urine output; repeat lactate; give antimicrobials on time; communicate with family.
 H: Complications
@@ -1538,6 +1550,7 @@ H: Aetiology and types
 - **Cardiogenic**: the heart fails as a pump (myocardial infarction, arrhythmias).
 - **Distributive**: vessels dilate and leak: **septic**, **anaphylactic** and **neurogenic** (spinal cord injury) shock.
 - **Obstructive**: blood flow is blocked (massive pulmonary embolism, tension pneumothorax, cardiac tamponade).
+D: nurs-shock-types
 H: Pathophysiology
 - Reduced tissue perfusion leads to anaerobic metabolism and lactate, cell injury and organ dysfunction. The body compensates first (tachycardia, vasoconstriction, fast breathing), so blood pressure may stay normal until late, especially in young people.
 H: Signs and symptoms

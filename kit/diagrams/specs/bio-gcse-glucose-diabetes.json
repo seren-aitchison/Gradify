@@ -107,5 +107,12 @@
    ],
    "name": "without diabetes it returns to normal"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Diabetes",
+   "unit": "u05"
+  }
  ]
 }

@@ -1,0 +1,47 @@
+{
+ "id": "nurs-administration-process",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "The medicines administration process",
+ "title": "Before, during and after giving a medicine",
+ "caption": "Most of the safety work happens before the medicine reaches the person. Afterwards, document straight away and watch for the effect: never sign before giving or for a dose you haven't seen taken.",
+ "alt": "Three stages: before (valid prescription, two identifiers, allergies, the medicine, the dose, observations first), during (explain, consent, right route, stay while it is taken) and after (document, monitor, report).",
+ "description": [
+  "Before: check the prescription is valid, the person's identity with at least two identifiers, allergies, the medicine, its expiry and the dose, and any observations needed first.",
+  "During: explain and gain consent; give by the correct route; stay while oral medicines are taken.",
+  "After: document immediately; monitor for effect and adverse effects; report refusals, omissions and errors."
+ ],
+ "terms": [
+  "Before",
+  "During",
+  "After",
+  "two identifiers",
+  "allergies",
+  "expiry",
+  "gain consent",
+  "Document immediately",
+  "adverse effects",
+  "refusals"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Before",
+  "During",
+  "After"
+ ],
+ "steps": [
+  {
+   "label": "Before",
+   "note": "valid prescription, two identifiers, allergies, medicine and expiry, dose, observations first"
+  },
+  {
+   "label": "During",
+   "note": "explain and gain consent, correct route, stay while it's taken"
+  },
+  {
+   "label": "After",
+   "note": "document immediately, monitor effect, report refusals and errors"
+  }
+ ]
+}

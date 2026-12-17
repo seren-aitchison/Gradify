@@ -1,0 +1,51 @@
+{
+ "id": "nurs-fast",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Stroke",
+ "title": "FAST: recognising a stroke",
+ "caption": "Time is brain: the time symptoms started decides which treatments are possible, so note it. Keep the person nil by mouth until their swallow has been screened.",
+ "alt": "A chain of four boxes: face drooping, arm weakness, speech difficulty, time to call 999.",
+ "description": [
+  "Face: is it drooping?",
+  "Arm: is there weakness?",
+  "Speech: is it difficult or slurred?",
+  "Time: call 999 and note when symptoms started."
+ ],
+ "terms": [
+  "FAST",
+  "Face drooping",
+  "Arm weakness",
+  "Speech difficulty",
+  "Time to call 999",
+  "time of onset",
+  "swallow screen"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Face",
+  "Arm",
+  "Speech",
+  "Time"
+ ],
+ "steps": [
+  {
+   "label": "Face",
+   "note": "drooping"
+  },
+  {
+   "label": "Arm",
+   "note": "weakness"
+  },
+  {
+   "label": "Speech",
+   "note": "difficulty"
+  },
+  {
+   "label": "Time",
+   "note": "to call 999: note the time of onset"
+  }
+ ],
+ "end": "Nil by mouth until a swallow screen"
+}

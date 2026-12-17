@@ -1,0 +1,69 @@
+{
+ "id": "nurs-asthma-severity",
+ "renderer": "bands",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Asthma",
+ "title": "Acute asthma: severity by peak flow",
+ "caption": "Peak flow as a percentage of the person's best or predicted value sets the severity, but any one life-threatening feature (SpO2 below 92%, a silent chest, exhaustion, cyanosis) makes the attack life-threatening whatever the peak flow.",
+ "alt": "Three bands of peak flow as a percentage of best or predicted: below 33% life-threatening, 33 to 50% acute severe, over 50 to 75% moderate.",
+ "description": [
+  "Peak flow below 33%: life-threatening.",
+  "33–50%: acute severe, often with a respiratory rate of 25 or more, heart rate of 110 or more, or being unable to complete sentences.",
+  "Over 50 to 75%: moderate.",
+  "A silent chest, exhaustion or falling consciousness are pre-arrest signs."
+ ],
+ "terms": [
+  "Moderate",
+  "50–75%",
+  "Acute severe",
+  "33–50%",
+  "Life-threatening",
+  "below 33%",
+  "SpO2 below 92%",
+  "silent chest",
+  "best or predicted"
+ ],
+ "quantity": "peak flow, % of best or predicted",
+ "units": "%",
+ "step": 0.1,
+ "bands": [
+  {
+   "max": 32.9,
+   "label": "below 33%",
+   "value": "Life-threatening",
+   "note": "also: SpO2 below 92%, silent chest, exhaustion",
+   "tone": "bad"
+  },
+  {
+   "min": 33,
+   "max": 50,
+   "label": "33–50%",
+   "value": "Acute severe",
+   "note": "RR 25+, HR 110+, can't finish sentences",
+   "tone": "a3"
+  },
+  {
+   "min": 50.1,
+   "max": 75,
+   "label": "over 50–75%",
+   "value": "Moderate",
+   "note": "increasing symptoms",
+   "tone": "a5"
+  }
+ ],
+ "claims": [
+  {
+   "x": 28,
+   "value": "Life-threatening"
+  },
+  {
+   "x": 42,
+   "value": "Acute severe"
+  },
+  {
+   "x": 62,
+   "value": "Moderate"
+  }
+ ]
+}

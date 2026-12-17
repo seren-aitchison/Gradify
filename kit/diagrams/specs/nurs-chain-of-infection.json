@@ -1,0 +1,68 @@
+{
+ "id": "nurs-chain-of-infection",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Infection",
+ "title": "The chain of infection",
+ "caption": "Infection spreads only when every link is in place, so breaking any one link stops it. Hand hygiene breaks the commonest route in hospital: contact.",
+ "alt": "A cycle of six links: infectious agent, reservoir, portal of exit, mode of transmission, portal of entry and susceptible host, which can become the next reservoir.",
+ "description": [
+  "Infectious agent.",
+  "Reservoir.",
+  "Portal of exit.",
+  "Mode of transmission: contact, droplet, airborne, faecal-oral, blood-borne.",
+  "Portal of entry.",
+  "Susceptible host.",
+  "Breaking any link prevents spread: hand hygiene, PPE, aseptic technique, cleaning, isolation, vaccination."
+ ],
+ "terms": [
+  "Infectious agent",
+  "reservoir",
+  "portal of exit",
+  "mode of transmission",
+  "portal of entry",
+  "susceptible host",
+  "Breaking any link",
+  "hand hygiene",
+  "isolation",
+  "vaccination"
+ ],
+ "kind": "cycle",
+ "loop": true,
+ "centre": "break any link",
+ "expect": [
+  "Infectious agent",
+  "Reservoir",
+  "Portal of exit",
+  "Mode of transmission",
+  "Portal of entry",
+  "Susceptible host"
+ ],
+ "steps": [
+  {
+   "label": "Infectious agent",
+   "note": "cleaning, antimicrobials"
+  },
+  {
+   "label": "Reservoir",
+   "note": "source control, cleaning"
+  },
+  {
+   "label": "Portal of exit",
+   "note": "covering wounds, PPE"
+  },
+  {
+   "label": "Mode of transmission",
+   "note": "hand hygiene, isolation"
+  },
+  {
+   "label": "Portal of entry",
+   "note": "aseptic technique"
+  },
+  {
+   "label": "Susceptible host",
+   "note": "vaccination"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "nurs-aki-causes",
+ "renderer": "flow",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Acute kidney injury",
+ "title": "Where acute kidney injury starts",
+ "caption": "Sort the cause by where it acts: before the kidney, in it, or after it. Most AKI is pre-renal, so fluids, treating sepsis and pausing risky medicines prevent much of it.",
+ "alt": "Three boxes in a line: pre-renal (reduced blood flow to the kidney, the commonest), renal or intrinsic (damage within the kidney) and post-renal (obstruction to urine flow), all leading to reduced filtration.",
+ "description": [
+  "Pre-renal, the most common: reduced blood flow from dehydration, bleeding, sepsis, heart failure or low blood pressure.",
+  "Renal (intrinsic): acute tubular injury, nephrotoxic drugs, glomerulonephritis.",
+  "Post-renal: obstruction, such as retention, stones or tumours.",
+  "Each reduces filtration, so urea, creatinine, potassium, acid and fluid are retained."
+ ],
+ "terms": [
+  "Pre-renal",
+  "most common",
+  "dehydration",
+  "sepsis",
+  "Renal (intrinsic)",
+  "acute tubular injury",
+  "nephrotoxic",
+  "Post-renal",
+  "obstruction",
+  "Reduced filtration",
+  "potassium"
+ ],
+ "layout": "grid",
+ "boxWidth": 190,
+ "rowHeight": 120,
+ "nodes": [
+  {
+   "id": "pre",
+   "label": "Pre-renal (most common)",
+   "sub": "less blood reaches the kidney: dehydration, bleeding, sepsis, low BP",
+   "col": 0,
+   "row": 0,
+   "tone": "a1"
+  },
+  {
+   "id": "ren",
+   "label": "Renal (intrinsic)",
+   "sub": "damage in the kidney: acute tubular injury, nephrotoxic drugs",
+   "col": 1,
+   "row": 0,
+   "tone": "a3"
+  },
+  {
+   "id": "post",
+   "label": "Post-renal",
+   "sub": "urine can't leave: retention, stones, tumours",
+   "col": 2,
+   "row": 0,
+   "tone": "a5"
+  },
+  {
+   "id": "gfr",
+   "label": "Reduced filtration",
+   "sub": "urea, creatinine, potassium, acid and fluid retained",
+   "col": 1,
+   "row": 1,
+   "tone": "a2"
+  }
+ ],
+ "edges": [
+  {
+   "from": "pre",
+   "to": "gfr"
+  },
+  {
+   "from": "ren",
+   "to": "gfr"
+  },
+  {
+   "from": "post",
+   "to": "gfr"
+  }
+ ]
+}

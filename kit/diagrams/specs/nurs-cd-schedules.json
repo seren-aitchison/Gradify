@@ -1,0 +1,68 @@
+{
+ "id": "nurs-cd-schedules",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Controlled drugs",
+ "title": "Controlled drug schedules",
+ "caption": "Controls are strictest for Schedule 2 and lighten down the list. Schedule 1 drugs have no recognised medicinal use and need a research licence.",
+ "alt": "A stack of five schedules from Schedule 1 at the top to Schedule 5 at the bottom, with examples and the controls for each.",
+ "description": [
+  "Schedule 1: no recognised medicinal use, for example LSD; research licence only.",
+  "Schedule 2: for example morphine, oxycodone, fentanyl: full controls, safe custody and the CD register.",
+  "Schedule 3: for example buprenorphine, midazolam, gabapentin, pregabalin, tramadol: prescription requirements; some need safe custody.",
+  "Schedule 4: most benzodiazepines; lighter controls.",
+  "Schedule 5: low-strength preparations, such as some codeine products."
+ ],
+ "terms": [
+  "Schedule 1",
+  "Schedule 2",
+  "Schedule 3",
+  "Schedule 4",
+  "Schedule 5",
+  "no recognised medicinal use",
+  "morphine",
+  "safe custody",
+  "CD register",
+  "midazolam",
+  "pregabalin",
+  "benzodiazepines",
+  "low-strength preparations"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "expect": [
+  "Schedule 1",
+  "Schedule 2",
+  "Schedule 3",
+  "Schedule 4",
+  "Schedule 5"
+ ],
+ "items": [
+  {
+   "label": "Schedule 1",
+   "detail": "no recognised medicinal use (LSD): research licence only",
+   "colour": "a2"
+  },
+  {
+   "label": "Schedule 2",
+   "detail": "morphine, oxycodone, fentanyl: full controls, safe custody, CD register",
+   "colour": "bad"
+  },
+  {
+   "label": "Schedule 3",
+   "detail": "buprenorphine, midazolam, pregabalin, tramadol: prescription rules",
+   "colour": "a3"
+  },
+  {
+   "label": "Schedule 4",
+   "detail": "most benzodiazepines: lighter controls",
+   "colour": "a5"
+  },
+  {
+   "label": "Schedule 5",
+   "detail": "low-strength preparations, such as some codeine products",
+   "colour": "good"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "nurs-adr-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Adverse drug reactions",
+ "title": "Classifying adverse drug reactions",
+ "caption": "Type A reactions are the commonest and can be predicted from how the drug works, so they can often be prevented by dosing and monitoring. Type B reactions can't be predicted from the dose.",
+ "alt": "Six boxes for the types of adverse drug reaction: A augmented, B bizarre, C chronic, D delayed, E end-of-use and F failure of therapy, with examples for A and B.",
+ "description": [
+  "Type A, augmented: dose-related and predictable, such as bleeding with anticoagulants. The most common.",
+  "Type B, bizarre: not dose-related and unpredictable, such as anaphylaxis.",
+  "Type C: chronic effects.",
+  "Type D: delayed effects.",
+  "Type E: end-of-use or withdrawal effects.",
+  "Type F: failure of therapy."
+ ],
+ "terms": [
+  "Type A",
+  "augmented",
+  "dose-related",
+  "predictable",
+  "Type B",
+  "bizarre",
+  "anaphylaxis",
+  "chronic",
+  "delayed",
+  "withdrawal",
+  "failure of therapy"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "A: augmented",
+   "col": 0,
+   "row": 0,
+   "note": "dose-related, predictable; most common (bleeding with anticoagulants)",
+   "colour": "a1"
+  },
+  {
+   "label": "B: bizarre",
+   "col": 1,
+   "row": 0,
+   "note": "not dose-related, unpredictable (anaphylaxis)",
+   "colour": "bad"
+  },
+  {
+   "label": "C: chronic",
+   "col": 2,
+   "row": 0,
+   "note": "effects of long-term use",
+   "colour": "a5"
+  },
+  {
+   "label": "D: delayed",
+   "col": 0,
+   "row": 1,
+   "note": "appear long after use",
+   "colour": "a4"
+  },
+  {
+   "label": "E: end of use",
+   "col": 1,
+   "row": 1,
+   "note": "withdrawal effects on stopping",
+   "colour": "a3"
+  },
+  {
+   "label": "F: failure of therapy",
+   "col": 2,
+   "row": 1,
+   "note": "the medicine doesn't work",
+   "colour": "a2"
+  }
+ ]
+}

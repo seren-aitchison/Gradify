@@ -1,0 +1,69 @@
+{
+ "id": "nurs-shock-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Shock",
+ "title": "Four types of shock",
+ "caption": "Every type ends in the same place, too little oxygen reaching the tissues, but the cause decides the treatment. Compensation keeps blood pressure up until late, so act on rising heart and breathing rates.",
+ "alt": "Four boxes: hypovolaemic (loss of blood or fluid), cardiogenic (the heart fails as a pump), distributive (vessels dilate and leak: septic, anaphylactic, neurogenic) and obstructive (blood flow is blocked).",
+ "description": [
+  "Hypovolaemic: loss of blood or fluid, such as haemorrhage, burns, vomiting and diarrhoea.",
+  "Cardiogenic: the heart fails as a pump, such as after myocardial infarction.",
+  "Distributive: vessels dilate and leak: septic, anaphylactic and neurogenic shock.",
+  "Obstructive: blood flow is blocked: massive pulmonary embolism, tension pneumothorax, cardiac tamponade."
+ ],
+ "terms": [
+  "Hypovolaemic",
+  "Cardiogenic",
+  "Distributive",
+  "Obstructive",
+  "haemorrhage",
+  "pump",
+  "septic",
+  "anaphylactic",
+  "neurogenic",
+  "tension pneumothorax",
+  "cardiac tamponade"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "expect": [
+  "Hypovolaemic",
+  "Cardiogenic",
+  "Distributive",
+  "Obstructive"
+ ],
+ "blocks": [
+  {
+   "label": "Hypovolaemic",
+   "col": 0,
+   "row": 0,
+   "note": "loss of blood or fluid: haemorrhage, burns, vomiting and diarrhoea",
+   "colour": "a3"
+  },
+  {
+   "label": "Cardiogenic",
+   "col": 1,
+   "row": 0,
+   "note": "the heart fails as a pump: myocardial infarction, arrhythmias",
+   "colour": "a2"
+  },
+  {
+   "label": "Distributive",
+   "col": 0,
+   "row": 1,
+   "note": "vessels dilate and leak: septic, anaphylactic, neurogenic",
+   "colour": "a5"
+  },
+  {
+   "label": "Obstructive",
+   "col": 1,
+   "row": 1,
+   "note": "flow blocked: massive PE, tension pneumothorax, cardiac tamponade",
+   "colour": "a1"
+  }
+ ]
+}

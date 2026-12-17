@@ -1,0 +1,47 @@
+{
+ "id": "nurs-med-reconciliation",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Medication reconciliation",
+ "title": "Medicines reconciliation: collect, check, communicate",
+ "caption": "Within 24 hours of admission and at every transfer of care: at least two sources, compared with the chart, and every discrepancy resolved and documented.",
+ "alt": "A chain of three steps: collect from at least two sources, check against the prescription chart for discrepancies, and communicate to resolve and document them.",
+ "description": [
+  "Collect: gather information from at least two sources, such as the person, GP records and the medicines brought in.",
+  "Check: compare with the current prescription chart and identify discrepancies: omitted, wrong dose, duplicated or stopped medicines.",
+  "Communicate: resolve discrepancies with the prescriber and pharmacist, and document the reasons for any changes."
+ ],
+ "terms": [
+  "Collect",
+  "Check",
+  "Communicate",
+  "at least two sources",
+  "discrepancies",
+  "omitted",
+  "duplicated",
+  "within 24 hours",
+  "transfer of care"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Collect",
+  "Check",
+  "Communicate"
+ ],
+ "steps": [
+  {
+   "label": "Collect",
+   "note": "at least two sources: the person, GP records, medicines brought in"
+  },
+  {
+   "label": "Check",
+   "note": "against the chart: omitted, wrong dose, duplicated, stopped"
+  },
+  {
+   "label": "Communicate",
+   "note": "resolve with prescriber and pharmacist; document why"
+  }
+ ],
+ "end": "Within 24 hours of admission, and at every transfer of care"
+}

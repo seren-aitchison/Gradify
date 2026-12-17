@@ -1,0 +1,65 @@
+{
+ "id": "nurs-bp-thresholds",
+ "renderer": "bands",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Hypertension",
+ "title": "Clinic blood pressure thresholds (NICE)",
+ "caption": "A clinic reading of 140/90 or higher is confirmed with ambulatory or home monitoring before hypertension is diagnosed. Severe hypertension, 180 systolic or 120 diastolic, needs prompt action, and urgently if there are symptoms.",
+ "alt": "Three bands of clinic systolic pressure: below 140 is under the diagnostic threshold, 140 to 179 suggests hypertension to be confirmed by ambulatory or home readings, and 180 or more is severe hypertension.",
+ "description": [
+  "Clinic systolic below 140 mmHg: below the threshold.",
+  "140 to 179 mmHg: hypertension if confirmed by ABPM or home monitoring (average 135/85 or higher).",
+  "180 mmHg or more (or diastolic 120 or more): severe hypertension."
+ ],
+ "terms": [
+  "140/90",
+  "ABPM",
+  "home monitoring",
+  "135/85",
+  "Severe hypertension",
+  "180",
+  "120"
+ ],
+ "quantity": "clinic systolic blood pressure",
+ "units": " mmHg",
+ "step": 1,
+ "valueLabel": "diastolic thresholds: 90 for hypertension, 120 for severe",
+ "bands": [
+  {
+   "max": 139,
+   "label": "below 140",
+   "value": "below threshold",
+   "tone": "good"
+  },
+  {
+   "min": 140,
+   "max": 179,
+   "label": "140–179",
+   "value": "hypertension?",
+   "note": "confirm with ABPM or home readings",
+   "tone": "a3"
+  },
+  {
+   "min": 180,
+   "label": "180 or more",
+   "value": "severe",
+   "note": "act promptly; urgently if symptoms",
+   "tone": "bad"
+  }
+ ],
+ "claims": [
+  {
+   "x": 152,
+   "value": "hypertension?"
+  },
+  {
+   "x": 186,
+   "value": "severe"
+  },
+  {
+   "x": 128,
+   "value": "below threshold"
+  }
+ ]
+}

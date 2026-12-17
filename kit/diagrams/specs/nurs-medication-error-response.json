@@ -1,0 +1,71 @@
+{
+ "id": "nurs-medication-error-response",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Medication errors",
+ "title": "If you make or find a medication error",
+ "caption": "Safety first, then tell, then document and report. Concealing an error is far more serious professionally than making one, and reporting near misses shows where the system is weak.",
+ "alt": "Seven steps in order: make the person safe, inform the nurse in charge and the prescriber, follow instructions, be open with the person, document, report, and reflect and learn.",
+ "description": [
+  "Ensure the person's safety first: assess, take observations and call for help as needed.",
+  "Inform the nurse in charge and the prescriber immediately.",
+  "Follow instructions for monitoring or treatment.",
+  "Be open with the person: explain and apologise (duty of candour).",
+  "Document factually in the record.",
+  "Report through the local incident system.",
+  "Reflect and learn, with support."
+ ],
+ "terms": [
+  "safety first",
+  "Inform",
+  "nurse in charge",
+  "prescriber",
+  "Follow instructions",
+  "Be open with the person",
+  "duty of candour",
+  "Document",
+  "Report",
+  "Reflect and learn"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Make safe",
+  "Inform",
+  "Follow instructions",
+  "Be open",
+  "Document",
+  "Report",
+  "Reflect and learn"
+ ],
+ "steps": [
+  {
+   "label": "Make safe",
+   "note": "assess, observations, call for help"
+  },
+  {
+   "label": "Inform",
+   "note": "nurse in charge and prescriber, at once"
+  },
+  {
+   "label": "Follow instructions",
+   "note": "monitoring or treatment"
+  },
+  {
+   "label": "Be open",
+   "note": "explain and apologise (duty of candour)"
+  },
+  {
+   "label": "Document",
+   "note": "factually, in the record"
+  },
+  {
+   "label": "Report",
+   "note": "local incident system"
+  },
+  {
+   "label": "Reflect and learn",
+   "note": "with support"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": "nurs-virchow-triad",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Pulmonary embolism",
+ "title": "Virchow's triad",
+ "caption": "Three conditions make clots form in veins. Most risk factors act through one or more of them, and prophylaxis targets them: mobilisation and stockings against stasis, anticoagulants against hypercoagulability.",
+ "alt": "Three boxes: stasis (immobility, long-haul travel), vessel damage (surgery, especially orthopaedic) and hypercoagulability (cancer, pregnancy, oestrogen-containing contraception or HRT, thrombophilia).",
+ "description": [
+  "Stasis: immobility, long-haul travel, dehydration.",
+  "Vessel damage: surgery, especially orthopaedic.",
+  "Hypercoagulability: cancer, pregnancy and the postnatal period, oestrogen-containing contraception or HRT, thrombophilia."
+ ],
+ "terms": [
+  "Virchow's triad",
+  "stasis",
+  "vessel damage",
+  "hypercoagulability",
+  "Immobility",
+  "long-haul travel",
+  "orthopaedic",
+  "cancer",
+  "pregnancy",
+  "HRT",
+  "thrombophilia"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "expect": [
+  "Stasis",
+  "Vessel damage",
+  "Hypercoagulability"
+ ],
+ "blocks": [
+  {
+   "label": "Stasis",
+   "col": 0,
+   "row": 0,
+   "note": "immobility, long-haul travel, dehydration",
+   "colour": "a1"
+  },
+  {
+   "label": "Vessel damage",
+   "col": 1,
+   "row": 0,
+   "note": "surgery, especially orthopaedic",
+   "colour": "a3"
+  },
+  {
+   "label": "Hypercoagulability",
+   "col": 2,
+   "row": 0,
+   "note": "cancer, pregnancy, oestrogen-containing contraception or HRT, thrombophilia",
+   "colour": "a2"
+  }
+ ]
+}

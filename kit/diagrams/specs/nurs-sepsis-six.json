@@ -1,0 +1,76 @@
+{
+ "id": "nurs-sepsis-six",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u05",
+ "lesson": "Sepsis",
+ "title": "The Sepsis Six",
+ "caption": "Six actions commonly bundled for suspected sepsis. For the highest-risk adults, NICE sets antibiotics within 1 hour: follow your local pathway and don't wait for results to act.",
+ "alt": "Six boxes: oxygen to target, blood cultures, IV antibiotics, IV fluids as prescribed, lactate measurement and urine output monitoring.",
+ "description": [
+  "Give oxygen to target.",
+  "Take blood cultures, without delaying antibiotics.",
+  "Give IV antibiotics.",
+  "Give IV fluids as prescribed.",
+  "Measure lactate.",
+  "Monitor urine output."
+ ],
+ "terms": [
+  "Sepsis Six",
+  "oxygen to target",
+  "blood cultures",
+  "IV antibiotics",
+  "IV fluids",
+  "lactate",
+  "urine output",
+  "within 1 hour"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 84,
+ "blocks": [
+  {
+   "label": "Oxygen",
+   "col": 0,
+   "row": 0,
+   "note": "to target",
+   "colour": "a1"
+  },
+  {
+   "label": "Blood cultures",
+   "col": 1,
+   "row": 0,
+   "note": "before antibiotics, without delaying them",
+   "colour": "a5"
+  },
+  {
+   "label": "IV antibiotics",
+   "col": 2,
+   "row": 0,
+   "note": "within 1 hour for the highest risk",
+   "colour": "bad"
+  },
+  {
+   "label": "IV fluids",
+   "col": 0,
+   "row": 1,
+   "note": "as prescribed",
+   "colour": "a4"
+  },
+  {
+   "label": "Lactate",
+   "col": 1,
+   "row": 1,
+   "note": "measure, and repeat",
+   "colour": "a3"
+  },
+  {
+   "label": "Urine output",
+   "col": 2,
+   "row": 1,
+   "note": "monitor, often hourly",
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "nurs-drug-targets",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Pharmacodynamics",
+ "title": "Four kinds of drug target",
+ "caption": "Most drugs act on one of four kinds of protein. Knowing which one a drug acts on predicts its main effects, its side effects and its interactions.",
+ "alt": "Four boxes: receptors, enzymes, ion channels and transporters, each with examples of drugs that act there.",
+ "description": [
+  "Receptors: agonists such as salbutamol activate them; antagonists such as propranolol block them.",
+  "Enzymes: ACE inhibitors, and NSAIDs inhibiting cyclo-oxygenase.",
+  "Ion channels: calcium channel blockers; local anaesthetics block sodium channels.",
+  "Transporters: SSRIs block serotonin reuptake; loop diuretics block a transporter in the kidney."
+ ],
+ "terms": [
+  "Receptors",
+  "Enzymes",
+  "Ion channels",
+  "Transporters",
+  "agonists",
+  "antagonists",
+  "salbutamol",
+  "propranolol",
+  "ACE inhibitors",
+  "cyclo-oxygenase",
+  "calcium channel blockers",
+  "SSRIs",
+  "loop diuretics"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 92,
+ "expect": [
+  "Receptors",
+  "Enzymes",
+  "Ion channels",
+  "Transporters"
+ ],
+ "blocks": [
+  {
+   "label": "Receptors",
+   "col": 0,
+   "row": 0,
+   "note": "agonists activate (salbutamol); antagonists block (propranolol)",
+   "colour": "a1"
+  },
+  {
+   "label": "Enzymes",
+   "col": 1,
+   "row": 0,
+   "note": "ACE inhibitors; NSAIDs inhibit cyclo-oxygenase",
+   "colour": "a5"
+  },
+  {
+   "label": "Ion channels",
+   "col": 0,
+   "row": 1,
+   "note": "calcium channel blockers; local anaesthetics block sodium channels",
+   "colour": "a4"
+  },
+  {
+   "label": "Transporters",
+   "col": 1,
+   "row": 1,
+   "note": "SSRIs block serotonin reuptake; loop diuretics in the kidney",
+   "colour": "a3"
+  }
+ ]
+}

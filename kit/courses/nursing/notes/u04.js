@@ -62,6 +62,7 @@ H: Key concepts
 - **Steady state**: reached after about 4–5 half-lives of regular dosing; loading doses are used to reach effective levels sooner (for example, some antiarrhythmics and anticonvulsants).
 - **Clearance**: the rate the body removes the drug, mainly by the liver and kidneys.
 - **Therapeutic drug monitoring**: measuring blood levels for drugs with narrow therapeutic indices, such as gentamicin, vancomycin, lithium, digoxin and phenytoin.
+D: nurs-steady-state
 H: Factors that change pharmacokinetics
 - Age (neonates and older people), body weight and composition, pregnancy.
 - Kidney and liver disease.
@@ -99,6 +100,7 @@ H: Drug targets
 - **Enzymes**: drugs can inhibit them (for example, ACE inhibitors; NSAIDs inhibit cyclo-oxygenase).
 - **Ion channels**: for example, calcium channel blockers; local anaesthetics block sodium channels.
 - **Transporters**: for example, SSRIs block serotonin reuptake; loop diuretics block a transporter in the kidney.
+D: nurs-drug-targets
 H: Dose and response
 - **Potency**: how much drug is needed for an effect.
 - **Efficacy**: the maximum effect a drug can produce.
@@ -329,6 +331,7 @@ H: Classification
 - **Type A (augmented)**: dose-related and predictable from the drug's pharmacology (for example, bleeding with anticoagulants, hypoglycaemia with insulin, constipation with opioids). Most common.
 - **Type B (bizarre)**: not dose-related, unpredictable (for example, anaphylaxis, severe skin reactions such as Stevens-Johnson syndrome).
 - Others: chronic effects (C), delayed effects (D), end-of-use or withdrawal effects (E), and failure of therapy (F).
+D: nurs-adr-types
 H: Recognising ADRs
 - Consider any new symptom as a possible ADR, especially after starting or changing a medicine.
 - Older people, people with multiple conditions and people on many medicines are at higher risk.
@@ -443,6 +446,7 @@ H: The process
 - **Collect**: gather information from at least two sources: the person or carer, GP records, the summary care record or shared care record, repeat prescriptions, the medicines brought in, community pharmacy.
 - **Check**: compare with the current prescription chart; identify discrepancies (omitted, wrong dose, duplicated, stopped medicines).
 - **Communicate**: resolve discrepancies with the prescriber and pharmacist, and document the reasons for any changes.
+D: nurs-med-reconciliation
 H: Guidance
 - NICE guidance on medicines optimisation (NG5) recommends reconciliation within 24 hours of admission (sooner if needed) and at every transfer of care.
 - Include over-the-counter, herbal, recreational substances, eye drops, inhalers, patches, injections given in clinics (for example, depot antipsychotics, monthly injections) and recently stopped medicines.
@@ -571,6 +575,7 @@ H: After
 - Monitor for effect and adverse effects; reassess (for example, pain after analgesia).
 - Report and act on refusals, omissions and errors.
 P: **Investigate with the lab.** Work through tablet and liquid dose calculations with the worked methods. The numbers are illustrative only.
+D: nurs-administration-process
 IX: calculations
 K: Never sign for a medicine you haven't seen the person take, and never sign before giving it.
 Q: How many identifiers should be used to confirm a person's identity? | At least two (for example, name and date of birth), checked against the wristband and chart.
@@ -606,6 +611,7 @@ H: The core rights
 - **Right dose**: correct calculation and measurement.
 - **Right route**: oral, IV, SC and so on, and right site.
 - **Right time**: correct time and frequency; time-critical medicines on time.
+D: nurs-five-rights
 H: Extended rights (common additions)
 - **Right documentation**.
 - **Right reason** (indication).
@@ -859,6 +865,7 @@ H: Schedules (Misuse of Drugs Regulations 2001, Great Britain)
 - **Schedule 3**: for example, buprenorphine, midazolam, temazepam, gabapentin, pregabalin, tramadol: prescription requirements; some need safe custody.
 - **Schedule 4**: for example, most benzodiazepines; lighter controls.
 - **Schedule 5**: low-strength preparations (for example, some codeine products).
+D: nurs-cd-schedules
 H: In hospitals (follow local policy)
 - Stored in a locked CD cupboard meeting safe custody requirements; keys held by the registered nurse in charge.
 - Recorded in a **CD register**: receipt, administration, balance, and destruction, in ink, in chronological order, with no alterations or crossings out (errors corrected by annotation).
@@ -947,6 +954,7 @@ H: Opioids
 H: Adjuvants and approaches
 - For neuropathic pain: amitriptyline, duloxetine, gabapentin, pregabalin (gabapentinoids are controlled drugs with misuse potential).
 - The WHO analgesic ladder (for cancer pain) and multimodal analgesia after surgery; non-drug approaches such as positioning, heat, cold and distraction.
+D: nurs-analgesic-groups
 H: Monitoring
 P: Assess pain, sedation and respiratory rate after opioid doses; use a sedation score where policy requires. Increasing sedation is an earlier warning than a falling respiratory rate.
 K: Check whether a person on regular paracetamol is also getting it in a combination product, to avoid accidental overdose.
@@ -1357,6 +1365,7 @@ H: If you make or discover an error
 - **Document** factually in the record.
 - **Report** through the local incident system (for example, the national Learn from Patient Safety Events service in England).
 - **Reflect and learn**, with support.
+D: nurs-medication-error-response
 H: Learning, not blame
 - Organisations should respond with a systems-focused review (in England, the Patient Safety Incident Response Framework), identifying contributing factors such as staffing, interruptions, packaging and design.
 - The NMC expects openness: concealing an error is far more serious professionally than making one.

@@ -64,7 +64,7 @@ function textBlock(x, y, s, n, opts = {}) {
 
 // ---------- a safe expression compiler for graph specs ----------
 // numbers, x, + - * / ^ ( ), and a short list of functions; nothing else reaches Function()
-const FN = ["sin", "cos", "tan", "asin", "exp", "log", "sqrt", "abs"];
+const FN = ["sin", "cos", "tan", "asin", "exp", "log", "sqrt", "abs", "floor"];
 export function compile(expr) {
   const src = String(expr).replace(/\s+/g, "");
   const tokens = src.match(/[0-9.]+|[a-z]+|[-+*/^()]/g) || [];

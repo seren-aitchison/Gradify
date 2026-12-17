@@ -82741,6 +82741,11 @@
     "course": "biology",
     "unit": "u15",
     "lesson": "Cardiovascular disease and risk factors"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Ischaemic heart disease",
+    "unit": "u05"
    }
   ],
   "renderer": "anatomy",
@@ -82760,6 +82765,11 @@
     "name": "also placed in biology: Cardiovascular disease and risk factors",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in nursing: Ischaemic heart disease",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -82956,7 +82966,13 @@
   ],
   "course": "biology",
   "lesson": "Coronary heart disease",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Cardiovascular disease",
+    "unit": "u05"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -82969,6 +82985,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Cardiovascular disease",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -93842,7 +93863,13 @@
   ],
   "course": "biology",
   "lesson": "Diabetes",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Diabetes",
+    "unit": "u05"
+   }
+  ],
   "renderer": "graph",
   "status": "validated",
   "review": null,
@@ -93855,6 +93882,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Diabetes",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -94149,7 +94181,13 @@
   ],
   "course": "biology",
   "lesson": "ADH, urea and kidney failure",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Chronic kidney disease",
+    "unit": "u05"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -94162,6 +94200,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Chronic kidney disease",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -118254,6 +118297,943 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-administration-process": {
+  "title": "Before, during and after giving a medicine",
+  "caption": "Most of the safety work happens before the medicine reaches the person. Afterwards, document straight away and watch for the effect: never sign before giving or for a dose you haven't seen taken.",
+  "alt": "Three stages: before (valid prescription, two identifiers, allergies, the medicine, the dose, observations first), during (explain, consent, right route, stay while it is taken) and after (document, monitor, report).",
+  "description": [
+   "Before: check the prescription is valid, the person's identity with at least two identifiers, allergies, the medicine, its expiry and the dose, and any observations needed first.",
+   "During: explain and gain consent; give by the correct route; stay while oral medicines are taken.",
+   "After: document immediately; monitor for effect and adverse effects; report refusals, omissions and errors."
+  ],
+  "course": "nursing",
+  "lesson": "The medicines administration process",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: The medicines administration process"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Before → During → After"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-adr-types": {
+  "title": "Classifying adverse drug reactions",
+  "caption": "Type A reactions are the commonest and can be predicted from how the drug works, so they can often be prevented by dosing and monitoring. Type B reactions can't be predicted from the dose.",
+  "alt": "Six boxes for the types of adverse drug reaction: A augmented, B bizarre, C chronic, D delayed, E end-of-use and F failure of therapy, with examples for A and B.",
+  "description": [
+   "Type A, augmented: dose-related and predictable, such as bleeding with anticoagulants. The most common.",
+   "Type B, bizarre: not dose-related and unpredictable, such as anaphylaxis.",
+   "Type C: chronic effects.",
+   "Type D: delayed effects.",
+   "Type E: end-of-use or withdrawal effects.",
+   "Type F: failure of therapy."
+  ],
+  "course": "nursing",
+  "lesson": "Adverse drug reactions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Adverse drug reactions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-analgesic-groups": {
+  "title": "Groups of analgesics",
+  "caption": "Pain relief combines groups rather than escalating one drug. Each group carries its own monitoring: maximum paracetamol doses, NSAID bleeding and kidney risk, opioid sedation and constipation.",
+  "alt": "Four boxes: non-opioids (paracetamol, NSAIDs), weak opioids (codeine, dihydrocodeine), strong opioids (morphine, oxycodone, fentanyl) and adjuvants for neuropathic pain (amitriptyline, gabapentin, pregabalin).",
+  "description": [
+   "Non-opioids: paracetamol, and NSAIDs such as ibuprofen and naproxen.",
+   "Weak opioids: codeine and dihydrocodeine.",
+   "Strong opioids: morphine, oxycodone, fentanyl, diamorphine, buprenorphine.",
+   "Adjuvants for neuropathic pain: amitriptyline, duloxetine, gabapentin, pregabalin."
+  ],
+  "course": "nursing",
+  "lesson": "Analgesics",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Analgesics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-cd-schedules": {
+  "title": "Controlled drug schedules",
+  "caption": "Controls are strictest for Schedule 2 and lighten down the list. Schedule 1 drugs have no recognised medicinal use and need a research licence.",
+  "alt": "A stack of five schedules from Schedule 1 at the top to Schedule 5 at the bottom, with examples and the controls for each.",
+  "description": [
+   "Schedule 1: no recognised medicinal use, for example LSD; research licence only.",
+   "Schedule 2: for example morphine, oxycodone, fentanyl: full controls, safe custody and the CD register.",
+   "Schedule 3: for example buprenorphine, midazolam, gabapentin, pregabalin, tramadol: prescription requirements; some need safe custody.",
+   "Schedule 4: most benzodiazepines; lighter controls.",
+   "Schedule 5: low-strength preparations, such as some codeine products."
+  ],
+  "course": "nursing",
+  "lesson": "Controlled drugs",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Controlled drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Schedule 1 > Schedule 2 > Schedule 3 > Schedule 4 > Schedule 5"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "5 layers"
+   },
+   {
+    "name": "the lesson names 5 layers",
+    "ok": true,
+    "detail": "5 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-drug-targets": {
+  "title": "Four kinds of drug target",
+  "caption": "Most drugs act on one of four kinds of protein. Knowing which one a drug acts on predicts its main effects, its side effects and its interactions.",
+  "alt": "Four boxes: receptors, enzymes, ion channels and transporters, each with examples of drugs that act there.",
+  "description": [
+   "Receptors: agonists such as salbutamol activate them; antagonists such as propranolol block them.",
+   "Enzymes: ACE inhibitors, and NSAIDs inhibiting cyclo-oxygenase.",
+   "Ion channels: calcium channel blockers; local anaesthetics block sodium channels.",
+   "Transporters: SSRIs block serotonin reuptake; loop diuretics block a transporter in the kidney."
+  ],
+  "course": "nursing",
+  "lesson": "Pharmacodynamics",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Pharmacodynamics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Enzymes, Ion channels, Receptors, Transporters"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-five-rights": {
+  "title": "The five core rights",
+  "caption": "A minimum checklist, checked three times: when taking the medicine from storage, when preparing it and at the bedside. If any right can't be confirmed, don't give it.",
+  "alt": "Five boxes: right person, right medicine, right dose, right route and right time, each with what to check.",
+  "description": [
+   "Right person: positive identification.",
+   "Right medicine: name, strength and form against the prescription.",
+   "Right dose: correct calculation and measurement.",
+   "Right route: and the right site.",
+   "Right time: correct time and frequency; time-critical medicines on time."
+  ],
+  "course": "nursing",
+  "lesson": "The rights of medicines administration",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: The rights of medicines administration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Right dose, Right medicine, Right person, Right route, Right time"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-med-reconciliation": {
+  "title": "Medicines reconciliation: collect, check, communicate",
+  "caption": "Within 24 hours of admission and at every transfer of care: at least two sources, compared with the chart, and every discrepancy resolved and documented.",
+  "alt": "A chain of three steps: collect from at least two sources, check against the prescription chart for discrepancies, and communicate to resolve and document them.",
+  "description": [
+   "Collect: gather information from at least two sources, such as the person, GP records and the medicines brought in.",
+   "Check: compare with the current prescription chart and identify discrepancies: omitted, wrong dose, duplicated or stopped medicines.",
+   "Communicate: resolve discrepancies with the prescriber and pharmacist, and document the reasons for any changes."
+  ],
+  "course": "nursing",
+  "lesson": "Medication reconciliation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Medication reconciliation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Collect → Check → Communicate"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-medication-error-response": {
+  "title": "If you make or find a medication error",
+  "caption": "Safety first, then tell, then document and report. Concealing an error is far more serious professionally than making one, and reporting near misses shows where the system is weak.",
+  "alt": "Seven steps in order: make the person safe, inform the nurse in charge and the prescriber, follow instructions, be open with the person, document, report, and reflect and learn.",
+  "description": [
+   "Ensure the person's safety first: assess, take observations and call for help as needed.",
+   "Inform the nurse in charge and the prescriber immediately.",
+   "Follow instructions for monitoring or treatment.",
+   "Be open with the person: explain and apologise (duty of candour).",
+   "Document factually in the record.",
+   "Report through the local incident system.",
+   "Reflect and learn, with support."
+  ],
+  "course": "nursing",
+  "lesson": "Medication errors",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Medication errors"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "7 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Make safe → Inform → Follow instructions → Be open → Document → Report → Reflect and learn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-steady-state": {
+  "title": "Regular doses build up to a steady state",
+  "caption": "With a dose every half-life, each dose adds to what is left of the last, so levels climb until the amount removed between doses equals the dose. That takes about 4 to 5 half-lives, which is why loading doses are used when an effect is needed sooner.",
+  "alt": "A sawtooth graph of plasma concentration against time measured in half-lives, with a dose given every half-life. Peaks and troughs rise with each dose and level off at about 4 to 5 half-lives, at a steady-state peak twice the first.",
+  "description": [
+   "One dose is given every half-life, so between doses the level halves.",
+   "After the first dose the peak is 1 unit; after the second, 1.5; after the third, 1.75; then 1.875 and 1.94.",
+   "The peaks level off towards 2 and the troughs towards 1: steady state, reached after about 4 to 5 half-lives.",
+   "A loading dose reaches effective levels sooner."
+  ],
+  "course": "nursing",
+  "lesson": "Pharmacokinetics",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Pharmacokinetics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the first dose gives a peak of 1",
+    "ok": true,
+    "detail": "2*0.5^(x-floor(x))*(1-0.5^(floor(x)+1)) at 0.001 = 1; expected 0.99–1"
+   },
+   {
+    "name": "one half-life later the level has halved, to 0.5",
+    "ok": true,
+    "detail": "2*0.5^(x-floor(x))*(1-0.5^(floor(x)+1)) at 0.999 = 0.5; expected 0.49–0.51"
+   },
+   {
+    "name": "the second dose adds 1 to the 0.5 left: a peak of 1.5",
+    "ok": true,
+    "detail": "2*0.5^(x-floor(x))*(1-0.5^(floor(x)+1)) at 1.001 = 1.5; expected 1.49–1.5"
+   },
+   {
+    "name": "after the fifth dose (4 half-lives) the peak is about 97% of the steady-state peak of 2",
+    "ok": true,
+    "detail": "2*0.5^(x-floor(x))*(1-0.5^(floor(x)+1)) at 4.001 = 1.94; expected 1.93–1.94"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "nurs-aki-causes": {
+  "title": "Where acute kidney injury starts",
+  "caption": "Sort the cause by where it acts: before the kidney, in it, or after it. Most AKI is pre-renal, so fluids, treating sepsis and pausing risky medicines prevent much of it.",
+  "alt": "Three boxes in a line: pre-renal (reduced blood flow to the kidney, the commonest), renal or intrinsic (damage within the kidney) and post-renal (obstruction to urine flow), all leading to reduced filtration.",
+  "description": [
+   "Pre-renal, the most common: reduced blood flow from dehydration, bleeding, sepsis, heart failure or low blood pressure.",
+   "Renal (intrinsic): acute tubular injury, nephrotoxic drugs, glomerulonephritis.",
+   "Post-renal: obstruction, such as retention, stones or tumours.",
+   "Each reduces filtration, so urea, creatinine, potassium, acid and fluid are retained."
+  ],
+  "course": "nursing",
+  "lesson": "Acute kidney injury",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Acute kidney injury"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-asthma-severity": {
+  "title": "Acute asthma: severity by peak flow",
+  "caption": "Peak flow as a percentage of the person's best or predicted value sets the severity, but any one life-threatening feature (SpO2 below 92%, a silent chest, exhaustion, cyanosis) makes the attack life-threatening whatever the peak flow.",
+  "alt": "Three bands of peak flow as a percentage of best or predicted: below 33% life-threatening, 33 to 50% acute severe, over 50 to 75% moderate.",
+  "description": [
+   "Peak flow below 33%: life-threatening.",
+   "33–50%: acute severe, often with a respiratory rate of 25 or more, heart rate of 110 or more, or being unable to complete sentences.",
+   "Over 50 to 75%: moderate.",
+   "A silent chest, exhaustion or falling consciousness are pre-arrest signs."
+  ],
+  "course": "nursing",
+  "lesson": "Asthma",
+  "also": [],
+  "renderer": "bands",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Asthma"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "bands run in order and touch, with no gaps or overlaps",
+    "ok": true,
+    "detail": "below 33% | 33–50% | over 50–75%"
+   },
+   {
+    "name": "a reading of 28% gives Life-threatening",
+    "ok": true,
+    "detail": "falls in below 33%, which shows Life-threatening"
+   },
+   {
+    "name": "a reading of 42% gives Acute severe",
+    "ok": true,
+    "detail": "falls in 33–50%, which shows Acute severe"
+   },
+   {
+    "name": "a reading of 62% gives Moderate",
+    "ok": true,
+    "detail": "falls in over 50–75%, which shows Moderate"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-bp-thresholds": {
+  "title": "Clinic blood pressure thresholds (NICE)",
+  "caption": "A clinic reading of 140/90 or higher is confirmed with ambulatory or home monitoring before hypertension is diagnosed. Severe hypertension, 180 systolic or 120 diastolic, needs prompt action, and urgently if there are symptoms.",
+  "alt": "Three bands of clinic systolic pressure: below 140 is under the diagnostic threshold, 140 to 179 suggests hypertension to be confirmed by ambulatory or home readings, and 180 or more is severe hypertension.",
+  "description": [
+   "Clinic systolic below 140 mmHg: below the threshold.",
+   "140 to 179 mmHg: hypertension if confirmed by ABPM or home monitoring (average 135/85 or higher).",
+   "180 mmHg or more (or diastolic 120 or more): severe hypertension."
+  ],
+  "course": "nursing",
+  "lesson": "Hypertension",
+  "also": [],
+  "renderer": "bands",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Hypertension"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "bands run in order and touch, with no gaps or overlaps",
+    "ok": true,
+    "detail": "below 140 | 140–179 | 180 or more"
+   },
+   {
+    "name": "a reading of 152 mmHg gives hypertension?",
+    "ok": true,
+    "detail": "falls in 140–179, which shows hypertension?"
+   },
+   {
+    "name": "a reading of 186 mmHg gives severe",
+    "ok": true,
+    "detail": "falls in 180 or more, which shows severe"
+   },
+   {
+    "name": "a reading of 128 mmHg gives below threshold",
+    "ok": true,
+    "detail": "falls in below 140, which shows below threshold"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-chain-of-infection": {
+  "title": "The chain of infection",
+  "caption": "Infection spreads only when every link is in place, so breaking any one link stops it. Hand hygiene breaks the commonest route in hospital: contact.",
+  "alt": "A cycle of six links: infectious agent, reservoir, portal of exit, mode of transmission, portal of entry and susceptible host, which can become the next reservoir.",
+  "description": [
+   "Infectious agent.",
+   "Reservoir.",
+   "Portal of exit.",
+   "Mode of transmission: contact, droplet, airborne, faecal-oral, blood-borne.",
+   "Portal of entry.",
+   "Susceptible host.",
+   "Breaking any link prevents spread: hand hygiene, PPE, aseptic technique, cleaning, isolation, vaccination."
+  ],
+  "course": "nursing",
+  "lesson": "Infection",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Infection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Infectious agent → Reservoir → Portal of exit → Mode of transmission → Portal of entry → Susceptible host"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Susceptible host → Infectious agent"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-fast": {
+  "title": "FAST: recognising a stroke",
+  "caption": "Time is brain: the time symptoms started decides which treatments are possible, so note it. Keep the person nil by mouth until their swallow has been screened.",
+  "alt": "A chain of four boxes: face drooping, arm weakness, speech difficulty, time to call 999.",
+  "description": [
+   "Face: is it drooping?",
+   "Arm: is there weakness?",
+   "Speech: is it difficult or slurred?",
+   "Time: call 999 and note when symptoms started."
+  ],
+  "course": "nursing",
+  "lesson": "Stroke",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Stroke"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Face → Arm → Speech → Time"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-sepsis-six": {
+  "title": "The Sepsis Six",
+  "caption": "Six actions commonly bundled for suspected sepsis. For the highest-risk adults, NICE sets antibiotics within 1 hour: follow your local pathway and don't wait for results to act.",
+  "alt": "Six boxes: oxygen to target, blood cultures, IV antibiotics, IV fluids as prescribed, lactate measurement and urine output monitoring.",
+  "description": [
+   "Give oxygen to target.",
+   "Take blood cultures, without delaying antibiotics.",
+   "Give IV antibiotics.",
+   "Give IV fluids as prescribed.",
+   "Measure lactate.",
+   "Monitor urine output."
+  ],
+  "course": "nursing",
+  "lesson": "Sepsis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Sepsis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-shock-types": {
+  "title": "Four types of shock",
+  "caption": "Every type ends in the same place, too little oxygen reaching the tissues, but the cause decides the treatment. Compensation keeps blood pressure up until late, so act on rising heart and breathing rates.",
+  "alt": "Four boxes: hypovolaemic (loss of blood or fluid), cardiogenic (the heart fails as a pump), distributive (vessels dilate and leak: septic, anaphylactic, neurogenic) and obstructive (blood flow is blocked).",
+  "description": [
+   "Hypovolaemic: loss of blood or fluid, such as haemorrhage, burns, vomiting and diarrhoea.",
+   "Cardiogenic: the heart fails as a pump, such as after myocardial infarction.",
+   "Distributive: vessels dilate and leak: septic, anaphylactic and neurogenic shock.",
+   "Obstructive: blood flow is blocked: massive pulmonary embolism, tension pneumothorax, cardiac tamponade."
+  ],
+  "course": "nursing",
+  "lesson": "Shock",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Shock"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Cardiogenic, Distributive, Hypovolaemic, Obstructive"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-virchow-triad": {
+  "title": "Virchow's triad",
+  "caption": "Three conditions make clots form in veins. Most risk factors act through one or more of them, and prophylaxis targets them: mobilisation and stockings against stasis, anticoagulants against hypercoagulability.",
+  "alt": "Three boxes: stasis (immobility, long-haul travel), vessel damage (surgery, especially orthopaedic) and hypercoagulability (cancer, pregnancy, oestrogen-containing contraception or HRT, thrombophilia).",
+  "description": [
+   "Stasis: immobility, long-haul travel, dehydration.",
+   "Vessel damage: surgery, especially orthopaedic.",
+   "Hypercoagulability: cancer, pregnancy and the postnatal period, oestrogen-containing contraception or HRT, thrombophilia."
+  ],
+  "course": "nursing",
+  "lesson": "Pulmonary embolism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u05.js: Pulmonary embolism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Hypercoagulability, Stasis, Vessel damage"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

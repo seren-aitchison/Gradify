@@ -1,0 +1,65 @@
+{
+ "id": "nurs-analgesic-groups",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Analgesics",
+ "title": "Groups of analgesics",
+ "caption": "Pain relief combines groups rather than escalating one drug. Each group carries its own monitoring: maximum paracetamol doses, NSAID bleeding and kidney risk, opioid sedation and constipation.",
+ "alt": "Four boxes: non-opioids (paracetamol, NSAIDs), weak opioids (codeine, dihydrocodeine), strong opioids (morphine, oxycodone, fentanyl) and adjuvants for neuropathic pain (amitriptyline, gabapentin, pregabalin).",
+ "description": [
+  "Non-opioids: paracetamol, and NSAIDs such as ibuprofen and naproxen.",
+  "Weak opioids: codeine and dihydrocodeine.",
+  "Strong opioids: morphine, oxycodone, fentanyl, diamorphine, buprenorphine.",
+  "Adjuvants for neuropathic pain: amitriptyline, duloxetine, gabapentin, pregabalin."
+ ],
+ "terms": [
+  "Non-opioids",
+  "Paracetamol",
+  "NSAIDs",
+  "Weak",
+  "codeine",
+  "Strong",
+  "morphine",
+  "oxycodone",
+  "neuropathic pain",
+  "amitriptyline",
+  "gabapentin",
+  "laxative",
+  "Naloxone"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Non-opioids",
+   "col": 0,
+   "row": 0,
+   "note": "paracetamol; NSAIDs (ibuprofen, naproxen): watch bleeding and kidneys",
+   "colour": "good"
+  },
+  {
+   "label": "Weak opioids",
+   "col": 1,
+   "row": 0,
+   "note": "codeine, dihydrocodeine (tramadol)",
+   "colour": "a5"
+  },
+  {
+   "label": "Strong opioids",
+   "col": 0,
+   "row": 1,
+   "note": "morphine, oxycodone, fentanyl: prescribe a laxative; naloxone reverses",
+   "colour": "a3"
+  },
+  {
+   "label": "Adjuvants",
+   "col": 1,
+   "row": 1,
+   "note": "for neuropathic pain: amitriptyline, duloxetine, gabapentin, pregabalin",
+   "colour": "a4"
+  }
+ ]
+}
