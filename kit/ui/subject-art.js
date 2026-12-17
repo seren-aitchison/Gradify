@@ -1,5 +1,5 @@
 // Subject illustrations: the big drawing for a subject's hero (a subject site's course card, a course home, a lesson
-// header). Drawn as an adult textbook would: an anatomical heart for medicine, a brain with its lobes, a DNA helix with its
+// header). Drawn as an adult textbook would: an anatomical heart for medicine, a brain with its lobes blended, a DNA helix with its
 // base pairs, a flask and a molecule, gears, a globe. Opaque fills shaded like an emoji (edges in each part's own deeper
 // colour, never black) and strong colour, so each one reads at a glance in light and dark and on a coloured card. Decorative: the words beside them carry
 // the meaning (aria-hidden on the <svg>, set by heroArt in kit/ui/art.js).
@@ -33,6 +33,57 @@ function gear(cx, cy, r, n, depth, rot = 0) {
   return `M${pts.join("L")}Z`;
 }
 
+// the cortex's folds for one lobe: a labyrinth, as gyri are. A maze carved through a grid of jittered points (a random
+// depth-first walk) gives long winding ridges that branch but never cross, with a groove wherever two neighbours are not
+// joined. Laid out the same every time (a fixed seed)
+function folds(seed, c = 12.5) {
+  let r = seed * 7919 + 17;
+  const rnd = () => ((r = (r * 1103515245 + 12345) % 2147483648) / 2147483648);
+  const x0 = 36, y0 = 30, W = Math.ceil(176 / c), H = Math.ceil(126 / c);
+  const P = Array.from({ length: W * H }, (_, n) => [x0 + (n % W) * c + (Math.floor(n / W) % 2) * 3 + (rnd() - 0.5) * 5.6, y0 + Math.floor(n / W) * c + (rnd() - 0.5) * 5.6]);
+  const seen = new Set([0]), stack = [0], chains = [];
+  let chain = [0];
+  while (stack.length) {
+    const n = stack.at(-1), i = n % W, j = Math.floor(n / W);
+    const next = [[i - 1, j], [i + 1, j], [i, j - 1], [i, j + 1]].filter(([a, b]) => a >= 0 && b >= 0 && a < W && b < H && !seen.has(b * W + a));
+    if (!next.length) { stack.pop(); continue; }
+    const [a, b] = next[Math.floor(rnd() * next.length)], m = b * W + a;
+    seen.add(m); stack.push(m);
+    if (chain.at(-1) === n) chain.push(m); else { chains.push(chain); chain = [n, m]; }
+  }
+  chains.push(chain);
+  // each ridge is one smooth curve: straight to the first midpoint, then curving through every point to the next midpoint
+  let d = "";
+  for (const ch of chains) {
+    const pts = ch.map((n) => P[n]), mid = (p, q) => [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2], f = (p) => `${r1(p[0])} ${r1(p[1])}`;
+    d += `M${f(pts[0])}`;
+    if (pts.length === 2) { d += `L${f(pts[1])}`; continue; }
+    d += `L${f(mid(pts[0], pts[1]))}`;
+    for (let k = 1; k < pts.length - 1; k++) d += `Q${f(pts[k])} ${f(mid(pts[k], pts[k + 1]))}`;
+    d += `L${f(pts.at(-1))}`;
+  }
+  return d;
+}
+
+// the cerebrum's outline: a rounded dome, fuller at the front, flatter underneath, with the temporal lobe bulging below
+// and a notch where the lateral sulcus opens, its edge rippled by the gyri. Returns the path and the notch point
+function cortex() {
+  const pts = [], n = 96, cx = 120, cy = 88;
+  let notch = [0, 0];
+  for (let i = 0; i < n; i++) {
+    const t = (i / n) * Math.PI * 2, c = Math.cos(t), s = Math.sin(t);
+    const rx = c < 0 ? 82 : 78, ry = s > 0 ? 40 : 54;
+    const k = 1 + 0.024 * Math.sin(9 * t + 1) + 0.014 * Math.sin(17 * t + 2) + 0.2 * Math.exp(-(((t - 1.75) / 0.5) ** 2)) - 0.09 * Math.exp(-(((t - 2.5) / 0.12) ** 2));
+    const p = [cx + rx * c * k, cy + ry * s * k];
+    if (Math.abs(t - 2.5) < Math.PI / n) notch = p.map(r1);
+    pts.push(p);
+  }
+  const mid = (p, q) => [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2], f = (p) => `${r1(p[0])} ${r1(p[1])}`;
+  let d = `M${f(mid(pts[n - 1], pts[0]))}`;
+  for (let i = 0; i < n; i++) d += `Q${f(pts[i])} ${f(mid(pts[i], pts[(i + 1) % n]))}`;
+  return { d: d + "Z", notch };
+}
+
 function helix() {
   // two strands a little out of phase (the major and minor grooves), each drawn in pieces so the half that faces you
   // passes over the other strand and the base pairs
@@ -63,55 +114,66 @@ function helix() {
 }
 
 const DRAW = {
-  // an anatomical heart from the front, as a textbook draws it: the superior and inferior venae cavae and the right
-  // atrium on the left, the aorta rising behind the pulmonary trunk and arching over to the right (its three branches on
-  // top), the pulmonary trunk dividing under the arch, pulmonary veins into the left atrium, the left ventricle forming the
-  // apex, and the coronary arteries and cardiac veins in fat along the grooves
-  medicine: (u) => `<defs>${lin(u + "v", "#ff5a6a", "#9a0f2a", 0.7, 1)}${lin(u + "l", "#d8324c", "#7d0b24", 1, 1)}${lin(u + "a", "#ff6b6b", "#b0182f", 1, 0.5)}${lin(u + "d", "#c9283f", "#80102a", 0, 1)}${lin(u + "b", "#6f9dff", "#2347b0", 1, 0.4)}${lin(u + "t", "#d6416a", "#7d1338", 0, 1)}${lin(u + "f", "#ffe08f", "#e8a83a", 1, 0)}</defs>${shadow(60)}
-    <path d="M146 44c9 2 15 10 15 22v14h-13V66c0-6-2-10-6-12z" fill="url(#${u}d)" ${K}/>
-    <path d="M172 80h20q5 0 5 5.5t-5 5.5h-20zM174 95h17q5 0 5 5.5t-5 5.5h-17z" fill="url(#${u}d)" ${K}/>
-    <path d="M150 78c6-11 23-13 30-3 5 8 0 17-9 19-7 1-15-2-21-6z" fill="url(#${u}t)" ${K}/>
-    <path d="M131 58H96v12h35z" fill="url(#${u}b)" ${K}/>
-    <path d="M74 72V24q0-5 5-5h12q5 0 5 5v50z" fill="url(#${u}b)" ${K}/><ellipse cx="85" cy="20.5" rx="10.5" ry="3" fill="#1d2f73" ${KT}/>
-    <path d="M82 128l-4 22q-1 4 3 5l12 1 4-22z" fill="url(#${u}b)" ${K}/>
-    <path d="M106 34l-5-22h11l4 20zM121 27l-1-19h10l1 18zM136 27l4-18 10 2-4 19z" fill="url(#${u}a)" ${K}/><path d="M101.5 13.5h10.5M120 9.5h10M140.5 10.5l9.5 2" stroke="#6d0a1d" stroke-width="2.4" stroke-linecap="round"/>
-    <path d="M99 88c-2-24 0-46 10-58 11-13 31-15 43-6 8 6 10 13 9 20l-13 2c0-6-2-9-6-10-9-3-17 0-21 8-5 10-6 24-6 44z" fill="url(#${u}a)" ${K}/>
-    <path d="M100 80c-17-6-31 4-33 21-2 18 8 32 23 36l14-10z" fill="url(#${u}t)" ${K}/>
-    <path d="M101 82c-10-3-18-11-15-19 3-7 13-7 19-1l6 10z" fill="url(#${u}t)" ${K}/><path d="M90 66c3 3 7 4 10 3M89 71c3 2 6 3 9 2" fill="none" stroke="#5a0c26" stroke-opacity=".55" stroke-width="1.2" stroke-linecap="round"/>
-    <path d="M102 86c-8 14-10 34-4 52 6 18 22 30 40 36 8 3 14 0 18-6 14-20 22-44 22-66 0-14-8-22-20-24-18-3-40-4-56 8z" fill="url(#${u}v)" ${K}/>
-    <path d="M148 84c14 2 30 6 30 24 0 22-8 44-22 62-4 4-8 5-12 4 10-26 14-56 4-90z" fill="url(#${u}l)"/>
-    <path d="M146 86c7 24 9 54 6 82M103 90c-8 16-10 36-4 52" fill="none" stroke="#b7742a" stroke-opacity=".55" stroke-width="8.4" stroke-linecap="round"/><path d="M146 86c7 24 9 54 6 82M103 90c-8 16-10 36-4 52" fill="none" stroke="url(#${u}f)" stroke-width="7" stroke-linecap="round"/>
-    <path d="M146 87c7 24 9 52 6 80M103 91c-8 16-10 36-4 52M149 112c9 2 16 9 20 18M150 140c6 1 11 5 14 11M100 118c-6 0-10 3-12 7" fill="none" stroke="#1b1726" stroke-width="4.4" stroke-linecap="round"/>
-    <path d="M146 87c7 24 9 52 6 80M103 91c-8 16-10 36-4 52M149 112c9 2 16 9 20 18M150 140c6 1 11 5 14 11M100 118c-6 0-10 3-12 7" fill="none" stroke="#ff4d4d" stroke-width="2.6" stroke-linecap="round"/>
-    <path d="M151 90c4 20 5 40 3 60M140 160c-6-6-12-8-18-8" fill="none" stroke="#1b1726" stroke-width="3.6" stroke-linecap="round"/><path d="M151 90c4 20 5 40 3 60M140 160c-6-6-12-8-18-8" fill="none" stroke="#7aa6ff" stroke-width="1.9" stroke-linecap="round"/>
-    <path d="M114 92c-4-18 2-34 16-42 10-6 22-6 30-2l26 2q6 1 6 7t-6 6l-24-1c-8-2-14-2-18 2-8 6-10 14-8 26z" fill="url(#${u}b)" ${K}/><path d="M184 51.5q5 .5 5 5.5" fill="none" stroke="#1d2f73" stroke-width="2" stroke-linecap="round"/>
-    <path d="M112 102c-6 14-6 30 0 44M120 46c-6 4-9 10-9 18M82 30v34M110 34c4-6 10-9 16-10" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
-    <ellipse cx="116" cy="118" rx="5" ry="10" transform="rotate(-12 116 118)" fill="#fff" fill-opacity=".28"/>`,
+  // an anatomical heart from the front, rendered with no outlines: airbrushed muscle from pale coral to deep red, the
+  // aorta arching over with its three branches, the blue superior vena cava and pulmonary trunk with their open ends,
+  // pulmonary vessels at the sides, cobbled auricles, and coronary arteries branching over the surface with their veins
+  medicine: (u) => {
+    let seed = 5;
+    const rnd = () => ((seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648);
+    // a tube: a deep edge, the body colour, and a soft light along its upper side, so it reads as round
+    const tube = (d, w, lo, mid, hi, cap = "round") => `<path d="${d}" fill="none" stroke="${lo}" stroke-width="${w}" stroke-linecap="${cap}" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="${mid}" stroke-width="${r1(w * 0.72)}" stroke-linecap="${cap}" stroke-linejoin="round" transform="translate(-${r1(w * 0.07)} -${r1(w * 0.07)})"/><path d="${d}" fill="none" stroke="${hi}" stroke-opacity=".7" stroke-width="${r1(w * 0.24)}" stroke-linecap="${cap}" stroke-linejoin="round" transform="translate(-${r1(w * 0.2)} -${r1(w * 0.2)})" filter="url(#${u}B)"/>`;
+    const end = (x, y, rx, ry, rot, rim, hole) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" fill="${rim}"/><ellipse cx="${x}" cy="${y}" rx="${r1(rx * 0.62)}" ry="${r1(ry * 0.55)}" transform="rotate(${rot} ${x} ${y})" fill="${hole}"/>`;
+    const RED = ["#b3172c", "#f0505c", "#ffb0b0"], BLUE = ["#1f4fa8", "#4f86d9", "#bcd6ff"];
+    // coronary vessels: a branching tree, each artery with its vein running alongside
+    const segs = [];
+    const grow = (x, y, a, len, w, depth) => {
+      const ex = x + Math.cos(a) * len, ey = y + Math.sin(a) * len, bend = (rnd() - 0.5) * len * 0.5;
+      const qx = (x + ex) / 2 - Math.sin(a) * bend, qy = (y + ey) / 2 + Math.cos(a) * bend;
+      segs.push([`M${r1(x)} ${r1(y)}Q${r1(qx)} ${r1(qy)} ${r1(ex)} ${r1(ey)}`, w]);
+      if (depth) { grow(ex, ey, a - 0.32 - rnd() * 0.3, len * 0.66, w * 0.72, depth - 1); if (rnd() > 0.15) grow(ex, ey, a + 0.3 + rnd() * 0.3, len * 0.6, w * 0.68, depth - 1); }
+    };
+    grow(160, 90, 1.95, 28, 4.4, 3); grow(170, 96, 1.2, 22, 3.4, 2); grow(110, 92, 1.8, 26, 4.2, 3); grow(134, 90, 1.62, 16, 2.8, 2);
+    const vessels = segs.map(([d, w]) => `<path d="${d}" fill="none" stroke="${BLUE[0]}" stroke-width="${r1(w * 0.75)}" stroke-linecap="round" transform="translate(1.6 .4)"/>`).join("") +
+      segs.map(([d, w]) => `<path d="${d}" fill="none" stroke="#9e0f24" stroke-width="${r1(w)}" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#e8404c" stroke-width="${r1(w * 0.55)}" stroke-linecap="round" transform="translate(-.3 -.3)"/>`).join("");
+    // cobbled texture for the auricles: soft rounded cells packed edge to edge
+    const cells = (x0, y0, x1, y1) => { let o = ""; for (let y = y0; y < y1; y += 9) for (let x = x0 + ((y - y0) / 9 % 2) * 4.5; x < x1; x += 9) { const cx = r1(x + (rnd() - 0.5) * 3), cy = r1(y + (rnd() - 0.5) * 3), r = r1(3.6 + rnd() * 0.8); o += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#e0738f" filter="url(#${u}B)"/><circle cx="${r1(cx - 1)}" cy="${r1(cy - 1.2)}" r="${r1(r * 0.45)}" fill="#ffc2d2" fill-opacity=".4" filter="url(#${u}B)"/>`; } return o; };
+    const BODY = "M106 82C130 75 160 77 175 86 185 94 187 116 183 136 179 157 168 177 152 187 136 194 111 186 95 169 81 153 73 127 77 106 81 92 92 86 106 82z";
+    const RA = "M72 70C84 58 104 59 115 66 118 86 112 110 99 125 89 130 78 126 71 115 64 99 64 82 72 70z", LA = "M145 77C147 66 162 61 173 65 182 69 182 80 177 87 164 90 151 87 145 77z";
+    return `<defs><radialGradient id="${u}m" gradientUnits="userSpaceOnUse" cx="128" cy="122" r="72" fx="122" fy="108"><stop offset="0" stop-color="#ff9aa0"/><stop offset=".5" stop-color="#ec4d5c"/><stop offset=".85" stop-color="#c41c33"/><stop offset="1" stop-color="#9d0f26"/></radialGradient><radialGradient id="${u}p" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#d9587a"/><stop offset="1" stop-color="#93244a"/></radialGradient><clipPath id="${u}ra"><path d="${RA}"/></clipPath><clipPath id="${u}la"><path d="${LA}"/></clipPath><clipPath id="${u}bd"><path d="${BODY}"/></clipPath><radialGradient id="${u}h"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>${shadow(54)}
+    ${tube("M62 68H78M62 80H78", 6.4, ...RED, "butt")}${tube("M172 69H188M174 80H190", 6, ...RED, "butt")}
+    ${tube("M93 72V26", 15, ...BLUE, "butt")}${end(93, 26, 7.5, 2.8, 0, "#2c5fb8", "#143a7e")}${tube("M88 48L70 40", 8.6, ...BLUE, "butt")}${end(70, 40, 2.6, 4.3, 24, "#2c5fb8", "#143a7e")}
+    ${tube("M128 12V40M142 16L147 40M156 24L158 44", 8.6, ...RED, "butt")}${end(128, 12, 4.3, 1.7, 0, "#d43a49", "#8e0d22")}${end(142, 16, 4.3, 1.7, 12, "#d43a49", "#8e0d22")}${end(156, 24, 4.3, 1.7, 30, "#d43a49", "#8e0d22")}
+    ${tube("M118 92C112 64 116 40 136 36 154 33 163 44 163 64V84", 19, ...RED)}
+    <path d="${BODY}" fill="url(#${u}m)"/>
+    <g clip-path="url(#${u}bd)">${vessels}<ellipse cx="124" cy="116" rx="24" ry="30" fill="url(#${u}h)" fill-opacity=".7"/></g>
+    <path d="${RA}" fill="url(#${u}p)"/><g clip-path="url(#${u}ra)">${cells(66, 60, 118, 130)}</g>
+    <path d="${LA}" fill="url(#${u}p)"/><g clip-path="url(#${u}la)">${cells(144, 61, 183, 90)}</g>
+    ${tube("M126 92C124 74 128 60 142 54 154 49 166 47 179 46", 16, ...BLUE, "butt")}${end(180, 46, 2.9, 7.6, 0, "#2c5fb8", "#143a7e")}`;
+  },
 
-  // the brain from the left side, its four lobes coloured as a textbook does (frontal, parietal, occipital, temporal), the
-  // main sulci and gyri embossed (central, pre- and postcentral, frontal, temporal, intraparietal), the lateral fissure,
-  // the cerebellum with its folia, and the brainstem with the pons
-  brain: (u) => { const C = "M54 112c-12-24-2-58 32-68 26-8 64-6 86 10 22 15 26 42 14 60-8 12-24 16-38 14l-28 2c-16 6-40 4-54-6z";
-    const sulci = (d, c, w = 2.2) => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="#fff" stroke-opacity=".42" stroke-width="1.1" stroke-linecap="round" transform="translate(.9 1.3)"/>`;
-    return `<defs><clipPath id="${u}c"><path d="${C}"/></clipPath>${lin(u + "s", "#f6a9bc", "#c45a79")}${lin(u + "k", "#b07af5", "#5c2fb0")}${lin(u + "fr", "#6a9cff", "#3463d6")}${lin(u + "pa", "#ffcc57", "#e89b12")}${lin(u + "oc", "#ff7f7b", "#d9443f")}${lin(u + "te", "#55d69b", "#23a067")}</defs>${shadow(66)}
-    <path d="M124 124c-2 9 1 17 8 21 0 10 1 18 3 27h14c-3-10-3-20-1-28 4-6 4-14 0-20z" fill="url(#${u}s)" ${K}/>
-    <path d="M131 140c4 3 12 3 17-1M134 156h12" fill="none" stroke="#8a2c48" stroke-opacity=".6" stroke-width="1.3" stroke-linecap="round"/>
-    <path d="M146 126c4 16 22 22 36 14 8-6 8-18 2-26-12 12-24 14-38 12z" fill="url(#${u}k)" ${K}/>
-    <path d="M150 129c10 3 20 2 30-6M152 134c9 3 18 2 26-4M155 139c8 2 15 1 21-4M184 118c2 5 1 10-2 14" fill="none" stroke="#3d1a7a" stroke-opacity=".7" stroke-width="1.4" stroke-linecap="round"/>
+  // the brain from the left side, as an anatomy render shows it: a rounded, bumpy cerebrum of plump gyri with deep sulci
+  // between, the lateral sulcus setting off the temporal lobe, the striated cerebellum tucked under the back and the
+  // brainstem below. The lobes are coloured as a heatmap rather than cut into sections: frontal blue, parietal yellow,
+  // occipital red, temporal green, each blending into the next
+  brain: (u) => { const C = cortex(), g = folds(11, 8.6), N = C.notch;
+    const heat = `<path d="${C.d}" fill="#e58fb4"/>${[["hf", 70, 80, 58], ["hp", 142, 52, 46], ["ho", 196, 94, 40], ["ht", 116, 128, 44]].map(([k, x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="url(#${u}${k})"/>`).join("")}`;
+    const blob = (k, c) => `<radialGradient id="${u}${k}"><stop offset="0" stop-color="${c}"/><stop offset=".5" stop-color="${c}" stop-opacity=".92"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></radialGradient>`;
+    return `<defs><clipPath id="${u}c"><path d="${C.d}"/></clipPath><mask id="${u}m" maskUnits="userSpaceOnUse" x="0" y="0" width="240" height="200"><path d="${g}" fill="none" stroke="#fff" stroke-width="7.6" stroke-linecap="round" stroke-linejoin="round"/></mask>${blob("hf", "#4f86ff")}${blob("hp", "#ffc21f")}${blob("ho", "#ff4f5e")}${blob("ht", "#22c97e")}${lin(u + "s", "#ffc9a8", "#d9805a")}${lin(u + "k", "#d58ae6", "#6d2f9e")}<radialGradient id="${u}e" cx=".4" cy=".3" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>${shadow(62)}
+    <path d="M124 118c4 10 6 22 6 34 0 8 2 14 6 20h14c-4-8-5-18-4-28 1-10 4-18 6-26z" fill="url(#${u}s)"/>
+    <path d="M134 128c1 12 1 26 4 42M142 126c-1 12-1 26 2 44" fill="none" stroke="#a5532f" stroke-opacity=".35" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M140 120c8-6 22-9 36-7 14 2 23 9 21 18-2 9-14 14-28 14-14 0-25-6-29-14z" fill="url(#${u}k)"/>
+    <path d="${Array.from({ length: 9 }, (_, i) => `M${144 + i * 1.2} ${122 + i * 2.4}c12-4 30-4 ${46 - i * 3.2} ${1 + i * 0.4}`).join("")}" fill="none" stroke="#3e1066" stroke-opacity=".42" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="${Array.from({ length: 9 }, (_, i) => `M${144 + i * 1.2} ${123.2 + i * 2.4}c12-4 30-4 ${46 - i * 3.2} ${1 + i * 0.4}`).join("")}" fill="none" stroke="#fbe4ff" stroke-opacity=".35" stroke-width=".8" stroke-linecap="round"/>
     <g clip-path="url(#${u}c)">
-      <path d="M30 20h96c-8 42 2 58-8 81-22 3-38 7-52 15L30 160z" fill="url(#${u}fr)"/>
-      <path d="M126 20h46c4 30-6 52-8 74l-46 8c10-23 0-39 8-82z" fill="url(#${u}pa)"/>
-      <path d="M172 20h40v120l-48-46c2-22 12-44 8-74z" fill="url(#${u}oc)"/>
-      <path d="M54 160l12-44c14-8 30-12 52-14l46-8 48 46-158 20z" fill="url(#${u}te)"/>
-      ${sulci("M114 46c-6 18 3 32-5 52M140 46c-5 18 5 30-1 48M112 58c-14-5-30 1-44 7M108 80c-14-3-30 1-44 11M74 52c5 4 3 9 9 11M62 82c6-3 10 1 15-1M86 96c4-4 9-4 12-1M70 70c6 2 10-2 16 0M92 66c4 6 2 12 6 16M80 106c6-4 12-4 16 0M96 48c2 4 6 6 10 6M58 96c4 2 6 6 6 10", "#1f3f9a")}
-      ${sulci("M146 64c8 6 18 8 26 18M150 50c6 4 8 10 14 12M154 84c4 4 6 8 4 12M132 72c6 6 8 12 6 20M160 70c4 2 6 6 6 10M134 52c2 4 6 6 8 6", "#9a5a00")}
-      ${sulci("M178 68c6 8 8 18 6 30M186 96c-6 4-10 10-10 16M196 82c-5 2-8 6-8 11M188 68c4 4 4 10 2 14", "#9a2622")}
-      ${sulci("M80 125c22-9 46-15 84-19M98 132c8-2 14 0 20-3M140 120c6 0 10-3 14-2M72 120c6-2 10 2 16 0M120 114c6 2 10 0 14-2M150 106c4 2 8 2 12 0", "#106640")}
-      <path d="M126 40c-8 22 2 38-8 61M66 117c18-10 40-14 98-23" fill="none" stroke="#1b1726" stroke-width="2.6" stroke-linecap="round"/>
-      <path d="M126 40c-8 22 2 38-8 61M66 117c18-10 40-14 98-23" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.2" stroke-linecap="round" transform="translate(1 1.4)"/>
-      <path d="${C}" fill="url(#${u}V)"/><path d="${C}" fill="url(#${u}G)"/>
-    </g>
-    <path d="${C}" fill="none" ${K}/>`; },
+      ${heat}
+      <path d="${C.d}" fill="#3a0b3c" fill-opacity=".34"/>
+      <path d="${g}" fill="none" stroke="#14061e" stroke-opacity=".3" stroke-width="7.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(.6 1.1)" filter="url(#${u}B)"/>
+      <g mask="url(#${u}m)">${heat}</g>
+      <path d="${g}" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" transform="translate(-.8 -1.7)" filter="url(#${u}B)"/>
+      <path d="M${N[0]} ${N[1]}c18-8 40-14 64-16 8-1 16 0 22 3" fill="none" stroke="#14061e" stroke-opacity=".62" stroke-width="4.6" stroke-linecap="round" filter="url(#${u}B)"/>
+      <path d="M${N[0] + 1} ${N[1] + 3.4}c18-8 40-14 64-16 8-1 16 0 22 3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.6" stroke-linecap="round" filter="url(#${u}B)"/>
+      <path d="${C.d}" fill="url(#${u}V)"/><path d="${C.d}" fill="url(#${u}e)"/>
+    </g>`; },
 
   dna: helix,
 
