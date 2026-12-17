@@ -9,7 +9,8 @@ import { MeshoptDecoder } from "../vendor/three/addons/meshopt_decoder.module.js
 
 export const ATTRIBUTION = "Anatomy: BodyParts3D © The Database Center for Life Science (CC BY 4.0), modified by open-anatomy-3d (CC BY 4.0) and Gradify. HD skull and teeth: Z-Anatomy (CC BY-SA 4.0).";
 const base = new URL("../vendor/anatomy/", import.meta.url);
-let loading = null, hdLoading = null;
+let hdLoading = null;
+const loading = {};   // the loaded model for each sex: "male" | "female"
 const live = {}, centres = {};   // the copies take() handed out, by key, and where each key's geometry was centred
 
 // The HD layer (anatomy-hd.glb, built in Blender by scripts/build-anatomy-hd.sh from the full-resolution
@@ -23,10 +24,13 @@ export function wantsHD() {
   return !(navigator.deviceMemory && navigator.deviceMemory < 4);
 }
 
-export function loadAnatomy() {
-  loading ||= (async () => {
+// sex: "male" (the default, and the only one with the HD skull) or "female" (anatomy-female.glb: the same 128 named
+// structures, a female body and the female-only organs)
+export function loadAnatomy(sex = "male") {
+  if (sex !== "female") sex = "male";
+  loading[sex] ||= (async () => {
     const [gltf, catalog] = await Promise.all([
-      new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(new URL("anatomy-male.glb", base).href),
+      new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(new URL(`anatomy-${sex}.glb`, base).href),
       fetch(new URL("catalog.json", base)).then((r) => r.json()),
     ]);
     const keys = new Set(catalog.map((c) => c.key)), byKey = {};
@@ -52,14 +56,14 @@ export function loadAnatomy() {
         g.setAttribute("uv", new THREE.BufferAttribute(boxUVArrays(g.attributes.position.array, g.attributes.normal.array), 2));
       }
       const mesh = new THREE.Mesh(g); mesh.position.copy(c); mesh.name = key;
-      (byKey[key] ||= []).push(mesh); centres[key] ||= c;   // the HD layer (upgradeHD) uses the same frame
+      (byKey[key] ||= []).push(mesh); if (sex === "male") centres[key] ||= c;   // the HD layer (upgradeHD) uses the same frame
       if (performance.now() - slice > 8) { await new Promise((r) => setTimeout(r, 0)); slice = performance.now(); }
     }
     const anchors = Object.fromEntries(catalog.filter((c) => c.anchor).map((c) => [c.key, new THREE.Vector3(...c.anchor)]));
-    if (wantsHD()) (window.requestIdleCallback || setTimeout)(() => upgradeHD(), { timeout: 1500 });
+    if (sex === "male" && wantsHD()) (window.requestIdleCallback || setTimeout)(() => upgradeHD(), { timeout: 1500 });
     return { byKey, anchors, catalog };
   })();
-  return loading;
+  return loading[sex];
 }
 
 // an attribute as plain floats (the file stores positions and normals as quantised integers, often interleaved)

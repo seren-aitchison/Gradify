@@ -124,3 +124,22 @@ A phone-style, always-dark screen built on the same 3D model as the Body Intelli
 - **Connect Health:** a web page can't read Apple Health or Health Connect, so the button says so and offers manual weight logging. A real connection needs the native app.
 - **Ask bar:** hands the question to Gradify AI (`#/ai/<question>`); the mic uses the browser's speech recognition where it exists.
 - **Tab bar:** Nutrition (not built yet, shown disabled), Training (the Body Intelligence page, where workouts are logged), GL (back to Today), Progress, Profile (account).
+
+## Fitness app (five tabs)
+
+`#/fitness/<tab>` is a dark, mobile-first app inside Gradify: **Home, Training, Nutrition, Progress, Coach**
+(`kit/app/fitness/*.js`, styles in `kit/app/fitness.css`). Same stack as the rest of the site (HTML/CSS/vanilla
+ES modules, wrapped by Capacitor for iOS — see `docs/APP-STORE.md`); no build step.
+
+- **Progress** is the hero: the 3D body (male / female, `anatomy-<sex>.glb`, both open-anatomy-3d, CC BY 4.0) with
+  Rank / Volume / Recovery / Balance modes and Front / Back / Side views. Everything else sits in accordions.
+  `look:"app"` renders with MSAA, GTAO ambient occlusion (high tier only) and an opaque studio gradient.
+- **Engines** (pure, tested in `tests/fitness-engine.test.mjs`): `kit/sport/stats.js` (XP, streaks, PRs, balance, weight
+  trend, badges), `kit/sport/coach.js` (readiness, today's plan, programmes, rule-based Q&A), `kit/sport/nutrition.js`
+  (Mifflin-St Jeor targets, food/water log, suggestions only from foods the user logged).
+- **Honesty rules:** every number is calculated or estimated from the user's own logs and labelled so. The coach is
+  rule-based, not an LLM; questions it cannot answer go to `#/ai`.
+- **Not built:** wearables sync, barcode/photo food recognition, exercise videos, camera exercise ID, form analysis,
+  3D body scanning, social. These need native plugins or paid services.
+- Polygon count is that of BodyParts3D (~1.2M tris per sex). A higher-detail asset needs Blender subdivision
+  (`scripts/build-anatomy-hd.sh`) or a licensed model.

@@ -89,6 +89,16 @@ export const EXERCISES = {
   neck_curl: e("Neck flexion/extension", "Neck", { neck_muscles: 1, trapezius: 0.3 }),
   tibialis_raise: e("Tibialis raise", "Legs", { shin_muscles: 1 }),
   copenhagen: e("Copenhagen plank", "Legs", { adductors: 1, abdominal_muscles: 0.5 }, { bodyweight: true, unilateral: true }),
+  // added with the Fitness app: more of the staples people actually log (weights follow the same convention as above)
+  hack_squat: e("Hack squat", "Legs", { quadriceps: 1, gluteal: 0.6, adductors: 0.3 }),
+  glute_kickback: e("Cable glute kickback", "Legs", { gluteal: 1, hamstrings: 0.25 }, { unilateral: true }),
+  hip_abduction: e("Hip abduction machine", "Legs", { gluteal: 1, iliopsoas: 0.1 }),
+  cable_fly: e("Cable fly", "Push", { chest_muscles: 1, deltoid: 0.4, upper_arm_muscles: 0.1 }),
+  db_shoulder_press: e("Dumbbell shoulder press", "Push", { deltoid: 1, upper_arm_muscles: 0.6, trapezius: 0.3, chest_muscles: 0.25 }),
+  skull_crusher: e("Skull crusher", "Push", { upper_arm_muscles: 1, deltoid: 0.1 }),
+  db_row: e("One-arm dumbbell row", "Pull", { back_muscles: 1, trapezius: 0.5, shoulder_muscles: 0.5, upper_arm_muscles: 0.5, forearm_muscles: 0.3 }, { unilateral: true }),
+  reverse_fly: e("Reverse fly", "Pull", { deltoid: 1, trapezius: 0.6, rotator_cuff: 0.5, shoulder_muscles: 0.4 }),
+  preacher_curl: e("Preacher curl", "Pull", { upper_arm_muscles: 1, forearm_muscles: 0.3 }),
   external_rotation: e("Cable external rotation", "Pull", { rotator_cuff: 1, deltoid: 0.3 }),
 };
 

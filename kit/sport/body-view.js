@@ -17,6 +17,11 @@
 import * as THREE from "../vendor/three/three.module.min.js";
 import { OrbitControls } from "../vendor/three/OrbitControls.js";
 import { RoomEnvironment } from "../vendor/three/addons/RoomEnvironment.js";
+import { EffectComposer } from "../vendor/three/addons/EffectComposer.js";
+import { RenderPass } from "../vendor/three/addons/RenderPass.js";
+import { OutputPass } from "../vendor/three/addons/OutputPass.js";
+import { GTAOPass } from "../vendor/three/addons/GTAOPass.js";
+import { qualityTier } from "../core/render-quality.js";
 import { loadAnatomy, take, inflate, ATTRIBUTION } from "../models/anatomy-glb.js";
 import { helpers } from "../models/viewer.js";
 import { ALL_KEYS, muscleOfKey } from "./body-intel.js";
@@ -65,7 +70,7 @@ function splitParts(mesh, group) {
 // look: "studio" (the default: the lit stage of the Body Intelligence page) or "app" (a transparent canvas with no stage
 // rings and the skeleton hidden, so the figure sits on the app's own background: the Fitness Progress screen). frame > 1
 // stands the camera further back, leaving room around the figure for floating cards.
-export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}, look = "studio", frame = 1 } = {}) {
+export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}, look = "studio", frame = 1, sex = "male" } = {}) {
   const clean = look === "app";
   const canvas = document.createElement("canvas");
   canvas.className = "bi-canvas";
@@ -74,8 +79,8 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   const pin = document.createElement("div"); pin.className = "bi-pin"; pin.hidden = true; stage.append(pin);
 
   // ---------- renderer: studio lighting, soft shadows, filmic tone mapping ----------
-  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: clean, powerPreference: "high-performance" });
-  if (clean) renderer.setClearColor(0x000000, 0);
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: "high-performance" });
+  if (clean) NO_DATA.set("#8c8c92");   // the app look: a pale mannequin grey for muscles with no rank, like a product render
   const maxDpr = () => Math.min(innerWidth < 700 ? 2 : 2.5, devicePixelRatio || 1);
   renderer.setPixelRatio(maxDpr());
   renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -84,7 +89,8 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   const scene = new THREE.Scene();
   const bg = document.createElement("canvas"); bg.width = bg.height = 512;
   { const g = bg.getContext("2d"), r = g.createRadialGradient(256, 190, 10, 256, 260, 420); r.addColorStop(0, "#34363d"); r.addColorStop(0.45, "#1a1b20"); r.addColorStop(1, "#08080a"); g.fillStyle = r; g.fillRect(0, 0, 512, 512); }
-  if (!clean) { scene.background = new THREE.CanvasTexture(bg); scene.background.colorSpace = THREE.SRGBColorSpace; }
+  if (clean) { const g = bg.getContext("2d"), r = g.createRadialGradient(256, 200, 10, 256, 230, 330); r.addColorStop(0, "#3a1210"); r.addColorStop(0.5, "#160807"); r.addColorStop(1, "#000000"); g.fillStyle = r; g.fillRect(0, 0, 512, 512); }
+  scene.background = new THREE.CanvasTexture(bg); scene.background.colorSpace = THREE.SRGBColorSpace;
   const pmrem = new THREE.PMREMGenerator(renderer);
   scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture; scene.environmentIntensity = 0.25;
 
@@ -108,8 +114,25 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   controls.target.copy(TARGET);
   Object.assign(controls, { enableDamping: true, dampingFactor: 0.08, minDistance: 0.25, maxDistance: 7, zoomToCursor: true, zoomSpeed: 1.15, screenSpacePanning: true, maxPolarAngle: Math.PI * 0.94, autoRotateSpeed: 1.0 });
   controls.touches = { ONE: THREE.TOUCH.ROTATE, TWO: THREE.TOUCH.DOLLY_PAN };
+  // the app look draws through a multisampled composer, with ambient occlusion on capable devices (contact shadow between
+  // muscles). Without a GPU (SwiftShader, a VM) it draws straight, as kit/models/viewer.js does. ?quality=high forces it.
+  const forced = (() => { try { return new URLSearchParams(location.search).get("quality") === "high"; } catch { return false; } })();
+  const software = (() => { try { const gl = renderer.getContext(), d = gl.getExtension("WEBGL_debug_renderer_info"); return /swiftshader|llvmpipe|softpipe|software|basic render/i.test(String(gl.getParameter(d ? d.UNMASKED_RENDERER_WEBGL : gl.RENDERER))); } catch { return false; } })();
+  let composer = null;
+  if (clean && (!software || forced)) {
+    const tier = qualityTier();
+    composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(1, 1, { type: THREE.HalfFloatType, samples: tier === "high" ? 4 : 2 }));
+    composer.addPass(new RenderPass(scene, camera));
+    if (tier === "high" || forced) {
+      const gtao = new GTAOPass(scene, camera, 1, 1);
+      gtao.updateGtaoMaterial({ radius: 0.05, distanceExponent: 1.5, thickness: 0.1, distanceFallOff: 1, scale: 1.2, samples: 16, screenSpaceRadius: false });
+      gtao.updatePdMaterial({ lumaPhi: 10, depthPhi: 2, normalPhi: 3, radius: 6, rings: 2, samples: 16 });
+      gtao.blendIntensity = 0.85; composer.addPass(gtao);
+    }
+    composer.addPass(new OutputPass());
+  }
   // distance that fits the whole figure (1.8 m tall, about 0.8 m wide with arms) in the stage
-  const fitDistance = () => { const v = THREE.MathUtils.degToRad(camera.fov / 2), h = 2 * Math.atan(Math.tan(v) * camera.aspect) / 2; return Math.max(1.05 / Math.tan(v), 0.55 / Math.tan(h)) * frame; };
+  const fitDistance = () => { const v = THREE.MathUtils.degToRad(camera.fov / 2), h = 2 * Math.atan(Math.tan(v) * camera.aspect) / 2; return Math.max(1.05 / Math.tan(v), (clean ? 0.4 : 0.55) / Math.tan(h)) * frame; };
   const viewPos = (name) => { const d = fitDistance(), dir = { front: [0, 0.05, 1], back: [0, 0.05, -1], left: [1, 0.05, 0], right: [-1, 0.05, 0] }[name] || [0, 0.05, 1]; return new THREE.Vector3(...dir).normalize().multiplyScalar(d).add(TARGET); };
 
   // ---------- materials ----------
@@ -136,7 +159,7 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   outlineMat.onBeforeCompile = (sh) => { sh.vertexShader = sh.vertexShader.replace("#include <begin_vertex>", "vec3 transformed = position + normal * 0.0035;"); };
 
   // ---------- the model ----------
-  const { byKey } = await loadAnatomy();
+  const { byKey } = await loadAnatomy(sex);
   const body = new THREE.Group(); scene.add(body);
   // Layer registry. Every mesh gets exactly one anatomical classification (userData.layer) and
   // visibility is applied per mesh from that classification, never by hiding parent groups, so a
@@ -178,7 +201,7 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   // the head surface: the same skin geometry, kept only above the jaw (discarded below in the shader)
   const jaw = new THREE.Box3(); for (const m of take(byKey, "mandible")) jaw.expandByObject(m);
   const headCut = { value: jaw.isEmpty() ? 1.55 : jaw.min.y - 0.015 };
-  const headMat = new THREE.MeshPhysicalMaterial({ color: "#7d7471", roughness: 0.62, clearcoat: 0.08, sheen: 0.2, sheenColor: new THREE.Color("#e8d6cc") });
+  const headMat = new THREE.MeshPhysicalMaterial({ color: clean ? "#9a9a9f" : "#7d7471", roughness: 0.62, clearcoat: 0.08, sheen: 0.2, sheenColor: new THREE.Color("#e8d6cc") });
   headMat.onBeforeCompile = (sh) => {
     sh.uniforms.uCut = headCut;
     sh.vertexShader = sh.vertexShader.replace("void main() {", "varying float vWY;\nvoid main() {").replace("#include <project_vertex>", "#include <project_vertex>\n  vWY = (modelMatrix * vec4(transformed, 1.0)).y;");
@@ -287,7 +310,7 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   new IntersectionObserver(([en]) => { visible = en.isIntersecting; if (visible) loop(); }).observe(stage);
   function resize() {
     const w = stage.clientWidth, h = stage.clientHeight; if (!w || !h) return;
-    renderer.setPixelRatio(maxDpr()); renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
+    renderer.setPixelRatio(maxDpr()); renderer.setSize(w, h, false); if (composer) { composer.setPixelRatio(maxDpr()); composer.setSize(w, h); } camera.aspect = w / h; camera.updateProjectionMatrix();
     if (!sized) { camera.position.copy(viewPos("front")); sized = true; }
   }
   new ResizeObserver(resize).observe(stage); resize();
@@ -309,7 +332,7 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
       camera.position.lerpVectors(tween.p0, tween.p1, s); controls.target.lerpVectors(tween.t0, tween.t1, s);
       if (f >= 1) tween = null;
     }
-    controls.update(); renderer.render(scene, camera); placePin();
+    controls.update(); if (composer) composer.render(); else renderer.render(scene, camera); placePin();
   }
   document.addEventListener("visibilitychange", loop);
   loop();
@@ -335,6 +358,8 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
     view(name) { flyTo(viewPos(name === "reset" ? "front" : name), TARGET); },
     zoom(f) { const d = camera.position.clone().sub(controls.target); d.setLength(THREE.MathUtils.clamp(d.length() * f, controls.minDistance, controls.maxDistance)); flyTo(controls.target.clone().add(d), controls.target.clone()); },
     spin(on) { controls.autoRotate = on && !reduce; },
+    // stop drawing and give the GPU its memory back (before mounting another body in the same stage)
+    dispose() { cancelAnimationFrame(raf); visible = false; document.removeEventListener("visibilitychange", loop); controls.dispose(); scene.traverse((o) => { o.geometry?.dispose?.(); }); composer?.dispose?.(); renderer.dispose(); canvas.remove(); pin.remove(); },
     focus: focusSelection,
     // for tests and screenshots
     _debug: { meshes, camera, controls, state, registry, shown, renderer, scene, render: () => renderer.render(scene, camera) },
