@@ -1730,3 +1730,4 @@ html[data-native] { padding-top: env(safe-area-inset-top); }
 .cl-task[data-state="overdue"] { border-color: color-mix(in oklab, #e52153 45%, var(--line)); }
 .cl-join { display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: center; } @media (max-width: 560px) { .cl-join { grid-template-columns: 1fr; } }
 .cl-attn li { margin: 4px 0; } .cl-grid table { border-collapse: collapse; min-width: 100%; } .cl-grid th, .cl-grid td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+.cl-ann { border-left: 4px solid var(--accent); } .cl-ann p { margin: 4px 0 0; white-space: pre-wrap; } .cl-note { display: block; margin: 2px 0 4px; color: var(--fg); } .cl-set summary { cursor: pointer; } .cl-set form { margin-top: 12px; display: grid; gap: 10px; }

@@ -91,3 +91,21 @@ test("missed cards: only real positions, a worse retry keeps the better attempt'
   assert.equal((await one(as(OTH, `select public.class_dashboard('${made.id}')`))).ok, false);
   await d.close();
 });
+
+test("teacher tools: message, lock, new code, edited task note; only the owner may", async () => {
+  const { d, as, anon } = await db();
+  const made = await one(as(TEA, `select public.class_create('Bio')`)), t = await one(as(TEA, `select public.class_assign('${made.id}', 'Cells', '${cards(4)}'::jsonb, null)`));
+  assert.equal((await one(as(TEA, `select public.class_update('${made.id}', 'Bio 11B', 'Quiz Friday', false)`))).ok, true);
+  assert.equal((await one(as(OTH, `select public.class_update('${made.id}', 'Hijack', 'x', true)`))).reason, "not yours");
+  assert.equal((await one(as(TEA, `select public.class_task_edit('${t.id}', 'Cells v2', 'Do it twice', '2027-03-01')`))).ok, true);
+  assert.equal((await one(as(OTH, `select public.class_task_edit('${t.id}', 'x', 'x', null)`))).reason, "not yours");
+  const a = await one(anon(`select public.class_join('${made.code}', 'Ada')`)), mine = await one(anon(`select public.class_mine('${a.token}')`));
+  assert.equal(mine.announcement, "Quiz Friday"); assert.equal(mine.class, "Bio 11B"); assert.equal(mine.tasks[0].note, "Do it twice"); assert.equal(mine.tasks[0].title, "Cells v2");
+  await one(as(TEA, `select public.class_update('${made.id}', 'Bio 11B', '', true)`));
+  assert.equal((await one(anon(`select public.class_join('${made.code}', 'Bo')`))).reason, "locked");
+  const nc = await one(as(TEA, `select public.class_new_code('${made.id}')`)); assert.match(nc.code, /^[A-HJ-NP-Z2-9]{6}$/); assert.notEqual(nc.code, made.code);
+  assert.equal((await one(anon(`select public.class_preview('${made.code}')`))).reason, "missing", "the old code stops working");
+  assert.equal((await one(anon(`select public.class_join('${made.code}', 'Cy')`))).reason, "missing");
+  assert.equal((await one(as(OTH, `select public.class_new_code('${made.id}')`))).reason, "not yours");
+  await d.close();
+});

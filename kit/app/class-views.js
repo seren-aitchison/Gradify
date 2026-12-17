@@ -21,7 +21,7 @@ const chip = (st) => (CHIPS[st] ? `<span class="cl-chip ${CHIPS[st][1]}">${CHIPS
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
 const head = (title, back = "#/cards") => `<header class="sup-head"><a class="sup-back" href="${back}" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("people")}${esc(title)}</span></header>`;
 const joinLink = (code) => `${publicOrigin()}${inApp() ? "/" : location.pathname.replace(/[^/]*$/, "")}app.html#/class/join/${code}`;
-const REASONS = { "signed out": "Sign in to run a class.", limit: "That's the limit for now. Archive a class you've finished with, then try again.", name: "Give it a name.", "too few": "A task needs at least three cards.", full: "That class is full (60 students).", missing: "That class code isn't right, or the class has finished.", offline: "Classes need Gradify's online service, which isn't available here.", "not yours": "That isn't one of your classes.", rude_name: "Please pick a friendlier name. Your teacher and class will see it." };
+const REASONS = { "signed out": "Sign in to run a class.", limit: "That's the limit for now. Archive a class you've finished with, then try again.", name: "Give it a name.", "too few": "A task needs at least three cards.", full: "That class is full (60 students).", missing: "That class code isn't right, or the class has finished.", offline: "Classes need Gradify's online service, which isn't available here.", "not yours": "That isn't one of your classes.", rude_name: "Please pick a friendlier name. Your teacher and class will see it.", locked: "This class isn't taking new students right now. Ask your teacher." };
 const say = (r, fallback = "Something went wrong. Try again.") => REASONS[r?.reason] || fallback;
 async function anonClient() {
   if (!cloudConfigured() || !(await loadSupabase())) throw new Error(REASONS.offline);
@@ -49,11 +49,17 @@ async function renderClass(view, c, api, id) {
   view.innerHTML = `${CSS}<section class="sup classes">${head(d.name, "#/classes")}
     <div class="panel glass cl-join"><div><p class="sub">Students go to <b>${esc(joinLink(d.code).replace(/^https?:\/\//, ""))}</b> or choose Classes in Gradify and enter</p><p class="lg-code" style="font:800 44px ui-monospace,monospace;letter-spacing:.12em">${esc(d.code)}</p>${btn("Copy the link", 'data-act="copy"')}</div><div class="lg-qr" style="line-height:0">${qrSvg(joinLink(d.code), { label: `QR code to join ${d.name}`, size: 150 })}</div></div>
     ${(() => { const att = needsAttention(d); return att.length ? `<div class="panel glass cl-attn"><h3>Worth a word</h3><ul>${att.map((a) => `<li><b>${esc(a.nick)}</b> <span class="sub">${esc(a.why)}</span></li>`).join("")}</ul></div>` : ""; })()}
+    <details class="panel glass cl-set"><summary><b>Class settings</b> <span class="sub">name, message to the class, lock, new code</span></summary>
+      <form id="cl-upd"><label class="field"><span>Class name</span><input id="cl-uname" maxlength="60" value="${esc(d.name)}" required></label>
+      <label class="field"><span>Message to the class (students see it at the top)</span><textarea id="cl-ann" maxlength="500" rows="2" placeholder="e.g. Quiz on Friday. Do the cells set twice.">${esc(d.announcement || "")}</textarea></label>
+      <label class="field" style="flex-direction:row;gap:8px;align-items:center"><input id="cl-lock" type="checkbox"${d.locked ? " checked" : ""}> <span>Lock the class: nobody new can join</span></label>
+      <p>${btn("Save", 'type="submit"', true)} ${btn("Get a new join code", 'data-act="newcode"')}</p><p id="cl-umsg" class="sub" aria-live="polite"></p></form></details>
     <form id="cl-task" class="panel glass"><h3>Set a task</h3><label class="field"><span>Flashcard set</span><select id="cl-set">${docs.length ? docs.map((x) => `<option value="${esc(x.id)}">${esc(x.title)}</option>`).join("") : `<option value="">You have no sets yet</option>`}</select></label>
       <label class="field"><span>Due (optional)</span><input id="cl-due" type="date"></label><p>${btn("Set the task", 'type="submit"', true)}</p><p id="cl-msg" class="sub" aria-live="polite"></p>${docs.length ? "" : `<p><a href="#/new">Make a set from your notes</a> first.</p>`}</form>
     <div class="panel glass"><h3>Results</h3>${!d.tasks.length ? `<p class="sub">No tasks yet.</p>` : `<div class="cl-grid" style="overflow:auto"><table><thead><tr><th>Student</th>${d.tasks.map((t, i) => `<th><span>${esc(t.title)}</span><br><small>${st[i].done}/${st[i].of} done${st[i].avg != null ? ` · ${st[i].avg}% avg` : ""}</small> <button type="button" class="src-x" data-rmtask="${esc(t.id)}" aria-label="Remove task ${esc(t.title)}">${icon("x")}</button></th>`).join("")}</tr></thead>
       <tbody>${d.students.map((s) => `<tr><th scope="row">${esc(s.nick)} <button type="button" class="src-x" data-rmstu="${esc(s.id)}" aria-label="Remove ${esc(s.nick)}">${icon("x")}</button></th>${d.tasks.map((t) => { const r = by.get(`${t.id}|${s.id}`); return `<td>${r ? `${r.score}/${r.total}` : `<span class="sub">–</span>`}</td>`; }).join("")}</tr>`).join("") || `<tr><td colspan="${d.tasks.length + 1}" class="sub">Nobody has joined yet.</td></tr>`}</tbody></table></div>`}
       ${d.tasks.some((t) => t.hard?.length) ? `<h3>Cards the class finds hardest</h3>${d.tasks.filter((t) => t.hard?.length).map((t) => `<details open><summary>${esc(t.title)}</summary><ol>${t.hard.map((h) => `<li><b>${esc(h.front)}</b> → ${esc(h.back)} <span class="sub">(${h.missed} missed it)</span></li>`).join("")}</ol></details>`).join("")}` : ""}
+      ${d.tasks.length ? `<h3>Edit tasks</h3><ul class="cl-list">${d.tasks.map((t) => `<li class="panel glass"><form data-edit="${esc(t.id)}"><label class="field"><span>Title</span><input name="title" maxlength="80" value="${esc(t.title)}" required></label><label class="field"><span>Note for students</span><input name="note" maxlength="500" value="${esc(t.note || "")}" placeholder="What to focus on, how many times to do it"></label><label class="field"><span>Due</span><input name="due" type="date" value="${esc(t.due || "")}"></label><p>${btn("Save task", 'type="submit"')}</p></form></li>`).join("")}</ul>` : ""}
       <p>${btn("Print the join poster", 'data-act="poster"')} ${btn("Download results (CSV)", 'data-act="csv"')} ${btn("Finish this class", 'data-act="archive"')}</p></div></section>`;
   const $ = (s) => view.querySelector(s);
   $("#cl-task").addEventListener("submit", async (e) => {
@@ -63,10 +69,19 @@ async function renderClass(view, c, api, id) {
     const r = await api.assign(id, title, cards.slice(0, 60), $("#cl-due").value);
     if (r?.ok) renderClass(view, c, api, id); else msg.textContent = say(r);
   });
+  $("#cl-upd").addEventListener("submit", async (e) => {
+    e.preventDefault(); const r = await api.update(id, $("#cl-uname").value, $("#cl-ann").value, $("#cl-lock").checked);
+    if (r?.ok) { $("#cl-umsg").textContent = "Saved."; renderClass(view, c, api, id); } else $("#cl-umsg").textContent = say(r);
+  });
+  view.addEventListener("submit", async (e) => {
+    const f = e.target.closest("[data-edit]"); if (!f) return; e.preventDefault();
+    const r = await api.editTask(f.dataset.edit, f.title.value, f.note.value, f.due.value); if (r?.ok) renderClass(view, c, api, id); else $("#cl-umsg").textContent = say(r);
+  });
   view.onclick = async (e) => {
     const rt = e.target.closest("[data-rmtask]"), rs = e.target.closest("[data-rmstu]"), act = e.target.closest("[data-act]")?.dataset.act;
     if (rt && await ok("Remove this task?", "Its results go too.", "Remove the task")) { await api.removeTask(rt.dataset.rmtask); renderClass(view, c, api, id); }
     else if (rs && await ok("Remove this student?", "Their results go too.", "Remove")) { await api.removeStudent(rs.dataset.rmstu); renderClass(view, c, api, id); }
+    else if (act === "newcode" && await ok("Get a new join code?", "The old code stops working. Students already in the class stay in it.", "New code")) { const r = await api.newCode(id); if (r?.ok) renderClass(view, c, api, id); }
     else if (act === "copy") navigator.clipboard?.writeText(joinLink(d.code));
     else if (act === "poster") { const w = window.open("", "_blank"); if (w) { w.document.write(`<!doctype html><title>Join ${esc(d.name)}</title><body style="font:24px system-ui;text-align:center;padding:48px"><h1 style="font-size:54px;margin:0">${esc(d.name)}</h1><p>Scan the code, or go to<br><b>${esc(joinLink(d.code).replace(/^https?:\/\//, ""))}</b></p><div style="width:360px;margin:24px auto">${qrSvg(joinLink(d.code), { label: "QR code to join", size: 360 })}</div><p style="font:800 64px ui-monospace,monospace;letter-spacing:.12em">${esc(d.code)}</p><p style="color:#666">Pick a nickname. No account needed.</p>`); w.document.close(); w.print(); } }
     else if (act === "csv") import("../ui/quick-actions.js").then(({ download }) => download(`gradify-class-${d.code}.csv`, `\ufeff${dashboardCsv(d)}`, "text/csv"));
@@ -99,8 +114,8 @@ function joinForm(view, api, code) {
 }
 
 export function drawTasks(view, api, token, m) {
-  view.innerHTML = `${CSS}<section class="sup classes">${head(m.class)}<p class="sub">Hi ${esc(m.nick)}. ${m.tasks.length ? `${m.tasks.filter((t) => t.result).length} of ${m.tasks.length} done.` : "Nothing set yet. Check back soon."}</p>
-    <ul class="cl-list">${m.tasks.map((t) => `<li class="panel glass cl-task" data-state="${taskState(t)}"><b>${esc(t.title)}</b> ${chip(taskState(t))}<span class="sub">${t.cards.length} cards${t.due ? ` · due ${esc(t.due)}` : ""}${t.result ? ` · best ${t.result.score}/${t.result.total}` : ""}</span>${t.result ? `<span class="cl-meter" role="img" aria-label="Best score ${t.result.score} of ${t.result.total}"><i style="width:${Math.round((t.result.score / t.result.total) * 100)}%"></i></span>` : ""}<p>${btn(t.result ? "Do it again" : "Start", `data-task="${esc(t.id)}"`, !t.result)}</p></li>`).join("")}</ul>
+  view.innerHTML = `${CSS}<section class="sup classes">${head(m.class)}${m.announcement ? `<div class="panel glass cl-ann" role="note"><b>From your teacher</b><p>${esc(m.announcement)}</p></div>` : ""}<p class="sub">Hi ${esc(m.nick)}. ${m.tasks.length ? `${m.tasks.filter((t) => t.result).length} of ${m.tasks.length} done.` : "Nothing set yet. Check back soon."}</p>
+    <ul class="cl-list">${m.tasks.map((t) => `<li class="panel glass cl-task" data-state="${taskState(t)}"><b>${esc(t.title)}</b> ${chip(taskState(t))}${t.note ? `<span class="cl-note">${esc(t.note)}</span>` : ""}<span class="sub">${t.cards.length} cards${t.due ? ` · due ${esc(t.due)}` : ""}${t.result ? ` · best ${t.result.score}/${t.result.total}` : ""}</span>${t.result ? `<span class="cl-meter" role="img" aria-label="Best score ${t.result.score} of ${t.result.total}"><i style="width:${Math.round((t.result.score / t.result.total) * 100)}%"></i></span>` : ""}<p>${btn(t.result ? "Do it again" : "Start", `data-task="${esc(t.id)}"`, !t.result)}</p></li>`).join("")}</ul>
     <p>${btn("Leave this class", 'data-leave')}</p></section>`;
   view.onclick = async (e) => {
     const go = e.target.closest("[data-task]"); if (go) return runTask(view, api, token, m, m.tasks.find((t) => t.id === go.dataset.task));

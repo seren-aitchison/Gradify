@@ -12,6 +12,9 @@ export const teacher = (store) => ({
   removeStudent: (id) => rpc(store, "class_remove_student", { p_student: id }),
   removeTask: (id) => rpc(store, "class_remove_task", { p_task: id }),
   archive: (id) => rpc(store, "class_archive", { p_class: id }),
+  update: (id, name, announcement, locked) => rpc(store, "class_update", { p_class: id, p_name: name, p_announcement: announcement || "", p_locked: !!locked }),
+  newCode: (id) => rpc(store, "class_new_code", { p_class: id }),
+  editTask: (id, title, note, due) => rpc(store, "class_task_edit", { p_task: id, p_title: title, p_note: note || "", p_due: due || null }),
 });
 /** a student's calls; `client` is a Supabase client with no sign-in */
 export const student = (client) => { const s = { mode: "cloud", db: client }; return {
