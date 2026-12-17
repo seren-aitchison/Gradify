@@ -11946,7 +11946,7 @@ K: A **standard solution** is made by weighing, dissolving, transferring with wa
 H: Titrations in analysis @5
 P: Titrations answer many practical questions. To find x in Na₂CO₃·xH₂O, make up a standard solution of a known mass of the crystals and titrate it with standard hydrochloric acid: the titre gives the moles of Na₂CO₃, so you can find its Mᵣ and hence the moles of water per formula. To find the percentage of ethanoic acid in vinegar, dilute the vinegar accurately (it is too concentrated to titrate directly) and titrate with sodium hydroxide using phenolphthalein.
 P: A **back titration** is used when a solid reacts too slowly or does not dissolve, as with the calcium carbonate in an indigestion tablet. Add a known excess of hydrochloric acid to the crushed tablet, then titrate the acid left over with sodium hydroxide. Moles of acid that reacted = moles added − moles left, and the equation ratio CaCO₃ : HCl = 1 : 2 gives the carbonate.
-- Example: 50.0 cm³ of 1.00 mol dm⁻³ HCl (0.0500 mol) is added to a tablet; the excess needs 30.0 cm³ of 1.00 mol dm⁻³ NaOH (0.0300 mol). HCl used = 0.0200 mol, so CaCO₃ = 0.0100 mol = 1.00 g.
+- Example: 50.0 cm³ of 1.00 mol dm⁻³ HCl (0.0500 mol) is added to a tablet; the excess needs 30.0 cm³ of 1.00 mol dm⁻³ NaOH (0.0300 mol). HCl used = 0.0200 mol, so CaCO₃ = 0.0100 mol = 1.001 g.
 D: chem-equivalence-point
 !: "In a back titration the titre gives the moles of the sample directly." The titre measures the acid left over; you subtract it from the acid added to find the amount that reacted with the sample.
 M1@5: 0.0400 mol of HCl is added to a tablet containing MgCO₃. The excess acid needs 0.0150 mol of NaOH. How many moles of MgCO₃ were in the tablet? | 0.0125 mol | 0.0250 mol | 0.0150 mol | 0.0550 mol | HCl reacting = 0.0400 − 0.0150 = 0.0250 mol; MgCO₃ + 2HCl, so MgCO₃ = 0.0250 ÷ 2 = 0.0125 mol.
@@ -16991,8 +16991,8 @@ P: **Indigestion remedies** (antacids) contain bases such as calcium carbonate o
 X: A 1.20 g antacid tablet containing calcium carbonate reacts with 50.0 cm³ of 1.00 mol dm⁻³ HCl. The mixture is made up to 250 cm³, and 25.0 cm³ portions need 30.0 cm³ of 0.100 mol dm⁻³ NaOH. Calculate the percentage of CaCO₃ in the tablet. (Mᵣ CaCO₃ = 100.1)
 > HCl added = 0.0500 × 1.00 = 0.0500 mol.
 > NaOH in titre = 0.0300 × 0.100 = 0.00300 mol, so excess HCl in 25.0 cm³ = 0.00300 mol, and in 250 cm³ = 0.0300 mol.
-> HCl reacted = 0.0500 − 0.0300 = 0.0200 mol, so CaCO₃ = 0.0100 mol = 1.00 g.
-> Percentage = 1.00 ÷ 1.20 × 100 = 83.4%.
+> HCl reacted = 0.0500 − 0.0300 = 0.0200 mol, so CaCO₃ = 0.0100 mol = 1.001 g.
+> Percentage = 1.001 ÷ 1.20 × 100 = 83.4%.
 NUM2@2: A 0.800 g antacid tablet uses up 0.0120 mol of HCl in a back titration. The active ingredient is CaCO₃ (Mᵣ 100.1). Calculate its percentage by mass in the tablet. | 75.1 | 0.3 | % | CaCO₃ + 2HCl, so CaCO₃ = 0.00600 mol = 0.601 g, and 0.601 ÷ 0.800 × 100 = 75.1%.
 !: "The excess acid in the titrated portion is all the excess." If the mixture was made up to 250 cm³ and 25.0 cm³ titrated, multiply by 10 to get the total excess.
 M2@2: In a back titration of an antacid, which amount is found by subtraction? | The moles of acid that reacted with the tablet | The moles of acid first added | The moles of sodium hydroxide in the titre | The volume of the volumetric flask | The acid added is known and the titre gives the leftover acid; the difference is what the active ingredient neutralised.
@@ -17214,7 +17214,7 @@ X: A 0.500 g sample of impure calcium carbonate is added to 50.0 cm³ of 0.200 m
 > Moles of excess HCl = moles of NaOH = 0.100 × 12.0 ÷ 1000 = 0.00120 mol.
 > Moles of HCl that reacted = 0.0100 − 0.00120 = 0.00880 mol.
 > CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂, so moles of CaCO₃ = 0.00880 ÷ 2 = 0.00440 mol.
-> Mass of CaCO₃ = 0.00440 × 100.1 = 0.440 g, so purity = 0.440 ÷ 0.500 × 100 = 88.1%.
+> Mass of CaCO₃ = 0.00440 × 100.1 = 0.4404 g, so purity = 0.4404 ÷ 0.500 × 100 = 88.1%.
 DNEED: A flow chart for a back titration: known moles of HCl added, part reacts with the solid, the excess is titrated with NaOH, and moles reacted = moles added − moles in excess
 DNEED: A conical flask of impure calcium carbonate fizzing in excess hydrochloric acid, next to a burette of sodium hydroxide titrating the leftover acid
 M1@1: Why is a back titration used to analyse calcium carbonate in limestone? | Calcium carbonate is insoluble, so it cannot be titrated directly | Calcium carbonate is a strong alkali that ionises fully in water | Calcium carbonate reacts far too quickly with any acid | No indicator changes colour in the presence of carbonate | An insoluble solid cannot be placed in solution for a direct titration, so excess acid is added and the leftover acid is titrated.
