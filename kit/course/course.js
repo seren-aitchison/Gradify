@@ -28,6 +28,8 @@ import { personalBests, newBest, weekRecords, pastSelf, pastSelfLine, PB_KINDS }
 import { learnerOf, needsSetup, applyPrefs } from "../data/profile.js";
 import { paceFor } from "../learning/pace.js";
 import { trackView, track } from "../core/analytics.js";
+import { SITES } from "../core/site.js";
+import { applyHarmony } from "../core/harmony.js";
 import { callFunction } from "../data/functions.js";
 import { mergeProgress, cloudCopy, mergeAttempts, queueAttempt, outboxAttempts, confirmAttempts, carrySolved } from "./progress.js";
 import { access, plusPanelHtml, promptPlus } from "../data/plan.js";
@@ -293,6 +295,8 @@ export function mountCourse(root, cfg) {
   // settings. The daily XP goal follows the learner's daily study time until they pick one here.
   applyPrefs();
   trackView(cfg.site);
+  // a site with its own palette (harmony: true in kit/core/sites.js) colours its course from its brand colour's harmonies
+  { const site = SITES.find((x) => x.n === cfg.site); if (site?.harmony) applyHarmony(document.body, `#${site.c}`); }
   let prof = null;
   const GOAL_FOR = (m) => (m <= 10 ? 20 : m <= 20 ? 30 : m <= 45 ? 50 : 100);
   // "Your courses" follows a signed-in learner between devices (kit/core/studying.js); the chip redraws if it changed

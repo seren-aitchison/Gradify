@@ -1138,3 +1138,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   :root:not(#gl) .plan:is(.plus, .later) li > span > small { display: none; }
   :root:not(#gl) .plan:is(.plus, .later) li { padding-block: 1px; }
 }
+
+/* a site with its own palette (kit/core/harmony.js, harmony: true in kit/core/sites.js): its solid buttons and their
+   ledge take its colour, at 4.5:1 for white words, on its home and its course alike */
+:root .gx-harmony { --gl-ledge: var(--hx-800); --gl-ink-btn: var(--hx-ink); --calm-solid: var(--hx-ink); --calm-on-solid: #fff; --g-btn: var(--hx-ink); --g-accent: var(--hx-ink); }
