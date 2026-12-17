@@ -1,0 +1,82 @@
+{
+ "id": "nurs-procedure-record",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Documentation of procedures",
+ "title": "What a procedure record contains",
+ "caption": "The next nurse needs enough to continue care safely. 'Procedure done' says none of it. Record at the time, clearly, accurately and attributably, as the NMC Code requires.",
+ "alt": "Six boxes: indication and consent; the procedure, who did it and when; equipment, with type, size and batch numbers; findings and tolerance; complications and actions; and the plan, with monitoring, review and removal dates.",
+ "description": [
+  "Indication and consent, or the capacity and best interests decision.",
+  "Procedure performed, by whom (and supervisor), time and date.",
+  "Equipment: type, size, batch or lot numbers.",
+  "Findings and the person's tolerance.",
+  "Complications and actions taken.",
+  "Plan: monitoring, review and removal dates."
+ ],
+ "terms": [
+  "Indication",
+  "consent",
+  "best interests",
+  "Procedure",
+  "supervisor",
+  "Equipment",
+  "batch",
+  "Findings",
+  "tolerance",
+  "Complications",
+  "Plan",
+  "removal dates",
+  "NMC Code",
+  "attributable"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Indication, consent",
+   "col": 0,
+   "row": 0,
+   "note": "or capacity and best interests",
+   "colour": "a1"
+  },
+  {
+   "label": "Procedure",
+   "col": 1,
+   "row": 0,
+   "note": "what, by whom (and supervisor), when",
+   "colour": "a5"
+  },
+  {
+   "label": "Equipment",
+   "col": 2,
+   "row": 0,
+   "note": "type, size, batch or lot",
+   "colour": "a4"
+  },
+  {
+   "label": "Findings",
+   "col": 0,
+   "row": 1,
+   "note": "and how the person tolerated it",
+   "colour": "a2"
+  },
+  {
+   "label": "Complications",
+   "col": 1,
+   "row": 1,
+   "note": "and actions taken",
+   "colour": "bad"
+  },
+  {
+   "label": "Plan",
+   "col": 2,
+   "row": 1,
+   "note": "monitoring, review and removal dates",
+   "colour": "good"
+  }
+ ]
+}

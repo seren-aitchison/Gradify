@@ -524,4 +524,100 @@ B.mk("u06-29", "nurs-personal-care", "blocks", "Personal care: four things it do
              {"label": "Independence", "col": 0, "row": 1, "note": "'doing with', not 'doing for'", "colour": "good"},
              {"label": "Consent and capacity", "col": 1, "row": 1, "note": "explore refusal; best interests, least restrictive", "colour": "a4"}])
 
+B.mk("u06-30", "nurs-plaque-pneumonia", "process", "From dental plaque to pneumonia",
+     "Mouth care is infection prevention: it is prioritised for people at risk of aspiration, such as those who are frail, have swallowing problems or reduced consciousness, or are ventilated.",
+     "A chain of four steps: dental plaque builds up; it harbours bacteria; the bacteria are aspirated into the lungs; this contributes to pneumonia in frail and ventilated people. Brushing twice daily breaks the chain at the plaque.",
+     ["Dental plaque builds up without brushing.", "Plaque harbours bacteria.", "The bacteria can be aspirated.", "This contributes to pneumonia in frail and ventilated people.",
+      "Brush twice daily with a soft toothbrush and fluoride toothpaste; suction toothbrushes for people with swallowing problems or reduced consciousness."],
+     terms=["Dental plaque", "harbours bacteria", "aspirated", "pneumonia", "frail", "ventilated", "twice daily", "soft toothbrush", "fluoride toothpaste", "suction toothbrushes", "swallowing problems", "reduced consciousness"],
+     kind="chain", end="brush twice daily; suction toothbrush if swallowing is unsafe", expect=["Plaque", "Bacteria", "Aspiration", "Pneumonia"],
+     steps=[{"label": "Plaque", "note": "builds up without brushing"}, {"label": "Bacteria", "note": "harboured in the plaque"},
+            {"label": "Aspiration", "note": "into the lungs"}, {"label": "Pneumonia", "note": "in frail and ventilated people"}])
+
+B.mk("u06-30", "nurs-mouth-care", "blocks", "Mouth care principles",
+     "Assess the mouth with a recognised tool on admission and regularly. Lost or unlabelled dentures can lead to malnutrition and distress.",
+     "Four boxes: teeth (brush twice daily, soft brush, fluoride toothpaste); dentures (clean daily, out at night unless advised, labelled named pot, check the mouth beneath); lips and dry mouth (keep lips moist, treat dry mouth as advised); swallowing problems or reduced consciousness (suction toothbrushes, speech and language therapy advice).",
+     ["Teeth: brush twice daily with a soft toothbrush and fluoride toothpaste.", "Dentures: clean daily, remove at night unless advised otherwise, store labelled in a named pot, check the mouth beneath.",
+      "Lips moist; treat dry mouth as advised.", "Swallowing problems or reduced consciousness: suction toothbrushes and speech and language therapy advice."],
+     terms=["twice daily", "soft toothbrush", "fluoride toothpaste", "Dentures", "remove at night", "named pot", "Keep lips moist", "dry mouth", "suction toothbrushes", "speech and language therapy", "oral assessment tool"],
+     cols=2, rows=2, cover=True, rowH=110,
+     blocks=[{"label": "Teeth", "col": 0, "row": 0, "note": "twice daily; soft brush, fluoride toothpaste", "colour": "a1"},
+             {"label": "Dentures", "col": 1, "row": 0, "note": "clean daily; out at night; labelled named pot; check beneath", "colour": "a4"},
+             {"label": "Lips, dry mouth", "col": 0, "row": 1, "note": "keep lips moist; treat dry mouth as advised", "colour": "a5"},
+             {"label": "Unsafe swallow", "col": 1, "row": 1, "note": "suction toothbrush; speech and language therapy advice", "colour": "a3"}])
+
+B.mk("u06-31", "nurs-incontinence-types", "blocks", "Five types of urinary incontinence",
+     "The type points to the cause and the treatment. Overflow and functional incontinence are often missed, and both may be reversible.",
+     "Five boxes: stress (leakage with coughing, sneezing or exertion); urge (sudden urgency, overactive bladder); mixed (both); overflow (a bladder that doesn't empty, from prostate enlargement, constipation or medicines); functional (problems reaching or using the toilet).",
+     ["Stress: leakage with coughing, sneezing or exertion.", "Urge (overactive bladder): sudden urgency.", "Mixed: both stress and urge.",
+      "Overflow: leakage from a bladder that doesn't empty: prostate enlargement, constipation, medicines.", "Functional: problems reaching or using the toilet: mobility, cognition, environment."],
+     terms=["Stress", "coughing", "sneezing", "exertion", "Urge", "overactive bladder", "Mixed", "Overflow", "doesn't empty", "prostate enlargement", "constipation", "Functional", "mobility", "cognition", "environment"],
+     cols=6, rows=2, cover=True, rowH=100,
+     blocks=[{"label": "Stress", "col": 0, "row": 0, "cs": 2, "note": "coughing, sneezing, exertion", "colour": "a1"},
+             {"label": "Urge", "col": 2, "row": 0, "cs": 2, "note": "sudden urgency: overactive bladder", "colour": "a5"},
+             {"label": "Mixed", "col": 4, "row": 0, "cs": 2, "note": "stress and urge", "colour": "a2"},
+             {"label": "Overflow", "col": 0, "row": 1, "cs": 3, "note": "bladder doesn't empty: prostate, constipation, medicines", "colour": "a3"},
+             {"label": "Functional", "col": 3, "row": 1, "cs": 3, "note": "can't reach or use the toilet: mobility, cognition, environment", "colour": "a4"}])
+
+B.mk("u06-31", "nurs-continence-pathway", "process", "Causes first, pads last",
+     "A pad put on 'just in case' can undermine continence and dignity. Assess, treat what is reversible, and support continence before considering containment.",
+     "A chain of four steps: assess (history, bladder diary, post-void residual, bowels, medicines, mobility, cognition); treat reversible causes (infection, constipation, retention, medicines, delirium); support continence (toileting programmes, call bells, pelvic floor and bladder training); then containment products chosen for the person, with skin care.",
+     ["Assess: history, bladder diary, fluid intake, urinalysis as indicated, post-void residual (bladder scan), bowel habit, medicines, mobility, cognition, environment.",
+      "Treat reversible causes: infection, constipation, retention, medicines, delirium.", "Support continence: prompted or timed voiding, access to toilets and call bells, pelvic floor muscle and bladder training.",
+      "Containment products only after assessment, chosen for the person; skin care with barrier products to prevent incontinence-associated dermatitis."],
+     terms=["bladder diary", "post-void residual", "bladder scan", "reversible causes", "infection", "constipation", "retention", "delirium", "toileting programmes", "prompted or timed voiding", "call bells", "Pelvic floor muscle training", "Containment products", "incontinence-associated dermatitis"],
+     kind="chain", end="pads are a last resort, not a first response", expect=["Assess", "Reverse", "Support", "Contain"],
+     steps=[{"label": "Assess", "note": "diary, residual, bowels, medicines, cognition"}, {"label": "Reverse", "note": "infection, constipation, retention, delirium"},
+            {"label": "Support", "note": "timed voiding, call bells, pelvic floor training"}, {"label": "Contain", "note": "products chosen for the person; skin care"}])
+
+B.mk("u06-33", "nurs-drain-changes", "blocks", "Drain changes to escalate",
+     "Most drain problems show first as a change in output, which is why output must be measured and described at the times the plan sets.",
+     "Four boxes of changes to escalate: a sudden large increase in output, frank blood, or bile or bowel content; a sudden stop in output with swelling or pain (a collection); dislodgement, infection or pain; and for chest drains, breathlessness, surgical emphysema or disconnection, which need emergency procedures.",
+     ["A sudden large increase in output, frank blood, or a change to bile or bowel content.", "A sudden stop in output with signs of a collection: swelling, pain.", "Dislodgement, infection, pain.",
+      "Chest drains: breathlessness, surgical emphysema, or disconnection: follow emergency procedures."],
+     terms=["Sudden large increase", "frank blood", "bile", "bowel content", "Sudden stop", "collection", "swelling", "Dislodgement", "infection", "Chest drains", "surgical emphysema", "disconnected", "emergency procedures"],
+     cols=2, rows=2, cover=True, rowH=104,
+     blocks=[{"label": "Sudden rise or change", "col": 0, "row": 0, "note": "large increase; frank blood; bile or bowel content", "colour": "bad"},
+             {"label": "Sudden stop", "col": 1, "row": 0, "note": "with swelling or pain: a collection?", "colour": "a3"},
+             {"label": "Dislodged, infected, painful", "col": 0, "row": 1, "note": "check security and the insertion site", "colour": "a4"},
+             {"label": "Chest drain emergency", "col": 1, "row": 1, "note": "breathless, surgical emphysema, disconnected: emergency procedure", "colour": "bad"}])
+
+B.mk("u06-33", "nurs-drain-types", "blocks", "Types of drain",
+     "Drains differ in how they move fluid and what they drain. Chest drains need specialist care and training.",
+     "Four boxes: closed suction drains such as vacuum bottles; passive drains using gravity or capillary action; chest drains for air or fluid in the pleural space; and others such as nephrostomy tubes, biliary drains and wound drains. Below, the checks for all: volume and character, secure, patent, below the insertion site, no kinks, site inspected.",
+     ["Closed suction drains: vacuum bottles, after surgery.", "Passive drains: gravity or capillary action.", "Chest drains: air or fluid from the pleural space; specialist care.", "Others: nephrostomy tubes, biliary drains, wound drains.",
+      "For all: record volume and character (serous, serosanguinous, blood, bile, pus); secure, patent, holding vacuum, below the insertion site, no kinks; inspect the site."],
+     terms=["Closed suction drains", "vacuum", "Passive drains", "gravity", "capillary action", "Chest drains", "pleural space", "nephrostomy", "biliary drains", "serous", "serosanguinous", "patent", "below the insertion site", "kinks"],
+     cols=4, rows=2, cover=True, rowH=90,
+     blocks=[{"label": "Closed suction", "col": 0, "row": 0, "note": "vacuum bottles after surgery", "colour": "a1"},
+             {"label": "Passive", "col": 1, "row": 0, "note": "gravity or capillary action", "colour": "a5"},
+             {"label": "Chest drain", "col": 2, "row": 0, "note": "pleural air or fluid; specialist care", "colour": "a3"},
+             {"label": "Others", "col": 3, "row": 0, "note": "nephrostomy, biliary, wound", "colour": "a4"},
+             {"label": "Check every drain", "col": 0, "row": 1, "cs": 4, "note": "volume and character (serous, serosanguinous, blood, bile, pus); secure, patent, vacuum held, below the site, no kinks", "colour": "a2"}])
+
+B.mk("u06-34", "nurs-obs-complete", "process", "When is an observation complete?",
+     "An abnormal score recorded but not escalated helps no one. Escalate with SBAR, a clear request and a timescale, and document who you told, when and what was agreed.",
+     "A chain of five steps: measure (don't estimate: count respiratory rate for a full minute); record immediately with the time; score; interpret, including concerns from the person and family; escalate if needed and document.",
+     ["Measure, don't estimate: count respiratory rate for a full minute; feel the pulse.", "Record immediately on the correct chart with the time.", "Calculate the score.", "Interpret: including concerns from patients and families (Martha's Rule).",
+      "Escalate per local policy using SBAR, with a clear request and timescale; document who, when and what was agreed."],
+     terms=["Measure, don't estimate", "full minute", "Record immediately", "score", "interpreted", "escalated", "SBAR", "clear request and timescale", "Martha's Rule", "Document who you told"],
+     kind="chain", expect=["Measure", "Record", "Score", "Interpret", "Escalate"],
+     steps=[{"label": "Measure", "note": "RR for a full minute; feel the pulse"}, {"label": "Record", "note": "at once, with the time"}, {"label": "Score", "note": "calculate it"},
+            {"label": "Interpret", "note": "listen to the person and family too"}, {"label": "Escalate", "note": "SBAR, request, timescale; document"}])
+B.reuse("u06-34", "nurs-news2-response", "the NEWS2 response")
+
+B.mk("u06-35", "nurs-procedure-record", "blocks", "What a procedure record contains",
+     "The next nurse needs enough to continue care safely. 'Procedure done' says none of it. Record at the time, clearly, accurately and attributably, as the NMC Code requires.",
+     "Six boxes: indication and consent; the procedure, who did it and when; equipment, with type, size and batch numbers; findings and tolerance; complications and actions; and the plan, with monitoring, review and removal dates.",
+     ["Indication and consent, or the capacity and best interests decision.", "Procedure performed, by whom (and supervisor), time and date.", "Equipment: type, size, batch or lot numbers.", "Findings and the person's tolerance.",
+      "Complications and actions taken.", "Plan: monitoring, review and removal dates."],
+     terms=["Indication", "consent", "best interests", "Procedure", "supervisor", "Equipment", "batch", "Findings", "tolerance", "Complications", "Plan", "removal dates", "NMC Code", "attributable"],
+     cols=3, rows=2, cover=True, rowH=90,
+     blocks=[{"label": "Indication, consent", "col": 0, "row": 0, "note": "or capacity and best interests", "colour": "a1"},
+             {"label": "Procedure", "col": 1, "row": 0, "note": "what, by whom (and supervisor), when", "colour": "a5"},
+             {"label": "Equipment", "col": 2, "row": 0, "note": "type, size, batch or lot", "colour": "a4"},
+             {"label": "Findings", "col": 0, "row": 1, "note": "and how the person tolerated it", "colour": "a2"},
+             {"label": "Complications", "col": 1, "row": 1, "note": "and actions taken", "colour": "bad"},
+             {"label": "Plan", "col": 2, "row": 1, "note": "monitoring, review and removal dates", "colour": "good"}])
+
 B.save()

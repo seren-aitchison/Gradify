@@ -1,0 +1,58 @@
+{
+ "id": "nurs-continence-pathway",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Continence care",
+ "title": "Causes first, pads last",
+ "caption": "A pad put on 'just in case' can undermine continence and dignity. Assess, treat what is reversible, and support continence before considering containment.",
+ "alt": "A chain of four steps: assess (history, bladder diary, post-void residual, bowels, medicines, mobility, cognition); treat reversible causes (infection, constipation, retention, medicines, delirium); support continence (toileting programmes, call bells, pelvic floor and bladder training); then containment products chosen for the person, with skin care.",
+ "description": [
+  "Assess: history, bladder diary, fluid intake, urinalysis as indicated, post-void residual (bladder scan), bowel habit, medicines, mobility, cognition, environment.",
+  "Treat reversible causes: infection, constipation, retention, medicines, delirium.",
+  "Support continence: prompted or timed voiding, access to toilets and call bells, pelvic floor muscle and bladder training.",
+  "Containment products only after assessment, chosen for the person; skin care with barrier products to prevent incontinence-associated dermatitis."
+ ],
+ "terms": [
+  "bladder diary",
+  "post-void residual",
+  "bladder scan",
+  "reversible causes",
+  "infection",
+  "constipation",
+  "retention",
+  "delirium",
+  "toileting programmes",
+  "prompted or timed voiding",
+  "call bells",
+  "Pelvic floor muscle training",
+  "Containment products",
+  "incontinence-associated dermatitis"
+ ],
+ "kind": "chain",
+ "end": "pads are a last resort, not a first response",
+ "expect": [
+  "Assess",
+  "Reverse",
+  "Support",
+  "Contain"
+ ],
+ "steps": [
+  {
+   "label": "Assess",
+   "note": "diary, residual, bowels, medicines, cognition"
+  },
+  {
+   "label": "Reverse",
+   "note": "infection, constipation, retention, delirium"
+  },
+  {
+   "label": "Support",
+   "note": "timed voiding, call bells, pelvic floor training"
+  },
+  {
+   "label": "Contain",
+   "note": "products chosen for the person; skin care"
+  }
+ ]
+}

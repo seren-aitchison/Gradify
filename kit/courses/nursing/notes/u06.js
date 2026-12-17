@@ -1143,10 +1143,12 @@ H: Principles of mouth care
 - **Dentures**: clean daily, remove at night (unless advised otherwise), store labelled in a named pot, and check the mouth beneath.
 - Keep lips moist; treat dry mouth as advised.
 - For people with swallowing problems or reduced consciousness, use suction toothbrushes or specialist techniques as trained, and follow speech and language therapy advice.
+D: nurs-mouth-care
 H: Why it matters
 - Dental plaque harbours bacteria that can be aspirated, contributing to pneumonia in frail and ventilated people.
 - Mouth pain reduces eating and drinking.
 - In the last days of life, mouth care is a key comfort measure.
+D: nurs-plaque-pneumonia
 K: Assess the mouth, brush twice daily, look after dentures, and prioritise mouth care for people at risk of aspiration.
 SAFE: Follow your organisation's mouth care policy and specialist advice for people with swallowing difficulties or reduced consciousness.
 !: Losing a person's dentures because they weren't labelled or stored properly, which can lead to malnutrition and distress.
@@ -1175,6 +1177,7 @@ H: Types of urinary incontinence
 - **Mixed**: both.
 - **Overflow**: leakage from a bladder that doesn't empty (for example, prostate enlargement, constipation, medicines).
 - **Functional**: problems reaching or using the toilet (mobility, cognition, environment).
+D: nurs-incontinence-types
 H: Assessment
 - History, bladder diary, fluid intake, urinalysis as indicated, post-void residual (bladder scan), bowel habit, medicines, mobility, cognition and the environment.
 - Look for reversible causes: infection, constipation, retention, medicines, delirium.
@@ -1184,6 +1187,7 @@ H: Management
 - **Containment products** (pads) only after assessment, chosen for the person, not as a default.
 - **Skin care**: gentle cleansing and barrier products to prevent incontinence-associated dermatitis.
 - Faecal continence: manage constipation and diarrhoea, and assess causes.
+D: nurs-continence-pathway
 H: Dignity
 P: Use respectful language, maintain privacy, respond to call bells promptly, and involve the person in choosing products and plans.
 K: Assess and treat causes first; pads are a last resort, not a first response.
@@ -1254,11 +1258,13 @@ H: Monitoring
 - Record volume and character (serous, serosanguinous, blood, bile, pus) at the intervals the plan sets; mark levels on containers if policy allows.
 - Check the drain is secure, patent and (for suction drains) holding vacuum; keep it below the insertion site; avoid kinks.
 - Inspect the insertion site for infection or leakage.
+D: nurs-drain-types
 H: Complications
 - Sudden large increase in output, frank blood, or change to bile or bowel content.
 - Sudden stop in output with signs of a collection (swelling, pain).
 - Dislodgement; infection; pain.
 - Chest drains: breathlessness, surgical emphysema, or a drain that becomes disconnected: follow emergency procedures.
+D: nurs-drain-changes
 H: Removal
 P: Drains are removed when output falls as instructed, by staff trained and authorised to do so, following local policy.
 K: Measure and describe output, keep the system working and secure, and escalate sudden changes.
@@ -1290,10 +1296,12 @@ H: Doing it well
 - Record immediately on the correct chart with the time, and calculate the score.
 H: Frequency
 - Set by the early warning score and the care plan (for adults with NEWS2: at least 12-hourly at 0, more often as scores rise, continuous at the highest scores), and increased whenever you're concerned.
+D: nurs-news2-response
 H: Acting on the result
 - Follow the local escalation policy for the score.
 - Escalate using SBAR, with a clear request and timescale; escalate further if the response isn't adequate.
 - Document who you told, when, and what was agreed.
+D: nurs-obs-complete
 H: Concerns from patients and families
 P: People often notice subtle changes first. Take their concerns seriously; in England, Martha's Rule is being introduced so patients and families can request an urgent review if they're worried.
 K: An observation is only complete when it has been recorded, scored, interpreted and, if needed, escalated.
@@ -1325,6 +1333,7 @@ H: What to record
 - **Findings** and the person's **tolerance** of the procedure.
 - **Complications** and actions taken.
 - **Plan**: monitoring, review dates and removal dates (for example, for catheters and cannulas).
+D: nurs-procedure-record
 H: Standards
 - The NMC Code requires records completed at the time or as soon as possible afterwards, clear, accurate, attributable and secure.
 - Use the organisation's documentation tools (for example, care bundles and procedure records). Invasive procedures may have local safety standards (LocSSIPs) based on national standards (NatSSIPs).

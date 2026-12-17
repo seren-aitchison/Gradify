@@ -1,0 +1,65 @@
+{
+ "id": "nurs-drain-changes",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Drain management",
+ "title": "Drain changes to escalate",
+ "caption": "Most drain problems show first as a change in output, which is why output must be measured and described at the times the plan sets.",
+ "alt": "Four boxes of changes to escalate: a sudden large increase in output, frank blood, or bile or bowel content; a sudden stop in output with swelling or pain (a collection); dislodgement, infection or pain; and for chest drains, breathlessness, surgical emphysema or disconnection, which need emergency procedures.",
+ "description": [
+  "A sudden large increase in output, frank blood, or a change to bile or bowel content.",
+  "A sudden stop in output with signs of a collection: swelling, pain.",
+  "Dislodgement, infection, pain.",
+  "Chest drains: breathlessness, surgical emphysema, or disconnection: follow emergency procedures."
+ ],
+ "terms": [
+  "Sudden large increase",
+  "frank blood",
+  "bile",
+  "bowel content",
+  "Sudden stop",
+  "collection",
+  "swelling",
+  "Dislodgement",
+  "infection",
+  "Chest drains",
+  "surgical emphysema",
+  "disconnected",
+  "emergency procedures"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 104,
+ "blocks": [
+  {
+   "label": "Sudden rise or change",
+   "col": 0,
+   "row": 0,
+   "note": "large increase; frank blood; bile or bowel content",
+   "colour": "bad"
+  },
+  {
+   "label": "Sudden stop",
+   "col": 1,
+   "row": 0,
+   "note": "with swelling or pain: a collection?",
+   "colour": "a3"
+  },
+  {
+   "label": "Dislodged, infected, painful",
+   "col": 0,
+   "row": 1,
+   "note": "check security and the insertion site",
+   "colour": "a4"
+  },
+  {
+   "label": "Chest drain emergency",
+   "col": 1,
+   "row": 1,
+   "note": "breathless, surgical emphysema, disconnected: emergency procedure",
+   "colour": "bad"
+  }
+ ]
+}

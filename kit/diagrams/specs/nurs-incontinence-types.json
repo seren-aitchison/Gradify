@@ -1,0 +1,80 @@
+{
+ "id": "nurs-incontinence-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Continence care",
+ "title": "Five types of urinary incontinence",
+ "caption": "The type points to the cause and the treatment. Overflow and functional incontinence are often missed, and both may be reversible.",
+ "alt": "Five boxes: stress (leakage with coughing, sneezing or exertion); urge (sudden urgency, overactive bladder); mixed (both); overflow (a bladder that doesn't empty, from prostate enlargement, constipation or medicines); functional (problems reaching or using the toilet).",
+ "description": [
+  "Stress: leakage with coughing, sneezing or exertion.",
+  "Urge (overactive bladder): sudden urgency.",
+  "Mixed: both stress and urge.",
+  "Overflow: leakage from a bladder that doesn't empty: prostate enlargement, constipation, medicines.",
+  "Functional: problems reaching or using the toilet: mobility, cognition, environment."
+ ],
+ "terms": [
+  "Stress",
+  "coughing",
+  "sneezing",
+  "exertion",
+  "Urge",
+  "overactive bladder",
+  "Mixed",
+  "Overflow",
+  "doesn't empty",
+  "prostate enlargement",
+  "constipation",
+  "Functional",
+  "mobility",
+  "cognition",
+  "environment"
+ ],
+ "cols": 6,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Stress",
+   "col": 0,
+   "row": 0,
+   "cs": 2,
+   "note": "coughing, sneezing, exertion",
+   "colour": "a1"
+  },
+  {
+   "label": "Urge",
+   "col": 2,
+   "row": 0,
+   "cs": 2,
+   "note": "sudden urgency: overactive bladder",
+   "colour": "a5"
+  },
+  {
+   "label": "Mixed",
+   "col": 4,
+   "row": 0,
+   "cs": 2,
+   "note": "stress and urge",
+   "colour": "a2"
+  },
+  {
+   "label": "Overflow",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "note": "bladder doesn't empty: prostate, constipation, medicines",
+   "colour": "a3"
+  },
+  {
+   "label": "Functional",
+   "col": 3,
+   "row": 1,
+   "cs": 3,
+   "note": "can't reach or use the toilet: mobility, cognition, environment",
+   "colour": "a4"
+  }
+ ]
+}

@@ -80,6 +80,11 @@
    "course": "nursing",
    "lesson": "Medical nursing",
    "unit": "u10"
+  },
+  {
+   "course": "nursing",
+   "lesson": "Observations and escalation",
+   "unit": "u06"
   }
  ]
 }

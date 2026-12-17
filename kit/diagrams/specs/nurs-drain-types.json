@@ -1,0 +1,75 @@
+{
+ "id": "nurs-drain-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Drain management",
+ "title": "Types of drain",
+ "caption": "Drains differ in how they move fluid and what they drain. Chest drains need specialist care and training.",
+ "alt": "Four boxes: closed suction drains such as vacuum bottles; passive drains using gravity or capillary action; chest drains for air or fluid in the pleural space; and others such as nephrostomy tubes, biliary drains and wound drains. Below, the checks for all: volume and character, secure, patent, below the insertion site, no kinks, site inspected.",
+ "description": [
+  "Closed suction drains: vacuum bottles, after surgery.",
+  "Passive drains: gravity or capillary action.",
+  "Chest drains: air or fluid from the pleural space; specialist care.",
+  "Others: nephrostomy tubes, biliary drains, wound drains.",
+  "For all: record volume and character (serous, serosanguinous, blood, bile, pus); secure, patent, holding vacuum, below the insertion site, no kinks; inspect the site."
+ ],
+ "terms": [
+  "Closed suction drains",
+  "vacuum",
+  "Passive drains",
+  "gravity",
+  "capillary action",
+  "Chest drains",
+  "pleural space",
+  "nephrostomy",
+  "biliary drains",
+  "serous",
+  "serosanguinous",
+  "patent",
+  "below the insertion site",
+  "kinks"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Closed suction",
+   "col": 0,
+   "row": 0,
+   "note": "vacuum bottles after surgery",
+   "colour": "a1"
+  },
+  {
+   "label": "Passive",
+   "col": 1,
+   "row": 0,
+   "note": "gravity or capillary action",
+   "colour": "a5"
+  },
+  {
+   "label": "Chest drain",
+   "col": 2,
+   "row": 0,
+   "note": "pleural air or fluid; specialist care",
+   "colour": "a3"
+  },
+  {
+   "label": "Others",
+   "col": 3,
+   "row": 0,
+   "note": "nephrostomy, biliary, wound",
+   "colour": "a4"
+  },
+  {
+   "label": "Check every drain",
+   "col": 0,
+   "row": 1,
+   "cs": 4,
+   "note": "volume and character (serous, serosanguinous, blood, bile, pus); secure, patent, vacuum held, below the site, no kinks",
+   "colour": "a2"
+  }
+ ]
+}

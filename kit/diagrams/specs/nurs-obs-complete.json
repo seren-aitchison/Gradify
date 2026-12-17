@@ -1,0 +1,59 @@
+{
+ "id": "nurs-obs-complete",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Observations and escalation",
+ "title": "When is an observation complete?",
+ "caption": "An abnormal score recorded but not escalated helps no one. Escalate with SBAR, a clear request and a timescale, and document who you told, when and what was agreed.",
+ "alt": "A chain of five steps: measure (don't estimate: count respiratory rate for a full minute); record immediately with the time; score; interpret, including concerns from the person and family; escalate if needed and document.",
+ "description": [
+  "Measure, don't estimate: count respiratory rate for a full minute; feel the pulse.",
+  "Record immediately on the correct chart with the time.",
+  "Calculate the score.",
+  "Interpret: including concerns from patients and families (Martha's Rule).",
+  "Escalate per local policy using SBAR, with a clear request and timescale; document who, when and what was agreed."
+ ],
+ "terms": [
+  "Measure, don't estimate",
+  "full minute",
+  "Record immediately",
+  "score",
+  "interpreted",
+  "escalated",
+  "SBAR",
+  "clear request and timescale",
+  "Martha's Rule",
+  "Document who you told"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Measure",
+  "Record",
+  "Score",
+  "Interpret",
+  "Escalate"
+ ],
+ "steps": [
+  {
+   "label": "Measure",
+   "note": "RR for a full minute; feel the pulse"
+  },
+  {
+   "label": "Record",
+   "note": "at once, with the time"
+  },
+  {
+   "label": "Score",
+   "note": "calculate it"
+  },
+  {
+   "label": "Interpret",
+   "note": "listen to the person and family too"
+  },
+  {
+   "label": "Escalate",
+   "note": "SBAR, request, timescale; document"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "nurs-plaque-pneumonia",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Oral care",
+ "title": "From dental plaque to pneumonia",
+ "caption": "Mouth care is infection prevention: it is prioritised for people at risk of aspiration, such as those who are frail, have swallowing problems or reduced consciousness, or are ventilated.",
+ "alt": "A chain of four steps: dental plaque builds up; it harbours bacteria; the bacteria are aspirated into the lungs; this contributes to pneumonia in frail and ventilated people. Brushing twice daily breaks the chain at the plaque.",
+ "description": [
+  "Dental plaque builds up without brushing.",
+  "Plaque harbours bacteria.",
+  "The bacteria can be aspirated.",
+  "This contributes to pneumonia in frail and ventilated people.",
+  "Brush twice daily with a soft toothbrush and fluoride toothpaste; suction toothbrushes for people with swallowing problems or reduced consciousness."
+ ],
+ "terms": [
+  "Dental plaque",
+  "harbours bacteria",
+  "aspirated",
+  "pneumonia",
+  "frail",
+  "ventilated",
+  "twice daily",
+  "soft toothbrush",
+  "fluoride toothpaste",
+  "suction toothbrushes",
+  "swallowing problems",
+  "reduced consciousness"
+ ],
+ "kind": "chain",
+ "end": "brush twice daily; suction toothbrush if swallowing is unsafe",
+ "expect": [
+  "Plaque",
+  "Bacteria",
+  "Aspiration",
+  "Pneumonia"
+ ],
+ "steps": [
+  {
+   "label": "Plaque",
+   "note": "builds up without brushing"
+  },
+  {
+   "label": "Bacteria",
+   "note": "harboured in the plaque"
+  },
+  {
+   "label": "Aspiration",
+   "note": "into the lungs"
+  },
+  {
+   "label": "Pneumonia",
+   "note": "in frail and ventilated people"
+  }
+ ]
+}

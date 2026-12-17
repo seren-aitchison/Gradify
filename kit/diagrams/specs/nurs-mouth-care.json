@@ -1,0 +1,63 @@
+{
+ "id": "nurs-mouth-care",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Oral care",
+ "title": "Mouth care principles",
+ "caption": "Assess the mouth with a recognised tool on admission and regularly. Lost or unlabelled dentures can lead to malnutrition and distress.",
+ "alt": "Four boxes: teeth (brush twice daily, soft brush, fluoride toothpaste); dentures (clean daily, out at night unless advised, labelled named pot, check the mouth beneath); lips and dry mouth (keep lips moist, treat dry mouth as advised); swallowing problems or reduced consciousness (suction toothbrushes, speech and language therapy advice).",
+ "description": [
+  "Teeth: brush twice daily with a soft toothbrush and fluoride toothpaste.",
+  "Dentures: clean daily, remove at night unless advised otherwise, store labelled in a named pot, check the mouth beneath.",
+  "Lips moist; treat dry mouth as advised.",
+  "Swallowing problems or reduced consciousness: suction toothbrushes and speech and language therapy advice."
+ ],
+ "terms": [
+  "twice daily",
+  "soft toothbrush",
+  "fluoride toothpaste",
+  "Dentures",
+  "remove at night",
+  "named pot",
+  "Keep lips moist",
+  "dry mouth",
+  "suction toothbrushes",
+  "speech and language therapy",
+  "oral assessment tool"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Teeth",
+   "col": 0,
+   "row": 0,
+   "note": "twice daily; soft brush, fluoride toothpaste",
+   "colour": "a1"
+  },
+  {
+   "label": "Dentures",
+   "col": 1,
+   "row": 0,
+   "note": "clean daily; out at night; labelled named pot; check beneath",
+   "colour": "a4"
+  },
+  {
+   "label": "Lips, dry mouth",
+   "col": 0,
+   "row": 1,
+   "note": "keep lips moist; treat dry mouth as advised",
+   "colour": "a5"
+  },
+  {
+   "label": "Unsafe swallow",
+   "col": 1,
+   "row": 1,
+   "note": "suction toothbrush; speech and language therapy advice",
+   "colour": "a3"
+  }
+ ]
+}

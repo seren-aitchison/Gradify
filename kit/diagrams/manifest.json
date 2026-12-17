@@ -118181,6 +118181,11 @@
     "course": "nursing",
     "lesson": "Medical nursing",
     "unit": "u10"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Observations and escalation",
+    "unit": "u06"
    }
   ],
   "renderer": "bands",
@@ -118210,6 +118215,11 @@
     "name": "also placed in nursing: Medical nursing",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u10.js"
+   },
+   {
+    "name": "also placed in nursing: Observations and escalation",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -131504,6 +131514,428 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-continence-pathway": {
+  "title": "Causes first, pads last",
+  "caption": "A pad put on 'just in case' can undermine continence and dignity. Assess, treat what is reversible, and support continence before considering containment.",
+  "alt": "A chain of four steps: assess (history, bladder diary, post-void residual, bowels, medicines, mobility, cognition); treat reversible causes (infection, constipation, retention, medicines, delirium); support continence (toileting programmes, call bells, pelvic floor and bladder training); then containment products chosen for the person, with skin care.",
+  "description": [
+   "Assess: history, bladder diary, fluid intake, urinalysis as indicated, post-void residual (bladder scan), bowel habit, medicines, mobility, cognition, environment.",
+   "Treat reversible causes: infection, constipation, retention, medicines, delirium.",
+   "Support continence: prompted or timed voiding, access to toilets and call bells, pelvic floor muscle and bladder training.",
+   "Containment products only after assessment, chosen for the person; skin care with barrier products to prevent incontinence-associated dermatitis."
+  ],
+  "course": "nursing",
+  "lesson": "Continence care",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Continence care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Assess → Reverse → Support → Contain"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-drain-changes": {
+  "title": "Drain changes to escalate",
+  "caption": "Most drain problems show first as a change in output, which is why output must be measured and described at the times the plan sets.",
+  "alt": "Four boxes of changes to escalate: a sudden large increase in output, frank blood, or bile or bowel content; a sudden stop in output with swelling or pain (a collection); dislodgement, infection or pain; and for chest drains, breathlessness, surgical emphysema or disconnection, which need emergency procedures.",
+  "description": [
+   "A sudden large increase in output, frank blood, or a change to bile or bowel content.",
+   "A sudden stop in output with signs of a collection: swelling, pain.",
+   "Dislodgement, infection, pain.",
+   "Chest drains: breathlessness, surgical emphysema, or disconnection: follow emergency procedures."
+  ],
+  "course": "nursing",
+  "lesson": "Drain management",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Drain management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-drain-types": {
+  "title": "Types of drain",
+  "caption": "Drains differ in how they move fluid and what they drain. Chest drains need specialist care and training.",
+  "alt": "Four boxes: closed suction drains such as vacuum bottles; passive drains using gravity or capillary action; chest drains for air or fluid in the pleural space; and others such as nephrostomy tubes, biliary drains and wound drains. Below, the checks for all: volume and character, secure, patent, below the insertion site, no kinks, site inspected.",
+  "description": [
+   "Closed suction drains: vacuum bottles, after surgery.",
+   "Passive drains: gravity or capillary action.",
+   "Chest drains: air or fluid from the pleural space; specialist care.",
+   "Others: nephrostomy tubes, biliary drains, wound drains.",
+   "For all: record volume and character (serous, serosanguinous, blood, bile, pus); secure, patent, holding vacuum, below the insertion site, no kinks; inspect the site."
+  ],
+  "course": "nursing",
+  "lesson": "Drain management",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Drain management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-incontinence-types": {
+  "title": "Five types of urinary incontinence",
+  "caption": "The type points to the cause and the treatment. Overflow and functional incontinence are often missed, and both may be reversible.",
+  "alt": "Five boxes: stress (leakage with coughing, sneezing or exertion); urge (sudden urgency, overactive bladder); mixed (both); overflow (a bladder that doesn't empty, from prostate enlargement, constipation or medicines); functional (problems reaching or using the toilet).",
+  "description": [
+   "Stress: leakage with coughing, sneezing or exertion.",
+   "Urge (overactive bladder): sudden urgency.",
+   "Mixed: both stress and urge.",
+   "Overflow: leakage from a bladder that doesn't empty: prostate enlargement, constipation, medicines.",
+   "Functional: problems reaching or using the toilet: mobility, cognition, environment."
+  ],
+  "course": "nursing",
+  "lesson": "Continence care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Continence care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "15 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-mouth-care": {
+  "title": "Mouth care principles",
+  "caption": "Assess the mouth with a recognised tool on admission and regularly. Lost or unlabelled dentures can lead to malnutrition and distress.",
+  "alt": "Four boxes: teeth (brush twice daily, soft brush, fluoride toothpaste); dentures (clean daily, out at night unless advised, labelled named pot, check the mouth beneath); lips and dry mouth (keep lips moist, treat dry mouth as advised); swallowing problems or reduced consciousness (suction toothbrushes, speech and language therapy advice).",
+  "description": [
+   "Teeth: brush twice daily with a soft toothbrush and fluoride toothpaste.",
+   "Dentures: clean daily, remove at night unless advised otherwise, store labelled in a named pot, check the mouth beneath.",
+   "Lips moist; treat dry mouth as advised.",
+   "Swallowing problems or reduced consciousness: suction toothbrushes and speech and language therapy advice."
+  ],
+  "course": "nursing",
+  "lesson": "Oral care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Oral care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-obs-complete": {
+  "title": "When is an observation complete?",
+  "caption": "An abnormal score recorded but not escalated helps no one. Escalate with SBAR, a clear request and a timescale, and document who you told, when and what was agreed.",
+  "alt": "A chain of five steps: measure (don't estimate: count respiratory rate for a full minute); record immediately with the time; score; interpret, including concerns from the person and family; escalate if needed and document.",
+  "description": [
+   "Measure, don't estimate: count respiratory rate for a full minute; feel the pulse.",
+   "Record immediately on the correct chart with the time.",
+   "Calculate the score.",
+   "Interpret: including concerns from patients and families (Martha's Rule).",
+   "Escalate per local policy using SBAR, with a clear request and timescale; document who, when and what was agreed."
+  ],
+  "course": "nursing",
+  "lesson": "Observations and escalation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Observations and escalation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Measure → Record → Score → Interpret → Escalate"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-plaque-pneumonia": {
+  "title": "From dental plaque to pneumonia",
+  "caption": "Mouth care is infection prevention: it is prioritised for people at risk of aspiration, such as those who are frail, have swallowing problems or reduced consciousness, or are ventilated.",
+  "alt": "A chain of four steps: dental plaque builds up; it harbours bacteria; the bacteria are aspirated into the lungs; this contributes to pneumonia in frail and ventilated people. Brushing twice daily breaks the chain at the plaque.",
+  "description": [
+   "Dental plaque builds up without brushing.",
+   "Plaque harbours bacteria.",
+   "The bacteria can be aspirated.",
+   "This contributes to pneumonia in frail and ventilated people.",
+   "Brush twice daily with a soft toothbrush and fluoride toothpaste; suction toothbrushes for people with swallowing problems or reduced consciousness."
+  ],
+  "course": "nursing",
+  "lesson": "Oral care",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Oral care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Plaque → Bacteria → Aspiration → Pneumonia"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "12 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-procedure-record": {
+  "title": "What a procedure record contains",
+  "caption": "The next nurse needs enough to continue care safely. 'Procedure done' says none of it. Record at the time, clearly, accurately and attributably, as the NMC Code requires.",
+  "alt": "Six boxes: indication and consent; the procedure, who did it and when; equipment, with type, size and batch numbers; findings and tolerance; complications and actions; and the plan, with monitoring, review and removal dates.",
+  "description": [
+   "Indication and consent, or the capacity and best interests decision.",
+   "Procedure performed, by whom (and supervisor), time and date.",
+   "Equipment: type, size, batch or lot numbers.",
+   "Findings and the person's tolerance.",
+   "Complications and actions taken.",
+   "Plan: monitoring, review and removal dates."
+  ],
+  "course": "nursing",
+  "lesson": "Documentation of procedures",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Documentation of procedures"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "14 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
