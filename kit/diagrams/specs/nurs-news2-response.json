@@ -70,6 +70,16 @@
    "course": "nursing",
    "lesson": "NEWS2",
    "unit": "u09"
+  },
+  {
+   "course": "nursing",
+   "lesson": "Adult health assessment",
+   "unit": "u10"
+  },
+  {
+   "course": "nursing",
+   "lesson": "Medical nursing",
+   "unit": "u10"
   }
  ]
 }

@@ -1,0 +1,53 @@
+{
+ "id": "nurs-hypo-treatment",
+ "renderer": "decision-tree",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Diabetes care",
+ "title": "Treating hypoglycaemia",
+ "caption": "Four is the floor. Whether the person can safely swallow decides the route; never give anything by mouth to someone who can't. Once glucose is back up, look for the cause.",
+ "alt": "A decision. Is blood glucose below 4.0 mmol/L in someone on glucose-lowering medicines? If not, it isn't hypoglycaemia by this definition. If it is: is the person conscious and able to swallow? If yes, give 15–20 g of quick-acting carbohydrate, recheck after 10–15 minutes, repeat up to three times, then a longer-acting carbohydrate. If no, call for help and give glucagon IM or IV glucose as per protocol, with nothing by mouth.",
+ "description": [
+  "Hypoglycaemia is a blood glucose below 4.0 mmol/L in a person on glucose-lowering medicines.",
+  "Conscious and able to swallow: 15–20 g of quick-acting carbohydrate, recheck after 10–15 minutes, repeat up to three times, then a longer-acting carbohydrate.",
+  "Unconscious or unable to swallow: call for help; glucagon IM or IV glucose as per protocol; nothing by mouth.",
+  "Afterwards look for the cause: a missed meal, too much insulin, alcohol, kidney impairment."
+ ],
+ "terms": [
+  "4.0 mmol/L",
+  "four is the floor",
+  "conscious and able to swallow",
+  "15–20 g",
+  "quick-acting carbohydrate",
+  "10–15 minutes",
+  "three times",
+  "longer-acting carbohydrate",
+  "glucagon",
+  "IV glucose"
+ ],
+ "start": "bg",
+ "nodes": {
+  "bg": {
+   "q": "Is blood glucose below 4.0 mmol/L in someone on glucose-lowering medicines?",
+   "yes": "sw",
+   "no": "not"
+  },
+  "not": {
+   "outcome": "Not hypoglycaemia by this definition: look for another cause",
+   "tone": "neutral"
+  },
+  "sw": {
+   "q": "Is the person conscious and able to swallow?",
+   "yes": "oral",
+   "no": "iv"
+  },
+  "oral": {
+   "outcome": "15–20 g quick-acting carbohydrate; recheck in 10–15 min, up to 3 times; then longer-acting carbohydrate",
+   "tone": "good"
+  },
+  "iv": {
+   "outcome": "Call for help: glucagon IM or IV glucose per protocol; nothing by mouth",
+   "tone": "bad"
+  }
+ }
+}

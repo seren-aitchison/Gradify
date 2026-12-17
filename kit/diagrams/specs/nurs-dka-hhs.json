@@ -1,0 +1,70 @@
+{
+ "id": "nurs-dka-hhs",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Diabetes care",
+ "title": "DKA and HHS compared",
+ "caption": "Both are hyperglycaemic emergencies, but they differ in who gets them, how fast they come on and what drives them: ketones and acidosis in DKA, extreme glucose and dehydration in HHS.",
+ "alt": "Two columns. Diabetic ketoacidosis: usually type 1 diabetes; raised ketones (3.0 mmol/L or more) and acidosis; vomiting, abdominal pain, deep rapid breathing; can occur at near-normal glucose with SGLT2 inhibitors. Hyperosmolar hyperglycaemic state: usually type 2 diabetes; very high glucose and dehydration, often with confusion, developing over days.",
+ "description": [
+  "DKA: usually type 1 diabetes; blood ketones 3.0 mmol/L or more and acidosis; vomiting, abdominal pain, dehydration, deep rapid breathing and drowsiness.",
+  "DKA can occur with near-normal glucose in people taking SGLT2 inhibitors; it needs fixed-rate insulin, fluids and potassium monitoring.",
+  "HHS: usually type 2 diabetes; very high glucose and dehydration, often with confusion, developing over days."
+ ],
+ "terms": [
+  "Diabetic ketoacidosis",
+  "DKA",
+  "type 1",
+  "ketones",
+  "3.0 mmol/L",
+  "acidosis",
+  "SGLT2 inhibitors",
+  "fixed-rate insulin",
+  "Hyperosmolar hyperglycaemic state",
+  "HHS",
+  "type 2",
+  "dehydration",
+  "over days"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "expect": [
+  "DKA",
+  "HHS",
+  "Treatment",
+  "Course"
+ ],
+ "blocks": [
+  {
+   "label": "DKA",
+   "col": 0,
+   "row": 0,
+   "note": "usually type 1; ketones ≥ 3.0 mmol/L and acidosis; deep rapid breathing",
+   "colour": "bad"
+  },
+  {
+   "label": "HHS",
+   "col": 1,
+   "row": 0,
+   "note": "usually type 2; very high glucose and dehydration; confusion",
+   "colour": "a3"
+  },
+  {
+   "label": "Treatment",
+   "col": 0,
+   "row": 1,
+   "note": "fixed-rate insulin, fluids, potassium monitoring; near-normal glucose possible on SGLT2 inhibitors",
+   "colour": "bad"
+  },
+  {
+   "label": "Course",
+   "col": 1,
+   "row": 1,
+   "note": "develops over days",
+   "colour": "a3"
+  }
+ ]
+}

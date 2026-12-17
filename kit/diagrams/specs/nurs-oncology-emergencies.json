@@ -1,0 +1,70 @@
+{
+ "id": "nurs-oncology-emergencies",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Oncology nursing",
+ "title": "Oncological emergencies",
+ "caption": "Each has a recognisable pattern. Neutropenic sepsis and spinal cord compression are the two where hours matter most: antibiotics within an hour, imaging and treatment before paralysis sets in.",
+ "alt": "Five boxes: neutropenic sepsis (unwell or above 38°C after chemotherapy; antibiotics within 1 hour); metastatic spinal cord compression (new back pain with leg weakness or bladder change); hypercalcaemia (thirst, confusion, constipation); superior vena cava obstruction (facial and arm swelling); tumour lysis syndrome (electrolyte disturbance after starting treatment).",
+ "description": [
+  "Neutropenic sepsis: suspect in anyone unwell or above 38°C during or after chemotherapy; empirical antibiotics within 1 hour.",
+  "Metastatic spinal cord compression: new back or neck pain with leg weakness, sensory changes or bladder or bowel dysfunction; urgent imaging.",
+  "Hypercalcaemia: thirst, confusion, constipation, drowsiness.",
+  "Superior vena cava obstruction: facial and arm swelling, breathlessness.",
+  "Tumour lysis syndrome: electrolyte disturbances after starting treatment for some cancers."
+ ],
+ "terms": [
+  "Neutropenic sepsis",
+  "38°C",
+  "1 hour",
+  "Metastatic spinal cord compression",
+  "leg weakness",
+  "Hypercalcaemia",
+  "Superior vena cava obstruction",
+  "Tumour lysis syndrome",
+  "electrolyte"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 104,
+ "blocks": [
+  {
+   "label": "Neutropenic sepsis",
+   "col": 0,
+   "row": 0,
+   "note": "unwell or > 38°C after chemo: antibiotics within 1 hour",
+   "colour": "bad"
+  },
+  {
+   "label": "Spinal cord compression",
+   "col": 1,
+   "row": 0,
+   "note": "new back pain + leg weakness, numbness, bladder or bowel change",
+   "colour": "bad"
+  },
+  {
+   "label": "Hypercalcaemia",
+   "col": 2,
+   "row": 0,
+   "note": "thirst, confusion, constipation, drowsiness",
+   "colour": "a3"
+  },
+  {
+   "label": "SVC obstruction",
+   "col": 0,
+   "row": 1,
+   "note": "facial and arm swelling, breathlessness",
+   "colour": "a5"
+  },
+  {
+   "label": "Tumour lysis syndrome",
+   "col": 1,
+   "row": 1,
+   "note": "electrolyte disturbance after starting treatment",
+   "colour": "a1",
+   "cs": 2
+  }
+ ]
+}

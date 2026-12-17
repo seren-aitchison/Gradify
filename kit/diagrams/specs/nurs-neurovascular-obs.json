@@ -1,0 +1,75 @@
+{
+ "id": "nurs-neurovascular-obs",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Musculoskeletal nursing",
+ "title": "Neurovascular observations",
+ "caption": "Each check is compared with the other limb. In compartment syndrome the early sign is pain out of proportion and on passive stretch; numbness, pallor and absent pulses come late, when damage may already be done.",
+ "alt": "Six boxes for the limb checks: colour, warmth, capillary refill, pulses, sensation and movement, each compared with the other limb, with a note that pain out of proportion and on passive stretch is the early sign of compartment syndrome.",
+ "description": [
+  "Check the affected limb for colour, warmth, capillary refill, pulses, sensation and movement, compared with the other limb.",
+  "Compartment syndrome: the key early sign is pain out of proportion to the injury and pain on passive stretch.",
+  "Numbness, pallor and absent pulses are late signs; it is a surgical emergency."
+ ],
+ "terms": [
+  "colour",
+  "warmth",
+  "capillary refill",
+  "pulses",
+  "sensation",
+  "movement",
+  "Compartment syndrome",
+  "pain out of proportion",
+  "passive stretch",
+  "late signs"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 92,
+ "blocks": [
+  {
+   "label": "Colour",
+   "col": 0,
+   "row": 0,
+   "note": "pallor is a late sign",
+   "colour": "a1"
+  },
+  {
+   "label": "Warmth",
+   "col": 1,
+   "row": 0,
+   "note": "against the other limb",
+   "colour": "a1"
+  },
+  {
+   "label": "Capillary refill",
+   "col": 2,
+   "row": 0,
+   "note": "against the other limb",
+   "colour": "a1"
+  },
+  {
+   "label": "Pulses",
+   "col": 0,
+   "row": 1,
+   "note": "absent pulses are late",
+   "colour": "a5"
+  },
+  {
+   "label": "Sensation",
+   "col": 1,
+   "row": 1,
+   "note": "numbness is late",
+   "colour": "a5"
+  },
+  {
+   "label": "Movement",
+   "col": 2,
+   "row": 1,
+   "note": "pain on passive stretch is early",
+   "colour": "bad"
+  }
+ ]
+}

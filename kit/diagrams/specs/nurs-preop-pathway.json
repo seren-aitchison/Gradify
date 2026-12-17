@@ -1,0 +1,59 @@
+{
+ "id": "nurs-preop-pathway",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Surgical nursing",
+ "title": "Getting a patient ready for theatre",
+ "caption": "Each step catches a different risk before anaesthesia. Fasting is measured back from the time of anaesthesia, not from midnight, so people aren't left dehydrated by unnecessarily long fasts.",
+ "alt": "A chain of five steps: pre-operative assessment; consent, obtained by the surgeon, with the nurse checking understanding; fasting, with no food for 6 hours and clear fluids until 2 hours before anaesthesia; the pre-operative checklist; and the WHO Surgical Safety Checklist in theatre (sign in, time out, sign out).",
+ "description": [
+  "Pre-operative assessment: history, medicines to stop or continue (including anticoagulants and diabetes medicines), allergies, frailty and anaesthetic risk.",
+  "Consent is obtained by the surgeon; the nurse checks understanding and flags concerns.",
+  "Fasting: commonly no food for 6 hours and clear fluids until 2 hours before anaesthesia; avoid unnecessarily long fasting.",
+  "Pre-operative checklist: identity, consent, site marking, allergies, fasting, jewellery and prostheses, VTE assessment, blood results, pregnancy test where relevant.",
+  "In theatre, the WHO Surgical Safety Checklist: sign in, time out, sign out."
+ ],
+ "terms": [
+  "Pre-operative assessment",
+  "Consent",
+  "Fasting",
+  "6 hours",
+  "2 hours",
+  "Pre-operative checklist",
+  "WHO Surgical Safety Checklist",
+  "sign in",
+  "time out",
+  "sign out"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Pre-operative assessment",
+  "Consent",
+  "Fasting",
+  "Pre-operative checklist",
+  "WHO checklist"
+ ],
+ "steps": [
+  {
+   "label": "Pre-operative assessment",
+   "note": "history, medicines to stop or continue, allergies, frailty"
+  },
+  {
+   "label": "Consent",
+   "note": "by the surgeon; the nurse checks understanding"
+  },
+  {
+   "label": "Fasting",
+   "note": "food until 6 hours before; clear fluids until 2 hours"
+  },
+  {
+   "label": "Pre-operative checklist",
+   "note": "identity, site marking, allergies, VTE, bloods"
+  },
+  {
+   "label": "WHO checklist",
+   "note": "sign in, time out, sign out"
+  }
+ ]
+}

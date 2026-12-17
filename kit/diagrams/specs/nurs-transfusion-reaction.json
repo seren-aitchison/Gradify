@@ -1,0 +1,52 @@
+{
+ "id": "nurs-transfusion-reaction",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Haematology nursing",
+ "title": "Suspected transfusion reaction",
+ "caption": "Stop first: every extra millilitre of an incompatible unit adds harm. Keeping the line open with saline keeps venous access for treatment.",
+ "alt": "A chain of four actions when a reaction is suspected (fever, rigors, rash, breathlessness, hypotension, back pain, a feeling of impending doom): stop the transfusion; keep the line open with saline as prescribed; check the patient's ID against the unit; call for urgent medical review and follow local protocols.",
+ "description": [
+  "Signs include fever, rigors, rash, itching, breathlessness, hypotension, tachycardia, back or loin pain, and a feeling of impending doom.",
+  "Stop the transfusion.",
+  "Keep the line open with saline as prescribed.",
+  "Check the patient's ID against the unit.",
+  "Call for urgent medical review and follow local reaction protocols; anaphylaxis and ABO incompatibility are emergencies."
+ ],
+ "terms": [
+  "stop the transfusion",
+  "saline",
+  "check the patient's ID",
+  "urgent medical review",
+  "rigors",
+  "impending doom",
+  "anaphylaxis",
+  "ABO incompatibility"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Stop",
+  "Keep the line open",
+  "Check ID",
+  "Call for review"
+ ],
+ "steps": [
+  {
+   "label": "Stop",
+   "note": "the transfusion, at once"
+  },
+  {
+   "label": "Keep the line open",
+   "note": "with saline as prescribed"
+  },
+  {
+   "label": "Check ID",
+   "note": "patient against the unit"
+  },
+  {
+   "label": "Call for review",
+   "note": "urgent; follow the reaction protocol"
+  }
+ ]
+}

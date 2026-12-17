@@ -1,0 +1,79 @@
+{
+ "id": "nurs-postop-prevention",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Postoperative care",
+ "title": "Preventing post-operative complications",
+ "caption": "Most of these are prevented by the same few habits: getting people moving, removing devices promptly, and screening and checking at set times.",
+ "alt": "Six boxes, each a complication with how it is prevented: respiratory (early mobilisation, deep breathing, sitting upright); VTE (risk assessment, prophylaxis, mobilisation); infection (aseptic wound care, prompt removal of devices); urinary retention (monitor voiding, bladder scans); delirium (screening); pressure ulcers (especially after long operations).",
+ "description": [
+  "Respiratory: early mobilisation, deep breathing and coughing, sitting upright.",
+  "VTE: risk assessment, mechanical and drug prophylaxis as prescribed, mobilisation.",
+  "Infection: aseptic wound care, catheter and line care, prompt removal of devices.",
+  "Urinary retention: monitor voiding, use bladder scans.",
+  "Delirium: screen, especially in older adults.",
+  "Pressure ulcers: especially after long operations."
+ ],
+ "terms": [
+  "Respiratory",
+  "early mobilisation",
+  "deep breathing",
+  "VTE",
+  "prophylaxis",
+  "Infection",
+  "aseptic technique",
+  "Urinary retention",
+  "bladder scans",
+  "Delirium",
+  "Pressure ulcers"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Chest",
+   "col": 0,
+   "row": 0,
+   "note": "mobilise early; deep breathing and coughing; sit upright",
+   "colour": "a1"
+  },
+  {
+   "label": "VTE",
+   "col": 1,
+   "row": 0,
+   "note": "risk assessment; prophylaxis as prescribed; mobilise",
+   "colour": "a5"
+  },
+  {
+   "label": "Infection",
+   "col": 2,
+   "row": 0,
+   "note": "aseptic wound care; remove devices promptly",
+   "colour": "a4"
+  },
+  {
+   "label": "Urinary retention",
+   "col": 0,
+   "row": 1,
+   "note": "monitor voiding; bladder scans",
+   "colour": "a3"
+  },
+  {
+   "label": "Delirium",
+   "col": 1,
+   "row": 1,
+   "note": "screen, especially older adults",
+   "colour": "a2"
+  },
+  {
+   "label": "Pressure ulcers",
+   "col": 2,
+   "row": 1,
+   "note": "especially after long operations",
+   "colour": "a2"
+  }
+ ]
+}

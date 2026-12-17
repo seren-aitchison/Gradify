@@ -1,0 +1,60 @@
+{
+ "id": "nurs-transfusion-steps",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Haematology nursing",
+ "title": "A safe blood transfusion",
+ "caption": "Most serious transfusion errors are identification errors, so the patient is positively identified at every step. Observations are timed to catch reactions, which are most likely early in each unit.",
+ "alt": "A chain of five steps: prescribed with a documented indication and consented; positive identification at sampling and collection; bedside checks of identity, component, group, expiry and special requirements; observations before starting, 15 minutes into each unit and at the end; completed within the local time limit, with errors and reactions reported to SHOT.",
+ "description": [
+  "Prescribed with a documented indication; consent where possible.",
+  "Positive patient identification at sampling, collection and administration, using the identity band.",
+  "Bedside checks: identity matches the component label and prescription; component type, blood group compatibility, expiry, special requirements such as irradiated, and pack integrity.",
+  "Observations before starting, 15 minutes after the start of each unit, at the end, and whenever the patient feels unwell.",
+  "Errors and reactions are reported to SHOT and the MHRA (SABRE)."
+ ],
+ "terms": [
+  "prescribed",
+  "consented",
+  "Positive patient identification",
+  "identity band",
+  "Bedside checks",
+  "blood group compatibility",
+  "expiry",
+  "irradiated",
+  "15 minutes",
+  "Serious Hazards of Transfusion",
+  "SHOT"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Prescribe and consent",
+  "Identify",
+  "Bedside checks",
+  "Observe",
+  "Report"
+ ],
+ "steps": [
+  {
+   "label": "Prescribe and consent",
+   "note": "documented indication"
+  },
+  {
+   "label": "Identify",
+   "note": "at sampling, collection and the bedside"
+  },
+  {
+   "label": "Bedside checks",
+   "note": "ID, component, group, expiry, special requirements"
+  },
+  {
+   "label": "Observe",
+   "note": "before, at 15 minutes, at the end"
+  },
+  {
+   "label": "Report",
+   "note": "errors and reactions to SHOT"
+  }
+ ]
+}

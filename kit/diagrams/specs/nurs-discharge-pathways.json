@@ -1,0 +1,59 @@
+{
+ "id": "nurs-discharge-pathways",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Discharge planning",
+ "title": "Discharge pathways 0 to 3 (England)",
+ "caption": "The pathway describes the support the person needs on leaving hospital. Under discharge to assess, longer-term needs are assessed after they leave, not while they wait in a bed.",
+ "alt": "Four layers: pathway 0, simple discharge home with no new support; pathway 1, home with new or extra support such as reablement; pathway 2, a rehabilitation or short-term care bed; pathway 3, a care home bed for people likely to need long-term care.",
+ "description": [
+  "Pathway 0: simple discharge home with no new support.",
+  "Pathway 1: home with new or extra support, such as reablement or community nursing.",
+  "Pathway 2: to a rehabilitation or short-term care bed.",
+  "Pathway 3: to a care home bed for people likely to need long-term care.",
+  "Discharge to assess: longer-term needs are assessed after leaving hospital rather than before."
+ ],
+ "terms": [
+  "Pathway 0",
+  "Pathway 1",
+  "Pathway 2",
+  "Pathway 3",
+  "reablement",
+  "rehabilitation",
+  "short-term care bed",
+  "care home",
+  "Discharge to assess"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "expect": [
+  "Pathway 0",
+  "Pathway 1",
+  "Pathway 2",
+  "Pathway 3"
+ ],
+ "arrowLabel": "more support needed",
+ "items": [
+  {
+   "label": "Pathway 0",
+   "detail": "home, with no new support",
+   "colour": "good"
+  },
+  {
+   "label": "Pathway 1",
+   "detail": "home with new or extra support: reablement, community nursing",
+   "colour": "a1"
+  },
+  {
+   "label": "Pathway 2",
+   "detail": "a rehabilitation or short-term care bed",
+   "colour": "a5"
+  },
+  {
+   "label": "Pathway 3",
+   "detail": "a care home bed, likely long-term",
+   "colour": "a3"
+  }
+ ]
+}

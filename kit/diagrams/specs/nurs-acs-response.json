@@ -1,0 +1,59 @@
+{
+ "id": "nurs-acs-response",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Cardiovascular nursing",
+ "title": "Responding to suspected acute coronary syndrome",
+ "caption": "Treat chest pain as cardiac until it has been assessed. The ECG comes first because it decides the pathway, including whether the person goes for primary PCI.",
+ "alt": "A chain of five steps: record a 12-lead ECG and show it to a clinician immediately; observations, pain assessment and IV access, with oxygen only if saturation is below target; prescribed medicines such as aspirin and analgesia; monitor for arrhythmias and deterioration; prepare for transfer to primary PCI or a coronary care unit. Reassure throughout.",
+ "description": [
+  "Record a 12-lead ECG promptly and show it to a clinician immediately, following the local chest pain pathway.",
+  "Observations, pain assessment and IV access; oxygen only if saturation is below target.",
+  "Give prescribed medicines, such as aspirin and analgesia, per the pathway.",
+  "Monitor for arrhythmias and deterioration.",
+  "Prepare for transfer to primary PCI or a coronary care unit where indicated.",
+  "Reassure: fear and anxiety are common."
+ ],
+ "terms": [
+  "12-lead ECG",
+  "chest pain pathway",
+  "IV access",
+  "oxygen only if saturation is below target",
+  "aspirin",
+  "arrhythmias",
+  "primary PCI",
+  "coronary care unit"
+ ],
+ "kind": "chain",
+ "expect": [
+  "12-lead ECG",
+  "Assess",
+  "Medicines",
+  "Monitor",
+  "Transfer"
+ ],
+ "steps": [
+  {
+   "label": "12-lead ECG",
+   "note": "promptly; show a clinician immediately"
+  },
+  {
+   "label": "Assess",
+   "note": "observations, pain, IV access; oxygen only if below target"
+  },
+  {
+   "label": "Medicines",
+   "note": "aspirin and analgesia, per the pathway"
+  },
+  {
+   "label": "Monitor",
+   "note": "arrhythmias and deterioration"
+  },
+  {
+   "label": "Transfer",
+   "note": "primary PCI or coronary care unit"
+  }
+ ],
+ "end": "Reassure throughout: fear and anxiety are common"
+}

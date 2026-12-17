@@ -117015,6 +117015,11 @@
     "course": "nursing",
     "lesson": "Mental Capacity Act 2005",
     "unit": "u17"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Law and professional considerations in adult nursing",
+    "unit": "u10"
    }
   ],
   "renderer": "decision-tree",
@@ -117034,6 +117039,11 @@
     "name": "also placed in nursing: Mental Capacity Act 2005",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u17.js"
+   },
+   {
+    "name": "also placed in nursing: Law and professional considerations in adult nursing",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -117702,6 +117712,11 @@
     "course": "nursing",
     "lesson": "Clinical prioritisation",
     "unit": "u07"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Adult health assessment",
+    "unit": "u10"
    }
   ],
   "renderer": "process",
@@ -117731,6 +117746,11 @@
     "name": "also placed in nursing: Clinical prioritisation",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u07.js"
+   },
+   {
+    "name": "also placed in nursing: Adult health assessment",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -117945,7 +117965,13 @@
   ],
   "course": "nursing",
   "lesson": "Neurological observations",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Neurological nursing",
+    "unit": "u10"
+   }
+  ],
   "renderer": "scorecard",
   "status": "validated",
   "review": null,
@@ -117958,6 +117984,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Neurological nursing",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -118120,6 +118151,16 @@
     "course": "nursing",
     "lesson": "NEWS2",
     "unit": "u09"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Adult health assessment",
+    "unit": "u10"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Medical nursing",
+    "unit": "u10"
    }
   ],
   "renderer": "bands",
@@ -118139,6 +118180,16 @@
     "name": "also placed in nursing: NEWS2",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u09.js"
+   },
+   {
+    "name": "also placed in nursing: Adult health assessment",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js"
+   },
+   {
+    "name": "also placed in nursing: Medical nursing",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -118961,7 +119012,13 @@
   ],
   "course": "nursing",
   "lesson": "Acute kidney injury",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Renal nursing",
+    "unit": "u10"
+   }
+  ],
   "renderer": "flow",
   "status": "validated",
   "review": null,
@@ -118974,6 +119031,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Renal nursing",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -119003,7 +119065,13 @@
   ],
   "course": "nursing",
   "lesson": "Asthma",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Respiratory nursing",
+    "unit": "u10"
+   }
+  ],
   "renderer": "bands",
   "status": "validated",
   "review": null,
@@ -119016,6 +119084,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Respiratory nursing",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -119202,6 +119275,11 @@
     "course": "nursing",
     "lesson": "Stroke recognition",
     "unit": "u09"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Neurological nursing",
+    "unit": "u10"
    }
   ],
   "renderer": "process",
@@ -119221,6 +119299,11 @@
     "name": "also placed in nursing: Stroke recognition",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u09.js"
+   },
+   {
+    "name": "also placed in nursing: Neurological nursing",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -119267,6 +119350,11 @@
     "course": "nursing",
     "lesson": "Sepsis recognition",
     "unit": "u08"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Infection and infectious disease",
+    "unit": "u10"
    }
   ],
   "renderer": "blocks",
@@ -119286,6 +119374,11 @@
     "name": "also placed in nursing: Sepsis recognition",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u08.js"
+   },
+   {
+    "name": "also placed in nursing: Infection and infectious disease",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -119906,7 +119999,13 @@
   ],
   "course": "nursing",
   "lesson": "Delirium",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Older adult care",
+    "unit": "u10"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -119919,6 +120018,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Older adult care",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -120739,6 +120843,943 @@
     "name": "the lesson names 3 layers",
     "ok": true,
     "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-acs-response": {
+  "title": "Responding to suspected acute coronary syndrome",
+  "caption": "Treat chest pain as cardiac until it has been assessed. The ECG comes first because it decides the pathway, including whether the person goes for primary PCI.",
+  "alt": "A chain of five steps: record a 12-lead ECG and show it to a clinician immediately; observations, pain assessment and IV access, with oxygen only if saturation is below target; prescribed medicines such as aspirin and analgesia; monitor for arrhythmias and deterioration; prepare for transfer to primary PCI or a coronary care unit. Reassure throughout.",
+  "description": [
+   "Record a 12-lead ECG promptly and show it to a clinician immediately, following the local chest pain pathway.",
+   "Observations, pain assessment and IV access; oxygen only if saturation is below target.",
+   "Give prescribed medicines, such as aspirin and analgesia, per the pathway.",
+   "Monitor for arrhythmias and deterioration.",
+   "Prepare for transfer to primary PCI or a coronary care unit where indicated.",
+   "Reassure: fear and anxiety are common."
+  ],
+  "course": "nursing",
+  "lesson": "Cardiovascular nursing",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Cardiovascular nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "12-lead ECG → Assess → Medicines → Monitor → Transfer"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-anticipatory-medicines": {
+  "title": "Anticipatory medicines: the five symptoms",
+  "caption": "Prescribing in advance for these five means a symptom can be treated quickly, by subcutaneous injection, at home or in hospital, without waiting for a prescriber.",
+  "alt": "Anticipatory medicines in the centre, usually given subcutaneously, with the five symptoms around them: pain, breathlessness, nausea and vomiting, agitation and restlessness, and respiratory tract secretions.",
+  "description": [
+   "Anticipatory medicines are prescribed in advance for five common symptoms at the end of life.",
+   "Pain; breathlessness; nausea and vomiting; agitation and restlessness; respiratory tract secretions.",
+   "They are usually given by subcutaneous injection."
+  ],
+  "course": "nursing",
+  "lesson": "End-of-life care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: End-of-life care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Pain, Breathlessness, Nausea and vomiting, Agitation and restlessness, Respiratory secretions"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-clinical-frailty-scale": {
+  "title": "The Clinical Frailty Scale",
+  "caption": "The score describes how the person was before this illness, usually two weeks before, not how they are on the worst day in hospital.",
+  "alt": "Nine levels from 1, very fit, through managing well and living with very mild, mild, moderate, severe and very severe frailty, to 9, terminally ill.",
+  "description": [
+   "The Clinical Frailty Scale runs from 1 (very fit) to 9 (terminally ill).",
+   "Levels 4 to 8 describe living with very mild, mild, moderate, severe and very severe frailty.",
+   "It is scored on function before the current illness, usually two weeks before."
+  ],
+  "course": "nursing",
+  "lesson": "Frailty",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Frailty"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "1 Very fit > 2 Fit > 3 Managing well > 4 Very mild frailty > 5 Mild frailty > 6 Moderate frailty > 7 Severe frailty > 8 Very severe frailty > 9 Terminally ill"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "9 layers"
+   },
+   {
+    "name": "the lesson names 9 layers",
+    "ok": true,
+    "detail": "9 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-discharge-pathways": {
+  "title": "Discharge pathways 0 to 3 (England)",
+  "caption": "The pathway describes the support the person needs on leaving hospital. Under discharge to assess, longer-term needs are assessed after they leave, not while they wait in a bed.",
+  "alt": "Four layers: pathway 0, simple discharge home with no new support; pathway 1, home with new or extra support such as reablement; pathway 2, a rehabilitation or short-term care bed; pathway 3, a care home bed for people likely to need long-term care.",
+  "description": [
+   "Pathway 0: simple discharge home with no new support.",
+   "Pathway 1: home with new or extra support, such as reablement or community nursing.",
+   "Pathway 2: to a rehabilitation or short-term care bed.",
+   "Pathway 3: to a care home bed for people likely to need long-term care.",
+   "Discharge to assess: longer-term needs are assessed after leaving hospital rather than before."
+  ],
+  "course": "nursing",
+  "lesson": "Discharge planning",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Discharge planning"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Pathway 0 > Pathway 1 > Pathway 2 > Pathway 3"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-dka-hhs": {
+  "title": "DKA and HHS compared",
+  "caption": "Both are hyperglycaemic emergencies, but they differ in who gets them, how fast they come on and what drives them: ketones and acidosis in DKA, extreme glucose and dehydration in HHS.",
+  "alt": "Two columns. Diabetic ketoacidosis: usually type 1 diabetes; raised ketones (3.0 mmol/L or more) and acidosis; vomiting, abdominal pain, deep rapid breathing; can occur at near-normal glucose with SGLT2 inhibitors. Hyperosmolar hyperglycaemic state: usually type 2 diabetes; very high glucose and dehydration, often with confusion, developing over days.",
+  "description": [
+   "DKA: usually type 1 diabetes; blood ketones 3.0 mmol/L or more and acidosis; vomiting, abdominal pain, dehydration, deep rapid breathing and drowsiness.",
+   "DKA can occur with near-normal glucose in people taking SGLT2 inhibitors; it needs fixed-rate insulin, fluids and potassium monitoring.",
+   "HHS: usually type 2 diabetes; very high glucose and dehydration, often with confusion, developing over days."
+  ],
+  "course": "nursing",
+  "lesson": "Diabetes care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Diabetes care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Course, DKA, HHS, Treatment"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-geriatric-syndromes": {
+  "title": "Geriatric syndromes",
+  "caption": "In older people, acute illness often shows itself through one of these rather than through classic symptoms. A fall or new confusion is a reason to look for the underlying cause.",
+  "alt": "An older person with acute illness in the centre, with five ways it often presents around them: falls, delirium, incontinence, immobility and functional decline.",
+  "description": [
+   "Older people often present with falls, delirium, incontinence, immobility and functional decline rather than classic symptoms of illness."
+  ],
+  "course": "nursing",
+  "lesson": "Older adult care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Older adult care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Falls, Delirium, Incontinence, Immobility, Functional decline"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-hypo-treatment": {
+  "title": "Treating hypoglycaemia",
+  "caption": "Four is the floor. Whether the person can safely swallow decides the route; never give anything by mouth to someone who can't. Once glucose is back up, look for the cause.",
+  "alt": "A decision. Is blood glucose below 4.0 mmol/L in someone on glucose-lowering medicines? If not, it isn't hypoglycaemia by this definition. If it is: is the person conscious and able to swallow? If yes, give 15–20 g of quick-acting carbohydrate, recheck after 10–15 minutes, repeat up to three times, then a longer-acting carbohydrate. If no, call for help and give glucagon IM or IV glucose as per protocol, with nothing by mouth.",
+  "description": [
+   "Hypoglycaemia is a blood glucose below 4.0 mmol/L in a person on glucose-lowering medicines.",
+   "Conscious and able to swallow: 15–20 g of quick-acting carbohydrate, recheck after 10–15 minutes, repeat up to three times, then a longer-acting carbohydrate.",
+   "Unconscious or unable to swallow: call for help; glucagon IM or IV glucose as per protocol; nothing by mouth.",
+   "Afterwards look for the cause: a missed meal, too much insulin, alcohol, kidney impairment."
+  ],
+  "course": "nursing",
+  "lesson": "Diabetes care",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Diabetes care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "nurs-kidney-failure-options": {
+  "title": "Options when the kidneys fail",
+  "caption": "Each option brings its own nursing priorities. The fistula arm is protected for life, cloudy peritoneal fluid suggests peritonitis, and transplant medicines must be taken exactly as prescribed.",
+  "alt": "Four boxes: haemodialysis, with the arteriovenous fistula protected; peritoneal dialysis, with aseptic exchanges; transplantation, with lifelong immunosuppression; and conservative kidney management, with palliative support.",
+  "description": [
+   "Haemodialysis: protect the arteriovenous fistula (no blood pressure cuffs, cannulation or blood tests in that arm); check the thrill and bruit.",
+   "Peritoneal dialysis: aseptic exchanges; cloudy fluid and abdominal pain suggest peritonitis.",
+   "Transplant: lifelong immunosuppression; monitor for rejection and infection.",
+   "Conservative kidney management: a valid choice for some older or frail people, with palliative support."
+  ],
+  "course": "nursing",
+  "lesson": "Renal nursing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Renal nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Conservative management, Haemodialysis, Peritoneal dialysis, Transplant"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-leg-ulcer-types": {
+  "title": "Venous and arterial leg ulcers",
+  "caption": "Telling them apart matters because compression helps venous ulcers but can harm a limb with poor arterial supply.",
+  "alt": "Two columns. Venous ulcers: moderate exudate, around the ankle, often with oedema and skin changes. Arterial ulcers: punched-out, painful, on the foot, with poor pulses.",
+  "description": [
+   "Venous leg ulcers: moderate exudate, around the ankle, often with oedema and skin changes.",
+   "Arterial leg ulcers: punched-out, painful, on the foot, with poor pulses."
+  ],
+  "course": "nursing",
+  "lesson": "Dermatology nursing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Dermatology nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Arterial, Venous"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-neurovascular-obs": {
+  "title": "Neurovascular observations",
+  "caption": "Each check is compared with the other limb. In compartment syndrome the early sign is pain out of proportion and on passive stretch; numbness, pallor and absent pulses come late, when damage may already be done.",
+  "alt": "Six boxes for the limb checks: colour, warmth, capillary refill, pulses, sensation and movement, each compared with the other limb, with a note that pain out of proportion and on passive stretch is the early sign of compartment syndrome.",
+  "description": [
+   "Check the affected limb for colour, warmth, capillary refill, pulses, sensation and movement, compared with the other limb.",
+   "Compartment syndrome: the key early sign is pain out of proportion to the injury and pain on passive stretch.",
+   "Numbness, pallor and absent pulses are late signs; it is a surgical emergency."
+  ],
+  "course": "nursing",
+  "lesson": "Musculoskeletal nursing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Musculoskeletal nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-oncology-emergencies": {
+  "title": "Oncological emergencies",
+  "caption": "Each has a recognisable pattern. Neutropenic sepsis and spinal cord compression are the two where hours matter most: antibiotics within an hour, imaging and treatment before paralysis sets in.",
+  "alt": "Five boxes: neutropenic sepsis (unwell or above 38°C after chemotherapy; antibiotics within 1 hour); metastatic spinal cord compression (new back pain with leg weakness or bladder change); hypercalcaemia (thirst, confusion, constipation); superior vena cava obstruction (facial and arm swelling); tumour lysis syndrome (electrolyte disturbance after starting treatment).",
+  "description": [
+   "Neutropenic sepsis: suspect in anyone unwell or above 38°C during or after chemotherapy; empirical antibiotics within 1 hour.",
+   "Metastatic spinal cord compression: new back or neck pain with leg weakness, sensory changes or bladder or bowel dysfunction; urgent imaging.",
+   "Hypercalcaemia: thirst, confusion, constipation, drowsiness.",
+   "Superior vena cava obstruction: facial and arm swelling, breathlessness.",
+   "Tumour lysis syndrome: electrolyte disturbances after starting treatment for some cancers."
+  ],
+  "course": "nursing",
+  "lesson": "Oncology nursing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Oncology nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-postop-complications": {
+  "title": "Early and later complications after surgery",
+  "caption": "What to watch for changes with time after the operation: bleeding, airway and circulation problems come first; infection, clots, ileus and leaks follow over days.",
+  "alt": "Two columns. Early complications: haemorrhage (tachycardia, hypotension, rising drain output), airway problems and hypoxia, hypotension, nausea and vomiting, urinary retention and delirium. Later complications: infection of the wound, chest or urine, VTE, ileus, and anastomotic leak after bowel surgery.",
+  "description": [
+   "Early: haemorrhage, shown by tachycardia, hypotension and increasing drain output.",
+   "Early: airway problems, hypoxia, hypotension, post-operative nausea and vomiting, urinary retention and delirium.",
+   "Later: infection of the wound, chest or urine, and VTE.",
+   "Later: ileus, and anastomotic leak after bowel surgery (pain, fever, tachycardia, deterioration)."
+  ],
+  "course": "nursing",
+  "lesson": "Surgical nursing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Surgical nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Early: airway and more, Early: bleeding, Later: gut, Later: infection and VTE"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-postop-prevention": {
+  "title": "Preventing post-operative complications",
+  "caption": "Most of these are prevented by the same few habits: getting people moving, removing devices promptly, and screening and checking at set times.",
+  "alt": "Six boxes, each a complication with how it is prevented: respiratory (early mobilisation, deep breathing, sitting upright); VTE (risk assessment, prophylaxis, mobilisation); infection (aseptic wound care, prompt removal of devices); urinary retention (monitor voiding, bladder scans); delirium (screening); pressure ulcers (especially after long operations).",
+  "description": [
+   "Respiratory: early mobilisation, deep breathing and coughing, sitting upright.",
+   "VTE: risk assessment, mechanical and drug prophylaxis as prescribed, mobilisation.",
+   "Infection: aseptic wound care, catheter and line care, prompt removal of devices.",
+   "Urinary retention: monitor voiding, use bladder scans.",
+   "Delirium: screen, especially in older adults.",
+   "Pressure ulcers: especially after long operations."
+  ],
+  "course": "nursing",
+  "lesson": "Postoperative care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Postoperative care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-preop-pathway": {
+  "title": "Getting a patient ready for theatre",
+  "caption": "Each step catches a different risk before anaesthesia. Fasting is measured back from the time of anaesthesia, not from midnight, so people aren't left dehydrated by unnecessarily long fasts.",
+  "alt": "A chain of five steps: pre-operative assessment; consent, obtained by the surgeon, with the nurse checking understanding; fasting, with no food for 6 hours and clear fluids until 2 hours before anaesthesia; the pre-operative checklist; and the WHO Surgical Safety Checklist in theatre (sign in, time out, sign out).",
+  "description": [
+   "Pre-operative assessment: history, medicines to stop or continue (including anticoagulants and diabetes medicines), allergies, frailty and anaesthetic risk.",
+   "Consent is obtained by the surgeon; the nurse checks understanding and flags concerns.",
+   "Fasting: commonly no food for 6 hours and clear fluids until 2 hours before anaesthesia; avoid unnecessarily long fasting.",
+   "Pre-operative checklist: identity, consent, site marking, allergies, fasting, jewellery and prostheses, VTE assessment, blood results, pregnancy test where relevant.",
+   "In theatre, the WHO Surgical Safety Checklist: sign in, time out, sign out."
+  ],
+  "course": "nursing",
+  "lesson": "Surgical nursing",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Surgical nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Pre-operative assessment → Consent → Fasting → Pre-operative checklist → WHO checklist"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-thyroid-compare": {
+  "title": "Under- and overactive thyroid",
+  "caption": "The two conditions are near mirror images: hypothyroidism slows the body down and hyperthyroidism speeds it up, so weight, temperature tolerance and pulse move in opposite directions.",
+  "alt": "Two columns comparing hypothyroidism (tiredness, weight gain, cold intolerance, constipation, slow pulse; levothyroxine) with hyperthyroidism (weight loss, anxiety, heat intolerance, tremor, palpitations, fast or irregular pulse; antithyroid medicines, radioactive iodine or surgery).",
+  "description": [
+   "Hypothyroidism: tiredness, weight gain, cold intolerance, constipation, slow pulse; treated with levothyroxine taken consistently.",
+   "Hyperthyroidism: weight loss, anxiety, heat intolerance, tremor, palpitations, fast or irregular pulse; treated with antithyroid medicines, radioactive iodine or surgery."
+  ],
+  "course": "nursing",
+  "lesson": "Endocrine nursing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Endocrine nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Hyperthyroidism, Hypothyroidism, Treatment, Treatment"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-transfusion-reaction": {
+  "title": "Suspected transfusion reaction",
+  "caption": "Stop first: every extra millilitre of an incompatible unit adds harm. Keeping the line open with saline keeps venous access for treatment.",
+  "alt": "A chain of four actions when a reaction is suspected (fever, rigors, rash, breathlessness, hypotension, back pain, a feeling of impending doom): stop the transfusion; keep the line open with saline as prescribed; check the patient's ID against the unit; call for urgent medical review and follow local protocols.",
+  "description": [
+   "Signs include fever, rigors, rash, itching, breathlessness, hypotension, tachycardia, back or loin pain, and a feeling of impending doom.",
+   "Stop the transfusion.",
+   "Keep the line open with saline as prescribed.",
+   "Check the patient's ID against the unit.",
+   "Call for urgent medical review and follow local reaction protocols; anaphylaxis and ABO incompatibility are emergencies."
+  ],
+  "course": "nursing",
+  "lesson": "Haematology nursing",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Haematology nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Stop → Keep the line open → Check ID → Call for review"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-transfusion-steps": {
+  "title": "A safe blood transfusion",
+  "caption": "Most serious transfusion errors are identification errors, so the patient is positively identified at every step. Observations are timed to catch reactions, which are most likely early in each unit.",
+  "alt": "A chain of five steps: prescribed with a documented indication and consented; positive identification at sampling and collection; bedside checks of identity, component, group, expiry and special requirements; observations before starting, 15 minutes into each unit and at the end; completed within the local time limit, with errors and reactions reported to SHOT.",
+  "description": [
+   "Prescribed with a documented indication; consent where possible.",
+   "Positive patient identification at sampling, collection and administration, using the identity band.",
+   "Bedside checks: identity matches the component label and prescription; component type, blood group compatibility, expiry, special requirements such as irradiated, and pack integrity.",
+   "Observations before starting, 15 minutes after the start of each unit, at the end, and whenever the patient feels unwell.",
+   "Errors and reactions are reported to SHOT and the MHRA (SABRE)."
+  ],
+  "course": "nursing",
+  "lesson": "Haematology nursing",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Haematology nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Prescribe and consent → Identify → Bedside checks → Observe → Report"
    },
    {
     "name": "every term on the diagram is in the lesson",

@@ -1,0 +1,48 @@
+{
+ "id": "nurs-leg-ulcer-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Dermatology nursing",
+ "title": "Venous and arterial leg ulcers",
+ "caption": "Telling them apart matters because compression helps venous ulcers but can harm a limb with poor arterial supply.",
+ "alt": "Two columns. Venous ulcers: moderate exudate, around the ankle, often with oedema and skin changes. Arterial ulcers: punched-out, painful, on the foot, with poor pulses.",
+ "description": [
+  "Venous leg ulcers: moderate exudate, around the ankle, often with oedema and skin changes.",
+  "Arterial leg ulcers: punched-out, painful, on the foot, with poor pulses."
+ ],
+ "terms": [
+  "venous",
+  "arterial",
+  "exudate",
+  "ankle",
+  "oedema",
+  "punched-out",
+  "foot",
+  "poor pulses"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "expect": [
+  "Venous",
+  "Arterial"
+ ],
+ "blocks": [
+  {
+   "label": "Venous",
+   "col": 0,
+   "row": 0,
+   "note": "around the ankle; moderate exudate; oedema and skin changes",
+   "colour": "a1"
+  },
+  {
+   "label": "Arterial",
+   "col": 1,
+   "row": 0,
+   "note": "on the foot; punched-out and painful; poor pulses",
+   "colour": "bad"
+  }
+ ]
+}

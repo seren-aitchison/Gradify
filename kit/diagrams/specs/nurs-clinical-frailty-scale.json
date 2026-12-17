@@ -1,0 +1,83 @@
+{
+ "id": "nurs-clinical-frailty-scale",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Frailty",
+ "title": "The Clinical Frailty Scale",
+ "caption": "The score describes how the person was before this illness, usually two weeks before, not how they are on the worst day in hospital.",
+ "alt": "Nine levels from 1, very fit, through managing well and living with very mild, mild, moderate, severe and very severe frailty, to 9, terminally ill.",
+ "description": [
+  "The Clinical Frailty Scale runs from 1 (very fit) to 9 (terminally ill).",
+  "Levels 4 to 8 describe living with very mild, mild, moderate, severe and very severe frailty.",
+  "It is scored on function before the current illness, usually two weeks before."
+ ],
+ "terms": [
+  "Clinical Frailty Scale",
+  "very fit",
+  "terminally ill",
+  "before the current illness",
+  "two weeks"
+ ],
+ "shape": "stack",
+ "count": 9,
+ "arrowLabel": "scored on function two weeks before this illness",
+ "expect": [
+  "1 Very fit",
+  "2 Fit",
+  "3 Managing well",
+  "4 Very mild frailty",
+  "5 Mild frailty",
+  "6 Moderate frailty",
+  "7 Severe frailty",
+  "8 Very severe frailty",
+  "9 Terminally ill"
+ ],
+ "items": [
+  {
+   "label": "1 Very fit",
+   "detail": "robust, active, energetic",
+   "colour": "good"
+  },
+  {
+   "label": "2 Fit",
+   "detail": "no active disease symptoms",
+   "colour": "good"
+  },
+  {
+   "label": "3 Managing well",
+   "detail": "medical problems well controlled",
+   "colour": "good"
+  },
+  {
+   "label": "4 Very mild frailty",
+   "detail": "slowed up; tired during the day",
+   "colour": "a1"
+  },
+  {
+   "label": "5 Mild frailty",
+   "detail": "help with higher-order activities",
+   "colour": "a1"
+  },
+  {
+   "label": "6 Moderate frailty",
+   "detail": "help with outside activities and housekeeping",
+   "colour": "a3"
+  },
+  {
+   "label": "7 Severe frailty",
+   "detail": "dependent for personal care",
+   "colour": "a3"
+  },
+  {
+   "label": "8 Very severe frailty",
+   "detail": "completely dependent; approaching end of life",
+   "colour": "bad"
+  },
+  {
+   "label": "9 Terminally ill",
+   "detail": "life expectancy under 6 months",
+   "colour": "bad"
+  }
+ ]
+}

@@ -76,5 +76,12 @@
    "from": "post",
    "to": "gfr"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Renal nursing",
+   "unit": "u10"
+  }
  ]
 }

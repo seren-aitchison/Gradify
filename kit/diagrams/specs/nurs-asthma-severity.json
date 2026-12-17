@@ -65,5 +65,12 @@
    "x": 62,
    "value": "Moderate"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Respiratory nursing",
+   "unit": "u10"
+  }
  ]
 }

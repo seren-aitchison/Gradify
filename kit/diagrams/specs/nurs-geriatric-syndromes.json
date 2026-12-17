@@ -1,0 +1,48 @@
+{
+ "id": "nurs-geriatric-syndromes",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Older adult care",
+ "title": "Geriatric syndromes",
+ "caption": "In older people, acute illness often shows itself through one of these rather than through classic symptoms. A fall or new confusion is a reason to look for the underlying cause.",
+ "alt": "An older person with acute illness in the centre, with five ways it often presents around them: falls, delirium, incontinence, immobility and functional decline.",
+ "description": [
+  "Older people often present with falls, delirium, incontinence, immobility and functional decline rather than classic symptoms of illness."
+ ],
+ "terms": [
+  "falls",
+  "delirium",
+  "incontinence",
+  "immobility",
+  "functional decline"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Acute illness",
+  "note": "in an older person"
+ },
+ "arms": [
+  {
+   "label": "Falls",
+   "dir": 0
+  },
+  {
+   "label": "Delirium",
+   "dir": 72
+  },
+  {
+   "label": "Incontinence",
+   "dir": 144
+  },
+  {
+   "label": "Immobility",
+   "dir": 216
+  },
+  {
+   "label": "Functional decline",
+   "dir": 288
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": "nurs-anticipatory-medicines",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "End-of-life care",
+ "title": "Anticipatory medicines: the five symptoms",
+ "caption": "Prescribing in advance for these five means a symptom can be treated quickly, by subcutaneous injection, at home or in hospital, without waiting for a prescriber.",
+ "alt": "Anticipatory medicines in the centre, usually given subcutaneously, with the five symptoms around them: pain, breathlessness, nausea and vomiting, agitation and restlessness, and respiratory tract secretions.",
+ "description": [
+  "Anticipatory medicines are prescribed in advance for five common symptoms at the end of life.",
+  "Pain; breathlessness; nausea and vomiting; agitation and restlessness; respiratory tract secretions.",
+  "They are usually given by subcutaneous injection."
+ ],
+ "terms": [
+  "Anticipatory medicines",
+  "pain",
+  "breathlessness",
+  "nausea and vomiting",
+  "agitation and restlessness",
+  "respiratory tract secretions",
+  "subcutaneous"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Anticipatory medicines",
+  "note": "usually subcutaneous"
+ },
+ "arms": [
+  {
+   "label": "Pain",
+   "dir": 0
+  },
+  {
+   "label": "Breathlessness",
+   "dir": 72
+  },
+  {
+   "label": "Nausea and vomiting",
+   "dir": 144
+  },
+  {
+   "label": "Agitation and restlessness",
+   "dir": 216
+  },
+  {
+   "label": "Respiratory secretions",
+   "dir": 288
+  }
+ ]
+}

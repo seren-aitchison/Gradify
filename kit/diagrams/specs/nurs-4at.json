@@ -64,5 +64,12 @@
    "note": "or fluctuating course: no 0; yes 4",
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Older adult care",
+   "unit": "u10"
+  }
  ]
 }

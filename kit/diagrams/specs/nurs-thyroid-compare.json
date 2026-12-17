@@ -1,0 +1,69 @@
+{
+ "id": "nurs-thyroid-compare",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Endocrine nursing",
+ "title": "Under- and overactive thyroid",
+ "caption": "The two conditions are near mirror images: hypothyroidism slows the body down and hyperthyroidism speeds it up, so weight, temperature tolerance and pulse move in opposite directions.",
+ "alt": "Two columns comparing hypothyroidism (tiredness, weight gain, cold intolerance, constipation, slow pulse; levothyroxine) with hyperthyroidism (weight loss, anxiety, heat intolerance, tremor, palpitations, fast or irregular pulse; antithyroid medicines, radioactive iodine or surgery).",
+ "description": [
+  "Hypothyroidism: tiredness, weight gain, cold intolerance, constipation, slow pulse; treated with levothyroxine taken consistently.",
+  "Hyperthyroidism: weight loss, anxiety, heat intolerance, tremor, palpitations, fast or irregular pulse; treated with antithyroid medicines, radioactive iodine or surgery."
+ ],
+ "terms": [
+  "Hypothyroidism",
+  "weight gain",
+  "cold intolerance",
+  "constipation",
+  "slow pulse",
+  "levothyroxine",
+  "Hyperthyroidism",
+  "weight loss",
+  "heat intolerance",
+  "tremor",
+  "palpitations",
+  "antithyroid medicines",
+  "radioactive iodine"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "expect": [
+  "Hypothyroidism",
+  "Hyperthyroidism",
+  "Treatment",
+  "Treatment"
+ ],
+ "blocks": [
+  {
+   "label": "Hypothyroidism",
+   "col": 0,
+   "row": 0,
+   "note": "tired, weight gain, cold intolerance, constipation, slow pulse",
+   "colour": "a1"
+  },
+  {
+   "label": "Hyperthyroidism",
+   "col": 1,
+   "row": 0,
+   "note": "weight loss, anxiety, heat intolerance, tremor, fast or irregular pulse",
+   "colour": "a3"
+  },
+  {
+   "label": "Treatment",
+   "col": 0,
+   "row": 1,
+   "note": "levothyroxine, taken consistently on an empty stomach",
+   "colour": "a1"
+  },
+  {
+   "label": "Treatment",
+   "col": 1,
+   "row": 1,
+   "note": "antithyroid medicines, radioactive iodine or surgery",
+   "colour": "a3"
+  }
+ ]
+}

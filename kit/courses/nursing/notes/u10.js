@@ -22,6 +22,8 @@ H: ABCDE and NEWS2
 - **NEWS2** scoring: a total of **5 or 6**, or **3 in any single parameter**, triggers an **urgent** response; a total of **7 or more** triggers an **emergency** response; follow the local escalation policy. Use the scale for SpO2 targets of 88–92% (scale 2) only when prescribed for people with confirmed hypercapnic respiratory failure.
 - New confusion scores 3 in NEWS2: never dismiss it.
 - NEWS2 isn't validated for pregnancy or children, which have their own tools.
+D: nurs-news2-response
+D: nurs-abcde
 H: Adapting assessment
 - **Older adults**: assess cognition (and know the baseline), frailty, falls, continence, nutrition, hearing and vision; illness often presents atypically.
 - **Communication needs**: use interpreters (not family members for clinical information), hearing loops, easy-read materials.
@@ -62,6 +64,7 @@ H: Nursing care of an acutely unwell medical patient
 - Symptom relief: breathlessness, pain, nausea.
 - Nutrition, hydration, skin, continence and mobility.
 - Communication with the person and family about diagnosis and plans.
+D: nurs-news2-response
 H: Hazards of hospital stays
 P: Medical patients, often older, are at risk of **hospital-acquired harms**: delirium, falls, pressure ulcers, VTE, healthcare-associated infections, deconditioning, malnutrition and medication errors. Bundles of preventive care (early mobilisation, hydration, sleep, orientation, VTE assessment and prophylaxis, regular skin checks) reduce these risks. Long stays also increase loss of independence, so discharge planning starts on admission.
 H: Working with the team
@@ -95,6 +98,7 @@ H: Pre-operative preparation
 - **Fasting**: commonly no food for **6 hours** and clear fluids until **2 hours** before anaesthesia (some units allow clear fluids closer to surgery); avoid unnecessarily long fasting, follow local anaesthetic guidance.
 - **Pre-operative checklist**: identity, consent, site marking, allergies, fasting, removal of jewellery and prostheses (as policy directs), VTE assessment, blood results, pregnancy test where relevant.
 - The **WHO Surgical Safety Checklist** is used in theatre (sign in, time out, sign out).
+D: nurs-preop-pathway
 H: Enhanced recovery
 P: **Enhanced recovery after surgery (ERAS)** programmes combine evidence-based measures: pre-operative education and optimisation, shorter fasting with carbohydrate drinks where suitable, minimally invasive surgery, multimodal analgesia that limits opioids, early eating and drinking, early mobilisation and early removal of drains and catheters. They reduce complications and length of stay.
 H: Post-operative monitoring
@@ -102,6 +106,7 @@ H: Post-operative monitoring
 - Pain, nausea, wound and drains, fluid balance and urine output, bowel function, mobility.
 - **Early complications**: haemorrhage (tachycardia, hypotension, increasing drain output), airway problems, hypoxia, hypotension, post-operative nausea and vomiting, urinary retention, delirium.
 - **Later complications**: infection (wound, chest, urine), VTE, ileus, anastomotic leak (in bowel surgery: pain, fever, tachycardia, deterioration).
+D: nurs-postop-complications
 K: Prepare patients safely with checklists and appropriate fasting, use enhanced recovery principles, and monitor closely to catch post-operative complications early.
 !: Fasting patients from midnight regardless of operation time. Prolonged fasting causes dehydration and distress; follow current fasting guidance.
 T: Enhanced recovery after surgery | An evidence-based programme of perioperative care to speed recovery and reduce complications
@@ -133,6 +138,7 @@ H: Suspected acute coronary syndrome
 - Give prescribed medicines (such as aspirin and analgesia) per the pathway.
 - Monitor for arrhythmias and deterioration; prepare for transfer to primary PCI or a coronary care unit where indicated.
 - Reassure: fear and anxiety are common.
+D: nurs-acs-response
 H: Heart failure
 - **Monitor**: daily weights (same time, same scales, after voiding), fluid balance, oedema, breathlessness, observations, renal function and electrolytes (especially with diuretics and ACE inhibitors or similar medicines).
 - **Treatment support**: diuretics, fluid restriction only if prescribed, positioning upright for breathlessness.
@@ -174,6 +180,7 @@ H: Acute exacerbations
 - **COPD**: controlled oxygen to target, nebulised bronchodilators (air-driven where hypercapnia is a risk), steroids and antibiotics as prescribed, blood gases when indicated; non-invasive ventilation (NIV) for hypercapnic respiratory failure in specialist areas.
 - **Acute asthma**: features of **life-threatening asthma** include SpO2 below 92%, peak flow below 33% of best or predicted, silent chest, cyanosis, poor respiratory effort, exhaustion, confusion or arrhythmia; this is an emergency. Give oxygen to target, nebulised bronchodilators and steroids as prescribed.
 - **Pneumonia**: oxygen, antibiotics on time, fluids, chest physiotherapy, early mobilisation, sepsis screening.
+D: nurs-asthma-severity
 H: Nursing interventions
 - **Positioning**: sitting upright, leaning forward with arms supported.
 - **Breathing techniques**: pursed-lip and paced breathing; a handheld fan can relieve breathlessness.
@@ -211,10 +218,12 @@ H: Neurological observations
 - **Pupils**: size, equality and reaction to light.
 - **Limb power** and movement, vital signs (late signs of raised intracranial pressure include rising blood pressure, slowing pulse and irregular breathing).
 - A **drop of 2 or more GCS points**, a new pupil change or new limb weakness needs urgent escalation.
+D: nurs-glasgow-coma-scale
 H: Stroke
 - **Recognise**: FAST (Face, Arms, Speech, Time to call 999), plus sudden visual loss, imbalance or severe headache.
 - **Hyperacute care**: urgent brain imaging; **thrombolysis** may be given within 4.5 hours of onset where suitable, and **thrombectomy** for selected people with large vessel occlusion. Know the time last seen well.
 - **Nursing priorities**: swallow screening before any oral intake, positioning, early mobilisation, observations, blood glucose, continence, communication support for aphasia, mood, and prevention of complications (aspiration, pressure ulcers, VTE).
+D: nurs-fast
 H: Epilepsy and seizures
 - During a seizure: keep the person safe, don't restrain or put anything in the mouth, time it, recovery position afterwards.
 - A seizure lasting **5 minutes or more**, or repeated seizures without recovery, needs emergency treatment (status epilepticus).
@@ -289,6 +298,7 @@ H: Acute kidney injury (AKI)
 - Common causes: dehydration, sepsis, hypotension, nephrotoxic medicines, obstruction.
 - **Nursing role**: identify people at risk, monitor urine output and fluid balance, respond to AKI warning alerts, review medicines with the team (for example, the "sick day" approach to temporarily stopping certain medicines when unwell, as advised), treat the cause, and check for urinary retention.
 - Escalate high potassium, very low urine output, fluid overload or acidosis.
+D: nurs-aki-causes
 H: Chronic kidney disease (CKD)
 - Staged by eGFR and albumin-to-creatinine ratio.
 - Complications include anaemia, bone mineral disorder, high blood pressure, fluid retention, high potassium and cardiovascular disease.
@@ -298,6 +308,7 @@ H: Dialysis and transplantation
 - **Peritoneal dialysis**: aseptic exchanges, watch for cloudy fluid and abdominal pain (possible peritonitis).
 - **Transplant**: lifelong immunosuppression; monitor for rejection and infection; medicines must be taken exactly as prescribed.
 - **Conservative kidney management** is a valid choice for some older or frail people, with palliative support.
+D: nurs-kidney-failure-options
 H: Medicines and renal function
 P: Many medicines are excreted by the kidneys and need dose adjustment or avoidance in kidney disease (for example, some antibiotics, opioids such as morphine, and metformin at lower eGFR). NSAIDs, ACE inhibitors, angiotensin receptor blockers and diuretics can worsen AKI in dehydration. Check renal function before giving such medicines and query prescriptions where needed.
 K: Spot and prevent AKI through monitoring and medicines review; support CKD, dialysis and transplant patients with fluid, electrolyte, access and medicines care.
@@ -329,6 +340,7 @@ H: Thyroid disease
 - **Hyperthyroidism**: weight loss, anxiety, heat intolerance, tremor, palpitations, fast or irregular pulse; treated with antithyroid medicines, radioactive iodine or surgery.
 - **After thyroid surgery**: watch for bleeding and airway compromise (neck swelling, stridor), and for low calcium (tingling around the mouth, cramps) if the parathyroids are affected.
 - Thyroid storm and myxoedema coma are rare emergencies.
+D: nurs-thyroid-compare
 H: Adrenal insufficiency and crisis
 - Causes: Addison's disease (primary), pituitary disease, and **long-term steroid use** suppressing the body's own cortisol.
 - **Adrenal crisis**: vomiting, abdominal pain, severe weakness, confusion, hypotension and shock. It is life-threatening and needs **immediate injected hydrocortisone** as prescribed and fluids.
@@ -370,9 +382,11 @@ H: Hypoglycaemia
 - **Treatment if conscious and able to swallow**: 15–20 g of quick-acting carbohydrate (for example, a measured amount of glucose tablets or fruit juice), recheck after 10–15 minutes, repeat up to three times; then a longer-acting carbohydrate.
 - **If unconscious or unable to swallow**: call for help; glucagon IM or IV glucose as per protocol; don't give anything by mouth.
 - Look for the cause (missed meal, too much insulin, alcohol, kidney impairment).
+D: nurs-hypo-treatment
 H: Diabetic emergencies
 - **Diabetic ketoacidosis (DKA)**: usually in type 1 diabetes; high glucose (or known diabetes), raised ketones (blood ketones 3.0 mmol/L or more) and acidosis; symptoms include vomiting, abdominal pain, dehydration, deep rapid breathing and drowsiness. Can occur with near-normal glucose in people taking SGLT2 inhibitors. Needs urgent treatment with fixed-rate insulin, fluids and potassium monitoring.
 - **Hyperosmolar hyperglycaemic state (HHS)**: usually in type 2 diabetes; very high glucose and dehydration, often with confusion, developing over days.
+D: nurs-dka-hhs
 H: Diabetes in hospital
 - **Insulin safety**: write "units" in full; use insulin syringes or pens, never IV syringes, to measure insulin; check the right insulin, dose and time against food; never omit basal insulin in type 1 diabetes.
 - Monitor capillary glucose as planned, and more often when unwell, fasting or on steroids.
@@ -418,6 +432,7 @@ H: Oncological emergencies
 - **Hypercalcaemia**: thirst, confusion, constipation, drowsiness.
 - **Superior vena cava obstruction**: facial and arm swelling, breathlessness.
 - **Tumour lysis syndrome**: electrolyte disturbances after starting treatment for some cancers.
+D: nurs-oncology-emergencies
 H: Information and support
 - **Holistic needs assessment** identifies physical, emotional, practical and spiritual concerns.
 - A named **clinical nurse specialist** (key worker) supports people through treatment.
@@ -456,10 +471,12 @@ H: Safe transfusion
 - **Observations**: before starting, 15 minutes after the start of each unit, and at the end, plus whenever the patient feels unwell.
 - Complete transfusion within the time limits in local policy.
 - Errors and reactions are reported to the **Serious Hazards of Transfusion (SHOT)** scheme and the MHRA (SABRE).
+D: nurs-transfusion-steps
 H: Transfusion reactions
 - Signs: fever, rigors, rash, itching, breathlessness, hypotension, tachycardia, back or loin pain, feeling of impending doom.
 - **Action**: stop the transfusion, keep the line open with saline as prescribed, check the patient's ID against the unit, call for urgent medical review, and follow local reaction protocols. Severe reactions (such as anaphylaxis or ABO incompatibility) are emergencies.
 - **Transfusion-associated circulatory overload (TACO)**: breathlessness and raised blood pressure from fluid overload; assess risk (such as heart failure, low weight, older age).
+D: nurs-transfusion-reaction
 H: Sickle cell disease
 - **Painful crisis**: severe pain; NICE recommends analgesia within **30 minutes** of presentation and regular reassessment.
 - Watch for **acute chest syndrome** (chest pain, breathlessness, fever, falling saturation), stroke and infection.
@@ -498,6 +515,7 @@ H: Neurovascular observations
 - Check the affected limb for **colour, warmth, capillary refill, pulses, sensation and movement**, compared with the other limb.
 - **Compartment syndrome**: rising pressure within a muscle compartment (for example, after fractures, crush injuries or tight casts). The key early sign is **pain out of proportion** to the injury and **pain on passive stretch**; numbness, pallor and absent pulses are late signs. It is a surgical emergency.
 - Elevate the limb as appropriate, loosen tight dressings or split casts per local guidance, and escalate urgently.
+D: nurs-neurovascular-obs
 H: Hip fracture
 - Common in older people after falls; associated with high mortality.
 - National guidance recommends surgery on the day of, or the day after, admission, with **orthogeriatric** care.
@@ -542,6 +560,7 @@ H: Infections, ulcers and wounds
 - **Cellulitis**: spreading redness, warmth, swelling and pain, usually of the leg; mark the edge, monitor for spread and sepsis, elevate, give antibiotics as prescribed.
 - **Leg ulcers**: venous (moderate exudate, around the ankle, often with oedema and skin changes) or arterial (punched-out, painful, on the foot, with poor pulses). Assess with Doppler (ankle-brachial pressure index) before compression.
 - Pressure ulcers and wound care are covered in School 6.
+D: nurs-leg-ulcer-types
 H: Skin emergencies
 - **Stevens-Johnson syndrome and toxic epidermal necrolysis**: rare, severe reactions, often to medicines, with widespread blistering, skin loss and mucosal involvement; stop the suspected drug and escalate as an emergency.
 - **Erythroderma**: inflammation affecting most of the skin surface, causing heat loss, fluid loss and infection risk.
@@ -579,6 +598,7 @@ H: Caring for an adult with infection
 - Give antimicrobials on time and support review at 48–72 hours.
 - Fluids, nutrition, fever management and comfort.
 - Apply the right precautions and explain them to the person.
+D: nurs-sepsis-six
 H: Long-term infections
 - **HIV**: lifelong antiretroviral therapy; adherence is vital; with an undetectable viral load people live a normal life expectancy and don't transmit HIV sexually. Ask about interactions with other medicines. Offer routine opt-out HIV testing where policy recommends.
 - **Hepatitis B and C**: monitor liver function; hepatitis C is curable with antiviral treatment; offer hepatitis B vaccination to contacts.
@@ -617,6 +637,7 @@ O: Provide dignified, person-centred care for older people, including those livi
 PRE: Age-related physiological changes (School 2)
 H: Geriatric syndromes
 P: Older people often present with **falls**, **delirium**, **incontinence**, **immobility** and **functional decline** rather than classic symptoms of the underlying illness. These "geriatric syndromes" usually have several causes and need a systematic search, not acceptance as "just old age".
+D: nurs-geriatric-syndromes
 H: Comprehensive geriatric assessment
 - A multidimensional, multidisciplinary assessment of medical, functional, psychological and social needs, leading to a coordinated plan.
 - Includes medicines review (deprescribing where appropriate, using tools such as STOPP/START), nutrition, continence, mobility, cognition, mood and social support.
@@ -625,6 +646,7 @@ H: Delirium
 - Screen with the **4AT** on admission and when there is a change.
 - Find and treat causes: infection, pain, constipation, urinary retention, dehydration, medicines, hypoxia, alcohol withdrawal.
 - Non-drug care: orientation, glasses and hearing aids, familiar people, sleep, hydration, mobilisation, avoiding unnecessary moves. Avoid sedation unless there is risk of harm.
+D: nurs-4at
 H: Falls
 - Multifactorial falls risk assessment and interventions in hospital (lying and standing blood pressure, medicines review, continence, footwear, vision, cognition, walking aids within reach, call bell).
 - After a fall: check for injury before moving, use flat lifting equipment if a hip or spinal injury is suspected, observe for head injury (especially on anticoagulants), and report.
@@ -661,6 +683,7 @@ H: Identifying frailty
 - **Clinical Frailty Scale (CFS)**: a 1–9 scale from very fit to terminally ill, based on function before the current illness (usually two weeks before). It is validated for people aged 65 and over, and shouldn't be used alone for younger people or those with stable long-term disabilities.
 - **Electronic Frailty Index** in primary care, and gait speed or "timed up and go" tests.
 - Ask about function before the current illness.
+D: nurs-clinical-frailty-scale
 H: Frailty syndromes
 - Falls, immobility ("off legs"), delirium, incontinence, and susceptibility to side effects of medicines.
 - These are often the presenting features of acute illness in frail people.
@@ -865,6 +888,7 @@ H: Anticipatory medicines
 - Prescribed in advance for the five common symptoms at the end of life: **pain**, **breathlessness**, **nausea and vomiting**, **agitation and restlessness**, and **respiratory tract secretions**.
 - Usually given by subcutaneous injection, so they can be used quickly at home or in hospital.
 - Check prescriptions, stock and authorisation documents (such as community medication administration charts).
+D: nurs-anticipatory-medicines
 H: Syringe pumps
 - A **continuous subcutaneous infusion** via a syringe pump delivers medicines over 24 hours when the person can't swallow or symptoms need continuous control.
 - Nurses check the pump, line, site, rate and remaining volume regularly, as local policy requires; check medicine compatibility and labels; and keep breakthrough doses available.
@@ -921,6 +945,7 @@ H: Preventing complications
 - **Urinary retention**: monitor voiding, use bladder scans.
 - **Delirium**: screen, especially in older adults.
 - **Pressure ulcers**: especially after long operations.
+D: nurs-postop-prevention
 H: Recovery milestones and discharge
 - Eating and drinking, pain controlled on oral analgesia, passing urine, bowels starting to work (where relevant), mobilising safely.
 - Discharge information: wound care, signs of infection or VTE, pain management, activity, driving and work, and who to contact.
@@ -955,6 +980,7 @@ H: Discharge pathways (England)
 - **Pathway 2**: to a rehabilitation or short-term care bed.
 - **Pathway 3**: to a care home bed for people likely to need long-term care.
 - **Discharge to assess** means assessing longer-term needs after leaving hospital rather than before. Scotland, Wales and Northern Ireland have their own approaches.
+D: nurs-discharge-pathways
 H: Funding and support
 - **Adult social care** assessment under the Care Act 2014 (England), with financial assessment for means-tested support.
 - **NHS Continuing Healthcare (CHC)**: a package of care fully funded by the NHS for adults with a "primary health need"; screening with the Checklist, then full assessment using the Decision Support Tool. A **fast-track** process exists for people with a rapidly deteriorating condition who may be entering a terminal phase.
@@ -1040,6 +1066,7 @@ H: Capacity and best interests in practice
 - Support decision-making (time, aids, the best time of day).
 - Record capacity assessments and best interests decisions for significant decisions.
 - Check for lasting powers of attorney, advance decisions and ReSPECT forms.
+D: nurs-capacity-assessment
 H: Deprivation of liberty
 - Older adults in hospitals and care homes who lack capacity and are under continuous supervision and control and not free to leave may need DoLS authorisation (England and Wales).
 - Use the least restrictive options: bed rails, sensors, locked doors and one-to-one supervision all need justification.

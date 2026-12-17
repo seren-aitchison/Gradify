@@ -1,0 +1,69 @@
+{
+ "id": "nurs-postop-complications",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Surgical nursing",
+ "title": "Early and later complications after surgery",
+ "caption": "What to watch for changes with time after the operation: bleeding, airway and circulation problems come first; infection, clots, ileus and leaks follow over days.",
+ "alt": "Two columns. Early complications: haemorrhage (tachycardia, hypotension, rising drain output), airway problems and hypoxia, hypotension, nausea and vomiting, urinary retention and delirium. Later complications: infection of the wound, chest or urine, VTE, ileus, and anastomotic leak after bowel surgery.",
+ "description": [
+  "Early: haemorrhage, shown by tachycardia, hypotension and increasing drain output.",
+  "Early: airway problems, hypoxia, hypotension, post-operative nausea and vomiting, urinary retention and delirium.",
+  "Later: infection of the wound, chest or urine, and VTE.",
+  "Later: ileus, and anastomotic leak after bowel surgery (pain, fever, tachycardia, deterioration)."
+ ],
+ "terms": [
+  "Early complications",
+  "haemorrhage",
+  "drain output",
+  "hypoxia",
+  "urinary retention",
+  "delirium",
+  "Later complications",
+  "infection",
+  "VTE",
+  "ileus",
+  "anastomotic leak"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "expect": [
+  "Early: bleeding",
+  "Later: infection and VTE",
+  "Early: airway and more",
+  "Later: gut"
+ ],
+ "blocks": [
+  {
+   "label": "Early: bleeding",
+   "col": 0,
+   "row": 0,
+   "note": "haemorrhage: tachycardia, hypotension, rising drain output",
+   "colour": "bad"
+  },
+  {
+   "label": "Later: infection and VTE",
+   "col": 1,
+   "row": 0,
+   "note": "wound, chest or urine infection; VTE",
+   "colour": "a1"
+  },
+  {
+   "label": "Early: airway and more",
+   "col": 0,
+   "row": 1,
+   "note": "airway, hypoxia, hypotension, nausea and vomiting, urinary retention, delirium",
+   "colour": "a3"
+  },
+  {
+   "label": "Later: gut",
+   "col": 1,
+   "row": 1,
+   "note": "ileus; anastomotic leak after bowel surgery",
+   "colour": "a5"
+  }
+ ]
+}

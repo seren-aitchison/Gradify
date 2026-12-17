@@ -1,0 +1,69 @@
+{
+ "id": "nurs-kidney-failure-options",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Renal nursing",
+ "title": "Options when the kidneys fail",
+ "caption": "Each option brings its own nursing priorities. The fistula arm is protected for life, cloudy peritoneal fluid suggests peritonitis, and transplant medicines must be taken exactly as prescribed.",
+ "alt": "Four boxes: haemodialysis, with the arteriovenous fistula protected; peritoneal dialysis, with aseptic exchanges; transplantation, with lifelong immunosuppression; and conservative kidney management, with palliative support.",
+ "description": [
+  "Haemodialysis: protect the arteriovenous fistula (no blood pressure cuffs, cannulation or blood tests in that arm); check the thrill and bruit.",
+  "Peritoneal dialysis: aseptic exchanges; cloudy fluid and abdominal pain suggest peritonitis.",
+  "Transplant: lifelong immunosuppression; monitor for rejection and infection.",
+  "Conservative kidney management: a valid choice for some older or frail people, with palliative support."
+ ],
+ "terms": [
+  "Haemodialysis",
+  "arteriovenous fistula",
+  "thrill and bruit",
+  "Peritoneal dialysis",
+  "cloudy fluid",
+  "peritonitis",
+  "Transplant",
+  "immunosuppression",
+  "rejection",
+  "Conservative kidney management",
+  "palliative support"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "expect": [
+  "Haemodialysis",
+  "Peritoneal dialysis",
+  "Transplant",
+  "Conservative management"
+ ],
+ "blocks": [
+  {
+   "label": "Haemodialysis",
+   "col": 0,
+   "row": 0,
+   "note": "protect the fistula arm: no BP cuffs, cannulas or bloods; check thrill and bruit",
+   "colour": "a1"
+  },
+  {
+   "label": "Peritoneal dialysis",
+   "col": 1,
+   "row": 0,
+   "note": "aseptic exchanges; cloudy fluid or pain: peritonitis?",
+   "colour": "a5"
+  },
+  {
+   "label": "Transplant",
+   "col": 2,
+   "row": 0,
+   "note": "lifelong immunosuppression; watch for rejection and infection",
+   "colour": "a4"
+  },
+  {
+   "label": "Conservative management",
+   "col": 3,
+   "row": 0,
+   "note": "a valid choice for some older or frail people, with palliative support",
+   "colour": "a3"
+  }
+ ]
+}
