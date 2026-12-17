@@ -1,0 +1,62 @@
+{
+ "id": "nurs-abcde",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Recognising deterioration",
+ "title": "The ABCDE approach",
+ "caption": "Work through the letters in order and treat each problem as you find it before moving on, because an airway problem will kill sooner than a breathing problem. Call for help early and reassess often.",
+ "alt": "A chain of five steps: airway, breathing, circulation, disability and exposure, each with what to check.",
+ "description": [
+  "Airway: is it patent? Look, listen and feel.",
+  "Breathing: respiratory rate, effort, SpO2, chest movement, breath sounds.",
+  "Circulation: pulse, blood pressure, capillary refill, colour, urine output, bleeding.",
+  "Disability: consciousness (ACVPU or GCS), pupils, blood glucose, pain.",
+  "Exposure: examine the whole body with dignity.",
+  "Treat problems as you find them, before moving on."
+ ],
+ "terms": [
+  "Airway",
+  "Breathing",
+  "Circulation",
+  "Disability",
+  "Exposure",
+  "patent",
+  "capillary refill",
+  "ACVPU",
+  "blood glucose",
+  "dignity",
+  "Treat problems as you find them"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Airway",
+  "Breathing",
+  "Circulation",
+  "Disability",
+  "Exposure"
+ ],
+ "steps": [
+  {
+   "label": "Airway",
+   "note": "patent? look, listen, feel"
+  },
+  {
+   "label": "Breathing",
+   "note": "rate, effort, SpO2, sounds"
+  },
+  {
+   "label": "Circulation",
+   "note": "pulse, BP, capillary refill, urine"
+  },
+  {
+   "label": "Disability",
+   "note": "ACVPU or GCS, pupils, glucose"
+  },
+  {
+   "label": "Exposure",
+   "note": "whole body, with dignity"
+  }
+ ],
+ "end": "Treat problems as you find them, call for help early, reassess"
+}

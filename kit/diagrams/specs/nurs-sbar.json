@@ -1,0 +1,49 @@
+{
+ "id": "nurs-sbar",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Escalation of concerns",
+ "title": "SBAR: escalating clearly",
+ "caption": "Four parts in a fixed order, so the person you call hears what is happening, why it matters and exactly what you need, and by when.",
+ "alt": "A chain of four boxes: situation, background, assessment and recommendation.",
+ "description": [
+  "Situation: who you are, who the person is and what is happening now.",
+  "Background: the relevant history.",
+  "Assessment: what you have found and what you think it means.",
+  "Recommendation: what you need, and by when, for example a review within 30 minutes."
+ ],
+ "terms": [
+  "SBAR",
+  "Situation",
+  "Background",
+  "Assessment",
+  "Recommendation",
+  "within 30 minutes"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Situation",
+  "Background",
+  "Assessment",
+  "Recommendation"
+ ],
+ "steps": [
+  {
+   "label": "Situation",
+   "note": "what is happening now"
+  },
+  {
+   "label": "Background",
+   "note": "relevant history"
+  },
+  {
+   "label": "Assessment",
+   "note": "what you found and think"
+  },
+  {
+   "label": "Recommendation",
+   "note": "what you need, by when"
+  }
+ ]
+}

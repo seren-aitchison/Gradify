@@ -1,0 +1,57 @@
+{
+ "id": "nurs-must-steps",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Nutritional assessment",
+ "title": "MUST in five steps",
+ "caption": "Three scores add to an overall risk, and the risk sets the plan. Screen on admission and repeat regularly.",
+ "alt": "A chain of five steps: BMI score, weight loss score, acute disease effect score, total risk (0 low, 1 medium, 2 or more high), and the care plan.",
+ "description": [
+  "Step 1: BMI score.",
+  "Step 2: unplanned weight loss in the past 3–6 months.",
+  "Step 3: acute disease effect: 2 if acutely ill with no nutritional intake for more than 5 days.",
+  "Step 4: add up: 0 is low risk, 1 medium risk, 2 or more high risk.",
+  "Step 5: follow the local care plan, for example refer to a dietitian for high risk."
+ ],
+ "terms": [
+  "BMI",
+  "weight loss",
+  "acute disease effect",
+  "more than 5 days",
+  "low risk",
+  "medium risk",
+  "high risk",
+  "dietitian"
+ ],
+ "kind": "chain",
+ "expect": [
+  "1 BMI",
+  "2 Weight loss",
+  "3 Acute disease",
+  "4 Total risk",
+  "5 Care plan"
+ ],
+ "steps": [
+  {
+   "label": "1 BMI",
+   "note": "scores 0, 1 or 2"
+  },
+  {
+   "label": "2 Weight loss",
+   "note": "unplanned, past 3–6 months"
+  },
+  {
+   "label": "3 Acute disease",
+   "note": "2 if no intake for more than 5 days"
+  },
+  {
+   "label": "4 Total risk",
+   "note": "0 low, 1 medium, 2+ high"
+  },
+  {
+   "label": "5 Care plan",
+   "note": "e.g. dietitian for high risk"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "nurs-asskking",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Pressure ulcer risk assessment",
+ "title": "Preventing pressure ulcers: aSSKINg",
+ "caption": "Seven parts of prevention, each a question to ask every shift. Repositioning and the right surface do most of the work, but none can be skipped.",
+ "alt": "Seven boxes: assess risk, skin assessment, surface, keep moving, incontinence and moisture, nutrition and hydration, and giving information.",
+ "description": [
+  "a: assess risk.",
+  "S: skin assessment.",
+  "S: surface (pressure-relieving equipment).",
+  "K: keep moving (repositioning).",
+  "I: incontinence and moisture.",
+  "N: nutrition and hydration.",
+  "g: giving information."
+ ],
+ "terms": [
+  "aSSKINg",
+  "assess risk",
+  "Skin assessment",
+  "Surface",
+  "Keep moving",
+  "repositioning",
+  "Incontinence and moisture",
+  "Nutrition and hydration",
+  "giving information"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "rowH": 84,
+ "blocks": [
+  {
+   "label": "a: assess risk",
+   "col": 0,
+   "row": 0,
+   "note": "on admission and regularly",
+   "colour": "a1"
+  },
+  {
+   "label": "S: skin assessment",
+   "col": 1,
+   "row": 0,
+   "note": "inspect, including under devices",
+   "colour": "a5"
+  },
+  {
+   "label": "S: surface",
+   "col": 2,
+   "row": 0,
+   "note": "pressure-relieving equipment",
+   "colour": "a5"
+  },
+  {
+   "label": "K: keep moving",
+   "col": 3,
+   "row": 0,
+   "note": "repositioning",
+   "colour": "a4"
+  },
+  {
+   "label": "I: incontinence and moisture",
+   "col": 0,
+   "row": 1,
+   "note": "keep skin clean and dry",
+   "colour": "a3"
+  },
+  {
+   "label": "N: nutrition and hydration",
+   "col": 1,
+   "row": 1,
+   "note": "intake supports skin",
+   "colour": "good"
+  },
+  {
+   "label": "g: giving information",
+   "col": 2,
+   "row": 1,
+   "note": "to the person and carers",
+   "colour": "a2"
+  }
+ ]
+}

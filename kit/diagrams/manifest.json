@@ -117575,5 +117575,691 @@
     "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
+ },
+ "nurs-abcde": {
+  "title": "The ABCDE approach",
+  "caption": "Work through the letters in order and treat each problem as you find it before moving on, because an airway problem will kill sooner than a breathing problem. Call for help early and reassess often.",
+  "alt": "A chain of five steps: airway, breathing, circulation, disability and exposure, each with what to check.",
+  "description": [
+   "Airway: is it patent? Look, listen and feel.",
+   "Breathing: respiratory rate, effort, SpO2, chest movement, breath sounds.",
+   "Circulation: pulse, blood pressure, capillary refill, colour, urine output, bleeding.",
+   "Disability: consciousness (ACVPU or GCS), pupils, blood glucose, pain.",
+   "Exposure: examine the whole body with dignity.",
+   "Treat problems as you find them, before moving on."
+  ],
+  "course": "nursing",
+  "lesson": "Recognising deterioration",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Recognising deterioration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Airway → Breathing → Circulation → Disability → Exposure"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-asskking": {
+  "title": "Preventing pressure ulcers: aSSKINg",
+  "caption": "Seven parts of prevention, each a question to ask every shift. Repositioning and the right surface do most of the work, but none can be skipped.",
+  "alt": "Seven boxes: assess risk, skin assessment, surface, keep moving, incontinence and moisture, nutrition and hydration, and giving information.",
+  "description": [
+   "a: assess risk.",
+   "S: skin assessment.",
+   "S: surface (pressure-relieving equipment).",
+   "K: keep moving (repositioning).",
+   "I: incontinence and moisture.",
+   "N: nutrition and hydration.",
+   "g: giving information."
+  ],
+  "course": "nursing",
+  "lesson": "Pressure ulcer risk assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Pressure ulcer risk assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-clinical-reasoning-cycle": {
+  "title": "The clinical reasoning cycle (Levett-Jones)",
+  "caption": "Eight steps that loop: reflecting on one situation sharpens how you consider the next. Escalate whenever the reasoning leaves you concerned, rather than waiting for certainty.",
+  "alt": "A cycle of eight steps: consider the situation, collect cues, process information, identify problems, establish goals, take action, evaluate outcomes, and reflect.",
+  "description": [
+   "Consider the person's situation.",
+   "Collect cues and information.",
+   "Process information: interpret, relate, infer and predict.",
+   "Identify problems or issues.",
+   "Establish goals.",
+   "Take action.",
+   "Evaluate outcomes.",
+   "Reflect on the process and learning."
+  ],
+  "course": "nursing",
+  "lesson": "Clinical reasoning",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Clinical reasoning"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "8 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Consider → Collect → Process → Identify → Establish → Take action → Evaluate → Reflect"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Reflect → Consider"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-examination-order": {
+  "title": "The four techniques, in order",
+  "caption": "Inspect, palpate, percuss, auscultate. The abdomen is the exception: listen before you palpate, so palpation doesn't change the bowel sounds.",
+  "alt": "A chain of four boxes: inspection, palpation, percussion and auscultation, with what each one assesses.",
+  "description": [
+   "Inspection: look at colour, shape, symmetry, movement and behaviour.",
+   "Palpation: feel for temperature, texture, tenderness, pulses, masses and oedema.",
+   "Percussion: tap to assess underlying structures: resonance over air-filled lung, dullness over fluid or solid organs.",
+   "Auscultation: listen with a stethoscope to breath, heart and bowel sounds.",
+   "For the abdomen, auscultate before palpating."
+  ],
+  "course": "nursing",
+  "lesson": "Physical assessment",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Physical assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Inspection → Palpation → Percussion → Auscultation"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-glasgow-coma-scale": {
+  "title": "The Glasgow Coma Scale",
+  "caption": "Record the three components, not just the total: E3 V4 M6 is a total of 13, and it tells the team which response has changed.",
+  "alt": "Three columns: eye opening scored 4 to 1, verbal response 5 to 1 and motor response 6 to 1, each with its descriptors, and a total of 3 to 15.",
+  "description": [
+   "Eye opening, 1 to 4: spontaneous 4, to sound 3, to pressure 2, none 1.",
+   "Verbal response, 1 to 5: orientated 5, confused 4, words 3, sounds 2, none 1.",
+   "Motor response, 1 to 6: obeys commands 6, localising 5, normal flexion 4, abnormal flexion 3, extension 2, none 1.",
+   "Total 3 to 15. A GCS of 8 or less suggests the airway may be at risk."
+  ],
+  "course": "nursing",
+  "lesson": "Neurological observations",
+  "also": [],
+  "renderer": "scorecard",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Neurological observations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "each component's scores run in whole steps, highest first, with no gaps or repeats",
+    "ok": true,
+    "detail": "E 1–4, V 1–5, M 1–6"
+   },
+   {
+    "name": "the total range is the sum of the components' ranges",
+    "ok": true,
+    "detail": "components give 3 to 15; the card says 3 to 15"
+   },
+   {
+    "name": "E3 V4 M6 adds up to 13",
+    "ok": true,
+    "detail": "scored 13 from the card"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "16 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-must-bmi": {
+  "title": "MUST step 1: the BMI score",
+  "caption": "The lower the BMI, the higher the score. Where weight can't be measured, estimate from mid-upper arm circumference instead.",
+  "alt": "Three bands of body mass index: below 18.5 scores 2, 18.5 to 20 scores 1, above 20 scores 0.",
+  "description": [
+   "BMI below 18.5 scores 2.",
+   "BMI 18.5 to 20 scores 1.",
+   "BMI above 20 scores 0."
+  ],
+  "course": "nursing",
+  "lesson": "Nutritional assessment",
+  "also": [],
+  "renderer": "bands",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Nutritional assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "bands run in order and touch, with no gaps or overlaps",
+    "ok": true,
+    "detail": "below 18.5 | 18.5–20 | above 20"
+   },
+   {
+    "name": "a reading of 17.2 gives 2",
+    "ok": true,
+    "detail": "falls in below 18.5, which shows 2"
+   },
+   {
+    "name": "a reading of 19.4 gives 1",
+    "ok": true,
+    "detail": "falls in 18.5–20, which shows 1"
+   },
+   {
+    "name": "a reading of 23 gives 0",
+    "ok": true,
+    "detail": "falls in above 20, which shows 0"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-must-steps": {
+  "title": "MUST in five steps",
+  "caption": "Three scores add to an overall risk, and the risk sets the plan. Screen on admission and repeat regularly.",
+  "alt": "A chain of five steps: BMI score, weight loss score, acute disease effect score, total risk (0 low, 1 medium, 2 or more high), and the care plan.",
+  "description": [
+   "Step 1: BMI score.",
+   "Step 2: unplanned weight loss in the past 3–6 months.",
+   "Step 3: acute disease effect: 2 if acutely ill with no nutritional intake for more than 5 days.",
+   "Step 4: add up: 0 is low risk, 1 medium risk, 2 or more high risk.",
+   "Step 5: follow the local care plan, for example refer to a dietitian for high risk."
+  ],
+  "course": "nursing",
+  "lesson": "Nutritional assessment",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Nutritional assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "1 BMI → 2 Weight loss → 3 Acute disease → 4 Total risk → 5 Care plan"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-news2-response": {
+  "title": "NEWS2: from score to response",
+  "caption": "The total sets how fast and by whom the person is reviewed. A single parameter scoring 3 also prompts an urgent review, and concern alone is reason to escalate whatever the score.",
+  "alt": "Three bands of the total NEWS2 score: 1 to 4 needs assessment by a registered nurse, 5 to 6 an urgent review by a clinician, and 7 or more an emergency response.",
+  "description": [
+   "A total of 1 to 4: assessment by a registered nurse.",
+   "A total of 5 to 6, or a single parameter scoring 3: urgent review by a clinician.",
+   "A total of 7 or more: emergency response, often including critical care outreach."
+  ],
+  "course": "nursing",
+  "lesson": "Escalation of concerns",
+  "also": [],
+  "renderer": "bands",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Escalation of concerns"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "bands run in order and touch, with no gaps or overlaps",
+    "ok": true,
+    "detail": "1–4 | 5–6 | 7 or more"
+   },
+   {
+    "name": "a reading of 3 gives RN assessment",
+    "ok": true,
+    "detail": "falls in 1–4, which shows RN assessment"
+   },
+   {
+    "name": "a reading of 6 gives Urgent review",
+    "ok": true,
+    "detail": "falls in 5–6, which shows Urgent review"
+   },
+   {
+    "name": "a reading of 9 gives Emergency response",
+    "ok": true,
+    "detail": "falls in 7 or more, which shows Emergency response"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-news2-spo2-scale1": {
+  "title": "NEWS2 oxygen saturation, scale 1",
+  "caption": "Most people are scored on scale 1. Being on supplemental oxygen adds 2 more points; scale 2 is only for confirmed hypercapnic respiratory failure, documented by a clinician.",
+  "alt": "Four bands of SpO2 on scale 1: 91% or below scores 3, 92 to 93% scores 2, 94 to 95% scores 1, and 96% or above scores 0.",
+  "description": [
+   "91% or below scores 3.",
+   "92–93% scores 2.",
+   "94–95% scores 1.",
+   "96% or above scores 0.",
+   "Supplemental oxygen adds 2 points; scale 2 is used only for confirmed hypercapnic respiratory failure."
+  ],
+  "course": "nursing",
+  "lesson": "Oxygen saturation",
+  "also": [],
+  "renderer": "bands",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Oxygen saturation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "bands run in order and touch, with no gaps or overlaps",
+    "ok": true,
+    "detail": "91% or below | 92–93% | 94–95% | 96% or above"
+   },
+   {
+    "name": "a reading of 93% gives 2",
+    "ok": true,
+    "detail": "falls in 92–93%, which shows 2"
+   },
+   {
+    "name": "a reading of 95% gives 1",
+    "ok": true,
+    "detail": "falls in 94–95%, which shows 1"
+   },
+   {
+    "name": "a reading of 90% gives 3",
+    "ok": true,
+    "detail": "falls in 91% or below, which shows 3"
+   },
+   {
+    "name": "a reading of 97% gives 0",
+    "ok": true,
+    "detail": "falls in 96% or above, which shows 0"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-nursing-process": {
+  "title": "The nursing process",
+  "caption": "Assessment is the start of a continuous cycle, not a one-off task: every intervention is followed by evaluation and reassessment.",
+  "alt": "A cycle of five stages: assess, diagnose or identify needs, plan, implement, evaluate, and back to assess.",
+  "description": [
+   "Assess: collect subjective and objective information.",
+   "Diagnose or identify needs: interpret the information into problems and priorities.",
+   "Plan: agree goals and interventions with the person.",
+   "Implement: deliver care.",
+   "Evaluate: check whether goals are met, then reassess."
+  ],
+  "course": "nursing",
+  "lesson": "Introduction to clinical assessment",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Introduction to clinical assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Assess → Diagnose or identify needs → Plan → Implement → Evaluate"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Evaluate → Assess"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-pressure-ulcer-categories": {
+  "title": "Pressure ulcer categories, by depth",
+  "caption": "Each category goes deeper into the tissue. An ulcer whose base is hidden by slough or eschar is unstageable, and a purple or maroon area over intact skin may be a deep tissue injury.",
+  "alt": "A stack of four layers from category 1, intact skin with non-blanching redness, down to category 4, exposed bone, tendon or muscle.",
+  "description": [
+   "Category 1: intact skin with non-blanching redness (or discolouration in darker skin).",
+   "Category 2: partial-thickness skin loss, a shallow open ulcer or blister.",
+   "Category 3: full-thickness skin loss; fat may be visible.",
+   "Category 4: full-thickness tissue loss with exposed bone, tendon or muscle.",
+   "Unstageable: depth obscured by slough or eschar. Deep tissue injury: purple or maroon discolouration from underlying damage."
+  ],
+  "course": "nursing",
+  "lesson": "Pressure ulcer risk assessment",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Pressure ulcer risk assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Category 1 > Category 2 > Category 3 > Category 4"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-sbar": {
+  "title": "SBAR: escalating clearly",
+  "caption": "Four parts in a fixed order, so the person you call hears what is happening, why it matters and exactly what you need, and by when.",
+  "alt": "A chain of four boxes: situation, background, assessment and recommendation.",
+  "description": [
+   "Situation: who you are, who the person is and what is happening now.",
+   "Background: the relevant history.",
+   "Assessment: what you have found and what you think it means.",
+   "Recommendation: what you need, and by when, for example a review within 30 minutes."
+  ],
+  "course": "nursing",
+  "lesson": "Escalation of concerns",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u03.js: Escalation of concerns"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Situation → Background → Assessment → Recommendation"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

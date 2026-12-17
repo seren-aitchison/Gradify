@@ -1,0 +1,77 @@
+{
+ "id": "nurs-clinical-reasoning-cycle",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Clinical reasoning",
+ "title": "The clinical reasoning cycle (Levett-Jones)",
+ "caption": "Eight steps that loop: reflecting on one situation sharpens how you consider the next. Escalate whenever the reasoning leaves you concerned, rather than waiting for certainty.",
+ "alt": "A cycle of eight steps: consider the situation, collect cues, process information, identify problems, establish goals, take action, evaluate outcomes, and reflect.",
+ "description": [
+  "Consider the person's situation.",
+  "Collect cues and information.",
+  "Process information: interpret, relate, infer and predict.",
+  "Identify problems or issues.",
+  "Establish goals.",
+  "Take action.",
+  "Evaluate outcomes.",
+  "Reflect on the process and learning."
+ ],
+ "terms": [
+  "Levett-Jones",
+  "Consider",
+  "Collect",
+  "Process",
+  "Identify",
+  "Establish",
+  "Take action",
+  "Evaluate",
+  "Reflect",
+  "cues"
+ ],
+ "kind": "cycle",
+ "loop": true,
+ "expect": [
+  "Consider",
+  "Collect",
+  "Process",
+  "Identify",
+  "Establish",
+  "Take action",
+  "Evaluate",
+  "Reflect"
+ ],
+ "steps": [
+  {
+   "label": "Consider",
+   "note": "the person's situation"
+  },
+  {
+   "label": "Collect",
+   "note": "cues and information"
+  },
+  {
+   "label": "Process",
+   "note": "interpret, relate, infer"
+  },
+  {
+   "label": "Identify",
+   "note": "problems or issues"
+  },
+  {
+   "label": "Establish",
+   "note": "goals"
+  },
+  {
+   "label": "Take action"
+  },
+  {
+   "label": "Evaluate",
+   "note": "outcomes"
+  },
+  {
+   "label": "Reflect",
+   "note": "on the process"
+  }
+ ]
+}

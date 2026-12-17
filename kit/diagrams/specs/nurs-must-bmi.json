@@ -1,0 +1,60 @@
+{
+ "id": "nurs-must-bmi",
+ "renderer": "bands",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Nutritional assessment",
+ "title": "MUST step 1: the BMI score",
+ "caption": "The lower the BMI, the higher the score. Where weight can't be measured, estimate from mid-upper arm circumference instead.",
+ "alt": "Three bands of body mass index: below 18.5 scores 2, 18.5 to 20 scores 1, above 20 scores 0.",
+ "description": [
+  "BMI below 18.5 scores 2.",
+  "BMI 18.5 to 20 scores 1.",
+  "BMI above 20 scores 0."
+ ],
+ "terms": [
+  "above 20 scores 0",
+  "18.5–20 scores 1",
+  "below 18.5 scores 2",
+  "mid-upper arm circumference"
+ ],
+ "quantity": "BMI (kg/m²)",
+ "units": "",
+ "step": 0.1,
+ "valueLabel": "MUST score",
+ "bands": [
+  {
+   "max": 18.4,
+   "label": "below 18.5",
+   "value": 2,
+   "tone": "bad"
+  },
+  {
+   "min": 18.5,
+   "max": 20.0,
+   "label": "18.5–20",
+   "value": 1,
+   "tone": "a3"
+  },
+  {
+   "min": 20.1,
+   "label": "above 20",
+   "value": 0,
+   "tone": "good"
+  }
+ ],
+ "claims": [
+  {
+   "x": 17.2,
+   "value": 2
+  },
+  {
+   "x": 19.4,
+   "value": 1
+  },
+  {
+   "x": 23,
+   "value": 0
+  }
+ ]
+}

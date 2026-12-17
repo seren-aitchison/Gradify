@@ -20,6 +20,7 @@ H: The nursing process
 - **Implement**: deliver care.
 - **Evaluate**: check whether goals are met and reassess.
 P: Some services use the acronym ASPIRE (Assess, Systematic nursing diagnosis, Plan, Implement, Recheck, Evaluate). The cycle is continuous: every intervention is followed by reassessment.
+D: nurs-nursing-process
 H: Types of assessment
 - **Comprehensive**: on admission or first contact, covering physical, psychological, social and spiritual needs.
 - **Focused**: on a specific problem (for example, chest pain or a wound).
@@ -145,6 +146,7 @@ H: The four techniques
 - **Percussion**: tapping to assess underlying structures (resonance over air-filled lung, dullness over fluid or solid organs).
 - **Auscultation**: listening with a stethoscope to breath sounds, heart sounds and bowel sounds.
 P: The usual order is inspect, palpate, percuss, auscultate, except for the abdomen, where you auscultate before palpating so palpation doesn't alter bowel sounds.
+D: nurs-examination-order
 H: Preparation
 - Gain consent and explain each step.
 - Privacy, dignity, a chaperone where appropriate (follow local chaperone policy).
@@ -357,6 +359,7 @@ H: NEWS2 scales
 - **Scale 1** (most people): 96% or above scores 0; 94–95 scores 1; 92–93 scores 2; 91 or below scores 3.
 - **Scale 2**: only for people with confirmed hypercapnic respiratory failure, when a clinician documents it. Readings of 88–92% on air score 0.
 - Being on supplemental oxygen adds 2 points.
+D: nurs-news2-spo2-scale1
 H: Limitations of pulse oximetry
 - Poor perfusion, cold peripheries, movement, nail varnish and bright light can cause errors.
 - Carbon monoxide poisoning gives falsely normal readings.
@@ -420,6 +423,7 @@ H: Glasgow Coma Scale (GCS)
 - Total 3–15. Record the components, not just the total (for example, E3 V4 M6).
 - A GCS of 8 or less suggests the airway may be at risk.
 - A drop of 2 or more points, or of 1 point in the motor score, needs urgent escalation.
+D: nurs-glasgow-coma-scale
 H: Pupils and limbs
 - Pupil size (mm), equality and reaction to light. A newly dilated, unreactive pupil can indicate raised intracranial pressure: an emergency.
 - Limb power and movement on each side.
@@ -588,6 +592,8 @@ H: MUST (Malnutrition Universal Screening Tool, BAPEN)
 - **Step 3**: acute disease effect: if the person is acutely ill and has had or is likely to have no nutritional intake for more than 5 days, score 2.
 - **Step 4**: total. 0 = low risk; 1 = medium risk; 2 or more = high risk.
 - **Step 5**: follow the local care plan (for example, monitor intake, refer to a dietitian for high risk).
+D: nurs-must-bmi
+D: nurs-must-steps
 H: Wider nutritional assessment
 - Appetite, intake (food charts), swallowing difficulties, dentition, ability to eat independently, cultural and religious preferences, food allergies.
 - Signs: loose clothes, muscle wasting, poor wound healing.
@@ -713,8 +719,10 @@ H: Categories (international classification)
 - **Category 4**: full-thickness tissue loss with exposed bone, tendon or muscle.
 - **Unstageable**: depth obscured by slough or eschar.
 - **Deep tissue injury**: purple or maroon discolouration or blood-filled blister due to underlying damage.
+D: nurs-pressure-ulcer-categories
 H: Prevention: the aSSKINg framework
 - **a**ssess risk; **S**kin assessment; **S**urface (pressure-relieving equipment); **K**eep moving (repositioning); **I**ncontinence and moisture; **N**utrition and hydration; **g**iving information.
+D: nurs-asskking
 K: Pressure ulcers that develop in care are reportable incidents in most organisations. Prevention is everyone's job.
 Q: What is a Category 1 pressure ulcer? | Intact skin with non-blanching redness (or a colour change in darker skin) over a bony prominence.
 Q: What does aSSKINg stand for? | Assess risk, Skin assessment, Surface, Keep moving, Incontinence and moisture, Nutrition and hydration, giving information.
@@ -741,6 +749,7 @@ H: The clinical reasoning cycle (Levett-Jones)
 - **Take action**.
 - **Evaluate** outcomes.
 - **Reflect** on the process and learning.
+D: nurs-clinical-reasoning-cycle
 H: Pattern recognition and analysis
 - Experienced nurses often recognise patterns quickly (intuition built from experience).
 - Analytical reasoning checks and extends those patterns, especially in unfamiliar or high-risk situations.
@@ -800,6 +809,7 @@ H: The ABCDE approach (Resuscitation Council UK)
 - **Disability**: consciousness (ACVPU or GCS), pupils, blood glucose, pain.
 - **Exposure**: examine the whole body with dignity: rashes, wounds, bleeding, swelling, drains, temperature.
 P: Treat problems as you find them, before moving on, and call for help early. Reassess frequently.
+D: nurs-abcde
 H: Signs of deterioration
 - Rising respiratory rate, falling SpO2 or rising oxygen need.
 - Rising heart rate, falling blood pressure, prolonged capillary refill, cold mottled skin.
@@ -836,12 +846,14 @@ H: When to escalate
 - When you are concerned, whatever the score.
 - When a person or family raises a concern.
 - When an expected response to treatment doesn't happen.
+D: nurs-news2-response
 H: How to escalate
 - Follow your local escalation policy: know who to call (nurse in charge, ward doctor, outreach team, emergency team) and how quickly.
 - Use **SBAR**: Situation, Background, Assessment, Recommendation.
 - State clearly what you need and by when ("I need you to review him within 30 minutes").
 - If the response isn't adequate, escalate further up the chain without delay.
 - In an emergency (cardiac or respiratory arrest, airway compromise), call the emergency team immediately (2222 in most UK hospitals; 999 in the community).
+D: nurs-sbar
 H: Document
 - What you found, who you told, when, what was agreed, and the outcome.
 H: Barriers

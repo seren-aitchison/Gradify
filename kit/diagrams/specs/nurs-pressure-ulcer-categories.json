@@ -1,0 +1,61 @@
+{
+ "id": "nurs-pressure-ulcer-categories",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Pressure ulcer risk assessment",
+ "title": "Pressure ulcer categories, by depth",
+ "caption": "Each category goes deeper into the tissue. An ulcer whose base is hidden by slough or eschar is unstageable, and a purple or maroon area over intact skin may be a deep tissue injury.",
+ "alt": "A stack of four layers from category 1, intact skin with non-blanching redness, down to category 4, exposed bone, tendon or muscle.",
+ "description": [
+  "Category 1: intact skin with non-blanching redness (or discolouration in darker skin).",
+  "Category 2: partial-thickness skin loss, a shallow open ulcer or blister.",
+  "Category 3: full-thickness skin loss; fat may be visible.",
+  "Category 4: full-thickness tissue loss with exposed bone, tendon or muscle.",
+  "Unstageable: depth obscured by slough or eschar. Deep tissue injury: purple or maroon discolouration from underlying damage."
+ ],
+ "terms": [
+  "Category 1",
+  "Category 2",
+  "Category 3",
+  "Category 4",
+  "non-blanching redness",
+  "partial-thickness",
+  "full-thickness",
+  "exposed bone, tendon or muscle",
+  "Unstageable",
+  "slough or eschar",
+  "Deep tissue injury"
+ ],
+ "shape": "stack",
+ "expect": [
+  "Category 1",
+  "Category 2",
+  "Category 3",
+  "Category 4"
+ ],
+ "count": 4,
+ "arrowLabel": "Unstageable: depth hidden by slough or eschar · Deep tissue injury: purple or maroon over damage",
+ "items": [
+  {
+   "label": "Category 1",
+   "detail": "intact skin, non-blanching redness",
+   "colour": "a5"
+  },
+  {
+   "label": "Category 2",
+   "detail": "partial-thickness loss: shallow ulcer or blister",
+   "colour": "a3"
+  },
+  {
+   "label": "Category 3",
+   "detail": "full-thickness skin loss; fat may be visible",
+   "colour": "a2"
+  },
+  {
+   "label": "Category 4",
+   "detail": "exposed bone, tendon or muscle",
+   "colour": "bad"
+  }
+ ]
+}

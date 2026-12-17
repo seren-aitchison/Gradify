@@ -1,0 +1,59 @@
+{
+ "id": "nurs-nursing-process",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Introduction to clinical assessment",
+ "title": "The nursing process",
+ "caption": "Assessment is the start of a continuous cycle, not a one-off task: every intervention is followed by evaluation and reassessment.",
+ "alt": "A cycle of five stages: assess, diagnose or identify needs, plan, implement, evaluate, and back to assess.",
+ "description": [
+  "Assess: collect subjective and objective information.",
+  "Diagnose or identify needs: interpret the information into problems and priorities.",
+  "Plan: agree goals and interventions with the person.",
+  "Implement: deliver care.",
+  "Evaluate: check whether goals are met, then reassess."
+ ],
+ "terms": [
+  "Assess",
+  "Diagnose or identify needs",
+  "Plan",
+  "Implement",
+  "Evaluate",
+  "subjective and objective",
+  "problems and priorities",
+  "reassess"
+ ],
+ "kind": "cycle",
+ "loop": true,
+ "centre": "continuous",
+ "expect": [
+  "Assess",
+  "Diagnose or identify needs",
+  "Plan",
+  "Implement",
+  "Evaluate"
+ ],
+ "steps": [
+  {
+   "label": "Assess",
+   "note": "subjective and objective information"
+  },
+  {
+   "label": "Diagnose or identify needs",
+   "note": "problems and priorities"
+  },
+  {
+   "label": "Plan",
+   "note": "goals agreed with the person"
+  },
+  {
+   "label": "Implement",
+   "note": "deliver care"
+  },
+  {
+   "label": "Evaluate",
+   "note": "goals met? reassess"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "nurs-news2-response",
+ "renderer": "bands",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Escalation of concerns",
+ "title": "NEWS2: from score to response",
+ "caption": "The total sets how fast and by whom the person is reviewed. A single parameter scoring 3 also prompts an urgent review, and concern alone is reason to escalate whatever the score.",
+ "alt": "Three bands of the total NEWS2 score: 1 to 4 needs assessment by a registered nurse, 5 to 6 an urgent review by a clinician, and 7 or more an emergency response.",
+ "description": [
+  "A total of 1 to 4: assessment by a registered nurse.",
+  "A total of 5 to 6, or a single parameter scoring 3: urgent review by a clinician.",
+  "A total of 7 or more: emergency response, often including critical care outreach."
+ ],
+ "terms": [
+  "1–4",
+  "registered nurse",
+  "single parameter scoring 3",
+  "5–6",
+  "urgent review",
+  "7 or more",
+  "emergency response",
+  "critical care outreach"
+ ],
+ "quantity": "NEWS2 total",
+ "units": "",
+ "step": 1,
+ "valueLabel": "a single parameter scoring 3 also needs an urgent review",
+ "bands": [
+  {
+   "min": 1,
+   "max": 4,
+   "label": "1–4",
+   "value": "RN assessment",
+   "note": "assessment by a registered nurse",
+   "tone": "a5"
+  },
+  {
+   "min": 5,
+   "max": 6,
+   "label": "5–6",
+   "value": "Urgent review",
+   "note": "by a clinician",
+   "tone": "a3"
+  },
+  {
+   "min": 7,
+   "label": "7 or more",
+   "value": "Emergency response",
+   "note": "often critical care outreach",
+   "tone": "bad"
+  }
+ ],
+ "claims": [
+  {
+   "x": 3,
+   "value": "RN assessment"
+  },
+  {
+   "x": 6,
+   "value": "Urgent review"
+  },
+  {
+   "x": 9,
+   "value": "Emergency response"
+  }
+ ]
+}

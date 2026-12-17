@@ -1,0 +1,73 @@
+{
+ "id": "nurs-news2-spo2-scale1",
+ "renderer": "bands",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Oxygen saturation",
+ "title": "NEWS2 oxygen saturation, scale 1",
+ "caption": "Most people are scored on scale 1. Being on supplemental oxygen adds 2 more points; scale 2 is only for confirmed hypercapnic respiratory failure, documented by a clinician.",
+ "alt": "Four bands of SpO2 on scale 1: 91% or below scores 3, 92 to 93% scores 2, 94 to 95% scores 1, and 96% or above scores 0.",
+ "description": [
+  "91% or below scores 3.",
+  "92–93% scores 2.",
+  "94–95% scores 1.",
+  "96% or above scores 0.",
+  "Supplemental oxygen adds 2 points; scale 2 is used only for confirmed hypercapnic respiratory failure."
+ ],
+ "terms": [
+  "Scale 1",
+  "96% or above",
+  "94–95",
+  "92–93",
+  "91 or below",
+  "adds 2 points",
+  "Scale 2",
+  "hypercapnic"
+ ],
+ "quantity": "SpO2 (scale 1)",
+ "units": "%",
+ "step": 1,
+ "valueLabel": "NEWS2 points (add 2 if on supplemental oxygen)",
+ "bands": [
+  {
+   "max": 91,
+   "value": 3,
+   "tone": "bad"
+  },
+  {
+   "min": 92,
+   "max": 93,
+   "value": 2,
+   "tone": "a3"
+  },
+  {
+   "min": 94,
+   "max": 95,
+   "value": 1,
+   "tone": "a5"
+  },
+  {
+   "min": 96,
+   "value": 0,
+   "tone": "good"
+  }
+ ],
+ "claims": [
+  {
+   "x": 93,
+   "value": 2
+  },
+  {
+   "x": 95,
+   "value": 1
+  },
+  {
+   "x": 90,
+   "value": 3
+  },
+  {
+   "x": 97,
+   "value": 0
+  }
+ ]
+}

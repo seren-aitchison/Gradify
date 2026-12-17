@@ -1,0 +1,55 @@
+{
+ "id": "nurs-examination-order",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Physical assessment",
+ "title": "The four techniques, in order",
+ "caption": "Inspect, palpate, percuss, auscultate. The abdomen is the exception: listen before you palpate, so palpation doesn't change the bowel sounds.",
+ "alt": "A chain of four boxes: inspection, palpation, percussion and auscultation, with what each one assesses.",
+ "description": [
+  "Inspection: look at colour, shape, symmetry, movement and behaviour.",
+  "Palpation: feel for temperature, texture, tenderness, pulses, masses and oedema.",
+  "Percussion: tap to assess underlying structures: resonance over air-filled lung, dullness over fluid or solid organs.",
+  "Auscultation: listen with a stethoscope to breath, heart and bowel sounds.",
+  "For the abdomen, auscultate before palpating."
+ ],
+ "terms": [
+  "Inspection",
+  "Palpation",
+  "Percussion",
+  "Auscultation",
+  "symmetry",
+  "tenderness",
+  "resonance",
+  "dullness",
+  "bowel sounds",
+  "auscultate before palpating"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Inspection",
+  "Palpation",
+  "Percussion",
+  "Auscultation"
+ ],
+ "steps": [
+  {
+   "label": "Inspection",
+   "note": "colour, shape, symmetry, movement"
+  },
+  {
+   "label": "Palpation",
+   "note": "temperature, tenderness, pulses, oedema"
+  },
+  {
+   "label": "Percussion",
+   "note": "resonance over lung, dullness over fluid"
+  },
+  {
+   "label": "Auscultation",
+   "note": "breath, heart and bowel sounds"
+  }
+ ],
+ "end": "Abdomen: auscultate before palpating"
+}

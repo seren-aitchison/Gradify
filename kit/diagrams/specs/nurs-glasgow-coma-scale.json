@@ -1,0 +1,134 @@
+{
+ "id": "nurs-glasgow-coma-scale",
+ "renderer": "scorecard",
+ "course": "nursing",
+ "unit": "u03",
+ "lesson": "Neurological observations",
+ "title": "The Glasgow Coma Scale",
+ "caption": "Record the three components, not just the total: E3 V4 M6 is a total of 13, and it tells the team which response has changed.",
+ "alt": "Three columns: eye opening scored 4 to 1, verbal response 5 to 1 and motor response 6 to 1, each with its descriptors, and a total of 3 to 15.",
+ "description": [
+  "Eye opening, 1 to 4: spontaneous 4, to sound 3, to pressure 2, none 1.",
+  "Verbal response, 1 to 5: orientated 5, confused 4, words 3, sounds 2, none 1.",
+  "Motor response, 1 to 6: obeys commands 6, localising 5, normal flexion 4, abnormal flexion 3, extension 2, none 1.",
+  "Total 3 to 15. A GCS of 8 or less suggests the airway may be at risk."
+ ],
+ "terms": [
+  "Eye opening",
+  "Verbal response",
+  "Motor response",
+  "spontaneous",
+  "to sound",
+  "to pressure",
+  "orientated",
+  "confused",
+  "obeys commands",
+  "localising",
+  "normal flexion",
+  "abnormal flexion",
+  "extension",
+  "3–15",
+  "8 or less",
+  "E3 V4 M6"
+ ],
+ "components": [
+  {
+   "label": "Eye opening",
+   "short": "E",
+   "colour": "a1",
+   "rows": [
+    {
+     "score": 4,
+     "label": "spontaneous"
+    },
+    {
+     "score": 3,
+     "label": "to sound"
+    },
+    {
+     "score": 2,
+     "label": "to pressure"
+    },
+    {
+     "score": 1,
+     "label": "none"
+    }
+   ]
+  },
+  {
+   "label": "Verbal response",
+   "short": "V",
+   "colour": "a5",
+   "rows": [
+    {
+     "score": 5,
+     "label": "orientated"
+    },
+    {
+     "score": 4,
+     "label": "confused"
+    },
+    {
+     "score": 3,
+     "label": "words"
+    },
+    {
+     "score": 2,
+     "label": "sounds"
+    },
+    {
+     "score": 1,
+     "label": "none"
+    }
+   ]
+  },
+  {
+   "label": "Motor response",
+   "short": "M",
+   "colour": "a4",
+   "rows": [
+    {
+     "score": 6,
+     "label": "obeys commands"
+    },
+    {
+     "score": 5,
+     "label": "localising"
+    },
+    {
+     "score": 4,
+     "label": "normal flexion"
+    },
+    {
+     "score": 3,
+     "label": "abnormal flexion"
+    },
+    {
+     "score": 2,
+     "label": "extension"
+    },
+    {
+     "score": 1,
+     "label": "none"
+    }
+   ]
+  }
+ ],
+ "total": {
+  "min": 3,
+  "max": 15,
+  "label": "GCS total"
+ },
+ "note": "8 or less: the airway may be at risk",
+ "claims": [
+  {
+   "name": "E3 V4 M6 adds up to 13",
+   "picks": {
+    "E": "to sound",
+    "V": "confused",
+    "M": "obeys commands"
+   },
+   "total": 13
+  }
+ ]
+}

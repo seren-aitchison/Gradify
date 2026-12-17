@@ -30,6 +30,8 @@ class Batch:
         assert lesson.startswith(self.unit), f"{lesson} is not in {self.unit}"
         spec = {"id": id, "renderer": renderer, "course": self.course, "unit": lesson[:3], "lesson": self.ids[lesson],
                 "title": title, "caption": caption, "alt": alt, "description": list(description), "terms": list(terms)}
+        clash = set(body) & set(spec)
+        assert not clash, f"{id}: renderer data can't use the spec's own field names {sorted(clash)}"
         spec.update(body)
         path = os.path.join(SPECS, f"{id}.json")
         # keep a placement in other lessons and any recorded review when the spec is rewritten
