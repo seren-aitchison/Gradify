@@ -1,0 +1,84 @@
+{
+ "id": "nurs-communication-methods",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Communication needs",
+ "title": "Ways to support communication",
+ "caption": "No single method suits everyone. Total communication uses every channel together, so a person can understand and be understood in whatever way works for them.",
+ "alt": "Seven boxes: Makaton (signs and symbols with speech); PECS (exchanging pictures); objects of reference; easy read; Talking Mats; electronic communication aids; and total communication, using every method together.",
+ "description": [
+  "Makaton: signs and symbols used with speech.",
+  "PECS: exchanging pictures to communicate.",
+  "Objects of reference: objects that represent activities, such as a cup for a drink.",
+  "Easy read: simple words with pictures.",
+  "Talking Mats: a visual framework for expressing views.",
+  "Electronic communication aids: voice output devices, tablets.",
+  "Total communication: speech, signs, symbols, objects, gestures, facial expression and touch together."
+ ],
+ "terms": [
+  "Makaton",
+  "PECS",
+  "Objects of reference",
+  "Easy read",
+  "Talking Mats",
+  "Electronic communication aids",
+  "Total communication"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 92,
+ "blocks": [
+  {
+   "label": "Makaton",
+   "col": 0,
+   "row": 0,
+   "note": "signs and symbols with speech",
+   "colour": "a1"
+  },
+  {
+   "label": "PECS",
+   "col": 1,
+   "row": 0,
+   "note": "exchanging pictures",
+   "colour": "a1"
+  },
+  {
+   "label": "Objects of reference",
+   "col": 2,
+   "row": 0,
+   "note": "a cup means a drink",
+   "colour": "a5"
+  },
+  {
+   "label": "Easy read",
+   "col": 3,
+   "row": 0,
+   "note": "simple words with pictures",
+   "colour": "a5"
+  },
+  {
+   "label": "Talking Mats",
+   "col": 0,
+   "row": 1,
+   "note": "a visual way to give views",
+   "colour": "a4"
+  },
+  {
+   "label": "Electronic aids",
+   "col": 1,
+   "row": 1,
+   "note": "voice output devices, tablets",
+   "colour": "a4"
+  },
+  {
+   "label": "Total communication",
+   "col": 2,
+   "row": 1,
+   "note": "every method together: speech, signs, objects, touch",
+   "colour": "a2",
+   "cs": 2
+  }
+ ]
+}

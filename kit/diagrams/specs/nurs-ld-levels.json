@@ -1,0 +1,56 @@
+{
+ "id": "nurs-ld-levels",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Intellectual disability",
+ "title": "Levels of learning disability",
+ "caption": "Levels describe how much support a person needs, not their worth or potential, and the right support changes what is possible at every level.",
+ "alt": "Four layers from mild (may live independently with some support) through moderate and severe to profound and multiple learning disabilities (PMLD), needing high levels of support for all aspects of life.",
+ "description": [
+  "Mild: may live independently with some support; may not be known to services.",
+  "Moderate: needs more support with daily living and communication.",
+  "Severe: needs significant support; limited verbal communication.",
+  "Profound and multiple learning disabilities (PMLD): profound learning disability with other disabilities, needing high levels of support for all aspects of life."
+ ],
+ "terms": [
+  "Mild",
+  "Moderate",
+  "Severe",
+  "Profound and multiple learning disabilities",
+  "PMLD",
+  "live independently",
+  "limited verbal communication"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "expect": [
+  "Mild",
+  "Moderate",
+  "Severe",
+  "PMLD"
+ ],
+ "arrowLabel": "more support needed",
+ "items": [
+  {
+   "label": "Mild",
+   "detail": "may live independently with some support",
+   "colour": "good"
+  },
+  {
+   "label": "Moderate",
+   "detail": "more support with daily living and communication",
+   "colour": "a1"
+  },
+  {
+   "label": "Severe",
+   "detail": "significant support; limited verbal communication",
+   "colour": "a5"
+  },
+  {
+   "label": "PMLD",
+   "detail": "profound, with physical, sensory or health disabilities; support with all of life",
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "nurs-ld-health-conditions",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Physical health inequalities",
+ "title": "Common causes of ill health and avoidable death",
+ "caption": "Several of these kill people with learning disabilities far more often than the general population, and most are preventable or treatable when they are spotted early.",
+ "alt": "Eight boxes: respiratory disease and aspiration pneumonia; constipation; epilepsy; dysphagia; weight, diabetes and heart disease; sensory impairments; dental disease, reflux and osteoporosis; cancer diagnosed late.",
+ "description": [
+  "Respiratory disease, including aspiration pneumonia linked to dysphagia.",
+  "Constipation, which can become life-threatening.",
+  "Epilepsy and seizure-related deaths.",
+  "Dysphagia, causing choking, aspiration and malnutrition.",
+  "Obesity or underweight, diabetes, heart disease, thyroid disease.",
+  "Hearing and vision loss, often undiagnosed.",
+  "Dental disease, reflux, osteoporosis and fractures.",
+  "Cancer: lower screening uptake can mean later diagnosis."
+ ],
+ "terms": [
+  "aspiration pneumonia",
+  "Constipation",
+  "life-threatening",
+  "Epilepsy",
+  "Dysphagia",
+  "Obesity",
+  "Sensory impairments",
+  "Dental disease",
+  "Cancer",
+  "screening"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 92,
+ "blocks": [
+  {
+   "label": "Respiratory",
+   "col": 0,
+   "row": 0,
+   "note": "aspiration pneumonia",
+   "colour": "bad"
+  },
+  {
+   "label": "Constipation",
+   "col": 1,
+   "row": 0,
+   "note": "can become life-threatening",
+   "colour": "bad"
+  },
+  {
+   "label": "Epilepsy",
+   "col": 2,
+   "row": 0,
+   "note": "seizure-related deaths",
+   "colour": "bad"
+  },
+  {
+   "label": "Dysphagia",
+   "col": 3,
+   "row": 0,
+   "note": "choking, aspiration, malnutrition",
+   "colour": "a3"
+  },
+  {
+   "label": "Weight and metabolic",
+   "col": 0,
+   "row": 1,
+   "note": "obesity or underweight; diabetes; heart",
+   "colour": "a5"
+  },
+  {
+   "label": "Sensory",
+   "col": 1,
+   "row": 1,
+   "note": "hearing and vision loss missed",
+   "colour": "a1"
+  },
+  {
+   "label": "Teeth, reflux, bones",
+   "col": 2,
+   "row": 1,
+   "note": "dental disease, reflux, osteoporosis",
+   "colour": "a1"
+  },
+  {
+   "label": "Cancer",
+   "col": 3,
+   "row": 1,
+   "note": "low screening uptake: later diagnosis",
+   "colour": "a4"
+  }
+ ]
+}

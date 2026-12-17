@@ -69,6 +69,7 @@ H: Levels
 - **Moderate**: needs more support with daily living and communication.
 - **Severe**: needs significant support; limited verbal communication.
 - **Profound and multiple learning disabilities (PMLD)**: profound learning disability with other disabilities (physical, sensory, health), needing high levels of support for all aspects of life.
+D: nurs-ld-levels
 H: Causes
 - **Genetic and chromosomal**: Down syndrome, fragile X syndrome, Prader-Willi, Williams and Angelman syndromes, and many others.
 - **Before birth**: infections (such as cytomegalovirus), alcohol (fetal alcohol spectrum disorder), some medicines.
@@ -287,6 +288,7 @@ H: Communication methods
 - **Talking Mats**: a visual framework for expressing views.
 - **Electronic communication aids** (voice output devices, tablets).
 - **Total communication**: using every available method (speech, signs, symbols, objects, gestures, facial expression, touch) together.
+D: nurs-communication-methods
 H: Intensive interaction
 P: **Intensive interaction** is an approach for people at early stages of communication, often with profound learning disabilities or autism. The communication partner tunes in to the person's sounds, movements and rhythms, responding and joining in to build connection and enjoyment of interaction.
 H: Good practice
@@ -336,6 +338,7 @@ H: Barriers
 - **Diagnostic overshadowing**: symptoms attributed to the learning disability.
 - Low expectations, lack of staff training, and reliance on carers who may not know the person well.
 - Fear of procedures, previous bad experiences.
+D: nurs-access-barriers
 H: Tools and services
 - **GP learning disability registers** and **annual health checks** (in England, for people aged 14 and over), with a **health action plan**.
 - **Reasonable adjustment flags** on records (such as the national Reasonable Adjustment Digital Flag in England).
@@ -394,6 +397,7 @@ H: Adjustments across the pathway
 - **Procedures**: desensitisation, sedation where appropriate and agreed through best interests, combining procedures under one anaesthetic to reduce distress.
 - **Admission**: a carer staying overnight, side room, routine maintained, favourite items.
 - **Discharge**: easy read discharge information, follow-up arranged, communication with community teams.
+D: nurs-adjustments-pathway
 H: Recording and sharing
 - Record adjustments in the person's notes, on reasonable adjustment flags and in hospital passports.
 - Share them with everyone involved, so they happen every time.
@@ -545,6 +549,8 @@ H: Types of advocacy
 - **Independent professional advocacy**: issue-based support from trained advocates.
 - **Family and carer advocacy**: families often advocate strongly, though their views may differ from the person's.
 - **Statutory advocacy**: IMCAs, IMHAs and Care Act advocates.
+D: nurs-statutory-advocates
+D: nurs-advocacy-types
 H: Statutory advocates
 - **IMCA** (Mental Capacity Act): for serious medical treatment, accommodation changes, and some safeguarding and care review decisions, when a person lacks capacity and has no one appropriate to consult; also for DoLS.
 - **IMHA** (Mental Health Act): for people detained or on community treatment orders.
@@ -600,12 +606,14 @@ H: Functional assessment
 - Identify **setting events** (such as pain, poor sleep, illness), **triggers** and the **function**.
 - Common functions: to **get** something (attention, an item, an activity, sensory input) or to **escape or avoid** something (demands, noise, pain, people).
 - Always consider **physical health causes**, such as pain, constipation, infection, seizures or medication side effects.
+D: nurs-abc-functions
 H: The PBS plan
 - **Primary (proactive) strategies**: change the environment and support to meet needs and prevent behaviour (such as meaningful activity, communication support, routines, managing health).
 - **Teaching new skills**: alternative ways to meet the same need (such as a way to ask for a break).
 - **Secondary strategies**: what to do when early warning signs appear (redirection, reducing demands, offering choices).
 - **Reactive strategies**: keeping everyone safe when behaviour happens, using the least restrictive option.
 - **Post-incident support** and review.
+D: nurs-pbs-plan
 H: Implementation
 P: PBS plans work only if everyone supporting the person understands and uses them consistently. Training, practice leadership and regular review are essential. Data should show whether quality of life improves and restrictive practices fall.
 K: PBS understands behaviour as communication of needs, uses functional assessment, and focuses on quality of life with primary, secondary and reactive strategies.
@@ -702,6 +710,7 @@ H: Common conditions
 - **Sensory impairments**: hearing and vision loss often undiagnosed.
 - **Dental disease**, **gastro-oesophageal reflux**, osteoporosis and fractures.
 - **Cancer**: lower screening uptake can lead to later diagnosis.
+D: nurs-ld-health-conditions
 H: Recognising illness early
 - People may not report symptoms or may show illness through **behaviour change**, withdrawal or distress.
 - Use the person's **baseline** (from carers and passports) to recognise change.
@@ -1020,6 +1029,7 @@ H: Risks to prevent
 - **Inappropriate DNACPR**: a learning disability (or autism) is never on its own a reason for a DNACPR decision; decisions must be individual, discussed with the person and family, and recorded.
 - **Delays** in treatment from difficulties with procedures (such as blood tests); plan adjustments.
 - **Missed care**: nutrition, hydration and continence needs.
+D: nurs-hospital-ld-risks
 H: Discharge
 P: Plan discharge early with community teams, ensure the person and carers understand the plan, provide easy read information, communicate changes to support providers and the GP, and arrange follow-up.
 K: Use liaison nurses, passports and adjustments, assess pain and capacity carefully, and prevent diagnostic overshadowing and inappropriate DNACPR decisions.
@@ -1226,6 +1236,8 @@ H: Models and principles
 - **Social model**: people are disabled by barriers in society (attitudes, environments, systems), so removing barriers is key. Most UK disability organisations support this model.
 - **Normalisation** and **social role valorisation** (Wolfensberger): supporting people to live ordinary lives and hold valued social roles.
 - **O'Brien's five accomplishments**: community presence, relationships, choice, respect and competence.
+D: nurs-five-accomplishments
+D: nurs-disability-models
 H: Inclusion in practice
 - Use respectful language and challenge stigma.
 - Involve people in decisions about their lives and in designing services (co-production).

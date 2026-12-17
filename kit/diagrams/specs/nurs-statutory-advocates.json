@@ -1,0 +1,59 @@
+{
+ "id": "nurs-statutory-advocates",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Advocacy",
+ "title": "The three statutory advocates",
+ "caption": "Each comes from a different Act and is triggered by different circumstances. Knowing which applies means referring early, before the decision is made.",
+ "alt": "Three boxes. IMCA, under the Mental Capacity Act: serious medical treatment or accommodation changes for a person who lacks capacity and has no one appropriate to consult; also DoLS. IMHA, under the Mental Health Act: people detained or on community treatment orders. Care Act advocate (England): substantial difficulty taking part in assessments, care planning and safeguarding, with no appropriate person to help.",
+ "description": [
+  "IMCA (Mental Capacity Act): serious medical treatment, accommodation changes and some safeguarding and care reviews, when a person lacks capacity and has no one appropriate to consult; also DoLS.",
+  "IMHA (Mental Health Act): for people detained or on community treatment orders.",
+  "Care Act advocate (England): for people with substantial difficulty taking part in assessments, care planning and safeguarding, with no appropriate person to help."
+ ],
+ "terms": [
+  "IMCA",
+  "Mental Capacity Act",
+  "serious medical treatment",
+  "accommodation",
+  "no one appropriate to consult",
+  "IMHA",
+  "Mental Health Act",
+  "community treatment orders",
+  "Care Act advocate",
+  "substantial difficulty"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 160,
+ "expect": [
+  "IMCA",
+  "IMHA",
+  "Care Act advocate"
+ ],
+ "blocks": [
+  {
+   "label": "IMCA",
+   "col": 0,
+   "row": 0,
+   "note": "MCA: lacks capacity, no one appropriate to consult; serious treatment, moves; DoLS",
+   "colour": "a1"
+  },
+  {
+   "label": "IMHA",
+   "col": 1,
+   "row": 0,
+   "note": "MHA: detained, or on a community treatment order",
+   "colour": "a3"
+  },
+  {
+   "label": "Care Act advocate",
+   "col": 2,
+   "row": 0,
+   "note": "substantial difficulty taking part in assessment, planning, safeguarding",
+   "colour": "a5"
+  }
+ ]
+}

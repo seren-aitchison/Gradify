@@ -1,0 +1,67 @@
+{
+ "id": "nurs-hospital-ld-risks",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Hospital care",
+ "title": "Risks to prevent in hospital",
+ "caption": "Each of these has contributed to avoidable deaths. A learning disability or autism is never, on its own, a reason for a DNACPR decision.",
+ "alt": "Four boxes: diagnostic overshadowing; inappropriate DNACPR decisions; delays in treatment from difficulties with procedures; missed care with nutrition, hydration and continence.",
+ "description": [
+  "Diagnostic overshadowing: investigate changes properly.",
+  "Inappropriate DNACPR: a learning disability or autism is never on its own a reason; decisions must be individual, discussed and recorded.",
+  "Delays in treatment from difficulties with procedures such as blood tests; plan adjustments.",
+  "Missed care: nutrition, hydration and continence needs."
+ ],
+ "terms": [
+  "Diagnostic overshadowing",
+  "DNACPR",
+  "never on its own",
+  "Delays",
+  "blood tests",
+  "Missed care",
+  "nutrition",
+  "hydration",
+  "continence"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "expect": [
+  "Diagnostic overshadowing",
+  "Inappropriate DNACPR",
+  "Delays",
+  "Missed care"
+ ],
+ "blocks": [
+  {
+   "label": "Diagnostic overshadowing",
+   "col": 0,
+   "row": 0,
+   "note": "investigate every change properly",
+   "colour": "bad"
+  },
+  {
+   "label": "Inappropriate DNACPR",
+   "col": 1,
+   "row": 0,
+   "note": "a learning disability is never on its own a reason",
+   "colour": "bad"
+  },
+  {
+   "label": "Delays",
+   "col": 2,
+   "row": 0,
+   "note": "procedures such as blood tests: plan adjustments",
+   "colour": "a3"
+  },
+  {
+   "label": "Missed care",
+   "col": 3,
+   "row": 0,
+   "note": "nutrition, hydration, continence",
+   "colour": "a3"
+  }
+ ]
+}

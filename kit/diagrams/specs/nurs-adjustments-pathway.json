@@ -1,0 +1,66 @@
+{
+ "id": "nurs-adjustments-pathway",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Reasonable adjustments",
+ "title": "Reasonable adjustments along the care pathway",
+ "caption": "Adjustments are needed at every step, not only in the consulting room, and they are recorded and shared so the person doesn't have to ask again each time.",
+ "alt": "A chain of six stages with examples: booking (easy read letters, first or last appointment); arrival (quiet waiting area, seen promptly); assessment (longer appointments, communication aids, adapted equipment); procedures (desensitisation, combining procedures under one anaesthetic); admission (a carer staying, side room); discharge (easy read information, follow-up).",
+ "description": [
+  "Booking: easy read letters, phone reminders, flexible times, first or last appointment.",
+  "Arrival: quiet waiting area, being seen promptly, familiar staff.",
+  "Assessment: longer appointments, communication aids, carers present, adapted equipment.",
+  "Procedures: desensitisation, sedation where agreed through best interests, combining procedures under one anaesthetic.",
+  "Admission: a carer staying overnight, side room, routine maintained.",
+  "Discharge: easy read information, follow-up, communication with community teams."
+ ],
+ "terms": [
+  "Booking",
+  "easy read",
+  "Arrival",
+  "quiet waiting area",
+  "Assessment",
+  "longer appointments",
+  "Procedures",
+  "desensitisation",
+  "one anaesthetic",
+  "Admission",
+  "Discharge"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Booking",
+  "Arrival",
+  "Assessment",
+  "Procedures",
+  "Admission",
+  "Discharge"
+ ],
+ "steps": [
+  {
+   "label": "Booking",
+   "note": "easy read; first or last appointment"
+  },
+  {
+   "label": "Arrival",
+   "note": "quiet area; seen promptly"
+  },
+  {
+   "label": "Assessment",
+   "note": "longer; communication aids; adapted equipment"
+  },
+  {
+   "label": "Procedures",
+   "note": "desensitisation; combine under one anaesthetic"
+  },
+  {
+   "label": "Admission",
+   "note": "carer stays; side room; routine"
+  },
+  {
+   "label": "Discharge",
+   "note": "easy read; follow-up arranged"
+  }
+ ]
+}

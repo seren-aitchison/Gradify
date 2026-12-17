@@ -1,0 +1,63 @@
+{
+ "id": "nurs-pbs-plan",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Positive behavioural support",
+ "title": "A positive behavioural support plan",
+ "caption": "Most of a good PBS plan is proactive: meeting needs so the behaviour isn't needed. Reactive strategies are the smallest part and use the least restrictive option.",
+ "alt": "Five layers: primary (proactive) strategies; teaching new skills; secondary strategies at early warning signs; reactive strategies when behaviour happens, least restrictive; post-incident support and review.",
+ "description": [
+  "Primary (proactive) strategies: change the environment and support to meet needs and prevent behaviour.",
+  "Teaching new skills: alternative ways to meet the same need, such as a way to ask for a break.",
+  "Secondary strategies: what to do when early warning signs appear (redirection, reducing demands, offering choices).",
+  "Reactive strategies: keeping everyone safe, using the least restrictive option.",
+  "Post-incident support and review."
+ ],
+ "terms": [
+  "Primary",
+  "proactive",
+  "Teaching new skills",
+  "Secondary strategies",
+  "early warning signs",
+  "Reactive strategies",
+  "least restrictive",
+  "Post-incident support"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "expect": [
+  "Primary (proactive)",
+  "Teaching new skills",
+  "Secondary",
+  "Reactive",
+  "Post-incident"
+ ],
+ "items": [
+  {
+   "label": "Primary (proactive)",
+   "detail": "meet needs: activity, communication, routines, health",
+   "colour": "good"
+  },
+  {
+   "label": "Teaching new skills",
+   "detail": "another way to meet the same need",
+   "colour": "good"
+  },
+  {
+   "label": "Secondary",
+   "detail": "at early warning signs: redirect, reduce demands",
+   "colour": "a3"
+  },
+  {
+   "label": "Reactive",
+   "detail": "keep everyone safe; least restrictive option",
+   "colour": "bad"
+  },
+  {
+   "label": "Post-incident",
+   "detail": "support and review",
+   "colour": "a1"
+  }
+ ]
+}

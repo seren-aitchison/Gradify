@@ -1,0 +1,53 @@
+{
+ "id": "nurs-five-accomplishments",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Rights and inclusion",
+ "title": "O'Brien's five accomplishments",
+ "caption": "A way to check whether a service is helping someone live an ordinary life: ask whether each of the five is growing in the person's life.",
+ "alt": "An ordinary life in the centre, with O'Brien's five accomplishments around it: community presence, relationships, choice, respect and competence.",
+ "description": [
+  "Community presence.",
+  "Relationships.",
+  "Choice.",
+  "Respect.",
+  "Competence."
+ ],
+ "terms": [
+  "O'Brien's five accomplishments",
+  "community presence",
+  "relationships",
+  "choice",
+  "respect",
+  "competence"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "An ordinary life",
+  "note": "valued social roles"
+ },
+ "arms": [
+  {
+   "label": "Community presence",
+   "dir": 0
+  },
+  {
+   "label": "Relationships",
+   "dir": 72
+  },
+  {
+   "label": "Choice",
+   "dir": 144
+  },
+  {
+   "label": "Respect",
+   "dir": 216
+  },
+  {
+   "label": "Competence",
+   "dir": 288
+  }
+ ]
+}

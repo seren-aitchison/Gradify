@@ -1,0 +1,48 @@
+{
+ "id": "nurs-disability-models",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Rights and inclusion",
+ "title": "Medical and social models of disability",
+ "caption": "Where you locate the problem decides what you try to change. Most UK disability organisations support the social model: remove the barriers society puts up.",
+ "alt": "Two boxes. The medical model sees disability as a problem within the person to be fixed. The social model sees people as disabled by barriers in society (attitudes, environments, systems), so removing barriers is key.",
+ "description": [
+  "Medical model: disability as a problem within the person to be fixed.",
+  "Social model: people are disabled by barriers in society (attitudes, environments, systems), so removing barriers is key.",
+  "Most UK disability organisations support the social model."
+ ],
+ "terms": [
+  "Medical model",
+  "within the person",
+  "Social model",
+  "barriers in society",
+  "attitudes",
+  "environments",
+  "systems"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "expect": [
+  "Medical model",
+  "Social model"
+ ],
+ "blocks": [
+  {
+   "label": "Medical model",
+   "col": 0,
+   "row": 0,
+   "note": "the problem is within the person, to be fixed",
+   "colour": "a3"
+  },
+  {
+   "label": "Social model",
+   "col": 1,
+   "row": 0,
+   "note": "people are disabled by barriers: attitudes, environments, systems. Remove them",
+   "colour": "good"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "nurs-advocacy-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Advocacy",
+ "title": "Types of advocacy",
+ "caption": "Advocacy ranges from people speaking for themselves to legally required independent advocates. Families advocate strongly, but their views may differ from the person's own.",
+ "alt": "Six boxes: self-advocacy; peer advocacy; citizen advocacy; independent professional advocacy; family and carer advocacy; statutory advocacy (IMCAs, IMHAs and Care Act advocates).",
+ "description": [
+  "Self-advocacy: people speaking up for themselves, often with self-advocacy groups such as People First.",
+  "Peer advocacy: support from someone with similar experiences.",
+  "Citizen advocacy: a long-term relationship with a volunteer.",
+  "Independent professional advocacy: issue-based support from trained advocates.",
+  "Family and carer advocacy, though their views may differ from the person's.",
+  "Statutory advocacy: IMCAs, IMHAs and Care Act advocates."
+ ],
+ "terms": [
+  "Self-advocacy",
+  "People First",
+  "Peer advocacy",
+  "Citizen advocacy",
+  "Independent professional advocacy",
+  "Family and carer advocacy",
+  "Statutory advocacy",
+  "IMCA",
+  "IMHA",
+  "Care Act advocate"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 92,
+ "blocks": [
+  {
+   "label": "Self-advocacy",
+   "col": 0,
+   "row": 0,
+   "note": "speaking up for themselves (People First)",
+   "colour": "good"
+  },
+  {
+   "label": "Peer advocacy",
+   "col": 1,
+   "row": 0,
+   "note": "someone with similar experiences",
+   "colour": "a1"
+  },
+  {
+   "label": "Citizen advocacy",
+   "col": 2,
+   "row": 0,
+   "note": "a long-term volunteer relationship",
+   "colour": "a1"
+  },
+  {
+   "label": "Independent professional",
+   "col": 0,
+   "row": 1,
+   "note": "issue-based, trained advocates",
+   "colour": "a5"
+  },
+  {
+   "label": "Family and carers",
+   "col": 1,
+   "row": 1,
+   "note": "strong, but may differ from the person",
+   "colour": "a3"
+  },
+  {
+   "label": "Statutory",
+   "col": 2,
+   "row": 1,
+   "note": "IMCA, IMHA, Care Act advocate",
+   "colour": "a4"
+  }
+ ]
+}

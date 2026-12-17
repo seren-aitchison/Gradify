@@ -1,0 +1,54 @@
+{
+ "id": "nurs-abc-functions",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u13",
+ "lesson": "Positive behavioural support",
+ "title": "Functional assessment: finding what the behaviour is for",
+ "caption": "Behaviour that challenges usually communicates a need. Recording what happens before and after it, and looking for setting events such as pain, reveals its function, which the PBS plan then meets another way.",
+ "alt": "A chain: setting events (pain, poor sleep, illness) make behaviour more likely; an antecedent or trigger; the behaviour; the consequence. Together they point to the function: to get something (attention, an item, an activity, sensory input) or to escape or avoid something (demands, noise, pain, people).",
+ "description": [
+  "Setting events, such as pain, poor sleep or illness.",
+  "ABC charts record the antecedent, the behaviour and the consequence.",
+  "Common functions: to get something (attention, an item, an activity, sensory input) or to escape or avoid something (demands, noise, pain, people).",
+  "Always consider physical health causes such as pain, constipation, infection, seizures or medication side effects."
+ ],
+ "terms": [
+  "ABC charts",
+  "antecedent",
+  "behaviour",
+  "consequence",
+  "setting events",
+  "triggers",
+  "function",
+  "get",
+  "escape or avoid",
+  "physical health causes"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Setting events",
+  "Antecedent",
+  "Behaviour",
+  "Consequence"
+ ],
+ "steps": [
+  {
+   "label": "Setting events",
+   "note": "pain, poor sleep, illness"
+  },
+  {
+   "label": "Antecedent",
+   "note": "the trigger"
+  },
+  {
+   "label": "Behaviour",
+   "note": "what happened"
+  },
+  {
+   "label": "Consequence",
+   "note": "what followed"
+  }
+ ],
+ "end": "The function: to get something, or to escape or avoid something"
+}
