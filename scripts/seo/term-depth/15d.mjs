@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  pka: {
+    e: "Ethanoic acid has a pKa of 4.76; methanoic acid 3.75, so methanoic acid is stronger. Many drugs are weak acids or bases, and their pKa affects how much is ionised and absorbed.",
+    m: "Thinking a bigger pKa means a stronger acid. A smaller pKa means a stronger acid.",
+    x: "Convert between Ka and pKa, use pKa to compare acid strength, and use pH = pKa at half-neutralisation to find pKa from a titration curve.",
+    q: [["What is the pH at half-neutralisation?", "Equal to the pKa of the weak acid."],
+      ["Why does pKa matter for drugs?", "Un-ionised molecules cross membranes more easily, so pKa affects absorption."]],
+  },
+  "plum-pudding-model": {
+    e: "J. J. Thomson proposed the plum pudding model after discovering the electron in 1897. Rutherford's alpha scattering experiment in 1909 disproved it.",
+    m: "Thinking the plum pudding model had a nucleus. It had no nucleus; positive charge was spread throughout.",
+    x: "Describe how alpha scattering results (most passed through, a few deflected back) led to the nuclear model, as an example of how evidence changes models.",
+    q: [["Why was the plum pudding model rejected?", "Some alpha particles bounced back, showing positive charge is concentrated in a tiny nucleus."],
+      ["What replaced it?", "Rutherford's nuclear model, later refined by Bohr."]],
+  },
+  polarisability: {
+    e: "Iodine molecules have large, easily distorted electron clouds, so London forces between them are strong enough to make iodine a solid at room temperature.",
+    m: "Confusing polarisability with polarity. A non-polar molecule can be very polarisable.",
+    x: "Use polarisability to explain trends in London forces and boiling points down Group 7.",
+    q: [["Why are larger atoms more polarisable?", "Their outer electrons are further from the nucleus and more shielded."],
+      ["How is polarisability linked to boiling point?", "More polarisable molecules have stronger London forces, so higher boiling points."]],
+  },
+  "potential-difference": {
+    e: "A 9 V battery gives each coulomb of charge 9 J of energy. A bulb with 6 V across it transfers 6 J for every coulomb passing through.",
+    m: "Saying potential difference flows through a component. Current flows through; potential difference is across.",
+    x: "Use V = IR and V = W/Q, measure with a voltmeter in parallel, and apply the rules for series and parallel circuits.",
+    q: [["What is the unit of potential difference?", "The volt, one joule per coulomb."],
+      ["How do you connect a voltmeter?", "In parallel across the component."]],
+  },
+  preparation: {
+    e: "In chemistry, the preparation of an ester involves refluxing an acid and alcohol with a catalyst. In music, in a 4–3 suspension, the preparation is the consonant note held over into the next chord.",
+    m: "In music, forgetting the three stages of a suspension: preparation, suspension and resolution.",
+    x: "In chemistry, describe preparation methods and purification. In music, label preparation, suspension and resolution in a score.",
+    q: [["What is a suspension in music?", "A note held over from one chord into the next, creating a dissonance that then resolves."],
+      ["What is reflux?", "Heating with a condenser upright, so vapour condenses back and nothing escapes."]],
+  },
+  prodrug: {
+    e: "Codeine is converted by the liver enzyme CYP2D6 into morphine, which relieves pain. People with low enzyme activity get less pain relief.",
+    m: "Thinking prodrugs are inactive versions with no purpose. They're designed to improve absorption or target where the drug acts.",
+    x: "Explain why prodrugs are designed and how genetic variation in metabolism affects their effect.",
+    q: [["What are examples of prodrugs?", "Codeine, levodopa and enalapril."],
+      ["Why are prodrugs used?", "To improve absorption, stability or targeting."]],
+  },
+  proton: {
+    e: "Every carbon atom has 6 protons; the number of protons defines the element. Hydrogen-1's nucleus is a single proton.",
+    m: "Confusing the atomic number with the mass number. Atomic number is protons only.",
+    x: "Calculate subatomic particles and explain why the number of protons defines an element.",
+    q: [["What is the charge of a proton?", "A relative charge of +1, equal and opposite to an electron."],
+      ["Who discovered the proton?", "Ernest Rutherford, around 1917 to 1919."]],
+  },
+  "pure-substance": {
+    e: "Distilled water is a pure substance; sea water is a mixture of water and dissolved salts. A carton labelled 'pure orange juice' has nothing added, but chemically it's still a mixture of many substances.",
+    m: "Mixing up the everyday and the chemical meaning of pure. In chemistry it means a single element or compound, not 'natural' or 'nothing added'.",
+    x: "Test purity using melting and boiling points (a pure substance has sharp, fixed values) and chromatography (a pure substance gives a single spot in every solvent).",
+    q: [["How can you tell if a substance is pure?", "It melts and boils at fixed, sharp temperatures that match data-book values."],
+      ["What is a formulation?", "A mixture designed for a particular use, with set amounts of each part, such as paint, medicines or fertilisers."]],
+  },
+  "rate-constant": {
+    e: "For rate = k[A][B], if the rate is 2.4 × 10⁻³ mol dm⁻³ s⁻¹ when [A] = 0.10 and [B] = 0.20 mol dm⁻³, then k = 0.12 dm³ mol⁻¹ s⁻¹. Raising the temperature increases k.",
+    m: "Forgetting that k changes with temperature. It's only constant at a fixed temperature, and catalysts change it too.",
+    x: "Rearrange the rate equation to calculate k and its units, and use the Arrhenius equation (k = Ae^(−Ea/RT)) to find activation energy from a graph of ln k against 1/T.",
+    q: [["What affects the rate constant?", "Temperature and the presence of a catalyst; concentration doesn't."],
+      ["How do you work out the units of k?", "Rearrange the rate equation for k and substitute the units of rate and each concentration."]],
+  },
+  "reaction-profile": {
+    e: "For an exothermic reaction such as burning methane, the profile shows the products lower in energy than the reactants, with a hump between them whose height is the activation energy.",
+    m: "Measuring the activation energy from the products, or leaving it out. It's the energy from the reactants up to the top of the hump.",
+    x: "Draw and label profiles for exothermic and endothermic reactions, showing ΔH and Ea, and add a lower hump for the catalysed route.",
+    q: [["How does a catalyst change a reaction profile?", "It provides a route with a lower hump (lower activation energy), but ΔH stays the same."],
+      ["What is the transition state?", "The highest-energy arrangement at the top of the hump, where bonds are partly broken and partly formed."]],
+  },
+};
