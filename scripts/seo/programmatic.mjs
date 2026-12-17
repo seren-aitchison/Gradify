@@ -11,6 +11,7 @@ import { readFileSync, existsSync } from "node:fs";
 import { specsFor } from "../../kit/specs/index.js";
 import { esc, related, toc, faq, fitDesc, SUBJECT_FIRST, flashcardQuiz, inSentence } from "./shell.mjs";
 import { TERM_EXTRAS } from "./term-extras.mjs";
+import { TERM_DEPTH } from "./term-depth.mjs";
 import { TERM_SERP } from "./term-serp.mjs";
 import { termQuestion, termHeading } from "./term-grammar.mjs";
 import { coverageOf, QUALIFICATIONS, STATUS } from "../../kit/curriculum/coverage.js";
@@ -433,7 +434,7 @@ export function termIndex(all) {
     const words = defs.join(" ").split(/\s+/).length;
     out.set(e.key, { ...e, slug, courses, defs, // a term with hand-written depth (example, common mistake, exam use, FAQs: scripts/seo/term-extras.mjs) has
     // plenty of its own content, so it clears the quality floor however few lessons use it
-    indexed: (Boolean(TERM_EXTRAS[slug]) && !GLOSSARY_TWIN.has(slug)) || (words >= 40 && (courses.length >= 2 || e.uses.length >= 4)) });
+    indexed: (Boolean(TERM_EXTRAS[slug] || TERM_DEPTH[slug]) && !GLOSSARY_TWIN.has(slug)) || (words >= 40 && (courses.length >= 2 || e.uses.length >= 4)) });
   }
   return out;
 }
@@ -524,8 +525,8 @@ function termPage(e, terms) {
   const card = (x) => x.l.cards.find(([q]) => new RegExp(`\\b${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(plain(q)));
   const near = nearTerms(e, terms);
   const courseNames = [...byCourse.keys()].map((c) => c.name);
-  // hand-written depth for the most-searched terms (scripts/seo/term-extras.mjs)
-  const X = TERM_EXTRAS[e.slug] || {}, F = X.faq?.length ? faq(X.faq, `${titleCase(name)}: common questions`) : null;
+  // hand-written depth for the most-searched terms (scripts/seo/term-extras.mjs), then for the rest (term-depth.mjs)
+  const X = TERM_EXTRAS[e.slug] || TERM_DEPTH[e.slug] || {}, F = X.faq?.length ? faq(X.faq, `${titleCase(name)}: common questions`) : null;
   return {
     path: `terms/${e.slug}/index.html`, noindex: !e.indexed, cite: termHeading(name), updated: X.updated || "2026-11-23",
     // a title and description that earn the click, not just repeat the answer: the term in title case, what's
