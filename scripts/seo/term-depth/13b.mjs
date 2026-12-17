@@ -29,6 +29,7 @@ export const DEPTH = {
       ["How do you start a presentation?", "With a hook such as a question, story or striking statistic linked to your point."]],
   },
   "hygiene-factors": {
+    d: "Hygiene factors, such as pay and conditions, cause dissatisfaction when poor but don't motivate on their own (Herzberg). An example and exam tips.",
     e: "Poor pay or unsafe conditions make staff unhappy, but fixing them alone doesn't make staff enthusiastic. Recognition and challenging work do that, Herzberg argued.",
     m: "Thinking pay rises motivate long-term. In Herzberg's theory, pay is a hygiene factor that prevents dissatisfaction rather than creating motivation.",
     x: "Compare hygiene factors and motivators in Herzberg's two-factor theory, and evaluate the evidence, which came from interviews with engineers and accountants.",
@@ -43,6 +44,7 @@ export const DEPTH = {
       ["Why use plain English in healthcare?", "Many patients have limited health literacy, so clear information is safer."]],
   },
   "planned-happenstance": {
+    d: "Planned happenstance is Krumboltz's idea that you can create and use chance events in your career. An example, the common mistake and exam tips.",
     e: "A student goes to a talk out of curiosity, asks a question afterwards and is invited to apply for an internship that wasn't advertised.",
     m: "Thinking it means waiting for luck. It means acting in ways that create chances and being ready to use them.",
     x: "Name Krumboltz's five skills (curiosity, persistence, flexibility, optimism and risk-taking) and apply them to career planning.",

@@ -462,11 +462,17 @@ export function termTitle(name) {
 // the definition as Google shows it, then what a dictionary can't offer: every term page links a free lesson with
 // flashcards and practice questions (termCta). The term keeps its own case ("Fourier series", "pKa") and the definition
 // carries on the sentence ("Fourier series, explained simply: a representation of …")
-export function termDesc(name, def, courseNames = []) {
+// `depth` (the page has a written example, common mistake and exam advice) adds them to the promise, since they're
+// what a dictionary result lacks; without it the wording is unchanged
+export function termDesc(name, def, courseNames = [], depth = false) {
   const n = courseNames.length, d0 = String(def).trim().replace(/\.+$/, ""), w = d0.split(" ")[0];
   const d = /^[A-Z][a-z]*$/.test(w) && (w.length === 1 || inSentence(w) !== w) ? d0[0].toLowerCase() + d0.slice(1) : d0;
   const they = termQuestion(name).verb === "Are", where = n > 1 ? `How ${they ? "they're" : "it's"} used in ${n} subjects` : n === 1 ? `How ${courseNames[0]} uses ${they ? "them" : "it"}` : "Examples";
   const fit = firstFit([
+    ...(depth ? [`${name}, explained simply: ${d}. An example, the common mistake and exam tips, plus free flashcards.`,
+      `${name}: ${d}. An example, the common mistake and exam tips, plus free flashcards.`,
+      `${name}: ${d}. An example, the common mistake and exam tips.`,
+      `${name}: ${d}. With an example and exam tips.`] : []),
     `${name}, explained simply: ${d}. ${where}, plus free flashcards and practice questions.`,
     `${name}: ${d}. ${where}, plus free flashcards and practice questions.`,
     `${name}: ${d}. ${where}, plus free flashcards.`,
@@ -532,7 +538,7 @@ function termPage(e, terms) {
     // a title and description that earn the click, not just repeat the answer: the term in title case, what's
     // different about this page (its meaning in each subject), and what's on it (examples and how to remember it)
     title: S.title || X.title || termTitle(name),
-    description: S.desc || X.desc || termDesc(name, first.d, courseNames),
+    description: S.desc || X.desc || termDesc(name, first.d, courseNames, Boolean(X.example && X.mistake && X.exam)),
     // breadcrumbs follow where the term is mainly taught (its subject and topic), so they lead deeper into that topic
     crumbs: first.u && unitIndexed(first.u) ? [["Subjects", "subjects/"], [first.c.name, `topics/${first.c.slug}/`], [first.u.title, `topics/${first.c.slug}/${first.u.id}/`], [name, `terms/${e.slug}/`]] : [["Key terms", "terms/"], [name, `terms/${e.slug}/`]],
     schema: [{ "@type": "DefinedTerm", name, description: first.d, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }, ...(F ? [F.schema] : [])],
