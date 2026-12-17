@@ -4187,3 +4187,19 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
   :root:not(#gl) .co-revsess .rate4 button { min-height: 64px; padding: 6px 2px !important; }
   :root:not(#gl) .co-revsess .rate4 > p { grid-column: 1 / -1; order: -1; margin: 0 0 2px; text-align: center; font-size: 12px; }
 }
+
+/* ---------- The cover finish, from the Continue reading books, carried to the up-next cards and the course banner:
+   the course colour lit from the top right by a soft bloom of its second colour, deepening to the bottom, with a
+   diagonal sheen. The words sit top left, away from the bloom, and keep a soft shadow so they stay readable. ---------- */
+:root:not(#gl) .cx-fcard, :root:not(#gl) .co .cx-fcard { padding: 20px; color: #fff; border: 0;
+  background: radial-gradient(90% 60% at 85% 10%, color-mix(in srgb, var(--b) 85%, white), transparent 70%), linear-gradient(160deg, var(--a), color-mix(in srgb, var(--a) 55%, #120f2e));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35), inset -3px 0 0 rgba(255, 255, 255, .4), 0 22px 36px -20px color-mix(in srgb, var(--a) 85%, #000), 0 0 0 1px rgba(0, 0, 0, .1); }
+:root:not(#gl) .cx-fcard::after, :root:not(#gl) .co .cx-fcard::after { content: ""; position: absolute; inset: 0; top: 0; height: auto; background: linear-gradient(105deg, transparent 40%, rgba(255, 255, 255, .13) 48%, transparent 56%); pointer-events: none; }
+:root:not(#gl) .co .cx-fcard .co-kicker { position: static; align-self: flex-start; min-height: 0; padding: 0; background: none; color: #fff; text-shadow: 0 1px 6px rgba(0, 0, 0, .35); font-size: 12px; }
+:root:not(#gl) .co .cx-fcard b { text-shadow: 0 1px 10px rgba(0, 0, 0, .3); }
+:root:not(#gl) .co .cx-fcard small { color: rgba(255, 255, 255, .9); text-shadow: 0 1px 6px rgba(0, 0, 0, .35); }
+:root:not(#gl) .co .cx-fstat { background: rgba(255, 255, 255, .2); color: #fff; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3); }
+:root:not(#gl) .co-banner { background: radial-gradient(80% 90% at 88% 0%, color-mix(in srgb, var(--b) 85%, white), transparent 70%), linear-gradient(160deg, var(--a), color-mix(in srgb, var(--a) 55%, #120f2e)); }
+:root:not(#gl) .co-banner::after { background: linear-gradient(105deg, transparent 40%, rgba(255, 255, 255, .13) 48%, transparent 56%); }
+:root[data-a-contrast="high"]:not(#gl) :is(.cx-fcard, .co-banner) { background: var(--a); }
+:root[data-a-contrast="high"]:not(#gl) :is(.cx-fcard, .co-banner)::after { display: none; }

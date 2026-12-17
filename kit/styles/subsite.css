@@ -350,3 +350,8 @@ body.map-embedded .aurora { display: none; }
   :root:not(#gl) .sm-profile ul { gap: 8px; }
 }
 
+
+/* the cover finish from the course's Continue reading books: a soft bloom of light from the top right and a diagonal
+   sheen over the site's colour (the scrim behind the words stays, so they keep their contrast) */
+.sub-course::after { background: radial-gradient(55% 90% at 90% 0%, rgba(255, 250, 246, .32), transparent 70%), linear-gradient(105deg, transparent 40%, rgba(255, 250, 246, .12) 48%, transparent 56%); pointer-events: none; }
+:root[data-a-contrast="high"] .sub-course::after { display: none; }
