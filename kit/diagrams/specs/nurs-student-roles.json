@@ -1,0 +1,55 @@
+{
+ "id": "nurs-student-roles",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Preparing for an adult nursing placement",
+ "title": "Who supports a student on placement",
+ "caption": "Under the NMC standards for student supervision and assessment, the person who supervises day to day is usually not the person who assesses: separating the roles makes assessment fairer.",
+ "alt": "Three boxes. Practice supervisor: any registered health or social care professional who supports and supervises learning day to day. Practice assessor: a registered nurse who assesses practice and confirms proficiency. Academic assessor: from the university, working with the practice assessor on progression.",
+ "description": [
+  "Practice supervisor: any registered health or social care professional; supports and supervises learning.",
+  "Practice assessor: a registered nurse who assesses practice and confirms proficiency.",
+  "Academic assessor: from the university.",
+  "Students are supernumerary; proficiencies are recorded in the practice assessment document."
+ ],
+ "terms": [
+  "practice supervisors",
+  "practice assessors",
+  "academic assessors",
+  "supernumerary",
+  "practice assessment document"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "expect": [
+  "Practice supervisor",
+  "Practice assessor",
+  "Academic assessor"
+ ],
+ "blocks": [
+  {
+   "label": "Practice supervisor",
+   "col": 0,
+   "row": 0,
+   "note": "any registered professional: supports learning day to day",
+   "colour": "a4"
+  },
+  {
+   "label": "Practice assessor",
+   "col": 1,
+   "row": 0,
+   "note": "a registered nurse: assesses, confirms proficiency",
+   "colour": "a1"
+  },
+  {
+   "label": "Academic assessor",
+   "col": 2,
+   "row": 0,
+   "note": "from the university",
+   "colour": "a5"
+  }
+ ]
+}

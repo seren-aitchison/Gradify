@@ -1,0 +1,57 @@
+{
+ "id": "nurs-upper-gi-bleed",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Gastrointestinal nursing",
+ "title": "Responding to an upper GI bleed",
+ "caption": "Haematemesis or melaena with a rising pulse and falling blood pressure means significant blood loss. Escalate early; risk scores help the team decide how urgent endoscopy is.",
+ "alt": "A chain of five steps: recognise haematemesis, coffee grounds or melaena with signs of blood loss; ABCDE and escalate; IV access, bloods including group and save or crossmatch, observations with NEWS2; fluids and blood as prescribed, nil by mouth; prepare for endoscopy and review anticoagulants and antiplatelets with the team.",
+ "description": [
+  "Recognise: haematemesis (blood or coffee grounds), melaena (black, tarry stool); tachycardia, hypotension, pallor, dizziness, less urine.",
+  "ABCDE; escalate.",
+  "Large-bore IV access support; bloods including group and save or crossmatch; NEWS2 observations.",
+  "Fluids and blood as prescribed; nil by mouth pending endoscopy.",
+  "Review anticoagulant and antiplatelet medicines with the team."
+ ],
+ "terms": [
+  "haematemesis",
+  "coffee grounds",
+  "melaena",
+  "group and save",
+  "crossmatch",
+  "nil by mouth",
+  "endoscopy",
+  "anticoagulant and antiplatelet"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Recognise",
+  "ABCDE",
+  "Access and bloods",
+  "Fluids and blood",
+  "Endoscopy"
+ ],
+ "steps": [
+  {
+   "label": "Recognise",
+   "note": "haematemesis, melaena; pulse up, BP down"
+  },
+  {
+   "label": "ABCDE",
+   "note": "and escalate"
+  },
+  {
+   "label": "Access and bloods",
+   "note": "group and save or crossmatch"
+  },
+  {
+   "label": "Fluids and blood",
+   "note": "as prescribed; nil by mouth"
+  },
+  {
+   "label": "Endoscopy",
+   "note": "review anticoagulants"
+  }
+ ]
+}

@@ -260,13 +260,16 @@ H: Gastrointestinal bleeding
 - Signs of significant blood loss: tachycardia, hypotension, pallor, dizziness, reduced urine output.
 - Nursing response: ABCDE, large-bore IV access support, observations with NEWS2, blood tests (including group and save or crossmatch), fluid and blood as prescribed, nil by mouth pending endoscopy, and escalation. Risk scores such as Glasgow-Blatchford help the team decide urgency.
 - Review anticoagulant and antiplatelet medicines with the team.
+D: nurs-upper-gi-bleed
 H: Inflammatory bowel disease
 - Crohn's disease and ulcerative colitis cause diarrhoea, bleeding, pain, weight loss and fatigue.
 - **Acute severe ulcerative colitis** (for example, six or more bloody stools a day with signs of systemic illness) needs urgent hospital treatment.
 - Nursing care: stool charts (Bristol Stool Chart), fluid and electrolyte balance, nutrition, VTE prophylaxis (IBD increases clot risk), psychological support, and IBD specialist nurse input.
+D: nurs-ibd-compare
 H: Liver disease and pancreatitis
 - **Liver disease**: monitor for confusion (hepatic encephalopathy), bleeding (varices, clotting problems), fluid (ascites), infection and nutrition; alcohol withdrawal assessment and support where relevant.
 - **Acute pancreatitis**: severe abdominal pain radiating to the back, vomiting; needs analgesia, fluids, close monitoring for organ failure, and nutrition.
+D: nurs-liver-progression
 H: Nutrition, bowels and dignity
 P: Malnutrition is common: screen with MUST and involve dietitians. Bowel symptoms are embarrassing for many people; provide privacy, prompt help with toileting and continence products, and respectful language. Stoma care and support may be needed (School 6).
 K: Recognise GI bleeding and act with ABCDE and escalation; support IBD, liver and pancreatic care with careful monitoring, nutrition and dignity.
@@ -724,6 +727,7 @@ H: Specialist pathways
 - **Orthopaedic and trauma rehabilitation**: after fractures and joint replacement.
 - **Neurological rehabilitation**: after brain or spinal cord injury, or for progressive conditions.
 - **Critical illness rehabilitation**: after intensive care, addressing weakness, fatigue, psychological effects (post-intensive care syndrome) and family impact.
+D: nurs-rehab-pathways
 H: Goal setting and assessment
 - Set goals with the person, focused on what matters to them, and measure progress with functional measures (such as the Barthel Index for activities of daily living).
 - Break long-term goals into short-term steps.
@@ -766,6 +770,7 @@ H: Models of care
 - **Supported self-management**: the person manages day-to-day, with education, monitoring and clear plans for when things change.
 - **Case management** for people with complex needs.
 - **Personalised care and support planning**: a conversation focused on what matters to the person, their goals and the support they need, recorded in a shared plan.
+D: nurs-ltc-pyramid
 H: Supporting self-management
 - Structured education programmes (such as for diabetes, COPD and arthritis).
 - Self-monitoring (blood glucose, peak flow, weight, blood pressure) with action plans.
@@ -807,12 +812,14 @@ H: Problems with single-disease care
 - **Polypharmacy** and interactions, with prescribing cascades (a side effect treated with another medicine).
 - Conflicting advice between guidelines.
 - High **treatment burden**, which can lead to disengagement.
+D: nurs-prescribing-cascade
 H: A whole-person approach
 - Identify people who would benefit (frailty, polypharmacy, high treatment burden, frequent unplanned care).
 - Establish what matters to the person and their priorities.
 - Review **medicines** with a structured medication review, reducing those with limited benefit.
 - Agree an **individualised plan**, with a named coordinator and clear responsibilities.
 - Consolidate appointments and tests where possible.
+D: nurs-multimorbidity-approach
 H: The nurse's role
 P: Practice nurses, district nurses, specialist nurses and ward nurses are well placed to notice when the overall burden is too much, to coordinate across services and to advocate for a whole-person review. Ask, "How are you managing everything?" as well as about each condition.
 K: Multimorbidity needs whole-person care: shared priorities, medicines review, reduced burden and coordinated plans.
@@ -847,6 +854,7 @@ H: Identifying people who may benefit
 - The **"surprise question"**: would you be surprised if this person died in the next 12 months?
 - Tools such as **SPICT** (Supportive and Palliative Care Indicators Tool) and the **Gold Standards Framework** prognostic indicators.
 - Registers in primary care support coordinated care.
+D: nurs-illness-trajectories
 H: Symptom management
 - **Pain**: assess type and cause; regular analgesia with breakthrough doses; opioids titrated with laxatives and anti-sickness cover as needed; adjuvants for neuropathic pain; non-drug measures.
 - **Breathlessness**: positioning, fan, breathing techniques, treating causes, and low-dose opioids where prescribed.
@@ -854,6 +862,7 @@ H: Symptom management
 - **Constipation**: anticipate it, especially with opioids; prescribe laxatives proactively.
 - **Fatigue**, low mood, anxiety and delirium also need assessment.
 - Use a validated tool (such as the Integrated Palliative care Outcome Scale) to assess needs.
+D: nurs-analgesic-ladder
 H: Advance care planning and support
 - Conversations about what matters, preferred place of care, and treatment preferences, revisited over time.
 - Psychological support, carer support and assessment, financial and practical help (such as fast-track benefits under special rules for end of life).
@@ -1025,6 +1034,7 @@ H: Roles and services
 - **Practice nurses** in general practice: chronic disease clinics, immunisations, screening, wound care.
 - **Community matrons and case managers** for people with complex long-term conditions.
 - **Care home** support teams.
+D: nurs-community-teams
 H: Caring in people's homes
 - You are a **guest** in the person's home: respect their space, routines and choices.
 - Assess the **environment**: hazards, equipment, heating, food, hygiene, pets, and social support.
@@ -1106,6 +1116,7 @@ H: Supervision and assessment
 - The NMC **Standards for student supervision and assessment** set out the roles: **practice supervisors** (any registered health or social care professional who supports and supervises learning), **practice assessors** (registered nurses who assess practice and confirm proficiency) and **academic assessors** (from the university).
 - Students are **supernumerary**: additional to the staffing numbers, though they take part in care.
 - Proficiencies and skills (including Annexes A and B of the NMC standards) are recorded in a **practice assessment document**, often a regional version shared by several universities.
+D: nurs-student-roles
 H: Before you start
 - Read about the placement area and common conditions.
 - Contact the placement in advance; check shift patterns, dress code, location and parking or transport.
@@ -1151,6 +1162,8 @@ H: Reflective models
 - **Driscoll's model**: What? So what? Now what?
 - **Rolfe and colleagues' framework**: a similar three-stage model.
 - Choose a model that suits the situation; the depth of analysis matters more than the model.
+D: nurs-driscoll
+D: nurs-gibbs-cycle
 H: Writing a case study
 - **Anonymise** completely: no names, dates, ward names, hospital or other identifying details (use a pseudonym and say so), in line with confidentiality and university policy.
 - Describe the person's presentation, assessment and care.

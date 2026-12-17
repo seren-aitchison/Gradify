@@ -211,4 +211,93 @@ B.mk("u10-24", "nurs-discharge-pathways", "layers", "Discharge pathways 0 to 3 (
      items=[{"label": "Pathway 0", "detail": "home, with no new support", "colour": "good"}, {"label": "Pathway 1", "detail": "home with new or extra support: reablement, community nursing", "colour": "a1"},
             {"label": "Pathway 2", "detail": "a rehabilitation or short-term care bed", "colour": "a5"}, {"label": "Pathway 3", "detail": "a care home bed, likely long-term", "colour": "a3"}])
 
+B.mk("u10-07", "nurs-upper-gi-bleed", "process", "Responding to an upper GI bleed",
+     "Haematemesis or melaena with a rising pulse and falling blood pressure means significant blood loss. Escalate early; risk scores help the team decide how urgent endoscopy is.",
+     "A chain of five steps: recognise haematemesis, coffee grounds or melaena with signs of blood loss; ABCDE and escalate; IV access, bloods including group and save or crossmatch, observations with NEWS2; fluids and blood as prescribed, nil by mouth; prepare for endoscopy and review anticoagulants and antiplatelets with the team.",
+     ["Recognise: haematemesis (blood or coffee grounds), melaena (black, tarry stool); tachycardia, hypotension, pallor, dizziness, less urine.", "ABCDE; escalate.",
+      "Large-bore IV access support; bloods including group and save or crossmatch; NEWS2 observations.", "Fluids and blood as prescribed; nil by mouth pending endoscopy.", "Review anticoagulant and antiplatelet medicines with the team."],
+     terms=["haematemesis", "coffee grounds", "melaena", "group and save", "crossmatch", "nil by mouth", "endoscopy", "anticoagulant and antiplatelet"],
+     kind="chain", expect=["Recognise", "ABCDE", "Access and bloods", "Fluids and blood", "Endoscopy"],
+     steps=[{"label": "Recognise", "note": "haematemesis, melaena; pulse up, BP down"}, {"label": "ABCDE", "note": "and escalate"},
+            {"label": "Access and bloods", "note": "group and save or crossmatch"}, {"label": "Fluids and blood", "note": "as prescribed; nil by mouth"},
+            {"label": "Endoscopy", "note": "review anticoagulants"}])
+B.reuse("u10-07", "nurs-ibd-compare", "Crohn's disease and ulcerative colitis")
+B.reuse("u10-07", "nurs-liver-progression", "From liver injury to cirrhosis")
+
+B.mk("u10-18", "nurs-rehab-pathways", "blocks", "Specialist rehabilitation pathways",
+     "Each pathway has its own team and focus, but all set goals with the person and continue them through everyday care: 24-hour rehabilitation.",
+     "Six boxes: stroke, on specialist units with intensive therapy and early supported discharge; cardiac, after heart attack, surgery or with heart failure; pulmonary, exercise and education in COPD; orthopaedic and trauma, after fractures and joint replacement; neurological, after brain or spinal injury or in progressive conditions; critical illness, after intensive care.",
+     ["Stroke: specialist units; physiotherapy, OT, speech and language therapy; early supported discharge.", "Cardiac: after heart attack or surgery, or with heart failure: exercise, education, risk factors.",
+      "Pulmonary: COPD and other lung conditions: exercise and education.", "Orthopaedic and trauma: after fractures and joint replacement.", "Neurological: after brain or spinal cord injury, or progressive conditions.",
+      "Critical illness: weakness, fatigue, post-intensive care syndrome, family impact."],
+     terms=["Stroke rehabilitation", "Cardiac rehabilitation", "Pulmonary rehabilitation", "Orthopaedic", "Neurological rehabilitation", "Critical illness rehabilitation", "24-hour rehabilitation", "Barthel Index"],
+     cols=3, rows=2, cover=True, rowH=90, expect=["Stroke", "Cardiac", "Pulmonary", "Orthopaedic and trauma", "Neurological", "Critical illness"],
+     blocks=[{"label": "Stroke", "col": 0, "row": 0, "note": "stroke unit; early supported discharge", "colour": "a1"},
+             {"label": "Cardiac", "col": 1, "row": 0, "note": "after MI or surgery; heart failure", "colour": "bad"},
+             {"label": "Pulmonary", "col": 2, "row": 0, "note": "COPD: exercise and education", "colour": "a4"},
+             {"label": "Orthopaedic and trauma", "col": 0, "row": 1, "note": "fractures, joint replacement", "colour": "a3"},
+             {"label": "Neurological", "col": 1, "row": 1, "note": "brain or spinal injury; progressive", "colour": "a5"},
+             {"label": "Critical illness", "col": 2, "row": 1, "note": "after ICU: weakness, fatigue, PICS", "colour": "a2"}])
+
+B.mk("u10-19", "nurs-ltc-pyramid", "layers", "Matching support to need in long-term conditions",
+     "Most people with a long-term condition manage day to day themselves, with the right support. More intensive approaches are kept for those at highest risk and with the most complex needs.",
+     "A pyramid of three levels: at the top, case management for people with complex needs; in the middle, proactive care for people identified by risk stratification as at high risk of admission; at the base, supported self-management for most people, with education, monitoring and action plans. Personalised care and support planning runs through all three.",
+     ["Top: case management for people with complex needs.", "Middle: proactive care for people at high risk of admission, found by risk stratification.",
+      "Base: supported self-management: education, self-monitoring, action plans.", "Personalised care and support planning at every level."],
+     terms=["Case management", "Risk stratification", "Supported self-management", "Personalised care and support planning", "action plans"],
+     shape="pyramid", count=3, expect=["Case management", "Proactive care for high risk", "Supported self-management"],
+     items=[{"label": "Case management", "detail": "complex needs: a named case manager", "colour": "bad"},
+            {"label": "Proactive care for high risk", "detail": "found by risk stratification", "colour": "a3"},
+            {"label": "Supported self-management", "detail": "most people: education, monitoring, action plans", "colour": "good"}])
+
+B.reuse("u10-20", "nurs-multimorbidity-approach", "A person-centred approach to multimorbidity")
+B.mk("u10-20", "nurs-prescribing-cascade", "process", "A prescribing cascade",
+     "A side effect mistaken for a new condition gets treated with another medicine. A structured medication review looks for these chains and breaks them.",
+     "A chain of four steps: medicine A is started; it causes a side effect; the side effect is mistaken for a new condition; medicine B is prescribed to treat it, adding more side effects and treatment burden. A structured medication review breaks the chain.",
+     ["Medicine A is started.", "It causes a side effect.", "The side effect is mistaken for a new condition.", "Medicine B is prescribed to treat it: more side effects, more burden.", "A structured medication review looks for and breaks the cascade."],
+     terms=["prescribing cascades", "side effect", "Polypharmacy", "structured medication review", "treatment burden"],
+     kind="chain", end="structured medication review breaks the chain", expect=["Medicine A", "Side effect", "Mistaken for illness", "Medicine B"],
+     steps=[{"label": "Medicine A", "note": "started"}, {"label": "Side effect", "note": "e.g. ankle swelling"},
+            {"label": "Mistaken for illness", "note": "a \"new\" condition"}, {"label": "Medicine B", "note": "more burden, more side effects"}])
+
+B.reuse("u10-21", "nurs-illness-trajectories", "Three typical illness trajectories")
+B.reuse("u10-21", "nurs-analgesic-ladder", "The WHO analgesic ladder")
+
+B.mk("u10-25", "nurs-community-teams", "radial", "Nursing teams in the community",
+     "Community teams keep people at home and out of hospital. Virtual wards and urgent community response teams extend acute care into the home.",
+     "The person at home in the centre, with six services around them: district nursing teams; community specialist nurses; practice nurses; community matrons and case managers; care home support teams; and virtual wards with urgent community response.",
+     ["District nursing: wounds, catheters, injections, palliative care, long-term conditions.", "Community specialist nurses: heart failure, respiratory, diabetes, tissue viability, continence.",
+      "Practice nurses: chronic disease clinics, immunisation, screening.", "Community matrons and case managers: complex long-term conditions.", "Care home support teams.",
+      "Virtual wards and urgent community response (within two hours)."],
+     terms=["District nursing", "Community specialist nurses", "Practice nurses", "Community matrons", "Care home", "Virtual wards", "Urgent community response", "two hours"],
+     count=7, inward=True,
+     centre={"label": "The person at home", "note": "you are a guest"},
+     arms=[{"label": "District nurses", "note": "wounds, catheters, palliative care", "dir": 0},
+           {"label": "Specialist nurses", "note": "heart failure, diabetes, respiratory", "dir": 60},
+           {"label": "Practice nurses", "note": "clinics, immunisation", "dir": 120},
+           {"label": "Community matrons", "note": "complex conditions", "dir": 180},
+           {"label": "Care home teams", "dir": 240},
+           {"label": "Virtual wards", "note": "urgent response in 2 hours", "dir": 300}])
+
+B.mk("u10-27", "nurs-student-roles", "blocks", "Who supports a student on placement",
+     "Under the NMC standards for student supervision and assessment, the person who supervises day to day is usually not the person who assesses: separating the roles makes assessment fairer.",
+     "Three boxes. Practice supervisor: any registered health or social care professional who supports and supervises learning day to day. Practice assessor: a registered nurse who assesses practice and confirms proficiency. Academic assessor: from the university, working with the practice assessor on progression.",
+     ["Practice supervisor: any registered health or social care professional; supports and supervises learning.", "Practice assessor: a registered nurse who assesses practice and confirms proficiency.",
+      "Academic assessor: from the university.", "Students are supernumerary; proficiencies are recorded in the practice assessment document."],
+     terms=["practice supervisors", "practice assessors", "academic assessors", "supernumerary", "practice assessment document"],
+     cols=3, rows=1, cover=True, rowH=90, expect=["Practice supervisor", "Practice assessor", "Academic assessor"],
+     blocks=[{"label": "Practice supervisor", "col": 0, "row": 0, "note": "any registered professional: supports learning day to day", "colour": "a4"},
+             {"label": "Practice assessor", "col": 1, "row": 0, "note": "a registered nurse: assesses, confirms proficiency", "colour": "a1"},
+             {"label": "Academic assessor", "col": 2, "row": 0, "note": "from the university", "colour": "a5"}])
+
+B.reuse("u10-28", "nurs-gibbs-cycle", "Gibbs' reflective cycle")
+B.mk("u10-28", "nurs-driscoll", "process", "Driscoll's model: What? So what? Now what?",
+     "Three questions take you from describing an event to changing practice. The depth of analysis matters more than which model you use.",
+     "A chain of three questions: What? describe what happened; So what? analyse what it meant, linking to evidence and feelings; Now what? decide what you will do differently.",
+     ["What? Describe what happened.", "So what? Analyse its meaning: what you felt, what the evidence says, what mattered.", "Now what? Decide what you will do differently, and how."],
+     terms=["Driscoll", "What? So what? Now what?", "reflection-in-action", "Anonymise"],
+     kind="chain", expect=["What?", "So what?", "Now what?"],
+     steps=[{"label": "What?", "note": "describe what happened"}, {"label": "So what?", "note": "what it meant; the evidence"},
+            {"label": "Now what?", "note": "what you'll do differently"}])
+
 B.save()

@@ -50,5 +50,12 @@
    "label": "Cirrhosis",
    "note": "scarring with nodules"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Gastrointestinal nursing",
+   "unit": "u10"
+  }
  ]
 }

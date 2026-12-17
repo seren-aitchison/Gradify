@@ -1,0 +1,50 @@
+{
+ "id": "nurs-prescribing-cascade",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Multimorbidity",
+ "title": "A prescribing cascade",
+ "caption": "A side effect mistaken for a new condition gets treated with another medicine. A structured medication review looks for these chains and breaks them.",
+ "alt": "A chain of four steps: medicine A is started; it causes a side effect; the side effect is mistaken for a new condition; medicine B is prescribed to treat it, adding more side effects and treatment burden. A structured medication review breaks the chain.",
+ "description": [
+  "Medicine A is started.",
+  "It causes a side effect.",
+  "The side effect is mistaken for a new condition.",
+  "Medicine B is prescribed to treat it: more side effects, more burden.",
+  "A structured medication review looks for and breaks the cascade."
+ ],
+ "terms": [
+  "prescribing cascades",
+  "side effect",
+  "Polypharmacy",
+  "structured medication review",
+  "treatment burden"
+ ],
+ "kind": "chain",
+ "end": "structured medication review breaks the chain",
+ "expect": [
+  "Medicine A",
+  "Side effect",
+  "Mistaken for illness",
+  "Medicine B"
+ ],
+ "steps": [
+  {
+   "label": "Medicine A",
+   "note": "started"
+  },
+  {
+   "label": "Side effect",
+   "note": "e.g. ankle swelling"
+  },
+  {
+   "label": "Mistaken for illness",
+   "note": "a \"new\" condition"
+  },
+  {
+   "label": "Medicine B",
+   "note": "more burden, more side effects"
+  }
+ ]
+}

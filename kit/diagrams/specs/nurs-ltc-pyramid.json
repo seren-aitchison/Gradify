@@ -1,0 +1,47 @@
+{
+ "id": "nurs-ltc-pyramid",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Long-term conditions",
+ "title": "Matching support to need in long-term conditions",
+ "caption": "Most people with a long-term condition manage day to day themselves, with the right support. More intensive approaches are kept for those at highest risk and with the most complex needs.",
+ "alt": "A pyramid of three levels: at the top, case management for people with complex needs; in the middle, proactive care for people identified by risk stratification as at high risk of admission; at the base, supported self-management for most people, with education, monitoring and action plans. Personalised care and support planning runs through all three.",
+ "description": [
+  "Top: case management for people with complex needs.",
+  "Middle: proactive care for people at high risk of admission, found by risk stratification.",
+  "Base: supported self-management: education, self-monitoring, action plans.",
+  "Personalised care and support planning at every level."
+ ],
+ "terms": [
+  "Case management",
+  "Risk stratification",
+  "Supported self-management",
+  "Personalised care and support planning",
+  "action plans"
+ ],
+ "shape": "pyramid",
+ "count": 3,
+ "expect": [
+  "Case management",
+  "Proactive care for high risk",
+  "Supported self-management"
+ ],
+ "items": [
+  {
+   "label": "Case management",
+   "detail": "complex needs: a named case manager",
+   "colour": "bad"
+  },
+  {
+   "label": "Proactive care for high risk",
+   "detail": "found by risk stratification",
+   "colour": "a3"
+  },
+  {
+   "label": "Supported self-management",
+   "detail": "most people: education, monitoring, action plans",
+   "colour": "good"
+  }
+ ]
+}

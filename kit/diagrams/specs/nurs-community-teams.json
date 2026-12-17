@@ -1,0 +1,65 @@
+{
+ "id": "nurs-community-teams",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Community adult nursing",
+ "title": "Nursing teams in the community",
+ "caption": "Community teams keep people at home and out of hospital. Virtual wards and urgent community response teams extend acute care into the home.",
+ "alt": "The person at home in the centre, with six services around them: district nursing teams; community specialist nurses; practice nurses; community matrons and case managers; care home support teams; and virtual wards with urgent community response.",
+ "description": [
+  "District nursing: wounds, catheters, injections, palliative care, long-term conditions.",
+  "Community specialist nurses: heart failure, respiratory, diabetes, tissue viability, continence.",
+  "Practice nurses: chronic disease clinics, immunisation, screening.",
+  "Community matrons and case managers: complex long-term conditions.",
+  "Care home support teams.",
+  "Virtual wards and urgent community response (within two hours)."
+ ],
+ "terms": [
+  "District nursing",
+  "Community specialist nurses",
+  "Practice nurses",
+  "Community matrons",
+  "Care home",
+  "Virtual wards",
+  "Urgent community response",
+  "two hours"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "The person at home",
+  "note": "you are a guest"
+ },
+ "arms": [
+  {
+   "label": "District nurses",
+   "note": "wounds, catheters, palliative care",
+   "dir": 0
+  },
+  {
+   "label": "Specialist nurses",
+   "note": "heart failure, diabetes, respiratory",
+   "dir": 60
+  },
+  {
+   "label": "Practice nurses",
+   "note": "clinics, immunisation",
+   "dir": 120
+  },
+  {
+   "label": "Community matrons",
+   "note": "complex conditions",
+   "dir": 180
+  },
+  {
+   "label": "Care home teams",
+   "dir": 240
+  },
+  {
+   "label": "Virtual wards",
+   "note": "urgent response in 2 hours",
+   "dir": 300
+  }
+ ]
+}

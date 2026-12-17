@@ -117370,7 +117370,13 @@
   ],
   "course": "nursing",
   "lesson": "Reflective practice",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Reflective learning and case studies in adult nursing",
+    "unit": "u10"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -117383,6 +117389,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Reflective learning and case studies in adult nursing",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -124456,7 +124467,13 @@
   ],
   "course": "nursing",
   "lesson": "Pain management",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Palliative care",
+    "unit": "u10"
+   }
+  ],
   "renderer": "layers",
   "status": "validated",
   "review": null,
@@ -124469,6 +124486,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Palliative care",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -128709,7 +128731,13 @@
   ],
   "course": "nursing",
   "lesson": "Gastrointestinal disorders",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Gastrointestinal nursing",
+    "unit": "u10"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -128722,6 +128750,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Gastrointestinal nursing",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -128819,7 +128852,13 @@
   ],
   "course": "nursing",
   "lesson": "Liver disease",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Gastrointestinal nursing",
+    "unit": "u10"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -128832,6 +128871,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Gastrointestinal nursing",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -139747,6 +139791,395 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-community-teams": {
+  "title": "Nursing teams in the community",
+  "caption": "Community teams keep people at home and out of hospital. Virtual wards and urgent community response teams extend acute care into the home.",
+  "alt": "The person at home in the centre, with six services around them: district nursing teams; community specialist nurses; practice nurses; community matrons and case managers; care home support teams; and virtual wards with urgent community response.",
+  "description": [
+   "District nursing: wounds, catheters, injections, palliative care, long-term conditions.",
+   "Community specialist nurses: heart failure, respiratory, diabetes, tissue viability, continence.",
+   "Practice nurses: chronic disease clinics, immunisation, screening.",
+   "Community matrons and case managers: complex long-term conditions.",
+   "Care home support teams.",
+   "Virtual wards and urgent community response (within two hours)."
+  ],
+  "course": "nursing",
+  "lesson": "Community adult nursing",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Community adult nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "District nurses, Specialist nurses, Practice nurses, Community matrons, Care home teams, Virtual wards"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-driscoll": {
+  "title": "Driscoll's model: What? So what? Now what?",
+  "caption": "Three questions take you from describing an event to changing practice. The depth of analysis matters more than which model you use.",
+  "alt": "A chain of three questions: What? describe what happened; So what? analyse what it meant, linking to evidence and feelings; Now what? decide what you will do differently.",
+  "description": [
+   "What? Describe what happened.",
+   "So what? Analyse its meaning: what you felt, what the evidence says, what mattered.",
+   "Now what? Decide what you will do differently, and how."
+  ],
+  "course": "nursing",
+  "lesson": "Reflective learning and case studies in adult nursing",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Reflective learning and case studies in adult nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "What? → So what? → Now what?"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ltc-pyramid": {
+  "title": "Matching support to need in long-term conditions",
+  "caption": "Most people with a long-term condition manage day to day themselves, with the right support. More intensive approaches are kept for those at highest risk and with the most complex needs.",
+  "alt": "A pyramid of three levels: at the top, case management for people with complex needs; in the middle, proactive care for people identified by risk stratification as at high risk of admission; at the base, supported self-management for most people, with education, monitoring and action plans. Personalised care and support planning runs through all three.",
+  "description": [
+   "Top: case management for people with complex needs.",
+   "Middle: proactive care for people at high risk of admission, found by risk stratification.",
+   "Base: supported self-management: education, self-monitoring, action plans.",
+   "Personalised care and support planning at every level."
+  ],
+  "course": "nursing",
+  "lesson": "Long-term conditions",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Long-term conditions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Case management > Proactive care for high risk > Supported self-management"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-prescribing-cascade": {
+  "title": "A prescribing cascade",
+  "caption": "A side effect mistaken for a new condition gets treated with another medicine. A structured medication review looks for these chains and breaks them.",
+  "alt": "A chain of four steps: medicine A is started; it causes a side effect; the side effect is mistaken for a new condition; medicine B is prescribed to treat it, adding more side effects and treatment burden. A structured medication review breaks the chain.",
+  "description": [
+   "Medicine A is started.",
+   "It causes a side effect.",
+   "The side effect is mistaken for a new condition.",
+   "Medicine B is prescribed to treat it: more side effects, more burden.",
+   "A structured medication review looks for and breaks the cascade."
+  ],
+  "course": "nursing",
+  "lesson": "Multimorbidity",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Multimorbidity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Medicine A → Side effect → Mistaken for illness → Medicine B"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-rehab-pathways": {
+  "title": "Specialist rehabilitation pathways",
+  "caption": "Each pathway has its own team and focus, but all set goals with the person and continue them through everyday care: 24-hour rehabilitation.",
+  "alt": "Six boxes: stroke, on specialist units with intensive therapy and early supported discharge; cardiac, after heart attack, surgery or with heart failure; pulmonary, exercise and education in COPD; orthopaedic and trauma, after fractures and joint replacement; neurological, after brain or spinal injury or in progressive conditions; critical illness, after intensive care.",
+  "description": [
+   "Stroke: specialist units; physiotherapy, OT, speech and language therapy; early supported discharge.",
+   "Cardiac: after heart attack or surgery, or with heart failure: exercise, education, risk factors.",
+   "Pulmonary: COPD and other lung conditions: exercise and education.",
+   "Orthopaedic and trauma: after fractures and joint replacement.",
+   "Neurological: after brain or spinal cord injury, or progressive conditions.",
+   "Critical illness: weakness, fatigue, post-intensive care syndrome, family impact."
+  ],
+  "course": "nursing",
+  "lesson": "Rehabilitation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Rehabilitation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Cardiac, Critical illness, Neurological, Orthopaedic and trauma, Pulmonary, Stroke"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-student-roles": {
+  "title": "Who supports a student on placement",
+  "caption": "Under the NMC standards for student supervision and assessment, the person who supervises day to day is usually not the person who assesses: separating the roles makes assessment fairer.",
+  "alt": "Three boxes. Practice supervisor: any registered health or social care professional who supports and supervises learning day to day. Practice assessor: a registered nurse who assesses practice and confirms proficiency. Academic assessor: from the university, working with the practice assessor on progression.",
+  "description": [
+   "Practice supervisor: any registered health or social care professional; supports and supervises learning.",
+   "Practice assessor: a registered nurse who assesses practice and confirms proficiency.",
+   "Academic assessor: from the university.",
+   "Students are supernumerary; proficiencies are recorded in the practice assessment document."
+  ],
+  "course": "nursing",
+  "lesson": "Preparing for an adult nursing placement",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Preparing for an adult nursing placement"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Academic assessor, Practice assessor, Practice supervisor"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-upper-gi-bleed": {
+  "title": "Responding to an upper GI bleed",
+  "caption": "Haematemesis or melaena with a rising pulse and falling blood pressure means significant blood loss. Escalate early; risk scores help the team decide how urgent endoscopy is.",
+  "alt": "A chain of five steps: recognise haematemesis, coffee grounds or melaena with signs of blood loss; ABCDE and escalate; IV access, bloods including group and save or crossmatch, observations with NEWS2; fluids and blood as prescribed, nil by mouth; prepare for endoscopy and review anticoagulants and antiplatelets with the team.",
+  "description": [
+   "Recognise: haematemesis (blood or coffee grounds), melaena (black, tarry stool); tachycardia, hypotension, pallor, dizziness, less urine.",
+   "ABCDE; escalate.",
+   "Large-bore IV access support; bloods including group and save or crossmatch; NEWS2 observations.",
+   "Fluids and blood as prescribed; nil by mouth pending endoscopy.",
+   "Review anticoagulant and antiplatelet medicines with the team."
+  ],
+  "course": "nursing",
+  "lesson": "Gastrointestinal nursing",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u10.js: Gastrointestinal nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Recognise → ABCDE → Access and bloods → Fluids and blood → Endoscopy"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

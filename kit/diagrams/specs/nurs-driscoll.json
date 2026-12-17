@@ -1,0 +1,41 @@
+{
+ "id": "nurs-driscoll",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Reflective learning and case studies in adult nursing",
+ "title": "Driscoll's model: What? So what? Now what?",
+ "caption": "Three questions take you from describing an event to changing practice. The depth of analysis matters more than which model you use.",
+ "alt": "A chain of three questions: What? describe what happened; So what? analyse what it meant, linking to evidence and feelings; Now what? decide what you will do differently.",
+ "description": [
+  "What? Describe what happened.",
+  "So what? Analyse its meaning: what you felt, what the evidence says, what mattered.",
+  "Now what? Decide what you will do differently, and how."
+ ],
+ "terms": [
+  "Driscoll",
+  "What? So what? Now what?",
+  "reflection-in-action",
+  "Anonymise"
+ ],
+ "kind": "chain",
+ "expect": [
+  "What?",
+  "So what?",
+  "Now what?"
+ ],
+ "steps": [
+  {
+   "label": "What?",
+   "note": "describe what happened"
+  },
+  {
+   "label": "So what?",
+   "note": "what it meant; the evidence"
+  },
+  {
+   "label": "Now what?",
+   "note": "what you'll do differently"
+  }
+ ]
+}

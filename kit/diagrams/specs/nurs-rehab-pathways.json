@@ -1,0 +1,84 @@
+{
+ "id": "nurs-rehab-pathways",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u10",
+ "lesson": "Rehabilitation",
+ "title": "Specialist rehabilitation pathways",
+ "caption": "Each pathway has its own team and focus, but all set goals with the person and continue them through everyday care: 24-hour rehabilitation.",
+ "alt": "Six boxes: stroke, on specialist units with intensive therapy and early supported discharge; cardiac, after heart attack, surgery or with heart failure; pulmonary, exercise and education in COPD; orthopaedic and trauma, after fractures and joint replacement; neurological, after brain or spinal injury or in progressive conditions; critical illness, after intensive care.",
+ "description": [
+  "Stroke: specialist units; physiotherapy, OT, speech and language therapy; early supported discharge.",
+  "Cardiac: after heart attack or surgery, or with heart failure: exercise, education, risk factors.",
+  "Pulmonary: COPD and other lung conditions: exercise and education.",
+  "Orthopaedic and trauma: after fractures and joint replacement.",
+  "Neurological: after brain or spinal cord injury, or progressive conditions.",
+  "Critical illness: weakness, fatigue, post-intensive care syndrome, family impact."
+ ],
+ "terms": [
+  "Stroke rehabilitation",
+  "Cardiac rehabilitation",
+  "Pulmonary rehabilitation",
+  "Orthopaedic",
+  "Neurological rehabilitation",
+  "Critical illness rehabilitation",
+  "24-hour rehabilitation",
+  "Barthel Index"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "expect": [
+  "Stroke",
+  "Cardiac",
+  "Pulmonary",
+  "Orthopaedic and trauma",
+  "Neurological",
+  "Critical illness"
+ ],
+ "blocks": [
+  {
+   "label": "Stroke",
+   "col": 0,
+   "row": 0,
+   "note": "stroke unit; early supported discharge",
+   "colour": "a1"
+  },
+  {
+   "label": "Cardiac",
+   "col": 1,
+   "row": 0,
+   "note": "after MI or surgery; heart failure",
+   "colour": "bad"
+  },
+  {
+   "label": "Pulmonary",
+   "col": 2,
+   "row": 0,
+   "note": "COPD: exercise and education",
+   "colour": "a4"
+  },
+  {
+   "label": "Orthopaedic and trauma",
+   "col": 0,
+   "row": 1,
+   "note": "fractures, joint replacement",
+   "colour": "a3"
+  },
+  {
+   "label": "Neurological",
+   "col": 1,
+   "row": 1,
+   "note": "brain or spinal injury; progressive",
+   "colour": "a5"
+  },
+  {
+   "label": "Critical illness",
+   "col": 2,
+   "row": 1,
+   "note": "after ICU: weakness, fatigue, PICS",
+   "colour": "a2"
+  }
+ ]
+}

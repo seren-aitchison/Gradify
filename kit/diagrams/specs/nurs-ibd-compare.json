@@ -70,5 +70,12 @@
   }
  ],
  "narrowGrid": true,
- "narrowRowH": 76
+ "narrowRowH": 76,
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Gastrointestinal nursing",
+   "unit": "u10"
+  }
+ ]
 }
