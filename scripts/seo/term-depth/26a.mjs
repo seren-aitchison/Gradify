@@ -25,7 +25,7 @@ export const DEPTH = {
     e: "A focused laser beam traps a tiny plastic bead attached to a single kinesin motor protein. As the motor walks along a microtubule, the bead's displacement shows it takes 8 nm steps with forces of a few piconewtons.",
     m: "Thinking optical tweezers push objects with light pressure alone. Trapping relies mainly on gradient forces pulling objects towards the most intense part of the beam.",
     x: "Explain how gradient forces trap particles, how traps are calibrated as springs, and applications in biophysics and quantum computing with neutral atoms.",
-    q: [["Who won the Nobel Prize for optical tweezers?", "Arthur Ashkin, in 2018."],
+    q: [["Who won the Nobel Prize for optical tweezers?", "Arthur Ashkin, who shared the 2018 Nobel Prize in Physics."],
       ["How is force measured?", "By treating the trap as a spring and measuring the bead's displacement."]],
   },
   "order-parameter": {
@@ -40,7 +40,7 @@ export const DEPTH = {
     m: "Mixing up overtone and harmonic numbering. The first overtone is the second harmonic in a string, because the fundamental is the first harmonic.",
     x: "Relate overtones and harmonics to standing waves, explain timbre, and identify overtone bands in vibrational spectroscopy.",
     q: [["Why do instruments sound different?", "They have different mixes of overtones, giving different timbres."],
-      ["Do closed pipes have all harmonics?", "No, only odd harmonics."]],
+      ["Do closed pipes have all harmonics?", "No, a pipe closed at one end has only odd harmonics."]],
   },
   "pair-production": {
     e: "A gamma ray of 2 MeV passing near a lead nucleus can turn into an electron and positron, with the leftover energy becoming their kinetic energy. When the positron later meets an electron, they annihilate into two 511 keV gamma rays, used in PET scans.",

@@ -26,7 +26,7 @@ export const DEPTH = {
     m: "Forgetting the factor of 2 for reflection. A reflected photon reverses its momentum, transferring twice as much as an absorbed one.",
     x: "Calculate radiation pressure and force, explain solar sails and comet tails, and link it to photon momentum, p = E/c.",
     q: [["Why do comet tails point away from the Sun?", "Radiation pressure and the solar wind push dust and gas away from the Sun."],
-      ["What is the momentum of a photon?", "p = h/λ, or E/c."]],
+      ["What is the momentum of a photon?", "p = h/λ, which equals the photon energy divided by c."]],
   },
   redshift: {
     e: "A galaxy's hydrogen line, emitted at 656 nm, is observed at 722 nm, giving z = 0.1, so it is receding at roughly 30,000 km/s. The most distant galaxies seen by JWST have redshifts above 10.",
