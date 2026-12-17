@@ -14,15 +14,17 @@ export const HUB_PAGES = {
   // community policy: the same header, so every page is one click from the rest of Gradify
   "pack.html": "", "proof.html": "", "verify.html": "", "household.html": "", "institution.html": "", "community-policy.html": "",
 };
-// students look for their subject or their exam board first, so those lead; every Gradify site and the Journey are
-// in Explore and the footer
+// Subjects (every subject, a click away) and Courses (the course finder: level, subject, then the exam board's
+// specification) lead. The exam board is a step in finding your course, as on the big revision sites, so it isn't a
+// top-level item: it's in the Subjects menu ("By exam board"), the finder's "Or browse" and the footer. Every Gradify
+// site and the Journey are in Explore and the footer
 export const HUB_LINKS = [
   ["subjects", "/subjects/", "Subjects"],
-  ["boards", "/exam-boards/", "Exam boards"],
+  ["courses", "/explore.html#/pathways", "Courses"],
   ["explore", "/explore.html", "Explore"],
   ["pricing", "/pricing.html", "Pricing"],
 ];
-const FOOT_MORE = [["/explore.html#/sites", "Gradify sites"], ["/journey.html", "Journey"]];
+const FOOT_MORE = [["/exam-boards/", "Exam boards"], ["/explore.html#/sites", "Gradify sites"], ["/journey.html", "Journey"]];
 const G = `<svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4641ff"/><stop offset=".35" stop-color="#f055dd"/><stop offset=".7" stop-color="#ff5600"/><stop offset="1" stop-color="#ffc002"/></linearGradient></defs><rect x=".75" y=".75" width="30.5" height="30.5" rx="9" fill="#0b0b0b" stroke="rgba(255,255,255,.22)" stroke-width="1.5"/><path d="M22.9 10.9A8.6 8.6 0 1 0 24.6 16H16.4" fill="none" stroke="url(#gg)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const START = "<!-- hub-header: written by scripts/sync-headers.mjs; edit it there -->", END = "<!-- /hub-header -->";
 

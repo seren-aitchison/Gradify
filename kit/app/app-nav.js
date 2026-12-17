@@ -29,6 +29,7 @@ import { shortcuts } from "../ui/keys.js";
 import { toast } from "../ui/feedback.js";
 import { loadIndex, searchIndex, myCourses, score } from "../ui/global-nav.js";
 import { mountWorkspace, workspace, switchTo, KINDS } from "../ui/workspace.js";
+import { mountSideWindow, inPane } from "../ui/side-window.js";
 import { logEvent, history } from "../ui/history.js";
 import { mountCourseSwitcher } from "../ui/switcher.js";
 import { continueItems } from "./continue-view.js";
@@ -83,6 +84,9 @@ export function visibleScreens(list, { advanced = new Set(), open = false, used 
   return { shown, hidden };
 }
 /** the extras used within `days` (usedAt: { route: time }). Pure. */
+/** set-up screens: never a place in Recent (older visits to them are hidden too) */
+export const SETUP = /^#\/(start|offer|welcome)\b/;
+
 export function recentlyUsed(usedAt = {}, { now = Date.now(), days = 30 } = {}) {
   return new Set(Object.entries(usedAt).filter(([, t]) => now - t < days * 864e5).map(([r]) => r));
 }
@@ -168,7 +172,7 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
   function paint() {
     const rail = isRail(), cur = sectionOf(currentRoute());
     const mine = pins().slice(0, 8);
-    const seen = recent().filter((r) => local(r.href) !== local(here()) && !mine.some((p) => p.href === r.href)).slice(0, 5);
+    const seen = recent().filter((r) => !SETUP.test(local(r.href)) && local(r.href) !== local(here()) && !mine.some((p) => p.href === r.href)).slice(0, 5);
     const group = (id, label, body, { open = true, cls = "", foldable = true } = {}) => `<div class="lo-sec ${cls}${open ? " expanded" : ""}" data-section="${id}" role="group" aria-labelledby="lo-sec-${id}">
       ${foldable ? `<button type="button" class="lo-sec-label" id="lo-sec-${id}" data-fold="${id}" aria-expanded="${open}"><span>${esc(label)}</span>${uiIcon("right", "lo-chev")}</button>` : `<span class="lo-sec-label" id="lo-sec-${id}">${esc(label)}</span>`}
       <div class="lo-sec-body">${body}</div></div>`;
@@ -325,18 +329,21 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
   // what this screen can do with its resource (rename, duplicate, export, delete…) comes from the screen itself
   mountResourceActions(crumbs.querySelector(".lo-cracts"), () => resourceFromPlace(currentPlace()), { store, app: appPath, ops: pageOps, page: true });
   const tabs = mountWorkspace(crumbs, { where: "beforebegin" });
+  // the side window: a second screen beside this one (kit/ui/side-window.js); not inside a side window itself
+  const sideWin = mountSideWindow({ shell: view.parentElement, appPath, screens });
   function paintCrumbs(title) {
     const trail = crumbTrail(location.hash, { sections, settings, screenOf, home, itemTitle: title });
     const place = currentPlace(trail), on = pinned(place.href);
     crumbs.classList.toggle("deep", Boolean(title) && trail.length > 2);
     crumbs.querySelector(".lo-cr").innerHTML = `<ol>${trail.map((c, i) => i === trail.length - 1 ? `<li><span aria-current="page">${esc(c.label)}</span></li>` : `<li><a href="${esc(c.href)}">${esc(c.label)}</a></li>`).join("")}</ol>
-      <button type="button" class="lo-pin" data-pin aria-pressed="${on}" title="${on ? "Unpin" : "Pin"} this to your sidebar">${uiIcon(on ? "pinned" : "pin")}<span>${on ? "Pinned" : "Pin"}</span></button>`;
+      <button type="button" class="lo-pin" data-pin aria-pressed="${on}" title="${on ? "Unpin" : "Pin"} this to your sidebar">${uiIcon(on ? "pinned" : "pin")}<span>${on ? "Pinned" : "Pin"}</span></button>${inPane ? "" : `<button type="button" class="lo-sidebtn" data-side aria-pressed="${sideWin.isOpen()}" title="${sideWin.isOpen() ? "Close the side window" : "Open a side window"}">${uiIcon("split")}<span>Side window</span></button>`}`;
   }
   const currentPlace = (trail = crumbTrail(location.hash, { sections, settings, screenOf, home, itemTitle: lastTitle })) => {
     const s = screens.find((x) => x.route === screenOf(currentRoute()));
     return { href: here(), title: trail.at(-1).label, sub: [appName === "Gradify" ? "Study app" : appName, s?.sectionLabel].filter(Boolean).join(" · "), kind: "app" };
   };
   crumbs.addEventListener("click", (e) => {
+    if (e.target.closest("[data-side]")) { sideWin.toggle(); return; }
     if (!e.target.closest("[data-pin]")) return;
     const r = pin(currentPlace());
     haptic("tap");
@@ -365,7 +372,7 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
         ...matchActions(appActions({ resume: resume() }), raw),
         ...screenHits(sections, settings, raw),
         ...pins().filter(has).map((p) => ({ ...placeHit(p, "pin"), html: mark(p.title, raw) })),
-        ...recent().filter((p) => has(p) && !pinned(p.href)).map((p) => ({ ...placeHit(p, "recent"), html: mark(p.title, raw) })),
+        ...recent().filter((p) => !SETUP.test(local(p.href)) && has(p) && !pinned(p.href)).map((p) => ({ ...placeHit(p, "recent"), html: mark(p.title, raw) })),
       ];
     },
     // the learner's own flashcard sets, notes, mind maps, collections and plan, from the same engine as the Search screen
@@ -380,7 +387,7 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
         { title: "Continue", items: cont },
         { title: "Workspace", items: workspace().tabs.filter((t) => t.id !== workspace().active).map((t) => ({ type: "tab", t: t.title, k: `${KINDS[t.kind]?.[0] || ""}${t.scopeLabel ? ` · ${t.scopeLabel}` : ""} · workspace tab`, href: local(t.href), run: () => switchTo(t) })) },
         { title: "Pinned", items: pins().slice(0, 5).map((p) => placeHit(p, "pin")) },
-        { title: "Recent", items: recent().filter((p) => local(p.href) !== local(here()) && !pinned(p.href)).slice(0, 4).map((p) => placeHit(p, "recent")) },
+        { title: "Recent", items: recent().filter((p) => !SETUP.test(local(p.href)) && local(p.href) !== local(here()) && !pinned(p.href)).slice(0, 4).map((p) => placeHit(p, "recent")) },
         { title: "Quick actions", items: appActions().slice(0, 6) },
       ];
     },
@@ -424,17 +431,19 @@ export function mountAppNav({ sections, settings, screenOf, sectionOf, icon, hap
       lastTitle = deeper ? (view.querySelector("h1, h2")?.textContent || "").replace(/\s+/g, " ").trim() : "";
       paintCrumbs(lastTitle);
       const p = currentPlace();
-      if (name !== "start" && name !== "offer") visit(p);
+      // set-up (start, offer, welcome) is not a place: not in Recent, not a tab, not in History
+      const setup = ["start", "offer", "welcome"].includes(name);
+      if (!setup && !inPane) visit(p);
       // a workspace tab for the kinds of place you work between, and a line in History
       const arg = location.hash.replace(/^#\/?/, "").split("?")[0].split("/")[1];
       const kind = { deck: "flashcards", study: "flashcards", session: "flashcards", notes: "notes", jot: "notes", plan: "plan" }[name]
         || (name === "tools" && arg === "quiz" ? "questions" : name === "tools" && arg === "notebook" ? "notes" : null);
-      tabs.arrived({ href: here(), title: p.title, kind, scope: appPath, scopeLabel: appName === "Gradify" ? "" : appName });
+      if (!setup && !inPane) tabs.arrived({ href: here(), title: p.title, kind, scope: appPath, scopeLabel: appName === "Gradify" ? "" : appName });
       // an extra screen the learner has used now stays in the sidebar
       const scr = screenOf(name);
       if (advanced.has(scr)) { const was = recentlyUsed(usedAt()).has(scr); setPref(P, "usedAt", { ...usedAt(), [scr]: Date.now() }); if (!was) paint(); }
       switcher?.refresh();
-      if (!["start", "offer", "history"].includes(name)) logEvent({ act: "viewed", href: here(), title: p.title, kind: name, where: p.sub });
+      if (!setup && name !== "history") logEvent({ act: "viewed", href: here(), title: p.title, kind: name, where: p.sub });
       markCurrent();
     },
   };

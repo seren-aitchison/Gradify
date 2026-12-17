@@ -1214,3 +1214,33 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 :root .i-chips > :nth-child(6n+5) { --ac: var(--ga-pink); } :root .i-chips > :nth-child(6n+6) { --ac: #0e9f83; }
 :root .i-chips > .i-chip { background: var(--gl-sheet, #fff); border: 1px solid color-mix(in srgb, var(--ac, var(--ga-indigo)) 38%, transparent); }
 :root .i-chips > .i-chip:hover { border-color: var(--ac, var(--ga-indigo)); background: color-mix(in srgb, var(--ac, var(--ga-indigo)) 6%, var(--gl-sheet, #fff)); }
+/* the course finder's "Or browse" links: white 12px buttons with a fine border and a small gradient mark in their
+   own colour (indigo, green, orange, pink), like the set-up chips */
+:root .sp-browse a { --bc: var(--ga-indigo); gap: 8px; min-height: 36px; padding: 0 14px 0 12px; background: var(--gl-sheet, #fff); border: 1px solid color-mix(in srgb, var(--bc) 35%, transparent); box-shadow: 0 2px 0 color-mix(in srgb, var(--bc) 14%, transparent); }
+:root .sp-browse a::before { content: ""; width: 10px; height: 10px; flex: none; border-radius: 4px; background: linear-gradient(160deg, color-mix(in oklch, var(--bc) 55%, white), var(--bc)); box-shadow: inset 0 1px 0 rgba(255, 250, 246, .6); }
+:root .sp-browse a:hover { background: color-mix(in srgb, var(--bc) 6%, var(--gl-sheet, #fff)); border-color: var(--bc); }
+:root .sp-browse a:nth-of-type(2) { --bc: #0f9a76; background: var(--gl-sheet, #fff); } :root .sp-browse a:nth-of-type(3) { --bc: var(--ga-orange); background: var(--gl-sheet, #fff); } :root .sp-browse a:nth-of-type(4) { --bc: var(--ga-coral); background: var(--gl-sheet, #fff); }
+:root .sp p.sp-browse, :root .sp .sp-pane ~ .sp-browse { margin-top: 26px; }
+/* breadcrumbs on the free pages take the app's finer look (Gradify › Library › Add notes): plain steps that tint on
+   hover, the chevron between, where you are in bold without a pill */
+:root:not(#gl) nav.crumbs a { min-height: 28px; padding: 0 6px; font-weight: 500; color: var(--mute); }
+:root:not(#gl) nav.crumbs li:first-child a { padding-left: 0; font-weight: 600; }
+:root:not(#gl) nav.crumbs li:first-child a:hover { padding-left: 6px; }
+:root:not(#gl) nav.crumbs li[aria-current] { min-height: 28px; padding: 0 6px; background: none; font-weight: 650; }
+:root:not(#gl) nav.crumbs li:not(:last-child)::after { width: 6px; height: 6px; margin: 0 6px 0 4px; }
+/* the course finder's heading is its own, wherever it's placed: no article heading spacing or square mark */
+:root .sp > h2:first-child, :root .sp h2:first-of-type { margin-top: 0; }
+:root .sp h2::before { content: none !important; display: none !important; }
+/* finer edges: the gleaming edge on cards is a fine 1.5px line (it was 3px), still in the card's colour with the
+   glint travelling round */
+:root :is(#groups .card, .sub-page .sm-topic, .sub-page .sm-steps li, .g-tiles a, .g-gleam)::before { padding: 1.5px; }
+/* Explore's "Start" cards: white, the icon an action tile in the card's colour, the chevron a gradient arrow tile */
+:root .gx-pw-card { background: var(--gl-sheet, #fff); }
+:root .gx-pw-card:hover { background: color-mix(in srgb, var(--c) 5%, var(--gl-sheet, #fff)); }
+:root .gx-pw-card .gx-ex-tile { --gt: var(--c); --gt-c: var(--c); --gt-c: oklch(from var(--c) max(l, .6) max(c, .18) h); position: relative; overflow: hidden; border-radius: 12px; color: #fff;
+  background: radial-gradient(85% 60% at 88% 6%, color-mix(in oklch, var(--ga-pink) 60%, white), transparent 68%), linear-gradient(165deg, color-mix(in oklch, var(--gt-c) 72%, white), var(--gt-c) 46%, color-mix(in oklch, var(--gt-c) 68%, #1a1240));
+  box-shadow: inset 0 1px 0 rgba(255, 250, 246, .55), 0 6px 14px -7px var(--gt-c); }
+:root .gx-pw-card .gx-pw-go { --gt-c: var(--c); --gt-c: oklch(from var(--c) max(l, .6) max(c, .18) h); border-radius: 9px; color: #fff;
+  background: radial-gradient(85% 60% at 88% 6%, color-mix(in oklch, var(--ga-pink) 55%, white), transparent 68%), linear-gradient(165deg, color-mix(in oklch, var(--gt-c) 72%, white), var(--gt-c) 46%, color-mix(in oklch, var(--gt-c) 68%, #1a1240));
+  box-shadow: inset 0 1px 0 rgba(255, 250, 246, .5), 0 4px 10px -5px var(--gt-c); }
+:root .gx-pw-card:hover .gx-pw-go { color: #fff; }
