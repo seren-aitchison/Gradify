@@ -45,7 +45,7 @@ const load = () => (cache ||= fetch("/subjects/", { credentials: "same-origin" }
   .catch(() => []));
 
 const panelHTML = (groups) => `<div class="gj-cols">${groups.map((g, gi) => `<section style="--gc:${GROUP_HUES[gi % GROUP_HUES.length]}"><h3>${esc(g.group)}</h3><ul>${g.items.map((s) =>
-  `<li style="--sc:${hueOf(s, gi)}"><a href="${esc(s.href)}"><i aria-hidden="true"></i>${esc(s.name)}</a>${s.course ? `<a class="gj-course" href="${esc(s.course)}" aria-label="${esc(s.name)} course">Course</a>` : ""}</li>`).join("")}</ul></section>`).join("")}</div>
+  `<li style="--sc:${hueOf(s, gi)}"><a href="${esc(s.course || s.href)}"><i aria-hidden="true"></i>${esc(s.name)}</a>${s.course ? `<a class="gj-course" href="${esc(s.href)}" aria-label="${esc(s.name)} notes and flashcards">Notes</a>` : ""}</li>`).join("")}</ul></section>`).join("")}</div>
   <p class="gj-foot"><a href="/subjects/">All subjects</a><a href="/exam-boards/">By exam board</a><a href="/explore.html">Explore everything</a></p>`;
 
 let mounted = false;
@@ -99,7 +99,7 @@ function foldOut(label) {
     d.dataset.filled = "1";
     load().then((g) => {
       d.querySelector(".gj-m-list").innerHTML = g.length
-        ? g.map((x, gi) => `<section style="--gc:${GROUP_HUES[gi % GROUP_HUES.length]}"><p>${esc(x.group)}</p><div>${x.items.map((s) => `<a href="${esc(s.href)}" style="--sc:${hueOf(s, gi)}">${esc(s.name)}</a>`).join("")}</div></section>`).join("") + '<a class="gj-all" href="/">All Gradify sites</a>'
+        ? g.map((x, gi) => `<section style="--gc:${GROUP_HUES[gi % GROUP_HUES.length]}"><p>${esc(x.group)}</p><div>${x.items.map((s) => `<a href="${esc(s.course || s.href)}" style="--sc:${hueOf(s, gi)}">${esc(s.name)}</a>`).join("")}</div></section>`).join("") + '<a class="gj-all" href="/topics/">Free notes by topic</a><a class="gj-all" href="/">All Gradify sites</a>'
         : '<a href="/subjects/">See every subject</a>';
       // the subjects of the site you're on are marked, so the list says where you are
       const here = location.pathname.split("/")[1];
@@ -158,6 +158,7 @@ const CSS = `
 :root[data-theme="dark"] .gj-m-list section a{background:color-mix(in srgb,var(--sc) 22%,#16161f);color:color-mix(in srgb,var(--sc) 35%,#fff)}
 :root[data-theme="dark"] .gj-m-list p,:root[data-theme="dark"] .gj-cols h3{filter:none;color:color-mix(in srgb,var(--gc) 45%,#fff)}
 .gj-m-list a.gj-all{display:inline-flex;align-items:center;min-height:38px;margin-top:12px;padding:0 14px;border-radius:12px;background:color-mix(in srgb,var(--g-accent,#4641ff) 10%,transparent);color:var(--g-accent,#4641ff);font-weight:700;text-decoration:none}
+.gj-m-list a.gj-all+a.gj-all{margin-left:6px}
 .sub-more-list:has(.gj-m[open]){width:min(440px,calc(100vw - 32px));max-height:min(70vh,560px);overflow-y:auto;overscroll-behavior:contain}
 .sub-more-list .gj-m>summary,.sub-menu .gj-m>summary{padding:8px 12px;font-weight:600}
 .sub-more-list .gj-m-list{padding:4px 10px 10px}

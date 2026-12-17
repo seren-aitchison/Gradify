@@ -161,6 +161,18 @@ white, white on black), with a glint that runs round it, still when motion is re
   pinned at the bottom above the home indicator, and the result scrolls into view. An option's text is one inline
   run (`.aq-ot`), so powers like 10<sup>-23</sup> stay in the line. The session's end screen is its own
   confirmation (no "Done" sheet over it).
+- *Phones, shorter.* Gradify's footer on a phone is under half a screen (was 1.6): the tagline's first line, then
+  each group of links as one row that swipes sideways. Link cards are one tight row; the closing "next step" box keeps
+  its title and buttons; long intro callouts fold to four lines with Show more (`foldIntro`); runs of sample
+  flashcards show three (`foldCards`); stacked comparison tables show five rows (`main table.gp-stack > tbody`); a
+  course's written outline under the app folds behind "Show all N schools" (`foldOverview`); FAQs show three or four;
+  site-map sections show six. A subject site's homepage on a phone drops the code window, icon strip, "A day with"
+  timeline, 3D picture and sample progress rows; the homepage's picker reserves only the height it needs. Topic
+  pages' chip rows swipe. Typical pages are 20–55% shorter on an iPhone 15 (exam boards 16.1 → 12.7 screens, course
+  home 12.4 → 8.3, site map 17.6 → 7.5, MedGradify 12.2 → 8.7).
+- *Fewer taps to a subject.* A subject in the header's list (desktop panel, phone menu, a subject site's Other
+  subjects) opens its course; its free notes are the small "Notes" link beside it on a computer, and "Free notes by
+  topic" at the end of the phone list. From any page on a phone: menu, Subjects, the subject.
 - *Site map.* Each section's pages are a grid of tinted 12px links in the section's colour (`ul.sm-list`).
 - *Set-up on a phone.* A shorter question bubble, less air above it, and both skip links on one row, so the first
   choices sit above Continue rather than behind it. Sites built after the icon sets borrow the closest set

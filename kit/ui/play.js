@@ -48,10 +48,71 @@ export function paintSections(doc = document) {
  */
 export const FOLDS = [
   // [the list, how many show, how many show on a phone, which children count]
-  ["#lessons ol", 8, 4], [".glance dl", 8, 4], ["main.seo dl[data-gs]:not(.glance dl)", 6, 4], [".related ul", 9, 6],
-  ["ul.keys", 6, 3], ["ul.pits", 5, 3], [".faq-block", 5, 4, "details"], ["main.seo ol.steps", 8, 5],
-  ["main.seo ul.cards", 9, 6], [".co-ov-unit ol", 8, 5], ["main.seo ul.link-list", 6, 5], ["main.seo .hub-list", 8, 5],
+  ["#lessons ol", 8, 3], [".glance dl", 8, 3], ["main.seo dl[data-gs]:not(.glance dl)", 6, 3], [".related ul", 9, 4],
+  ["ul.keys", 6, 3], ["ul.pits", 5, 2], [".faq-block", 5, 3, "details"], ["main.seo ol.steps", 8, 4],
+  ["main.seo ul.cards", 9, 5], [".co-ov-unit ol", 8, 4], ["main.seo ul.link-list", 6, 4], ["main.seo .hub-list", 8, 5],
+  [".aud-links", 8, 3], [".sm-faq", 6, 3, "details"], ["ul.sm-list", 40, 6], [".faq-list", 10, 4, "details"],
+  ["main table.gp-stack > tbody", 60, 5],
 ];
+/**
+ * a course's written outline under the course app (.course-overview: every school and its lessons, for search engines
+ * and for reading) on a phone: its opening and key facts show; the schools fold behind "Show every school"
+ */
+export function foldOverview(doc = document) {
+  if (!matchMedia("(max-width: 640px)").matches) return 0;
+  const ov = doc.querySelector(".course-overview"); if (!ov || ov.dataset.fold) return 0;
+  const facts = ov.querySelector(":scope > .co-ov-facts"); if (!facts) return 0;
+  const rest = []; for (let el = facts.nextElementSibling; el; el = el.nextElementSibling) rest.push(el);
+  if (rest.length < 6) return 0;
+  ov.dataset.fold = "1";
+  const n = ov.querySelectorAll(":scope > h3").length;
+  rest.forEach((el) => el.setAttribute("hidden", "until-found"));
+  const btn = doc.createElement("button"); btn.type = "button"; btn.className = "gp-more"; btn.setAttribute("aria-expanded", "false");
+  const label = (open) => (open ? "Show less" : n ? `Show all ${n} schools and their lessons` : "Show the whole outline");
+  btn.textContent = label(false);
+  const set = (open) => { rest.forEach((el) => (open ? el.removeAttribute("hidden") : el.setAttribute("hidden", "until-found"))); btn.textContent = label(open); btn.setAttribute("aria-expanded", String(open)); };
+  btn.addEventListener("click", () => set(btn.getAttribute("aria-expanded") !== "true"));
+  rest.forEach((el) => el.addEventListener("beforematch", () => set(true)));
+  facts.after(btn);
+  return 1;
+}
+
+/** a run of sample flashcards (details.flash, side by side in the page) shows three on a phone, then "Show all" */
+export function foldCards(doc = document) {
+  if (!matchMedia("(max-width: 640px)").matches) return 0;
+  let n = 0;
+  for (const first of doc.querySelectorAll("main.seo details.flash")) {
+    if (first.previousElementSibling?.matches("details.flash")) continue;   // only from the start of a run
+    const run = []; for (let el = first; el?.matches("details.flash"); el = el.nextElementSibling) run.push(el);
+    if (run.length < 5) continue;
+    const rest = run.slice(3); rest.forEach((el) => el.setAttribute("hidden", "until-found"));
+    const btn = doc.createElement("button"); btn.type = "button"; btn.className = "gp-more"; btn.textContent = `Show all ${run.length}`; btn.setAttribute("aria-expanded", "false");
+    const set = (open) => { rest.forEach((el) => (open ? el.removeAttribute("hidden") : el.setAttribute("hidden", "until-found"))); btn.textContent = open ? "Show fewer" : `Show all ${run.length}`; btn.setAttribute("aria-expanded", String(open)); };
+    btn.addEventListener("click", () => set(btn.getAttribute("aria-expanded") !== "true"));
+    rest.forEach((el) => el.addEventListener("beforematch", () => set(true)));
+    run.at(-1).after(btn); n++;
+  }
+  return n;
+}
+
+/** a long intro callout on a phone folds to four lines, with "Show more" under it (styles: assets/seo.css) */
+export function foldIntro(doc = document) {
+  if (!matchMedia("(max-width: 560px)").matches) return 0;
+  let n = 0;
+  for (const el of doc.querySelectorAll("main.seo > .answer, main.seo > section > .answer")) {
+    if (el.closest(".lesson-page") || el.classList.contains("gp-clamp")) continue;
+    const lh = parseFloat(getComputedStyle(el).lineHeight) || 24;
+    if (el.scrollHeight < lh * 6) continue;
+    el.classList.add("gp-clamp");
+    const b = doc.createElement("button");
+    b.type = "button"; b.className = "gp-introbtn"; b.textContent = "Show more"; b.setAttribute("aria-expanded", "false");
+    b.addEventListener("click", () => { const open = el.classList.toggle("gp-clamp") === false; b.textContent = open ? "Show less" : "Show more"; b.setAttribute("aria-expanded", String(open)); });
+    el.after(b); n++;
+  }
+  addEventListener("beforeprint", () => doc.querySelectorAll(".gp-clamp").forEach((el) => el.classList.remove("gp-clamp")));
+  return n;
+}
+
 export function foldLong(doc = document) {
   let n = 0;
   const phone = matchMedia("(max-width: 640px)").matches;
@@ -78,7 +139,7 @@ export function foldLong(doc = document) {
       btn.addEventListener("click", () => { const open = btn.getAttribute("aria-expanded") !== "true"; set(open); if (!open) list.scrollIntoView({ block: "nearest" }); });
       // find-in-page opened one of the hidden items: show the whole list
       rest.forEach((el) => el.addEventListener("beforematch", () => set(true)));
-      if (list.matches(".faq-block")) list.append(btn); else list.after(btn);
+      if (list.matches(".faq-block")) list.append(btn); else (list.matches("tbody") ? list.closest("table") : list).after(btn);
       n++;
     }
   }
@@ -107,8 +168,11 @@ export function mountPlay(doc = document) {
   mounted = true;
   if (!doc.getElementById("gp-css")) { const st = doc.createElement("style"); st.id = "gp-css"; st.textContent = CSS; doc.head.append(st); }
   paintSections(doc);
+  stackTables(doc);   // first: a stacked table's rows can fold
   foldLong(doc);
-  stackTables(doc);
+  foldIntro(doc);
+  foldCards(doc);
+  foldOverview(doc);
   // printing shows every item of a folded list
   addEventListener("beforeprint", () => doc.querySelectorAll('[hidden="until-found"]').forEach((el) => el.removeAttribute("hidden")));
   // printing shows every card, whether or not it has scrolled into view

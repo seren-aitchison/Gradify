@@ -1101,3 +1101,19 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 /* a course keeps its lighter titles (650), and its section headings come down from 800 */
 :root:not(#gl) #course :is(h1, h2) { font-weight: 650; }
 :root:not(#gl) #course :is(h3, h4) { font-weight: 640; }
+
+/* Gradify's footer on a phone: under half a screen. The tagline is its first line only; each group of links is one
+   row you swipe sideways, its name held at the left; the team line is small. (Was 1.6 screens on an iPhone 15.) */
+@media (max-width: 640px) {
+  :root:not(#gl) .hub-foot { padding: 16px 0 14px; }
+  :root:not(#gl) .hub-foot-cols { gap: 6px; }
+  :root:not(#gl) .hub-foot-brand { display: flex; align-items: baseline; gap: 8px; padding: 0 16px 6px; }
+  :root:not(#gl) .hub-foot-brand p, :root:not(#gl) .hub-foot-brand p b { margin: 0; font-size: 14px; font-weight: 650; }
+  :root:not(#gl) .hub-foot-brand > b { font-size: 15px; }
+  :root:not(#gl) .hub-foot-why { display: none; }
+  :root:not(#gl) .hub-foot nav, :root:not(#gl) .hub-foot nav[aria-label="Free resources"] { display: flex; flex-flow: row nowrap; align-items: center; gap: 4px; overflow-x: auto; scrollbar-width: none; padding: 0 16px; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); }
+  :root:not(#gl) .hub-foot nav::-webkit-scrollbar { display: none; }
+  :root:not(#gl) .hub-foot nav > b { flex: none; flex-basis: auto; margin: 0 4px 0 0; min-height: 36px; display: inline-flex; align-items: center; font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: color-mix(in srgb, var(--fg) 62%, transparent); }
+  :root:not(#gl) .hub-foot nav a { flex: none; min-height: 36px; margin: 0; padding: 0 12px; border-radius: 12px; background: color-mix(in srgb, var(--fg) 5%, transparent); color: var(--fg); font-size: 14px; white-space: nowrap; }
+  :root:not(#gl) .hub-foot-base { margin: 10px 16px 0; padding-top: 10px; gap: 4px 12px; font-size: 12px; }
+}

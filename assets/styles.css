@@ -634,7 +634,8 @@ body.ds .ds-hero-sec .home-study { margin-top: var(--ds-space-6, 28px); text-ali
 body.ds .ds-hero-sec .ds-actions-2 { margin-top: 18px; }
 @media (max-width: 979px) { .home-study { min-height: 375px; } }
 @media (max-width: 739px) { .home-study { min-height: 430px; } }
-@media (max-width: 499px) { .home-study { min-height: 775px; } }
+@media (max-width: 499px) { .home-study { min-height: 450px; } }
+@media (max-width: 380px) { .home-study { min-height: 488px; } }
 
 /* ---------- the homepage (index.html): one promise, then how it works, a real lesson, the plans and questions ---------- */
 body.ds .ds-hero-sec .home-start { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: center; }
@@ -698,4 +699,12 @@ body.ds .ds-hero-sec .home-start { margin-top: 18px; display: flex; flex-wrap: w
 @media (max-width: 640px) {
   :root:not(#gl) body .how .sec-head { margin-bottom: 22px; }
   :root:not(#gl) body .how-steps > .how-step { padding: 20px; }
+}
+
+/* the homepage on a phone: less air between sections, and the four counts two by two */
+@media (max-width: 560px) {
+  :root:not(#gl) body.ds :is(section.how, section.proof, section.pro, section.faq) { padding-top: 36px; padding-bottom: 36px; }
+  :root:not(#gl) body.ds section.closing { margin: 32px 0 40px; padding: 36px 20px; }
+  :root:not(#gl) body.ds section.proof .sec-head { margin-bottom: 24px; }
+  :root:not(#gl) body.ds .home-counts { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; margin-top: 20px; }
 }

@@ -336,3 +336,17 @@ body.map-embedded .aurora { display: none; }
   :root:not(#gl) .sm-day { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 12px; }
   :root:not(#gl) .sm-sec { padding-top: 36px; }
 }
+
+/* A subject site's homepage on a phone: the story told once, shorter. The hero keeps its headline, buttons and
+   ticks (the code window is for wider screens); the 3D section keeps its button, not the picture; the progress
+   example keeps the topic card, not the four sample rows; the icon strip and "A day with" timeline are for wider
+   screens; the Pro box keeps its first paragraph; lists of guides and tools fold to three (kit/ui/play.js). */
+@media (max-width: 560px) {
+  :root:not(#gl) .sub-hero .sub-window, :root:not(#gl) .sm-iconbar, :root:not(#gl) #day, :root:not(#gl) .sm-levels, :root:not(#gl) .sm-3d .sm-3d-art, :root:not(#gl) .sub-course .g-art { display: none !important; }
+  :root:not(#gl) .sub-hero { padding-bottom: 8px; min-height: 0; }
+  :root:not(#gl) .sm-3d p, :root:not(#gl) .sub-course > span:not(.sc-k, .sc-go) { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+  :root:not(#gl) .aud-pro ul, :root:not(#gl) .aud-pro > p ~ p { display: none; }
+  :root:not(#gl) .sm-sec { margin-top: 36px; }
+  :root:not(#gl) .sm-profile ul { gap: 8px; }
+}
+

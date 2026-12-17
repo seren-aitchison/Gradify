@@ -70,7 +70,7 @@ test("long lists fold on every free page: limits leave something to show, fewer 
   const { FOLDS } = await import("../kit/ui/play.js");
   for (const [sel, wide, narrow] of FOLDS) {
     assert.ok(typeof sel === "string" && sel.length, sel);
-    assert.ok(wide >= 4 && narrow >= 3 && narrow <= wide, sel);
+    assert.ok(wide >= 4 && narrow >= 2 && narrow <= wide, sel);
   }
 });
 
@@ -116,4 +116,17 @@ test("quizzes and study sessions are focus screens: the chrome folds away while 
   const app = readFileSync(new URL("../kit/app/app.css", import.meta.url), "utf8"), course = readFileSync(new URL("../kit/styles/course.css", import.meta.url), "utf8");
   assert.match(app, /:root:has\(\.study-session\) :is\(\.lo-side, \.app-bar, \.tabbar/);
   assert.match(course, /\.co:has\(:is\(\.co-quiz, \.co-revsess\)\) :is\(\.co-head, \.co-notice, \.co-tabs, \.co-side/);
+});
+
+test("phones: the footer's groups are swipe rows, and the long-page folds are loaded", async () => {
+  assert.match(readFileSync(new URL("../kit/styles/base.css", import.meta.url), "utf8"), /\.hub-foot-why \{ display: none; \}/);
+  const m = await import("../kit/ui/play.js");
+  for (const f of ["foldIntro", "foldCards", "foldOverview"]) assert.equal(typeof m[f], "function", f);
+  const src = readFileSync(new URL("../kit/ui/play.js", import.meta.url), "utf8");
+  assert.ok(src.indexOf("stackTables(doc);") < src.indexOf("foldLong(doc);\n"), "tables stack before they fold");
+});
+
+test("a subject in the header's list opens its course; its notes are beside it", () => {
+  const src = readFileSync(new URL("../kit/ui/jump.js", import.meta.url), "utf8");
+  assert.match(src, /href="\$\{esc\(s\.course \|\| s\.href\)\}"/);
 });
