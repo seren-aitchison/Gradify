@@ -31,7 +31,7 @@ Q: What is a phoneme? | The smallest sound in a word, such as /m/ in "map".
 Q: What is a grapheme? | The letter or letters used to write a sound.
 M1#primary-u05-01-q1@1: How many phonemes are in the word "dog"? | 3 | 1 | 2 | 4 | "Dog" has three sounds: /d/ /o/ /g/. Each sound is one phoneme.
 M2#primary-u05-01-q2@2: Which is a grapheme? | The letters "sh" in "ship" | The sound you hear at the start of "ship" | The whole word "ship" | The picture of a ship | A grapheme is the written letter or letters for one sound. "sh" is two letters writing one sound.
-M2#primary-u05-01-q3@3: Why should you say "mmm" rather than "muh" for the letter m? | Pure sounds blend into words more easily | It sounds more grown-up | "Muh" is the letter's name | "Mmm" is louder | Extra "uh" sounds get in the way when you push sounds together, so pure sounds make blending accurate.
+M2#primary-u05-01-q3@3: Why should you say "mmm" rather than "muh" for the letter m? | Pure sounds blend into words more easily | It sounds more grown-up when you read | "Muh" is the letter's name, not its sound | "Mmm" is louder, so others can hear it | Extra "uh" sounds get in the way when you push sounds together, so pure sounds make blending accurate.
 TF1#primary-u05-01-q4@2: The letter name "bee" and the letter sound /b/ are the same thing. | false | "Bee" is the letter's name, used in the alphabet song. The sound /b/ is what it says in words like "bat".
 M3#primary-u05-01-q5@3: Why does English need graphemes with more than one letter? | It has more sounds than letters | It has more letters than sounds | Some letters are silent | Long words need more letters | English has about 44 sounds but only 26 letters, so some sounds are written with two or three letters, like "sh" and "igh".
 SA3#primary-u05-01-q6@2,3: Explain to a grown-up the difference between a phoneme and a grapheme, using the word "fish". | "Fish" has three phonemes, the sounds /f/ /i/ /sh/. It has three graphemes, the written parts f, i and sh. The last grapheme has two letters but makes only one sound. | Three phonemes ; Three graphemes ; sh is two letters, one sound
@@ -136,7 +136,7 @@ Q: What is a digraph? | Two letters that make one sound, such as "ch".
 Q: Which trigraph is in "light"? | igh.
 M1#primary-u05-04-q1@1: Which word has the digraph "ee"? | tree | tent | ten | step | "Tree" has "ee" making one long sound. The others have a single "e".
 M2#primary-u05-04-q2@2: How many sounds are in the word "chair"? | 2 | 5 | 3 | 4 | "Chair" is /ch/ /air/: a digraph and a trigraph, so just two sounds from five letters.
-M2#primary-u05-04-q3@3: In "cake", which letters make the long a sound? | a and e, split by the k | a on its own | k and e | c and a | "a-e" is a split digraph: the a and the e work together across the k to make the long /ay/ sound.
+M2#primary-u05-04-q3@3: In "cake", which letters make the long a sound? | a and e, split by the k | a on its own, at the start | k and e at the end | c and a at the beginning | "a-e" is a split digraph: the a and the e work together across the k to make the long /ay/ sound.
 TF1#primary-u05-04-q4@2: In "thin", the letters t and h make two separate sounds. | false | "th" is a digraph making one sound, so "thin" is /th/ /i/ /n/.
 M3#primary-u05-04-q5@3: Which word contains a trigraph? | bridge | bring | brick | brush | "dge" in "bridge" is three letters making one sound, /j/. "ng", "ck" and "sh" are digraphs.
 SA3#primary-u05-04-q6@2,3: Explain how to read the word "fright". | Look for letter teams first: "igh" is a trigraph. So the sounds are /f/ /r/ /igh/ /t/. Say each sound and push them together: fright. The word has six letters but four sounds. | Spots the igh trigraph ; Four sounds in order ; Blends the word
@@ -168,7 +168,7 @@ SRC: Department for Education, National curriculum in England: English programme
 SRC: BBC Bitesize, KS1 English: tricky words | secondary | 2026 | https://www.bbc.co.uk/bitesize/primary
 Q: What sound does "ai" make in "said"? | /e/, as in "bed".
 Q: Name a way to practise a tricky spelling. | Look, say, cover, write, check.
-M1#primary-u05-05-q1@1: Which is a common exception word? | said | sat | sun | sit | In "said" the "ai" says /e/, which is unusual. "Sat", "sun" and "sit" can all be sounded out.
+M1#primary-u05-05-q1@1: Which is a common exception word? | said | sand | stop | swim | In "said" the "ai" says /e/, which is unusual. "Sat", "sun" and "sit" can all be sounded out.
 M2#primary-u05-05-q2@2: In the word "was", which part is tricky? | The "a", which says /o/ | The "w", which says /w/ | It has no tricky part | The whole word | Most of "was" is ordinary, but the "a" makes an /o/ sound and the "s" an /z/ sound, which children have to remember.
 M2#primary-u05-05-q3@3: What is the best way to learn the tricky word "friend"? | Notice the "ie" and practise it in sentences | Copy it out once | Guess it from the first letter | Learn it as a picture without looking at letters | Most of "friend" is regular. Focusing on the tricky "ie" and practising it in real sentences makes it stick.
 TF1#primary-u05-05-q4@1: "The" is a common exception word. | true | The "e" in "the" doesn't make its usual short /e/ sound, so it is learned as a common exception word in Year 1.
@@ -205,11 +205,11 @@ SRC: Department for Education, National curriculum in England: English programme
 SRC: Department for Education, The reading framework: teaching the foundations of literacy | guidance | 2023 | https://www.gov.uk/government/publications/the-reading-framework-teaching-the-foundations-of-literacy
 Q: Give three ways to spell the long /ay/ sound. | ai (rain), ay (day), a-e (cake).
 Q: Where does "ay" usually come in a word? | At the end, as in "play".
-M1#primary-u05-06-q1@1: Which word uses "ph" to make the /f/ sound? | photo | fan | fun | fox | In "photo", "ph" makes /f/. The other words use the letter f.
+M1#primary-u05-06-q1@1: Which word uses "ph" to make the /f/ sound? | photo | fan | fluff | fox | In "photo", "ph" makes /f/. The other words use the letter f.
 M2#primary-u05-06-q2@2: Which spelling of "play" is correct? | play | plai | plae | plaiy | The long /ay/ sound at the end of a word is usually spelled "ay", so "play" is correct.
 M2#primary-u05-06-q3@3: In which word does "ea" make a different sound from "sea"? | bread | team | read (I read every day) | meat | In "bread", "ea" makes a short /e/ sound. In "team", "meat" and the present tense "read" it says /ee/, like "sea".
 TF2#primary-u05-06-q4@2: "Boat", "snow" and "home" all have the same long vowel sound spelled differently. | true | Each has the long /oa/ sound, spelled oa, ow and o-e.
-M3#primary-u05-06-q5@3: A child reads "blow" to rhyme with "cow". What should they try? | The /oa/ sound for "ow", as in "snow" | Reading it backwards | Leaving out the w | Using the letter names | "ow" can say /ow/ or /oa/. Trying /oa/ gives "blow", a real word that fits.
+M3#primary-u05-06-q5@3: A child reads "blow" to rhyme with "cow". What should they try? | The /oa/ sound for "ow", as in "snow" | The /ow/ sound, as in "cow" and "now" | Leaving out the w and saying "blo" | Saying the letter names one by one | "ow" can say /ow/ or /oa/. Trying /oa/ gives "blow", a real word that fits.
 SA3#primary-u05-06-q6@2,3: Explain how you would decide between "ai" and "ay" when spelling a word with the long /ay/ sound. | Think about where the sound comes. At the end of a word it is usually "ay", as in "day" or "stay". In the middle it is usually "ai", as in "rain" or "paint". Then check by reading the word back and comparing it with words you know. | ay at the end ; ai in the middle ; Gives examples ; Checks the word
 
 ## Adding suffixes
@@ -286,7 +286,7 @@ Q: What does the prefix "re-" mean? | Again or back.
 Q: What is the opposite of "legal" made with a prefix? | illegal.
 M1#primary-u05-08-q1@1: Which prefix makes "happy" mean "not happy"? | un- | dis- | re- | pre- | "Unhappy" means not happy. "Dis-" goes with words like agree and appear.
 M2#primary-u05-08-q2@2: Which is the correct opposite of "possible"? | impossible | inpossible | unpossible | dispossible | "Possible" begins with p, so the "not" prefix is "im-": impossible.
-M2#primary-u05-08-q3@3: What does "submerge" most likely mean? | To go under the surface | To go back again | To join together | To wrongly mix | "Sub-" means under, so to submerge is to go under, usually under water.
+M2#primary-u05-08-q3@3: What does "submerge" most likely mean? | To go under the surface | To go back again | To join things together | To mix up wrongly | "Sub-" means under, so to submerge is to go under, usually under water.
 TF2#primary-u05-08-q4@1: "Dis" + "satisfied" is spelled "dissatisfied", with a double s. | true | A prefix doesn't change the root word, so the s at the end of "dis" and the s at the start of "satisfied" both stay.
 M3#primary-u05-08-q5@3: Which "not" form of "responsible" is spelled correctly? | irresponsible | iresponsible | inresponsible | unresponsable | "Responsible" begins with r, so it takes "ir-", keeping both r's: irresponsible.
 SA3#primary-u05-08-q6@2,3: Explain how knowing prefixes can help you understand the word "prehistoric". | "Pre-" means before, and "historic" is about history, the time when people have written records. So "prehistoric" means the time before written history, such as the Stone Age. | Pre- means before ; Historic relates to history ; Combines to give the meaning
@@ -401,7 +401,7 @@ Q: Which letter is silent in "lamb"? | b.
 Q: Which letter is silent in "write"? | w.
 M1#primary-u05-11-q1@1: Which letter is silent in "knot"? | k | n | o | t | You say "not", so the k at the start is silent. This is the common kn pattern.
 M2#primary-u05-11-q2@2: Which word has a silent t? | castle | cast | table | tent | In "castle" you don't say the t: "cassle". In the other words the t is sounded.
-M2#primary-u05-11-q3@3: Why is there a k in "knee"? | It was once pronounced in older English | It makes the word longer | It changes the vowel sound | It shows the word is a noun | In older English the k in "knee" was sounded. Pronunciation changed but the spelling stayed the same.
+M2#primary-u05-11-q3@3: Why is there a k in "knee"? | It was once pronounced in older English | It makes the word longer and easier to see | It changes the sound of the vowel after it | It shows that the word is a naming word | In older English the k in "knee" was sounded. Pronunciation changed but the spelling stayed the same.
 TF1#primary-u05-11-q4@1: The h in "hour" is silent. | true | "Hour" is said "our", so the h is silent. That is why we say "an hour", not "a hour".
 M3#primary-u05-11-q5@3: Which spelling of the word meaning "go up a ladder" is correct? | climb | clime | clim | climbe | "Climb" ends in the silent b pattern mb, like lamb and thumb.
 SA3#primary-u05-11-q6@2,3: Explain why English has silent letters, using "knight" as an example. | Many silent letters were once spoken. Long ago, people really said the k and the gh sound in "knight". Over hundreds of years pronunciation changed and those sounds were dropped, but the written spelling stayed the same, so the letters are now silent. | Letters were once spoken ; Knight example ; Pronunciation changed ; Spelling stayed the same

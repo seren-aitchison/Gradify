@@ -73,7 +73,7 @@ M1#primary-u01-02-q1@2: What is one more than 26? | 27 | 25 | 36 | 16 | One more
 M2#primary-u01-02-q2@1: Count back from 52. Which numbers come next? | 51, 50, 49 | 53, 54, 55 | 51, 50, 40 | 42, 32, 22 | Counting back gives one less each time: 51, 50, 49. The option 53, 54, 55 counts forwards, and 42, 32, 22 jumps back in tens.
 M2#primary-u01-02-q3@3: What is one less than 60? | 59 | 50 | 61 | 69 | When you count back from 60 the ones go from 0 to 9 and the tens drop from 6 to 5, giving 59. Sixty-nine is a common slip.
 TF1#primary-u01-02-q4@2: One more than 99 is 100. | true | After 99 the ones pass 9 and so do the tens: ten tens make one hundred.
-M3#primary-u01-02-q5@3: Ava counts on from 88 in ones and says "88, 89, 80". What has she done wrong? | She went back to 80 instead of going on to 90 | She should have said 87 next | She counted in tens, not ones | Nothing, her counting is right | After 89 the ones go back to 0 but the tens must go up by one, from 8 to 9, so the next number is 90.
+M3#primary-u01-02-q5@3: Ava counts on from 88 in ones and says "88, 89, 80". What has she done wrong? | She went back to 80 instead of going on to 90 | She should have said 87 next, counting back | She counted on in tens instead of in ones | Nothing: her counting is right all the way | After 89 the ones go back to 0 but the tens must go up by one, from 8 to 9, so the next number is 90.
 SA3#primary-u01-02-q6@3: Explain why the number after 39 is 40. | The ones digit can only go up to 9. When we add one more to 9 ones, we have ten ones, which make a new ten. So the tens go up from 3 to 4 and the ones start again at 0, giving 40. | Ones only go up to 9 ; Ten ones make one ten ; Tens go from 3 to 4 ; Ones go back to 0
 
 ## Reading and writing numbers to 100

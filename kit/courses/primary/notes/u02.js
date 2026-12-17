@@ -331,7 +331,7 @@ M1#primary-u02-09-q1@1: Which number is a multiple of 6? | 18 | 16 | 20 | 3 | 18
 M2#primary-u02-09-q2@2: Which of these is a prime number? | 13 | 15 | 21 | 1 | 13 has only two factors, 1 and 13. 15 = 3 × 5 and 21 = 3 × 7, and 1 has just one factor.
 M2#primary-u02-09-q3@3: What is the biggest common factor of 16 and 24? | 8 | 4 | 2 | 48 | The factors of 16 are 1, 2, 4, 8, 16; of 24 they are 1, 2, 3, 4, 6, 8, 12, 24. The biggest in both lists is 8. 48 is a common multiple.
 TF2#primary-u02-09-q4@2: 36 is a square number. | true | 6 × 6 = 36, so 36 is a square number, written 6².
-M3#primary-u02-09-q5@3: Which statement is correct? | 5 is a factor of 35 and 35 is a multiple of 5 | 35 is a factor of 5 | 5 is a multiple of 35 | 5 and 35 are both primes | 5 divides into 35 exactly (7 times), so 5 is a factor of 35 and 35 is a multiple of 5. 35 = 5 × 7, so it isn't prime.
+M3#primary-u02-09-q5@3: Which statement is correct? | 5 is a factor of 35 and 35 is a multiple of 5 | 35 is a factor of 5 and 5 is a multiple of 35 | 5 is a multiple of 35 and both are prime | 5 and 35 are both prime numbers, with no factors | 5 divides into 35 exactly (7 times), so 5 is a factor of 35 and 35 is a multiple of 5. 35 = 5 × 7, so it isn't prime.
 SA3#primary-u02-09-q6@3: Explain why 2 is the only even prime number. | Every even number can be divided by 2. So any even number bigger than 2 has at least three factors: 1, 2 and itself, which means it isn't prime. 2 itself has only the factors 1 and 2, so it is prime. | Even numbers divide by 2 ; Other even numbers have at least three factors ; 2 has exactly two factors
 
 ## What division means

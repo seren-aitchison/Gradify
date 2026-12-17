@@ -360,7 +360,7 @@ SRC: Oak National Academy, primary maths: 3D shapes | secondary | 2026 | https:/
 Q: How many vertices does a cube have? | 8.
 Q: What 3-D shape is a tin of beans? | A cylinder.
 M1#primary-u04-10-q1@1: Which 3-D shape is a football? | Sphere | Cylinder | Cone | Cube | A football is round in every direction, so it is a sphere. A cylinder has two flat circular ends.
-M2#primary-u04-10-q2@2: How many edges does a cube have? | 12 | 6 | 8 | 4 | A cube has 4 edges round the top, 4 round the bottom and 4 going up the sides: 12 altogether. 6 is the faces and 8 the vertices.
+M2#primary-u04-10-q2@2: How many edges does a cube have? | 12 | 6 | 8 | 10 | A cube has 4 edges round the top, 4 round the bottom and 4 going up the sides: 12 altogether. 6 is the faces and 8 the vertices.
 M2#primary-u04-10-q3@3: Which shape's net has two triangles and three rectangles? | Triangular prism | Square-based pyramid | Cube | Cone | A triangular prism has two triangular ends joined by three rectangles. A square-based pyramid has one square and four triangles.
 TF2#primary-u04-10-q4@2: A square-based pyramid has 5 vertices. | true | It has 4 vertices around the square base and 1 at the top, which makes 5.
 M3#primary-u04-10-q5@3: A 3-D shape has 6 faces, all of them rectangles, with 12 edges and 8 vertices. What could it be? | A cuboid | A pyramid | A cylinder | A triangular prism | Six rectangular faces, 12 edges and 8 vertices describe a cuboid. A triangular prism has 5 faces.
@@ -544,7 +544,7 @@ SRC: BBC Bitesize, primary maths: tally charts and pictograms | secondary | 2026
 Q: How many does one tally gate stand for? | 5.
 Q: In a pictogram, what tells you how many each picture stands for? | The key.
 M1#primary-u04-15-q1@1: A tally shows three gates. How many is that? | 15 | 3 | 12 | 20 | Each gate is 5 marks, so three gates are 5 + 5 + 5 = 15.
-M2#primary-u04-15-q2@2: In a pictogram, one apple stands for 4 apples sold. Monday has 5 apples. How many were sold? | 20 | 5 | 9 | 4 | Each picture stands for 4, so 5 pictures stand for 5 × 4 = 20 apples.
+M2#primary-u04-15-q2@2: In a pictogram, one apple stands for 4 apples sold. Monday has 5 apples. How many were sold? | 20 | 9 | 16 | 24 | Each picture stands for 4, so 5 pictures stand for 5 × 4 = 20 apples.
 M2#primary-u04-15-q3@2: One star stands for 10 votes. A row shows 2½ stars. How many votes is that? | 25 | 2.5 | 20 | 12 | Two stars are 20 votes, and half a star is half of 10, which is 5. 20 + 5 = 25.
 TF2#primary-u04-15-q4@3: In a pictogram where one symbol is 2 children, 6 symbols for football and 4 for tennis mean 4 more children chose football. | true | Football is 6 × 2 = 12 and tennis is 4 × 2 = 8, and 12 − 8 = 4.
 M3#primary-u04-15-q5@3: One symbol stands for 6 people. Which row would show 9 people? | 1½ symbols | 9 symbols | 3 symbols | 1 symbol | 6 people is 1 symbol and 3 people is half a symbol, so 9 people is 1½ symbols.
