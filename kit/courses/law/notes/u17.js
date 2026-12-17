@@ -141,7 +141,7 @@ H: Remedies
 K: In Scotland, a promise can bind without anything given in return. That changes the analysis of many English "consideration" problems.
 Q: Does Scots law require consideration for a contract? | No. Gratuitous obligations can be binding.
 Q: Which Act governs third-party rights in Scots contract law? | The Contract (Third Party Rights) (Scotland) Act 2017.
-M1#law-u17-05-q1@1: In Scotland, a person promises in writing, signed, to give £1,000 to a friend's charity. No business is involved. Is it binding? | Yes: a signed written gratuitous unilateral promise is binding | No: there is no consideration | No: promises are never binding in Scotland | Only if the charity accepts in writing | Only if made by deed | Scots law enforces unilateral promises; writing is required for gratuitous ones outside business.
+M1#law-u17-05-q1@1: In Scotland, a person promises in writing, signed, to give £1,000 to a friend's charity. No business is involved. Is it binding? | Yes: a signed written gratuitous unilateral promise is binding | No: the promise is unenforceable without consideration | No: gratuitous promises are never binding in Scotland | Only if the charity accepts the promise in writing | Only if it is made by deed and registered in the Books of Council | Scots law enforces unilateral promises; writing is required for gratuitous ones outside business.
 M2#law-u17-05-q2@2: An English student applies Foakes v Beer to a Scottish debt settlement problem. What is the main error? | Scots law has no consideration doctrine | Foakes v Beer is itself a Scottish case | Debts can't be settled at all in Scotland | Scots law follows English contract law exactly | Only the Court of Session can apply the rule | Without consideration, the analysis turns on agreement and Scots principles.
 
 ## Delict: the Scots law of wrongs
@@ -168,7 +168,7 @@ K: Many English tort cases are persuasive in Scotland, but always check the Scot
 Q: What is solatium? | Damages for pain, suffering and loss of amenity (non-patrimonial loss) in Scots law.
 Q: Which famous negligence case came from Scotland? | Donoghue v Stevenson [1932].
 M1#law-u17-06-q1@1: What is the Scots term for an injunction? | Interdict | Decree | Implement | Solatium | Reparation | Interdict is the Scots equivalent of an injunction.
-M2#law-u17-06-q2@2: A Scottish newspaper defames a person in Edinburgh. Which statute governs the claim? | The Defamation and Malicious Publication (Scotland) Act 2021 | The Defamation Act 2013 | The Defamation Act 1996 only | The Scotland Act 1998 | The Human Rights Act 1998 only | Defamation is devolved; Scotland has its own 2021 Act.
+M2#law-u17-06-q2@2: A Scottish newspaper defames a person in Edinburgh. Which statute governs the claim? | The Defamation and Malicious Publication (Scotland) Act 2021 | The Defamation Act 2013, which applies across the UK | The Defamation Act 1996, with no later statute | The Scotland Act 1998, as the devolution statute | The Human Rights Act 1998, through Article 10 alone | Defamation is devolved; Scotland has its own 2021 Act.
 
 ## Scots criminal law and procedure
 S: Scots criminal law is largely common law, defined by the courts and the institutional writer Hume, with growing statutory reform. Its procedure differs significantly from England's.
@@ -282,7 +282,7 @@ H: Distinctive areas
 K: Northern Ireland law is often similar to English law but contained in different instruments. Find the NI statute, not the English one.
 Q: Which agreement underpins Northern Ireland's devolved institutions? | The Belfast (Good Friday) Agreement 1998, implemented by the Northern Ireland Act 1998.
 Q: What is the Northern Ireland equivalent of PACE 1984? | The Police and Criminal Evidence (Northern Ireland) Order 1989.
-M1#law-u17-10-q1@1: Which instrument places a statutory equality duty on public authorities in Northern Ireland? | Section 75 of the Northern Ireland Act 1998 | The Equality Act 2010, s 149 | The Human Rights Act 1998, s 6 | The Scotland Act 1998 | The Windsor Framework | Section 75 is Northern Ireland's equality duty.
+M1#law-u17-10-q1@1: Which instrument places a statutory equality duty on public authorities in Northern Ireland? | Section 75 of the Northern Ireland Act 1998 | Section 149 of the Equality Act 2010 | Section 6 of the Human Rights Act 1998 | Section 29 of the Scotland Act 1998 | Section 1 of the Northern Ireland Act 1998 | Section 75 is Northern Ireland's equality duty.
 M2#law-u17-10-q2@2: A client in Belfast relies on the Equality Act 2010. What should you check? | Whether the protection applies in Northern Ireland | Nothing: the Equality Act applies across the UK | Whether Scottish equality law applies instead | Whether retained EU law alone applies | Whether the Assembly approved it this year | Most of the Equality Act 2010 does not extend to Northern Ireland.
 
 ## The Northern Ireland courts
@@ -368,7 +368,7 @@ K: When advising on an NI criminal matter, find the NI statute and code of pract
 Q: Which instrument governs police powers in Northern Ireland? | The Police and Criminal Evidence (Northern Ireland) Order 1989 and its codes.
 Q: What is the age of criminal responsibility in Northern Ireland? | 10.
 M1#law-u17-13-q1@1: Which statute contains the law of theft in Northern Ireland? | The Theft Act (Northern Ireland) 1969 | The Theft Act 1968 | The Criminal Law (Scotland) Act 1995 | The Fraud Act 2006 only | The Justice and Security (NI) Act 2007 | NI has its own Theft Act mirroring the English one.
-M2#law-u17-13-q2@2: A student cites PACE 1984, s 24 for an arrest in Derry. What is the correction? | Cite the equivalent article of the PACE (NI) Order 1989 | No correction is needed | Cite Scottish common law | Cite the Human Rights Act only | Cite the Justice and Security Act 2007 | PACE 1984 applies to England and Wales; NI has its own Order.
+M2#law-u17-13-q2@2: A student cites PACE 1984, s 24 for an arrest in Derry. What is the correction? | Cite the equivalent article of the PACE (NI) Order 1989 | No correction is needed, as PACE applies UK-wide | Cite the Scottish common law of arrest instead | Cite the Human Rights Act 1998, Article 5 only | Cite the Justice and Security (NI) Act 2007 only | PACE 1984 applies to England and Wales; NI has its own Order.
 
 ## Northern Ireland land law and conveyancing
 S: Northern Ireland land law shares English common law roots but retains older features and has its own registration system and conveyancing practice.
@@ -392,7 +392,7 @@ K: Check which register a title is in and use the NI statutory framework; don't 
 Q: Which tax applies to land purchases in Northern Ireland? | Stamp Duty Land Tax.
 Q: Name the two systems recording land in Northern Ireland. | The Land Registry of Northern Ireland and the Registry of Deeds.
 M1#law-u17-14-q1@1: A buyer is purchasing a house in Cardiff. Which tax is payable on the purchase? | Land Transaction Tax, collected by the Welsh Revenue Authority | Stamp Duty Land Tax | Land and Buildings Transaction Tax | Council Tax on completion | No tax: Wales has abolished taxes on land purchases | Since April 2018 Wales has had its own Land Transaction Tax in place of SDLT; Scotland has LBTT; Northern Ireland and England still use SDLT.
-M2#law-u17-14-q2@2: A student applies the Land Registration Act 2002 to a Belfast title problem. What should they do instead? | Apply the Land Registration Act (Northern Ireland) 1970 and NI practice | Apply Scottish law | Apply the 2002 Act, which extends to all the UK | Apply EU law | Apply no statute | The 2002 Act applies in England and Wales.
+M2#law-u17-14-q2@2: A student applies the Land Registration Act 2002 to a Belfast title problem. What should they do instead? | Apply the Land Registration Act (Northern Ireland) 1970 and NI practice | Apply Scots property law, as the closest similar system | Apply the 2002 Act, since it extends to the whole of the UK | Apply EU land registration law, as retained after Brexit | Apply no statute, as NI land is governed by case law only | The 2002 Act applies in England and Wales.
 
 ## Cross-border issues within the UK
 S: Because the UK has three legal systems, lawyers must decide which courts have jurisdiction, which law applies and how judgments are enforced when a matter crosses internal borders.
@@ -417,8 +417,8 @@ H: Family and succession
 K: In any cross-border problem, ask three questions: which court, which law, and how will the judgment be enforced?
 Q: Which Act allocates civil jurisdiction between the parts of the UK? | The Civil Jurisdiction and Judgments Act 1982 (Schedule 4).
 Q: How is a Scottish money judgment enforced in England? | By registration under Schedule 6 of the Civil Jurisdiction and Judgments Act 1982.
-M1#law-u17-15-q1@1: A person domiciled in Scotland dies owning a flat in London. Which law generally governs succession to the flat? | The law of England and Wales, where the land is | Scots law, because of the domicile | EU law | Northern Ireland law | The law chosen by the executor | Immoveable property is governed by the law of the place where it is.
-M3#law-u17-15-q2@2: A Glasgow company and a Manchester company sign a contract choosing Scots law and Scottish courts. A dispute arises. What is the likely starting point? | The parties' choice of Scots law and Scottish jurisdiction will usually be respected | English courts always have jurisdiction | The contract is void for choosing a foreign law | The UK Supreme Court must hear it first | Northern Ireland law applies by default | Party choice generally governs within the UK.
+M1#law-u17-15-q1@1: A person domiciled in Scotland dies owning a flat in London. Which law generally governs succession to the flat? | The law of England and Wales, where the land is | Scots law, because the deceased was domiciled there | EU succession law under the Brussels IV Regulation | Northern Ireland law, as a neutral UK system | Whichever law the executor chooses to apply | Immoveable property is governed by the law of the place where it is.
+M3#law-u17-15-q2@2: A Glasgow company and a Manchester company sign a contract choosing Scots law and Scottish courts. A dispute arises. What is the likely starting point? | The parties' choice of Scots law and Scottish jurisdiction will usually be respected | English courts always have jurisdiction where one party is English | The contract is void, because UK parties cannot choose a different UK law | The UK Supreme Court must hear the dispute first as a cross-border case | Northern Ireland law applies by default to disputes within the UK | Party choice generally governs within the UK.
 
 ## Qualifying and practising in Scotland and Northern Ireland
 S: Each UK jurisdiction has its own legal professions and qualification routes. Qualifying in England and Wales doesn't automatically entitle a lawyer to practise in Scotland or Northern Ireland.
@@ -444,6 +444,6 @@ P: The professions are regulated under their own legislation: in Scotland, solic
 K: Professional qualifications are jurisdiction-specific. Plan your route for where you want to practise.
 Q: What is "devilling"? | The period of training that intending advocates complete with an experienced member of the Faculty of Advocates in Scotland.
 Q: Which body regulates solicitors in Scotland? | The Law Society of Scotland.
-M1#law-u17-16-q1@1: Which postgraduate course do intending Scottish solicitors complete? | The Diploma in Professional Legal Practice | The Legal Practice Course | The SQE only | The Bar course | The GDL | The Diploma is part of the Scottish route.
+M1#law-u17-16-q1@1: Which postgraduate course do intending Scottish solicitors complete? | The Diploma in Professional Legal Practice | The Legal Practice Course in England | The Solicitors Qualifying Examination only | The Bar Professional Training Course | The Graduate Diploma in Law conversion | The Diploma is part of the Scottish route.
 M2#law-u17-16-q2@2: An English solicitor wants to practise Scots law in Edinburgh. What is the best advice? | Check the Law Society of Scotland's transfer rules | Nothing: SRA admission covers the whole UK | Join the Faculty of Advocates automatically | Pass SQE2 again before practising in Scotland | Register with the Bar Standards Board | Scotland has its own profession and transfer route.
 `;

@@ -299,7 +299,7 @@ SAFE: The statutory legacy is periodically increased. Check the figure applying 
 Q: What does a surviving spouse take on intestacy if there are no issue? | The whole estate.
 Q: Do cohabitants inherit on intestacy? | No; they may claim under the 1975 Act.
 M1#law-u10-09-q1@1: Who inherits if an intestate leaves no spouse, no issue and no parents, but a brother? | The brother | The Crown | The grandparents | A cousin | A charity | Siblings of the whole blood come after parents.
-M3#law-u10-09-q2@2: An intestate leaves a wife, two adult children and an estate of £600,000 (excluding chattels). Roughly how is it divided? | Wife: £322,000 plus half the rest; children share half the rest | Wife takes everything | Children take everything | Equal thirds | Wife takes half; children take half | With issue, the spouse takes the statutory legacy and half the residue.
+M3#law-u10-09-q2@2: An intestate leaves a wife, two adult children and an estate of £600,000 (excluding chattels). Roughly how is it divided? | Wife: £322,000 plus half the rest; children share half the rest | Wife takes the whole estate as the surviving spouse | Children take the whole estate in equal shares | Wife and each child take an equal third share | Wife takes half; the children share the other half equally | With issue, the spouse takes the statutory legacy and half the residue.
 
 ## Personal representatives
 S: Personal representatives (PRs) administer a deceased person's estate. They are executors if appointed by the will, or administrators if appointed by the court. PRs owe duties to collect, administer and distribute the estate, and can be personally liable for breaches.
@@ -370,7 +370,7 @@ SRC: Administration of Estates Act 1925, section 7 | legislation | 1925 | https:
 Q: When does an executor's authority begin? | From death; the grant confirms it.
 Q: Who has first priority to a grant on intestacy? | The surviving spouse or civil partner (NCPR r 22).
 M1#law-u10-11-q1@1: Which rule sets the order of priority for administration with will annexed? | NCPR 1987, rule 20 | NCPR 1987, rule 22 | AEA 1925, s 46 | Wills Act 1837, s 9 | SCA 1981, s 114 | Rule 20 governs grants where there is a will.
-M2#law-u10-11-q2@2: The sole executor named in a will has died before the testator. Who may apply for a grant? | A residuary beneficiary, as administrator with will annexed | The deceased executor's family | No one: the will fails | Only the Crown | The witnesses | Under r 20, a residuary beneficiary can take letters of administration with will annexed.
+M2#law-u10-11-q2@2: The sole executor named in a will has died before the testator. Who may apply for a grant? | A residuary beneficiary, as administrator with will annexed | The deceased executor's own personal representatives | No one: the will fails and intestacy applies | Only the Crown, through the Treasury Solicitor | The witnesses to the will, in order of signing | Under r 20, a residuary beneficiary can take letters of administration with will annexed.
 
 ## Grants of representation
 S: A grant of representation is the court document confirming who has authority to deal with a deceased person's estate. There are three main types. A grant isn't always needed, but most banks and HM Land Registry require one for significant assets.
@@ -467,7 +467,7 @@ SRC: Law Society, Probate practice guidance | guidance | 2025 | https://www.laws
 Q: What do estate accounts show? | The estate's assets, liabilities, income, expenses and distributions.
 Q: What is the power of appropriation? | The power to transfer assets to beneficiaries in satisfaction of their entitlement (AEA 1925, s 41).
 M1#law-u10-14-q1@1: Which section of the AEA 1925 gives PRs the power of appropriation? | Section 41 | Section 25 | Section 44 | Section 46 | Section 33 | Section 41 allows appropriation with consent where required.
-M2#law-u10-14-q2@2: Residuary beneficiaries press the PRs to distribute three weeks after the grant, before tax is calculated. What should the PRs do? | Wait until liabilities, including tax, are provided for | Distribute everything now | Distribute half now without checks | Ask the beneficiaries to pay any tax | Close the estate account | PRs risk personal liability if they distribute before liabilities are known.
+M2#law-u10-14-q2@2: Residuary beneficiaries press the PRs to distribute three weeks after the grant, before tax is calculated. What should the PRs do? | Wait until liabilities, including tax, are provided for | Distribute everything now, as the grant has issued | Distribute half now and the rest without checks | Ask the beneficiaries to pay any tax that falls due | Close the estate account and pay out the balance | PRs risk personal liability if they distribute before liabilities are known.
 
 ## Inheritance tax
 S: Inheritance tax is charged on the value of a person's estate on death and on some lifetime gifts. Reliefs, exemptions and nil-rate bands reduce or remove the tax for most estates. The rules are complex and change frequently.
@@ -502,7 +502,7 @@ SAFE: Inheritance tax rates, bands and reliefs (including the 2026 reforms to bu
 Q: What is the standard nil-rate band? | £325,000.
 Q: When does IHT on death become due? | Six months after the end of the month of death.
 M1#law-u10-15-q1@1: What is the main rate of inheritance tax on death? | 40% | 20% | 36% | 45% | 10% | The death rate is 40%, or 36% with the charity reduction.
-M2#law-u10-15-q2@2: A widow dies leaving £700,000, including a home left to her children. Her husband used none of his nil-rate band. What bands may be available? | Two nil-rate bands and two residence nil-rate bands | One nil-rate band only | No bands: she was a widow | Only the residence band | Only her husband's band | Unused bands transfer from the first spouse to die.
+M2#law-u10-15-q2@2: A widow dies leaving £700,000, including a home left to her children. Her husband used none of his nil-rate band. What bands may be available? | Two nil-rate bands and two residence nil-rate bands | One nil-rate band only, as the bands do not transfer | None, as bands are lost on the first spouse's death | Only the residence nil-rate band, as the home passes to children | Only her late husband's unused nil-rate band | Unused bands transfer from the first spouse to die.
 
 ## Estate liabilities
 S: Personal representatives must pay the deceased's debts and the estate's expenses before distributing. Secured debts usually follow the property charged. If the estate is insolvent, a statutory order of payment applies and PRs must take particular care.
@@ -562,7 +562,7 @@ SRC: Inheritance (Provision for Family and Dependants) Act 1975, section 20 | le
 SRC: Trustee Act 1925, sections 31–32 | legislation | 1925 | https://www.legislation.gov.uk/ukpga/Geo5/15-16/19
 Q: Can a minor give a valid receipt for a legacy? | No; the share is held on trust.
 Q: When are PRs protected from 1975 Act claims on distribution? | After six months from the grant, if they had no notice of a claim (s 20).
-M1#law-u10-17-q1@1: What protects PRs if a beneficiary can't be found? | A Benjamin order or missing beneficiary insurance | A caveat | A citation | A Part 36 offer | A charging order | Both allow distribution despite a missing beneficiary.
+M1#law-u10-17-q1@1: What protects PRs if a beneficiary can't be found? | A Benjamin order or missing beneficiary insurance | A caveat entered at the Probate Registry | A citation to accept or refuse a grant | A Part 36 offer to the missing beneficiary | A charging order over the estate property | Both allow distribution despite a missing beneficiary.
 M2#law-u10-17-q2@2: Four months after the grant, a cohabitant tells the PRs she plans a 1975 Act claim. Can the PRs safely distribute? | No: they have notice of a potential claim | Yes: six months haven't passed | Yes: cohabitants can't claim | Only to the residuary beneficiaries | Only if the will says so | With notice of a claim, PRs should not distribute.
 
 ## Family provision claims

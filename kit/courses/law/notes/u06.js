@@ -33,7 +33,7 @@ SRC: Woolmington v DPP [1935] AC 462 | case | 1935
 Q: What is the overriding objective of the Criminal Procedure Rules? | That criminal cases be dealt with justly.
 Q: Give an example of an either-way offence. | Theft.
 M1#law-u06-01-q1@2: Where is an indictable-only offence tried? | The Crown Court | The magistrates' court | The youth court | The High Court | The county court | Indictable-only offences are tried in the Crown Court.
-M2#law-u06-01-q2@1: Which body decides charges in most serious cases? | The Crown Prosecution Service | The police alone | The magistrates | The victim | The Home Office | The CPS makes most charging decisions under the Director's Guidance.
+M2#law-u06-01-q2@1: Which body decides charges in most serious cases? | The Crown Prosecution Service | The police custody sergeant | The magistrates' legal adviser | The Director of Public Prosecutions | The Attorney General's Office | The CPS makes most charging decisions under the Director's Guidance.
 Q: What is a summary offence? | An offence triable only in the magistrates' court, such as common assault.
 Q: What is an indictable-only offence? | An offence triable only in the Crown Court, such as murder and robbery.
 Q: What is the role of the police in the criminal justice system? | To investigate offences and charge some.
@@ -73,7 +73,7 @@ SRC: Home Office, PACE Codes of Practice | guidance | 2025 | https://www.gov.uk/
 Q: Which PACE Code governs detention and questioning? | Code C.
 Q: What does s 18 PACE allow? | Search of premises occupied or controlled by a person arrested for an indictable offence, for evidence of that or a related offence.
 M1#law-u06-02-q1@1: Which PACE Code governs identification procedures? | Code D | Code A | Code C | Code E | Code G | PACE Code D governs identification procedures such as video identification.
-M2#law-u06-02-q2@2: Police arrest a suspect for burglary and want to search his flat for stolen goods. What power may they use? | Section 18, with an inspector's authority | Section 1 stop and search | No power without a warrant | Section 60 CJPOA | Section 24 | Section 18 allows searching premises the arrested person occupies or controls.
+M2#law-u06-02-q2@2: Police arrest a suspect for burglary and want to search his flat for stolen goods. What power may they use? | Section 18, with an inspector's authority | Section 1 stop and search powers | Section 32, as he wasn't arrested there | Section 60 CJPOA in a designated area | No power without a magistrate's warrant | Section 18 allows searching premises the arrested person occupies or controls.
 Q: What does PACE Code A govern? | Stop and search.
 Q: What does PACE Code B govern? | Search of premises and seizure.
 Q: What do PACE Codes E and F govern? | Audio recording (E) and visual recording (F) of interviews.
@@ -113,7 +113,7 @@ SRC: Criminal Justice and Public Order Act 1994, section 60 | legislation | 1994
 Q: What does GOWISELY stand for? | Grounds, Object, Warrant card, Identity, Station, Entitlement to a record, Legal power, You are detained.
 Q: What can a person be required to remove during a public search? | Outer coat, jacket and gloves.
 M1#law-u06-03-q1@1: Which statute contains the power to search for controlled drugs on reasonable suspicion? | Misuse of Drugs Act 1971 | Theft Act 1968 | Bail Act 1976 | Criminal Justice Act 2003 | Sentencing Act 2020 | Section 23 Misuse of Drugs Act 1971 allows searches for controlled drugs on reasonable suspicion.
-M2#law-u06-03-q2@2: An officer searches a teenager in a hoodie solely because young people in hoodies often carry knives. Is the search lawful under s 1? | No: generalisations aren't reasonable suspicion | Yes: knife crime is common | Yes, if nothing is found | Yes, under s 60 automatically | Only if the teenager consents | Code A forbids suspicion based on personal factors or stereotypes.
+M2#law-u06-03-q2@2: An officer searches a teenager in a hoodie solely because young people in hoodies often carry knives. Is the search lawful under s 1? | No: generalisations aren't reasonable suspicion | Yes: knife crime is common among young people | Yes, provided something is found in the search | Yes, because s 60 applies automatically to knives | Only if the teenager has given his consent | Code A forbids suspicion based on personal factors or stereotypes.
 Q: What does s 1 PACE allow? | Stopping and searching a person or vehicle in a public place for stolen or prohibited articles, on reasonable grounds for suspicion.
 Q: Give examples of prohibited articles under s 1 PACE. | Offensive weapons, bladed articles, articles for burglary or theft, and fireworks.
 Q: What does Code A say reasonable suspicion can't be based on? | Personal factors alone, such as race, age or appearance, or generalisations.
@@ -154,7 +154,7 @@ SRC: Home Office, PACE Code G | guidance | 2012 | https://www.gov.uk/government/
 Q: What two conditions does s 24 PACE require for arrest? | Reasonable grounds to suspect an offence and reasonable grounds to believe arrest is necessary.
 Q: What must an arrested person be told? | That they are under arrest and the grounds for it.
 M1#law-u06-04-q1@1: Which section of PACE allows a citizen's arrest? | Section 24A | Section 24 | Section 28 | Section 1 | Section 37 | Section 24A gives limited powers to people other than constables.
-M2#law-u06-04-q2@2: A suspect gives a verifiable name and address and offers to attend for interview. Is arrest likely necessary? | Possibly not: voluntary interview may suffice | Yes: arrest is always necessary | Yes, to establish identity | Only if the offence is summary | Only at night | The necessity criteria require a reason why arrest, not voluntary attendance, is needed.
+M2#law-u06-04-q2@2: A suspect gives a verifiable name and address and offers to attend for interview. Is arrest likely necessary? | Possibly not: voluntary interview may suffice | Yes: arrest is necessary for any burglary | Yes, to establish his identity beyond doubt | Yes, to prevent him destroying any evidence | Only if the offence is indictable only | The necessity criteria require a reason why arrest, not voluntary attendance, is needed.
 Q: What are the necessity criteria for arrest? | The reasons in s 24(5) PACE that make an arrest necessary.
 Q: List some necessity reasons in s 24(5) PACE. | To establish name or address, prevent injury or damage, protect a child or vulnerable person, allow prompt investigation, or prevent disappearance.
 Q: Which Code gives guidance on necessity for arrest? | Code G.
@@ -373,7 +373,7 @@ SRC: Coroners and Justice Act 2009, section 115 | legislation | 2009 | https://w
 Q: What are the three main grounds for refusing bail? | Substantial grounds for believing the defendant would fail to surrender, offend on bail, or interfere with witnesses.
 Q: Who can grant bail to someone charged with murder? | Only a Crown Court judge.
 M1#law-u06-09-q1@1: Which section of the Bail Act 1976 creates the offence of absconding? | Section 6 | Section 4 | Section 7 | Schedule 1 | Section 3 | Section 6 makes failure to surrender an offence.
-M3#law-u06-09-q2@2: The prosecution says the defendant may contact a witness who lives nearby. What condition could address this? | Not to contact the witness or enter her street | A curfew only | Surrender of passport only | A surety only | No condition can help | Targeted conditions address specific risks.
+M3#law-u06-09-q2@2: The prosecution says the defendant may contact a witness who lives nearby. What condition could address this? | Not to contact the witness or enter her street | A curfew from 7pm to 7am at his home | Surrender of his passport to the police | A surety of £1,000 from a family member | Reporting to the police station daily | Targeted conditions address specific risks.
 Q: What is bail? | Release from custody while proceedings continue.
 Q: What is a surety? | A person who promises to pay money if the defendant fails to surrender.
 Q: Which section gives a general right to bail? | Bail Act 1976, s 4, subject to Schedule 1.
@@ -411,7 +411,7 @@ SRC: Crown Prosecution Service, Director's Guidance on Charging, 6th edition | g
 SRC: Police, Crime, Sentencing and Courts Act 2022 | legislation | 2022 | https://www.legislation.gov.uk/ukpga/2022/32
 Q: What are the two stages of the Full Code Test? | The evidential stage and the public interest stage.
 Q: What does "realistic prospect of conviction" mean? | An objective jury properly directed is more likely than not to convict.
-M1#law-u06-10-q1@1: Which document sets out the Full Code Test? | The Code for Crown Prosecutors | PACE Code C | The Bail Act 1976 | The CrimPR | The Sentencing Act 2020 | The Code for Crown Prosecutors governs charging decisions.
+M1#law-u06-10-q1@1: Which document sets out the Full Code Test? | The Code for Crown Prosecutors | PACE Code C (detention and interview) | The Bail Act 1976 and its exceptions | The Criminal Procedure Rules | The Director's Guidance on Charging | The Code for Crown Prosecutors governs charging decisions.
 M2#law-u06-10-q2@2: The evidence against a suspect is strong, but she is 84, terminally ill and the offence was minor. What might the CPS decide? | Prosecution may not be in the public interest | It must prosecute because the evidence is strong | It must use the Threshold Test | It must charge a more serious offence | It must refer the case to the court | The public interest stage weighs age, health and seriousness.
 Q: Who makes charging decisions in criminal cases? | The police for minor offences and the CPS for most others.
 Q: What is the Threshold Test? | A test allowing charge before all evidence is available where the suspect is a substantial bail risk.
@@ -541,7 +541,7 @@ SRC: Senior Courts Act 1981, sections 45–46 | legislation | 1981 | https://www
 Q: What is a PTPH? | The Plea and Trial Preparation Hearing, the first main Crown Court hearing.
 Q: How long must a jury deliberate before a majority verdict can be accepted? | At least two hours and ten minutes.
 M1#law-u06-13-q1@1: What is the minimum majority for a jury verdict with 12 jurors? | 10–2 | 9–3 | 7–5 | 11–1 only | 12–0 only | Juries Act 1974, s 17 allows 11–1 or 10–2.
-M2#law-u06-13-q2@2: A defendant convicted in the magistrates' court appeals against conviction. Which court hears it? | The Crown Court, by rehearing | The Court of Appeal | The Supreme Court | The High Court only | The same magistrates | Appeals against conviction go to the Crown Court as a rehearing.
+M2#law-u06-13-q2@2: A defendant convicted in the magistrates' court appeals against conviction. Which court hears it? | The Crown Court, by rehearing | The Court of Appeal, Criminal Division | The High Court, by way of case stated | The Divisional Court, by judicial review | The same magistrates, sitting again | Appeals against conviction go to the Crown Court as a rehearing.
 Q: What is an indictment? | The formal document listing the charges in the Crown Court.
 Q: What is arraignment? | Putting the indictment to the defendant at the PTPH and taking pleas.
 Q: What happens at the PTPH? | The indictment is put, pleas taken, a trial date fixed and directions given.
@@ -663,8 +663,8 @@ SRC: R v Makanjuola [1995] 1 WLR 1348 | case | 1995
 SRC: Woolmington v DPP [1935] AC 462 | case | 1935
 Q: What is the test for witness competence? | Whether the witness can understand questions and give understandable answers (YJCEA 1999, s 53).
 Q: Give two examples of special measures. | Screens and live links (also video-recorded evidence and intermediaries).
-M1#law-u06-16-q1@1: Which Act provides special measures for vulnerable witnesses? | Youth Justice and Criminal Evidence Act 1999 | PACE 1984 | Criminal Justice Act 2003 | Bail Act 1976 | CPIA 1996 | Sections 16–30 YJCEA 1999 provide special measures such as screens and live links.
-M2#law-u06-16-q2@2: A 9-year-old witnessed an assault. Is she competent to give evidence? | Yes, if she can understand and answer questions | No: children can't give evidence | Only with a parent's consent | Only in writing | Only if over 14 | Section 53 YJCEA 1999 sets a test of understanding, not age.
+M1#law-u06-16-q1@1: Which Act provides special measures for vulnerable witnesses? | Youth Justice and Criminal Evidence Act 1999 | Police and Criminal Evidence Act 1984 | Criminal Justice Act 2003 (hearsay) | Domestic Violence, Crime and Victims Act 2004 | Criminal Procedure and Investigations Act 1996 | Sections 16–30 YJCEA 1999 provide special measures such as screens and live links.
+M2#law-u06-16-q2@2: A 9-year-old witnessed an assault. Is she competent to give evidence? | Yes, if she can understand and answer questions | No: children under 10 can't give evidence | Only with the consent of a parent or guardian | Only by a written statement read to the court | Only once she is over the age of 14 | Section 53 YJCEA 1999 sets a test of understanding, not age.
 Q: What standard must the prosecution meet in a criminal trial? | The jury must be sure: beyond reasonable doubt.
 Q: What standard applies where a defendant bears a legal burden? | The balance of probabilities.
 Q: What is circumstantial evidence? | Evidence from which a fact can be inferred.
@@ -750,7 +750,7 @@ SRC: R v Paris (1993) 97 Cr App R 99 | case | 1992
 Q: How does PACE define a confession? | Any statement wholly or partly adverse to the person who made it (s 82).
 Q: What standard must the prosecution meet to admit a challenged confession under s 76? | Beyond reasonable doubt.
 M1#law-u06-18-q1@1: Which case defined oppression in s 76 PACE? | R v Fulling | R v Paris | R v Samuel | R v Walsh | R v Turnbull | R v Fulling gave oppression its ordinary meaning.
-M3#law-u06-18-q2@2: A suspect with a learning disability confesses after an interview without an appropriate adult or solicitor. What is the likely argument? | Exclusion under s 76(2)(b) for unreliability | No argument: he confessed | Exclusion as hearsay | Exclusion as bad character | A Newton hearing | McGovern: such circumstances are likely to render a confession unreliable.
+M3#law-u06-18-q2@2: A suspect with a learning disability confesses after an interview without an appropriate adult or solicitor. What is the likely argument? | Exclusion under s 76(2)(b) for unreliability | No argument: a confession is always admissible | Exclusion under s 76(2)(a) for oppression | Exclusion as hearsay under the 2003 Act | Exclusion as evidence of bad character | McGovern: such circumstances are likely to render a confession unreliable.
 Q: What is oppression under s 76 PACE? | Torture, inhuman or degrading treatment, violence or its threat, and wrongful exercise of power.
 Q: How did R v Fulling define oppression? | The exercise of authority or power in a burdensome, harsh or wrongful manner.
 Q: What did R v McGovern decide? | Questioning a vulnerable suspect without an appropriate adult or solicitor could make a confession unreliable.
@@ -1044,8 +1044,8 @@ SRC: Magistrates' Courts Act 1980, sections 108 and 111 | legislation | 1980 | h
 SRC: Criminal Justice Act 1988, section 36 | legislation | 1988 | https://www.legislation.gov.uk/ukpga/1988/33/section/36
 Q: What is the ground for allowing an appeal against conviction from the Crown Court? | The conviction is unsafe (s 2 Criminal Appeal Act 1968).
 Q: What is the time limit for applying for leave to appeal to the Court of Appeal? | 28 days.
-M1#law-u06-25-q1@1: Which body investigates possible miscarriages of justice after appeals fail? | The Criminal Cases Review Commission | The CPS | The Sentencing Council | The Legal Aid Agency | The IOPC | The CCRC can refer cases back to the appeal courts.
-M3#law-u06-25-q2@2: A defendant convicted after trial in the magistrates' court thinks the magistrates got the facts wrong. What is the usual route? | Appeal to the Crown Court for a rehearing | Case stated to the High Court | Appeal to the Court of Appeal | Judicial review | Appeal to the Supreme Court | Appeals on facts from the magistrates go to the Crown Court by rehearing.
+M1#law-u06-25-q1@1: Which body investigates possible miscarriages of justice after appeals fail? | The Criminal Cases Review Commission | The Crown Prosecution Service | The Independent Office for Police Conduct | The Court of Appeal's Registrar | The Sentencing Council | The CCRC can refer cases back to the appeal courts.
+M3#law-u06-25-q2@2: A defendant convicted after trial in the magistrates' court thinks the magistrates got the facts wrong. What is the usual route? | Appeal to the Crown Court for a rehearing | Appeal by case stated to the High Court | Appeal to the Court of Appeal (Criminal) | A claim for judicial review of the decision | An application to the CCRC straight away | Appeals on facts from the magistrates go to the Crown Court by rehearing.
 Q: What is an unsafe conviction? | The ground for allowing an appeal against conviction (Criminal Appeal Act 1968, s 2).
 Q: What is an appeal by case stated? | An appeal on a point of law or jurisdiction from magistrates to the High Court (MCA 1980, s 111).
 Q: What is the time limit for appealing from the magistrates' court to the Crown Court? | 15 business days.
@@ -1082,7 +1082,7 @@ SRC: Legal Aid, Sentencing and Punishment of Offenders Act 2012, Part 1 | legisl
 SRC: Legal Aid Agency, Criminal legal aid guidance | guidance | 2026 | https://www.gov.uk/guidance/criminal-legal-aid-means-testing
 Q: Is legal advice at the police station means-tested? | No; it is free for everyone.
 Q: Which section of LASPO sets out the interests of justice factors? | Section 17(2).
-M1#law-u06-26-q1@1: Which body administers legal aid in England and Wales? | The Legal Aid Agency | The CPS | The SRA | The Law Society | HMCTS | The LAA decides applications and pays providers.
+M1#law-u06-26-q1@1: Which body administers legal aid in England and Wales? | The Legal Aid Agency | The Legal Services Board | The Ministry of Justice | The Law Society of England | HM Courts and Tribunals Service | The LAA decides applications and pays providers.
 M2#law-u06-26-q2@2: A defendant facing a likely prison sentence applies for legal aid in the magistrates' court. Which factor supports the interests of justice test? | Likely loss of liberty | The defendant's preference | The prosecution's consent | The time of day | The court's workload | Likely loss of liberty is a key Widgery criterion.
 Q: What is a representation order? | The grant of criminal legal aid for court proceedings.
 Q: What is the interests of justice test based on? | The Widgery criteria.
@@ -1121,8 +1121,8 @@ SRC: Solicitors Regulation Authority, Code of Conduct for Solicitors, sections 1
 SRC: Law Society, Criminal prosecution and defence: practice note | guidance | 2024 | https://www.lawsociety.org.uk/topics/criminal-justice
 Q: Can a solicitor represent a client who admits guilt but pleads not guilty? | Yes, by putting the prosecution to proof, without advancing a false defence.
 Q: When can one firm act for co-defendants? | Only where there is no conflict or significant risk of one.
-M1#law-u06-27-q1@1: Which SRA Code paragraph prohibits misleading the court? | Paragraph 2.7 and section 1 | Paragraph 8.6 | Paragraph 4.3 | Paragraph 6.4 | Paragraph 3.5 | The Code requires solicitors not to mislead the court or others.
-M3#law-u06-27-q2@2: Two co-defendants instruct the same firm. One now says the other carried the knife. What should the firm do? | Consider whether it can still act for both, and likely cease acting for one | Continue for both without change | Tell each client the other's account | Ask the court to decide | Act only for the client who pays | Diverging defences create a conflict requiring separate representation.
+M1#law-u06-27-q1@1: Which SRA Code paragraph prohibits misleading the court? | Paragraph 2.7 and section 1 | Paragraph 8.6 and section 8 | Paragraph 4.3 and section 4 | Paragraph 6.4 and section 6 | Paragraph 3.5 and section 3 | The Code requires solicitors not to mislead the court or others.
+M3#law-u06-27-q2@2: Two co-defendants instruct the same firm. One now says the other carried the knife. What should the firm do? | Consider whether it can still act for both, and likely cease acting for one | Continue to act for both, as they are charged with the same offence | Tell each client what the other has said so they can prepare their cases | Ask the court to decide which client the firm should continue to represent | Continue to act for whichever client instructed the firm first | Diverging defences create a conflict requiring separate representation.
 Q: What does putting the prosecution to proof mean? | Testing whether the prosecution can prove its case, without asserting a positive false defence.
 Q: What must a solicitor not do for a client who admits guilt? | Assert a known false defence, call the client to give untrue evidence, or suggest someone else committed the offence.
 Q: What is a conflict between co-defendants? | Where their interests diverge, such as cut-throat defences.

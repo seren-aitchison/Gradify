@@ -113,7 +113,7 @@ SRC: Internationale Handelsgesellschaft (Case 11/70) [1970] ECR 1125 | case | 19
 SRC: Charter of Fundamental Rights of the European Union | legislation | 2016 | https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12016P/TXT
 Q: Which article of the TFEU lists the types of EU legal act? | Article 288.
 Q: Name two general principles of EU law. | Proportionality and legal certainty (also legitimate expectations, equality, fundamental rights).
-M1#law-u14-03-q1@1: Which source of EU law has the same legal value as the Treaties? | The Charter of Fundamental Rights | Directives | Recommendations | Commission press releases | National constitutions | Article 6 TEU gives the Charter Treaty status.
+M1#law-u14-03-q1@1: Which source of EU law has the same legal value as the Treaties? | The Charter of Fundamental Rights | Directives addressed to Member States | Recommendations of the Council | Opinions of the European Commission | The constitutions of the Member States | Article 6 TEU gives the Charter Treaty status.
 M2#law-u14-03-q2@2: A Commission recommendation advises member states on data retention. Is it binding? | No: recommendations are non-binding | Yes, like a regulation | Yes, like a directive | Only on the Commission | Only if the Parliament agrees | Article 288 says recommendations have no binding force.
 Q: What is primary EU law? | The Treaties (TEU and TFEU) and the Charter of Fundamental Rights.
 Q: What is secondary EU law? | Legal acts adopted by the institutions under the Treaties: regulations, directives and decisions.
@@ -197,7 +197,7 @@ SRC: Marleasing (Case C-106/89) [1990] ECR I-4135 | case | 1990
 Q: What are the conditions for direct effect? | The provision must be clear, precise and unconditional.
 Q: Can directives have horizontal direct effect? | No (Marshall; Faccini Dori).
 M1#law-u14-05-q1@1: Which case established direct effect? | Van Gend en Loos | Costa v ENEL | Francovich | Marshall | Cassis de Dijon | Van Gend en Loos [1963] created the doctrine.
-M3#law-u14-05-q2@2: An employee of a private company wants to rely on an unimplemented directive against her employer. What is her best route? | Indirect effect, or state liability against the state | Direct effect against the employer | Supremacy alone | Article 267 directly | No route at all | Directives lack horizontal direct effect, so she should use indirect effect or Francovich.
+M3#law-u14-05-q2@2: An employee of a private company wants to rely on an unimplemented directive against her employer. What is her best route? | Indirect effect, or state liability against the state | Direct effect against her employer, as a private party | Supremacy alone, which disapplies national law | A reference under Article 267 made by her directly | No route at all: she has no remedy in EU law | Directives lack horizontal direct effect, so she should use indirect effect or Francovich.
 Q: What is vertical direct effect? | Reliance on EU law against the state or an emanation of the state.
 Q: What is horizontal direct effect? | Reliance on EU law against a private party.
 Q: What did Van Gend en Loos say about the Community? | It constitutes a new legal order whose provisions can create individual rights.
@@ -499,7 +499,7 @@ SRC: TuneIn Inc v Warner Music UK Ltd [2021] EWCA Civ 441 | case | 2021
 Q: What is assimilated law? | Retained EU law renamed from 1 January 2024 by the REUL Act 2023.
 Q: Are UK courts bound by CJEU decisions made after exit? | No, but they may have regard to them (s 6 EUWA 2018).
 M1#law-u14-12-q1@1: Which section of the EUWA 2018 governs the interpretation of retained EU law? | Section 6 | Section 2 | Section 3 | Section 4 | Section 8 | Section 6 deals with interpretation and departure.
-M2#law-u14-12-q2@2: The Court of Appeal is asked to depart from a pre-Brexit CJEU ruling on assimilated law. What test applies? | The test for departing from its own precedents, under the regulations | It must always follow the ruling | It must refer to the CJEU | It can ignore all EU case law | Only the Supreme Court can decide | TuneIn applied the Practice Statement-style test.
+M2#law-u14-12-q2@2: The Court of Appeal is asked to depart from a pre-Brexit CJEU ruling on assimilated law. What test applies? | The test for departing from its own precedents, under the regulations | It must always follow the ruling, as retained case law binds it | It must refer the question to the CJEU for a fresh ruling | It can ignore all EU case law now that the UK has left | Only the Supreme Court can depart, so it must follow the ruling | TuneIn applied the Practice Statement-style test.
 Q: What is retained EU law? | EU-derived law preserved in UK law after exit by the European Union (Withdrawal) Act 2018.
 Q: What is retained case law? | CJEU and domestic case law on retained EU law, which higher courts can depart from.
 Q: What three categories became retained EU law under the 2018 Act? | EU-derived domestic legislation (s 2), direct EU legislation (s 3), and rights under s 2(1) of the 1972 Act (s 4).
@@ -581,7 +581,7 @@ SRC: JH Rayner (Mincing Lane) Ltd v Department of Trade and Industry [1990] 2 AC
 Q: What does pacta sunt servanda mean? | Every treaty in force binds the parties and must be performed in good faith.
 Q: How long must most treaties be laid before Parliament before ratification? | 21 sitting days (CRAG Act 2010).
 M1#law-u14-14-q1@1: Which article of the VCLT sets the general rule of treaty interpretation? | Article 31 | Article 26 | Article 53 | Article 60 | Article 2 | Article 31 sets the general rule of interpretation.
-M2#law-u14-14-q2@2: A state argues it needn't perform a treaty because its own parliament has passed a conflicting law. Is this a valid excuse? | No: internal law can't justify non-performance | Yes, if the law is later | Yes, if the treaty is old | Only with the UN's consent | Yes, under pacta sunt servanda | Article 27 VCLT forbids relying on internal law.
+M2#law-u14-14-q2@2: A state argues it needn't perform a treaty because its own parliament has passed a conflicting law. Is this a valid excuse? | No: internal law can't justify non-performance | Yes, if the domestic law was passed later | Yes, if the treaty is more than 50 years old | Only with the consent of the UN Security Council | Yes, under the principle pacta sunt servanda | Article 27 VCLT forbids relying on internal law.
 Q: What is a treaty? | A written agreement between states or international organisations governed by international law.
 Q: What is a reservation to a treaty? | A unilateral statement excluding or modifying the legal effect of treaty provisions for the reserving state.
 Q: What is ratification? | A state's formal consent to be bound by a treaty.
@@ -621,7 +621,7 @@ SRC: Trendtex Trading Corp v Central Bank of Nigeria [1977] QB 529 | case | 1977
 SRC: R v Jones (Margaret) [2006] UKHL 16 | case | 2006
 Q: What two elements make customary international law? | State practice and opinio juris.
 Q: Can the courts create a domestic crime from customary international law? | No (R v Jones (Margaret)).
-M1#law-u14-15-q1@1: Which ICJ case discussed the requirements of state practice and opinio juris? | North Sea Continental Shelf | Lotus | Chorzów Factory | Barcelona Traction | Corfu Channel | North Sea Continental Shelf [1969] ICJ Rep 3.
+M1#law-u14-15-q1@1: Which ICJ case discussed the requirements of state practice and opinio juris? | North Sea Continental Shelf | Chorzów Factory (PCIJ, 1928) | Barcelona Traction (ICJ, 1970) | Corfu Channel (ICJ, 1949) | Nottebohm (ICJ, 1955) | North Sea Continental Shelf [1969] ICJ Rep 3.
 M2#law-u14-15-q2@2: Protesters damage a military base, claiming they were preventing the crime of aggression under customary law. What did the House of Lords decide in a similar case? | Aggression isn't a crime in domestic law without statute | Aggression is a domestic crime automatically | Customary law always overrides statute | The protesters had a complete defence | The case must go to the ICC | R v Jones (Margaret) [2006] UKHL 16: only Parliament can create domestic crimes.
 Q: What is customary international law? | Law arising from general state practice accepted as law (opinio juris).
 Q: What is state practice? | The consistent conduct of states, including their actions and statements.
@@ -664,7 +664,7 @@ SRC: Military and Paramilitary Activities in and against Nicaragua (Nicaragua v 
 Q: What are the two elements of an internationally wrongful act? | Conduct attributable to the state, and a breach of its international obligation.
 Q: What forms does reparation take? | Restitution, compensation and satisfaction.
 M1#law-u14-16-q1@1: Which case set out the principle of full reparation? | Factory at Chorzów | Nicaragua v USA | Lotus | Barcelona Traction | North Sea Continental Shelf | Chorzów Factory (1928) established full reparation.
-M3#law-u14-16-q2@2: Rebels funded and armed by State A attack civilians in State B, but State A doesn't direct their operations. Are the attacks attributable to State A? | Not without effective control over the operations | Yes: funding is enough | Yes: arming is enough | Only if the UN agrees | Always, under jus cogens | Nicaragua required effective control for attribution.
+M3#law-u14-16-q2@2: Rebels funded and armed by State A attack civilians in State B, but State A doesn't direct their operations. Are the attacks attributable to State A? | Not without effective control over the operations | Yes: funding the rebels is enough on its own | Yes: arming the rebels is enough to attribute | Only if the UN Security Council agrees | Always, because jus cogens norms are involved | Nicaragua required effective control for attribution.
 Q: What is an internationally wrongful act? | Conduct attributable to a state that breaches an international obligation.
 Q: What is attribution in state responsibility? | Treating conduct as the act of a state.
 Q: Which instrument sets out the rules on state responsibility? | The International Law Commission's Articles on State Responsibility (2001).
@@ -832,8 +832,8 @@ SRC: Convention on the Recognition and Enforcement of Foreign Arbitral Awards (N
 SRC: Arbitration Act 1996 | legislation | 1996 | https://www.legislation.gov.uk/ukpga/1996/23
 Q: Which article of the UN Charter lists methods of peaceful settlement? | Article 33.
 Q: What does the New York Convention 1958 provide? | Recognition and enforcement of foreign arbitral awards.
-M1#law-u14-20-q1@1: Which body administered the Chagos Marine Protected Area arbitration? | The Permanent Court of Arbitration | The ICJ | ICSID | The WTO | The ICC | The PCA administers many inter-state arbitrations.
-M2#law-u14-20-q2@2: A UK company and a Brazilian company want a neutral, binding and internationally enforceable way to resolve contract disputes. What should their contract provide? | International commercial arbitration | ICJ jurisdiction | WTO dispute settlement | A UN advisory opinion | Diplomatic protection | Arbitration awards are enforceable under the New York Convention.
+M1#law-u14-20-q1@1: Which body administered the Chagos Marine Protected Area arbitration? | The Permanent Court of Arbitration | The International Court of Justice | ICSID, the World Bank's centre | The WTO Dispute Settlement Body | The International Criminal Court | The PCA administers many inter-state arbitrations.
+M2#law-u14-20-q2@2: A UK company and a Brazilian company want a neutral, binding and internationally enforceable way to resolve contract disputes. What should their contract provide? | International commercial arbitration | Jurisdiction of the ICJ over disputes | WTO dispute settlement procedures | A request for a UN advisory opinion | Diplomatic protection by their states | Arbitration awards are enforceable under the New York Convention.
 Q: What is the obligation of peaceful settlement? | The duty to settle disputes without force (UN Charter, arts 2(3) and 33).
 Q: What is investor-state dispute settlement? | Arbitration between foreign investors and host states under investment treaties.
 Q: Name four methods of peaceful settlement in Article 33 UN Charter. | Negotiation, enquiry, mediation, conciliation, arbitration, judicial settlement and regional bodies.

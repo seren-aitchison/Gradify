@@ -31,7 +31,7 @@ SRC: Senior Courts Act 1981, section 49 | legislation | 1981 | https://www.legis
 Q: Which case confirmed that equity prevails over the common law in conflict? | The Earl of Oxford's Case (1615).
 Q: What did the Judicature Acts 1873–75 do? | Merged the courts so that law and equity are administered together.
 M1#law-u09-01-q1@1: Which statute now provides that equity prevails over the common law where they conflict? | Senior Courts Act 1981, s 49 | Law of Property Act 1925, s 1 | Trustee Act 2000, s 1 | Charities Act 2011, s 3 | Supreme Court of Judicature Act 1873, s 25 (repealed) | Section 49 continues the Judicature Acts rule.
-M2#law-u09-01-q2@2: What is the "two streams" view of fusion? | Law and equity remain distinct, administered together | Law and equity became one body of rules | Equity was abolished | Equity applies only in Chancery | The common law was abolished | The two streams view says only administration was fused.
+M2#law-u09-01-q2@2: What is the "two streams" view of fusion? | Law and equity remain distinct, administered together | Law and equity merged into a single body of rules | Equity was abolished and absorbed by the common law | Equity is applied only in the Chancery Division | The common law was abolished in favour of equity | The two streams view says only administration was fused.
 
 ## Equitable principles
 S: Equity's maxims summarise the principles guiding equitable intervention. They aren't rules to be applied mechanically, but they explain why equity acts on conscience, why its remedies are discretionary, and when relief will be refused.
@@ -62,7 +62,7 @@ SRC: Rochefoucauld v Boustead [1897] 1 Ch 196 | case | 1896
 SRC: Penn v Lord Baltimore (1750) 1 Ves Sen 444 | case | 1750
 Q: What does "equity will not assist a volunteer" mean? | Equity won't perfect an incomplete gift for someone who gave no consideration.
 Q: What is laches? | Unreasonable delay that makes equitable relief unjust.
-M1#law-u09-02-q1@1: Which maxim underlies Walsh v Lonsdale? | Equity regards as done that which ought to be done | Equality is equity | Delay defeats equities | Equity follows the law | Equity acts in personam | A contract for a lease is treated as if the lease had been granted.
+M1#law-u09-02-q1@1: Which maxim underlies Walsh v Lonsdale? | Equity regards as done that which ought to be done | Equality is equity between those equally entitled | Delay defeats equities where a claimant sleeps | Equity follows the law unless there is good reason | Equity acts in personam against the conscience | A contract for a lease is treated as if the lease had been granted.
 M2#law-u09-02-q2@2: A creditor is pressured into accepting less than owed because the debtor knows the creditor is desperate. The debtor relies on promissory estoppel. What is the likely result? | Estoppel fails: no clean hands | Estoppel succeeds: there was a promise | The debt is extinguished | The creditor must sue in Chancery | Only nominal damages | D and C Builders v Rees: intimidation meant the debtor lacked clean hands.
 
 ## Trusts
@@ -130,7 +130,7 @@ SRC: Law of Property Act 1925, section 53 | legislation | 1925 | https://www.leg
 SRC: Grey v IRC [1960] AC 1 | case | 1959
 Q: What did Paul v Constance decide? | Informal words ("as much yours as mine") can show intention to create a trust.
 Q: What does s 53(1)(c) LPA 1925 require? | A disposition of an equitable interest must be in signed writing.
-M1#law-u09-04-q1@1: What are the two ways of creating an express trust identified in Milroy v Lord? | Transfer to trustees or self-declaration | Gift or loan | Sale or mortgage | Will or deed only | Contract or tort | Milroy v Lord sets out these methods alongside outright gift.
+M1#law-u09-04-q1@1: What are the two ways of creating an express trust identified in Milroy v Lord? | Transfer to trustees or self-declaration | Gift by deed or loan on agreed terms | Sale to trustees or mortgage to a lender | Will or deed, with no other method allowed | Contract with the beneficiary or a promise to the settlor | Milroy v Lord sets out these methods alongside outright gift.
 M2#law-u09-04-q2@2: A beneficiary orally directs the trustees to hold her equitable interest for her nephew. What is the likely effect? | Void for want of writing | Valid: oral directions suffice | Valid if the trustees agree | Valid only for land | It creates a resulting trust | Grey v IRC: an oral direction is a disposition requiring writing under s 53(1)(c).
 
 ## Implied trusts
@@ -160,7 +160,7 @@ SRC: Westdeutsche Landesbank Girozentrale v Islington LBC [1996] AC 669 | case |
 SRC: Law of Property Act 1925, section 53(2) | legislation | 1925 | https://www.legislation.gov.uk/ukpga/Geo5/15-16/20/section/53
 Q: Which provision exempts implied trusts from formalities? | Section 53(2) LPA 1925.
 Q: According to Westdeutsche, what is the basis of a constructive trust? | The conscience of the legal owner is affected.
-M1#law-u09-05-q1@1: Which kind of trust arises where an express trust fails? | An automatic resulting trust | A constructive trust | A discretionary trust | A charitable trust | A secret trust | The beneficial interest returns to the settlor.
+M1#law-u09-05-q1@1: Which kind of trust arises where an express trust fails? | An automatic resulting trust | A remedial constructive trust | A discretionary trust for the family | A presumed resulting trust | A fully secret trust | The beneficial interest returns to the settlor.
 M2#law-u09-05-q2@2: A buys a house in B's sole name, paying the whole price. No declaration of trust is made. What may arise? | A presumed resulting trust for A | Nothing: B owns it outright | A constructive trust for B | A charitable trust | A gift to B automatically | The person paying is presumed to intend to keep the beneficial interest.
 
 ## Resulting trusts
@@ -191,8 +191,8 @@ SRC: Vandervell v IRC [1967] 2 AC 291 | case | 1966
 SRC: Patel v Mirza [2016] UKSC 42 | case | 2016
 Q: What is a Quistclose trust? | A trust over money lent for a specific purpose, which returns to the lender if the purpose fails.
 Q: Is the presumption of advancement abolished? | Not yet: s 199 Equality Act 2010 hasn't been brought into force.
-M1#law-u09-06-q1@2: Which case established that money lent for a specific purpose can be held on trust? | Barclays Bank v Quistclose | Vandervell v IRC | Dyer v Dyer | Tinsley v Milligan | Stack v Dowden | Quistclose concerned money lent to pay a dividend.
-M3#law-u09-06-q2@2: A company borrows money "solely to pay employees' wages" and goes into liquidation before paying them. Who is entitled to the money? | The lender, under a Quistclose trust | The general creditors | The employees automatically | The company's shareholders | The liquidator personally | The specific purpose failed, so the money is held on trust for the lender.
+M1#law-u09-06-q1@2: Which case established that money lent for a specific purpose can be held on trust? | Barclays Bank v Quistclose | Vandervell v IRC (1967) | Westdeutsche v Islington | Tinsley v Milligan (1994) | Stack v Dowden (2007) | Quistclose concerned money lent to pay a dividend.
+M3#law-u09-06-q2@2: A company borrows money "solely to pay employees' wages" and goes into liquidation before paying them. Who is entitled to the money? | The lender, under a Quistclose trust | The general creditors, pari passu | The employees, as intended recipients | The company's shareholders, as owners | The liquidator personally, as office-holder | The specific purpose failed, so the money is held on trust for the lender.
 
 ## Constructive trusts
 S: A constructive trust is imposed by law where it would be unconscionable for the legal owner to deny another's beneficial interest. English law treats it as institutional, arising from the facts, rather than as a discretionary remedy.
@@ -223,7 +223,7 @@ SRC: Boardman v Phipps [1967] 2 AC 46 | case | 1966
 SRC: Re Polly Peck International plc (No 2) [1998] 3 All ER 812 | case | 1998
 Q: What did FHR European Ventures v Cedar Capital decide? | A bribe or secret commission received by an agent is held on constructive trust for the principal.
 Q: Does English law recognise the remedial constructive trust? | No.
-M1#law-u09-07-q1@1: Which case held that a fiduciary's secret commission is held on constructive trust? | FHR European Ventures v Cedar Capital | Westdeutsche v Islington | Stack v Dowden | Paul v Constance | Re Rose | FHR resolved earlier conflicting authority.
+M1#law-u09-07-q1@1: Which case held that a fiduciary's secret commission is held on constructive trust? | FHR European Ventures v Cedar Capital | Westdeutsche v Islington LBC | Stack v Dowden (House of Lords) | Paul v Constance (Court of Appeal) | Re Rose (Court of Appeal, 1952) | FHR resolved earlier conflicting authority.
 M2#law-u09-07-q2@2: A buys land and orally agrees with the seller to let the seller's sister live in the cottage for life. A then tries to evict her. What may protect the sister? | A constructive trust | Nothing: there was no writing | A resulting trust | A charitable trust | Only a claim in contract | Bannister v Bannister: equity won't let A rely on lack of writing to defeat the agreed right.
 
 ## Certainty of intention
@@ -422,7 +422,7 @@ SRC: Pilkington v IRC [1964] AC 612 | case | 1962
 Q: What does s 31 Trustee Act 1925 allow? | Using income for a minor beneficiary's maintenance, education or benefit.
 Q: How much capital can be advanced under s 32 for trusts created after 1 October 2014? | The whole of the beneficiary's presumptive share.
 M1#law-u09-13-q1@1: Which statute gives trustees a general power of investment? | Trustee Act 2000 | Trustee Act 1925 | TOLATA 1996 | Charities Act 2011 | LPA 1925 | Section 3 TA 2000 gives the general power of investment.
-M2#law-u09-13-q2@2: A beneficiary aged 22 with a contingent interest asks for capital to pay university fees. The trust dates from 2018. What can the trustees do? | Advance up to the whole presumptive share under s 32 | Nothing until the contingency is met | Advance only half | Advance only income | Only with court approval | The 2014 Act allows the whole presumptive share for newer trusts.
+M2#law-u09-13-q2@2: A beneficiary aged 22 with a contingent interest asks for capital to pay university fees. The trust dates from 2018. What can the trustees do? | Advance up to the whole presumptive share under s 32 | Nothing until the beneficiary meets the contingency | Advance only half the presumptive share under s 32 | Advance income only, under the s 31 maintenance power | Advance capital only with the court's prior approval | The 2014 Act allows the whole presumptive share for newer trusts.
 
 ## Fiduciary duties
 S: A fiduciary is someone who has undertaken to act for another in circumstances giving rise to a relationship of trust and confidence. Fiduciaries owe a duty of loyalty: they must not place themselves in a position of conflict, nor make unauthorised profits from their position.
@@ -520,7 +520,7 @@ SRC: FSHC Group Holdings Ltd v GLAS Trust Corp Ltd [2019] EWCA Civ 1361 | case |
 SRC: Civil Procedure Act 1997, section 7 | legislation | 1997 | https://www.legislation.gov.uk/ukpga/1997/12/section/7
 Q: What is the first American Cyanamid question? | Whether there is a serious question to be tried.
 Q: What is a freezing injunction? | An order preventing a party from dissipating assets pending judgment.
-M1#law-u09-16-q1@2: Which case sets out the principles for interim injunctions? | American Cyanamid v Ethicon | FSHC v GLAS | Lumley v Wagner | Patel v Mirza | Re Rose | American Cyanamid [1975] AC 396: serious question, adequacy of damages, balance of convenience.
+M1#law-u09-16-q1@2: Which case sets out the principles for interim injunctions? | American Cyanamid v Ethicon | FSHC v GLAS Trust Corp | Lumley v Wagner (1852) | Patel v Mirza (UKSC 2016) | Co-operative Insurance v Argyll | American Cyanamid [1975] AC 396: serious question, adequacy of damages, balance of convenience.
 M2#law-u09-16-q2@1: Parties agree a lease at £10,000 a year, but the signed lease says £1,000 because of a typing error both missed. What remedy fits? | Rectification | Rescission | Specific performance only | A freezing injunction | Account of profits | Rectification corrects a document that doesn't record the true common agreement.
 
 ## Tracing
@@ -618,7 +618,7 @@ SRC: Barlow Clowes International Ltd v Eurotrust International Ltd [2005] UKPC 3
 SRC: Ivey v Genting Casinos (UK) Ltd [2017] UKSC 67 | case | 2017
 Q: Must the trustee have been dishonest for dishonest assistance? | No; only the assistant must be dishonest (Royal Brunei v Tan).
 Q: What test of dishonesty applies? | Objective: assess the defendant's knowledge, then judge conduct by ordinary decent standards.
-M1#law-u09-19-q1@1: Which case established that only the assistant's dishonesty is required? | Royal Brunei Airlines v Tan | BCCI v Akindele | Foskett v McKeown | Re Hallett | Keech v Sandford | Royal Brunei v Tan [1995] 2 AC 378: the trustee needn't be dishonest, only the assistant.
+M1#law-u09-19-q1@1: Which case established that only the assistant's dishonesty is required? | Royal Brunei Airlines v Tan | BCCI v Akindele (2001) | Foskett v McKeown (2001) | Re Hallett's Estate (1880) | Keech v Sandford (1726) | Royal Brunei v Tan [1995] 2 AC 378: the trustee needn't be dishonest, only the assistant.
 M3#law-u09-19-q2@2: An accountant helps a trustee move trust money offshore, suspecting misuse but deliberately not asking. Is the accountant likely liable? | Yes: blind-eye knowledge can be dishonest | No: he didn't receive the money | No: the trustee was responsible | Only if he profited | Only if the trustee was dishonest | Deliberately avoiding enquiry can amount to dishonesty by ordinary standards.
 
 ## Charitable trusts
@@ -652,7 +652,7 @@ SRC: Independent Schools Council v Charity Commission [2011] UKUT 421 (TCC) | ca
 Q: Is public benefit presumed for charities? | No (Charities Act 2011, s 4).
 Q: Which purpose is an exception to the personal nexus rule? | The prevention or relief of poverty (Dingle v Turner).
 M1#law-u09-20-q1@1: How many heads of charitable purpose does the Charities Act 2011 list? | 13 | 4 | 10 | 7 | 20 | Section 3(1) lists thirteen descriptions of purposes.
-M2#law-u09-20-q2@2: A trust provides scholarships for children of employees of a large company. Is it charitable? | No: the personal nexus fails public benefit | Yes: education is charitable | Yes, if the company is large | Only if fees are charged | Yes, because it relieves poverty | Oppenheim: a class defined by employment with one company is not a section of the public.
+M2#law-u09-20-q2@2: A trust provides scholarships for children of employees of a large company. Is it charitable? | No: the personal nexus fails public benefit | Yes: advancing education is a charitable purpose | Yes, because the company has many employees | Only if the schools charge fees to the pupils | Yes, because it relieves poverty among families | Oppenheim: a class defined by employment with one company is not a section of the public.
 
 ## Purpose trusts
 S: A private trust must generally have human beneficiaries who can enforce it: the beneficiary principle. Trusts for non-charitable purposes are usually void, but there are anomalous exceptions, and gifts to unincorporated associations are often saved by treating them as gifts to members.
@@ -871,6 +871,6 @@ SRC: Lipkin Gorman v Karpnale Ltd [1991] 2 AC 548 | case | 1991
 SRC: Re Diplock [1948] Ch 465 | case | 1948
 Q: Why is a proprietary claim valuable when the defendant is insolvent? | It attaches to specific assets, which don't form part of the insolvent estate available to creditors.
 Q: Which case recognised the defence of change of position? | Lipkin Gorman v Karpnale Ltd.
-M1#law-u09-27-q1@1: Which defence protects an innocent recipient who spent the money in good faith before learning of the claim? | Change of position | Laches | Section 61 | Self-dealing | Clean hands | Lipkin Gorman recognised change of position.
+M1#law-u09-27-q1@1: Which defence protects an innocent recipient who spent the money in good faith before learning of the claim? | Change of position | Laches (delay) | Relief under section 61 | The self-dealing rule | The clean hands rule | Lipkin Gorman recognised change of position.
 M3#law-u09-27-q2@2: A trustee uses trust money to buy shares that double in value, then becomes bankrupt. What should the beneficiaries pursue? | A proprietary claim to the shares | Only a personal claim | A claim against the shares' seller | A claim for nominal damages | Nothing: bankruptcy ends the claim | Foskett: tracing lets them claim the shares and their increased value, ahead of creditors.
 `;

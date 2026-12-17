@@ -65,7 +65,7 @@ SRC: Insolvency Act 1986, Part IX | legislation | 1986 | https://www.legislation
 SRC: HM Revenue and Customs, Set up as a sole trader | guidance | 2026 | https://www.gov.uk/set-up-sole-trader
 Q: Is a sole trader's business a separate legal person? | No.
 Q: Can a sole trader grant a floating charge? | No; only companies and LLPs can.
-M1#law-u11-02-q1@1: What tax does a sole trader pay on business profits? | Income tax and National Insurance | Corporation tax | Stamp duty | Capital gains tax only | VAT only | Sole traders are taxed personally on their trading profits.
+M1#law-u11-02-q1@1: What tax does a sole trader pay on business profits? | Income tax and National Insurance | Corporation tax on the profits | Stamp duty on business receipts | Capital gains tax on profits only | VAT only, with no tax on profit | Sole traders are taxed personally on their trading profits.
 M2#law-u11-02-q2@2: A sole trader's business owes suppliers £60,000 it can't pay. What is the risk to the owner's home? | It may be used to pay the debts | None: business debts stay with the business | Only if the home is in the business name | Only if the debts are owed to HMRC | None, as homes are always protected | Unlimited liability exposes personal assets, including the home.
 
 ## Partnerships
@@ -131,7 +131,7 @@ SRC: Limited Liability Partnerships Act 2000 | legislation | 2000 | https://www.
 SRC: Limited Liability Partnerships Regulations 2001 | legislation | 2001 | https://www.legislation.gov.uk/uksi/2001/1090
 Q: How many designated members must an LLP have? | At least two.
 Q: Does the Partnership Act 1890 apply to LLPs? | No; LLPs are bodies corporate under the LLPA 2000.
-M1#law-u11-04-q1@1: Which statute created LLPs? | Limited Liability Partnerships Act 2000 | Partnership Act 1890 | Limited Partnerships Act 1907 | Companies Act 2006 | Insolvency Act 1986 | The Limited Liability Partnerships Act 2000 created the LLP as a body corporate.
+M1#law-u11-04-q1@1: Which statute created LLPs? | Limited Liability Partnerships Act 2000 | Partnership Act 1890, as amended | Limited Partnerships Act 1907, s 4 | Companies Act 2006, as amended | Insolvency Act 1986, as amended | The Limited Liability Partnerships Act 2000 created the LLP as a body corporate.
 M2#law-u11-04-q2@2: Three accountants want limited liability, flexible profit sharing and partnership tax treatment, and accept public filings. What should they form? | An LLP | A general partnership | A public company | A limited partnership | Three sole traders | An LLP gives limited liability, flexible profit sharing and partnership tax treatment.
 
 ## Companies
@@ -308,7 +308,7 @@ Q: To whom are directors' general duties owed? | The company (s 170).
 Q: What did BTI v Sequana decide? | Directors must consider creditors' interests when the company is insolvent or bordering on it, or insolvency is probable.
 M1#law-u11-09-q1@1: Which section requires directors to declare an interest in a proposed transaction with the company? | Section 177 | Section 172 | Section 174 | Section 175 | Section 190 | Section 177 governs declarations of interest in proposed transactions.
 M2#law-u11-09-q2@2: A director learns of a business opportunity through her role and takes it personally, without telling the board. Which duty is breached? | Section 175: avoid conflicts | Section 173 only | Section 176 only | No duty: the company didn't want it | Section 177 only | Bhullar: exploiting an opportunity the company could use is a conflict.
-M3#law-u11-09-q3@2: A director sells his land to the company for £250,000 without shareholder approval. The company's net assets are £1m. What is the position? | It is a substantial property transaction needing approval | It needs only board approval | It is valid if the price is fair | It needs a special resolution | It is a loan requiring approval | Section 190 requires member approval for transactions over £100,000.
+M3#law-u11-09-q3@2: A director sells his land to the company for £250,000 without shareholder approval. The company's net assets are £1m. What is the position? | It is a substantial property transaction needing approval | It needs only the approval of the board of directors | It is valid without approval if the price is fair | It needs a special resolution of the shareholders | It is a loan to a director requiring approval | Section 190 requires member approval for transactions over £100,000.
 
 ## Shareholders
 S: Shareholders own the company but don't manage it. Their rights come from the Companies Act 2006, the articles and any shareholders' agreement. Minority shareholders have statutory protections, especially the unfair prejudice remedy.
@@ -408,7 +408,7 @@ SRC: Financial Reporting Council, Wates Corporate Governance Principles for Larg
 SRC: Companies Act 2006, section 172 | legislation | 2006 | https://www.legislation.gov.uk/ukpga/2006/46/section/172
 Q: What does "comply or explain" mean? | Companies follow the Code or explain why they haven't.
 Q: Which principles apply to large private companies? | The Wates Corporate Governance Principles.
-M1#law-u11-12-q1@1: Who publishes the UK Corporate Governance Code? | The Financial Reporting Council | Companies House | The SRA | HMRC | The Bank of England | The Financial Reporting Council issues and periodically updates the Code.
+M1#law-u11-12-q1@1: Who publishes the UK Corporate Governance Code? | The Financial Reporting Council | Companies House (the Registrar) | The Financial Conduct Authority | HM Revenue and Customs | The Prudential Regulation Authority | The Financial Reporting Council issues and periodically updates the Code.
 M2#law-u11-12-q2@2: A listed company combines the roles of chair and chief executive. What must it do under the Code? | Explain why it doesn't comply | Nothing: the Code doesn't cover this | Separate the roles by law | Delist its shares | Seek court approval | Under comply or explain, a departure must be explained in the annual report.
 
 ## Company decision-making
@@ -470,7 +470,7 @@ SUM: Quorum is two; voting by show of hands or poll.
 SRC: Companies Act 2006, sections 301–361 | legislation | 2006 | https://www.legislation.gov.uk/ukpga/2006/46/part/13/chapter/3
 Q: What is the minimum notice for a general meeting of a private company? | 14 clear days.
 Q: What percentage must consent to short notice in a private company? | A majority holding at least 90% of voting rights.
-M1#law-u11-14-q1@1: When must a public company hold its AGM? | Within six months of its financial year end | Within nine months | Every three months | Only when members ask | Never | Section 336 CA 2006 requires a public company AGM within six months of year end.
+M1#law-u11-14-q1@1: When must a public company hold its AGM? | Within six months of its financial year end | Within nine months of its financial year end | Within six weeks of its financial year end | Only when the members request a meeting | Every fifteen months, whatever its year end | Section 336 CA 2006 requires a public company AGM within six months of year end.
 M2#law-u11-14-q2@2: A private company wants a general meeting in five days. Shareholders holding 92% consent. Is this valid? | Yes: short notice consent exceeds 90% | No: 14 days are always required | No: unanimity is needed | Only with a court order | Only for an AGM | Section 307(5)–(6) allows short notice with 90% consent.
 
 ## Dividends
@@ -633,7 +633,7 @@ SRC: Aluminium Industrie Vaassen BV v Romalpa Aluminium Ltd [1976] 1 WLR 676 | c
 Q: What is a Romalpa clause? | A retention of title clause keeping ownership with the seller until payment.
 Q: Which regulations protect commercial agents on termination? | The Commercial Agents (Council Directive) Regulations 1993.
 M1#law-u11-19-q1@1: In which arrangement does the intermediary buy goods and resell them on its own account? | Distribution | Agency | Licensing | Franchising | Partnership | A distributor takes title and resale risk.
-M2#law-u11-19-q2@2: A principal ends a long-running commercial agency selling its goods without notice. What may the agent claim? | Compensation or indemnity under the 1993 Regulations | Nothing: agencies end at will | Only unpaid commission | Only damages in tort | A share of the principal's profits | The Regulations give agents notice and termination payments.
+M2#law-u11-19-q2@2: A principal ends a long-running commercial agency selling its goods without notice. What may the agent claim? | Compensation or indemnity under the 1993 Regulations | Nothing: a commercial agency can end at will without notice | Only commission unpaid at the date of termination | Only damages in tort for the loss of business | A share of the principal's future profits from the area | The Regulations give agents notice and termination payments.
 
 ## Agency
 S: Agency arises when one person (the agent) is authorised to act on behalf of another (the principal) and to affect the principal's legal relations with third parties. The principal is bound by acts within the agent's actual or apparent authority, and can ratify unauthorised acts.
@@ -664,7 +664,7 @@ SRC: Kelner v Baxter (1866) LR 2 CP 174 | case | 1866
 SRC: Collen v Wright (1857) 8 E and B 647 | case | 1857
 Q: What must the principal do for apparent authority to arise? | Represent to the third party that the agent has authority.
 Q: Can a company ratify a contract made before it was incorporated? | No: the principal must have existed (Kelner v Baxter).
-M1#law-u11-20-q1@1: Which case sets out the requirements of apparent authority? | Freeman and Lockyer v Buckhurst Park | Kelner v Baxter | Collen v Wright | Salomon v Salomon | Hickman v Kent | Freeman and Lockyer [1964] 2 QB 480 sets out the conditions for apparent authority.
+M1#law-u11-20-q1@1: Which case sets out the requirements of apparent authority? | Freeman and Lockyer v Buckhurst Park | Kelner v Baxter (1866) LR 2 CP 174 | Collen v Wright (1857) 8 E & B 647 | Salomon v A Salomon and Co Ltd | Hickman v Kent Sheep-Breeders' Association | Freeman and Lockyer [1964] 2 QB 480 sets out the conditions for apparent authority.
 M2#law-u11-20-q2@2: A board lets a director act as managing director without appointing him. He signs a contract with a supplier. Is the company bound? | Yes, by apparent authority | No: he wasn't appointed | Only if the supplier checked the articles | Only by ratification | No: only boards can contract | Freeman and Lockyer: the board's acquiescence held him out as having authority.
 
 ## Sale of goods
@@ -727,7 +727,7 @@ SRC: Supply of Goods and Services Act 1982 | legislation | 1982 | https://www.le
 SRC: Consumer Rights Act 2015, Part 1, Chapter 4 | legislation | 2015 | https://www.legislation.gov.uk/ukpga/2015/15/part/1/chapter/4
 Q: Which section of the SGSA 1982 implies reasonable care and skill? | Section 13.
 Q: What price is payable if none is fixed in a B2B service contract? | A reasonable charge (s 15 SGSA 1982).
-M1#law-u11-22-q1@1: Which statute governs B2B services contracts? | Supply of Goods and Services Act 1982 | Sale of Goods Act 1979 | Consumer Rights Act 2015 | Misrepresentation Act 1967 | Late Payment Act 1998 | The SGSA 1982 applies to business service contracts.
+M1#law-u11-22-q1@1: Which statute governs B2B services contracts? | Supply of Goods and Services Act 1982 | Sale of Goods Act 1979, Part II | Consumer Rights Act 2015, Part 1 | Misrepresentation Act 1967, s 2 | Late Payment of Commercial Debts Act 1998 | The SGSA 1982 applies to business service contracts.
 M2#law-u11-22-q2@2: A consultant agrees to produce a report but no deadline or fee is set. The report arrives in a reasonable time. What fee is payable? | A reasonable charge | Nothing: there was no agreed price | Whatever the consultant demands | The market minimum | A fee set by the court in advance | Section 15 SGSA 1982 implies a reasonable charge.
 
 ## Consumer protection
@@ -758,7 +758,7 @@ SRC: Digital Markets, Competition and Consumers Act 2024 | legislation | 2024 | 
 SRC: Consumer Contracts (Information, Cancellation and Additional Charges) Regulations 2013 | legislation | 2013 | https://www.legislation.gov.uk/uksi/2013/3134
 Q: What is the maximum fine the CMA can impose for consumer law breaches under the DMCC Act 2024? | Up to 10% of global turnover.
 Q: How long is the cancellation period for distance contracts? | 14 days.
-M1#law-u11-23-q1@1: Which Act replaced the Consumer Protection from Unfair Trading Regulations 2008? | The Digital Markets, Competition and Consumers Act 2024 | The Consumer Rights Act 2015 | The Consumer Credit Act 1974 | The Enterprise Act 2002 | The Sale of Goods Act 1979 | Part 4 of the DMCC Act 2024 replaced them from April 2025.
+M1#law-u11-23-q1@1: Which Act replaced the Consumer Protection from Unfair Trading Regulations 2008? | The Digital Markets, Competition and Consumers Act 2024 | The Consumer Rights Act 2015, Part 1 and Part 2 | The Consumer Credit Act 1974, as amended in 2006 | The Enterprise Act 2002, Part 8 enforcement powers | The Sale of Goods Act 1979, as amended in 1994 | Part 4 of the DMCC Act 2024 replaced them from April 2025.
 M2#law-u11-23-q2@2: An online retailer posts fake five-star reviews for its products. What is the legal risk? | A banned practice under the DMCC Act 2024 | Nothing: reviews are marketing opinion | Only a contract claim by buyers | Only a breach of the SRA Code | A tax offence | Fake reviews are banned practices, with CMA enforcement.
 
 ## Business taxation
@@ -862,7 +862,7 @@ SRC: Insolvency (England and Wales) Rules 2016 | legislation | 2016 | https://ww
 Q: What must directors make for a members' voluntary liquidation? | A statutory declaration of solvency.
 Q: What is the maximum prescribed part for charges created from April 2020? | £800,000.
 M1#law-u11-26-q1@1: Which form of liquidation is used for a solvent company? | Members' voluntary liquidation | Creditors' voluntary liquidation | Compulsory liquidation | Administration | Receivership | An MVL requires a declaration of solvency.
-M3#law-u11-26-q2@2: In a liquidation, there is £500,000 from floating charge assets. There are preferential creditors and a floating charge holder owed £1m. Who is paid first from these funds? | Preferential creditors, then the prescribed part | The floating charge holder | Unsecured creditors | Shareholders | All pari passu | Preferential creditors and the prescribed part rank ahead of the floating charge.
+M3#law-u11-26-q2@2: In a liquidation, there is £500,000 from floating charge assets. There are preferential creditors and a floating charge holder owed £1m. Who is paid first from these funds? | Preferential creditors, then the prescribed part | The floating charge holder, up to its debt | Unsecured creditors, ahead of all other claims | Shareholders, as the company's owners | All creditors equally, on a pari passu basis | Preferential creditors and the prescribed part rank ahead of the floating charge.
 
 ## Administration
 S: Administration is a rescue procedure under Schedule B1 to the Insolvency Act 1986. An administrator takes control of the company to pursue a statutory objective, protected by a moratorium against creditor action. Pre-packaged sales are common but regulated.
@@ -894,7 +894,7 @@ SRC: Administration (Restrictions on Disposal etc. to Connected Persons) Regulat
 Q: What is the first objective of administration? | Rescuing the company as a going concern.
 Q: Who can appoint an administrator out of court? | A qualifying floating charge holder, or the company or its directors.
 M1#law-u11-27-q1@1: How long does administration normally last before it must be extended? | One year | Six months | Three years | Five years | Until creditors are paid | Para 76 Sch B1 sets a default of one year.
-M3#law-u11-27-q2@2: During administration, a landlord wants to forfeit the company's lease for unpaid rent. What must it do? | Get the administrator's consent or the court's permission | Forfeit immediately | Petition for winding up | Nothing: leases end on administration | Apply to Companies House | The moratorium prevents forfeiture without consent or permission.
+M3#law-u11-27-q2@2: During administration, a landlord wants to forfeit the company's lease for unpaid rent. What must it do? | Get the administrator's consent or the court's permission | Forfeit immediately by peaceable re-entry of the premises | Petition for winding up to recover the rent arrears | Nothing: leases end automatically on administration | Apply to Companies House to register the forfeiture | The moratorium prevents forfeiture without consent or permission.
 
 ## Restructuring
 S: Restructuring tools let financially distressed companies compromise their debts and continue trading. The main tools are the Part A1 moratorium, company voluntary arrangements, schemes of arrangement and the restructuring plan introduced in 2020.
@@ -924,7 +924,7 @@ SRC: Companies Act 2006, Part 26A | legislation | 2006 | https://www.legislation
 SRC: Re AGPS Bondco plc [2024] EWCA Civ 24 | case | 2024
 Q: What approval does a CVA need? | 75% by value of creditors voting, and not opposed by more than half of unconnected creditors.
 Q: What is cross-class cram down? | The court binding dissenting classes under a restructuring plan if statutory conditions are met.
-M1#law-u11-28-q1@1: Which Act introduced the restructuring plan and the Part A1 moratorium? | Corporate Insolvency and Governance Act 2020 | Insolvency Act 1986 | Enterprise Act 2002 | Companies Act 2006 as enacted | ECCTA 2023 | CIGA 2020 added Part 26A to the CA 2006 and Part A1 to the IA 1986.
+M1#law-u11-28-q1@1: Which Act introduced the restructuring plan and the Part A1 moratorium? | Corporate Insolvency and Governance Act 2020 | Insolvency Act 1986, as first enacted | Enterprise Act 2002, Part 10 | Companies Act 2006, Part 26 as enacted | Economic Crime and Corporate Transparency Act 2023 | CIGA 2020 added Part 26A to the CA 2006 and Part A1 to the IA 1986.
 M2#law-u11-28-q2@2: A company needs to bind a dissenting class of secured lenders to a debt compromise. Which tool is most suitable? | A restructuring plan | A CVA | A members' voluntary liquidation | A Part A1 moratorium alone | An informal agreement | Only a restructuring plan or scheme can bind secured creditors, and a plan allows cram down.
 
 ## Corporate transactions
@@ -956,7 +956,7 @@ SRC: National Security and Investment Act 2021 | legislation | 2021 | https://ww
 SRC: Panel on Takeovers and Mergers, The Takeover Code | rule | 2025 | https://www.thetakeoverpanel.org.uk/the-code
 Q: What is the role of the disclosure letter? | It qualifies the seller's warranties by disclosing exceptions.
 Q: What happens to employees on an asset purchase of a business? | They transfer automatically to the buyer under TUPE.
-M1#law-u11-29-q1@1: What rate of stamp duty applies to a transfer of shares on sale? | 0.5% | 1% | 5% | 0% | 20% | Stamp duty on share transfers is generally 0.5%.
+M1#law-u11-29-q1@1: What rate of stamp duty applies to a transfer of shares on sale? | 0.5% | 1.0% | 1.5% | 4.0% | 0.25% | Stamp duty on share transfers is generally 0.5%.
 M3#law-u11-29-q2@2: A buyer wants a business but not its historic litigation liabilities. Which structure helps most? | An asset purchase | A share purchase | A share purchase with no warranties | A merger | A management buy-in of shares | An asset purchase lets the buyer leave unwanted liabilities with the seller company.
 
 ## Professional responsibilities

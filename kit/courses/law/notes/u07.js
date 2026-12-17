@@ -66,7 +66,7 @@ SRC: Holland v Hodgson (1872) LR 7 CP 328 | case | 1872
 Q: What are the two tests for a fixture? | Degree of annexation and purpose of annexation.
 Q: What did Elitestone v Morris decide? | A bungalow that could only be removed by demolition was part of the land.
 M1#law-u07-02-q1@2: Which test is now the more important in deciding whether an object is a fixture? | Purpose of annexation | Degree of annexation | Value of the object | Who paid for it | Its age | Courts treat purpose as decisive, with degree raising a presumption.
-M2#law-u07-02-q2@2: A seller removes a fitted kitchen and a freestanding fridge before completion. The contract is silent. What is the likely position? | The kitchen is a fixture; the fridge is a chattel | Both are chattels | Both are fixtures | Both may be removed freely | Neither may be removed | Botham v TSB: fitted units were fixtures; white goods were chattels.
+M2#law-u07-02-q2@2: A seller removes a fitted kitchen and a freestanding fridge before completion. The contract is silent. What is the likely position? | The kitchen is a fixture; the fridge is a chattel | The kitchen is a chattel; the fridge is a fixture | Both are chattels and can be taken by the seller | Both are fixtures and must be left for the buyer | Both are fixtures, but the seller may remove them | Botham v TSB: fitted units were fixtures; white goods were chattels.
 
 ## Estates in land
 S: English law doesn't recognise outright ownership of land by anyone but the Crown. Instead, people own estates: rights to possess land for a period. Since 1925, only two estates can exist at law: the fee simple absolute in possession and the term of years absolute.
@@ -128,7 +128,7 @@ SRC: Commonhold and Leasehold Reform Act 2002 | legislation | 2002 | https://www
 Q: What does "in possession" mean for a fee simple? | It takes effect now, including receipt of rents and profits.
 Q: Can a conditional fee be a legal estate? | Yes, by the Law of Property (Amendment) Act 1926.
 M1#law-u07-04-q1@1: What does "simple" mean in "fee simple"? | It can pass to any heir | It is easy to transfer | It is free of mortgages | It is for a short term | It covers only the house | "Simple" distinguishes it from the fee tail, limited to lineal descendants.
-M2#law-u07-04-q2@2: Land is given "to A until the church is closed". What kind of estate is this? | A determinable fee, taking effect in equity | A legal fee simple absolute | A term of years | A conditional fee | A licence | The interest ends automatically on the event, so it is determinable and not absolute.
+M2#law-u07-04-q2@2: Land is given "to A until the church is closed". What kind of estate is this? | A determinable fee, taking effect in equity | A legal fee simple absolute in possession | A fee simple upon condition subsequent | A life interest in favour of A only | A term of years absolute for A | The interest ends automatically on the event, so it is determinable and not absolute.
 
 ## Leasehold estates
 S: The term of years absolute is the leasehold estate. A lease gives the tenant exclusive possession of land for a certain term, usually in return for rent. Leases can be legal or equitable depending on how they are created.
@@ -193,7 +193,7 @@ SRC: Walsh v Lonsdale (1882) 21 Ch D 9 | case | 1882
 Q: Name three interests capable of being legal under s 1(2). | Easements, rentcharges, charges by way of legal mortgage (and rights of entry).
 Q: What formality applies to a declaration of a trust of land? | It must be evidenced in writing signed by the person declaring it (s 53(1)(b) LPA 1925).
 M1#law-u07-06-q1@1: Which interest is always equitable? | A restrictive covenant | A legal mortgage | An easement by deed | A rentcharge | A right of entry under a lease | Restrictive covenants aren't listed in s 1(2), so they can only be equitable.
-M2#law-u07-06-q2@3: A grants B a right of way for B's lifetime by deed. Is the easement legal? | No: it isn't equivalent to a fee simple or term of years | Yes: it was made by deed | Yes: all easements are legal | Only if registered | Only if B pays for it | An easement for life isn't equivalent to either legal estate, so it is equitable.
+M2#law-u07-06-q2@3: A grants B a right of way for B's lifetime by deed. Is the easement legal? | No: it isn't equivalent to a fee simple or term of years | Yes: it was granted by deed, so it is a legal easement | Yes: all easements created expressly are legal interests | Only if it is registered against the servient title | Only if B gave consideration for the grant | An easement for life isn't equivalent to either legal estate, so it is equitable.
 
 ## Registered land
 S: Most land in England and Wales is now registered under the Land Registration Act 2002. The register records the title, the owner and many third-party rights, so buyers can rely on it. Three principles describe the system: the mirror, curtain and insurance principles.
@@ -259,7 +259,7 @@ SRC: Kingsnorth Finance Co Ltd v Tizard [1986] 1 WLR 783 | case | 1985
 Q: Against what are land charges registered? | The name of the estate owner, not the land.
 Q: What did Midland Bank Trust Co v Green decide? | An unregistered estate contract was void against a purchaser even though the purchaser knew of it.
 M1#law-u07-08-q1@1: Which class of land charge protects an estate contract? | C(iv) | D(ii) | C(i) | D(iii) | F | Class C(iv) covers estate contracts, such as options and contracts to buy.
-M2#law-u07-08-q2@3: In unregistered land, a son buys his father's farm for a fraction of its value, knowing of his brother's unregistered option. Is the son bound? | No: the unregistered option is void against him | Yes: he had actual notice | Yes: the price was too low | Yes, because they are family | Only if the option was oral | Midland Bank v Green: the unregistered C(iv) charge was void against the purchaser for money or money's worth.
+M2#law-u07-08-q2@3: In unregistered land, a son buys his father's farm for a fraction of its value, knowing of his brother's unregistered option. Is the son bound? | No: the unregistered option is void against him | Yes: he had actual notice of his brother's option | Yes: the price paid was far below the land's value | Yes, because equity won't let family take advantage | Only if the option had been granted orally | Midland Bank v Green: the unregistered C(iv) charge was void against the purchaser for money or money's worth.
 
 ## Land registration
 S: Land registration involves first registration of unregistered land and the registration of later dealings. The Land Registration Act 2002 sets out what must be registered, how third-party interests are protected, and the classes of title the registrar can grant.
@@ -292,8 +292,8 @@ SRC: Land Registration Act 2002, sections 4, 32–33 and 40 | legislation | 2002
 SRC: HM Land Registry, Practice guide 19: notices, restrictions and the protection of third-party interests | guidance | 2025 | https://www.gov.uk/government/publications/notices-restrictions-and-protection-of-third-party-interests-pg19
 Q: Within what period must first registration be applied for? | Two months from the triggering event.
 Q: Which entry ensures overreaching when co-owners hold on trust? | A Form A restriction.
-M1#law-u07-09-q1@2: Which interest cannot be protected by a notice on the register? | A beneficial interest under a trust of land | A restrictive covenant | An estate contract | An equitable easement | An option to purchase | Section 33 LRA 2002 excludes trust interests from protection by notice.
-M2#law-u07-09-q2@1: A buys unregistered land but forgets to apply for first registration for three months. What happens? | The legal transfer becomes void; the seller holds on trust | Nothing: there is no deadline | A automatically gets absolute title | The land becomes registered anyway | A commits a criminal offence | Under s 7 LRA 2002, failure to register within two months makes the transfer void at law.
+M1#law-u07-09-q1@2: Which interest cannot be protected by a notice on the register? | A beneficial interest under a trust of land | A restrictive covenant over freehold land | An estate contract to buy the land | An equitable easement over the land | An option to purchase the land | Section 33 LRA 2002 excludes trust interests from protection by notice.
+M2#law-u07-09-q2@1: A buys unregistered land but forgets to apply for first registration for three months. What happens? | The legal transfer becomes void; the seller holds on trust | Nothing: there is no deadline for first registration | A automatically gets possessory title on registration | The land becomes registered in A's name anyway | A commits an offence and the sale is set aside | Under s 7 LRA 2002, failure to register within two months makes the transfer void at law.
 
 ## Title investigation
 S: Title investigation is the buyer's solicitor checking that the seller owns the land and can sell it free of unexpected burdens. In registered land this centres on official copies of the register; in unregistered land it means examining the deeds from a good root of title.
@@ -324,8 +324,8 @@ SRC: Law of Property Act 1969, section 23 | legislation | 1969 | https://www.leg
 SRC: Abbey R, Richards M, A Practical Approach to Conveyancing, 25th edition, Oxford University Press | secondary | 2024
 Q: What is the minimum age of a good root of title in unregistered land? | At least 15 years.
 Q: What should a buyer do to discover possible overriding interests? | Inspect the property and make enquiries about occupiers.
-M1#law-u07-10-q1@1: What does a buyer's solicitor obtain to investigate a registered title? | Official copies of the register and title plan | The seller's title deeds only | An epitome of title | A land charges search only | A local search only | Official copies give the up-to-date register and title plan.
-M2#law-u07-10-q2@2: Official copies show a restriction requiring the consent of a management company to any transfer. What should the buyer's solicitor do? | Raise a requisition to ensure consent is supplied | Ignore it: restrictions are advisory | Complete and deal with it later | Cancel the purchase at once | Ask the Land Registry to remove it | The transfer won't be registered unless the restriction is complied with.
+M1#law-u07-10-q1@1: What does a buyer's solicitor obtain to investigate a registered title? | Official copies of the register and title plan | The seller's original title deeds only | An epitome of title going back 15 years | A Land Charges Department search only | A local authority search and enquiries | Official copies give the up-to-date register and title plan.
+M2#law-u07-10-q2@2: Official copies show a restriction requiring the consent of a management company to any transfer. What should the buyer's solicitor do? | Raise a requisition to ensure consent is supplied | Ignore it, as restrictions are only advisory | Complete first and obtain consent afterwards | Withdraw from the purchase straight away | Apply to the Land Registry to remove it | The transfer won't be registered unless the restriction is complied with.
 
 ## Co-ownership
 S: Co-ownership arises whenever two or more people own land at the same time. Since 1925, co-owned land is always held on a trust of land: the legal title is held by up to four trustees as joint tenants, while the beneficial interests may be held as joint tenants or tenants in common.
@@ -355,7 +355,7 @@ SRC: Trusts of Land and Appointment of Trustees Act 1996 | legislation | 1996 | 
 SRC: Trustee Act 1925, section 34 | legislation | 1925 | https://www.legislation.gov.uk/ukpga/Geo5/15-16/19/section/34
 Q: What is the maximum number of trustees of land? | Four (Trustee Act 1925, s 34).
 Q: How must the legal title be held by co-owners? | As joint tenants.
-M1#law-u07-11-q1@1: Can the legal title to land be held as tenants in common? | No: legal title must be a joint tenancy | Yes, if the deed says so | Yes, for business partners | Only for registered land | Only if there are two owners | LPA 1925, s 1(6) prevents a legal tenancy in common.
+M1#law-u07-11-q1@1: Can the legal title to land be held as tenants in common? | No: legal title must be a joint tenancy | Yes, if the transfer deed says so expressly | Yes, but only for business partners | Only where the land is registered | Only where there are two owners | LPA 1925, s 1(6) prevents a legal tenancy in common.
 M2#law-u07-11-q2@2: Five friends buy a house together. How many can be legal owners? | Four, holding on trust for all five | All five as legal owners | Only one | Two | None: a company must hold it | The legal title can be held by at most four trustees; all five can share the beneficial interest.
 
 ## Joint tenancy
@@ -421,7 +421,7 @@ SRC: Goodman v Gallant [1986] Fam 106 | case | 1985
 Q: What is the starting point for a cohabiting couple who own a home in joint names? | A beneficial joint tenancy, unless a different common intention is shown (Stack v Dowden).
 Q: What did Goodman v Gallant decide? | An express declaration of the beneficial interests is conclusive, absent fraud or mistake.
 M1#law-u07-13-q1@2: Which case confirmed that business partners' co-ownership is presumed to be a tenancy in common? | Malayan Credit v Jack Chia | Stack v Dowden | Jones v Kernott | Lloyds Bank v Rosset | Goodman v Gallant | Malayan Credit applied the commercial presumption.
-M2#law-u07-13-q2@2: An unmarried couple bought a house in joint names with no declaration of trust. They kept finances separate and paid unequally. One now claims more than half. What is the likely approach? | Start with joint tenancy; look at the whole course of dealing | Divide strictly by contributions | Give each exactly half | Award the house to the higher earner | Apply the commercial presumption | Stack v Dowden: the claimant must show a different common intention from the whole course of dealing.
+M2#law-u07-13-q2@2: An unmarried couple bought a house in joint names with no declaration of trust. They kept finances separate and paid unequally. One now claims more than half. What is the likely approach? | Start with joint tenancy; look at the whole course of dealing | Divide strictly in proportion to what each contributed | Give each exactly half, whatever the course of dealing | Apply a resulting trust based on the purchase money | Apply the commercial presumption of contribution | Stack v Dowden: the claimant must show a different common intention from the whole course of dealing.
 
 ## Severance
 S: Severance converts a beneficial joint tenancy into a tenancy in common, so that the severing co-owner's share no longer passes by survivorship. It can happen by written notice under s 36(2) LPA 1925 or by the methods in Williams v Hensman. The legal title can never be severed.
@@ -454,8 +454,8 @@ SRC: Kinch v Bullard [1999] 1 WLR 423 | case | 1998
 SRC: Burgess v Rawnsley [1975] Ch 429 | case | 1975
 Q: What are the three methods of severance in Williams v Hensman? | An act operating on one's own share, mutual agreement, and mutual course of dealing.
 Q: Can a will sever a joint tenancy? | No.
-M1#law-u07-14-q1@2: In Burgess v Rawnsley, how was the joint tenancy severed? | By mutual agreement, though not a binding contract | By written notice | By will | By bankruptcy | By sale to a third party | An oral agreement to sell one share to the other was enough to sever.
-M2#law-u07-14-q2@1: W posts a written notice of severance to H, then changes her mind and destroys it when it arrives, but dies before H reads it. Is there severance? | Yes: the notice was served when delivered | No: H never read it | No: W withdrew it | Only if H agreed | Only if W left a will | Kinch v Bullard: severance was effective on delivery to H's address.
+M1#law-u07-14-q1@2: In Burgess v Rawnsley, how was the joint tenancy severed? | By mutual agreement, though not a binding contract | By written notice under s 36(2) LPA 1925 | By one party's will leaving the share to another | By the bankruptcy of one of the joint tenants | By a course of dealing over many years | An oral agreement to sell one share to the other was enough to sever.
+M2#law-u07-14-q2@1: W posts a written notice of severance to H, then changes her mind and destroys it when it arrives, but dies before H reads it. Is there severance? | Yes: the notice was served when delivered | No: H never read the notice before W died | No: W withdrew it by destroying it in time | Only if H agreed to the severance in writing | Only if W left a will dealing with her share | Kinch v Bullard: severance was effective on delivery to H's address.
 
 ## Trusts of land
 S: The Trusts of Land and Appointment of Trustees Act 1996 governs trusts of land, including all co-owned land. It sets out trustees' powers, beneficiaries' rights to occupy, and how disputes about sale or occupation are resolved by the court under ss 14 and 15.
@@ -486,8 +486,8 @@ SRC: Mortgage Corp v Shaire [2001] Ch 743 | case | 2000
 SRC: Insolvency Act 1986, section 335A | legislation | 1986 | https://www.legislation.gov.uk/ukpga/1986/45/section/335A
 Q: Which section of TOLATA allows an application to the court for an order of sale? | Section 14.
 Q: What test applies a year after bankruptcy in a sale application? | Creditors' interests outweigh all others unless the circumstances are exceptional (s 335A IA 1986).
-M1#law-u07-15-q1@1: Which beneficiaries have a right to occupy trust land under s 12 TOLATA? | Those with an interest in possession | All beneficiaries | Only trustees | Only those over 25 | Only those who paid for it | Section 12 applies to beneficiaries entitled to an interest in possession.
-M2#law-u07-15-q2@2: A bank with a charge over one co-owner's share applies for sale. The other co-owner lives there with two children. What will the court consider? | The s 15 factors, including creditors and the children | Only the bank's interests | Only the children's welfare | Nothing: sale is automatic | Only the purposes of the trust | Section 15 requires the court to weigh all the listed factors.
+M1#law-u07-15-q1@1: Which beneficiaries have a right to occupy trust land under s 12 TOLATA? | Those with an interest in possession | All beneficiaries, whatever their interest | Only the trustees who hold the legal title | Only beneficiaries who are over the age of 18 | Only beneficiaries who contributed to the price | Section 12 applies to beneficiaries entitled to an interest in possession.
+M2#law-u07-15-q2@2: A bank with a charge over one co-owner's share applies for sale. The other co-owner lives there with two children. What will the court consider? | The s 15 factors, including creditors and the children | Only the bank's interests as a secured creditor | Only the welfare of the children in the home | Nothing: sale is automatic once the bank applies | Only the purposes for which the trust was set up | Section 15 requires the court to weigh all the listed factors.
 
 ## Overreaching
 S: Overreaching allows a buyer of trust land to take free of the beneficiaries' interests, which shift from the land into the purchase money. It works only if the purchase money is paid to at least two trustees or a trust corporation.
@@ -518,7 +518,7 @@ SRC: City of London Building Society v Flegg [1988] AC 54 | case | 1987
 SRC: Williams and Glyn's Bank Ltd v Boland [1981] AC 487 | case | 1980
 Q: What is the effect of overreaching on the beneficiaries? | Their interests attach to the proceeds rather than the land.
 Q: What did City of London Building Society v Flegg decide? | Payment to two trustees overreached beneficiaries even though they were in actual occupation.
-M1#law-u07-16-q1@1: How many trustees must receive capital money for overreaching? | At least two, or a trust corporation | One | Three | Four | All the beneficiaries | LPA 1925, s 27(2) sets the two-trustee rule.
+M1#law-u07-16-q1@1: How many trustees must receive capital money for overreaching? | At least two, or a trust corporation | Any single trustee holding legal title | At least three, or a solicitor | All adult beneficiaries in occupation | The sole beneficiary, if of full age | LPA 1925, s 27(2) sets the two-trustee rule.
 M3#law-u07-16-q2@2: H, the sole registered owner, mortgages the house to a bank. W contributed to the price and lives there. Is W's interest overreached? | No: only one trustee received the money | Yes: the bank paid the owner | Yes: overreaching always applies | Only if W signed | No, because W is married to H | Boland: with a sole trustee, there was no overreaching, so W's interest bound the bank.
 
 ## Easements
@@ -620,7 +620,7 @@ SRC: Cheltenham and Gloucester Building Society v Norgan [1996] 1 WLR 343 | case
 SRC: Cuckmere Brick Co Ltd v Mutual Finance Ltd [1971] Ch 949 | case | 1971
 Q: What duty does a mortgagee owe when selling? | To take reasonable care to obtain the true market value (Cuckmere Brick).
 Q: What did Cheltenham and Gloucester v Norgan decide? | The remaining term of the mortgage can be a reasonable period for clearing arrears under s 36 AJA 1970.
-M1#law-u07-19-q1@1: When does a legal mortgagee's right to possession arise? | When the mortgage is made, unless excluded | Only after default | Only after a court order | After three missed payments | Only after sale | Four-Maids v Dudley Marshall: the right exists from the start.
+M1#law-u07-19-q1@1: When does a legal mortgagee's right to possession arise? | When the mortgage is made, unless excluded | Only after default on the mortgage payments | Only once a court has made a possession order | After three consecutive missed monthly payments | Only after the power of sale has arisen | Four-Maids v Dudley Marshall: the right exists from the start.
 M2#law-u07-19-q2@2: A mortgage gives the lender an option to buy the property. What is the likely effect? | The option is void as a clog | It is valid if in writing | It is valid if the price is fair | It is a collateral advantage, always valid | It turns the mortgage into a lease | Samuel v Jarrah Timber: an option to purchase in the mortgage is a clog on the equity of redemption.
 M3#law-u07-19-q3@3: A lender sells a repossessed house quickly at auction without advertising its planning permission, getting a low price. What can the borrower claim? | Breach of the duty to get the true market value | Nothing: lenders choose when and how to sell | A right to set aside the sale automatically | Damages for trespass | That the mortgage was void | Cuckmere Brick: failing to mention planning permission breached the duty of care in selling.
 
@@ -690,7 +690,7 @@ SRC: Best v Chief Land Registrar [2015] EWCA Civ 17 | case | 2015
 Q: What intention is needed for adverse possession? | An intention to possess, not an intention to own (Pye).
 Q: After how many years can a squatter apply for registration of registered land? | Ten.
 M1#law-u07-21-q1@1: In unregistered land, how long does adverse possession take to extinguish the owner's title? | 12 years | 10 years | 20 years | 15 years | 6 years | Limitation Act 1980, ss 15 and 17: after 12 years the paper owner's title is extinguished.
-M3#law-u07-21-q2@2: A squatter on registered land applies after 11 years. The owner objects, and none of the three conditions applies. What happens? | The application fails, but the squatter may reapply if not evicted within two years | The squatter is registered automatically | The owner loses title anyway | The squatter must leave immediately and can't reapply | The court decides by tossing a coin | Under Sch 6, the owner's objection defeats the first application, but the squatter can reapply after two years if still in possession.
+M3#law-u07-21-q2@2: A squatter on registered land applies after 11 years. The owner objects, and none of the three conditions applies. What happens? | The application fails, but the squatter may reapply if not evicted within two years | The squatter is registered automatically because ten years have passed | The owner loses title, since the objection was made too late to count | The squatter must leave at once and can never apply again for the land | The registrar refers the matter to a tribunal to decide on fairness | Under Sch 6, the owner's objection defeats the first application, but the squatter can reapply after two years if still in possession.
 
 ## Leases
 S: A lease gives exclusive possession of land for a term certain. Whether an arrangement is a lease or a licence depends on substance, not labels: Street v Mountford established that exclusive possession for a term at a rent normally creates a tenancy.
@@ -824,7 +824,7 @@ SRC: Link Lending Ltd v Bustard [2010] EWCA Civ 424 | case | 2010
 Q: What is the special priority rule in s 29 LRA 2002? | A registered disposition for value takes priority over unprotected interests, except overriding interests and those protected by notice.
 Q: What did Link Lending v Bustard decide? | Actual occupation can continue during an absence in hospital where there is an intention to return.
 M1#law-u07-25-q1@1: Which paragraph of Sch 3 LRA 2002 covers interests of persons in actual occupation? | Paragraph 2 | Paragraph 1 | Paragraph 3 | Paragraph 4 | Paragraph 6 | Schedule 3, para 2 protects occupiers' interests.
-M3#law-u07-25-q2@2: B has an unregistered equitable lease of a house and lives there. The owner sells to C, who inspects and sees B living there but doesn't ask questions. Is C bound? | Yes: B's interest overrides through actual occupation | No: it wasn't on the register | No: equitable leases never bind buyers | Only if C knew of the lease | Only if B paid rent | B's occupation was obvious, so B's interest overrides under Sch 3, para 2.
+M3#law-u07-25-q2@2: B has an unregistered equitable lease of a house and lives there. The owner sells to C, who inspects and sees B living there but doesn't ask questions. Is C bound? | Yes: B's interest overrides through actual occupation | No: the lease was never entered on the register | No: equitable leases cannot bind a purchaser for value | Only if C had actual knowledge of the lease's terms | Only if B's occupation was disclosed in the TA6 form | B's occupation was obvious, so B's interest overrides under Sch 3, para 2.
 
 ## Restrictive covenants
 S: A restrictive covenant is a promise not to do something on land, such as not to build or not to run a business. Since Tulk v Moxhay, the burden can bind later owners in equity if conditions are met. The benefit must also have passed to the claimant.
@@ -859,7 +859,7 @@ SRC: Alexander Devine Children's Cancer Trust v Housing Solutions Ltd [2020] UKS
 Q: What are the four conditions for the burden of a restrictive covenant to run? | Negative in substance, made to benefit land, intended to run, and protected by registration.
 Q: What did Federated Homes v Mill Lodge decide? | Section 78 LPA 1925 annexes the benefit of a covenant to each part of the benefited land.
 M1#law-u07-26-q1@3: Which provision allows the Upper Tribunal to discharge or modify restrictive covenants? | LPA 1925, s 84 | LPA 1925, s 78 | LPA 1925, s 79 | LRA 2002, s 29 | LPA 1925, s 62 | Section 84 gives the tribunal power to discharge or modify.
-M2#law-u07-26-q2@2: A covenant "not to build more than one house" was registered on the burdened title in 1990. A buyer now plans three houses. The neighbour owns land the covenant was made to benefit. Is the buyer bound? | Yes: the covenant is negative, benefits land and is registered | No: covenants don't bind buyers | No: it is a positive covenant | Only if the buyer signed it | Only for 21 years | All the Tulk v Moxhay conditions appear satisfied.
+M2#law-u07-26-q2@2: A covenant "not to build more than one house" was registered on the burdened title in 1990. A buyer now plans three houses. The neighbour owns land the covenant was made to benefit. Is the buyer bound? | Yes: the covenant is negative, benefits land and is registered | No: restrictive covenants never bind later buyers | No: it is a positive covenant, so the burden can't pass | Only if the buyer personally signed the original deed | Only for 21 years from the date it was registered | All the Tulk v Moxhay conditions appear satisfied.
 
 ## Freehold covenants
 S: Positive freehold covenants, such as obligations to repair or contribute to costs, don't bind later owners of the burdened land. Lawyers use a range of workarounds, including the benefit and burden principle, chains of indemnity covenants, estate rentcharges and long leases or commonhold.
@@ -890,7 +890,7 @@ SRC: Halsall v Brizell [1957] Ch 169 | case | 1956
 SRC: Thamesmead Town Ltd v Allotey (1998) 30 HLR 1052 | case | 1998
 Q: What did Rhone v Stephens decide? | The burden of a positive covenant (to repair a roof) doesn't run with freehold land.
 Q: What principle does Halsall v Brizell establish? | A person who takes a benefit under a deed must accept a related burden.
-M1#law-u07-27-q1@2: Which is a recognised workaround for positive freehold covenants? | A chain of indemnity covenants | Overreaching | Severance | Adverse possession | A Form A restriction | Indemnity covenants pass liability down the chain of owners, though imperfectly.
+M1#law-u07-27-q1@2: Which is a recognised workaround for positive freehold covenants? | A chain of indemnity covenants | Overreaching on a sale by two trustees | Severance of the joint tenancy | Adverse possession by the neighbour | Entering a Form A restriction | Indemnity covenants pass liability down the chain of owners, though imperfectly.
 M2#law-u07-27-q2@2: A buyer uses a private estate road that the original owner covenanted to help maintain. Can the buyer be made to contribute? | Yes, under the benefit and burden principle | No: positive covenants never bind | Yes, because the covenant is registered | Only if the buyer signed the original deed | No: roads are public | Halsall v Brizell: using the road means accepting the related burden.
 
 ## Land disputes
@@ -922,7 +922,7 @@ SRC: Access to Neighbouring Land Act 1992 | legislation | 1992 | https://www.leg
 Q: What does the general boundaries rule mean? | The title plan shows the general position of boundaries, not their exact line.
 Q: Which Act allows a court to order access to a neighbour's land for necessary works? | The Access to Neighbouring Land Act 1992.
 M1#law-u07-28-q1@1: Where are disputed Land Registry applications decided if not resolved by agreement? | The First-tier Tribunal (Property Chamber) | The Supreme Court | The Upper Tribunal (Lands Chamber) only | The Magistrates' Court | The Court of Appeal | Section 73 LRA 2002 requires referral to the tribunal.
-M2#law-u07-28-q2@2: Neighbours dispute a fence line worth a few thousand pounds and are heading for a trial. What should a solicitor advise first? | Consider mediation and proportionality of costs | Issue proceedings immediately | Move the fence at night | Rely on the title plan as conclusive | Report the neighbour to the police | Courts encourage and may order ADR, and costs can dwarf the value at stake.
+M2#law-u07-28-q2@2: Neighbours dispute a fence line worth a few thousand pounds and are heading for a trial. What should a solicitor advise first? | Consider mediation and proportionality of costs | Issue proceedings immediately to protect the position | Move the fence back before the neighbour can object | Rely on the title plan as conclusive of the boundary | Report the neighbour to the police for trespass | Courts encourage and may order ADR, and costs can dwarf the value at stake.
 
 ## Property transactions
 S: A property transaction moves through three main stages: pre-contract, exchange of contracts and completion, followed by post-completion steps. Each stage has legal requirements and practical risks that the buyer's and seller's solicitors manage.
@@ -953,7 +953,7 @@ SRC: Finance Act 2003, Part 4 (stamp duty land tax) | legislation | 2003 | https
 Q: When does a binding contract for the sale of land come into existence? | On exchange of contracts.
 Q: Within what period must an SDLT return be filed? | 14 days from completion.
 M1#law-u07-29-q1@2: How long is the priority period of an official search of a registered title? | 30 working days | 14 days | 6 months | 10 working days | 2 months | The search protects the buyer's application for 30 working days.
-M2#law-u07-29-q2@1: A buyer and seller agree the sale by email, but only the seller signs the contract. Is there a binding contract? | No: s 2 needs both parties' signatures | Yes: email agreements bind | Yes, if the price is agreed | Only if a deposit was paid | Yes, once the buyer moves in | Section 2 LP(MP)A 1989 requires a signed written contract containing all the terms.
+M2#law-u07-29-q2@1: A buyer and seller agree the sale by email, but only the seller signs the contract. Is there a binding contract? | No: s 2 needs both parties' signatures | Yes: an agreement by email is binding | Yes, provided the price has been agreed | Only if the buyer has paid a deposit | Yes, once the buyer takes possession | Section 2 LP(MP)A 1989 requires a signed written contract containing all the terms.
 
 ## Conveyancing fundamentals
 S: Conveyancing is the legal work of transferring land. It draws on land law, contract, tax and professional conduct. Solicitors must protect their clients and lenders, avoid conflicts, comply with money laundering rules and guard against fraud.
@@ -985,6 +985,6 @@ SRC: UK Finance, Mortgage Lenders' Handbook | guidance | 2025 | https://lendersh
 SRC: Solicitors Regulation Authority, Code of Conduct for Solicitors, paragraph 6.2 | rule | 2019 | https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/
 Q: Which form transfers the whole of a registered title? | Form TR1.
 Q: Can a solicitor usually act for both buyer and seller? | Generally not, because of the conflict of interest (SRA Code, para 6.2).
-M1#law-u07-30-q1@1: What is a TA6? | A property information form completed by the seller | A transfer deed | A mortgage deed | A land charges search | A tax return | The TA6 records the seller's replies to standard enquiries about the property.
-M2#law-u07-30-q2@2: Shortly before completion, the seller's solicitor emails new bank details for the purchase money. What should the buyer's solicitor do? | Verify by phone using known contact details | Send the money to the new account | Ask the client to decide | Send half to each account | Delay completion by a month | Payment diversion fraud is common; details must be verified independently.
+M1#law-u07-30-q1@1: What is a TA6? | A property information form completed by the seller | A transfer deed signed by seller and buyer | A mortgage deed signed by the borrower | A land charges search against the seller | A tax return for stamp duty land tax | The TA6 records the seller's replies to standard enquiries about the property.
+M2#law-u07-30-q2@2: Shortly before completion, the seller's solicitor emails new bank details for the purchase money. What should the buyer's solicitor do? | Verify by phone using known contact details | Send the money to the new account as asked | Let the client decide which account to use | Split the money between both accounts | Delay completion by a month to investigate | Payment diversion fraud is common; details must be verified independently.
 `;

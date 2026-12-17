@@ -61,7 +61,7 @@ SRC: Civil Procedure Rules, Practice Direction Pre-Action Conduct and Protocols 
 SRC: Pre-Action Protocol for Debt Claims | rule | 2017 | https://www.justice.gov.uk/courts/procedure-rules/civil/protocol/pre-action-protocol-for-debt-claims
 Q: Name three specific pre-action protocols. | Personal injury, clinical disputes and professional negligence (also construction, debt claims and others).
 Q: What can the court do if a party fails to follow pre-action conduct? | Order costs, adjust interest, or stay proceedings.
-M1#law-u12-02-q1@1: Which applies where no specific pre-action protocol covers the claim? | The Practice Direction on Pre-Action Conduct | The Debt Claims Protocol | Part 36 | Part 24 | Nothing | The Practice Direction sets general expectations for all claims.
+M1#law-u12-02-q1@1: Which applies where no specific pre-action protocol covers the claim? | The Practice Direction on Pre-Action Conduct | The Pre-Action Protocol for Debt Claims | Part 36 of the Civil Procedure Rules | Part 24 summary judgment procedure | Nothing: no pre-action steps are required | The Practice Direction sets general expectations for all claims.
 M2#law-u12-02-q2@2: A claimant issues proceedings without any pre-action letter and wins. The defendant would have paid if asked. What might the court do? | Refuse the claimant some or all of its costs | Strike out the claim | Award indemnity costs to the claimant | Nothing: protocols are optional | Order a retrial | Non-compliance can affect costs even for a winning party.
 
 ## Letter before claim
@@ -92,7 +92,7 @@ SRC: Pre-Action Protocol for Debt Claims | rule | 2017 | https://www.justice.gov
 Q: How long should a defendant normally have to respond to a straightforward letter before claim? | 14 days.
 Q: How long does a debtor have to respond under the Debt Claims Protocol? | 30 days.
 M1#law-u12-03-q1@1: What must a letter before claim include under the Practice Direction? | Details of the claim and key documents | Only the amount claimed | A draft judgment | The claimant's witness statements | The court fee | Paragraph 6 requires concise details and key documents.
-M2#law-u12-03-q2@2: A business is owed £5,000 by an individual customer. What must its letter before claim include? | An information sheet and reply form | Only an invoice copy | A statutory demand | A Part 36 offer | A claim form | The Debt Claims Protocol requires these documents for individual debtors.
+M2#law-u12-03-q2@2: A business is owed £5,000 by an individual customer. What must its letter before claim include? | An information sheet and reply form | Only a copy of the unpaid invoice | A statutory demand for the debt | A Part 36 offer to settle the claim | A sealed claim form issued by the court | The Debt Claims Protocol requires these documents for individual debtors.
 
 ## Limitation
 S: Limitation periods set time limits for bringing claims. If a claim is issued outside the period, the defendant can raise limitation as a defence. The Limitation Act 1980 sets the main periods, with special rules for personal injury, latent damage, disability and concealment.
@@ -186,8 +186,8 @@ SRC: Civil Procedure Rules, Parts 6, 7, 10 and 15 | rule | 2026 | https://www.ju
 SRC: Civil Procedure Rules, Part 12 (default judgment) | rule | 2026 | https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part12
 Q: Within what period must a claim form be served after issue? | Four months (CPR 7.5).
 Q: When is a defence due if an acknowledgment of service is filed? | 28 days after service of the particulars of claim.
-M1#law-u12-06-q1@2: When is a claim form posted first class deemed served? | The second business day after posting | The day after posting | Seven days after posting | On receipt | 14 days after posting | CPR 6.14 sets the second business day after the relevant step.
-M3#law-u12-06-q2@2: Particulars are served on 1 March. The defendant files an acknowledgment of service. When is the defence due, ignoring extensions? | 28 days after service, around 29 March | 14 days after service | 14 days after acknowledgment | 4 months after issue | 21 days after service | CPR 15.4: 28 days after service of the particulars where an acknowledgment is filed.
+M1#law-u12-06-q1@2: When is a claim form posted first class deemed served? | The second business day after posting | The business day after it was posted | Seven days after the date of posting | On the day the defendant receives it | 14 days after the date of posting | CPR 6.14 sets the second business day after the relevant step.
+M3#law-u12-06-q2@2: Particulars are served on 1 March. The defendant files an acknowledgment of service. When is the defence due, ignoring extensions? | 28 days after service, around 29 March | 14 days after service of the particulars | 14 days after the acknowledgment is filed | 4 months after the claim form was issued | 21 days after service of the particulars | CPR 15.4: 28 days after service of the particulars where an acknowledgment is filed.
 
 ## Particulars of claim
 S: The particulars of claim set out the claimant's case: the facts relied on, the legal basis and the remedy sought. They define the issues for the rest of the case, so they must be concise, complete and verified by a statement of truth.
@@ -246,7 +246,7 @@ SRC: Civil Procedure Rules, Part 13 | rule | 2026 | https://www.justice.gov.uk/c
 Q: What three responses can a defendant give to each allegation? | Admit, deny with reasons, or not admit (require proof).
 Q: What test applies to setting aside a regular default judgment? | Whether the defendant has a real prospect of successfully defending (CPR 13.3).
 M1#law-u12-08-q1@1: Which CPR Part governs counterclaims and contribution claims? | Part 20 | Part 16 | Part 24 | Part 3 | Part 44 | CPR Part 20 covers counterclaims and other additional claims, such as for contribution.
-M2#law-u12-08-q2@2: A defendant doesn't know whether the claimant's goods were delivered to another branch. How should the defence respond to that allegation? | Not admit it and require proof | Admit it to save costs | Ignore it | Deny it without reasons | Counterclaim for it | A non-admission is appropriate where the defendant can't admit or deny.
+M2#law-u12-08-q2@2: A defendant doesn't know whether the claimant's goods were delivered to another branch. How should the defence respond to that allegation? | Not admit it and require proof | Admit it to save costs at trial | Ignore it, as silence means denial | Deny it without giving any reasons | Counterclaim for the value of the goods | A non-admission is appropriate where the defendant can't admit or deny.
 
 ## Statements of case
 S: Statements of case are the formal documents setting out each party's case: the claim form, particulars of claim, defence, counterclaim, reply and further information. They define the issues, and the rules allow them to be amended, clarified or challenged.
@@ -569,7 +569,7 @@ SRC: Calderbank v Calderbank [1976] Fam 93 | case | 1975
 Q: What is the minimum relevant period for a Part 36 offer? | 21 days.
 Q: What is a Tomlin order? | An order staying proceedings on agreed terms in a schedule, with liberty to apply.
 M1#law-u12-18-q1@1: What is the maximum additional amount awarded to a claimant who beats its own Part 36 offer? | £75,000 | £10,000 | £25,000 | £100,000 | No limit | CPR 36.17(4)(d) sets an additional amount of up to £75,000.
-M3#law-u12-18-q2@1: A defendant makes a valid Part 36 offer of £50,000. The claimant rejects it and wins £45,000 at trial. What is the usual costs outcome? | The claimant pays the defendant's costs from expiry of the relevant period | The claimant gets all its costs | The defendant pays indemnity costs | Each side bears its own costs | The judgment is set aside | CPR 36.17(3): failing to beat a defendant's offer shifts costs.
+M3#law-u12-18-q2@1: A defendant makes a valid Part 36 offer of £50,000. The claimant rejects it and wins £45,000 at trial. What is the usual costs outcome? | The claimant pays the defendant's costs from expiry of the relevant period | The claimant recovers all its costs, because it won at trial | The defendant pays the claimant's costs on the indemnity basis | Each side bears its own costs, as neither did better than the offer | The judgment is set aside because the offer was refused | CPR 36.17(3): failing to beat a defendant's offer shifts costs.
 
 ## Mediation
 S: Mediation is a confidential, voluntary process in which a neutral mediator helps the parties negotiate a settlement. Courts strongly encourage it, may order parties to engage in it, and can penalise unreasonable refusals in costs.
@@ -697,7 +697,7 @@ SRC: Civil Procedure Rules, Parts 44–47 | rule | 2026 | https://www.justice.go
 SRC: R (PACCAR Inc) v Competition Appeal Tribunal [2023] UKSC 28 | case | 2023
 Q: What is the general rule on costs? | The unsuccessful party pays the successful party's costs (CPR 44.2(2)(a)).
 Q: What is the key difference between standard and indemnity costs? | Indemnity costs aren't subject to proportionality, and doubts favour the receiving party.
-M1#law-u12-22-q1@1: Which regime protects most personal injury claimants from paying defendants' costs? | Qualified one-way costs shifting | Part 36 | Fixed recoverable costs | Security for costs | Indemnity costs | QOCS under CPR 44.13–44.17 generally stops defendants enforcing costs against claimants.
+M1#law-u12-22-q1@1: Which regime protects most personal injury claimants from paying defendants' costs? | Qualified one-way costs shifting | Part 36 offers to settle the claim | Fixed recoverable costs regime | An order for security for costs | Costs assessed on the indemnity basis | QOCS under CPR 44.13–44.17 generally stops defendants enforcing costs against claimants.
 M3#law-u12-22-q2@2: A party conducts litigation unreasonably, ignoring orders and making baseless allegations. It loses. On what basis are costs likely to be assessed? | The indemnity basis | The standard basis | No costs | Fixed costs | Half costs | Unreasonable conduct often leads to indemnity costs.
 
 ## Enforcement
@@ -757,7 +757,7 @@ SRC: Access to Justice Act 1999 (Destination of Appeals) Order 2016 | legislatio
 Q: What is the test for permission to appeal? | A real prospect of success or some other compelling reason (CPR 52.6).
 Q: Within what time must an appellant's notice usually be filed? | 21 days from the decision.
 M1#law-u12-24-q1@2: What is the default time limit for filing an appellant's notice? | 21 days | 14 days | 28 days | 3 months | 7 days | CPR 52.12(2)(b), unless the lower court directs otherwise.
-M2#law-u12-24-q2@1: A party lost at trial because the judge preferred the other side's witnesses. Is an appeal likely to succeed? | Unlikely: appeal courts rarely disturb findings of fact | Yes: any loss can be appealed | Yes, if new witnesses are found | Only with a Part 36 offer | Yes, as a full rehearing | Appeals are reviews, and findings of fact are rarely overturned.
+M2#law-u12-24-q2@1: A party lost at trial because the judge preferred the other side's witnesses. Is an appeal likely to succeed? | Unlikely: appeal courts rarely disturb findings of fact | Yes: any loss at trial can be appealed as of right | Yes, if new witnesses can be found after the trial | Only if a Part 36 offer was made before the trial | Yes, because the appeal is a full rehearing of the facts | Appeals are reviews, and findings of fact are rarely overturned.
 
 ## Alternative dispute resolution
 S: Alternative dispute resolution covers methods other than court trial: negotiation, mediation, early neutral evaluation, expert determination, adjudication, arbitration and ombudsman schemes. ADR is now part of the CPR's overriding objective, and courts can order it.

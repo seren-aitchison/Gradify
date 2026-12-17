@@ -66,7 +66,7 @@ SRC: R (Miller) v Secretary of State for Exiting the European Union [2017] UKSC 
 SRC: Cabinet Office, The Cabinet Manual | guidance | 2011 | https://www.gov.uk/government/publications/cabinet-manual
 Q: What are the three elements of Jennings' test? | Precedents, a reason for the rule, and the actors' belief that they are bound.
 Q: Did Miller (2017) hold that the Sewel convention is legally enforceable? | No.
-M1#law-u02-02-q1@1: Which case recognised the convention of collective Cabinet responsibility but declined to enforce it as such? | Attorney-General v Jonathan Cape | Entick v Carrington | Ridge v Baldwin | Padfield v MAFF | Bancoult | The court restrained publication on confidentiality grounds, not the convention itself.
+M1#law-u02-02-q1@1: Which case recognised the convention of collective Cabinet responsibility but declined to enforce it as such? | Attorney-General v Jonathan Cape | Madzimbamuto v Lardner-Burke | R (Miller) v Prime Minister | Entick v Carrington | R (Evans) v Attorney General | The court restrained publication on confidentiality grounds, not the convention itself.
 M2#law-u02-02-q2@2: A minister breaches the convention of collective responsibility by publicly attacking Cabinet policy. What is the likely consequence? | Political: pressure to resign | A court order to retract | A criminal charge | A fine from the Speaker | Automatic loss of seat | Conventions carry political, not legal, consequences.
 
 ## Constitutional statutes
@@ -123,7 +123,7 @@ SRC: R (Privacy International) v Investigatory Powers Tribunal [2019] UKSC 22 | 
 SRC: AXA General Insurance Ltd v HM Advocate [2011] UKSC 46 | case | 2011
 Q: What did Factortame (No 2) decide? | Courts could disapply an Act conflicting with directly effective EU law.
 Q: How did Privacy International treat an ouster clause? | It read it narrowly so that it didn't exclude judicial review of errors of law.
-M1#law-u02-04-q1@1: Which case first saw a UK court disapply an Act of Parliament because of EU law? | Factortame (No 2) | Thoburn | Jackson | Miller | Evans | Factortame (No 2) [1991] 1 AC 603 disapplied the Merchant Shipping Act 1988.
+M1#law-u02-04-q1@1: Which case first saw a UK court disapply an Act of Parliament because of EU law? | Factortame (No 2) | Thoburn v Sunderland CC | R (Jackson) v A-G | Costa v ENEL | Macarthys v Smith | Factortame (No 2) [1991] 1 AC 603 disapplied the Merchant Shipping Act 1988.
 M3#law-u02-04-q2@2: An Act states that decisions of a tribunal "shall not be called in question in any court". A claimant says the tribunal made an error of law. What approach might the courts take? | Read the ouster narrowly | Always give full effect | Strike down the Act | Refer it to Parliament | Ignore the error | Anisminic and Privacy International show courts read ouster clauses narrowly.
 
 ## The rule of law
@@ -217,7 +217,7 @@ SRC: Constitutional Reform and Governance Act 2010, Part 1 | legislation | 2010 
 SRC: Cabinet Office, Ministerial Code | guidance | 2024 | https://www.gov.uk/government/publications/ministerial-code
 Q: What is the Carltona principle? | Officials may exercise powers conferred on ministers, as the minister remains accountable.
 Q: What is the "third source" of executive power? | Common law powers to do anything a natural person can do, unless prohibited.
-M1#law-u02-07-q1@1: Which statute put the civil service on a statutory footing? | Constitutional Reform and Governance Act 2010 | Constitutional Reform Act 2005 | Human Rights Act 1998 | Ministers of the Crown Act 1975 | Bill of Rights 1689 | Part 1 of the 2010 Act governs the civil service.
+M1#law-u02-07-q1@1: Which statute put the civil service on a statutory footing? | Constitutional Reform and Governance Act 2010 | Constitutional Reform Act 2005 | Civil Service (Management Functions) Act 1992 | Ministers of the Crown Act 1975 | Public Administration and Civil Service Act 2011 | Part 1 of the 2010 Act governs the civil service.
 M2#law-u02-07-q2@2: A statute gives a power to "the Secretary of State". A senior civil servant makes the decision. Is it lawful? | Yes, under the Carltona principle | No: only the minister personally can act | Only if Parliament approves | Only with the PM's consent | No: civil servants have no powers | Carltona allows officials to act on the minister's behalf.
 
 ## Royal prerogative
@@ -249,8 +249,8 @@ SRC: Attorney-General v De Keyser's Royal Hotel Ltd [1920] AC 508 | case | 1920
 SRC: Dissolution and Calling of Parliament Act 2022 | legislation | 2022 | https://www.legislation.gov.uk/ukpga/2022/11
 Q: What did De Keyser's Royal Hotel decide? | Where statute covers the same ground, the prerogative is displaced.
 Q: Can the government use the prerogative to change domestic law? | No (Miller 2017).
-M1#law-u02-08-q1@1: Which case established that prerogative powers can be judicially reviewed? | CCSU v Minister for the Civil Service (GCHQ) | De Keyser | Miller I | BBC v Johns | Burmah Oil | GCHQ [1985] AC 374 held review depends on the subject matter, not the source of power.
-M3#law-u02-08-q2@2: The government wants to withdraw from a treaty that statute has incorporated, removing rights given by that statute. Can it do so by prerogative? | No: changing statutory rights needs Parliament | Yes: treaties are prerogative | Yes, with Cabinet approval | Only with the courts' approval | Yes, if the public agrees | Miller (2017) required an Act of Parliament.
+M1#law-u02-08-q1@1: Which case established that prerogative powers can be judicially reviewed? | CCSU v Minister for the Civil Service (GCHQ) | A-G v De Keyser's Royal Hotel Ltd | R (Miller) v Secretary of State for Exiting the EU | R v Home Secretary, ex p Fire Brigades Union | Burmah Oil Co v Lord Advocate | GCHQ [1985] AC 374 held review depends on the subject matter, not the source of power.
+M3#law-u02-08-q2@2: The government wants to withdraw from a treaty that statute has incorporated, removing rights given by that statute. Can it do so by prerogative? | No: changing statutory rights needs Parliament | Yes: making and leaving treaties is prerogative | Yes, provided the Cabinet has formally approved it | Yes, provided both Houses are informed in advance | Yes, if the withdrawal was a manifesto promise | Miller (2017) required an Act of Parliament.
 
 ## Parliament and legislative scrutiny
 S: Parliament holds the government to account and scrutinises legislation. Beyond the formal stages of bills, scrutiny happens through select committees, questions, debates and specialist committees on human rights and delegated legislation, protected by parliamentary privilege.
@@ -348,8 +348,8 @@ SRC: Knauer v Ministry of Justice [2016] UKSC 9 | case | 2016
 SRC: The Supreme Court, Role of the Supreme Court | guidance | 2025 | https://www.supremecourt.uk/about/role-of-the-supreme-court
 Q: When did the UK Supreme Court open? | October 2009.
 Q: Can the Supreme Court strike down an Act of Parliament? | No; it can make declarations of incompatibility.
-M1#law-u02-11-q1@1: Which body did the Supreme Court replace? | The Appellate Committee of the House of Lords | The Privy Council | The Court of Appeal | The Lord Chancellor's Department | The European Court of Justice | The CRA 2005 transferred the Lords' judicial functions.
-M2#law-u02-11-q2@2: A Scottish defendant convicted of a non-devolution criminal offence wants to appeal to the Supreme Court on the facts. Can they? | Generally no: Scottish criminal appeals end in Scotland | Yes, as of right | Yes, with permission | Only on sentence | Only through the Privy Council | The High Court of Justiciary is final, save for compatibility and devolution issues.
+M1#law-u02-11-q1@1: Which body did the Supreme Court replace? | The Appellate Committee of the House of Lords | The Judicial Committee of the Privy Council | The Civil Division of the Court of Appeal | The Lord Chancellor's Department | The Court for Crown Cases Reserved | The CRA 2005 transferred the Lords' judicial functions.
+M2#law-u02-11-q2@2: A Scottish defendant convicted of a non-devolution criminal offence wants to appeal to the Supreme Court on the facts. Can they? | Generally no: Scottish criminal appeals end in Scotland | Yes, as of right on any point of fact or law | Yes, with permission from the High Court of Justiciary | Only on sentence, not on the facts of the conviction | Only by petition through the Privy Council | The High Court of Justiciary is final, save for compatibility and devolution issues.
 
 ## Judicial independence
 S: Judicial independence is protected in the UK by statute, convention and institutional design. This lesson looks at the statutory guarantees, the reformed role of the Lord Chancellor, and recent pressures on the judiciary.
@@ -411,7 +411,7 @@ SRC: Equality Act 2010 | legislation | 2010 | https://www.legislation.gov.uk/ukp
 Q: What did Osborn v Parole Board emphasise? | That common law rights should be considered alongside, and often before, Convention rights.
 Q: What happened to the Bill of Rights Bill 2022? | It was withdrawn in 2023.
 M1#law-u02-13-q1@2: Which parliamentary committee scrutinises bills for human rights compatibility? | The Joint Committee on Human Rights | The Public Accounts Committee | The Liaison Committee | The Procedure Committee | The Standards Committee | The JCHR reports on human rights implications of bills.
-M2#law-u02-13-q2@1: A claimant relies only on the HRA, but the court says a common law right also applies. What approach do recent cases suggest? | Consider the common law right as well, often first | Ignore the common law | Apply only Strasbourg case law | Refer to Parliament | Dismiss the claim | Osborn and Kennedy encourage starting with the common law.
+M2#law-u02-13-q2@1: A claimant relies only on the HRA, but the court says a common law right also applies. What approach do recent cases suggest? | Consider the common law right as well, often first | Consider only the HRA, as the claimant chose it | Apply Strasbourg case law, which takes priority | Treat the common law right as replaced by the HRA | Dismiss the claim for not pleading the common law | Osborn and Kennedy encourage starting with the common law.
 
 ## The Human Rights Act 1998
 S: The Human Rights Act 1998 incorporates most ECHR rights into UK law. It preserves parliamentary sovereignty while requiring courts to interpret legislation compatibly where possible, making public authorities act compatibly, and allowing declarations of incompatibility.
@@ -444,7 +444,7 @@ SRC: A v Secretary of State for the Home Department [2004] UKHL 56 | case | 2004
 Q: What is the effect of a declaration of incompatibility? | It doesn't affect the validity of the legislation; Parliament decides whether to change it.
 Q: What is a remedial order? | A ministerial order amending legislation to remove an incompatibility (s 10).
 M1#law-u02-14-q1@2: Which case concerned indefinite detention of foreign terror suspects and led to a declaration of incompatibility? | A v SSHD (Belmarsh) | Ghaidan v Godin-Mendoza | Bellinger v Bellinger | Ullah | Horncastle | The Belmarsh case [2004] UKHL 56 found the detention scheme discriminatory and disproportionate.
-M2#law-u02-14-q2@1: A court can't interpret a provision compatibly with Article 8 without contradicting its clear words. What can a higher court do? | Make a declaration of incompatibility | Strike the provision down | Ignore the provision | Rewrite the statute | Refer it to Strasbourg | Section 4 allows a declaration where s 3 interpretation is impossible.
+M2#law-u02-14-q2@1: A court can't interpret a provision compatibly with Article 8 without contradicting its clear words. What can a higher court do? | Make a declaration of incompatibility | Strike the provision down as invalid | Disapply the provision in that case | Read in words to achieve compatibility | Refer the provision to Strasbourg | Section 4 allows a declaration where s 3 interpretation is impossible.
 
 ## The European Convention on Human Rights
 S: The European Convention on Human Rights is a treaty of the Council of Europe, signed in 1950. The European Court of Human Rights in Strasbourg decides applications against states, and its judgments bind the states concerned. The UK helped draft the Convention and remains a party.
@@ -539,7 +539,7 @@ SRC: Council of Civil Service Unions v Minister for the Civil Service [1985] AC 
 SRC: Associated Provincial Picture Houses Ltd v Wednesbury Corporation [1948] 1 KB 223 | case | 1947
 Q: What are Lord Diplock's three grounds of judicial review? | Illegality, irrationality and procedural impropriety.
 Q: Which possible fourth ground did Lord Diplock mention? | Proportionality.
-M1#law-u02-17-q1@1: In which case did Lord Diplock classify the grounds of judicial review? | CCSU v Minister for the Civil Service | Wednesbury | Ridge v Baldwin | Padfield | Anisminic | In GCHQ [1985] AC 374 Lord Diplock named illegality, irrationality and procedural impropriety.
+M1#law-u02-17-q1@1: In which case did Lord Diplock classify the grounds of judicial review? | CCSU v Minister for the Civil Service | Associated Provincial Picture Houses v Wednesbury | Ridge v Baldwin (on natural justice) | Padfield v Minister of Agriculture | Anisminic v Foreign Compensation Commission | In GCHQ [1985] AC 374 Lord Diplock named illegality, irrationality and procedural impropriety.
 M2#law-u02-17-q2@2: A council refuses a licence because it wrongly believes the statute requires applicants to be over 25. Which ground applies? | Illegality | Irrationality | Procedural impropriety | Legitimate expectation | Proportionality | Misunderstanding the law regulating the power is illegality.
 
 ## Illegality
@@ -569,8 +569,8 @@ SRC: Anisminic Ltd v Foreign Compensation Commission [1969] 2 AC 147 | case | 19
 SRC: R v Secretary of State for Foreign Affairs, ex p World Development Movement [1995] 1 WLR 386 | case | 1994
 Q: What did Padfield v MAFF decide? | A minister couldn't use a discretion to frustrate the policy and objects of the Act.
 Q: What is fettering discretion? | Applying a policy so rigidly that individual cases aren't considered.
-M1#law-u02-18-q1@1: Which case concerned the Pergau Dam and the purpose of aid spending? | ex p World Development Movement | Padfield v MAFF | Porter v Magill | British Oxygen | Barnard | The court held the aid wasn't for a developmental purpose.
-M3#law-u02-18-q2@2: A council has a policy never to grant market licences to people with any criminal record, and refuses to hear an applicant's explanation. Which ground is engaged? | Fettering discretion (illegality) | Irrationality only | Proportionality only | Standing | Justiciability | British Oxygen: a policy can't be applied without considering exceptions.
+M1#law-u02-18-q1@1: Which case concerned the Pergau Dam and the purpose of aid spending? | ex p World Development Movement | Padfield v MAFF (milk prices) | Porter v Magill (homes for votes) | R v Somerset CC, ex p Fewings | Wheeler v Leicester City Council | The court held the aid wasn't for a developmental purpose.
+M3#law-u02-18-q2@2: A council has a policy never to grant market licences to people with any criminal record, and refuses to hear an applicant's explanation. Which ground is engaged? | Fettering discretion (illegality) | Irrationality (Wednesbury) | Proportionality only | Apparent bias (procedure) | Legitimate expectation | British Oxygen: a policy can't be applied without considering exceptions.
 
 ## Irrationality
 S: Irrationality, or Wednesbury unreasonableness, allows the courts to quash decisions so unreasonable that no reasonable decision-maker could have made them. The standard is high, but the intensity of review varies with the subject matter and the rights at stake.
@@ -598,7 +598,7 @@ SRC: R (Rogers) v Swindon NHS Primary Care Trust [2006] EWCA Civ 392 | case | 20
 SRC: Pham v Secretary of State for the Home Department [2015] UKSC 19 | case | 2015
 Q: What is the Wednesbury test? | A decision so unreasonable that no reasonable authority could have come to it.
 Q: What is anxious scrutiny? | More intense review of decisions affecting fundamental rights.
-M1#law-u02-19-q1@1: Which case gave its name to the irrationality ground? | Associated Provincial Picture Houses v Wednesbury | GCHQ | Padfield | Ridge v Baldwin | Coughlan | Wednesbury [1948] 1 KB 223 gave its name to the unreasonableness test.
+M1#law-u02-19-q1@1: Which case gave its name to the irrationality ground? | Associated Provincial Picture Houses v Wednesbury | CCSU v Minister for the Civil Service (GCHQ) | Padfield v Minister of Agriculture, Fisheries and Food | R (Daly) v Secretary of State for the Home Department | R v North and East Devon HA, ex p Coughlan | Wednesbury [1948] 1 KB 223 gave its name to the unreasonableness test.
 M2#law-u02-19-q2@2: A health trust funds a cancer drug only in "exceptional circumstances" but can't identify any circumstance that would qualify. Which ground may apply? | Irrationality | Standing | Justiciability | Procedural impropriety only | Legitimate expectation only | Rogers v Swindon: a policy with no rational basis for exceptions was irrational.
 
 ## Procedural impropriety
@@ -630,8 +630,8 @@ SRC: R (Moseley) v Haringey LBC [2014] UKSC 56 | case | 2014
 SRC: R v Secretary of State for the Home Department, ex p Doody [1994] 1 AC 531 | case | 1993
 Q: What are the Gunning principles? | Consult at a formative stage, give sufficient reasons, allow adequate time, and conscientiously consider responses.
 Q: What did Ridge v Baldwin decide? | Dismissal without a hearing breached natural justice.
-M1#law-u02-20-q1@1: Which case confirmed the Gunning principles for consultation? | R (Moseley) v Haringey LBC | Ridge v Baldwin | Porter v Magill | Doody | Soneji | Moseley [2014] UKSC 56 approved the Gunning principles for fair consultation.
-M3#law-u02-20-q2@2: A council consults on closing a library after it has already signed the closure contract. Which principle is breached? | Consultation must be at a formative stage | The rule against bias | Proportionality | Standing | Legitimate expectation only | Gunning requires consultation while proposals are still formative.
+M1#law-u02-20-q1@1: Which case confirmed the Gunning principles for consultation? | R (Moseley) v Haringey LBC | R v Brent LBC, ex p Gunning | R v North and East Devon HA, ex p Coughlan | R (Doody) v Home Secretary | R v Soneji and Bullen | Moseley [2014] UKSC 56 approved the Gunning principles for fair consultation.
+M3#law-u02-20-q2@2: A council consults on closing a library after it has already signed the closure contract. Which principle is breached? | Consultation must be at a formative stage | The rule against apparent bias in decisions | Proportionality of the interference with rights | The duty to give adequate reasons for decisions | Legitimate expectation of a fair hearing | Gunning requires consultation while proposals are still formative.
 
 ## Legitimate expectations
 S: A legitimate expectation arises when a public body's promise or established practice leads someone to expect a particular procedure or outcome. Courts protect procedural expectations readily, and substantive expectations where frustrating them would be an abuse of power.
@@ -663,7 +663,7 @@ SRC: Re Finucane's Application for Judicial Review [2019] UKSC 7 | case | 2019
 Q: What did Coughlan decide? | A promise of a "home for life" created a substantive legitimate expectation that the authority couldn't lawfully break.
 Q: What must a representation be to found a legitimate expectation? | Clear, unambiguous and devoid of relevant qualification.
 M1#law-u02-21-q1@1: Which case enforced a promise of a "home for life"? | ex p Coughlan | ex p MFK Underwriting | CCSU | Re Finucane | Padfield | Coughlan [2001] QB 213 held that breaking the promise was an abuse of power.
-M3#law-u02-21-q2@2: A minister publicly promised a public inquiry into a death, then later decided against one for reasons of cost. What will the court weigh? | The expectation against the public interest | Nothing: promises don't bind | Only the cost | Only the family's wishes | Whether Parliament voted on it | Re Finucane: the court weighs whether resiling is justified.
+M3#law-u02-21-q2@2: A minister publicly promised a public inquiry into a death, then later decided against one for reasons of cost. What will the court weigh? | The expectation against the public interest | Nothing, as political promises never bind | Only the cost of holding the inquiry | Only the wishes of the bereaved family | Whether Parliament has voted on the promise | Re Finucane: the court weighs whether resiling is justified.
 
 ## Proportionality
 S: Proportionality asks whether a measure that interferes with rights is justified: whether its aim is important enough, whether it is rationally connected to that aim, whether a less intrusive measure would do, and whether the benefits outweigh the harm. It applies in human rights cases and is debated as a general ground.
@@ -694,7 +694,7 @@ SRC: R (Daly) v Secretary of State for the Home Department [2001] UKHL 26 | case
 SRC: R (Keyu) v Secretary of State for Foreign and Commonwealth Affairs [2015] UKSC 69 | case | 2015
 Q: What are the four stages of the Bank Mellat test? | Important objective; rational connection; no less intrusive measure; fair balance.
 Q: What did Daly decide? | Proportionality review is more intense than Wednesbury review.
-M1#law-u02-22-q1@1: Which case set out the four-stage proportionality test? | Bank Mellat v HM Treasury (No 2) | Daly | Keyu | Wednesbury | Coughlan | Bank Mellat [2013] UKSC 39 set out the four-stage proportionality test.
+M1#law-u02-22-q1@1: Which case set out the four-stage proportionality test? | Bank Mellat v HM Treasury (No 2) | R (Daly) v Home Secretary | R (Keyu) v Foreign Secretary | Huang v Home Secretary | de Freitas v Permanent Secretary | Bank Mellat [2013] UKSC 39 set out the four-stage proportionality test.
 M2#law-u02-22-q2@2: A blanket ban affects all prisoners' correspondence, though a targeted rule would meet the security aim. Which stage of the test is failed? | Less intrusive means | Rational connection | Important objective | Standing | Justiciability | A less restrictive measure would achieve the aim.
 
 ## Standing
@@ -754,7 +754,7 @@ SRC: Belhaj v Straw [2017] UKSC 3 | case | 2017
 SRC: R (Abbasi) v Secretary of State for Foreign and Commonwealth Affairs [2002] EWCA Civ 1598 | case | 2002
 Q: What does "non-justiciable" mean? | Unsuitable for decision by a court.
 Q: What did ex p Bentley decide? | The exercise of the prerogative of mercy could be reviewed in some respects.
-M1#law-u02-24-q1@1: Which case limited the foreign act of state doctrine where torture was alleged? | Belhaj v Straw | Abbasi | Bentley | GCHQ | Miller I | Belhaj [2017] UKSC 3 refused to apply foreign act of state to allegations of torture.
+M1#law-u02-24-q1@1: Which case limited the foreign act of state doctrine where torture was alleged? | Belhaj v Straw | R (Abbasi) v FCO | Rahmatullah v MoD | R v Bow Street, ex p Pinochet | Kuwait Airways v Iraqi Airways | Belhaj [2017] UKSC 3 refused to apply foreign act of state to allegations of torture.
 M2#law-u02-24-q2@2: A British national detained abroad seeks review of the government's refusal to consider making diplomatic representations. What might the court do? | Require the request to be considered, but not dictate the outcome | Order the government to intervene | Refuse: foreign affairs are wholly non-justiciable | Award damages automatically | Refer it to the UN | Abbasi recognised a limited right to have the request considered.
 
 ## Remedies
@@ -846,7 +846,7 @@ SRC: YL v Birmingham City Council [2007] UKHL 27 | case | 2007
 SRC: Care Act 2014, section 73 | legislation | 2014 | https://www.legislation.gov.uk/ukpga/2014/23/section/73
 Q: What is a hybrid public authority? | A body bound by the HRA only when performing functions of a public nature.
 Q: How did the Care Act 2014 respond to YL? | It made providers of regulated care arranged by local authorities subject to the HRA for that care (s 73).
-M1#law-u02-27-q1@1: Which case set out factors for deciding whether a function is public? | Aston Cantlow v Wallbank | YL v Birmingham | Weaver | Datafin | Daly | Aston Cantlow [2003] UKHL 37 identified factors such as public funding and statutory authority.
+M1#law-u02-27-q1@1: Which case set out factors for deciding whether a function is public? | Aston Cantlow v Wallbank | YL v Birmingham City Council | R (Weaver) v London & Quadrant | R v Panel on Take-overs, ex p Datafin | Poplar Housing v Donoghue | Aston Cantlow [2003] UKHL 37 identified factors such as public funding and statutory authority.
 M2#law-u02-27-q2@2: A housing association evicts a social housing tenant. Is it performing a public function for HRA purposes? | Likely yes, following Weaver | No: housing associations are private | Only if it's a charity | Only if the council owns it | Never | Weaver held that managing social housing was a public function.
 
 ## Government accountability
@@ -912,7 +912,7 @@ SRC: European Union (Withdrawal) Act 2018 | legislation | 2018 | https://www.leg
 SAFE: House of Lords reform and other constitutional changes are ongoing. Check the current position before relying on details.
 Q: How many hereditary peers remained after the House of Lords Act 1999? | 92.
 Q: Which Act repealed the Fixed-term Parliaments Act 2011? | The Dissolution and Calling of Parliament Act 2022.
-M1#law-u02-29-q1@1: Which Act created the Judicial Appointments Commission? | Constitutional Reform Act 2005 | House of Lords Act 1999 | Human Rights Act 1998 | Scotland Act 1998 | Elections Act 2022 | Part 4 of the CRA 2005 created the Judicial Appointments Commission.
+M1#law-u02-29-q1@1: Which Act created the Judicial Appointments Commission? | Constitutional Reform Act 2005 | Courts and Legal Services Act 1990 | Crime and Courts Act 2013 | Judicial Pensions and Retirement Act | Senior Courts Act 1981 | Part 4 of the CRA 2005 created the Judicial Appointments Commission.
 M2#law-u02-29-q2@2: A government wants to abolish the House of Lords. What process would it legally need? | An Act of Parliament | A two-thirds majority in a referendum | Supreme Court approval | The monarch's personal consent | A treaty with the devolved nations | The flexible constitution allows change by ordinary Act (subject to the Parliament Acts).
 
 ## Contemporary constitutional challenges
@@ -944,5 +944,5 @@ SRC: Safety of Rwanda (Asylum and Immigration) Act 2024 | legislation | 2024 | h
 Q: What did the Supreme Court decide in R (AAA) v SSHD? | The Rwanda asylum policy was unlawful because of the risk of refoulement.
 Q: What did Re Allister decide about the Acts of Union? | They could be modified by later legislation implementing the Protocol.
 M1#law-u02-30-q1@1: Which case concerned the legality of the Rwanda asylum policy? | R (AAA) v SSHD | Re Allister | Miller II | Dolan | Evans | R (AAA) [2023] UKSC 42 found a real risk of refoulement from Rwanda.
-M2#law-u02-30-q2@2: Parliament passes an Act declaring a country "safe" after the Supreme Court found it wasn't. What does this show about the UK constitution? | Parliamentary sovereignty allows it to legislate in response | The Act is automatically void | The courts must strike it down | Only the monarch can decide | The ECHR overrides it automatically | Sovereignty lets Parliament legislate, though rights and the rule of law remain at stake.
+M2#law-u02-30-q2@2: Parliament passes an Act declaring a country "safe" after the Supreme Court found it wasn't. What does this show about the UK constitution? | Parliamentary sovereignty allows it to legislate in response | The Act is automatically void because it contradicts a court ruling | The courts must disapply it because it overrides a judicial finding | The Act takes effect only once the monarch approves it separately | The ECHR overrides it automatically through the Human Rights Act | Sovereignty lets Parliament legislate, though rights and the rule of law remain at stake.
 `;

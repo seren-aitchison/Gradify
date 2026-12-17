@@ -33,7 +33,7 @@ SRC: Law of Property (Miscellaneous Provisions) Act 1989, section 2 | legislatio
 Q: Which document sets out lenders' instructions to conveyancers? | The UK Finance Mortgage Lenders' Handbook.
 Q: Which edition of the Standard Conditions of Sale is current? | The fifth edition (2018 revision).
 M1#law-u08-01-q1@1: Which scheme requires member firms to follow the Conveyancing Protocol? | The Conveyancing Quality Scheme | The Legal Ombudsman scheme | The SQE | The Land Registry portal | The Transparency Rules | Firms accredited under the Law Society's Conveyancing Quality Scheme must follow the Protocol.
-M2#law-u08-01-q2@2: A sale is in a chain of four. The seller's onward purchase is delayed. What is the practical effect? | Exchange may need to wait for the whole chain | The sale proceeds regardless | The buyer must complete first | The chain is broken automatically | Only the estate agent is affected | Chains need synchronised exchange, so delay affects everyone.
+M2#law-u08-01-q2@2: A sale is in a chain of four. The seller's onward purchase is delayed. What is the practical effect? | Exchange may need to wait for the whole chain | The sale proceeds regardless of the onward purchase | The buyer must complete before the seller can exchange | The chain is broken automatically and must restart | Only the estate agent's fee is affected by the delay | Chains need synchronised exchange, so delay affects everyone.
 
 ## Commercial conveyancing
 S: Commercial conveyancing covers buying, selling and leasing business premises. It shares the basic structure of residential work, but uses the Standard Commercial Property Conditions, wider due diligence, and raises VAT, planning and environmental issues.
@@ -64,8 +64,8 @@ SRC: HM Revenue and Customs, VAT Notice 742A: opting to tax land and buildings |
 SRC: Energy Efficiency (Private Rented Property) (England and Wales) Regulations 2015 | legislation | 2015 | https://www.legislation.gov.uk/uksi/2015/962
 Q: What are the CPSE? | The Commercial Property Standard Enquiries.
 Q: When is the sale of a commercial building standard-rated for VAT? | If the seller has opted to tax or the building is new (under three years old).
-M1#law-u08-02-q1@1: Which standard conditions are used for commercial sales? | Standard Commercial Property Conditions | Standard Conditions of Sale | Law Society Protocol | Lenders' Handbook | CPSE | The SCPCs are designed for commercial transactions.
-M2#law-u08-02-q2@2: A buyer purchases a let office building from a seller who has opted to tax. The buyer will continue the letting business. What might avoid VAT? | Treatment as a transfer of a going concern | Nothing: VAT always applies | Paying in cash | Completing on a Friday | Registering the title late | TOGC treatment can take the sale outside the scope of VAT if conditions are met.
+M1#law-u08-02-q1@1: Which standard conditions are used for commercial sales? | Standard Commercial Property Conditions | Standard Conditions of Sale (5th edition) | The Law Society Conveyancing Protocol | The UK Finance Lenders' Handbook | Commercial Property Standard Enquiries | The SCPCs are designed for commercial transactions.
+M2#law-u08-02-q2@2: A buyer purchases a let office building from a seller who has opted to tax. The buyer will continue the letting business. What might avoid VAT? | Treatment as a transfer of a going concern | Nothing: VAT always applies once an option is made | Paying the whole price in cleared funds | Completing after the end of the VAT quarter | Delaying registration of the title until later | TOGC treatment can take the sale outside the scope of VAT if conditions are met.
 
 ## Client onboarding
 S: Onboarding is the set of checks and steps a firm completes before acting: conflict checks, identifying the client and their authority, risk assessment and anti-money laundering checks, and setting out terms of engagement.
@@ -96,7 +96,7 @@ SRC: Money Laundering, Terrorist Financing and Transfer of Funds (Information on
 Q: Can a firm normally act for both buyer and seller? | Generally not, because of the conflict (SRA Code, para 6.2).
 Q: What should a firm check when instructed by an attorney? | That the power of attorney is valid and covers the transaction.
 M1#law-u08-03-q1@1: Which SRA Code paragraph governs conflicts between clients? | Paragraph 6.2 | Paragraph 6.3 | Paragraph 8.6 | Paragraph 1.3 | Paragraph 2.2 | Paragraph 6.2 restricts acting for clients whose interests conflict, subject to narrow exceptions.
-M2#law-u08-03-q2@2: A married couple buying a home in joint names ask about how to hold it. What should the solicitor advise on? | Joint tenancy or tenancy in common, and a declaration of trust | Nothing: the lender decides | Only the stamp duty position | Only their wills | Whether to use a company | Joint buyers should decide how they hold the beneficial interest.
+M2#law-u08-03-q2@2: A married couple buying a home in joint names ask about how to hold it. What should the solicitor advise on? | Joint tenancy or tenancy in common, and a declaration of trust | Nothing: the lender decides how the property is held | Only the stamp duty position on a joint purchase | Only their wills, since co-ownership follows them automatically | Whether to buy through a company to limit liability | Joint buyers should decide how they hold the beneficial interest.
 
 ## Identity verification
 S: Verifying identity is a legal requirement under the Money Laundering Regulations 2017 and a key defence against property fraud. Conveyancers must identify their clients, verify identity from reliable sources, and stay alert to impersonation.
@@ -163,7 +163,7 @@ SRC: Proceeds of Crime Act 2002, sections 327–333A | legislation | 2002 | http
 Q: What is a gift letter? | A letter from the donor confirming the money is a gift, not a loan, with no interest in the property.
 Q: What is the difference between source of funds and source of wealth? | Source of funds is the specific money used; source of wealth is how the client accumulated their wealth overall.
 M1#law-u08-05-q1@1: Who must be told about a gifted deposit in a mortgage purchase? | The lender | The estate agent only | HM Land Registry | The local authority | No one | The Lenders' Handbook requires disclosure of gifts.
-M2#law-u08-05-q2@2: A buyer's deposit arrives from an overseas company the buyer hasn't mentioned. What should the solicitor do? | Investigate the source and consult the MLRO if concerned | Bank it and proceed | Return it without comment | Ask the seller to verify it | Tell the buyer a report will be made | Unexplained third-party funds are a red flag requiring enquiry.
+M2#law-u08-05-q2@2: A buyer's deposit arrives from an overseas company the buyer hasn't mentioned. What should the solicitor do? | Investigate the source and consult the MLRO if concerned | Bank the money and proceed, as it came via a bank | Return it to the sender without telling anyone | Ask the seller's solicitor to verify the source | Tell the buyer a suspicious activity report will be made | Unexplained third-party funds are a red flag requiring enquiry.
 
 ## Anti-money laundering
 S: Property is a common target for money laundering. Conveyancers are in the regulated sector and must comply with the Proceeds of Crime Act 2002 and the Money Laundering Regulations 2017, including reporting suspicions and avoiding tipping off.
@@ -296,7 +296,7 @@ SRC: HM Land Registry, Practice guide 11: inspection and applications for offici
 Q: Where would you find a restriction on the register? | In the proprietorship register.
 Q: How can a past breach of covenant be dealt with on a purchase? | By retrospective consent from the person with the benefit, or indemnity insurance.
 M1#law-u08-09-q1@1: In which part of the register would a right of way benefiting the property appear? | The property register | The proprietorship register | The charges register | The title plan only | The land charges register | Rights benefiting the land are in the property register.
-M2#law-u08-09-q2@2: Official copies show the seller's late mother as registered owner. What must the buyer's solicitor require? | Evidence of the seller's authority, such as a grant of probate | Nothing: family can sell | A statutory declaration from the estate agent | A new title plan | Rectification of the register | The personal representatives must prove their title with a grant.
+M2#law-u08-09-q2@2: Official copies show the seller's late mother as registered owner. What must the buyer's solicitor require? | Evidence of the seller's authority, such as a grant of probate | Nothing: a family member can sell without authority | A statutory declaration from the selling estate agent | A new title plan showing the seller as owner | Rectification of the register into the seller's name | The personal representatives must prove their title with a grant.
 
 ## Contract packages
 S: The seller's solicitor prepares a contract package for the buyer's solicitor at the start of the transaction. Under the Conveyancing Protocol it includes the draft contract, title evidence and property information forms, allowing the buyer to begin investigations promptly.
@@ -329,7 +329,7 @@ SRC: Law Society, Conveyancing Protocol | guidance | 2019 | https://www.lawsocie
 Q: What does the TA10 form record? | Which fittings and contents are included in the sale.
 Q: Who commonly gives a limited title guarantee? | Personal representatives or trustees who have little knowledge of the property.
 M1#law-u08-10-q1@1: Which document lists fittings and contents included in a residential sale? | TA10 | TA6 | TA7 | TR1 | LPE1 | The TA10 records fixtures, fittings and contents.
-M2#law-u08-10-q2@2: Executors selling a deceased person's house offer limited title guarantee. Why? | They have limited knowledge of the property's history | It gives the buyer stronger rights | It is required for all sales | It removes the need for official copies | It avoids SDLT | PRs usually limit their covenants because they lack first-hand knowledge.
+M2#law-u08-10-q2@2: Executors selling a deceased person's house offer limited title guarantee. Why? | They have limited knowledge of the property's history | It gives the buyer stronger rights than full guarantee | It is required by law on every residential sale | It removes the need for official copies of the title | It means no stamp duty land tax is payable | PRs usually limit their covenants because they lack first-hand knowledge.
 
 ## Raising enquiries
 S: After reviewing the contract package and search results, the buyer's solicitor raises additional enquiries targeted at issues specific to the property. Good enquiries are relevant, precise and proportionate; replies must be reported to the client and lender.
@@ -359,8 +359,8 @@ SRC: Law Society, Conveyancing Protocol | guidance | 2019 | https://www.lawsocie
 SRC: Misrepresentation Act 1967 | legislation | 1967 | https://www.legislation.gov.uk/ukpga/1967/7
 Q: What is the legal effect of the seller's replies to enquiries? | They are representations that can found a misrepresentation claim if untrue.
 Q: What is a report on title? | The buyer's solicitor's report to the client on the property and transaction before exchange.
-M1#law-u08-11-q1@1: When should a buyer's solicitor report on title to the client? | Before exchange of contracts | After completion | Only on request | After registration | Never | The client needs the report to decide whether to proceed.
-M2#law-u08-11-q2@2: The local search shows the road serving the property is unadopted. What should the buyer's solicitor ask? | Who maintains it and whether there is a right of way | Nothing: roads are always public | Whether the seller likes the road | Whether the road can be bought | Whether the council will rename it | Unadopted roads raise maintenance and access issues.
+M1#law-u08-11-q1@1: When should a buyer's solicitor report on title to the client? | Before exchange of contracts | After completion of the purchase | Only if the client asks for one | After registration at the Land Registry | Between exchange and completion | The client needs the report to decide whether to proceed.
+M2#law-u08-11-q2@2: The local search shows the road serving the property is unadopted. What should the buyer's solicitor ask? | Who maintains it and whether there is a right of way | Nothing: every road serving a house is public | Whether the seller has any complaints about the road | Whether the buyer can buy the road from the council | Whether the council will rename the road soon | Unadopted roads raise maintenance and access issues.
 
 ## Mortgage finance
 S: Most buyers fund their purchase with a mortgage. The buyer's solicitor usually also acts for the lender, following its instructions in the UK Finance Mortgage Lenders' Handbook, and must protect the lender's security as well as the buyer's interests.
@@ -388,7 +388,7 @@ SRC: UK Finance, Mortgage Lenders' Handbook | guidance | 2025 | https://lendersh
 SRC: Solicitors Regulation Authority, Code of Conduct for Solicitors, paragraph 6.2 | rule | 2019 | https://www.sra.org.uk/solicitors/standards-regulations/code-conduct-solicitors/
 Q: What is a certificate of title? | The solicitor's certification to the lender that title is acceptable, requesting the advance.
 Q: Why does a lender ask adult occupiers to sign a consent? | So their rights rank behind the mortgage.
-M1#law-u08-12-q1@1: Which document contains most lenders' standard instructions to conveyancers? | The UK Finance Mortgage Lenders' Handbook | The SRA Code | The TA6 | The Land Registration Rules | The Standard Conditions | Most residential lenders adopt the UK Finance Handbook as their instructions.
+M1#law-u08-12-q1@1: Which document contains most lenders' standard instructions to conveyancers? | The UK Finance Mortgage Lenders' Handbook | The SRA Code of Conduct for Solicitors | The TA6 property information form | The Land Registration Rules 2003 | The Standard Conditions of Sale | Most residential lenders adopt the UK Finance Handbook as their instructions.
 M3#law-u08-12-q2@2: A buyer's father will live in the property and has contributed money, but isn't a borrower. What will the lender usually require? | A signed occupier's consent | Nothing further | A separate mortgage from the father | A transfer to the father | A gift letter only | Lenders want occupiers' rights postponed to the mortgage.
 
 ## Exchange of contracts
@@ -424,7 +424,7 @@ SRC: Law Society, Standard Conditions of Sale, 5th edition (2018 revision) | gui
 Q: Which formula is used in chains? | Formula C.
 Q: Under the Standard Conditions, who bears the risk between exchange and completion? | The seller, unless the contract provides otherwise.
 M1#law-u08-13-q1@1: In what capacity is a deposit usually held under the Standard Conditions? | As stakeholder | As agent for the seller | As trustee for the buyer | As agent for the estate agent | As the lender's money | The deposit is held as stakeholder unless otherwise agreed.
-M2#law-u08-13-q2@2: The buyer's mortgage offer hasn't arrived, but the chain wants to exchange today. What should the buyer's solicitor do? | Advise against exchanging until the offer is received | Exchange to keep the chain moving | Exchange and hope the offer arrives | Lend the client the money | Ask the seller to wait for payment | Exchanging without finance exposes the buyer to losing the deposit.
+M2#law-u08-13-q2@2: The buyer's mortgage offer hasn't arrived, but the chain wants to exchange today. What should the buyer's solicitor do? | Advise against exchanging until the offer is received | Exchange anyway to keep the chain moving today | Exchange and rely on the offer arriving in time | Lend the client the money from the firm's office account | Ask the seller to wait for payment until later | Exchanging without finance exposes the buyer to losing the deposit.
 
 ## Completion
 S: Completion is when the purchase money is paid and the seller hands over the transfer deed and keys. Before completion, the buyer's solicitor does final searches and arranges funds; the seller's solicitor prepares to redeem the mortgage, usually on an undertaking.
@@ -487,7 +487,7 @@ SRC: Land Registration Act 2002, section 27 | legislation | 2002 | https://www.l
 SRC: HM Land Registry, Practice guide 12: official searches of the register | guidance | 2025 | https://www.gov.uk/government/publications/official-searches-of-the-register
 Q: Which form is used to register a transfer of a registered title? | AP1, with the TR1.
 Q: What does the buyer hold before registration? | Only the equitable title (LRA 2002, s 27).
-M1#law-u08-15-q1@1: Who files the SDLT return in a residential purchase? | The buyer's solicitor, on the buyer's behalf | The seller's solicitor | The estate agent | HM Land Registry | The lender | The buyer is liable, and the solicitor usually files for them.
+M1#law-u08-15-q1@1: Who files the SDLT return in a residential purchase? | The buyer's solicitor, on the buyer's behalf | The seller's solicitor, after completion | The estate agent who arranged the sale | HM Land Registry, when it registers the transfer | The lender, as part of the mortgage advance | The buyer is liable, and the solicitor usually files for them.
 M2#law-u08-15-q2@2: A buyer's solicitor applies to register a transfer two months after completion, after the priority period expired. Another charge is registered first. What is the risk? | The other charge may gain priority | None: completion gives priority | The transfer is void | The SDLT is refunded | The seller must start again | Registering outside the priority period loses its protection.
 
 ## Stamp Duty Land Tax
@@ -521,7 +521,7 @@ SRC: HM Revenue and Customs, Stamp Duty Land Tax: residential property rates | g
 SAFE: SDLT rates, bands and reliefs change frequently. Use HMRC's current rates before advising a client.
 Q: What is the maximum price for first-time buyers' relief from April 2025? | £500,000.
 Q: What is the surcharge for additional dwellings from 31 October 2024? | An extra 5% on each band.
-M1#law-u08-16-q1@1: Which tax applies to property purchases in Wales? | Land transaction tax | SDLT | LBTT | Council tax | VAT | Wales has its own land transaction tax, administered by the Welsh Revenue Authority.
+M1#law-u08-16-q1@1: Which tax applies to property purchases in Wales? | Land transaction tax | Stamp duty land tax | Land and buildings transaction tax | Capital gains tax | Value added tax | Wales has its own land transaction tax, administered by the Welsh Revenue Authority.
 M2#law-u08-16-q2@2: A first-time buyer buys a flat for £550,000. Can they claim first-time buyers' relief? | No: the price exceeds £500,000 | Yes, on the first £300,000 | Yes, in full | Only if they're under 30 | Only for leasehold flats | Relief is unavailable for purchases above £500,000.
 
 ## Land Registry applications
@@ -592,7 +592,7 @@ SAFE: Leasehold reform is being implemented in stages. Check which provisions ar
 Q: What does s 20 of the Landlord and Tenant Act 1985 require? | Consultation with tenants before major works above a cost threshold.
 Q: What is the ground rent limit for most new long residential leases? | A peppercorn (Leasehold Reform (Ground Rent) Act 2022).
 M1#law-u08-18-q1@1: Which form is commonly used for leasehold management information? | LPE1 | TA6 | TR1 | OS1 | SH01 | LPE1 is the standard leasehold property enquiries form.
-M2#law-u08-18-q2@2: A flat's lease has 62 years left. The buyer needs a mortgage. What should the solicitor consider? | A lease extension before or as part of the purchase | Nothing: lenders accept any term | Converting to freehold automatically | Reducing the price only | Ignoring it until resale | A short lease may be unacceptable to lenders and is expensive to extend.
+M2#law-u08-18-q2@2: A flat's lease has 62 years left. The buyer needs a mortgage. What should the solicitor consider? | A lease extension before or as part of the purchase | Nothing: lenders accept any unexpired lease term | Converting the lease to freehold automatically on sale | Reducing the price, without any other step | Ignoring the term until the buyer resells the flat | A short lease may be unacceptable to lenders and is expensive to extend.
 
 ## New-build property
 S: Buying a newly built home involves a developer's standard documentation, a property that may not be finished at exchange, and extra checks on roads, drainage, warranties and estate charges. Consumer codes give buyers some protection.
@@ -657,7 +657,7 @@ SRC: UK Finance, Mortgage Lenders' Handbook | guidance | 2025 | https://lendersh
 SRC: Land Registration Act 2002, section 27 | legislation | 2002 | https://www.legislation.gov.uk/ukpga/2002/9/section/27
 Q: Is SDLT usually payable on a remortgage? | No, because there is no transfer for consideration.
 Q: What document is needed to redeem the old mortgage? | A redemption statement, then a discharge (DS1 or e-DS1).
-M1#law-u08-20-q1@1: In a remortgage, who usually instructs the solicitor? | The borrower and the new lender | The seller | The estate agent | The old lender only | HM Land Registry | The firm usually acts for both borrower and new lender.
+M1#law-u08-20-q1@1: In a remortgage, who usually instructs the solicitor? | The borrower and the new lender | The seller of the property | The estate agent on the original sale | The old lender, acting alone | HM Land Registry, on application | The firm usually acts for both borrower and new lender.
 M2#law-u08-20-q2@2: One of two registered co-owners wants to remortgage alone, saying the other "won't mind". What should the solicitor do? | Require both co-owners to sign | Proceed with one signature | Ask the lender to waive it | Forge the second signature | Register the charge over half the property | Both registered proprietors must execute the charge.
 
 ## Transfers of equity
@@ -783,7 +783,7 @@ SRC: Solicitors Regulation Authority, Undertakings guidance | guidance | 2022 | 
 Q: What must a firm do about referral arrangements? | Disclose them to the client and ensure they don't compromise independence.
 Q: Can a solicitor give an undertaking about something outside their control? | They shouldn't: undertakings must be within their control.
 M1#law-u08-24-q1@1: Which SRA Code paragraph requires solicitors to perform undertakings? | Paragraph 1.3 | Paragraph 6.2 | Paragraph 8.6 | Paragraph 2.2 | Paragraph 4.3 | Paragraph 1.3 requires undertakings to be performed within an agreed or reasonable time.
-M2#law-u08-24-q2@2: A seller tells their solicitor to send contracts to two buyers and exchange with whoever is first, without telling either. What should the solicitor do? | Tell both buyers about the contract race | Proceed without telling them | Refuse to act for the seller | Tell only the first buyer | Exchange with both | Not misleading anyone requires disclosure of the race.
+M2#law-u08-24-q2@2: A seller tells their solicitor to send contracts to two buyers and exchange with whoever is first, without telling either. What should the solicitor do? | Tell both buyers about the contract race | Proceed with the race without telling them | Refuse to act for the seller in any sale | Tell only the buyer who is likely to be first | Exchange with both buyers on the same day | Not misleading anyone requires disclosure of the race.
 
 ## Solicitors' accounts in property transactions
 S: Property transactions involve large sums of client money: deposits, mortgage advances, purchase money and sale proceeds. The SRA Accounts Rules govern how firms receive, hold and pay out this money, and breaches are treated seriously.

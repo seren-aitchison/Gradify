@@ -27,7 +27,7 @@ K: Use LawGradify to learn the law and prepare for assessments. Use the SRA and 
 Q: Does completing a law degree make you a solicitor? | No. You must also meet the SRA's requirements, including passing the SQE, completing qualifying work experience and passing character and suitability checks.
 Q: Which regulator sets the requirements for barristers in England and Wales? | The Bar Standards Board (BSB).
 M1#law-u18-01-q1@1: Which statement is correct? | A law degree builds legal knowledge but does not by itself authorise anyone to practise | A law degree entitles graduates to call themselves solicitors | Completing an online law course authorises reserved legal activities | Barristers are regulated by the SRA | Anyone may use the title "solicitor" if they work in a law firm | Qualification depends on the regulators' routes, not academic study alone.
-M2#law-u18-01-q2@2: A friend who has finished an LLB offers to represent you in court for a fee, calling herself a "legal adviser". What is the main concern? | Rights of audience are a reserved legal activity she isn't authorised to carry on | There is no concern: an LLB gives rights of audience | Only the fee is a problem | She must simply wear a gown | She can do so if she calls herself a solicitor | Exercising rights of audience requires authorisation under the Legal Services Act 2007.
+M2#law-u18-01-q2@2: A friend who has finished an LLB offers to represent you in court for a fee, calling herself a "legal adviser". What is the main concern? | Rights of audience are a reserved legal activity she isn't authorised to carry on | There is no concern: an LLB gives rights of audience in all courts | Only the fee is a problem; charging is the only thing that is regulated | She simply needs to wear a gown and address the judge correctly | She may do so as long as she calls herself a solicitor instead | Exercising rights of audience requires authorisation under the Legal Services Act 2007.
 
 ## Becoming a solicitor in England and Wales
 S: Since September 2021, the main route to qualifying as a solicitor is the Solicitors Qualifying Examination (SQE) route. Candidates must meet four requirements before the SRA will admit them to the roll.
@@ -187,7 +187,7 @@ P: Academic misconduct, including misusing AI tools to produce assessed work whe
 K: Honesty is the core requirement. Full and early disclosure is almost always better than concealment.
 Q: Name three kinds of conduct the SRA considers under character and suitability. | Criminal convictions or cautions, dishonesty, academic misconduct, regulatory findings, irresponsible financial conduct (any three).
 Q: Why is non-disclosure treated seriously? | Because honesty is fundamental to being a solicitor; concealment suggests a lack of integrity.
-M1#law-u18-07-q1@1: Which is most likely to raise a character and suitability concern? | A university finding of plagiarism in a dissertation | A parking ticket paid on time | Failing a module and resitting it | Taking a gap year | Changing degree subjects | Plagiarism is academic dishonesty, which goes directly to honesty and integrity, the core of the SRA's character and suitability assessment.
+M1#law-u18-07-q1@1: Which is most likely to raise a character and suitability concern? | A university finding of plagiarism in a dissertation | A parking ticket that was paid in full on time | Failing a module and passing it at resit | Taking a gap year before starting university | Changing degree subject after the first year | Plagiarism is academic dishonesty, which goes directly to honesty and integrity, the core of the SRA's character and suitability assessment.
 M2#law-u18-07-q2@2: A candidate has a caution for shoplifting from age 17 and wonders whether to mention it. What is the best advice? | Disclose it fully | Don't disclose, as cautions are spent | Disclose only if asked at interview | Change their name to avoid it | Withdraw from the SQE entirely | Failure to disclose is itself a serious concern; full disclosure lets the SRA weigh the context.
 
 ## Becoming a barrister in England and Wales
@@ -289,7 +289,7 @@ K: Consider your chances of pupillage before committing to the cost of the vocat
 Q: What is the role of a pupil supervisor? | To supervise and train the pupil, and sign off that they have met the required competences.
 Q: What happens in the practising period of pupillage? | The pupil may accept instructions and appear in court in their own right, under supervision.
 M1#law-u18-11-q1@1: Where is most pupillage advertised? | The Pupillage Gateway | The Law Society Gazette only | The SRA website | Court notice boards | University careers fairs only | The Pupillage Gateway is the central recruitment system.
-M2#law-u18-11-q2@2: A barrister who has completed pupillage wants to practise. What do they need next? | A full practising certificate from the BSB | Another vocational course | To join a second Inn | To pass SQE1 | Nothing further | A practising certificate is required to practise as a barrister.
+M2#law-u18-11-q2@2: A barrister who has completed pupillage wants to practise. What do they need next? | A full practising certificate from the BSB | Another vocational course at the Bar | Membership of a second Inn of Court | A pass in SQE1 and SQE2 assessments | Nothing further: pupillage is enough | A practising certificate is required to practise as a barrister.
 
 ## Other legal careers
 S: Law offers many careers beyond solicitor and barrister, each with its own route and, often, its own regulator. Legal knowledge and skills are also valued in many non-legal roles.
@@ -317,7 +317,7 @@ K: There is no single right route. Choose based on the work you want to do and h
 Q: Who regulates licensed conveyancers? | The Council for Licensed Conveyancers.
 Q: Can a chartered legal executive become a judge? | Yes, chartered legal executives are eligible for some judicial appointments.
 M1#law-u18-12-q1@1: Which professional authenticates documents for use abroad? | A notary | A licensed conveyancer | A costs lawyer | A paralegal | A court usher | Notaries authenticate and certify documents.
-M2#law-u18-12-q2@2: A student enjoys property work but doesn't want to qualify as a solicitor. Which regulated route might suit them? | Licensed conveyancer | Barrister | Patent attorney | Costs lawyer | Notary | Licensed conveyancers specialise in property transactions.
+M2#law-u18-12-q2@2: A student enjoys property work but doesn't want to qualify as a solicitor. Which regulated route might suit them? | Licensed conveyancer | Barrister (self-employed) | Chartered patent attorney | Costs lawyer (ACL) | Trade mark attorney | Licensed conveyancers specialise in property transactions.
 
 ## Answering single-best-answer questions
 S: Single-best-answer (SBA) questions present a scenario and five options, all of which may look plausible. The task is to choose the best answer, not merely a correct statement. Good technique adds marks to good knowledge.

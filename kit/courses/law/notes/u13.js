@@ -369,7 +369,7 @@ SRC: Austin v United Kingdom (2012) 55 EHRR 14 | case | 2012
 SRC: Guzzardi v Italy (1981) 3 EHRR 333 | case | 1980
 Q: What is the acid test for deprivation of liberty? | Continuous supervision and control, and not free to leave (Cheshire West).
 Q: Are the Article 5(1) grounds exhaustive? | Yes.
-M1#law-u13-09-q1@1: Which case concerned police kettling of protesters in London? | Austin v United Kingdom | Guzzardi v Italy | Cheshire West | Soering | McCann | The ECtHR found no deprivation of liberty in Austin.
+M1#law-u13-09-q1@1: Which case concerned police kettling of protesters in London? | Austin v United Kingdom | Guzzardi v Italy (1980) | Cheshire West (UKSC 2014) | Soering v United Kingdom | McCann v United Kingdom | The ECtHR found no deprivation of liberty in Austin.
 M3#law-u13-09-q2@2: A woman with severe learning disabilities lives in a pleasant care home, is supervised at all times and isn't allowed to leave alone. Is she deprived of liberty? | Yes, under the acid test | No: the home is comfortable | No: she doesn't object | Only if she's locked in | Only if she lacks family | Cheshire West: comfort doesn't prevent a deprivation of liberty.
 Q: What does Article 5 ECHR protect against? | Arbitrary detention.
 Q: How does a deprivation of liberty differ from a restriction on movement? | A deprivation is confinement going beyond a mere restriction, judged by type, duration, effects and manner (Guzzardi v Italy).
@@ -411,7 +411,7 @@ SRC: Al-Khawaja and Tahery v United Kingdom (2012) 54 EHRR 23 | case | 2011
 Q: Which case recognised an implied right of access to court? | Golder v United Kingdom.
 Q: What does Article 6(2) protect? | The presumption of innocence.
 M1#law-u13-10-q1@1: Which case found a breach of Article 6 where compelled answers to DTI inspectors were used at trial? | Saunders v United Kingdom | Golder v United Kingdom | John Murray v United Kingdom | Al-Khawaja | Engel | Saunders [1996] concerned the privilege against self-incrimination.
-M2#law-u13-10-q2@2: A key prosecution witness has died, and their statement is the main evidence. What does Article 6 require? | Good reason and sufficient counterbalancing safeguards | Automatic exclusion | Automatic admission | A retrial abroad | That the defendant confesses | Al-Khawaja and Horncastle allow such evidence with safeguards.
+M2#law-u13-10-q2@2: A key prosecution witness has died, and their statement is the main evidence. What does Article 6 require? | Good reason and sufficient counterbalancing safeguards | Automatic exclusion of the statement as hearsay | Automatic admission, since the witness can't attend | A stay of the prosecution until new evidence is found | That the defendant gives evidence to rebut it | Al-Khawaja and Horncastle allow such evidence with safeguards.
 Q: What does equality of arms mean under Article 6? | Each party must have a reasonable chance to present their case without substantial disadvantage.
 Q: To which two kinds of proceedings does Article 6 apply? | The determination of civil rights and obligations, and criminal charges.
 Q: What kind of tribunal does Article 6 require? | An independent and impartial tribunal established by law.
@@ -535,7 +535,7 @@ SRC: Sunday Times v United Kingdom (1979) 2 EHRR 245 | case | 1979
 Q: What did Handyside v UK say about expression? | It protects ideas that offend, shock or disturb.
 Q: Which type of expression gets the strongest protection? | Political expression and debate on matters of public interest.
 M1#law-u13-13-q1@1: Which case held that politicians must tolerate wider criticism than private individuals? | Lingens v Austria | Handyside v UK | Sunday Times v UK | Campbell v MGN | Eweida | Lingens [1986] concerned criticism of the Austrian Chancellor.
-M2#law-u13-13-q2@2: A government obtains an injunction stopping a newspaper reporting on a public health scandal, citing the risk of public alarm. How will Article 10 apply? | Strict scrutiny: prior restraint of public interest speech | No issue: alarm justifies it | Only if the story is false | Only Article 8 applies | The injunction is automatically lawful | Prior restraints on public interest reporting require compelling justification.
+M2#law-u13-13-q2@2: A government obtains an injunction stopping a newspaper reporting on a public health scandal, citing the risk of public alarm. How will Article 10 apply? | Strict scrutiny: prior restraint of public interest speech | No issue: avoiding public alarm justifies the order | It applies only if the newspaper's story is false | Only Article 8 applies, since health data is private | The injunction is automatically lawful under s 12 HRA | Prior restraints on public interest reporting require compelling justification.
 Q: What is prior restraint? | Restricting publication before it happens.
 Q: What is a chilling effect on expression? | Deterring legitimate expression through the threat of sanctions.
 Q: What role does the press have under Article 10? | A vital "public watchdog" role.
@@ -574,7 +574,7 @@ SRC: Public Order Act 2023 | legislation | 2023 | https://www.legislation.gov.uk
 SAFE: Protest law is changing frequently. Check current legislation and case law.
 Q: What did DPP v Ziegler decide? | Courts must consider the proportionality of convicting protesters for obstructing the highway.
 Q: What did the Colston statue reference decide? | Protest doesn't provide a defence to significant criminal damage.
-M1#law-u13-14-q1@1: Which case concerned the state's duty to protect demonstrators from counter-demonstrators? | Plattform "Ärzte für das Leben" v Austria | DPP v Ziegler | RMT v UK | Handyside | Lingens | Plattform [1988] recognised positive duties under Article 11.
+M1#law-u13-14-q1@1: Which case concerned the state's duty to protect demonstrators from counter-demonstrators? | Plattform "Ärzte für das Leben" v Austria | DPP v Ziegler (UK Supreme Court, 2021) | RMT v United Kingdom (ECtHR, 2014) | Handyside v United Kingdom (1976) | Lingens v Austria (ECtHR, 1986) | Plattform [1988] recognised positive duties under Article 11.
 M2#law-u13-14-q2@2: Protesters peacefully block a road briefly; police arrest them for obstruction. What must the court consider at trial? | Whether conviction is proportionate | Nothing: obstruction is strict liability | Only whether they were noisy | Only the views of drivers | Whether the protest was registered | Ziegler requires a proportionality assessment for this offence.
 Q: What is a peaceful assembly under Article 11? | A gathering not intended to be violent, even if it is disruptive.
 Q: What does freedom of association include under Article 11? | The right to form and join associations, including trade unions.
@@ -616,7 +616,7 @@ SRC: Equality Act 2010 | legislation | 2010 | https://www.legislation.gov.uk/ukp
 Q: Is Article 14 a freestanding right? | No; the facts must fall within the ambit of another Convention right.
 Q: Has the UK ratified Protocol 12? | No.
 M1#law-u13-15-q1@1: Which case held that denying a widowed parent's allowance to an unmarried partner was discriminatory? | In re McLaughlin | R (SC) v SSWP | Ghaidan | Eweida | Handyside | McLaughlin [2018] UKSC 48 found the difference in treatment unjustified for the children.
-M2#law-u13-15-q2@2: A benefit is paid to married but not cohabiting parents with children, with no justification related to the children's needs. Which Convention provisions are engaged? | Article 14 with Article 8 or Protocol 1 Article 1 | Article 14 alone | Article 3 only | Article 6 only | No Convention right | Article 14 needs another right's ambit; McLaughlin used Article 8.
+M2#law-u13-15-q2@2: A benefit is paid to married but not cohabiting parents with children, with no justification related to the children's needs. Which Convention provisions are engaged? | Article 14 with Article 8 or Protocol 1 Article 1 | Article 14 alone, as a freestanding right | Article 3 only, as degrading treatment of parents | Article 6 only, as a fair hearing issue | No Convention right, as benefits are policy | Article 14 needs another right's ambit; McLaughlin used Article 8.
 Q: What is the ambit in an Article 14 claim? | The scope of another Convention right, which the facts must fall within.
 Q: What does "other status" mean in Article 14? | Grounds of discrimination beyond those listed, such as disability or marital status.
 Q: What four questions structure an Article 14 claim? | Within another right's ambit? Difference in treatment on a status ground? Analogous situations? Objective and reasonable justification?
@@ -825,7 +825,7 @@ SRC: European Court of Human Rights, Rules of Court, Rule 39 | rule | 2025 | htt
 Q: What is the test for damages under s 8 HRA? | Whether an award is necessary to afford just satisfaction.
 Q: What are Rule 39 interim measures? | Urgent measures indicated by the Strasbourg court to prevent irreparable harm.
 M1#law-u13-20-q1@1: Which body supervises the execution of Strasbourg judgments? | The Committee of Ministers | The European Parliament | The UN Security Council | The UK Supreme Court | The Venice Commission | Article 46 gives the Committee of Ministers this role.
-M2#law-u13-20-q2@2: A prisoner's Article 6 rights were breached in a disciplinary hearing, but the outcome would likely have been the same. What remedy is likely? | A declaration, with little or no damages | Substantial damages | Automatic release | A new criminal trial | Nothing at all | Greenfield: a finding of violation is often enough.
+M2#law-u13-20-q2@2: A prisoner's Article 6 rights were breached in a disciplinary hearing, but the outcome would likely have been the same. What remedy is likely? | A declaration, with little or no damages | Substantial damages for the breach | Automatic release from the sentence | A new criminal trial on the charge | No remedy, as the outcome was the same | Greenfield: a finding of violation is often enough.
 Q: What is just satisfaction? | Compensation awarded under Article 41 ECHR or HRA s 8.
 Q: What is execution of judgments in the Strasbourg system? | Implementing Strasbourg judgments, supervised by the Committee of Ministers.
 Q: Which cases show HRA damages are usually modest? | R (Greenfield) v Secretary of State for the Home Department and Anufrijeva v Southwark LBC.
@@ -867,7 +867,7 @@ SRC: Ghaidan v Godin-Mendoza [2004] UKHL 30 | case | 2004
 Q: Are courts public authorities under s 6? | Yes (s 6(3)(a)).
 Q: Is Parliament a public authority under the HRA? | No.
 M1#law-u13-21-q1@1: Which subsection protects a public authority that had no choice because of primary legislation? | Section 6(2) | Section 6(1) | Section 6(3) | Section 6(5) | Section 7(1) | Section 6(2) protects authorities bound to act by incompatible primary legislation.
-M2#law-u13-21-q2@2: A singer sues a former friend for publishing a book revealing her private life. How do Convention rights apply? | Indirectly, through the misuse of private information tort | Directly under s 6 against the friend | Not at all: it's a private dispute | Only through Strasbourg | Only through criminal law | McKennitt v Ash applied Articles 8 and 10 in a private claim.
+M2#law-u13-21-q2@2: A singer sues a former friend for publishing a book revealing her private life. How do Convention rights apply? | Indirectly, through the misuse of private information tort | Directly under s 6, as if the friend were a public body | Not at all, because it is a purely private dispute | Only through an application to the Strasbourg court | Only through a prosecution under the criminal law | McKennitt v Ash applied Articles 8 and 10 in a private claim.
 Q: What does s 6(1) HRA make unlawful? | A public authority acting incompatibly with Convention rights.
 Q: Can a failure to act be unlawful under s 6 HRA? | Yes; an omission can be unlawful under s 6(6).
 Q: What does the s 6(2) defence protect? | An authority that couldn't have acted differently because primary legislation required it or can't be read compatibly.
