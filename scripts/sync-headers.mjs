@@ -10,6 +10,9 @@ const ROOT = new URL("../", import.meta.url);
 export const HUB_PAGES = {
   "index.html": "", "explore.html": "explore", "journey.html": "", "pricing.html": "pricing",
   "privacy.html": "", "terms.html": "", "status.html": "", "quality.html": "", "ai-usage.html": "", "404.html": "",
+  // the pages people are sent to (a shared pack, a proof or credential check, a household or school) and the
+  // community policy: the same header, so every page is one click from the rest of Gradify
+  "pack.html": "", "proof.html": "", "verify.html": "", "household.html": "", "institution.html": "", "community-policy.html": "",
 };
 // students look for their subject or their exam board first, so those lead; every Gradify site and the Journey are
 // in Explore and the footer
@@ -90,6 +93,12 @@ export function withHubHeader(html, current) {
   if (html.includes(START)) return html.replace(new RegExp(`${START}[\\s\\S]*?${END}`), head);
   const bar = html.match(/<header class="bar glass">[\s\S]*?<\/header>/);
   if (bar) return html.replace(bar[0], head);
+  // an older bare "Gradify" bar: it goes, and any page action it held (Make your own) stays, in its own row
+  const top = html.match(/\n\s*<header class="top">([\s\S]*?)<\/header>/);
+  if (top) {
+    const keep = top[1].replace(/<a class="brand"[^>]*>[^<]*<\/a>/, "").trim();
+    html = html.replace(top[0], keep ? `\n  <div class="top">${keep}</div>` : "");
+  }
   // a page without a top bar (the legal and status pages): the header goes first in the body, in the page's width,
   // and the old "← Gradify" link it replaces goes
   return html.replace(/\n\s*<a href="\/">← Gradify<\/a>/, "").replace(/<body([^>]*)>/, `<body$1>\n  <div class="wrap hub-top">\n    ${head}\n  </div>`);

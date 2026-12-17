@@ -993,3 +993,12 @@ main.seo .topic-exam .ex-from { font-size: 13px; color: rgba(var(--ink-rgb), .7)
   :root:not(#gl) main.seo ul.cards:not(:has(li > span)) { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
   :root:not(#gl) main.seo ul.cards:not(:has(li > span)) li { margin: 0; }
 }
+
+/* Site map (site-map.html): each section's pages as a grid of tinted 12px links in the section's colour, not a long
+   underlined list; three or four to a row on a computer, two on a phone */
+:root:not(#gl) main.seo ul.sm-list { list-style: none; margin: 10px 0 28px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 6px; }
+:root:not(#gl) main.seo ul.sm-list li { margin: 0; padding: 0; }
+:root:not(#gl) main.seo ul.sm-list li::before { content: none; }
+:root:not(#gl) main.seo ul.sm-list a { display: flex; align-items: center; min-height: 40px; height: 100%; box-sizing: border-box; padding: 8px 12px; border-radius: 12px; background: color-mix(in srgb, var(--sk, var(--g-accent, #4641ff)) 8%, transparent); color: var(--fg); font-weight: 560; font-size: 14.5px; line-height: 1.3; text-decoration: none; transition: background .15s; }
+:root:not(#gl) main.seo ul.sm-list a:hover, :root:not(#gl) main.seo ul.sm-list a:focus-visible { background: color-mix(in srgb, var(--sk, var(--g-accent, #4641ff)) 16%, transparent); }
+@media (max-width: 560px) { :root:not(#gl) main.seo ul.sm-list { grid-template-columns: 1fr 1fr; } :root:not(#gl) main.seo ul.sm-list a { font-size: 13.5px; padding: 8px 10px; } }

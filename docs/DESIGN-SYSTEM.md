@@ -148,6 +148,15 @@ white, white on black), with a glint that runs round it, still when motion is re
   on a phone: the first cell is the row's title, the others carry their column's heading (`stackTables` in
   `kit/ui/play.js`, which copies the headings into `data-label`). Pricing's Ultra card is one column on a phone, and
   the Pro list's groups are small coloured labels with room above.
+- *Every subject, from every subject site.* A subject site's "All Gradify sites" link (under More, and in the phone
+  menu) is now "Other subjects": the same coloured chips by group as Gradify's own header (`mountSwitch` in
+  `kit/ui/jump.js`, loaded by `kit/core/subheader.js`), with the site you're on outlined. The pages people are sent
+  to (a shared pack, a proof or credential check, a household or school page, the community policy) carry Gradify's
+  header and footer (`HUB_PAGES` in `scripts/sync-headers.mjs`); a page action from their old bar keeps its own row.
+- *Site map.* Each section's pages are a grid of tinted 12px links in the section's colour (`ul.sm-list`).
+- *Set-up on a phone.* A shorter question bubble, less air above it, and both skip links on one row, so the first
+  choices sit above Continue rather than behind it. Sites built after the icon sets borrow the closest set
+  (`ICON_ALIAS` in `kit/core/glass-icons.js`).
 - *The sign-up screen* is `kit/ui/join.js` (see the table below).
 
 **Rollout.** The Gradify homepage is on the system now. Subject sites move only after the shared components are

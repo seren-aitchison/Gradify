@@ -54,7 +54,7 @@ export function mountJump(bar = document.querySelector("header.hub-bar")) {
   const link = bar.querySelector('nav.sections a[href="/subjects/"]');
   if (!link) return;
   mounted = true;
-  if (!document.getElementById("gj-css")) { const st = document.createElement("style"); st.id = "gj-css"; st.textContent = CSS; document.head.append(st); }
+  addCss();
 
   // desktop: a panel under the bar, opened by hover (after a short pause), by the arrow button, or by ArrowDown
   const btn = document.createElement("button");
@@ -83,22 +83,42 @@ export function mountJump(bar = document.querySelector("header.hub-bar")) {
   document.addEventListener("click", (e) => { if (!panel.hidden && !e.target.closest(".gj-panel, .gj-btn")) set(false); });
 
   // phone: the menu's "Subjects" becomes a fold-out list, one tap from any subject
-  const menu = bar.querySelector("#menu"), mlink = menu?.querySelector('a[href="/subjects/"]');
-  if (mlink) {
-    const d = document.createElement("details");
-    d.className = "gj-m";
-    d.innerHTML = `<summary>Subjects</summary><div class="gj-m-list"><p class="gj-wait">Loading subjects…</p></div>`;
-    mlink.replaceWith(d);
-    d.addEventListener("toggle", () => {
-      if (!d.open || d.dataset.filled) return;
-      d.dataset.filled = "1";
-      load().then((g) => {
-        d.querySelector(".gj-m-list").innerHTML = g.length
-          ? g.map((x, gi) => `<section style="--gc:${GROUP_HUES[gi % GROUP_HUES.length]}"><p>${esc(x.group)}</p><div>${x.items.map((s) => `<a href="${esc(s.href)}" style="--sc:${hueOf(s, gi)}">${esc(s.name)}</a>`).join("")}</div></section>`).join("") + '<a class="gj-all" href="/subjects/">All subjects</a>'
-          : '<a href="/subjects/">See every subject</a>';
-      });
+  const mlink = bar.querySelector("#menu")?.querySelector('a[href="/subjects/"]');
+  if (mlink) mlink.replaceWith(foldOut("Subjects"));
+}
+
+const addCss = () => { if (!document.getElementById("gj-css")) { const st = document.createElement("style"); st.id = "gj-css"; st.textContent = CSS; document.head.append(st); } };
+
+/** a fold-out list of every subject, as coloured chips by group, filled the first time it opens */
+function foldOut(label) {
+  const d = document.createElement("details");
+  d.className = "gj-m";
+  d.innerHTML = `<summary>${esc(label)}</summary><div class="gj-m-list"><p class="gj-wait">Loading subjects…</p></div>`;
+  d.addEventListener("toggle", () => {
+    if (!d.open || d.dataset.filled) return;
+    d.dataset.filled = "1";
+    load().then((g) => {
+      d.querySelector(".gj-m-list").innerHTML = g.length
+        ? g.map((x, gi) => `<section style="--gc:${GROUP_HUES[gi % GROUP_HUES.length]}"><p>${esc(x.group)}</p><div>${x.items.map((s) => `<a href="${esc(s.href)}" style="--sc:${hueOf(s, gi)}">${esc(s.name)}</a>`).join("")}</div></section>`).join("") + '<a class="gj-all" href="/">All Gradify sites</a>'
+        : '<a href="/subjects/">See every subject</a>';
+      // the subjects of the site you're on are marked, so the list says where you are
+      const here = location.pathname.split("/")[1];
+      if (here) for (const a of d.querySelectorAll(".gj-m-list section a")) if (new URL(a.href, location.href).pathname.split("/")[1] === here) a.setAttribute("aria-current", "true");
     });
-  }
+  });
+  return d;
+}
+
+/**
+ * a subject site's header: its "All Gradify sites" link (under More, and in the phone menu) becomes "Other subjects",
+ * the same coloured list as Gradify's own header, so moving from one subject to another is one tap from any page
+ */
+export function mountSwitch(box) {
+  const link = box?.querySelector(':scope > a[href="/"]');
+  if (!link || box.querySelector(".gj-m")) return false;
+  addCss();
+  link.replaceWith(foldOut("Other subjects"));
+  return true;
 }
 
 const CSS = `
@@ -133,10 +153,14 @@ const CSS = `
 .gj-m-list p{margin:6px 0 8px;font:800 11.5px/1.2 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:color-mix(in srgb,var(--gc) 78%,#111)}
 .gj-m-list section>div{display:flex;flex-wrap:wrap;gap:6px}
 .gj-m-list section a{display:inline-flex;align-items:center;min-height:38px;padding:0 12px;border:0;border-radius:12px;background:color-mix(in srgb,var(--sc) 16%,var(--bg,#fff));color:color-mix(in srgb,var(--sc) 30%,#15151f);font:650 14.5px/1.2 var(--sans);text-decoration:none}
+.gj-m-list section a[aria-current]{box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--sc) 70%,#15151f)}
 .gj-m-list section a:active{background:color-mix(in srgb,var(--sc) 24%,var(--bg,#fff))}
 :root[data-theme="dark"] .gj-m-list section a{background:color-mix(in srgb,var(--sc) 22%,#16161f);color:color-mix(in srgb,var(--sc) 35%,#fff)}
 :root[data-theme="dark"] .gj-m-list p,:root[data-theme="dark"] .gj-cols h3{filter:none;color:color-mix(in srgb,var(--gc) 45%,#fff)}
 .gj-m-list a.gj-all{display:inline-flex;align-items:center;min-height:38px;margin-top:12px;padding:0 14px;border-radius:12px;background:color-mix(in srgb,var(--g-accent,#4641ff) 10%,transparent);color:var(--g-accent,#4641ff);font-weight:700;text-decoration:none}
+.sub-more-list:has(.gj-m[open]){width:min(440px,calc(100vw - 32px));max-height:min(70vh,560px);overflow-y:auto;overscroll-behavior:contain}
+.sub-more-list .gj-m>summary,.sub-menu .gj-m>summary{padding:8px 12px;font-weight:600}
+.sub-more-list .gj-m-list{padding:4px 10px 10px}
 @media (max-width:900px){.gj-btn{display:none}}
 @media (prefers-reduced-motion:reduce){.gj-panel{animation:none}.gj-btn svg,.gj-m>summary::after{transition:none}}
 @media print{.gj-panel,.gj-btn{display:none}}

@@ -84,3 +84,26 @@ test("tables stack on a phone: the card behaviour exports the helper and its sty
   assert.match(src, /export function stackTables/);
   assert.match(src, /\.gp-stack td\[data-label\]::before\{content:attr\(data-label\)/);
 });
+
+test("subject sites offer every other subject: the header loads the switch, and the phone menu doesn't flatten it", () => {
+  assert.match(readFileSync(new URL("../kit/core/subheader.js", import.meta.url), "utf8"), /mountSwitch/);
+  assert.match(readFileSync(new URL("../kit/ui/jump.js", import.meta.url), "utf8"), /export function mountSwitch/);
+  assert.match(readFileSync(new URL("../kit/core/subnav.js", import.meta.url), "utf8"), /closest\("\.gj-m"\)/);
+});
+
+test("every subject site has an icon set (its own or a borrowed one), so no page asks for a missing file", async () => {
+  const { existsSync, readdirSync } = await import("node:fs");
+  const { ICON_ALIAS } = await import("../kit/core/glass-icons.js");
+  const root = new URL("../", import.meta.url);
+  for (const d of readdirSync(root).filter((f) => /^[a-z]+gradify$/.test(f) && existsSync(new URL(`${f}/index.html`, root)))) {
+    assert.ok(existsSync(new URL(`kit/icons3d/${ICON_ALIAS[d] || d}.js`, root)), d);
+  }
+});
+
+test("the pages people are sent to share Gradify's header", () => {
+  for (const f of ["pack.html", "proof.html", "verify.html", "household.html", "institution.html", "community-policy.html"]) {
+    const html = readFileSync(new URL(`../${f}`, import.meta.url), "utf8");
+    assert.match(html, /<header class="bar glass hub-bar">/, f);
+    assert.doesNotMatch(html, /<header class="top">/, f);
+  }
+});

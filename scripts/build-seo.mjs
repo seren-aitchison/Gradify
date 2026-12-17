@@ -73,7 +73,7 @@ export function linkSiblings(specs) {
   }
 }
 function siteMapPage(pages, courses) {
-  const list = (items) => `<ul>${items.map(([h, l]) => `<li><a href="/${h}">${esc(l)}</a></li>`).join("")}</ul>`;
+  const list = (items) => `<ul class="sm-list">${items.map(([h, l]) => `<li><a href="/${h}">${esc(l)}</a></li>`).join("")}</ul>`;
   const live = SITES.filter((s) => ["live", "beta"].includes(s.status) && s.built);
   const body0 = `<h1>Site map</h1>
     <h2>Gradify</h2>${list([["", "Home"], ["app.html", "The Gradify app"], ["explore.html", "Explore"], ["journey.html", "Journey"], ["pricing.html", "Pricing"], ["about.html", "About"], ["quality.html", "Quality and coverage"], ["ambassadors.html", "Campus ambassadors"], ["library/rules/", "Library rules and reporting"], ["privacy.html", "Privacy"], ["terms.html", "Terms"]])}

@@ -2842,3 +2842,15 @@ html.onb .app-body main#view, html.onb body.app-body main#view { background: non
 :root:not(#gl) .onb-skip:hover { background: color-mix(in srgb, var(--fg) 7%, transparent); color: var(--fg); }
 :root:not(#gl) .onb input::placeholder, :root:not(#gl) .wel-own input::placeholder { font-weight: 400; color: color-mix(in srgb, var(--fg) 45%, transparent); }
 @media (prefers-reduced-motion: reduce) { :root:not(#gl) .wel-chip[style*="--sc"] { transition: none; transform: none !important; } }
+
+/* Set-up on a phone: the question and its first choices in one screen. A shorter bubble, less air above it, and the
+   two skip links side by side under Continue, so the bar takes less of the screen and the chips don't sit behind it. */
+@media (max-width: 560px) {
+  :root:not(#gl) .onb-screen { padding-top: 6px; gap: 16px; padding-bottom: calc(132px + var(--gc-h, 0px)); }
+  :root:not(#gl) .onb-head { margin: 4px auto 0; align-items: flex-start; }
+  :root:not(#gl) .onb-head h1 { font-size: 21px; margin-bottom: 4px; }
+  :root:not(#gl) .onb-head p { font-size: 15px; line-height: 1.4; }
+  :root:not(#gl) .onb-say { padding: 12px 14px; }
+  :root:not(#gl) .onb-foot { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 4px; padding-top: 22px; }
+  :root:not(#gl) .onb-foot .onb-go { flex: 1 0 100%; min-height: 52px; margin-bottom: 4px; }
+}

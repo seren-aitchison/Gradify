@@ -7,8 +7,10 @@ const cache = new Map();
 export const slugOf = (site) => String(site || "Gradify").split(" ")[0].toLowerCase().replace(/[^a-z]/g, "") || "gradify";
 
 /** The icon set for a site ("MedGradify" → kit/icons3d/medgradify.js); Gradify's own for LifeOS. */
+// sites built after the icon sets borrow the closest set, so no page asks for a file that is not there
+export const ICON_ALIAS = { econgradify: "financegradify", geographygradify: "ecogradify" };
 export function loadSet(site) {
-  const slug = slugOf(site);
+  const slug = ICON_ALIAS[slugOf(site)] || slugOf(site);
   if (!cache.has(slug)) cache.set(slug, import(`../icons3d/${slug}.js`).then((m) => m.default).catch(() => import("../icons3d/gradify.js").then((m) => m.default)));
   return cache.get(slug);
 }
