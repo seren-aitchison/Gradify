@@ -135,14 +135,14 @@ export const DEPTH = {
   },
   amylopectin: {
     e: "Potato starch is roughly three-quarters amylopectin. Its many branch points give lots of ends where enzymes can remove glucose at once.",
-    m: "Forgetting the 1,6 glycosidic bonds. They are what create the branches.",
+    m: "Forgetting the 1,6 glycosidic bonds. They are what create the branches, and without them amylopectin would just be amylose.",
     x: "Link structure to function: branches allow rapid hydrolysis to release glucose; being large and insoluble means it doesn't affect water potential.",
     q: [["What is the difference between amylose and amylopectin?", "Amylose is unbranched and helical; amylopectin is branched, with 1,6 bonds as well as 1,4 bonds."],
       ["How is amylopectin similar to glycogen?", "Both are branched α-glucose polymers, but glycogen is more highly branched."]],
   },
   amylose: {
     e: "Amylose coils into a helix, which makes it compact for storage. Iodine fits inside the helix, which is why starch turns blue-black with iodine.",
-    m: "Calling amylose branched. Only amylopectin and glycogen branch.",
+    m: "Calling amylose branched. Only amylopectin and glycogen branch; amylose is a single unbranched chain coiled into a helix.",
     x: "Explain how the helical shape makes it compact, so a lot of glucose can be stored in a small space, and that being insoluble it has no osmotic effect.",
     q: [["What bonds are in amylose?", "1,4 glycosidic bonds between α-glucose molecules."],
       ["Why does iodine turn starch blue-black?", "Iodine molecules sit inside the amylose helix, forming a coloured complex."]],
@@ -173,7 +173,7 @@ export const DEPTH = {
     m: "Saying muscles push. Muscles can only pull, which is why pairs are needed to move a bone back.",
     x: "Name the agonist and antagonist for a movement, and give an example from sport, such as the quadriceps and hamstrings in kicking.",
     q: [["What is an agonist?", "The muscle that contracts to cause a movement."],
-      ["Give examples of antagonistic pairs.", "Biceps and triceps, quadriceps and hamstrings, gastrocnemius and tibialis anterior."]],
+      ["What are examples of antagonistic pairs?", "Biceps and triceps, quadriceps and hamstrings, gastrocnemius and tibialis anterior."]],
   },
   "antibiotic-resistance": {
     e: "MRSA is a strain of Staphylococcus aureus resistant to methicillin and many other antibiotics. Resistance spread because people stopped courses early and antibiotics were overused in medicine and farming.",
@@ -192,7 +192,7 @@ export const DEPTH = {
   aquaporin: {
     e: "When ADH is released, vesicles containing aquaporins fuse with the membranes of collecting duct cells in the kidney, so more water is reabsorbed into the blood.",
     m: "Saying water can only cross membranes through aquaporins. Some water diffuses through the bilayer directly, but aquaporins make it much faster.",
-    x: "Link aquaporins to osmosis and to ADH control of water reabsorption.",
+    x: "Link aquaporins to osmosis and to ADH control of water reabsorption in the collecting duct, and explain why more aquaporins mean a faster rate of osmosis.",
     q: [["Who discovered aquaporins?", "Peter Agre, who shared the 2003 Nobel Prize in Chemistry for the discovery."],
       ["Do aquaporins let ions through?", "No, they are selective for water and block ions, including protons."]],
   },
@@ -200,7 +200,7 @@ export const DEPTH = {
     e: "Strawberry plants send out runners that grow into new plants; bacteria divide by binary fission; aphids can reproduce without mating in summer.",
     m: "Saying asexual offspring are never different. Mutations can still introduce variation.",
     x: "Compare advantages, such as speed and needing only one parent, with disadvantages, such as little variation, which makes a population vulnerable to disease or environmental change.",
-    q: [["What type of cell division is used in asexual reproduction?", "Mitosis, in eukaryotes."],
+    q: [["What type of cell division is used in asexual reproduction?", "Mitosis, in eukaryotes, so the offspring are genetically identical to the parent."],
       ["What are examples of asexual reproduction in plants?", "Runners in strawberries, tubers in potatoes and bulbs in daffodils."]],
   },
   assimilation: {
@@ -261,7 +261,7 @@ export const DEPTH = {
   },
   auxin: {
     e: "In a shoot lit from one side, auxin moves to the shaded side, where it makes cells elongate more, so the shoot bends towards the light. This is phototropism.",
-    m: "Saying auxin moves towards the light. It moves to the shaded side.",
+    m: "Saying auxin moves towards the light. It moves to the shaded side, where it makes cells elongate more, so the shoot bends towards the light.",
     x: "Explain phototropism and gravitropism, noting that auxin stimulates elongation in shoots but inhibits it in roots.",
     q: [["What is IAA?", "Indoleacetic acid, the main natural auxin."],
       ["How is auxin used commercially?", "In rooting powders, as selective weedkillers and to produce seedless fruit."]],

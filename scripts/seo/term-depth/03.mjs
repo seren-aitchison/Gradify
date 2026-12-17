@@ -88,7 +88,7 @@ export const DEPTH = {
     e: "Burning a crisp under a boiling tube of 20 g of water raises the water's temperature by 15 °C. Energy released is 20 × 4.18 × 15 = 1,254 J.",
     m: "Not accounting for heat loss. Simple calorimetry underestimates energy because heat escapes to the air and the tube.",
     x: "Use Q = mcΔT, then suggest improvements: insulate, use a lid, use a bomb calorimeter, and measure mass before and after burning.",
-    q: [["What is the specific heat capacity of water?", "4.18 J per gram per °C."],
+    q: [["What is the specific heat capacity of water?", "4.18 J per gram per °C, so 4.18 J raises 1 g of water by 1 °C."],
       ["What is a bomb calorimeter?", "A sealed container where a sample burns in oxygen, surrounded by water, to measure energy accurately."]],
   },
   capsid: {
@@ -107,7 +107,7 @@ export const DEPTH = {
   },
   cataract: {
     e: "An elderly person with cataracts sees the world as blurred and faded, with glare around lights. Surgery replaces the cloudy lens with a plastic one.",
-    m: "Thinking cataracts are a film over the eye. The lens itself becomes cloudy.",
+    m: "Thinking a cataract is a film growing over the front of the eye. The lens itself, behind the iris, becomes cloudy.",
     x: "Link cataracts to risk factors such as age, diabetes, smoking and UV exposure, and describe surgery as the treatment.",
     q: [["What causes cataracts?", "Mainly ageing, as lens proteins clump together; diabetes, smoking and UV light increase the risk."],
       ["Can cataracts be treated?", "Yes, by surgery to replace the lens, one of the most common operations in the UK."]],
@@ -123,7 +123,7 @@ export const DEPTH = {
     e: "A human skin cell spends most of its cycle in interphase, growing and copying its DNA, then a short time in mitosis and cytokinesis to make two identical cells.",
     m: "Treating interphase as a resting stage. It is when the cell grows, replicates DNA and makes organelles.",
     x: "Name the stages (G1, S, G2, mitosis, cytokinesis), explain the checkpoints, and link uncontrolled cycles to cancer.",
-    q: [["What happens in the S phase?", "DNA is replicated."],
+    q: [["What happens in the S phase?", "DNA is replicated, so each chromosome becomes two identical sister chromatids."],
       ["Why do cancer cells divide uncontrollably?", "Mutations in genes controlling the cell cycle, such as tumour suppressor genes, let cells skip the checkpoints."]],
   },
   "cerebral-cortex": {
@@ -180,7 +180,7 @@ export const DEPTH = {
     m: "Saying the climax community never changes. It is stable but still has births, deaths and gaps that are recolonised.",
     x: "Describe succession from pioneer species to climax, and explain how each stage changes conditions for the next.",
     q: [["What is a plagioclimax?", "A community kept from reaching climax by human activity, such as grazing or burning moorland."],
-      ["What decides the climax community?", "Mainly climate and soil."]],
+      ["What decides the climax community?", "Mainly climate and soil, which is why the climax differs between regions."]],
   },
   "clonal-selection": {
     e: "Out of millions of B cells, only the few with receptors complementary to a measles antigen bind it. These are selected and divide by mitosis to produce clones of plasma cells and memory cells.",
@@ -193,12 +193,12 @@ export const DEPTH = {
     e: "In blood groups, IA and IB are codominant, so a person with both has group AB, expressing both antigens. In some cattle, red and white alleles give roan coats with both red and white hairs.",
     m: "Confusing codominance with incomplete dominance. In codominance both appear fully; in incomplete dominance the phenotype is a blend.",
     x: "Use superscript notation in crosses, such as C^R and C^W, and show both alleles in the heterozygote's phenotype.",
-    q: [["What is an example of codominance in humans?", "The AB blood group."],
+    q: [["What is an example of codominance in humans?", "The AB blood group, where red cells carry both A and B antigens."],
       ["How do you write codominant alleles?", "With a capital letter for the gene and superscripts for each allele, such as IA and IB."]],
   },
   codon: {
     e: "The mRNA codon AUG codes for methionine and is the start codon. UAA, UAG and UGA are stop codons.",
-    m: "Confusing codon and anticodon. Codons are on mRNA; anticodons are on tRNA.",
+    m: "Confusing codon and anticodon. Codons are three bases on mRNA; anticodons are the complementary three bases on tRNA.",
     x: "Use the genetic code to translate a sequence, and explain how the code is degenerate and non-overlapping.",
     q: [["How many codons are there?", "64: 61 that code for amino acids and 3 stop codons."],
       ["Why is the genetic code degenerate?", "Most amino acids are coded by more than one codon."]],
@@ -219,7 +219,7 @@ export const DEPTH = {
   },
   "common-ancestor": {
     e: "Humans and chimpanzees share a common ancestor that lived roughly 6 to 7 million years ago. On a phylogenetic tree, it sits at the node where the two branches split.",
-    m: "Saying humans evolved from chimpanzees. Both evolved from a shared ancestor.",
+    m: "Saying humans evolved from chimpanzees. Both species evolved separately from a shared ancestor that was neither a human nor a chimpanzee.",
     x: "Read phylogenetic trees: the more recent the common ancestor, the more closely related. Use DNA and protein sequences as evidence.",
     q: [["How do scientists find common ancestors?", "By comparing DNA, protein sequences and fossils."],
       ["What is LUCA?", "The last universal common ancestor of all living things."]],

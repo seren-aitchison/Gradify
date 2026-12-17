@@ -193,7 +193,7 @@ export const DEPTH = {
     e: "A cube has 11 different nets, including the cross shape of six squares. A cereal box is printed flat as a net with glue tabs, then folded.",
     m: "Assuming any six squares joined edge to edge fold into a cube. Some arrangements overlap when folded, such as a 2 by 3 rectangle.",
     x: "Imagine folding one face at a time, check opposite faces don't touch, and use nets to find surface area by adding the area of each face.",
-    q: [["How many nets does a cube have?", "11."],
+    q: [["How many nets does a cube have?", "11 different nets, not counting rotations and reflections of the same one."],
       ["How do you find surface area from a net?", "Add the areas of all the faces in the net."]],
   },
   portfolio: {
