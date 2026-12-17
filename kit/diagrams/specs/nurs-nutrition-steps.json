@@ -1,0 +1,58 @@
+{
+ "id": "nurs-nutrition-steps",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Nutrition support",
+ "title": "Stepping up nutrition support",
+ "caption": "Start with food and help to eat it, and move up a step only when the one below isn't enough. Anyone who has eaten little for days is at risk of refeeding syndrome when feeding restarts.",
+ "alt": "A chain of five steps from screening to parenteral nutrition: screen with MUST, support eating with food first, oral nutritional supplements, enteral tube feeding when the gut works, and parenteral nutrition when it can't be used.",
+ "description": [
+  "Screen on admission and regularly, for example with MUST.",
+  "Food first: protected mealtimes, help with eating, fortified foods and snacks.",
+  "Oral nutritional supplements when food first is not enough.",
+  "Enteral tube feeding when the gut works but oral intake is insufficient or unsafe.",
+  "Parenteral nutrition, intravenously, when the gut can't be used."
+ ],
+ "terms": [
+  "Screen",
+  "MUST",
+  "Food first",
+  "Protected mealtimes",
+  "Oral nutritional supplements",
+  "Enteral tube feeding",
+  "Parenteral nutrition",
+  "refeeding syndrome"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Screen",
+  "Food first",
+  "Supplements",
+  "Enteral feeding",
+  "Parenteral nutrition"
+ ],
+ "steps": [
+  {
+   "label": "Screen",
+   "note": "MUST on admission and regularly"
+  },
+  {
+   "label": "Food first",
+   "note": "protected mealtimes, help, fortified food"
+  },
+  {
+   "label": "Supplements",
+   "note": "oral nutritional supplements"
+  },
+  {
+   "label": "Enteral feeding",
+   "note": "the gut works, intake isn't enough"
+  },
+  {
+   "label": "Parenteral nutrition",
+   "note": "the gut can't be used"
+  }
+ ],
+ "end": "Watch for refeeding syndrome when feeding restarts"
+}

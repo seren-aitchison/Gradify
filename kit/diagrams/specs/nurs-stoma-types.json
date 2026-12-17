@@ -1,0 +1,59 @@
+{
+ "id": "nurs-stoma-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Stoma care",
+ "title": "Three kinds of stoma",
+ "caption": "Where the stoma comes from sets its output, and so what to watch for. A healthy stoma of any kind is moist and red or pink.",
+ "alt": "Three boxes: colostomy from the colon, with formed or semi-formed stool; ileostomy from the ileum, with looser, more frequent output and a risk of dehydration; urostomy, draining urine continuously.",
+ "description": [
+  "Colostomy: from the colon; output usually formed or semi-formed stool.",
+  "Ileostomy: from the ileum; looser, more frequent output; risk of dehydration with high output.",
+  "Urostomy (ileal conduit): drains urine continuously."
+ ],
+ "terms": [
+  "Colostomy",
+  "colon",
+  "formed or semi-formed",
+  "Ileostomy",
+  "ileum",
+  "dehydration",
+  "Urostomy",
+  "ileal conduit",
+  "urine continuously",
+  "moist and red"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "expect": [
+  "Colostomy",
+  "Ileostomy",
+  "Urostomy"
+ ],
+ "blocks": [
+  {
+   "label": "Colostomy",
+   "col": 0,
+   "row": 0,
+   "note": "from the colon: formed or semi-formed stool",
+   "colour": "a3"
+  },
+  {
+   "label": "Ileostomy",
+   "col": 1,
+   "row": 0,
+   "note": "from the ileum: looser, more frequent; watch for dehydration",
+   "colour": "a1"
+  },
+  {
+   "label": "Urostomy",
+   "col": 2,
+   "row": 0,
+   "note": "ileal conduit: drains urine continuously",
+   "colour": "a4"
+  }
+ ]
+}

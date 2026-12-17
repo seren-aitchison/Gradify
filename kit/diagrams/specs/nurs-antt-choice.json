@@ -1,0 +1,41 @@
+{
+ "id": "nurs-antt-choice",
+ "renderer": "decision-tree",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Aseptic technique",
+ "title": "Standard or surgical ANTT?",
+ "caption": "The choice follows a risk assessment of the procedure and how easily you can protect the key parts. Either way, the key parts and key sites are never touched.",
+ "alt": "A decision: if the procedure is technically simple and short, with few key parts that can be protected easily, use standard ANTT with non-sterile gloves; if not, use surgical ANTT with sterile gloves and a critical aseptic field.",
+ "description": [
+  "Is the procedure technically simple and short, with few key parts that can be protected easily?",
+  "If yes: standard ANTT, for example IV drug administration or many simple dressings; non-sterile gloves are usually adequate.",
+  "If no, because it is complex or long, with large key sites or many key parts: surgical ANTT, for example central line insertion, with sterile gloves."
+ ],
+ "terms": [
+  "Standard ANTT",
+  "Surgical ANTT",
+  "key parts",
+  "key sites",
+  "Non-sterile gloves",
+  "Sterile gloves",
+  "central line insertion",
+  "IV drug administration"
+ ],
+ "start": "q",
+ "nodes": {
+  "q": {
+   "q": "Is the procedure technically simple and short, with few key parts that can be protected easily?",
+   "yes": "std",
+   "no": "surg"
+  },
+  "surg": {
+   "outcome": "Surgical ANTT: sterile gloves, critical aseptic field (e.g. central line insertion)",
+   "tone": "warn"
+  },
+  "std": {
+   "outcome": "Standard ANTT: non-sterile gloves usually adequate (e.g. IV drug administration)",
+   "tone": "good"
+  }
+ }
+}

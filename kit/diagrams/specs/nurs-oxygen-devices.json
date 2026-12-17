@@ -1,0 +1,59 @@
+{
+ "id": "nurs-oxygen-devices",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Oxygen therapy",
+ "title": "Oxygen delivery devices",
+ "caption": "The device sets how much oxygen, and how precisely, the person receives. A Venturi mask delivers a fixed percentage, which matters for anyone at risk of hypercapnic respiratory failure.",
+ "alt": "Four boxes from low to high concentration: nasal cannulae, simple face mask, Venturi mask (a fixed percentage) and reservoir (non-rebreathe) mask.",
+ "description": [
+  "Nasal cannulae: low flows; comfortable; allow eating and talking.",
+  "Simple face mask: medium concentrations.",
+  "Venturi mask: a fixed oxygen percentage, for precise control.",
+  "Reservoir (non-rebreathe) mask: high concentrations in critical illness."
+ ],
+ "terms": [
+  "Nasal cannulae",
+  "Simple face mask",
+  "Venturi masks",
+  "fixed oxygen percentage",
+  "Reservoir (non-rebreathe) mask",
+  "high concentrations",
+  "hypercapnic"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 112,
+ "blocks": [
+  {
+   "label": "Nasal cannulae",
+   "col": 0,
+   "row": 0,
+   "note": "low flows; can eat and talk",
+   "colour": "good"
+  },
+  {
+   "label": "Simple face mask",
+   "col": 1,
+   "row": 0,
+   "note": "medium concentrations",
+   "colour": "a5"
+  },
+  {
+   "label": "Venturi mask",
+   "col": 2,
+   "row": 0,
+   "note": "a fixed percentage: precise control",
+   "colour": "a1"
+  },
+  {
+   "label": "Reservoir mask",
+   "col": 3,
+   "row": 0,
+   "note": "non-rebreathe: high concentrations",
+   "colour": "bad"
+  }
+ ]
+}

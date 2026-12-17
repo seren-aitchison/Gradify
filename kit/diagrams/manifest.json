@@ -117688,7 +117688,13 @@
   ],
   "course": "nursing",
   "lesson": "Pressure ulcer risk assessment",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Pressure area care",
+    "unit": "u06"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -117701,6 +117707,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Pressure area care",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -119234,6 +119245,451 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-adult-bls": {
+  "title": "Adult basic life support, in order",
+  "caption": "Agonal gasps are not normal breathing: if breathing isn't normal, call and start compressions. Compress 5–6 cm deep at 100–120 a minute and attach an AED as soon as one arrives.",
+  "alt": "Seven steps: safety, response, airway, breathing for no more than 10 seconds, call for help, 30 compressions to 2 breaths, and attach the AED.",
+  "description": [
+   "Safety: make sure the environment is safe.",
+   "Response: check for a response and shout for help.",
+   "Airway: head tilt, chin lift.",
+   "Breathing: look, listen and feel for no more than 10 seconds; agonal breathing is not normal.",
+   "Call: 2222 in most UK hospitals, 999 in the community.",
+   "Compressions: 30 compressions then 2 breaths, 5–6 cm deep at 100–120 per minute.",
+   "AED: attach as soon as available and follow its prompts."
+  ],
+  "course": "nursing",
+  "lesson": "Basic life support",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Basic life support"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "7 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Safety → Response → Airway → Breathing → Call → Compressions → AED"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "13 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-antt-choice": {
+  "title": "Standard or surgical ANTT?",
+  "caption": "The choice follows a risk assessment of the procedure and how easily you can protect the key parts. Either way, the key parts and key sites are never touched.",
+  "alt": "A decision: if the procedure is technically simple and short, with few key parts that can be protected easily, use standard ANTT with non-sterile gloves; if not, use surgical ANTT with sterile gloves and a critical aseptic field.",
+  "description": [
+   "Is the procedure technically simple and short, with few key parts that can be protected easily?",
+   "If yes: standard ANTT, for example IV drug administration or many simple dressings; non-sterile gloves are usually adequate.",
+   "If no, because it is complex or long, with large key sites or many key parts: surgical ANTT, for example central line insertion, with sterile gloves."
+  ],
+  "course": "nursing",
+  "lesson": "Aseptic technique",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Aseptic technique"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "nurs-chain-of-survival": {
+  "title": "The chain of survival",
+  "caption": "Each link improves the chance of surviving a cardiac arrest. In hospital the first link matters most: most arrests follow deterioration that NEWS2 and escalation can catch.",
+  "alt": "A chain of four links: early recognition and call for help, early CPR, early defibrillation and post-resuscitation care.",
+  "description": [
+   "Early recognition and call for help, to prevent arrest where possible.",
+   "Early CPR.",
+   "Early defibrillation.",
+   "Post-resuscitation care."
+  ],
+  "course": "nursing",
+  "lesson": "Resuscitation principles",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Resuscitation principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Early recognition → Early CPR → Early defibrillation → Post-resuscitation care"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-five-moments": {
+  "title": "The WHO five moments for hand hygiene",
+  "caption": "Two moments protect the patient (before touching them, before a clean or aseptic procedure); three protect you and the environment (after body fluid exposure risk, after touching the patient, after touching their surroundings).",
+  "alt": "The patient in the centre with five moments around them: before touching a patient, before a clean or aseptic procedure, after body fluid exposure risk, after touching a patient, after touching a patient's surroundings.",
+  "description": [
+   "Moment 1: before touching a patient.",
+   "Moment 2: before a clean or aseptic procedure.",
+   "Moment 3: after body fluid exposure risk.",
+   "Moment 4: after touching a patient.",
+   "Moment 5: after touching a patient's surroundings."
+  ],
+  "course": "nursing",
+  "lesson": "Hand hygiene",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Hand hygiene"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "1 Before touching a patient, 2 Before a clean or aseptic procedure, 3 After body fluid exposure risk, 4 After touching a patient, 5 After touching a patient's surroundings"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-nutrition-steps": {
+  "title": "Stepping up nutrition support",
+  "caption": "Start with food and help to eat it, and move up a step only when the one below isn't enough. Anyone who has eaten little for days is at risk of refeeding syndrome when feeding restarts.",
+  "alt": "A chain of five steps from screening to parenteral nutrition: screen with MUST, support eating with food first, oral nutritional supplements, enteral tube feeding when the gut works, and parenteral nutrition when it can't be used.",
+  "description": [
+   "Screen on admission and regularly, for example with MUST.",
+   "Food first: protected mealtimes, help with eating, fortified foods and snacks.",
+   "Oral nutritional supplements when food first is not enough.",
+   "Enteral tube feeding when the gut works but oral intake is insufficient or unsafe.",
+   "Parenteral nutrition, intravenously, when the gut can't be used."
+  ],
+  "course": "nursing",
+  "lesson": "Nutrition support",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Nutrition support"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "steps are in the order the lesson gives",
+    "ok": true,
+    "detail": "Screen → Food first → Supplements → Enteral feeding → Parenteral nutrition"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-oxygen-devices": {
+  "title": "Oxygen delivery devices",
+  "caption": "The device sets how much oxygen, and how precisely, the person receives. A Venturi mask delivers a fixed percentage, which matters for anyone at risk of hypercapnic respiratory failure.",
+  "alt": "Four boxes from low to high concentration: nasal cannulae, simple face mask, Venturi mask (a fixed percentage) and reservoir (non-rebreathe) mask.",
+  "description": [
+   "Nasal cannulae: low flows; comfortable; allow eating and talking.",
+   "Simple face mask: medium concentrations.",
+   "Venturi mask: a fixed oxygen percentage, for precise control.",
+   "Reservoir (non-rebreathe) mask: high concentrations in critical illness."
+  ],
+  "course": "nursing",
+  "lesson": "Oxygen therapy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Oxygen therapy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-sicps": {
+  "title": "The ten standard infection control precautions",
+  "caption": "SICPs apply to every person, every time, because many infections can't be detected at the time of care. Transmission-based precautions are added on top when an infection is known or suspected; they never replace these.",
+  "alt": "Ten boxes: patient placement, hand hygiene, respiratory and cough hygiene, PPE, care equipment, the care environment, linen, blood and body fluid spillages, waste disposal, and occupational safety.",
+  "description": [
+   "Patient placement and assessment for infection risk.",
+   "Hand hygiene.",
+   "Respiratory and cough hygiene.",
+   "Personal protective equipment.",
+   "Safe management of care equipment.",
+   "Safe management of the care environment.",
+   "Safe management of linen.",
+   "Safe management of blood and body fluid spillages.",
+   "Safe disposal of waste, including sharps.",
+   "Occupational safety."
+  ],
+  "course": "nursing",
+  "lesson": "Standard infection precautions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Standard infection precautions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-stoma-types": {
+  "title": "Three kinds of stoma",
+  "caption": "Where the stoma comes from sets its output, and so what to watch for. A healthy stoma of any kind is moist and red or pink.",
+  "alt": "Three boxes: colostomy from the colon, with formed or semi-formed stool; ileostomy from the ileum, with looser, more frequent output and a risk of dehydration; urostomy, draining urine continuously.",
+  "description": [
+   "Colostomy: from the colon; output usually formed or semi-formed stool.",
+   "Ileostomy: from the ileum; looser, more frequent output; risk of dehydration with high output.",
+   "Urostomy (ileal conduit): drains urine continuously."
+  ],
+  "course": "nursing",
+  "lesson": "Stoma care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u06.js: Stoma care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "the blocks are exactly those the lesson names",
+    "ok": true,
+    "detail": "Colostomy, Ileostomy, Urostomy"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

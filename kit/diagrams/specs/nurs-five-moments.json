@@ -1,0 +1,52 @@
+{
+ "id": "nurs-five-moments",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Hand hygiene",
+ "title": "The WHO five moments for hand hygiene",
+ "caption": "Two moments protect the patient (before touching them, before a clean or aseptic procedure); three protect you and the environment (after body fluid exposure risk, after touching the patient, after touching their surroundings).",
+ "alt": "The patient in the centre with five moments around them: before touching a patient, before a clean or aseptic procedure, after body fluid exposure risk, after touching a patient, after touching a patient's surroundings.",
+ "description": [
+  "Moment 1: before touching a patient.",
+  "Moment 2: before a clean or aseptic procedure.",
+  "Moment 3: after body fluid exposure risk.",
+  "Moment 4: after touching a patient.",
+  "Moment 5: after touching a patient's surroundings."
+ ],
+ "terms": [
+  "Before touching a patient",
+  "Before a clean or aseptic procedure",
+  "After body fluid exposure risk",
+  "After touching a patient",
+  "After touching a patient's surroundings"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "The patient",
+  "note": "and their surroundings"
+ },
+ "arms": [
+  {
+   "label": "1 Before touching a patient",
+   "dir": 0
+  },
+  {
+   "label": "2 Before a clean or aseptic procedure",
+   "dir": 72
+  },
+  {
+   "label": "3 After body fluid exposure risk",
+   "dir": 144
+  },
+  {
+   "label": "4 After touching a patient",
+   "dir": 216
+  },
+  {
+   "label": "5 After touching a patient's surroundings",
+   "dir": 288
+  }
+ ]
+}

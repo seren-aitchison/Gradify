@@ -495,7 +495,7 @@ function radial(spec, W, narrow) {
   if (!narrow) {
     const R = Math.min(W * 0.36, 250), cx = W / 2, cy = y0 + R * 0.62 + 40, aw = 170;
     const Hh = hub(cx, cy - 35, 170);
-    const bs = arms.map((a, i) => { const ang = (typeof a.dir === "number" ? a.dir : (360 * i) / arms.length) * Math.PI / 180 - Math.PI / 2; return arm(a, cx + Math.cos(ang) * R * 1.15, cy + Math.sin(ang) * R * 0.62 - 28, aw, i); });
+    const bs = arms.map((a, i) => { const ang = (typeof a.dir === "number" ? a.dir : (360 * i) / arms.length) * Math.PI / 180 - Math.PI / 2; return arm(a, cx + Math.cos(ang) * Math.min(R * 1.15, W / 2 - aw / 2 - 8), cy + Math.sin(ang) * R * 0.62 - 28, aw, i); });
     for (const b of bs) s += inward ? link(b, Hh, { stroke: C.a2, w: 2.4 }) : link(Hh, b, { stroke: C.a2, w: 2.4 });
     for (const b of bs) s += b.s;
     return { s: s + Hh.s, H: cy + R * 0.62 + 80 };

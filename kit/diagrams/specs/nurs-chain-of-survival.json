@@ -1,0 +1,49 @@
+{
+ "id": "nurs-chain-of-survival",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Resuscitation principles",
+ "title": "The chain of survival",
+ "caption": "Each link improves the chance of surviving a cardiac arrest. In hospital the first link matters most: most arrests follow deterioration that NEWS2 and escalation can catch.",
+ "alt": "A chain of four links: early recognition and call for help, early CPR, early defibrillation and post-resuscitation care.",
+ "description": [
+  "Early recognition and call for help, to prevent arrest where possible.",
+  "Early CPR.",
+  "Early defibrillation.",
+  "Post-resuscitation care."
+ ],
+ "terms": [
+  "Early recognition",
+  "call for help",
+  "Early CPR",
+  "Early defibrillation",
+  "Post-resuscitation care",
+  "NEWS2"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Early recognition",
+  "Early CPR",
+  "Early defibrillation",
+  "Post-resuscitation care"
+ ],
+ "steps": [
+  {
+   "label": "Early recognition",
+   "note": "and call for help: prevent arrest"
+  },
+  {
+   "label": "Early CPR",
+   "note": "buys time"
+  },
+  {
+   "label": "Early defibrillation",
+   "note": "restarts the heart"
+  },
+  {
+   "label": "Post-resuscitation care",
+   "note": "restores quality of life"
+  }
+ ]
+}

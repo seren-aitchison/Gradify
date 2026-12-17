@@ -1,0 +1,110 @@
+{
+ "id": "nurs-sicps",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Standard infection precautions",
+ "title": "The ten standard infection control precautions",
+ "caption": "SICPs apply to every person, every time, because many infections can't be detected at the time of care. Transmission-based precautions are added on top when an infection is known or suspected; they never replace these.",
+ "alt": "Ten boxes: patient placement, hand hygiene, respiratory and cough hygiene, PPE, care equipment, the care environment, linen, blood and body fluid spillages, waste disposal, and occupational safety.",
+ "description": [
+  "Patient placement and assessment for infection risk.",
+  "Hand hygiene.",
+  "Respiratory and cough hygiene.",
+  "Personal protective equipment.",
+  "Safe management of care equipment.",
+  "Safe management of the care environment.",
+  "Safe management of linen.",
+  "Safe management of blood and body fluid spillages.",
+  "Safe disposal of waste, including sharps.",
+  "Occupational safety."
+ ],
+ "terms": [
+  "Patient placement",
+  "Hand hygiene",
+  "Respiratory and cough hygiene",
+  "Personal protective equipment",
+  "care equipment",
+  "care environment",
+  "linen",
+  "spillages",
+  "disposal of waste",
+  "Occupational safety"
+ ],
+ "cols": 5,
+ "rows": 2,
+ "cover": true,
+ "rowH": 92,
+ "blocks": [
+  {
+   "label": "Patient placement",
+   "col": 0,
+   "row": 0,
+   "note": "assess infection risk",
+   "colour": "a1"
+  },
+  {
+   "label": "Hand hygiene",
+   "col": 1,
+   "row": 0,
+   "note": "the five moments",
+   "colour": "a1"
+  },
+  {
+   "label": "Respiratory and cough hygiene",
+   "col": 2,
+   "row": 0,
+   "note": "catch it, bin it, kill it",
+   "colour": "a1"
+  },
+  {
+   "label": "PPE",
+   "col": 3,
+   "row": 0,
+   "note": "chosen by risk",
+   "colour": "a5"
+  },
+  {
+   "label": "Care equipment",
+   "col": 4,
+   "row": 0,
+   "note": "single use, or decontaminated",
+   "colour": "a5"
+  },
+  {
+   "label": "Care environment",
+   "col": 0,
+   "row": 1,
+   "note": "cleaning",
+   "colour": "a4"
+  },
+  {
+   "label": "Linen",
+   "col": 1,
+   "row": 1,
+   "note": "safe handling",
+   "colour": "a4"
+  },
+  {
+   "label": "Spillages",
+   "col": 2,
+   "row": 1,
+   "note": "blood and body fluids",
+   "colour": "a3"
+  },
+  {
+   "label": "Waste",
+   "col": 3,
+   "row": 1,
+   "note": "including sharps",
+   "colour": "a3"
+  },
+  {
+   "label": "Occupational safety",
+   "col": 4,
+   "row": 1,
+   "note": "e.g. sharps injuries",
+   "colour": "a2"
+  }
+ ]
+}

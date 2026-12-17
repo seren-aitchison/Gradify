@@ -18,6 +18,7 @@ H: The five moments (WHO)
 - **After body fluid exposure risk.**
 - **After touching a patient.**
 - **After touching a patient's surroundings.**
+D: nurs-five-moments
 H: Rub or wash?
 - **Alcohol-based hand rub** is the usual choice when hands are visibly clean: faster, kinder to skin and effective against most organisms.
 - **Soap and water** when hands are visibly soiled; when caring for someone with vomiting or diarrhoea, or suspected or known *Clostridioides difficile* or norovirus (alcohol doesn't reliably kill spores or norovirus); and after using the toilet.
@@ -64,6 +65,7 @@ H: The components (as set out in the national IPC manuals)
 - **Safe management of blood and body fluid spillages.**
 - **Safe disposal of waste**, including sharps.
 - **Occupational safety**: preventing and managing exposure (for example, sharps injuries).
+D: nurs-sicps
 H: Transmission-based precautions
 P: When an infection is known or suspected, transmission-based precautions are added on top of SICPs: contact, droplet or airborne precautions, often with isolation. They never replace SICPs.
 H: Across the UK
@@ -135,6 +137,7 @@ H: Standard and surgical ANTT
 - **Standard ANTT**: for technically simple, short procedures with few key parts that can be protected easily (for example, IV drug administration, many simple wound dressings). Non-sterile gloves are usually adequate.
 - **Surgical ANTT**: for complex or long procedures, large key sites or many key parts that can't easily be protected (for example, central line insertion, urinary catheterisation in many policies). Sterile gloves and a critical aseptic field are used.
 - The choice depends on a risk assessment of the procedure and the practitioner's ability to protect key parts.
+D: nurs-antt-choice
 H: Common breaches
 - Touching a key part (for example, a syringe tip or the end of a line).
 - Placing key parts on an unclean surface.
@@ -244,6 +247,7 @@ H: aSSKINg
 - **I**ncontinence and moisture: skin cleansing and barrier products.
 - **N**utrition and hydration.
 - **g**iving information to the person and carers.
+D: nurs-asskking
 H: Repositioning
 - Frequency set by assessment (NICE suggests, for example, at least every 6 hours for adults at risk and at least every 4 hours at high risk, adjusted to the person); document on a repositioning chart.
 - Use the 30-degree tilt and avoid positioning on existing pressure damage; use handling equipment to avoid shear.
@@ -432,6 +436,7 @@ H: Supporting eating and drinking
 H: Artificial nutrition
 - **Enteral tube feeding** when the gut works but oral intake is insufficient or unsafe (next lesson).
 - **Parenteral nutrition** when the gut can't be used; given intravenously under specialist supervision.
+D: nurs-nutrition-steps
 H: Refeeding problems
 P: People who have eaten little for days, are very underweight or have lost weight rapidly are at risk of refeeding syndrome: dangerous shifts in phosphate, potassium and magnesium when feeding restarts. Feeding is started cautiously, with blood monitoring, under medical and dietetic advice.
 K: Screen, plan, support eating, and escalate to dietetic care when needed; recognise refeeding risk.
@@ -510,6 +515,7 @@ H: Devices (examples)
 - **Reservoir (non-rebreathe) mask**: high concentrations in critical illness, at the flow the manufacturer specifies.
 - **Humidification** for some people on high flows or with thick secretions, as policy directs.
 - **High-flow nasal oxygen** and **non-invasive ventilation**: specialist therapies.
+D: nurs-oxygen-devices
 H: Monitoring and safety
 - Monitor SpO2, respiratory rate and clinical state; record the device and flow on the observation chart (NEWS2 adds 2 for supplemental oxygen).
 - Titrate (adjust) to the target as prescribed; escalate rising oxygen needs.
@@ -916,6 +922,7 @@ H: The chain of survival
 - Early CPR.
 - Early defibrillation.
 - Post-resuscitation care.
+D: nurs-chain-of-survival
 H: In hospital
 - Most in-hospital arrests are preceded by deterioration: NEWS2 and escalation prevent many.
 - The first responder recognises the arrest, calls the resuscitation team (2222 in most UK hospitals), starts CPR and gets the defibrillator; others bring equipment and support.
@@ -957,6 +964,7 @@ H: Adult BLS (summary of the Resuscitation Council UK approach)
 - **Call**: in hospital, the resuscitation team (2222 in most UK hospitals); in the community, 999, using a phone on speaker where possible.
 - **Compressions**: start 30 compressions then 2 breaths (30:2), or compressions only if you can't give breaths.
 - **AED**: attach as soon as available and follow its prompts.
+D: nurs-adult-bls
 H: High-quality compressions
 - Centre of the chest, depth 5–6 cm, rate 100–120 per minute.
 - Allow full recoil; minimise interruptions; swap compressors about every 2 minutes to avoid fatigue.
@@ -1169,6 +1177,7 @@ H: Types
 - **Colostomy**: from the colon; output usually formed or semi-formed stool.
 - **Ileostomy**: from the ileum; output looser and more frequent; risk of dehydration with high output.
 - **Urostomy** (ileal conduit): drains urine continuously.
+D: nurs-stoma-types
 H: Observation
 - A healthy stoma is moist and red or pink.
 - Report a stoma that is dusky, purple or black (ischaemia), retracted, prolapsed, bleeding, or with no output for an unexpected period.

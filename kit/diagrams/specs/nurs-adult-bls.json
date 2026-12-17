@@ -1,0 +1,74 @@
+{
+ "id": "nurs-adult-bls",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u06",
+ "lesson": "Basic life support",
+ "title": "Adult basic life support, in order",
+ "caption": "Agonal gasps are not normal breathing: if breathing isn't normal, call and start compressions. Compress 5–6 cm deep at 100–120 a minute and attach an AED as soon as one arrives.",
+ "alt": "Seven steps: safety, response, airway, breathing for no more than 10 seconds, call for help, 30 compressions to 2 breaths, and attach the AED.",
+ "description": [
+  "Safety: make sure the environment is safe.",
+  "Response: check for a response and shout for help.",
+  "Airway: head tilt, chin lift.",
+  "Breathing: look, listen and feel for no more than 10 seconds; agonal breathing is not normal.",
+  "Call: 2222 in most UK hospitals, 999 in the community.",
+  "Compressions: 30 compressions then 2 breaths, 5–6 cm deep at 100–120 per minute.",
+  "AED: attach as soon as available and follow its prompts."
+ ],
+ "terms": [
+  "Safety",
+  "Response",
+  "Airway",
+  "head tilt, chin lift",
+  "Breathing",
+  "10 seconds",
+  "agonal breathing",
+  "2222",
+  "999",
+  "30:2",
+  "5–6 cm",
+  "100–120 per minute",
+  "AED"
+ ],
+ "kind": "chain",
+ "expect": [
+  "Safety",
+  "Response",
+  "Airway",
+  "Breathing",
+  "Call",
+  "Compressions",
+  "AED"
+ ],
+ "steps": [
+  {
+   "label": "Safety",
+   "note": "is the environment safe?"
+  },
+  {
+   "label": "Response",
+   "note": "check, and shout for help"
+  },
+  {
+   "label": "Airway",
+   "note": "head tilt, chin lift"
+  },
+  {
+   "label": "Breathing",
+   "note": "no more than 10 seconds; agonal gasps aren't normal"
+  },
+  {
+   "label": "Call",
+   "note": "2222 in hospital, 999 outside"
+  },
+  {
+   "label": "Compressions",
+   "note": "30:2, 5–6 cm deep, 100–120 per minute"
+  },
+  {
+   "label": "AED",
+   "note": "attach as soon as available, follow prompts"
+  }
+ ]
+}
