@@ -1,0 +1,77 @@
+// Teacher classes (supabase/migrations/20261231130000_classes.sql) against real PostgreSQL: a teacher's own classes
+// only, students join with a code and nickname and no account, see only their own tasks, and send back a score the
+// server checks; the teacher sees nicknames and scores and never a student's secret.
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readdir, readFile } from "node:fs/promises";
+import { tempDb } from "../scripts/pg-rehearsal.mjs";
+import { destructive } from "../scripts/supabase-admin.mjs";
+
+const TEA = "00000000-0000-4000-8000-0000000000c1", OTH = "00000000-0000-4000-8000-0000000000c2";
+async function db() {
+  const d = await tempDb();
+  await d.sql(`grant usage on schema public to anon, authenticated, service_role;
+    alter default privileges in schema public grant all on tables to anon, authenticated, service_role;
+    alter default privileges in schema public grant execute on functions to anon, authenticated, service_role;`);
+  const dir = new URL("../supabase/migrations/", import.meta.url);
+  for (const f of (await readdir(dir)).filter((f) => f.endsWith(".sql")).sort()) await d.sql(await readFile(new URL(f, dir), "utf8"));
+  await d.sql(`insert into auth.users (id, email) values ('${TEA}', 't@x'), ('${OTH}', 'o@x')`);
+  const as = (uid, q) => d.sql(`set role authenticated; set request.jwt.claim.sub = '${uid}'; ${q};`).finally(() => d.sql("reset role; reset request.jwt.claim.sub;"));
+  const anon = (q) => d.sql(`set role anon; ${q};`).finally(() => d.sql("reset role;"));
+  return { d, as, anon };
+}
+const one = async (p) => Object.values((await p)[0])[0];
+const cards = (n) => JSON.stringify(Array.from({ length: n }, (_, i) => ({ front: `Q${i}`, back: `A${i}`, junk: "dropped" })));
+
+test("the migration passes the safety allowlist", async () => {
+  assert.deepEqual(destructive(await readFile(new URL("../supabase/migrations/20261231130000_classes.sql", import.meta.url), "utf8")), []);
+});
+
+test("a class: made by a signed-in teacher, joined with its code and a nickname, tasks set and done, results seen", async () => {
+  const { d, as, anon } = await db();
+  const made = await one(as(TEA, `select public.class_create('<b>Year 11 Bio</b>')`));
+  assert.equal(made.ok, true); assert.match(made.code, /^[A-HJ-NP-Z2-9]{6}$/);
+  await assert.rejects(anon(`select public.class_create('x')`), "no account, no class");
+  assert.equal((await one(anon(`select public.class_preview('${made.code.toLowerCase()}')`))).name, "bYear 11 Bio/b", "tags are stripped, codes are case-insensitive");
+  const a = await one(anon(`select public.class_join('${made.code}', ' Ada <3 ')`)), a2 = await one(anon(`select public.class_join('${made.code}', 'ada <3')`));
+  assert.equal(a.ok, true); assert.equal(a.nick, "Ada 3"); assert.equal(a2.nick, "ada 3 2", "nicknames are unique ignoring case");
+  assert.equal((await one(anon(`select public.class_join('${made.code}', '   ')`))).reason, "name"); assert.equal((await one(anon(`select public.class_join('ZZZZZZ', 'x')`))).reason, "missing");
+  // the task: only front and back survive, fewer than three cards refused, not someone else's class
+  assert.equal((await one(as(TEA, `select public.class_assign('${made.id}', 'Cells', '${cards(2)}'::jsonb, null)`))).reason, "too few");
+  assert.equal((await one(as(OTH, `select public.class_assign('${made.id}', 'Cells', '${cards(5)}'::jsonb, null)`))).reason, "not yours");
+  const t = await one(as(TEA, `select public.class_assign('${made.id}', 'Cells', '${cards(5)}'::jsonb, '2027-01-10')`)); assert.equal(t.ok, true); assert.equal(t.cards, 5);
+  const mine = await one(anon(`select public.class_mine('${a.token}')`));
+  assert.equal(mine.tasks.length, 1); assert.equal(mine.tasks[0].cards.length, 5); assert.deepEqual(Object.keys(mine.tasks[0].cards[0]).sort(), ["back", "front"]); assert.equal(mine.tasks[0].result, null);
+  // the score is checked against the task: the right total, never more than the total, and the best one is kept
+  assert.equal((await one(anon(`select public.class_submit('${a.token}', '${t.id}', 9, 5)`))).reason, "score");
+  assert.equal((await one(anon(`select public.class_submit('${a.token}', '${t.id}', 3, 4)`))).reason, "score");
+  assert.equal((await one(anon(`select public.class_submit('nope', '${t.id}', 3, 5)`))).reason, "missing");
+  assert.equal((await one(anon(`select public.class_submit('${a.token}', '${t.id}', 3, 5)`))).ok, true);
+  assert.equal((await one(anon(`select public.class_submit('${a.token}', '${t.id}', 2, 5)`))).ok, true);
+  assert.equal((await one(anon(`select public.class_mine('${a.token}')`))).tasks[0].result.score, 3, "a worse retry doesn't lower the score");
+  // the teacher sees nicknames and scores, never a token; another teacher sees nothing
+  const dash = await one(as(TEA, `select public.class_dashboard('${made.id}')`));
+  assert.equal(dash.students.length, 2); assert.equal(dash.results.length, 1); assert.equal(dash.results[0].score, 3);
+  assert.ok(!JSON.stringify(dash).includes(a.token), "a student's secret never reaches the teacher");
+  assert.equal((await one(as(OTH, `select public.class_dashboard('${made.id}')`))).ok, false);
+  assert.equal((await one(as(TEA, `select jsonb_array_length(public.my_classes())`))), 1); assert.equal((await one(as(OTH, `select jsonb_array_length(public.my_classes())`))), 0);
+  // tables can't be read or written directly by anyone
+  await assert.rejects(anon(`select * from public.class_students`)); await assert.rejects(as(TEA, `select * from public.class_results`));
+  // removing a student, leaving, archiving
+  assert.equal(await one(as(OTH, `select public.class_remove_student('${dash.students[0].id}')`)), false, "not your class");
+  assert.equal(await one(as(TEA, `select public.class_remove_student('${dash.students[0].id}')`)), true);
+  assert.equal(await one(anon(`select public.class_leave('${a2.token}')`)), true);
+  assert.equal(await one(as(TEA, `select public.class_archive('${made.id}')`)), true);
+  assert.equal((await one(anon(`select public.class_preview('${made.code}')`))).ok, false, "an archived class can't be joined");
+  await d.close();
+});
+
+test("limits: ten classes a teacher, sixty students a class", async () => {
+  const { d, as, anon } = await db();
+  let last; for (let i = 0; i < 11; i++) last = await one(as(TEA, `select public.class_create('C${i}')`));
+  assert.equal(last.reason, "limit");
+  const c = await one(as(OTH, `select public.class_create('Big')`));
+  for (let i = 0; i < 60; i++) await anon(`select public.class_join('${c.code}', 'S${i}')`);
+  assert.equal((await one(anon(`select public.class_join('${c.code}', 'One more')`))).reason, "full");
+  await d.close();
+});

@@ -79,6 +79,7 @@ const { renderWork } = lazyModule(() => import("./work-views.js"), ["renderWork"
 const { renderSocial, renderId, renderConnect, renderPeople, renderCircles, renderProofOfDay, renderSwipe } = lazyModule(() => import("./social-views.js"), ["renderSocial", "renderId", "renderConnect", "renderPeople", "renderCircles", "renderProofOfDay", "renderSwipe"]);
 const { renderPrint } = lazyModule(() => import("./print-views.js"), ["renderPrint"]);
 const { renderLive } = lazyModule(() => import("./live-views.js"), ["renderLive"]);
+const { renderClasses, renderClassStudent } = lazyModule(() => import("./class-views.js"), ["renderClasses", "renderClassStudent"]);
 const { renderAiTools } = lazyModule(() => import("./ai-views.js"), ["renderAiTools"]);
 const { renderStudio, renderVision, firstMinute } = lazyModule(() => import("./studio-views.js"), ["renderStudio", "renderVision", "firstMinute"]);
 const { renderCareer } = lazyModule(() => import("./career-views.js"), ["renderCareer"]);
@@ -294,6 +295,9 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   ai: (a) => renderSupport((v, c) => renderAiTools(v, c, a)),
   // live quiz game (kit/app/live-views.js, kit/live/): host from a flashcard set, players join with a code
   live: (a, more) => renderSupport((v, c) => renderLive(v, c, a, more)),
+  // teacher classes (kit/app/class-views.js): a teacher sets flashcard sets as tasks; students join with a code and a nickname
+  classes: (a) => renderSupport((v, c) => renderClasses(v, c, a)),
+  class: (a, more) => renderSupport((v) => renderClassStudent(v, a, more)),
   studio: (a, more) => renderSupport((v, c) => renderStudio(v, c, a, more)), vision: (a) => renderSupport((v, c) => renderVision(v, c, a)),
   qualifications: () => renderSupport(renderQualifications), bring: () => renderSupport(renderBring), request: (a) => renderSupport((v, c) => renderRequest(v, c, a)), chapter: () => renderSupport(renderChapter), career: () => renderSupport(renderCareer),
   ...(LOCAL_EXCHANGE ? { exchange: () => renderSupport(renderExchange) } : {}) };
@@ -2352,6 +2356,7 @@ async function renderAccount() {
     ${user ? `<article class="panel glass plan-panel" id="plan-panel" aria-live="polite"><h3>Your plan</h3><p class="sub">Checking your plan…</p></article>` : ""}
     ${academicPanelHtml(learnerOf(profile), { site: SITE || profile.site })}
     <article class="panel glass"><div class="panel-head"><div><h3>Live quiz</h3><p class="sub">Run a quiz from a flashcard set for your class or study group. Everyone joins on their own phone with a code, answers against the clock and sees the leaderboard. No accounts needed to play.</p></div><a class="btn btn-ghost pp-btn" href="#/live">${icon("people")}<span>Host or join</span></a></div></article>
+    <article class="panel glass"><div class="panel-head"><div><h3>Classes</h3><p class="sub">Teachers: make a class, set a flashcard set as a task and see who has done it. Students join with a code and a nickname, no account.</p></div><a class="btn btn-ghost pp-btn" href="#/classes">${icon("people")}<span>Your classes</span></a> <a class="btn btn-ghost pp-btn" href="#/class">${icon("book")}<span>My tasks</span></a></div></article>
     <article class="panel glass"><div class="panel-head"><div><h3>AI study tools</h3><p class="sub">Summarise a lecture, predict your exam and plan revision, make a practice exam or a podcast from your notes, and check your notes against your syllabus. A free voice quiz reads your flashcards aloud.</p></div><a class="btn btn-ghost pp-btn" href="#/ai">${icon("sparkles")}<span>Open</span></a></div></article>
     <article class="panel glass"><div class="panel-head"><div><h3>Studio</h3><p class="sub">Colours, app icon, notification sound, widgets on your cards, and a setup to share or remix. All free.</p></div><a class="btn btn-ghost pp-btn" href="#/studio">${icon("palette")}<span>Studio</span></a></div></article>
     ${user && !/^JuniorGradify$/.test(SITE || profile.site || "") ? `<article class="panel glass"><div class="panel-head"><div><h3>Visibility and people</h3><p class="sub">Solo by default. Connect with people you choose by Gradify ID, give props, join a circle. No counts, no rankings, no directory.</p></div><a class="btn btn-ghost pp-btn" href="#/social">${icon("lock")}<span>Visibility</span></a></div></article>` : ""}

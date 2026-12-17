@@ -266,3 +266,12 @@ test("the share card: words say the rank and link to Gradify; no canvas means no
   assert.ok(shareText({ rank: 2, total: 5, score: 1 }).includes("https://getgradify.com"));
   const keep = globalThis.document; globalThis.document = undefined; assert.equal(await cardBlob({ name: "A", rank: 1, score: 1, correct: 1, total: 1 }), null); globalThis.document = keep;
 });
+
+test("true or false questions: two options, the right one is marked, the true answer is kept for the review set", () => {
+  const cards = ["a", "b", "c", "d", "e", "f"].map((x, i) => ({ id: `c${i}`, front: `Q ${x}`, back: `A ${x}`, topic: "T" }));
+  const tf = buildQuestions(cards, { count: 6, style: "truefalse" }).questions;
+  assert.ok(tf.every((q) => q.kind === "truefalse" && q.options.join() === "True,False" && q.prompt.startsWith("True or false?")));
+  for (const q of tf) { const shown = q.prompt.split("→ ")[1]; assert.equal(q.answer === 0, shown === q.right, "True exactly when the answer shown is the real one"); }
+  const mixed = buildQuestions(cards, { count: 6, style: "mixed" }).questions; assert.equal(mixed.filter((q) => q.kind === "truefalse").length, 2); assert.ok(mixed.some((q) => q.options.length === 4));
+  assert.ok(buildQuestions(cards, { count: 3 }).questions.every((q) => !q.kind), "multiple choice stays the default");
+});

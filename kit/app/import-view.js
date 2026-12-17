@@ -35,6 +35,7 @@ export async function renderImport(view, opts) {
       <label class="dropzone" id="imp-drop"><input type="file" id="imp-file" accept=".csv,.tsv,.txt,.json,.xlsx,text/csv,text/plain,application/json,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" data-no-draft><span class="dz-ico">${icon("upload")}</span><span><b><span class="dz-mouse">Drop a file here or choose one</span><span class="dz-touch">Choose a file</span></b><em>CSV, TSV, Anki or Quizlet .txt export, JSON</em></span></label>
       <label class="sr-only" for="imp-text">Or paste</label>
       <textarea id="imp-text" name="text" rows="6" placeholder="…or paste: one card per line, e.g.\nmitosis - cell division making two identical cells"></textarea>
+      <div class="yt-add"><label class="sr-only" for="imp-link">Google Sheet link</label><input id="imp-link" type="url" inputmode="url" placeholder="…or a Google Sheet link (shared as “Anyone with the link”)" autocomplete="off"><button type="button" class="btn btn-ghost" id="imp-link-go"><span>Get the sheet</span></button></div><p class="sub" id="imp-link-msg" aria-live="polite"></p>
     </form>
     <div id="imp-preview" aria-live="polite"></div>
   </section>`;
@@ -73,6 +74,15 @@ export async function renderImport(view, opts) {
     $("#imp-text").value = text; analyse();
   }
   $("#imp-file").addEventListener("change", (e) => take(e.target.files[0]));
+  // a Google Sheet shared with "anyone with the link": read by the drive-import function and handled like any pasted lines
+  $("#imp-link-go").addEventListener("click", async () => {
+    const url = $("#imp-link").value.trim(), msg = $("#imp-link-msg"); if (!url) return;
+    msg.textContent = "Reading the sheet…";
+    try {
+      const { callFunction } = await import("../data/functions.js"), d = await callFunction(store, "drive-import", { url }, { fallback: "Couldn't read that Google file." });
+      name = `${d.title}.csv`; text = d.text; $("#imp-text").value = text; msg.textContent = ""; analyse();
+    } catch (err) { msg.textContent = err.message || "Couldn't read that sheet."; }
+  });
   const zone = $("#imp-drop");
   zone.addEventListener("dragover", (e) => { e.preventDefault(); zone.classList.add("over"); });
   zone.addEventListener("dragleave", () => zone.classList.remove("over"));

@@ -1,0 +1,120 @@
+// Classes: #/classes (a teacher's classes: make one, share its code and link, set a flashcard set as a task, see who has
+// done it), #/class (a student's tasks) and #/class/join/<code>. Students need no account, only a nickname.
+// Teachers see nicknames and scores and nothing else; a student's token never leaves their device (kit/data/classes.js).
+import { esc } from "../core/text.js";
+import { icon } from "../core/icons.js";
+import { SUPABASE_URL, SUPABASE_ANON_KEY } from "../../gradify.config.js";
+import { cloudConfigured, loadSupabase } from "../data/store.js";
+import { teacher, student, savedToken, saveToken, dashboardCsv, taskStats, shuffle } from "../data/classes.js";
+import { qrSvg } from "../wallet/qr.js";
+import { confetti } from "../live/confetti.js";
+import { cue } from "../live/sounds.js";
+import { confirmDestructive } from "../ui/overlay.js";
+import { CSS } from "./live-views.js";   // the live quiz's look (tiles, big text, rainbow bar), shared
+const ok = (title, body, confirm) => confirmDestructive({ title, body, confirm });
+
+const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
+const head = (title, back = "#/cards") => `<header class="sup-head"><a class="sup-back" href="${back}" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("people")}${esc(title)}</span></header>`;
+const joinLink = (code) => `${location.origin}${location.pathname.replace(/[^/]*$/, "")}app.html#/class/join/${code}`;
+const REASONS = { "signed out": "Sign in to run a class.", limit: "That's the limit for now. Archive a class you've finished with, then try again.", name: "Give it a name.", "too few": "A task needs at least three cards.", full: "That class is full (60 students).", missing: "That class code isn't right, or the class has finished.", offline: "Classes need Gradify's online service, which isn't available here.", "not yours": "That isn't one of your classes." };
+const say = (r, fallback = "Something went wrong. Try again.") => REASONS[r?.reason] || fallback;
+async function anonClient() {
+  if (!cloudConfigured() || !(await loadSupabase())) throw new Error(REASONS.offline);
+  return window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false } });
+}
+
+// ---------- the teacher ----------
+export async function renderClasses(view, c, arg) {
+  const api = teacher(c.store);
+  if (arg && arg !== "new") return renderClass(view, c, api, arg);
+  const mine = await api.mine();
+  view.innerHTML = `${CSS}<section class="sup classes">${head("Your classes")}<p class="sub">Make a class, share its code, set a flashcard set as a task and see who has done it. Students need no account: just a nickname. You see nicknames and scores, nothing else.</p>
+    <form id="cl-new" class="panel glass"><label class="field"><span>Class name</span><input id="cl-name" maxlength="60" placeholder="e.g. Year 11 Biology" required></label><p>${btn("Make the class", 'type="submit"', true)}</p><p id="cl-msg" class="sub" aria-live="polite"></p></form>
+    ${mine.length ? `<ul class="cl-list">${mine.map((k) => `<li class="panel glass"><a href="#/classes/${esc(k.id)}"><b>${esc(k.name)}</b><span class="sub">Code ${esc(k.code)} · ${k.students} student${k.students === 1 ? "" : "s"} · ${k.tasks} task${k.tasks === 1 ? "" : "s"}</span></a></li>`).join("")}</ul>` : `<p class="sub">No classes yet.</p>`}</section>`;
+  view.querySelector("#cl-new").addEventListener("submit", async (e) => {
+    e.preventDefault(); const r = await api.create(view.querySelector("#cl-name").value);
+    if (r?.ok) location.hash = `#/classes/${r.id}`; else view.querySelector("#cl-msg").textContent = say(r);
+  });
+}
+
+async function renderClass(view, c, api, id) {
+  const d = await api.dashboard(id);
+  if (!d?.ok) { view.innerHTML = `${CSS}<section class="sup classes">${head("Class", "#/classes")}<p>${esc(say(d, "Couldn't open that class."))}</p></section>`; return; }
+  const docs = (await c.store.listDocuments().catch(() => [])).filter((x) => x.title), by = new Map((d.results || []).map((r) => [`${r.task}|${r.student}`, r])), st = taskStats(d);
+  view.innerHTML = `${CSS}<section class="sup classes">${head(d.name, "#/classes")}
+    <div class="panel glass cl-join"><div><p class="sub">Students go to <b>${esc(joinLink(d.code).replace(/^https?:\/\//, ""))}</b> or choose Classes in Gradify and enter</p><p class="lg-code" style="font:800 44px ui-monospace,monospace;letter-spacing:.12em">${esc(d.code)}</p>${btn("Copy the link", 'data-act="copy"')}</div><div class="lg-qr" style="line-height:0">${qrSvg(joinLink(d.code), { label: `QR code to join ${d.name}`, size: 150 })}</div></div>
+    <form id="cl-task" class="panel glass"><h3>Set a task</h3><label class="field"><span>Flashcard set</span><select id="cl-set">${docs.length ? docs.map((x) => `<option value="${esc(x.id)}">${esc(x.title)}</option>`).join("") : `<option value="">You have no sets yet</option>`}</select></label>
+      <label class="field"><span>Due (optional)</span><input id="cl-due" type="date"></label><p>${btn("Set the task", 'type="submit"', true)}</p><p id="cl-msg" class="sub" aria-live="polite"></p>${docs.length ? "" : `<p><a href="#/new">Make a set from your notes</a> first.</p>`}</form>
+    <div class="panel glass"><h3>Results</h3>${!d.tasks.length ? `<p class="sub">No tasks yet.</p>` : `<div class="cl-grid" style="overflow:auto"><table><thead><tr><th>Student</th>${d.tasks.map((t, i) => `<th><span>${esc(t.title)}</span><br><small>${st[i].done}/${st[i].of} done${st[i].avg != null ? ` · ${st[i].avg}% avg` : ""}</small> <button type="button" class="src-x" data-rmtask="${esc(t.id)}" aria-label="Remove task ${esc(t.title)}">${icon("x")}</button></th>`).join("")}</tr></thead>
+      <tbody>${d.students.map((s) => `<tr><th scope="row">${esc(s.nick)} <button type="button" class="src-x" data-rmstu="${esc(s.id)}" aria-label="Remove ${esc(s.nick)}">${icon("x")}</button></th>${d.tasks.map((t) => { const r = by.get(`${t.id}|${s.id}`); return `<td>${r ? `${r.score}/${r.total}` : `<span class="sub">–</span>`}</td>`; }).join("")}</tr>`).join("") || `<tr><td colspan="${d.tasks.length + 1}" class="sub">Nobody has joined yet.</td></tr>`}</tbody></table></div>`}
+      <p>${btn("Download results (CSV)", 'data-act="csv"')} ${btn("Finish this class", 'data-act="archive"')}</p></div></section>`;
+  const $ = (s) => view.querySelector(s);
+  $("#cl-task").addEventListener("submit", async (e) => {
+    e.preventDefault(); const msg = $("#cl-msg"), set = $("#cl-set").value; if (!set) return;
+    const cards = (await c.store.listCards({ documentId: set })).filter((k) => k.front && k.back), title = docs.find((x) => x.id === set)?.title || "Task";
+    if (cards.length < 3) { msg.textContent = REASONS["too few"]; return; }
+    const r = await api.assign(id, title, cards.slice(0, 60), $("#cl-due").value);
+    if (r?.ok) renderClass(view, c, api, id); else msg.textContent = say(r);
+  });
+  view.onclick = async (e) => {
+    const rt = e.target.closest("[data-rmtask]"), rs = e.target.closest("[data-rmstu]"), act = e.target.closest("[data-act]")?.dataset.act;
+    if (rt && await ok("Remove this task?", "Its results go too.", "Remove the task")) { await api.removeTask(rt.dataset.rmtask); renderClass(view, c, api, id); }
+    else if (rs && await ok("Remove this student?", "Their results go too.", "Remove")) { await api.removeStudent(rs.dataset.rmstu); renderClass(view, c, api, id); }
+    else if (act === "copy") navigator.clipboard?.writeText(joinLink(d.code));
+    else if (act === "csv") import("../ui/quick-actions.js").then(({ download }) => download(`gradify-class-${d.code}.csv`, `\ufeff${dashboardCsv(d)}`, "text/csv"));
+    else if (act === "archive" && await ok("Finish this class?", "Students will no longer be able to open it.", "Finish the class")) { await api.archive(id); location.hash = "#/classes"; }
+  };
+}
+
+// ---------- a student ----------
+export async function renderClassStudent(view, arg, more = []) {
+  let api;
+  try { api = student(await anonClient()); } catch (err) { view.innerHTML = `${CSS}<section class="sup classes">${head("Class")}<p>${esc(err.message)}</p></section>`; return; }
+  if (arg === "join") return joinForm(view, api, String(more[0] || "").toUpperCase());
+  const token = savedToken();
+  if (!token) return joinForm(view, api, "");
+  const m = await api.mine(token);
+  if (!m?.ok) { saveToken(""); return joinForm(view, api, ""); }
+  drawTasks(view, api, token, m);
+}
+
+function joinForm(view, api, code) {
+  view.innerHTML = `${CSS}<section class="sup classes">${head("Join your class")}<form id="cl-join" class="panel glass"><label class="field"><span>Class code</span><input id="cl-code" value="${esc(code)}" maxlength="6" autocapitalize="characters" autocomplete="off" style="font:700 22px ui-monospace,monospace;letter-spacing:.1em" required></label>
+    <label class="field"><span>Your nickname</span><input id="cl-nick" maxlength="20" autocomplete="nickname" placeholder="What should your teacher call you?" required></label><p>${btn("Join", 'type="submit"', true)}</p>
+    <p class="sub">Use a nickname, not your full name. Your teacher sees your nickname and how you did on tasks. Nothing else is collected: no email, no account.</p><p id="cl-msg" class="sub" aria-live="polite"></p></form></section>`;
+  view.querySelector("#cl-join").addEventListener("submit", async (e) => {
+    e.preventDefault(); const r = await api.join(view.querySelector("#cl-code").value, view.querySelector("#cl-nick").value);
+    if (!r?.ok) { view.querySelector("#cl-msg").textContent = say(r); return; }
+    saveToken(r.token); drawTasks(view, api, r.token, await api.mine(r.token));
+  });
+}
+
+export function drawTasks(view, api, token, m) {
+  view.innerHTML = `${CSS}<section class="sup classes">${head(m.class)}<p class="sub">Hi ${esc(m.nick)}. ${m.tasks.length ? "Your tasks:" : "Nothing set yet. Check back soon."}</p>
+    <ul class="cl-list">${m.tasks.map((t) => `<li class="panel glass"><b>${esc(t.title)}</b><span class="sub">${t.cards.length} cards${t.due ? ` · due ${esc(t.due)}` : ""}${t.result ? ` · best ${t.result.score}/${t.result.total}` : ""}</span><p>${btn(t.result ? "Do it again" : "Start", `data-task="${esc(t.id)}"`, !t.result)}</p></li>`).join("")}</ul>
+    <p>${btn("Leave this class", 'data-leave')}</p></section>`;
+  view.onclick = async (e) => {
+    const go = e.target.closest("[data-task]"); if (go) return runTask(view, api, token, m, m.tasks.find((t) => t.id === go.dataset.task));
+    if (e.target.closest("[data-leave]") && await ok("Leave this class?", "Your results are removed.", "Leave")) { await api.leave(token); saveToken(""); location.hash = "#/live"; }
+  };
+}
+
+export function runTask(view, api, token, m, task) {
+  const deck = shuffle(task.cards); let i = 0, knew = 0, shown = false;
+  const draw = () => {
+    if (i >= deck.length) return finish();
+    const card = deck[i];
+    view.innerHTML = `${CSS}<section class="sup classes">${head(task.title)}<div class="panel glass" style="text-align:center"><p class="sub">Card ${i + 1} of ${deck.length}</p><p class="lg-big">${esc(card.front)}</p>${shown ? `<p class="lg-answer">${esc(card.back)}</p><p>${btn("I knew it", 'data-r="1"', true)} ${btn("Not yet", 'data-r="0"')}</p>` : `<p>${btn("Show the answer", "data-show", true)}</p>`}</div></section>`;
+  };
+  const finish = async () => {
+    const r = await api.submit(token, task.id, knew, deck.length), good = knew / deck.length >= 0.6;
+    view.innerHTML = `${CSS}<section class="sup classes">${head(task.title)}<div class="panel glass" style="text-align:center"><div class="lg-spec"></div><p class="lg-big">${knew} of ${deck.length}</p><p>${r?.ok ? "Sent to your teacher." : "Couldn't send that. Check your connection and try again."}</p><p>${btn("Back to my tasks", "data-back", true)}</p></div></section>`;
+    if (good) { cue("correct"); confetti({ count: 100, y: 0.4 }); }
+  };
+  view.onclick = async (e) => {
+    if (e.target.closest("[data-show]")) { shown = true; draw(); }
+    else if (e.target.closest("[data-r]")) { knew += Number(e.target.closest("[data-r]").dataset.r); i++; shown = false; draw(); }
+    else if (e.target.closest("[data-back]")) { const m2 = await api.mine(token); drawTasks(view, api, token, m2?.ok ? m2 : m); }
+  };
+  draw();
+}

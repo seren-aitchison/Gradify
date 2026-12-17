@@ -31,10 +31,10 @@ const norm = (s) => String(s ?? "").replace(/\s+/g, " ").trim();
 const key = (s) => norm(s).toLowerCase();
 function shuffled(list, rand) { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
-/** Flashcards ({ id, front, back, topic? }) → { questions, dropped }. A card makes a question when its answer is short enough
+/** Flashcards ({ id, front, back, topic? }) → { questions, dropped }. `style`: "choice" (default), "truefalse" or "mixed" (every third question true or false). A card makes a question when its answer is short enough
  *  to be an option and there are at least three different answers in the set to choose between; wrong options come from other
  *  cards, preferring the same topic and a similar length so the right one doesn't stand out. */
-export function buildQuestions(cards = [], { count = 10, options = 4, rand = defaultRand } = {}) {
+export function buildQuestions(cards = [], { count = 10, options = 4, style = "choice", rand = defaultRand } = {}) {
   const seen = new Set(), pool = [];
   for (const c of cards) {
     const front = norm(c?.front), back = norm(c?.back);
@@ -51,6 +51,11 @@ export function buildQuestions(cards = [], { count = 10, options = 4, rand = def
     const rest = shuffled(others.filter((o) => !(o.topic && o.topic === c.topic)), rand).sort((a, b) => Math.floor(Math.abs(a.back.length - c.back.length) / 10) - Math.floor(Math.abs(b.back.length - c.back.length) / 10));
     const wrong = [], used = new Set([key(c.back)]);
     for (const o of [...same, ...rest]) { if (wrong.length >= want - 1) break; if (!used.has(key(o.back))) { used.add(key(o.back)); wrong.push(o.back); } }
+    // true or false: "front → an answer", which is the right one half the time (a third of a mixed game's questions are these)
+    if ((style === "truefalse" || (style === "mixed" && i % 3 === 2)) && wrong.length) {
+      const isTrue = rand() < 0.5, shown = isTrue ? c.back : wrong[0];
+      return { id: `q${i + 1}`, cardId: c.id, prompt: `True or false? ${c.front} → ${shown}`, options: ["True", "False"], answer: isTrue ? 0 : 1, topic: c.topic || "", kind: "truefalse", right: c.back, front: c.front };
+    }
     const opts = shuffled([c.back, ...wrong], rand);
     return { id: `q${i + 1}`, cardId: c.id, prompt: c.front, options: opts, answer: opts.findIndex((o) => key(o) === key(c.back)), topic: c.topic || "" };
   });
@@ -126,7 +131,7 @@ export class Game {
     let rank = 0, prev = null; return rows.map((r, i) => { if (r.score !== prev) { rank = i + 1; prev = r.score; } return { ...r, rank }; });
   }
   /** The questions the most players got wrong, worst first. */
-  hardest(n = 3) { return this.questions.map((q, i) => ({ prompt: q.prompt, answer: q.options[q.answer], pct: this.tally[i].asked ? Math.round((this.tally[i].right / this.tally[i].asked) * 100) : null })).filter((x) => x.pct !== null).sort((a, b) => a.pct - b.pct).slice(0, n); }
+  hardest(n = 3) { return this.questions.map((q, i) => ({ prompt: q.front ?? q.prompt, answer: q.right ?? q.options[q.answer], pct: this.tally[i].asked ? Math.round((this.tally[i].right / this.tally[i].asked) * 100) : null })).filter((x) => x.pct !== null).sort((a, b) => a.pct - b.pct).slice(0, n); }
   /** The results as a CSV a teacher can open in Excel or Sheets: one row per player (rank, name, score, right, then each question ✓ ✗ or –),
    *  and a last row with the share of players who got each question right. Nicknames only: nothing else is held. */
   resultsCsv() {

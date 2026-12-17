@@ -23,7 +23,7 @@ const podium = (top) => { const by = [top[1], top[0], top[2]], h = [110, 150, 80
   const col = [["#4641ff", "#3a35d6"], ["#ffc002", "#7a5600"], ["#ff7a1a", "#a84300"]];
   return top.length ? `<div class="lg-podium" aria-hidden="false">${by.map((b, k) => b ? `<div class="lg-pod">${k === 1 ? `<span class="lg-crown" aria-hidden="true">👑</span>` : ""}<span class="lg-nm">${esc(b.name)}</span><span class="lg-pt">${b.score}</span><div class="lg-blk" style="--c:${col[k][0]};--d:${col[k][1]};height:${h[k]}px">${b.rank}</div></div>` : "").join("")}</div>` : ""; };
 const badge = (i) => `<b class="lg-badge" aria-hidden="true" style="--c:${SHAPES[i][1]};--d:${SHAPES[i][2]}">${SHAPES[i][0]}</b>`;
-const CSS = `<style>
+export const CSS = `<style>
 .lg-code{font:800 clamp(40px,12vw,88px)/1 ui-monospace,monospace;letter-spacing:.12em;margin:.1em 0;color:var(--accent,#4641ff)}
 .lg-join{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;text-align:left}.lg-qr{padding:10px;border-radius:18px;background:#fff;border:1px solid var(--line,rgba(127,127,127,.25));box-shadow:0 6px 20px rgba(70,65,255,.1);line-height:0}.lg-qr svg{width:min(44vw,184px);height:auto}
 @media(max-width:640px){.lg-join{grid-template-columns:1fr;text-align:center;justify-items:center}}
@@ -88,6 +88,7 @@ async function renderHostSetup(view, c) {
   view.innerHTML = `${CSS}<section class="sup live" aria-labelledby="lv-h">${head("Live quiz", "Run a quiz from one of your flashcard sets. Players join on their own phones with a code: no accounts, just a nickname. Nothing is saved when it ends.")}
     <form id="lv-form" class="panel glass"><label class="field"><span>Flashcard set</span><select id="lv-set">${docs.length ? docs.map((d) => `<option value="${esc(d.id)}">${esc(d.title)}</option>`).join("") : `<option value="">You have no sets yet</option>`}</select></label>
     <label class="field"><span>Questions</span><select id="lv-n">${[5, 10, 15, 20].map((n) => `<option value="${n}" ${n === 10 ? "selected" : ""}>${n}</option>`).join("")}</select></label>
+    <label class="field"><span>Question style</span><select id="lv-style"><option value="choice">Multiple choice</option><option value="mixed">Mixed with true or false</option><option value="truefalse">True or false only</option></select></label>
     <label class="field"><span>Time for each</span><select id="lv-t">${[10, 20, 30, 45].map((n) => `<option value="${n}" ${n === 20 ? "selected" : ""}>${n} seconds</option>`).join("")}</select></label>
     <p>${btn("Start a game", 'type="submit"', true)}</p><p id="lv-status" class="sub" aria-live="polite"></p>${docs.length ? "" : `<p><a href="#/new">Make a set from your notes</a> first.</p>`}</form>
     <div class="panel glass"><h3>Joining a game?</h3><form id="lv-join"><label class="field"><span>Game code</span><input id="lv-code" autocomplete="off" autocapitalize="characters" maxlength="9" placeholder="e.g. K7M2QX" style="font:700 22px ui-monospace,monospace;letter-spacing:.1em"></label><p>${btn("Join", 'type="submit"')}</p></form></div></section>`;
@@ -98,7 +99,7 @@ async function renderHostSetup(view, c) {
     e.preventDefault(); const status = $("#lv-status"); status.textContent = "Setting up…";
     try {
       const cards = await c.store.listCards({ documentId: $("#lv-set").value });
-      const { questions, reason } = buildQuestions(cards, { count: Number($("#lv-n").value) });
+      const { questions, reason } = buildQuestions(cards, { count: Number($("#lv-n").value), style: $("#lv-style").value });
       if (!questions.length) { status.textContent = reason || "That set can't make a quiz."; return; }
       const code = makeCode(), client = await anonClient(), transport = await realtimeTransport(client, code);
       const game = new Game({ questions, limitMs: Number($("#lv-t").value) * 1000 });
