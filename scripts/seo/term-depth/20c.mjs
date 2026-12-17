@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  epidermis: {
+    e: "The epidermis on the soles of the feet is up to 1.5 mm thick, while on the eyelids it is about 0.05 mm. Its cells form at the base, move up, fill with keratin and flake off about a month later. A superficial burn damages only this layer.",
+    m: "Thinking the epidermis has its own blood vessels. It is avascular and gets nutrients by diffusion from the dermis, which is why a shallow graze may not bleed.",
+    x: "Describe the layers and functions of the skin, explain wound healing and burn depth, and relate structure to functions such as protection and preventing water loss.",
+    q: [["What cells give skin its colour?", "Melanocytes in the base of the epidermis, which make melanin."],
+      ["Why are pressure ulcers serious?", "They can break through the epidermis into deeper tissues, allowing infection."]],
+  },
+  "eudaimonic-wellbeing": {
+    e: "A nurse on a hard night shift may not feel happy, but feels their work matters and that they are growing professionally. That sense of purpose and meaning reflects eudaimonic wellbeing, as in Ryff's six dimensions.",
+    m: "Treating wellbeing as only feeling happy. Eudaimonic wellbeing can be high even during stress or effort, because it is about meaning and functioning well.",
+    x: "Compare hedonic and eudaimonic views of wellbeing, describe Ryff's model and self-determination theory, and evaluate how each is measured.",
+    q: [["What are Ryff's six dimensions?", "Autonomy, environmental mastery, personal growth, positive relations, purpose in life and self-acceptance."],
+      ["Where does the word come from?", "Aristotle's idea of eudaimonia, flourishing through living virtuously."]],
+  },
+  exposition: {
+    e: "The opening scene of Romeo and Juliet, with its street brawl, sets up the feud between the families before the lovers meet. In a Mozart symphony's first movement, the exposition presents the first theme in the home key and the second in the dominant.",
+    m: "Assuming exposition only happens at the start. Writers often feed background information gradually, and dumping it all at once can weaken a story.",
+    x: "Analyse how an opening establishes character, setting and conflict, and in music identify the exposition, development and recapitulation of sonata form.",
+    q: [["What follows the exposition in sonata form?", "The development, then the recapitulation."],
+      ["How do modern writers handle exposition?", "Often by starting in the middle of action and revealing background gradually."]],
+  },
+  "feature-spotting": {
+    e: "A student writes: the poet uses alliteration and a metaphor. That is feature-spotting. A stronger answer says how the harsh repeated b sounds in 'blood-shod' mimic the heavy, painful march of the soldiers.",
+    m: "Thinking more techniques named means more marks. Examiners reward analysis of effect and meaning, not lists of terms.",
+    x: "For every technique, explain its effect on the reader and link it to the writer's ideas and the question, using precise terminology as a tool, not a goal.",
+    q: [["How can I avoid feature-spotting?", "Start with the meaning or effect, then name the technique that creates it."],
+      ["Do I still need terminology?", "Yes, but only when it helps explain how meaning is created."]],
+  },
+  form: {
+    e: "Shakespeare's Sonnet 18 uses the sonnet form: 14 lines of iambic pentameter with a final couplet that turns the argument. Dramatic monologue form lets Browning's speaker in My Last Duchess reveal more than he intends.",
+    m: "Confusing form with structure. Form is the type of text and its conventions; structure is how the text is organised internally, such as shifts or repetitions.",
+    x: "Comment on why a writer chose a form and how they follow or break its conventions, linking form to meaning.",
+    q: [["What is the difference between form and structure?", "Form is the type of text; structure is how its parts are arranged."],
+      ["Why might a poet break a form?", "To reflect disorder, tension or change in the subject."]],
+  },
+  genre: {
+    e: "Frankenstein is gothic and an early science fiction novel. A primary class reading fairy tales spots common features such as Once upon a time, magic and a happy ending.",
+    m: "Assuming a text belongs to only one genre. Many texts blend genres, and writers often play with readers' genre expectations.",
+    x: "Identify genre conventions in a text, explain their effect, and discuss how a writer uses or subverts them.",
+    q: [["What are common gothic conventions?", "Isolated settings, the supernatural, terror, and threatened women."],
+      ["How do children learn about genre?", "By reading many examples and spotting shared features before writing their own."]],
+  },
+  "hedonic-wellbeing": {
+    e: "A student who feels relaxed and satisfied after a fun weekend with friends reports high hedonic wellbeing. Surveys such as the ONS life satisfaction question measure it.",
+    m: "Assuming hedonic wellbeing is shallow. Positive emotion and life satisfaction are linked to better health and longer life, though they are only part of wellbeing.",
+    x: "Compare hedonic and eudaimonic wellbeing, describe measures such as life satisfaction scales, and discuss the hedonic treadmill.",
+    q: [["What is the hedonic treadmill?", "People adapt to good or bad changes and return to a fairly stable level of happiness."],
+      ["How is hedonic wellbeing measured?", "With self-report scales on positive and negative feelings and life satisfaction."]],
+  },
+  "intentional-fallacy": {
+    e: "A student argues Frankenstein must be about Mary Shelley's grief because she lost a baby. Critics following Wimsatt and Beardsley would say the text's meaning lies in its words, not in claims about her intentions.",
+    m: "Thinking the intentional fallacy bans all context. It warns against equating meaning with intention, but contextual readings can still use evidence from the text.",
+    x: "Use the idea to evaluate biographical readings, and contrast New Criticism with approaches such as historicism and reader-response.",
+    q: [["Who coined the term?", "W. K. Wimsatt and Monroe Beardsley, in 1946."],
+      ["Is author context ever useful?", "Yes, if it illuminates the text rather than replacing close reading."]],
+  },
+  intertextuality: {
+    e: "Jean Rhys's Wide Sargasso Sea retells the story of the madwoman in the attic from Jane Eyre. The title of Brave New World quotes Miranda in The Tempest, adding irony to Huxley's dystopia.",
+    m: "Listing references without explaining their effect. Say how the link changes meaning, such as adding irony or challenging the earlier text.",
+    x: "Analyse allusions, parody and rewriting, and explain how intertextual links deepen or challenge a text's ideas.",
+    q: [["Who coined intertextuality?", "Julia Kristeva, in the 1960s."],
+      ["Does intertextuality need to be intended?", "No. In Kristeva's sense, all texts are shaped by others, whether or not the writer intends it."]],
+  },
+  "massed-practice": {
+    e: "A student reads their biology notes for four hours the night before the exam. They feel confident, but much of it is forgotten within a week. Spreading the same four hours across several weeks would lead to better long-term recall.",
+    m: "Trusting the feeling of fluency that cramming produces. Massed practice boosts short-term performance but gives poor long-term retention.",
+    x: "Compare massed and spaced practice using research such as Ebbinghaus's forgetting curve, and plan a revision timetable using spacing and retrieval.",
+    q: [["Why does cramming feel effective?", "Material is fresh in memory, giving a false sense of mastery."],
+      ["What works better?", "Spaced practice with retrieval, revisiting topics over days and weeks."]],
+  },
+};
