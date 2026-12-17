@@ -1,0 +1,54 @@
+{
+ "id": "nurs-five-ps",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Mental health assessment",
+ "title": "Formulation: the 5 Ps",
+ "caption": "A formulation is a shared story of why this is happening now and what keeps it going. Protective factors are part of it, not an afterthought: they point to what will help.",
+ "alt": "A chain: predisposing factors (what made the person vulnerable), then precipitating factors (what triggered it now), then the presenting problem, then perpetuating factors (what keeps it going). Protective factors (strengths and supports) sit beneath the chain.",
+ "description": [
+  "Predisposing: what made the person vulnerable.",
+  "Precipitating: what triggered it now.",
+  "Presenting problem.",
+  "Perpetuating: what keeps it going.",
+  "Protective: strengths and supports.",
+  "It guides a care plan that makes sense to the person."
+ ],
+ "terms": [
+  "formulation",
+  "5 Ps",
+  "presenting problem",
+  "predisposing",
+  "precipitating",
+  "perpetuating",
+  "protective"
+ ],
+ "kind": "chain",
+ "end": "protective factors: strengths and supports that point to what will help",
+ "steps": [
+  {
+   "label": "Predisposing",
+   "note": "why vulnerable"
+  },
+  {
+   "label": "Precipitating",
+   "note": "why now"
+  },
+  {
+   "label": "Presenting problem",
+   "note": "in their words"
+  },
+  {
+   "label": "Perpetuating",
+   "note": "what keeps it going"
+  }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Reflective learning and case studies in mental health nursing",
+   "unit": "u12"
+  }
+ ]
+}

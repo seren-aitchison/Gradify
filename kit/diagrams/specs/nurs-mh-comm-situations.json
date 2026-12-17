@@ -1,0 +1,59 @@
+{
+ "id": "nurs-mh-comm-situations",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Communication",
+ "title": "Adapting communication",
+ "caption": "The same skills, adjusted for the situation. Asking directly about suicide does not put the idea into someone's head; it gives them permission to talk.",
+ "alt": "Four boxes. Psychosis: don't argue or agree with delusions, acknowledge feelings, keep it simple and calm. Distress and anger: stay calm, give space, acknowledge feelings. Suicidal thoughts: ask directly and listen without judgement. Cognitive impairment: short sentences, one question at a time, visual cues.",
+ "description": [
+  "Psychosis: acknowledge feelings; don't argue or agree with delusions.",
+  "Distress and anger: stay calm, give space.",
+  "Suicidal thoughts: ask directly.",
+  "Cognitive impairment: short sentences, one question at a time."
+ ],
+ "terms": [
+  "Psychosis",
+  "delusions",
+  "Distress and anger",
+  "Suicidal thoughts",
+  "ask directly",
+  "Cognitive impairment",
+  "one question at a time"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Psychosis",
+   "col": 0,
+   "row": 0,
+   "note": "acknowledge feelings (\"that sounds frightening\"); neither argue nor agree",
+   "colour": "a5"
+  },
+  {
+   "label": "Distress and anger",
+   "col": 1,
+   "row": 0,
+   "note": "stay calm, listen, give space",
+   "colour": "a4"
+  },
+  {
+   "label": "Suicidal thoughts",
+   "col": 0,
+   "row": 1,
+   "note": "ask directly; listen without judgement",
+   "colour": "bad"
+  },
+  {
+   "label": "Cognitive impairment",
+   "col": 1,
+   "row": 1,
+   "note": "short sentences, one question at a time, visual cues",
+   "colour": "a1"
+  }
+ ]
+}

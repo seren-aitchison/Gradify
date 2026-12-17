@@ -1,0 +1,66 @@
+{
+ "id": "nurs-cmhn-role",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Community mental health",
+ "title": "The community mental health nurse",
+ "caption": "Care coordination makes the nurse the person's main point of contact. Missed appointments are a reason to find out why, not to close the case.",
+ "alt": "Care coordination in the centre, with six parts of the role: holistic assessment and care planning; medication monitoring including depots and clozapine; psychological interventions and family work; physical health checks; housing, benefits and work; risk and safety planning.",
+ "description": [
+  "Holistic assessment and care planning.",
+  "Care coordination: the main point of contact.",
+  "Medication monitoring, including depot injections and clozapine.",
+  "Psychological interventions, psychoeducation and family work.",
+  "Physical health checks.",
+  "Housing, benefits, work.",
+  "Risk assessment and safety planning."
+ ],
+ "terms": [
+  "Care coordination",
+  "care planning",
+  "depot injections",
+  "clozapine",
+  "psychoeducation",
+  "Physical health",
+  "housing",
+  "safety planning"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "Care coordination",
+  "note": "the main point of contact"
+ },
+ "arms": [
+  {
+   "label": "Assessment",
+   "note": "and care planning",
+   "dir": 0
+  },
+  {
+   "label": "Medicines",
+   "note": "depots, clozapine",
+   "dir": 60
+  },
+  {
+   "label": "Therapy",
+   "note": "psychoeducation, family work",
+   "dir": 120
+  },
+  {
+   "label": "Physical health",
+   "dir": 180
+  },
+  {
+   "label": "Social",
+   "note": "housing, benefits, work",
+   "dir": 240
+  },
+  {
+   "label": "Risk",
+   "note": "safety plans, relapse",
+   "dir": 300
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "nurs-part4-consent",
+ "renderer": "decision-tree",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Mental Health Act",
+ "title": "Medicines under the MHA: the three-month rule",
+ "caption": "Before giving medicine for mental disorder to a detained person, check the certificate. After three months, a capable, consenting person has a T2; otherwise a SOAD issues a T3.",
+ "alt": "A decision. Has it been more than three months since medicine for mental disorder was first given in this detention? If not, it can be given under the Act. If so, does the person have capacity and consent? If yes, the approved clinician certifies it (T2). If no, a Second Opinion Appointed Doctor must certify it (T3).",
+ "description": [
+  "After three months, treatment needs the person's capacity and consent certified by the approved clinician, or a SOAD certificate.",
+  "Check T2 or T3 forms before giving medicines."
+ ],
+ "terms": [
+  "three months",
+  "capacity and consent",
+  "approved clinician",
+  "Second Opinion Appointed Doctor",
+  "T2",
+  "T3"
+ ],
+ "start": "t",
+ "nodes": {
+  "t": {
+   "q": "More than three months since medicine for mental disorder was first given in this detention?",
+   "yes": "c",
+   "no": "early"
+  },
+  "early": {
+   "outcome": "Can be given under the Act; still seek consent",
+   "tone": "good"
+  },
+  "c": {
+   "q": "Does the person have capacity and consent?",
+   "yes": "t2",
+   "no": "t3"
+  },
+  "t2": {
+   "outcome": "T2: certified by the approved clinician",
+   "tone": "good"
+  },
+  "t3": {
+   "outcome": "T3: a SOAD must certify it",
+   "tone": "warn"
+  }
+ }
+}

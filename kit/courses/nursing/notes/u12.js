@@ -21,6 +21,8 @@ H: Models of mental health
 - **Stress-vulnerability model** (Zubin and Spring): people have different vulnerabilities, and illness occurs when stress exceeds a person's threshold; reducing stress and building resilience reduces relapse.
 - The **medical model** focuses on diagnosis and treatment; **social** and **recovery** models emphasise context, meaning and the person's goals.
 - Mental health exists on a continuum: everyone has mental health.
+D: nurs-stress-vulnerability
+D: nurs-biopsychosocial
 H: Stigma and inequality
 - Stigma and discrimination prevent people seeking help and harm their opportunities.
 - People with serious mental illness die on average **15–20 years earlier** than the general population, mostly from preventable physical illnesses.
@@ -71,16 +73,19 @@ H: Components
 - **Risk**: to self, to others and from others, with needs and safety planning.
 - **Strengths, goals and what matters to the person**.
 - **Carers' views**, with consent where possible.
+D: nurs-mse
 H: Screening tools
 - **PHQ-9** (depression) and **GAD-7** (anxiety).
 - **AUDIT** or **AUDIT-C** (alcohol).
 - **EPDS** (Edinburgh Postnatal Depression Scale) in the perinatal period.
 - **HoNOS** (Health of the Nation Outcome Scales) for outcomes.
 - Tools support but don't replace a conversation; use them with understanding of their limits.
+D: nurs-mh-screening-tools
 H: Physical health
 P: Always assess physical health: observations, weight and BMI, blood tests, ECG where indicated, smoking, sexual health and medicines side effects. Physical illness (such as thyroid disease, infection, delirium, head injury) can cause or mimic mental health symptoms.
 H: Formulation
 P: A **formulation** is a shared understanding of how a person's difficulties developed and are maintained, often using the **"5 Ps"**: presenting problem, predisposing, precipitating, perpetuating and protective factors. It guides a care plan that makes sense to the person.
+D: nurs-five-ps
 K: Assess holistically and collaboratively, use tools wisely, include physical health and strengths, and build a shared formulation.
 !: Assuming new confusion or hallucinations are psychiatric without checking physical causes. Infection, delirium or other illness may be responsible.
 T: Formulation | A shared understanding of how a person's difficulties developed and are maintained
@@ -226,12 +231,14 @@ H: Core skills
 - **OARS**: **O**pen questions, **A**ffirmations, **R**eflections and **S**ummaries.
 - **Validation**: acknowledging that a person's feelings make sense from their perspective.
 - Avoid premature reassurance, advice-giving, judgement or arguing.
+D: nurs-oars
 H: Communicating in specific situations
 - **Psychosis**: don't argue with or agree with delusions; acknowledge the person's experience and feelings ("That sounds frightening"); keep language simple and calm; reduce stimulation.
 - **Distress and anger**: stay calm, listen, give space, acknowledge feelings.
 - **Suicidal thoughts**: ask directly ("Are you thinking of ending your life?"); listen without judgement; explore reasons for living and safety.
 - **Low mood**: allow time; people may speak slowly and say little.
 - **Cognitive impairment**: short sentences, one question at a time, visual cues.
+D: nurs-mh-comm-situations
 H: Motivational interviewing
 - A collaborative style for strengthening a person's own motivation to change.
 - Explore **ambivalence** (mixed feelings about change), elicit **change talk** (the person's own reasons), roll with resistance and support self-efficacy.
@@ -330,11 +337,13 @@ H: Recognising depression
 - **Other symptoms**: fatigue, sleep and appetite changes, poor concentration, feelings of worthlessness or guilt, psychomotor slowing or agitation, and thoughts of death or suicide.
 - **Severe depression** may include psychotic features (such as nihilistic delusions) or stopping eating and drinking.
 - Physical illness, medicines, substance use and life events can contribute.
+D: nurs-depression-symptoms
 H: Treatment
 - NICE uses a **stepped care** approach, distinguishing less severe and more severe depression.
 - **Psychological therapies**: guided self-help, behavioural activation, cognitive behavioural therapy, interpersonal therapy, counselling and others, often through NHS Talking Therapies in England.
 - **Antidepressants** such as SSRIs, discussed through shared decision-making; benefits usually take a few weeks.
 - Combination treatment for more severe depression; ECT for severe, life-threatening depression in specific circumstances.
+D: nurs-stepped-care
 H: Nursing care
 - **Risk**: ask about suicidal thoughts and plans; agree a safety plan; be aware that risk can increase early in treatment or as energy returns.
 - **Behavioural activation**: planning small, achievable, meaningful activities.
@@ -647,12 +656,14 @@ H: Antipsychotics
 - **Side effects** vary between medicines: extrapyramidal effects (stiffness, tremor, restlessness or **akathisia**, acute dystonia), **tardive dyskinesia** with long-term use, **metabolic effects** (weight gain, diabetes, raised cholesterol), raised prolactin, sedation and **QTc prolongation**.
 - **Neuroleptic malignant syndrome**: rare but life-threatening: fever, muscle rigidity, confusion and autonomic instability; stop the antipsychotic and escalate urgently.
 - **Depot injections** (long-acting) can support adherence for some people.
+D: nurs-antipsychotic-effects
 H: Clozapine
 - Used for **treatment-resistant schizophrenia** (after at least two other antipsychotics have failed).
 - **Blood monitoring** for neutropenia and agranulocytosis: weekly for the first 18 weeks, then fortnightly up to a year, then monthly, under a registered monitoring service.
 - Serious side effects: **constipation** (can be fatal through bowel obstruction; monitor and treat proactively), **myocarditis** (especially early), seizures and hypersalivation.
 - **Smoking** changes clozapine levels: stopping or starting smoking (including in hospital) can cause toxicity or relapse; inform the prescriber.
 - Missed doses for more than about 48 hours need retitration under medical advice.
+D: nurs-clozapine-safety
 H: Physical health and recovery
 - Annual physical health checks (weight, BMI, blood pressure, glucose or HbA1c, lipids, smoking, alcohol), using tools such as the **Lester tool**, with interventions.
 - Support smoking cessation, healthy eating and activity.
@@ -698,6 +709,7 @@ H: Understanding personality disorders
 - **Emotionally unstable personality disorder** (also called borderline personality disorder) is the most common in services: intense, rapidly changing emotions, impulsivity, unstable relationships and self-image, fear of abandonment, chronic emptiness, and self-harm or suicidal behaviour.
 - ICD-11 now describes personality disorder by **severity** with trait domains, with a "borderline pattern" specifier.
 - Many people have experienced **childhood trauma**; the diagnosis is controversial for some, and people may prefer other terms.
+D: nurs-trauma-informed-principles
 H: Treatment
 - Long-term, structured psychological therapies such as **dialectical behaviour therapy (DBT)** and **mentalisation-based treatment (MBT)**.
 - No medicine treats personality disorder directly; medicines may be used for co-existing conditions or short-term in crisis.
@@ -709,6 +721,7 @@ H: Principles of nursing care
 - **Avoid stigma**: labels such as "attention-seeking" or "manipulative" are harmful and inaccurate; distress is real.
 - **Supervision and team support**: working with intense emotions and self-harm can be demanding for staff.
 - Assess risk regularly; suicide risk is significant.
+D: nurs-pd-care
 K: Understand personality disorder as long-standing difficulties often linked to trauma, support DBT and MBT, and give consistent, validating, non-stigmatising care with crisis plans.
 !: Describing a person as "attention-seeking". Their distress is real; respond with compassion and consistent care.
 T: Emotionally unstable personality disorder | A personality disorder with intense emotions, impulsivity, unstable relationships and self-image
@@ -914,6 +927,7 @@ H: Responding in care settings
 - Ask about what happened, the person's thoughts and feelings, and suicidal intent.
 - Everyone should have a **psychosocial assessment** by a trained professional, and shouldn't be discharged from emergency care before one where possible.
 - Involve the person in decisions; involve family or carers with consent.
+D: nurs-self-harm-response
 H: NICE recommendations
 - Don't use **risk assessment tools and scales** to predict future suicide or repetition, or to decide who receives treatment or who is discharged.
 - Focus on the person's **needs**, **safety** and what will help.
@@ -922,6 +936,7 @@ H: Safety planning and harm minimisation
 - A **safety plan**, written with the person, lists warning signs, coping strategies, people and places that help, professional contacts and ways to make the environment safer.
 - **Harm minimisation** (such as safer wound care) may be discussed carefully for some people in community settings, as part of a plan, but not for self-poisoning, and only after full assessment.
 - Arrange follow-up and make sure the person knows how to get help.
+D: nurs-safety-plan
 K: Respond to self-harm with compassion and prompt physical care, ensure a psychosocial assessment, avoid relying on risk scales, and build a safety plan with follow-up.
 !: Treating a person who self-harms as wasting staff time. Compassionate responses help people seek help again; dismissive ones increase risk.
 T: Self-harm | Intentional self-poisoning or self-injury, irrespective of motivation
@@ -965,12 +980,15 @@ H: Assessment
 - Explore: the nature and frequency of thoughts, **intent**, **plans** (including timing and method), **access to means**, preparations, previous attempts, protective factors (reasons for living, family, faith, hope), and what the person thinks would help.
 - Involve family and carers where possible; listen to their concerns.
 - Use **professional judgement and formulation**, not risk scores: NICE advises against using risk tools to predict suicide.
+D: nurs-suicide-explore
 H: Responding
 - Agree a **safety plan** with the person.
 - Reduce **access to means** where possible (medicines, ligature points, sharp objects).
 - Agree the level of support: community follow-up, crisis team, or admission.
 - **Follow-up after discharge**: national guidance in England expects people discharged from inpatient mental health care to be followed up within **72 hours**.
 - Communicate clearly with the team and record your reasoning.
+D: nurs-safety-plan
+D: nurs-suicide-response
 H: Postvention
 P: Suicide affects families, friends and staff deeply. Bereavement support for those affected ("postvention") is part of suicide prevention.
 K: Ask directly, explore intent, plans, means and protective factors, use judgement rather than scores, agree a safety plan, reduce access to means and follow up within 72 hours of discharge.
@@ -1118,14 +1136,17 @@ H: Rights (section 132)
 - Detained people must be told, orally and in writing, which section they are detained under, its effect, their rights of appeal (Tribunal and hospital managers), and about IMHAs, as soon as practicable, and repeated as needed.
 - Check understanding, use interpreters and accessible formats, and record each time.
 - Nearest relatives must usually also be informed.
+D: nurs-mha-sections
 H: Leave and absence
 - **Section 17 leave**: only the responsible clinician can grant leave for detained patients; leave must be documented with conditions (such as escorted or unescorted, duration, destination).
 - Before leave, assess the person's current mental state and risk, even if leave is already authorised.
 - **Absent without leave (AWOL)**: follow local policy to inform the police, family and responsible clinician, and record actions; people can be returned under section 18.
+D: nurs-s17-leave
 H: Consent to treatment (Part 4)
 - For medicine for mental disorder, after **three months** from first giving it in that period of detention, treatment requires either the person's capacity and consent (certified by the approved clinician) or a **Second Opinion Appointed Doctor (SOAD)** certificate.
 - **ECT** has specific safeguards: a capable person's refusal must be respected except in emergencies under section 62.
 - Nurses should check the relevant certificates (such as T2 or T3 forms in England) before giving medicines.
+D: nurs-part4-consent
 H: Community treatment orders and aftercare
 - **Community treatment orders (CTOs)** allow some people discharged from section 3 to receive treatment in the community with conditions and the possibility of recall to hospital.
 - **Section 117 aftercare**: health and social services must provide free aftercare to people discharged from certain sections, such as section 3, until they no longer need it.
@@ -1220,6 +1241,7 @@ H: Risks to people using services
 - **Self-neglect** and neglect by others.
 - **Discrimination** and hate crime.
 - **Organisational abuse** in services: poor culture, overuse of restriction, or closed environments. Inquiries into abuse at Winterbourne View and in other mental health and learning disability hospitals show how quickly harm can become normalised.
+D: nurs-mh-safeguarding-risks
 H: Think family
 - Ask whether the person has children or caring responsibilities, and how their mental health affects them.
 - Consider **young carers** and the impact on children of parental mental illness, substance misuse or domestic abuse.
@@ -1228,6 +1250,7 @@ H: Sexual safety on wards
 - Mental health wards must protect people from sexual harassment and assault; national reviews (such as by the CQC) found many incidents.
 - Measures include single-sex accommodation, observation, clear reporting, supporting people who disclose, and staff training.
 - Staff must never form sexual relationships with patients; any concern must be reported.
+D: nurs-safeguarding-response
 H: People who may pose risks
 P: Some people may pose risks to others, including children. Share information through multi-agency processes such as MAPPA (for some offenders) and MARAC (for high-risk domestic abuse), according to local procedures.
 K: Recognise exploitation, domestic abuse and organisational abuse, think family, keep wards sexually safe, and share information through multi-agency processes.
@@ -1385,6 +1408,7 @@ H: The community mental health nurse
 - Physical health checks and promotion.
 - Supporting housing, benefits, work and social connections.
 - Risk assessment and safety planning; responding to relapse.
+D: nurs-cmhn-role
 H: From CPA to new models
 P: The **Care Programme Approach (CPA)** structured care coordination for people with complex needs in England for many years. NHS England's 2023 guidance moved away from CPA as a framework, towards personalised care and support planning with a named key worker, in line with the Community Mental Health Framework. Other UK nations have their own arrangements.
 H: Working in the community
@@ -1485,6 +1509,7 @@ H: Secure services
 - **Low secure**, **medium secure** and **high secure** services, with increasing physical, procedural and relational security.
 - **High secure hospitals** in England: Ashworth, Broadmoor and Rampton; Scotland: the State Hospital at Carstairs (also serving Northern Ireland).
 - **Community forensic teams**, **liaison and diversion** services (identifying mental health needs at police stations and courts), and **prison mental health in-reach**.
+D: nurs-secure-levels
 H: Part III of the Mental Health Act
 - Courts can order assessment or treatment instead of, or as well as, criminal sanctions: for example, **section 37** (hospital order) and **section 41** (restriction order, placing discharge and leave decisions with the Ministry of Justice), and **sections 47 and 48** (transfer from prison to hospital).
 - Restricted patients may be **conditionally discharged** with conditions and supervision.
@@ -1494,6 +1519,7 @@ H: Risk assessment and management
 H: Relational security
 - **Relational security** means knowing the person well and using that knowledge to keep everyone safe: "See, Think, Act" covers the team, other patients, the person, boundaries, therapy, the physical environment, outward connections and visitors.
 - Combined with **physical** (fences, locks) and **procedural** (searches, policies) security.
+D: nurs-security-types
 H: Recovery in forensic settings
 P: Recovery-focused care includes offence-focused therapies, treatment of mental illness and substance use, education and work skills, and graduated leave. Many people stay for long periods, so meaningful activity, hope and family links are important. Staff need supervision for the emotional demands of the work.
 K: Forensic care spans secure services, Part III MHA orders and community teams, combining relational security with recovery-focused treatment.
@@ -1535,12 +1561,15 @@ H: Dementia, delirium and depression
 - **Delirium**: acute, fluctuating change in attention and awareness, usually with a physical cause; a medical emergency.
 - **Depression**: low mood, loss of interest, slowed thinking and poor concentration that can mimic dementia ("pseudodementia").
 - They can coexist; delirium on top of dementia is common.
+D: nurs-three-ds
 H: Dementia care
 - Diagnosis through memory assessment services; medicines such as acetylcholinesterase inhibitors for some types.
 - **Person-centred care** (Kitwood): seeing the person, not the disease; "This is me" and life story work.
 - **Distress** (sometimes called behavioural and psychological symptoms of dementia) often has causes: pain, constipation, infection, hunger, noise, unfamiliar people or unmet needs. Use approaches such as the **Newcastle model** or structured assessment of needs.
 - **Antipsychotics** increase the risk of stroke and death in people with dementia; they should only be used for severe distress or risk, after other approaches, at the lowest dose for the shortest time, with regular review.
 - Support carers, who often experience significant strain.
+D: nurs-distress-causes
+D: nurs-dementia-types
 H: Late-life depression and other conditions
 - Depression in older people may present with physical complaints, anxiety, irritability or cognitive problems.
 - Risk factors include bereavement, isolation, physical illness, disability and loss of independence.
@@ -1596,8 +1625,10 @@ H: Learning goals
 - Agree goals linked to the proficiencies and your practice assessment document.
 - Examples: building therapeutic relationships; contributing to a mental state examination; supporting a safety plan; observing a Mental Health Act tribunal or CPA review; understanding depot medicines; using de-escalation; spending time with peer support workers.
 - Ask questions, reflect and seek feedback.
+D: nurs-mh-placement-prep
 H: Professional boundaries
 P: Use your own judgement about self-disclosure, avoid social media contact with service users, and remember that people in mental health services may be vulnerable to over-involvement. Discuss boundary questions with your supervisor.
+D: nurs-boundary-continuum
 K: Prepare practically for safety, emotionally for the demands, set proficiency-linked goals and keep professional boundaries.
 !: Not learning the ward's alarm and safety procedures on the first day. Know how to call for help before you need to.
 T: Breakaway training | Training in techniques to safely disengage from a physical grip
@@ -1636,6 +1667,7 @@ H: Reflection in mental health nursing
 - Use models such as **Gibbs**, **Driscoll** or **Johns**, and **clinical supervision**.
 - Reflect on therapeutic relationships, your emotional responses (including countertransference), restrictive practices, ethical dilemmas (such as detention and autonomy), and recovery-focused care.
 - Reflection develops **self-awareness**, which is a core therapeutic tool in mental health nursing.
+D: nurs-gibbs-cycle
 H: Values-based practice
 P: Mental health care often involves conflicting values: the person's, their family's, the professional's and society's. Values-based practice makes these values explicit and seeks balanced decisions alongside evidence.
 H: Writing a case study
@@ -1645,12 +1677,14 @@ H: Writing a case study
 - Discuss interventions with **evidence** (NICE guidance, research), **legal frameworks** (MHA, MCA) and **ethical issues**.
 - Include **recovery** and the person's own goals and voice (with care to anonymise).
 - Reflect on your learning and development.
+D: nurs-mh-case-study
 H: Example structure: a young man with first-episode psychosis
 - Presentation, mental state and risk assessment.
 - Formulation, including cannabis use and stress.
 - Early intervention care: CBTp, family intervention, antipsychotic choice and physical health monitoring.
 - Legal and ethical issues around capacity and consent.
 - Recovery goals (returning to college) and reflection on building trust.
+D: nurs-five-ps
 K: Use structured reflection and supervision to build self-awareness; write fully anonymised case studies including formulation, law, evidence and recovery.
 !: Including the specific offence or local news details in a forensic case study. Such details can identify the person.
 T: Values-based practice | An approach that makes the values of all involved explicit to support balanced decisions

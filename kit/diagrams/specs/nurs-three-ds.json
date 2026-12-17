@@ -1,0 +1,132 @@
+{
+ "id": "nurs-three-ds",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Older adult mental health",
+ "title": "Dementia, delirium or depression?",
+ "caption": "They can look alike and often coexist. Any sudden change in an older person needs a search for a physical cause: delirium is a medical emergency.",
+ "alt": "Three columns compared across three rows. Onset: dementia gradual; delirium acute; depression over weeks. Course: dementia progressive; delirium fluctuating; depression persistent low mood. Attention and awareness: dementia consciousness normal; delirium attention and awareness impaired; depression slowed thinking and poor concentration that can mimic dementia.",
+ "description": [
+  "Dementia: gradual, progressive; consciousness normal.",
+  "Delirium: acute, fluctuating attention and awareness; usually a physical cause; an emergency.",
+  "Depression: low mood and slowed thinking can mimic dementia (pseudodementia).",
+  "Delirium on top of dementia is common."
+ ],
+ "terms": [
+  "Dementia",
+  "Delirium",
+  "Depression",
+  "gradual",
+  "acute",
+  "fluctuating",
+  "consciousness is normal",
+  "pseudodementia",
+  "medical emergency"
+ ],
+ "cols": 4,
+ "rows": 4,
+ "cover": false,
+ "rowH": 80,
+ "narrowGrid": true,
+ "narrowRowH": 84,
+ "blocks": [
+  {
+   "label": "Dementia",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Delirium",
+   "col": 2,
+   "row": 0,
+   "note": "an emergency",
+   "colour": "bad"
+  },
+  {
+   "label": "Depression",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Onset",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "Gradual",
+   "col": 1,
+   "row": 1,
+   "note": "months to years",
+   "colour": "a1"
+  },
+  {
+   "label": "Acute",
+   "col": 2,
+   "row": 1,
+   "note": "hours to days",
+   "colour": "bad"
+  },
+  {
+   "label": "Weeks",
+   "col": 3,
+   "row": 1,
+   "note": "often after loss",
+   "colour": "a5"
+  },
+  {
+   "label": "Course",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "Progressive",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Fluctuating",
+   "col": 2,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "Persistent low mood",
+   "col": 3,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Attention",
+   "col": 0,
+   "row": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "Alert",
+   "col": 1,
+   "row": 3,
+   "note": "consciousness normal",
+   "colour": "a1"
+  },
+  {
+   "label": "Inattentive",
+   "col": 2,
+   "row": 3,
+   "note": "physical cause",
+   "colour": "bad"
+  },
+  {
+   "label": "Slowed",
+   "col": 3,
+   "row": 3,
+   "note": "can mimic dementia",
+   "colour": "a5"
+  }
+ ]
+}

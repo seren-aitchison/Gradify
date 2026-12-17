@@ -1,0 +1,49 @@
+{
+ "id": "nurs-secure-levels",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Forensic mental health",
+ "title": "Levels of secure care",
+ "caption": "Security rises from low to high secure. At every level, physical and procedural security are combined with relational security: knowing the person well.",
+ "alt": "Three layers from least to most secure: low secure, medium secure, high secure (Ashworth, Broadmoor, Rampton; the State Hospital at Carstairs).",
+ "description": [
+  "Low, medium and high secure services.",
+  "High secure hospitals: Ashworth, Broadmoor and Rampton; the State Hospital at Carstairs.",
+  "Community forensic teams and liaison and diversion."
+ ],
+ "terms": [
+  "Low secure",
+  "medium secure",
+  "high secure",
+  "Ashworth",
+  "Broadmoor",
+  "Rampton",
+  "Carstairs"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "expect": [
+  "Low secure",
+  "Medium secure",
+  "High secure"
+ ],
+ "arrowLabel": "more physical, procedural and relational security",
+ "items": [
+  {
+   "label": "Low secure",
+   "detail": "locally based",
+   "colour": "a1"
+  },
+  {
+   "label": "Medium secure",
+   "detail": "regional units",
+   "colour": "a3"
+  },
+  {
+   "label": "High secure",
+   "detail": "Ashworth, Broadmoor, Rampton; Carstairs",
+   "colour": "bad"
+  }
+ ]
+}

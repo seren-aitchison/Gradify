@@ -1,0 +1,57 @@
+{
+ "id": "nurs-security-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Forensic mental health",
+ "title": "Three kinds of security",
+ "caption": "Locks and searches alone don't keep people safe. Relational security, knowing the person, notices changes before they become incidents.",
+ "alt": "Three boxes: physical security (fences, locks); procedural security (searches, policies); and relational security (knowing the person: See, Think, Act). All three combine for safety.",
+ "description": [
+  "Physical: fences, locks.",
+  "Procedural: searches, policies.",
+  "Relational: knowing the person well and using that knowledge (See, Think, Act)."
+ ],
+ "terms": [
+  "Relational security",
+  "physical",
+  "procedural",
+  "See, Think, Act",
+  "fences",
+  "searches"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Physical",
+   "col": 0,
+   "row": 0,
+   "note": "fences, locks",
+   "colour": "a1"
+  },
+  {
+   "label": "Procedural",
+   "col": 1,
+   "row": 0,
+   "note": "searches, policies",
+   "colour": "a3"
+  },
+  {
+   "label": "Relational",
+   "col": 2,
+   "row": 0,
+   "note": "knowing the person: See, Think, Act",
+   "colour": "good"
+  },
+  {
+   "label": "Safety comes from all three together",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "muted"
+  }
+ ]
+}

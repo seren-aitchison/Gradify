@@ -1,0 +1,61 @@
+{
+ "id": "nurs-mh-placement-prep",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Preparing for a mental health nursing placement",
+ "title": "Preparing for a mental health placement",
+ "caption": "Know how to call for help before you need to. Learn the alarm and safety procedures on your first day.",
+ "alt": "Four boxes: practical (alarms, lone working, items you can bring, mandatory training, dress code); emotional (distressing stories, self-harm, aggression, restrictive practice; supervision and wellbeing); learning goals (linked to the proficiencies and practice assessment document); professional boundaries (self-disclosure, no social media contact).",
+ "description": [
+  "Practical: personal safety, alarms, lone working, mandatory training, dress code.",
+  "Emotional: reflect, use supervision, look after your wellbeing.",
+  "Learning goals linked to the proficiencies.",
+  "Professional boundaries."
+ ],
+ "terms": [
+  "personal safety",
+  "alarms",
+  "lone working",
+  "Emotional preparation",
+  "supervision",
+  "Learning goals",
+  "proficiencies",
+  "Professional boundaries",
+  "social media"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Practical",
+   "col": 0,
+   "row": 0,
+   "note": "alarms, lone working, ward rules, training, dress code",
+   "colour": "a1"
+  },
+  {
+   "label": "Emotional",
+   "col": 1,
+   "row": 0,
+   "note": "distressing stories, aggression; use supervision",
+   "colour": "a5"
+  },
+  {
+   "label": "Learning goals",
+   "col": 0,
+   "row": 1,
+   "note": "linked to the proficiencies and your PAD",
+   "colour": "a3"
+  },
+  {
+   "label": "Boundaries",
+   "col": 1,
+   "row": 1,
+   "note": "careful self-disclosure; no social media contact",
+   "colour": "a4"
+  }
+ ]
+}

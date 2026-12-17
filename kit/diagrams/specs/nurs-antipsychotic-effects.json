@@ -1,0 +1,65 @@
+{
+ "id": "nurs-antipsychotic-effects",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Schizophrenia",
+ "title": "Antipsychotic side effects",
+ "caption": "Side effects vary between medicines and drive people to stop them. Neuroleptic malignant syndrome is rare but an emergency: stop the antipsychotic and escalate.",
+ "alt": "Antipsychotics in the centre with six effects: extrapyramidal effects (stiffness, tremor, akathisia, dystonia); tardive dyskinesia with long-term use; metabolic effects (weight, diabetes, cholesterol); raised prolactin; sedation; QTc prolongation. Neuroleptic malignant syndrome is the emergency.",
+ "description": [
+  "Extrapyramidal: stiffness, tremor, akathisia, acute dystonia.",
+  "Tardive dyskinesia with long-term use.",
+  "Metabolic: weight gain, diabetes, raised cholesterol.",
+  "Raised prolactin.",
+  "Sedation.",
+  "QTc prolongation.",
+  "Neuroleptic malignant syndrome: fever, rigidity, confusion, autonomic instability."
+ ],
+ "terms": [
+  "extrapyramidal",
+  "akathisia",
+  "tardive dyskinesia",
+  "metabolic effects",
+  "prolactin",
+  "sedation",
+  "QTc prolongation",
+  "Neuroleptic malignant syndrome"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "Antipsychotics",
+  "note": "NMS: stop and escalate"
+ },
+ "arms": [
+  {
+   "label": "Extrapyramidal",
+   "note": "stiffness, tremor, akathisia",
+   "dir": 0
+  },
+  {
+   "label": "Tardive dyskinesia",
+   "note": "long-term use",
+   "dir": 60
+  },
+  {
+   "label": "Metabolic",
+   "note": "weight, diabetes, lipids",
+   "dir": 120
+  },
+  {
+   "label": "Raised prolactin",
+   "dir": 180
+  },
+  {
+   "label": "Sedation",
+   "dir": 240
+  },
+  {
+   "label": "QTc prolongation",
+   "note": "ECG",
+   "dir": 300
+  }
+ ]
+}

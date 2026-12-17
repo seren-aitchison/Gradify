@@ -1,0 +1,56 @@
+{
+ "id": "nurs-pd-care",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Personality disorders",
+ "title": "Principles of care in personality disorder",
+ "caption": "Consistency across the whole team matters more than any single intervention. Labels such as \"attention-seeking\" are harmful and inaccurate: the distress is real.",
+ "alt": "Five arms around consistent, compassionate care: consistency with clear boundaries; validation; collaborative crisis plans; avoiding stigma; supervision and team support. Risk is reviewed regularly.",
+ "description": [
+  "Consistency: agreed, team-wide approaches and clear boundaries.",
+  "Validation.",
+  "Collaborative crisis plans.",
+  "Avoid stigma.",
+  "Supervision and team support."
+ ],
+ "terms": [
+  "Consistency",
+  "Validation",
+  "Collaborative crisis plans",
+  "Avoid stigma",
+  "Supervision",
+  "attention-seeking"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "Consistent, compassionate care"
+ },
+ "arms": [
+  {
+   "label": "Consistency",
+   "note": "team-wide approach, clear boundaries",
+   "dir": 0
+  },
+  {
+   "label": "Validation",
+   "note": "emotions make sense",
+   "dir": 72
+  },
+  {
+   "label": "Crisis plan",
+   "note": "agreed with the person",
+   "dir": 144
+  },
+  {
+   "label": "No stigmatising labels",
+   "note": "distress is real",
+   "dir": 216
+  },
+  {
+   "label": "Supervision",
+   "note": "support for staff",
+   "dir": 288
+  }
+ ]
+}

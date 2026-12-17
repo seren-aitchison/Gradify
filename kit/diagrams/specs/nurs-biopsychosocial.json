@@ -1,0 +1,48 @@
+{
+ "id": "nurs-biopsychosocial",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Foundations of mental health nursing",
+ "title": "The biopsychosocial model",
+ "caption": "Mental health reflects biological, psychological and social factors acting together, so care looks at all three rather than treating a diagnosis alone.",
+ "alt": "A hub labelled mental health with three arms feeding in: biological (genetics, brain chemistry, physical illness), psychological (thoughts, coping, trauma) and social (relationships, poverty, discrimination).",
+ "description": [
+  "Biological: genetics, brain chemistry, physical illness.",
+  "Psychological: thoughts, coping, trauma.",
+  "Social: relationships, poverty, discrimination.",
+  "The factors interact."
+ ],
+ "terms": [
+  "Biopsychosocial model",
+  "biological",
+  "psychological",
+  "social",
+  "genetics",
+  "trauma",
+  "poverty",
+  "discrimination"
+ ],
+ "count": 4,
+ "centre": {
+  "label": "Mental health",
+  "note": "interacting factors"
+ },
+ "arms": [
+  {
+   "label": "Biological",
+   "note": "genetics, brain chemistry, physical illness",
+   "dir": 0
+  },
+  {
+   "label": "Psychological",
+   "note": "thoughts, coping, trauma",
+   "dir": 120
+  },
+  {
+   "label": "Social",
+   "note": "relationships, poverty, discrimination",
+   "dir": 240
+  }
+ ]
+}

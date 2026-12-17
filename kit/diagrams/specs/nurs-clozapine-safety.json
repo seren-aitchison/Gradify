@@ -1,0 +1,91 @@
+{
+ "id": "nurs-clozapine-safety",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Schizophrenia",
+ "title": "Clozapine safety",
+ "caption": "Clozapine works when other antipsychotics haven't, but needs blood monitoring and attention to four other dangers. Constipation can kill through bowel obstruction.",
+ "alt": "A timeline of blood monitoring across the top: weekly for 18 weeks, fortnightly to one year, then monthly. Below, four dangers: constipation, myocarditis early on, smoking changes altering levels, and missed doses over about 48 hours needing retitration.",
+ "description": [
+  "Blood monitoring for neutropenia: weekly for 18 weeks, fortnightly up to a year, then monthly.",
+  "Constipation can be fatal.",
+  "Myocarditis, especially early.",
+  "Starting or stopping smoking changes levels.",
+  "Missed doses over about 48 hours need retitration."
+ ],
+ "terms": [
+  "Blood monitoring",
+  "neutropenia",
+  "18 weeks",
+  "fortnightly",
+  "monthly",
+  "constipation",
+  "myocarditis",
+  "Smoking",
+  "48 hours",
+  "retitration"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": false,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Weeks 1–18",
+   "col": 0,
+   "row": 0,
+   "note": "blood test weekly",
+   "colour": "a5"
+  },
+  {
+   "label": "To 1 year",
+   "col": 1,
+   "row": 0,
+   "note": "fortnightly",
+   "colour": "a1"
+  },
+  {
+   "label": "After 1 year",
+   "col": 2,
+   "row": 0,
+   "note": "monthly",
+   "colour": "a3"
+  },
+  {
+   "label": "Why",
+   "col": 3,
+   "row": 0,
+   "note": "neutropenia, agranulocytosis",
+   "colour": "muted"
+  },
+  {
+   "label": "Constipation",
+   "col": 0,
+   "row": 1,
+   "note": "can be fatal: treat proactively",
+   "colour": "bad"
+  },
+  {
+   "label": "Myocarditis",
+   "col": 1,
+   "row": 1,
+   "note": "especially early",
+   "colour": "bad"
+  },
+  {
+   "label": "Smoking change",
+   "col": 2,
+   "row": 1,
+   "note": "toxicity or relapse: tell the prescriber",
+   "colour": "a4"
+  },
+  {
+   "label": "Missed > 48 h",
+   "col": 3,
+   "row": 1,
+   "note": "retitrate on medical advice",
+   "colour": "a4"
+  }
+ ]
+}

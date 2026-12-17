@@ -1,0 +1,69 @@
+{
+ "id": "nurs-suicide-explore",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Suicide risk assessment",
+ "title": "Exploring suicidal thoughts",
+ "caption": "Ask directly, then explore. Use professional judgement and formulation rather than a risk score: risk tools don't predict suicide.",
+ "alt": "Suicidal thoughts in the centre with seven things to explore: nature and frequency of thoughts; intent; plans, including timing and method; access to means; preparations; previous attempts; and protective factors.",
+ "description": [
+  "Nature and frequency of thoughts.",
+  "Intent.",
+  "Plans, including timing and method.",
+  "Access to means.",
+  "Preparations.",
+  "Previous attempts.",
+  "Protective factors: reasons for living, family, faith, hope."
+ ],
+ "terms": [
+  "Ask directly",
+  "intent",
+  "plans",
+  "access to means",
+  "preparations",
+  "previous attempts",
+  "protective factors",
+  "risk scores"
+ ],
+ "count": 8,
+ "inward": false,
+ "centre": {
+  "label": "\"Are you having thoughts of ending your life?\""
+ },
+ "arms": [
+  {
+   "label": "Thoughts",
+   "note": "nature, frequency",
+   "dir": 0
+  },
+  {
+   "label": "Intent",
+   "dir": 51
+  },
+  {
+   "label": "Plans",
+   "note": "timing, method",
+   "dir": 103
+  },
+  {
+   "label": "Means",
+   "note": "access",
+   "dir": 154
+  },
+  {
+   "label": "Preparations",
+   "note": "goodbyes, possessions",
+   "dir": 206
+  },
+  {
+   "label": "Previous attempts",
+   "dir": 257
+  },
+  {
+   "label": "Protective factors",
+   "note": "reasons for living",
+   "dir": 309
+  }
+ ]
+}

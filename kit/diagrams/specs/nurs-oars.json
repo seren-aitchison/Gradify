@@ -1,0 +1,66 @@
+{
+ "id": "nurs-oars",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Communication",
+ "title": "OARS: core counselling skills",
+ "caption": "OARS keeps the person doing most of the talking. Summaries are especially useful at the end of a conversation and before changing topic.",
+ "alt": "Four boxes: open questions, affirmations, reflections and summaries, each with an example. Underneath: avoid premature reassurance, advice-giving, judgement or arguing.",
+ "description": [
+  "Open questions.",
+  "Affirmations.",
+  "Reflections.",
+  "Summaries.",
+  "Avoid premature reassurance, advice-giving, judgement or arguing."
+ ],
+ "terms": [
+  "OARS",
+  "pen questions",
+  "ffirmations",
+  "eflections",
+  "ummaries",
+  "premature reassurance"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Open questions",
+   "col": 0,
+   "row": 0,
+   "note": "\"How have things been?\"",
+   "colour": "a1"
+  },
+  {
+   "label": "Affirmations",
+   "col": 1,
+   "row": 0,
+   "note": "\"It took courage to come.\"",
+   "colour": "a2"
+  },
+  {
+   "label": "Reflections",
+   "col": 2,
+   "row": 0,
+   "note": "\"It sounds exhausting.\"",
+   "colour": "a3"
+  },
+  {
+   "label": "Summaries",
+   "col": 3,
+   "row": 0,
+   "note": "pull it together; check you understood",
+   "colour": "a4"
+  },
+  {
+   "label": "Avoid: premature reassurance, advice-giving, judgement, arguing",
+   "col": 0,
+   "row": 1,
+   "cs": 4,
+   "colour": "bad"
+  }
+ ]
+}

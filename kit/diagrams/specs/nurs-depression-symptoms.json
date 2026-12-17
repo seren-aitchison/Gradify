@@ -1,0 +1,91 @@
+{
+ "id": "nurs-depression-symptoms",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Depression",
+ "title": "Recognising depression",
+ "caption": "At least one core symptom must be present for two weeks or more. Severe depression can include psychotic features or stopping eating and drinking.",
+ "alt": "Two core symptoms across the top: persistently low mood and anhedonia, for at least two weeks. Below, six other symptoms: fatigue; sleep and appetite changes; poor concentration; worthlessness or guilt; psychomotor slowing or agitation; thoughts of death or suicide.",
+ "description": [
+  "Core: persistently low mood and anhedonia for at least two weeks.",
+  "Other: fatigue, sleep and appetite change, poor concentration, worthlessness or guilt, psychomotor change, thoughts of death or suicide."
+ ],
+ "terms": [
+  "Core symptoms",
+  "low mood",
+  "anhedonia",
+  "two weeks",
+  "fatigue",
+  "concentration",
+  "worthlessness",
+  "psychomotor",
+  "suicide"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Low mood",
+   "col": 0,
+   "row": 0,
+   "note": "persistent: core",
+   "colour": "a5"
+  },
+  {
+   "label": "Anhedonia",
+   "col": 1,
+   "row": 0,
+   "note": "loss of interest or pleasure: core",
+   "colour": "a5"
+  },
+  {
+   "label": "≥ 2 weeks",
+   "col": 2,
+   "row": 0,
+   "note": "at least one core symptom",
+   "colour": "muted"
+  },
+  {
+   "label": "Fatigue",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Sleep, appetite",
+   "col": 1,
+   "row": 1,
+   "note": "changes",
+   "colour": "a1"
+  },
+  {
+   "label": "Poor concentration",
+   "col": 2,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Worthlessness, guilt",
+   "col": 0,
+   "row": 2,
+   "colour": "a2"
+  },
+  {
+   "label": "Slowing or agitation",
+   "col": 1,
+   "row": 2,
+   "note": "psychomotor",
+   "colour": "a2"
+  },
+  {
+   "label": "Thoughts of death",
+   "col": 2,
+   "row": 2,
+   "note": "always ask about suicide",
+   "colour": "bad"
+  }
+ ]
+}

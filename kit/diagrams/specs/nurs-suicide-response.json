@@ -1,0 +1,52 @@
+{
+ "id": "nurs-suicide-response",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Suicide risk assessment",
+ "title": "Responding to suicide risk",
+ "caption": "The weeks after discharge from a mental health ward are among the highest-risk periods, especially the first week, so follow-up within 72 hours is expected.",
+ "alt": "A chain: ask directly; explore intent, plans and means; agree a safety plan; reduce access to means; agree the level of support (community, crisis team or admission); follow up within 72 hours of discharge.",
+ "description": [
+  "Agree a safety plan.",
+  "Reduce access to means.",
+  "Agree the level of support: community follow-up, crisis team or admission.",
+  "Follow-up within 72 hours of discharge.",
+  "Record your reasoning."
+ ],
+ "terms": [
+  "safety plan",
+  "access to means",
+  "crisis team",
+  "admission",
+  "72 hours",
+  "record your reasoning"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Ask directly",
+   "note": "calmly"
+  },
+  {
+   "label": "Explore",
+   "note": "intent, plans, means"
+  },
+  {
+   "label": "Safety plan",
+   "note": "with the person"
+  },
+  {
+   "label": "Reduce means",
+   "note": "medicines, ligatures"
+  },
+  {
+   "label": "Level of support",
+   "note": "community, crisis team, admission"
+  },
+  {
+   "label": "Follow up",
+   "note": "within 72 hours of discharge"
+  }
+ ]
+}

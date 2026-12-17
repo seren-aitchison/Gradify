@@ -1,0 +1,56 @@
+{
+ "id": "nurs-mh-case-study",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Reflective learning and case studies in mental health nursing",
+ "title": "Structuring a mental health case study",
+ "caption": "Anonymise fully: unusual events, locations or offences can identify a person even without a name.",
+ "alt": "A chain: anonymise; presentation, mental state and history; formulation using the 5 Ps; interventions with evidence, law and ethics; recovery and the person's goals; reflection on your learning.",
+ "description": [
+  "Anonymise fully.",
+  "Presentation, mental state, history and context.",
+  "Formulation, such as the 5 Ps.",
+  "Interventions with evidence, legal frameworks and ethical issues.",
+  "Recovery and the person's goals.",
+  "Reflect on your learning."
+ ],
+ "terms": [
+  "Anonymise",
+  "presentation",
+  "formulation",
+  "5 Ps",
+  "evidence",
+  "legal frameworks",
+  "ethical issues",
+  "recovery",
+  "Reflect"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Anonymise",
+   "note": "no offences or local details"
+  },
+  {
+   "label": "Presentation",
+   "note": "mental state, history"
+  },
+  {
+   "label": "Formulation",
+   "note": "the 5 Ps"
+  },
+  {
+   "label": "Interventions",
+   "note": "evidence, MHA/MCA, ethics"
+  },
+  {
+   "label": "Recovery",
+   "note": "the person's goals"
+  },
+  {
+   "label": "Reflection",
+   "note": "your learning"
+  }
+ ]
+}

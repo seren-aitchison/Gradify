@@ -1,0 +1,73 @@
+{
+ "id": "nurs-mh-screening-tools",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Mental health assessment",
+ "title": "Screening tools in mental health assessment",
+ "caption": "Each tool answers one narrow question. They support a conversation, never replace it.",
+ "alt": "Five boxes: PHQ-9 for depression, GAD-7 for anxiety, AUDIT or AUDIT-C for alcohol, EPDS for perinatal depression, and HoNOS for outcomes. A bar underneath: tools support but don't replace a conversation.",
+ "description": [
+  "PHQ-9: depression.",
+  "GAD-7: anxiety.",
+  "AUDIT or AUDIT-C: alcohol.",
+  "EPDS: perinatal depression.",
+  "HoNOS: outcomes."
+ ],
+ "terms": [
+  "PHQ-9",
+  "GAD-7",
+  "AUDIT",
+  "EPDS",
+  "HoNOS",
+  "don't replace a conversation"
+ ],
+ "cols": 5,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "PHQ-9",
+   "col": 0,
+   "row": 0,
+   "note": "depression",
+   "colour": "a1"
+  },
+  {
+   "label": "GAD-7",
+   "col": 1,
+   "row": 0,
+   "note": "anxiety",
+   "colour": "a2"
+  },
+  {
+   "label": "AUDIT-C",
+   "col": 2,
+   "row": 0,
+   "note": "alcohol",
+   "colour": "a4"
+  },
+  {
+   "label": "EPDS",
+   "col": 3,
+   "row": 0,
+   "note": "perinatal depression",
+   "colour": "a5"
+  },
+  {
+   "label": "HoNOS",
+   "col": 4,
+   "row": 0,
+   "note": "outcomes",
+   "colour": "a3"
+  },
+  {
+   "label": "Tools support, but don't replace, a conversation",
+   "col": 0,
+   "row": 1,
+   "cs": 5,
+   "colour": "good"
+  }
+ ]
+}

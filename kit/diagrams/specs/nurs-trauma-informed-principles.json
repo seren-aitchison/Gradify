@@ -58,5 +58,12 @@
    "label": "Culture, history, gender",
    "dir": 300
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Personality disorders",
+   "unit": "u12"
+  }
  ]
 }

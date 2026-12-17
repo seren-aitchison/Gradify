@@ -209,4 +209,275 @@ B.mk("u12-23", "nurs-mca-or-mha", "decision-tree", "Mental Capacity Act or Menta
                         "mha": {"outcome": "The MHA applies, with or without capacity", "tone": "warn"},
                         "nomha": {"outcome": "Not the MHA: consent, or the MCA if they lack capacity", "tone": "good"}})
 
+B.mk("u12-01", "nurs-biopsychosocial", "radial", "The biopsychosocial model",
+     "Mental health reflects biological, psychological and social factors acting together, so care looks at all three rather than treating a diagnosis alone.",
+     "A hub labelled mental health with three arms feeding in: biological (genetics, brain chemistry, physical illness), psychological (thoughts, coping, trauma) and social (relationships, poverty, discrimination).",
+     ["Biological: genetics, brain chemistry, physical illness.", "Psychological: thoughts, coping, trauma.", "Social: relationships, poverty, discrimination.", "The factors interact."],
+     terms=["Biopsychosocial model", "biological", "psychological", "social", "genetics", "trauma", "poverty", "discrimination"],
+     count=4, centre={"label": "Mental health", "note": "interacting factors"},
+     arms=[{"label": "Biological", "note": "genetics, brain chemistry, physical illness", "dir": 0},
+           {"label": "Psychological", "note": "thoughts, coping, trauma", "dir": 120},
+           {"label": "Social", "note": "relationships, poverty, discrimination", "dir": 240}])
+
+B.mk("u12-01", "nurs-stress-vulnerability", "blocks", "The stress-vulnerability model",
+     "Illness occurs when stress exceeds a person's threshold. Someone more vulnerable crosses it with less stress, which is why reducing stress and building resilience reduces relapse.",
+     "A two-by-two grid. Columns: low stress, high stress. Rows: low vulnerability, high vulnerability. Low vulnerability with low or high stress usually stays well, though very high stress can still cross the threshold; high vulnerability with low stress stays well; high vulnerability with high stress crosses the threshold and illness occurs.",
+     ["Zubin and Spring: people have different vulnerabilities.", "Illness occurs when stress exceeds a person's threshold.", "Reducing stress and building resilience reduces relapse."],
+     terms=["Stress-vulnerability model", "Zubin and Spring", "vulnerabilities", "threshold", "resilience", "relapse"],
+     cols=3, rows=3, cover=False, rowH=80, narrowGrid=True, narrowRowH=84,
+     blocks=[{"label": "Low stress", "col": 1, "row": 0, "colour": "muted"}, {"label": "High stress", "col": 2, "row": 0, "colour": "muted"},
+             {"label": "Low vulnerability", "col": 0, "row": 1, "colour": "muted"}, {"label": "High vulnerability", "col": 0, "row": 2, "colour": "muted"},
+             {"label": "Stays well", "col": 1, "row": 1, "note": "well below the threshold", "colour": "good"},
+             {"label": "Usually copes", "col": 2, "row": 1, "note": "a high threshold", "colour": "a3"},
+             {"label": "Stays well", "col": 1, "row": 2, "note": "if stress is kept low", "colour": "a3"},
+             {"label": "Illness or relapse", "col": 2, "row": 2, "note": "stress exceeds the threshold", "colour": "bad"}])
+
+B.mk("u12-02", "nurs-five-ps", "process", "Formulation: the 5 Ps",
+     "A formulation is a shared story of why this is happening now and what keeps it going. Protective factors are part of it, not an afterthought: they point to what will help.",
+     "A chain: predisposing factors (what made the person vulnerable), then precipitating factors (what triggered it now), then the presenting problem, then perpetuating factors (what keeps it going). Protective factors (strengths and supports) sit beneath the chain.",
+     ["Predisposing: what made the person vulnerable.", "Precipitating: what triggered it now.", "Presenting problem.", "Perpetuating: what keeps it going.", "Protective: strengths and supports.", "It guides a care plan that makes sense to the person."],
+     terms=["formulation", "5 Ps", "presenting problem", "predisposing", "precipitating", "perpetuating", "protective"],
+     kind="chain", end="protective factors: strengths and supports that point to what will help",
+     steps=[{"label": "Predisposing", "note": "why vulnerable"}, {"label": "Precipitating", "note": "why now"},
+            {"label": "Presenting problem", "note": "in their words"}, {"label": "Perpetuating", "note": "what keeps it going"}])
+
+B.mk("u12-02", "nurs-mh-screening-tools", "blocks", "Screening tools in mental health assessment",
+     "Each tool answers one narrow question. They support a conversation, never replace it.",
+     "Five boxes: PHQ-9 for depression, GAD-7 for anxiety, AUDIT or AUDIT-C for alcohol, EPDS for perinatal depression, and HoNOS for outcomes. A bar underneath: tools support but don't replace a conversation.",
+     ["PHQ-9: depression.", "GAD-7: anxiety.", "AUDIT or AUDIT-C: alcohol.", "EPDS: perinatal depression.", "HoNOS: outcomes."],
+     terms=["PHQ-9", "GAD-7", "AUDIT", "EPDS", "HoNOS", "don't replace a conversation"],
+     cols=5, rows=2, cover=True, rowH=80,
+     blocks=[{"label": "PHQ-9", "col": 0, "row": 0, "note": "depression", "colour": "a1"}, {"label": "GAD-7", "col": 1, "row": 0, "note": "anxiety", "colour": "a2"},
+             {"label": "AUDIT-C", "col": 2, "row": 0, "note": "alcohol", "colour": "a4"}, {"label": "EPDS", "col": 3, "row": 0, "note": "perinatal depression", "colour": "a5"},
+             {"label": "HoNOS", "col": 4, "row": 0, "note": "outcomes", "colour": "a3"},
+             {"label": "Tools support, but don't replace, a conversation", "col": 0, "row": 1, "cs": 5, "colour": "good"}])
+
+B.mk("u12-05", "nurs-oars", "blocks", "OARS: core counselling skills",
+     "OARS keeps the person doing most of the talking. Summaries are especially useful at the end of a conversation and before changing topic.",
+     "Four boxes: open questions, affirmations, reflections and summaries, each with an example. Underneath: avoid premature reassurance, advice-giving, judgement or arguing.",
+     ["Open questions.", "Affirmations.", "Reflections.", "Summaries.", "Avoid premature reassurance, advice-giving, judgement or arguing."],
+     terms=["OARS", "pen questions", "ffirmations", "eflections", "ummaries", "premature reassurance"],
+     cols=4, rows=2, cover=True, rowH=96,
+     blocks=[{"label": "Open questions", "col": 0, "row": 0, "note": "\"How have things been?\"", "colour": "a1"},
+             {"label": "Affirmations", "col": 1, "row": 0, "note": "\"It took courage to come.\"", "colour": "a2"},
+             {"label": "Reflections", "col": 2, "row": 0, "note": "\"It sounds exhausting.\"", "colour": "a3"},
+             {"label": "Summaries", "col": 3, "row": 0, "note": "pull it together; check you understood", "colour": "a4"},
+             {"label": "Avoid: premature reassurance, advice-giving, judgement, arguing", "col": 0, "row": 1, "cs": 4, "colour": "bad"}])
+
+B.mk("u12-05", "nurs-mh-comm-situations", "blocks", "Adapting communication",
+     "The same skills, adjusted for the situation. Asking directly about suicide does not put the idea into someone's head; it gives them permission to talk.",
+     "Four boxes. Psychosis: don't argue or agree with delusions, acknowledge feelings, keep it simple and calm. Distress and anger: stay calm, give space, acknowledge feelings. Suicidal thoughts: ask directly and listen without judgement. Cognitive impairment: short sentences, one question at a time, visual cues.",
+     ["Psychosis: acknowledge feelings; don't argue or agree with delusions.", "Distress and anger: stay calm, give space.", "Suicidal thoughts: ask directly.", "Cognitive impairment: short sentences, one question at a time."],
+     terms=["Psychosis", "delusions", "Distress and anger", "Suicidal thoughts", "ask directly", "Cognitive impairment", "one question at a time"],
+     cols=2, rows=2, cover=True, rowH=96,
+     blocks=[{"label": "Psychosis", "col": 0, "row": 0, "note": "acknowledge feelings (\"that sounds frightening\"); neither argue nor agree", "colour": "a5"},
+             {"label": "Distress and anger", "col": 1, "row": 0, "note": "stay calm, listen, give space", "colour": "a4"},
+             {"label": "Suicidal thoughts", "col": 0, "row": 1, "note": "ask directly; listen without judgement", "colour": "bad"},
+             {"label": "Cognitive impairment", "col": 1, "row": 1, "note": "short sentences, one question at a time, visual cues", "colour": "a1"}])
+
+B.mk("u12-07", "nurs-depression-symptoms", "blocks", "Recognising depression",
+     "At least one core symptom must be present for two weeks or more. Severe depression can include psychotic features or stopping eating and drinking.",
+     "Two core symptoms across the top: persistently low mood and anhedonia, for at least two weeks. Below, six other symptoms: fatigue; sleep and appetite changes; poor concentration; worthlessness or guilt; psychomotor slowing or agitation; thoughts of death or suicide.",
+     ["Core: persistently low mood and anhedonia for at least two weeks.", "Other: fatigue, sleep and appetite change, poor concentration, worthlessness or guilt, psychomotor change, thoughts of death or suicide."],
+     terms=["Core symptoms", "low mood", "anhedonia", "two weeks", "fatigue", "concentration", "worthlessness", "psychomotor", "suicide"],
+     cols=3, rows=3, cover=True, rowH=80,
+     blocks=[{"label": "Low mood", "col": 0, "row": 0, "note": "persistent: core", "colour": "a5"},
+             {"label": "Anhedonia", "col": 1, "row": 0, "note": "loss of interest or pleasure: core", "colour": "a5"},
+             {"label": "≥ 2 weeks", "col": 2, "row": 0, "note": "at least one core symptom", "colour": "muted"},
+             {"label": "Fatigue", "col": 0, "row": 1, "colour": "a1"}, {"label": "Sleep, appetite", "col": 1, "row": 1, "note": "changes", "colour": "a1"},
+             {"label": "Poor concentration", "col": 2, "row": 1, "colour": "a1"}, {"label": "Worthlessness, guilt", "col": 0, "row": 2, "colour": "a2"},
+             {"label": "Slowing or agitation", "col": 1, "row": 2, "note": "psychomotor", "colour": "a2"},
+             {"label": "Thoughts of death", "col": 2, "row": 2, "note": "always ask about suicide", "colour": "bad"}])
+
+B.mk("u12-07", "nurs-stepped-care", "layers", "Stepped care for depression",
+     "Start with the least intensive treatment that is likely to work and step up if it doesn't. More severe depression may start higher up.",
+     "Four steps from least to most intensive: guided self-help and behavioural activation; high-intensity therapy such as CBT or interpersonal therapy; therapy combined with an antidepressant; specialist care, including ECT for severe, life-threatening depression.",
+     ["Least intensive effective treatment first, stepping up as needed.", "Guided self-help, behavioural activation, CBT, interpersonal therapy.", "Antidepressants such as SSRIs by shared decision.", "ECT for severe, life-threatening depression."],
+     terms=["stepped care", "guided self-help", "behavioural activation", "cognitive behavioural therapy", "Antidepressants", "Combination treatment", "ECT"],
+     shape="stack", count=4, expect=["Guided self-help", "High-intensity therapy", "Combination", "Specialist"], arrowLabel="step up if not improving",
+     items=[{"label": "Guided self-help", "detail": "behavioural activation, NHS Talking Therapies", "colour": "good"},
+            {"label": "High-intensity therapy", "detail": "CBT, interpersonal therapy, counselling; or an SSRI", "colour": "a1"},
+            {"label": "Combination", "detail": "therapy plus an antidepressant for more severe depression", "colour": "a3"},
+            {"label": "Specialist", "detail": "ECT for severe, life-threatening depression", "colour": "bad"}])
+
+B.mk("u12-13", "nurs-antipsychotic-effects", "radial", "Antipsychotic side effects",
+     "Side effects vary between medicines and drive people to stop them. Neuroleptic malignant syndrome is rare but an emergency: stop the antipsychotic and escalate.",
+     "Antipsychotics in the centre with six effects: extrapyramidal effects (stiffness, tremor, akathisia, dystonia); tardive dyskinesia with long-term use; metabolic effects (weight, diabetes, cholesterol); raised prolactin; sedation; QTc prolongation. Neuroleptic malignant syndrome is the emergency.",
+     ["Extrapyramidal: stiffness, tremor, akathisia, acute dystonia.", "Tardive dyskinesia with long-term use.", "Metabolic: weight gain, diabetes, raised cholesterol.", "Raised prolactin.", "Sedation.", "QTc prolongation.", "Neuroleptic malignant syndrome: fever, rigidity, confusion, autonomic instability."],
+     terms=["extrapyramidal", "akathisia", "tardive dyskinesia", "metabolic effects", "prolactin", "sedation", "QTc prolongation", "Neuroleptic malignant syndrome"],
+     count=7, inward=False, centre={"label": "Antipsychotics", "note": "NMS: stop and escalate"},
+     arms=[{"label": "Extrapyramidal", "note": "stiffness, tremor, akathisia", "dir": 0}, {"label": "Tardive dyskinesia", "note": "long-term use", "dir": 60},
+           {"label": "Metabolic", "note": "weight, diabetes, lipids", "dir": 120}, {"label": "Raised prolactin", "dir": 180},
+           {"label": "Sedation", "dir": 240}, {"label": "QTc prolongation", "note": "ECG", "dir": 300}])
+
+B.mk("u12-13", "nurs-clozapine-safety", "blocks", "Clozapine safety",
+     "Clozapine works when other antipsychotics haven't, but needs blood monitoring and attention to four other dangers. Constipation can kill through bowel obstruction.",
+     "A timeline of blood monitoring across the top: weekly for 18 weeks, fortnightly to one year, then monthly. Below, four dangers: constipation, myocarditis early on, smoking changes altering levels, and missed doses over about 48 hours needing retitration.",
+     ["Blood monitoring for neutropenia: weekly for 18 weeks, fortnightly up to a year, then monthly.", "Constipation can be fatal.", "Myocarditis, especially early.", "Starting or stopping smoking changes levels.", "Missed doses over about 48 hours need retitration."],
+     terms=["Blood monitoring", "neutropenia", "18 weeks", "fortnightly", "monthly", "constipation", "myocarditis", "Smoking", "48 hours", "retitration"],
+     cols=4, rows=2, cover=False, rowH=90,
+     blocks=[{"label": "Weeks 1–18", "col": 0, "row": 0, "note": "blood test weekly", "colour": "a5"},
+             {"label": "To 1 year", "col": 1, "row": 0, "note": "fortnightly", "colour": "a1"},
+             {"label": "After 1 year", "col": 2, "row": 0, "note": "monthly", "colour": "a3"},
+             {"label": "Why", "col": 3, "row": 0, "note": "neutropenia, agranulocytosis", "colour": "muted"},
+             {"label": "Constipation", "col": 0, "row": 1, "note": "can be fatal: treat proactively", "colour": "bad"},
+             {"label": "Myocarditis", "col": 1, "row": 1, "note": "especially early", "colour": "bad"},
+             {"label": "Smoking change", "col": 2, "row": 1, "note": "toxicity or relapse: tell the prescriber", "colour": "a4"},
+             {"label": "Missed > 48 h", "col": 3, "row": 1, "note": "retitrate on medical advice", "colour": "a4"}])
+
+B.mk("u12-14", "nurs-pd-care", "radial", "Principles of care in personality disorder",
+     "Consistency across the whole team matters more than any single intervention. Labels such as \"attention-seeking\" are harmful and inaccurate: the distress is real.",
+     "Five arms around consistent, compassionate care: consistency with clear boundaries; validation; collaborative crisis plans; avoiding stigma; supervision and team support. Risk is reviewed regularly.",
+     ["Consistency: agreed, team-wide approaches and clear boundaries.", "Validation.", "Collaborative crisis plans.", "Avoid stigma.", "Supervision and team support."],
+     terms=["Consistency", "Validation", "Collaborative crisis plans", "Avoid stigma", "Supervision", "attention-seeking"],
+     count=6, centre={"label": "Consistent, compassionate care"},
+     arms=[{"label": "Consistency", "note": "team-wide approach, clear boundaries", "dir": 0}, {"label": "Validation", "note": "emotions make sense", "dir": 72},
+           {"label": "Crisis plan", "note": "agreed with the person", "dir": 144}, {"label": "No stigmatising labels", "note": "distress is real", "dir": 216},
+           {"label": "Supervision", "note": "support for staff", "dir": 288}])
+
+B.mk("u12-18", "nurs-safety-plan", "layers", "A safety plan",
+     "Written with the person, in their words, and worked through in order: if one step doesn't help, move to the next. Everyone should leave knowing how to get help.",
+     "Five steps from top to bottom: my warning signs; things I can do myself; people and places that help; professionals and crisis lines; making my environment safer.",
+     ["Warning signs.", "Coping strategies.", "People and places that help.", "Professional contacts.", "Ways to make the environment safer."],
+     terms=["safety plan", "warning signs", "coping strategies", "people and places", "professional contacts", "environment safer"],
+     shape="stack", count=5, expect=["Warning signs", "Coping", "People and places", "Professionals", "Safer environment"], arrowLabel="if it doesn't help, move down",
+     items=[{"label": "Warning signs", "detail": "how I know a crisis is building", "colour": "a5"},
+            {"label": "Coping", "detail": "things I can do on my own", "colour": "a1"},
+            {"label": "People and places", "detail": "who and where helps me", "colour": "a2"},
+            {"label": "Professionals", "detail": "team, crisis line, 111, 999", "colour": "a3"},
+            {"label": "Safer environment", "detail": "reduce access to means", "colour": "good"}])
+
+B.mk("u12-19", "nurs-suicide-explore", "radial", "Exploring suicidal thoughts",
+     "Ask directly, then explore. Use professional judgement and formulation rather than a risk score: risk tools don't predict suicide.",
+     "Suicidal thoughts in the centre with seven things to explore: nature and frequency of thoughts; intent; plans, including timing and method; access to means; preparations; previous attempts; and protective factors.",
+     ["Nature and frequency of thoughts.", "Intent.", "Plans, including timing and method.", "Access to means.", "Preparations.", "Previous attempts.", "Protective factors: reasons for living, family, faith, hope."],
+     terms=["Ask directly", "intent", "plans", "access to means", "preparations", "previous attempts", "protective factors", "risk scores"],
+     count=8, inward=False, centre={"label": "\"Are you having thoughts of ending your life?\""},
+     arms=[{"label": "Thoughts", "note": "nature, frequency", "dir": 0}, {"label": "Intent", "dir": 51}, {"label": "Plans", "note": "timing, method", "dir": 103},
+           {"label": "Means", "note": "access", "dir": 154}, {"label": "Preparations", "note": "goodbyes, possessions", "dir": 206},
+           {"label": "Previous attempts", "dir": 257}, {"label": "Protective factors", "note": "reasons for living", "dir": 309}])
+
+B.mk("u12-19", "nurs-suicide-response", "process", "Responding to suicide risk",
+     "The weeks after discharge from a mental health ward are among the highest-risk periods, especially the first week, so follow-up within 72 hours is expected.",
+     "A chain: ask directly; explore intent, plans and means; agree a safety plan; reduce access to means; agree the level of support (community, crisis team or admission); follow up within 72 hours of discharge.",
+     ["Agree a safety plan.", "Reduce access to means.", "Agree the level of support: community follow-up, crisis team or admission.", "Follow-up within 72 hours of discharge.", "Record your reasoning."],
+     terms=["safety plan", "access to means", "crisis team", "admission", "72 hours", "record your reasoning"],
+     kind="chain",
+     steps=[{"label": "Ask directly", "note": "calmly"}, {"label": "Explore", "note": "intent, plans, means"}, {"label": "Safety plan", "note": "with the person"},
+            {"label": "Reduce means", "note": "medicines, ligatures"}, {"label": "Level of support", "note": "community, crisis team, admission"},
+            {"label": "Follow up", "note": "within 72 hours of discharge"}])
+
+B.mk("u12-22", "nurs-part4-consent", "decision-tree", "Medicines under the MHA: the three-month rule",
+     "Before giving medicine for mental disorder to a detained person, check the certificate. After three months, a capable, consenting person has a T2; otherwise a SOAD issues a T3.",
+     "A decision. Has it been more than three months since medicine for mental disorder was first given in this detention? If not, it can be given under the Act. If so, does the person have capacity and consent? If yes, the approved clinician certifies it (T2). If no, a Second Opinion Appointed Doctor must certify it (T3).",
+     ["After three months, treatment needs the person's capacity and consent certified by the approved clinician, or a SOAD certificate.", "Check T2 or T3 forms before giving medicines."],
+     terms=["three months", "capacity and consent", "approved clinician", "Second Opinion Appointed Doctor", "T2", "T3"],
+     start="t", nodes={"t": {"q": "More than three months since medicine for mental disorder was first given in this detention?", "yes": "c", "no": "early"},
+                       "early": {"outcome": "Can be given under the Act; still seek consent", "tone": "good"},
+                       "c": {"q": "Does the person have capacity and consent?", "yes": "t2", "no": "t3"},
+                       "t2": {"outcome": "T2: certified by the approved clinician", "tone": "good"},
+                       "t3": {"outcome": "T3: a SOAD must certify it", "tone": "warn"}})
+
+B.mk("u12-22", "nurs-s17-leave", "process", "Section 17 leave",
+     "Authorised leave is permission, not an instruction. Assess the person on the day: if their mental state or risk has changed, leave can be postponed.",
+     "A chain: the responsible clinician grants leave; the conditions are documented (escorted or not, duration, destination); the nurse assesses mental state and risk before leave; leave; on return, review. If the person doesn't return, follow the AWOL policy and they can be returned under section 18.",
+     ["Only the responsible clinician can grant leave.", "Documented with conditions.", "Assess mental state and risk before leave.", "AWOL: inform police, family and responsible clinician; return under section 18."],
+     terms=["Section 17 leave", "responsible clinician", "conditions", "mental state and risk", "AWOL", "section 18"],
+     kind="chain", end="not back? AWOL policy: inform police, family and RC; return under s18",
+     steps=[{"label": "RC grants leave", "note": "only the responsible clinician"}, {"label": "Conditions recorded", "note": "escort, duration, destination"},
+            {"label": "Assess on the day", "note": "mental state and risk"}, {"label": "Leave and return", "note": "review how it went"}])
+
+B.mk("u12-24", "nurs-mh-safeguarding-risks", "blocks", "Safeguarding risks in mental health",
+     "People using mental health services are at higher risk of abuse and exploitation, and services themselves can become abusive when restriction and closed cultures go unchallenged.",
+     "Six boxes: exploitation, including cuckooing; domestic abuse; self-neglect; discrimination and hate crime; organisational abuse; and the children and dependants of the person (think family).",
+     ["Exploitation: financial, cuckooing, sexual, criminal, radicalisation.", "Domestic abuse.", "Self-neglect.", "Discrimination and hate crime.", "Organisational abuse.", "Think family: children and young carers."],
+     terms=["Exploitation", "cuckooing", "Domestic abuse", "Self-neglect", "hate crime", "Organisational abuse", "Think family", "young carers"],
+     cols=3, rows=2, cover=True, rowH=96,
+     blocks=[{"label": "Exploitation", "col": 0, "row": 0, "note": "financial, cuckooing, sexual, criminal", "colour": "bad"},
+             {"label": "Domestic abuse", "col": 1, "row": 0, "note": "ask routinely and safely", "colour": "bad"},
+             {"label": "Self-neglect", "col": 2, "row": 0, "note": "and neglect by others", "colour": "a4"},
+             {"label": "Hate crime", "col": 0, "row": 1, "note": "and discrimination", "colour": "a4"},
+             {"label": "Organisational abuse", "col": 1, "row": 1, "note": "closed cultures, overuse of restriction", "colour": "a5"},
+             {"label": "Think family", "col": 2, "row": 1, "note": "children, young carers", "colour": "a1"}])
+
+B.mk("u12-27", "nurs-cmhn-role", "radial", "The community mental health nurse",
+     "Care coordination makes the nurse the person's main point of contact. Missed appointments are a reason to find out why, not to close the case.",
+     "Care coordination in the centre, with six parts of the role: holistic assessment and care planning; medication monitoring including depots and clozapine; psychological interventions and family work; physical health checks; housing, benefits and work; risk and safety planning.",
+     ["Holistic assessment and care planning.", "Care coordination: the main point of contact.", "Medication monitoring, including depot injections and clozapine.", "Psychological interventions, psychoeducation and family work.", "Physical health checks.", "Housing, benefits, work.", "Risk assessment and safety planning."],
+     terms=["Care coordination", "care planning", "depot injections", "clozapine", "psychoeducation", "Physical health", "housing", "safety planning"],
+     count=7, inward=False, centre={"label": "Care coordination", "note": "the main point of contact"},
+     arms=[{"label": "Assessment", "note": "and care planning", "dir": 0}, {"label": "Medicines", "note": "depots, clozapine", "dir": 60},
+           {"label": "Therapy", "note": "psychoeducation, family work", "dir": 120}, {"label": "Physical health", "dir": 180},
+           {"label": "Social", "note": "housing, benefits, work", "dir": 240}, {"label": "Risk", "note": "safety plans, relapse", "dir": 300}])
+
+B.mk("u12-29", "nurs-secure-levels", "layers", "Levels of secure care",
+     "Security rises from low to high secure. At every level, physical and procedural security are combined with relational security: knowing the person well.",
+     "Three layers from least to most secure: low secure, medium secure, high secure (Ashworth, Broadmoor, Rampton; the State Hospital at Carstairs).",
+     ["Low, medium and high secure services.", "High secure hospitals: Ashworth, Broadmoor and Rampton; the State Hospital at Carstairs.", "Community forensic teams and liaison and diversion."],
+     terms=["Low secure", "medium secure", "high secure", "Ashworth", "Broadmoor", "Rampton", "Carstairs"],
+     shape="stack", count=3, expect=["Low secure", "Medium secure", "High secure"], arrowLabel="more physical, procedural and relational security",
+     items=[{"label": "Low secure", "detail": "locally based", "colour": "a1"},
+            {"label": "Medium secure", "detail": "regional units", "colour": "a3"},
+            {"label": "High secure", "detail": "Ashworth, Broadmoor, Rampton; Carstairs", "colour": "bad"}])
+
+B.mk("u12-29", "nurs-security-types", "blocks", "Three kinds of security",
+     "Locks and searches alone don't keep people safe. Relational security, knowing the person, notices changes before they become incidents.",
+     "Three boxes: physical security (fences, locks); procedural security (searches, policies); and relational security (knowing the person: See, Think, Act). All three combine for safety.",
+     ["Physical: fences, locks.", "Procedural: searches, policies.", "Relational: knowing the person well and using that knowledge (See, Think, Act)."],
+     terms=["Relational security", "physical", "procedural", "See, Think, Act", "fences", "searches"],
+     cols=3, rows=2, cover=True, rowH=90,
+     blocks=[{"label": "Physical", "col": 0, "row": 0, "note": "fences, locks", "colour": "a1"},
+             {"label": "Procedural", "col": 1, "row": 0, "note": "searches, policies", "colour": "a3"},
+             {"label": "Relational", "col": 2, "row": 0, "note": "knowing the person: See, Think, Act", "colour": "good"},
+             {"label": "Safety comes from all three together", "col": 0, "row": 1, "cs": 3, "colour": "muted"}])
+
+B.mk("u12-30", "nurs-three-ds", "blocks", "Dementia, delirium or depression?",
+     "They can look alike and often coexist. Any sudden change in an older person needs a search for a physical cause: delirium is a medical emergency.",
+     "Three columns compared across three rows. Onset: dementia gradual; delirium acute; depression over weeks. Course: dementia progressive; delirium fluctuating; depression persistent low mood. Attention and awareness: dementia consciousness normal; delirium attention and awareness impaired; depression slowed thinking and poor concentration that can mimic dementia.",
+     ["Dementia: gradual, progressive; consciousness normal.", "Delirium: acute, fluctuating attention and awareness; usually a physical cause; an emergency.", "Depression: low mood and slowed thinking can mimic dementia (pseudodementia).", "Delirium on top of dementia is common."],
+     terms=["Dementia", "Delirium", "Depression", "gradual", "acute", "fluctuating", "consciousness is normal", "pseudodementia", "medical emergency"],
+     cols=4, rows=4, cover=False, rowH=80, narrowGrid=True, narrowRowH=84,
+     blocks=[{"label": "Dementia", "col": 1, "row": 0, "colour": "a1"}, {"label": "Delirium", "col": 2, "row": 0, "note": "an emergency", "colour": "bad"},
+             {"label": "Depression", "col": 3, "row": 0, "colour": "a5"},
+             {"label": "Onset", "col": 0, "row": 1, "colour": "muted"}, {"label": "Gradual", "col": 1, "row": 1, "note": "months to years", "colour": "a1"},
+             {"label": "Acute", "col": 2, "row": 1, "note": "hours to days", "colour": "bad"}, {"label": "Weeks", "col": 3, "row": 1, "note": "often after loss", "colour": "a5"},
+             {"label": "Course", "col": 0, "row": 2, "colour": "muted"}, {"label": "Progressive", "col": 1, "row": 2, "colour": "a1"},
+             {"label": "Fluctuating", "col": 2, "row": 2, "colour": "bad"}, {"label": "Persistent low mood", "col": 3, "row": 2, "colour": "a5"},
+             {"label": "Attention", "col": 0, "row": 3, "colour": "muted"}, {"label": "Alert", "col": 1, "row": 3, "note": "consciousness normal", "colour": "a1"},
+             {"label": "Inattentive", "col": 2, "row": 3, "note": "physical cause", "colour": "bad"}, {"label": "Slowed", "col": 3, "row": 3, "note": "can mimic dementia", "colour": "a5"}])
+
+B.mk("u12-31", "nurs-mh-placement-prep", "blocks", "Preparing for a mental health placement",
+     "Know how to call for help before you need to. Learn the alarm and safety procedures on your first day.",
+     "Four boxes: practical (alarms, lone working, items you can bring, mandatory training, dress code); emotional (distressing stories, self-harm, aggression, restrictive practice; supervision and wellbeing); learning goals (linked to the proficiencies and practice assessment document); professional boundaries (self-disclosure, no social media contact).",
+     ["Practical: personal safety, alarms, lone working, mandatory training, dress code.", "Emotional: reflect, use supervision, look after your wellbeing.", "Learning goals linked to the proficiencies.", "Professional boundaries."],
+     terms=["personal safety", "alarms", "lone working", "Emotional preparation", "supervision", "Learning goals", "proficiencies", "Professional boundaries", "social media"],
+     cols=2, rows=2, cover=True, rowH=100,
+     blocks=[{"label": "Practical", "col": 0, "row": 0, "note": "alarms, lone working, ward rules, training, dress code", "colour": "a1"},
+             {"label": "Emotional", "col": 1, "row": 0, "note": "distressing stories, aggression; use supervision", "colour": "a5"},
+             {"label": "Learning goals", "col": 0, "row": 1, "note": "linked to the proficiencies and your PAD", "colour": "a3"},
+             {"label": "Boundaries", "col": 1, "row": 1, "note": "careful self-disclosure; no social media contact", "colour": "a4"}])
+
+B.mk("u12-32", "nurs-mh-case-study", "process", "Structuring a mental health case study",
+     "Anonymise fully: unusual events, locations or offences can identify a person even without a name.",
+     "A chain: anonymise; presentation, mental state and history; formulation using the 5 Ps; interventions with evidence, law and ethics; recovery and the person's goals; reflection on your learning.",
+     ["Anonymise fully.", "Presentation, mental state, history and context.", "Formulation, such as the 5 Ps.", "Interventions with evidence, legal frameworks and ethical issues.", "Recovery and the person's goals.", "Reflect on your learning."],
+     terms=["Anonymise", "presentation", "formulation", "5 Ps", "evidence", "legal frameworks", "ethical issues", "recovery", "Reflect"],
+     kind="chain",
+     steps=[{"label": "Anonymise", "note": "no offences or local details"}, {"label": "Presentation", "note": "mental state, history"},
+            {"label": "Formulation", "note": "the 5 Ps"}, {"label": "Interventions", "note": "evidence, MHA/MCA, ethics"},
+            {"label": "Recovery", "note": "the person's goals"}, {"label": "Reflection", "note": "your learning"}])
+
+B.reuse("u12-02", "nurs-mse", "The mental state examination")
+B.reuse("u12-14", "nurs-trauma-informed-principles", "Principles of trauma-informed care")
+B.reuse("u12-18", "nurs-self-harm-response", "Responding to self-harm")
+B.reuse("u12-19", "nurs-safety-plan", "A safety plan")
+B.reuse("u12-22", "nurs-mha-sections", "Common sections of the Mental Health Act")
+B.reuse("u12-24", "nurs-safeguarding-response", "Responding to a safeguarding concern")
+B.reuse("u12-30", "nurs-distress-causes", "Distressed behaviour is communication")
+B.reuse("u12-30", "nurs-dementia-types", "Types of dementia")
+B.reuse("u12-31", "nurs-boundary-continuum", "Professional boundaries")
+B.reuse("u12-32", "nurs-gibbs-cycle", "Gibbs' reflective cycle")
+B.reuse("u12-32", "nurs-driscoll", "Driscoll's What? model")
+B.reuse("u12-32", "nurs-five-ps", "The 5 Ps of formulation")
+
 B.save()

@@ -1,0 +1,69 @@
+{
+ "id": "nurs-safety-plan",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Self-harm",
+ "title": "A safety plan",
+ "caption": "Written with the person, in their words, and worked through in order: if one step doesn't help, move to the next. Everyone should leave knowing how to get help.",
+ "alt": "Five steps from top to bottom: my warning signs; things I can do myself; people and places that help; professionals and crisis lines; making my environment safer.",
+ "description": [
+  "Warning signs.",
+  "Coping strategies.",
+  "People and places that help.",
+  "Professional contacts.",
+  "Ways to make the environment safer."
+ ],
+ "terms": [
+  "safety plan",
+  "warning signs",
+  "coping strategies",
+  "people and places",
+  "professional contacts",
+  "environment safer"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "expect": [
+  "Warning signs",
+  "Coping",
+  "People and places",
+  "Professionals",
+  "Safer environment"
+ ],
+ "arrowLabel": "if it doesn't help, move down",
+ "items": [
+  {
+   "label": "Warning signs",
+   "detail": "how I know a crisis is building",
+   "colour": "a5"
+  },
+  {
+   "label": "Coping",
+   "detail": "things I can do on my own",
+   "colour": "a1"
+  },
+  {
+   "label": "People and places",
+   "detail": "who and where helps me",
+   "colour": "a2"
+  },
+  {
+   "label": "Professionals",
+   "detail": "team, crisis line, 111, 999",
+   "colour": "a3"
+  },
+  {
+   "label": "Safer environment",
+   "detail": "reduce access to means",
+   "colour": "good"
+  }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Suicide risk assessment",
+   "unit": "u12"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "nurs-s17-leave",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Mental Health Act",
+ "title": "Section 17 leave",
+ "caption": "Authorised leave is permission, not an instruction. Assess the person on the day: if their mental state or risk has changed, leave can be postponed.",
+ "alt": "A chain: the responsible clinician grants leave; the conditions are documented (escorted or not, duration, destination); the nurse assesses mental state and risk before leave; leave; on return, review. If the person doesn't return, follow the AWOL policy and they can be returned under section 18.",
+ "description": [
+  "Only the responsible clinician can grant leave.",
+  "Documented with conditions.",
+  "Assess mental state and risk before leave.",
+  "AWOL: inform police, family and responsible clinician; return under section 18."
+ ],
+ "terms": [
+  "Section 17 leave",
+  "responsible clinician",
+  "conditions",
+  "mental state and risk",
+  "AWOL",
+  "section 18"
+ ],
+ "kind": "chain",
+ "end": "not back? AWOL policy: inform police, family and RC; return under s18",
+ "steps": [
+  {
+   "label": "RC grants leave",
+   "note": "only the responsible clinician"
+  },
+  {
+   "label": "Conditions recorded",
+   "note": "escort, duration, destination"
+  },
+  {
+   "label": "Assess on the day",
+   "note": "mental state and risk"
+  },
+  {
+   "label": "Leave and return",
+   "note": "review how it went"
+  }
+ ]
+}

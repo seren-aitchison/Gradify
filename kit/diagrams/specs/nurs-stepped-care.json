@@ -1,0 +1,56 @@
+{
+ "id": "nurs-stepped-care",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u12",
+ "lesson": "Depression",
+ "title": "Stepped care for depression",
+ "caption": "Start with the least intensive treatment that is likely to work and step up if it doesn't. More severe depression may start higher up.",
+ "alt": "Four steps from least to most intensive: guided self-help and behavioural activation; high-intensity therapy such as CBT or interpersonal therapy; therapy combined with an antidepressant; specialist care, including ECT for severe, life-threatening depression.",
+ "description": [
+  "Least intensive effective treatment first, stepping up as needed.",
+  "Guided self-help, behavioural activation, CBT, interpersonal therapy.",
+  "Antidepressants such as SSRIs by shared decision.",
+  "ECT for severe, life-threatening depression."
+ ],
+ "terms": [
+  "stepped care",
+  "guided self-help",
+  "behavioural activation",
+  "cognitive behavioural therapy",
+  "Antidepressants",
+  "Combination treatment",
+  "ECT"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "expect": [
+  "Guided self-help",
+  "High-intensity therapy",
+  "Combination",
+  "Specialist"
+ ],
+ "arrowLabel": "step up if not improving",
+ "items": [
+  {
+   "label": "Guided self-help",
+   "detail": "behavioural activation, NHS Talking Therapies",
+   "colour": "good"
+  },
+  {
+   "label": "High-intensity therapy",
+   "detail": "CBT, interpersonal therapy, counselling; or an SSRI",
+   "colour": "a1"
+  },
+  {
+   "label": "Combination",
+   "detail": "therapy plus an antidepressant for more severe depression",
+   "colour": "a3"
+  },
+  {
+   "label": "Specialist",
+   "detail": "ECT for severe, life-threatening depression",
+   "colour": "bad"
+  }
+ ]
+}

@@ -117380,6 +117380,11 @@
     "course": "nursing",
     "lesson": "Reflective learning and case studies in children's nursing",
     "unit": "u11"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Reflective learning and case studies in mental health nursing",
+    "unit": "u12"
    }
   ],
   "renderer": "process",
@@ -117404,6 +117409,11 @@
     "name": "also placed in nursing: Reflective learning and case studies in children's nursing",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u11.js"
+   },
+   {
+    "name": "also placed in nursing: Reflective learning and case studies in mental health nursing",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -123142,7 +123152,13 @@
   ],
   "course": "nursing",
   "lesson": "Mental state examination",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Mental health assessment",
+    "unit": "u12"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -123155,6 +123171,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Mental health assessment",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -123588,7 +123609,13 @@
   ],
   "course": "nursing",
   "lesson": "Trauma-informed care",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Personality disorders",
+    "unit": "u12"
+   }
+  ],
   "renderer": "radial",
   "status": "validated",
   "review": null,
@@ -123601,6 +123628,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Personality disorders",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -124691,7 +124723,13 @@
   ],
   "course": "nursing",
   "lesson": "Dementia",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Older adult mental health",
+    "unit": "u12"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -124704,6 +124742,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Older adult mental health",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -126560,7 +126603,13 @@
   ],
   "course": "nursing",
   "lesson": "Professional boundaries",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Preparing for a mental health nursing placement",
+    "unit": "u12"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -126573,6 +126622,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Preparing for a mental health nursing placement",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -129284,7 +129338,13 @@
   ],
   "course": "nursing",
   "lesson": "Dementia",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Older adult mental health",
+    "unit": "u12"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -129297,6 +129357,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Older adult mental health",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -141061,7 +141126,13 @@
   ],
   "course": "nursing",
   "lesson": "Mental health in children",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Self-harm",
+    "unit": "u12"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -141074,6 +141145,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Self-harm",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -141203,6 +141279,1253 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-antipsychotic-effects": {
+  "title": "Antipsychotic side effects",
+  "caption": "Side effects vary between medicines and drive people to stop them. Neuroleptic malignant syndrome is rare but an emergency: stop the antipsychotic and escalate.",
+  "alt": "Antipsychotics in the centre with six effects: extrapyramidal effects (stiffness, tremor, akathisia, dystonia); tardive dyskinesia with long-term use; metabolic effects (weight, diabetes, cholesterol); raised prolactin; sedation; QTc prolongation. Neuroleptic malignant syndrome is the emergency.",
+  "description": [
+   "Extrapyramidal: stiffness, tremor, akathisia, acute dystonia.",
+   "Tardive dyskinesia with long-term use.",
+   "Metabolic: weight gain, diabetes, raised cholesterol.",
+   "Raised prolactin.",
+   "Sedation.",
+   "QTc prolongation.",
+   "Neuroleptic malignant syndrome: fever, rigidity, confusion, autonomic instability."
+  ],
+  "course": "nursing",
+  "lesson": "Schizophrenia",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Schizophrenia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Extrapyramidal, Tardive dyskinesia, Metabolic, Raised prolactin, Sedation, QTc prolongation"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-biopsychosocial": {
+  "title": "The biopsychosocial model",
+  "caption": "Mental health reflects biological, psychological and social factors acting together, so care looks at all three rather than treating a diagnosis alone.",
+  "alt": "A hub labelled mental health with three arms feeding in: biological (genetics, brain chemistry, physical illness), psychological (thoughts, coping, trauma) and social (relationships, poverty, discrimination).",
+  "description": [
+   "Biological: genetics, brain chemistry, physical illness.",
+   "Psychological: thoughts, coping, trauma.",
+   "Social: relationships, poverty, discrimination.",
+   "The factors interact."
+  ],
+  "course": "nursing",
+  "lesson": "Foundations of mental health nursing",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Foundations of mental health nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Biological, Psychological, Social"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-clozapine-safety": {
+  "title": "Clozapine safety",
+  "caption": "Clozapine works when other antipsychotics haven't, but needs blood monitoring and attention to four other dangers. Constipation can kill through bowel obstruction.",
+  "alt": "A timeline of blood monitoring across the top: weekly for 18 weeks, fortnightly to one year, then monthly. Below, four dangers: constipation, myocarditis early on, smoking changes altering levels, and missed doses over about 48 hours needing retitration.",
+  "description": [
+   "Blood monitoring for neutropenia: weekly for 18 weeks, fortnightly up to a year, then monthly.",
+   "Constipation can be fatal.",
+   "Myocarditis, especially early.",
+   "Starting or stopping smoking changes levels.",
+   "Missed doses over about 48 hours need retitration."
+  ],
+  "course": "nursing",
+  "lesson": "Schizophrenia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Schizophrenia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-cmhn-role": {
+  "title": "The community mental health nurse",
+  "caption": "Care coordination makes the nurse the person's main point of contact. Missed appointments are a reason to find out why, not to close the case.",
+  "alt": "Care coordination in the centre, with six parts of the role: holistic assessment and care planning; medication monitoring including depots and clozapine; psychological interventions and family work; physical health checks; housing, benefits and work; risk and safety planning.",
+  "description": [
+   "Holistic assessment and care planning.",
+   "Care coordination: the main point of contact.",
+   "Medication monitoring, including depot injections and clozapine.",
+   "Psychological interventions, psychoeducation and family work.",
+   "Physical health checks.",
+   "Housing, benefits, work.",
+   "Risk assessment and safety planning."
+  ],
+  "course": "nursing",
+  "lesson": "Community mental health",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Community mental health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Assessment, Medicines, Therapy, Physical health, Social, Risk"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-depression-symptoms": {
+  "title": "Recognising depression",
+  "caption": "At least one core symptom must be present for two weeks or more. Severe depression can include psychotic features or stopping eating and drinking.",
+  "alt": "Two core symptoms across the top: persistently low mood and anhedonia, for at least two weeks. Below, six other symptoms: fatigue; sleep and appetite changes; poor concentration; worthlessness or guilt; psychomotor slowing or agitation; thoughts of death or suicide.",
+  "description": [
+   "Core: persistently low mood and anhedonia for at least two weeks.",
+   "Other: fatigue, sleep and appetite change, poor concentration, worthlessness or guilt, psychomotor change, thoughts of death or suicide."
+  ],
+  "course": "nursing",
+  "lesson": "Depression",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Depression"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-five-ps": {
+  "title": "Formulation: the 5 Ps",
+  "caption": "A formulation is a shared story of why this is happening now and what keeps it going. Protective factors are part of it, not an afterthought: they point to what will help.",
+  "alt": "A chain: predisposing factors (what made the person vulnerable), then precipitating factors (what triggered it now), then the presenting problem, then perpetuating factors (what keeps it going). Protective factors (strengths and supports) sit beneath the chain.",
+  "description": [
+   "Predisposing: what made the person vulnerable.",
+   "Precipitating: what triggered it now.",
+   "Presenting problem.",
+   "Perpetuating: what keeps it going.",
+   "Protective: strengths and supports.",
+   "It guides a care plan that makes sense to the person."
+  ],
+  "course": "nursing",
+  "lesson": "Mental health assessment",
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Reflective learning and case studies in mental health nursing",
+    "unit": "u12"
+   }
+  ],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Mental health assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "also placed in nursing: Reflective learning and case studies in mental health nursing",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js"
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-mh-case-study": {
+  "title": "Structuring a mental health case study",
+  "caption": "Anonymise fully: unusual events, locations or offences can identify a person even without a name.",
+  "alt": "A chain: anonymise; presentation, mental state and history; formulation using the 5 Ps; interventions with evidence, law and ethics; recovery and the person's goals; reflection on your learning.",
+  "description": [
+   "Anonymise fully.",
+   "Presentation, mental state, history and context.",
+   "Formulation, such as the 5 Ps.",
+   "Interventions with evidence, legal frameworks and ethical issues.",
+   "Recovery and the person's goals.",
+   "Reflect on your learning."
+  ],
+  "course": "nursing",
+  "lesson": "Reflective learning and case studies in mental health nursing",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Reflective learning and case studies in mental health nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-mh-comm-situations": {
+  "title": "Adapting communication",
+  "caption": "The same skills, adjusted for the situation. Asking directly about suicide does not put the idea into someone's head; it gives them permission to talk.",
+  "alt": "Four boxes. Psychosis: don't argue or agree with delusions, acknowledge feelings, keep it simple and calm. Distress and anger: stay calm, give space, acknowledge feelings. Suicidal thoughts: ask directly and listen without judgement. Cognitive impairment: short sentences, one question at a time, visual cues.",
+  "description": [
+   "Psychosis: acknowledge feelings; don't argue or agree with delusions.",
+   "Distress and anger: stay calm, give space.",
+   "Suicidal thoughts: ask directly.",
+   "Cognitive impairment: short sentences, one question at a time."
+  ],
+  "course": "nursing",
+  "lesson": "Communication",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Communication"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-mh-placement-prep": {
+  "title": "Preparing for a mental health placement",
+  "caption": "Know how to call for help before you need to. Learn the alarm and safety procedures on your first day.",
+  "alt": "Four boxes: practical (alarms, lone working, items you can bring, mandatory training, dress code); emotional (distressing stories, self-harm, aggression, restrictive practice; supervision and wellbeing); learning goals (linked to the proficiencies and practice assessment document); professional boundaries (self-disclosure, no social media contact).",
+  "description": [
+   "Practical: personal safety, alarms, lone working, mandatory training, dress code.",
+   "Emotional: reflect, use supervision, look after your wellbeing.",
+   "Learning goals linked to the proficiencies.",
+   "Professional boundaries."
+  ],
+  "course": "nursing",
+  "lesson": "Preparing for a mental health nursing placement",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Preparing for a mental health nursing placement"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-mh-safeguarding-risks": {
+  "title": "Safeguarding risks in mental health",
+  "caption": "People using mental health services are at higher risk of abuse and exploitation, and services themselves can become abusive when restriction and closed cultures go unchallenged.",
+  "alt": "Six boxes: exploitation, including cuckooing; domestic abuse; self-neglect; discrimination and hate crime; organisational abuse; and the children and dependants of the person (think family).",
+  "description": [
+   "Exploitation: financial, cuckooing, sexual, criminal, radicalisation.",
+   "Domestic abuse.",
+   "Self-neglect.",
+   "Discrimination and hate crime.",
+   "Organisational abuse.",
+   "Think family: children and young carers."
+  ],
+  "course": "nursing",
+  "lesson": "Safeguarding",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Safeguarding"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-mh-screening-tools": {
+  "title": "Screening tools in mental health assessment",
+  "caption": "Each tool answers one narrow question. They support a conversation, never replace it.",
+  "alt": "Five boxes: PHQ-9 for depression, GAD-7 for anxiety, AUDIT or AUDIT-C for alcohol, EPDS for perinatal depression, and HoNOS for outcomes. A bar underneath: tools support but don't replace a conversation.",
+  "description": [
+   "PHQ-9: depression.",
+   "GAD-7: anxiety.",
+   "AUDIT or AUDIT-C: alcohol.",
+   "EPDS: perinatal depression.",
+   "HoNOS: outcomes."
+  ],
+  "course": "nursing",
+  "lesson": "Mental health assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Mental health assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-oars": {
+  "title": "OARS: core counselling skills",
+  "caption": "OARS keeps the person doing most of the talking. Summaries are especially useful at the end of a conversation and before changing topic.",
+  "alt": "Four boxes: open questions, affirmations, reflections and summaries, each with an example. Underneath: avoid premature reassurance, advice-giving, judgement or arguing.",
+  "description": [
+   "Open questions.",
+   "Affirmations.",
+   "Reflections.",
+   "Summaries.",
+   "Avoid premature reassurance, advice-giving, judgement or arguing."
+  ],
+  "course": "nursing",
+  "lesson": "Communication",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Communication"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-part4-consent": {
+  "title": "Medicines under the MHA: the three-month rule",
+  "caption": "Before giving medicine for mental disorder to a detained person, check the certificate. After three months, a capable, consenting person has a T2; otherwise a SOAD issues a T3.",
+  "alt": "A decision. Has it been more than three months since medicine for mental disorder was first given in this detention? If not, it can be given under the Act. If so, does the person have capacity and consent? If yes, the approved clinician certifies it (T2). If no, a Second Opinion Appointed Doctor must certify it (T3).",
+  "description": [
+   "After three months, treatment needs the person's capacity and consent certified by the approved clinician, or a SOAD certificate.",
+   "Check T2 or T3 forms before giving medicines."
+  ],
+  "course": "nursing",
+  "lesson": "Mental Health Act",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Mental Health Act"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "nurs-pd-care": {
+  "title": "Principles of care in personality disorder",
+  "caption": "Consistency across the whole team matters more than any single intervention. Labels such as \"attention-seeking\" are harmful and inaccurate: the distress is real.",
+  "alt": "Five arms around consistent, compassionate care: consistency with clear boundaries; validation; collaborative crisis plans; avoiding stigma; supervision and team support. Risk is reviewed regularly.",
+  "description": [
+   "Consistency: agreed, team-wide approaches and clear boundaries.",
+   "Validation.",
+   "Collaborative crisis plans.",
+   "Avoid stigma.",
+   "Supervision and team support."
+  ],
+  "course": "nursing",
+  "lesson": "Personality disorders",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Personality disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Consistency, Validation, Crisis plan, No stigmatising labels, Supervision"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-s17-leave": {
+  "title": "Section 17 leave",
+  "caption": "Authorised leave is permission, not an instruction. Assess the person on the day: if their mental state or risk has changed, leave can be postponed.",
+  "alt": "A chain: the responsible clinician grants leave; the conditions are documented (escorted or not, duration, destination); the nurse assesses mental state and risk before leave; leave; on return, review. If the person doesn't return, follow the AWOL policy and they can be returned under section 18.",
+  "description": [
+   "Only the responsible clinician can grant leave.",
+   "Documented with conditions.",
+   "Assess mental state and risk before leave.",
+   "AWOL: inform police, family and responsible clinician; return under section 18."
+  ],
+  "course": "nursing",
+  "lesson": "Mental Health Act",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Mental Health Act"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-safety-plan": {
+  "title": "A safety plan",
+  "caption": "Written with the person, in their words, and worked through in order: if one step doesn't help, move to the next. Everyone should leave knowing how to get help.",
+  "alt": "Five steps from top to bottom: my warning signs; things I can do myself; people and places that help; professionals and crisis lines; making my environment safer.",
+  "description": [
+   "Warning signs.",
+   "Coping strategies.",
+   "People and places that help.",
+   "Professional contacts.",
+   "Ways to make the environment safer."
+  ],
+  "course": "nursing",
+  "lesson": "Self-harm",
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Suicide risk assessment",
+    "unit": "u12"
+   }
+  ],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Self-harm"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "also placed in nursing: Suicide risk assessment",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js"
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Warning signs > Coping > People and places > Professionals > Safer environment"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "5 layers"
+   },
+   {
+    "name": "the lesson names 5 layers",
+    "ok": true,
+    "detail": "5 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-secure-levels": {
+  "title": "Levels of secure care",
+  "caption": "Security rises from low to high secure. At every level, physical and procedural security are combined with relational security: knowing the person well.",
+  "alt": "Three layers from least to most secure: low secure, medium secure, high secure (Ashworth, Broadmoor, Rampton; the State Hospital at Carstairs).",
+  "description": [
+   "Low, medium and high secure services.",
+   "High secure hospitals: Ashworth, Broadmoor and Rampton; the State Hospital at Carstairs.",
+   "Community forensic teams and liaison and diversion."
+  ],
+  "course": "nursing",
+  "lesson": "Forensic mental health",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Forensic mental health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Low secure > Medium secure > High secure"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-security-types": {
+  "title": "Three kinds of security",
+  "caption": "Locks and searches alone don't keep people safe. Relational security, knowing the person, notices changes before they become incidents.",
+  "alt": "Three boxes: physical security (fences, locks); procedural security (searches, policies); and relational security (knowing the person: See, Think, Act). All three combine for safety.",
+  "description": [
+   "Physical: fences, locks.",
+   "Procedural: searches, policies.",
+   "Relational: knowing the person well and using that knowledge (See, Think, Act)."
+  ],
+  "course": "nursing",
+  "lesson": "Forensic mental health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Forensic mental health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-stepped-care": {
+  "title": "Stepped care for depression",
+  "caption": "Start with the least intensive treatment that is likely to work and step up if it doesn't. More severe depression may start higher up.",
+  "alt": "Four steps from least to most intensive: guided self-help and behavioural activation; high-intensity therapy such as CBT or interpersonal therapy; therapy combined with an antidepressant; specialist care, including ECT for severe, life-threatening depression.",
+  "description": [
+   "Least intensive effective treatment first, stepping up as needed.",
+   "Guided self-help, behavioural activation, CBT, interpersonal therapy.",
+   "Antidepressants such as SSRIs by shared decision.",
+   "ECT for severe, life-threatening depression."
+  ],
+  "course": "nursing",
+  "lesson": "Depression",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Depression"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Guided self-help > High-intensity therapy > Combination > Specialist"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-stress-vulnerability": {
+  "title": "The stress-vulnerability model",
+  "caption": "Illness occurs when stress exceeds a person's threshold. Someone more vulnerable crosses it with less stress, which is why reducing stress and building resilience reduces relapse.",
+  "alt": "A two-by-two grid. Columns: low stress, high stress. Rows: low vulnerability, high vulnerability. Low vulnerability with low or high stress usually stays well, though very high stress can still cross the threshold; high vulnerability with low stress stays well; high vulnerability with high stress crosses the threshold and illness occurs.",
+  "description": [
+   "Zubin and Spring: people have different vulnerabilities.",
+   "Illness occurs when stress exceeds a person's threshold.",
+   "Reducing stress and building resilience reduces relapse."
+  ],
+  "course": "nursing",
+  "lesson": "Foundations of mental health nursing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Foundations of mental health nursing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-suicide-explore": {
+  "title": "Exploring suicidal thoughts",
+  "caption": "Ask directly, then explore. Use professional judgement and formulation rather than a risk score: risk tools don't predict suicide.",
+  "alt": "Suicidal thoughts in the centre with seven things to explore: nature and frequency of thoughts; intent; plans, including timing and method; access to means; preparations; previous attempts; and protective factors.",
+  "description": [
+   "Nature and frequency of thoughts.",
+   "Intent.",
+   "Plans, including timing and method.",
+   "Access to means.",
+   "Preparations.",
+   "Previous attempts.",
+   "Protective factors: reasons for living, family, faith, hope."
+  ],
+  "course": "nursing",
+  "lesson": "Suicide risk assessment",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Suicide risk assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "8 elements including the hub",
+    "ok": true,
+    "detail": "7 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Thoughts, Intent, Plans, Means, Preparations, Previous attempts, Protective factors"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-suicide-response": {
+  "title": "Responding to suicide risk",
+  "caption": "The weeks after discharge from a mental health ward are among the highest-risk periods, especially the first week, so follow-up within 72 hours is expected.",
+  "alt": "A chain: ask directly; explore intent, plans and means; agree a safety plan; reduce access to means; agree the level of support (community, crisis team or admission); follow up within 72 hours of discharge.",
+  "description": [
+   "Agree a safety plan.",
+   "Reduce access to means.",
+   "Agree the level of support: community follow-up, crisis team or admission.",
+   "Follow-up within 72 hours of discharge.",
+   "Record your reasoning."
+  ],
+  "course": "nursing",
+  "lesson": "Suicide risk assessment",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Suicide risk assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-three-ds": {
+  "title": "Dementia, delirium or depression?",
+  "caption": "They can look alike and often coexist. Any sudden change in an older person needs a search for a physical cause: delirium is a medical emergency.",
+  "alt": "Three columns compared across three rows. Onset: dementia gradual; delirium acute; depression over weeks. Course: dementia progressive; delirium fluctuating; depression persistent low mood. Attention and awareness: dementia consciousness normal; delirium attention and awareness impaired; depression slowed thinking and poor concentration that can mimic dementia.",
+  "description": [
+   "Dementia: gradual, progressive; consciousness normal.",
+   "Delirium: acute, fluctuating attention and awareness; usually a physical cause; an emergency.",
+   "Depression: low mood and slowed thinking can mimic dementia (pseudodementia).",
+   "Delirium on top of dementia is common."
+  ],
+  "course": "nursing",
+  "lesson": "Older adult mental health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u12.js: Older adult mental health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
