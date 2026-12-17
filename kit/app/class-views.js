@@ -7,8 +7,9 @@ import { icon } from "../core/icons.js";
 import { SUPABASE_URL, SUPABASE_ANON_KEY } from "../../gradify.config.js";
 import { cloudConfigured, loadSupabase } from "../data/store.js";
 import { nameProblem } from "../core/names.js";
+import { makeExam } from "../ai/tools.js";
 import { buildQuestions } from "../live/game.js";
-import { teacher, student, savedToken, saveToken, dashboardCsv, taskStats, shuffle, taskState, needsAttention, sees } from "../data/classes.js";
+import { teacher, student, savedToken, saveToken, dashboardCsv, taskStats, shuffle, taskState, needsAttention, sees, tagStats, trend } from "../data/classes.js";
 import { qrSvg } from "../wallet/qr.js";
 import { confetti } from "../live/confetti.js";
 import { cue } from "../live/sounds.js";
@@ -19,7 +20,7 @@ const ok = (title, body, confirm) => confirmDestructive({ title, body, confirm }
 
 const CHIPS = { done: ["Done", "ok"], overdue: ["Overdue", "bad"], soon: ["Due soon", "warn"] };
 const chip = (st) => (CHIPS[st] ? `<span class="cl-chip ${CHIPS[st][1]}">${CHIPS[st][0]}</span>` : "");
-const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
+const btn = (label, attrs = "", primary = false) => `<button ${/\btype=/.test(attrs ?? "") ? "" : 'type="button" '}class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
 const head = (title, back = "#/cards") => `<header class="sup-head"><a class="sup-back" href="${back}" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("people")}${esc(title)}</span></header>`;
 const joinLink = (code) => `${publicOrigin()}${inApp() ? "/" : location.pathname.replace(/[^/]*$/, "")}app.html#/class/join/${code}`;
 const REASONS = { "signed out": "Sign in to run a class.", limit: "That's the limit for now. Archive a class you've finished with, then try again.", name: "Give it a name.", "too few": "A task needs at least three cards.", full: "That class is full (60 students).", missing: "That class code isn't right, or the class has finished.", offline: "Classes need Gradify's online service, which isn't available here.", "not yours": "That isn't one of your classes.", rude_name: "Please pick a friendlier name. Your teacher and class will see it.", locked: "This class isn't taking new students right now. Ask your teacher." };
@@ -50,6 +51,13 @@ async function renderClass(view, c, api, id) {
   view.innerHTML = `${CSS}<section class="sup classes">${head(d.name, "#/classes")}
     <div class="panel glass cl-join"><div><p class="sub">Students go to <b>${esc(joinLink(d.code).replace(/^https?:\/\//, ""))}</b> or choose Classes in Gradify and enter</p><p class="lg-code" style="font:800 44px ui-monospace,monospace;letter-spacing:.12em">${esc(d.code)}</p>${btn("Copy the link", 'data-act="copy"')}</div><div class="lg-qr" style="line-height:0">${qrSvg(joinLink(d.code), { label: `QR code to join ${d.name}`, size: 150 })}</div></div>
     ${(() => { const att = needsAttention(d); return att.length ? `<div class="panel glass cl-attn"><h3>Worth a word</h3><ul>${att.map((a) => `<li><b>${esc(a.nick)}</b> <span class="sub">${esc(a.why)}</span></li>`).join("")}</ul></div>` : ""; })()}
+    <details class="panel glass cl-set"><summary><b>Set a practice exam</b> <span class="sub">multiple choice, made from your material by Gradify AI</span></summary>
+      <form id="cl-exam"><label class="field"><span>Title</span><input name="title" maxlength="80" required placeholder="Forces: end of topic test"></label>
+      <label class="field"><span>Material to make it from (paste your notes, or choose a set)</span><textarea name="text" rows="5" maxlength="12000" placeholder="Paste the notes or mark scheme this should test"></textarea></label>
+      <label class="field"><span>Or use a flashcard set</span><select name="set"><option value="">None</option>${docs.map((x) => `<option value="${esc(x.id)}">${esc(x.title)}</option>`).join("")}</select></label>
+      <label class="field"><span>Questions</span><select name="count">${[5, 10, 15, 20].map((n) => `<option value="${n}">${n}</option>`).join("")}</select></label>
+      <label class="field"><span>Due (optional)</span><input name="due" type="date"></label>
+      <p>${btn("Make the exam", 'type="submit"', true)}</p><p id="cl-emsg" class="sub" aria-live="polite">Uses one Gradify AI study-tool use. You can read every question before students see it.</p><div id="cl-eprev"></div></form></details>
     <details class="panel glass cl-set"><summary><b>Set a link</b> <span class="sub">a lesson, past paper or video on the web</span></summary>
       <form id="cl-link"><label class="field"><span>Title</span><input name="title" maxlength="80" required placeholder="AQA Paper 1, June 2023"></label><label class="field"><span>Link (https)</span><input name="url" type="url" required placeholder="https://"></label><label class="field"><span>Note</span><input name="note" maxlength="500" placeholder="Do questions 1 to 3"></label><label class="field"><span>Due (optional)</span><input name="due" type="date"></label>
       <p>${btn("Set the link", 'type="submit"', true)}</p><p id="cl-lmsg" class="sub" aria-live="polite"></p></form></details>
@@ -58,9 +66,11 @@ async function renderClass(view, c, api, id) {
       <label class="field"><span>Message to the class (students see it at the top)</span><textarea id="cl-ann" maxlength="500" rows="2" placeholder="e.g. Quiz on Friday. Do the cells set twice.">${esc(d.announcement || "")}</textarea></label>
       <label class="field" style="flex-direction:row;gap:8px;align-items:center"><input id="cl-lock" type="checkbox"${d.locked ? " checked" : ""}> <span>Lock the class: nobody new can join</span></label>
       <p>${btn("Save", 'type="submit"', true)} ${btn("Get a new join code", 'data-act="newcode"')}</p><p id="cl-umsg" class="sub" aria-live="polite"></p></form></details>
+    ${(() => { const ts = tagStats(d); return ts.length ? `<div class="panel glass"><h3>By topic</h3><p class="sub">Average score across the tasks with each tag. Weakest first.</p><ul class="cl-tags">${ts.map((x) => `<li><b>${esc(x.tag)}</b> <span class="cl-meter" role="img" aria-label="${x.avg ?? 0} percent"><i style="width:${x.avg ?? 0}%"></i></span> <span class="sub">${x.avg != null ? `${x.avg}%` : "no results yet"} · ${x.tasks} task${x.tasks === 1 ? "" : "s"}</span></li>`).join("")}</ul></div>` : ""; })()}
     <form id="cl-task" class="panel glass"><h3>Set a task</h3><label class="field"><span>Flashcard set</span><select id="cl-set">${docs.length ? docs.map((x) => `<option value="${esc(x.id)}">${esc(x.title)}</option>`).join("") : `<option value="">You have no sets yet</option>`}</select></label>
       <label class="field"><span>Style</span><select id="cl-mode"><option value="cards">Flip the cards (students mark themselves)</option><option value="quiz">Quiz (multiple choice, marked for them)</option></select></label>
       <label class="field"><span>For</span><input id="cl-grp" list="cl-grps" maxlength="20" placeholder="Everyone (or type a group, e.g. Set 2)"><datalist id="cl-grps">${[...new Set(d.students.map((s) => s.group).filter(Boolean))].map((g) => `<option value="${esc(g)}">`).join("")}</datalist></label>
+      <label class="field"><span>Tags (topic or spec point, comma separated)</span><input id="cl-tags" maxlength="120" placeholder="e.g. AQA 4.1.1, Cells"></label>
       <label class="field"><span>Or just one student</span><select id="cl-only"><option value="">No, everyone (or the group above)</option>${d.students.map((s) => `<option value="${esc(s.id)}">${esc(s.nick)}</option>`).join("")}</select></label>
       <label class="field"><span>Due (optional)</span><input id="cl-due" type="date"></label><p>${btn("Set the task", 'type="submit"', true)}</p><p id="cl-msg" class="sub" aria-live="polite"></p>${docs.length ? "" : `<p><a href="#/new">Make a set from your notes</a> first.</p>`}</form>
     <div class="panel glass"><h3>Results</h3>${!d.tasks.length ? `<p class="sub">No tasks yet.</p>` : `<div class="cl-grid" style="overflow:auto"><table><thead><tr><th>Student</th>${d.tasks.map((t, i) => `<th><span>${esc(t.title)}</span><br><small>${st[i].done}/${st[i].of} done${st[i].avg != null ? ` · ${st[i].avg}% avg` : ""}</small> <button type="button" class="src-x" data-rmtask="${esc(t.id)}" aria-label="Remove task ${esc(t.title)}">${icon("x")}</button></th>`).join("")}</tr></thead>
@@ -76,7 +86,21 @@ async function renderClass(view, c, api, id) {
     const r = await api.assign(id, title, cards.slice(0, 60), $("#cl-due").value);
     if (r?.ok && ($("#cl-mode").value !== "cards" || $("#cl-grp").value.trim())) await api.taskOptions(r.id, $("#cl-grp").value.trim(), $("#cl-mode").value);
     if (r?.ok && $("#cl-only").value) await api.only(r.id, $("#cl-only").value);
+    if (r?.ok && $("#cl-tags").value.trim()) await api.tags(r.id, $("#cl-tags").value.split(","));
     if (r?.ok) renderClass(view, c, api, id); else msg.textContent = say(r);
+  });
+  $("#cl-exam").addEventListener("submit", async (e) => {
+    e.preventDefault(); const f = e.target, msg = $("#cl-emsg"), prev = $("#cl-eprev"); prev.innerHTML = "";
+    let text = f.text.value.trim();
+    if (!text && f.set.value) text = (await c.store.listCards({ documentId: f.set.value })).map((k) => `${k.front}: ${k.back}`).join("\n");
+    if (text.length < 200) { msg.textContent = "Add at least a paragraph of material, or choose a set with some cards."; return; }
+    msg.textContent = "Making the exam… this can take a minute.";
+    try {
+      const out = await makeExam(c.store, { text, style: "mcq", count: Number(f.count.value) }), exam = out.result;
+      msg.textContent = `${exam.questions.length} questions made. Read them, then set it.`;
+      prev.innerHTML = `<ol class="cl-prev">${exam.questions.map((q) => `<li><b>${esc(q.question)}</b><br><small>${q.options.map((o) => `${o === q.answer ? "✓ " : ""}${esc(o)}`).join(" · ")}</small></li>`).join("")}</ol><p>${btn("Set this exam", 'data-setexam', true)}</p>`;
+      prev.querySelector("[data-setexam]").onclick = async () => { const r = await api.assignExam(id, f.title.value, exam, f.due.value); if (r?.ok) renderClass(view, c, api, id); else msg.textContent = say(r); };
+    } catch (err) { msg.textContent = err.message || "Couldn't make the exam."; }
   });
   $("#cl-link").addEventListener("submit", async (e) => {
     e.preventDefault(); const f = e.target, r = await api.assignLink(id, f.title.value, f.url.value, f.due.value, f.note.value);
@@ -129,7 +153,7 @@ function joinForm(view, api, code) {
 
 export function drawTasks(view, api, token, m) {
   view.innerHTML = `${CSS}<section class="sup classes">${head(m.class)}${m.announcement ? `<div class="panel glass cl-ann" role="note"><b>From your teacher</b><p>${esc(m.announcement)}</p></div>` : ""}<p class="sub">Hi ${esc(m.nick)}. ${m.tasks.length ? `${m.tasks.filter((t) => t.result).length} of ${m.tasks.length} done.` : "Nothing set yet. Check back soon."}</p>
-    <ul class="cl-list">${m.tasks.map((t) => `<li class="panel glass cl-task" data-state="${taskState(t)}"><b>${esc(t.title)}</b> ${chip(taskState(t))}${t.note ? `<span class="cl-note">${esc(t.note)}</span>` : ""}${t.comment || t.mark ? `<span class="cl-comment"><b>Teacher:</b> ${t.mark ? `<b class="cl-mark">${esc(t.mark)}</b> ` : ""}${esc(t.comment || "")}</span>` : ""}${t.mode === "quiz" ? `<span class="cl-chip">Quiz</span> ` : ""}<span class="sub">${t.cards.length} cards${t.due ? ` · due ${esc(t.due)}` : ""}${t.result ? ` · best ${t.result.score}/${t.result.total}` : ""}</span>${t.result ? `<span class="cl-meter" role="img" aria-label="Best score ${t.result.score} of ${t.result.total}"><i style="width:${Math.round((t.result.score / t.result.total) * 100)}%"></i></span>` : ""}<p>${t.mode === "link" ? `<a class="btn btn-ghost pp-btn" href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">Open the link</a> ${btn(t.result ? "Done" : "I've done it", `data-done="${esc(t.id)}"`, !t.result)}` : btn(t.result ? "Do it again" : "Start", `data-task="${esc(t.id)}"`, !t.result)}</p></li>`).join("")}</ul>
+    <ul class="cl-list">${m.tasks.map((t) => `<li class="panel glass cl-task" data-state="${taskState(t)}"><b>${esc(t.title)}</b> ${chip(taskState(t))}${t.note ? `<span class="cl-note">${esc(t.note)}</span>` : ""}${t.comment || t.mark ? `<span class="cl-comment"><b>Teacher:</b> ${t.mark ? `<b class="cl-mark">${esc(t.mark)}</b> ` : ""}${esc(t.comment || "")}</span>` : ""}${t.mode === "quiz" ? `<span class="cl-chip">Quiz</span> ` : ""}<span class="sub">${t.cards.length} cards${t.due ? ` · due ${esc(t.due)}` : ""}${t.result ? ` · best ${t.result.score}/${t.result.total}` : ""}</span>${t.result ? `<span class="cl-meter" role="img" aria-label="Best score ${t.result.score} of ${t.result.total}"><i style="width:${Math.round((t.result.score / t.result.total) * 100)}%"></i></span>` : ""}<p>${t.excused ? `<span class="cl-chip">Excused</span>` : t.mode === "link" ? `<a class="btn btn-ghost pp-btn" href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">Open the link</a> ${btn(t.result ? "Done" : "I've done it", `data-done="${esc(t.id)}"`, !t.result)}` : btn(t.result ? "Do it again" : "Start", `data-task="${esc(t.id)}"`, !t.result)}</p></li>`).join("")}</ul>
     <p>${btn("Leave this class", 'data-leave')}</p></section>`;
   view.onclick = async (e) => {
     const dn = e.target.closest("[data-done]"); if (dn && !dn.disabled) { dn.disabled = true; const r = await api.submit(token, dn.dataset.done, 1, 1, []); haptic("good"); if (r?.ok) { const m2 = await api.mine(token); return drawTasks(view, api, token, m2?.ok ? m2 : m); } dn.disabled = false; return; }
@@ -144,25 +168,45 @@ async function renderReport(view, c, api, classId, studentId) {
   if (!r?.ok) { view.innerHTML = `${CSS}<section class="sup classes">${head("Student", `#/classes/${classId}`)}<p>${esc(say(r, "Couldn't open that student."))}</p></section>`; return; }
   const done = r.tasks.filter((t) => t.result), avg = done.length ? Math.round((done.reduce((a, t) => a + t.result.score / t.result.total, 0) / done.length) * 100) : null;
   view.innerHTML = `${CSS}<section class="sup classes">${head(r.nick, `#/classes/${classId}`)}
+    ${(() => { const tr = trend(r.tasks); if (!tr.attempts) return ""; const W = 220, H = 48, pts = tr.pcts.map((p, i) => `${tr.pcts.length < 2 ? W / 2 : Math.round((i / (tr.pcts.length - 1)) * W)},${Math.round(H - (p / 100) * H)}`).join(" ");
+      return `<div class="panel glass"><b>Trend</b> <span class="cl-chip ${tr.dir === "up" ? "ok" : tr.dir === "down" ? "bad" : ""}">${tr.dir === "up" ? "Improving" : tr.dir === "down" ? "Slipping" : "Steady"}</span><svg viewBox="0 0 ${W} ${H}" class="cl-spark" role="img" aria-label="Scores over ${tr.attempts} attempts: ${tr.pcts.join(", ")} percent"><polyline points="${pts}" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg><p class="sub">${tr.attempts} attempt${tr.attempts === 1 ? "" : "s"}${tr.timed ? ` · about ${tr.minutes} minute${tr.minutes === 1 ? "" : "s"} spent` : ""}</p></div>`; })()}
     <div class="panel glass"><p class="sub">${esc(r.class)} · ${done.length} of ${r.tasks.length} tasks done${avg != null ? ` · ${avg}% average` : ""}</p>
       <form id="cl-grpform" class="cl-inline"><label class="field"><span>Group</span><input id="cl-g" maxlength="20" value="${esc(r.group || "")}" placeholder="e.g. Set 2"></label>${btn("Save group", 'type="submit"')}</form></div>
     <ul class="cl-list">${r.tasks.map((t) => `<li class="panel glass" data-state="${taskState({ ...t, result: t.result })}"><b>${esc(t.title)}</b> ${chip(taskState(t))}<span class="sub">${t.due ? `due ${esc(t.due)} · ` : ""}${t.result ? `${t.result.score}/${t.result.total}` : "not done"}</span>
       ${t.result ? `<span class="cl-meter" role="img" aria-label="Score ${t.result.score} of ${t.result.total}"><i style="width:${Math.round((t.result.score / t.result.total) * 100)}%"></i></span>` : ""}
       ${t.missed.length ? `<details><summary>${t.missed.length} card${t.missed.length === 1 ? "" : "s"} missed</summary><ul>${t.missed.map((x) => `<li><b>${esc(x.front)}</b> → ${esc(x.back)}</li>`).join("")}</ul></details>` : ""}
       <form data-fb="${esc(t.id)}" class="cl-inline"><label class="field"><span>Comment for ${esc(r.nick)}</span><input name="c" maxlength="500" value="${esc(t.comment || "")}" placeholder="Well done / try the second half again"></label><label class="field" style="flex:0 1 110px"><span>Mark</span><input name="mk" maxlength="12" value="${esc(t.mark || "")}" placeholder="7/10 or B"></label>${btn("Save", 'type="submit"')}</form>
-      <form data-ext="${esc(t.id)}" class="cl-inline"><label class="field" style="flex:0 1 190px"><span>${t.extended ? "Extended to" : "Give more time"}</span><input name="d" type="date" value="${esc(t.extended ? t.due : "")}"></label>${btn("Set date", 'type="submit"')}${t.extended ? btn("Remove extension", `data-unext="${esc(t.id)}"`) : ""}</form>${t.mode === "link" ? `<p class="sub"><a href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">The link you set</a></p>` : ""}</li>`).join("") || `<li class="sub">Nothing set for this student yet.</li>`}</ul><p id="cl-rmsg" class="sub" aria-live="polite"></p></section>`;
+      <form data-ext="${esc(t.id)}" class="cl-inline"><label class="field" style="flex:0 1 190px"><span>${t.extended ? "Extended to" : "Give more time"}</span><input name="d" type="date" value="${esc(t.extended ? t.due : "")}"></label>${btn("Set date", 'type="submit"')}${t.extended ? btn("Remove extension", `data-unext="${esc(t.id)}"`) : ""}</form>${t.tags?.length ? `<span class="sub">${t.tags.map(esc).join(" · ")}</span>` : ""}<p>${btn(t.excused ? "Remove excused" : "Excuse this task", `data-exc="${esc(t.id)}" data-on="${t.excused ? "" : "1"}"`)}</p>${t.mode === "link" ? `<p class="sub"><a href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">The link you set</a></p>` : ""}</li>`).join("") || `<li class="sub">Nothing set for this student yet.</li>`}</ul><p id="cl-rmsg" class="sub" aria-live="polite"></p></section>`;
   view.querySelector("#cl-grpform").addEventListener("submit", async (e) => { e.preventDefault(); const x = await api.setGroup(studentId, view.querySelector("#cl-g").value.trim()); view.querySelector("#cl-rmsg").textContent = x?.ok ? "Group saved." : say(x); });
   view.onclick = null;
   view.addEventListener("submit", async (e) => { const g = e.target.closest("[data-ext]"); if (!g) return; e.preventDefault(); const x = await api.extend(g.dataset.ext, studentId, g.d.value); if (x?.ok) renderReport(view, c, api, classId, studentId); else view.querySelector("#cl-rmsg").textContent = say(x); });
+  view.addEventListener("click", async (e) => { const x2 = e.target.closest("[data-exc]"); if (!x2) return; const x = await api.excuse(x2.dataset.exc, studentId, !!x2.dataset.on); if (x?.ok) renderReport(view, c, api, classId, studentId); });
   view.addEventListener("click", async (e) => { const u = e.target.closest("[data-unext]"); if (!u) return; const x = await api.extend(u.dataset.unext, studentId, ""); if (x?.ok) renderReport(view, c, api, classId, studentId); });
   view.addEventListener("submit", async (e) => { const f = e.target.closest("[data-fb]"); if (!f) return; e.preventDefault(); const x = await api.feedback(f.dataset.fb, studentId, f.c.value.trim(), f.mk.value.trim()); view.querySelector("#cl-rmsg").textContent = x?.ok ? "Comment saved. The student sees it next time they open their tasks." : say(x); });
+}
+
+// a practice exam: every question on one page, marked here out of its marks, with the answers and explanations after
+function runExam(view, api, token, m, task) {
+  const qs = task.exam.questions, total = task.exam.totalMarks, t0 = Date.now();
+  view.innerHTML = `${CSS}<section class="sup classes">${head(task.title)}<form id="cl-ex" class="panel glass"><p class="sub">${qs.length} questions · ${total} marks. Answer them all, then check.</p>
+    <ol class="cl-prev">${qs.map((q, i) => `<li><fieldset><legend><b>${esc(q.question)}</b> <small>[${q.marks}]</small></legend>${q.options.map((o) => `<label class="cl-ropt"><input type="radio" name="q${i}" value="${esc(o)}"> ${esc(o)}</label>`).join("")}</fieldset></li>`).join("")}</ol>
+    <p>${btn("Check my answers", 'type="submit"', true)} ${btn("Back", "data-back")}</p></form></section>`;
+  view.querySelector("#cl-ex").addEventListener("submit", async (e) => {
+    e.preventDefault(); let got = 0; const missed = [];
+    const rows = qs.map((q, i) => { const a = view.querySelector(`input[name=q${i}]:checked`)?.value ?? "", ok2 = a === q.answer; if (ok2) got += q.marks; else missed.push(i); return { q, a, ok: ok2 }; });
+    const r = await api.submit(token, task.id, got, total, missed, Math.round((Date.now() - t0) / 1000));
+    view.innerHTML = `${CSS}<section class="sup classes">${head(task.title)}<div class="panel glass" style="text-align:center"><div class="lg-spec"></div><p class="lg-big">${got} of ${total}</p><p>${r?.ok ? "Sent to your teacher." : "Couldn't send that. Try again later."}</p></div>
+      <ol class="cl-prev">${rows.map((x) => `<li class="${x.ok ? "cl-right" : "cl-wrongq"}"><b>${esc(x.q.question)}</b><br>${x.ok ? "✓ " : `✗ You said: ${esc(x.a || "no answer")}. `}Answer: ${esc(x.q.answer)}${x.q.explanation ? `<br><small>${esc(x.q.explanation)}</small>` : ""}</li>`).join("")}</ol><p>${btn("Back to my tasks", "data-back", true)}</p></section>`;
+    if (got / total >= 0.6) { cue("correct"); haptic("win"); confetti({ count: 100, y: 0.4 }); }
+  });
+  view.onclick = async (e) => { if (e.target.closest("[data-back]")) { const m2 = await api.mine(token); drawTasks(view, api, token, m2?.ok ? m2 : m); } };
 }
 
 // a quiz-style task: multiple choice made from the cards, marked here, sent as a score and the cards that were missed
 function runQuiz(view, api, token, m, task) {
   const cards = task.cards.map((c, n) => ({ ...c, id: n })), built = buildQuestions(cards, { count: 10, style: "mixed" });
   if (!built.questions.length) return runTask(view, api, token, m, { ...task, mode: "cards", cards: shuffle(task.cards).slice(0, 50) });
-  const qs = built.questions; let i = 0, score = 0, picked = null; const missed = [];
+  const qs = built.questions; let i = 0, score = 0, picked = null; const missed = [], t0 = Date.now();
   const draw = () => {
     if (i >= qs.length) return finish();
     const q = qs[i];
@@ -171,7 +215,7 @@ function runQuiz(view, api, token, m, task) {
       ${picked != null ? `<p class="lg-answer" role="status">${picked === q.answer ? "Correct." : `Not quite. ${q.kind === "truefalse" ? esc(q.right) : esc(q.options[q.answer])}`}</p><p>${btn(i + 1 === qs.length ? "Finish" : "Next", "data-next", true)}</p>` : ""}</div></section>`;
   };
   const finish = async () => {
-    const r = await api.submit(token, task.id, score, qs.length, missed), good = score / qs.length >= 0.6;
+    const r = await api.submit(token, task.id, score, qs.length, missed, Math.round((Date.now() - t0) / 1000)), good = score / qs.length >= 0.6;
     view.innerHTML = `${CSS}<section class="sup classes">${head(task.title)}<div class="panel glass" style="text-align:center"><div class="lg-spec"></div><p class="lg-big">${score} of ${qs.length}</p><p>${r?.ok ? "Sent to your teacher." : "Couldn't send that. Try again later."}</p><p>${btn("Back to my tasks", "data-back", true)}</p></div></section>`;
     if (good) { cue("correct"); haptic("win"); confetti({ count: 100, y: 0.4 }); }
   };
@@ -186,6 +230,8 @@ function runQuiz(view, api, token, m, task) {
 
 export function runTask(view, api, token, m, task) {
   if (task.mode === "quiz") return runQuiz(view, api, token, m, task);
+  if (task.mode === "exam") return runExam(view, api, token, m, task);
+  const t0 = Date.now();
   const deck = shuffle(task.cards.map((c, n) => ({ ...c, n }))); let i = 0, knew = 0, shown = false; const missed = [];
   const draw = () => {
     if (i >= deck.length) return finish();
@@ -193,7 +239,7 @@ export function runTask(view, api, token, m, task) {
     view.innerHTML = `${CSS}<section class="sup classes">${head(task.title)}<div class="panel glass" style="text-align:center"><p class="sub">Card ${i + 1} of ${deck.length}</p><p class="lg-big">${esc(card.front)}</p>${shown ? `<p class="lg-answer">${esc(card.back)}</p><p>${btn("I knew it", 'data-r="1"', true)} ${btn("Not yet", 'data-r="0"')}</p>` : `<p>${btn("Show the answer", "data-show", true)}</p>`}</div></section>`;
   };
   const finish = async () => {
-    const r = await api.submit(token, task.id, knew, deck.length, missed), good = knew / deck.length >= 0.6;
+    const r = await api.submit(token, task.id, knew, deck.length, missed, Math.round((Date.now() - t0) / 1000)), good = knew / deck.length >= 0.6;
     view.innerHTML = `${CSS}<section class="sup classes">${head(task.title)}<div class="panel glass" style="text-align:center"><div class="lg-spec"></div><p class="lg-big">${knew} of ${deck.length}</p><p>${r?.ok ? "Sent to your teacher." : "Couldn't send that. Check your connection and try again."}</p><p>${btn("Back to my tasks", "data-back", true)}</p></div></section>`;
     if (good) { cue("correct"); haptic("win"); confetti({ count: 100, y: 0.4 }); }
   };

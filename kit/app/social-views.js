@@ -27,7 +27,7 @@ import { confirmDestructive } from "../ui/overlay.js";
 import { toastLine } from "../ui/feedback.js";   // their status lines go to the one toast
 
 const ev_ = (n, p = {}) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
-const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
+const btn = (label, attrs = "", primary = false) => `<button ${/\btype=/.test(attrs ?? "") ? "" : 'type="button" '}class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
 const head = (ic, title, sub, back = "#/social") => `<header class="sup-head"><a class="sup-back" href="${back}" aria-label="Back">${icon("x")}</a><span class="kicker">${icon(ic)}${esc(title)}</span>${sub ? `<p class="sup-sub">${esc(sub)}</p>` : ""}</header>`;
 const shieldBtn = (kind, ref, what) => `<button type="button" class="btn btn-ghost pp-btn soc-shield" data-shield="${kind}" data-ref="${esc(ref)}" aria-label="Shield: hide ${esc(what)} for good">${icon("shield")}Shield</button>`;
 const who = (p, size = 40) => `<span class="soc-who">${maskSvg(p.mask, { size, label: p.name || "Mask" })}<strong>${esc(p.name || "Someone")}</strong></span>`;
