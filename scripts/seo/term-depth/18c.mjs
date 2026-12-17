@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "reflection-in-action": {
+    e: "Mid-lesson, a teacher sees blank faces after an explanation of fractions, so she switches to a pizza diagram on the spot. A designer sketching a chair notices a joint looks weak and reshapes it while still drawing. Both are thinking while doing.",
+    m: "Confusing reflection-in-action with reflection-on-action. The first happens during the activity; the second is looking back afterwards, as in a reflective journal.",
+    x: "Use Schön's terms in a reflective essay, give examples of both kinds of reflection from placement or practice, and link them to models such as Gibbs' cycle.",
+    q: [["Who coined reflection-in-action?", "Donald Schön, in The Reflective Practitioner (1983)."],
+      ["How is it developed?", "Through experience and reflection-on-action, which builds the repertoire used in the moment."]],
+  },
+  sagging: {
+    e: "A plank across a stream sags under a person standing in the middle: its top surface is squashed in compression and the bottom is stretched in tension. That is why reinforced concrete beams have steel bars near the bottom.",
+    m: "Mixing up sagging and hogging. Sagging makes a beam concave upwards (a smile), with tension at the bottom; hogging is the reverse, with tension at the top, as over a cantilever support.",
+    x: "Draw bending moment diagrams with the sign convention for sagging and hogging, and explain where to place reinforcement in concrete beams.",
+    q: [["Where is the tension in a sagging beam?", "In the bottom fibres."],
+      ["Where does hogging occur?", "Over intermediate supports of continuous beams and at the fixed end of cantilevers."]],
+  },
+  "statistical-significance": {
+    e: "A psychology study finds a memory difference between two groups with p = 0.02. Using a threshold of 0.05, the result is statistically significant: there is a 2% chance of a difference at least this large if the null hypothesis were true.",
+    m: "Treating significance as importance. A tiny, trivial effect can be significant in a big sample; also, p is not the probability that the null hypothesis is true.",
+    x: "Compare the calculated value with a critical value, state whether to accept or reject the null hypothesis, and discuss type I and type II errors and effect size.",
+    q: [["Why is 0.05 commonly used?", "It is a convention balancing the risks of type I and type II errors."],
+      ["What is a type I error?", "Rejecting a true null hypothesis: a false positive."]],
+  },
+  "system-boundary": {
+    e: "A life cycle assessment of a coffee cup could be cradle-to-gate (materials and manufacture only) or cradle-to-grave (including use and disposal). Including washing a reusable cup can change which cup comes out best.",
+    m: "Comparing LCAs with different system boundaries. Results are only comparable if the same stages and processes are included.",
+    x: "Define and justify a system boundary for an LCA, explain how it affects the result, and evaluate published claims that use narrow boundaries.",
+    q: [["What does cradle-to-grave mean?", "Including all stages from raw material extraction to disposal."],
+      ["Why might a company choose a narrow boundary?", "To simplify the study, or sometimes to leave out stages that make its product look worse."]],
+  },
+  "thermal-stress": {
+    e: "A steel rail fixed at both ends with no gaps, heated by 30 °C, would develop stress σ = EαΔT ≈ 200 × 10⁹ × 12 × 10⁻⁶ × 30 ≈ 72 MPa. Glass cracks when hot water hits cold glass because one part expands before the rest.",
+    m: "Calculating thermal stress for a part free to expand. Stress arises only when expansion or contraction is restrained, either externally or by other parts of the object.",
+    x: "Use σ = EαΔT, explain design solutions such as expansion joints and loops in pipes, and choose low-expansion materials such as borosilicate glass for thermal shock.",
+    q: [["Why does borosilicate glass resist cracking?", "It has a low thermal expansion coefficient, so temperature differences create smaller stresses."],
+      ["How are pipelines protected?", "With expansion loops or bellows that absorb movement."]],
+  },
+  "von-mises-stress": {
+    e: "A crankshaft carries bending and torsion together. Finite element software combines the principal stresses into a von Mises stress of 180 MPa at a fillet; compared with a yield strength of 350 MPa, that gives a factor of safety of about 1.9.",
+    m: "Applying von Mises to brittle materials such as cast iron. It predicts yielding of ductile metals; brittle materials are checked with maximum principal stress criteria.",
+    x: "Calculate von Mises stress from principal stresses, compare it with yield strength, and interpret FEA colour plots to identify critical regions.",
+    q: [["Why is von Mises used for metals?", "It agrees well with experiments on when ductile metals start to yield under combined stresses."],
+      ["How does Tresca differ?", "Tresca uses maximum shear stress; it is slightly more conservative than von Mises."]],
+  },
+  "yield-stress": {
+    e: "Mild steel yields at about 250 MPa. Below that, a bent bar springs back; above it, the bar stays bent. Mayonnaise and toothpaste have a yield stress too: they sit still on a spoon until pushed hard enough to flow.",
+    m: "Confusing yield stress with ultimate tensile strength. Yield is where permanent deformation starts; UTS is the maximum stress before necking and fracture.",
+    x: "Identify yield stress on stress-strain graphs, use the 0.2% proof stress for materials without a clear yield point, and design components to stay below yield.",
+    q: [["What is 0.2% proof stress?", "The stress giving 0.2% permanent strain, used when there is no sharp yield point."],
+      ["Why design below yield?", "So parts return to shape after loading instead of being permanently deformed."]],
+  },
+  attribution: {
+    e: "Scientists concluded that climate change made the 2022 UK heatwave, with 40 °C recorded, at least ten times more likely. In international law, a militia's acts may be attributed to a state that controls it. A student who blames a poor mark on bad luck makes an external attribution.",
+    m: "In psychology, assuming attributions are accurate. People tend to blame others' failures on personality and their own on circumstances, the fundamental attribution error and self-serving bias.",
+    x: "Explain how attribution science compares real and modelled worlds, apply the ILC articles on state responsibility, or discuss attribution theory in motivation and study habits.",
+    q: [["How do scientists attribute an event to climate change?", "They compare the likelihood of the event in models with and without human greenhouse emissions."],
+      ["What helps students learn from setbacks?", "Attributing results to controllable factors such as effort and strategy."]],
+  },
+  climate: {
+    e: "London has a temperate maritime climate: mild winters around 5 °C, cool summers around 19 °C and rain all year. A single hot week is weather; the 30-year average is climate.",
+    m: "Using weather and climate interchangeably. A cold winter does not disprove global warming, because climate is the long-term pattern, not one season.",
+    x: "Describe and explain climate types using climate graphs, factors such as latitude, altitude and distance from the sea, and evidence for climate change.",
+    q: [["How long is used to define climate?", "Usually 30 years of weather data."],
+      ["What controls a place's climate?", "Latitude, altitude, distance from the sea, prevailing winds and ocean currents."]],
+  },
+  "coefficient-of-performance": {
+    e: "A heat pump that uses 1 kW of electricity to deliver 3.5 kW of heat has a COP of 3.5, giving three and a half times as much heat as an electric heater for the same electricity, because it moves heat from outside air.",
+    m: "Calling a COP above 1 a breach of energy conservation. The pump does not create energy; it moves heat from a cold source to a warmer one, and the electricity drives that transfer.",
+    x: "Calculate COP, explain why it falls as the temperature difference rises, and compare heat pumps with gas boilers on cost and carbon emissions.",
+    q: [["Why is COP lower in cold weather?", "The pump must lift heat across a larger temperature difference, which needs more work."],
+      ["What is the maximum possible COP?", "For heating, Th/(Th − Tc) with temperatures in kelvin, the Carnot limit."]],
+  },
+};
