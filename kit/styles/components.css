@@ -1715,3 +1715,8 @@ dialog.plus-prompt::backdrop { background: rgba(var(--sink-rgb), .6); -webkit-ba
 .src-x svg { width: 16px; height: 16px; }
 .yt-add { display: flex; gap: 8px; margin: 12px 0 0; }
 .yt-add input { flex: 1; min-width: 0; font: inherit; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); }
+
+/* ---------- Inside the phone app (kit/native/bridge.js sets data-native) ---------- */
+html[data-native] .install-sheet, html[data-native] [data-web-only] { display: none !important; }
+html[data-native] body { -webkit-touch-callout: none; overscroll-behavior-y: none; }
+html[data-native] { padding-top: env(safe-area-inset-top); }

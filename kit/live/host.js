@@ -10,7 +10,7 @@ export function startHost({ game, transport, code, timers = { setTimeout: (f, ms
   const send = (m) => transport.send({ ...m, code });
   const lobby = () => send({ t: "lobby", players: [...game.players.values()].map((p) => p.name), total: game.total });
   const stateFor = () => game.phase === "lobby" ? { t: "lobby", players: [...game.players.values()].map((p) => p.name), total: game.total }
-    : game.phase === "question" ? game.publicQuestion() : game.phase === "reveal" ? { t: "reveal", ...game.last } : { t: "done", board: game.board().slice(0, 10), per: Object.fromEntries(game.board().map((r) => [r.name, { rank: r.rank, score: r.score, correct: r.correct }])), hardest: game.hardest(), total: game.total };
+    : game.phase === "question" ? game.publicQuestion() : game.phase === "reveal" ? { t: "reveal", ...game.last } : { t: "done", board: game.board().slice(0, 10), per: Object.fromEntries(game.board().map((r) => [r.name, { rank: r.rank, score: r.score, correct: r.correct }])), hardest: game.hardest(), teams: game.teamBoard(), total: game.total };
   const changed = () => onChange(api.status());
 
   function openQuestion() {
@@ -23,14 +23,14 @@ export function startHost({ game, transport, code, timers = { setTimeout: (f, ms
     if (m.t === "join") {
       const r = game.join(m.pid, m.name);
       if (!r.ok) { send({ t: "no", pid: String(m.pid ?? "").slice(0, 40), reason: r.reason }); return; }
-      send({ t: "welcome", pid: m.pid, name: r.name, total: game.total }); if (game.phase === "lobby") lobby(); else send(stateFor());
+      send({ t: "welcome", pid: m.pid, name: r.name, total: game.total, team: game.players.get(m.pid)?.team ?? null }); if (game.phase === "lobby") lobby(); else send(stateFor());
       changed(); return;
     }
     if (m.t === "answer") { if (game.answer(String(m.pid ?? ""), m.i, m.c).ok) { changed(); if (game.allAnswered()) api.closeQuestion(); } }
   });
   const api = {
     code, game,
-    status: () => ({ phase: game.phase, q: game.q, total: game.total, players: [...game.players.values()].map((p) => p.name), answered: game.answered(), board: game.board() }),
+    status: () => ({ phase: game.phase, q: game.q, total: game.total, players: [...game.players.values()].map((p) => p.name), teamOf: Object.fromEntries([...game.players.values()].map((p) => [p.name, p.team])), teams: game.teams, answered: game.answered(), board: game.board() }),
     start() { if (!game.start()) return false; openQuestion(); return true; },
     closeQuestion() { timers.clearTimeout(timer); if (game.phase !== "question") return; const r = game.close(); send({ t: "reveal", ...r }); changed(); },
     next() {

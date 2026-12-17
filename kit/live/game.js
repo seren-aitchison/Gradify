@@ -68,8 +68,12 @@ export function points(elapsedMs, limitMs, streakBefore = 0) {
   return Math.round(1000 * (1 - t / 2)) + Math.min(Math.max(0, streakBefore), 5) * 50;
 }
 
+/** Team names, in the order players are dealt into them (the screens colour them with Gradify's own tints). */
+export const TEAM_NAMES = ["Indigo", "Pink", "Orange", "Teal"];
+
 export class Game {
-  constructor({ questions, limitMs = 20000, maxPlayers = MAX_PLAYERS, now = () => Date.now() } = {}) {
+  constructor({ questions, limitMs = 20000, maxPlayers = MAX_PLAYERS, teams = 0, now = () => Date.now() } = {}) {
+    this.teams = [0, 2, 3, 4].includes(teams) ? teams : 0;
     if (!questions?.length) throw new Error("A game needs at least one question.");
     this.questions = questions; this.limitMs = Math.max(5000, Math.min(limitMs, 120000)); this.maxPlayers = maxPlayers; this.now = now;
     this.phase = "lobby"; this.q = -1; this.startedAt = 0; this.players = new Map(); this.last = null;
@@ -87,7 +91,10 @@ export class Game {
     let base = cleanName(name); if (!base) return { ok: false, reason: "no_name" };
     const taken = new Set([...this.players.values()].map((p) => key(p.name)));
     let n = base, i = 1; while (taken.has(key(n))) { i++; n = `${Array.from(base).slice(0, 20 - String(i).length - 1).join("")} ${i}`; }
-    this.players.set(pid, { pid, name: n, score: 0, streak: 0, answer: null, results: [] });
+    // teams: the newcomer joins the smallest team, so the sides stay even however people arrive
+    let team = null;
+    if (this.teams) { const size = Array.from({ length: this.teams }, (_, t) => [...this.players.values()].filter((p) => p.team === t).length); team = size.indexOf(Math.min(...size)); }
+    this.players.set(pid, { pid, name: n, score: 0, streak: 0, answer: null, results: [], team });
     return { ok: true, name: n };
   }
   kick(nameOrPid) { for (const [pid, p] of this.players) if (pid === nameOrPid || key(p.name) === key(nameOrPid)) { this.players.delete(pid); return true; } return false; }
@@ -110,25 +117,32 @@ export class Game {
   /** Close the question: score everyone and return what to show. */
   close() {
     if (this.phase !== "question") return this.last;
-    const qn = this.current, counts = qn.options.map(() => 0), per = {};
+    const qn = this.current, counts = qn.options.map(() => 0), per = {}; let fastest = null;
     for (const p of this.players.values()) {
       const a = p.answer, right = Boolean(a) && a.choice === qn.answer;
       if (a) counts[a.choice]++;
       const gain = right ? points(a.ms, this.limitMs, p.streak) : 0;
       p.streak = right ? p.streak + 1 : 0; p.score += gain; p.results.push({ right, gain, ms: a?.ms ?? null });
       this.tally[this.q].asked++; if (right) this.tally[this.q].right++;
-      per[p.name] = { right, gain, score: p.score, streak: p.streak, picked: a ? a.choice : null };
+      per[p.name] = { right, gain, score: p.score, streak: p.streak, picked: a ? a.choice : null, team: p.team };
+      if (right && (!fastest || a.ms < fastest.ms)) fastest = { name: p.name, ms: a.ms };
     }
     this.phase = "reveal";
     const board = this.board(); for (const row of board) Object.assign(per[row.name], { rank: row.rank });
-    return (this.last = { i: this.q, answer: qn.answer, counts, board: board.slice(0, 5), per, last: this.q === this.total - 1 });
+    return (this.last = { i: this.q, answer: qn.answer, counts, board: board.slice(0, 5), per, last: this.q === this.total - 1, fastest, teams: this.teamBoard() });
   }
   /** Next question, or the end. */
   next() { if (this.phase !== "reveal") return false; if (this.q + 1 < this.total) { this.q++; this.#open(); } else this.phase = "done"; return true; }
   /** Players by score, best first; ties share a rank. */
   board() {
-    const rows = [...this.players.values()].map((p) => ({ name: p.name, score: p.score, correct: p.results.filter((r) => r.right).length })).sort((a, b) => b.score - a.score || a.name.localeCompare(b.name));
+    const rows = [...this.players.values()].map((p) => ({ name: p.name, team: p.team, score: p.score, correct: p.results.filter((r) => r.right).length })).sort((a, b) => b.score - a.score || a.name.localeCompare(b.name));
     let rank = 0, prev = null; return rows.map((r, i) => { if (r.score !== prev) { rank = i + 1; prev = r.score; } return { ...r, rank }; });
+  }
+  /** The teams by average score per player (so a bigger team has no edge), best first; [] when there are no teams. */
+  teamBoard() {
+    if (!this.teams) return [];
+    return Array.from({ length: this.teams }, (_, t) => { const ps = [...this.players.values()].filter((p) => p.team === t), total = ps.reduce((a, p) => a + p.score, 0); return { team: t, name: TEAM_NAMES[t], players: ps.length, score: ps.length ? Math.round(total / ps.length) : 0 }; })
+      .filter((r) => r.players).sort((a, b) => b.score - a.score || a.team - b.team).map((r, i, all) => ({ ...r, rank: i && all[i - 1].score === r.score ? all[i - 1].rank : i + 1 }));
   }
   /** The questions the most players got wrong, worst first. */
   hardest(n = 3) { return this.questions.map((q, i) => ({ prompt: q.front ?? q.prompt, answer: q.right ?? q.options[q.answer], pct: this.tally[i].asked ? Math.round((this.tally[i].right / this.tally[i].asked) * 100) : null })).filter((x) => x.pct !== null).sort((a, b) => a.pct - b.pct).slice(0, n); }

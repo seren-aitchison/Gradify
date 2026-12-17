@@ -10,6 +10,7 @@ import { teacher, student, savedToken, saveToken, dashboardCsv, taskStats, shuff
 import { qrSvg } from "../wallet/qr.js";
 import { confetti } from "../live/confetti.js";
 import { cue } from "../live/sounds.js";
+import { haptic } from "../native/bridge.js";
 import { confirmDestructive } from "../ui/overlay.js";
 import { CSS } from "./live-views.js";   // the live quiz's look (tiles, big text, rainbow bar), shared
 const ok = (title, body, confirm) => confirmDestructive({ title, body, confirm });
@@ -110,11 +111,11 @@ export function runTask(view, api, token, m, task) {
   const finish = async () => {
     const r = await api.submit(token, task.id, knew, deck.length), good = knew / deck.length >= 0.6;
     view.innerHTML = `${CSS}<section class="sup classes">${head(task.title)}<div class="panel glass" style="text-align:center"><div class="lg-spec"></div><p class="lg-big">${knew} of ${deck.length}</p><p>${r?.ok ? "Sent to your teacher." : "Couldn't send that. Check your connection and try again."}</p><p>${btn("Back to my tasks", "data-back", true)}</p></div></section>`;
-    if (good) { cue("correct"); confetti({ count: 100, y: 0.4 }); }
+    if (good) { cue("correct"); haptic("win"); confetti({ count: 100, y: 0.4 }); }
   };
   view.onclick = async (e) => {
     if (e.target.closest("[data-show]")) { shown = true; draw(); }
-    else if (e.target.closest("[data-r]")) { knew += Number(e.target.closest("[data-r]").dataset.r); i++; shown = false; draw(); }
+    else if (e.target.closest("[data-r]")) { haptic(e.target.closest("[data-r]").dataset.r === "1" ? "good" : "tap"); knew += Number(e.target.closest("[data-r]").dataset.r); i++; shown = false; draw(); }
     else if (e.target.closest("[data-back]")) { const m2 = await api.mine(token); drawTasks(view, api, token, m2?.ok ? m2 : m); }
   };
   draw();

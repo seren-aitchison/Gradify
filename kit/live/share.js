@@ -1,6 +1,7 @@
 // A picture of a player's result to share (a story, a group chat): their nickname, rank and score on a Gradify card.
 // Only what the player already chose to show in the game goes on it, and a link to Gradify. Drawn on a canvas on the
 // device; shared with the phone's own share sheet when it can, otherwise saved as an image.
+import { share } from "../native/bridge.js";
 const ord = (n) => { const s = ["th", "st", "nd", "rd"], v = n % 100; return `${n}${s[(v - 20) % 10] || s[v] || s[0]}`; };
 
 /** the words that go with the picture */
@@ -32,11 +33,9 @@ export async function cardBlob({ name, rank, score, correct, total }) {
 /** share the card: the phone's share sheet with the picture, else a download. Returns "shared" | "saved" | "failed". */
 export async function shareResult(r) {
   const blob = await cardBlob(r).catch(() => null), text = shareText(r);
-  try {
-    const file = blob && new File([blob], "gradify-live-result.png", { type: "image/png" });
-    if (file && navigator.canShare?.({ files: [file] })) { await navigator.share({ files: [file], text }); return "shared"; }
-    if (blob) { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "gradify-live-result.png"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); return "saved"; }
-    if (navigator.share) { await navigator.share({ text }); return "shared"; }
-  } catch (e) { if (e?.name === "AbortError") return "shared"; }
+  const file = blob && new File([blob], "gradify-live-result.png", { type: "image/png" });
+  const out = await share({ title: "Gradify Live", text, url: file ? "" : "https://getgradify.com", file });
+  if (out === "shared" || out === "cancelled") return "shared";
+  if (blob) { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "gradify-live-result.png"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); return "saved"; }
   return "failed";
 }

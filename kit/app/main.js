@@ -3,6 +3,8 @@
 import { examSeasonLine } from "../data/compare.js";
 import { passwordFormHtml, wirePasswordForm } from "./password-form.js";
 import { heroArt } from "../ui/art.js";
+import { markNative } from "../native/bridge.js";
+markNative();   // inside the phone app: tells the page (CSS hides website-only chrome)
 import { toast as uiToast } from "../ui/feedback.js";
 import { errorState, wireEmpty } from "../ui/states.js";
 import { GROUPS, canonicalSite } from "../core/sites.js";

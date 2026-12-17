@@ -275,3 +275,17 @@ test("true or false questions: two options, the right one is marked, the true an
   const mixed = buildQuestions(cards, { count: 6, style: "mixed" }).questions; assert.equal(mixed.filter((q) => q.kind === "truefalse").length, 2); assert.ok(mixed.some((q) => q.options.length === 4));
   assert.ok(buildQuestions(cards, { count: 3 }).questions.every((q) => !q.kind), "multiple choice stays the default");
 });
+
+test("teams: players are dealt into the smallest team, the team board is by average, the fastest right answer is named", () => {
+  const cards = ["a", "b", "c", "d", "e"].map((x, i) => ({ id: `c${i}`, front: `Q ${x}`, back: `A ${x}`, topic: "T" }));
+  const { questions } = buildQuestions(cards, { count: 1 }); let t = 0; const g = new Game({ questions, limitMs: 20000, teams: 2, now: () => t });
+  for (const n of ["one-aaa", "two-aaa", "three-a", "four-aa", "five-aa"]) g.join(`player-${n}`, n);
+  const sizes = [0, 1].map((k) => [...g.players.values()].filter((p) => p.team === k).length); assert.deepEqual(sizes, [3, 2], "dealt evenly, the first team gets the odd one");
+  g.start(); t = 3000; g.answer("player-one-aaa", 0, questions[0].answer); t = 1500 + 0; // team 0: slower; team 1 member answers sooner
+  const g2 = new Game({ questions, limitMs: 20000, teams: 2, now: () => t }); t = 0;
+  g2.join("player-slowaa", "Slow"); g2.join("player-fastaa", "Fast"); g2.start(); t = 4000; g2.answer("player-slowaa", 0, questions[0].answer); t = 900; g2.answer("player-fastaa", 0, questions[0].answer);
+  const r = g2.close(); assert.equal(r.fastest.name, "Fast"); assert.equal(r.fastest.ms, 900);
+  assert.equal(r.teams.length, 2); assert.equal(r.teams[0].team, g2.players.get("player-fastaa").team, "the quicker player's team leads"); assert.equal(r.per.Fast.team, g2.players.get("player-fastaa").team);
+  assert.deepEqual(new Game({ questions }).teamBoard(), [], "no teams, no team board");
+  assert.equal(new Game({ questions, teams: 7 }).teams, 0, "only 2, 3 or 4 teams");
+});

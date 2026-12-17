@@ -13,12 +13,12 @@ export function joinGame({ transport, code, name, pid = randomId(), onState = ()
   transport.on((m) => {
     if (closed || !m || typeof m !== "object" || m.code !== code || JSON.stringify(m).length > MAX_MESSAGE) return;
     switch (m.t) {
-      case "welcome": if (m.pid === pid) { timers.clearTimeout(retry); set({ phase: state.phase === "joining" ? "lobby" : state.phase, name: m.name, total: m.total }); } break;
+      case "welcome": if (m.pid === pid) { timers.clearTimeout(retry); set({ phase: state.phase === "joining" ? "lobby" : state.phase, name: m.name, total: m.total, team: m.team ?? null }); } break;
       case "no": if (m.pid === pid) { timers.clearTimeout(retry); set({ phase: "refused", reason: REASONS[m.reason] ?? "Couldn't join that game." }); } break;
       case "lobby": if (state.phase === "lobby") set({ players: m.players, total: m.total }); break;
       case "q": if (state.phase !== "joining" && state.phase !== "refused") { openedAt = timers.now(); set({ phase: "question", i: m.i, total: m.total, prompt: m.prompt, options: m.options, limitMs: m.limitMs, picked: null, result: null }); } break;
-      case "reveal": if (state.phase !== "joining" && state.phase !== "refused") set({ phase: "reveal", i: m.i, answer: m.answer, counts: m.counts, board: m.board, result: m.per?.[state.name] ?? null, last: m.last }); break;
-      case "done": if (state.phase !== "joining" && state.phase !== "refused") set({ phase: "done", board: m.board, result: m.per?.[state.name] ?? null, hardest: m.hardest, total: m.total }); break;
+      case "reveal": if (state.phase !== "joining" && state.phase !== "refused") set({ phase: "reveal", i: m.i, answer: m.answer, counts: m.counts, board: m.board, fastest: m.fastest ?? null, teams: Array.isArray(m.teams) ? m.teams : [], result: m.per?.[state.name] ?? null, last: m.last }); break;
+      case "done": if (state.phase !== "joining" && state.phase !== "refused") set({ phase: "done", board: m.board, result: m.per?.[state.name] ?? null, hardest: m.hardest, teams: Array.isArray(m.teams) ? m.teams : [], total: m.total }); break;
       // anyone on the channel can send these, so they never close anything for good: the player can rejoin, and the host's
       // own list of players (the only one that counts) is what decides whether they were really removed
       case "kicked": if (m.name === state.name) set({ phase: "ended", reason: "The host removed you from the game.", canRejoin: true }); break;
