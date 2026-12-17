@@ -6,6 +6,7 @@ import { publicOrigin, inApp } from "../core/origin.js";
 import { icon } from "../core/icons.js";
 import { SUPABASE_URL, SUPABASE_ANON_KEY } from "../../gradify.config.js";
 import { cloudConfigured, loadSupabase } from "../data/store.js";
+import { nameProblem, NAME_MESSAGE } from "../core/names.js";
 import { Game, buildQuestions, makeCode, normCode, cleanName, MAX_PLAYERS, TEAM_NAMES } from "../live/game.js";
 import { realtimeTransport } from "../live/net.js";
 import { startHost } from "../live/host.js";
@@ -181,6 +182,7 @@ async function renderPlayer(view, code) {
   view.querySelector("#lv-name").addEventListener("submit", async (e) => {
     e.preventDefault(); const name = cleanName(view.querySelector("#lv-nick").value), status = view.querySelector("#lv-status");
     if (!name) { status.textContent = "Pick a nickname."; return; }
+    if (nameProblem(name)) { status.textContent = NAME_MESSAGE; return; }
     status.textContent = "Joining…";
     try {
       const transport = await realtimeTransport(await anonClient(), code);

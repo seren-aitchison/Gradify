@@ -6,6 +6,7 @@ import { publicOrigin, inApp } from "../core/origin.js";
 import { icon } from "../core/icons.js";
 import { SUPABASE_URL, SUPABASE_ANON_KEY } from "../../gradify.config.js";
 import { cloudConfigured, loadSupabase } from "../data/store.js";
+import { nameProblem } from "../core/names.js";
 import { teacher, student, savedToken, saveToken, dashboardCsv, taskStats, shuffle, taskState, needsAttention } from "../data/classes.js";
 import { qrSvg } from "../wallet/qr.js";
 import { confetti } from "../live/confetti.js";
@@ -20,7 +21,7 @@ const chip = (st) => (CHIPS[st] ? `<span class="cl-chip ${CHIPS[st][1]}">${CHIPS
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
 const head = (title, back = "#/cards") => `<header class="sup-head"><a class="sup-back" href="${back}" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("people")}${esc(title)}</span></header>`;
 const joinLink = (code) => `${publicOrigin()}${inApp() ? "/" : location.pathname.replace(/[^/]*$/, "")}app.html#/class/join/${code}`;
-const REASONS = { "signed out": "Sign in to run a class.", limit: "That's the limit for now. Archive a class you've finished with, then try again.", name: "Give it a name.", "too few": "A task needs at least three cards.", full: "That class is full (60 students).", missing: "That class code isn't right, or the class has finished.", offline: "Classes need Gradify's online service, which isn't available here.", "not yours": "That isn't one of your classes." };
+const REASONS = { "signed out": "Sign in to run a class.", limit: "That's the limit for now. Archive a class you've finished with, then try again.", name: "Give it a name.", "too few": "A task needs at least three cards.", full: "That class is full (60 students).", missing: "That class code isn't right, or the class has finished.", offline: "Classes need Gradify's online service, which isn't available here.", "not yours": "That isn't one of your classes.", rude_name: "Please pick a friendlier name. Your teacher and class will see it." };
 const say = (r, fallback = "Something went wrong. Try again.") => REASONS[r?.reason] || fallback;
 async function anonClient() {
   if (!cloudConfigured() || !(await loadSupabase())) throw new Error(REASONS.offline);
@@ -90,7 +91,8 @@ function joinForm(view, api, code) {
     <label class="field"><span>Your nickname</span><input id="cl-nick" maxlength="20" autocomplete="nickname" placeholder="What should your teacher call you?" required></label><p>${btn("Join", 'type="submit"', true)}</p>
     <p class="sub">Use a nickname, not your full name. Your teacher sees your nickname and how you did on tasks. Nothing else is collected: no email, no account.</p><p id="cl-msg" class="sub" aria-live="polite"></p></form></section>`;
   view.querySelector("#cl-join").addEventListener("submit", async (e) => {
-    e.preventDefault(); const r = await api.join(view.querySelector("#cl-code").value, view.querySelector("#cl-nick").value);
+    e.preventDefault(); const nick = view.querySelector("#cl-nick").value;
+    const r = nameProblem(nick) ? { ok: false, reason: "rude_name" } : await api.join(view.querySelector("#cl-code").value, nick);
     if (!r?.ok) { view.querySelector("#cl-msg").textContent = say(r); return; }
     saveToken(r.token); drawTasks(view, api, r.token, await api.mine(r.token));
   });

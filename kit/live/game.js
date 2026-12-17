@@ -1,3 +1,4 @@
+import { nameProblem } from "../core/names.js";
 // Live quiz game: the rules, with no network and no screen (tests/live-game.test.mjs). A host runs a game from a set of
 // flashcards; players join with a six-character code and answer multiple-choice questions on their own phones against a
 // timer; faster correct answers score more, and a leaderboard shows after every question.
@@ -89,6 +90,7 @@ export class Game {
     if (this.phase !== "lobby") return { ok: false, reason: "started" };
     if (this.players.size >= this.maxPlayers) return { ok: false, reason: "full" };
     let base = cleanName(name); if (!base) return { ok: false, reason: "no_name" };
+    if (nameProblem(base)) return { ok: false, reason: "rude_name" };
     const taken = new Set([...this.players.values()].map((p) => key(p.name)));
     let n = base, i = 1; while (taken.has(key(n))) { i++; n = `${Array.from(base).slice(0, 20 - String(i).length - 1).join("")} ${i}`; }
     // teams: the newcomer joins the smallest team, so the sides stay even however people arrive

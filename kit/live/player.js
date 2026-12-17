@@ -2,7 +2,7 @@
 // screen draws: { phase: "joining" | "lobby" | "question" | "answered" | "reveal" | "done" | "ended" | "refused", … }.
 import { MAX_MESSAGE } from "./net.js";
 
-const REASONS = { started: "That game has already started.", full: "That game is full.", no_name: "Pick a nickname.", bad_id: "Something went wrong joining. Try again." };
+const REASONS = { started: "That game has already started.", full: "That game is full.", no_name: "Pick a nickname.", rude_name: "Please pick a friendlier name. Your name is shown to everyone in the game.", bad_id: "Something went wrong joining. Try again." };
 
 export function joinGame({ transport, code, name, pid = randomId(), onState = () => {}, timers = { setTimeout: (f, ms) => setTimeout(f, ms), clearTimeout: (t) => clearTimeout(t), now: () => Date.now() }, retryMs = 2500, tries = 4 }) {
   let state = { phase: "joining", name }, closed = false, retry = null, attempt = 0, openedAt = 0;
