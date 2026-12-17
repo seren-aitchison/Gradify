@@ -5,7 +5,7 @@
  "careers": 49,
  "chemistry": 625,
  "computing": 93,
- "dentistry": 184,
+ "dentistry": 0,
  "design": 0,
  "ecology": 197,
  "engineering": 97,
@@ -32,5 +32,5 @@
  "sport": 138,
  "teaching": 0,
  "university": 131,
- "veterinary": 198
+ "veterinary": 0
 }
