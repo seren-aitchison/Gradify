@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "root-nodule": {
+    e: "Dig up a clover or pea plant and you'll see pink swellings on its roots. These nodules contain Rhizobium bacteria, which fix nitrogen; the pink colour comes from leghaemoglobin, which keeps oxygen levels low for the enzyme nitrogenase.",
+    m: "Thinking the plant itself fixes nitrogen. The bacteria in the nodules do; the plant supplies them with sugars.",
+    x: "Explain the mutualism between legumes and Rhizobium, and why farmers grow legumes in crop rotation to improve soil nitrogen.",
+    q: [["Why are root nodules pink?", "They contain leghaemoglobin, which binds oxygen and protects the nitrogen-fixing enzyme."],
+      ["Which plants have root nodules?", "Mainly legumes, such as peas, beans, clover and lupins."]],
+  },
+  rubisco: {
+    e: "In the Calvin cycle, RuBisCO catalyses the reaction of CO₂ with ribulose bisphosphate, making two molecules of glycerate 3-phosphate. It's thought to be the most abundant protein on Earth.",
+    m: "Thinking RuBisCO only reacts with CO₂. It also reacts with oxygen, wasting energy in photorespiration, especially when it's hot.",
+    x: "Place RuBisCO in the light-independent reaction and explain why its inefficiency matters for crop yield.",
+    q: [["Why is RuBisCO so abundant?", "It works slowly, so plants make large amounts to fix enough carbon."],
+      ["What is photorespiration?", "When RuBisCO fixes oxygen instead of CO₂, wasting energy."]],
+  },
+  ruminant: {
+    e: "Cows, sheep and goats are ruminants. Microbes in the rumen ferment grass, breaking down cellulose into fatty acids the animal can absorb, and the cow chews the cud to break the food up further.",
+    m: "Saying cows digest cellulose with their own enzymes. Mammals don't make cellulase; the microbes do.",
+    x: "Explain the mutualism with gut microbes, and link ruminants to methane emissions and climate change.",
+    q: [["How many stomach chambers does a cow have?", "Four: the rumen, reticulum, omasum and abomasum."],
+      ["Why do ruminants produce methane?", "Microbes in the rumen produce it as a by-product of fermentation."]],
+  },
+  sarcomere: {
+    e: "Under an electron microscope, myofibrils show repeating bands. One sarcomere runs from one Z line to the next, and in contraction the Z lines move closer together.",
+    m: "Saying the filaments shorten. Actin and myosin stay the same length; they slide past each other.",
+    x: "Label the A band, I band, H zone and Z lines, and say which shorten in contraction (I band and H zone) and which stays the same (A band).",
+    q: [["What is the A band?", "The region the length of the myosin filaments, which stays the same during contraction."],
+      ["What are Z lines?", "The boundaries of each sarcomere, where actin filaments are anchored."]],
+  },
+  scid: {
+    e: "Children with SCID get severe infections from infancy. Some forms have been treated with gene therapy, inserting a working copy of the gene into their own bone marrow stem cells.",
+    m: "Confusing SCID with HIV/AIDS. SCID is inherited; AIDS is acquired from a virus.",
+    x: "Use SCID as an example of gene therapy, evaluating its success and the early risk that viral vectors caused leukaemia.",
+    q: [["How is SCID treated?", "Usually with a bone marrow transplant; some types with gene therapy."],
+      ["Why is SCID called bubble boy disease?", "David Vetter lived in a sterile plastic bubble in the 1970s and 1980s to avoid infection."]],
+  },
+  scurvy: {
+    e: "In the 18th century, many sailors on long voyages died of scurvy. James Lind's 1747 trial showed citrus fruit cured it.",
+    m: "Linking scurvy only to history. It still occurs in people with very restricted diets.",
+    x: "Explain how vitamin C is needed to make collagen, so a lack of it causes weak blood vessels, bleeding gums and poor healing.",
+    q: [["Who showed citrus cures scurvy?", "James Lind, a Royal Navy surgeon, in one of the first controlled trials in 1747."],
+      ["How much vitamin C prevents scurvy?", "About 10 mg a day; the UK reference intake for adults is 40 mg."]],
+  },
+  "secondary-metabolite": {
+    e: "Penicillium makes penicillin in the stationary phase, when nutrients run low. Plants make secondary metabolites such as caffeine and nicotine to deter herbivores.",
+    m: "Thinking secondary means unimportant. They aren't needed for growth, but they often matter for survival and are valuable to humans.",
+    x: "Explain why industrial fermenters are run to the stationary phase for secondary metabolites, and give plant examples used as medicines.",
+    q: [["When are secondary metabolites made in microbes?", "Mainly in the stationary phase, after the main growth phase."],
+      ["Which medicines come from plant secondary metabolites?", "Morphine from poppies, aspirin's ancestor from willow bark and paclitaxel from yew trees."]],
+  },
+  "secondary-tumour": {
+    e: "Breast cancer cells can break away and travel in the blood or lymph to the bones, liver or brain, forming secondary tumours there.",
+    m: "Calling a secondary tumour a new type of cancer. It's the same cancer that has spread; breast cancer in the bone is still breast cancer.",
+    x: "Explain metastasis, why secondary tumours make cancer harder to treat, and how staging describes spread.",
+    q: [["What is metastasis?", "The spread of cancer cells from where they started to other parts of the body."],
+      ["Why are malignant tumours dangerous?", "They invade tissues and can spread to form secondary tumours."]],
+  },
+  "seed-bank": {
+    e: "Kew's Millennium Seed Bank in West Sussex stores billions of seeds from tens of thousands of wild plant species, dried and frozen at −20 °C.",
+    m: "Thinking seed banks preserve species in the wild. They preserve genetic material outside its habitat (ex situ) as insurance.",
+    x: "Compare seed banks with in situ conservation, with advantages (cheap, compact, long-lasting) and limits (not all seeds survive drying).",
+    q: [["What is the Svalbard Global Seed Vault?", "A secure store in the Arctic holding backup copies of crop seeds from gene banks around the world."],
+      ["Why are seeds dried before storage?", "Low water slows metabolism and stops ice crystals damaging cells."]],
+  },
+  segregation: {
+    e: "In meiosis, a heterozygote's two alleles separate into different gametes (Mendel's law of segregation). In trust law, a trustee must keep trust money separate from their own. In healthcare, clinical waste goes in orange bags, sharps in sharps bins.",
+    m: "Mixing up the meanings across subjects. Each one is about keeping things apart, but for different purposes.",
+    x: "In genetics, link segregation to Punnett squares and meiosis. In nursing, describe waste segregation and why it matters for safety.",
+    q: [["What is Mendel's law of segregation?", "Each gamete receives only one allele of each gene."],
+      ["Why is clinical waste segregated?", "To protect staff and the public and to dispose of each type safely."]],
+  },
+};

@@ -44,7 +44,7 @@ export const DEPTH = {
   },
   plagioclimax: {
     e: "Heather moorland in Scotland is kept as moorland by grazing sheep and controlled burning. Without them, it would eventually become woodland.",
-    m: "Thinking a plagioclimax is a natural climax. It's held back by human activity.",
+    m: "Thinking a plagioclimax is a natural climax community. It is held at an earlier stage by human activity and would change if that activity stopped.",
     x: "Use plagioclimax in conservation questions, explaining how managing succession (grazing, mowing, burning) protects habitats with valued species.",
     q: [["What is an example of a plagioclimax?", "Grazed grassland, heather moorland and coppiced woodland."],
       ["Why do conservationists maintain plagioclimaxes?", "To protect species that depend on those earlier-stage habitats."]],
