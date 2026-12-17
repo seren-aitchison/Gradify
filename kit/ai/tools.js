@@ -1,0 +1,81 @@
+// Gradify AI study tools, client side: one call per tool to the study-tools Edge Function (supabase/functions/study-tools),
+// and the pieces that need no AI at all (marking a practice test's multiple choice, a printable test, a plan as an
+// .ics calendar, notes as Markdown). Every failure arrives as a message a learner can act on (kit/data/functions.js).
+//   summarise(store, { kind, text, title })   lecture / video / article / document → notes
+//   predict(store, { exam, examDate, text })  course files → likely topics and a week-by-week plan
+//   makeExam(store, { text, count, style })   notes → a practice test with a mark scheme
+//   podcast(store, { text, minutes })         notes → a two-voice script (read aloud by kit/ai/voice.js)
+//   rewrite(store, { action, text })          simplify, expand, shorten, fix or restructure notes
+//   gaps(store, { syllabus, text })           what the notes don't cover yet
+import { callFunction } from "../data/functions.js";
+import { esc } from "../core/text.js";
+
+export const TOOLS = [
+  { mode: "summarise", name: "Lecture, video and document summariser", blurb: "Paste a lecture transcript, a video transcript or an article and get structured notes, key terms and questions to check yourself." },
+  { mode: "predict", name: "Exam predictor and study plan", blurb: "Add your syllabus, past papers or slides and see which topics the exam is likely to stress, with a week-by-week plan." },
+  { mode: "exam", name: "Practice exam", blurb: "Turn your notes into a timed practice test with a mark scheme." },
+  { mode: "podcast", name: "Revision podcast", blurb: "Turn your notes into a two-voice episode you can listen to anywhere." },
+  { mode: "rewrite", name: "Notes assistant", blurb: "Simplify, expand, shorten, fix or restructure your notes, without it changing the facts." },
+  { mode: "gaps", name: "What's missing from my notes?", blurb: "Check your notes against your syllabus and see what to add next." },
+];
+
+const call = (store, mode, payload) => callFunction(store, "study-tools", { mode, ...payload }, { fallback: "Gradify AI isn't available right now." });
+export const summarise = (store, p) => call(store, "summarise", p);
+export const predict = (store, p) => call(store, "predict", p);
+export const makeExam = (store, p) => call(store, "exam", p);
+export const podcast = (store, p) => call(store, "podcast", p);
+export const rewrite = (store, p) => call(store, "rewrite", p);
+export const gaps = (store, p) => call(store, "gaps", p);
+
+// ---------- no AI needed from here ----------
+const norm = (s) => String(s ?? "").toLowerCase().replace(/\s+/g, " ").trim();
+
+/** Mark a learner's answers to an exam result: multiple choice exactly, the rest left for self-marking with the mark scheme.
+ *  answers: { [index]: chosen option text | marks the learner gave themselves (number) } */
+export function markExam(exam, answers = {}) {
+  let got = 0, auto = 0, self = 0, selfTotal = 0;
+  const rows = (exam?.questions ?? []).map((q, i) => {
+    const a = answers[i];
+    if (q.kind === "multiple_choice") {
+      const ok = norm(a) !== "" && norm(a) === norm(q.answer);
+      if (ok) got += q.marks; auto += q.marks;
+      return { i, kind: q.kind, marks: q.marks, got: ok ? q.marks : 0, ok, marked: "auto" };
+    }
+    selfTotal += q.marks;
+    const mine = Math.max(0, Math.min(q.marks, Math.round(Number(a)) || 0));
+    self += mine; got += mine;
+    return { i, kind: q.kind, marks: q.marks, got: mine, ok: mine === q.marks, marked: "self" };
+  });
+  const total = auto + selfTotal;
+  return { got, total, percent: total ? Math.round((got / total) * 100) : 0, rows, autoMarks: auto, selfMarks: self };
+}
+
+
+/** A practice test as printable HTML (with or without the mark scheme). */
+export function examHtml(exam, { markScheme = false } = {}) {
+  const qs = (exam?.questions ?? []).map((q, i) => `<li><p><b>${esc(q.question)}</b> <small>[${q.marks} mark${q.marks === 1 ? "" : "s"}]</small></p>${q.options?.length ? `<ol type="A">${q.options.map((o) => `<li>${esc(o)}</li>`).join("")}</ol>` : `<div style="height:${q.kind === "extended" ? 180 : 70}px;border-bottom:1px solid #999"></div>`}${markScheme ? `<p><i>Answer: ${esc(q.answer)}</i></p>${q.mark_scheme?.length ? `<ul>${q.mark_scheme.map((m) => `<li>${esc(m)}</li>`).join("")}</ul>` : ""}` : ""}</li>`).join("");
+  return `<h1>${esc(exam?.title || "Practice test")}</h1><p>Total: ${exam?.totalMarks ?? 0} marks</p><ol>${qs}</ol>`;
+}
+
+/** Summarised material as Markdown notes, ready to save or paste. */
+export function notesMarkdown(r) {
+  const out = [`# ${r.title || "Notes"}`, "", r.summary || ""];
+  if (r.key_points?.length) out.push("", "## Key points", ...r.key_points.map((p) => `- ${p}`));
+  for (const s of r.sections ?? []) out.push("", `## ${s.heading}`, ...s.bullets.map((b) => `- ${b}`));
+  if (r.key_terms?.length) out.push("", "## Key terms", ...r.key_terms.map((t) => `- **${t.term}**: ${t.meaning}`));
+  if (r.check_yourself?.length) out.push("", "## Check yourself", ...r.check_yourself.map((q) => `- ${q}`));
+  if (r.unclear?.length) out.push("", "## Check these", ...r.unclear.map((u) => `- ${u}`));
+  return out.join("\n").replace(/\n{3,}/g, "\n\n").trim() + "\n";
+}
+
+/** A predicted plan as an iCalendar file: one all-day event per week, starting on `start` (a Date, default today). */
+export function planIcs(plan, start = new Date()) {
+  const d = (x) => `${x.getUTCFullYear()}${String(x.getUTCMonth() + 1).padStart(2, "0")}${String(x.getUTCDate()).padStart(2, "0")}`;
+  const t = (s) => String(s).replace(/[\\;,]/g, (c) => `\\${c}`).replace(/\n/g, "\\n");
+  const base = Date.UTC(start.getFullYear(), start.getMonth(), start.getDate());
+  const ev = (plan?.weeks ?? []).map((w, i) => {
+    const a = new Date(base + i * 7 * 864e5), b = new Date(base + (i + 1) * 7 * 864e5);
+    return ["BEGIN:VEVENT", `UID:gradify-plan-${i + 1}-${d(a)}@getgradify.com`, `DTSTAMP:${d(new Date())}T000000Z`, `DTSTART;VALUE=DATE:${d(a)}`, `DTEND;VALUE=DATE:${d(b)}`, `SUMMARY:${t(`Week ${w.week}: ${w.focus}`)}`, `DESCRIPTION:${t((w.tasks ?? []).join("\n"))}`, "END:VEVENT"].join("\r\n");
+  });
+  return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Gradify//Study plan//EN", ...ev, "END:VCALENDAR"].join("\r\n") + "\r\n";
+}
