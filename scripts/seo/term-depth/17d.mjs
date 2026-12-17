@@ -67,7 +67,7 @@ export const DEPTH = {
     e: "On a chest X-ray, the right heart border disappears when the right middle lobe is consolidated, because the solid lung and the heart have the same density. Loss of the left hemidiaphragm suggests left lower lobe disease.",
     m: "Assuming loss of a heart border means heart disease. It shows that adjacent lung has become dense, which localises lung pathology.",
     x: "Use the silhouette sign to localise consolidation or collapse to a lobe on a chest X-ray, and present findings systematically.",
-    q: [["Which lobe hides the right heart border?", "The right middle lobe."],
+    q: [["Which lobe hides the right heart border?", "The right middle lobe, which lies against the right atrium."],
       ["Which lobe hides the left heart border?", "The lingula of the left upper lobe."]],
   },
 };
