@@ -67,7 +67,7 @@ export const DEPTH = {
     e: "Receptors in the body are transducers: rods convert light into electrical impulses. A microphone converts sound into electrical signals.",
     m: "Thinking receptors convert stimuli straight into action potentials. They first produce a generator potential, which triggers an action potential if it reaches threshold.",
     x: "In biology, explain the Pacinian corpuscle as a transducer. In physics, give examples of transducers in circuits.",
-    q: [["What does a Pacinian corpuscle detect?", "Pressure and vibration."],
+    q: [["What does a Pacinian corpuscle detect?", "Changes in pressure and vibration, by deforming its layered capsule."],
       ["Is a loudspeaker a transducer?", "Yes, it converts electrical signals into sound."]],
   },
 };

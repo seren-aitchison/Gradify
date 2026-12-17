@@ -51,7 +51,7 @@ export const DEPTH = {
   },
   systole: {
     e: "In atrial systole, the atria contract and push blood into the ventricles. In ventricular systole, the ventricles contract, the atrioventricular valves close and blood is pushed into the arteries.",
-    m: "Saying all chambers contract at once. Atria contract first, then ventricles.",
+    m: "Saying all four chambers contract at once. The atria contract first, then the ventricles a fraction of a second later, so blood is pushed in the right order.",
     x: "Use pressure graphs of the cardiac cycle to explain when valves open and close during systole.",
     q: [["What is systolic blood pressure?", "The highest pressure in the arteries, during ventricular systole."],
       ["What causes the 'lub' heart sound?", "The atrioventricular valves closing at the start of ventricular systole."]],
