@@ -3150,6 +3150,16 @@
      "module": "Chemical changes"
     },
     {
+     "id": "u21-217",
+     "title": "Strong acids and strong alkalis",
+     "module": "Chemical changes"
+    },
+    {
+     "id": "u21-222",
+     "title": "Investigating the thermal stability of metal carbonates",
+     "module": "Chemical changes"
+    },
+    {
      "id": "u21-28",
      "title": "The reactivity series of metals",
      "module": "Chemical changes"
@@ -3302,6 +3312,21 @@
     {
      "id": "u21-180",
      "title": "Testing for nitrate ions",
+     "module": "Chemical analysis"
+    },
+    {
+     "id": "u21-213",
+     "title": "Preparing hydrogen in the laboratory",
+     "module": "Chemical analysis"
+    },
+    {
+     "id": "u21-214",
+     "title": "Making and using hydrogen, oxygen and nitrogen",
+     "module": "Chemical analysis"
+    },
+    {
+     "id": "u21-216",
+     "title": "Colours of salts and their solutions",
      "module": "Chemical analysis"
     },
     {
@@ -3605,6 +3630,11 @@
      "module": "Periodicity"
     },
     {
+     "id": "u21-221",
+     "title": "Thermal stability of Group 1 and 2 compounds",
+     "module": "Group 2, the alkaline earth metals"
+    },
+    {
      "id": "u21-99",
      "title": "Group 2 and its compounds",
      "module": "Group 2, the alkaline earth metals"
@@ -3632,6 +3662,16 @@
     {
      "id": "u21-196",
      "title": "Amphoteric behaviour of aluminium and lead",
+     "module": "Group 7(17), the halogens"
+    },
+    {
+     "id": "u21-215",
+     "title": "The inert pair effect and the oxides of carbon and lead",
+     "module": "Group 7(17), the halogens"
+    },
+    {
+     "id": "u21-218",
+     "title": "Halogens in water and organic solvents",
      "module": "Group 7(17), the halogens"
     },
     {
@@ -3697,6 +3737,11 @@
     {
      "id": "u21-208",
      "title": "EDTA, calcium ions and blood clotting",
+     "module": "Transition metals"
+    },
+    {
+     "id": "u21-219",
+     "title": "Back titrations and double titrations",
      "module": "Transition metals"
     },
     {
@@ -3862,6 +3907,11 @@
     {
      "id": "u21-206",
      "title": "Diazonium salts and azo dyes",
+     "module": "Amines"
+    },
+    {
+     "id": "u21-220",
+     "title": "Phenol: bromination and acidity",
      "module": "Amines"
     },
     {

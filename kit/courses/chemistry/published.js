@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 21,
  "id": "u21",
  "title": "Chemistry lessons",
- "syllabus": "21. Chemistry lessons\n> Atomic structure and the periodic table\n* Atoms, elements and compounds\n* Mixtures and how to separate them\n* How the model of the atom developed\n* Structure and size of the atom\n* Relative atomic mass and electronic structure\n* The periodic table and how it developed\n* Metals, non-metals and the noble gases\n* The alkali metals of Group 1\n* The halogens\n* Transition metals\n* Nitrogen, an unreactive gas\n* Properties of alpha, beta and gamma radiation\n* Radioactive decay and half-life\n* Mass number and the particles in an atom\n* Radiation damage and uses of radioisotopes\n> Bonding, structure, and the properties of matter\n* Types of chemical bonding\n* Ionic bonding and ionic compounds\n* Covalent and metallic bonding\n* Hexagonal and cubic boron nitride\n* Tectonic plate boundaries\n* The layers of the Earth\n* Continental drift and plate tectonics\n* States of matter and changes of state\n* State symbols and ionic compounds\n* Properties of small molecules\n* Polymers, giant covalent structures and metals\n* Diamond and graphite\n* Graphene, fullerenes and nanotubes\n* Nanoparticles and their uses\n> Quantitative chemistry\n* Limiting and excess reagents in calculations\n* Saturated solutions and solubility\n* Solubility and solubility curves\n* Conservation of mass and relative formula mass\n* Empirical formulae from elemental analysis\n* Mass changes and uncertainty\n* Moles and reacting masses\n* Moles in equations, limiting reactants and concentration\n* Percentage yield and atom economy\n* Concentration in moles per cubic decimetre\n* Gas volumes and moles\n> Chemical changes\n* Hazard symbols and working safely in the lab\n* Hydrated and anhydrous salts\n* Hydrated salts and water of crystallisation\n* Solubility rules for common salts\n* Solubility product and the common ion effect\n* Preparing an insoluble salt by precipitation\n* Extracting iron in the blast furnace\n* Estimating the size of an oil molecule\n* Limestone, quicklime and slaked lime\n* Hard and soft water\n* Ethanol in alcoholic drinks\n* Concentrated sulfuric acid as a dehydrating agent\n* Water: solubility curves, hardness and fluoridation\n* Uses of limestone in industry and farming\n* Electrolysis calculations and the Avogadro constant\n* Charge and amounts in electrolysis\n* Heating solids: sublimation and heating to constant mass\n* Hard water and how to soften it\n* Treating skin exposed to harmful pH and removing warts\n* Titration results and measurement uncertainty\n* Preparing a transition metal complex\n* The reactivity series of metals\n* Extracting metals\n* Reactions of acids with metals and bases\n* Making soluble salts\n* Acids, alkalis and the pH scale\n* Titrations and acid strength\n* The process of electrolysis\n* Extracting metals and electrolysis of solutions\n* Half equations at the electrodes\n> Energy changes\n* Reaction pathway diagrams\n* Exothermic and endothermic reactions\n* Reaction profiles and bond energies\n* Cells and batteries\n* Fuel cells\n> The rate and extent of chemical change\n* Smart materials\n* Rates of reaction\n* Collision theory and catalysts\n* Reversible reactions and equilibrium\n* Shifting the position of equilibrium\n> Organic chemistry\n* Crude oil, hydrocarbons and alkanes\n* Fractional distillation and petrochemicals\n* Properties and combustion of hydrocarbons\n* Cracking and alkenes\n* Structure and reactions of alkenes\n* Alcohols\n* Carboxylic acids\n* Addition and condensation polymers\n* Natural polymers and amino acids\n> Chemical analysis\n* Testing for sulfite ions and sulfur dioxide\n* Oxidising alkenes to diols\n* Testing for nitrate ions\n* Pure substances and formulations\n* Chromatography\n* Tests for common gases\n* Flame tests and metal hydroxides\n* Tests for carbonates, halides and sulfates\n* Flame emission spectroscopy\n> Chemistry of the atmosphere\n* Today's atmosphere and the early Earth\n* How oxygen increased and carbon dioxide decreased\n* Greenhouse gases and climate change\n* Climate change and the carbon footprint\n* Air pollution from burning fuels\n> Using resources\n* Electroplating\n* Phytomining and bioleaching\n* Metal compounds in water: essential and toxic\n* Dissolved oxygen and aquatic life\n* Quarrying limestone and siting extraction plants\n* Uses of sulfuric acid\n* Treating water with activated carbon\n* Earth's resources and sustainable development\n* Potable water\n* Waste water and alternative methods of extracting metals\n* Life cycle assessment and using fewer resources\n* Corrosion and how to prevent it\n* Alloys and their uses\n* Ceramics, polymers and composites\n* The Haber process\n* Production and uses of NPK fertilisers\n> Atomic structure\n* Protons, neutrons and electrons\n* Mass number and isotopes\n* Electron configuration and ionisation energy\n> Amount of substance\n* Relative masses and the mole\n* The ideal gas equation and empirical formulae\n* Balanced equations and reacting quantities\n> Bonding\n* The octet rule and its limits\n* Writing formulae of ionic compounds\n* Ionic and covalent bonding\n* Metallic bonding, crystal structures and molecular shape\n* Bond polarity and intermolecular forces\n> Energetics\n* Enthalpy changes of neutralisation for strong and weak acids\n* Neutralisation as a reaction between ions\n* Measuring the energy released by burning fuels\n* Enthalpy changes and calorimetry\n* Hess's law and bond enthalpies\n> Kinetics\n* Collision theory and molecular energy distributions\n* Reaction rates and collision theory\n* Catalysts\n> Chemical equilibria, Le Chatelier’s principle and Kc\n* Chemical equilibrium and Kc\n> Oxidation, reduction and redox equations\n* Oxidation, reduction and redox equations\n> Thermodynamics\n* Born–Haber cycles and lattice enthalpy\n* Entropy and Gibbs free-energy change\n> Rate equations\n* Reaction mechanisms from rate equations\n* The iodine clock reaction\n* Rate equations and orders of reaction\n> Equilibrium constant Kp for homogeneous systems\n* Partition coefficients and solvent extraction\n* The equilibrium constant Kp\n> Electrode potentials and electrochemical cells\n* Electrode potentials and electrochemical cells\n* Commercial electrochemical cells\n> Acids and bases\n* Acids, bases and pH\n* Weak acids, titrations and buffers\n> Periodicity\n* The periodic table's blocks and the Period 3 elements\n> Group 2, the alkaline earth metals\n* Group 2 and its compounds\n> Group 7(17), the halogens\n* The halogens and halide ions\n* Uses of chlorine and chlorate(I)\n* Oxidation states +2 and +4 in Group 4\n* Solubility of chlorine and iodine in water and organic solvents\n* Amphoteric behaviour of aluminium and lead\n> Properties of Period 3 elements and their oxides\n* Period 3 elements and their oxides\n* Bonding and hydrolysis of the Group 4 chlorides\n> Transition metals\n* General properties of transition metals\n* Ligand substitution and the chelate effect\n* Shapes and colours of complex ions\n* Variable oxidation states and redox titrations\n* Transition metal catalysts\n* Chromium(III), dichromate(VI) and chromate(VI)\n* Iodine–thiosulfate titrations\n* Iron ions as a homogeneous catalyst\n* Back titrations and iodometric titrations\n* Ligand exchange in copper and cobalt complexes\n* EDTA, calcium ions and blood clotting\n> Reactions of ions in aqueous solution\n* Reactions of metal ions in solution\n> Introduction to organic chemistry\n* Organic formulae, naming and mechanisms\n* Isomerism\n> Alkanes\n* Crude oil and cracking\n* Combustion and chlorination of alkanes\n* Burning PVC waste and removing hydrogen chloride\n* Silver nitrate in the treatment of eye disease\n> Halogenoalkanes\n* Halogenoalkanes and the ozone layer\n> Alkenes\n* Alkenes and electrophilic addition\n* Addition polymers\n* Sigma and pi bonds and hybridisation\n> Alcohols\n* Making and oxidising alcohols\n* Eliminating water from alcohols\n> Organic analysis\n* Identifying organic compounds by tests and mass spectra\n* Infrared spectroscopy\n> Optical isomerism\n* Optical isomerism\n* Chiral catalysts and single optical isomers in drugs\n> Aldehydes and ketones\n* Aldehydes and ketones\n> Carboxylic acids and derivatives\n* Carboxylic acids and esters\n* Acylation\n> Aromatic chemistry\n* Benzene and electrophilic substitution\n> Amines\n* Preparing amines and their basic properties\n* Amines as nucleophiles\n* Phenol as an acid\n* Phenol as a weak acid\n* Oxidation of side-chains on benzene rings\n* Decarboxylation with soda lime\n* Halogenoalkanes from alcohols\n* Oxidising methanoic and ethanedioic acids, and acid strength\n* Phenol and activated aromatic rings\n* Making carboxylic acids by hydrolysis and oxidation\n* Making halogenoalkanes from alcohols\n* Diazonium salts and azo dyes\n> Polymers\n* Condensation polymers and the disposal of polymers\n> Amino acids, proteins and DNA\n* Amino acids and proteins\n* Enzymes\n* DNA\n* Action of anticancer drugs\n> Organic synthesis\n* Organic synthesis\n> Nuclear magnetic resonance spectroscopy\n* Nuclear magnetic resonance spectroscopy\n> Chromatography\n* Chromatography at A level: TLC, column and gas",
+ "syllabus": "21. Chemistry lessons\n> Atomic structure and the periodic table\n* Atoms, elements and compounds\n* Mixtures and how to separate them\n* How the model of the atom developed\n* Structure and size of the atom\n* Relative atomic mass and electronic structure\n* The periodic table and how it developed\n* Metals, non-metals and the noble gases\n* The alkali metals of Group 1\n* The halogens\n* Transition metals\n* Nitrogen, an unreactive gas\n* Properties of alpha, beta and gamma radiation\n* Radioactive decay and half-life\n* Mass number and the particles in an atom\n* Radiation damage and uses of radioisotopes\n> Bonding, structure, and the properties of matter\n* Types of chemical bonding\n* Ionic bonding and ionic compounds\n* Covalent and metallic bonding\n* Hexagonal and cubic boron nitride\n* Tectonic plate boundaries\n* The layers of the Earth\n* Continental drift and plate tectonics\n* States of matter and changes of state\n* State symbols and ionic compounds\n* Properties of small molecules\n* Polymers, giant covalent structures and metals\n* Diamond and graphite\n* Graphene, fullerenes and nanotubes\n* Nanoparticles and their uses\n> Quantitative chemistry\n* Limiting and excess reagents in calculations\n* Saturated solutions and solubility\n* Solubility and solubility curves\n* Conservation of mass and relative formula mass\n* Empirical formulae from elemental analysis\n* Mass changes and uncertainty\n* Moles and reacting masses\n* Moles in equations, limiting reactants and concentration\n* Percentage yield and atom economy\n* Concentration in moles per cubic decimetre\n* Gas volumes and moles\n> Chemical changes\n* Hazard symbols and working safely in the lab\n* Hydrated and anhydrous salts\n* Hydrated salts and water of crystallisation\n* Solubility rules for common salts\n* Solubility product and the common ion effect\n* Preparing an insoluble salt by precipitation\n* Extracting iron in the blast furnace\n* Estimating the size of an oil molecule\n* Limestone, quicklime and slaked lime\n* Hard and soft water\n* Ethanol in alcoholic drinks\n* Concentrated sulfuric acid as a dehydrating agent\n* Water: solubility curves, hardness and fluoridation\n* Uses of limestone in industry and farming\n* Electrolysis calculations and the Avogadro constant\n* Charge and amounts in electrolysis\n* Heating solids: sublimation and heating to constant mass\n* Hard water and how to soften it\n* Treating skin exposed to harmful pH and removing warts\n* Titration results and measurement uncertainty\n* Preparing a transition metal complex\n* Strong acids and strong alkalis\n* Investigating the thermal stability of metal carbonates\n* The reactivity series of metals\n* Extracting metals\n* Reactions of acids with metals and bases\n* Making soluble salts\n* Acids, alkalis and the pH scale\n* Titrations and acid strength\n* The process of electrolysis\n* Extracting metals and electrolysis of solutions\n* Half equations at the electrodes\n> Energy changes\n* Reaction pathway diagrams\n* Exothermic and endothermic reactions\n* Reaction profiles and bond energies\n* Cells and batteries\n* Fuel cells\n> The rate and extent of chemical change\n* Smart materials\n* Rates of reaction\n* Collision theory and catalysts\n* Reversible reactions and equilibrium\n* Shifting the position of equilibrium\n> Organic chemistry\n* Crude oil, hydrocarbons and alkanes\n* Fractional distillation and petrochemicals\n* Properties and combustion of hydrocarbons\n* Cracking and alkenes\n* Structure and reactions of alkenes\n* Alcohols\n* Carboxylic acids\n* Addition and condensation polymers\n* Natural polymers and amino acids\n> Chemical analysis\n* Testing for sulfite ions and sulfur dioxide\n* Oxidising alkenes to diols\n* Testing for nitrate ions\n* Preparing hydrogen in the laboratory\n* Making and using hydrogen, oxygen and nitrogen\n* Colours of salts and their solutions\n* Pure substances and formulations\n* Chromatography\n* Tests for common gases\n* Flame tests and metal hydroxides\n* Tests for carbonates, halides and sulfates\n* Flame emission spectroscopy\n> Chemistry of the atmosphere\n* Today's atmosphere and the early Earth\n* How oxygen increased and carbon dioxide decreased\n* Greenhouse gases and climate change\n* Climate change and the carbon footprint\n* Air pollution from burning fuels\n> Using resources\n* Electroplating\n* Phytomining and bioleaching\n* Metal compounds in water: essential and toxic\n* Dissolved oxygen and aquatic life\n* Quarrying limestone and siting extraction plants\n* Uses of sulfuric acid\n* Treating water with activated carbon\n* Earth's resources and sustainable development\n* Potable water\n* Waste water and alternative methods of extracting metals\n* Life cycle assessment and using fewer resources\n* Corrosion and how to prevent it\n* Alloys and their uses\n* Ceramics, polymers and composites\n* The Haber process\n* Production and uses of NPK fertilisers\n> Atomic structure\n* Protons, neutrons and electrons\n* Mass number and isotopes\n* Electron configuration and ionisation energy\n> Amount of substance\n* Relative masses and the mole\n* The ideal gas equation and empirical formulae\n* Balanced equations and reacting quantities\n> Bonding\n* The octet rule and its limits\n* Writing formulae of ionic compounds\n* Ionic and covalent bonding\n* Metallic bonding, crystal structures and molecular shape\n* Bond polarity and intermolecular forces\n> Energetics\n* Enthalpy changes of neutralisation for strong and weak acids\n* Neutralisation as a reaction between ions\n* Measuring the energy released by burning fuels\n* Enthalpy changes and calorimetry\n* Hess's law and bond enthalpies\n> Kinetics\n* Collision theory and molecular energy distributions\n* Reaction rates and collision theory\n* Catalysts\n> Chemical equilibria, Le Chatelier’s principle and Kc\n* Chemical equilibrium and Kc\n> Oxidation, reduction and redox equations\n* Oxidation, reduction and redox equations\n> Thermodynamics\n* Born–Haber cycles and lattice enthalpy\n* Entropy and Gibbs free-energy change\n> Rate equations\n* Reaction mechanisms from rate equations\n* The iodine clock reaction\n* Rate equations and orders of reaction\n> Equilibrium constant Kp for homogeneous systems\n* Partition coefficients and solvent extraction\n* The equilibrium constant Kp\n> Electrode potentials and electrochemical cells\n* Electrode potentials and electrochemical cells\n* Commercial electrochemical cells\n> Acids and bases\n* Acids, bases and pH\n* Weak acids, titrations and buffers\n> Periodicity\n* The periodic table's blocks and the Period 3 elements\n> Group 2, the alkaline earth metals\n* Thermal stability of Group 1 and 2 compounds\n* Group 2 and its compounds\n> Group 7(17), the halogens\n* The halogens and halide ions\n* Uses of chlorine and chlorate(I)\n* Oxidation states +2 and +4 in Group 4\n* Solubility of chlorine and iodine in water and organic solvents\n* Amphoteric behaviour of aluminium and lead\n* The inert pair effect and the oxides of carbon and lead\n* Halogens in water and organic solvents\n> Properties of Period 3 elements and their oxides\n* Period 3 elements and their oxides\n* Bonding and hydrolysis of the Group 4 chlorides\n> Transition metals\n* General properties of transition metals\n* Ligand substitution and the chelate effect\n* Shapes and colours of complex ions\n* Variable oxidation states and redox titrations\n* Transition metal catalysts\n* Chromium(III), dichromate(VI) and chromate(VI)\n* Iodine–thiosulfate titrations\n* Iron ions as a homogeneous catalyst\n* Back titrations and iodometric titrations\n* Ligand exchange in copper and cobalt complexes\n* EDTA, calcium ions and blood clotting\n* Back titrations and double titrations\n> Reactions of ions in aqueous solution\n* Reactions of metal ions in solution\n> Introduction to organic chemistry\n* Organic formulae, naming and mechanisms\n* Isomerism\n> Alkanes\n* Crude oil and cracking\n* Combustion and chlorination of alkanes\n* Burning PVC waste and removing hydrogen chloride\n* Silver nitrate in the treatment of eye disease\n> Halogenoalkanes\n* Halogenoalkanes and the ozone layer\n> Alkenes\n* Alkenes and electrophilic addition\n* Addition polymers\n* Sigma and pi bonds and hybridisation\n> Alcohols\n* Making and oxidising alcohols\n* Eliminating water from alcohols\n> Organic analysis\n* Identifying organic compounds by tests and mass spectra\n* Infrared spectroscopy\n> Optical isomerism\n* Optical isomerism\n* Chiral catalysts and single optical isomers in drugs\n> Aldehydes and ketones\n* Aldehydes and ketones\n> Carboxylic acids and derivatives\n* Carboxylic acids and esters\n* Acylation\n> Aromatic chemistry\n* Benzene and electrophilic substitution\n> Amines\n* Preparing amines and their basic properties\n* Amines as nucleophiles\n* Phenol as an acid\n* Phenol as a weak acid\n* Oxidation of side-chains on benzene rings\n* Decarboxylation with soda lime\n* Halogenoalkanes from alcohols\n* Oxidising methanoic and ethanedioic acids, and acid strength\n* Phenol and activated aromatic rings\n* Making carboxylic acids by hydrolysis and oxidation\n* Making halogenoalkanes from alcohols\n* Diazonium salts and azo dyes\n* Phenol: bromination and acidity\n> Polymers\n* Condensation polymers and the disposal of polymers\n> Amino acids, proteins and DNA\n* Amino acids and proteins\n* Enzymes\n* DNA\n* Action of anticancer drugs\n> Organic synthesis\n* Organic synthesis\n> Nuclear magnetic resonance spectroscopy\n* Nuclear magnetic resonance spectroscopy\n> Chromatography\n* Chromatography at A level: TLC, column and gas",
  "ids": {
   "u21-01": "Atoms, elements and compounds",
   "u21-02": "Mixtures and how to separate them",
@@ -217,7 +217,17 @@ export const PUBLISHED = {
   "u21-209": "Radiation damage and uses of radioisotopes",
   "u21-210": "Empirical formulae from elemental analysis",
   "u21-211": "Titration results and measurement uncertainty",
-  "u21-212": "Preparing a transition metal complex"
+  "u21-212": "Preparing a transition metal complex",
+  "u21-213": "Preparing hydrogen in the laboratory",
+  "u21-214": "Making and using hydrogen, oxygen and nitrogen",
+  "u21-215": "The inert pair effect and the oxides of carbon and lead",
+  "u21-216": "Colours of salts and their solutions",
+  "u21-217": "Strong acids and strong alkalis",
+  "u21-218": "Halogens in water and organic solvents",
+  "u21-219": "Back titrations and double titrations",
+  "u21-220": "Phenol: bromination and acidity",
+  "u21-221": "Thermal stability of Group 1 and 2 compounds",
+  "u21-222": "Investigating the thermal stability of metal carbonates"
  },
  "lessons": {
   "u21-01": {
@@ -768,7 +778,7 @@ export const PUBLISHED = {
    "topic": "chemistry/titrations-and-acid-strength",
    "module": "Chemical changes",
    "tier": "AI-checked",
-   "hash": "b22abd4199c666c6",
+   "hash": "4d78dda56e4f9011",
    "reqs": [
     "aqa-gcse-chemistry:4.4.2.5.a",
     "aqa-gcse-chemistry:4.4.2.5.b",
@@ -779,7 +789,8 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.4.2.6.d",
     "aqa-gcse-chemistry:4.4.2.6.e",
     "pearson-gcse-chemistry-1ch0:3.17.3",
-    "wjec-gcse-chemistry:2.2.15"
+    "wjec-gcse-chemistry:2.2.15",
+    "ccea-gcse-chemistry:3.1.132"
    ],
    "publishedOn": "2026-12-08"
   },
@@ -1181,7 +1192,7 @@ export const PUBLISHED = {
    "topic": "chemistry/tests-for-common-gases",
    "module": "Chemical analysis",
    "tier": "AI-checked",
-   "hash": "d44abc6cea51ce1f",
+   "hash": "c232799286ac8ad8",
    "reqs": [
     "aqa-gcse-chemistry:4.8.2.1.a",
     "aqa-gcse-chemistry:4.8.2.2.a",
@@ -1189,7 +1200,8 @@ export const PUBLISHED = {
     "aqa-gcse-chemistry:4.8.2.4.a",
     "ccea-gcse-chemistry:3.2.127",
     "ccea-gcse-chemistry:3.2.128",
-    "ccea-gcse-chemistry:3.3.40"
+    "ccea-gcse-chemistry:3.3.40",
+    "ccea-gcse-chemistry:3.2.122"
    ],
    "publishedOn": "2026-12-08"
   },
@@ -1197,7 +1209,7 @@ export const PUBLISHED = {
    "topic": "chemistry/flame-tests-and-metal-hydroxides",
    "module": "Chemical analysis",
    "tier": "AI-checked",
-   "hash": "9013aebdc7114a11",
+   "hash": "6ff69a982b9fc71e",
    "reqs": [
     "aqa-gcse-chemistry:4.8.3.1.a",
     "aqa-gcse-chemistry:4.8.3.1.b",
@@ -1212,7 +1224,8 @@ export const PUBLISHED = {
     "cambridge-igcse-chemistry-9-1-0971:12.5.11",
     "cambridge-igcse-chemistry-0620:12.5.11",
     "cambridge-o-level-chemistry-5070:12.5.11",
-    "wjec-gcse-chemistry:1.2.27"
+    "wjec-gcse-chemistry:1.2.27",
+    "ccea-gcse-chemistry:3.1.101"
    ],
    "publishedOn": "2026-12-08"
   },
@@ -1842,7 +1855,7 @@ export const PUBLISHED = {
    "topic": "chemistry/rate-equations-and-orders-of-reaction",
    "module": "Rate equations",
    "tier": "AI-checked",
-   "hash": "a54e936db93a8e4d",
+   "hash": "de471dd8b296d4a8",
    "reqs": [
     "aqa-a-level-chemistry:3.1.9.1.a",
     "aqa-a-level-chemistry:3.1.9.1.b",
@@ -1865,6 +1878,7 @@ export const PUBLISHED = {
     "pearson-a-level-chemistry-9ch0:topic-16.17",
     "pearson-a-level-chemistry-9ch0:topic-16.12",
     "pearson-a-level-chemistry-9ch0:topic-16.13",
+    "eduqas-a-level-chemistry:topic-pi3.5",
     "eduqas-a-level-chemistry:topic-pi3.5"
    ],
    "publishedOn": "2026-12-08"
@@ -1886,7 +1900,7 @@ export const PUBLISHED = {
    "topic": "chemistry/electrode-potentials-and-electrochemical-cells",
    "module": "Electrode potentials and electrochemical cells",
    "tier": "AI-checked",
-   "hash": "acb96371c2387764",
+   "hash": "2ece27422a3d56cf",
    "reqs": [
     "aqa-a-level-chemistry:3.1.11.1.a",
     "aqa-a-level-chemistry:3.1.11.1.b",
@@ -1900,7 +1914,8 @@ export const PUBLISHED = {
     "cambridge-cambridge-a-level-chemistry-9701:24.2.7.i",
     "ocr-a-level-chemistry-a-h032-h432-2:i.15",
     "pearson-a-level-chemistry-9ch0:topic-14.17",
-    "pearson-a-level-chemistry-9ch0:topic-14.11"
+    "pearson-a-level-chemistry-9ch0:topic-14.11",
+    "ocr-a-level-chemistry-a-h032-h432-2:5.2.3.5"
    ],
    "publishedOn": "2026-12-08"
   },
@@ -1924,8 +1939,8 @@ export const PUBLISHED = {
   "u21-96": {
    "topic": "chemistry/acids-bases-and-ph",
    "module": "Acids and bases",
-   "tier": "Expert-reviewed",
-   "hash": "446ae2d056678b51",
+   "tier": "AI-checked",
+   "hash": "fb32ad2928f6932c",
    "reqs": [
     "aqa-a-level-chemistry:3.1.12.1.a",
     "aqa-a-level-chemistry:3.1.12.1.b",
@@ -1934,12 +1949,10 @@ export const PUBLISHED = {
     "aqa-a-level-chemistry:3.1.12.3.a",
     "aqa-a-level-chemistry:3.1.12.3.b",
     "aqa-a-level-chemistry:3.1.12.3.c",
-    "aqa-a-level-chemistry:3.1.12.3.d"
+    "aqa-a-level-chemistry:3.1.12.3.d",
+    "ccea-a-level-chemistry:1.9.2"
    ],
-   "publishedOn": "2026-12-08",
-   "approvedBy": "Seren Aitchison",
-   "approvedOn": "2026-12-12",
-   "approvedHash": "c5eb9c6e5d9989e4"
+   "publishedOn": "2026-12-08"
   },
   "u21-97": {
    "topic": "chemistry/weak-acids-titrations-and-buffers",
@@ -1984,7 +1997,7 @@ export const PUBLISHED = {
    "topic": "chemistry/group-2-and-its-compounds",
    "module": "Group 2, the alkaline earth metals",
    "tier": "AI-checked",
-   "hash": "a7160982676859d7",
+   "hash": "8a5eb1dcb2a49741",
    "reqs": [
     "aqa-a-level-chemistry:3.2.2.a",
     "aqa-a-level-chemistry:3.2.2.b",
@@ -2001,7 +2014,12 @@ export const PUBLISHED = {
     "ccea-a-level-chemistry:2.11.6",
     "ccea-a-level-chemistry:5.11.2",
     "pearson-a-level-chemistry-9ch0:topic-4a.3",
-    "pearson-a-level-chemistry-as-8ch0:topic-4a.3"
+    "pearson-a-level-chemistry-as-8ch0:topic-4a.3",
+    "eduqas-a-level-chemistry:c1.6.12",
+    "ccea-a-level-chemistry:2.11.7",
+    "pearson-a-level-chemistry-9ch0:topic-4a.6",
+    "pearson-a-level-chemistry-as-8ch0:topic-4a.6",
+    "eduqas-a-level-chemistry:c1.6.24"
    ],
    "publishedOn": "2026-12-08"
   },
@@ -3100,10 +3118,11 @@ export const PUBLISHED = {
    "topic": "chemistry/oxidation-states-2-and-4-in-group-4",
    "module": "Group 7(17), the halogens",
    "tier": "AI-checked",
-   "hash": "f2115af44f6fd786",
+   "hash": "8a9a653ab2b54cca",
    "reqs": [
     "eduqas-a-level-chemistry:topic-pi2.9",
-    "eduqas-a-level-chemistry:topic-pi2.12"
+    "eduqas-a-level-chemistry:topic-pi2.12",
+    "eduqas-a-level-chemistry:topic-pi2.10"
    ],
    "publishedOn": "2026-12-17"
   },
@@ -3195,9 +3214,10 @@ export const PUBLISHED = {
    "topic": "chemistry/uses-of-sulfuric-acid",
    "module": "Using resources",
    "tier": "AI-checked",
-   "hash": "dd4c2d0de14a1db9",
+   "hash": "c103b22a79a6cd07",
    "reqs": [
-    "wjec-gcse-chemistry:2.6.13"
+    "wjec-gcse-chemistry:2.6.13",
+    "wjec-gcse-chemistry:2.6.12"
    ],
    "publishedOn": "2026-12-17"
   },
@@ -3324,11 +3344,12 @@ export const PUBLISHED = {
    "topic": "chemistry/solubility-and-solubility-curves",
    "module": "Quantitative chemistry",
    "tier": "AI-checked",
-   "hash": "f869e59b3f7e30b1",
+   "hash": "f0ccfb691ad41b7e",
    "reqs": [
     "ccea-gcse-chemistry:3.1.184",
     "ccea-gcse-chemistry:3.1.188",
-    "wjec-gcse-chemistry:1.3.38"
+    "wjec-gcse-chemistry:1.3.38",
+    "ccea-gcse-chemistry:3.1.189"
    ],
    "publishedOn": "2026-12-17"
   },
@@ -3529,6 +3550,114 @@ export const PUBLISHED = {
    "hash": "ab6720d04fea6090",
    "reqs": [
     "pearson-a-level-chemistry-9ch0:topic-15b.16"
+   ],
+   "publishedOn": "2026-12-17"
+  },
+  "u21-213": {
+   "topic": "chemistry/preparing-hydrogen-in-the-laboratory",
+   "module": "Chemical analysis",
+   "tier": "AI-checked",
+   "hash": "00923709ca375588",
+   "reqs": [
+    "ccea-gcse-chemistry:3.2.123"
+   ],
+   "publishedOn": "2026-12-17"
+  },
+  "u21-214": {
+   "topic": "chemistry/making-and-using-hydrogen-oxygen-and-nitrogen",
+   "module": "Chemical analysis",
+   "tier": "AI-checked",
+   "hash": "6c4b08666fbd3195",
+   "reqs": [
+    "ccea-gcse-chemistry:3.2.123",
+    "ccea-gcse-chemistry:3.2.124",
+    "ccea-gcse-chemistry:3.2.121"
+   ],
+   "publishedOn": "2026-12-17"
+  },
+  "u21-215": {
+   "topic": "chemistry/the-inert-pair-effect-and-the-oxides-of-carbon-and-lead",
+   "module": "Group 7(17), the halogens",
+   "tier": "AI-checked",
+   "hash": "f7d8d4e17b0998cb",
+   "reqs": [
+    "eduqas-a-level-chemistry:topic-pi2.5",
+    "eduqas-a-level-chemistry:topic-pi2.10"
+   ],
+   "publishedOn": "2026-12-17"
+  },
+  "u21-216": {
+   "topic": "chemistry/colours-of-salts-and-their-solutions",
+   "module": "Chemical analysis",
+   "tier": "AI-checked",
+   "hash": "da5d8a1ffa30cce7",
+   "reqs": [
+    "ccea-gcse-chemistry:3.1.85",
+    "ccea-gcse-chemistry:3.1.149",
+    "ccea-gcse-chemistry:3.1.101"
+   ],
+   "publishedOn": "2026-12-17"
+  },
+  "u21-217": {
+   "topic": "chemistry/strong-acids-and-strong-alkalis",
+   "module": "Chemical changes",
+   "tier": "AI-checked",
+   "hash": "1de98ce892fe9f9a",
+   "reqs": [
+    "ccea-gcse-chemistry:3.1.132"
+   ],
+   "publishedOn": "2026-12-17"
+  },
+  "u21-218": {
+   "topic": "chemistry/halogens-in-water-and-organic-solvents",
+   "module": "Group 7(17), the halogens",
+   "tier": "AI-checked",
+   "hash": "70309e2e504e3ac2",
+   "reqs": [
+    "ccea-a-level-chemistry:1.8.2"
+   ],
+   "publishedOn": "2026-12-17"
+  },
+  "u21-219": {
+   "topic": "chemistry/back-titrations-and-double-titrations",
+   "module": "Transition metals",
+   "tier": "AI-checked",
+   "hash": "a9412f7d36e1f9a3",
+   "reqs": [
+    "ccea-a-level-chemistry:5.3.5",
+    "eduqas-a-level-chemistry:c2.1.15"
+   ],
+   "publishedOn": "2026-12-17"
+  },
+  "u21-220": {
+   "topic": "chemistry/phenol-bromination-and-acidity",
+   "module": "Amines",
+   "tier": "AI-checked",
+   "hash": "80a5b62b78cbbd60",
+   "reqs": [
+    "cambridge-cambridge-a-level-chemistry-9701:32.2.7"
+   ],
+   "publishedOn": "2026-12-17"
+  },
+  "u21-221": {
+   "topic": "chemistry/thermal-stability-of-group-1-and-2-compounds",
+   "module": "Group 2, the alkaline earth metals",
+   "tier": "AI-checked",
+   "hash": "cfe46460b9a27ab8",
+   "reqs": [
+    "ccea-a-level-chemistry:2.11.7",
+    "pearson-a-level-chemistry-9ch0:topic-4a.6",
+    "pearson-a-level-chemistry-as-8ch0:topic-4a.6"
+   ],
+   "publishedOn": "2026-12-17"
+  },
+  "u21-222": {
+   "topic": "chemistry/investigating-the-thermal-stability-of-metal-carbonates",
+   "module": "Chemical changes",
+   "tier": "AI-checked",
+   "hash": "230e4e86c34a7d3a",
+   "reqs": [
+    "wjec-gcse-chemistry:1.6.11"
    ],
    "publishedOn": "2026-12-17"
   }

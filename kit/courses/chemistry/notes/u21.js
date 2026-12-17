@@ -2676,9 +2676,11 @@ S: There is a limit to how much of a solid will dissolve in water, and the limit
 LV: GCSE · Foundation and Higher
 O: Define solubility in grams per 100 g of water and calculate it from experimental results
 O: Draw and interpret solubility curves, including working out the mass of solid that crystallises on cooling
+O: Explain why gases become less soluble in water as it warms up, while most solids become more soluble
 REQ: ccea-gcse-chemistry:3.1.184 @1
 REQ: ccea-gcse-chemistry:3.1.188 @2
 REQ: wjec-gcse-chemistry:1.3.38 @2
+REQ: ccea-gcse-chemistry:3.1.189 @3
 H: What solubility means @1
 HOOK: Stir sugar into iced tea and some of it stays at the bottom however long you stir. Add the same sugar to hot tea and it all disappears. Before you read on, think: what does temperature change about dissolving?
 P: When no more solid will dissolve at a given temperature, the solution is **saturated**. The **solubility** of a substance is the greatest mass of it that will dissolve in 100 g of water, at a stated temperature, giving a saturated solution. It is measured in **g per 100 g of water**. The temperature must always be given, because solubility changes with it.
@@ -2712,6 +2714,16 @@ DNEED: The potassium nitrate solubility curve with dashed lines from 60 °C up t
 M2@2: Potassium nitrate has a solubility of 64 g/100 g water at 40 °C and 32 g/100 g water at 20 °C. What mass crystallises when a saturated solution in 100 g of water cools from 40 °C to 20 °C? | 32 g | 64 g | 96 g | 0 g | The mass that crystallises is the difference in solubility: 64 − 32 = 32 g.
 MS1@2: Which can be read from a solubility curve? | the solubility at a given temperature ; which substance is more soluble at a given temperature ; the mass that crystallises on cooling | the boiling point of the solution ; the rate at which the solid dissolves | A solubility curve gives the mass dissolving at each temperature, so it lets you compare substances and find the mass crystallising on cooling. It says nothing about boiling point or rate.
 K: A **solubility curve** plots solubility against temperature; use it to read values, compare substances, spot unsaturated solutions and find the mass that **crystallises** on cooling (the difference in solubility).
+H: Temperature, gases and solids @3
+HOOK: Open a warm bottle of fizzy drink and it froths over; open a cold one and it barely hisses. Before you read on, think: where has the gas gone in the warm bottle?
+P: Temperature affects dissolved solids and dissolved gases in opposite ways:
+- **Solids**: for most solids, solubility goes up as the water gets hotter, so the solubility curve slopes upwards. A few, such as sodium chloride, barely change.
+- **Gases**: solubility goes down as the water gets hotter. Gas molecules that have more energy escape from the water more easily, so warm water holds less oxygen or carbon dioxide than cold water.
+P: This explains everyday observations. A warm fizzy drink loses its carbon dioxide faster and goes flat sooner. Bubbles appear on the inside of a pan of water long before it boils, because air comes out of solution as the water warms. Warm rivers and ponds hold less dissolved oxygen, so fish can struggle in hot weather or near the warm outflow from a power station.
+!: "Heating always makes more of a substance dissolve." That is true for most solids, but gases do the opposite: heating drives dissolved gas out of the water.
+M1@3: Which change happens when a glass of cold sparkling water warms up to room temperature? | Carbon dioxide becomes less soluble, so bubbles of gas escape | Carbon dioxide becomes more soluble, so the bubbles disappear | Solubility of the gas does not depend on temperature | The water becomes saturated with carbon dioxide and stays fizzy | Gases are less soluble in warmer water, so some carbon dioxide comes out of solution and escapes as bubbles.
+SA2@3: Compare how a rise in temperature affects the solubility of a solid such as potassium nitrate and of a gas such as oxygen. | The solubility of most solids, including potassium nitrate, increases as the temperature rises, but the solubility of a gas such as oxygen decreases as the temperature rises. | Solubility of the solid increases with temperature ; Solubility of the gas decreases with temperature
+K: Warming water makes **most solids more soluble** but makes **gases less soluble**, which is why warm drinks go flat and warm water holds less oxygen.
 EXAM2#chemistry-u21-194-e1@1: Define the term solubility. | 2 | Solubility is the mass of a solute that dissolves in 100 g of water to make a saturated solution at a stated temperature. | Mass of solute that dissolves in 100 g of water (to saturate it) ; At a stated temperature | Using 100 g of solution ; Leaving out the temperature |  | Both the 100 g of water and the temperature are needed.
 EXAM3#chemistry-u21-194-e2@1: Calculate the solubility at 30 °C of a salt when a maximum of 15 g dissolves in 40 g of water at that temperature. | 3 | Use the correct expression (15 ÷ 40) × 100, which gives 37.5. → The solubility is 37.5, with the unit g per 100 g of water, at 30 °C. | Correct expression (15 ÷ 40) × 100 ; 37.5 ; → Unit g per 100 g of water | Dividing by 55 g of solution ; Giving 0.375 without scaling |  | Scale the result to 100 g of water and give the unit.
 EXAM4#chemistry-u21-194-e3@2: Use the data to describe the solubility curve of potassium nitrate, and calculate the mass that crystallises when a saturated solution in 50 g of water cools from 60 °C to 20 °C. Solubility at 60 °C: 110 g/100 g water; at 20 °C: 32 g/100 g water. | 4 | The solubility of potassium nitrate increases steeply as the temperature rises. For 100 g of water, the mass crystallising is 110 − 32 = 78 g. The solution has only 50 g of water, so the mass is half of this. → 78 ÷ 2 = 39 g of crystals form. | Solubility increases (steeply) with temperature ; Difference 110 − 32 = 78 g per 100 g water ; Halves for 50 g of water ; → 39 g | Giving 78 g without scaling to 50 g ; Adding the two solubilities ; Saying solubility decreases with temperature |  | The curve gives values per 100 g of water, so scale to the actual mass of water used.
@@ -2723,15 +2735,18 @@ T: Saturated solution | A solution in which no more solute will dissolve at that
 T: Solubility curve | A graph of solubility in g per 100 g of water plotted against temperature
 T: Crystallisation | The forming of solid crystals from a solution, for example when a saturated solution cools
 T: Solute | The substance that dissolves in a solvent to form a solution
+T: Dissolved oxygen | Oxygen gas held in solution in water, which falls as the water gets warmer
 Q: What is solubility? | The mass of solute that saturates 100 g of water at a stated temperature.
 Q: What is a saturated solution? | One in which no more solute will dissolve at that temperature.
 Q: How do you calculate solubility from results? | (mass of solute ÷ mass of water) × 100.
 Q: How does the solubility of most solids change with temperature? | It increases as the temperature rises.
 Q: How do you find the mass that crystallises on cooling? | Subtract the solubility at the lower temperature from that at the higher temperature.
+Q: How does the solubility of a gas change as the temperature rises? | It decreases: warm water holds less dissolved gas than cold water.
 SUM: Solubility is the mass of solute that saturates 100 g of water at a stated temperature, in g per 100 g of water.
 SUM: Solubility is calculated as (mass of solute ÷ mass of water) × 100.
 SUM: A solubility curve plots solubility against temperature, and for most solids it rises as the water gets warmer.
 SUM: Solubility curves let you read values, compare substances and find the mass that crystallises when a saturated solution cools.
+SUM: Most solids become more soluble as the temperature rises, but gases become less soluble.
 SRC: CCEA, GCSE Chemistry specification, unit 1 section 3.1 on solubility | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Chemistry%20%282017%29/GCSE%20Chemistry%20%282017%29-specification-Standard_0.pdf
 SRC: WJEC, GCSE Chemistry specification, section 1.3 | standard | 2026-12-16 | https://www.wjec.co.uk/media/akxk1j4u/wjec-gcse-chemistry-spec-from-2016.pdf
 SRC: OpenStax, Chemistry 2e, section 11.3 "Solubility" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/11-3-solubility
@@ -5035,6 +5050,110 @@ SUM: Mn²⁺ autocatalyses the MnO₄⁻–C₂O₄²⁻ reaction, so a colorime
 SRC: Pearson Edexcel, A level Chemistry (9CH0) specification, topic 15B "Transition metals and their chemistry" | standard | 2026-12-16 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chemistry/2015/Specification%20and%20sample%20assessments/a-level-chemistry-2015-specification.pdf
 SRC: OpenStax, Chemistry 2e, section 19.2 "Coordination Chemistry of Transition Metals" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals
 
+## Strong acids and strong alkalis
+TIER: AI-checked
+S: Acids release hydrogen ions in water and alkalis release hydroxide ions, but they do not all do so to the same extent. A strong acid or alkali breaks up completely into ions, while a weak one ionises only partly. Hydrochloric, sulfuric and nitric acids are the common strong acids, and sodium and potassium hydroxide the common strong alkalis. Strong is not the same as concentrated: strength is about the fraction ionised, not the amount dissolved.
+LV: GCSE · Higher and Foundation
+O: Explain that a strong acid or a strong alkali ionises completely when it dissolves, and name common examples
+O: Compare strong and weak acids, and distinguish strength from concentration
+REQ: ccea-gcse-chemistry:3.1.132 @1,2
+H: Complete ionisation @1
+P: In water, an acid releases **hydrogen ions**, H⁺, and an alkali releases **hydroxide ions**, OH⁻. A **strong acid** is **completely ionised** in water: every molecule splits into ions, so the solution contains ions and no acid molecules. The common strong acids are:
+- **Hydrochloric acid**: HCl → H⁺ + Cl⁻
+- **Nitric acid**: HNO₃ → H⁺ + NO₃⁻
+- **Sulfuric acid**: H₂SO₄ → 2H⁺ + SO₄²⁻
+P: A **strong alkali** is also completely ionised in water. The common ones are **sodium hydroxide**, NaOH → Na⁺ + OH⁻, and **potassium hydroxide**, KOH → K⁺ + OH⁻. Because ionisation is complete, these equations use a single arrow.
+DNEED: Two beakers drawn at particle level: hydrochloric acid with only H⁺ and Cl⁻ ions and no HCl molecules, and ethanoic acid with mostly whole CH₃COOH molecules and only a few H⁺ and CH₃COO⁻ ions
+M2@1: Which equation shows the ionisation of sulfuric acid, a strong acid, in water? | H₂SO₄ → 2H⁺ + SO₄²⁻ | H₂SO₄ ⇌ H⁺ + HSO₄⁻ only | H₂SO₄ → H₂ + SO₄ | H₂SO₄ → 2H⁺ + SO₄ | A strong acid ionises completely, shown with a single arrow, and sulfuric acid releases two H⁺ ions for each SO₄²⁻ ion. The ions must carry their charges.
+!: "A strong acid is one that is very concentrated." Strength means the acid is completely ionised. A dilute solution of hydrochloric acid is still a strong acid.
+M1@1: Which of these is a strong alkali? | Potassium hydroxide | Ammonia solution | Ethanoic acid | Nitric acid | Potassium hydroxide is completely ionised in water to K⁺ and OH⁻ ions. Ammonia solution is a weak alkali, ethanoic acid is a weak acid and nitric acid is a strong acid, not an alkali.
+K: **Strong acids** (hydrochloric, sulfuric, nitric) and **strong alkalis** (sodium and potassium hydroxide) are **completely ionised** in water.
+H: Strong, weak and concentrated @2
+P: A **weak acid**, such as ethanoic acid (in vinegar), citric acid or carbonic acid, is only **partly ionised**. Most of its molecules stay whole, and the ionisation is reversible, shown with ⇌: CH₃COOH ⇌ CH₃COO⁻ + H⁺. Ammonia solution is a weak alkali in the same way. A weak acid gives fewer hydrogen ions than a strong acid of the same concentration, so its pH is higher and it reacts more slowly with metals and carbonates.
+P: **Strength** and **concentration** are different ideas. Concentration is how much acid is dissolved in a given volume, so a solution can be dilute but strong, like 0.01 mol/dm³ hydrochloric acid, or concentrated but weak, like 5 mol/dm³ ethanoic acid.
+X: Solutions of hydrochloric acid and ethanoic acid each have a concentration of 0.1 mol/dm³. Explain why the hydrochloric acid has the lower pH.
+> Hydrochloric acid is a strong acid, so it is completely ionised and every molecule releases an H⁺ ion.
+> Ethanoic acid is a weak acid, so only a small fraction of its molecules ionise.
+> The hydrochloric acid solution therefore has a higher concentration of H⁺ ions, which means a lower pH.
+DNEED: A two-by-two grid of beakers showing concentrated strong, dilute strong, concentrated weak and dilute weak acid, using particle drawings of ions and whole molecules
+DNEED: A pH scale from 0 to 14 marking 0.1 mol/dm³ hydrochloric acid near pH 1 and 0.1 mol/dm³ ethanoic acid near pH 3
+SA3@2: Explain why 0.1 mol/dm³ ethanoic acid reacts more slowly with magnesium than 0.1 mol/dm³ hydrochloric acid. | Ethanoic acid is a weak acid, so it is only partly ionised, while hydrochloric acid is completely ionised. At the same concentration the ethanoic acid therefore has a lower concentration of H⁺ ions, so there are fewer collisions between H⁺ ions and magnesium each second. | Ethanoic acid is only partly ionised, but hydrochloric acid is completely ionised ; Lower concentration of H⁺ ions in ethanoic acid ; Fewer collisions with magnesium per second, so a slower reaction
+!: "Weak acids are dilute and strong acids are concentrated." A weak acid can be concentrated and a strong acid can be dilute; strength depends on how fully the acid ionises.
+MS1@2: Which statements about acids are correct? | A strong acid is completely ionised in water ; A weak acid can be concentrated | A dilute acid must be a weak acid ; Ethanoic acid is completely ionised in water | Strength is about the fraction ionised, so a weak acid can still be concentrated. Dilution does not make an acid weak, and ethanoic acid is only partly ionised.
+K: **Weak acids** such as ethanoic acid are only **partly ionised** (⇌); **strength** is the fraction ionised, while **concentration** is the amount dissolved per volume.
+EXAM2#chemistry-u21-217-e1@1: Name two strong acids and one strong alkali. | 2 | Strong acids: hydrochloric acid and nitric acid (or sulfuric acid). Strong alkali: sodium hydroxide (or potassium hydroxide). | Two of hydrochloric, sulfuric and nitric acid ; Sodium hydroxide or potassium hydroxide | Naming ethanoic acid or citric acid as strong ; Naming ammonia as a strong alkali |  | Give one mark for both acids correct and one for the alkali.
+EXAM3#chemistry-u21-217-e2@1: Explain what is meant by a strong acid, and write an equation for the ionisation of nitric acid in water. | 3 | A strong acid is completely ionised in water, so all of its molecules split into ions. The equation is HNO₃ → H⁺ + NO₃⁻, which gives the correct ions H⁺ and NO₃⁻, with a single arrow showing complete ionisation. | Completely ionised in water ; Correct ions H⁺ and NO₃⁻ ; Single arrow, showing complete ionisation | Defining strong as concentrated ; Using ⇌ for a strong acid ; Writing NO₃ without its charge |  | The single arrow matters: a reversible arrow would suggest a weak acid.
+EXAM3#chemistry-u21-217-e3@2: Explain why a student is wrong to say that 0.01 mol/dm³ hydrochloric acid is a weak acid because it is dilute. | 3 | Hydrochloric acid is a strong acid because it is completely ionised in water. Strength depends on the degree of ionisation, not on how much is dissolved. Concentration, which is what dilute describes, is a different idea from strength, so the acid is dilute but still strong. | Hydrochloric acid is completely ionised, so it is strong ; Strength depends on the degree of ionisation ; Concentration is a different idea from strength | Agreeing that dilute acids are weak ; Saying dilution reduces ionisation to below complete ; Confusing pH with strength |  | The answer must separate the two ideas: strength is the fraction ionised, and concentration is the amount per volume.
+EV: established | Every molecule of a strong acid or strong alkali splits into ions when it dissolves in water.
+EV: established | Weak acids are only partly ionised, and acid strength is different from concentration.
+T: Strong acid | An acid that is completely ionised in water
+T: Strong alkali | An alkali that is completely ionised in water
+T: Weak acid | An acid that is only partly ionised in water
+T: Ionisation | The splitting of a substance into ions when it dissolves
+T: Concentration | The amount of a substance dissolved in a given volume of solution
+Q: What makes an acid strong? | It is completely ionised in water.
+Q: Name three strong acids. | Hydrochloric acid, sulfuric acid and nitric acid.
+Q: Name two strong alkalis. | Sodium hydroxide and potassium hydroxide.
+Q: Is ethanoic acid strong or weak? | Weak: it is only partly ionised.
+Q: Can a strong acid be dilute? | Yes: strength is about ionisation, not concentration.
+SUM: Strong acids such as hydrochloric, sulfuric and nitric acid, and strong alkalis such as sodium and potassium hydroxide, are completely ionised in water.
+SUM: Weak acids are only partly ionised, and strength is different from concentration.
+SRC: CCEA, GCSE Chemistry specification, unit 1, statement 3.1.132 | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Chemistry%20%282017%29/GCSE%20Chemistry%20%282017%29-specification-Standard_0.pdf
+SRC: OpenStax, Chemistry 2e, section 14.3 "Relative Strengths of Acids and Bases" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases
+
+## Investigating the thermal stability of metal carbonates
+TIER: AI-checked
+S: Many metal carbonates break down when heated, giving the metal oxide and carbon dioxide, but some need far more heat than others. Heating samples of copper(II) carbonate, calcium carbonate and sodium carbonate side by side shows the difference clearly. The more reactive the metal, the more stable its carbonate, so the results also match the reactivity series.
+LV: GCSE · Higher and Foundation
+O: Describe the thermal decomposition of metal carbonates and the test for carbon dioxide
+O: Plan and interpret an investigation comparing how easily copper(II) carbonate, calcium carbonate and sodium carbonate decompose
+REQ: wjec-gcse-chemistry:1.6.11 @1,2
+H: Thermal decomposition of carbonates @1
+P: When a metal carbonate is heated strongly enough, it undergoes **thermal decomposition**: it breaks down into the metal oxide and **carbon dioxide**. For example, CuCO₃ → CuO + CO₂ and CaCO₃ → CaO + CO₂. Carbon dioxide is detected with **limewater**, which turns milky (cloudy).
+- **Copper(II) carbonate** decomposes easily in a Bunsen flame; the green powder turns black as copper(II) oxide forms
+- **Calcium carbonate** needs strong heating for some time; the white solid stays white, but it becomes calcium oxide
+- **Sodium carbonate** does not decompose at the temperature of a Bunsen flame
+DNEED: A boiling tube of green copper(II) carbonate heated over a Bunsen burner, turning black, with a delivery tube bubbling gas into limewater that turns milky
+M2@1: Calcium carbonate is heated strongly for ten minutes. How can you show that it has decomposed, even though the solid stays white? | Pass the gas into limewater, which turns milky | Check that the solid has turned black | Hold a lighted splint at the tube to hear a pop | Add water and look for a green solution | Calcium oxide and calcium carbonate are both white, so the evidence is the carbon dioxide, which turns limewater milky.
+!: "A carbonate that does not change colour has not decomposed." Calcium carbonate and calcium oxide are both white, so the limewater test is needed to show that carbon dioxide was given off.
+M1@1: What are the products when copper(II) carbonate is heated? | Copper(II) oxide and carbon dioxide | Copper and carbon dioxide | Copper(II) oxide and oxygen | Copper(II) hydroxide and water | A metal carbonate decomposes to the metal oxide and carbon dioxide: CuCO₃ → CuO + CO₂.
+K: On heating, many metal carbonates undergo **thermal decomposition** to the metal oxide and **carbon dioxide**, which turns **limewater** milky.
+H: Comparing stabilities @2
+P: To compare the carbonates fairly, heat the **same mass** of each, such as 0.5 g, in a boiling tube with a delivery tube dipping into the **same volume** of limewater, using the **same flame**. Time how long it takes for the limewater to turn milky. The shorter the time, the less stable the carbonate.
+- **Independent variable**: the carbonate used
+- **Dependent variable**: the time taken for the limewater to turn milky
+- **Safety**: lift the delivery tube out of the limewater before you stop heating, or cold limewater can be sucked back into the hot tube and crack it
+P: The usual result is that copper(II) carbonate decomposes fastest, calcium carbonate more slowly and sodium carbonate not at all, so the order of **thermal stability** is sodium carbonate > calcium carbonate > copper(II) carbonate. This matches the **reactivity series**: the more reactive the metal, the more stable its carbonate.
+X: In an investigation, the limewater turned milky after 20 s with copper(II) carbonate and after 4 minutes with calcium carbonate, and had not changed after 10 minutes with sodium carbonate. Put the carbonates in order of stability and explain your answer.
+> The longer it takes to produce carbon dioxide, the more stable the carbonate.
+> Sodium carbonate gave none, so it is the most stable; then calcium carbonate; copper(II) carbonate is the least stable.
+> This follows the reactivity series: sodium is the most reactive metal and copper the least.
+DNEED: A results table and bar chart of time for limewater to turn milky for copper(II) carbonate, calcium carbonate and sodium carbonate, with sodium carbonate marked as no change
+SA3@2: Explain why lifting the delivery tube out of the limewater before turning off the Bunsen burner is important. | When heating stops, the gas in the hot tube cools and contracts. The pressure falls, so cold limewater can be sucked back into the hot boiling tube. The sudden cooling can crack the glass, so the tube is removed first. | Gas in the tube cools and contracts, lowering the pressure ; Limewater is sucked back into the hot tube ; Cold liquid can crack the hot glass
+DNEED: A reactivity series of sodium, calcium and copper drawn as a ladder beside a matching ladder of carbonate stability, sodium carbonate at the top and copper(II) carbonate at the bottom
+!: "The most reactive metal has the least stable carbonate." It is the other way round: carbonates of more reactive metals are harder to decompose.
+MS1@2: Which are needed for a fair comparison of the carbonates? | Using the same mass of each carbonate ; Using the same volume of limewater | Using a different flame for each carbonate ; Heating each carbonate for a different set time | The carbonate is the only thing that should change. The same mass, the same volume of limewater and the same flame keep the test fair.
+K: Heating equal masses with the same flame and timing the limewater shows the order of **thermal stability** Na₂CO₃ > CaCO₃ > CuCO₃, matching the **reactivity series**.
+EXAM3#chemistry-u21-222-e1@1: Describe what is seen when copper(II) carbonate is heated and the gas is passed into limewater, and write a balanced equation. | 3 | The green solid turns black, and the limewater turns milky. CuCO₃ → CuO + CO₂. | Green solid turns black ; Limewater turns milky ; CuCO₃ → CuO + CO₂ | Saying the solid turns blue ; Saying the gas is oxygen ; Writing copper metal as a product |  | The black solid is copper(II) oxide, and the milky limewater shows carbon dioxide.
+EXAM4#chemistry-u21-222-e2@2: Plan an investigation to compare how easily copper(II) carbonate, calcium carbonate and sodium carbonate decompose on heating. | 4 | Heat the same mass of each carbonate in a boiling tube with the same Bunsen flame. Pass the gas through the same volume of limewater and time how long it takes to turn milky. The shorter the time, the less stable the carbonate. Remove the delivery tube from the limewater before stopping heating, to prevent suck-back. | Same mass of each carbonate and same flame ; Gas passed into the same volume of limewater ; Time taken for the limewater to turn milky, with shorter time meaning less stable ; Remove the delivery tube before stopping heating (suck-back) | Measuring the mass of the limewater ; Changing the flame between tests ; Leaving out how stability is judged |  | Marks are for control of variables, what is measured, how it is interpreted and a relevant safety step.
+EXAM2#chemistry-u21-222-e3@2: State the order of thermal stability of sodium carbonate, calcium carbonate and copper(II) carbonate, and link it to the reactivity of the metals. | 2 | Sodium carbonate is the most stable, then calcium carbonate, then copper(II) carbonate. The more reactive the metal, the more stable its carbonate. | Sodium carbonate most stable, then calcium carbonate, then copper(II) carbonate ; More reactive metal, more stable carbonate | Reversing the order ; Saying the more reactive metal gives the least stable carbonate |  | Sodium is above calcium, and calcium far above copper, in the reactivity series.
+EV: established | Metal carbonates decompose on heating to the metal oxide and carbon dioxide.
+EV: established | The thermal stability of metal carbonates increases with the reactivity of the metal.
+T: Thermal decomposition | The breaking down of a compound into simpler substances by heating
+T: Thermal stability | How well a compound resists breaking down when heated
+T: Limewater | Calcium hydroxide solution, which turns milky with carbon dioxide
+T: Reactivity series | A list of metals in order of how readily they react
+T: Suck-back | Liquid being drawn back into a hot tube as it cools, which can crack the glass
+Q: What are the products when a metal carbonate decomposes? | The metal oxide and carbon dioxide.
+Q: What is the test for carbon dioxide? | It turns limewater milky.
+Q: Which of sodium, calcium and copper(II) carbonate is least stable? | Copper(II) carbonate.
+Q: How is thermal stability linked to reactivity? | The more reactive the metal, the more stable its carbonate.
+Q: How is suck-back prevented? | Remove the delivery tube from the limewater before you stop heating.
+SUM: Metal carbonates decompose on heating to the metal oxide and carbon dioxide, which turns limewater milky.
+SUM: Timing the limewater with equal masses and the same flame shows Na₂CO₃ > CaCO₃ > CuCO₃ in stability, matching the reactivity series.
+SRC: WJEC, GCSE Chemistry specification, unit 1, section 1.6, specified practical on the thermal stability of carbonates | standard | 2026-12-16 | https://www.wjec.co.uk/media/akxk1j4u/wjec-gcse-chemistry-spec-from-2016.pdf
+SRC: OpenStax, Chemistry 2e, section 18.6 "Occurrence, Preparation, and Properties of Carbonates" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-6-occurrence-preparation-and-properties-of-carbonates
+
 ## The reactivity series of metals
 TIER: AI-checked
 S: Metals differ enormously in how eagerly they react: potassium bursts into flame on water, while gold can sit in the ground unchanged. Most metals combine with oxygen to form oxides, and gaining oxygen is called oxidation, while losing it is called reduction. Watching how metals behave in water and dilute acid lets us rank them in a reactivity series, an order that reflects how easily their atoms form positive ions. The series then predicts which metals can push others out of their compounds.
@@ -5679,6 +5798,7 @@ REQ: aqa-gcse-chemistry:4.4.2.6.d @4
 REQ: aqa-gcse-chemistry:4.4.2.6.e @3,4
 REQ: pearson-gcse-chemistry-1ch0:3.17.3 @5
 REQ: wjec-gcse-chemistry:2.2.15 @5
+REQ: ccea-gcse-chemistry:3.1.132 @3
 H: Carrying out a titration @1
 HOOK: Add one extra drop of colourless liquid to a flask and the contents flip from pink to colourless. How can a single drop be the difference between "not enough acid" and "exactly enough", and how could a chemist turn that moment into a measurement of concentration?
 P: A **titration** is a method for finding the exact volume of one solution that reacts with a measured volume of another. At GCSE you use a strong acid (hydrochloric, nitric or sulfuric acid) with a strong alkali such as sodium hydroxide, so the reaction is a clean neutralisation: acid + alkali → salt + water. In the required practical you find the reacting volumes, then use the known concentration of one solution to find the concentration of the other.
@@ -5728,6 +5848,7 @@ H: Strong and weak acids (Higher tier) @3
 HOOK: The acid in your stomach is hydrochloric acid, and the citric acid in a lemon is something you drink in lemonade. Both are acids, so what does "strong" really mean, and why is it not the same as "concentrated"?
 P: An acid makes a solution acidic by releasing hydrogen ions, H⁺, in water; this is called **ionisation**. A **strong acid** ionises completely: every molecule splits into ions and the reaction goes one way only, as in HCl → H⁺ + Cl⁻. Nitric acid and sulfuric acid behave in the same way in solution.
 P: A **weak acid** ionises only partly, so most of its molecules stay as they are and only a small fraction release H⁺. The reaction is reversible, shown with a double arrow: CH₃COOH ⇌ CH₃COO⁻ + H⁺. Ethanoic acid, citric acid and carbonic acid are weak acids. In the diagram the strong acid is fully split into ions, while in the weak acid, hydrogen fluoride, only a few molecules are.
+P: Alkalis can be strong too. A **strong alkali** such as sodium hydroxide or potassium hydroxide is completely ionised in water, so all of it gives hydroxide ions: NaOH → Na⁺ + OH⁻. So the common strong acids to remember are hydrochloric, sulfuric and nitric acid, and the common strong alkalis are sodium and potassium hydroxide. Ammonia solution is a weak alkali, because only a little of the dissolved ammonia forms OH⁻ ions.
 D: chem-strong-weak-acid
 P: Do not mix up strength and concentration. **Concentrated** and **dilute** describe the amount of acid dissolved in each dm³ of solution; **strong** and **weak** describe how far the acid ionises. The two ideas combine freely:
 - **Dilute, strong**: 0.001 mol/dm³ hydrochloric acid has little acid per dm³, but all of it is ionised.
@@ -5795,6 +5916,7 @@ Q: What is the difference between a strong acid and a concentrated acid? | A str
 Q: Name three weak acids. | Ethanoic acid, citric acid and carbonic acid.
 Q: If the pH falls by 2 units, how does [H⁺] change? | It becomes 100 times greater.
 Q: Why is a titration needed to make a salt from an acid and an alkali? | Both are solutions, so the exact reacting volumes must be found, as any excess cannot be filtered off.
+Q: Name two strong alkalis. | Sodium hydroxide and potassium hydroxide, which are completely ionised in water.
 SUM: A titration uses a pipette, a burette and an indicator to find the volumes of acid and alkali that react exactly.
 SUM: Repeat the titration until the titres are concordant, within 0.10 cm³, and average only those.
 SUM: For calculations, convert cm³ to dm³, find moles from concentration × volume, use the equation ratio, then divide moles by volume.
@@ -8300,6 +8422,188 @@ SRC: Cambridge, IGCSE Chemistry 0620 syllabus, section 12.5 "Identification of i
 SRC: Cambridge, O Level Chemistry 5070 syllabus, section 12.5 "Identification of ions and gases", statement 4 | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/697326-2026-2028-syllabus.pdf
 SRC: OpenStax, Chemistry 2e, section 18.7 "Occurrence, Preparation, and Properties of Nitrogen" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-7-occurrence-preparation-and-properties-of-nitrogen
 
+## Preparing hydrogen in the laboratory
+TIER: AI-checked
+S: Hydrogen is the lightest substance there is, and it is easy to make in a school laboratory by dropping a reactive metal into dilute acid. Because it hardly dissolves in water and is much less dense than air, it can be collected without escaping. This lesson covers how hydrogen is made and collected, how to test for it, what it is like, and what its properties make it useful for, from weather balloons to rocket fuel.
+LV: GCSE · Foundation and Higher
+O: Describe how hydrogen is made from zinc and dilute hydrochloric acid and how it is collected and tested
+O: Recall the physical properties of hydrogen and link them to its uses, including weather balloons and fuels
+REQ: ccea-gcse-chemistry:3.2.123 @1,2
+H: Making and collecting hydrogen @1
+HOOK: Drop a piece of zinc into dilute acid and it fizzes steadily for minutes. Before you read on, think: what is the gas, and how could you catch it without letting it float away?
+P: Metals above hydrogen in the reactivity series react with dilute acids to give a salt and hydrogen. Zinc is the usual choice in the laboratory, because it reacts at a steady, safe rate; magnesium and iron also work, but sodium and potassium react far too violently and copper does not react at all:
+- **Word equation**: zinc + hydrochloric acid → zinc chloride + hydrogen
+- **Symbol equation**: Zn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(g)
+P: Granulated zinc is placed in a conical flask and the dilute acid is added through a thistle funnel or tap funnel whose end dips below the liquid, so gas cannot escape that way. A delivery tube carries the gas to a gas jar filled with water and turned upside down in a trough. Hydrogen pushes the water out and fills the jar: this is **collection over water**, which works because hydrogen is almost insoluble. The first bubbles are mainly air from the flask and are allowed to escape. Hydrogen can also be collected by **upward delivery** into an upside-down jar, because it is much less dense than air.
+DNEED: A conical flask holding zinc granules and dilute hydrochloric acid, with a thistle funnel dipping below the acid, connected by a delivery tube to an upturned gas jar full of water standing in a water trough, with bubbles of hydrogen rising into the jar
+DNEED: A test tube of hydrogen held mouth-down with a lighted splint at its mouth, and a speech label "squeaky pop", with the equation 2H₂ + O₂ → 2H₂O beneath
+P: To test for hydrogen, hold a lighted splint at the mouth of a tube of the gas: it burns with a **squeaky pop** as hydrogen reacts with oxygen from the air to make water.
+X: Calculate the volume of hydrogen, at room temperature and pressure, made when 0.65 g of zinc reacts with excess hydrochloric acid (Ar Zn = 65; 1 mol of gas occupies 24 dm³).
+> Moles of zinc = 0.65 ÷ 65 = 0.010 mol.
+> The equation gives 1 mol of H₂ for each mol of Zn, so 0.010 mol of H₂ forms.
+> Volume = 0.010 × 24 = 0.24 dm³ (240 cm³).
+!: "Hydrogen is collected over water because it is heavier than water." It is collected over water because it barely dissolves in it; it pushes the water out of the jar and fills it.
+M1@1: Why can hydrogen be collected over water? | It is almost insoluble in water | It is denser than water | It reacts with water to form an acid | It is very soluble in water | A gas can be collected over water only if little of it dissolves, and hydrogen is almost insoluble.
+SA2@1: Explain why zinc, rather than copper or potassium, is used to prepare hydrogen from dilute hydrochloric acid. | Copper is below hydrogen in the reactivity series, so it does not react with the acid. Potassium reacts dangerously violently. Zinc is reactive enough to give a steady, safe flow of hydrogen. | Copper is too unreactive and gives no hydrogen ; Potassium reacts too violently, while zinc gives a steady, safe reaction
+K: **Zn + 2HCl → ZnCl₂ + H₂**; hydrogen is collected **over water** (almost insoluble) or by **upward delivery** (less dense than air), and burns with a **squeaky pop**.
+H: Properties and uses of hydrogen @2
+P: Hydrogen's physical properties are:
+- a colourless gas with no smell
+- the **least dense** of all gases, about one fourteenth of the density of air
+- almost insoluble in water
+- a very low boiling point, −253 °C, so it is hard to store as a liquid
+P: It is also flammable: it burns with a pale blue, almost invisible flame, and mixtures of hydrogen and air can explode. Its uses follow from these properties:
+- **Weather balloons**: its very low density gives a large lifting force, and it is cheaper than helium. It is used for unmanned balloons because its flammability makes it too risky for passengers.
+- **Fuel**: it releases a lot of energy and the only product of burning is water, so it is used in rocket engines and in fuel cells for buses and cars.
+- **Making other chemicals**: it reacts with nitrogen to make ammonia for fertilisers, and is added to vegetable oils to harden them for margarine.
+DNEED: A bar chart of gas density in g/dm³ at room temperature: hydrogen 0.08, helium 0.17, air 1.2, oxygen 1.3, carbon dioxide 1.8, with hydrogen's bar labelled "least dense: used in weather balloons"
+!: "Hydrogen is used in weather balloons because it is not flammable." It is very flammable. It is chosen because it is the least dense gas and cheap; helium is safer but more expensive.
+M2@2: Which property of hydrogen makes it suitable for filling weather balloons? | It has the lowest density of any gas | It dissolves very readily in water | It burns in air with a squeaky pop | It has a high boiling point of −253 °C | A gas much less dense than air gives the balloon lift, and hydrogen is the least dense gas. Its flammability is a drawback, not the reason for its use.
+MS1@2: Which are physical properties of hydrogen? | It is colourless and odourless ; It is almost insoluble in water | It burns to form water ; It is denser than air | Colour, smell and solubility are physical properties. Burning is a chemical property, and hydrogen is far less dense than air.
+K: Hydrogen is colourless, odourless, almost insoluble and the **least dense gas**; it is used in **weather balloons**, as a **fuel** in rockets and fuel cells, and to make ammonia and margarine.
+EXAM4#chemistry-u21-213-e1@1: Describe how a sample of hydrogen gas can be prepared and collected in the laboratory, and give the test for hydrogen. | 4 | Add dilute hydrochloric acid to granulated zinc in a flask: Zn + 2HCl → ZnCl₂ + H₂. Lead the gas through a delivery tube into an upturned gas jar full of water in a trough, so that it is collected over water, because hydrogen is almost insoluble. A lighted splint held at the mouth of the jar gives a squeaky pop. | Zinc (or magnesium) with dilute hydrochloric acid ; Balanced equation Zn + 2HCl → ZnCl₂ + H₂ ; Collected over water (or by upward delivery) with a reason ; Lighted splint gives a squeaky pop | Using copper, which does not react with dilute acid ; Collecting by downward delivery, as for a dense gas ; Saying a glowing splint relights |  | A full answer names the reagents, gives the equation, describes the collection with a reason, and gives the test. The glowing splint is the test for oxygen, not hydrogen.
+EXAM2#chemistry-u21-213-e2@2: Explain why hydrogen is used to fill weather balloons but not balloons that carry people. | 2 | Hydrogen is the least dense gas, so it gives lift and the balloon rises easily; it is also cheap. It is flammable and can be explosive with air, so it is unsafe for passengers. | Least dense gas, so gives lift ; Flammable or explosive, so unsafe for passengers | Saying hydrogen is not flammable ; Saying hydrogen is lighter than helium so it is safer |  | One mark for the property that makes it useful and one for the hazard that limits its use.
+EXAM3#chemistry-u21-213-e3@1: Calculate the volume of hydrogen, in cm³, formed at room temperature and pressure when 1.30 g of zinc reacts with excess dilute hydrochloric acid. (Ar Zn = 65; 1 mol of gas occupies 24 000 cm³) | 3 | Moles of zinc = 1.30 ÷ 65 = 0.020 mol. The equation has a 1 : 1 ratio, so 0.020 mol H₂ forms. Volume = 0.020 × 24 000 = 480 cm³. | Moles of zinc = 1.30 ÷ 65 = 0.020 mol ; 1 : 1 ratio, so 0.020 mol H₂ ; Volume = 0.020 × 24 000 = 480 cm³ | Using 2 mol of H₂ per mol of Zn from the 2HCl ; Using 24 instead of 24 000 for cm³ |  | Work out moles, use the equation ratio, then convert to volume, checking that the units of the molar volume match the answer.
+EV: established | Reactive metals such as zinc react with dilute acids to give a salt and hydrogen, which burns with a squeaky pop.
+EV: established | Hydrogen is the least dense gas and is almost insoluble in water, so it can be collected over water or by upward delivery.
+T: Collection over water | Collecting a gas that barely dissolves by letting it push water out of an upturned container
+T: Upward delivery | Collecting a gas less dense than air in an upside-down container
+T: Squeaky pop test | The test for hydrogen: a lighted splint makes it burn with a squeaky pop
+T: Density | The mass of a substance in a given volume; hydrogen has the lowest density of any gas
+Q: Give the equation for making hydrogen from zinc and hydrochloric acid. | Zn + 2HCl → ZnCl₂ + H₂
+Q: How is hydrogen collected? | Over water, because it is almost insoluble, or by upward delivery, because it is less dense than air.
+Q: What is the test for hydrogen? | A lighted splint gives a squeaky pop.
+Q: Why is hydrogen used in weather balloons? | It is the least dense gas, so it gives lift, and it is cheap.
+SUM: Zinc reacts with dilute hydrochloric acid to give zinc chloride and hydrogen: Zn + 2HCl → ZnCl₂ + H₂.
+SUM: Hydrogen is collected over water or by upward delivery, and gives a squeaky pop with a lighted splint.
+SUM: Hydrogen is a colourless, odourless, almost insoluble gas and the least dense of all gases.
+SUM: Hydrogen is used in weather balloons, as a fuel in rockets and fuel cells, and to make ammonia and margarine.
+SRC: CCEA, GCSE Chemistry specification, section 3.2 on hydrogen | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Chemistry%20%282017%29/GCSE%20Chemistry%20%282017%29-specification-Standard_0.pdf
+SRC: OpenStax, Chemistry 2e, section 18.5 "Occurrence, Preparation, and Compounds of Hydrogen" | secondary | 2026-12-17 | https://openstax.org/books/chemistry-2e/pages/18-5-occurrence-preparation-and-compounds-of-hydrogen
+
+## Making and using hydrogen, oxygen and nitrogen
+TIER: AI-checked
+S: Hydrogen and oxygen can both be made on a small scale in the school laboratory, and nitrogen is taken from the air in huge amounts. Each gas has a set of physical properties, and those properties decide how it is collected and what it is used for. Hydrogen is the lightest gas of all, oxygen supports burning and breathing, and nitrogen is so unreactive that it protects food and, as a liquid, keeps things very cold.
+LV: GCSE · Higher and Foundation
+O: Describe how hydrogen is made from zinc and dilute hydrochloric acid and collected, and recall its physical properties and uses
+O: Describe how oxygen is made by decomposing hydrogen peroxide with a catalyst and collected, and recall its physical properties and uses
+O: Explain why nitrogen is used as a coolant and in food packaging
+REQ: ccea-gcse-chemistry:3.2.123 @1
+REQ: ccea-gcse-chemistry:3.2.124 @2
+REQ: ccea-gcse-chemistry:3.2.121 @3
+H: Preparing hydrogen @1
+HOOK: Weather balloons carry instruments more than 30 km into the sky, and many of them are filled with hydrogen. Before you read on, think: which property of hydrogen lets a balloon rise, and which makes it risky to use?
+P: In the laboratory, **hydrogen** is made by adding dilute hydrochloric acid to granules of zinc in a flask. The zinc fizzes as it reacts: Zn + 2HCl → ZnCl₂ + H₂. Other metals in the middle of the reactivity series, such as magnesium or iron, also work. Very reactive metals such as sodium are never used, because they react dangerously fast.
+P: Hydrogen is collected **over water**: the gas passes along a delivery tube into an upturned tube or gas jar full of water, and pushes the water out. This works because hydrogen is almost insoluble in water. It can also be collected by upward delivery, in an upside-down tube, because it is much less dense than air. A lighted splint held at the mouth of the tube gives a **squeaky pop**, which is the test for hydrogen.
+- **Physical properties**: colourless, no smell, the least dense of all gases, and almost insoluble in water
+- **Uses**: filling weather balloons, as a fuel in fuel cells and rockets, making ammonia, and hardening vegetable oils to make margarine
+DNEED: A flask of zinc granules with a thistle funnel adding dilute hydrochloric acid, and a delivery tube leading into an upturned gas jar full of water in a trough, labelled to show hydrogen collected over water
+!: "Hydrogen is collected by downward delivery like a dense gas." Hydrogen is far less dense than air, so it would escape upwards. It is collected over water or in an upside-down tube.
+M2@1: What is seen when a lighted splint is held at the mouth of a tube of hydrogen? | A squeaky pop | The splint relights | The splint goes out silently with white smoke | A green flame | Hydrogen burns rapidly with oxygen from the air, making a squeaky pop. Relighting a glowing splint is the test for oxygen.
+M1@1: Why can hydrogen be collected over water? | It is almost insoluble in water | It is denser than water | It reacts with water to form an acid | It is very soluble in water | A gas can only be collected over water if very little of it dissolves. Hydrogen is almost insoluble, so it pushes the water out of the gas jar.
+K: **Hydrogen** is made from zinc and dilute hydrochloric acid, collected **over water** because it is almost insoluble, and gives a squeaky pop; it is the least dense gas, used in weather balloons and as a fuel.
+H: Preparing oxygen @2
+P: **Oxygen** is made by adding hydrogen peroxide solution to a little manganese(IV) oxide, a black powder that acts as a **catalyst**: 2H₂O₂ → 2H₂O + O₂. Hydrogen peroxide breaks down very slowly on its own, and the catalyst speeds this up without being used up. This kind of reaction, in which one compound breaks down into simpler substances, is a **decomposition**.
+P: Oxygen is also collected over water, because it is only slightly soluble. The test is that it **relights a glowing splint**.
+- **Physical properties**: colourless, no smell, slightly denser than air, and slightly soluble in water, which is enough for fish to breathe
+- **Uses in medicine**: oxygen from cylinders or masks helps patients who struggle to breathe, and it is used during operations
+- **Uses in welding**: burning ethyne (acetylene) in pure oxygen gives a flame hot enough to melt and join steel, and to cut through it
+X: A student adds 20 cm³ of hydrogen peroxide solution to 0.5 g of manganese(IV) oxide. At the end, the black powder is filtered off, dried and weighed. What mass would you expect, and why?
+> Manganese(IV) oxide is a catalyst, so it speeds up the reaction but is not used up.
+> The mass recovered should still be 0.5 g, apart from small losses during filtering.
+DNEED: A conical flask of hydrogen peroxide solution with black manganese(IV) oxide at the bottom, a delivery tube to an upturned water-filled gas jar, and a glowing splint relighting in a jar of collected oxygen
+!: "The manganese(IV) oxide reacts to make the oxygen." All the oxygen comes from the hydrogen peroxide; the catalyst is unchanged at the end.
+SA2@2: Explain why manganese(IV) oxide is added when oxygen is made from hydrogen peroxide. | Hydrogen peroxide decomposes very slowly on its own. Manganese(IV) oxide is a catalyst, so it speeds up the decomposition without being used up. | Hydrogen peroxide decomposes only slowly by itself ; It is a catalyst that speeds up the reaction and is not used up
+M1@2: What is the test for oxygen? | It relights a glowing splint | It burns with a squeaky pop | It turns limewater milky | It bleaches damp litmus paper | Oxygen supports burning, so a glowing splint bursts back into flame. A squeaky pop shows hydrogen, limewater tests for carbon dioxide and bleaching shows chlorine.
+K: **Oxygen** is made by decomposing hydrogen peroxide with a **manganese(IV) oxide catalyst**, collected over water and relights a glowing splint; it is used in medicine and, with ethyne, in welding.
+H: Nitrogen as a coolant and in packaging @3
+P: Air is about 78% **nitrogen**. Nitrogen is very unreactive, because the two atoms in each molecule are held by a strong triple bond. When air is cooled until it turns liquid, nitrogen can be separated, and liquid nitrogen boils at −196 °C.
+- **Coolant**: liquid nitrogen is used to freeze food very quickly, to store samples such as blood, sperm and embryos, and to remove warts in medicine
+- **Food packaging**: bags of crisps and salad are filled with nitrogen instead of air, which keeps oxygen away from the food, so it does not go stale or rancid as quickly and microbes that need oxygen grow more slowly; the gas also cushions the food
+DNEED: A sealed crisp packet cut away to show nitrogen gas around the crisps with oxygen kept out, beside a flask of liquid nitrogen labelled −196 °C used to freeze food
+M1@3: Why is liquid nitrogen useful as a coolant? | It boils at a very low temperature, −196 °C | It reacts with the food, taking in heat as it does | It is denser than water, so it sinks onto the food | It is a gas at room temperature, so it spreads out | Liquid nitrogen is extremely cold because it boils at −196 °C, so it freezes food and samples rapidly. Nitrogen is unreactive and does not react with the food.
+!: "Nitrogen is used in packets because it kills bacteria." Nitrogen does not kill anything; it simply replaces the oxygen that would let the food oxidise and many microbes grow.
+MS1@3: Which statements explain why nitrogen is used in crisp packets? | Nitrogen is unreactive, so it does not react with the food ; It keeps out oxygen, which would make the food go stale | Nitrogen kills the bacteria on the crisps ; Nitrogen is a liquid at room temperature | Nitrogen is a very unreactive gas, and replacing air with it keeps oxygen away from the food. It does not kill bacteria and is a gas, not a liquid, at room temperature.
+K: **Nitrogen** is unreactive, so it fills food packets to keep oxygen out, and liquid nitrogen at −196 °C is a **coolant** for freezing food and storing samples.
+EXAM3#chemistry-u21-214-e1@1: Describe how hydrogen can be prepared and collected in the laboratory, and give the test for the gas. | 3 | Add dilute hydrochloric acid to zinc granules in a flask. Collect the gas over water in an upturned gas jar or tube, because hydrogen is almost insoluble in water. A lighted splint gives a squeaky pop. | Zinc reacts with dilute hydrochloric acid ; Collected over water (or by upward delivery) because it is almost insoluble (or less dense than air) ; A lighted splint gives a squeaky pop | Using a very reactive metal such as sodium ; Collecting the gas by downward delivery ; Using a glowing splint for the test |  | One mark is for the reagents, one for the collection with its reason and one for the test. A glowing splint tests for oxygen, not hydrogen.
+EXAM3#chemistry-u21-214-e2@2: Give a balanced equation for the preparation of oxygen from hydrogen peroxide, name the catalyst, and give one use of oxygen. | 3 | The balanced equation is 2H₂O₂ → 2H₂O + O₂. The catalyst is manganese(IV) oxide. Oxygen is used in medicine to help patients breathe, or in welding with ethyne. | Balanced equation 2H₂O₂ → 2H₂O + O₂ ; Manganese(IV) oxide is the catalyst ; A use: medicine (breathing) or welding | Writing H₂O₂ → H₂ + O₂ ; Saying the catalyst is used up ; Giving a use of hydrogen instead |  | The equation must balance with two molecules of hydrogen peroxide. Accept manganese dioxide for the catalyst.
+EXAM2#chemistry-u21-214-e3@3: Give two reasons why nitrogen is used to fill packets of food. | 2 | Nitrogen is unreactive, so it does not react with the food. It keeps out oxygen so the food lasts longer, because the food does not go stale or oxidise and microbes that need oxygen grow more slowly. | Nitrogen is unreactive ; It keeps out oxygen so the food lasts longer | Saying nitrogen kills bacteria ; Saying nitrogen is used because it is cold |  | Liquid nitrogen is a coolant, but the gas in a packet is at room temperature; the marks are for unreactivity and keeping oxygen out.
+EV: established | Hydrogen is made from zinc and dilute hydrochloric acid and collected over water, and it is the least dense gas.
+EV: established | Oxygen is made by the catalytic decomposition of hydrogen peroxide using manganese(IV) oxide.
+EV: established | Nitrogen is unreactive, and liquid nitrogen boils at −196 °C.
+T: Hydrogen | The least dense gas, colourless and almost insoluble in water, which gives a squeaky pop with a lighted splint
+T: Oxygen | A colourless gas, slightly denser than air, which relights a glowing splint
+T: Catalyst | A substance that speeds up a reaction without being used up
+T: Decomposition | A reaction in which one compound breaks down into simpler substances
+T: Collection over water | Collecting a gas that dissolves little by letting it push water out of an upturned container
+T: Coolant | A substance used to keep things cold, such as liquid nitrogen
+Q: Which metal and acid are used to make hydrogen in the laboratory? | Zinc and dilute hydrochloric acid.
+Q: Why is hydrogen used in weather balloons? | It is the least dense gas, so the balloon rises.
+Q: What is the catalyst for making oxygen from hydrogen peroxide? | Manganese(IV) oxide.
+Q: Give one use of oxygen in medicine and one in industry. | Helping patients breathe, and welding with ethyne.
+Q: Why does nitrogen help food last longer in a packet? | It is unreactive and keeps oxygen away from the food.
+SUM: Hydrogen is made from zinc and dilute hydrochloric acid, collected over water, and used in weather balloons and as a fuel.
+SUM: Oxygen is made by decomposing hydrogen peroxide with a manganese(IV) oxide catalyst, and is used in medicine and welding.
+SUM: Nitrogen is unreactive, so it protects packaged food, and liquid nitrogen is used as a coolant.
+SRC: CCEA, GCSE Chemistry specification, unit 2, statements 3.2.121 to 3.2.124 on nitrogen, hydrogen and oxygen | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Chemistry%20%282017%29/GCSE%20Chemistry%20%282017%29-specification-Standard_0.pdf
+SRC: OpenStax, Chemistry 2e, section 18.5 "Occurrence, Preparation, and Compounds of Hydrogen" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-5-occurrence-preparation-and-compounds-of-hydrogen
+
+## Colours of salts and their solutions
+TIER: AI-checked
+S: The colour of a solid or a solution is a useful first clue to what it contains. Compounds of the Group 1 and Group 2 metals, aluminium and zinc are nearly always white, and the ones that dissolve give colourless solutions. Compounds of the transition metals, such as copper and iron, are usually coloured. Copper compounds alone show blue, green, white and black, depending on what the copper is combined with.
+LV: GCSE · Higher and Foundation
+O: Recall that compounds of Group 1, Group 2, aluminium and zinc are usually white and give colourless solutions when they dissolve
+O: Recall that transition metal compounds are usually coloured, and the colours of common copper compounds
+REQ: ccea-gcse-chemistry:3.1.85 @1
+REQ: ccea-gcse-chemistry:3.1.149 @1,2
+REQ: ccea-gcse-chemistry:3.1.101 @2
+H: White compounds and colourless solutions @1
+HOOK: Table salt, baking soda and chalk are all white, but the crystals used to grow a bright blue crystal garden are copper sulfate. Before you read on, think: what do the white substances have in common?
+P: Almost all **Group 1** compounds, such as sodium chloride, potassium nitrate and sodium carbonate, are **white solids**. Nearly all of them dissolve in water, and the solutions are **colourless**, because the metal ions do not absorb visible light.
+P: The same is true of most salts of **Group 2** metals, **aluminium** and **zinc**. Magnesium sulfate and zinc chloride are white and dissolve to give colourless solutions. Some of these salts, such as calcium carbonate, do not dissolve at all, but they are still white.
+- The only exceptions are compounds in which the **negative ion** is coloured, such as potassium manganate(VII), which is purple, and potassium dichromate, which is orange; the colour comes from the transition metal in the negative ion, not from the potassium
+P: So if a solution has a colour, it very likely contains a transition metal ion. A white solid that gives a colourless solution is more likely to be a compound of a Group 1 or Group 2 metal, aluminium or zinc.
+DNEED: A row of test tubes holding colourless solutions of sodium chloride, magnesium sulfate, aluminium sulfate and zinc chloride, each beside a heap of its white solid
+DNEED: A purple potassium manganate(VII) solution labelled to show the colour comes from the manganate(VII) ion, not the potassium ion
+SA2@1: Explain why potassium manganate(VII) solution is purple even though potassium compounds are usually colourless in solution. | Potassium ions give no colour. The colour comes from the manganate(VII) negative ion, which contains the transition metal manganese. | Potassium ions are colourless ; The purple colour comes from the manganate(VII) ion, which contains a transition metal
+!: "A colourless solution is just water." Many salts, such as sodium chloride and magnesium sulfate, dissolve to give colourless solutions, so the colour alone cannot tell you whether something is dissolved.
+M1@1: A white solid dissolves in water to give a colourless solution. Which of these could it be? | Sodium sulfate | Copper(II) sulfate | Iron(III) chloride | Potassium manganate(VII) | Sodium is in Group 1, so its sulfate is white and gives a colourless solution. Copper(II) and iron(III) compounds are coloured, and the manganate(VII) ion is purple.
+K: Compounds of **Group 1**, **Group 2**, **aluminium** and **zinc** are usually **white**, and those that dissolve give **colourless solutions**, unless the negative ion itself is coloured.
+H: Coloured transition metal compounds @2
+P: **Transition metal** compounds are usually **coloured**, as solids and in solution. Iron(II) compounds are pale green and iron(III) compounds are orange-brown. Copper is the commonest example in tests and in the laboratory:
+- **Copper(II) sulfate**: blue crystals and a blue solution, but the anhydrous solid, with its water of crystallisation driven off, is white
+- **Copper(II) carbonate**: a green solid, which turns black when heated
+- **Copper(II) oxide**: a black solid
+- **Copper(II) hydroxide**: a pale blue precipitate
+- **Copper(II) chloride**: a blue-green solution, which looks greener when concentrated
+X: A green powder is heated. It turns black and gives off a gas that turns limewater milky. The black solid dissolves in warm dilute sulfuric acid to give a blue solution. Identify the green powder, the black solid and the blue solution.
+> The gas is carbon dioxide, so the green powder is a carbonate, and green is the colour of copper(II) carbonate.
+> Copper(II) carbonate breaks down into black copper(II) oxide.
+> Copper(II) oxide reacts with sulfuric acid to form copper(II) sulfate, which gives the blue solution.
+DNEED: A colour chart of copper compounds: blue copper(II) sulfate crystals, white anhydrous copper(II) sulfate, green copper(II) carbonate, black copper(II) oxide and a pale blue copper(II) hydroxide precipitate
+!: "All copper compounds are blue." Copper(II) carbonate is green, copper(II) oxide is black and anhydrous copper(II) sulfate is white.
+M1@2: What colour is copper(II) carbonate? | Green | Blue | Black | White | Copper(II) carbonate is a green solid. Blue is copper(II) sulfate crystals, black is copper(II) oxide and white is anhydrous copper(II) sulfate.
+K: **Transition metal** compounds are usually **coloured**: copper(II) sulfate is blue (white when anhydrous), **copper(II) carbonate is green**, copper(II) oxide is black and copper(II) hydroxide is pale blue.
+EXAM2#chemistry-u21-216-e1@1: State the colour of solid sodium chloride and of its solution in water, and explain how this shows it is not a transition metal compound. | 2 | Sodium chloride is a white solid and gives a colourless solution. Transition metal compounds are usually coloured, so a white solid with a colourless solution is not a transition metal compound. | White solid and colourless solution ; Transition metal compounds are usually coloured | Saying the solution is white ; Saying sodium is a transition metal |  | A solution is described as colourless, not white, when it lets all visible light through.
+EXAM3#chemistry-u21-216-e2@2: Give the colours of copper(II) carbonate, copper(II) oxide and anhydrous copper(II) sulfate. | 3 | Copper(II) carbonate is green. Copper(II) oxide is black. Anhydrous copper(II) sulfate is white. | Copper(II) carbonate: green ; Copper(II) oxide: black ; Anhydrous copper(II) sulfate: white | Giving blue for anhydrous copper(II) sulfate ; Giving blue for copper(II) carbonate ; Giving red-brown, the colour of copper metal, for the oxide |  | Hydrated copper(II) sulfate is blue; the anhydrous form has lost its water and is white.
+EXAM3#chemistry-u21-216-e3@2: Identify, for a green solid that turns black on heating and gives a gas that turns limewater milky, the green solid and the black solid, and write a word equation for the reaction. | 3 | The green solid is copper(II) carbonate and the black solid is copper(II) oxide. copper(II) carbonate → copper(II) oxide + carbon dioxide. | Green solid: copper(II) carbonate ; Black solid: copper(II) oxide ; copper(II) carbonate → copper(II) oxide + carbon dioxide | Naming the black solid as copper ; Leaving carbon dioxide out of the equation ; Naming the green solid as copper(II) sulfate |  | The limewater result shows carbon dioxide, so the green solid must be a carbonate.
+EV: established | Compounds of Group 1, Group 2, aluminium and zinc are generally white and dissolve to give colourless solutions.
+EV: established | Transition metal compounds are generally coloured, and copper(II) carbonate is green.
+T: Colourless | Letting all visible light through, so that no colour is seen; a solution can be colourless but not white
+T: Transition metal | A metal from the central block of the periodic table, such as iron or copper, whose compounds are usually coloured
+T: Anhydrous | Containing no water of crystallisation
+T: Precipitate | An insoluble solid that forms when two solutions are mixed
+T: Copper(II) carbonate | A green solid, CuCO₃, which breaks down on heating to black copper(II) oxide
+Q: What colour are most Group 1 compounds? | White, and they dissolve to give colourless solutions.
+Q: What does a coloured solution suggest? | It probably contains a transition metal ion.
+Q: What colour is copper(II) carbonate? | Green.
+Q: What colour is anhydrous copper(II) sulfate? | White.
+Q: What colour is copper(II) oxide? | Black.
+SUM: Group 1, Group 2, aluminium and zinc compounds are usually white and give colourless solutions if they dissolve.
+SUM: Transition metal compounds are usually coloured: copper(II) carbonate is green, copper(II) oxide black and copper(II) sulfate blue.
+SRC: CCEA, GCSE Chemistry specification, unit 1, statements 3.1.85, 3.1.101 and 3.1.149 | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Chemistry%20%282017%29/GCSE%20Chemistry%20%282017%29-specification-Standard_0.pdf
+SRC: OpenStax, Chemistry 2e, section 19.3 "Spectroscopic and Magnetic Properties of Coordination Compounds" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/19-3-spectroscopic-and-magnetic-properties-of-coordination-compounds
+
 ## Pure substances and formulations
 TIER: Expert-reviewed
 S: The word pure means one thing on a food label and something stricter in a chemistry lab. A chemist calls a sample pure when it holds just one element or just one compound, with nothing else in it. Because a pure substance melts and boils at fixed temperatures, those temperatures reveal whether a sample is contaminated. Mixtures are not always unwanted, though: many products are mixtures that have been planned carefully, and they are called formulations.
@@ -8479,6 +8783,7 @@ O: Describe how limewater detects carbon dioxide and how litmus paper detects ch
 O: Use the results of the four tests to identify an unknown gas
 O: Describe how hydrogen, oxygen and carbon dioxide are made and collected in the lab, and give their main properties
 O: Describe how carbon dioxide reacts with water and how limewater changes when more and more carbon dioxide is bubbled through it
+O: Describe the test for ammonia with a glass rod that has been dipped into concentrated hydrochloric acid, the test for hydrogen chloride, and the use of ammonia in making fertilisers
 REQ: aqa-gcse-chemistry:4.8.2.1.a @1,3
 REQ: aqa-gcse-chemistry:4.8.2.2.a @1,3
 REQ: aqa-gcse-chemistry:4.8.2.3.a @2,3
@@ -8486,6 +8791,7 @@ REQ: aqa-gcse-chemistry:4.8.2.4.a @2,3
 REQ: ccea-gcse-chemistry:3.2.127 @5
 REQ: ccea-gcse-chemistry:3.2.128 @4
 REQ: ccea-gcse-chemistry:3.3.40 @4
+REQ: ccea-gcse-chemistry:3.2.122 @6
 H: Testing for hydrogen @1
 HOOK: Four gas jars stand on a bench, all of them colourless. You cannot sniff them safely, and you cannot tell them apart by looking. Before you read on, think: what could you do with a wooden splint, some limewater and a piece of litmus paper to find out which gas is which?
 P: Hydrogen (H₂) is a colourless, odourless gas and the least dense of all gases. To test for it, collect some of the gas in a test tube, light a wooden splint, and bring the flame to the mouth of the tube. If the gas is hydrogen, you hear a squeaky pop.
@@ -8549,6 +8855,16 @@ D: chem-equation-particles
 !: "Limewater that goes clear again means there was no carbon dioxide." It turned clear because there was a lot of carbon dioxide, enough to turn the calcium carbonate into soluble calcium hydrogencarbonate.
 M1@5: Carbon dioxide is bubbled through limewater for a long time. What is seen? | It turns milky, then goes clear again | It stays clear the whole time | It turns milky and stays milky | It turns pink | First insoluble calcium carbonate forms, making the limewater milky. With more carbon dioxide this changes into soluble calcium hydrogencarbonate, so the liquid clears.
 K: Carbon dioxide forms weak **carbonic acid** with water; it turns limewater milky (calcium carbonate), and in excess turns it clear again as soluble **calcium hydrogencarbonate** forms.
+H: Testing for ammonia and hydrogen chloride @6
+P: **Ammonia** (NH₃) is a colourless gas with a sharp smell, and it is the only common alkaline gas. One test is to hold damp red litmus paper in the gas: it turns blue. The other test uses a glass rod that has been dipped into concentrated hydrochloric acid. Hold the rod near the gas, and if it is ammonia, dense **white smoke** forms. The smoke is tiny particles of solid ammonium chloride, made when ammonia meets the hydrogen chloride gas given off by the acid: NH₃(g) + HCl(g) → NH₄Cl(s).
+P: The same reaction works the other way round as a test for **hydrogen chloride** gas: a glass rod dipped in concentrated ammonia solution gives white smoke with it. Hydrogen chloride is also acidic, so it turns damp blue litmus red, but it does not bleach the paper as chlorine does.
+P: Most ammonia is used to make **fertilisers**. Ammonia is a base, so it is neutralised by acids to make ammonium salts that supply nitrogen to crops:
+- with nitric acid: NH₃ + HNO₃ → NH₄NO₃ (ammonium nitrate)
+- with sulfuric acid: 2NH₃ + H₂SO₄ → (NH₄)₂SO₄ (ammonium sulfate)
+D: chem-qualitative-tests
+!: "White smoke with the hydrochloric acid rod shows the gas is chlorine." The smoke is solid ammonium chloride, so it shows ammonia. Chlorine is found with damp litmus paper, which it bleaches.
+M1@6: A glass rod wetted with concentrated hydrochloric acid is held near an unknown gas and dense white smoke forms. Which gas is it? | Ammonia | Chlorine | Hydrogen | Carbon dioxide | Ammonia reacts with the hydrogen chloride from the acid to form solid ammonium chloride, which is seen as white smoke. The other gases do not react with hydrogen chloride.
+K: **Ammonia** gives white smoke of **ammonium chloride** with a rod wetted with concentrated hydrochloric acid and turns damp red litmus blue; with acids it makes ammonium salts used as **fertilisers**.
 EXAM4#chemistry-u21-56-e1@1: Describe how you would test for hydrogen and how you would test for oxygen. Give the positive result for each test. | 4 | For hydrogen, collect the gas in a test tube and hold a lit splint to the mouth of the tube. A squeaky pop shows hydrogen. For oxygen, lower a glowing splint into a test tube of the gas. If the splint relights, the gas is oxygen. | Hydrogen: lit splint held to the mouth of the test tube ; Hydrogen: squeaky pop ; Oxygen: glowing splint put into the test tube ; Oxygen: splint relights | Using a glowing splint for hydrogen ; Saying hydrogen makes the splint relight ; Saying the splint goes out in oxygen ; Describing results without the type of splint |  | Each test earns two marks: the right splint and where to put it, then the result. Hydrogen needs a lit splint at the mouth of the tube and gives a squeaky pop. Oxygen needs a glowing splint inside the tube and the splint relights.
 EXAM2#chemistry-u21-56-e2@2: Describe the test for chlorine and give the positive result. | 2 | Put damp litmus paper into the gas. If the gas is chlorine, the paper loses its colour and goes white. | Damp litmus paper put into the gas ; Litmus paper bleached white | Using dry litmus paper ; Saying the paper turns blue ; Saying chlorine relights a splint |  | One mark for the method (damp litmus paper in the gas) and one for the result, the paper bleached white. Red or blue litmus colours alone do not show chlorine.
 EXAM3#chemistry-u21-56-e3@3: Suggest how a student could show which one of hydrogen, oxygen or carbon dioxide is in a test tube of colourless gas. | 3 | Put a glowing splint into a sample of the gas; if it relights, the gas is oxygen. For another sample, put a lit splint at the mouth of the tube; a squeaky pop means hydrogen. Shake a third sample with limewater; if it turns cloudy, the gas is carbon dioxide. | Glowing splint into the gas relights, so oxygen ; Lit splint at the mouth of the tube gives a squeaky pop, so hydrogen ; → Limewater turns cloudy, so carbon dioxide | Using the same sample for every test ; Saying a lit splint going out identifies carbon dioxide ; Giving the tests without any positive results |  | Each gas has its own test and positive result, and each mark needs the result linked to the gas. The final mark links the cloudy limewater to carbon dioxide.
@@ -8565,6 +8881,7 @@ T: Bleach | To remove the colour from something, turning it white
 T: Carbonic acid | The weak acid, H₂CO₃, formed when carbon dioxide dissolves in and reacts with water
 T: Calcium hydrogencarbonate | The soluble salt, Ca(HCO₃)₂, formed when excess carbon dioxide reacts with calcium carbonate and water
 T: Catalyst | A substance that speeds up a reaction without being used up, such as manganese(IV) oxide in making oxygen
+T: Ammonium chloride | The white solid, NH₄Cl, formed when ammonia and hydrogen chloride gases meet
 Q: What is the test for hydrogen and its positive result? | A lit splint at the mouth of the tube makes a squeaky pop.
 Q: What is the test for oxygen and its positive result? | A glowing splint put into the tube relights.
 Q: What is the test for carbon dioxide and its positive result? | Limewater turns cloudy (milky).
@@ -8574,12 +8891,14 @@ Q: Why must a test for chlorine be done in a fume cupboard? | Chlorine is toxic 
 Q: What is made when hydrogen burns in air? | Water, as 2H₂ + O₂ → 2H₂O.
 Q: Does a lit splint going out in a gas show that it is carbon dioxide? | No, because nitrogen and other gases also put it out.
 Q: Why does cloudy limewater turn clear again when excess carbon dioxide is bubbled through it? | The insoluble calcium carbonate reacts with more carbon dioxide and water to form soluble calcium hydrogencarbonate.
+Q: What is seen when a rod wetted with concentrated hydrochloric acid is held in ammonia? | Dense white smoke of ammonium chloride.
 SUM: Hydrogen makes a squeaky pop when a lit splint is held at the mouth of the test tube.
 SUM: Oxygen relights a glowing splint that is put into the test tube.
 SUM: Carbon dioxide turns clear limewater cloudy, because insoluble calcium carbonate forms.
 SUM: Chlorine bleaches damp litmus paper white, and it is toxic, so tests are done in a fume cupboard.
 SUM: To identify an unknown gas, match the result of each test to the one gas that gives it.
 SUM: Hydrogen, oxygen and carbon dioxide are made from simple reactions and collected over water; carbon dioxide makes carbonic acid with water and clears limewater again when in excess.
+SUM: Ammonia forms white smoke of ammonium chloride with a rod wetted with concentrated hydrochloric acid, and with acids it makes ammonium salts for fertilisers.
 SRC: AQA, GCSE Chemistry (8462) specification, section 4.8.2 "Identification of common gases" (4.8.2.1 to 4.8.2.4) | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF
 SRC: OpenStax, Chemistry 2e, section 18.9 "Occurrence, Preparation, and Compounds of Oxygen" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/18-9-occurrence-preparation-and-compounds-of-oxygen
 
@@ -8592,6 +8911,7 @@ O: Describe what happens when sodium hydroxide solution is added to solutions of
 O: Write balanced equations for the formation of insoluble metal hydroxides and combine test results to identify an ion
 O: Use sodium hydroxide solution and ammonia solution to identify zinc, chromium(III) and other metal ions from their precipitates and whether these dissolve in excess
 O: Identify barium ions with a flame test, and identify chloride, bromide and iodide ions with silver nitrate solution, writing ionic equations for the precipitates
+O: Recall the colours of common copper compounds and use them to help identify a substance
 REQ: aqa-gcse-chemistry:4.8.3.1.a @1
 REQ: aqa-gcse-chemistry:4.8.3.1.b @1
 REQ: aqa-gcse-chemistry:4.8.3.1.c @1,3
@@ -8606,6 +8926,7 @@ REQ: cambridge-igcse-chemistry-9-1-0971:12.5.11 @4
 REQ: cambridge-igcse-chemistry-0620:12.5.11 @4
 REQ: cambridge-o-level-chemistry-5070:12.5.11 @4
 REQ: wjec-gcse-chemistry:1.2.27 @5
+REQ: ccea-gcse-chemistry:3.1.101 @6
 H: Flame tests @1
 HOOK: A firework maker needs red, green and yellow sparks without painting anything. Before you read on, think: which part of a metal compound do you think decides the colour, the metal itself or the other part of the compound?
 P: A **flame test** is a quick way to find out which metal ion (cation) a compound contains. First a wire loop made of an unreactive metal is cleaned by dipping it in dilute hydrochloric acid and heating it in a hot flame until it gives out no colour. The clean loop is then dipped into the sample and held in the edge of a blue Bunsen flame, and you note the colour. The heat makes the metal ions give out light, and each metal gives out its own colour.
@@ -8686,6 +9007,18 @@ P: An **ionic equation** shows only the ions that actually react. The nitrate io
 D: chem-qualitative-tests
 M1@5: A solution is acidified with dilute nitric acid and silver nitrate solution is added. A cream precipitate forms. Which ion is present? | Bromide | Chloride | Iodide | Barium | Silver bromide is cream. Silver chloride is white and silver iodide is yellow.
 K: **Barium** ions give an apple-green flame; with nitric acid then **silver nitrate**, chloride gives a white, bromide a cream and iodide a yellow precipitate, for example Ag⁺(aq) + I⁻(aq) → AgI(s).
+H: The colours of copper compounds @6
+P: Copper compounds are often coloured, so their colour is a useful first clue to what a substance is. The ones to learn are:
+- **copper(II) carbonate**: a green solid
+- **copper(II) oxide**: a black solid
+- **hydrated copper(II) sulfate**: blue crystals, which give a blue solution in water
+- **anhydrous copper(II) sulfate**: a white powder, which turns blue when water is added
+- **copper(II) hydroxide**: a blue precipitate
+- **copper metal**: a pink-brown (salmon pink) solid
+P: Colour changes show reactions happening. When green copper(II) carbonate is heated it turns black, because it decomposes to copper(II) oxide and carbon dioxide: CuCO₃ → CuO + CO₂. When white anhydrous copper(II) sulfate turns blue, water has been added, which is the chemical test for water.
+!: "All copper compounds are blue." Copper(II) carbonate is green, copper(II) oxide is black and anhydrous copper(II) sulfate is white; only some, such as the hydrated sulfate and the hydroxide, are blue.
+M1@6: Green copper(II) carbonate is heated strongly. What colour is the solid left at the end? | Black | Blue | White | Green | Heating breaks copper(II) carbonate down into copper(II) oxide, a black solid, and carbon dioxide gas escapes.
+K: Copper(II) **carbonate** is green, copper(II) **oxide** black, hydrated copper(II) **sulfate** blue and anhydrous copper(II) sulfate white, so colour changes reveal reactions.
 EXAM3#chemistry-u21-57-e1@1: Describe how to carry out a flame test on a solid compound of copper, and say what you would see. | 3 | Clean a wire loop with dilute hydrochloric acid and heat it in the flame until it gives no colour. Dip the clean loop in the solid sample and hold it in the Bunsen flame. A copper compound makes the flame green. | Clean the wire loop (in acid, then heat until no colour) ; Put the sample on the loop into the flame ; The flame is green for copper | Using a dirty loop that still gives a colour ; Saying the flame turns yellow or blue ; Forgetting to put the sample into the flame |  | Each mark is a stage: cleaning, testing and the result. The loop must be clean, or traces of earlier samples, especially sodium, would change the colour.
 EXAM3#chemistry-u21-57-e2@2: Explain how sodium hydroxide solution can be used to tell a solution of aluminium ions from a solution of magnesium ions. | 3 | Both solutions give a white precipitate of the insoluble hydroxide when sodium hydroxide is added. Adding more sodium hydroxide until it is in excess then separates them. The aluminium hydroxide precipitate dissolves to give a colourless solution, but the magnesium hydroxide precipitate stays. | Both ions form a white precipitate with sodium hydroxide ; Add excess sodium hydroxide ; → The aluminium precipitate dissolves (colourless solution) but the magnesium precipitate does not | Saying the two precipitates are different colours ; Saying that magnesium hydroxide dissolves in excess ; Not mentioning excess sodium hydroxide |  | Both give a white precipitate, so the first result cannot separate them. The difference only appears with excess alkali, and the last mark is for the link between the added excess and the different results.
 EXAM2#chemistry-u21-57-e3@3: Give a balanced symbol equation, with state symbols, for iron(III) chloride solution reacting with sodium hydroxide solution to make iron(III) hydroxide. | 2 | The correct formulae are FeCl₃, NaOH, Fe(OH)₃ and NaCl. The balanced equation with state symbols is: FeCl₃(aq) + 3NaOH(aq) → Fe(OH)₃(s) + 3NaCl(aq). | Correct formulae: FeCl₃, NaOH, Fe(OH)₃ and NaCl ; Balanced equation with state symbols | Writing the hydroxide as Fe(OH) or FeOH₃ ; Balancing by changing a formula ; Leaving out the state symbols |  | One mark is for the correct formulae and one for balancing and state symbols. Iron(III) has a 3+ charge, so three OH⁻ are needed, and the precipitate is the only solid, so it is (s).
@@ -8702,6 +9035,7 @@ T: Insoluble | Does not dissolve in a solvent such as water
 T: Ammonia solution | A solution of ammonia in water that contains hydroxide ions and is used to test for metal ions
 T: Halide ion | A negative ion formed by a halogen atom, such as chloride (Cl⁻), bromide (Br⁻) or iodide (I⁻)
 T: Ionic equation | An equation that shows only the ions that take part in a reaction, leaving out spectator ions
+T: Anhydrous | Without water of crystallisation, as in white copper(II) sulfate
 Q: What flame colour do sodium, potassium and calcium compounds give? | Sodium yellow, potassium lilac and calcium orange-red.
 Q: What flame colour do lithium and copper compounds give? | Lithium crimson and copper green.
 Q: Why can a flame test miss a metal in a mixture? | A strong colour from another metal, such as sodium's yellow, can mask a weaker one.
@@ -8712,6 +9046,7 @@ Q: Balance: CuSO₄ + NaOH → Cu(OH)₂ + Na₂SO₄. | CuSO₄(aq) + 2NaOH(aq)
 Q: How can you tell calcium from magnesium? | Do a flame test: calcium gives an orange-red flame and magnesium gives no distinctive colour.
 Q: How do ammonia solution and sodium hydroxide tell Al³⁺ from Zn²⁺? | Both give white precipitates; zinc's dissolves in excess ammonia, aluminium's does not.
 Q: What colour precipitates do chloride, bromide and iodide ions give with acidified silver nitrate solution? | Chloride white, bromide cream and iodide yellow.
+Q: What colour is copper(II) carbonate? | Green.
 SUM: A flame test shows the metal ion: lithium crimson, sodium yellow, potassium lilac, calcium orange-red and copper green.
 SUM: A strong flame colour can mask a weaker one in a mixture, and many metal ions give no useful flame colour.
 SUM: Sodium hydroxide solution gives white precipitates with aluminium, calcium and magnesium ions, but only aluminium hydroxide dissolves in excess.
@@ -8719,6 +9054,7 @@ SUM: Copper(II) hydroxide is blue, iron(II) hydroxide green and iron(III) hydrox
 SUM: The equation for a precipitate has the metal salt and sodium hydroxide on the left and the insoluble metal hydroxide (s) on the right, balanced with numbers in front of formulae.
 SUM: Ammonia solution gives the same precipitates as sodium hydroxide, and which ones dissolve in excess of each identifies Zn²⁺, Al³⁺, Cr³⁺ and Cu²⁺.
 SUM: Barium ions give an apple-green flame; acidified silver nitrate gives white silver chloride, cream silver bromide and yellow silver iodide precipitates.
+SUM: Copper(II) carbonate is green, copper(II) oxide black, hydrated copper(II) sulfate blue and anhydrous copper(II) sulfate white.
 SRC: AQA, GCSE Chemistry (8462) specification, sections 4.8.3.1 "Flame tests" and 4.8.3.2 "Metal hydroxides" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF
 SRC: OpenStax, Chemistry 2e, section 4.2 "Classifying Chemical Reactions" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions
 
@@ -9767,7 +10103,9 @@ LV: GCSE · Foundation and Higher
 O: Describe the properties of sulfuric acid that make it useful and explain why so much is made
 O: Describe the wide range of uses of sulfuric acid, including fertilisers, paints, dyes, fibres, plastics and detergents
 O: Interpret data about how the sulfuric acid a country makes is used
+O: Describe the three stages of the contact process and explain the conditions used to make sulfur trioxide
 REQ: wjec-gcse-chemistry:2.6.13 @2
+REQ: wjec-gcse-chemistry:2.6.12 @4
 H: Why sulfuric acid is so useful @1
 HOOK: You will probably never buy a bottle of sulfuric acid, yet it helped to make the food on your plate, the paint on your walls and the battery in a car. How can one chemical turn up in so many places?
 P: **Sulfuric acid** is made from sulfur, air and water, all cheap and plentiful raw materials, so it can be made on a huge scale at low cost. It is so widely used that the amount a country made was once used as a sign of how industrialised it was.
@@ -9810,6 +10148,16 @@ NUM2@3: A plant makes 400 000 tonnes of sulfuric acid a year, and 15% is used to
 M2@3: In a pie chart of sulfuric acid uses, fertilisers take half of the circle. What percentage is used for fertilisers? | 50% | 25% | 75% | 180% | Half of the circle is half of 100%, which is 50%. The 180 is the angle in degrees, not the percentage.
 DNEED: A pie chart of the uses of sulfuric acid with invented values: fertilisers 55%, chemicals and plastics 15%, paints and pigments 10%, detergents 8%, fibres and dyes 7%, other 5%. Title: uses of sulfuric acid (example data).
 K: To read sulfuric acid use data, change the **percentage** to a decimal and multiply by the total mass; **fertilisers** are usually the largest share.
+H: Making sulfuric acid by the contact process @4
+P: Sulfuric acid is made in industry by the **contact process**, which has three stages:
+- **Stage 1**: sulfur is burned in air to make sulfur dioxide: S + O₂ → SO₂
+- **Stage 2**: sulfur dioxide and more oxygen pass over a **vanadium(V) oxide** catalyst at about 450 °C and 1 to 2 atmospheres, making sulfur trioxide in a **reversible reaction**: 2SO₂ + O₂ ⇌ 2SO₃
+- **Stage 3**: the sulfur trioxide is absorbed in concentrated sulfuric acid to make oleum, H₂S₂O₇, which is then carefully diluted with water: SO₃ + H₂SO₄ → H₂S₂O₇, then H₂S₂O₇ + H₂O → 2H₂SO₄
+P: The forward reaction in stage 2 is exothermic, so a low temperature would give a higher yield of sulfur trioxide, but the reaction would be too slow. About 450 °C is a compromise between a good yield and a fast rate, and the catalyst speeds it up further. There are fewer gas molecules on the right, so high pressure would favour sulfur trioxide, but the yield is already high (over 95% after several passes) at just above atmospheric pressure, so the extra cost of high pressure is not worth it.
+P: Sulfur trioxide is not dissolved straight into water, because the reaction is so exothermic that it makes a fine mist of acid that is hard to collect.
+!: "Sulfur trioxide is added directly to water to make sulfuric acid." Doing that releases so much heat that an acid mist forms, so it is absorbed in concentrated sulfuric acid first.
+M1@4: What catalyst is used in the contact process? | Vanadium(V) oxide | Iron(III) oxide | Platinum metal | Nickel(II) oxide | Vanadium(V) oxide speeds up the reaction of sulfur dioxide with oxygen. Iron is the catalyst for the Haber process and nickel for hydrogenation.
+K: In the **contact process** sulfur burns to SO₂, SO₂ and O₂ react reversibly over **vanadium(V) oxide** at about 450 °C and 1 to 2 atm to form SO₃, and SO₃ is absorbed in concentrated sulfuric acid, then diluted.
 EXAM2#chemistry-u21-182-e1@1: Give two properties of sulfuric acid that make it useful in industry. | 2 | It is a strong acid that reacts readily with bases such as ammonia. Concentrated sulfuric acid is a dehydrating agent that removes water. | Strong acid / reacts with bases ; Dehydrating agent (or forms sulfate salts, or catalyst) | Saying it is a weak acid ; Saying it is a base ; Giving a use instead of a property |  | A property describes what the acid is or does; a use is what it is made into. Keep the two apart.
 EXAM3#chemistry-u21-182-e2@2: Name the substance that reacts with sulfuric acid to make ammonium sulfate, give a balanced equation for the reaction and explain why the product is useful. | 3 | The other reactant is ammonia. In the balanced equation, two ammonia react with one sulfuric acid to give ammonium sulfate: 2NH₃ + H₂SO₄ → (NH₄)₂SO₄. Ammonium sulfate is used as a fertiliser because it supplies soluble nitrogen to crops. | Ammonia ; Balanced equation: two ammonia react with one sulfuric acid to give ammonium sulfate ; → Used as a fertiliser (source of nitrogen) | Writing NH₄ as the reactant ; Not balancing the ammonia ; Saying it supplies sulfur only |  | It is a neutralisation of an acid by a base, so check that the ammonia is balanced with two in the equation.
 EXAM4#chemistry-u21-182-e3@2,3: A country makes 3.0 million tonnes of sulfuric acid a year; 60% is used for fertilisers and 10% for detergents. Calculate the mass used for each, and name two other products made using sulfuric acid. | 4 | Fertilisers: 3.0 × 0.60 = 1.8 million tonnes. Detergents: 3.0 × 0.10 = 0.30 million tonnes. Other products include paints and dyes. | 1.8 million tonnes for fertilisers ; 0.30 million tonnes for detergents ; One other product (e.g. paints, dyes, fibres, plastics) ; A second other product | Dividing by the percentage ; Naming fertilisers or detergents again ; Leaving out the units |  | Show each calculation. The products must be different from the two already given in the question.
@@ -9820,15 +10168,19 @@ T: Strong acid | An acid that fully ionises in water
 T: Dehydrating agent | A substance that removes water from other substances
 T: Sulfate | A salt containing the SO₄²⁻ ion, made from sulfuric acid
 T: Soapless detergent | A cleaning agent made using sulfuric acid that works well in hard water
+T: Contact process | The industrial process that makes sulfuric acid from sulfur, air and water in three stages
+T: Oleum | H₂S₂O₇, formed when sulfur trioxide dissolves in concentrated sulfuric acid
 Q: Why is sulfuric acid made in such large amounts? | Its raw materials are cheap and it is needed for many products, especially fertilisers.
 Q: What is a dehydrating agent? | A substance that removes water, as concentrated sulfuric acid does to sugar.
 Q: How is ammonium sulfate made? | By neutralising sulfuric acid with ammonia: 2NH₃ + H₂SO₄ → (NH₄)₂SO₄.
 Q: Name products made using sulfuric acid. | Fertilisers, paints, dyes, fibres, plastics, detergents and car batteries.
 Q: How do you find the mass of acid for one use from a percentage? | Change the percentage to a decimal and multiply by the total mass made.
+Q: Why is sulfur trioxide not dissolved directly in water? | The reaction is so exothermic that it forms an acid mist.
 SUM: Sulfuric acid is a cheap strong acid, made in huge amounts, that forms sulfates and is a dehydrating agent when concentrated.
 SUM: Its largest use is making fertilisers such as ammonium sulfate.
 SUM: It is also used to make paints, dyes, fibres, plastics, detergents and car batteries, and to clean metals.
 SUM: Percentage data on uses is turned into masses by multiplying the decimal by the total made.
+SUM: The contact process burns sulfur to sulfur dioxide, converts it reversibly to sulfur trioxide over vanadium(V) oxide at about 450 °C, and absorbs that in concentrated sulfuric acid.
 SRC: WJEC, GCSE Chemistry specification, section 2.6 | standard | 2026-12-16 | https://www.wjec.co.uk/media/akxk1j4u/wjec-gcse-chemistry-spec-from-2016.pdf
 SRC: OpenStax, Chemistry 2e, section 18.10 "Occurrence, Preparation, and Properties of Sulfur" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-10-occurrence-preparation-and-properties-of-sulfur
 
@@ -13660,6 +14012,7 @@ O: Explain how temperature changes k, and use k = Ae^(−Ea/RT) and its logarith
 O: Choose and justify a method for collecting rate data, including titration, colorimetry, gas volume, mass loss and clock reactions
 O: Use the constant half-life of a first-order reaction, and identify intermediates, catalysts and the rate-determining step in a mechanism
 O: Describe how the orders in the acid-catalysed iodination of propanone are measured, and use them to deduce the rate-determining step
+O: Describe how a rate is followed by withdrawing samples and quenching them, and use titration results from the samples to build a concentration–time graph
 REQ: aqa-a-level-chemistry:3.1.9.1.a @1
 REQ: aqa-a-level-chemistry:3.1.9.1.b @1
 REQ: aqa-a-level-chemistry:3.1.9.1.c @3
@@ -13682,6 +14035,7 @@ REQ: pearson-a-level-chemistry-9ch0:topic-16.17 @4
 REQ: pearson-a-level-chemistry-9ch0:topic-16.12 @6
 REQ: pearson-a-level-chemistry-9ch0:topic-16.13 @6
 REQ: eduqas-a-level-chemistry:topic-pi3.5 @4
+REQ: eduqas-a-level-chemistry:topic-pi3.5 @7
 H: Rate equations and orders @1
 HOOK: Add a little acid to a solution of propanone and iodine and the brown colour fades. Start again with half as much iodine and the colour fades at exactly the same rate. Before you read on, think: how can a reactant be used up and yet have no say in how fast the reaction goes?
 P: A level only: the **rate of reaction** is how quickly a concentration changes, measured in mol dm⁻³ s⁻¹. For a reaction of A with B it is tied to the concentrations by a **rate equation**: Rate = k[A]ᵐ[B]ⁿ. The square brackets mean concentration in mol dm⁻³, and the powers m and n are called the **orders**.
@@ -13780,6 +14134,19 @@ X: In the iodination of propanone, doubling [I₂] leaves the rate unchanged, an
 !: "Iodine is a reactant, so it must appear in the rate equation." Only species involved up to and including the slowest step appear. Iodine reacts only after the rate-determining step, so it is zero order.
 M2@6: The rate equation for the iodination of propanone is Rate = k[CH₃COCH₃][H⁺]. What does this show? | Iodine reacts in a step after the rate-determining step | Iodine is the catalyst in the reaction | H⁺ is used up as the reaction proceeds | The rate-determining step involves iodine and propanone | Iodine is zero order, so it is not in the slow step. H⁺ appears because it takes part in the slow step, but it is regenerated, so it is a catalyst.
 K: The acid-catalysed **iodination of propanone** is first order in propanone and H⁺ and zero order in iodine, so the **rate-determining step** involves propanone and H⁺ and iodine reacts only afterwards.
+H: Sampling and quenching @7
+P: A level only: some reactions give no colour change or gas that can be followed, so their progress is tracked by **sampling**. The principles underlying the method are simple: take out part of the mixture, stop it reacting, then measure how much of one substance it contains. At timed intervals a small portion of the mixture, such as 10.0 cm³, is withdrawn with a pipette, and the reaction in that portion is stopped at once. Stopping it is called **quenching**. The portion can then be analysed, usually by titration, without hurrying, because its composition no longer changes.
+- **Dilution**: run the sample into a large volume of cold water, so the concentrations and the temperature both drop and the reaction almost stops
+- **Removing a reactant or the catalyst**: add a chemical that uses up one reactant or neutralises an acid catalyst, such as sodium hydrogencarbonate in the acid-catalysed propanone–iodine reaction
+- **Cooling**: plunge the sample into ice, because a lower temperature makes k much smaller
+P: Each titration gives the concentration of one reactant or product at the moment its sample was taken. Plotting these values against time gives a concentration–time graph, and rates then come from tangents and the order from half-lives, just as with continuous monitoring. The time recorded is the moment of quenching, not the moment of the titration.
+X: In the acid-catalysed reaction of propanone with iodine, 10.0 cm³ samples are quenched in sodium hydrogencarbonate solution and titrated with 0.0100 mol dm⁻³ sodium thiosulfate. A sample taken at 5 minutes needs 12.0 cm³. Calculate the iodine concentration in the sample, given I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻.
+> Moles of thiosulfate = 0.0100 × 12.0 ÷ 1000 = 0.000120 mol.
+> Moles of I₂ = 0.000120 ÷ 2 = 0.0000600 mol.
+> [I₂] = 0.0000600 ÷ 0.0100 = 0.00600 mol dm⁻³, which is 6.0 × 10⁻³ mol dm⁻³.
+!: "The sample goes on reacting until it is titrated, so the result is wrong." The sample is quenched straight away, so the titre gives the concentration at the time the sample was withdrawn.
+M1@7: Why is a sample of a reaction mixture quenched as soon as it is withdrawn? | To stop the reaction, so its composition matches the time of sampling | To speed the reaction up so it finishes before the titration | To change the order with respect to each reactant | To make the end point of the titration easier to see | Quenching freezes the composition of the sample, so the titre gives the concentration at the moment it was taken. It does not alter the orders or speed anything up.
+K: In **sampling and quenching**, portions are withdrawn at timed intervals, stopped by dilution, cooling or removing a reactant or catalyst, and titrated to build a concentration–time graph.
 EXAM3#chemistry-u21-92-e1@1: Define the terms order of reaction (with respect to a reactant) and rate constant, and state what happens to the rate when the concentration of a second-order reactant is doubled. | 3 | The order with respect to a reactant is the power to which its concentration is raised in the rate equation. The rate constant is the constant of proportionality in the rate equation, linking the rate to the concentrations at a given temperature. Doubling the concentration of a second-order reactant makes the rate four times as large. | Order: the power of the reactant's concentration in the rate equation ; Rate constant: the proportionality constant in the rate equation (fixed at a given temperature) ; Doubling a second-order concentration multiplies the rate by four | Defining order as the number of moles in the balanced equation ; Saying the rate constant is the rate itself ; Saying the rate doubles for a second-order reactant |  | Each definition needs its key words: power of the concentration for order, and constant of proportionality for the rate constant. The last mark needs the factor, which is 2² = 4.
 EXAM4#chemistry-u21-92-e2@2: Calculate the order with respect to P, the order with respect to Q, the rate equation and the rate constant, with units, from these initial rate data for the reaction of P with Q. Experiment 1: [P] = 0.10 mol dm⁻³, [Q] = 0.10 mol dm⁻³, rate = 4.0 × 10⁻⁵ mol dm⁻³ s⁻¹. Experiment 2: [P] = 0.20, [Q] = 0.10, rate = 8.0 × 10⁻⁵. Experiment 3: [P] = 0.20, [Q] = 0.20, rate = 3.2 × 10⁻⁴. | 4 | From experiment 1 to 2 the concentration of P doubles and the rate doubles, so the reaction is first order in P. From experiment 2 to 3 the concentration of Q doubles and the rate rises by four times, so it is second order in Q. The rate equation is Rate = k[P][Q]². Using experiment 1, k = 4.0 × 10⁻⁵ ÷ (0.10 × 0.10²) = 0.040 dm⁶ mol⁻² s⁻¹. | P is first order (doubling [P] doubles the rate) ; Q is second order (doubling [Q] makes the rate four times as large) ; Rate equation is Rate = k[P][Q]² ; k = 0.040 with units dm⁶ mol⁻² s⁻¹ | Comparing two experiments in which both concentrations change ; Taking Q as first order because the rate rose in step with the concentration ; Giving k with no units or with the wrong units |  | Compare only experiments in which one concentration changes. Doubling Q while P is constant raises the rate by 3.2 × 10⁻⁴ ÷ (8.0 × 10⁻⁵) = 4, which means second order. The units follow from an overall order of 3.
 EXAM3#chemistry-u21-92-e3@3: Explain why a small rise in temperature increases the rate of a reaction. | 3 | At a higher temperature a larger fraction of the molecules has energy of at least the activation energy. Because k = Ae^(−Ea/RT), the rate constant k increases, and it does so exponentially. The concentrations are unchanged, so the rate in Rate = k[A]ᵐ[B]ⁿ rises because k has risen. | A larger fraction of molecules has energy of at least the activation energy ; k increases with temperature (k = Ae^(−Ea/RT), exponentially) ; → Concentrations unchanged, so the rate increases because k has increased | Saying the molecules collide more often and stopping there ; Saying the activation energy decreases when heated ; Saying the concentrations increase |  | The explain command needs linked reasons. The molecular cause is the fraction of molecules above the activation energy, the equation effect is on k, and the last link is that the rate rises because k rises while the concentrations stay the same.
@@ -13799,6 +14166,8 @@ T: Quenching | Stopping the reaction in a sample, for example by cooling, diluti
 T: Colorimetry | Measuring how much light a coloured solution absorbs to follow the concentration of a coloured species
 T: Intermediate | A species made in one step of a mechanism and used up in a later step, so it is absent from the overall equation
 T: Quenching | Stopping a reaction in a sample, for example by removing the catalyst, so its composition can be measured
+T: Quenching | Stopping the reaction in a withdrawn sample at once, by dilution, cooling or removing a reactant or the catalyst
+T: Sampling | Withdrawing small portions of a reaction mixture at measured times so that each can be analysed
 Q: What is the order with respect to a reactant? | The power to which its concentration is raised in the rate equation.
 Q: What are the units of k for an overall second-order reaction? | dm³ mol⁻¹ s⁻¹.
 Q: A reactant is second order. What happens to the rate if its concentration is doubled? | The rate becomes four times as large.
@@ -13810,6 +14179,7 @@ Q: What are the gradient and intercept of a graph of ln k against 1/T? | The gra
 Q: How can you tell from a concentration–time graph that a reaction is first order? | Successive half-lives are all equal.
 Q: Why is the iodination of propanone zero order in iodine? | Iodine reacts only in a fast step after the rate-determining step.
 Q: Why is the time of quenching, not the time of titration, recorded for each sample? | Quenching stops the reaction, so the sample's composition at that moment is what the titration measures.
+Q: Name two ways of quenching a sample of a reaction mixture. | Diluting it in a large volume of cold water, and adding a chemical that removes a reactant or the catalyst.
 SUM: A rate equation, Rate = k[A]ᵐ[B]ⁿ, links the rate to concentrations, with orders m and n of 0, 1 or 2 and a rate constant k.
 SUM: The order is the power of a concentration in the rate equation, and the units of k depend on the overall order.
 SUM: The rate equation is found by experiment, using tangents on concentration–time graphs, initial rates or rate–concentration graphs.
@@ -13818,6 +14188,7 @@ SUM: The rate constant increases with temperature because a larger fraction of m
 SUM: A plot of ln k against 1/T has gradient −Ea/R, so Ea = −gradient × R.
 SUM: Rate data come from gas volume, mass loss, colorimetry, titration of quenched samples or clock reactions, and a constant half-life marks a first-order reaction; mechanisms show intermediates, catalysts and the slow step.
 SUM: In the acid-catalysed iodination of propanone, Rate = k[CH₃COCH₃][H⁺], so iodine is zero order and joins the mechanism after the slow step.
+SUM: Sampling and quenching stops withdrawn portions of a reaction so that titrations can give a concentration–time graph.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.1.9 "Rate equations" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 12.3 "Rate Laws" and section 12.5 "Collision Theory" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/12-3-rate-laws
 
@@ -13997,6 +14368,7 @@ O: Explain how standard electrode potentials are measured against the hydrogen e
 O: Calculate the EMF of a cell and decide from E° data which way a simple redox reaction goes
 O: Explain how concentration changes an electrode potential, and why kinetics and non-standard conditions limit predictions made from E° values
 O: Describe how to build electrochemical cells and measure Ecell, including half-cells for gases and for two ions of one element
+O: Predict from E° values which species gains and which loses electrons, write the overall equation, and explain why a feasible reaction may still not be seen
 REQ: aqa-a-level-chemistry:3.1.11.1.a @1
 REQ: aqa-a-level-chemistry:3.1.11.1.b @1
 REQ: aqa-a-level-chemistry:3.1.11.1.c @2
@@ -14010,6 +14382,7 @@ REQ: cambridge-cambridge-a-level-chemistry-9701:24.2.7.i @4
 REQ: ocr-a-level-chemistry-a-h032-h432-2:i.15 @4
 REQ: pearson-a-level-chemistry-9ch0:topic-14.17 @4
 REQ: pearson-a-level-chemistry-9ch0:topic-14.11 @5
+REQ: ocr-a-level-chemistry-a-h032-h432-2:5.2.3.5 @6
 H: Half-equations and cell diagrams @1
 HOOK: A zinc nail and a copper coin pushed into a lemon make a battery that can run a tiny clock. Before you read on, think: why does the zinc become the negative terminal and the copper the positive one, and not the other way round?
 P: A level only: a half-equation shows what happens at one electrode. The IUPAC convention writes it as a reduction, with the electrons on the left: oxidised form + ne⁻ ⇌ reduced form. For zinc this is Zn²⁺(aq) + 2e⁻ ⇌ Zn(s). The electrode potential, E, refers to this direction, and the more positive E is, the more readily the oxidised form gains electrons. In a working cell one half-equation runs forwards and the other runs backwards.
@@ -14098,6 +14471,20 @@ D: chem-she
 !: "A salt bridge carries electrons between the beakers." Electrons flow through the wire; the salt bridge lets ions move to keep each solution electrically neutral.
 M1@5: How is a half-cell for the Fe³⁺/Fe²⁺ couple set up? | Platinum dipping into a solution of both ions | An iron rod dipping into Fe³⁺ solution only | An iron rod dipping into Fe²⁺ solution only | Platinum with hydrogen gas bubbled over it | Neither ion is a solid, so an inert platinum electrode transfers electrons between Fe³⁺ and Fe²⁺ in one solution. An iron rod would set up the Fe²⁺/Fe or Fe³⁺/Fe couple instead.
 K: Measure Ecell with a **high-resistance voltmeter** and a potassium nitrate **salt bridge**; a metal acts as its own electrode, while gases and pairs of ions of one element use an inert **platinum** electrode.
+H: Predicting electron transfer and its limits @6
+P: A level only: to predict what happens when two redox systems meet, write both half-equations as reductions with their E° values. The system with the more positive E° gains electrons, so the species on its left is reduced. The other system runs in reverse and loses electrons. Reverse the more negative half-equation, scale the two so that the electrons cancel, and add them to give the overall equation for the electron transfer.
+- The species that is reduced is the **oxidising agent**, and the species that is oxidised is the **reducing agent**
+- The reaction is feasible when E° of the system gaining electrons minus E° of the system losing them is positive
+- Scaling a half-equation to balance the electrons never changes its E° value
+X: E°(Cl₂/Cl⁻) = +1.36 V and E°(Fe³⁺/Fe²⁺) = +0.77 V. Predict whether chlorine reacts with iron(II) ions, and write the overall equation.
+> Cl₂ + 2e⁻ ⇌ 2Cl⁻ has the more positive E°, so chlorine gains electrons and is reduced.
+> Fe²⁺ loses electrons: Fe²⁺ → Fe³⁺ + e⁻, which is doubled so that 2 electrons are released.
+> E°cell = 1.36 − 0.77 = +0.59 V, which is positive, so the reaction is feasible.
+> Overall: Cl₂ + 2Fe²⁺ → 2Cl⁻ + 2Fe³⁺.
+P: A prediction made from E° values can still fail in the test tube, for two reasons. First, E° tells you nothing about rate: the activation energy may be so high that a feasible reaction is too slow to notice. Second, E° values apply only under standard conditions. A concentration other than 1.00 mol dm⁻³ shifts the position of a half-cell equilibrium and so changes its electrode potential, and when two E° values are close together this can reverse the prediction.
+!: "A positive E°cell means the reaction will be seen happening." It shows only that the reaction is feasible; a large activation energy can make it far too slow to observe.
+MS1@6: Why might a reaction predicted to be feasible from E° values not be observed? | The activation energy is so high that the rate is negligible ; The concentrations are not standard, which changes the electrode potentials | The E° values should have been doubled when the equation was doubled ; The oxidising agent has the more negative E° value | Feasibility says nothing about kinetics, and E° values hold only under standard conditions. E° values are never multiplied, and the oxidising agent belongs to the system with the more positive E°.
+K: The system with the more positive **E°** gains electrons and the other loses them, giving an overall equation, but a feasible reaction may be **too slow** to see or upset by **non-standard concentrations**.
 EXAM3#chemistry-u21-94-e1@1: Give the half-equation, written in the IUPAC convention, for the Fe³⁺/Fe²⁺ electrode, and state what a single vertical line and a double vertical line show in a cell diagram. | 3 | Fe³⁺(aq) + e⁻ ⇌ Fe²⁺(aq), written as a reduction with the electron on the left. A single vertical line shows a phase boundary, and a double vertical line shows the salt bridge. | Fe³⁺(aq) + e⁻ ⇌ Fe²⁺(aq), written as a reduction ; Single vertical line is a phase boundary ; Double vertical line is the salt bridge | Writing the electron on the right-hand side ; Saying the double line is a wire ; Giving the single line as the salt bridge |  | The convention is oxidised form plus electrons on the left. One mark is for the half-equation and one for each line, and the lines are often swapped.
 EXAM4#chemistry-u21-94-e2@2: Describe how the standard electrode potential of the Cu²⁺/Cu couple is measured, including the conditions used. | 4 | A copper electrode is dipped into 1.00 mol dm⁻³ Cu²⁺(aq) to make the copper half-cell. This is connected to the standard hydrogen electrode, a platinum electrode in 1.00 mol dm⁻³ H⁺(aq) with hydrogen gas at 100 kPa bubbled over it. The two are joined by a salt bridge, and a high-resistance voltmeter is connected in the circuit. At 298 K the voltmeter reading is the E° of Cu²⁺/Cu, because the hydrogen electrode is defined as 0 V. | Copper half-cell: copper in 1.00 mol dm⁻³ Cu²⁺(aq) ; Hydrogen electrode: platinum in 1.00 mol dm⁻³ H⁺(aq) with hydrogen gas at 100 kPa ; Salt bridge joins the half-cells, with a high-resistance voltmeter ; At 298 K the reading is E° (as the hydrogen electrode is 0 V) | Leaving out the concentration of the solutions ; Omitting the salt bridge ; Giving a temperature of 273 K or a pressure of 1 kPa |  | Each mark is a separate piece of the set-up. Give the concentration, the gas pressure and the temperature, because the standard conditions are what make the value E°.
 EXAM3#chemistry-u21-94-e3@3: Predict, using the data below, whether Ag⁺(aq) can oxidise Fe²⁺(aq) under standard conditions, and calculate the EMF. E°(Ag⁺/Ag) = +0.80 V and E°(Fe³⁺/Fe²⁺) = +0.77 V. | 3 | The Ag⁺/Ag couple is the more positive, so Ag⁺ is reduced to Ag and Fe²⁺ is oxidised to Fe³⁺. E°cell = 0.80 − 0.77 = +0.03 V. This is positive, so the reaction Ag⁺ + Fe²⁺ → Ag + Fe³⁺ is feasible, although the EMF is small. | Ag⁺/Ag is more positive, so Ag⁺ is reduced and Fe²⁺ is oxidised ; E°cell = 0.80 − 0.77 = +0.03 V ; Positive EMF, so the reaction is feasible (Ag⁺ + Fe²⁺ → Ag + Fe³⁺) | Subtracting the other way and getting −0.03 V ; Doubling E° of silver ; Concluding the reaction cannot happen because the value is small |  | Take the more positive couple minus the less positive one. A positive answer, even a small one, means the reaction is feasible, although feasibility says nothing about the rate.
@@ -14113,6 +14500,7 @@ T: EMF | The voltage of a cell when no current is drawn, equal to the E° of the
 T: Oxidising agent | A species that accepts electrons and is itself reduced
 T: Kinetic inhibition | When a reaction predicted to be feasible is too slow to observe, because of a high activation energy
 T: Platinum electrode | An inert electrode used where the redox couple has no solid metal
+T: Feasible | Predicted to take place because E°cell is positive, though not necessarily at a noticeable rate
 Q: How is a half-equation written in the IUPAC convention? | As a reduction, with the oxidised form and the electrons on the left.
 Q: What do a single and a double vertical line show in a cell diagram? | A single line shows a phase boundary and a double line shows the salt bridge.
 Q: What is the potential of the standard hydrogen electrode? | 0 V, by definition.
@@ -14124,6 +14512,7 @@ Q: What does a positive E°cell tell you about a reaction? | The reaction is fea
 Q: How does raising the concentration of Cu²⁺ change the Cu²⁺/Cu electrode potential? | It becomes more positive.
 Q: Give two reasons why an E° prediction may not match what is seen. | The reaction may be too slow (kinetics), and the concentrations may not be standard.
 Q: Why is a platinum electrode used for the Fe³⁺/Fe²⁺ half-cell? | Neither ion is a solid metal, so an inert conductor is needed.
+Q: Give two limitations of predictions made with E° values. | They say nothing about the rate, and they apply only under standard conditions, such as concentrations of 1.00 mol dm⁻³.
 SUM: A half-equation is written as a reduction with electrons on the left, and a cell diagram puts the negative electrode on the left.
 SUM: Electrode potentials are measured against the standard hydrogen electrode, which is defined as 0 V.
 SUM: Standard conditions are 298 K, 100 kPa for gases and 1.00 mol dm⁻³ for ions, and changing them changes the potential.
@@ -14133,6 +14522,7 @@ SUM: A positive E°cell predicts that a reaction is feasible, but it says nothin
 SUM: Raising the concentration of the oxidised species makes an electrode potential more positive.
 SUM: E° predictions are limited by kinetics and by non-standard concentrations, which can reverse close reactions.
 SUM: Cells are built with a salt bridge and high-resistance voltmeter, using platinum electrodes for gases and for ions of one element.
+SUM: E° values predict which species gains and which loses electrons, but not how fast, and only under standard conditions.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.1.11.1 "Electrode potentials and cells" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 17.2 "Galvanic Cells" and section 17.3 "Electrode and Cell Potentials" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials
 
@@ -14271,7 +14661,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.1.11.2 "Commercial a
 SRC: OpenStax, Chemistry 2e, section 17.5 "Batteries and Fuel Cells" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/17-5-batteries-and-fuel-cells
 
 ## Acids, bases and pH
-TIER: Expert-reviewed
+TIER: AI-checked
 S: Acids and bases are defined by what they do with a hydrogen ion, so every acid–base reaction is a transfer of protons that can go in both directions in solution. The concentration of hydrogen ions in everyday solutions varies by a factor of 10¹⁴, so chemists use a logarithmic scale, pH, to turn awkward powers of ten into small numbers. Water itself ionises very slightly, and the equilibrium constant Kw for that ionisation links [H⁺] and [OH⁻] in every aqueous solution. With Kw you can find the pH of a strong base as well as that of a strong acid.
 LV: A level · AS and A level
 O: Define Brønsted–Lowry acids and bases, and identify conjugate acid–base pairs in proton-transfer equilibria
@@ -14286,12 +14676,14 @@ REQ: aqa-a-level-chemistry:3.1.12.3.a @3
 REQ: aqa-a-level-chemistry:3.1.12.3.b @3
 REQ: aqa-a-level-chemistry:3.1.12.3.c @3,4
 REQ: aqa-a-level-chemistry:3.1.12.3.d @4
+REQ: ccea-a-level-chemistry:1.9.2 @1
 H: Acids and bases as proton transfer @1
 HOOK: Ammonia has no hydroxide in its formula, yet it behaves as a base, and water acts as an acid in one reaction and a base in the next. Before you read on, think: what single idea about the hydrogen ion could make all of this consistent?
 P: A level only: A hydrogen atom that has lost its electron is just a proton, so H⁺ is called a proton. In the Brønsted–Lowry model an **acid** is a species that donates a proton and a **base** is a species that accepts one. A bare proton cannot exist alone in water: it attaches to a lone pair on a water molecule to make the oxonium ion H₃O⁺, and H⁺(aq) is shorthand for this.
 P: A species can only give away a proton if something else takes it, so acid–base behaviour is always a **proton transfer**, and in solution it is an equilibrium. In HCl + H₂O ⇌ H₃O⁺ + Cl⁻ the forward reaction has HCl as the acid and H₂O as the base. In the reverse reaction H₃O⁺ donates a proton to Cl⁻, so H₃O⁺ is an acid and Cl⁻ a base. Each acid has a **conjugate base**, what is left when it loses its proton, and each base has a **conjugate acid**, formed when it gains one; the two members of a pair differ by exactly one H⁺.
 D: chem-bronsted-pairs
 P: Water can act as a base, as above, or as an acid. In NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, ammonia is the base and NH₄⁺ its conjugate acid, while water is the acid and OH⁻ its conjugate base. Strength is about how far the transfer goes: a strong acid such as HCl passes almost every proton to water, while a weak acid such as HF passes on only a few, so most of it stays as HF. A strong acid has a very weak conjugate base, because Cl⁻ has almost no tendency to take a proton back.
+P: Bases are strong or weak in the same way. A strong base such as sodium hydroxide is fully dissociated in water, NaOH(aq) → Na⁺(aq) + OH⁻(aq), so every formula unit supplies a hydroxide ion. A weak base such as ammonia accepts protons from water only to a small extent, NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, so the equilibrium lies well to the left and [OH⁻] is far below the concentration of ammonia. In both cases, strong or weak is decided by the fraction that dissociates, not by how concentrated the solution is.
 D: chem-strong-weak-acid
 X: Identify the conjugate acid–base pairs in CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺.
 > In the forward reaction CH₃COOH loses H⁺ to become CH₃COO⁻, so CH₃COOH is the acid and CH₃COO⁻ is its conjugate base.
@@ -14366,6 +14758,7 @@ Q: What is the pH of 0.010 mol dm⁻³ hydrochloric acid? | 2.00, because [H⁺]
 Q: What is the ionic product of water, in terms of ion concentrations? | [H⁺][OH⁻], called Kw; it is 1.0 × 10⁻¹⁴ mol² dm⁻⁶ at 25 °C.
 Q: Why does Kw increase when water is heated? | The ionisation of water is endothermic, so the equilibrium moves to the right at higher temperature.
 Q: How is the pH of a strong alkali found? | Find [OH⁻] from the molarity, work out [H⁺] = Kw ÷ [OH⁻], then take pH = −log₁₀[H⁺].
+Q: Why is ammonia a weak base? | It accepts protons from water only to a small extent, so few OH⁻ ions form and the equilibrium lies to the left.
 SUM: An acid donates a proton and a base accepts one, and acid–base reactions in solution are proton-transfer equilibria with conjugate pairs.
 SUM: pH = −log₁₀[H⁺], and for a strong monoprotic acid [H⁺] equals the concentration of the acid.
 SUM: Each pH unit is a tenfold change in [H⁺], so diluting a strong acid ten times raises the pH by 1.
@@ -14650,6 +15043,63 @@ SUM: Across Period 3 the cations and anions each shrink, and conductivity reflec
 SRC: AQA, A-level Chemistry (7405) specification, sections 3.2.1.1 "Classification" and 3.2.1.2 "Physical properties of Period 3 elements" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 6.5 "Periodic Variations in Element Properties" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties
 
+## Thermal stability of Group 1 and 2 compounds
+TIER: AI-checked
+S: Heat a Group 2 carbonate and it breaks down to an oxide and carbon dioxide, but the temperature needed rises sharply down the group. Nitrates and hydroxides follow the same pattern, and Group 1 compounds are more stable still. The explanation lies in the metal ion: a small ion with a high charge distorts the large negative ion next to it, weakening its bonds so that it falls apart more easily.
+LV: A level · AS and A level
+O: Describe the thermal decomposition of the carbonates, nitrates and hydroxides of Group 1 and Group 2
+O: Explain the trends in thermal stability in terms of the charge and size of the cations
+REQ: ccea-a-level-chemistry:2.11.7 @1,2
+REQ: pearson-a-level-chemistry-9ch0:topic-4a.6 @1,2
+REQ: pearson-a-level-chemistry-as-8ch0:topic-4a.6 @1,2
+H: Decomposition reactions @1
+P: A level only: **thermal stability** is how well a compound resists breaking down on heating. The Group 2 compounds decompose as follows, and each becomes **more stable down the group**:
+- **Carbonates**: MCO₃ → MO + CO₂; magnesium carbonate decomposes at a few hundred degrees, but barium carbonate needs well over 1000 °C
+- **Nitrates**: 2M(NO₃)₂ → 2MO + 4NO₂ + O₂, giving brown nitrogen dioxide gas
+- **Hydroxides**: M(OH)₂ → MO + H₂O
+P: Group 1 compounds are **more stable** than their Group 2 neighbours. Most Group 1 carbonates and hydroxides do not decompose at Bunsen temperatures, and most Group 1 nitrates lose only oxygen, forming the nitrite: 2NaNO₃ → 2NaNO₂ + O₂. **Lithium** is the exception and behaves like magnesium: Li₂CO₃ → Li₂O + CO₂ and 4LiNO₃ → 2Li₂O + 4NO₂ + O₂.
+X: Compare what is seen when sodium nitrate and magnesium nitrate are heated strongly.
+> Magnesium nitrate gives magnesium oxide, brown nitrogen dioxide and oxygen: 2Mg(NO₃)₂ → 2MgO + 4NO₂ + O₂.
+> Sodium nitrate gives sodium nitrite and oxygen only: 2NaNO₃ → 2NaNO₂ + O₂.
+> So brown fumes appear only with magnesium nitrate, though both give a gas that relights a glowing splint.
+DNEED: A bar chart of decomposition temperatures of MgCO₃, CaCO₃, SrCO₃ and BaCO₃, rising down the group
+M1@1: What forms when lithium nitrate is heated strongly? | Lithium oxide, nitrogen dioxide and oxygen | Lithium nitrite and oxygen only | Lithium metal, nitrogen and oxygen | Lithium carbonate and nitrogen dioxide | Lithium behaves like Group 2, so its nitrate decomposes fully: 4LiNO₃ → 2Li₂O + 4NO₂ + O₂.
+!: "All nitrates give brown fumes when heated." Group 1 nitrates other than lithium nitrate give only oxygen, forming the nitrite.
+M2@1: Which Group 2 carbonate decomposes at the lowest temperature? | Magnesium carbonate | Calcium carbonate | Strontium carbonate | Barium carbonate | Thermal stability increases down Group 2, so magnesium carbonate, at the top, decomposes most easily.
+K: Group 2 **carbonates**, **nitrates** and **hydroxides** decompose to the oxide, becoming **more stable down the group**; Group 1 compounds are more stable, and its nitrates form nitrites, except **lithium**.
+H: Explaining the trends @2
+P: A level only: the carbonate and nitrate ions are large, and their electron clouds are easily distorted. A small, highly charged cation has a high **charge density** and **polarises** the anion, pulling electron density towards itself. This weakens the C–O or N–O bonds inside the anion, so less energy is needed to break it apart.
+- **Down a group**: the cation charge stays the same but the ionic radius increases, so the charge density and polarising power fall, and the compounds become more stable
+- **Group 1 compared with Group 2**: a 1+ ion has a lower charge and is larger than the 2+ ion in the same period, so it polarises less and its compounds are more stable
+- **Lithium**: Li⁺ is so small that its charge density is high, close to that of Mg²⁺, which is why its compounds decompose like those of Group 2
+P: In the laboratory, stability is compared by heating equal amounts of each compound with the same flame and timing how long it takes for limewater to turn milky, for brown gas to appear, or for a glowing splint to relight.
+DNEED: Two diagrams of a carbonate ion next to a cation: a small Mg²⁺ ion strongly distorting the carbonate electron cloud, and a large Ba²⁺ ion barely distorting it
+DNEED: Apparatus for comparing carbonate stability: equal masses in boiling tubes heated by the same Bunsen flame, with delivery tubes into limewater and a stopwatch
+SA3@2: Explain why magnesium nitrate decomposes at a lower temperature than barium nitrate. | Mg²⁺ and Ba²⁺ have the same charge, but Mg²⁺ is much smaller, so it has a higher charge density. It polarises the nitrate ion more, distorting its electron cloud and weakening the N–O bonds. Less energy is then needed to break the nitrate ion apart. | Same charge but Mg²⁺ smaller, so higher charge density ; Mg²⁺ polarises the nitrate ion more, weakening the N–O bonds ; Less energy needed to decompose
+!: "Barium carbonate is more stable because barium is more reactive." The trend is explained by the size and charge of the cation and how much it polarises the anion.
+MS1@2: Which statements explain why calcium carbonate is more stable than magnesium carbonate? | Ca²⁺ is larger than Mg²⁺ and has the same charge ; Ca²⁺ has a lower charge density, so it polarises the carbonate ion less | Ca²⁺ has a higher charge than Mg²⁺ ; Calcium carbonate has more covalent character | A larger ion with the same charge has a lower charge density, distorts the carbonate ion less and leaves its bonds stronger. Both ions are 2+, and the more polarising Mg²⁺ gives more covalent character.
+K: A small, highly charged cation has a high **charge density** and **polarises** the anion, weakening its bonds; larger ions and lower charges polarise less, so stability increases **down a group** and from Group 2 to Group 1.
+EXAM3#chemistry-u21-221-e1@1: Give equations for the thermal decomposition of calcium nitrate and potassium nitrate, and state one difference in what is observed. | 3 | 2Ca(NO₃)₂ → 2CaO + 4NO₂ + O₂. 2KNO₃ → 2KNO₂ + O₂. Calcium nitrate gives brown fumes of NO₂, but potassium nitrate does not. | 2Ca(NO₃)₂ → 2CaO + 4NO₂ + O₂ ; 2KNO₃ → 2KNO₂ + O₂ ; Brown fumes only from calcium nitrate | Writing potassium nitrate forming K₂O ; Leaving O₂ out of the calcium nitrate equation ; Saying both give brown fumes |  | Group 1 nitrates, except lithium's, stop at the nitrite, so no nitrogen dioxide forms.
+EXAM4#chemistry-u21-221-e2@2: State and explain the trend in thermal stability of the Group 2 carbonates. | 4 | Thermal stability increases down Group 2. The cations have the same 2+ charge but the ionic radius increases down the group. So the charge density of the cation decreases, and it polarises the carbonate ion less. The C–O bonds in the carbonate ion are weakened less, so more energy is needed to decompose it. | Stability increases down the group ; Ionic radius increases with the same charge (charge density decreases) ; Cation polarises (distorts) the carbonate ion less ; C–O bonds weakened less, so more energy is needed | Explaining in terms of the reactivity of the metal ; Saying the charge on the ion changes ; Saying the anion polarises the cation |  | It is the cation that polarises the anion; the answer must link size and charge to charge density and then to the bonds in the anion.
+EXAM2#chemistry-u21-221-e3@2: Explain why lithium carbonate decomposes on heating but sodium carbonate does not. | 2 | Li⁺ is much smaller than Na⁺, so it has a higher charge density. It polarises the carbonate ion more, weakening its C–O bonds so it decomposes more easily. | Li⁺ smaller, with a higher charge density ; Polarises the carbonate ion more, weakening the C–O bonds | Saying Li⁺ has a 2+ charge ; Saying lithium is more reactive than sodium |  | Both ions have a 1+ charge, so the explanation must rest on size.
+EV: established | Thermal stability of Group 2 carbonates, nitrates and hydroxides increases down the group, and Group 1 compounds are more stable than Group 2 ones.
+EV: established | The trends are explained by the polarisation of the anion by the cation, which depends on the cation's charge and size.
+T: Thermal stability | How well a compound resists decomposition when heated
+T: Thermal decomposition | The breaking down of a compound into simpler substances by heating
+T: Charge density | The charge of an ion compared with its size; small, highly charged ions have a high charge density
+T: Polarisation | The distortion of an anion's electron cloud by a nearby cation
+T: Polarising power | The ability of a cation to distort the electron cloud of an anion
+Q: How does the thermal stability of Group 2 carbonates change down the group? | It increases.
+Q: What are the products of heating a Group 2 nitrate? | The metal oxide, nitrogen dioxide and oxygen.
+Q: What forms when sodium nitrate is heated? | Sodium nitrite and oxygen.
+Q: Why are Group 1 carbonates more stable than Group 2 carbonates? | The 1+ ions have a lower charge and are larger, so they polarise the carbonate ion less.
+Q: Which Group 1 element's compounds decompose like those of Group 2? | Lithium.
+SUM: Group 2 carbonates, nitrates and hydroxides decompose to oxides on heating, and become more stable down the group.
+SUM: Group 1 compounds are more stable, and its nitrates give nitrites, except lithium, which behaves like Group 2.
+SUM: Small, highly charged cations polarise the anion and weaken its bonds, so lower charge density means greater stability.
+SRC: CCEA, GCE Chemistry specification, unit AS 2, section 2.11 "Group II elements and their compounds" | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCE/GCE%20Chemistry%20%282016%29/GCE%20Chemistry%20%282016%29-specification-Standard_2.pdf
+SRC: Pearson Edexcel, A level Chemistry (9CH0) specification, topic 4A "The elements of Groups 1 and 2" | standard | 2026-12-16 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chemistry/2015/Specification%20and%20sample%20assessments/a-level-chemistry-2015-specification.pdf
+
 ## Group 2 and its compounds
 TIER: AI-checked
 S: The Group 2 metals, from magnesium down to barium, each lose two outer s electrons to form 2+ ions. How easily they do this changes down the group, and it shapes their reactions with water as well as the solubility of their hydroxides and sulfates. These patterns have practical uses, from antacid medicines and soil treatment to cleaning flue gases and X-ray scans, and one of the compounds gives a laboratory test for sulfate ions.
@@ -14661,6 +15111,9 @@ O: Carry out and explain the sulfate test with acidified barium chloride solutio
 O: Describe the reactions of Group 2 metals with oxygen and dilute acids, why Group 1 and 2 metal oxides and hydroxides act as bases, and the pH of their solutions
 O: Explain the use of magnesium oxide and carbonates as antacids, and of calcium carbonate in toothpaste
 O: Describe the reactions of the Group 2 metals with chlorine and the chlorides formed
+O: Recall the flame colours of Group 1 and Group 2 compounds, including strontium and barium, and explain how the colours arise
+O: Explain why Group 1 and Group 2 carbonates, hydroxides and nitrates become harder to decompose by heat, using the radius and charge of each metal ion
+O: Carry out gravimetric analysis by precipitating, drying and weighing a solid, such as a Group 2 carbonate or a metal chloride, and use the results in calculations
 REQ: aqa-a-level-chemistry:3.2.2.a @1,2,3
 REQ: aqa-a-level-chemistry:3.2.2.b @3
 REQ: aqa-a-level-chemistry:3.2.2.c @3
@@ -14677,6 +15130,11 @@ REQ: ccea-a-level-chemistry:2.11.6 @6
 REQ: ccea-a-level-chemistry:5.11.2 @6
 REQ: pearson-a-level-chemistry-9ch0:topic-4a.3 @7
 REQ: pearson-a-level-chemistry-as-8ch0:topic-4a.3 @7
+REQ: eduqas-a-level-chemistry:c1.6.12 @8
+REQ: ccea-a-level-chemistry:2.11.7 @9
+REQ: pearson-a-level-chemistry-9ch0:topic-4a.6 @9
+REQ: pearson-a-level-chemistry-as-8ch0:topic-4a.6 @9
+REQ: eduqas-a-level-chemistry:c1.6.24 @10
 H: Trends down Group 2 @1
 HOOK: A strip of magnesium sits safely in a tin on the laboratory shelf, but barium has to be stored under oil. Both lose two electrons to form a 2+ ion, so what changes as you go down the group to make barium so much more reactive?
 P: The Group 2 elements are in the s block: each atom has two electrons in its outer s sub-shell (magnesium 3s², calcium 4s², strontium 5s², barium 6s²). Going down, each element has one more full electron shell than the one above it, so the **atomic radius** increases from magnesium to barium.
@@ -14757,6 +15215,53 @@ X: Write an equation for calcium reacting with chlorine and give the oxidation n
 !: "Group 2 chlorides have the formula MCl." Each Group 2 ion carries a 2+ charge, so two chloride ions are needed: MCl₂.
 M1@7: What is the product when strontium burns in chlorine? | SrCl₂ | SrCl | Sr₂Cl | SrCl₃ | Strontium forms Sr²⁺ ions, so two Cl⁻ ions balance the charge.
 K: Group 2 metals burn in **chlorine** to give white ionic chlorides, **MCl₂**; the metal is oxidised from 0 to +2 and the reaction is more vigorous down the group.
+H: Flame colours of s-block compounds @8
+P: A level only: Many s-block compounds colour a flame, which identifies the metal ion. The colours are:
+- **lithium**: crimson red
+- **sodium**: yellow-orange
+- **potassium**: lilac
+- **calcium**: brick red (orange-red)
+- **strontium**: crimson red, much like lithium
+- **barium**: apple green (pale green)
+- **magnesium**: no flame colour
+P: The heat of the flame promotes electrons in the metal ions to higher energy levels. When they drop back to lower levels they emit the energy as light, and the energy gaps fix the frequency, ΔE = hf. For most s-block ions some of the gaps match visible light, giving a characteristic colour. In magnesium the gaps are so large that the light emitted lies in the ultraviolet, so the flame shows no colour. Strontium and lithium are easily confused, so a second test is needed to tell them apart.
+!: "Magnesium compounds give a bright white flame." Burning magnesium metal gives a white glare, but magnesium compounds in a flame test give no colour, because the light they emit is outside the visible range.
+M1@8: Which ion gives an apple-green flame colour? | Ba²⁺ | Sr²⁺ | Ca²⁺ | Mg²⁺ | Barium gives an apple-green flame. Strontium is crimson, calcium brick red and magnesium gives no colour.
+K: Flame colours: Li crimson, Na yellow, K lilac, Ca brick red, **Sr crimson**, **Ba apple green**, Mg none; excited electrons fall back and emit light of set frequencies.
+H: Thermal stability of carbonates, hydroxides and nitrates @9
+P: A level only: When heated strongly, Group 2 carbonates, hydroxides and nitrates break down into the metal oxide:
+- **Carbonates**: MCO₃ → MO + CO₂, for example CaCO₃ → CaO + CO₂
+- **Hydroxides**: M(OH)₂ → MO + H₂O
+- **Nitrates**: 2M(NO₃)₂ → 2MO + 4NO₂ + O₂, giving brown fumes of nitrogen dioxide
+P: The **thermal stability** of each type of compound increases down the group: magnesium carbonate decomposes at about 350 °C, calcium carbonate needs around 900 °C and barium carbonate well over 1000 °C. The explanation lies with the cation. All Group 2 ions carry a 2+ charge, but Mg²⁺ is much smaller than Ba²⁺, so it has a far higher **charge density**. A small, highly charged cation **polarises** the large carbonate or nitrate anion, pulling its electron cloud towards itself. This distortion weakens the bonds inside the anion, so less heat is needed to break it into CO₂ (or NO₂ and O₂) and leave the oxide ion behind. Down the group the cations get bigger, polarise the anion less, and the compounds become more stable.
+P: Group 1 compounds are more stable still, because a 1+ ion has a lower charge density than a Group 2 ion of similar size. Sodium and potassium carbonates do not decompose at Bunsen temperatures, and their nitrates lose only oxygen to give a nitrite: 2NaNO₃ → 2NaNO₂ + O₂. Lithium is the exception: Li⁺ is so small that its compounds behave like those of Group 2, so Li₂CO₃ → Li₂O + CO₂ and 4LiNO₃ → 2Li₂O + 4NO₂ + O₂.
+X: Predict and explain which decomposes at the lower temperature, magnesium nitrate or barium nitrate.
+> Both cations are 2+, but Mg²⁺ has a much smaller radius than Ba²⁺.
+> Mg²⁺ therefore has the higher charge density and polarises the nitrate ion more, weakening its N–O bonds.
+> So magnesium nitrate decomposes at the lower temperature: 2Mg(NO₃)₂ → 2MgO + 4NO₂ + O₂.
+!: "Barium carbonate is more stable because barium ions have a bigger charge." All Group 2 ions have the same 2+ charge; the difference is size, and the larger Ba²⁺ ion polarises the carbonate ion less.
+M2@9: Which carbonate needs the highest temperature to decompose? | Barium carbonate | Magnesium carbonate | Calcium carbonate | Lithium carbonate | Ba²⁺ is the largest of these cations with a 2+ charge, so it has the lowest charge density, distorts the carbonate ion least and leaves it most stable. Li⁺ is tiny, so lithium carbonate decomposes easily.
+MS1@9: Which statements explain why magnesium carbonate decomposes more easily than calcium carbonate? | Mg²⁺ is smaller than Ca²⁺, so it has a higher charge density ; Mg²⁺ polarises the carbonate ion more, weakening its C–O bonds | Mg²⁺ has a larger charge than Ca²⁺ ; Magnesium carbonate has stronger ionic bonding, so it breaks up more easily | Both ions are 2+, so the smaller size of Mg²⁺ gives a higher charge density and more distortion of the carbonate ion. The charges are equal, and stronger bonding would not make decomposition easier.
+K: Thermal stability of carbonates, hydroxides and nitrates **increases down Group 2** and Group 1 compounds are more stable still: smaller, more highly charged cations have a higher **charge density** and **polarise** the anion more, weakening it; lithium behaves like Group 2.
+H: Gravimetric analysis @10
+P: A level only: In **gravimetric analysis** the substance being measured is turned into a solid of known formula, which is separated and weighed. Group 2 chemistry provides good examples: barium or calcium ions can be precipitated as an insoluble carbonate, sulfate ions as barium sulfate, and chloride ions as silver chloride. The method is:
+- dissolve a weighed sample in water and add an **excess** of the precipitating reagent, such as sodium carbonate solution or silver nitrate solution, so that every ion of interest is removed from solution
+- filter the precipitate through a weighed filter paper or sintered crucible
+- wash it with distilled water to remove soluble impurities
+- dry it in an oven and reweigh, repeating until the mass stops changing (**constant mass**)
+P: The moles of precipitate follow from its mass and Mr, and the equation links them to the moles of the original ion. Errors come from soluble impurities left unwashed or water left undried, which make the mass too high, and from incomplete precipitation or solid lost through the filter, which make it too low. Adding a drop more reagent to the filtrate checks that precipitation was complete.
+X: A 0.500 g sample of rock salt is dissolved and excess silver nitrate added. The dried silver chloride weighs 1.148 g. Find the percentage of chloride in the sample (Mr AgCl = 143.4, Ar Cl = 35.5).
+> Moles of AgCl = 1.148 ÷ 143.4 = 0.008006 mol, which equals the moles of Cl⁻, since Ag⁺ + Cl⁻ → AgCl.
+> Mass of chloride = 0.008006 × 35.5 = 0.2842 g.
+> Percentage = 0.2842 ÷ 0.500 × 100 = 56.8 %.
+X: A solution of 2.08 g of a Group 2 chloride, MCl₂, gives 1.97 g of the carbonate MCO₃ with excess sodium carbonate. Identify M.
+> Moles of MCl₂ equal moles of MCO₃, so 2.08 divided by (Ar + 71.0) must equal 1.97 divided by (Ar + 60.0).
+> Cross-multiplying and collecting the Ar terms gives 0.11 Ar equal to 15.1, so Ar is about 137.
+> M is barium, and the precipitate is barium carbonate.
+!: "Drying the precipitate once is enough." Water can remain after one heating, so it is heated and weighed repeatedly until two masses agree.
+NUM2@10: Excess barium chloride precipitates 0.466 g of barium sulfate (Mr 233.4) from a solution. How many moles of sulfate ions were present? | 0.00200 | 0.00002 | mol | Ba²⁺ + SO₄²⁻ → BaSO₄, so moles of sulfate = 0.466 ÷ 233.4 = 0.00200 mol.
+M2@10: In a gravimetric analysis the precipitate is not washed before drying. What is the effect on the result? | It is too high, because soluble impurities add to the mass | It is too low, because some precipitate dissolves | It is unchanged, because impurities are removed on drying | It is too low, because the filter paper absorbs the solid | Soluble substances left in the solid dry onto it and are weighed as if they were precipitate, so the mass and the result are too high.
+K: **Gravimetric analysis**: add excess reagent to precipitate the ion, then filter, wash, dry to **constant mass** and weigh; moles of precipitate = mass ÷ Mr, linked by the equation to the moles of the ion.
 EXAM3#chemistry-u21-99-e1@1: Explain why the first ionisation energy decreases down Group 2 from magnesium to barium. | 3 | The atoms get larger because each element has an extra electron shell, so the outer electrons are further from the nucleus. There is also more shielding from the inner shells, which outweighs the increased nuclear charge, so the attraction is weaker and less energy is needed to remove the outer electron. | Atomic radius increases (extra shell), so outer electron is further from the nucleus ; More shielding by inner shells (outweighs the increased nuclear charge) ; → Weaker attraction, so less energy needed to remove the outer electron | Saying the nuclear charge decreases ; Saying the atoms lose electron shells ; Describing bonds between atoms breaking |  | Give the distance, then the shielding, then link them to a weaker attraction and a lower energy. The extra protons must be mentioned as outweighed, not ignored.
 EXAM3#chemistry-u21-99-e2@4: Explain why a solution is acidified before barium chloride is added in the test for sulfate ions. | 3 | Barium ions react with sulfate ions to form a white precipitate of insoluble barium sulfate. Carbonate ions would also form a white precipitate, barium carbonate, which could be mistaken for sulfate. The acid, dilute hydrochloric acid and not sulfuric acid, reacts with carbonate ions and removes them, so a white precipitate shows that sulfate is present. | Barium ions form a white precipitate of barium sulfate (insoluble) ; Carbonate ions would also give a white precipitate (barium carbonate), a false positive ; → Acid (not sulfuric) removes the carbonate ions, so only sulfate gives the precipitate | Saying the acid dissolves barium sulfate ; Using sulfuric acid to acidify the sample ; Saying the acid makes barium chloride react faster |  | The precipitate is barium sulfate, the problem is carbonate, and the acid is the solution. The last mark is for linking the acid's removal of carbonate to a reliable result.
 EXAM3#chemistry-u21-99-e3@3: Explain why barium sulfate can be swallowed in a barium meal, even though soluble barium compounds are poisonous. | 3 | Barium sulfate is insoluble in water, so it does not dissolve in the digestive fluids. Barium ions are therefore not released and absorbed into the body, so it passes through harmlessly. Barium atoms absorb X-rays strongly, so the gut shows up clearly on the scan. | Barium sulfate is insoluble in water or digestive fluids ; No barium ions released or absorbed, so it is not toxic ; → Barium absorbs X-rays, so the gut is visible on the scan | Saying barium sulfate is soluble and harmless ; Saying barium is not toxic ; Giving the sulfate test as the reason |  | Link the insolubility to the safety, and then give the reason the compound is useful. Without the X-ray point you have explained only why it is safe, not why it is used.
@@ -14773,6 +15278,12 @@ T: Barium meal | A suspension of barium sulfate swallowed so that the gut shows 
 T: Delocalised electrons | Outer electrons in a metal that move freely through the lattice of ions
 T: Basic oxide | A metal oxide that reacts with acids to form a salt and water
 T: Antacid | A base taken to neutralise excess acid in the stomach
+T: Flame colour | The colour a metal ion gives to a flame, as excited electrons emit light of fixed frequencies
+T: Thermal stability | How strongly a compound resists breaking down when it is heated
+T: Charge density | The charge of an ion compared with its size; small, highly charged ions have a high charge density
+T: Polarisation | The distortion of an anion's electron cloud by a nearby cation
+T: Gravimetric analysis | Finding the amount of a substance by turning it into a solid of known formula and weighing it
+T: Constant mass | The point at which repeated heating and weighing gives no further change in mass
 Q: Why does first ionisation energy fall down Group 2? | The outer electrons are further from the nucleus and more shielded, which outweighs the extra protons.
 Q: Write the equation for magnesium reacting with steam. | Mg(s) + H₂O(g) → MgO(s) + H₂(g).
 Q: How is titanium made from TiCl₄? | By heating it with magnesium under argon: TiCl₄ + 2Mg → Ti + 2MgCl₂.
@@ -14784,6 +15295,9 @@ Q: Why is the sample acidified in the sulfate test? | To remove carbonate ions, 
 Q: How does the pH of the solution change down Group 2 when the oxides are added to water? | It increases, because the hydroxides become more soluble.
 Q: Why is calcium carbonate added to toothpaste? | It is a mild abrasive and neutralises acids in the mouth.
 Q: Give the equation for magnesium reacting with chlorine. | Mg + Cl₂ → MgCl₂.
+Q: What flame colours do strontium and barium compounds give? | Strontium crimson red, barium apple green.
+Q: Why does thermal stability of Group 2 carbonates increase down the group? | The cations get larger with the same 2+ charge, so they polarise the carbonate ion less.
+Q: What are the steps of gravimetric analysis by precipitation? | Add excess reagent, filter, wash, dry to constant mass and weigh.
 SUM: Down Group 2 the atoms get larger, first ionisation energy falls and melting point generally falls, because the outer electrons are further away and more shielded.
 SUM: Reactivity with water increases down the group: magnesium reacts slowly with cold water and burns in steam to give MgO, and calcium to barium form M(OH)₂ and hydrogen.
 SUM: Magnesium reduces TiCl₄ to titanium under argon: TiCl₄ + 2Mg → Ti + 2MgCl₂.
@@ -14793,8 +15307,14 @@ SUM: Acidified barium chloride gives a white BaSO₄ precipitate with sulfate; t
 SUM: Group 1 and 2 oxides and hydroxides are basic, and Group 2 oxides give more alkaline solutions down the group.
 SUM: Magnesium oxide and carbonates are antacids, and calcium carbonate is used in toothpaste.
 SUM: Group 2 metals react with chlorine to form white ionic chlorides, MCl₂, more vigorously down the group.
+SUM: In flame tests strontium gives crimson and barium apple green, while magnesium compounds give no colour because their emitted light is ultraviolet.
+SUM: Group 2 carbonates, hydroxides and nitrates become more thermally stable down the group, and Group 1 compounds more stable still, because larger, lower-charge cations polarise the anion less.
+SUM: In gravimetric analysis a precipitate such as a Group 2 carbonate or silver chloride is filtered, washed, dried to constant mass and weighed to find the amount of an ion.
 SRC: AQA, A-level Chemistry (7405) specification, section 3.2.2 "Group 2, the alkaline earth metals" | standard | 2019-10-04 | https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7405-SP-2015.PDF
 SRC: OpenStax, Chemistry 2e, section 18.2 "Occurrence and Preparation of the Representative Metals" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/18-2-occurrence-and-preparation-of-the-representative-metals
+SRC: CCEA, AS Chemistry specification, unit AS 2 section 2.11 on Group II | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCE/GCE%20Chemistry%20%282016%29/GCE%20Chemistry%20%282016%29-specification-Standard_2.pdf
+SRC: Pearson Edexcel, A level Chemistry (9CH0) specification, topic 4A on Groups 1 and 2 | standard | 2026-12-16 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chemistry/2015/Specification%20and%20sample%20assessments/a-level-chemistry-2015-specification.pdf
+SRC: Eduqas, A level Chemistry specification, topic 1.6 "The periodic table" | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
 
 ## The halogens and halide ions
 TIER: AI-checked
@@ -15060,8 +15580,10 @@ S: Carbon, silicon, germanium, tin and lead all have four outer electrons, so th
 LV: A level · AS and A level
 O: Explain how the balance between the +2 and +4 states shifts going down Group 4, using carbon monoxide as a reducing agent and lead(IV) oxide as an oxidising agent
 O: Describe and explain the reactions of Pb²⁺(aq) ions with aqueous sodium hydroxide, chloride ions and iodide ions
+O: Describe the structure, physical properties and acid–base behaviour of carbon dioxide and lead(II) oxide
 REQ: eduqas-a-level-chemistry:topic-pi2.9 @1
 REQ: eduqas-a-level-chemistry:topic-pi2.12 @2
+REQ: eduqas-a-level-chemistry:topic-pi2.10 @3
 H: Stability of the +2 and +4 states down the group @1
 HOOK: Carbon monoxide is used in a blast furnace to strip oxygen from iron ore, yet lead(IV) oxide does the opposite and pulls electrons out of chloride ions. Both are Group 4 oxides. Before you read on, think: why would one element want to move up to +4 and another want to drop down to +2?
 P: Group 4 elements have the outer configuration ns²np². Using all four electrons gives the **+4 oxidation state** (oxidation state IV); using only the two p electrons and keeping the s pair gives the **+2 oxidation state** (oxidation state II). Going down the group the +4 state becomes less stable and the +2 state becomes more stable. The pair of s electrons is held more and more tightly relative to the energy gained by using it in bonds, so heavy elements tend to keep it unused; this is often called the **inert pair effect**.
@@ -15095,6 +15617,15 @@ X: A colourless solution gives a white precipitate with a few drops of sodium hy
 !: "The white precipitate with excess sodium hydroxide dissolving shows that the ion is aluminium." Lead(II) and zinc hydroxides also dissolve in excess alkali, so a further test such as adding iodide is needed to tell them apart.
 M1@2: What is seen when potassium iodide solution is added to lead(II) nitrate solution? | A bright yellow precipitate that dissolves in hot water | A white precipitate that dissolves in excess potassium iodide | A brown solution of iodine with no precipitate | A cream precipitate that dissolves in dilute ammonia | Lead(II) iodide is a yellow solid that is much more soluble in hot water than cold. Iodide is not oxidised by Pb²⁺, so no iodine forms, and a cream precipitate soluble in ammonia describes a silver halide.
 K: Pb²⁺(aq) gives a white Pb(OH)₂ precipitate that dissolves in excess NaOH (amphoteric), a white PbCl₂ precipitate with chloride and a yellow PbI₂ precipitate with iodide; both halides dissolve on heating.
+H: Carbon dioxide and lead(II) oxide @3
+P: The oxides at the two ends of Group 4 are very different substances. **Carbon dioxide**, CO₂, is made of small linear molecules, O=C=O, with only weak forces between them. It is a colourless gas that sublimes at −78 °C and dissolves slightly in water. **Lead(II) oxide**, PbO, is a giant structure with considerable ionic character. It is a yellow or red-orange solid that melts at about 890 °C and is almost insoluble in water.
+P: Their acid–base behaviour follows the change from non-metal to metal down the group:
+- **CO₂ is an acidic oxide**: in water it forms a weakly acidic solution, CO₂ + H₂O ⇌ H₂CO₃, and it reacts with alkalis but not with acids: CO₂ + 2NaOH → Na₂CO₃ + H₂O.
+- **PbO is amphoteric**: it reacts with acids, PbO + 2HNO₃ → Pb(NO₃)₂ + H₂O, and also dissolves in hot concentrated alkali to give a plumbate(II) ion, PbO + 2OH⁻ + H₂O → [Pb(OH)₄]²⁻.
+P: Going down Group 4 the oxides become steadily more basic, matching the increase in metallic character: carbon and silicon dioxides are acidic, while the tin(II) and lead(II) oxides are amphoteric.
+!: "Lead(II) oxide is basic because lead is a metal." It does react with acids like a base, but it also reacts with strong alkalis, so it is amphoteric, not simply basic.
+M1@3: Which pair of equations shows that lead(II) oxide is amphoteric? | PbO + 2HNO₃ → Pb(NO₃)₂ + H₂O and PbO + 2OH⁻ + H₂O → [Pb(OH)₄]²⁻ | CO₂ + 2NaOH → Na₂CO₃ + H₂O and PbO + 2HNO₃ → Pb(NO₃)₂ + H₂O | PbO₂ + 4HCl → PbCl₂ + Cl₂ + 2H₂O and PbO + 2HNO₃ → Pb(NO₃)₂ + H₂O | Pb²⁺ + 2I⁻ → PbI₂ and Pb²⁺ + 2Cl⁻ → PbCl₂ | An amphoteric oxide reacts both with an acid and with an alkali, and only the first pair shows PbO doing both.
+K: **CO₂** is a molecular gas and an **acidic oxide** that reacts with alkalis; **PbO** is a high-melting giant solid and an **amphoteric oxide** that reacts with acids and with strong alkalis; the oxides become more basic down Group 4.
 EXAM3#chemistry-u21-173-e1@1: Explain, using oxidation states, why carbon monoxide acts as a reducing agent but lead(IV) oxide acts as an oxidising agent. | 3 | Down Group 4 the +4 oxidation state becomes less stable and the +2 state becomes more stable. Carbon is +2 in CO, but +4 is its more stable state, so CO is oxidised to CO₂ and reduces other substances. Lead is +4 in PbO₂, but +2 is its more stable state, so PbO₂ is reduced to lead(II) and oxidises other substances. | +4 becomes less stable and +2 more stable down the group ; Carbon is +2 in CO and is oxidised to the more stable +4 (CO₂), so CO is a reducing agent ; Lead is +4 in PbO₂ and is reduced to the more stable +2, so PbO₂ is an oxidising agent | Saying the +4 state becomes more stable down the group ; Saying CO is reduced when it reacts ; Giving the oxidation state of lead in PbO₂ as +2 |  | State the trend first, then apply it to each oxide with its oxidation number and the direction of change.
 EXAM3#chemistry-u21-173-e2@1: Give an equation for the reaction when lead(IV) oxide is warmed with concentrated hydrochloric acid, and identify the species oxidised and reduced. | 3 | PbO₂ + 4HCl → PbCl₂ + Cl₂ + 2H₂O. Lead is reduced from +4 to +2. Chloride ions are oxidised from −1 to 0, forming chlorine gas. | PbO₂ + 4HCl → PbCl₂ + Cl₂ + 2H₂O ; Lead reduced from +4 to +2 ; Chloride (Cl⁻) oxidised from −1 to 0 (chlorine) | Writing PbCl₄ as the lead product ; Saying hydrogen is oxidised ; Unbalanced equation |  | Balance the chlorine carefully: two of the four chlorides are oxidised and two stay with the lead.
 EXAM4#chemistry-u21-173-e3@2: Describe what is seen when aqueous sodium hydroxide, a little at a time and then in excess, and then potassium iodide solution, are added to separate samples of lead(II) nitrate solution. Give ionic equations for the precipitates. | 4 | With a little sodium hydroxide a white precipitate of lead(II) hydroxide forms: Pb²⁺ + 2OH⁻ → Pb(OH)₂. In excess sodium hydroxide the precipitate dissolves to give a colourless solution, because the hydroxide is amphoteric. With potassium iodide a bright yellow precipitate of lead(II) iodide forms: Pb²⁺ + 2I⁻ → PbI₂. | White precipitate with a little NaOH ; Pb²⁺ + 2OH⁻ → Pb(OH)₂ ; Precipitate dissolves in excess NaOH (amphoteric, colourless solution) ; Yellow precipitate with KI: Pb²⁺ + 2I⁻ → PbI₂ | Saying the hydroxide precipitate stays in excess ; Saying PbI₂ is white ; Writing Pb⁴⁺ in the equations |  | Give the observation and the equation for each step, and remember the excess alkali step: that is what marks lead(II) hydroxide as amphoteric.
@@ -15106,17 +15637,21 @@ T: Reducing agent | A substance that loses electrons and is oxidised, giving ele
 T: Oxidising agent | A substance that gains electrons and is reduced, taking electrons from another species
 T: Amphoteric | Able to react with both acids and bases, as lead(II) hydroxide does
 T: Precipitate | An insoluble solid that forms when two solutions are mixed
+T: Acidic oxide | An oxide that reacts with bases or alkalis and gives an acidic solution in water
 Q: How does the stability of the +2 and +4 states change down Group 4? | The +4 state becomes less stable and the +2 state more stable.
 Q: Why is carbon monoxide a reducing agent? | Carbon is +2 in CO and is readily oxidised to its more stable +4 state in CO₂.
 Q: What forms when PbO₂ reacts with concentrated HCl? | Lead(II) chloride, chlorine and water: PbO₂ + 4HCl → PbCl₂ + Cl₂ + 2H₂O.
 Q: What happens when excess NaOH is added to Pb²⁺(aq)? | The white Pb(OH)₂ precipitate dissolves, giving a colourless solution, as the hydroxide is amphoteric.
 Q: What colour is lead(II) iodide? | Bright yellow; it dissolves in hot water and forms golden crystals on cooling.
+Q: How do carbon dioxide and lead(II) oxide differ in their acid–base behaviour? | CO₂ is acidic and reacts only with alkalis; PbO is amphoteric and reacts with both acids and alkalis.
 SUM: Down Group 4 the +4 oxidation state becomes less stable and the +2 state more stable.
 SUM: Carbon monoxide is a reducing agent because carbon moves from +2 to its stable +4 state, as in Fe₂O₃ + 3CO → 2Fe + 3CO₂.
 SUM: Lead(IV) oxide is an oxidising agent because lead moves from +4 to its stable +2 state, turning concentrated HCl into chlorine.
 SUM: Pb²⁺(aq) gives a white hydroxide that dissolves in excess NaOH, a white chloride and a yellow iodide.
+SUM: Carbon dioxide is a molecular acidic oxide, while lead(II) oxide is a giant amphoteric oxide, as the oxides become more basic down Group 4.
 SRC: Eduqas, A level Chemistry specification, topic PI2 "The p-block", statements 9 and 12 | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
 SRC: OpenStax, Chemistry 2e, section 18.1 "Periodicity" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-1-periodicity
+SRC: Eduqas, A level Chemistry specification, topic PI2 "The p-block", statement 10 | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
 
 ## Solubility of chlorine and iodine in water and organic solvents
 TIER: AI-checked
@@ -15248,6 +15783,116 @@ SUM: Lead(II) oxide and hydroxide give Pb²⁺ with acids and [Pb(OH)₄]²⁻ w
 SUM: Al³⁺ and Pb²⁺ give white hydroxides that dissolve in excess NaOH; Mg(OH)₂ does not, and iodide gives yellow PbI₂.
 SRC: Eduqas, A level Chemistry specification, section PI2.4 | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
 SRC: OpenStax, Chemistry 2e, section 18.10 "Occurrence, Preparation, and Properties of the Halogens" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/18-10-occurrence-preparation-and-properties-of-the-halogens
+
+## The inert pair effect and the oxides of carbon and lead
+TIER: AI-checked
+S: Going down Groups 3, 4 and 5, the elements change from non-metals to metals, and the oxidation state they prefer changes too. At the top of Group 4, carbon almost always uses all four outer electrons, but at the bottom, lead is most stable as Pb²⁺, keeping two s electrons unused. This tendency is called the inert pair effect. Comparing carbon dioxide with lead(II) oxide shows the same change from top to bottom: one is a molecular, acidic gas and the other an ionic, amphoteric solid.
+LV: A level · AS and A level
+O: Explain the inert pair effect, by which the oxidation state two below the group number becomes more stable down Groups 3, 4 and 5
+O: Compare the structure, physical properties and acid–base behaviour of carbon dioxide and lead(II) oxide
+REQ: eduqas-a-level-chemistry:topic-pi2.5 @1
+REQ: eduqas-a-level-chemistry:topic-pi2.10 @2
+H: The inert pair effect @1
+HOOK: Carbon monoxide is used in a blast furnace to pull oxygen out of iron ore, yet lead(IV) oxide pushes oxygen into other substances and will turn hydrochloric acid into chlorine. Before you read on, think: why should the +2 state be a reducing agent for carbon but the stable state for lead?
+P: A level only: Group 4 elements have the outer configuration ns²np², so they can use all four electrons and reach +4, or use only the two p electrons and reach +2. Down the group the **+2 state becomes more stable** and the +4 state less stable. The pair of s electrons that increasingly stays unused is called the **inert pair**. The same pattern appears in Group 3, where +1 becomes important for thallium, and in Group 5, where +3 is the stable state for bismuth.
+- **Carbon**: +4 is very stable (CO₂, CCl₄), and CO, with carbon in +2, is a **reducing agent** that is readily oxidised to CO₂
+- **Tin**: both states exist, and Sn²⁺ is a mild reducing agent because it is oxidised to Sn⁴⁺
+- **Lead**: +2 is the stable state, so PbO₂, with lead in +4, is a strong **oxidising agent**: PbO₂ + 4HCl → PbCl₂ + Cl₂ + 2H₂O
+P: Two factors explain the effect. The s electrons of the heavy elements are held unusually tightly, because the filled d and f sub-shells beneath them shield the nucleus poorly, so it costs more energy to use them. And the atoms are larger, so the extra two bonds that would form are longer and weaker, releasing less energy. Down the group, the energy released by forming two more bonds no longer repays the cost of involving the s pair.
+DNEED: A chart of Group 4 from carbon to lead with bars for the relative stability of the +4 and +2 oxidation states, the +2 bar growing and the +4 bar shrinking down the group, with ns² np² boxes showing the s pair left unused
+DNEED: Two energy bars for lead comparing the energy needed to involve the 6s pair with the smaller energy released by forming two extra long, weak bonds
+SA3@1: Explain why lead(IV) oxide is an oxidising agent but carbon monoxide is a reducing agent. | Down Group 4 the inert pair effect makes the +2 state more stable. Lead is most stable as +2, so lead(IV) in PbO₂ readily gains electrons and is reduced, making it an oxidising agent. Carbon is most stable as +4, so carbon(II) in CO readily loses electrons and is oxidised to CO₂, making it a reducing agent. | +2 becomes more stable down the group (inert pair effect) ; Lead(IV) is reduced to lead(II), so PbO₂ is an oxidising agent ; Carbon(II) is oxidised to carbon(IV), so CO is a reducing agent
+!: "Lead is in Group 4, so its usual oxidation state is +4." For lead the inert pair effect makes +2 the stable state, which is why lead(IV) compounds are oxidising agents that are reduced to lead(II).
+M1@1: Which statement about the oxidation states of Group 4 elements is correct? | The +2 state becomes more stable down the group | The +4 state becomes more stable down the group | Carbon is most stable in the +2 state | Lead(II) compounds are strong oxidising agents | Down the group the inert pair effect stabilises +2. Carbon prefers +4, so CO is a reducing agent, and lead(IV), not lead(II), compounds are the strong oxidising agents.
+K: The **inert pair effect** makes the oxidation state two below the group number more stable down Groups 3, 4 and 5: CO is a **reducing agent**, but PbO₂ is an **oxidising agent** because Pb²⁺ is the stable state.
+H: Carbon dioxide and lead(II) oxide @2
+P: A level only: **carbon dioxide** is a simple molecular substance made of linear O=C=O molecules. Only weak London forces act between the molecules, so it is a gas at room temperature and solid CO₂ sublimes at −78 °C. It is an **acidic oxide**: it dissolves a little in water to give a weakly acidic solution, CO₂ + H₂O ⇌ H₂CO₃, and it reacts with alkalis, CO₂ + 2NaOH → Na₂CO₃ + H₂O. It does not react with acids.
+P: **Lead(II) oxide** is a yellow or orange solid with a giant lattice and largely ionic bonding, so it has a high melting point of about 890 °C. It is insoluble in water. It is **amphoteric**, reacting both with acids and with alkalis:
+- **With an acid**: PbO + 2HNO₃ → Pb(NO₃)₂ + H₂O, so it acts as a base
+- **With an alkali**: PbO + 2NaOH + H₂O → Na₂[Pb(OH)₄], a plumbate(II) salt, so it also acts as an acid
+P: The two oxides show the trend in Group 4: down the group the oxides change from molecular to giant ionic and from acidic to amphoteric and more basic, matching the rise in metallic character.
+X: Lead(II) oxide dissolves in both dilute nitric acid and hot sodium hydroxide solution, but carbon dioxide reacts only with the sodium hydroxide. Classify each oxide and write an equation for each reaction.
+> Carbon dioxide reacts only with an alkali, so it is acidic: CO₂ + 2NaOH → Na₂CO₃ + H₂O.
+> Lead(II) oxide reacts with both, so it is amphoteric.
+> With the acid: PbO + 2HNO₃ → Pb(NO₃)₂ + H₂O.
+> With the alkali: PbO + 2NaOH + H₂O → Na₂[Pb(OH)₄].
+DNEED: A side-by-side comparison of linear O=C=O molecules with weak forces between them and a giant lattice of Pb²⁺ and O²⁻ ions, with arrows showing CO₂ reacting only with alkali and PbO reacting with both acid and alkali
+MS1@2: Which statements about carbon dioxide are correct? | It is made of simple linear molecules ; It reacts with sodium hydroxide to form a salt | It reacts with dilute nitric acid ; It has a giant ionic lattice | CO₂ is a simple molecular, acidic oxide, so it reacts with alkalis but not with acids. The giant lattice belongs to PbO.
+!: "Lead(II) oxide is a metal oxide, so it can only be basic." It is amphoteric: it also dissolves in alkali to form a plumbate(II) ion.
+M2@2: Which describes lead(II) oxide? | A high-melting solid that reacts with both acids and alkalis | A gas that forms a weakly acidic solution in water | A molecular solid that reacts only with alkalis | A soluble solid that forms a strongly alkaline solution | PbO has a giant, largely ionic lattice, so it melts at a high temperature, and it is amphoteric. It is insoluble in water, and the weakly acidic gas is CO₂.
+K: **CO₂** is a molecular gas and an **acidic oxide** that reacts only with alkalis, while **PbO** is a high-melting, largely ionic solid that is **amphoteric**, reacting with both acids and alkalis.
+EXAM3#chemistry-u21-215-e1@1: Explain what is meant by the inert pair effect, using the oxides of carbon and lead in the +2 and +4 states as examples. | 3 | Down Group 4 the +2 oxidation state becomes more stable relative to +4, because the outer s pair of electrons is increasingly not used in bonding. So carbon is stable as +4, and CO is a reducing agent that is oxidised to CO₂. Lead is stable as +2, so PbO₂ is an oxidising agent that is reduced to lead(II). | The +2 state becomes more stable down the group (the s pair stays unused) ; CO is a reducing agent because carbon prefers +4 ; PbO₂ is an oxidising agent because lead prefers +2 | Saying the +4 state becomes more stable down the group ; Saying lead(II) oxide is an oxidising agent ; Describing the s electrons as lost rather than unused |  | The marks need the trend and one example from each end of the group, with the right redox behaviour for each.
+EXAM4#chemistry-u21-215-e2@2: Compare the structure, physical properties and acid–base behaviour of carbon dioxide and lead(II) oxide, with an equation for one reaction of lead(II) oxide. | 4 | Carbon dioxide is a simple molecular substance with weak London forces between molecules, so it is a gas at room temperature. Lead(II) oxide has a giant, largely ionic lattice, so it is a solid with a high melting point. Carbon dioxide is acidic and reacts only with alkalis, while lead(II) oxide is amphoteric and reacts with both acids and alkalis, for example PbO + 2HNO₃ → Pb(NO₃)₂ + H₂O. | CO₂ is simple molecular with weak intermolecular forces, so it is a gas ; PbO is a giant (ionic) lattice with a high melting point ; CO₂ is acidic and PbO is amphoteric ; A correct equation for PbO with an acid or an alkali | Calling CO₂ a giant covalent structure ; Calling PbO basic only ; Writing an unbalanced equation |  | Each structure mark needs the link to the physical property. Accept PbO + 2NaOH + H₂O → Na₂[Pb(OH)₄] for the equation.
+EXAM2#chemistry-u21-215-e3@2: Give an equation to show that carbon dioxide behaves as an acidic oxide, and state why it is a gas at room temperature. | 2 | CO₂ + 2NaOH → Na₂CO₃ + H₂O. It is made of small simple molecules with only weak London forces between them, which need little energy to overcome. | CO₂ + 2NaOH → Na₂CO₃ + H₂O (or CO₂ + H₂O ⇌ H₂CO₃) ; Simple molecules with weak London forces between them | Saying the C=O bonds are weak ; Writing a reaction of CO₂ with an acid |  | The physical state depends on the forces between molecules, not on the strong covalent bonds inside them.
+EV: established | Down Groups 3, 4 and 5 the oxidation state two below the group number becomes increasingly stable, which is called the inert pair effect.
+EV: established | Carbon dioxide is an acidic molecular oxide and lead(II) oxide is an amphoteric oxide with a high melting point.
+T: Inert pair effect | The increasing stability, down Groups 3, 4 and 5, of the oxidation state in which the outer s pair is not used in bonding
+T: Inert pair | The pair of outer s electrons that is not used in bonding by the heavier elements of Groups 3, 4 and 5
+T: Acidic oxide | An oxide that reacts with bases or alkalis to form a salt, or with water to form an acidic solution
+T: Amphoteric | Able to react both as an acid and as a base
+T: Oxidising agent | A substance that gains electrons and so oxidises another substance
+T: Reducing agent | A substance that loses electrons and so reduces another substance
+Q: What is the stable oxidation state of lead? | +2, because of the inert pair effect.
+Q: Why is carbon monoxide a reducing agent? | Carbon prefers +4, so CO is readily oxidised to CO₂.
+Q: Why is PbO₂ an oxidising agent? | Lead prefers +2, so lead(IV) is readily reduced to lead(II).
+Q: Is carbon dioxide acidic, basic or amphoteric? | Acidic: it reacts with alkalis but not with acids.
+Q: Why is lead(II) oxide described as amphoteric? | It reacts with acids and with alkalis.
+SUM: The inert pair effect makes the lower oxidation state more stable down Groups 3, 4 and 5, so lead prefers +2 but carbon prefers +4.
+SUM: CO is a reducing agent and PbO₂ is an oxidising agent, because each is converted to the more stable state.
+SUM: CO₂ is an acidic molecular gas, while PbO is a high-melting, largely ionic amphoteric solid.
+SRC: Eduqas, A level Chemistry specification, component 1 topic PI2 "Periodic table", statements on Groups 3 to 5 and on CO₂ and PbO | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
+SRC: OpenStax, Chemistry 2e, section 18.1 "Periodicity" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-1-periodicity
+
+## Halogens in water and organic solvents
+TIER: AI-checked
+S: Chlorine, bromine and iodine each have a typical colour, and that colour changes with the solvent they are dissolved in. The halogens are non-polar molecules, so they dissolve far better in a non-polar solvent such as hexane than in water. Shaking an aqueous mixture with hexane pulls the halogen into the upper layer, where its colour is clearer, and this is how the halogen formed in a displacement reaction is identified.
+LV: A level · AS and A level
+O: Describe the colours of chlorine, bromine and iodine as elements, in water and in hexane
+O: Explain the difference in solubility in water and in hexane, and use the hexane layer to identify a halogen
+REQ: ccea-a-level-chemistry:1.8.2 @1,2
+H: Colours of the halogens @1
+P: A level only: the colour of a halogen depends on whether it is the pure element, dissolved in water or dissolved in a non-polar solvent such as **hexane**.
+- **Chlorine**: a pale green gas; its solution in water is very pale green, almost colourless, and in hexane it is also very pale green
+- **Bromine**: a red-brown liquid; in water it is yellow to orange depending on concentration, and in hexane it is orange to red-brown
+- **Iodine**: a grey-black solid that gives a purple vapour; in water it is only slightly soluble and gives a pale brown colour, and in hexane it gives a **violet** (purple) solution
+P: Iodine dissolves much better in water that contains iodide ions, because it forms the triiodide ion, I₃⁻, and these solutions are brown. The striking violet colour appears only in non-polar solvents.
+DNEED: Six test tubes in two rows, water and hexane, showing chlorine pale green, bromine orange and red-brown, and iodine pale brown in water but violet in hexane
+M2@1: Bromine is shaken with a mixture of water and hexane. Which colour is seen in the hexane layer? | Orange to red-brown | Violet, like iodine vapour | Very pale green | Colourless, as in water | Bromine moves mostly into the hexane, where it is orange to red-brown. Violet is iodine and pale green is chlorine.
+!: "Iodine solution is always brown." In water or with iodide ions it is brown, but in hexane it is violet, which is the colour used to identify it.
+M1@1: What is the colour of iodine dissolved in hexane? | Violet | Pale green | Orange | Colourless | In a non-polar solvent iodine gives a violet solution. Pale green is chlorine and orange is bromine.
+K: **Chlorine** is pale green in both solvents, **bromine** is orange in water and orange to red-brown in hexane, and **iodine** is pale brown in water but **violet in hexane**.
+H: Solubility and identifying halogens @2
+P: A level only: halogen molecules are non-polar, held to each other only by London forces. To dissolve in water they would have to break into water's network of hydrogen bonds, and the weak attractions they form with water molecules do not make up for this. In hexane, the halogen and solvent both attract by London forces, so the halogens are **much more soluble in hexane** than in water. Their solubility in water falls from chlorine to iodine as the molecules get bigger. Chlorine also reacts slightly with water: Cl₂ + H₂O ⇌ HCl + HClO.
+P: Hexane does not mix with water and is less dense, so it forms the **upper layer**. When a halogen displacement mixture is shaken with hexane, the halogen moves into the hexane layer and its colour shows which halogen was formed.
+X: Chlorine water is added to potassium iodide solution, and the mixture turns brown. Hexane is added and the tube is shaken. Describe and explain what is seen.
+> Chlorine is more reactive, so it displaces iodine: Cl₂ + 2I⁻ → 2Cl⁻ + I₂.
+> Iodine is far more soluble in non-polar hexane, so it moves into the hexane.
+> The hexane forms the upper layer, which turns violet, and the lower aqueous layer becomes paler.
+DNEED: A test tube with a lower colourless aqueous layer and an upper violet hexane layer, labelled to show iodine moving into the hexane after shaking
+DNEED: A particle diagram contrasting non-polar I₂ molecules mixing with hexane molecules by London forces and failing to break into a hydrogen-bonded network of water molecules
+SA3@2: Explain how adding hexane can show whether chlorine water has displaced bromine or iodine from a potassium halide solution. | The displaced halogen is non-polar, so it moves from the water into the hexane, which forms the upper layer. If the hexane layer is orange to red-brown, bromine was displaced, so the salt was a bromide. If it is violet, iodine was displaced, so the salt was an iodide. | The halogen moves into the upper hexane layer because it is non-polar ; Orange to red-brown shows bromine (a bromide) ; Violet shows iodine (an iodide)
+!: "The coloured layer is at the bottom because the halogen is dense." Hexane is less dense than water, so the coloured organic layer floats on top.
+MS1@2: Which statements explain why bromine dissolves better in hexane than in water? | Bromine and hexane are both non-polar and attract by London forces ; Dissolving in water would mean breaking hydrogen bonds between water molecules | Bromine forms hydrogen bonds with hexane ; Bromine is an ionic compound | Like dissolves like: both are non-polar. Bromine cannot replace the strong hydrogen bonds in water. It forms no hydrogen bonds and is a covalent molecule, not ionic.
+K: Non-polar halogens are **more soluble in hexane** than in water; shaken with hexane, a displaced halogen moves to the **upper organic layer**, where its colour identifies it.
+EXAM3#chemistry-u21-218-e1@1: Give the colour of bromine in water and in hexane, and of iodine in hexane. | 3 | Bromine in water is yellow to orange. Bromine in hexane is orange to red-brown. Iodine in hexane is violet. | Bromine in water: yellow or orange ; Bromine in hexane: orange or red-brown ; Iodine in hexane: violet or purple | Giving brown for iodine in hexane ; Giving green for bromine ; Giving violet for bromine |  | Accept yellow, orange or brown for bromine in water, depending on concentration, but iodine in hexane must be violet or purple.
+EXAM3#chemistry-u21-218-e2@2: Explain why iodine is much more soluble in hexane than in water. | 3 | Iodine molecules are non-polar and are attracted to hexane molecules by London forces, which are similar to the forces within each pure substance. Dissolving in water would need the hydrogen bonds between water molecules to be broken. The iodine–water attractions are too weak to compensate for this. | Iodine and hexane are both non-polar (London forces between them) ; Water molecules are held by hydrogen bonds that would have to be broken ; Iodine–water attractions are too weak to compensate | Saying iodine forms hydrogen bonds with hexane ; Saying iodine is polar ; Saying hexane is ionic |  | The explanation needs both sides: why hexane suits iodine and why water does not.
+EXAM3#chemistry-u21-218-e3@2: Predict, when bromine water is added to potassium iodide solution and then hexane is added and the mixture shaken, what is seen in the hexane layer, and explain the result with an ionic equation. | 3 | The upper hexane layer turns violet. Bromine is more reactive than iodine, so it displaces iodine from iodide ions, and the ionic equation is Br₂ + 2I⁻ → 2Br⁻ + I₂. The iodine dissolves preferentially in the hexane, giving the violet colour. | Upper (hexane) layer turns violet ; Ionic equation Br₂ + 2I⁻ → 2Br⁻ + I₂ ; Iodine dissolves better in non-polar hexane | Saying the layer is orange because of bromine ; Writing an equation with potassium ions not cancelled out ; Saying the lower layer turns violet |  | The violet colour shows that iodine, not bromine, is present, so a displacement has happened.
+EV: established | The halogens are non-polar and dissolve far better in non-polar solvents such as hexane than in water.
+EV: established | Iodine gives a violet solution in hexane but a brown solution in water or aqueous iodide.
+T: Halogen | An element of Group 7, such as chlorine, bromine or iodine
+T: Hexane | A non-polar liquid hydrocarbon that does not mix with water and is less dense than it
+T: Non-polar | Having no overall separation of charge, so that only London forces act between the molecules
+T: Displacement reaction | A reaction in which a more reactive halogen takes the place of a less reactive one in its compound
+T: Immiscible | Describing two liquids that do not mix and form separate layers
+Q: What colour is iodine in hexane? | Violet.
+Q: What colour is bromine in water? | Yellow to orange.
+Q: Why are halogens more soluble in hexane than in water? | They are non-polar, like hexane, and cannot replace water's hydrogen bonds.
+Q: Which layer does hexane form when shaken with water? | The upper layer, because it is less dense.
+Q: How is hexane used to identify a halogen? | The displaced halogen moves into the hexane layer, and its colour there shows which halogen it is.
+SUM: Chlorine is pale green, bromine orange to red-brown and iodine brown in water but violet in hexane.
+SUM: Halogens are non-polar, so they dissolve better in hexane, and the colour of the upper hexane layer identifies the halogen.
+SRC: CCEA, GCE Chemistry specification, unit AS 1, section 1.8 "Group VII" | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCE/GCE%20Chemistry%20%282016%29/GCE%20Chemistry%20%282016%29-specification-Standard_2.pdf
+SRC: OpenStax, Chemistry 2e, section 18.11 "Occurrence, Preparation, and Properties of Halogens" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-11-occurrence-preparation-and-properties-of-halogens
 
 ## Period 3 elements and their oxides
 TIER: AI-checked
@@ -16548,6 +17193,69 @@ SUM: Blood clotting needs free Ca²⁺ ions, for example to make thrombin, which
 SUM: EDTA sequesters Ca²⁺ 1:1 in a soluble complex, so clotting stops; this is why EDTA is used in blood collection tubes.
 SRC: CCEA, GCE Chemistry specification, section 5.11 | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCE/GCE%20Chemistry%20%282016%29/GCE%20Chemistry%20%282016%29-specification-Standard_2.pdf
 SRC: OpenStax, Chemistry 2e, section 19.2 "Coordination Chemistry of Transition Metals" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals
+
+## Back titrations and double titrations
+TIER: AI-checked
+S: A simple titration works when the substance being measured is soluble and reacts quickly and completely with the titrant. When it does not, chemists use a back titration: they add a measured excess of acid, let it react fully, then titrate what is left over. Mixtures can be analysed too: in a double titration, two indicators that change colour at different pH values show two end points in one titration, revealing how much of each base is present.
+LV: A level · AS and A level
+O: Explain when and how a back titration is used, and use it to calculate the purity of a Group 2 oxide or carbonate
+O: Use a double titration with two indicators to find the amounts of sodium hydroxide and sodium carbonate in a mixture
+REQ: ccea-a-level-chemistry:5.3.5 @1
+REQ: eduqas-a-level-chemistry:c2.1.15 @2
+H: Back titrations @1
+HOOK: Chalk and limestone barely dissolve in water, so there is no solution to put in a conical flask. Before you read on, think: how could you still use a titration to find how much calcium carbonate is in a lump of rock?
+P: A level only: a **back titration** is used when a substance cannot be titrated directly, because it is **insoluble**, reacts **slowly**, or gives no sharp end point. Group 2 oxides and carbonates, such as calcium carbonate in limestone or magnesium oxide, are typical examples.
+- Add a known volume of acid of known concentration, enough to be in **excess**
+- Let the reaction finish, warming if necessary, and make the mixture up to a known volume if portions are to be titrated
+- Titrate the **excess acid** left over with a standard alkali such as sodium hydroxide
+- **Moles of acid that reacted** = moles of acid added − moles of excess acid; then use the equation to find moles of the solid
+X: A 0.500 g sample of impure calcium carbonate is added to 50.0 cm³ of 0.200 mol dm⁻³ hydrochloric acid. The excess acid needs 12.0 cm³ of 0.100 mol dm⁻³ sodium hydroxide. Calculate the percentage purity of the calcium carbonate. (Mr of CaCO₃ = 100.1)
+> Moles of HCl added = 0.200 × 50.0 ÷ 1000 = 0.0100 mol.
+> Moles of excess HCl = moles of NaOH = 0.100 × 12.0 ÷ 1000 = 0.00120 mol.
+> Moles of HCl that reacted = 0.0100 − 0.00120 = 0.00880 mol.
+> CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂, so moles of CaCO₃ = 0.00880 ÷ 2 = 0.00440 mol.
+> Mass of CaCO₃ = 0.00440 × 100.1 = 0.440 g, so purity = 0.440 ÷ 0.500 × 100 = 88.1%.
+DNEED: A flow chart for a back titration: known moles of HCl added, part reacts with the solid, the excess is titrated with NaOH, and moles reacted = moles added − moles in excess
+DNEED: A conical flask of impure calcium carbonate fizzing in excess hydrochloric acid, next to a burette of sodium hydroxide titrating the leftover acid
+M1@1: Why is a back titration used to analyse calcium carbonate in limestone? | Calcium carbonate is insoluble, so it cannot be titrated directly | Calcium carbonate is a strong alkali that ionises fully in water | Calcium carbonate reacts far too quickly with any acid | No indicator changes colour in the presence of carbonate | An insoluble solid cannot be placed in solution for a direct titration, so excess acid is added and the leftover acid is titrated.
+!: "The titre gives the moles of the solid directly." The titre measures only the acid left over, which must be subtracted from the acid added before the equation is used.
+NUM2@1: Magnesium oxide (0.200 g, impure) is added to 25.0 cm³ of 0.500 mol dm⁻³ HCl. The excess acid needs 15.0 cm³ of 0.200 mol dm⁻³ NaOH. MgO + 2HCl → MgCl₂ + H₂O. Calculate the percentage purity of the magnesium oxide (Mr = 40.3). | 95.7 | 0.5 | % | HCl added = 0.0125 mol; excess = 0.00300 mol; reacted = 0.00950 mol; MgO = 0.00475 mol, which is 0.00475 × 40.3 = 0.1914 g; purity = 0.1914 ÷ 0.200 × 100 = 95.7%.
+K: In a **back titration**, a known **excess** of acid reacts with an insoluble base, the leftover acid is titrated, and moles reacted = moles added − moles in excess.
+H: Double titrations @2
+P: A level only: a mixture containing both **sodium hydroxide** and **sodium carbonate** can be analysed in one titration with hydrochloric acid using **two indicators**, because the carbonate is neutralised in two stages.
+- **First end point**, with phenolphthalein (pink to colourless, near pH 8.3): all the NaOH is neutralised, NaOH + HCl → NaCl + H₂O, and the carbonate is converted to hydrogencarbonate, Na₂CO₃ + HCl → NaHCO₃ + NaCl
+- **Second end point**, after adding methyl orange (yellow to orange, near pH 4): the hydrogencarbonate is neutralised, NaHCO₃ + HCl → NaCl + H₂O + CO₂
+P: The extra acid needed between the first and second end points reacts only with NaHCO₃, so it equals the moles of Na₂CO₃ in the mixture. The first titre covers both the NaOH and the first stage of the carbonate, so the moles of NaOH are found from the first titre minus that second volume.
+X: A 25.0 cm³ portion of a NaOH and Na₂CO₃ mixture is titrated with 0.100 mol dm⁻³ HCl. The phenolphthalein end point is at 22.50 cm³, and a further 7.50 cm³ is needed to reach the methyl orange end point. Calculate the concentrations of Na₂CO₃ and NaOH.
+> The further 7.50 cm³ reacts with NaHCO₃: 0.100 × 7.50 ÷ 1000 = 0.000750 mol, which equals the moles of Na₂CO₃.
+> [Na₂CO₃] = 7.50 × 10⁻⁴ ÷ 0.0250 = 0.0300 mol dm⁻³.
+> Acid used for NaOH = 22.50 − 7.50 = 15.00 cm³, which is 1.50 × 10⁻³ mol.
+> [NaOH] = 1.50 × 10⁻³ ÷ 0.0250 = 0.0600 mol dm⁻³.
+DNEED: A pH curve for titrating a NaOH and Na₂CO₃ mixture with HCl, showing two steep falls, the first near pH 8.3 marked for phenolphthalein and the second near pH 4 marked for methyl orange
+M2@2: In a double titration, 18.0 cm³ of HCl reaches the phenolphthalein end point and a further 6.0 cm³ reaches the methyl orange end point. What volume of HCl reacted with the sodium hydroxide? | 12.0 cm³ | 18.0 cm³ | 24.0 cm³ | 6.0 cm³ | The extra 6.0 cm³ matches the carbonate, which also took 6.0 cm³ in the first stage, so the NaOH used 18.0 − 6.0 = 12.0 cm³.
+SA3@2: Explain why two indicators are needed to analyse a mixture of NaOH and Na₂CO₃ by titration with HCl. | The carbonate is neutralised in two stages, so there are two end points at different pH values. Phenolphthalein changes near pH 8.3, when the NaOH is neutralised and the carbonate has become hydrogencarbonate. Methyl orange changes near pH 4, when the hydrogencarbonate has been neutralised, so the volume between them gives the carbonate. | Carbonate neutralised in two stages, giving two end points ; Phenolphthalein end point when NaOH is neutralised and carbonate has become hydrogencarbonate ; Methyl orange end point when hydrogencarbonate is neutralised, and the volume between gives the carbonate
+!: "The first titre is all sodium hydroxide." At the phenolphthalein end point the carbonate has also taken one mole of acid, to become hydrogencarbonate, so its share must be subtracted.
+MS1@2: In a double titration of NaOH and Na₂CO₃ with HCl, which statements are correct? | At the phenolphthalein end point the carbonate has been converted to hydrogencarbonate ; The volume between the two end points corresponds to the moles of Na₂CO₃ | At the phenolphthalein end point all the carbonate has become carbon dioxide ; Methyl orange is added first because it changes colour at a higher pH | Phenolphthalein changes near pH 8.3, when NaOH is neutralised and CO₃²⁻ has become HCO₃⁻. The extra acid to the methyl orange end point, near pH 4, neutralises the HCO₃⁻, one mole per mole of carbonate.
+K: In a **double titration**, the **phenolphthalein** titre neutralises NaOH and turns CO₃²⁻ into HCO₃⁻, and the extra acid to the **methyl orange** end point equals the moles of Na₂CO₃.
+EXAM3#chemistry-u21-219-e1@1: Explain why a back titration is used to find the purity of calcium carbonate, and outline the method. | 3 | Calcium carbonate is insoluble in water and reacts slowly, so it cannot be titrated directly. A known excess of hydrochloric acid of known concentration is added and left to react completely. The excess acid is then titrated with standard sodium hydroxide, and the acid that reacted is found by subtraction. | Insoluble (or slow reaction), so it cannot be titrated directly ; Add a known excess of acid of known concentration ; Titrate the excess acid with standard alkali and subtract | Titrating the solid directly with acid ; Adding an unmeasured volume of acid ; Titrating the calcium carbonate with sodium hydroxide |  | The word excess, with a known amount, is essential: the method only works if all of the solid reacts and the acid added is measured.
+EXAM4#chemistry-u21-219-e2@1: A 1.00 g sample of impure calcium carbonate reacts with 50.0 cm³ of 0.500 mol dm⁻³ HCl. The excess acid needs 14.0 cm³ of 0.400 mol dm⁻³ NaOH. Calculate the percentage purity of the calcium carbonate (Mr = 100.1). | 4 | HCl added = 0.500 × 0.0500 = 0.0250 mol. Excess HCl = 0.400 × 0.0140 = 0.00560 mol. HCl reacted = 0.0194 mol, so CaCO₃ = 0.00970 mol. Mass = 0.00970 × 100.1 = 0.971 g, so the purity is 97.1%. | HCl added = 0.0250 mol and excess = 0.00560 mol ; HCl reacted = 0.0194 mol ; CaCO₃ = 0.00970 mol (1 : 2 ratio) ; Purity = 97.1% | Forgetting to halve the moles of acid ; Using the excess acid as the acid that reacted ; Dividing by the mass of pure calcium carbonate |  | Award marks for correct working carried forward if an earlier step is wrong.
+EXAM4#chemistry-u21-219-e3@2: A 25.0 cm³ portion of a mixture of NaOH and Na₂CO₃ is titrated with 0.200 mol dm⁻³ HCl. The phenolphthalein end point is at 20.00 cm³ and a further 5.00 cm³ reaches the methyl orange end point. Calculate the concentrations of Na₂CO₃ and NaOH. | 4 | Moles of HCl between end points = 0.200 × 0.00500 = 1.00 × 10⁻³ mol, which equals the moles of Na₂CO₃, so [Na₂CO₃] = 0.0400 mol dm⁻³. Acid used for NaOH = 20.00 − 5.00 = 15.00 cm³ = 3.00 × 10⁻³ mol, so [NaOH] = 0.120 mol dm⁻³. | Moles of Na₂CO₃ = 1.00 × 10⁻³ ; [Na₂CO₃] = 0.0400 mol dm⁻³ ; NaOH titre = 15.00 cm³ (3.00 × 10⁻³ mol) ; [NaOH] = 0.120 mol dm⁻³ | Using the whole 20.00 cm³ for NaOH ; Doubling the second titre for the carbonate ; Dividing by the wrong volume |  | The second volume gives the carbonate directly, and it must be subtracted from the first titre to find the NaOH.
+EV: established | A back titration adds a known excess of reagent and titrates the excess to find the amount of an insoluble or slow-reacting substance.
+EV: established | With phenolphthalein and then methyl orange, the titration of NaOH and Na₂CO₃ with HCl shows two end points.
+T: Back titration | A titration in which a known excess of reagent is added and the amount left over is then titrated
+T: Excess | More of a reagent than is needed to react completely
+T: Percentage purity | The mass of the pure substance in a sample as a percentage of the sample's mass
+T: Double titration | A titration with two indicators that gives two end points, used to analyse a mixture
+T: End point | The point in a titration at which the indicator changes colour
+T: Indicator | A substance whose colour depends on pH, used to show the end point of a titration
+Q: When is a back titration used? | When the substance is insoluble, reacts slowly or gives no clear end point.
+Q: How are the moles of acid that reacted found in a back titration? | Moles added minus moles left in excess.
+Q: What has happened at the phenolphthalein end point in a NaOH/Na₂CO₃ titration? | NaOH is neutralised and Na₂CO₃ has become NaHCO₃.
+Q: What does the extra acid to the methyl orange end point measure? | The moles of Na₂CO₃ in the mixture.
+SUM: A back titration adds a known excess of acid to an insoluble base and titrates the leftover acid to find the amount that reacted.
+SUM: In a double titration of NaOH and Na₂CO₃, the volume between the two end points gives the carbonate and the rest of the first titre gives the hydroxide.
+SRC: CCEA, GCE Chemistry specification, unit A2 3, section 5.3 on volumetric analysis | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCE/GCE%20Chemistry%20%282016%29/GCE%20Chemistry%20%282016%29-specification-Standard_2.pdf
+SRC: Eduqas, A level Chemistry specification, component 2, statement C2.1.15 | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
 
 ## Reactions of metal ions in solution
 TIER: AI-checked
@@ -20119,6 +20827,58 @@ SUM: Indicators change colour because gaining or losing H⁺ alters the extent o
 SRC: CCEA, GCE Chemistry specification, sections 5.7.9 and 5.7.10 on aromatic amines and colour | standard | 2026-12-16 | https://ccea.org.uk/downloads/docs/Specifications/GCE/GCE%20Chemistry%20%282016%29/GCE%20Chemistry%20%282016%29-specification-Standard_2.pdf
 SRC: Cambridge International, AS & A Level Chemistry (9701) syllabus, sections 32.2 and 34.2 | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
 SRC: Eduqas, A level Chemistry specification, topic OA3 "Aromatic compounds and amines" | standard | 2026-12-16 | https://www.eduqas.co.uk/media/jeonnzfj/eduqas-a-level-chemistry-spec-from-2015-e-01.pdf
+
+## Phenol: bromination and acidity
+TIER: AI-checked
+S: Phenol has an OH group joined straight to a benzene ring, and that changes both the ring and the OH. The ring becomes far more reactive, so phenol decolourises bromine water at room temperature with no catalyst. The OH becomes more acidic than in water or ethanol, so phenol reacts with sodium hydroxide. Both changes come from the same cause: a lone pair on oxygen spreads into the ring's delocalised electrons.
+LV: A level · AS and A level
+O: Describe the reaction of phenol with bromine water to give 2,4,6-tribromophenol, and explain why phenol reacts more readily than benzene
+O: Explain why phenol is acidic, and why water, phenol and ethanol differ in acidity
+REQ: cambridge-cambridge-a-level-chemistry-9701:32.2.7 @1,2
+H: Bromination of phenol @1
+HOOK: Shake bromine water with benzene and the orange colour simply moves into the benzene layer. Add it to phenol solution and the colour vanishes at once and a white solid appears. Before you read on, think: what about the OH group could make the ring so much more reactive?
+P: A level only: phenol reacts with **bromine water**, Br₂(aq), at room temperature without a catalyst. The orange colour disappears and a **white precipitate** of **2,4,6-tribromophenol** forms: C₆H₅OH + 3Br₂ → C₆H₂Br₃OH + 3HBr. Three hydrogens on the ring, at positions 2, 4 and 6, are substituted. Benzene, by contrast, reacts only with pure bromine and a halogen carrier such as FeBr₃.
+P: The difference comes from the oxygen. A **lone pair** on the oxygen atom overlaps with the ring's π system and is partly **delocalised** into the ring. This raises the **electron density** of the ring, especially at positions 2, 4 and 6, so the ring can polarise a bromine molecule itself and attract its δ+ end, with no catalyst needed.
+- The same effect lets phenol be nitrated by **dilute nitric acid** at room temperature, giving 2-nitrophenol and 4-nitrophenol, while benzene needs concentrated nitric and sulfuric acids at about 50 °C
+DNEED: The structure of phenol with an arrow showing an oxygen lone pair overlapping into the ring's π system, and positions 2, 4 and 6 marked as electron-rich
+DNEED: The equation for phenol and three Br₂ giving 2,4,6-tribromophenol and three HBr, drawn with skeletal structures, beside a tube showing a white precipitate
+M1@1: What is seen when bromine water is added to aqueous phenol? | It decolourises and a white solid forms | The mixture turns violet and stays clear | Bubbles of hydrogen gas are given off | Nothing happens until a catalyst is added | Phenol decolourises bromine water at room temperature, forming a white precipitate of 2,4,6-tribromophenol.
+!: "Phenol reacts with bromine by addition, like an alkene." The ring keeps its delocalised system: hydrogen atoms are substituted, and HBr is the other product.
+M2@1: Why does phenol react with bromine water when benzene does not? | A lone pair on oxygen is delocalised into the ring, raising its electron density | The OH group makes the ring electron-poor, so it attracts bromide ions | Phenol has localised C=C double bonds that bromine adds across | The OH group acts as a halogen carrier catalyst | The oxygen lone pair feeds electron density into the ring, which can then polarise Br₂ and react without a catalyst. The ring stays delocalised, and the mechanism is electrophilic substitution.
+K: Phenol reacts with **bromine water** at room temperature to give a white precipitate of **2,4,6-tribromophenol**, because the oxygen **lone pair** is delocalised into the ring, raising its electron density.
+H: The acidity of phenol @2
+P: A level only: phenol is a **weak acid**: C₆H₅OH ⇌ C₆H₅O⁻ + H⁺. It reacts with sodium hydroxide to form sodium phenoxide and water, C₆H₅OH + NaOH → C₆H₅O⁻Na⁺ + H₂O, but it is too weak an acid to release carbon dioxide from carbonates. Ethanol is too weak an acid to react with sodium hydroxide at all, though both react with sodium metal.
+P: The order of acidity is **phenol > water > ethanol**. Each acid's strength depends on how stable its negative ion is:
+- **Phenoxide ion**: the negative charge on oxygen is delocalised into the benzene ring, spreading it out and stabilising the ion, so phenol ionises more than water
+- **Hydroxide ion**: the charge stays on the oxygen, with no spreading
+- **Ethoxide ion**: the ethyl group pushes electron density towards the oxygen (a positive inductive effect), concentrating the negative charge, which destabilises the ion, so ethanol ionises less than water
+DNEED: The phenoxide, hydroxide and ethoxide ions side by side, with the negative charge spread into the ring for phenoxide, kept on oxygen for hydroxide, and concentrated by an arrow from the ethyl group for ethoxide
+M1@2: Which reagent reacts with phenol but not with ethanol? | Sodium hydroxide solution | Sodium metal | Oxygen on burning | Sodium chloride solution | Phenol is acidic enough to react with sodium hydroxide, forming sodium phenoxide. Both react with sodium metal and both burn.
+SA3@2: Explain why phenol reacts with sodium hydroxide but does not release carbon dioxide from sodium carbonate. | Phenol is a weak acid: its phenoxide ion is stabilised by delocalisation of the charge into the ring, so it is acidic enough to be neutralised by a strong base like hydroxide. It is still a weaker acid than carbonic acid, so it cannot protonate carbonate ions to give carbon dioxide. | Phenol is a weak acid because the phenoxide charge is delocalised ; Acidic enough to react with a strong base such as hydroxide ; Weaker than carbonic acid, so no carbon dioxide from carbonate
+!: "Phenol is acidic because it has an OH group." Ethanol and water also have O–H bonds; phenol is more acidic because its negative ion is stabilised by delocalisation into the ring.
+MS1@2: Which statements about the acidity of phenol, water and ethanol are correct? | Phenol is more acidic than water because the phenoxide charge is delocalised into the ring ; Ethanol is less acidic than water because the ethyl group donates electron density to the oxygen | Ethanol is the most acidic because it has the most hydrogen atoms ; Phenol reacts with sodium carbonate to give carbon dioxide | The order is phenol > water > ethanol, set by the stability of each negative ion. Phenol is too weak an acid to release CO₂ from carbonates.
+K: Acidity is **phenol > water > ethanol**: the **phenoxide** charge is delocalised into the ring and stabilised, while the ethyl group's **positive inductive effect** destabilises the ethoxide ion.
+EXAM3#chemistry-u21-220-e1@1: Describe what is seen when bromine water is added to aqueous phenol, and write an equation for the reaction. | 3 | The orange bromine water is decolourised and a white precipitate forms. The balanced equation gives 2,4,6-tribromophenol and 3HBr: C₆H₅OH + 3Br₂ → C₆H₂Br₃OH + 3HBr, where the product is 2,4,6-tribromophenol. | Bromine water decolourised ; White precipitate ; Correct balanced equation giving 2,4,6-tribromophenol and 3HBr | Saying a catalyst is needed ; Showing only one bromine substituted ; Showing bromine adding across the ring |  | Three bromine atoms are substituted, so three Br₂ molecules react and three HBr form.
+EXAM3#chemistry-u21-220-e2@1: Explain why phenol reacts with bromine more readily than benzene does. | 3 | A lone pair on the oxygen atom overlaps with the π system of the ring and is partly delocalised into it. This increases the electron density of the ring, especially at positions 2, 4 and 6. So the ring is more attractive to electrophiles and can polarise Br₂ without a halogen carrier. | Oxygen lone pair delocalised into the ring ; Increased electron density in the ring ; → Ring attracts or polarises the electrophile (Br₂) more, so no catalyst is needed | Saying the OH group withdraws electrons ; Saying phenol has C=C double bonds ; Describing a nucleophilic mechanism |  | The marks build in a chain: lone pair, more electron density, then easier attack by the electrophile.
+EXAM4#chemistry-u21-220-e3@2: Explain the order of acidity of water, phenol and ethanol. | 4 | Phenol is the most acidic, then water, then ethanol. In the phenoxide ion the negative charge on oxygen is delocalised into the ring, which stabilises the ion, so phenol ionises more readily than water. In the ethoxide ion the ethyl group donates electron density to the oxygen, which concentrates the charge and destabilises the ion. So ethanol ionises less than water. | Order phenol > water > ethanol ; Phenoxide charge delocalised into the ring, stabilising the ion ; Ethyl group is electron-donating (positive inductive effect) ; Ethoxide charge more concentrated, so less stable, less ionisation | Putting ethanol above water ; Explaining in terms of the strength of the O–H bond alone ; Saying phenol is a strong acid |  | Each explanation must be about the stability of the negative ion formed, compared with the hydroxide ion.
+EV: established | Phenol reacts with bromine water at room temperature to give 2,4,6-tribromophenol, because the oxygen lone pair activates the ring.
+EV: established | The order of acidity is phenol > water > ethanol, explained by the stability of the anions.
+T: Phenol | C₆H₅OH, a compound with an OH group joined directly to a benzene ring
+T: 2,4,6-Tribromophenol | The white solid formed when phenol reacts with bromine water
+T: Electron density | How concentrated the electrons are in a region of a molecule
+T: Phenoxide ion | C₆H₅O⁻, the negative ion formed when phenol loses a hydrogen ion
+T: Delocalisation | The spreading of electrons, or of a charge, over several atoms
+T: Positive inductive effect | The pushing of electron density by an alkyl group towards the atom it is bonded to
+Q: What forms when phenol reacts with bromine water? | A white precipitate of 2,4,6-tribromophenol, with HBr.
+Q: Why is no catalyst needed to brominate phenol? | The oxygen lone pair raises the ring's electron density, so it polarises Br₂ itself.
+Q: Put water, phenol and ethanol in order of acidity. | Phenol > water > ethanol.
+Q: Why is phenol more acidic than water? | The negative charge of the phenoxide ion is delocalised into the ring.
+Q: Why is ethanol less acidic than water? | The ethyl group donates electrons, destabilising the ethoxide ion.
+SUM: Phenol is brominated by bromine water at room temperature to give white 2,4,6-tribromophenol.
+SUM: The oxygen lone pair is delocalised into the ring, raising its electron density, so phenol reacts more readily than benzene.
+SUM: Acidity is phenol > water > ethanol, because the phenoxide ion is stabilised and the ethoxide ion destabilised.
+SRC: Cambridge International, AS & A Level Chemistry (9701) syllabus, section 32.2 "Phenol" | standard | 2026-12-16 | https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf
+SRC: OpenStax, Organic Chemistry, section 17.2 "Properties of Alcohols and Phenols" | secondary | 2026-12-16 | https://openstax.org/books/organic-chemistry/pages/17-2-properties-of-alcohols-and-phenols
 
 ## Condensation polymers and the disposal of polymers
 TIER: AI-checked
