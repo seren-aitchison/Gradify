@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "prediction-error": {
+    e: "A monkey expects juice after a light. If it gets more than expected, dopamine neurons fire strongly; if the juice is missing, their firing dips. Learning is driven by these errors, as in the Rescorla–Wagner model.",
+    m: "Thinking learning happens simply from repeated pairing. Little is learned when outcomes are fully predicted; surprise drives learning.",
+    x: "Explain prediction error in classical conditioning and reinforcement learning, and apply it to teaching, such as asking pupils to predict before revealing answers.",
+    q: [["What is the Rescorla–Wagner model?", "A model in which associations change in proportion to the prediction error."],
+      ["How can teachers use prediction error?", "Asking for predictions before demonstrations makes surprising outcomes more memorable."]],
+  },
+  preparedness: {
+    e: "People develop phobias of snakes and spiders far more often than of cars or plug sockets, even though the latter are more dangerous today. Seligman argued we are biologically prepared to fear threats from our evolutionary past.",
+    m: "Assuming any fear can be learned equally easily. Preparedness suggests some associations are learned faster and are harder to extinguish.",
+    x: "Use preparedness to evaluate behaviourist explanations of phobias, citing studies such as Öhman's and Cook and Mineka's monkeys.",
+    q: [["What did Cook and Mineka find?", "Monkeys learned to fear toy snakes from videos but not flowers."],
+      ["How does it challenge behaviourism?", "It shows learning is shaped by biology, not just by experience."]],
+  },
+  "quasi-experiment": {
+    e: "A researcher compares exam scores of pupils in a school that introduced a four-day week with those in a similar school that did not. Pupils cannot be randomly allocated, so other differences between schools may explain results.",
+    m: "Drawing firm causal conclusions. Without random allocation, confounding variables can explain differences between groups.",
+    x: "Identify quasi-experiments, evaluate their validity, and describe designs such as non-equivalent control groups and difference-in-differences.",
+    q: [["Why use a quasi-experiment?", "When random allocation is impossible, unethical or impractical."],
+      ["How is it different from a natural experiment?", "In a natural experiment, the intervention is not controlled by the researcher at all."]],
+  },
+  "random-allocation": {
+    e: "In a trial of a revision app, 200 students are randomly assigned by computer to use the app or not. Randomness spreads factors such as ability and motivation evenly, so differences in results can be attributed to the app.",
+    m: "Confusing random allocation with random sampling. Sampling is about who takes part; allocation is about which condition they are in.",
+    x: "Explain how random allocation controls participant variables, and how it supports causal conclusions in experiments and RCTs.",
+    q: [["What is the difference between random sampling and random allocation?", "Sampling picks participants from a population; allocation assigns them to conditions."],
+      ["Does random allocation guarantee equal groups?", "No, but large samples make major differences unlikely."]],
+  },
+  shaping: {
+    e: "Skinner taught pigeons to turn in a circle by rewarding small turns, then larger turns, until only a full circle earned food. Teachers shape handwriting by praising closer approximations to neat letters.",
+    m: "Waiting for the full target behaviour before rewarding. If it rarely or never occurs, there is nothing to reinforce.",
+    x: "Explain shaping within operant conditioning, give real examples, and evaluate its use in education and therapy.",
+    q: [["What is a successive approximation?", "A step closer to the target behaviour that is reinforced."],
+      ["Where is shaping used?", "Animal training, speech therapy, teaching skills and behaviour support."]],
+  },
+  doi: {
+    e: "A journal article might have the DOI 10.1037/0003-066X.55.1.68. Adding it to a reference lets readers find the article permanently, even if the publisher's website changes.",
+    m: "Using a database or library link instead of the DOI. These often expire or need a login; the DOI is stable.",
+    x: "Include DOIs in references in styles such as APA 7th, written as https://doi.org/ followed by the identifier.",
+    q: [["How do I find a DOI?", "On the article's first page, the journal's website, or by searching Crossref."],
+      ["Do books have DOIs?", "Some do, especially academic e-books and chapters."]],
+  },
+  "double-barrelled-question": {
+    e: "A survey asks: how satisfied are you with your course content and teaching? A student who likes the content but not the teaching cannot answer accurately. Splitting it into two questions fixes the problem.",
+    m: "Combining questions to make a survey shorter. The results become uninterpretable because you cannot tell which part people answered.",
+    x: "Identify double-barrelled, leading and loaded questions in surveys, and redesign them to improve validity.",
+    q: [["How do you spot one?", "Look for the word and joining two different topics."],
+      ["What is a leading question?", "One that suggests the expected answer."]],
+  },
+  "reference-manager": {
+    e: "A student saves articles to Zotero as they research, adding notes and tags. When writing, a plugin inserts citations and builds the reference list in APA or Harvard style automatically.",
+    m: "Trusting the output completely. Imported details can be wrong or incomplete, so check author names, dates and capitalisation.",
+    x: "Use tools such as Zotero, Mendeley or EndNote to organise sources, avoid plagiarism and produce consistent reference lists.",
+    q: [["Which reference managers are free?", "Zotero is free and open source; Mendeley has a free version."],
+      ["When should I start using one?", "At the start of research, so every source is saved as you go."]],
+  },
+  retraction: {
+    e: "Wakefield's 1998 paper claiming a link between the MMR vaccine and autism was retracted by The Lancet in 2010 after it was found to be fraudulent. It had already damaged vaccination rates.",
+    m: "Citing retracted papers as valid evidence. Check databases such as Retraction Watch before relying on a source.",
+    x: "Explain reasons for retraction, its role in research integrity, and why retracted papers continue to be cited.",
+    q: [["Why are papers retracted?", "Fraud, plagiarism, serious errors or ethical problems."],
+      ["Is a correction the same?", "No. A correction fixes errors without withdrawing the paper."]],
+  },
+  "social-constructionism": {
+    e: "Social constructionists argue that mental illness diagnoses reflect social norms: homosexuality was classed as a mental disorder until 1973. Concepts such as childhood and race are also seen as socially produced.",
+    m: "Concluding that constructed means unreal. Social constructs have real consequences, such as discrimination or access to treatment.",
+    x: "Apply social constructionism to health, crime, gender or research, and compare it with positivist approaches.",
+    q: [["How does it view knowledge?", "As produced through social processes and language, not simply discovered."],
+      ["What is a criticism?", "It may downplay biological or material realities, such as physical illness."]],
+  },
+};
