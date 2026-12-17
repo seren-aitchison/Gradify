@@ -30,7 +30,7 @@ export const DEPTH = {
   },
   scid: {
     e: "Children with SCID get severe infections from infancy. Some forms have been treated with gene therapy, inserting a working copy of the gene into their own bone marrow stem cells.",
-    m: "Confusing SCID with HIV/AIDS. SCID is inherited; AIDS is acquired from a virus.",
+    m: "Confusing SCID with HIV and AIDS. SCID is inherited and present from birth; AIDS is acquired later, when HIV destroys helper T cells.",
     x: "Use SCID as an example of gene therapy, evaluating its success and the early risk that viral vectors caused leukaemia.",
     q: [["How is SCID treated?", "Usually with a bone marrow transplant; some types with gene therapy."],
       ["Why is SCID called bubble boy disease?", "David Vetter lived in a sterile plastic bubble in the 1970s and 1980s to avoid infection."]],
