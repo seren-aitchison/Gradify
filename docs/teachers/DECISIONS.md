@@ -14,7 +14,7 @@ These are the audit items I did not build, because each one commits you legally,
 
 ## To do on the real Supabase project (reminder)
 Nothing below has been applied yet; this session couldn't reach the project. Run in this order:
-1. `supabase db push`: applies every pending migration, up to `20261231350000_schools.sql` (includes `20261231230000_delete_my_account.sql`).
+1. `supabase db push`: applies every pending migration, up to `20261231360000_school_analytics.sql` (includes `20261231230000_delete_my_account.sql`).
 2. `supabase functions deploy delete-account`.
 Until step 1 is done, the newest class screens (copy a class, opens-on date, student questions, game tasks) and "Delete my account" will show errors.
 
@@ -107,3 +107,10 @@ The activity log records task, student, feedback, setting and assistant changes 
 - An admin can **move a class** to another teacher in the school (for example when someone leaves); it is logged in the class's activity log. A teacher who leaves or is removed keeps their classes, which are unlinked.
 - A school needs at least one admin. Schools per creator capped at 3, 200 people per school, 5 open invites.
 - Not built: bulk invite from an email list (needs sending email), seat licences (phase 9 billing), school-wide analytics (phase 7), SSO (phase 12). Sign-in is the existing account sign-in.
+
+## School analytics
+
+- Classes carry a subject, year group and department (free text, set by the class's teacher or a co-teacher). Admins group by them. Unset shows as "Not set".
+- "Needs attention" is deliberately simple and explained on screen: under 50% across at least two tasks, or nothing handed in for 14 days in a class with two or more tasks.
+- **Privacy:** admins get counts for every class. They get student nicknames only for classes whose teacher ticked "let school admins see nicknames". Each teacher always sees their own list with names. Nothing about individual results leaves the class.
+- Analytics are computed on request, from the existing results, so there is nothing extra to keep in sync.

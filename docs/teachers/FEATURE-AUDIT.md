@@ -85,7 +85,7 @@
 | DfE filtering and monitoring compatibility; no third-party trackers on student pages | 🟡 | P0 |
 | Safeguarding: report a concern from a student name/message; profanity filter on all free text | 🟡 (names only) | P0 |
 | Accessibility statement (WCAG 2.2 AA), VPAT | 🟡 (docs/ACCESSIBILITY.md) | P0 |
-| School-wide analytics: department, year group, subject, intervention lists | ❌ | P1 |
+| School-wide analytics: department, year group, subject, intervention lists | ✅ (admin tables by department, year group and subject with classes, students, average, share active in 14 days and number needing attention; 8-week trend; intervention list: counts for every class, nicknames only where the teacher opts in; each teacher also gets their own list across classes) | P1 |
 | Audit log; export all data | ✅ (log of task, student, feedback, setting and assistant changes, kept by the database; one-click JSON export of everything a teacher holds) | P1 |
 | Uptime/status page; SLA; support route | ❌ | P1 |
 | Invoice / purchase-order billing and a quote page | ❌ | P0 sales |
