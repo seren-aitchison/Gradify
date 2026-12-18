@@ -7,7 +7,7 @@ import * as THREE from "../vendor/three/three.module.min.js";
 import { GLTFLoader } from "../vendor/three/addons/GLTFLoader.js";
 import { MeshoptDecoder } from "../vendor/three/addons/meshopt_decoder.module.js";
 
-export const ATTRIBUTION = "Anatomy: BodyParts3D © The Database Center for Life Science (CC BY 4.0), modified by open-anatomy-3d (CC BY 4.0) and Gradify. Male muscles, HD skull and teeth: Z-Anatomy (CC BY-SA 4.0).";
+export const ATTRIBUTION = "Anatomy: BodyParts3D © The Database Center for Life Science (CC BY 4.0), modified by open-anatomy-3d (CC BY 4.0) and Gradify. Muscles, HD skull and teeth: Z-Anatomy (CC BY-SA 4.0).";
 const base = new URL("../vendor/anatomy/", import.meta.url);
 let hdLoading = null;
 const loading = {};   // the loaded model for each sex: "male" | "female"

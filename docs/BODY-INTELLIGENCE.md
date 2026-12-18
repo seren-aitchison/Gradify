@@ -152,13 +152,14 @@ model with every muscle and the head skin under 24k triangles Loop-subdivided on
 (`wantsHD()`; `?hd=0` forces the standard file). Subdivision rounds silhouettes and removes faceting; it cannot add
 detail the scan never had (no tendons, fascia or skin texture).
 
-### Z-Anatomy muscle layer (male, CC BY-SA 4.0)
+### Z-Anatomy muscle layer (both sexes, CC BY-SA 4.0)
 
-`anatomy-male-smooth.glb` swaps all 41 muscle meshes for Z-Anatomy's individually modelled muscles
+`anatomy-<sex>-smooth.glb` swaps all 41 muscle meshes for Z-Anatomy's individually modelled muscles
 (`scripts/build-anatomy-zmuscles.sh` → `scripts/blender/build-muscles.py`, then `scripts/build-anatomy-smooth.sh`).
 Z-Anatomy objects are grouped into the same catalog keys (`back_muscles_l`, `quadriceps_r`…), so selection, ranks and
 the exercise → muscle map are unchanged. Result: separate pec, abs with the linea alba, individual quad heads, glutes,
 lats, calves. 900k triangles for the layer (Z-Anatomy has 1.57M; the build decimates to a budget). Left out: facial, eye,
-tongue and throat muscles, fascia, bursae and ligaments. The female file has no Z-Anatomy content (CC BY 4.0); a
-female equivalent needs a female source with named muscles. Licence: the male file is CC BY-SA 4.0 (see
-`kit/vendor/anatomy/LICENSE-MODELS.md`). Memory: the Blender step needs about 12 GB; run it alone.
+tongue and throat muscles, fascia, bursae and ligaments. No free female muscle set exists (Z-Anatomy and
+BodyParts3D are male; female muscle models are paid marketplace assets), so the female is the same muscles warped
+onto the female body (`scripts/warp-zmuscles-female.py`): female proportions, male musculature. Licence: both
+smooth files are CC BY-SA 4.0 (see `kit/vendor/anatomy/LICENSE-MODELS.md`). Memory: the Blender step needs about 12 GB; run it alone.

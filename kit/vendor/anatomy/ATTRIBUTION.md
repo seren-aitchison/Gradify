@@ -76,11 +76,11 @@ fitted onto `anatomy-male.glb` with one similarity transform (scale 1.022),
 welded, subdivided once (Catmull-Clark), given weighted normals, merged into
 one mesh per structure, and compressed with gltfpack (`EXT_meshopt_compression`).
 
-## Muscle layer — `anatomy-male-smooth.glb` (CC BY-SA 4.0)
+## Muscle layer — `anatomy-male-smooth.glb` and `anatomy-female-smooth.glb` (CC BY-SA 4.0)
 
-The male model Gradify loads on capable devices (`kit/models/anatomy-glb.js`, `wantsHD()`) replaces all 41 muscle
-meshes of `anatomy-male.glb` with the individual muscles of Z-Anatomy. That file therefore combines CC BY material
-(BodyParts3D, open-anatomy-3d) with CC BY-SA material and is **shared under CC BY-SA 4.0**.
+The models Gradify loads on capable devices (`kit/models/anatomy-glb.js`, `wantsHD()`) replace all 41 muscle meshes
+of the standard model with the individual muscles of Z-Anatomy. Those files therefore combine CC BY material
+(BodyParts3D, open-anatomy-3d, MakeHuman CC0, HRA) with CC BY-SA material and are **shared under CC BY-SA 4.0**.
 
 > Muscles: Z-Anatomy (Gauthier Kervyn, Marcin Zielinski),
 > https://github.com/Z-Anatomy/Models-of-human-anatomy, CC BY-SA 4.0, derived
@@ -93,4 +93,7 @@ bursa, ligament and tendon-sheath objects left out) were grouped into the catalo
 standard model with one similarity transform (scale 1.007), welded, decimated to a budget of 900,000 triangles,
 shaded smooth, given baked cavity and occlusion shading, and compressed with gltfpack. The other structures in the
 file (bones, organs, vessels, skin) are the standard model's, smoothed by one level of Loop subdivision where coarse.
-The female file (`anatomy-female-smooth.glb`) contains no Z-Anatomy material and stays CC BY 4.0.
+The female file has the same muscles warped onto the female body: a thin-plate-spline fitted on the bounding boxes of
+the 125 structures the two models share (`scripts/warp-zmuscles-female.py`, median box error 11 mm). It is a
+female-proportioned version of the male musculature, not female-specific anatomy. The standard files
+(`anatomy-male.glb`, `anatomy-female.glb`) stay CC BY 4.0.
