@@ -169,3 +169,9 @@ The activity log records task, student, feedback, setting and assistant changes 
 - **Only one specification has a point list so far:** AQA GCSE Biology 8461. Another is one data file in `kit/specs/` plus one line in its index, and needs the same check. Teachers can still type any tag (for example `OCR J247 3.1`); it is counted in the topic averages but not in a coverage panel.
 - **Not built:** a bank of exam-style questions (board-owned past-paper questions cannot be copied; needs original questions written and checked), board-specific mark scheme tools, and reading specification text from board websites.
 - No database change, so no new migration (newest is still `20261231410000_class_digest.sql`).
+
+## Presenting a lesson
+
+- **Built:** "Present a lesson" in each class. The teacher types slides (a line of `---` between them, first line is the title) and can add the cards of any of their sets, whose answers show on tap. The presenter fills the screen with large type (six sizes), a dark or light high-contrast screen, a blank-screen key, a countdown timer (1, 2, 5, 10 minutes, announced to screen readers when time is up), a student picker that doesn't repeat until everyone has had a turn, and random groups. All controls work by keyboard and by button.
+- **Privacy:** student nicknames are used only on the teacher's own screen for the picker and groups. Nothing is sent anywhere; typed slides are saved only in this browser, per class.
+- **Not built:** images or video on slides, lessons saved to the account or shared between devices, and slides where students answer from their own devices (the live game does that; joining the two is a bigger design). No database change.

@@ -184,6 +184,11 @@ export async function renderClass(view, c, api, id) {
       <label class="field"><span>Message to the class (students see it at the top)</span><textarea id="cl-ann" maxlength="500" rows="2" placeholder="e.g. Quiz on Friday. Do the cells set twice.">${esc(d.announcement || "")}</textarea></label>
       <label class="field" style="flex-direction:row;gap:8px;align-items:center"><input id="cl-lock" type="checkbox"${d.locked ? " checked" : ""}> <span>Lock the class: nobody new can join</span></label>
       <p>${btn("Save", 'type="submit"', true)} ${btn("Get a new join code", 'data-act="newcode"')} ${btn("Copy this class for next term", 'data-act="dup"')}</p><p id="cl-umsg" class="sub" aria-live="polite"></p></form>${posts.length > 1 ? `<details><summary>Earlier messages (${posts.length})</summary><ul class="cl-list">${posts.map((x) => `<li><span class="sub">${esc(String(x.at).slice(0, 10))}</span> ${esc(x.body)}</li>`).join("")}</ul></details>` : ""}</details>
+    ${`<details class="panel glass cl-set" id="cl-presbox"><summary><b>Present a lesson</b> <span class="sub">whiteboard slides, timer, pick a student, groups</span></summary>
+      <form id="cl-pres"><label class="field"><span>Your slides (optional). Separate slides with a line of ---. The first line of each is its title.</span><textarea id="cl-prtext" rows="5" maxlength="6000" placeholder="Starter: what is osmosis?&#10;Write what you remember.&#10;---&#10;Today's aim&#10;Explain osmosis using the word water potential."></textarea></label>
+      <label class="field"><span>Then add cards from one of your sets (answers show on tap)</span><select id="cl-prset"><option value="">No cards</option>${docs.map((x) => `<option value="${esc(x.id)}">${esc(x.title)}</option>`).join("")}</select></label>
+      <p>${btn("Start presenting", 'type="submit"', true)}</p><p id="cl-prmsg" class="sub" aria-live="polite">Student nicknames are used only on your screen for picking and groups. Keys: arrows, space, R reveal, B blank, T timer, P pick, G groups, Esc leave.</p></form></details>
+    `}
     ${d.role === "assistant" ? "" : `<details class="panel glass cl-set" id="cl-seatbox"><summary><b>Seating plans</b> <span class="sub">drag students onto desks, pairs, tables, random, print</span></summary><div id="cl-seat"></div></details>
     <details class="panel glass cl-set"><summary><b>Staff</b> <span class="sub">${mate.staff.length} besides the owner</span></summary>
       <ul class="cl-list">${mate.staff.map((a) => `<li>${esc(a.who)} <span class="cl-chip">${a.role === "co-teacher" ? "Co-teacher" : "Assistant"}</span> <span class="sub">since ${esc(String(a.since).slice(0, 10))}</span>${own ? ` ${btn(a.role === "co-teacher" ? "Make assistant" : "Make co-teacher", `data-setrole="${esc(a.user)}" data-to="${a.role === "co-teacher" ? "assistant" : "co-teacher"}"`)}${a.role === "co-teacher" ? ` ${btn("Hand the class over", `data-handover="${esc(a.user)}"`)}` : ""} ${btn("Remove", `data-rmstaff="${esc(a.user)}"`)}` : ""}</li>`).join("") || `<li class="sub">None yet.</li>`}</ul>
@@ -229,6 +234,15 @@ export async function renderClass(view, c, api, id) {
   const cov = $("#cl-speccov");
   if (cov) import("../specs/index.js").then(async ({ SPECS }) => { const { specsInUse, specCoverage } = await import("../data/exam-boards.js"); const used = specsInUse(d, SPECS); if (!used.length) return;
     cov.innerHTML = used.map((sp) => `<div class="panel glass"><h3>${esc(sp.title)} coverage</h3><p class="sub">Which parts of the specification your tagged tasks reach, and how the class did. Based on Gradify's own summary of the points.</p><ul class="cl-tags">${specCoverage(d, sp).map((t) => `<li><b>${esc(t.id)} ${esc(t.title)}</b> <span class="cl-meter" role="img" aria-label="${t.avg ?? 0} percent"><i style="width:${t.avg ?? 0}%"></i></span> <span class="sub">${t.tagged} of ${t.points} points tagged${t.avg != null ? ` · ${t.avg}% average` : ""}</span>${t.untagged.length && t.tagged ? `<details><summary class="sub">${t.untagged.length} not tagged yet</summary><ul>${t.untagged.map((u) => `<li class="sub">${esc(u.id)} ${esc(u.title)}</li>`).join("")}</ul></details>` : ""}</li>`).join("")}</ul></div>`).join(""); }).catch(() => {});
+  $("#cl-pres")?.addEventListener("submit", async (e) => {
+    e.preventDefault(); const set = $("#cl-prset").value, text = $("#cl-prtext").value;
+    try { localStorage.setItem(`gradify.present.${id}`, text); } catch {}
+    const cards = set ? (await c.store.listCards({ documentId: set })).filter((k) => k.front && k.back) : [];
+    const { buildSlides } = await import("../data/presenter.js"), slides = buildSlides({ text, cards });
+    if (!slides.length) { $("#cl-prmsg").textContent = "Add some slides or pick a set first."; return; }
+    const { present } = await import("./present-view.js"); present({ title: d.name || "Lesson", slides, names: d.students.map((s) => s.nick) });
+  });
+  { const pt = $("#cl-prtext"); if (pt) try { pt.value = localStorage.getItem(`gradify.present.${id}`) || ""; } catch {} }
   $("#cl-roster").addEventListener("submit", async (e) => {
     e.preventDefault(); const f = e.target, names = parseRoster(f.names.value), msg = $("#cl-rostmsg");
     if (!names.length) { msg.textContent = "Type or paste some names first."; return; }

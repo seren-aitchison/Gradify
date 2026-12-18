@@ -65,7 +65,7 @@
 | Question types: type-in answer, order, match, image-based | 🟡 (type-in and ordering built; match and image questions not) | P1 |
 | Self-paced "game" mode and assign it as homework | ✅ | P1 |
 | Exit tickets / polls / word cloud / "show me you get it" with no scores | 🟡 (a poll question with no points; word cloud not built) | P1 |
-| Present mode for a whiteboard, large type, colour-blind safe, screen-reader friendly | 🟡 | P0 |
+| Present mode for a whiteboard, large type, colour-blind safe, screen-reader friendly | ✅ (full-screen presenter: large type in six sizes, dark or light screen with high contrast, no red/green reliance, keyboard and button controls, screen-reader announcements, focus returns when you leave) | P0 |
 | Accounts-free for students under 13, COPPA/UK-GDPR safe | ✅ (nickname only) | P0 |
 
 ## 5. Communication
@@ -122,7 +122,7 @@ Kahoot!'s own page; marketing claims, not a test of the product.
 | Accessibility: read aloud, extended time, dynamic font sizes, WCAG 2.2 AA | 🟡 (read-aloud exists in the app for cards; per-student extended time on due dates is built, not extra time inside a timed live question; no host-set "more time" per player) | P0 |
 | Low-stakes mode where students can show what they know at their own pace | 🟡 (class tasks are untimed; live games always timed) | P1 |
 | Students create their own quizzes | ✅ (students make their own flashcard sets and can play them as a live game as host) | P2 |
-| Presentation tools for whole lessons (slides with interactive questions) | ❌ | P2 |
+| Presentation tools for whole lessons (slides with interactive questions) | 🟡 (slides you type plus cards from any set, with reveal, a timer, a no-repeat student picker and random groups. Not built: images, saving lessons across devices, questions that students answer from their own devices inside a slide; use the live game for that) | P2 |
 | A library of millions of teacher-made, verified quizzes; remix and customise | ❌ (a public library exists but is small: content volume is the gap) | P1 |
 | Group/team games | ✅ (teams of 2 to 4) | P2 |
 
