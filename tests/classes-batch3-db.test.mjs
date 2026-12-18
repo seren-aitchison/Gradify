@@ -89,3 +89,29 @@ test("a self-paced game task: set as a game, played, scored like a quiz, copied 
   assert.equal((await one(as(TEA, `select public.class_dashboard('${copy.id}')`))).tasks[0].mode, "game", "the copy keeps the style");
   await d.close();
 });
+
+test("class stream: earlier messages are kept and shown; a student's days of work come back", async () => {
+  assert.deepEqual(destructive(await readFile(new URL("../supabase/migrations/20261231260000_class_stream_streaks.sql", import.meta.url), "utf8")), []);
+  const d = await tempDb();
+  await d.sql(`grant usage on schema public to anon, authenticated, service_role;
+    alter default privileges in schema public grant all on tables to anon, authenticated, service_role;
+    alter default privileges in schema public grant execute on functions to anon, authenticated, service_role;`);
+  const dir = new URL("../supabase/migrations/", import.meta.url);
+  for (const f of (await readdir(dir)).filter((f) => f.endsWith(".sql")).sort()) await d.sql(await readFile(new URL(f, dir), "utf8"));
+  await d.sql(`insert into auth.users (id, email) values ('${TEA}', 't@x'), ('${OTH}', 'o@x')`);
+  const as = (uid, q) => d.sql(`set role authenticated; set request.jwt.claim.sub = '${uid}'; ${q};`).finally(() => d.sql("reset role; reset request.jwt.claim.sub;"));
+  const anon = (q) => d.sql(`set role anon; ${q};`).finally(() => d.sql("reset role;"));
+  const made = await one(as(TEA, `select public.class_create('Y7')`));
+  const stu = await one(anon(`select public.class_join('${made.code}', 'Cy')`));
+  for (const m of ["Quiz on Friday", "Quiz on Friday", "Bring your books", ""]) await as(TEA, `select public.class_update('${made.id}', 'Y7', '${m}', false)`);
+  const posts = await one(as(TEA, `select public.class_posts_list('${made.id}')`));
+  assert.deepEqual(posts.map((p) => p.body), ["Bring your books", "Quiz on Friday"], "a repeat save or a cleared message adds nothing");
+  assert.deepEqual(await one(as(OTH, `select public.class_posts_list('${made.id}')`)), [], "another teacher sees nothing");
+  const mine = await one(anon(`select public.class_mine('${stu.token}')`));
+  assert.equal(mine.posts.length, 2); assert.deepEqual(mine.days, []);
+  const t = (await one(as(TEA, `select public.class_assign('${made.id}', 'Cells', '${cards}'::jsonb, null)`))).id;
+  await anon(`select public.class_submit_v3('${stu.token}', '${t}', 3, 4, '{1}', 20)`); await anon(`select public.class_submit_v3('${stu.token}', '${t}', 4, 4, '{}', 20)`);
+  const days = (await one(anon(`select public.class_mine('${stu.token}')`))).days;
+  assert.equal(days.length, 1, "two attempts the same day are one day"); assert.match(days[0], /^\d{4}-\d\d-\d\d/);
+  await d.close();
+});

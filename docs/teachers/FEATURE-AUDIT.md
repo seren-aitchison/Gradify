@@ -61,7 +61,7 @@
 | Live quiz with join code, QR, teams, podium, results CSV | ✅ | P0 |
 | Names filter (no inappropriate names), kick a player | ✅ | P0 |
 | Quiz from any set; true/false and mixed | ✅ | P1 |
-| Pause, skip, show-the-answer-explanation, re-ask missed questions at the end | ❌ | P1 |
+| Pause, skip, show-the-answer-explanation, re-ask missed questions at the end | 🟡 (self-paced Game: shows the answer after each question and offers the missed ones again; live-game pause and skip not built) | P1 |
 | Question types: type-in answer, order, match, image-based | 🟡 (type-in and ordering built; match and image questions not) | P1 |
 | Self-paced "game" mode and assign it as homework | ✅ | P1 |
 | Exit tickets / polls / word cloud / "show me you get it" with no scores | 🟡 (a poll question with no points; word cloud not built) | P1 |
@@ -74,7 +74,7 @@
 | Message to the class | ✅ | P0 |
 | Per-student private comment; student can ask a question | ✅ (teacher comment; student asks per task, teacher replies) | P1 |
 | Push and email reminders for due work (student and parent) | ❌ | P0 |
-| Class stream / announcements history | ❌ | P2 |
+| Class stream / announcements history | ✅ (every new message is kept; students see the latest five) | P2 |
 
 ## 6. School and trust (what a head of IT / DPO asks)
 | Feature | Status | Tier |
@@ -94,7 +94,7 @@
 | Feature | Status | Tier |
 |---|---|---|
 | "My tasks" with due chips and progress | ✅ | P0 |
-| Streaks and rewards for completing set work (not just individual study) | ❌ | P1 |
+| Streaks and rewards for completing set work (not just individual study) | 🟡 (a plain "days of set work this week" count, deliberately not a streak: Gradify has no streak-pressure copy; rewards not built) | P1 |
 | Offline: do set work on the bus, sync later | ❌ | P1 |
 | Notifications on the phone | ❌ | P0 |
 

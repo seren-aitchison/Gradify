@@ -96,3 +96,11 @@ test("a finish too quick to have read the questions is flagged for a look", asyn
   assert.equal(fastFinish({ mode: "cards", cards: 20 }, { seconds: null }), false, "no timing, no flag");
   assert.equal(fastFinish({ mode: "link", cards: 0 }, { seconds: 1 }), false);
 });
+
+test("days of work: a plain count of the last seven days, with no chain to break", async () => {
+  const { activeDays } = await import("../kit/data/classes.js");
+  assert.equal(activeDays([], "2027-01-10"), 0);
+  assert.equal(activeDays(["2027-01-10", "2027-01-08", "2027-01-04"], "2027-01-10"), 3);
+  assert.equal(activeDays(["2027-01-03", "2026-12-01"], "2027-01-10"), 0, "older than a week doesn't count");
+  assert.equal(activeDays(["2027-01-04", "2027-01-04"], "2027-01-10"), 1);
+});

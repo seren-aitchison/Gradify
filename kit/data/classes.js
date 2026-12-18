@@ -30,6 +30,7 @@ export const teacher = (store) => ({
   opens: (task, date) => rpc(store, "class_task_opens", { p_task: task, p_opens: date || null }),
   questions: async (id) => list(await rpc(store, "class_questions_list", { p_class: id })),
   reply: (q, text) => rpc(store, "class_reply", { p_question: q, p_reply: text }),
+  posts: async (id) => list(await rpc(store, "class_posts_list", { p_class: id })),
   editTask: (id, title, note, due) => rpc(store, "class_task_edit", { p_task: id, p_title: title, p_note: note || "", p_due: due || null }),
 });
 /** a student's calls; `client` is a Supabase client with no sign-in */
@@ -132,4 +133,11 @@ export function fastFinish(task, attempt) {
   const n = task.mode === "exam" ? task.questions || task.cards : task.cards;
   if (!attempt || attempt.seconds == null || !n || task.mode === "link") return false;
   return attempt.seconds < n * (task.mode === "exam" ? 15 : 2);
+}
+
+/** How many of the last `span` days (counting today) had set work done. `days` are "YYYY-MM-DD" (UTC). A plain count: no chain to break. */
+export function activeDays(days = [], today = new Date().toISOString().slice(0, 10), span = 7) {
+  const have = new Set(days); let n = 0;
+  for (let k = 0; k < span; k++) if (have.has(new Date(Date.parse(today) - k * 86400000).toISOString().slice(0, 10))) n++;
+  return n;
 }
