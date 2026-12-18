@@ -81,6 +81,7 @@ export async function renderWelcome(stepArg, d) {
       `<div class="panel glass wel-account">
         <form id="wel-signin" class="signin"><label class="sr-only" for="wel-email">Email</label><input id="wel-email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg" type="submit"><span>Create my free account</span></button></form>
         <button type="button" class="btn btn-light lg" id="wel-google"><span>Continue with Google</span></button>
+        <button type="button" class="btn btn-light lg" id="wel-microsoft" hidden><span>Continue with Microsoft</span></button>
         ${passwordFormHtml("wel", { esc })}
         <ul class="wel-fine">
           <li>${icon("check")}This creates a free Gradify account. Use the email link, Google, or an email and password: that's all we ask.</li>
@@ -173,6 +174,9 @@ export async function renderWelcome(stepArg, d) {
   if (wp) wirePasswordForm(wp, { store, toast: d.toast,
     onStart: () => { try { localStorage.setItem(RESUME, String(at("first"))); } catch { /* storage blocked */ } ga("welcome_account", { method: "password" }); },
     onConfirm: (email) => { wp.innerHTML = `<h3>Check your email</h3><p class="sub">We've sent a message to ${esc(email)}. Open it on this device to confirm your account, then sign in. Your study space is saved here meanwhile.</p><a class="btn btn-light lg" href="#/welcome/${at("first")}"><span>Carry on while I wait</span></a>`; } });
+  const wm = view.querySelector("#wel-microsoft");
+  if (wm) import("../data/store.js").then(({ authProviders }) => authProviders()).then((p) => { wm.hidden = !p.microsoft; }).catch(() => {});   // shown only when the project has it on
+  wm?.addEventListener("click", () => { ga("welcome_account", { method: "microsoft" }); store.signInWithMicrosoft().catch((err) => d.toast(esc(err.message))); });
   view.querySelector("#wel-google")?.addEventListener("click", () => {
     ga("welcome_account", { method: "google" });
     store.signInWithGoogle().catch((err) => d.toast(esc(err.message)));

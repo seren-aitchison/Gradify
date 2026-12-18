@@ -38,13 +38,13 @@ export function loadSupabase() {
 let providersP = null;
 export function authProviders({ fetch: f = globalThis.fetch } = {}) {
   return (providersP ||= (async () => {
-    if (!cloudConfigured()) return { email: false, google: false, apple: false };
+    if (!cloudConfigured()) return { email: false, google: false, microsoft: false, apple: false };
     try {
       const r = await f(`${SUPABASE_URL}/auth/v1/settings`, { headers: { apikey: SUPABASE_ANON_KEY } });
       if (!r.ok) throw new Error(String(r.status));
       const j = await r.json();
-      return { email: j.external?.email !== false, google: Boolean(j.external?.google), apple: Boolean(j.external?.apple), checked: true };
-    } catch { providersP = null; return { email: true, google: false, apple: false, checked: false }; }   // unknown: offer email only, ask again next time
+      return { email: j.external?.email !== false, google: Boolean(j.external?.google), microsoft: Boolean(j.external?.azure), apple: Boolean(j.external?.apple), checked: true };
+    } catch { providersP = null; return { email: true, google: false, microsoft: false, apple: false, checked: false }; }   // unknown: offer email only, ask again next time
   })());
 }
 
@@ -220,6 +220,14 @@ export class CloudStore {
     if (!p.google) throw Object.assign(new Error(p.checked ? "Google sign-in isn't switched on for Gradify yet. Use the email link: it takes a few seconds." : "Couldn't check Google sign-in just now. Use the email link, or try again in a moment."), { disabled: true });
     globalThis.gradifyConsent?.event("signup_started", { method: "google" });
     const { error } = await this.db.auth.signInWithOAuth({ provider: "google", options: { redirectTo: location.origin + location.pathname } });
+    if (error) throw error;
+  }
+  // Microsoft work or school accounts (Supabase calls the provider "azure"). Offered only once it is switched on (docs/SIGN-IN.md).
+  async signInWithMicrosoft() {
+    const p = await authProviders();
+    if (!p.microsoft) throw Object.assign(new Error(p.checked ? "Microsoft sign-in isn't switched on for Gradify yet. Use the email link: it takes a few seconds." : "Couldn't check Microsoft sign-in just now. Use the email link, or try again in a moment."), { disabled: true });
+    globalThis.gradifyConsent?.event("signup_started", { method: "microsoft" });
+    const { error } = await this.db.auth.signInWithOAuth({ provider: "azure", options: { scopes: "email", redirectTo: location.origin + location.pathname } });
     if (error) throw error;
   }
   // Sign in with Apple (iPhone app only). The phone gives an identity token; Supabase checks it against the Apple provider

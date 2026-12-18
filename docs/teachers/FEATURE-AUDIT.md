@@ -16,7 +16,7 @@
 | Class settings: rename, message to the class, lock joining, new code | ✅ | P0 |
 | Printable QR join poster | ✅ | P1 |
 | Remove a student, finish a class | ✅ | P0 |
-| Join through Google Classroom / Microsoft sign-in so real names appear | ❌ | P0 for schools |
+| Join through Google Classroom / Microsoft sign-in so real names appear | 🟡 (teachers can sign in with Google or Microsoft; the Microsoft button is built and appears once the provider is switched on in Supabase, steps in docs/SIGN-IN.md. Students stay nickname-only, so no real names and no Classroom roster sync) | P0 for schools |
 | Roster import: paste a register, per-student login slips | ✅ (Google Classroom, Microsoft, Wonde/MIS sync: need decisions) | P0 for schools |
 | Co-teachers and teaching assistants, with roles | ✅ (three roles: owner, co-teacher, assistant. Co-teachers set, edit and remove work, mark, manage students, seating and the practice schedule, and use templates like the owner; assistants see results and comment. Only the owner invites or removes staff, changes roles, sees the activity log, finishes the class, or hands it over to a co-teacher, staying on as a co-teacher) | P1 |
 | Several classes in one view, year groups, subjects, archive and restore | 🟡 | P1 |

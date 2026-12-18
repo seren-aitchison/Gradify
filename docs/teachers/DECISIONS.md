@@ -136,3 +136,8 @@ The activity log records task, student, feedback, setting and assistant changes 
 - **Status page** (`#/classes/status`, readable without signing in): incidents are posted and updated by hand by agents. It says plainly that it is not an automatic monitor. I did not build uptime probing: a check running inside the same service can't honestly tell you it is down.
 - **SLA:** no response times are promised in code. Agents set first-reply targets (usual / urgent) in the desk; teachers see them only once set, and the desk marks tickets past target as late. A contractual SLA (credits, uptime percentage) is a legal and commercial decision for you, not something the app can assert.
 - Not built: email or push notifications for replies (teachers see replies on the Help page), attachments, phone support.
+
+## Google and Microsoft sign-in
+
+- Built: a "Continue with Microsoft" button on the welcome, account and save screens, using Supabase's `azure` provider. Like Google, it stays hidden until the project reports the provider as on, so nothing breaks before setup. Setup steps are in `docs/SIGN-IN.md`; they happen in Azure and the Supabase dashboard and I could not do or test them from here, so Microsoft sign-in is untested end to end.
+- Not built: sign-in for students (they stay nickname-only by design), Google Classroom or Microsoft roster sync (needs school-approved API access and a decision on real names for under-13s), and school SSO (phase 12).

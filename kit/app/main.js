@@ -495,8 +495,9 @@ async function route() {
   // 3D glass icons from the learner's subject set (kit/core/glass-icons.js), matched to each card, pack and lesson
   glassIcons(view, profile.site || "Gradify").catch(() => {});
   // Google sign-in is offered only when the project has it switched on (see authProviders in kit/data/store.js)
-  if (view.querySelector("#google, #save-google, #apple, #save-apple")) authProviders().then((p) => {
+  if (view.querySelector("#google, #save-google, #microsoft, #save-microsoft, #apple, #save-apple")) authProviders().then((p) => {
     if (!p.google) view.querySelectorAll("#google, #save-google").forEach((b) => { b.hidden = true; });
+    if (!p.microsoft) view.querySelectorAll("#microsoft, #save-microsoft").forEach((b) => { b.hidden = true; });
     if (!p.apple) view.querySelectorAll("#apple, #save-apple").forEach((b) => { b.hidden = true; });   // hidden until Supabase's Apple provider is on
   });
   view.focus({ preventScroll: true });
@@ -549,6 +550,7 @@ function savePanel(title, line) {
   return `<article class="panel glass save-panel" id="save-panel"><div><h3>${title}</h3><p class="sub">${line}</p></div>
     <form id="save-signin" class="signin"><label class="sr-only" for="save-email">Email</label><input id="save-email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg btn-sm" type="submit"><span>Email me a link</span></button></form>
     <button type="button" class="btn btn-light lg btn-sm" id="save-google"><span>Continue with Google</span></button>
+    <button type="button" class="btn btn-light lg btn-sm" id="save-microsoft"><span>Continue with Microsoft</span></button>
     <button type="button" class="btn btn-light lg btn-sm" id="save-apple" data-native-only><span>Continue with Apple</span></button>
     ${passwordFormHtml("save", { esc })}
     <p class="sub save-fine">Free. No card. Everything on this device moves into your account.</p></article>`;
@@ -565,6 +567,7 @@ function wireSavePanel(root) {
   const sp = $("#save-panel");
   if (sp) wirePasswordForm(sp, { store, toast: (m) => toast(esc(m)), onConfirm: (email) => { sp.innerHTML = `<div><h3>Check your email</h3><p class="sub">We've sent a message to ${esc(email)}. Open it on this device to confirm your account, then sign in and your pack is saved.</p></div>`; } });
   $("#save-google")?.addEventListener("click", () => store.signInWithGoogle().catch((err) => toast(esc(err.message))));
+  $("#save-microsoft")?.addEventListener("click", () => store.signInWithMicrosoft().catch((err) => toast(esc(err.message))));
   $("#save-apple")?.addEventListener("click", () => store.signInWithApple().catch((err) => toast(esc(err.message))));
 }
 // the same save prompt on any other screen that has made something worth keeping (the Tools results: a video's notes,
@@ -2395,6 +2398,7 @@ async function renderAccount() {
         : cloudConfigured() ? `<h3>Save your progress to a Gradify account</h3><p class="sub">Sign in to keep your notes on every device and to use Gradify AI. Anything on this device moves across.</p>
           <form id="signin" class="signin"><label class="sr-only" for="email">Email</label><input id="email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg btn-sm" type="submit"><span>Email me a sign-in link</span></button></form>
           <button type="button" class="btn btn-ghost lg btn-sm" id="google"><span>Continue with Google</span></button>
+          <button type="button" class="btn btn-ghost lg btn-sm" id="microsoft"><span>Continue with Microsoft</span></button>
           <button type="button" class="btn btn-ghost lg btn-sm" id="apple" data-native-only><span>Continue with Apple</span></button>
           ${passwordFormHtml("acct", { esc })}`
         : `<h3>Saved on this device</h3><p class="sub">Gradify accounts aren't switched on yet, so your notes and progress are saved in this browser${store.persistent ? "" : " for this visit only (this browser is blocking storage)"}. Export a copy below to keep it safe.</p>`}
@@ -2507,6 +2511,7 @@ async function renderAccount() {
     try { await store.updatePassword(f.value); f.value = ""; err.textContent = ""; toast("Password saved."); } catch (x) { err.textContent = x.message; }
   });
   $("#google")?.addEventListener("click", () => store.signInWithGoogle().catch((err) => toast(esc(err.message))));
+  $("#microsoft")?.addEventListener("click", () => store.signInWithMicrosoft().catch((err) => toast(esc(err.message))));
   $("#apple")?.addEventListener("click", () => store.signInWithApple().catch((err) => toast(esc(err.message))));
   // signing out forgets this device's recent and saved searches too, so the next person on it doesn't see them
   // this device's personal leftovers go first, so the reload that follows sign-out can't leave any behind
@@ -2732,7 +2737,7 @@ async function start() {
     cloudP = null;   // let the next try load it again
     throw new Error("Couldn't reach sign-in. Check your connection and try again.");
   }));
-  store = user ? cloud : (cloudConfigured() ? Object.assign(local, { signInWithEmail: (e) => signIn().then((c) => c.signInWithEmail(e)), signInWithGoogle: () => signIn().then((c) => c.signInWithGoogle()), signInWithApple: () => signIn().then((c) => c.signInWithApple()), signUpWithPassword: (e, p) => signIn().then((c) => c.signUpWithPassword(e, p)), signInWithPassword: (e, p) => signIn().then((c) => c.signInWithPassword(e, p)), resetPassword: (e) => signIn().then((c) => c.resetPassword(e)) }) : local);
+  store = user ? cloud : (cloudConfigured() ? Object.assign(local, { signInWithEmail: (e) => signIn().then((c) => c.signInWithEmail(e)), signInWithGoogle: () => signIn().then((c) => c.signInWithGoogle()), signInWithMicrosoft: () => signIn().then((c) => c.signInWithMicrosoft()), signInWithApple: () => signIn().then((c) => c.signInWithApple()), signUpWithPassword: (e, p) => signIn().then((c) => c.signUpWithPassword(e, p)), signInWithPassword: (e, p) => signIn().then((c) => c.signInWithPassword(e, p)), resetPassword: (e) => signIn().then((c) => c.resetPassword(e)) }) : local);
   // Free studies on one active device: on any other, everything stays readable and nothing is changed (kit/data/plan.js)
   const device = user ? await within(deviceStatus(cloud), 8000, "Checking this device").catch(() => ({ active: true })) : { active: true };
   if (user && device.active && local.hasData() && !localStorage.getItem(`gradify.moved.${user.id}`)) {
