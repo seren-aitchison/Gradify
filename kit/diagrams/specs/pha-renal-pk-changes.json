@@ -1,0 +1,48 @@
+{
+ "id": "pha-renal-pk-changes",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Pharmacokinetics in renal impairment",
+ "title": "How renal impairment changes PK",
+ "caption": "Keep loading doses; reduce maintenance doses or extend intervals.",
+ "alt": "Three changes. Elimination: renally excreted drugs and active metabolites accumulate (gentamicin, lithium, M6G, DOACs, metformin, gabapentin). Distribution and binding: uraemia reduces binding of some acidic drugs; fluid overload changes Vd. Sensitivity: some drugs, such as sedatives, have greater effects.",
+ "description": [
+  "Elimination ↓.",
+  "Binding, Vd change.",
+  "Sensitivity ↑."
+ ],
+ "terms": [
+  "Elimination",
+  "uraemia reduces binding",
+  "Sensitivity",
+  "morphine-6-glucuronide"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Elimination ↓",
+   "note": "gentamicin, lithium, M6G, DOACs, metformin",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Binding, Vd",
+   "note": "uraemia; fluid overload",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Sensitivity ↑",
+   "note": "sedatives",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

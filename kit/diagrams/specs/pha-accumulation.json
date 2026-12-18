@@ -1,0 +1,100 @@
+{
+ "id": "pha-accumulation",
+ "renderer": "graph",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Steady state and accumulation",
+ "title": "Accumulating to steady state",
+ "caption": "Illustrative: a 10 mg/L-equivalent IV dose every half-life (12 h). Peaks and troughs climb, then level off.",
+ "alt": "Concentration against time with a dose every 12 hours and a half-life of 12 hours. The first dose peaks at 10 and falls to 5; each dose adds to what remains, so peaks rise (15, 17.5, …) towards 20 and troughs towards 10. After about 4 to 5 half-lives (48 to 60 hours) the pattern repeats: steady state, averaging about 14 mg/L.",
+ "description": [
+  "Each dose adds to what's left.",
+  "Steady state after 4–5 half-lives.",
+  "Peaks and troughs level off."
+ ],
+ "terms": [
+  "steady state",
+  "4 to 5 half-lives",
+  "peak and trough",
+  "Accumulation"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   96
+  ],
+  "y": [
+   0,
+   22
+  ]
+ },
+ "ticks": [
+  [
+   12,
+   24,
+   36,
+   48,
+   60,
+   72,
+   84,
+   96
+  ],
+  [
+   5,
+   10,
+   15,
+   20
+  ]
+ ],
+ "grid": [
+  12,
+  5
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "hours (dose every 12 h)",
+  "concentration (mg/L)"
+ ],
+ "curves": [
+  {
+   "expr": "10*exp(-0.05776*(x-12*floor(x/12)))*(1-0.5^(floor(x/12)+1))/0.5",
+   "domain": [
+    0,
+    95.9
+   ],
+   "colour": "a1",
+   "width": 2.5
+  },
+  {
+   "expr": "14.4",
+   "domain": [
+    48,
+    96
+   ],
+   "colour": "a3",
+   "width": 2,
+   "label": "average at steady state",
+   "labelAt": [
+    72,
+    21.4
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "10*exp(-0.05776*(x-12*floor(x/12)))*(1-0.5^(floor(x/12)+1))/0.5",
+   "x": 12,
+   "between": [
+    14.9,
+    15.1
+   ],
+   "name": "second peak 15"
+  }
+ ]
+}

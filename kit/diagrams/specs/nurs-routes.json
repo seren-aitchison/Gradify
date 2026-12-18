@@ -89,6 +89,11 @@
    "course": "nursing",
    "lesson": "Oral medication",
    "unit": "u04"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Routes of administration",
+   "unit": "u03"
   }
  ]
 }

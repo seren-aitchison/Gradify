@@ -1,0 +1,117 @@
+{
+ "id": "pha-oral-iv-curves",
+ "renderer": "graph",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Absorption and bioavailability",
+ "title": "Bioavailability from the AUC",
+ "caption": "Illustrative: the same dose IV and orally. F = AUC(oral) ÷ AUC(IV).",
+ "alt": "Plasma concentration against time after the same dose. IV: starts at 10 mg/L and falls exponentially. Oral: rises to a peak (Cmax about 3.3 mg/L at Tmax about 2 hours), then falls. The oral area under the curve is half the IV area, so F = 0.5.",
+ "description": [
+  "IV starts high.",
+  "Oral peaks at Cmax, Tmax.",
+  "F = AUC oral ÷ AUC IV = 0.5."
+ ],
+ "terms": [
+  "area under the concentration-time curve (AUC)",
+  "Cmax",
+  "Tmax",
+  "IV dose"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   16
+  ],
+  "y": [
+   0,
+   10
+  ]
+ },
+ "ticks": [
+  [
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16
+  ],
+  [
+   2,
+   4,
+   6,
+   8,
+   10
+  ]
+ ],
+ "grid": [
+  2,
+  2
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "hours",
+  "concentration (mg/L)"
+ ],
+ "curves": [
+  {
+   "expr": "10*exp(-0.2*x)",
+   "domain": [
+    0,
+    16
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "IV",
+   "labelAt": [
+    3,
+    7
+   ]
+  },
+  {
+   "expr": "6.25*(exp(-0.2*x)-exp(-x))",
+   "domain": [
+    0,
+    16
+   ],
+   "colour": "a2",
+   "width": 3,
+   "label": "oral",
+   "labelAt": [
+    7.5,
+    3.2
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 2.01,
+   "y": 3.34,
+   "label": "Cmax at Tmax",
+   "anchor": "end",
+   "dx": -6,
+   "dy": -14,
+   "colour": "a2"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "6.25*(exp(-0.2*x)-exp(-x))",
+   "x": 2.01,
+   "between": [
+    3.3,
+    3.4
+   ],
+   "name": "Cmax"
+  }
+ ]
+}

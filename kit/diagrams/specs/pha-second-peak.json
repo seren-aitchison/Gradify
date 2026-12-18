@@ -1,0 +1,105 @@
+{
+ "id": "pha-second-peak",
+ "renderer": "graph",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Biliary excretion and enterohepatic recycling",
+ "title": "The second peak",
+ "caption": "Illustrative curve for a drug that recycles, such as mycophenolate.",
+ "alt": "Concentration against time after an oral dose. A first peak at about 2 hours falls away, then a second, smaller peak appears around 8 hours as drug excreted in bile is reabsorbed from the gut.",
+ "description": [
+  "First peak: absorption.",
+  "Second peak: recycled drug."
+ ],
+ "terms": [
+  "second peak",
+  "mycophenolate",
+  "concentration-time curve"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   16
+  ],
+  "y": [
+   0,
+   5
+  ]
+ },
+ "ticks": [
+  [
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16
+  ],
+  [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ ],
+ "grid": [
+  2,
+  1
+ ],
+ "height": [
+  280,
+  260
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "hours",
+  "concentration"
+ ],
+ "curves": [
+  {
+   "expr": "6.25*(exp(-0.2*x)-exp(-x))+1.4*exp(-((x-8)^2)/2)",
+   "domain": [
+    0,
+    16
+   ],
+   "colour": "a1",
+   "width": 3
+  }
+ ],
+ "points": [
+  {
+   "x": 2,
+   "y": 3.35,
+   "label": "absorption peak",
+   "anchor": "start",
+   "dx": 8,
+   "dy": -10,
+   "colour": "a1"
+  },
+  {
+   "x": 8,
+   "y": 2.65,
+   "label": "recycled drug",
+   "anchor": "start",
+   "dx": 8,
+   "dy": -12,
+   "colour": "a2"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "6.25*(exp(-0.2*x)-exp(-x))+1.4*exp(-((x-8)^2)/2)",
+   "x": 8,
+   "between": [
+    2.5,
+    2.8
+   ],
+   "name": "second peak"
+  }
+ ]
+}

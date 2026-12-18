@@ -1,0 +1,40 @@
+{
+ "id": "pha-phase-one-two",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Drug metabolism: phase I and II",
+ "title": "Phase I then phase II",
+ "caption": "Some drugs go straight to phase II, such as morphine glucuronidation.",
+ "alt": "A chain: lipid-soluble drug; phase I (oxidation by CYP450, reduction, hydrolysis; product may be more, less or differently active); phase II (conjugation with glucuronic acid, sulfate, glutathione, acetyl or methyl); inactive, water-soluble metabolite excreted.",
+ "description": [
+  "Phase I: oxidation, reduction, hydrolysis.",
+  "Phase II: conjugation.",
+  "Water-soluble, excreted."
+ ],
+ "terms": [
+  "Phase I",
+  "Phase II",
+  "oxidation",
+  "conjugation",
+  "water-soluble"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Lipid-soluble drug"
+  },
+  {
+   "label": "Phase I",
+   "note": "CYP450 oxidation"
+  },
+  {
+   "label": "Phase II",
+   "note": "conjugation"
+  },
+  {
+   "label": "Excreted",
+   "note": "water-soluble"
+  }
+ ]
+}

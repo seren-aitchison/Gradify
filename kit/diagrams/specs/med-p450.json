@@ -57,6 +57,11 @@
    "course": "pharmacy",
    "lesson": "Mechanisms of drug interactions",
    "unit": "u02"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Cytochrome P450 enzymes",
+   "unit": "u03"
   }
  ]
 }

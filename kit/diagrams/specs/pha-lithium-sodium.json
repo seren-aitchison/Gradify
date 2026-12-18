@@ -1,0 +1,37 @@
+{
+ "id": "pha-lithium-sodium",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Renal excretion",
+ "title": "Lithium is handled like sodium",
+ "caption": "Dehydration, diuretics and low salt intake all push lithium up.",
+ "alt": "A chain: dehydration, diuretics or low sodium intake; the kidney holds on to sodium; lithium is reabsorbed with it; lithium level rises; toxicity.",
+ "description": [
+  "Dehydration or diuretics.",
+  "Sodium retained.",
+  "Lithium reabsorbed.",
+  "Toxicity."
+ ],
+ "terms": [
+  "Lithium",
+  "handled like sodium",
+  "dehydration, diuretics and low sodium intake"
+ ],
+ "kind": "chain",
+ "end": "toxicity: check level, stop and seek advice",
+ "steps": [
+  {
+   "label": "Dehydration, diuretic"
+  },
+  {
+   "label": "Kidney keeps Na⁺"
+  },
+  {
+   "label": "Lithium reabsorbed"
+  },
+  {
+   "label": "Level ↑"
+  }
+ ]
+}

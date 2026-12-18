@@ -1,0 +1,57 @@
+{
+ "id": "pha-keep-brand",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Bioequivalence",
+ "title": "When to keep the same product",
+ "caption": "For most medicines bioequivalent generics are interchangeable.",
+ "alt": "Four groups kept to one product or brand: MHRA category 1 antiepileptics (phenytoin, carbamazepine, phenobarbital, primidone); ciclosporin, tacrolimus and lithium; some modified-release products (nifedipine, theophylline) and inhalers; biological medicines.",
+ "description": [
+  "Category 1 antiepileptics.",
+  "Ciclosporin, tacrolimus, lithium.",
+  "Some MR products, inhalers.",
+  "Biologicals."
+ ],
+ "terms": [
+  "category 1",
+  "phenytoin, carbamazepine, phenobarbital and primidone",
+  "Ciclosporin, tacrolimus and lithium",
+  "inhalers",
+  "Biological medicines"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Category 1 antiepileptics",
+   "note": "phenytoin, carbamazepine, phenobarbital, primidone",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ciclosporin, tacrolimus, lithium",
+   "note": "by brand",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Some MR products, inhalers",
+   "note": "nifedipine, theophylline",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Biologicals",
+   "note": "by brand",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

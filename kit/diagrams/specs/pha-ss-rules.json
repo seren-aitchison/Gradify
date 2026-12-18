@@ -1,0 +1,48 @@
+{
+ "id": "pha-ss-rules",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Steady state and accumulation",
+ "title": "Three steady-state rules",
+ "caption": "After any dose change, wait 4 to 5 half-lives before judging the new level.",
+ "alt": "Time to steady state depends only on half-life (4 to 5 half-lives), not dose or interval. The average level depends on dose rate and clearance: Css = F × dose rate ÷ CL, so doubling the dose doubles the level. Fluctuation falls with smaller, more frequent doses or modified release.",
+ "description": [
+  "Time: half-life only.",
+  "Level: dose rate ÷ CL.",
+  "Swing: dose frequency."
+ ],
+ "terms": [
+  "depends only on half-life",
+  "Css = F × dose rate ÷ CL",
+  "Doubling the dose doubles the steady-state level",
+  "modified-release"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "How long?",
+   "note": "4–5 half-lives; dose doesn't matter",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "How high?",
+   "note": "Css = F × dose rate ÷ CL",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "How much swing?",
+   "note": "smaller, more frequent doses; MR",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

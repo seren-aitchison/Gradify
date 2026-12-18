@@ -92,5 +92,12 @@
    "row": 4,
    "colour": "muted"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Therapeutic drug monitoring",
+   "unit": "u03"
+  }
  ]
 }

@@ -15,10 +15,13 @@ H: The four processes
 - **Metabolism**: chemical change, mainly in the liver, usually to more water-soluble and less active products.
 - **Excretion**: removal from the body, mainly by the kidneys and in bile.
 - Metabolism and excretion together are called **elimination**.
+D: nurs-pk-pd
+D: pha-adme
 H: Why it matters
 - The concentration at the site of action drives the effect; pharmacokinetics predicts that concentration from the dose.
 - Key parameters (bioavailability, volume of distribution, clearance and half-life) decide the dose, the dosing interval and the time to steady state.
 - Age, organ function, genetics, interactions and illness all change pharmacokinetics, which is why one dose doesn't suit everyone.
+D: pha-pk-parameters
 K: ADME determines drug concentrations; four parameters (bioavailability, volume of distribution, clearance, half-life) turn that into dosing decisions.
 !: Assuming everyone given the same dose reaches the same concentration: kidney function, age and interactions change it.
 Q: What does ADME stand for? | Absorption, distribution, metabolism and excretion.
@@ -44,9 +47,12 @@ H: The routes
 - **Intramuscular and subcutaneous**: absorption depends on blood flow; used for vaccines, insulin and some depot preparations.
 - **Rectal**: useful when oral isn't possible; partly avoids first-pass metabolism.
 - **Inhaled, topical and transdermal**: local action with less systemic exposure (inhaled corticosteroids), or steady systemic delivery (fentanyl or nicotine patches).
+D: nurs-routes
+D: pha-routes-table
 H: Choosing a route
 - Consider how fast an effect is needed, whether the person can swallow, the drug's oral bioavailability, and local versus systemic action.
 - Switching from intravenous to oral when appropriate reduces line infections and shortens hospital stays.
+D: pha-route-choice
 K: Each route trades speed, completeness of absorption, convenience and risk; choose for the drug, the situation and the person.
 !: Assuming oral and IV doses are interchangeable: oral bioavailability is often lower, so the doses can differ.
 Q: Why does sublingual GTN act quickly? | It's absorbed directly into the systemic circulation, avoiding first-pass metabolism.
@@ -70,10 +76,12 @@ H: Factors affecting absorption
 - **Formulation**: dissolution rate, modified-release designs, coatings.
 - **The gut**: gastric emptying, transit time, food, blood flow, surface area, and transporters such as P-glycoprotein.
 - **Interactions**: chelation (tetracyclines and quinolones with calcium, iron or antacids), pH changes.
+D: pha-absorption-factors
 H: Measuring bioavailability
 - F is found by comparing the area under the concentration-time curve (AUC) after an oral dose with that after an IV dose.
 - F is reduced by incomplete absorption and first-pass metabolism.
 - The rate of absorption affects the peak concentration (Cmax) and when it occurs (Tmax); the extent affects the AUC.
+D: pha-oral-iv-curves
 K: Bioavailability is the fraction reaching the circulation unchanged; absorption depends on the drug, the formulation, the gut and interactions.
 !: Taking a tetracycline or quinolone with milk, antacids or iron, which chelate it and reduce absorption.
 Q: How is bioavailability measured? | By comparing the AUC after oral and IV doses.
@@ -96,10 +104,13 @@ H: The first-pass effect
 - Orally absorbed drugs enter the hepatic portal vein and pass through the liver first.
 - Drugs with a high hepatic extraction (such as glyceryl trinitrate, lidocaine and morphine) lose much of the dose on the first pass.
 - Gut wall enzymes (CYP3A4) and transporters also contribute.
+D: med-bioavailability
+D: pha-first-pass-route
 H: Consequences
 - Low and variable oral bioavailability; larger oral than IV doses (for example oral morphine doses are higher than IV ones).
 - Liver disease or interactions that reduce first-pass metabolism can sharply increase exposure.
 - Routes that avoid the portal circulation (sublingual, buccal, transdermal, IV, partly rectal) bypass it: glyceryl trinitrate is used sublingually or transdermally because oral doses would be largely metabolised.
+D: pha-first-pass-consequences
 K: First-pass metabolism lowers oral bioavailability; bypassing the portal circulation (sublingual, transdermal, IV) avoids it.
 !: Converting between oral and IV morphine as if the doses were equivalent: oral doses are larger because of first-pass metabolism.
 Q: Name a drug with high first-pass metabolism. | For example glyceryl trinitrate, lidocaine or morphine.
@@ -122,10 +133,13 @@ H: What Vd tells you
 - A small Vd (close to blood or extracellular fluid volume) means the drug stays mainly in the blood or extracellular fluid: for example warfarin (highly protein bound) and gentamicin (water-soluble, extracellular).
 - A large Vd (many litres per kg) means extensive tissue binding: for example digoxin and amiodarone.
 - Vd is an apparent volume, not a real one: it can exceed total body water.
+D: pha-vd-examples
 H: Factors and uses
 - Lipid solubility, ionisation, plasma and tissue protein binding, and body composition (obesity, oedema, dehydration) all change Vd.
 - Loading dose = target concentration × Vd ÷ F, so drugs with a large Vd need large loading doses to reach effective levels quickly.
 - Fluid shifts in critical illness can increase the Vd of water-soluble drugs such as aminoglycosides.
+D: nurs-distribution-factors
+D: pha-vd-factors
 K: Vd = amount in the body ÷ plasma concentration; a large Vd means tissue binding and a large loading dose.
 !: Expecting a high Vd to mean a high plasma level: it means the opposite, because the drug is in the tissues.
 Q: What does a very large Vd indicate? | Extensive distribution into and binding in tissues.
@@ -148,10 +162,12 @@ H: Binding
 - Acidic drugs bind mainly to albumin (warfarin, phenytoin, NSAIDs); basic drugs often bind to alpha-1 acid glycoprotein.
 - Only free drug crosses membranes, acts at targets and is cleared.
 - Binding is reversible; bound drug acts as a reservoir.
+D: pha-free-bound
 H: Clinical relevance
 - **Low albumin** (in malnutrition, liver disease, nephrotic syndrome, critical illness) increases the free fraction. A total level within range may then hide a high free level: phenytoin levels need adjusting or measuring as free drug when albumin is low.
 - **Displacement interactions** (one drug displacing another from albumin) rarely cause lasting effects on their own, because more free drug is also cleared faster; they matter mainly with narrow therapeutic index drugs and when combined with other effects.
 - Renal failure can reduce binding of some drugs.
+D: pha-low-albumin-phenytoin
 K: Only free drug acts; when albumin is low, a "normal" total level of a highly bound drug like phenytoin may be toxic.
 !: Interpreting a phenytoin level as within range without considering a low albumin.
 Q: Which plasma protein binds most acidic drugs? | Albumin.
@@ -174,11 +190,14 @@ H: The two phases
 - **Phase I**: oxidation (mostly by CYP450), reduction and hydrolysis. Products may be more, less or differently active.
 - **Phase II**: conjugation with glucuronic acid, sulfate, glutathione, acetyl or methyl groups, usually producing inactive, water-soluble metabolites.
 - Some drugs go straight to phase II (morphine glucuronidation); some need phase I first.
+D: nurs-metabolism-phases
+D: pha-phase-one-two
 H: Active and toxic metabolites
 - **Prodrugs** are activated by metabolism (codeine to morphine; clopidogrel to its active form; enalapril to enalaprilat).
 - **Active metabolites** can accumulate in renal impairment, such as morphine-6-glucuronide, causing toxicity.
 - **Toxic metabolites**: paracetamol's NAPQI, normally detoxified by glutathione.
 - **Acetylation** varies genetically (slow and fast acetylators), affecting isoniazid.
+D: pha-metabolite-types
 K: Phase I changes the molecule; phase II conjugates it. Metabolites may be active (prodrugs), accumulate in renal failure, or be toxic.
 !: Assuming metabolism always inactivates a drug: prodrugs and active metabolites are common.
 Q: Name three phase II reactions. | For example glucuronidation, sulfation and acetylation.
@@ -203,11 +222,14 @@ H: The main enzymes
 - **CYP2C9**: warfarin (its more potent S-enantiomer), phenytoin.
 - **CYP2C19**: clopidogrel activation, proton pump inhibitors.
 - **CYP1A2**: theophylline, clozapine; induced by smoking.
+D: pha-cyp-table
 H: Inhibitors and inducers
 - Inhibitors: clarithromycin, itraconazole and ritonavir (3A4); fluconazole (2C9 and others); fluoxetine and paroxetine (2D6); ciprofloxacin (1A2); grapefruit juice (intestinal 3A4).
 - Inducers: rifampicin, carbamazepine, phenytoin, St John's wort; smoking (1A2).
 - Inhibition acts within days; induction takes one to two weeks to develop and to wear off.
 - **Stopping smoking** removes CYP1A2 induction, so clozapine and theophylline levels can rise sharply.
+D: pha-stop-smoking-1a2
+D: med-p450
 K: Know the main CYP enzymes, their key substrates, and the common inhibitors and inducers; check the BNF for each combination.
 !: Missing that a person on clozapine has stopped smoking (for example on admission to a smoke-free hospital), which can cause toxicity.
 Q: Which CYP enzyme metabolises about half of all drugs? | CYP3A4.
@@ -230,10 +252,13 @@ H: Three processes
 - **Filtration**: only unbound drug is filtered; depends on GFR.
 - **Secretion**: active transport in the proximal tubule; can be saturated or competitively inhibited (probenecid reduces penicillin secretion; trimethoprim reduces creatinine secretion, raising serum creatinine without true kidney damage).
 - **Reabsorption**: mainly of lipid-soluble, un-ionised drug; urine pH affects ionisation (alkalinising the urine increases excretion of weak acids such as salicylate).
+D: pha-renal-handling
 H: Clinical consequences
 - Drugs mainly excreted unchanged by the kidney accumulate in renal impairment: aminoglycosides, vancomycin, lithium, digoxin, metformin, many DOACs, gabapentin and pregabalin.
 - **Lithium** is handled like sodium: dehydration, diuretics and low sodium intake increase its reabsorption and toxicity.
 - Use creatinine clearance or eGFR as the BNF and SPC advise to adjust doses (School 6).
+D: pha-lithium-sodium
+D: pha-renal-accumulate
 K: Filtration, secretion and reabsorption determine renal excretion; renally cleared drugs need dose adjustment as kidney function falls.
 !: Ignoring dehydration in someone on lithium: sodium and water loss increase lithium reabsorption and toxicity.
 Q: Which drug reduces renal secretion of penicillin? | Probenecid.
@@ -256,10 +281,12 @@ H: The process
 - Larger, polar molecules, especially glucuronide conjugates, are secreted into bile.
 - In the gut, bacteria can remove the glucuronide, releasing the parent drug, which is reabsorbed.
 - Recycling prolongs half-life and can produce a second peak in the concentration-time curve.
+D: pha-enterohepatic
 H: Clinical relevance
 - Drugs undergoing recycling include mycophenolate and some hormones.
 - Older advice that broad-spectrum antibiotics reduce the effectiveness of combined hormonal contraception by disrupting recycling is no longer supported, except for enzyme-inducing antibiotics such as rifampicin (FSRH guidance).
 - Activated charcoal given repeatedly can interrupt recycling of some drugs in overdose, under specialist advice (TOXBASE).
+D: pha-second-peak
 K: Biliary excretion and bacterial deconjugation can recycle drugs, prolonging their action; only enzyme-inducing antibiotics affect hormonal contraception.
 !: Advising extra contraception for every antibiotic course: current FSRH guidance limits this to enzyme inducers such as rifampicin.
 Q: What is enterohepatic recycling? | Reabsorption of a drug from the gut after biliary excretion and bacterial deconjugation.
@@ -283,11 +310,13 @@ H: Understanding clearance
 - Total clearance = renal clearance + hepatic clearance + any other routes.
 - At steady state, rate in = rate out: dose rate × F = CL × Css.
 - So the maintenance dose rate needed is CL × Css ÷ F: halve the clearance and you need half the dose for the same level.
+D: pha-clearance-worked
 H: What changes clearance
 - **Renal clearance** tracks GFR (creatinine clearance estimates it).
 - **Hepatic clearance** depends on blood flow and enzyme activity: high-extraction drugs (such as lidocaine and propranolol) depend on liver blood flow; low-extraction drugs depend on enzyme activity and protein binding.
 - Interactions (enzyme inhibition and induction), age, heart failure (reduced blood flow) and genetics.
 - Example: if creatinine clearance halves and a drug is cleared entirely by the kidneys, the maintenance dose for the same steady-state level also roughly halves (use the BNF or SPC dose in practice).
+D: pha-hepatic-extraction
 K: Maintenance dose rate = CL × Css ÷ F: when clearance falls, the maintenance dose must fall.
 !: Keeping the same maintenance dose when kidney function declines, leading to accumulation.
 Q: What are the units of clearance? | Volume per unit time, such as L/h or mL/min.
@@ -309,6 +338,7 @@ T: Elimination rate constant (k) | The fraction of drug eliminated per unit time
 H: What half-life depends on
 - t½ = 0.693 × Vd ÷ CL: it's a consequence of both distribution and clearance.
 - A drug can have a long half-life because it's cleared slowly or because it has a large Vd (amiodarone has both, giving a half-life of weeks).
+D: pha-k-worked
 H: Using half-life
 - Dosing interval: drugs with short half-lives need frequent doses or modified-release forms.
 - Steady state takes about 4 to 5 half-lives; so does near-complete elimination after stopping.
@@ -316,6 +346,8 @@ H: Using half-life
 - Half-life matters for switching drugs (washout periods) and for overdose duration.
 - Example: a drug with a half-life of 6 hours has k = 0.693 ÷ 6 = 0.116 per hour, so about 11% of the drug in the body is eliminated each hour.
 - Modified-release preparations let drugs with short half-lives be given once or twice daily.
+D: med-half-life
+D: pha-half-lives-left
 K: t½ = 0.693 × Vd ÷ CL; about 4 to 5 half-lives to reach steady state, and to eliminate a drug after stopping.
 !: Thinking a long half-life always means slow clearance: a large volume of distribution also lengthens it.
 Q: How is half-life related to Vd and CL? | t½ = 0.693 × Vd ÷ CL.
@@ -337,11 +369,14 @@ H: Reaching steady state
 - The time to steady state depends only on half-life (about 4 to 5 half-lives), not on the dose or the interval.
 - The average steady-state level depends on the dose rate and clearance (Css = F × dose rate ÷ CL).
 - Doubling the dose doubles the steady-state level (for linear drugs) but doesn't change how long it takes to get there.
+D: nurs-steady-state
+D: pha-accumulation
 H: Fluctuation
 - Giving smaller doses more often, or a modified-release form, reduces the swing between peak and trough.
 - Trough levels are used for monitoring some drugs (for example vancomycin, some immunosuppressants), and timing of samples matters.
 - After any dose change, wait about 4 to 5 half-lives before judging the new steady-state level.
 - Accumulation is greatest when the dosing interval is short compared with the half-life.
+D: pha-ss-rules
 K: Time to steady state depends on half-life; the level depends on dose rate and clearance. Recheck levels only once a new steady state is reached.
 !: Measuring a level two days after changing the dose of a drug with a half-life of several days, before the new steady state.
 Q: What determines the time to reach steady state? | The half-life (about 4 to 5 half-lives).
@@ -363,12 +398,14 @@ H: When loading doses are used
 - For drugs with long half-lives where waiting 4 to 5 half-lives for steady state is too slow: digoxin, amiodarone, some antibiotics and antiepileptics in acute settings.
 - Loading dose = Ctarget × Vd ÷ F.
 - Maintenance dose (per interval) = CL × Ctarget × τ ÷ F, where τ is the dosing interval.
+D: pha-loading-worked
 H: Adjusting
 - Loading doses depend on Vd, which renal impairment rarely changes: they usually stay the same.
 - Maintenance doses depend on clearance: reduce them in renal or hepatic impairment as the BNF or SPC advises.
 - Large loading doses may need splitting to reduce peak-related toxicity.
 - Example: with Vd 50 L, target 10 mg/L and F 1, the loading dose is 500 mg; with CL 5 L/h, the maintenance dose rate is 50 mg/h (illustrative numbers).
 - Check whether a loading dose is still appropriate if the person has already been taking the drug.
+D: pha-load-maint-renal
 K: Loading dose depends on Vd; maintenance dose on clearance. In renal impairment, keep the loading dose and reduce the maintenance dose.
 !: Halving the loading dose of a drug in renal impairment, delaying effective treatment.
 Q: Which parameter determines the loading dose? | Volume of distribution.
@@ -390,12 +427,15 @@ T: Zero-order (saturable) kinetics | Elimination of a constant amount per unit t
 H: Linear (first-order)
 - A constant fraction is eliminated per unit time; half-life is constant.
 - Doubling the dose doubles the steady-state level.
+D: pha-first-zero-order
 H: Non-linear (saturable)
 - When enzymes or transporters saturate, elimination approaches a maximum rate (Michaelis-Menten kinetics).
 - Above saturation, a small dose increase can cause a disproportionate rise in level, and half-life lengthens as levels rise.
 - Examples: **phenytoin** (within its therapeutic range), **alcohol** (zero order at most intakes), and high-dose **aspirin**.
 - Phenytoin dose changes should be small and followed by levels once a new steady state is reached, which takes longer at higher levels.
 - At low levels, saturable drugs behave almost linearly; the problem appears as levels approach the enzyme's capacity.
+D: med-phenytoin-curve
+D: pha-linear-nonlinear
 K: Most drugs follow linear kinetics; phenytoin saturates in its therapeutic range, so small dose increases can cause toxicity.
 !: Increasing phenytoin by a large step because the level is slightly low, causing toxicity.
 Q: What is zero-order elimination? | Removal of a constant amount per unit time, because elimination is saturated.
@@ -417,11 +457,13 @@ T: Distribution phase | The early fall in plasma concentration as drug moves fro
 H: The models
 - **One compartment**: the drug distributes instantly; concentration falls in one straight line on a log scale.
 - **Two compartments**: a central compartment (blood and well-perfused organs) and a peripheral one (less perfused tissues). After a dose, there's a rapid fall as the drug distributes (alpha phase), then a slower elimination phase (beta phase).
+D: pha-compartments
 H: Why it matters
 - Drugs whose effect is in tissues reach their target only after distribution. A level taken during distribution overestimates the tissue level.
 - **Digoxin**: take levels at least 6 hours after a dose, when distribution is complete.
 - Rapid IV injection of some drugs can cause high early levels in the heart or brain before distribution (one reason some drugs must be given slowly).
 - Most clinical calculations use a one-compartment approximation, which works well for many drugs once distribution is complete.
+D: pha-two-compartment
 K: Two-compartment drugs fall in two phases; sample after distribution (for digoxin, at least 6 hours post-dose).
 !: Measuring a digoxin level 2 hours after the dose and reducing the dose because it looks high.
 Q: When should a digoxin level be taken? | At least 6 hours after the dose.
@@ -443,6 +485,8 @@ T: Target range | The concentration range associated with effect and acceptable 
 H: Which drugs and why
 - Narrow therapeutic index and variable pharmacokinetics: digoxin, lithium, phenytoin, aminoglycosides (gentamicin), vancomycin, theophylline, ciclosporin and tacrolimus, and some antiepileptics in specific situations.
 - TDM isn't useful when effect can be measured directly (blood pressure, INR for warfarin, glucose).
+D: pha-tdm-not-needed
+D: med-tdm-drugs
 H: Interpreting a level
 - **Timing**: trough, peak or a set time after the dose (lithium about 12 hours after the dose; digoxin at least 6 hours).
 - **Steady state**: is the person at steady state after the last dose change?
@@ -450,6 +494,8 @@ H: Interpreting a level
 - **Patient factors**: renal function, albumin (phenytoin), interacting drugs, symptoms of toxicity.
 - Treat the patient, not the number: a level within range with toxic symptoms still needs action.
 - Target ranges vary by indication and laboratory: use local guidance, the BNF and the SPC.
+D: med-level-action
+D: pha-interpret-level
 K: Monitor narrow-margin drugs, and interpret every level with its timing, steady state, adherence, organ function and symptoms.
 !: Acting on a lithium level without knowing when the last dose was taken.
 Q: When is a lithium level usually taken? | About 12 hours after the dose.
@@ -472,11 +518,14 @@ H: What changes
 - **Elimination**: renally excreted drugs and active metabolites accumulate (gentamicin, lithium, morphine-6-glucuronide, DOACs, metformin, gabapentin).
 - **Distribution and binding**: uraemia reduces binding of some acidic drugs; fluid overload changes Vd.
 - **Sensitivity**: some drugs have greater effects (for example sedatives).
+D: pha-renal-pk-changes
 H: Principles
 - Estimate renal function appropriately (Cockcroft-Gault creatinine clearance where the BNF or SPC uses it, and for DOACs; School 6).
 - Keep loading doses; reduce maintenance doses or extend intervals per the BNF or SPC.
 - Avoid nephrotoxic drugs where possible; review "sick day" rules for drugs to pause during dehydrating illness (such as metformin, ACE inhibitors, diuretics, NSAIDs and SGLT2 inhibitors), following local guidance.
 - Recheck renal function when the person's condition changes.
+D: med-sick-day
+D: med-cockcroft-gault
 K: Renal impairment causes accumulation of renally cleared drugs and metabolites: adjust maintenance doses, avoid nephrotoxins and use sick day guidance.
 !: Choosing morphine for pain in severe renal impairment without considering metabolite accumulation.
 Q: Name three drugs that accumulate in renal impairment. | For example gentamicin, lithium and metformin.
@@ -500,10 +549,12 @@ H: What changes
 - **Protein binding**: low albumin increases free fractions.
 - **Coagulation**: impaired clotting factor production increases bleeding risk with anticoagulants and antiplatelets.
 - **Sensitivity**: sedatives and opioids can precipitate encephalopathy; fluid retention increases with NSAIDs and some other drugs.
+D: pha-hepatic-pk-changes
 H: Principles
 - No marker equivalent to creatinine clearance: use clinical severity (such as the Child-Pugh score), the BNF's hepatic impairment advice and the SPC.
 - Start low, go slow; avoid hepatotoxic drugs; avoid or minimise sedatives; prevent constipation in people at risk of encephalopathy.
 - Monitor liver function and clinical effects.
+D: med-liver-prescribing
 K: Liver disease reduces metabolism, raises free drug and increases sensitivity; there's no simple test, so use the BNF, clinical severity and caution.
 !: Prescribing a benzodiazepine for agitation in decompensated liver disease, risking encephalopathy.
 Q: Why does liver disease increase bleeding risk? | Reduced production of clotting factors.
@@ -526,12 +577,14 @@ H: Dissolution
 - A drug must be in solution to be absorbed.
 - The **Noyes-Whitney equation**: dissolution rate is proportional to surface area and the difference between saturated solubility and the concentration in solution, and inversely proportional to the diffusion layer thickness.
 - So reducing particle size (increasing surface area), using salts or more soluble forms, and improving wetting increase dissolution.
+D: pha-noyes-whitney
 H: The BCS
 - **Class I**: high solubility, high permeability: absorption usually good.
 - **Class II**: low solubility, high permeability: dissolution limits absorption, so formulation matters most.
 - **Class III**: high solubility, low permeability: permeability limits absorption.
 - **Class IV**: low solubility, low permeability: absorption difficult.
 - Dissolution testing is used in quality control and, for some products, to support bioequivalence.
+D: pha-bcs
 K: For poorly soluble drugs, dissolution limits absorption; surface area, solubility and wetting control dissolution (Noyes-Whitney).
 !: Assuming two tablets of the same drug dose behave identically: formulation can change dissolution and absorption.
 Q: Name two ways to increase dissolution rate. | For example reducing particle size and using a more soluble salt.
@@ -554,11 +607,13 @@ H: Showing bioequivalence
 - Studies compare AUC (extent) and Cmax (rate) of the test and reference products, usually in healthy volunteers.
 - The 90% confidence interval for the ratio of means must lie within 80% to 125% (narrower limits may apply for narrow therapeutic index drugs).
 - Bioequivalent generics are interchangeable for most medicines, saving the NHS large sums.
+D: pha-be-limits
 H: When to keep the same product
 - **Antiepileptics**: the MHRA classifies them into categories; for category 1 drugs (such as phenytoin, carbamazepine, phenobarbital and primidone) people should be kept on a specific manufacturer's product.
 - **Ciclosporin, tacrolimus and lithium**: prescribe and supply by brand.
 - Some modified-release products (for example some nifedipine and theophylline preparations) and inhalers aren't interchangeable: prescribe by brand.
 - Biological medicines are prescribed by brand (School 2).
+D: pha-keep-brand
 K: Generics are bioequivalent (90% CI for AUC and Cmax within 80 to 125%); keep product consistency for category 1 antiepileptics, ciclosporin, tacrolimus, lithium and some modified-release products.
 !: Switching a person stable on a category 1 antiepileptic between manufacturers' products without considering the risk.
 Q: What are the usual bioequivalence limits? | The 90% confidence interval of the AUC and Cmax ratios within 80 to 125%.

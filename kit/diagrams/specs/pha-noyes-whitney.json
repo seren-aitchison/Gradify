@@ -1,0 +1,56 @@
+{
+ "id": "pha-noyes-whitney",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Biopharmaceutics and dissolution",
+ "title": "Noyes–Whitney: what speeds dissolution",
+ "caption": "A drug must be in solution to be absorbed.",
+ "alt": "Dissolution rate ∝ surface area × (saturated solubility − concentration in solution) ÷ diffusion layer thickness. Levers: smaller particles (more surface area); salts or more soluble forms (higher solubility); better wetting.",
+ "description": [
+  "Rate ∝ A × (Cs − C) ÷ h.",
+  "Smaller particles.",
+  "Salts.",
+  "Wetting."
+ ],
+ "terms": [
+  "Noyes-Whitney equation",
+  "surface area",
+  "saturated solubility",
+  "diffusion layer thickness",
+  "reducing particle size"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Rate ∝ A × (Cs − C) ÷ h",
+   "col": 0,
+   "row": 0,
+   "cs": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "Smaller particles",
+   "note": "A ↑",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Salts, soluble forms",
+   "note": "Cs ↑",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Better wetting",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

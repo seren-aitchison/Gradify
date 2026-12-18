@@ -1,0 +1,131 @@
+{
+ "id": "pha-be-limits",
+ "renderer": "graph",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Bioequivalence",
+ "title": "Passing the bioequivalence test",
+ "caption": "Illustrative ratios. The 90% CI of test ÷ reference must sit wholly within 80–125%.",
+ "alt": "Three generic products, each a 90% confidence interval for the AUC ratio. A: 92 to 106%, inside 80–125%: bioequivalent. B: 85 to 130%, crosses 125%: fails. C: 76 to 95%, crosses 80%: fails.",
+ "description": [
+  "Whole CI inside 80–125%: pass.",
+  "Crosses a limit: fail."
+ ],
+ "terms": [
+  "90% confidence interval",
+  "80% to 125%",
+  "AUC (extent) and Cmax (rate)"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   70,
+   140
+  ],
+  "y": [
+   0,
+   4
+  ]
+ },
+ "ticks": [
+  [
+   80,
+   100,
+   125
+  ],
+  []
+ ],
+ "grid": [
+  10,
+  1
+ ],
+ "height": [
+  240,
+  240
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "test ÷ reference (%)",
+  ""
+ ],
+ "curves": [
+  {
+   "expr": "3",
+   "domain": [
+    92,
+    106
+   ],
+   "colour": "good",
+   "width": 3
+  },
+  {
+   "expr": "2",
+   "domain": [
+    85,
+    130
+   ],
+   "colour": "bad",
+   "width": 3
+  },
+  {
+   "expr": "1",
+   "domain": [
+    76,
+    95
+   ],
+   "colour": "bad",
+   "width": 3
+  }
+ ],
+ "points": [
+  {
+   "x": 99,
+   "y": 3,
+   "label": "A: pass",
+   "anchor": "start",
+   "dx": 4,
+   "dy": -12,
+   "colour": "good"
+  },
+  {
+   "x": 105,
+   "y": 2,
+   "label": "B: fails (>125)",
+   "anchor": "start",
+   "dx": 4,
+   "dy": -12,
+   "colour": "bad"
+  },
+  {
+   "x": 85,
+   "y": 1,
+   "label": "C: fails (<80)",
+   "anchor": "start",
+   "dx": 4,
+   "dy": -12,
+   "colour": "bad"
+  }
+ ],
+ "marks": [
+  {
+   "x": 80,
+   "to": 4
+  },
+  {
+   "x": 125,
+   "to": 4
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "3",
+   "x": 100,
+   "between": [
+    2.99,
+    3.01
+   ],
+   "name": "A row"
+  }
+ ]
+}

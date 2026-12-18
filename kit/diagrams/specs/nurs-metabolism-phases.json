@@ -45,6 +45,11 @@
    "course": "medicine",
    "lesson": "Pharmacokinetics: absorption, distribution, metabolism and excretion",
    "unit": "u01"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Drug metabolism: phase I and II",
+   "unit": "u03"
   }
  ]
 }

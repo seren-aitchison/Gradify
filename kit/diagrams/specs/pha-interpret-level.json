@@ -1,0 +1,48 @@
+{
+ "id": "pha-interpret-level",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Therapeutic drug monitoring",
+ "title": "Before you act on a level",
+ "caption": "Treat the patient, not the number.",
+ "alt": "A drug level in the centre with four questions: timing (trough, peak, lithium 12 hours, digoxin at least 6 hours); steady state since the last change; adherence and dose history; patient factors (renal function, albumin, interactions, toxicity symptoms).",
+ "description": [
+  "Timing.",
+  "Steady state.",
+  "Adherence.",
+  "Patient factors."
+ ],
+ "terms": [
+  "Timing",
+  "Steady state",
+  "Adherence and dose history",
+  "Patient factors",
+  "Treat the patient, not the number"
+ ],
+ "count": 5,
+ "centre": {
+  "label": "Level",
+  "note": "interpret, don't just read"
+ },
+ "arms": [
+  {
+   "label": "Timing",
+   "note": "trough, 6 h, 12 h",
+   "dir": 45
+  },
+  {
+   "label": "Steady state?",
+   "dir": 135
+  },
+  {
+   "label": "Adherence",
+   "dir": 225
+  },
+  {
+   "label": "Patient",
+   "note": "kidney, albumin, drugs",
+   "dir": 315
+  }
+ ]
+}

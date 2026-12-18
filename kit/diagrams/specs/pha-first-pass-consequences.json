@@ -1,0 +1,47 @@
+{
+ "id": "pha-first-pass-consequences",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "First-pass metabolism",
+ "title": "Consequences of high first-pass metabolism",
+ "caption": "GTN is used sublingually or transdermally because oral doses would be largely metabolised.",
+ "alt": "High-extraction drugs: glyceryl trinitrate, lidocaine, morphine. Consequences: low and variable oral bioavailability; oral doses larger than IV (morphine); liver disease or interactions that reduce first pass sharply raise exposure.",
+ "description": [
+  "GTN, lidocaine, morphine.",
+  "Oral dose > IV dose.",
+  "Liver disease: exposure ↑."
+ ],
+ "terms": [
+  "glyceryl trinitrate, lidocaine and morphine",
+  "larger oral than IV doses",
+  "Liver disease"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "High extraction",
+   "note": "GTN, lidocaine, morphine",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Oral dose > IV",
+   "note": "e.g. morphine",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Liver disease",
+   "note": "less first pass: exposure ↑",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "pha-load-maint-renal",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Loading and maintenance doses",
+ "title": "What renal impairment changes",
+ "caption": "Check whether a loading dose is still appropriate if the person already takes the drug.",
+ "alt": "Two columns. Loading dose depends on Vd, which renal impairment rarely changes: usually keep it. Maintenance dose depends on clearance: reduce the dose or extend the interval as the BNF or SPC advises.",
+ "description": [
+  "Loading: Vd → keep.",
+  "Maintenance: CL → reduce."
+ ],
+ "terms": [
+  "Loading doses depend on Vd",
+  "Maintenance doses depend on clearance",
+  "renal or hepatic impairment"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Loading dose",
+   "note": "depends on Vd",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Maintenance dose",
+   "note": "depends on CL",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Usually unchanged",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Reduce or extend interval",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  }
+ ]
+}

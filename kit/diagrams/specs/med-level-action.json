@@ -38,5 +38,12 @@
    "label": "Toxic: withhold",
    "note": "senior help"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Therapeutic drug monitoring",
+   "unit": "u03"
+  }
  ]
 }

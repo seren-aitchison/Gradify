@@ -1,0 +1,105 @@
+{
+ "id": "pha-first-zero-order",
+ "renderer": "graph",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Linear and non-linear kinetics",
+ "title": "First-order and zero-order elimination",
+ "caption": "Illustrative. Alcohol is zero order at most intakes; phenytoin becomes so in its therapeutic range.",
+ "alt": "Amount remaining against time from 100 units. First order: a constant fraction lost per hour, an exponential curve with a constant half-life of 4 hours. Zero order: a constant amount lost per hour (10 units), a straight line reaching zero at 10 hours.",
+ "description": [
+  "First order: constant fraction.",
+  "Zero order: constant amount.",
+  "Saturation turns first into zero."
+ ],
+ "terms": [
+  "first-order",
+  "constant fraction",
+  "zero order",
+  "Michaelis-Menten"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   16
+  ],
+  "y": [
+   0,
+   110
+  ]
+ },
+ "ticks": [
+  [
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "grid": [
+  2,
+  25
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "hours",
+  "amount remaining"
+ ],
+ "curves": [
+  {
+   "expr": "100*0.5^(x/4)",
+   "domain": [
+    0,
+    16
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "first order",
+   "labelAt": [
+    12,
+    22
+   ]
+  },
+  {
+   "expr": "100-10*x",
+   "domain": [
+    0,
+    10
+   ],
+   "colour": "a2",
+   "width": 3,
+   "label": "zero order",
+   "labelAt": [
+    3.6,
+    74
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "100*0.5^(x/4)",
+   "x": 4,
+   "between": [
+    49.9,
+    50.1
+   ],
+   "name": "t½ 4 h"
+  }
+ ]
+}

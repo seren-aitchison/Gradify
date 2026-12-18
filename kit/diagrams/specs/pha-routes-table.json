@@ -1,0 +1,74 @@
+{
+ "id": "pha-routes-table",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Routes of administration",
+ "title": "Routes and first-pass metabolism",
+ "caption": "IV gives complete bioavailability, with its own risks: infection, extravasation, dosing errors.",
+ "alt": "Six routes. Oral: first pass, variable absorption. Sublingual or buccal: avoids first pass (glyceryl trinitrate). IV: F = 100%, immediate. IM or SC: depends on blood flow (vaccines, insulin, depots). Rectal: partly avoids first pass. Transdermal and inhaled: steady systemic delivery (fentanyl, nicotine patches) or local action (inhaled corticosteroids).",
+ "description": [
+  "Oral: first pass.",
+  "Sublingual: bypass.",
+  "IV: complete.",
+  "IM, SC: blood flow.",
+  "Rectal: partly.",
+  "Transdermal, inhaled."
+ ],
+ "terms": [
+  "first-pass metabolism",
+  "Sublingual and buccal",
+  "Intravenous",
+  "Intramuscular and subcutaneous",
+  "Rectal",
+  "transdermal"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Oral",
+   "note": "first pass; variable",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Sublingual, buccal",
+   "note": "bypasses liver: GTN",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "IV",
+   "note": "F = 100%; immediate",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "IM, SC",
+   "note": "blood flow; insulin, vaccines",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Rectal",
+   "note": "partly avoids first pass",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "Transdermal, inhaled",
+   "note": "patches; local ICS",
+   "col": 2,
+   "row": 1,
+   "colour": "muted"
+  }
+ ]
+}

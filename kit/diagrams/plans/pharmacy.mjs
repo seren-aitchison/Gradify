@@ -4,5 +4,6 @@
 // [lessonId, null, reason] for a lesson assessed without one. Run: node scripts/diagrams/coverage.mjs pharmacy
 import { PLAN as U01 } from "./pharmacy/u01.mjs";
 import { PLAN as U02 } from "./pharmacy/u02.mjs";
+import { PLAN as U03 } from "./pharmacy/u03.mjs";
 export const NAME = "Pharmacy";
-export const PLAN = [...U01, ...U02];
+export const PLAN = [...U01, ...U02, ...U03];

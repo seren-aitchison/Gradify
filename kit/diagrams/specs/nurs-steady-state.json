@@ -130,6 +130,11 @@
    "course": "medicine",
    "lesson": "Therapeutic drug monitoring",
    "unit": "u12"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Steady state and accumulation",
+   "unit": "u03"
   }
  ]
 }

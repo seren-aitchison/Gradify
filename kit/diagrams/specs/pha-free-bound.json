@@ -1,0 +1,52 @@
+{
+ "id": "pha-free-bound",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Plasma protein binding",
+ "title": "Bound and free drug",
+ "caption": "Acidic drugs bind mainly to albumin; basic drugs often to alpha-1 acid glycoprotein.",
+ "alt": "Bound drug is a reversible reservoir. Only free drug crosses membranes, acts at the target and is cleared.",
+ "description": [
+  "Bound: reservoir.",
+  "Free: acts, crosses, cleared."
+ ],
+ "terms": [
+  "Only free drug crosses membranes",
+  "reservoir",
+  "albumin",
+  "alpha-1 acid glycoprotein"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Bound",
+   "note": "albumin (acids), AAG (bases)",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Free",
+   "note": "the active fraction",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Reversible reservoir",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "Crosses, acts, cleared",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  }
+ ]
+}

@@ -54,5 +54,12 @@
    "label": "SGLT2 inhibitor",
    "dir": 300
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Pharmacokinetics in renal impairment",
+   "unit": "u03"
+  }
  ]
 }

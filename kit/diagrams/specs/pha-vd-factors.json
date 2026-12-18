@@ -1,0 +1,52 @@
+{
+ "id": "pha-vd-factors",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Distribution and volume of distribution",
+ "title": "What changes Vd",
+ "caption": "Critical illness fluid shifts raise the Vd of water-soluble drugs such as aminoglycosides.",
+ "alt": "Vd in the centre with five arms: lipid solubility; ionisation; plasma and tissue protein binding; body composition (obesity, oedema, dehydration); fluid shifts in critical illness.",
+ "description": [
+  "Lipid solubility.",
+  "Ionisation.",
+  "Protein binding.",
+  "Body composition.",
+  "Critical illness."
+ ],
+ "terms": [
+  "Lipid solubility",
+  "ionisation",
+  "protein binding",
+  "body composition",
+  "Fluid shifts in critical illness"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Vd"
+ },
+ "arms": [
+  {
+   "label": "Lipid solubility",
+   "dir": 0
+  },
+  {
+   "label": "Ionisation",
+   "dir": 72
+  },
+  {
+   "label": "Protein binding",
+   "dir": 144
+  },
+  {
+   "label": "Body composition",
+   "note": "obesity, oedema",
+   "dir": 216
+  },
+  {
+   "label": "Critical illness",
+   "dir": 288
+  }
+ ]
+}

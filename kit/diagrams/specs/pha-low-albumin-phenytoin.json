@@ -1,0 +1,82 @@
+{
+ "id": "pha-low-albumin-phenytoin",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Plasma protein binding",
+ "title": "Low albumin and phenytoin, illustrated",
+ "caption": "Illustrative numbers. A 'normal' total level can hide a high free level.",
+ "alt": "Normal albumin: total phenytoin 15 mg/L, about 10% free, so free 1.5 mg/L. Low albumin: total only 10 mg/L (looks lower), but about 20% free, so free 2 mg/L: more active drug despite a lower total. Measure free levels or adjust.",
+ "description": [
+  "Normal albumin: free 1.5.",
+  "Low albumin: total lower, free higher.",
+  "Measure free drug."
+ ],
+ "terms": [
+  "Low albumin",
+  "free fraction",
+  "phenytoin levels need adjusting or measuring as free drug"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 56,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Normal albumin",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Low albumin",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Total level",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "15 mg/L",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "10 mg/L",
+   "col": 2,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Free (active)",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "10% → 1.5",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "20% → 2.0",
+   "col": 2,
+   "row": 2,
+   "colour": "bad"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "pha-absorption-factors",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Absorption and bioavailability",
+ "title": "What affects absorption",
+ "caption": "Rate of absorption sets Cmax and Tmax; extent sets the AUC.",
+ "alt": "Four groups. Drug: lipid solubility, ionisation (pKa and gut pH), size, solubility. Formulation: dissolution rate, modified release, coatings. Gut: emptying, transit, food, blood flow, P-glycoprotein. Interactions: chelation (tetracyclines or quinolones with calcium, iron, antacids), pH changes.",
+ "description": [
+  "Drug.",
+  "Formulation.",
+  "Gut.",
+  "Interactions."
+ ],
+ "terms": [
+  "lipid solubility",
+  "ionisation",
+  "Formulation",
+  "gastric emptying",
+  "chelation",
+  "P-glycoprotein"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Drug",
+   "note": "lipid solubility, pKa, size",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Formulation",
+   "note": "dissolution, MR, coatings",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Gut",
+   "note": "emptying, food, P-gp",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Interactions",
+   "note": "chelation: Ca, Fe, antacids",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  }
+ ]
+}

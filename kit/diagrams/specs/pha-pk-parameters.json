@@ -1,0 +1,57 @@
+{
+ "id": "pha-pk-parameters",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Introduction to pharmacokinetics",
+ "title": "Four parameters, four decisions",
+ "caption": "One dose doesn't suit everyone: age, organs, genes, interactions and illness all change them.",
+ "alt": "Four parameters. Bioavailability (F): how much of an oral dose reaches the blood. Volume of distribution (Vd): sets the loading dose. Clearance (CL): sets the maintenance dose rate. Half-life (t½): sets the dosing interval and time to steady state.",
+ "description": [
+  "F: fraction absorbed.",
+  "Vd: loading dose.",
+  "CL: maintenance dose.",
+  "t½: interval, time to steady state."
+ ],
+ "terms": [
+  "bioavailability",
+  "volume of distribution",
+  "clearance",
+  "half-life",
+  "time to steady state"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Bioavailability (F)",
+   "note": "fraction reaching the blood",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Volume of distribution",
+   "note": "→ loading dose",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Clearance",
+   "note": "→ maintenance dose rate",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Half-life",
+   "note": "→ interval; time to steady state",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

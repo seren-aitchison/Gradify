@@ -1,0 +1,51 @@
+{
+ "id": "pha-clearance-worked",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Clearance",
+ "title": "Clearance and the maintenance dose, worked",
+ "caption": "Illustrative numbers. Halve the clearance and you need half the dose for the same level.",
+ "alt": "Rate in = rate out at steady state: dose rate × F = CL × Css. With CL 5 L/h, target Css 10 mg/L and F 1: dose rate 50 mg/h. If renal clearance halves to 2.5 L/h (drug cleared only by kidneys): 25 mg/h gives the same level.",
+ "description": [
+  "Dose rate × F = CL × Css.",
+  "CL 5, Css 10 → 50 mg/h.",
+  "CL halves → 25 mg/h."
+ ],
+ "terms": [
+  "dose rate × F = CL × Css",
+  "CL × Css ÷ F",
+  "halve the clearance"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Dose rate × F = CL × Css",
+   "col": 0,
+   "row": 0,
+   "cs": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "CL 5 L/h, Css 10 mg/L",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "→ 50 mg/h",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "CL halves → 25 mg/h",
+   "col": 2,
+   "row": 1,
+   "colour": "good"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "pha-stop-smoking-1a2",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Cytochrome P450 enzymes",
+ "title": "Stopping smoking and clozapine",
+ "caption": "Tobacco smoke (not nicotine) induces CYP1A2: plan ahead with the mental health team.",
+ "alt": "A chain: smoking induces CYP1A2; clozapine and theophylline are cleared faster, so doses are higher; the person stops smoking; induction wears off over about one to two weeks; levels rise sharply, risking toxicity; monitor levels and reduce the dose.",
+ "description": [
+  "Smoking induces 1A2.",
+  "Stop smoking.",
+  "Induction fades over 1–2 weeks.",
+  "Clozapine levels rise.",
+  "Monitor, reduce dose."
+ ],
+ "terms": [
+  "Stopping smoking",
+  "CYP1A2 induction",
+  "clozapine and theophylline levels can rise sharply",
+  "one to two weeks"
+ ],
+ "kind": "chain",
+ "end": "monitor levels; reduce dose",
+ "steps": [
+  {
+   "label": "Smoking",
+   "note": "induces CYP1A2"
+  },
+  {
+   "label": "Stops smoking"
+  },
+  {
+   "label": "Induction fades",
+   "note": "1–2 weeks"
+  },
+  {
+   "label": "Levels rise",
+   "note": "clozapine, theophylline"
+  }
+ ]
+}

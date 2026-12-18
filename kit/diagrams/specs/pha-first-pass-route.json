@@ -1,0 +1,44 @@
+{
+ "id": "pha-first-pass-route",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "First-pass metabolism",
+ "title": "The first pass",
+ "caption": "Sublingual, buccal, transdermal and IV routes bypass the portal circulation.",
+ "alt": "A chain: gut lumen; gut wall (CYP3A4 and transporters); hepatic portal vein; liver (high-extraction drugs lose much of the dose); systemic circulation.",
+ "description": [
+  "Gut lumen.",
+  "Gut wall CYP3A4.",
+  "Portal vein.",
+  "Liver.",
+  "Systemic circulation."
+ ],
+ "terms": [
+  "hepatic portal vein",
+  "CYP3A4",
+  "high hepatic extraction",
+  "portal circulation"
+ ],
+ "kind": "chain",
+ "end": "sublingual, transdermal and IV bypass this",
+ "steps": [
+  {
+   "label": "Gut lumen"
+  },
+  {
+   "label": "Gut wall",
+   "note": "CYP3A4"
+  },
+  {
+   "label": "Portal vein"
+  },
+  {
+   "label": "Liver",
+   "note": "extraction"
+  },
+  {
+   "label": "Systemic"
+  }
+ ]
+}

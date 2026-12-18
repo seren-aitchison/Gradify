@@ -53,5 +53,12 @@
    "row": 1,
    "colour": "a3"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Pharmacokinetics in hepatic impairment",
+   "unit": "u03"
+  }
  ]
 }

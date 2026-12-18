@@ -1,0 +1,39 @@
+{
+ "id": "pha-renal-handling",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Renal excretion",
+ "title": "Three renal processes",
+ "caption": "Trimethoprim blocks creatinine secretion: creatinine rises without true kidney damage.",
+ "alt": "A chain along the nephron: filtration at the glomerulus (only unbound drug; depends on GFR); secretion in the proximal tubule (active, saturable, inhibited by probenecid for penicillin); reabsorption of lipid-soluble, un-ionised drug (urine pH matters: alkaline urine speeds salicylate excretion).",
+ "description": [
+  "Filtration: unbound, GFR.",
+  "Secretion: active, inhibitable.",
+  "Reabsorption: un-ionised, pH-dependent."
+ ],
+ "terms": [
+  "Filtration",
+  "Secretion",
+  "Reabsorption",
+  "probenecid",
+  "trimethoprim",
+  "alkalinising the urine"
+ ],
+ "kind": "chain",
+ "end": "urine",
+ "steps": [
+  {
+   "label": "Filtration",
+   "note": "unbound; GFR"
+  },
+  {
+   "label": "Secretion",
+   "note": "proximal tubule; probenecid"
+  },
+  {
+   "label": "Reabsorption",
+   "note": "un-ionised; urine pH"
+  }
+ ]
+}

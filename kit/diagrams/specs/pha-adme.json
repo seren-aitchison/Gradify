@@ -1,0 +1,43 @@
+{
+ "id": "pha-adme",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Introduction to pharmacokinetics",
+ "title": "ADME",
+ "caption": "Metabolism and excretion together are elimination.",
+ "alt": "A chain of four processes: absorption (site of administration to blood); distribution (blood to tissues); metabolism (mainly liver, to more water-soluble, less active products); excretion (kidneys and bile).",
+ "description": [
+  "Absorption.",
+  "Distribution.",
+  "Metabolism.",
+  "Excretion."
+ ],
+ "terms": [
+  "Absorption",
+  "Distribution",
+  "Metabolism",
+  "Excretion",
+  "elimination"
+ ],
+ "kind": "chain",
+ "end": "metabolism + excretion = elimination",
+ "steps": [
+  {
+   "label": "Absorption",
+   "note": "into blood"
+  },
+  {
+   "label": "Distribution",
+   "note": "into tissues"
+  },
+  {
+   "label": "Metabolism",
+   "note": "mainly liver"
+  },
+  {
+   "label": "Excretion",
+   "note": "kidney, bile"
+  }
+ ]
+}

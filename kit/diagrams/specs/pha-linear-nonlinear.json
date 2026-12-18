@@ -1,0 +1,67 @@
+{
+ "id": "pha-linear-nonlinear",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Linear and non-linear kinetics",
+ "title": "Linear or saturable",
+ "caption": "Change phenytoin doses in small steps and recheck at the new steady state, which takes longer at higher levels.",
+ "alt": "Two columns. Linear (first order): constant fraction eliminated, constant half-life; doubling the dose doubles the level. Non-linear (saturable): enzymes saturate, elimination approaches a maximum; a small dose rise causes a large level rise; half-life lengthens. Examples: phenytoin, alcohol, high-dose aspirin.",
+ "description": [
+  "Linear: proportional.",
+  "Saturable: disproportionate.",
+  "Phenytoin, alcohol, aspirin."
+ ],
+ "terms": [
+  "Linear (first-order)",
+  "Non-linear (saturable)",
+  "half-life lengthens",
+  "phenytoin",
+  "alcohol",
+  "aspirin"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 60,
+ "narrowGrid": true,
+ "narrowRowH": 74,
+ "blocks": [
+  {
+   "label": "Linear",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Saturable",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "2 × dose = 2 × level",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Small rise → big jump",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Constant half-life",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Phenytoin, alcohol, aspirin",
+   "col": 1,
+   "row": 2,
+   "colour": "a2"
+  }
+ ]
+}

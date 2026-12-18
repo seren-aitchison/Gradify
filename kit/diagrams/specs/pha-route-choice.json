@@ -1,0 +1,45 @@
+{
+ "id": "pha-route-choice",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Routes of administration",
+ "title": "Choosing a route",
+ "caption": "Switch IV to oral when appropriate: fewer line infections, shorter stays.",
+ "alt": "The route decision in the centre with four arms: how fast an effect is needed; whether the person can swallow; the drug's oral bioavailability; local or systemic action.",
+ "description": [
+  "Speed.",
+  "Can they swallow?",
+  "Oral bioavailability.",
+  "Local or systemic."
+ ],
+ "terms": [
+  "how fast an effect is needed",
+  "whether the person can swallow",
+  "local versus systemic",
+  "Switching from intravenous to oral"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Route"
+ },
+ "arms": [
+  {
+   "label": "Speed needed",
+   "dir": 45
+  },
+  {
+   "label": "Can swallow?",
+   "dir": 135
+  },
+  {
+   "label": "Oral F",
+   "dir": 225
+  },
+  {
+   "label": "Local or systemic",
+   "dir": 315
+  }
+ ]
+}

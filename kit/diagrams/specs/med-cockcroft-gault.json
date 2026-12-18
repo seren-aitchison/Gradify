@@ -52,5 +52,12 @@
    "row": 1,
    "colour": "good"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Pharmacokinetics in renal impairment",
+   "unit": "u03"
+  }
  ]
 }

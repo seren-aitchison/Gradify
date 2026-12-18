@@ -1,0 +1,64 @@
+{
+ "id": "pha-half-lives-left",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Half-life and the elimination rate constant",
+ "title": "What's left after each half-life",
+ "caption": "Steady state, and near-complete elimination, take about 4 to 5 half-lives.",
+ "alt": "Fraction remaining: after 1 half-life 50%; 2, 25%; 3, 12.5%; 4, about 6%; 5, about 3%.",
+ "description": [
+  "1: 50%.",
+  "2: 25%.",
+  "3: 12.5%.",
+  "4: 6%.",
+  "5: 3%."
+ ],
+ "terms": [
+  "After one half-life 50% remains",
+  "12.5%",
+  "about 3%",
+  "4 to 5 half-lives"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "1 t½",
+   "note": "50%",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "2 t½",
+   "note": "25%",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "3 t½",
+   "note": "12.5%",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "4 t½",
+   "note": "≈6%",
+   "col": 3,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "5 t½",
+   "note": "≈3%: essentially gone",
+   "col": 4,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

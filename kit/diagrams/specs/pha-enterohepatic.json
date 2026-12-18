@@ -1,0 +1,43 @@
+{
+ "id": "pha-enterohepatic",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Biliary excretion and enterohepatic recycling",
+ "title": "Enterohepatic recycling",
+ "caption": "Recycling prolongs half-life and can give a second peak.",
+ "alt": "A cycle: the liver conjugates the drug (glucuronide); it is secreted into bile; gut bacteria remove the glucuronide; the parent drug is reabsorbed; it returns to the liver in the portal blood.",
+ "description": [
+  "Liver conjugates.",
+  "Into bile.",
+  "Bacteria deconjugate.",
+  "Reabsorbed.",
+  "Back to liver."
+ ],
+ "terms": [
+  "glucuronide conjugates",
+  "bile",
+  "bacteria can remove the glucuronide",
+  "reabsorbed"
+ ],
+ "kind": "cycle",
+ "steps": [
+  {
+   "label": "Liver",
+   "note": "glucuronidates"
+  },
+  {
+   "label": "Bile"
+  },
+  {
+   "label": "Gut bacteria",
+   "note": "remove glucuronide"
+  },
+  {
+   "label": "Reabsorbed"
+  },
+  {
+   "label": "Portal blood"
+  }
+ ]
+}

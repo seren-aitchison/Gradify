@@ -1,0 +1,51 @@
+{
+ "id": "pha-k-worked",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Half-life and the elimination rate constant",
+ "title": "Half-life, k and Vd/CL, worked",
+ "caption": "A long half-life can come from slow clearance, a large Vd, or both (amiodarone).",
+ "alt": "Two relationships. t½ = 0.693 × Vd ÷ CL. k = 0.693 ÷ t½: a half-life of 6 hours gives k = 0.116 per hour, so about 11% of the drug in the body is eliminated each hour.",
+ "description": [
+  "t½ = 0.693 × Vd ÷ CL.",
+  "t½ 6 h → k 0.116/h.",
+  "≈11% per hour."
+ ],
+ "terms": [
+  "t½ = 0.693 × Vd ÷ CL",
+  "k = 0.693 ÷ 6 = 0.116 per hour",
+  "about 11%"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "t½ = 0.693 × Vd ÷ CL",
+   "col": 0,
+   "row": 0,
+   "cs": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "t½ = 6 h",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "k = 0.693 ÷ 6 = 0.116 /h",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "≈11% lost each hour",
+   "col": 2,
+   "row": 1,
+   "colour": "good"
+  }
+ ]
+}

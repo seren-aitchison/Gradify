@@ -1,0 +1,64 @@
+{
+ "id": "pha-renal-accumulate",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Renal excretion",
+ "title": "Drugs that accumulate when kidneys fail",
+ "caption": "Adjust using creatinine clearance or eGFR as the BNF and SPC advise.",
+ "alt": "Renal impairment in the centre with seven arms: aminoglycosides; vancomycin; lithium; digoxin; metformin; many DOACs; gabapentin and pregabalin.",
+ "description": [
+  "Aminoglycosides.",
+  "Vancomycin.",
+  "Lithium.",
+  "Digoxin.",
+  "Metformin.",
+  "DOACs.",
+  "Gabapentinoids."
+ ],
+ "terms": [
+  "aminoglycosides",
+  "vancomycin",
+  "lithium",
+  "digoxin",
+  "metformin",
+  "DOACs",
+  "pregabalin"
+ ],
+ "count": 8,
+ "inward": false,
+ "centre": {
+  "label": "Kidneys fail",
+  "note": "these accumulate"
+ },
+ "arms": [
+  {
+   "label": "Aminoglycosides",
+   "dir": 0
+  },
+  {
+   "label": "Vancomycin",
+   "dir": 51
+  },
+  {
+   "label": "Lithium",
+   "dir": 103
+  },
+  {
+   "label": "Digoxin",
+   "dir": 154
+  },
+  {
+   "label": "Metformin",
+   "dir": 206
+  },
+  {
+   "label": "DOACs",
+   "dir": 257
+  },
+  {
+   "label": "Gabapentinoids",
+   "dir": 309
+  }
+ ]
+}

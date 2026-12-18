@@ -73,5 +73,12 @@
    "note": "effective vs toxic dose margin",
    "colour": "a4"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Introduction to pharmacokinetics",
+   "unit": "u03"
+  }
  ]
 }

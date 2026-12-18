@@ -181394,5 +181394,2054 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "pha-absorption-factors": {
+  "title": "What affects absorption",
+  "caption": "Rate of absorption sets Cmax and Tmax; extent sets the AUC.",
+  "alt": "Four groups. Drug: lipid solubility, ionisation (pKa and gut pH), size, solubility. Formulation: dissolution rate, modified release, coatings. Gut: emptying, transit, food, blood flow, P-glycoprotein. Interactions: chelation (tetracyclines or quinolones with calcium, iron, antacids), pH changes.",
+  "description": [
+   "Drug.",
+   "Formulation.",
+   "Gut.",
+   "Interactions."
+  ],
+  "course": "pharmacy",
+  "lesson": "Absorption and bioavailability",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Absorption and bioavailability"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-accumulation": {
+  "title": "Accumulating to steady state",
+  "caption": "Illustrative: a 10 mg/L-equivalent IV dose every half-life (12 h). Peaks and troughs climb, then level off.",
+  "alt": "Concentration against time with a dose every 12 hours and a half-life of 12 hours. The first dose peaks at 10 and falls to 5; each dose adds to what remains, so peaks rise (15, 17.5, …) towards 20 and troughs towards 10. After about 4 to 5 half-lives (48 to 60 hours) the pattern repeats: steady state, averaging about 14 mg/L.",
+  "description": [
+   "Each dose adds to what's left.",
+   "Steady state after 4–5 half-lives.",
+   "Peaks and troughs level off."
+  ],
+  "course": "pharmacy",
+  "lesson": "Steady state and accumulation",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Steady state and accumulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "second peak 15",
+    "ok": true,
+    "detail": "10*exp(-0.05776*(x-12*floor(x/12)))*(1-0.5^(floor(x/12)+1))/0.5 at 12 = 15; expected 14.9–15.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "pha-adme": {
+  "title": "ADME",
+  "caption": "Metabolism and excretion together are elimination.",
+  "alt": "A chain of four processes: absorption (site of administration to blood); distribution (blood to tissues); metabolism (mainly liver, to more water-soluble, less active products); excretion (kidneys and bile).",
+  "description": [
+   "Absorption.",
+   "Distribution.",
+   "Metabolism.",
+   "Excretion."
+  ],
+  "course": "pharmacy",
+  "lesson": "Introduction to pharmacokinetics",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Introduction to pharmacokinetics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-bcs": {
+  "title": "The Biopharmaceutics Classification System",
+  "caption": "Class II drugs depend most on formulation.",
+  "alt": "A two-by-two grid of solubility against permeability. Class I: high solubility, high permeability; absorption usually good. Class II: low solubility, high permeability; dissolution limits. Class III: high solubility, low permeability; permeability limits. Class IV: both low; absorption difficult.",
+  "description": [
+   "I: good.",
+   "II: dissolution-limited.",
+   "III: permeability-limited.",
+   "IV: difficult."
+  ],
+  "course": "pharmacy",
+  "lesson": "Biopharmaceutics and dissolution",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Biopharmaceutics and dissolution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-be-limits": {
+  "title": "Passing the bioequivalence test",
+  "caption": "Illustrative ratios. The 90% CI of test ÷ reference must sit wholly within 80–125%.",
+  "alt": "Three generic products, each a 90% confidence interval for the AUC ratio. A: 92 to 106%, inside 80–125%: bioequivalent. B: 85 to 130%, crosses 125%: fails. C: 76 to 95%, crosses 80%: fails.",
+  "description": [
+   "Whole CI inside 80–125%: pass.",
+   "Crosses a limit: fail."
+  ],
+  "course": "pharmacy",
+  "lesson": "Bioequivalence",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Bioequivalence"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "A row",
+    "ok": true,
+    "detail": "3 at 100 = 3; expected 2.99–3.01"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "pha-clearance-worked": {
+  "title": "Clearance and the maintenance dose, worked",
+  "caption": "Illustrative numbers. Halve the clearance and you need half the dose for the same level.",
+  "alt": "Rate in = rate out at steady state: dose rate × F = CL × Css. With CL 5 L/h, target Css 10 mg/L and F 1: dose rate 50 mg/h. If renal clearance halves to 2.5 L/h (drug cleared only by kidneys): 25 mg/h gives the same level.",
+  "description": [
+   "Dose rate × F = CL × Css.",
+   "CL 5, Css 10 → 50 mg/h.",
+   "CL halves → 25 mg/h."
+  ],
+  "course": "pharmacy",
+  "lesson": "Clearance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Clearance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-compartments": {
+  "title": "Central and peripheral compartments",
+  "caption": "Rapid IV injection can give high early levels in heart or brain: one reason some drugs are given slowly.",
+  "alt": "Two compartments. Central: blood and well-perfused organs; drug arrives first. Peripheral: less perfused tissues; drug arrives later. Drugs acting in tissues reach their target only after distribution.",
+  "description": [
+   "Central: blood, well-perfused organs.",
+   "Peripheral: less perfused tissues."
+  ],
+  "course": "pharmacy",
+  "lesson": "Compartment models",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Compartment models"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-cyp-table": {
+  "title": "The main CYP enzymes",
+  "caption": "Inhibition acts within days; induction takes one to two weeks to develop and to wear off.",
+  "alt": "Five enzymes. CYP3A4: about half of all drugs (simvastatin, ciclosporin, CCBs, some DOACs); inhibited by clarithromycin, itraconazole, ritonavir, grapefruit. CYP2D6: codeine, tramadol, antidepressants; inhibited by fluoxetine, paroxetine. CYP2C9: warfarin, phenytoin; fluconazole. CYP2C19: clopidogrel, PPIs. CYP1A2: theophylline, clozapine; inhibited by ciprofloxacin, induced by smoking.",
+  "description": [
+   "3A4: half of drugs.",
+   "2D6: codeine.",
+   "2C9: warfarin.",
+   "2C19: clopidogrel.",
+   "1A2: clozapine, smoking."
+  ],
+  "course": "pharmacy",
+  "lesson": "Cytochrome P450 enzymes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Cytochrome P450 enzymes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "18 of 18 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-enterohepatic": {
+  "title": "Enterohepatic recycling",
+  "caption": "Recycling prolongs half-life and can give a second peak.",
+  "alt": "A cycle: the liver conjugates the drug (glucuronide); it is secreted into bile; gut bacteria remove the glucuronide; the parent drug is reabsorbed; it returns to the liver in the portal blood.",
+  "description": [
+   "Liver conjugates.",
+   "Into bile.",
+   "Bacteria deconjugate.",
+   "Reabsorbed.",
+   "Back to liver."
+  ],
+  "course": "pharmacy",
+  "lesson": "Biliary excretion and enterohepatic recycling",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Biliary excretion and enterohepatic recycling"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Portal blood → Liver"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-first-pass-consequences": {
+  "title": "Consequences of high first-pass metabolism",
+  "caption": "GTN is used sublingually or transdermally because oral doses would be largely metabolised.",
+  "alt": "High-extraction drugs: glyceryl trinitrate, lidocaine, morphine. Consequences: low and variable oral bioavailability; oral doses larger than IV (morphine); liver disease or interactions that reduce first pass sharply raise exposure.",
+  "description": [
+   "GTN, lidocaine, morphine.",
+   "Oral dose > IV dose.",
+   "Liver disease: exposure ↑."
+  ],
+  "course": "pharmacy",
+  "lesson": "First-pass metabolism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: First-pass metabolism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-first-pass-route": {
+  "title": "The first pass",
+  "caption": "Sublingual, buccal, transdermal and IV routes bypass the portal circulation.",
+  "alt": "A chain: gut lumen; gut wall (CYP3A4 and transporters); hepatic portal vein; liver (high-extraction drugs lose much of the dose); systemic circulation.",
+  "description": [
+   "Gut lumen.",
+   "Gut wall CYP3A4.",
+   "Portal vein.",
+   "Liver.",
+   "Systemic circulation."
+  ],
+  "course": "pharmacy",
+  "lesson": "First-pass metabolism",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: First-pass metabolism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-first-zero-order": {
+  "title": "First-order and zero-order elimination",
+  "caption": "Illustrative. Alcohol is zero order at most intakes; phenytoin becomes so in its therapeutic range.",
+  "alt": "Amount remaining against time from 100 units. First order: a constant fraction lost per hour, an exponential curve with a constant half-life of 4 hours. Zero order: a constant amount lost per hour (10 units), a straight line reaching zero at 10 hours.",
+  "description": [
+   "First order: constant fraction.",
+   "Zero order: constant amount.",
+   "Saturation turns first into zero."
+  ],
+  "course": "pharmacy",
+  "lesson": "Linear and non-linear kinetics",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Linear and non-linear kinetics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "t½ 4 h",
+    "ok": true,
+    "detail": "100*0.5^(x/4) at 4 = 50; expected 49.9–50.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "pha-free-bound": {
+  "title": "Bound and free drug",
+  "caption": "Acidic drugs bind mainly to albumin; basic drugs often to alpha-1 acid glycoprotein.",
+  "alt": "Bound drug is a reversible reservoir. Only free drug crosses membranes, acts at the target and is cleared.",
+  "description": [
+   "Bound: reservoir.",
+   "Free: acts, crosses, cleared."
+  ],
+  "course": "pharmacy",
+  "lesson": "Plasma protein binding",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Plasma protein binding"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-half-lives-left": {
+  "title": "What's left after each half-life",
+  "caption": "Steady state, and near-complete elimination, take about 4 to 5 half-lives.",
+  "alt": "Fraction remaining: after 1 half-life 50%; 2, 25%; 3, 12.5%; 4, about 6%; 5, about 3%.",
+  "description": [
+   "1: 50%.",
+   "2: 25%.",
+   "3: 12.5%.",
+   "4: 6%.",
+   "5: 3%."
+  ],
+  "course": "pharmacy",
+  "lesson": "Half-life and the elimination rate constant",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Half-life and the elimination rate constant"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-hepatic-extraction": {
+  "title": "High- and low-extraction drugs",
+  "caption": "Heart failure cuts liver blood flow, so high-extraction drugs accumulate.",
+  "alt": "Two columns. High extraction (lidocaine, propranolol): clearance depends on liver blood flow. Low extraction: clearance depends on enzyme activity and protein binding, so inhibitors, inducers and genetics matter most.",
+  "description": [
+   "High: blood flow.",
+   "Low: enzymes, binding."
+  ],
+  "course": "pharmacy",
+  "lesson": "Clearance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Clearance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-hepatic-pk-changes": {
+  "title": "How liver disease changes drug handling",
+  "caption": "No marker equals creatinine clearance: start low, go slow.",
+  "alt": "Liver impairment in the centre with five arms: less enzyme activity and blood flow; portosystemic shunting raises the bioavailability of high first-pass drugs; low albumin increases free fractions; impaired clotting increases bleeding with anticoagulants; sensitivity to sedatives and opioids (encephalopathy).",
+  "description": [
+   "Metabolism ↓.",
+   "Shunting: F ↑.",
+   "Low albumin.",
+   "Bleeding.",
+   "Encephalopathy."
+  ],
+  "course": "pharmacy",
+  "lesson": "Pharmacokinetics in hepatic impairment",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Pharmacokinetics in hepatic impairment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Metabolism ↓, Shunting, Albumin ↓, Clotting ↓, Sedatives"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-interpret-level": {
+  "title": "Before you act on a level",
+  "caption": "Treat the patient, not the number.",
+  "alt": "A drug level in the centre with four questions: timing (trough, peak, lithium 12 hours, digoxin at least 6 hours); steady state since the last change; adherence and dose history; patient factors (renal function, albumin, interactions, toxicity symptoms).",
+  "description": [
+   "Timing.",
+   "Steady state.",
+   "Adherence.",
+   "Patient factors."
+  ],
+  "course": "pharmacy",
+  "lesson": "Therapeutic drug monitoring",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Therapeutic drug monitoring"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Timing, Steady state?, Adherence, Patient"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-k-worked": {
+  "title": "Half-life, k and Vd/CL, worked",
+  "caption": "A long half-life can come from slow clearance, a large Vd, or both (amiodarone).",
+  "alt": "Two relationships. t½ = 0.693 × Vd ÷ CL. k = 0.693 ÷ t½: a half-life of 6 hours gives k = 0.116 per hour, so about 11% of the drug in the body is eliminated each hour.",
+  "description": [
+   "t½ = 0.693 × Vd ÷ CL.",
+   "t½ 6 h → k 0.116/h.",
+   "≈11% per hour."
+  ],
+  "course": "pharmacy",
+  "lesson": "Half-life and the elimination rate constant",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Half-life and the elimination rate constant"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-keep-brand": {
+  "title": "When to keep the same product",
+  "caption": "For most medicines bioequivalent generics are interchangeable.",
+  "alt": "Four groups kept to one product or brand: MHRA category 1 antiepileptics (phenytoin, carbamazepine, phenobarbital, primidone); ciclosporin, tacrolimus and lithium; some modified-release products (nifedipine, theophylline) and inhalers; biological medicines.",
+  "description": [
+   "Category 1 antiepileptics.",
+   "Ciclosporin, tacrolimus, lithium.",
+   "Some MR products, inhalers.",
+   "Biologicals."
+  ],
+  "course": "pharmacy",
+  "lesson": "Bioequivalence",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Bioequivalence"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-linear-nonlinear": {
+  "title": "Linear or saturable",
+  "caption": "Change phenytoin doses in small steps and recheck at the new steady state, which takes longer at higher levels.",
+  "alt": "Two columns. Linear (first order): constant fraction eliminated, constant half-life; doubling the dose doubles the level. Non-linear (saturable): enzymes saturate, elimination approaches a maximum; a small dose rise causes a large level rise; half-life lengthens. Examples: phenytoin, alcohol, high-dose aspirin.",
+  "description": [
+   "Linear: proportional.",
+   "Saturable: disproportionate.",
+   "Phenytoin, alcohol, aspirin."
+  ],
+  "course": "pharmacy",
+  "lesson": "Linear and non-linear kinetics",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Linear and non-linear kinetics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-lithium-sodium": {
+  "title": "Lithium is handled like sodium",
+  "caption": "Dehydration, diuretics and low salt intake all push lithium up.",
+  "alt": "A chain: dehydration, diuretics or low sodium intake; the kidney holds on to sodium; lithium is reabsorbed with it; lithium level rises; toxicity.",
+  "description": [
+   "Dehydration or diuretics.",
+   "Sodium retained.",
+   "Lithium reabsorbed.",
+   "Toxicity."
+  ],
+  "course": "pharmacy",
+  "lesson": "Renal excretion",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Renal excretion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-load-maint-renal": {
+  "title": "What renal impairment changes",
+  "caption": "Check whether a loading dose is still appropriate if the person already takes the drug.",
+  "alt": "Two columns. Loading dose depends on Vd, which renal impairment rarely changes: usually keep it. Maintenance dose depends on clearance: reduce the dose or extend the interval as the BNF or SPC advises.",
+  "description": [
+   "Loading: Vd → keep.",
+   "Maintenance: CL → reduce."
+  ],
+  "course": "pharmacy",
+  "lesson": "Loading and maintenance doses",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Loading and maintenance doses"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-loading-worked": {
+  "title": "Loading and maintenance doses, worked",
+  "caption": "Illustrative numbers from the lesson.",
+  "alt": "Loading dose = Ctarget × Vd ÷ F = 10 mg/L × 50 L ÷ 1 = 500 mg. Maintenance dose rate = CL × Ctarget ÷ F = 5 L/h × 10 mg/L = 50 mg/h.",
+  "description": [
+   "LD = C × Vd ÷ F = 500 mg.",
+   "MD = CL × C ÷ F = 50 mg/h."
+  ],
+  "course": "pharmacy",
+  "lesson": "Loading and maintenance doses",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Loading and maintenance doses"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-low-albumin-phenytoin": {
+  "title": "Low albumin and phenytoin, illustrated",
+  "caption": "Illustrative numbers. A 'normal' total level can hide a high free level.",
+  "alt": "Normal albumin: total phenytoin 15 mg/L, about 10% free, so free 1.5 mg/L. Low albumin: total only 10 mg/L (looks lower), but about 20% free, so free 2 mg/L: more active drug despite a lower total. Measure free levels or adjust.",
+  "description": [
+   "Normal albumin: free 1.5.",
+   "Low albumin: total lower, free higher.",
+   "Measure free drug."
+  ],
+  "course": "pharmacy",
+  "lesson": "Plasma protein binding",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Plasma protein binding"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-metabolite-types": {
+  "title": "When metabolism makes things active",
+  "caption": "Slow and fast acetylators handle isoniazid differently.",
+  "alt": "Four cases. Prodrugs activated by metabolism: codeine, clopidogrel, enalapril. Active metabolites accumulating in renal impairment: morphine-6-glucuronide. Toxic metabolites: paracetamol's NAPQI. Genetic variation: acetylation (isoniazid).",
+  "description": [
+   "Prodrugs.",
+   "Active metabolites.",
+   "Toxic metabolites.",
+   "Acetylator status."
+  ],
+  "course": "pharmacy",
+  "lesson": "Drug metabolism: phase I and II",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Drug metabolism: phase I and II"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-noyes-whitney": {
+  "title": "Noyes–Whitney: what speeds dissolution",
+  "caption": "A drug must be in solution to be absorbed.",
+  "alt": "Dissolution rate ∝ surface area × (saturated solubility − concentration in solution) ÷ diffusion layer thickness. Levers: smaller particles (more surface area); salts or more soluble forms (higher solubility); better wetting.",
+  "description": [
+   "Rate ∝ A × (Cs − C) ÷ h.",
+   "Smaller particles.",
+   "Salts.",
+   "Wetting."
+  ],
+  "course": "pharmacy",
+  "lesson": "Biopharmaceutics and dissolution",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Biopharmaceutics and dissolution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-oral-iv-curves": {
+  "title": "Bioavailability from the AUC",
+  "caption": "Illustrative: the same dose IV and orally. F = AUC(oral) ÷ AUC(IV).",
+  "alt": "Plasma concentration against time after the same dose. IV: starts at 10 mg/L and falls exponentially. Oral: rises to a peak (Cmax about 3.3 mg/L at Tmax about 2 hours), then falls. The oral area under the curve is half the IV area, so F = 0.5.",
+  "description": [
+   "IV starts high.",
+   "Oral peaks at Cmax, Tmax.",
+   "F = AUC oral ÷ AUC IV = 0.5."
+  ],
+  "course": "pharmacy",
+  "lesson": "Absorption and bioavailability",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Absorption and bioavailability"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "Cmax",
+    "ok": true,
+    "detail": "6.25*(exp(-0.2*x)-exp(-x)) at 2.01 = 3.34; expected 3.3–3.4"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "pha-phase-one-two": {
+  "title": "Phase I then phase II",
+  "caption": "Some drugs go straight to phase II, such as morphine glucuronidation.",
+  "alt": "A chain: lipid-soluble drug; phase I (oxidation by CYP450, reduction, hydrolysis; product may be more, less or differently active); phase II (conjugation with glucuronic acid, sulfate, glutathione, acetyl or methyl); inactive, water-soluble metabolite excreted.",
+  "description": [
+   "Phase I: oxidation, reduction, hydrolysis.",
+   "Phase II: conjugation.",
+   "Water-soluble, excreted."
+  ],
+  "course": "pharmacy",
+  "lesson": "Drug metabolism: phase I and II",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Drug metabolism: phase I and II"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-pk-parameters": {
+  "title": "Four parameters, four decisions",
+  "caption": "One dose doesn't suit everyone: age, organs, genes, interactions and illness all change them.",
+  "alt": "Four parameters. Bioavailability (F): how much of an oral dose reaches the blood. Volume of distribution (Vd): sets the loading dose. Clearance (CL): sets the maintenance dose rate. Half-life (t½): sets the dosing interval and time to steady state.",
+  "description": [
+   "F: fraction absorbed.",
+   "Vd: loading dose.",
+   "CL: maintenance dose.",
+   "t½: interval, time to steady state."
+  ],
+  "course": "pharmacy",
+  "lesson": "Introduction to pharmacokinetics",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Introduction to pharmacokinetics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-renal-accumulate": {
+  "title": "Drugs that accumulate when kidneys fail",
+  "caption": "Adjust using creatinine clearance or eGFR as the BNF and SPC advise.",
+  "alt": "Renal impairment in the centre with seven arms: aminoglycosides; vancomycin; lithium; digoxin; metformin; many DOACs; gabapentin and pregabalin.",
+  "description": [
+   "Aminoglycosides.",
+   "Vancomycin.",
+   "Lithium.",
+   "Digoxin.",
+   "Metformin.",
+   "DOACs.",
+   "Gabapentinoids."
+  ],
+  "course": "pharmacy",
+  "lesson": "Renal excretion",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Renal excretion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "8 elements including the hub",
+    "ok": true,
+    "detail": "7 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Aminoglycosides, Vancomycin, Lithium, Digoxin, Metformin, DOACs, Gabapentinoids"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-renal-handling": {
+  "title": "Three renal processes",
+  "caption": "Trimethoprim blocks creatinine secretion: creatinine rises without true kidney damage.",
+  "alt": "A chain along the nephron: filtration at the glomerulus (only unbound drug; depends on GFR); secretion in the proximal tubule (active, saturable, inhibited by probenecid for penicillin); reabsorption of lipid-soluble, un-ionised drug (urine pH matters: alkaline urine speeds salicylate excretion).",
+  "description": [
+   "Filtration: unbound, GFR.",
+   "Secretion: active, inhibitable.",
+   "Reabsorption: un-ionised, pH-dependent."
+  ],
+  "course": "pharmacy",
+  "lesson": "Renal excretion",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Renal excretion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-renal-pk-changes": {
+  "title": "How renal impairment changes PK",
+  "caption": "Keep loading doses; reduce maintenance doses or extend intervals.",
+  "alt": "Three changes. Elimination: renally excreted drugs and active metabolites accumulate (gentamicin, lithium, M6G, DOACs, metformin, gabapentin). Distribution and binding: uraemia reduces binding of some acidic drugs; fluid overload changes Vd. Sensitivity: some drugs, such as sedatives, have greater effects.",
+  "description": [
+   "Elimination ↓.",
+   "Binding, Vd change.",
+   "Sensitivity ↑."
+  ],
+  "course": "pharmacy",
+  "lesson": "Pharmacokinetics in renal impairment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Pharmacokinetics in renal impairment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-route-choice": {
+  "title": "Choosing a route",
+  "caption": "Switch IV to oral when appropriate: fewer line infections, shorter stays.",
+  "alt": "The route decision in the centre with four arms: how fast an effect is needed; whether the person can swallow; the drug's oral bioavailability; local or systemic action.",
+  "description": [
+   "Speed.",
+   "Can they swallow?",
+   "Oral bioavailability.",
+   "Local or systemic."
+  ],
+  "course": "pharmacy",
+  "lesson": "Routes of administration",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Routes of administration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Speed needed, Can swallow?, Oral F, Local or systemic"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-routes-table": {
+  "title": "Routes and first-pass metabolism",
+  "caption": "IV gives complete bioavailability, with its own risks: infection, extravasation, dosing errors.",
+  "alt": "Six routes. Oral: first pass, variable absorption. Sublingual or buccal: avoids first pass (glyceryl trinitrate). IV: F = 100%, immediate. IM or SC: depends on blood flow (vaccines, insulin, depots). Rectal: partly avoids first pass. Transdermal and inhaled: steady systemic delivery (fentanyl, nicotine patches) or local action (inhaled corticosteroids).",
+  "description": [
+   "Oral: first pass.",
+   "Sublingual: bypass.",
+   "IV: complete.",
+   "IM, SC: blood flow.",
+   "Rectal: partly.",
+   "Transdermal, inhaled."
+  ],
+  "course": "pharmacy",
+  "lesson": "Routes of administration",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Routes of administration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-second-peak": {
+  "title": "The second peak",
+  "caption": "Illustrative curve for a drug that recycles, such as mycophenolate.",
+  "alt": "Concentration against time after an oral dose. A first peak at about 2 hours falls away, then a second, smaller peak appears around 8 hours as drug excreted in bile is reabsorbed from the gut.",
+  "description": [
+   "First peak: absorption.",
+   "Second peak: recycled drug."
+  ],
+  "course": "pharmacy",
+  "lesson": "Biliary excretion and enterohepatic recycling",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Biliary excretion and enterohepatic recycling"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "second peak",
+    "ok": true,
+    "detail": "6.25*(exp(-0.2*x)-exp(-x))+1.4*exp(-((x-8)^2)/2) at 8 = 2.66; expected 2.5–2.8"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "pha-ss-rules": {
+  "title": "Three steady-state rules",
+  "caption": "After any dose change, wait 4 to 5 half-lives before judging the new level.",
+  "alt": "Time to steady state depends only on half-life (4 to 5 half-lives), not dose or interval. The average level depends on dose rate and clearance: Css = F × dose rate ÷ CL, so doubling the dose doubles the level. Fluctuation falls with smaller, more frequent doses or modified release.",
+  "description": [
+   "Time: half-life only.",
+   "Level: dose rate ÷ CL.",
+   "Swing: dose frequency."
+  ],
+  "course": "pharmacy",
+  "lesson": "Steady state and accumulation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Steady state and accumulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-stop-smoking-1a2": {
+  "title": "Stopping smoking and clozapine",
+  "caption": "Tobacco smoke (not nicotine) induces CYP1A2: plan ahead with the mental health team.",
+  "alt": "A chain: smoking induces CYP1A2; clozapine and theophylline are cleared faster, so doses are higher; the person stops smoking; induction wears off over about one to two weeks; levels rise sharply, risking toxicity; monitor levels and reduce the dose.",
+  "description": [
+   "Smoking induces 1A2.",
+   "Stop smoking.",
+   "Induction fades over 1–2 weeks.",
+   "Clozapine levels rise.",
+   "Monitor, reduce dose."
+  ],
+  "course": "pharmacy",
+  "lesson": "Cytochrome P450 enzymes",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Cytochrome P450 enzymes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-tdm-not-needed": {
+  "title": "When you measure the effect instead",
+  "caption": "TDM isn't useful when the effect can be measured directly.",
+  "alt": "Three examples where the effect is measured: antihypertensives, blood pressure; warfarin, INR; antidiabetic drugs, glucose.",
+  "description": [
+   "BP.",
+   "INR.",
+   "Glucose."
+  ],
+  "course": "pharmacy",
+  "lesson": "Therapeutic drug monitoring",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Therapeutic drug monitoring"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-two-compartment": {
+  "title": "Distribution phase and elimination phase",
+  "caption": "Illustrative. A digoxin level taken before 6 hours overestimates the tissue level.",
+  "alt": "Concentration against time after an IV dose of a two-compartment drug. A steep early fall (alpha, distribution phase) as drug moves into tissues, then a slow decline (beta, elimination phase). Sample only after distribution is complete.",
+  "description": [
+   "Alpha: distribution.",
+   "Beta: elimination.",
+   "Sample after 6 h (digoxin)."
+  ],
+  "course": "pharmacy",
+  "lesson": "Compartment models",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Compartment models"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "C0",
+    "ok": true,
+    "detail": "75*exp(-0.9*x)+25*exp(-0.06*x) at 0 = 100; expected 99.9–100.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "pha-vd-examples": {
+  "title": "Small and large volumes of distribution",
+  "caption": "Vd is an apparent volume: it can exceed total body water.",
+  "alt": "Two columns. Small Vd, close to blood or extracellular volume: warfarin (highly protein bound), gentamicin (water-soluble, extracellular). Large Vd, many litres per kg: digoxin and amiodarone, extensively tissue-bound, needing large loading doses.",
+  "description": [
+   "Small: warfarin, gentamicin.",
+   "Large: digoxin, amiodarone."
+  ],
+  "course": "pharmacy",
+  "lesson": "Distribution and volume of distribution",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Distribution and volume of distribution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-vd-factors": {
+  "title": "What changes Vd",
+  "caption": "Critical illness fluid shifts raise the Vd of water-soluble drugs such as aminoglycosides.",
+  "alt": "Vd in the centre with five arms: lipid solubility; ionisation; plasma and tissue protein binding; body composition (obesity, oedema, dehydration); fluid shifts in critical illness.",
+  "description": [
+   "Lipid solubility.",
+   "Ionisation.",
+   "Protein binding.",
+   "Body composition.",
+   "Critical illness."
+  ],
+  "course": "pharmacy",
+  "lesson": "Distribution and volume of distribution",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u03.js: Distribution and volume of distribution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Lipid solubility, Ionisation, Protein binding, Body composition, Critical illness"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

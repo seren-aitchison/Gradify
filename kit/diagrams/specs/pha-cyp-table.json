@@ -1,0 +1,141 @@
+{
+ "id": "pha-cyp-table",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Cytochrome P450 enzymes",
+ "title": "The main CYP enzymes",
+ "caption": "Inhibition acts within days; induction takes one to two weeks to develop and to wear off.",
+ "alt": "Five enzymes. CYP3A4: about half of all drugs (simvastatin, ciclosporin, CCBs, some DOACs); inhibited by clarithromycin, itraconazole, ritonavir, grapefruit. CYP2D6: codeine, tramadol, antidepressants; inhibited by fluoxetine, paroxetine. CYP2C9: warfarin, phenytoin; fluconazole. CYP2C19: clopidogrel, PPIs. CYP1A2: theophylline, clozapine; inhibited by ciprofloxacin, induced by smoking.",
+ "description": [
+  "3A4: half of drugs.",
+  "2D6: codeine.",
+  "2C9: warfarin.",
+  "2C19: clopidogrel.",
+  "1A2: clozapine, smoking."
+ ],
+ "terms": [
+  "CYP3A4",
+  "CYP2D6",
+  "CYP2C9",
+  "CYP2C19",
+  "CYP1A2",
+  "ritonavir"
+ ],
+ "cols": 3,
+ "rows": 6,
+ "cover": true,
+ "rowH": 50,
+ "narrowGrid": true,
+ "narrowRowH": 64,
+ "blocks": [
+  {
+   "label": "Enzyme",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Substrates",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Inhibitor (↑ level)",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "CYP3A4",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Simvastatin, ciclosporin",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Clarithromycin, ritonavir",
+   "col": 2,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "CYP2D6",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Codeine, tramadol",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Fluoxetine, paroxetine",
+   "col": 2,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "CYP2C9",
+   "col": 0,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Warfarin, phenytoin",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Fluconazole",
+   "col": 2,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "CYP2C19",
+   "col": 0,
+   "row": 4,
+   "colour": "a5"
+  },
+  {
+   "label": "Clopidogrel, PPIs",
+   "col": 1,
+   "row": 4,
+   "colour": "a5"
+  },
+  {
+   "label": "(variable genetics)",
+   "col": 2,
+   "row": 4,
+   "colour": "a5"
+  },
+  {
+   "label": "CYP1A2",
+   "col": 0,
+   "row": 5,
+   "colour": "a2"
+  },
+  {
+   "label": "Theophylline, clozapine",
+   "col": 1,
+   "row": 5,
+   "colour": "a2"
+  },
+  {
+   "label": "Ciprofloxacin",
+   "col": 2,
+   "row": 5,
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "pha-compartments",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Compartment models",
+ "title": "Central and peripheral compartments",
+ "caption": "Rapid IV injection can give high early levels in heart or brain: one reason some drugs are given slowly.",
+ "alt": "Two compartments. Central: blood and well-perfused organs; drug arrives first. Peripheral: less perfused tissues; drug arrives later. Drugs acting in tissues reach their target only after distribution.",
+ "description": [
+  "Central: blood, well-perfused organs.",
+  "Peripheral: less perfused tissues."
+ ],
+ "terms": [
+  "central compartment",
+  "peripheral one",
+  "well-perfused organs",
+  "given slowly"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Central",
+   "note": "blood, heart, brain, liver, kidney: fast",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Peripheral",
+   "note": "fat, muscle, less perfused: slow",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "pha-hepatic-pk-changes",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Pharmacokinetics in hepatic impairment",
+ "title": "How liver disease changes drug handling",
+ "caption": "No marker equals creatinine clearance: start low, go slow.",
+ "alt": "Liver impairment in the centre with five arms: less enzyme activity and blood flow; portosystemic shunting raises the bioavailability of high first-pass drugs; low albumin increases free fractions; impaired clotting increases bleeding with anticoagulants; sensitivity to sedatives and opioids (encephalopathy).",
+ "description": [
+  "Metabolism ↓.",
+  "Shunting: F ↑.",
+  "Low albumin.",
+  "Bleeding.",
+  "Encephalopathy."
+ ],
+ "terms": [
+  "portosystemic shunting",
+  "low albumin increases free fractions",
+  "Coagulation",
+  "encephalopathy",
+  "Start low, go slow"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Liver impairment"
+ },
+ "arms": [
+  {
+   "label": "Metabolism ↓",
+   "dir": 0
+  },
+  {
+   "label": "Shunting",
+   "note": "first-pass drugs: F ↑",
+   "dir": 72
+  },
+  {
+   "label": "Albumin ↓",
+   "note": "free drug ↑",
+   "dir": 144
+  },
+  {
+   "label": "Clotting ↓",
+   "note": "bleeding",
+   "dir": 216
+  },
+  {
+   "label": "Sedatives",
+   "note": "encephalopathy",
+   "dir": 288
+  }
+ ]
+}

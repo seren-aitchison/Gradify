@@ -1,0 +1,85 @@
+{
+ "id": "pha-bcs",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Biopharmaceutics and dissolution",
+ "title": "The Biopharmaceutics Classification System",
+ "caption": "Class II drugs depend most on formulation.",
+ "alt": "A two-by-two grid of solubility against permeability. Class I: high solubility, high permeability; absorption usually good. Class II: low solubility, high permeability; dissolution limits. Class III: high solubility, low permeability; permeability limits. Class IV: both low; absorption difficult.",
+ "description": [
+  "I: good.",
+  "II: dissolution-limited.",
+  "III: permeability-limited.",
+  "IV: difficult."
+ ],
+ "terms": [
+  "Class I",
+  "Class II",
+  "Class III",
+  "Class IV",
+  "high solubility, high permeability"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "narrowGrid": true,
+ "narrowRowH": 80,
+ "blocks": [
+  {
+   "label": "",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "High solubility",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Low solubility",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "High permeability",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "I: good",
+   "col": 1,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "II: dissolution limits",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Low permeability",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "III: permeability limits",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "IV: difficult",
+   "col": 2,
+   "row": 2,
+   "colour": "bad"
+  }
+ ]
+}

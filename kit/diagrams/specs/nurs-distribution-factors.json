@@ -67,5 +67,12 @@
    "colour": "a2",
    "cs": 2
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Distribution and volume of distribution",
+   "unit": "u03"
+  }
  ]
 }

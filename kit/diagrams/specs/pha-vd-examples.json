@@ -1,0 +1,66 @@
+{
+ "id": "pha-vd-examples",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Distribution and volume of distribution",
+ "title": "Small and large volumes of distribution",
+ "caption": "Vd is an apparent volume: it can exceed total body water.",
+ "alt": "Two columns. Small Vd, close to blood or extracellular volume: warfarin (highly protein bound), gentamicin (water-soluble, extracellular). Large Vd, many litres per kg: digoxin and amiodarone, extensively tissue-bound, needing large loading doses.",
+ "description": [
+  "Small: warfarin, gentamicin.",
+  "Large: digoxin, amiodarone."
+ ],
+ "terms": [
+  "small Vd",
+  "large Vd",
+  "warfarin",
+  "gentamicin",
+  "amiodarone",
+  "apparent volume"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 60,
+ "narrowGrid": true,
+ "narrowRowH": 74,
+ "blocks": [
+  {
+   "label": "Small Vd",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Large Vd",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Stays in blood / ECF",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Bound in tissues",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Warfarin, gentamicin",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Digoxin, amiodarone",
+   "col": 1,
+   "row": 2,
+   "colour": "a2"
+  }
+ ]
+}

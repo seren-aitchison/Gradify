@@ -108,5 +108,12 @@
    ],
    "name": "1/16 remains after four half-lives"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Half-life and the elimination rate constant",
+   "unit": "u03"
+  }
  ]
 }

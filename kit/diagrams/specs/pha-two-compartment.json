@@ -1,0 +1,108 @@
+{
+ "id": "pha-two-compartment",
+ "renderer": "graph",
+ "course": "pharmacy",
+ "unit": "u03",
+ "lesson": "Compartment models",
+ "title": "Distribution phase and elimination phase",
+ "caption": "Illustrative. A digoxin level taken before 6 hours overestimates the tissue level.",
+ "alt": "Concentration against time after an IV dose of a two-compartment drug. A steep early fall (alpha, distribution phase) as drug moves into tissues, then a slow decline (beta, elimination phase). Sample only after distribution is complete.",
+ "description": [
+  "Alpha: distribution.",
+  "Beta: elimination.",
+  "Sample after 6 h (digoxin)."
+ ],
+ "terms": [
+  "Two compartments",
+  "alpha phase",
+  "beta phase",
+  "at least 6 hours after a dose"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   24
+  ],
+  "y": [
+   0,
+   100
+  ]
+ },
+ "ticks": [
+  [
+   6,
+   12,
+   18,
+   24
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "grid": [
+  6,
+  25
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "hours after IV dose",
+  "concentration"
+ ],
+ "curves": [
+  {
+   "expr": "75*exp(-0.9*x)+25*exp(-0.06*x)",
+   "domain": [
+    0,
+    24
+   ],
+   "colour": "a1",
+   "width": 3
+  }
+ ],
+ "points": [
+  {
+   "x": 1.2,
+   "y": 51,
+   "label": "alpha: distribution",
+   "anchor": "start",
+   "dx": 10,
+   "dy": -6,
+   "colour": "a2"
+  },
+  {
+   "x": 14,
+   "y": 10.8,
+   "label": "beta: elimination",
+   "anchor": "start",
+   "dx": 6,
+   "dy": -14,
+   "colour": "a3"
+  }
+ ],
+ "marks": [
+  {
+   "x": 6,
+   "to": 60
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "75*exp(-0.9*x)+25*exp(-0.06*x)",
+   "x": 0,
+   "between": [
+    99.9,
+    100.1
+   ],
+   "name": "C0"
+  }
+ ]
+}

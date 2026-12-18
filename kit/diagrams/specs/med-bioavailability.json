@@ -66,5 +66,12 @@
    "cs": 2,
    "colour": "a4"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "First-pass metabolism",
+   "unit": "u03"
+  }
  ]
 }
