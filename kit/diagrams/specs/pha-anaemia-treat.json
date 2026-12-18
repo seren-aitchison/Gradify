@@ -1,0 +1,78 @@
+{
+ "id": "pha-anaemia-treat",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u14",
+ "lesson": "Anaemias",
+ "title": "Treating each anaemia",
+ "caption": "Give folic acid only after B12 deficiency is excluded.",
+ "alt": "Four anaemias. Iron deficiency: oral iron daily or alternate days; IV if oral fails. B12: hydroxocobalamin injections for pernicious anaemia; oral for dietary. Folate: folic acid once B12 is excluded. Chronic disease and CKD: treat cause; ESAs in CKD.",
+ "description": [
+  "Iron.",
+  "B12: hydroxocobalamin.",
+  "Folate: after B12 excluded.",
+  "CKD: ESAs."
+ ],
+ "terms": [
+  "Iron deficiency",
+  "hydroxocobalamin",
+  "folic acid after B12 deficiency is excluded",
+  "erythropoiesis-stimulating agents"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Iron deficiency",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Oral iron; IV if oral fails",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "B12 deficiency",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Hydroxocobalamin injections",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Folate deficiency",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Folic acid, B12 excluded first",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Chronic disease, CKD",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Treat cause; ESAs",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

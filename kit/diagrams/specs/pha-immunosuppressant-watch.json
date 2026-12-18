@@ -1,0 +1,92 @@
+{
+ "id": "pha-immunosuppressant-watch",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u14",
+ "lesson": "Immunosuppressants",
+ "title": "Immunosuppressants: what to watch",
+ "caption": "Prescribe and dispense tacrolimus by brand.",
+ "alt": "Five drugs. Tacrolimus, ciclosporin: levels; kidney, blood pressure, diabetes; CYP3A4. Mycophenolate: blood, gut; teratogenic (PPP). Azathioprine: TPMT; blood; allopurinol interaction. Corticosteroids: steroid card; bone, glucose, infection. Sirolimus, everolimus: wound healing, lung.",
+ "description": [
+  "Calcineurin inhibitors.",
+  "Mycophenolate.",
+  "Azathioprine.",
+  "Steroids.",
+  "mTOR inhibitors."
+ ],
+ "terms": [
+  "Tacrolimus and ciclosporin",
+  "Mycophenolate",
+  "TPMT testing",
+  "steroid card",
+  "mTOR inhibitors"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Tacrolimus, ciclosporin",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Levels; kidney, BP; CYP3A4; by brand",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Mycophenolate",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Blood, gut; pregnancy prevention",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Azathioprine",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "TPMT; blood; allopurinol",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Corticosteroids",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Steroid card; bone, glucose",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Sirolimus, everolimus",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Wound healing, lung",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

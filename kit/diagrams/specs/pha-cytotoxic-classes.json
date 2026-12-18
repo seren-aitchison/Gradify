@@ -1,0 +1,93 @@
+{
+ "id": "pha-cytotoxic-classes",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u14",
+ "lesson": "Cytotoxic chemotherapy",
+ "title": "Cytotoxic classes and signature toxicities",
+ "caption": "All share myelosuppression, nausea, mucositis, hair loss, infertility.",
+ "alt": "Five classes. Anthracyclines (doxorubicin): cardiotoxicity, cumulative dose limit. Platinum (cisplatin): kidney and ear. Taxanes (paclitaxel): neuropathy, hypersensitivity. Vinca alkaloids (vincristine): neuropathy; fatal intrathecally. Antimetabolites (fluorouracil, capecitabine): DPD testing first.",
+ "description": [
+  "Anthracyclines: heart.",
+  "Platinum: kidney, ear.",
+  "Taxanes: nerves.",
+  "Vincas: never intrathecal.",
+  "Fluorouracil: DPD."
+ ],
+ "terms": [
+  "anthracyclines",
+  "cardiotoxicity",
+  "cisplatin",
+  "taxanes",
+  "vinca alkaloids",
+  "DPD deficiency"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Anthracyclines",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Heart; lifetime dose limit",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cisplatin",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Kidney, ear",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Taxanes",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Neuropathy, hypersensitivity",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Vincristine",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Neuropathy; mini-bag, never intrathecal",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Fluorouracil, capecitabine",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "DPD test first",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

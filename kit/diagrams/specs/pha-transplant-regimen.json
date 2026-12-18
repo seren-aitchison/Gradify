@@ -1,0 +1,48 @@
+{
+ "id": "pha-transplant-regimen",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u14",
+ "lesson": "Transplantation",
+ "title": "Medicines after a transplant",
+ "caption": "Missed or late doses risk rejection.",
+ "alt": "Three layers. Induction: antibody therapy at transplant. Maintenance: tacrolimus, mycophenolate and a corticosteroid. Prophylaxis: valganciclovir (CMV), co-trimoxazole (pneumocystis), antifungals.",
+ "description": [
+  "Induction.",
+  "Maintenance triple therapy.",
+  "Infection prophylaxis."
+ ],
+ "terms": [
+  "Induction",
+  "maintenance immunosuppression",
+  "valganciclovir",
+  "co-trimoxazole"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Induction",
+   "note": "antibody at transplant",
+   "col": 0,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Maintenance",
+   "note": "tacrolimus + mycophenolate + steroid",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Prophylaxis",
+   "note": "valganciclovir (CMV), co-trimoxazole",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

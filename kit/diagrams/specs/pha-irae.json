@@ -1,0 +1,54 @@
+{
+ "id": "pha-irae",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u14",
+ "lesson": "Targeted therapies and immunotherapy",
+ "title": "Immune-related adverse effects",
+ "caption": "Can appear months after starting, or after stopping: urgent oncology review, usually steroids.",
+ "alt": "Checkpoint inhibitor in the centre with five organs: colitis (diarrhoea); pneumonitis (breathlessness, cough); hepatitis; endocrine (thyroid, adrenal, pituitary, diabetes); skin.",
+ "description": [
+  "Colitis.",
+  "Pneumonitis.",
+  "Hepatitis.",
+  "Endocrine.",
+  "Skin."
+ ],
+ "terms": [
+  "Checkpoint inhibitors",
+  "colitis",
+  "pneumonitis",
+  "endocrine problems",
+  "after stopping"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Checkpoint inhibitor"
+ },
+ "arms": [
+  {
+   "label": "Colitis",
+   "note": "diarrhoea",
+   "dir": 0
+  },
+  {
+   "label": "Pneumonitis",
+   "note": "cough",
+   "dir": 72
+  },
+  {
+   "label": "Hepatitis",
+   "dir": 144
+  },
+  {
+   "label": "Endocrine",
+   "note": "thyroid, adrenal",
+   "dir": 216
+  },
+  {
+   "label": "Skin",
+   "dir": 288
+  }
+ ]
+}

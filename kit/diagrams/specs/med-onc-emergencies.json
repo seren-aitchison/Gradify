@@ -53,5 +53,12 @@
    "row": 0,
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Supportive care in cancer",
+   "unit": "u14"
+  }
  ]
 }

@@ -1,0 +1,40 @@
+{
+ "id": "pha-transplant-vaccines",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u14",
+ "lesson": "Transplantation",
+ "title": "Vaccines after a transplant",
+ "caption": "Rejection signs: falling kidney function, fever, pain over the graft.",
+ "alt": "Two groups. Recommended inactivated vaccines: influenza, pneumococcal, COVID-19. Avoided: live vaccines.",
+ "description": [
+  "Inactivated: yes.",
+  "Live: no."
+ ],
+ "terms": [
+  "inactivated vaccines",
+  "influenza, pneumococcal, COVID-19",
+  "live vaccines are avoided",
+  "pain over the graft"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Give: inactivated",
+   "note": "influenza · pneumococcal · COVID-19",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Avoid: live",
+   "note": "e.g. MMR, yellow fever",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

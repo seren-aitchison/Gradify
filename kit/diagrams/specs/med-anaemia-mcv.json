@@ -74,6 +74,11 @@
    "course": "medicine",
    "lesson": "Anaemia",
    "unit": "u08"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Anaemias",
+   "unit": "u14"
   }
  ]
 }

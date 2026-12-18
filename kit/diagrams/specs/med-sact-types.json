@@ -54,5 +54,12 @@
    "row": 0,
    "colour": "a5"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Principles of cancer treatment",
+   "unit": "u14"
+  }
  ]
 }

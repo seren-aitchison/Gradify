@@ -1,0 +1,79 @@
+{
+ "id": "pha-blood-products",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u14",
+ "lesson": "Blood products and haematological support",
+ "title": "Which blood product for what",
+ "caption": "Tranexamic acid reduces bleeding in surgery and trauma.",
+ "alt": "Four products. Red cells: symptomatic or severe anaemia, restrictive thresholds. Platelets: bleeding or very low count. Fresh frozen plasma: clotting factor deficiency. Cryoprecipitate: clotting factor (fibrinogen) deficiency.",
+ "description": [
+  "Red cells.",
+  "Platelets.",
+  "FFP.",
+  "Cryoprecipitate."
+ ],
+ "terms": [
+  "Red cells",
+  "Platelets",
+  "fresh frozen plasma",
+  "cryoprecipitate",
+  "Tranexamic acid"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Red cells",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Severe anaemia; restrictive threshold",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Platelets",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Bleeding, very low count",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Fresh frozen plasma",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Clotting factor deficiency",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cryoprecipitate",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Clotting factor deficiency",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

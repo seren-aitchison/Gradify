@@ -1,0 +1,92 @@
+{
+ "id": "pha-onc-emergencies",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u14",
+ "lesson": "Supportive care in cancer",
+ "title": "Oncological emergencies: recognise",
+ "caption": "Refer urgently via acute oncology services.",
+ "alt": "Five emergencies. Neutropenic sepsis: fever. Hypercalcaemia: confusion, thirst, constipation. Spinal cord compression: back pain, leg weakness, bladder problems (urgent MRI, dexamethasone). SVC obstruction. Tumour lysis syndrome.",
+ "description": [
+  "Neutropenic sepsis.",
+  "Hypercalcaemia.",
+  "Cord compression.",
+  "SVCO.",
+  "TLS."
+ ],
+ "terms": [
+  "Neutropenic sepsis",
+  "hypercalcaemia",
+  "metastatic spinal cord compression",
+  "superior vena cava obstruction",
+  "tumour lysis syndrome"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Neutropenic sepsis",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fever on chemotherapy",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hypercalcaemia",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Confusion, thirst, constipation",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Spinal cord compression",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Back pain, leg weakness: MRI, dexamethasone",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "SVC obstruction",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Face, arm swelling",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Tumour lysis",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "After starting treatment",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

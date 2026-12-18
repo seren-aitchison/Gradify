@@ -14,11 +14,16 @@ H: Types and treatment
 - **B12 deficiency**: hydroxocobalamin injections for pernicious anaemia; oral B12 for dietary causes; urgent treatment if neurological symptoms.
 - **Folate deficiency**: folic acid after B12 deficiency is excluded (folic acid alone can worsen B12 neurological damage).
 - **Anaemia of chronic disease and CKD**: treat the cause; erythropoiesis-stimulating agents in CKD.
+D: med-b12-folate
+D: pha-iron-course
+D: med-anaemia-mcv
+D: pha-anaemia-treat
 H: Causes, counselling and referral
 - Iron deficiency in men and postmenopausal women needs investigation for gastrointestinal blood loss (possible cancer).
 - Medicines: NSAIDs and anticoagulants (bleeding), PPIs and metformin (B12), methotrexate and trimethoprim (folate), and haemolysis with some drugs.
 - Iron counselling: dark stools, constipation or diarrhoea, nausea; separate from antacids, tetracyclines, quinolones and levothyroxine; keep out of children's reach (overdose is dangerous).
 - Check doses with the BNF.
+D: pha-iron-counsel
 K: Classify anaemia by cell size; replace iron, B12 or folate correctly; investigate unexplained iron deficiency; counsel on iron interactions.
 !: Giving folic acid alone to someone with undiagnosed B12 deficiency.
 Q: What is the most common cause of microcytic anaemia? | Iron deficiency.
@@ -42,12 +47,17 @@ H: Blood products
 - **Platelets** for bleeding or very low counts; **fresh frozen plasma** and **cryoprecipitate** for clotting factor deficiencies.
 - Correct patient identification is essential; transfusion reactions (fever, rash, breathlessness, low blood pressure) need the transfusion stopped and urgent assessment.
 - Tranexamic acid reduces bleeding in surgery and trauma.
+D: med-transfusion-reactions
+D: med-transfusion-threshold
+D: pha-blood-products
 H: Reversal and support
 - **Warfarin reversal**: vitamin K (phytomenadione) and, for major bleeding, PCC.
 - **DOAC reversal**: idarucizumab for dabigatran; andexanet alfa for some factor Xa inhibitors in specific situations, following local protocols.
 - **Heparin reversal**: protamine.
 - **Growth factors**: filgrastim (G-CSF) to shorten neutropenia; erythropoiesis-stimulating agents in CKD and some cancers.
 - Follow local protocols and the BNF; transfusion and reversal are specialist decisions.
+D: med-anticoag-bleed
+D: pha-reversal-agents
 K: Use blood products only when needed, identify patients carefully, and know reversal agents: vitamin K and PCC for warfarin, idarucizumab for dabigatran, protamine for heparin.
 !: Delaying vitamin K and PCC for someone on warfarin with a major bleed.
 Q: Which drug reverses dabigatran? | Idarucizumab.
@@ -71,11 +81,14 @@ H: Approaches
 - **Palliative**: controlling disease and symptoms, extending life.
 - Decisions are made by multidisciplinary teams (MDTs) using staging and performance status.
 - Hormone therapies (tamoxifen, aromatase inhibitors, androgen deprivation) treat hormone-sensitive breast and prostate cancers.
+D: med-sact-types
+D: pha-sact-intent
 H: Pharmacists in cancer care
 - Clinically verify SACT prescriptions against protocols: indication, regimen, dose (often by body surface area), blood results, organ function and cycle timing.
 - Manage interactions, including herbal products and OTC medicines.
 - Support oral SACT, which carries the same risks as IV treatment.
 - Recognise early cancer symptoms in the community and refer under NICE NG12.
+D: pha-sact-verify
 K: Cancer treatment may be curative or palliative; pharmacists verify SACT against protocols, check interactions and support oral treatment.
 !: Treating oral chemotherapy as low-risk because it's a tablet.
 Q: What is adjuvant therapy? | Treatment given after the main treatment (such as surgery) to reduce recurrence.
@@ -97,11 +110,14 @@ T: Neutropenic sepsis | A life-threatening infection in a person with low neutro
 H: Classes and toxicities
 - **Alkylating agents** (cyclophosphamide), **antimetabolites** (fluorouracil, capecitabine, methotrexate), **anthracyclines** (doxorubicin: cardiotoxicity, cumulative dose limit), **platinum** (cisplatin: nephrotoxicity, ototoxicity), **taxanes** (paclitaxel: neuropathy, hypersensitivity), **vinca alkaloids** (vincristine: neuropathy; **fatal if given intrathecally**).
 - Common toxicities: myelosuppression, nausea and vomiting, mucositis, hair loss, infertility.
+D: med-nadir
+D: pha-cytotoxic-classes
 H: Safety
 - **Neutropenic sepsis**: fever (or feeling unwell) during chemotherapy needs immediate assessment and IV antibiotics within 1 hour; people should call their acute oncology helpline.
 - **DPD deficiency** testing before fluorouracil or capecitabine, as deficiency can cause severe toxicity.
 - Dose by BSA (illustrative standard practice), with adjustments for organ function and toxicity; check protocols, the BNF and SPC.
 - Vincristine is supplied in a mini-bag to prevent intrathecal administration.
+D: pha-neutropenic-sepsis
 K: Cytotoxics cause myelosuppression and class-specific toxicities; fever during chemotherapy is an emergency; test for DPD deficiency before fluoropyrimidines.
 !: Advising someone on chemotherapy with a fever to take paracetamol and wait.
 Q: How quickly should antibiotics be given for suspected neutropenic sepsis? | Within 1 hour.
@@ -124,11 +140,13 @@ H: Targeted therapies
 - **Monoclonal antibodies** (trastuzumab for HER2-positive breast cancer: cardiotoxicity; rituximab for B-cell cancers: infusion reactions, hepatitis B reactivation).
 - **TKIs** (imatinib, osimertinib and others): many are CYP3A4 substrates, so check interactions with inhibitors, inducers, grapefruit and St John's wort; some need acid-reducing drugs avoided.
 - Biomarker testing (HER2, EGFR, and others) guides choice.
+D: pha-targeted-watch
 H: Immunotherapy
 - **Checkpoint inhibitors** cause immune-related adverse effects: colitis (diarrhoea), pneumonitis (breathlessness, cough), hepatitis, endocrine problems (thyroid, adrenal, pituitary, diabetes), skin reactions.
 - Effects can appear months after starting or even after stopping.
 - New symptoms need urgent assessment by the oncology team; treatment is often corticosteroids.
 - Carry an alert card; check interactions and refer early, using the SPC and local acute oncology guidance.
+D: pha-irae
 K: Targeted therapies need biomarker selection and interaction checks; checkpoint inhibitors cause immune-related effects in any organ, which need urgent oncology assessment.
 !: Treating diarrhoea in someone on pembrolizumab with loperamide without contacting their oncology team.
 Q: Name two immune-related adverse effects of checkpoint inhibitors. | For example colitis and pneumonitis.
@@ -153,9 +171,14 @@ H: Managing side effects
 - **Diarrhoea and constipation**: depending on cause; immunotherapy diarrhoea needs oncology input.
 - **Fatigue, appetite and weight loss**, skin reactions (hand-foot syndrome with capecitabine), and neuropathy.
 - **Venous thromboembolism**: cancer increases risk; anticoagulation following guidance.
+D: pha-cinv-layers
 H: Oncological emergencies
 - **Neutropenic sepsis**, **hypercalcaemia** (confusion, thirst, constipation), **metastatic spinal cord compression** (back pain, leg weakness, bladder problems: urgent MRI and dexamethasone), **superior vena cava obstruction**, and **tumour lysis syndrome**.
 - Refer urgently via acute oncology services; follow local guidance and the BNF.
+D: med-cord-cauda
+D: med-tls
+D: med-onc-emergencies
+D: pha-onc-emergencies
 K: Use antiemetics by emetic risk, support mouth, bowel and skin care; recognise oncological emergencies such as spinal cord compression and neutropenic sepsis.
 !: Ignoring new back pain and leg weakness in someone with cancer.
 Q: Name three oncological emergencies. | For example neutropenic sepsis, hypercalcaemia and spinal cord compression.
@@ -179,11 +202,13 @@ H: Handling and preparation
 - Cytotoxic injections are prepared in licensed or regulated aseptic units, in isolators or cabinets, by trained staff.
 - **PPE**: gloves, gowns and eye protection as required.
 - Avoid crushing or splitting cytotoxic tablets; use gloves and dedicated equipment if handling is necessary.
+D: pha-cytotoxic-controls
 H: Spills, waste and community settings
 - Spill kits available wherever cytotoxics are handled; follow the spill procedure.
 - **Waste**: purple-lidded sharps bins and purple waste streams for cytotoxic and cytostatic waste.
 - Advise patients and carers on handling oral SACT at home: wash hands, don't crush, store safely, return unused medicines.
 - Pregnant staff may need adjusted duties following risk assessment and local policy.
+D: pha-cytotoxic-waste-home
 K: Cytotoxics are hazardous: prepare in aseptic units with PPE, avoid crushing tablets, use purple waste streams and spill kits, and advise carers.
 !: Crushing a capecitabine tablet in a pharmacy without precautions.
 Q: What colour is cytotoxic waste containers' lid? | Purple.
@@ -208,6 +233,8 @@ H: The main drugs
 - **Azathioprine**: TPMT testing; blood monitoring; allopurinol interaction.
 - **Corticosteroids**: steroid card; bone, glucose and infection risks.
 - **Sirolimus and everolimus**: mTOR inhibitors with wound-healing and lung effects.
+D: pha-tac-interactions
+D: pha-immunosuppressant-watch
 H: Safety
 - Infection risk: report fever or symptoms; vaccination (avoid live vaccines).
 - Skin cancer risk: sun protection and skin checks.
@@ -234,6 +261,7 @@ H: Medicines after transplant
 - Induction (antibody therapy) at transplant, then maintenance immunosuppression, often tacrolimus, mycophenolate and a corticosteroid.
 - Prophylaxis against infections such as cytomegalovirus (valganciclovir), pneumocystis (co-trimoxazole) and fungal infections.
 - Cardiovascular, bone and diabetes risk management.
+D: pha-transplant-regimen
 H: Pharmacy's role
 - **Adherence**: missed or late doses risk rejection; consistent timing and brands.
 - **Interactions**: check every new medicine, OTC product, herbal remedy and grapefruit.
@@ -241,6 +269,7 @@ H: Pharmacy's role
 - Shared care with transplant centres; follow their protocols and the SPC.
 - Vaccination: inactivated vaccines (influenza, pneumococcal, COVID-19) are recommended; live vaccines are avoided.
 - Monitor kidney function, blood pressure, glucose and drug levels as the transplant centre directs.
+D: pha-transplant-vaccines
 K: Transplant patients need lifelong immunosuppression and infection prophylaxis; support adherence, brand consistency and interaction checks.
 !: Recommending St John's wort to a transplant recipient with low mood.
 Q: Why is adherence crucial after transplant? | Missed doses can trigger rejection.
@@ -264,11 +293,13 @@ H: Use and safety
 - **Screening**: TB, hepatitis B and C, HIV; vaccines updated before starting (avoid live vaccines during treatment).
 - **Infections**: report fever or signs of infection; treatment may be paused for infections and surgery.
 - Specialist prescribing; homecare delivery services often supply them.
+D: pha-biologic-targets
 H: Self-injection and biosimilars
 - Teach injection technique, storage (fridge) and sharps disposal.
 - **Biosimilars** are approved by the MHRA after showing similar quality, safety and efficacy; switching is managed by specialist teams.
 - Record the brand and batch for pharmacovigilance (Yellow Card).
 - Check the SPC for each biologic's monitoring and pregnancy advice.
+D: pha-biologic-start
 K: Screen for TB and hepatitis before biologics, watch for infection, avoid live vaccines, teach injection technique, and record brands for biosimilars.
 !: Starting adalimumab without TB screening.
 Q: What screening is done before a TNF inhibitor? | TB, hepatitis B and C, and HIV.

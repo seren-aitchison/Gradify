@@ -1,0 +1,78 @@
+{
+ "id": "pha-targeted-watch",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u14",
+ "lesson": "Targeted therapies and immunotherapy",
+ "title": "Targeted therapies: what to check",
+ "caption": "Biomarker testing (HER2, EGFR) guides choice.",
+ "alt": "Three drugs or groups. Trastuzumab (HER2): cardiotoxicity. Rituximab: infusion reactions, hepatitis B reactivation. TKIs (imatinib, osimertinib): CYP3A4 interactions including grapefruit and St John's wort; some need acid-reducers avoided.",
+ "description": [
+  "Trastuzumab: heart.",
+  "Rituximab: hep B.",
+  "TKIs: CYP3A4, acid."
+ ],
+ "terms": [
+  "trastuzumab",
+  "rituximab",
+  "hepatitis B reactivation",
+  "CYP3A4 substrates",
+  "acid-reducing drugs"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Trastuzumab",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Heart function",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Rituximab",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Infusion reactions; hep B reactivation",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "TKIs",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "CYP3A4, grapefruit, St John's wort",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Some TKIs",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Avoid acid-reducing drugs",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

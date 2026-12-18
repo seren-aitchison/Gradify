@@ -1,0 +1,62 @@
+{
+ "id": "pha-cytotoxic-controls",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u14",
+ "lesson": "Safe handling of cytotoxic medicines",
+ "title": "Controlling cytotoxic exposure",
+ "caption": "COSHH requires risk assessment and control of exposure.",
+ "alt": "Five controls: preparation in aseptic units in isolators or cabinets; trained staff; PPE (gloves, gown, eye protection); don't crush or split tablets; spill kits wherever handled.",
+ "description": [
+  "Isolators.",
+  "Training.",
+  "PPE.",
+  "Don't crush.",
+  "Spill kits."
+ ],
+ "terms": [
+  "COSHH",
+  "isolators or cabinets",
+  "PPE",
+  "crushing or splitting",
+  "Spill kits"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Isolator",
+   "note": "aseptic unit",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Trained staff",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "PPE",
+   "note": "gloves, gown, eyes",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Don't crush",
+   "col": 3,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Spill kit",
+   "col": 4,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

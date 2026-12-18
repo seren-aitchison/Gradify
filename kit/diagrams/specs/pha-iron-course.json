@@ -1,0 +1,106 @@
+{
+ "id": "pha-iron-course",
+ "renderer": "graph",
+ "course": "pharmacy",
+ "unit": "u14",
+ "lesson": "Anaemias",
+ "title": "How long to give oral iron",
+ "caption": "Illustrative: keep going for 3 months after haemoglobin normalises, to refill stores.",
+ "alt": "Haemoglobin against months on oral iron, rising from about 90 g/L to normal (about 130 g/L) by month 2. The iron bar continues to month 5: three more months after normalising, to replenish stores.",
+ "description": [
+  "Hb rises.",
+  "Normal at ~2 months.",
+  "Iron continues 3 more months."
+ ],
+ "terms": [
+  "continue for 3 months after haemoglobin normalises",
+  "oral iron",
+  "alternate days"
+ ],
+ "range": {
+  "x": [
+   0,
+   6
+  ],
+  "y": [
+   80,
+   150
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  [
+   90,
+   110,
+   130
+  ]
+ ],
+ "grid": true,
+ "height": 300,
+ "axisLabels": [
+  "months on oral iron",
+  "Hb g/L"
+ ],
+ "xLabelBelow": true,
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "90+40*(1-exp(-1.6*x))",
+   "domain": [
+    0,
+    6
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "haemoglobin",
+   "labelAt": [
+    0.9,
+    122
+   ]
+  },
+  {
+   "expr": "142",
+   "domain": [
+    0,
+    5
+   ],
+   "colour": "a3",
+   "width": 6,
+   "label": "oral iron to month 5",
+   "labelAt": [
+    2.5,
+    147
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "x": 2,
+   "to": 130
+  },
+  {
+   "x": 5,
+   "to": 142
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "90+40*(1-exp(-1.6*x))",
+   "x": 2,
+   "between": [
+    125,
+    131
+   ],
+   "name": "near normal by 2 months"
+  }
+ ]
+}

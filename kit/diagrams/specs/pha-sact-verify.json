@@ -1,0 +1,57 @@
+{
+ "id": "pha-sact-verify",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u14",
+ "lesson": "Principles of cancer treatment",
+ "title": "Clinically verifying a SACT prescription",
+ "caption": "Oral SACT carries the same risks as IV.",
+ "alt": "SACT verification in the centre with six checks: indication; regimen against protocol; dose (often by body surface area); blood results; organ function; cycle timing.",
+ "description": [
+  "Indication.",
+  "Regimen.",
+  "Dose by BSA.",
+  "Bloods.",
+  "Organ function.",
+  "Cycle timing."
+ ],
+ "terms": [
+  "Clinically verify SACT prescriptions",
+  "body surface area",
+  "blood results",
+  "cycle timing"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Verify SACT"
+ },
+ "arms": [
+  {
+   "label": "Indication",
+   "dir": 0
+  },
+  {
+   "label": "Regimen",
+   "note": "vs protocol",
+   "dir": 60
+  },
+  {
+   "label": "Dose",
+   "note": "by BSA",
+   "dir": 120
+  },
+  {
+   "label": "Blood results",
+   "dir": 180
+  },
+  {
+   "label": "Organ function",
+   "dir": 240
+  },
+  {
+   "label": "Cycle timing",
+   "dir": 300
+  }
+ ]
+}

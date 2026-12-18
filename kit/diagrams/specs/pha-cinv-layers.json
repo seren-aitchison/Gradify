@@ -1,0 +1,48 @@
+{
+ "id": "pha-cinv-layers",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u14",
+ "lesson": "Supportive care in cancer",
+ "title": "Antiemetics by emetic risk",
+ "caption": "Plan for delayed nausea, not just the day of treatment.",
+ "alt": "Three layers by emetic risk. Low: a single agent. Moderate: a 5-HT3 antagonist with dexamethasone. High: add an NK1 antagonist such as aprepitant.",
+ "description": [
+  "Low.",
+  "Moderate: 5-HT3 + dex.",
+  "High: + NK1."
+ ],
+ "terms": [
+  "by emetic risk",
+  "5-HT3 antagonists",
+  "aprepitant",
+  "delayed nausea"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Lower risk",
+   "note": "single agent",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Moderate",
+   "note": "5-HT3 + dexamethasone",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "High",
+   "note": "+ NK1 (aprepitant)",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

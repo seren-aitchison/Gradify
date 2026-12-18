@@ -1,0 +1,56 @@
+{
+ "id": "pha-sact-intent",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u14",
+ "lesson": "Principles of cancer treatment",
+ "title": "Curative or palliative, before or after",
+ "caption": "MDTs decide using staging and performance status.",
+ "alt": "Two intents. Curative: surgery or radiotherapy, with neoadjuvant SACT before or adjuvant SACT after. Palliative: controlling disease and symptoms, extending life.",
+ "description": [
+  "Neoadjuvant: before.",
+  "Surgery or radiotherapy.",
+  "Adjuvant: after.",
+  "Palliative."
+ ],
+ "terms": [
+  "neoadjuvant",
+  "adjuvant",
+  "Palliative",
+  "performance status"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Neoadjuvant SACT",
+   "note": "before",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Surgery or radiotherapy",
+   "note": "curative",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Adjuvant SACT",
+   "note": "after",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Palliative: control disease and symptoms, extend life",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "a5"
+  }
+ ]
+}

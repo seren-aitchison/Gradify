@@ -1,0 +1,40 @@
+{
+ "id": "pha-cytotoxic-waste-home",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u14",
+ "lesson": "Safe handling of cytotoxic medicines",
+ "title": "Purple waste and oral SACT at home",
+ "caption": "Pregnant staff may need adjusted duties after risk assessment.",
+ "alt": "Two panels. Waste: purple-lidded sharps bins and purple waste streams for cytotoxic and cytostatic waste. Home: wash hands, don't crush, store safely, return unused medicines.",
+ "description": [
+  "Purple waste.",
+  "Home handling."
+ ],
+ "terms": [
+  "purple-lidded sharps bins",
+  "cytostatic waste",
+  "return unused medicines",
+  "Pregnant staff"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Purple lid",
+   "note": "cytotoxic and cytostatic waste",
+   "col": 0,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "At home",
+   "note": "wash hands · don't crush · store safely · return unused",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  }
+ ]
+}

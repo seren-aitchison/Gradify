@@ -1,0 +1,79 @@
+{
+ "id": "pha-reversal-agents",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u14",
+ "lesson": "Blood products and haematological support",
+ "title": "Reversing anticoagulants",
+ "caption": "Reversal is a specialist decision: follow local protocols.",
+ "alt": "Four anticoagulants. Warfarin: vitamin K, plus PCC for major bleeding. Dabigatran: idarucizumab. Some factor Xa inhibitors: andexanet alfa in specific situations. Heparin: protamine.",
+ "description": [
+  "Warfarin: vitamin K, PCC.",
+  "Dabigatran: idarucizumab.",
+  "Xa: andexanet.",
+  "Heparin: protamine."
+ ],
+ "terms": [
+  "phytomenadione",
+  "PCC",
+  "idarucizumab",
+  "andexanet alfa",
+  "protamine"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Warfarin",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Vitamin K; + PCC if major bleed",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dabigatran",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Idarucizumab",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Factor Xa inhibitors",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Andexanet alfa (some)",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Heparin",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Protamine",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

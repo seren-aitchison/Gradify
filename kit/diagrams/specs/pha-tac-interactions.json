@@ -1,0 +1,47 @@
+{
+ "id": "pha-tac-interactions",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u14",
+ "lesson": "Immunosuppressants",
+ "title": "What raises or lowers tacrolimus",
+ "caption": "Narrow range: interactions show up as toxicity or rejection.",
+ "alt": "Tacrolimus in the centre with four interacting agents: clarithromycin and azoles (raise levels: nephrotoxicity); grapefruit (raises); St John's wort (lowers: rejection).",
+ "description": [
+  "Clarithromycin ↑.",
+  "Azoles ↑.",
+  "Grapefruit ↑.",
+  "St John's wort ↓."
+ ],
+ "terms": [
+  "clarithromycin, azoles, grapefruit, St John's wort",
+  "narrow therapeutic range"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Tacrolimus"
+ },
+ "arms": [
+  {
+   "label": "Clarithromycin",
+   "note": "level ↑",
+   "dir": 45
+  },
+  {
+   "label": "Azoles",
+   "note": "level ↑",
+   "dir": 135
+  },
+  {
+   "label": "Grapefruit",
+   "note": "level ↑",
+   "dir": 225
+  },
+  {
+   "label": "St John's wort",
+   "note": "level ↓",
+   "dir": 315
+  }
+ ]
+}

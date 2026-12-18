@@ -1,0 +1,50 @@
+{
+ "id": "pha-biologic-targets",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u14",
+ "lesson": "Biologics in inflammatory disease",
+ "title": "What biologics target",
+ "caption": "Biosimilars are MHRA-approved; switching is specialist-managed.",
+ "alt": "Biologics in the centre with five targets: TNF (adalimumab, etanercept, infliximab); IL-6; IL-17; IL-23; B cells.",
+ "description": [
+  "TNF.",
+  "IL-6.",
+  "IL-17.",
+  "IL-23.",
+  "B cells."
+ ],
+ "terms": [
+  "TNF inhibitors",
+  "IL-6, IL-17, IL-23 and B cells",
+  "Biosimilars"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Biologics"
+ },
+ "arms": [
+  {
+   "label": "TNF",
+   "note": "adalimumab",
+   "dir": 0
+  },
+  {
+   "label": "IL-6",
+   "dir": 72
+  },
+  {
+   "label": "IL-17",
+   "dir": 144
+  },
+  {
+   "label": "IL-23",
+   "dir": 216
+  },
+  {
+   "label": "B cells",
+   "dir": 288
+  }
+ ]
+}

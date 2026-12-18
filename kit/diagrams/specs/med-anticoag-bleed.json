@@ -42,6 +42,11 @@
    "course": "pharmacy",
    "lesson": "Anticoagulants",
    "unit": "u07"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Blood products and haematological support",
+   "unit": "u14"
   }
  ]
 }

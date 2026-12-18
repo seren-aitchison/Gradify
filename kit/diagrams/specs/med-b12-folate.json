@@ -63,5 +63,12 @@
    "row": 2,
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Anaemias",
+   "unit": "u14"
+  }
  ]
 }

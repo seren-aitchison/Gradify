@@ -37,5 +37,12 @@
    "note": "seizures"
   }
  ],
- "end": "Prevent: hydration and urate-lowering drugs"
+ "end": "Prevent: hydration and urate-lowering drugs",
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Supportive care in cancer",
+   "unit": "u14"
+  }
+ ]
 }

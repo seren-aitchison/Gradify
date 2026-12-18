@@ -74,6 +74,11 @@
    "course": "medicine",
    "lesson": "Back pain",
    "unit": "u09"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Supportive care in cancer",
+   "unit": "u14"
   }
  ]
 }

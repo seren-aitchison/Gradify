@@ -1,0 +1,45 @@
+{
+ "id": "pha-iron-counsel",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u14",
+ "lesson": "Anaemias",
+ "title": "Counselling on oral iron",
+ "caption": "Iron deficiency in men and postmenopausal women: investigate for GI blood loss.",
+ "alt": "Oral iron in the centre with four points: dark stools; constipation, diarrhoea or nausea; separate from antacids, tetracyclines, quinolones and levothyroxine; keep out of children's reach.",
+ "description": [
+  "Dark stools.",
+  "GI upset.",
+  "Separate doses.",
+  "Children."
+ ],
+ "terms": [
+  "dark stools",
+  "separate from antacids, tetracyclines, quinolones and levothyroxine",
+  "children's reach"
+ ],
+ "count": 5,
+ "centre": {
+  "label": "Oral iron"
+ },
+ "arms": [
+  {
+   "label": "Dark stools",
+   "dir": 45
+  },
+  {
+   "label": "GI upset",
+   "dir": 135
+  },
+  {
+   "label": "Separate",
+   "note": "antacid, quinolone, thyroxine",
+   "dir": 225
+  },
+  {
+   "label": "Out of reach",
+   "note": "overdose risk",
+   "dir": 315
+  }
+ ]
+}

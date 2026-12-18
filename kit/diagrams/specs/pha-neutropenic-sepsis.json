@@ -1,0 +1,35 @@
+{
+ "id": "pha-neutropenic-sepsis",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u14",
+ "lesson": "Cytotoxic chemotherapy",
+ "title": "Neutropenic sepsis: the clock",
+ "caption": "Fever, or just feeling unwell, during chemotherapy.",
+ "alt": "A chain: fever or feeling unwell during chemotherapy; call the acute oncology helpline; immediate assessment; IV antibiotics within 1 hour.",
+ "description": [
+  "Fever.",
+  "Helpline.",
+  "Assess.",
+  "IV antibiotics < 1 h."
+ ],
+ "terms": [
+  "Neutropenic sepsis",
+  "acute oncology helpline",
+  "IV antibiotics within 1 hour"
+ ],
+ "kind": "chain",
+ "end": "IV antibiotics within 1 hour",
+ "steps": [
+  {
+   "label": "Fever or unwell",
+   "note": "on chemo"
+  },
+  {
+   "label": "Call helpline"
+  },
+  {
+   "label": "Immediate assessment"
+  }
+ ]
+}

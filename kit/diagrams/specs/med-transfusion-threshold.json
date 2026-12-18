@@ -44,5 +44,12 @@
    "row": 0,
    "colour": "good"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Blood products and haematological support",
+   "unit": "u14"
+  }
  ]
 }

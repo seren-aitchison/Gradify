@@ -201126,5 +201126,1103 @@
     "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
+ },
+ "pha-anaemia-treat": {
+  "title": "Treating each anaemia",
+  "caption": "Give folic acid only after B12 deficiency is excluded.",
+  "alt": "Four anaemias. Iron deficiency: oral iron daily or alternate days; IV if oral fails. B12: hydroxocobalamin injections for pernicious anaemia; oral for dietary. Folate: folic acid once B12 is excluded. Chronic disease and CKD: treat cause; ESAs in CKD.",
+  "description": [
+   "Iron.",
+   "B12: hydroxocobalamin.",
+   "Folate: after B12 excluded.",
+   "CKD: ESAs."
+  ],
+  "course": "pharmacy",
+  "lesson": "Anaemias",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u14.js: Anaemias"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-biologic-start": {
+  "title": "Before and during a biologic",
+  "caption": "Treatment may be paused for infections and surgery.",
+  "alt": "A chain: screen for TB, hepatitis B and C, HIV; update vaccines (no live vaccines during treatment); teach injection, fridge storage and sharps; report fever or infection; record brand and batch.",
+  "description": [
+   "Screen.",
+   "Vaccines.",
+   "Teach.",
+   "Report infection.",
+   "Brand, batch."
+  ],
+  "course": "pharmacy",
+  "lesson": "Biologics in inflammatory disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u14.js: Biologics in inflammatory disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-biologic-targets": {
+  "title": "What biologics target",
+  "caption": "Biosimilars are MHRA-approved; switching is specialist-managed.",
+  "alt": "Biologics in the centre with five targets: TNF (adalimumab, etanercept, infliximab); IL-6; IL-17; IL-23; B cells.",
+  "description": [
+   "TNF.",
+   "IL-6.",
+   "IL-17.",
+   "IL-23.",
+   "B cells."
+  ],
+  "course": "pharmacy",
+  "lesson": "Biologics in inflammatory disease",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u14.js: Biologics in inflammatory disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "TNF, IL-6, IL-17, IL-23, B cells"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-blood-products": {
+  "title": "Which blood product for what",
+  "caption": "Tranexamic acid reduces bleeding in surgery and trauma.",
+  "alt": "Four products. Red cells: symptomatic or severe anaemia, restrictive thresholds. Platelets: bleeding or very low count. Fresh frozen plasma: clotting factor deficiency. Cryoprecipitate: clotting factor (fibrinogen) deficiency.",
+  "description": [
+   "Red cells.",
+   "Platelets.",
+   "FFP.",
+   "Cryoprecipitate."
+  ],
+  "course": "pharmacy",
+  "lesson": "Blood products and haematological support",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u14.js: Blood products and haematological support"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-cinv-layers": {
+  "title": "Antiemetics by emetic risk",
+  "caption": "Plan for delayed nausea, not just the day of treatment.",
+  "alt": "Three layers by emetic risk. Low: a single agent. Moderate: a 5-HT3 antagonist with dexamethasone. High: add an NK1 antagonist such as aprepitant.",
+  "description": [
+   "Low.",
+   "Moderate: 5-HT3 + dex.",
+   "High: + NK1."
+  ],
+  "course": "pharmacy",
+  "lesson": "Supportive care in cancer",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u14.js: Supportive care in cancer"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-cytotoxic-classes": {
+  "title": "Cytotoxic classes and signature toxicities",
+  "caption": "All share myelosuppression, nausea, mucositis, hair loss, infertility.",
+  "alt": "Five classes. Anthracyclines (doxorubicin): cardiotoxicity, cumulative dose limit. Platinum (cisplatin): kidney and ear. Taxanes (paclitaxel): neuropathy, hypersensitivity. Vinca alkaloids (vincristine): neuropathy; fatal intrathecally. Antimetabolites (fluorouracil, capecitabine): DPD testing first.",
+  "description": [
+   "Anthracyclines: heart.",
+   "Platinum: kidney, ear.",
+   "Taxanes: nerves.",
+   "Vincas: never intrathecal.",
+   "Fluorouracil: DPD."
+  ],
+  "course": "pharmacy",
+  "lesson": "Cytotoxic chemotherapy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u14.js: Cytotoxic chemotherapy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-cytotoxic-controls": {
+  "title": "Controlling cytotoxic exposure",
+  "caption": "COSHH requires risk assessment and control of exposure.",
+  "alt": "Five controls: preparation in aseptic units in isolators or cabinets; trained staff; PPE (gloves, gown, eye protection); don't crush or split tablets; spill kits wherever handled.",
+  "description": [
+   "Isolators.",
+   "Training.",
+   "PPE.",
+   "Don't crush.",
+   "Spill kits."
+  ],
+  "course": "pharmacy",
+  "lesson": "Safe handling of cytotoxic medicines",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u14.js: Safe handling of cytotoxic medicines"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-cytotoxic-waste-home": {
+  "title": "Purple waste and oral SACT at home",
+  "caption": "Pregnant staff may need adjusted duties after risk assessment.",
+  "alt": "Two panels. Waste: purple-lidded sharps bins and purple waste streams for cytotoxic and cytostatic waste. Home: wash hands, don't crush, store safely, return unused medicines.",
+  "description": [
+   "Purple waste.",
+   "Home handling."
+  ],
+  "course": "pharmacy",
+  "lesson": "Safe handling of cytotoxic medicines",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u14.js: Safe handling of cytotoxic medicines"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-immunosuppressant-watch": {
+  "title": "Immunosuppressants: what to watch",
+  "caption": "Prescribe and dispense tacrolimus by brand.",
+  "alt": "Five drugs. Tacrolimus, ciclosporin: levels; kidney, blood pressure, diabetes; CYP3A4. Mycophenolate: blood, gut; teratogenic (PPP). Azathioprine: TPMT; blood; allopurinol interaction. Corticosteroids: steroid card; bone, glucose, infection. Sirolimus, everolimus: wound healing, lung.",
+  "description": [
+   "Calcineurin inhibitors.",
+   "Mycophenolate.",
+   "Azathioprine.",
+   "Steroids.",
+   "mTOR inhibitors."
+  ],
+  "course": "pharmacy",
+  "lesson": "Immunosuppressants",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u14.js: Immunosuppressants"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-irae": {
+  "title": "Immune-related adverse effects",
+  "caption": "Can appear months after starting, or after stopping: urgent oncology review, usually steroids.",
+  "alt": "Checkpoint inhibitor in the centre with five organs: colitis (diarrhoea); pneumonitis (breathlessness, cough); hepatitis; endocrine (thyroid, adrenal, pituitary, diabetes); skin.",
+  "description": [
+   "Colitis.",
+   "Pneumonitis.",
+   "Hepatitis.",
+   "Endocrine.",
+   "Skin."
+  ],
+  "course": "pharmacy",
+  "lesson": "Targeted therapies and immunotherapy",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u14.js: Targeted therapies and immunotherapy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Colitis, Pneumonitis, Hepatitis, Endocrine, Skin"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-iron-counsel": {
+  "title": "Counselling on oral iron",
+  "caption": "Iron deficiency in men and postmenopausal women: investigate for GI blood loss.",
+  "alt": "Oral iron in the centre with four points: dark stools; constipation, diarrhoea or nausea; separate from antacids, tetracyclines, quinolones and levothyroxine; keep out of children's reach.",
+  "description": [
+   "Dark stools.",
+   "GI upset.",
+   "Separate doses.",
+   "Children."
+  ],
+  "course": "pharmacy",
+  "lesson": "Anaemias",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u14.js: Anaemias"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Dark stools, GI upset, Separate, Out of reach"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-iron-course": {
+  "title": "How long to give oral iron",
+  "caption": "Illustrative: keep going for 3 months after haemoglobin normalises, to refill stores.",
+  "alt": "Haemoglobin against months on oral iron, rising from about 90 g/L to normal (about 130 g/L) by month 2. The iron bar continues to month 5: three more months after normalising, to replenish stores.",
+  "description": [
+   "Hb rises.",
+   "Normal at ~2 months.",
+   "Iron continues 3 more months."
+  ],
+  "course": "pharmacy",
+  "lesson": "Anaemias",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u14.js: Anaemias"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "near normal by 2 months",
+    "ok": true,
+    "detail": "90+40*(1-exp(-1.6*x)) at 2 = 128.37; expected 125–131"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "pha-neutropenic-sepsis": {
+  "title": "Neutropenic sepsis: the clock",
+  "caption": "Fever, or just feeling unwell, during chemotherapy.",
+  "alt": "A chain: fever or feeling unwell during chemotherapy; call the acute oncology helpline; immediate assessment; IV antibiotics within 1 hour.",
+  "description": [
+   "Fever.",
+   "Helpline.",
+   "Assess.",
+   "IV antibiotics < 1 h."
+  ],
+  "course": "pharmacy",
+  "lesson": "Cytotoxic chemotherapy",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u14.js: Cytotoxic chemotherapy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-onc-emergencies": {
+  "title": "Oncological emergencies: recognise",
+  "caption": "Refer urgently via acute oncology services.",
+  "alt": "Five emergencies. Neutropenic sepsis: fever. Hypercalcaemia: confusion, thirst, constipation. Spinal cord compression: back pain, leg weakness, bladder problems (urgent MRI, dexamethasone). SVC obstruction. Tumour lysis syndrome.",
+  "description": [
+   "Neutropenic sepsis.",
+   "Hypercalcaemia.",
+   "Cord compression.",
+   "SVCO.",
+   "TLS."
+  ],
+  "course": "pharmacy",
+  "lesson": "Supportive care in cancer",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u14.js: Supportive care in cancer"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-reversal-agents": {
+  "title": "Reversing anticoagulants",
+  "caption": "Reversal is a specialist decision: follow local protocols.",
+  "alt": "Four anticoagulants. Warfarin: vitamin K, plus PCC for major bleeding. Dabigatran: idarucizumab. Some factor Xa inhibitors: andexanet alfa in specific situations. Heparin: protamine.",
+  "description": [
+   "Warfarin: vitamin K, PCC.",
+   "Dabigatran: idarucizumab.",
+   "Xa: andexanet.",
+   "Heparin: protamine."
+  ],
+  "course": "pharmacy",
+  "lesson": "Blood products and haematological support",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u14.js: Blood products and haematological support"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-sact-intent": {
+  "title": "Curative or palliative, before or after",
+  "caption": "MDTs decide using staging and performance status.",
+  "alt": "Two intents. Curative: surgery or radiotherapy, with neoadjuvant SACT before or adjuvant SACT after. Palliative: controlling disease and symptoms, extending life.",
+  "description": [
+   "Neoadjuvant: before.",
+   "Surgery or radiotherapy.",
+   "Adjuvant: after.",
+   "Palliative."
+  ],
+  "course": "pharmacy",
+  "lesson": "Principles of cancer treatment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u14.js: Principles of cancer treatment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-sact-verify": {
+  "title": "Clinically verifying a SACT prescription",
+  "caption": "Oral SACT carries the same risks as IV.",
+  "alt": "SACT verification in the centre with six checks: indication; regimen against protocol; dose (often by body surface area); blood results; organ function; cycle timing.",
+  "description": [
+   "Indication.",
+   "Regimen.",
+   "Dose by BSA.",
+   "Bloods.",
+   "Organ function.",
+   "Cycle timing."
+  ],
+  "course": "pharmacy",
+  "lesson": "Principles of cancer treatment",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u14.js: Principles of cancer treatment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Indication, Regimen, Dose, Blood results, Organ function, Cycle timing"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-tac-interactions": {
+  "title": "What raises or lowers tacrolimus",
+  "caption": "Narrow range: interactions show up as toxicity or rejection.",
+  "alt": "Tacrolimus in the centre with four interacting agents: clarithromycin and azoles (raise levels: nephrotoxicity); grapefruit (raises); St John's wort (lowers: rejection).",
+  "description": [
+   "Clarithromycin ↑.",
+   "Azoles ↑.",
+   "Grapefruit ↑.",
+   "St John's wort ↓."
+  ],
+  "course": "pharmacy",
+  "lesson": "Immunosuppressants",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u14.js: Immunosuppressants"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Clarithromycin, Azoles, Grapefruit, St John's wort"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-targeted-watch": {
+  "title": "Targeted therapies: what to check",
+  "caption": "Biomarker testing (HER2, EGFR) guides choice.",
+  "alt": "Three drugs or groups. Trastuzumab (HER2): cardiotoxicity. Rituximab: infusion reactions, hepatitis B reactivation. TKIs (imatinib, osimertinib): CYP3A4 interactions including grapefruit and St John's wort; some need acid-reducers avoided.",
+  "description": [
+   "Trastuzumab: heart.",
+   "Rituximab: hep B.",
+   "TKIs: CYP3A4, acid."
+  ],
+  "course": "pharmacy",
+  "lesson": "Targeted therapies and immunotherapy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u14.js: Targeted therapies and immunotherapy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-transplant-regimen": {
+  "title": "Medicines after a transplant",
+  "caption": "Missed or late doses risk rejection.",
+  "alt": "Three layers. Induction: antibody therapy at transplant. Maintenance: tacrolimus, mycophenolate and a corticosteroid. Prophylaxis: valganciclovir (CMV), co-trimoxazole (pneumocystis), antifungals.",
+  "description": [
+   "Induction.",
+   "Maintenance triple therapy.",
+   "Infection prophylaxis."
+  ],
+  "course": "pharmacy",
+  "lesson": "Transplantation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u14.js: Transplantation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-transplant-vaccines": {
+  "title": "Vaccines after a transplant",
+  "caption": "Rejection signs: falling kidney function, fever, pain over the graft.",
+  "alt": "Two groups. Recommended inactivated vaccines: influenza, pneumococcal, COVID-19. Avoided: live vaccines.",
+  "description": [
+   "Inactivated: yes.",
+   "Live: no."
+  ],
+  "course": "pharmacy",
+  "lesson": "Transplantation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u14.js: Transplantation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

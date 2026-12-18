@@ -1,0 +1,41 @@
+{
+ "id": "pha-biologic-start",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u14",
+ "lesson": "Biologics in inflammatory disease",
+ "title": "Before and during a biologic",
+ "caption": "Treatment may be paused for infections and surgery.",
+ "alt": "A chain: screen for TB, hepatitis B and C, HIV; update vaccines (no live vaccines during treatment); teach injection, fridge storage and sharps; report fever or infection; record brand and batch.",
+ "description": [
+  "Screen.",
+  "Vaccines.",
+  "Teach.",
+  "Report infection.",
+  "Brand, batch."
+ ],
+ "terms": [
+  "TB, hepatitis B and C, HIV",
+  "vaccines updated before starting",
+  "sharps disposal",
+  "brand and batch"
+ ],
+ "kind": "chain",
+ "end": "record brand and batch (Yellow Card)",
+ "steps": [
+  {
+   "label": "Screen",
+   "note": "TB, hep B/C, HIV"
+  },
+  {
+   "label": "Update vaccines"
+  },
+  {
+   "label": "Teach injection",
+   "note": "fridge, sharps"
+  },
+  {
+   "label": "Report infection"
+  }
+ ]
+}
