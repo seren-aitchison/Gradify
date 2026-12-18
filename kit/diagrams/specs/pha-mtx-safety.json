@@ -1,0 +1,73 @@
+{
+ "id": "pha-mtx-safety",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Disease-modifying antirheumatic drugs",
+ "title": "Methotrexate safety measures",
+ "caption": "Fatal overdoses have followed daily instead of weekly dosing.",
+ "alt": "Six measures: once weekly with the day recorded; a single tablet strength (2.5 mg); folic acid on a different day; patient booklet and monitoring record; check bloods before supply; report sore throat, bruising, mouth ulcers, breathlessness.",
+ "description": [
+  "Weekly, day named.",
+  "One strength.",
+  "Folic acid.",
+  "Booklet.",
+  "Bloods.",
+  "Report symptoms."
+ ],
+ "terms": [
+  "once weekly",
+  "single tablet strength",
+  "record the day of the week",
+  "patient booklet",
+  "mouth ulcers"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Once weekly",
+   "note": "name the day",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "One strength",
+   "note": "2.5 mg",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Folic acid",
+   "note": "different day",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Booklet",
+   "note": "monitoring record",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Bloods first",
+   "note": "before supply",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "Report",
+   "note": "sore throat, bruising, ulcers",
+   "col": 2,
+   "row": 1,
+   "colour": "a2"
+  }
+ ]
+}

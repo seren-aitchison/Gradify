@@ -1,0 +1,42 @@
+{
+ "id": "pha-scabies-plan",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Skin infections and infestations",
+ "title": "Treating scabies",
+ "caption": "Itching can continue for weeks after successful treatment.",
+ "alt": "A chain: permethrin 5% to the whole body from the neck down; leave 8 to 12 hours; treat all household and close contacts at the same time; wash bedding; repeat after 7 days.",
+ "description": [
+  "Apply permethrin.",
+  "8–12 h.",
+  "Everyone together.",
+  "Wash bedding.",
+  "Repeat day 7."
+ ],
+ "terms": [
+  "permethrin 5%",
+  "8 to 12 hours",
+  "repeated after 7 days",
+  "close contacts at the same time",
+  "wash bedding"
+ ],
+ "kind": "chain",
+ "end": "repeat after 7 days",
+ "steps": [
+  {
+   "label": "Permethrin 5%",
+   "note": "neck down"
+  },
+  {
+   "label": "Leave 8–12 h"
+  },
+  {
+   "label": "All contacts",
+   "note": "same time"
+  },
+  {
+   "label": "Wash bedding"
+  }
+ ]
+}

@@ -180573,18 +180573,17 @@
   ]
  },
  "pha-nsaid-harms": {
-  "title": "Why NSAIDs harm",
-  "caption": "Each harm is a lost prostaglandin job.",
-  "alt": "NSAIDs in the centre with five arms: stomach (less mucosal protection: ulcers, bleeding); kidney (less blood flow: AKI, worse with ACE inhibitors and diuretics); cardiovascular risk; fluid retention; asthma worsening in NSAID-sensitive people.",
+  "title": "Four systems NSAIDs can harm",
+  "caption": "Lowest effective dose, shortest time; topical where suitable.",
+  "alt": "NSAIDs in the centre with four harms: gut (dyspepsia, ulcers, bleeding); kidney (AKI, triple whammy); cardiovascular (blood pressure, heart failure, heart attack and stroke); asthma (NSAID-sensitive bronchospasm).",
   "description": [
-   "Stomach: ulcers.",
-   "Kidney: AKI.",
-   "Cardiovascular risk.",
-   "Fluid retention.",
-   "Asthma in sensitive people."
+   "Gut.",
+   "Kidney.",
+   "Heart.",
+   "Asthma."
   ],
   "course": "pharmacy",
-  "lesson": "Eicosanoids and inflammation",
+  "lesson": "Non-steroidal anti-inflammatory drugs",
   "also": [],
   "renderer": "radial",
   "status": "validated",
@@ -180593,7 +180592,7 @@
    {
     "name": "the lesson exists",
     "ok": true,
-    "detail": "kit/courses/pharmacy/notes/u02.js: Eicosanoids and inflammation"
+    "detail": "kit/courses/pharmacy/notes/u13.js: Non-steroidal anti-inflammatory drugs"
    },
    {
     "name": "the lesson places this diagram (D: line)",
@@ -180604,14 +180603,14 @@
     "ok": true
    },
    {
-    "name": "6 elements including the hub",
+    "name": "5 elements including the hub",
     "ok": true,
-    "detail": "5 arms plus the hub"
+    "detail": "4 arms plus the hub"
    },
    {
     "name": "arms are distinct and none repeats the hub",
     "ok": true,
-    "detail": "Stomach, Kidney, CV risk, Fluid retention, Asthma"
+    "detail": "Gut, Kidney, Heart, Asthma"
    },
    {
     "name": "no two arms share a side",
@@ -180621,7 +180620,7 @@
    {
     "name": "every term on the diagram is in the lesson",
     "ok": true,
-    "detail": "5 terms found in the lesson text"
+    "detail": "4 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
@@ -186185,7 +186184,13 @@
   ],
   "course": "pharmacy",
   "lesson": "Ophthalmic preparations",
-  "also": [],
+  "also": [
+   {
+    "course": "pharmacy",
+    "lesson": "Eye conditions",
+    "unit": "u13"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -186198,6 +186203,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in pharmacy: Eye conditions",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -199968,6 +199978,1152 @@
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-acne-ladder": {
+  "title": "Acne treatment by severity (NICE NG198)",
+  "caption": "Avoid antibiotic monotherapy; limit oral antibiotics to 6 months.",
+  "alt": "A chain: OTC benzoyl peroxide; mild to moderate: 12-week topical combination (adapalene with benzoyl peroxide); moderate to severe: topical plus oral tetracycline, review at 12 weeks; severe: isotretinoin under consultant dermatologists.",
+  "description": [
+   "OTC BPO.",
+   "Topical combo 12 wk.",
+   "+ oral tetracycline.",
+   "Isotretinoin."
+  ],
+  "course": "pharmacy",
+  "lesson": "Acne",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Acne"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-dmard-watch": {
+  "title": "DMARDs: what to watch",
+  "caption": "Check blood results before supplying, following shared care.",
+  "alt": "Four DMARDs. Methotrexate: weekly; folic acid another day; FBC, LFTs, renal; avoid trimethoprim. Sulfasalazine: blood disorders; orange urine, stained lenses. Leflunomide: liver, blood pressure; long half-life, washout before pregnancy. Hydroxychloroquine: retina; eye screening after 5 years.",
+  "description": [
+   "Methotrexate.",
+   "Sulfasalazine.",
+   "Leflunomide.",
+   "Hydroxychloroquine."
+  ],
+  "course": "pharmacy",
+  "lesson": "Disease-modifying antirheumatic drugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Disease-modifying antirheumatic drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ear-conditions": {
+  "title": "Common ear conditions",
+  "caption": "Avoid aminoglycoside drops if the eardrum is perforated.",
+  "alt": "Three conditions. Earwax: olive oil or sodium bicarbonate drops; no cotton buds; refer for irrigation or microsuction. Otitis externa: acetic acid spray (over 12) if mild; keep dry. Otitis media: resolves in about 3 days; analgesia; Pharmacy First for ages 1 to 17.",
+  "description": [
+   "Wax: drops.",
+   "Externa: acetic acid.",
+   "Media: analgesia."
+  ],
+  "course": "pharmacy",
+  "lesson": "Ear conditions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Ear conditions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ear-flags": {
+  "title": "Ear red flags",
+  "caption": "Diabetes or immunocompromise raises the risk of severe otitis externa.",
+  "alt": "Referral in the centre with six flags: sudden hearing loss (urgent); discharge with severe pain or fever; swelling behind the ear (mastoiditis); facial weakness; vertigo; a foreign body.",
+  "description": [
+   "Sudden hearing loss.",
+   "Discharge, fever.",
+   "Mastoiditis.",
+   "Facial weakness.",
+   "Vertigo.",
+   "Foreign body."
+  ],
+  "course": "pharmacy",
+  "lesson": "Ear conditions",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Ear conditions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Sudden hearing loss, Discharge + fever, Mastoid swelling, Facial weakness, Vertigo, Foreign body"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-eczema-safety": {
+  "title": "Eczema: safety messages",
+  "caption": "Eczema herpeticum (painful clustered blisters, fever) is an emergency.",
+  "alt": "Eczema safety in the centre with four messages: fire risk from emollient-soaked fabric (including paraffin-free); topical steroid withdrawal after long-term use; infected eczema and eczema herpeticum; OTC hydrocortisone limits (not face, eyes, broken skin, under 10).",
+  "description": [
+   "Fire risk.",
+   "Steroid withdrawal.",
+   "Infection.",
+   "OTC limits."
+  ],
+  "course": "pharmacy",
+  "lesson": "Eczema",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Eczema"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Fire risk, Steroid withdrawal, Herpeticum, OTC HC limits"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-eczema-steps": {
+  "title": "Eczema treatment layers",
+  "caption": "Antihistamines don't routinely treat eczema itch.",
+  "alt": "Three layers. Emollients: the foundation, generously, as soap substitute. Topical corticosteroids: potency by severity and site, thinly by fingertip units. Topical calcineurin inhibitors: difficult areas under experienced prescribers.",
+  "description": [
+   "Emollients always.",
+   "Steroid for flares.",
+   "Calcineurin inhibitors."
+  ],
+  "course": "pharmacy",
+  "lesson": "Eczema",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Eczema"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-eye-minor": {
+  "title": "Minor eye conditions",
+  "caption": "Discard eye drops 4 weeks after opening unless labelled otherwise.",
+  "alt": "Three conditions. Bacterial conjunctivitis: usually self-limiting; chloramphenicol for over 2s; stop contact lenses. Allergic conjunctivitis: sodium cromoglicate or antihistamine drops. Dry eye: lubricants, preservative-free for frequent use.",
+  "description": [
+   "Bacterial: chloramphenicol.",
+   "Allergic: cromoglicate.",
+   "Dry: lubricants."
+  ],
+  "course": "pharmacy",
+  "lesson": "Eye conditions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Eye conditions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-eye-urgent": {
+  "title": "Eye red flags: urgent referral",
+  "caption": "Angle-closure glaucoma (pain, red eye, haloes, nausea) is an emergency.",
+  "alt": "Urgent referral in the centre with seven flags: pain; reduced vision; light sensitivity; red eye in a contact lens wearer; trauma or chemical injury; abnormal pupil; symptoms after eye surgery.",
+  "description": [
+   "Pain.",
+   "Vision ↓.",
+   "Photophobia.",
+   "Lens wearer.",
+   "Trauma.",
+   "Pupil.",
+   "After surgery."
+  ],
+  "course": "pharmacy",
+  "lesson": "Eye conditions",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Eye conditions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "8 elements including the hub",
+    "ok": true,
+    "detail": "7 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Pain, Vision ↓, Light sensitive, Lens wearer, Trauma, chemical, Abnormal pupil, After surgery"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-gout-triggers": {
+  "title": "Gout triggers to review",
+  "caption": "Allopurinol with azathioprine or mercaptopurine: serious toxicity.",
+  "alt": "Three groups. Medicines: thiazide and loop diuretics, low-dose aspirin, ciclosporin. Diet and drink: alcohol (especially beer), high-purine foods, sugary drinks. Body: obesity.",
+  "description": [
+   "Medicines.",
+   "Diet and drink.",
+   "Obesity."
+  ],
+  "course": "pharmacy",
+  "lesson": "Gout",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Gout"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-isotretinoin-risks": {
+  "title": "Isotretinoin: the risks managed",
+  "caption": "Under 18s need two prescribers to agree (MHRA).",
+  "alt": "Isotretinoin in the centre with four risks: highly teratogenic (pregnancy prevention programme, testing, contraception); psychiatric effects (depression, suicidal thoughts); dry skin and lips; raised lipids and liver enzymes.",
+  "description": [
+   "Teratogenic.",
+   "Psychiatric.",
+   "Dryness.",
+   "Lipids, liver."
+  ],
+  "course": "pharmacy",
+  "lesson": "Acne",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Acne"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Teratogenic, Mood, Dry skin, lips, Lipids, LFTs ↑"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-mtx-safety": {
+  "title": "Methotrexate safety measures",
+  "caption": "Fatal overdoses have followed daily instead of weekly dosing.",
+  "alt": "Six measures: once weekly with the day recorded; a single tablet strength (2.5 mg); folic acid on a different day; patient booklet and monitoring record; check bloods before supply; report sore throat, bruising, mouth ulcers, breathlessness.",
+  "description": [
+   "Weekly, day named.",
+   "One strength.",
+   "Folic acid.",
+   "Booklet.",
+   "Bloods.",
+   "Report symptoms."
+  ],
+  "course": "pharmacy",
+  "lesson": "Disease-modifying antirheumatic drugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Disease-modifying antirheumatic drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-nsaid-cv-rank": {
+  "title": "Cardiovascular risk differs between NSAIDs",
+  "caption": "Avoid NSAIDs in severe heart failure, active ulcers and the third trimester.",
+  "alt": "Two groups. Higher cardiovascular risk: diclofenac and COX-2 inhibitors. Lower risk: naproxen and low-dose ibuprofen.",
+  "description": [
+   "Higher: diclofenac, COX-2.",
+   "Lower: naproxen, low-dose ibuprofen."
+  ],
+  "course": "pharmacy",
+  "lesson": "Non-steroidal anti-inflammatory drugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Non-steroidal anti-inflammatory drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-nsaid-gi-risk": {
+  "title": "Who needs a PPI with an NSAID",
+  "caption": "Co-prescribe a PPI for people at gastrointestinal risk.",
+  "alt": "GI risk in the centre with five factors: older age; previous ulcers; anticoagulants; SSRIs; corticosteroids.",
+  "description": [
+   "Age.",
+   "Previous ulcer.",
+   "Anticoagulants.",
+   "SSRIs.",
+   "Corticosteroids."
+  ],
+  "course": "pharmacy",
+  "lesson": "Non-steroidal anti-inflammatory drugs",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Non-steroidal anti-inflammatory drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Older age, Previous ulcer, Anticoagulant, SSRI, Corticosteroid"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-oa-do-dont": {
+  "title": "Osteoarthritis: offer and don't offer (NICE NG226)",
+  "caption": "Pain doesn't mean damage: exercise helps.",
+  "alt": "Offer: exercise, weight management, information; topical NSAIDs for the knee; oral NSAIDs with a PPI if needed. Don't routinely offer: paracetamol or weak opioids alone; strong opioids; glucosamine.",
+  "description": [
+   "Offer: exercise, topical NSAID.",
+   "Don't: paracetamol alone, strong opioids, glucosamine."
+  ],
+  "course": "pharmacy",
+  "lesson": "Osteoarthritis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Osteoarthritis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-oa-steps": {
+  "title": "Osteoarthritis treatment steps",
+  "caption": "Refer a hot, swollen joint: infection or gout.",
+  "alt": "A chain: core treatment (exercise, weight, self-management); topical NSAID; oral NSAID at lowest dose with a PPI; intra-articular steroid for short-term relief; joint replacement for severe symptoms.",
+  "description": [
+   "Core.",
+   "Topical NSAID.",
+   "Oral NSAID + PPI.",
+   "Injection.",
+   "Replacement."
+  ],
+  "course": "pharmacy",
+  "lesson": "Osteoarthritis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Osteoarthritis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-psoriasis-site": {
+  "title": "Topical psoriasis treatment by site (NICE CG153)",
+  "caption": "Emollients for scaling and comfort everywhere.",
+  "alt": "Three sites. Trunk and limbs: potent steroid plus calcipotriol, then review. Scalp: potent steroid; shampoos and descaling. Face and flexures: mild steroid briefly, or calcineurin inhibitors.",
+  "description": [
+   "Trunk: steroid + calcipotriol.",
+   "Scalp: potent steroid.",
+   "Face: mild steroid."
+  ],
+  "course": "pharmacy",
+  "lesson": "Psoriasis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Psoriasis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-psoriasis-worsen": {
+  "title": "What worsens psoriasis, and acitretin",
+  "caption": "Screen for psoriatic arthritis, cardiovascular risk and depression.",
+  "alt": "Two panels. Worsening triggers: lithium, beta-blockers, stopping oral steroids. Acitretin: teratogenic; pregnancy prevention programme; avoid pregnancy for 3 years after stopping.",
+  "description": [
+   "Lithium, beta-blockers, stopping steroids.",
+   "Acitretin: 3 years."
+  ],
+  "course": "pharmacy",
+  "lesson": "Psoriasis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Psoriasis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ra-escalation": {
+  "title": "Treating RA to target",
+  "caption": "RA raises heart disease risk: manage cardiovascular risk too.",
+  "alt": "A chain: conventional DMARD monotherapy early (methotrexate, leflunomide or sulfasalazine; hydroxychloroquine if mild) with short-term steroid bridging; combinations; biologics and targeted therapies (TNF, JAK inhibitors) under specialists.",
+  "description": [
+   "DMARD + bridge.",
+   "Combinations.",
+   "Biologics, JAK."
+  ],
+  "course": "pharmacy",
+  "lesson": "Rheumatoid arthritis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Rheumatoid arthritis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ra-features": {
+  "title": "Recognising rheumatoid arthritis",
+  "caption": "Suspected persistent synovitis: refer urgently to rheumatology.",
+  "alt": "RA in the centre with five features: swollen, painful small joints of hands and feet; both sides; morning stiffness over 30 minutes; fatigue and raised inflammatory markers; extra-articular effects (lungs, eyes, heart).",
+  "description": [
+   "Hands, feet.",
+   "Both sides.",
+   "Stiffness > 30 min.",
+   "Fatigue.",
+   "Extra-articular."
+  ],
+  "course": "pharmacy",
+  "lesson": "Rheumatoid arthritis",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Rheumatoid arthritis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Hands, feet, Both sides, Stiffness > 30 min, Fatigue, CRP ↑, Lungs, eyes, heart"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-scabies-plan": {
+  "title": "Treating scabies",
+  "caption": "Itching can continue for weeks after successful treatment.",
+  "alt": "A chain: permethrin 5% to the whole body from the neck down; leave 8 to 12 hours; treat all household and close contacts at the same time; wash bedding; repeat after 7 days.",
+  "description": [
+   "Apply permethrin.",
+   "8–12 h.",
+   "Everyone together.",
+   "Wash bedding.",
+   "Repeat day 7."
+  ],
+  "course": "pharmacy",
+  "lesson": "Skin infections and infestations",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Skin infections and infestations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-skin-otc": {
+  "title": "Other skin conditions: OTC choices",
+  "caption": "Pregnancy, breastfeeding and young children: check the label, refer if unsure.",
+  "alt": "Three conditions. Head lice: treat only live lice; dimeticone or wet combing. Cold sores: aciclovir cream at the first tingle; refer frequent or immunocompromised. Warts and verrucae: salicylic acid or cryotherapy; not on the face, or in diabetes or poor circulation.",
+  "description": [
+   "Head lice.",
+   "Cold sores.",
+   "Warts."
+  ],
+  "course": "pharmacy",
+  "lesson": "Skin infections and infestations",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Skin infections and infestations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-urate-t2t": {
+  "title": "Treat to target: titrating urate-lowering therapy",
+  "caption": "Illustrative: dose rises until serum urate stays below 360 µmol/L.",
+  "alt": "Serum urate against months on allopurinol, starting about 540 µmol/L and falling as the dose is titrated, crossing below the 360 µmol/L target line. Early months carry more flares, so colchicine or NSAID cover is given.",
+  "description": [
+   "Start high.",
+   "Titrate.",
+   "Below 360."
+  ],
+  "course": "pharmacy",
+  "lesson": "Gout",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u13.js: Gout"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "starts 540",
+    "ok": true,
+    "detail": "300+240*exp(-0.28*x) at 0 = 540; expected 535–545"
+   },
+   {
+    "name": "below target by 12",
+    "ok": true,
+    "detail": "300+240*exp(-0.28*x) at 12 = 308.34; expected 300–360"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  }

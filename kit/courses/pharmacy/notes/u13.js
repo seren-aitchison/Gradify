@@ -13,11 +13,14 @@ H: Adverse effects
 - **Kidney**: AKI, especially with ACE inhibitors, ARBs and diuretics ("triple whammy") or dehydration.
 - **Cardiovascular**: raised blood pressure, heart failure worsening, increased risk of heart attack and stroke (higher with diclofenac and COX-2 inhibitors; naproxen and low-dose ibuprofen have lower risk).
 - **Asthma**: some people with asthma have NSAID-sensitive bronchospasm.
+D: pha-nsaid-cv-rank
+D: pha-nsaid-harms
 H: Using NSAIDs safely
 - Use the lowest effective dose for the shortest time; topical NSAIDs for localised musculoskeletal pain where suitable.
 - Co-prescribe a PPI for people at gastrointestinal risk.
 - Avoid in severe heart failure, active ulcers, and the third trimester of pregnancy; caution in CKD.
 - Check OTC sales against medicines and conditions; check the BNF and SPC for cautions and doses.
+D: pha-nsaid-gi-risk
 K: NSAIDs cause gastrointestinal, kidney and cardiovascular harm; use the lowest dose for the shortest time, consider topical forms and PPIs, and check interactions.
 !: Selling ibuprofen to someone with heart failure on furosemide and ramipril.
 Q: Which enzyme do NSAIDs inhibit? | Cyclo-oxygenase (COX).
@@ -42,11 +45,15 @@ H: Management (NICE NG226)
 - **Oral NSAIDs** at the lowest dose for the shortest time, with a PPI, if topical treatment isn't enough.
 - Don't routinely offer paracetamol or weak opioids alone; don't offer strong opioids; glucosamine and some other supplements aren't recommended.
 - Intra-articular corticosteroid injections for short-term relief; joint replacement for severe symptoms.
+D: pha-oa-do-dont
+D: med-oa-ladder
+D: pha-oa-steps
 H: Counselling
 - Explain that pain doesn't mean damage, and exercise helps.
 - Walking aids, footwear and heat or cold may help.
 - Check OTC analgesic use and supplements; refer a hot, swollen joint (possible infection or gout).
 - Check the BNF and SPC before recommending oral NSAIDs, especially in older people, and refer people whose pain stops them working or sleeping.
+D: med-hot-joint
 K: Exercise and weight loss are core; use topical NSAIDs first, then oral NSAIDs with PPI; NICE advises against routine paracetamol alone and strong opioids.
 !: Recommending glucosamine supplements instead of exercise.
 Q: Which analgesic is first line in knee osteoarthritis? | A topical NSAID.
@@ -69,12 +76,16 @@ H: Features
 - Swollen, painful joints, especially hands and feet, on both sides; morning stiffness lasting over 30 minutes.
 - Fatigue and raised inflammatory markers; extra-articular effects (lungs, eyes, heart).
 - Refer urgently to rheumatology if persistent synovitis is suspected.
+D: med-oa-ra
+D: pha-ra-features
 H: Management (NICE NG100)
 - First line: conventional DMARD monotherapy (methotrexate, leflunomide or sulfasalazine) started early; hydroxychloroquine for mild disease.
 - Short-term corticosteroids while DMARDs take effect.
 - Escalate (treat to target) with combinations or biologics and targeted therapies (TNF inhibitors, JAK inhibitors) under specialists.
 - NSAIDs for symptoms with gastroprotection; cardiovascular risk management, as RA increases heart disease risk.
 - Monitoring follows shared care protocols and the BNF.
+D: med-ra-t2t
+D: pha-ra-escalation
 K: Refer suspected RA urgently; start DMARDs early, use short steroid courses, and escalate to biologics to reach remission.
 !: Treating swollen hand joints for months with ibuprofen alone without referral.
 Q: Which DMARD is usually first line in RA? | Methotrexate.
@@ -97,12 +108,16 @@ H: Acute attacks (NICE NG219)
 - NSAID (with PPI if needed), colchicine (adjust in renal impairment; diarrhoea is a dose-limiting effect; interactions with clarithromycin and others), or a short corticosteroid course.
 - Rest, elevate, apply ice.
 - Big toe is typical; a hot swollen joint may also be septic arthritis.
+D: med-gout-plan
+D: med-crystals
 H: Long-term management
 - Offer ULT (allopurinol first line, then febuxostat), using a treat-to-target strategy aiming for serum urate below 360 µmol/L (lower targets for some people).
 - Start low and titrate; attacks can increase early, so colchicine or an NSAID cover is given.
 - Allopurinol interacts with azathioprine and mercaptopurine (serious toxicity); stop and seek help for rash, as severe skin reactions can occur.
 - **Triggers**: thiazide and loop diuretics, low-dose aspirin, ciclosporin, alcohol (especially beer), high-purine foods, sugary drinks, obesity.
 - Check doses with the BNF and SPC.
+D: pha-gout-triggers
+D: pha-urate-t2t
 K: Treat attacks with NSAIDs, colchicine or steroids; offer allopurinol treat-to-target with flare cover; review diuretics and lifestyle.
 !: Starting allopurinol in someone taking azathioprine without specialist advice.
 Q: Which drug is first-line urate-lowering therapy? | Allopurinol.
@@ -126,11 +141,14 @@ H: The main DMARDs
 - **Sulfasalazine**: blood disorders, orange urine, staining of contact lenses; monitoring.
 - **Leflunomide**: liver toxicity, raised blood pressure; long half-life; washout needed before pregnancy.
 - **Hydroxychloroquine**: retinal toxicity; eye screening after 5 years (sooner if risk factors), following Royal College of Ophthalmologists guidance.
+D: pha-dmard-watch
 H: Methotrexate safety
 - Fatal overdoses have followed daily instead of weekly dosing.
 - Use a single tablet strength (2.5 mg only, as illustrative standard practice); record the day of the week; provide a patient booklet and monitoring record.
 - Check blood results before supplying, following shared care and BNF advice.
 - Avoid live vaccines; contraception required because of teratogenicity.
+D: nurs-methotrexate-week
+D: pha-mtx-safety
 K: DMARDs need regular blood monitoring; methotrexate is weekly with folic acid on another day and one tablet strength; check results before supply.
 !: Supplying methotrexate labelled "take 4 tablets daily".
 Q: How often is methotrexate taken for arthritis? | Once a week.
@@ -154,11 +172,14 @@ H: Treatment
 - **Topical corticosteroids**: match potency to severity and site (mild for the face, moderate to potent for the body in flares); apply thinly using fingertip units, typically once or twice daily.
 - **Topical calcineurin inhibitors** (tacrolimus, pimecrolimus) for difficult areas, under specialist or experienced prescribers.
 - **Antihistamines** don't treat eczema itch routinely; sedating ones may help sleep in short courses.
+D: med-steroid-ladder
+D: pha-eczema-steps
 H: Safety and referral
 - **Fire risk**: emollients soak into fabrics and make them highly flammable, including paraffin-free products (MHRA): don't smoke or go near flames.
 - **Topical steroid withdrawal** reactions can occur after long-term use (MHRA).
 - **Infected eczema**: weeping, crusting, worsening; eczema herpeticum (painful clustered blisters, fever) is an emergency.
 - OTC hydrocortisone isn't for the face, eyes, broken skin or children under 10 without prescription.
+D: pha-eczema-safety
 K: Emollients liberally, topical steroids by potency and fingertip units; warn about fire risk; refer infection and eczema herpeticum.
 !: Advising someone to use emollient "sparingly" so it lasts longer.
 Q: What is a fingertip unit? | Cream from the fingertip to the first crease, covering two adult palm areas.
@@ -183,11 +204,14 @@ H: Topical treatment (NICE CG153)
 - **Scalp**: potent corticosteroid; shampoos and descaling agents.
 - **Face and flexures**: mild steroids for short periods or calcineurin inhibitors.
 - Coal tar and dithranol in some settings.
+D: med-eczema-psoriasis
+D: pha-psoriasis-site
 H: Beyond topical treatment
 - **Phototherapy** and **systemic treatments** (methotrexate, ciclosporin, acitretin, then biologics) under dermatology specialists.
 - Acitretin is teratogenic: a pregnancy prevention programme applies, and pregnancy must be avoided for 3 years after stopping.
 - Screen for psoriatic arthritis, cardiovascular risk and depression.
 - Lithium, beta-blockers and stopping oral steroids can worsen psoriasis.
+D: pha-psoriasis-worsen
 K: Use potent steroids with vitamin D analogues for plaques; systemic and biologic treatments are specialist; screen for arthritis, cardiovascular risk and depression.
 !: Ignoring joint pain in someone with psoriasis.
 Q: What topical combination is used for trunk and limb plaques? | A potent corticosteroid with a vitamin D analogue.
@@ -211,11 +235,14 @@ H: Treatment (NICE NG198)
 - Moderate to severe: a topical treatment plus an oral tetracycline (doxycycline or lymecycline), reviewed at 12 weeks; avoid antibiotic monotherapy; limit to 6 months.
 - OTC: benzoyl peroxide; counsel about irritation and bleaching fabric.
 - Combined oral contraceptives can help some women.
+D: pha-acne-ladder
 H: Isotretinoin
 - For severe acne under consultant dermatologists.
 - **Pregnancy prevention programme**: highly teratogenic; pregnancy testing and effective contraception.
 - **Psychiatric effects**: depression, suicidal thoughts; MHRA strengthened monitoring, including two prescriber agreement for under 18s.
 - Dry skin and lips, raised lipids and liver enzymes.
+D: med-teratogens
+D: pha-isotretinoin-risks
 K: Treat acne stepwise with topical combinations and time-limited oral tetracyclines; isotretinoin is specialist with pregnancy prevention and mental health monitoring.
 !: Supplying an oral antibiotic for acne without a topical agent.
 Q: How long should a course of acne treatment be tried before review? | 12 weeks.
@@ -237,12 +264,15 @@ T: Pediculosis capitis | Head lice infestation
 H: Infestations
 - **Scabies**: permethrin 5% cream to the whole body (including scalp in some groups) from neck down, left on for 8 to 12 hours, repeated after 7 days; treat all household and close contacts at the same time; wash bedding; itching can continue for weeks.
 - **Head lice**: treat only if live lice are found; dimeticone or other physical treatments, or wet combing; repeat as directed.
+D: med-viral-fungal-skin
+D: pha-scabies-plan
 H: Other infections
 - **Cold sores**: aciclovir cream at the first tingle; refer frequent or severe, and in people who are immunocompromised.
 - **Warts and verrucae**: salicylic acid or cryotherapy; avoid on face and in diabetes or poor circulation.
 - **Fungal infections**: terbinafine or azoles (see School 11).
 - Check product labels, the BNF and SPC for ages and application.
 - Pregnancy, breastfeeding and young children need specific product choices: check the label and refer if unsure.
+D: pha-skin-otc
 K: Treat scabies with permethrin for the whole body and all contacts, and head lice only if live lice are seen; avoid wart treatments in diabetes.
 !: Treating only the person with scabies and not their household.
 Q: How often is permethrin applied for scabies? | Twice, 7 days apart.
@@ -267,11 +297,15 @@ H: Minor conditions
 - **Dry eye**: lubricants (preservative-free for frequent use).
 - **Applying drops**: wash hands, pull down the lower lid, avoid touching the eye; wait 5 minutes between different drops.
 - **Glaucoma drops**: timolol can be absorbed systemically and worsen asthma or slow the heart.
+D: pha-eye-drop-steps
+D: pha-eye-minor
 H: Red flags
 - Pain, reduced vision, light sensitivity, a red eye in a contact lens wearer, trauma or chemical injury, a fixed or abnormal pupil, or symptoms after eye surgery: urgent referral.
 - **Acute angle-closure glaucoma**: severe pain, red eye, haloes, nausea: emergency.
 - Chloramphenicol OTC isn't for children under 2, people with glaucoma, or after eye surgery: check the product licence.
 - Eye drops are best discarded 4 weeks after opening unless the label says otherwise.
+D: med-red-eye
+D: pha-eye-urgent
 K: Treat simple conjunctivitis and dry eye; teach drop technique; refer pain, reduced vision, contact lens red eye and trauma urgently.
 !: Selling chloramphenicol to a contact lens wearer with a painful red eye.
 Q: Name three eye red flags. | For example pain, reduced vision and light sensitivity.
@@ -295,9 +329,12 @@ H: Common conditions
 - **Otitis externa**: acetic acid spray OTC for mild cases (adults and children over 12); prescription drops for more severe cases; keep the ear dry.
 - **Otitis media**: usually resolves within 3 days; paracetamol or ibuprofen; antibiotics only for some, following NICE NG91; acute otitis media is part of Pharmacy First in England for children aged 1 to 17.
 - Ear drops with aminoglycosides are avoided if the eardrum is perforated, because of ototoxicity.
+D: pha-ear-conditions
 H: Red flags
 - Sudden hearing loss (urgent referral), discharge with severe pain or fever, swelling behind the ear (mastoiditis), facial weakness, vertigo, or a foreign body.
 - Recurrent or persistent infections, and symptoms in people who are immunocompromised or diabetic (risk of severe otitis externa).
+D: med-hearing-referral
+D: pha-ear-flags
 K: Treat wax with oil drops, mild otitis externa with acetic acid, and otitis media mainly with analgesia; refer sudden hearing loss and severe or complicated infections.
 !: Recommending cotton buds to remove earwax.
 Q: What is first-line OTC treatment for earwax? | Olive oil or sodium bicarbonate drops.

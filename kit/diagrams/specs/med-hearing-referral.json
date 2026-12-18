@@ -44,5 +44,12 @@
    "row": 0,
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Ear conditions",
+   "unit": "u13"
+  }
  ]
 }

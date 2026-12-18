@@ -41,5 +41,12 @@
    "label": "Wait 5 min",
    "note": "next drop"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Eye conditions",
+   "unit": "u13"
+  }
  ]
 }

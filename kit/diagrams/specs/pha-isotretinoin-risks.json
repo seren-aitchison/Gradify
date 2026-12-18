@@ -1,0 +1,47 @@
+{
+ "id": "pha-isotretinoin-risks",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Acne",
+ "title": "Isotretinoin: the risks managed",
+ "caption": "Under 18s need two prescribers to agree (MHRA).",
+ "alt": "Isotretinoin in the centre with four risks: highly teratogenic (pregnancy prevention programme, testing, contraception); psychiatric effects (depression, suicidal thoughts); dry skin and lips; raised lipids and liver enzymes.",
+ "description": [
+  "Teratogenic.",
+  "Psychiatric.",
+  "Dryness.",
+  "Lipids, liver."
+ ],
+ "terms": [
+  "Pregnancy prevention programme",
+  "Psychiatric effects",
+  "two prescriber agreement",
+  "raised lipids"
+ ],
+ "count": 5,
+ "inward": false,
+ "centre": {
+  "label": "Isotretinoin"
+ },
+ "arms": [
+  {
+   "label": "Teratogenic",
+   "note": "PPP",
+   "dir": 45
+  },
+  {
+   "label": "Mood",
+   "note": "2 prescribers < 18",
+   "dir": 135
+  },
+  {
+   "label": "Dry skin, lips",
+   "dir": 225
+  },
+  {
+   "label": "Lipids, LFTs ↑",
+   "dir": 315
+  }
+ ]
+}

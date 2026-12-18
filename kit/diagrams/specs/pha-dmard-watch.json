@@ -1,0 +1,79 @@
+{
+ "id": "pha-dmard-watch",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Disease-modifying antirheumatic drugs",
+ "title": "DMARDs: what to watch",
+ "caption": "Check blood results before supplying, following shared care.",
+ "alt": "Four DMARDs. Methotrexate: weekly; folic acid another day; FBC, LFTs, renal; avoid trimethoprim. Sulfasalazine: blood disorders; orange urine, stained lenses. Leflunomide: liver, blood pressure; long half-life, washout before pregnancy. Hydroxychloroquine: retina; eye screening after 5 years.",
+ "description": [
+  "Methotrexate.",
+  "Sulfasalazine.",
+  "Leflunomide.",
+  "Hydroxychloroquine."
+ ],
+ "terms": [
+  "Methotrexate",
+  "Sulfasalazine",
+  "Leflunomide",
+  "Hydroxychloroquine",
+  "after 5 years"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Methotrexate",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Weekly; FBC, LFT, renal; no trimethoprim",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sulfasalazine",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Blood; orange urine, stains lenses",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Leflunomide",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Liver, BP; washout before pregnancy",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hydroxychloroquine",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Retina: eye checks after 5 years",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "pha-nsaid-cv-rank",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Non-steroidal anti-inflammatory drugs",
+ "title": "Cardiovascular risk differs between NSAIDs",
+ "caption": "Avoid NSAIDs in severe heart failure, active ulcers and the third trimester.",
+ "alt": "Two groups. Higher cardiovascular risk: diclofenac and COX-2 inhibitors. Lower risk: naproxen and low-dose ibuprofen.",
+ "description": [
+  "Higher: diclofenac, COX-2.",
+  "Lower: naproxen, low-dose ibuprofen."
+ ],
+ "terms": [
+  "diclofenac and COX-2 inhibitors",
+  "naproxen and low-dose ibuprofen",
+  "third trimester"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Higher CV risk",
+   "note": "diclofenac, COX-2 inhibitors",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Lower CV risk",
+   "note": "naproxen, low-dose ibuprofen",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

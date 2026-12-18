@@ -36,5 +36,12 @@
    "label": "Escalate",
    "note": "combination → biologic, JAK"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Rheumatoid arthritis",
+   "unit": "u13"
+  }
  ]
 }

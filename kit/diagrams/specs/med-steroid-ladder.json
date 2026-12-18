@@ -56,6 +56,11 @@
    "course": "pharmacy",
    "lesson": "Steroid chemistry",
    "unit": "u04"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Eczema",
+   "unit": "u13"
   }
  ]
 }

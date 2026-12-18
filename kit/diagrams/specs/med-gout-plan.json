@@ -38,5 +38,12 @@
    "label": "Cover with colchicine",
    "note": "while starting"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Gout",
+   "unit": "u13"
+  }
  ]
 }

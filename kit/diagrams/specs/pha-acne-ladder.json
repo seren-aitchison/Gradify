@@ -1,0 +1,39 @@
+{
+ "id": "pha-acne-ladder",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Acne",
+ "title": "Acne treatment by severity (NICE NG198)",
+ "caption": "Avoid antibiotic monotherapy; limit oral antibiotics to 6 months.",
+ "alt": "A chain: OTC benzoyl peroxide; mild to moderate: 12-week topical combination (adapalene with benzoyl peroxide); moderate to severe: topical plus oral tetracycline, review at 12 weeks; severe: isotretinoin under consultant dermatologists.",
+ "description": [
+  "OTC BPO.",
+  "Topical combo 12 wk.",
+  "+ oral tetracycline.",
+  "Isotretinoin."
+ ],
+ "terms": [
+  "benzoyl peroxide",
+  "12-week course",
+  "oral tetracycline",
+  "limit to 6 months",
+  "Isotretinoin"
+ ],
+ "kind": "chain",
+ "end": "severe: isotretinoin (specialist)",
+ "steps": [
+  {
+   "label": "Benzoyl peroxide",
+   "note": "OTC"
+  },
+  {
+   "label": "Topical combination",
+   "note": "12 weeks"
+  },
+  {
+   "label": "+ oral tetracycline",
+   "note": "≤ 6 months"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "pha-eye-urgent",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Eye conditions",
+ "title": "Eye red flags: urgent referral",
+ "caption": "Angle-closure glaucoma (pain, red eye, haloes, nausea) is an emergency.",
+ "alt": "Urgent referral in the centre with seven flags: pain; reduced vision; light sensitivity; red eye in a contact lens wearer; trauma or chemical injury; abnormal pupil; symptoms after eye surgery.",
+ "description": [
+  "Pain.",
+  "Vision ↓.",
+  "Photophobia.",
+  "Lens wearer.",
+  "Trauma.",
+  "Pupil.",
+  "After surgery."
+ ],
+ "terms": [
+  "reduced vision",
+  "light sensitivity",
+  "contact lens wearer",
+  "chemical injury",
+  "after eye surgery",
+  "haloes"
+ ],
+ "count": 8,
+ "inward": true,
+ "centre": {
+  "label": "Refer urgently"
+ },
+ "arms": [
+  {
+   "label": "Pain",
+   "dir": 0
+  },
+  {
+   "label": "Vision ↓",
+   "dir": 51
+  },
+  {
+   "label": "Light sensitive",
+   "dir": 103
+  },
+  {
+   "label": "Lens wearer",
+   "dir": 154
+  },
+  {
+   "label": "Trauma, chemical",
+   "dir": 206
+  },
+  {
+   "label": "Abnormal pupil",
+   "dir": 257
+  },
+  {
+   "label": "After surgery",
+   "dir": 309
+  }
+ ]
+}

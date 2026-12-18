@@ -1,0 +1,64 @@
+{
+ "id": "pha-oa-do-dont",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Osteoarthritis",
+ "title": "Osteoarthritis: offer and don't offer (NICE NG226)",
+ "caption": "Pain doesn't mean damage: exercise helps.",
+ "alt": "Offer: exercise, weight management, information; topical NSAIDs for the knee; oral NSAIDs with a PPI if needed. Don't routinely offer: paracetamol or weak opioids alone; strong opioids; glucosamine.",
+ "description": [
+  "Offer: exercise, topical NSAID.",
+  "Don't: paracetamol alone, strong opioids, glucosamine."
+ ],
+ "terms": [
+  "therapeutic exercise",
+  "Topical NSAIDs",
+  "Don't routinely offer paracetamol",
+  "glucosamine"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "narrowGrid": true,
+ "narrowRowH": 80,
+ "blocks": [
+  {
+   "label": "Offer",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Don't offer",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Exercise, weight loss, information",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Paracetamol or weak opioid alone",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Topical NSAID; oral + PPI if needed",
+   "col": 0,
+   "row": 2,
+   "colour": "good"
+  },
+  {
+   "label": "Strong opioids; glucosamine",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  }
+ ]
+}

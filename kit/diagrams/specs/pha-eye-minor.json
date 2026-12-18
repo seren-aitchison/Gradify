@@ -1,0 +1,65 @@
+{
+ "id": "pha-eye-minor",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Eye conditions",
+ "title": "Minor eye conditions",
+ "caption": "Discard eye drops 4 weeks after opening unless labelled otherwise.",
+ "alt": "Three conditions. Bacterial conjunctivitis: usually self-limiting; chloramphenicol for over 2s; stop contact lenses. Allergic conjunctivitis: sodium cromoglicate or antihistamine drops. Dry eye: lubricants, preservative-free for frequent use.",
+ "description": [
+  "Bacterial: chloramphenicol.",
+  "Allergic: cromoglicate.",
+  "Dry: lubricants."
+ ],
+ "terms": [
+  "Bacterial conjunctivitis",
+  "sodium cromoglicate",
+  "preservative-free",
+  "4 weeks after opening"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Bacterial conjunctivitis",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Self-limiting; chloramphenicol > 2 y",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Allergic conjunctivitis",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cromoglicate, antihistamine drops",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Dry eye",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Lubricant; preservative-free if frequent",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -40,5 +40,12 @@
    "label": "Washout",
    "note": "orthopaedics"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Osteoarthritis",
+   "unit": "u13"
+  }
  ]
 }

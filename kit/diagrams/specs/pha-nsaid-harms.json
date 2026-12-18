@@ -2,54 +2,48 @@
  "id": "pha-nsaid-harms",
  "renderer": "radial",
  "course": "pharmacy",
- "unit": "u02",
- "lesson": "Eicosanoids and inflammation",
- "title": "Why NSAIDs harm",
- "caption": "Each harm is a lost prostaglandin job.",
- "alt": "NSAIDs in the centre with five arms: stomach (less mucosal protection: ulcers, bleeding); kidney (less blood flow: AKI, worse with ACE inhibitors and diuretics); cardiovascular risk; fluid retention; asthma worsening in NSAID-sensitive people.",
+ "unit": "u13",
+ "lesson": "Non-steroidal anti-inflammatory drugs",
+ "title": "Four systems NSAIDs can harm",
+ "caption": "Lowest effective dose, shortest time; topical where suitable.",
+ "alt": "NSAIDs in the centre with four harms: gut (dyspepsia, ulcers, bleeding); kidney (AKI, triple whammy); cardiovascular (blood pressure, heart failure, heart attack and stroke); asthma (NSAID-sensitive bronchospasm).",
  "description": [
-  "Stomach: ulcers.",
-  "Kidney: AKI.",
-  "Cardiovascular risk.",
-  "Fluid retention.",
-  "Asthma in sensitive people."
+  "Gut.",
+  "Kidney.",
+  "Heart.",
+  "Asthma."
  ],
  "terms": [
-  "mucosal protection",
-  "acute kidney injury",
-  "cardiovascular risk",
-  "NSAID sensitivity",
-  "ACE inhibitors and diuretics"
+  "Gastrointestinal",
+  "Kidney",
+  "Cardiovascular",
+  "NSAID-sensitive bronchospasm"
  ],
- "count": 6,
+ "count": 5,
  "inward": false,
  "centre": {
-  "label": "NSAID",
-  "note": "COX block"
+  "label": "NSAIDs"
  },
  "arms": [
   {
-   "label": "Stomach",
-   "note": "ulcers, bleeding",
-   "dir": 0
+   "label": "Gut",
+   "note": "ulcer, bleeding",
+   "dir": 45
   },
   {
    "label": "Kidney",
-   "note": "AKI (+ACEi, diuretic)",
-   "dir": 72
+   "note": "AKI",
+   "dir": 135
   },
   {
-   "label": "CV risk",
-   "dir": 144
-  },
-  {
-   "label": "Fluid retention",
-   "dir": 216
+   "label": "Heart",
+   "note": "BP, HF, MI, stroke",
+   "dir": 225
   },
   {
    "label": "Asthma",
-   "note": "if sensitive",
-   "dir": 288
+   "note": "bronchospasm",
+   "dir": 315
   }
  ]
 }

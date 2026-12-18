@@ -1,0 +1,48 @@
+{
+ "id": "pha-eczema-safety",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Eczema",
+ "title": "Eczema: safety messages",
+ "caption": "Eczema herpeticum (painful clustered blisters, fever) is an emergency.",
+ "alt": "Eczema safety in the centre with four messages: fire risk from emollient-soaked fabric (including paraffin-free); topical steroid withdrawal after long-term use; infected eczema and eczema herpeticum; OTC hydrocortisone limits (not face, eyes, broken skin, under 10).",
+ "description": [
+  "Fire risk.",
+  "Steroid withdrawal.",
+  "Infection.",
+  "OTC limits."
+ ],
+ "terms": [
+  "Fire risk",
+  "paraffin-free",
+  "Topical steroid withdrawal",
+  "eczema herpeticum",
+  "children under 10"
+ ],
+ "count": 5,
+ "centre": {
+  "label": "Eczema safety"
+ },
+ "arms": [
+  {
+   "label": "Fire risk",
+   "note": "incl. paraffin-free",
+   "dir": 45
+  },
+  {
+   "label": "Steroid withdrawal",
+   "dir": 135
+  },
+  {
+   "label": "Herpeticum",
+   "note": "emergency",
+   "dir": 225
+  },
+  {
+   "label": "OTC HC limits",
+   "note": "not face, < 10",
+   "dir": 315
+  }
+ ]
+}

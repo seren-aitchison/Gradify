@@ -1,0 +1,36 @@
+{
+ "id": "pha-ra-escalation",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Rheumatoid arthritis",
+ "title": "Treating RA to target",
+ "caption": "RA raises heart disease risk: manage cardiovascular risk too.",
+ "alt": "A chain: conventional DMARD monotherapy early (methotrexate, leflunomide or sulfasalazine; hydroxychloroquine if mild) with short-term steroid bridging; combinations; biologics and targeted therapies (TNF, JAK inhibitors) under specialists.",
+ "description": [
+  "DMARD + bridge.",
+  "Combinations.",
+  "Biologics, JAK."
+ ],
+ "terms": [
+  "conventional DMARD monotherapy",
+  "Short-term corticosteroids",
+  "treat to target",
+  "TNF inhibitors"
+ ],
+ "kind": "chain",
+ "end": "treat to target",
+ "steps": [
+  {
+   "label": "csDMARD",
+   "note": "+ steroid bridge"
+  },
+  {
+   "label": "Combination"
+  },
+  {
+   "label": "Biologic, JAK",
+   "note": "specialist"
+  }
+ ]
+}

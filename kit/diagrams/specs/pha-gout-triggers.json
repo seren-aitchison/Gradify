@@ -1,0 +1,78 @@
+{
+ "id": "pha-gout-triggers",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Gout",
+ "title": "Gout triggers to review",
+ "caption": "Allopurinol with azathioprine or mercaptopurine: serious toxicity.",
+ "alt": "Three groups. Medicines: thiazide and loop diuretics, low-dose aspirin, ciclosporin. Diet and drink: alcohol (especially beer), high-purine foods, sugary drinks. Body: obesity.",
+ "description": [
+  "Medicines.",
+  "Diet and drink.",
+  "Obesity."
+ ],
+ "terms": [
+  "thiazide and loop diuretics",
+  "low-dose aspirin",
+  "ciclosporin",
+  "high-purine foods",
+  "sugary drinks"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Medicines",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Thiazide, loop diuretics; low-dose aspirin; ciclosporin",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Drink",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Alcohol (especially beer), sugary drinks",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Food",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "High-purine foods",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Body",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Obesity",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

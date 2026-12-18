@@ -1,0 +1,41 @@
+{
+ "id": "pha-oa-steps",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Osteoarthritis",
+ "title": "Osteoarthritis treatment steps",
+ "caption": "Refer a hot, swollen joint: infection or gout.",
+ "alt": "A chain: core treatment (exercise, weight, self-management); topical NSAID; oral NSAID at lowest dose with a PPI; intra-articular steroid for short-term relief; joint replacement for severe symptoms.",
+ "description": [
+  "Core.",
+  "Topical NSAID.",
+  "Oral NSAID + PPI.",
+  "Injection.",
+  "Replacement."
+ ],
+ "terms": [
+  "Core",
+  "Oral NSAIDs",
+  "Intra-articular corticosteroid",
+  "joint replacement"
+ ],
+ "kind": "chain",
+ "end": "joint replacement if severe",
+ "steps": [
+  {
+   "label": "Core",
+   "note": "exercise, weight"
+  },
+  {
+   "label": "Topical NSAID"
+  },
+  {
+   "label": "Oral NSAID + PPI"
+  },
+  {
+   "label": "Steroid injection",
+   "note": "short-term"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "pha-ra-features",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Rheumatoid arthritis",
+ "title": "Recognising rheumatoid arthritis",
+ "caption": "Suspected persistent synovitis: refer urgently to rheumatology.",
+ "alt": "RA in the centre with five features: swollen, painful small joints of hands and feet; both sides; morning stiffness over 30 minutes; fatigue and raised inflammatory markers; extra-articular effects (lungs, eyes, heart).",
+ "description": [
+  "Hands, feet.",
+  "Both sides.",
+  "Stiffness > 30 min.",
+  "Fatigue.",
+  "Extra-articular."
+ ],
+ "terms": [
+  "hands and feet",
+  "on both sides",
+  "over 30 minutes",
+  "extra-articular",
+  "persistent synovitis"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "RA?"
+ },
+ "arms": [
+  {
+   "label": "Hands, feet",
+   "dir": 0
+  },
+  {
+   "label": "Both sides",
+   "dir": 72
+  },
+  {
+   "label": "Stiffness > 30 min",
+   "dir": 144
+  },
+  {
+   "label": "Fatigue, CRP ↑",
+   "dir": 216
+  },
+  {
+   "label": "Lungs, eyes, heart",
+   "dir": 288
+  }
+ ]
+}

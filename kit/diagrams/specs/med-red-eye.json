@@ -95,5 +95,12 @@
    "row": 4,
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Eye conditions",
+   "unit": "u13"
+  }
  ]
 }

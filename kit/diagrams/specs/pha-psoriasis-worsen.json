@@ -1,0 +1,39 @@
+{
+ "id": "pha-psoriasis-worsen",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Psoriasis",
+ "title": "What worsens psoriasis, and acitretin",
+ "caption": "Screen for psoriatic arthritis, cardiovascular risk and depression.",
+ "alt": "Two panels. Worsening triggers: lithium, beta-blockers, stopping oral steroids. Acitretin: teratogenic; pregnancy prevention programme; avoid pregnancy for 3 years after stopping.",
+ "description": [
+  "Lithium, beta-blockers, stopping steroids.",
+  "Acitretin: 3 years."
+ ],
+ "terms": [
+  "Lithium, beta-blockers and stopping oral steroids",
+  "Acitretin is teratogenic",
+  "3 years after stopping"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Can worsen it",
+   "note": "lithium · beta-blockers · stopping oral steroids",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Acitretin",
+   "note": "teratogenic: no pregnancy for 3 years after",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

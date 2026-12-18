@@ -1,0 +1,57 @@
+{
+ "id": "pha-ear-flags",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Ear conditions",
+ "title": "Ear red flags",
+ "caption": "Diabetes or immunocompromise raises the risk of severe otitis externa.",
+ "alt": "Referral in the centre with six flags: sudden hearing loss (urgent); discharge with severe pain or fever; swelling behind the ear (mastoiditis); facial weakness; vertigo; a foreign body.",
+ "description": [
+  "Sudden hearing loss.",
+  "Discharge, fever.",
+  "Mastoiditis.",
+  "Facial weakness.",
+  "Vertigo.",
+  "Foreign body."
+ ],
+ "terms": [
+  "Sudden hearing loss",
+  "mastoiditis",
+  "facial weakness",
+  "vertigo",
+  "foreign body"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Refer"
+ },
+ "arms": [
+  {
+   "label": "Sudden hearing loss",
+   "note": "urgent",
+   "dir": 0
+  },
+  {
+   "label": "Discharge + fever",
+   "dir": 60
+  },
+  {
+   "label": "Mastoid swelling",
+   "dir": 120
+  },
+  {
+   "label": "Facial weakness",
+   "dir": 180
+  },
+  {
+   "label": "Vertigo",
+   "dir": 240
+  },
+  {
+   "label": "Foreign body",
+   "dir": 300
+  }
+ ]
+}

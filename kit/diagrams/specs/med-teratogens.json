@@ -67,5 +67,12 @@
    "row": 1,
    "colour": "a1"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Acne",
+   "unit": "u13"
+  }
  ]
 }

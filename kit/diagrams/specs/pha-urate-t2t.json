@@ -1,0 +1,106 @@
+{
+ "id": "pha-urate-t2t",
+ "renderer": "graph",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Gout",
+ "title": "Treat to target: titrating urate-lowering therapy",
+ "caption": "Illustrative: dose rises until serum urate stays below 360 µmol/L.",
+ "alt": "Serum urate against months on allopurinol, starting about 540 µmol/L and falling as the dose is titrated, crossing below the 360 µmol/L target line. Early months carry more flares, so colchicine or NSAID cover is given.",
+ "description": [
+  "Start high.",
+  "Titrate.",
+  "Below 360."
+ ],
+ "terms": [
+  "below 360 µmol/L",
+  "Start low and titrate",
+  "allopurinol first line",
+  "colchicine or an NSAID cover"
+ ],
+ "range": {
+  "x": [
+   0,
+   12
+  ],
+  "y": [
+   200,
+   600
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   3,
+   6,
+   9,
+   12
+  ],
+  [
+   300,
+   360,
+   450,
+   540
+  ]
+ ],
+ "grid": true,
+ "height": 300,
+ "axisLabels": [
+  "months on allopurinol",
+  "serum urate µmol/L"
+ ],
+ "xLabelBelow": true,
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "300+240*exp(-0.28*x)",
+   "domain": [
+    0,
+    12
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "urate",
+   "labelAt": [
+    2,
+    470
+   ]
+  },
+  {
+   "expr": "360",
+   "domain": [
+    0,
+    12
+   ],
+   "colour": "a2",
+   "width": 2,
+   "label": "target 360",
+   "labelAt": [
+    10,
+    375
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "300+240*exp(-0.28*x)",
+   "x": 0,
+   "between": [
+    535,
+    545
+   ],
+   "name": "starts 540"
+  },
+  {
+   "type": "value",
+   "expr": "300+240*exp(-0.28*x)",
+   "x": 12,
+   "between": [
+    300,
+    360
+   ],
+   "name": "below target by 12"
+  }
+ ]
+}

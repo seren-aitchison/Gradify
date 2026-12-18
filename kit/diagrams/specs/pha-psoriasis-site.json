@@ -1,0 +1,65 @@
+{
+ "id": "pha-psoriasis-site",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Psoriasis",
+ "title": "Topical psoriasis treatment by site (NICE CG153)",
+ "caption": "Emollients for scaling and comfort everywhere.",
+ "alt": "Three sites. Trunk and limbs: potent steroid plus calcipotriol, then review. Scalp: potent steroid; shampoos and descaling. Face and flexures: mild steroid briefly, or calcineurin inhibitors.",
+ "description": [
+  "Trunk: steroid + calcipotriol.",
+  "Scalp: potent steroid.",
+  "Face: mild steroid."
+ ],
+ "terms": [
+  "Trunk and limbs",
+  "calcipotriol",
+  "Scalp",
+  "Face and flexures"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Trunk, limbs",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Potent steroid + calcipotriol",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Scalp",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Potent steroid; descaling shampoo",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Face, flexures",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mild steroid briefly, or TCI",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

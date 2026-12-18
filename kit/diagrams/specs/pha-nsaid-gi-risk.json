@@ -1,0 +1,52 @@
+{
+ "id": "pha-nsaid-gi-risk",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Non-steroidal anti-inflammatory drugs",
+ "title": "Who needs a PPI with an NSAID",
+ "caption": "Co-prescribe a PPI for people at gastrointestinal risk.",
+ "alt": "GI risk in the centre with five factors: older age; previous ulcers; anticoagulants; SSRIs; corticosteroids.",
+ "description": [
+  "Age.",
+  "Previous ulcer.",
+  "Anticoagulants.",
+  "SSRIs.",
+  "Corticosteroids."
+ ],
+ "terms": [
+  "previous ulcers",
+  "anticoagulants",
+  "SSRIs",
+  "corticosteroids",
+  "Co-prescribe a PPI"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "GI risk",
+  "note": "add PPI"
+ },
+ "arms": [
+  {
+   "label": "Older age",
+   "dir": 0
+  },
+  {
+   "label": "Previous ulcer",
+   "dir": 72
+  },
+  {
+   "label": "Anticoagulant",
+   "dir": 144
+  },
+  {
+   "label": "SSRI",
+   "dir": 216
+  },
+  {
+   "label": "Corticosteroid",
+   "dir": 288
+  }
+ ]
+}

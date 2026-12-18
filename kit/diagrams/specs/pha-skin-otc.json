@@ -1,0 +1,66 @@
+{
+ "id": "pha-skin-otc",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Skin infections and infestations",
+ "title": "Other skin conditions: OTC choices",
+ "caption": "Pregnancy, breastfeeding and young children: check the label, refer if unsure.",
+ "alt": "Three conditions. Head lice: treat only live lice; dimeticone or wet combing. Cold sores: aciclovir cream at the first tingle; refer frequent or immunocompromised. Warts and verrucae: salicylic acid or cryotherapy; not on the face, or in diabetes or poor circulation.",
+ "description": [
+  "Head lice.",
+  "Cold sores.",
+  "Warts."
+ ],
+ "terms": [
+  "live lice",
+  "dimeticone",
+  "first tingle",
+  "salicylic acid",
+  "poor circulation"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Head lice",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Only if live lice; dimeticone, wet comb",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cold sores",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Aciclovir cream at first tingle",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Warts, verrucae",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Salicylic acid; not face, diabetes",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

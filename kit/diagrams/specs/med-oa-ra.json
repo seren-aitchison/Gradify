@@ -96,5 +96,12 @@
    "row": 3,
    "colour": "a4"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Rheumatoid arthritis",
+   "unit": "u13"
+  }
  ]
 }

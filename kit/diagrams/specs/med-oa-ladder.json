@@ -44,5 +44,12 @@
    "label": "Replacement"
   }
  ],
- "end": "Not routinely: paracetamol alone, weak opioids, glucosamine, lavage"
+ "end": "Not routinely: paracetamol alone, weak opioids, glucosamine, lavage",
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Osteoarthritis",
+   "unit": "u13"
+  }
+ ]
 }

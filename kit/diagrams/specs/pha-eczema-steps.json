@@ -1,0 +1,45 @@
+{
+ "id": "pha-eczema-steps",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Eczema",
+ "title": "Eczema treatment layers",
+ "caption": "Antihistamines don't routinely treat eczema itch.",
+ "alt": "Three layers. Emollients: the foundation, generously, as soap substitute. Topical corticosteroids: potency by severity and site, thinly by fingertip units. Topical calcineurin inhibitors: difficult areas under experienced prescribers.",
+ "description": [
+  "Emollients always.",
+  "Steroid for flares.",
+  "Calcineurin inhibitors."
+ ],
+ "terms": [
+  "Emollients",
+  "fingertip units",
+  "Topical calcineurin inhibitors",
+  "soap substitutes"
+ ],
+ "cols": 1,
+ "rows": 3,
+ "cover": true,
+ "rowH": 64,
+ "blocks": [
+  {
+   "label": "Calcineurin inhibitors: difficult areas, experienced prescribers",
+   "col": 0,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Topical steroid for flares: potency by site, thinly (fingertip units)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Emollients: generously, every day, as soap substitute",
+   "col": 0,
+   "row": 2,
+   "colour": "good"
+  }
+ ]
+}

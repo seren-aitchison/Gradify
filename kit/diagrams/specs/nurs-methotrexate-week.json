@@ -87,6 +87,11 @@
    "course": "medicine",
    "lesson": "Rheumatoid arthritis",
    "unit": "u09"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Disease-modifying antirheumatic drugs",
+   "unit": "u13"
   }
  ]
 }

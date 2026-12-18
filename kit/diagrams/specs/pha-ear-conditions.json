@@ -1,0 +1,66 @@
+{
+ "id": "pha-ear-conditions",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u13",
+ "lesson": "Ear conditions",
+ "title": "Common ear conditions",
+ "caption": "Avoid aminoglycoside drops if the eardrum is perforated.",
+ "alt": "Three conditions. Earwax: olive oil or sodium bicarbonate drops; no cotton buds; refer for irrigation or microsuction. Otitis externa: acetic acid spray (over 12) if mild; keep dry. Otitis media: resolves in about 3 days; analgesia; Pharmacy First for ages 1 to 17.",
+ "description": [
+  "Wax: drops.",
+  "Externa: acetic acid.",
+  "Media: analgesia."
+ ],
+ "terms": [
+  "Earwax",
+  "olive oil or sodium bicarbonate",
+  "acetic acid spray",
+  "children aged 1 to 17",
+  "perforated"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Earwax",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Olive oil or bicarbonate drops; no cotton buds",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Otitis externa",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Acetic acid spray (> 12); keep dry",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Otitis media",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Analgesia; resolves ~3 days",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}
