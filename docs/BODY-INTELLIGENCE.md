@@ -143,3 +143,11 @@ ES modules, wrapped by Capacitor for iOS — see `docs/APP-STORE.md`); no build 
   3D body scanning, social. These need native plugins or paid services.
 - Polygon count is that of BodyParts3D (~1.2M tris per sex). A higher-detail asset needs Blender subdivision
   (`scripts/build-anatomy-hd.sh`) or a licensed model.
+
+### Smooth muscle layer
+
+`anatomy-<sex>-smooth.glb` (built by `scripts/build-anatomy-smooth.sh` → `scripts/subdivide-anatomy.py`) is the standard
+model with every muscle and the head skin under 24k triangles Loop-subdivided once and given smooth normals
+(male 1.02M → 1.57M triangles, female 1.17M → 1.71M; about 10 MB each). It loads on the same devices as the HD skull
+(`wantsHD()`; `?hd=0` forces the standard file). Subdivision rounds silhouettes and removes faceting; it cannot add
+detail the scan never had (no tendons, fascia or skin texture).

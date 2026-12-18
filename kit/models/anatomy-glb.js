@@ -24,13 +24,15 @@ export function wantsHD() {
   return !(navigator.deviceMemory && navigator.deviceMemory < 4);
 }
 
+// The muscles and the skin behind the head load from anatomy-<sex>-smooth.glb (scripts/build-anatomy-smooth.sh: one
+// level of Loop subdivision, ~1.5x the triangles, no faceting) on the same devices that get the HD skull.
 // sex: "male" (the default, and the only one with the HD skull) or "female" (anatomy-female.glb: the same 128 named
 // structures, a female body and the female-only organs)
 export function loadAnatomy(sex = "male") {
   if (sex !== "female") sex = "male";
   loading[sex] ||= (async () => {
     const [gltf, catalog] = await Promise.all([
-      new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(new URL(`anatomy-${sex}.glb`, base).href),
+      new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(new URL(`anatomy-${sex}${wantsHD() ? "-smooth" : ""}.glb`, base).href),
       fetch(new URL("catalog.json", base)).then((r) => r.json()),
     ]);
     const keys = new Set(catalog.map((c) => c.key)), byKey = {};
