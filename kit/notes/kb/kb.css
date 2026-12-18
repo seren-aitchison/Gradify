@@ -349,3 +349,5 @@ mark.hl-yellow { background: var(--hl-yellow); } mark.hl-green { background: var
 @media (prefers-reduced-motion: reduce) { .kb-line.flash { animation: none; } }
 .kb-examform > label.check { flex-direction: row; align-items: center; gap: 8px; }
 .kb-decks .goal-bar { min-width: 80px; }
+/* Light mode: the flashcard markers in a line (→ ⇄ 1. A)) use a deeper accent so they read at 4.5:1 on white */
+:root:not([data-theme="dark"]) .kb-arrow { color: color-mix(in srgb, var(--kb-accent) 78%, #161630); }

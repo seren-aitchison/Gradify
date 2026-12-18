@@ -3056,3 +3056,20 @@ html.onb .app-body main#view, html.onb body.app-body main#view { background: non
 :root:not(#gl) .onb-cards > .onb-card[aria-pressed="true"] { border: 2px solid var(--k); background: color-mix(in srgb, var(--k) 9%, var(--tile, #fff)); }
 :root[data-theme="dark"]:not(#gl) .onb-cards > .onb-card { background: var(--panel-strong, #1c1c2a); box-shadow: 0 2px 0 color-mix(in srgb, var(--k) 35%, transparent); }
 :root[data-theme="dark"]:not(#gl) .onb-cards > .onb-card > .onb-ic { background: color-mix(in srgb, var(--k) 22%, transparent); color: color-mix(in srgb, var(--k) 55%, #fff); }
+/* Library: the folder search is one box, the field inside it has no frame of its own */
+:root:not(#gl) .cx-find { background: var(--tile, #fff); border-color: var(--line); }
+:root:not(#gl) .cx-find:focus-within { outline: 2px solid #4641ff; outline-offset: 2px; }
+:root:not(#gl) .cx-find input { border: 0 !important; background: none !important; box-shadow: none !important; padding: 0 !important; }
+:root[data-theme="dark"]:not(#gl) .cx-find { background: var(--panel-strong, #1c1c2a); }
+/* Phone: a panel's heading text keeps the full width; its buttons or chips drop below it */
+@media (max-width: 560px) {
+  :root:not(#gl) main .panel-head { flex-wrap: wrap; align-items: flex-start; }
+  :root:not(#gl) main .panel-head > div:first-child { flex: 1 1 100%; min-width: 0; }
+  :root:not(#gl) main .panel-head > :not(:first-child) { flex: 0 1 auto; }
+}
+/* Smart Plan filter: the Filter button sits on the left, so its box opens rightwards and stays on screen */
+:root:not(#gl) .pc-filter > .pc-fbox { left: 0; right: auto; }
+/* Smart Plan calendar: its one column never grows past the card, so rows keep their right margin on phones */
+:root:not(#gl) .pc { grid-template-columns: minmax(0, 1fr); }
+:root:not(#gl) .pc > * { min-width: 0; }
+:root:not(#gl) .pc-bar { flex-wrap: wrap; }

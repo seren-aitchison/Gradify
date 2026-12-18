@@ -785,7 +785,7 @@ async function renderNew(arg) {
   view.innerHTML = `<section class="new">
     ${needsSetup(profile) ? "" : `<span class="kicker">${esc(s.n)}</span>`}
     <h1>Bring your notes</h1>
-    <p class="sub"><b>Checked, not generated.</b> Add PDFs, slides, photos of your notes or a YouTube link, as many as you like, or paste them. Gradify turns them into flashcards, each matched to the line it came from, in about a minute.</p>
+    <p class="sub"><b>Built with AI, checked against the evidence.</b> Add PDFs, slides, photos of your notes or a YouTube link, as many as you like, or paste them. Gradify turns them into flashcards, each matched to the line it came from, in about a minute.</p>
     ${needsSetup(profile) ? `<p class="try-sample"><button type="button" class="btn btn-ghost lg" data-sample-top><span>${icon("sparkles")} No notes to hand? Try it with sample notes</span></button></p>` : ""}
     <div class="engine-note ${ai ? "ai" : ""}">${ai ? `${icon("sparkles")}<span><b>Gradify AI</b> (Claude) will read your notes. Every flashcard is checked against them. <a href="/privacy.html#ai">How Gradify uses AI</a></span>` : `${icon("lock")}<span><b>Working on this device.</b> The quick extractor runs in your browser. It works best on notes written in full sentences or as “term: definition” lines. ${user ? "Gradify AI, for messy notes and scans, isn't switched on yet." : cloudConfigured() ? '<a href="#/account">Sign in</a> to keep your packs on every device.' : ""}</span>`}</div>
     <form id="upload" class="upload panel glass">
