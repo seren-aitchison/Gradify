@@ -202,14 +202,18 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   const jaw = new THREE.Box3(); for (const m of take(byKey, "mandible")) jaw.expandByObject(m);
   const headCut = { value: jaw.isEmpty() ? 1.55 : jaw.min.y - 0.045 };   // a little neck below the jaw, faded out below
   // matte, slightly warm and finely pitted so it reads as skin and not moulded plastic: no clearcoat, little specular, soft velvet sheen
+  const jawC = jaw.isEmpty() ? new THREE.Vector3(0, 1.5, 0.03) : jaw.getCenter(new THREE.Vector3());
+  const neckCyl = { value: new THREE.Vector4(0, jawC.z - 0.05, 0.065, jaw.isEmpty() ? 1.55 : jaw.min.y - 0.005) };   // axis x, axis z, radius, height below which it applies
   const headMat = new THREE.MeshPhysicalMaterial({ color: clean ? "#a69f9b" : "#7d7471", roughness: 0.9, clearcoat: 0, specularIntensity: 0.3, sheen: 0.55, sheenRoughness: 0.8, sheenColor: new THREE.Color("#f0cfc0"), bumpMap: helpers.detail("tissue"), bumpScale: 0.22, vertexColors: true });
   headMat.onBeforeCompile = (sh) => {
-    sh.uniforms.uCut = headCut;
-    sh.vertexShader = sh.vertexShader.replace("void main() {", "varying float vWY;\nvoid main() {").replace("#include <project_vertex>", "#include <project_vertex>\n  vWY = (modelMatrix * vec4(transformed, 1.0)).y;");
-    sh.fragmentShader = sh.fragmentShader.replace("void main() {", "uniform float uCut; varying float vWY;\nvoid main() {\n  if (vWY < uCut) discard;").replace("#include <color_fragment>", "#include <color_fragment>\n  diffuseColor.rgb *= mix(0.12, 1.0, smoothstep(uCut, uCut + 0.05, vWY));");
+    sh.uniforms.uCut = headCut; sh.uniforms.uNeck = neckCyl;
+    sh.vertexShader = sh.vertexShader.replace("void main() {", "varying float vWY; varying vec2 vWXZ;\nvoid main() {").replace("#include <project_vertex>", "#include <project_vertex>\n  vec4 wp = modelMatrix * vec4(transformed, 1.0); vWY = wp.y; vWXZ = wp.xz;");
+    // below the jaw only a neck-sized cylinder survives: the skin there also holds the shoulder slopes, which would show as thin flaps
+    sh.fragmentShader = sh.fragmentShader.replace("void main() {", "uniform float uCut; uniform vec4 uNeck; varying float vWY; varying vec2 vWXZ;\nvoid main() {\n  if (vWY < uCut || (vWY < uNeck.w && length(vWXZ - uNeck.xy) > uNeck.z)) discard;").replace("#include <color_fragment>", "#include <color_fragment>\n  diffuseColor.rgb *= mix(0.12, 1.0, smoothstep(uCut, uCut + 0.05, vWY));");
   };
   headMat.customProgramCacheKey = () => "bi-head-surface";
-  for (const src of skinMeshes) { const mesh = new THREE.Mesh(src.geometry, headMat); mesh.position.copy(src.position); mesh.castShadow = true; mesh.receiveShadow = true; mesh.userData = { key: "head" }; register(mesh, "head"); }
+  const headSrc = take(byKey, "head_surface"), headMeshes = headSrc.length ? headSrc : skinMeshes;   // the male model carries a finer head surface (scripts/make-male-head.py)
+  for (const src of headMeshes) { const mesh = new THREE.Mesh(src.geometry, headMat); mesh.position.copy(src.position); mesh.castShadow = true; mesh.receiveShadow = true; mesh.userData = { key: "head" }; register(mesh, "head"); }
 
   // apply visibility and x-ray from the registry; each mesh depends only on its own layer
   function applyLayers() {

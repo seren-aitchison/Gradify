@@ -163,3 +163,12 @@ tongue and throat muscles, bursae, ligaments and the large fascial sheets (they 
 BodyParts3D are male; female muscle models are paid marketplace assets), so the female is the same muscles warped
 onto the female body (`scripts/warp-zmuscles-female.py`): female proportions, male musculature. Licence: both
 smooth files are CC BY-SA 4.0 (see `kit/vendor/anatomy/LICENSE-MODELS.md`). Memory: the Blender step needs about 12 GB; run it alone.
+
+### Head and face
+
+The male model's own head (BodyParts3D skin: 20k triangles, no ears) is coarse, so `anatomy-male-smooth.glb` carries an extra
+mesh, `head_surface`: the female model's head (MakeHuman, CC0: ears, lips, eyelids) warped onto the male skull and jaw with a
+thin-plate spline (`scripts/make-male-head.py`, run by `build-anatomy-zmuscles.sh`). The face therefore takes the male
+skull's brow, jaw and proportions but keeps MakeHuman's features, so it reads softer than a sculpted male face. The body
+view uses `head_surface` when the model has one. Both heads are matte (no clearcoat) and, below the jaw, only a neck-sized
+cylinder is kept, so the shoulder-slope skin does not show as thin flaps; the rest fades out.
