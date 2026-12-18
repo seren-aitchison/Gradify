@@ -1,0 +1,46 @@
+{
+ "id": "nurs-rehab-goals",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Rehabilitation",
+ "title": "Goal-focused rehabilitation",
+ "caption": "Goals are the person's own, in their words: make a cup of tea, walk to the post box, manage the stairs to bed. Dementia and delirium don't rule rehabilitation out.",
+ "alt": "A cycle: agree goals with the person; assess function; MDT interventions, with family involvement and equipment; track progress; address pain, fatigue, low mood and fear of falling; review goals.",
+ "description": [
+  "Agree goals with the person.",
+  "Functional assessments; track progress.",
+  "Multidisciplinary team.",
+  "Involve families and carers.",
+  "Address pain, fatigue, low mood and fear of falling."
+ ],
+ "terms": [
+  "Agree goals",
+  "functional assessments",
+  "track progress",
+  "Multidisciplinary team",
+  "families and carers",
+  "fear of falling"
+ ],
+ "kind": "cycle",
+ "steps": [
+  {
+   "label": "Agree goals",
+   "note": "\"walk to the post box\""
+  },
+  {
+   "label": "Assess function"
+  },
+  {
+   "label": "MDT therapy",
+   "note": "family, equipment"
+  },
+  {
+   "label": "Track progress"
+  },
+  {
+   "label": "Remove barriers",
+   "note": "pain, fatigue, mood, fear"
+  }
+ ]
+}

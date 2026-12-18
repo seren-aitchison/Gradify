@@ -53,5 +53,12 @@
    "label": "5 Care plan",
    "note": "e.g. dietitian for high risk"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Nutrition and hydration",
+   "unit": "u15"
+  }
  ]
 }

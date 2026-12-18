@@ -1,0 +1,58 @@
+{
+ "id": "nurs-intermediate-care",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Rehabilitation",
+ "title": "Types of intermediate care",
+ "caption": "Short-term, time-limited services to help people recover, avoid admission or get home sooner. Delays waiting for them cause deconditioning.",
+ "alt": "Four boxes: bed-based (community hospitals, rehabilitation units, care home beds); home-based (therapy and nursing at home); reablement (relearning daily living skills, often free for up to six weeks); crisis response (urgent support to prevent admission).",
+ "description": [
+  "Bed-based.",
+  "Home-based.",
+  "Reablement, often free for up to six weeks in England.",
+  "Crisis response."
+ ],
+ "terms": [
+  "Intermediate care",
+  "Bed-based",
+  "Home-based",
+  "Reablement",
+  "six weeks",
+  "Crisis response"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Bed-based",
+   "col": 0,
+   "row": 0,
+   "note": "community hospital, rehab unit, care home bed",
+   "colour": "a1"
+  },
+  {
+   "label": "Home-based",
+   "col": 1,
+   "row": 0,
+   "note": "therapy and nursing at home",
+   "colour": "a3"
+  },
+  {
+   "label": "Reablement",
+   "col": 2,
+   "row": 0,
+   "note": "relearn daily skills; often free up to 6 weeks",
+   "colour": "good"
+  },
+  {
+   "label": "Crisis response",
+   "col": 3,
+   "row": 0,
+   "note": "urgent help to prevent admission",
+   "colour": "a4"
+  }
+ ]
+}

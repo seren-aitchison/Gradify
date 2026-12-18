@@ -1,0 +1,73 @@
+{
+ "id": "nurs-care-home-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Care homes",
+ "title": "Residential and nursing homes",
+ "caption": "Residential homes have no registered nurses on site: residents' nursing comes from community teams.",
+ "alt": "Two boxes. Residential care home: personal care and support, no on-site registered nurses; nursing from community teams. Nursing home: 24-hour registered nursing care. Beneath, the regulators: CQC (England), Care Inspectorate (Scotland), Care Inspectorate Wales, RQIA (Northern Ireland).",
+ "description": [
+  "Residential care homes: no on-site registered nurses.",
+  "Nursing homes: 24-hour registered nursing.",
+  "Regulated by the CQC, Care Inspectorate, Care Inspectorate Wales and RQIA."
+ ],
+ "terms": [
+  "Residential care homes",
+  "Nursing homes",
+  "24-hour registered nursing",
+  "Care Quality Commission",
+  "Care Inspectorate",
+  "Regulation and Quality Improvement Authority"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Residential home",
+   "col": 0,
+   "row": 0,
+   "cs": 2,
+   "note": "personal care; nursing from community teams",
+   "colour": "a1"
+  },
+  {
+   "label": "Nursing home",
+   "col": 2,
+   "row": 0,
+   "cs": 2,
+   "note": "24-hour registered nursing on site",
+   "colour": "a5"
+  },
+  {
+   "label": "CQC",
+   "col": 0,
+   "row": 1,
+   "note": "England",
+   "colour": "muted"
+  },
+  {
+   "label": "Care Inspectorate",
+   "col": 1,
+   "row": 1,
+   "note": "Scotland",
+   "colour": "muted"
+  },
+  {
+   "label": "CIW",
+   "col": 2,
+   "row": 1,
+   "note": "Wales",
+   "colour": "muted"
+  },
+  {
+   "label": "RQIA",
+   "col": 3,
+   "row": 1,
+   "note": "Northern Ireland",
+   "colour": "muted"
+  }
+ ]
+}

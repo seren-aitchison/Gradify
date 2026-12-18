@@ -59,6 +59,11 @@
    "course": "nursing",
    "lesson": "District nursing",
    "unit": "u14"
+  },
+  {
+   "course": "nursing",
+   "lesson": "Symptom management",
+   "unit": "u15"
   }
  ]
 }

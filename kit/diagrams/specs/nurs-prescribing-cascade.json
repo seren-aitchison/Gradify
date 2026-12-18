@@ -46,5 +46,12 @@
    "label": "Medicine B",
    "note": "more burden, more side effects"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Polypharmacy",
+   "unit": "u15"
+  }
  ]
 }

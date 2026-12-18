@@ -1,0 +1,56 @@
+{
+ "id": "nurs-seven-steps",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Polypharmacy",
+ "title": "The 7 steps of a medication review",
+ "caption": "From the Scottish polypharmacy guidance: start with what matters to the person, and end by checking they are willing and able to take what remains.",
+ "alt": "A chain of seven steps: aims (what matters to the person); need (essential medicines); effectiveness; safety; cost-effectiveness; adherence; patient-centred (is the person willing and able?).",
+ "description": [
+  "Aims.",
+  "Need.",
+  "Effectiveness.",
+  "Safety.",
+  "Cost-effectiveness.",
+  "Adherence.",
+  "Patient-centred."
+ ],
+ "terms": [
+  "7 steps",
+  "aims",
+  "need",
+  "effectiveness",
+  "safety",
+  "cost-effectiveness",
+  "adherence"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Aims",
+   "note": "what matters"
+  },
+  {
+   "label": "Need",
+   "note": "essential?"
+  },
+  {
+   "label": "Effective?"
+  },
+  {
+   "label": "Safe?"
+  },
+  {
+   "label": "Cost-effective?"
+  },
+  {
+   "label": "Adherence",
+   "note": "able to take it?"
+  },
+  {
+   "label": "Person-centred",
+   "note": "agreed plan"
+  }
+ ]
+}

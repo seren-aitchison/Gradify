@@ -54,5 +54,12 @@
    "label": "Contain",
    "note": "products chosen for the person; skin care"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Continence",
+   "unit": "u15"
+  }
  ]
 }

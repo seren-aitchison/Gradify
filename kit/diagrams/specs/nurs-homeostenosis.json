@@ -1,0 +1,41 @@
+{
+ "id": "nurs-homeostenosis",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Ageing physiology",
+ "title": "Homeostenosis: why small stresses cause big problems",
+ "caption": "An older person can be stable at rest yet tip over with a minor stress. Expect atypical presentations: a new fall or confusion may be the only sign of infection.",
+ "alt": "A chain: stable at rest, but with narrow reserve; a minor stress such as an infection, a new medicine or dehydration; reserve is exceeded; an atypical presentation such as delirium, a fall or immobility rather than the classic symptoms.",
+ "description": [
+  "Homeostenosis: progressive narrowing of the body's ability to maintain balance under stress.",
+  "Minor stresses: infection, a new medicine, dehydration.",
+  "Older people may not mount a fever."
+ ],
+ "terms": [
+  "Homeostenosis",
+  "infection",
+  "new medicine",
+  "dehydration",
+  "may not mount a fever"
+ ],
+ "kind": "chain",
+ "end": "look for the cause: a new fall or confusion may be the only sign of illness",
+ "steps": [
+  {
+   "label": "Stable at rest",
+   "note": "but narrow reserve"
+  },
+  {
+   "label": "Minor stress",
+   "note": "infection, new medicine, dehydration"
+  },
+  {
+   "label": "Reserve exceeded"
+  },
+  {
+   "label": "Atypical presentation",
+   "note": "delirium, falls, immobility; often no fever"
+  }
+ ]
+}

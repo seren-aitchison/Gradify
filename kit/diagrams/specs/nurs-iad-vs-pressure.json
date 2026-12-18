@@ -1,0 +1,41 @@
+{
+ "id": "nurs-iad-vs-pressure",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Continence",
+ "title": "Incontinence-associated dermatitis or pressure damage?",
+ "caption": "They need different prevention, so tell them apart: moisture damage is diffuse and superficial, pressure damage sits over a bony prominence.",
+ "alt": "Two columns. Incontinence-associated dermatitis: diffuse, shiny and red, in skin folds and areas in contact with moisture; prevent with prompt cleansing and barrier products. Pressure damage: over bony prominences, localised; prevent with repositioning and pressure relief.",
+ "description": [
+  "Incontinence-associated dermatitis: usually diffuse, shiny and red, in skin folds and moist areas.",
+  "Different from pressure damage."
+ ],
+ "terms": [
+  "Incontinence-associated dermatitis",
+  "diffuse",
+  "shiny and red",
+  "skin folds",
+  "pressure damage"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Incontinence-associated dermatitis",
+   "col": 0,
+   "row": 0,
+   "note": "diffuse, shiny, red; skin folds and moist areas; cleanse promptly, barrier products",
+   "colour": "a4"
+  },
+  {
+   "label": "Pressure damage",
+   "col": 1,
+   "row": 0,
+   "note": "localised over bony prominences; reposition, relieve pressure",
+   "colour": "a5"
+  }
+ ]
+}

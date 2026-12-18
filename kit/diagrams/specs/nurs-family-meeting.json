@@ -1,0 +1,47 @@
+{
+ "id": "nurs-family-meeting",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Family support",
+ "title": "Running a family meeting",
+ "caption": "Check first who the person wants to receive information. Focus disagreements back on the person's wishes and best interests.",
+ "alt": "A chain: plan and agree the goals; include the right people, with the person's consent; give clear information; allow questions; agree a plan; record it.",
+ "description": [
+  "Plan, agree goals, include the right people.",
+  "Give clear information.",
+  "Allow questions.",
+  "Agree a plan and record it."
+ ],
+ "terms": [
+  "Family meetings",
+  "agree goals",
+  "right people",
+  "clear information",
+  "questions",
+  "record it"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Plan",
+   "note": "agree the goals"
+  },
+  {
+   "label": "Right people",
+   "note": "with consent"
+  },
+  {
+   "label": "Clear information"
+  },
+  {
+   "label": "Questions"
+  },
+  {
+   "label": "Agree a plan"
+  },
+  {
+   "label": "Record it"
+  }
+ ]
+}

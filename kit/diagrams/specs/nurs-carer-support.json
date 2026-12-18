@@ -1,0 +1,58 @@
+{
+ "id": "nurs-carer-support",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Family support",
+ "title": "Supporting carers",
+ "caption": "Many carers are older or unwell themselves, and some are young carers. Anticipatory grief, guilt and exhaustion are common: normalise and support them.",
+ "alt": "Four boxes: information and involvement (with consent, updated when things change); practical help (carer's assessment, respite, equipment, out-of-hours numbers); financial (Attendance Allowance, Carer's Allowance, fast-track at end of life); emotional (anticipatory grief, guilt, bereavement support).",
+ "description": [
+  "Information and involvement.",
+  "Carer's assessments and respite.",
+  "Attendance Allowance and Carer's Allowance; fast-track processes at the end of life.",
+  "Anticipatory grief; bereavement support."
+ ],
+ "terms": [
+  "Carer's assessments",
+  "respite",
+  "Attendance Allowance",
+  "Carer's Allowance",
+  "Anticipatory grief",
+  "young carers"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Information",
+   "col": 0,
+   "row": 0,
+   "note": "with consent; updates when things change",
+   "colour": "a1"
+  },
+  {
+   "label": "Practical help",
+   "col": 1,
+   "row": 0,
+   "note": "carer's assessment, respite, equipment, out-of-hours",
+   "colour": "a3"
+  },
+  {
+   "label": "Money",
+   "col": 0,
+   "row": 1,
+   "note": "Attendance Allowance, Carer's Allowance, fast-track",
+   "colour": "a4"
+  },
+  {
+   "label": "Emotional",
+   "col": 1,
+   "row": 1,
+   "note": "anticipatory grief, guilt; bereavement support",
+   "colour": "a5"
+  }
+ ]
+}

@@ -20,11 +20,14 @@ H: Medicines and ageing
 - **Kidney function** declines, so renally cleared drugs (such as some antibiotics, digoxin, DOACs, morphine metabolites) can accumulate; doses may need adjusting using creatinine clearance or eGFR as the guidance specifies.
 - **Increased sensitivity** to some drugs (such as sedatives, anticholinergics and antipsychotics) increases the risk of confusion and falls.
 - "**Start low, go slow**" is a common principle.
+D: nurs-ageing-medicines
+D: nurs-homeostenosis
 H: Senses, sleep and temperature
 - **Hearing loss** (presbycusis) and **vision changes** (cataracts, macular degeneration) affect communication, safety and cognition; make sure hearing aids and glasses are used.
 - **Taste and smell** decline, affecting appetite.
 - **Sleep** becomes lighter and more fragmented; avoid routine hypnotics, which increase falls.
 - **Thermoregulation** is less effective, increasing the risk of hypothermia and heat illness; older people may not mount a fever.
+D: nurs-older-age-changes
 H: Healthy ageing
 P: Ageing varies greatly between individuals: activity, nutrition, social connection and purpose help maintain function. Many older people live independently and contribute greatly; avoid ageism.
 K: Older people have narrower physiological reserve (homeostenosis), altered medicine handling and sensory changes; anticipate atypical presentations and adjust medicines.
@@ -224,14 +227,17 @@ H: Appropriate and problematic polypharmacy
 - **Appropriate polypharmacy**: multiple medicines that are evidence-based, optimised and in line with the person's goals.
 - **Problematic polypharmacy**: medicines that are inappropriate, no longer needed, cause harm, or burden the person more than they help.
 - Risk increases with the number of medicines, frailty, kidney impairment and cognitive impairment.
+D: nurs-prescribing-cascade
 H: Review tools
 - **STOPP/START** criteria: lists of potentially inappropriate medicines to stop (STOPP) and potentially omitted beneficial medicines to start (START) in older people.
 - **Anticholinergic burden** scales: many medicines (such as some bladder medicines, older antihistamines, tricyclic antidepressants) have anticholinergic effects that add up, increasing confusion, falls, constipation and urinary retention.
 - **Structured medication reviews** by pharmacists and prescribers, using approaches such as the "7 steps" (Scottish polypharmacy guidance): aims, need, effectiveness, safety, cost-effectiveness, adherence and patient-centredness.
+D: nurs-seven-steps
 H: Deprescribing
 - Planned, supervised reduction or stopping of medicines that are no longer beneficial.
 - Discuss with the person and family; consider life expectancy, goals and treatment burden.
 - Stop one medicine at a time where possible and monitor for withdrawal or return of symptoms; some medicines (such as benzodiazepines, antidepressants and beta-blockers) need gradual reduction.
+D: nurs-deprescribing
 H: Nursing role
 P: Nurses notice side effects, falls, confusion and swallowing difficulties; check that people can open packaging and manage their medicines; and raise concerns. Compliance aids (multi-compartment packs) aren't always the answer; consider each person's needs. Review medicines at transitions of care.
 K: Distinguish appropriate from problematic polypharmacy, use STOPP/START and anticholinergic burden tools, deprescribe carefully with the person, and watch for side effects.
@@ -263,18 +269,22 @@ H: Assessment
 - **Bladder diary** (frequency-volume chart) for several days.
 - **Urinalysis**, and **post-void residual** volume by bladder scan to detect retention.
 - Examination as appropriate, and review of reversible causes (infection, constipation, medicines such as diuretics, poor mobility).
+D: nurs-continence-pathway
 H: Person-centred care
 - **Treat the cause**: bladder training, pelvic floor exercises, toileting programmes (prompted voiding for people with cognitive impairment), managing constipation, medication review.
 - **Accessible toilets**, clothing that is easy to remove, and help when needed.
 - **Containment products** (pads) should be assessed for, not used routinely, and never as a substitute for toileting assistance.
 - **Avoid indwelling catheters** unless clearly indicated (such as retention not managed otherwise); they cause infection and loss of function.
 - **Nocturia**: review fluid timing, medicines and conditions such as heart failure; reduce falls risk at night.
+D: nurs-incontinence-types
 H: Bowel care
 - **Constipation** is common, causing discomfort, delirium, overflow faecal incontinence and urinary retention.
 - Prevention: fluids, fibre, activity, a regular toileting routine, privacy, correct position (feet supported), and medicine review.
 - **Faecal incontinence** needs assessment for causes (including overflow from constipation).
+D: nurs-constipation-effects
 H: Skin
 P: **Incontinence-associated dermatitis** (skin damage from urine or faeces) is different from pressure damage: it is usually diffuse, shiny and red, in skin folds and areas in contact with moisture. Prevent it with prompt cleansing using pH-balanced cleansers, barrier products and appropriate containment.
+D: nurs-iad-vs-pressure
 K: Assess continence fully, treat causes, support toileting, avoid unnecessary pads and catheters, prevent constipation and protect skin from incontinence-associated dermatitis.
 !: Using pads instead of helping people to the toilet. Pads should be assessed for and never replace toileting support.
 T: Bladder diary | A record of fluid intake, voiding times and volumes, and leakage over several days
@@ -306,12 +316,15 @@ H: Screening and assessment
 - **MUST** screening on admission and regularly.
 - Weight trends, BMI, recent unplanned weight loss, appetite and intake.
 - Swallowing and dental assessment, and referral to dietitians and speech and language therapists.
+D: nurs-must-steps
 H: Nutritional support
 - **Food first**: fortifying food (adding energy and protein), small frequent meals, snacks and nourishing drinks.
 - **Oral nutritional supplements** when food first isn't enough, as prescribed.
 - **Mealtime support**: protected mealtimes, sitting upright, hand hygiene, food within reach, help with opening packaging, adapted cutlery, assistance with eating with dignity, and a red tray or similar system to flag those who need help.
 - **Food and fluid charts** that are accurate and acted on.
 - Respect preferences, culture and religious requirements.
+D: nurs-mealtime-support
+D: nurs-food-first
 H: Hydration
 - Older people have a reduced sense of thirst and may limit drinking to avoid incontinence.
 - Signs of dehydration: dry mouth, reduced urine output, dark urine, confusion, dizziness, constipation, tachycardia, low blood pressure; skin turgor is unreliable in older people.
@@ -389,6 +402,7 @@ H: Hospital-associated deconditioning
 - Older people can lose significant muscle strength in a few days of bed rest; many leave hospital less able than when they arrived.
 - Consequences: falls, pressure injuries, incontinence, VTE, pneumonia, delirium, loss of independence and care home admission.
 - Campaigns such as **"End PJ paralysis"** and "get up, get dressed, get moving" aim to reduce this.
+D: nurs-bed-rest-harms
 H: Supporting mobility
 - Assess mobility on admission with the person and physiotherapists; record what they could do before admission.
 - Encourage getting up, dressed and sitting out for meals, and walking regularly.
@@ -400,6 +414,7 @@ H: Activity and independence
 - Provide chairs at the right height, clear pathways and toilets nearby.
 - Balance safety and independence; restrictions such as keeping people in bed increase harm.
 - Community services: physiotherapy, falls prevention exercise classes, social activities.
+D: nurs-mobility-support
 H: Specific conditions
 P: Parkinson's disease, stroke, arthritis, foot problems and fear of falling all affect mobility; specialist input (physiotherapy, podiatry, occupational therapy) helps.
 K: Prevent hospital-associated deconditioning by getting people up and moving, with correct aids and footwear, safe handling that promotes independence, and specialist input.
@@ -432,16 +447,19 @@ H: Intermediate care
 - **Home-based**: therapy and nursing at home.
 - **Reablement**: help with relearning daily living skills at home, often free for up to six weeks in England under social care rules.
 - **Crisis response**: urgent support to prevent admission.
+D: nurs-intermediate-care
 H: Goal-focused rehabilitation
 - Agree goals with the person (such as "make a cup of tea", "walk to the post box", "manage the stairs to bed").
 - Use functional assessments and track progress.
 - Multidisciplinary team: physiotherapy, occupational therapy, nursing, social care, speech and language therapy, dietetics.
 - Involve families and carers; teach techniques and use equipment.
+D: nurs-rehab-goals
 H: Specific older adult considerations
 - Rehabilitation after hip fracture, stroke and acute illness.
 - Cognitive impairment and delirium don't rule out rehabilitation; adapt methods.
 - Pain, fatigue, low mood and fear of falling can limit progress; address them.
 - Some people reach a plateau; plan long-term support and adapt the environment.
+D: nurs-rehab-pathways
 H: Transitions
 P: Good handovers between hospital, intermediate care and home preserve progress. Delays waiting for intermediate care can cause deconditioning, so timely flow matters. Discharge to assess and home-first approaches aim to assess needs once the person is home.
 K: Intermediate care and reablement provide time-limited recovery support; set goals with the person, involve the team and family, and keep transitions smooth.
@@ -473,6 +491,7 @@ H: Types and regulation
 - **Nursing homes**: provide 24-hour registered nursing care.
 - Regulated by the **Care Quality Commission** (England), the **Care Inspectorate** (Scotland), **Care Inspectorate Wales** and the **Regulation and Quality Improvement Authority** (Northern Ireland).
 - **Funding**: local authority means-tested funding, self-funding, NHS-funded nursing care contributions, and NHS Continuing Healthcare for people with a primary health need.
+D: nurs-care-home-types
 H: Health needs
 - High rates of dementia, frailty, multimorbidity, polypharmacy, falls, malnutrition, pressure injuries and continence needs.
 - Many residents are in their last year or so of life; advance care planning is essential.
@@ -481,6 +500,7 @@ H: NHS support
 - In England, the **Enhanced Health in Care Homes** framework provides aligned GP practices and weekly multidisciplinary "home rounds", medication reviews, personalised care plans, and support for hydration, nutrition and falls prevention.
 - Community nurses, specialist nurses, pharmacists, therapists and older people's mental health teams support homes.
 - Tools such as **RESTORE2** help staff recognise and escalate deterioration.
+D: nurs-ehch
 H: Quality of life and rights
 - Meaningful activity, choice, privacy, relationships (including visiting), and personalised care.
 - Respect for capacity and consent; Deprivation of Liberty Safeguards where needed.
@@ -514,12 +534,14 @@ H: Scale and forms
 - The World Health Organization estimates that around 1 in 6 people aged 60 and over experience some form of abuse in community settings each year.
 - Forms: physical, psychological, financial or material, sexual, neglect and acts of omission, self-neglect, discriminatory and organisational abuse.
 - **Financial abuse and scams** are particularly common: pressure to change wills, misuse of lasting powers of attorney, doorstep and telephone fraud, and online scams.
+D: nurs-adult-abuse-types
 H: Indicators
 - Unexplained injuries, bruises in unusual places, weight loss, dehydration, poor hygiene, untreated medical needs.
 - Fear, withdrawal, anxiety around a particular person.
 - Sudden changes in finances, missing possessions, unpaid bills despite adequate income.
 - Carers who refuse access or speak for the person.
 - In care settings: poor standards, rigid routines, overuse of sedation or restraint, and disrespectful staff attitudes.
+D: nurs-older-abuse-indicators
 H: Risk factors
 - Dependency on others, cognitive impairment, social isolation.
 - **Carer strain**: exhausted, unsupported carers may neglect or harm; supporting carers can prevent abuse.
@@ -530,6 +552,7 @@ H: Responding
 - Report through local adult safeguarding procedures (such as section 42 enquiries in England) and involve police where a crime is suspected.
 - Record facts carefully.
 - Consider the Office of the Public Guardian if a lasting power of attorney is being misused.
+D: nurs-safeguarding-response
 K: Older people experience physical, financial, psychological and other abuse, often hidden; recognise indicators, support strained carers, and report through safeguarding procedures.
 !: Dismissing an older person's account of abuse because they have dementia. People with dementia must be listened to and concerns investigated.
 T: Elder abuse | A single or repeated act, or lack of appropriate action, causing harm or distress to an older person in a relationship of trust
@@ -639,17 +662,20 @@ H: Principles
 - Combine **non-drug** and **drug** approaches.
 - Anticipate symptoms and plan ahead (anticipatory medicines).
 - Reassess frequently.
+D: nurs-anticipatory-medicines
 H: Breathlessness
 - Positioning, a handheld fan, breathing techniques, pacing activities, calm reassurance.
 - Treat causes where appropriate (such as effusions, infection, anaemia).
 - Low-dose opioids can reduce the sensation of breathlessness, as prescribed; oxygen only helps if the person is hypoxic.
 - Anxiety often accompanies breathlessness; address it.
+D: nurs-breathlessness
 H: Nausea and vomiting
 - Identify the likely cause to choose the anti-emetic, according to palliative care guidelines, for example:
 - **Chemical or metabolic** causes (such as medicines, kidney failure, hypercalcaemia): often haloperidol.
 - **Gastric stasis**: often metoclopramide (a prokinetic), unless there is complete bowel obstruction.
 - **Raised intracranial pressure or vestibular causes**: often cyclizine.
 - Treat reversible causes (constipation, hypercalcaemia, medicines).
+D: nurs-antiemetic-choice
 H: Constipation
 - Very common, especially with opioids; prescribe laxatives proactively with regular opioids and monitor bowel function.
 H: Agitation and other symptoms
@@ -859,15 +885,18 @@ H: Communication with families
 - Keep families updated, especially when condition changes.
 - **Family meetings**: plan, agree goals, include the right people, give clear information, allow questions, agree a plan and record it.
 - Be alert to disagreements within families; focus on the person's wishes and best interests.
+D: nurs-family-meeting
 H: Practical support
 - **Carer's assessments** and access to respite or short breaks.
 - Benefits and financial advice (such as Attendance Allowance and Carer's Allowance in the UK, and fast-track processes at the end of life).
 - Equipment, training in care tasks and out-of-hours contact numbers.
 - Carers' organisations and peer support.
+D: nurs-carer-support
 H: Emotional support
 - **Anticipatory grief**: grief before the death, common in dementia and long illnesses.
 - Guilt, exhaustion and conflicting feelings are common; normalise and support.
 - Offer time with the person, involvement in care if wanted, and bereavement support afterwards.
+D: nurs-bereavement-support
 K: Support families as carers and as people in distress: communicate with consent, hold well-planned family meetings, arrange practical help and respite, and recognise anticipatory grief.
 !: Sharing information with family members the person doesn't want informed. Check the person's wishes about who receives information.
 T: Family meeting | A planned meeting between professionals and family to share information and agree a plan

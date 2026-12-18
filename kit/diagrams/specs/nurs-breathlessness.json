@@ -1,0 +1,78 @@
+{
+ "id": "nurs-breathlessness",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Symptom management",
+ "title": "Managing breathlessness at the end of life",
+ "caption": "Oxygen only helps if the person is hypoxic. A fan, positioning and prescribed low-dose opioids often help more.",
+ "alt": "Non-drug measures across the top: positioning, a handheld fan, breathing techniques and pacing, calm reassurance. Below: treat causes where appropriate (effusions, infection, anaemia); low-dose opioids as prescribed; oxygen only if hypoxic.",
+ "description": [
+  "Positioning, handheld fan, breathing techniques, pacing, reassurance.",
+  "Treat causes such as effusions, infection, anaemia.",
+  "Low-dose opioids, as prescribed.",
+  "Oxygen only helps if the person is hypoxic."
+ ],
+ "terms": [
+  "Positioning",
+  "handheld fan",
+  "breathing techniques",
+  "pacing",
+  "Low-dose opioids",
+  "hypoxic",
+  "Anxiety"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 84,
+ "blocks": [
+  {
+   "label": "Positioning",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Handheld fan",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Breathing, pacing",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Calm reassurance",
+   "col": 3,
+   "row": 0,
+   "note": "anxiety worsens it",
+   "colour": "good"
+  },
+  {
+   "label": "Treat causes",
+   "col": 0,
+   "row": 1,
+   "note": "effusion, infection, anaemia",
+   "colour": "a1"
+  },
+  {
+   "label": "Low-dose opioids",
+   "col": 1,
+   "row": 1,
+   "cs": 2,
+   "note": "reduce the sensation, as prescribed",
+   "colour": "a5"
+  },
+  {
+   "label": "Oxygen",
+   "col": 3,
+   "row": 1,
+   "note": "only if hypoxic",
+   "colour": "a4"
+  }
+ ]
+}

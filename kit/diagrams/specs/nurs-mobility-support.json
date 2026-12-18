@@ -1,0 +1,75 @@
+{
+ "id": "nurs-mobility-support",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Mobility",
+ "title": "Keeping older people moving in hospital",
+ "caption": "Bed rest causes rapid deconditioning. Get up, get dressed, get moving, and do with, not for.",
+ "alt": "Six boxes: get up and dressed (End PJ paralysis); sit out for meals; walking aids of the right type and height, within reach; well-fitting footwear with backs and non-slip soles, not socks; chairs at the right height and clear paths to the toilet; do with, not for.",
+ "description": [
+  "End PJ paralysis: get up, get dressed, get moving.",
+  "Sit out for meals and walk regularly.",
+  "Walking aids: correct type and height, within reach.",
+  "Footwear: non-slip soles; avoid socks.",
+  "Chairs at the right height, clear pathways.",
+  "Doing with, not for."
+ ],
+ "terms": [
+  "End PJ paralysis",
+  "sitting out for meals",
+  "Walking aids",
+  "Footwear",
+  "non-slip soles",
+  "clear pathways",
+  "doing with, not for"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Up and dressed",
+   "col": 0,
+   "row": 0,
+   "note": "End PJ paralysis",
+   "colour": "good"
+  },
+  {
+   "label": "Sit out, walk",
+   "col": 1,
+   "row": 0,
+   "note": "meals in a chair; walk regularly",
+   "colour": "good"
+  },
+  {
+   "label": "Walking aid",
+   "col": 2,
+   "row": 0,
+   "note": "right type and height, within reach",
+   "colour": "a1"
+  },
+  {
+   "label": "Footwear",
+   "col": 0,
+   "row": 1,
+   "note": "backs, non-slip soles; not socks",
+   "colour": "a3"
+  },
+  {
+   "label": "Environment",
+   "col": 1,
+   "row": 1,
+   "note": "right chair height, clear path to toilet",
+   "colour": "a4"
+  },
+  {
+   "label": "Do with, not for",
+   "col": 2,
+   "row": 1,
+   "note": "as much as they safely can",
+   "colour": "a5"
+  }
+ ]
+}

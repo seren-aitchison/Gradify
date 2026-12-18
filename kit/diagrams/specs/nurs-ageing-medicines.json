@@ -1,0 +1,68 @@
+{
+ "id": "nurs-ageing-medicines",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Ageing physiology",
+ "title": "How ageing changes medicines",
+ "caption": "Low muscle mass can make creatinine look normal despite reduced kidney function. Start low, go slow.",
+ "alt": "Four boxes: distribution (more fat, less water: fat-soluble drugs last longer); liver (metabolism slows for some drugs); kidneys (renally cleared drugs accumulate: digoxin, DOACs, morphine metabolites); sensitivity (sedatives, anticholinergics and antipsychotics cause confusion and falls). Beneath: start low, go slow.",
+ "description": [
+  "Distribution: more body fat, less body water.",
+  "Liver metabolism slows for some drugs.",
+  "Kidney function declines; renally cleared drugs accumulate.",
+  "Increased sensitivity to sedatives, anticholinergics and antipsychotics.",
+  "Start low, go slow."
+ ],
+ "terms": [
+  "distribution",
+  "Liver metabolism",
+  "Kidney function",
+  "digoxin",
+  "DOACs",
+  "Increased sensitivity",
+  "anticholinergics",
+  "Start low, go slow"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Distribution",
+   "col": 0,
+   "row": 0,
+   "note": "more fat, less water: fat-soluble drugs linger",
+   "colour": "a1"
+  },
+  {
+   "label": "Liver",
+   "col": 1,
+   "row": 0,
+   "note": "slower metabolism for some",
+   "colour": "a3"
+  },
+  {
+   "label": "Kidneys",
+   "col": 2,
+   "row": 0,
+   "note": "digoxin, DOACs, morphine metabolites build up",
+   "colour": "a4"
+  },
+  {
+   "label": "Sensitivity",
+   "col": 3,
+   "row": 0,
+   "note": "sedatives, anticholinergics: confusion, falls",
+   "colour": "bad"
+  },
+  {
+   "label": "Start low, go slow",
+   "col": 0,
+   "row": 1,
+   "cs": 4,
+   "colour": "good"
+  }
+ ]
+}

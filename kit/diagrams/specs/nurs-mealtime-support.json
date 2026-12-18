@@ -1,0 +1,60 @@
+{
+ "id": "nurs-mealtime-support",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Nutrition and hydration",
+ "title": "Mealtime support",
+ "caption": "Help with eating is basic care, given with dignity. A red tray or similar flags people who need help.",
+ "alt": "Eating well in the centre with six supports: protected mealtimes; sitting upright; hand hygiene; food within reach and packaging opened; adapted cutlery; help to eat with dignity, flagged by a red tray or similar.",
+ "description": [
+  "Protected mealtimes.",
+  "Sitting upright.",
+  "Hand hygiene.",
+  "Food within reach, help opening packaging.",
+  "Adapted cutlery.",
+  "Assistance with eating with dignity; red tray."
+ ],
+ "terms": [
+  "Mealtime support",
+  "protected mealtimes",
+  "sitting upright",
+  "hand hygiene",
+  "within reach",
+  "adapted cutlery",
+  "red tray"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Eating well",
+  "note": "with dignity"
+ },
+ "arms": [
+  {
+   "label": "Protected mealtimes",
+   "dir": 0
+  },
+  {
+   "label": "Upright",
+   "dir": 60
+  },
+  {
+   "label": "Hand hygiene",
+   "dir": 120
+  },
+  {
+   "label": "Within reach",
+   "note": "packaging opened",
+   "dir": 180
+  },
+  {
+   "label": "Adapted cutlery",
+   "dir": 240
+  },
+  {
+   "label": "Help to eat",
+   "note": "red tray flags need",
+   "dir": 300
+  }
+ ]
+}

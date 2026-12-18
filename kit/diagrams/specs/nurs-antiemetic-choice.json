@@ -1,0 +1,72 @@
+{
+ "id": "nurs-antiemetic-choice",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Symptom management",
+ "title": "Choosing an anti-emetic by cause",
+ "caption": "Match the drug to the likely cause, following palliative care guidelines, and treat reversible causes such as constipation and hypercalcaemia.",
+ "alt": "Three columns, each a cause and a usual choice. Chemical or metabolic (medicines, kidney failure, hypercalcaemia): haloperidol. Gastric stasis: metoclopramide, unless there is complete bowel obstruction. Raised intracranial pressure or vestibular: cyclizine.",
+ "description": [
+  "Chemical or metabolic: often haloperidol.",
+  "Gastric stasis: often metoclopramide, unless complete bowel obstruction.",
+  "Raised intracranial pressure or vestibular: often cyclizine."
+ ],
+ "terms": [
+  "Chemical or metabolic",
+  "haloperidol",
+  "Gastric stasis",
+  "metoclopramide",
+  "complete bowel obstruction",
+  "Raised intracranial pressure",
+  "cyclizine"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 84,
+ "narrowGrid": true,
+ "narrowRowH": 96,
+ "blocks": [
+  {
+   "label": "Chemical, metabolic",
+   "col": 0,
+   "row": 0,
+   "note": "medicines, kidney failure, hypercalcaemia",
+   "colour": "a1"
+  },
+  {
+   "label": "Gastric stasis",
+   "col": 1,
+   "row": 0,
+   "note": "slow emptying",
+   "colour": "a3"
+  },
+  {
+   "label": "ICP, vestibular",
+   "col": 2,
+   "row": 0,
+   "note": "raised pressure, balance",
+   "colour": "a5"
+  },
+  {
+   "label": "Haloperidol",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Metoclopramide",
+   "col": 1,
+   "row": 1,
+   "note": "not if completely obstructed",
+   "colour": "a3"
+  },
+  {
+   "label": "Cyclizine",
+   "col": 2,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

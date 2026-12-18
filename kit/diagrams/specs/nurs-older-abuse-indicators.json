@@ -1,0 +1,74 @@
+{
+ "id": "nurs-older-abuse-indicators",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Safeguarding older people",
+ "title": "Indicators of abuse in older people",
+ "caption": "About 1 in 6 people aged 60 and over experience abuse each year in community settings, much of it hidden. People with dementia must still be listened to.",
+ "alt": "Five groups. Physical: unexplained injuries, unusual bruises, weight loss, dehydration, poor hygiene. Emotional: fear, withdrawal, anxiety around a person. Financial: sudden changes, missing possessions, unpaid bills. Carer behaviour: refusing access, speaking for the person. Care settings: rigid routines, overuse of sedation or restraint.",
+ "description": [
+  "Unexplained injuries, bruises, weight loss, dehydration, poor hygiene.",
+  "Fear, withdrawal, anxiety around a particular person.",
+  "Sudden changes in finances, missing possessions, unpaid bills.",
+  "Carers who refuse access or speak for the person.",
+  "In care settings: rigid routines, overuse of sedation or restraint."
+ ],
+ "terms": [
+  "1 in 6",
+  "Unexplained injuries",
+  "Fear, withdrawal",
+  "Sudden changes in finances",
+  "refuse access",
+  "rigid routines",
+  "sedation or restraint"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": false,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Physical",
+   "col": 0,
+   "row": 0,
+   "note": "unexplained injuries, weight loss, dehydration, poor hygiene",
+   "colour": "bad"
+  },
+  {
+   "label": "Emotional",
+   "col": 1,
+   "row": 0,
+   "note": "fear, withdrawal around a person",
+   "colour": "a5"
+  },
+  {
+   "label": "Financial",
+   "col": 2,
+   "row": 0,
+   "note": "sudden changes, missing items, unpaid bills, scams",
+   "colour": "a4"
+  },
+  {
+   "label": "Carer behaviour",
+   "col": 0,
+   "row": 1,
+   "note": "refuses access, speaks for the person",
+   "colour": "a1"
+  },
+  {
+   "label": "Care settings",
+   "col": 1,
+   "row": 1,
+   "note": "rigid routines, sedation, restraint",
+   "colour": "a3"
+  },
+  {
+   "label": "Carer strain",
+   "col": 2,
+   "row": 1,
+   "note": "a risk factor: support carers",
+   "colour": "muted"
+  }
+ ]
+}

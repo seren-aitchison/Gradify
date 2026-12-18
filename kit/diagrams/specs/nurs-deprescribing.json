@@ -1,0 +1,48 @@
+{
+ "id": "nurs-deprescribing",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Polypharmacy",
+ "title": "Deprescribing safely",
+ "caption": "Stopping several medicines at once makes it impossible to tell what caused a problem. Some medicines must be reduced gradually.",
+ "alt": "A chain: review with STOPP/START and anticholinergic burden; discuss with the person and family (goals, life expectancy, burden); stop one medicine at a time; reduce gradually where needed (benzodiazepines, antidepressants, beta-blockers); monitor for withdrawal or returning symptoms.",
+ "description": [
+  "STOPP/START criteria.",
+  "Anticholinergic burden.",
+  "Discuss with the person and family.",
+  "Stop one medicine at a time.",
+  "Benzodiazepines, antidepressants and beta-blockers need gradual reduction.",
+  "Monitor for withdrawal or return of symptoms."
+ ],
+ "terms": [
+  "STOPP/START",
+  "Anticholinergic burden",
+  "Deprescribing",
+  "one medicine at a time",
+  "gradual reduction",
+  "withdrawal"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Review",
+   "note": "STOPP/START, anticholinergic burden"
+  },
+  {
+   "label": "Discuss",
+   "note": "goals, burden"
+  },
+  {
+   "label": "One at a time"
+  },
+  {
+   "label": "Taper if needed",
+   "note": "benzodiazepines, antidepressants, beta-blockers"
+  },
+  {
+   "label": "Monitor",
+   "note": "withdrawal, returning symptoms"
+  }
+ ]
+}

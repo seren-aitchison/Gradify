@@ -117593,7 +117593,13 @@
   ],
   "course": "nursing",
   "lesson": "Safeguarding",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Safeguarding older people",
+    "unit": "u15"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -117606,6 +117612,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Safeguarding older people",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -118242,7 +118253,13 @@
   ],
   "course": "nursing",
   "lesson": "Nutritional assessment",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Nutrition and hydration",
+    "unit": "u15"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -118255,6 +118272,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Nutrition and hydration",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -121173,6 +121195,11 @@
     "course": "nursing",
     "lesson": "District nursing",
     "unit": "u14"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Symptom management",
+    "unit": "u15"
    }
   ],
   "renderer": "radial",
@@ -121197,6 +121224,11 @@
     "name": "also placed in nursing: District nursing",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u14.js"
+   },
+   {
+    "name": "also placed in nursing: Symptom management",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -124714,7 +124746,13 @@
   ],
   "course": "nursing",
   "lesson": "Bereavement support",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Family support",
+    "unit": "u15"
+   }
+  ],
   "renderer": "layers",
   "status": "validated",
   "review": null,
@@ -124727,6 +124765,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Family support",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -126612,7 +126655,13 @@
   ],
   "course": "nursing",
   "lesson": "Safeguarding adults",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Safeguarding older people",
+    "unit": "u15"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -126625,6 +126674,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Safeguarding older people",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -132093,7 +132147,13 @@
   ],
   "course": "nursing",
   "lesson": "Continence care",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Continence",
+    "unit": "u15"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -132106,6 +132166,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Continence",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -132256,6 +132321,11 @@
     "course": "nursing",
     "lesson": "Urinary system",
     "unit": "u02"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Continence",
+    "unit": "u15"
    }
   ],
   "renderer": "blocks",
@@ -132275,6 +132345,11 @@
     "name": "also placed in nursing: Urinary system",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u02.js"
+   },
+   {
+    "name": "also placed in nursing: Continence",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -134677,6 +134752,11 @@
     "course": "nursing",
     "lesson": "Mobility assessment",
     "unit": "u03"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Mobility",
+    "unit": "u15"
    }
   ],
   "renderer": "radial",
@@ -134696,6 +134776,11 @@
     "name": "also placed in nursing: Mobility assessment",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u03.js"
+   },
+   {
+    "name": "also placed in nursing: Mobility",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -138490,7 +138575,13 @@
   ],
   "course": "nursing",
   "lesson": "Age-related physiological changes",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Ageing physiology",
+    "unit": "u15"
+   }
+  ],
   "renderer": "radial",
   "status": "validated",
   "review": null,
@@ -138503,6 +138594,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Ageing physiology",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -140289,7 +140385,13 @@
   ],
   "course": "nursing",
   "lesson": "Multimorbidity",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Polypharmacy",
+    "unit": "u15"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -140302,6 +140404,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Polypharmacy",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -145429,6 +145536,945 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ageing-medicines": {
+  "title": "How ageing changes medicines",
+  "caption": "Low muscle mass can make creatinine look normal despite reduced kidney function. Start low, go slow.",
+  "alt": "Four boxes: distribution (more fat, less water: fat-soluble drugs last longer); liver (metabolism slows for some drugs); kidneys (renally cleared drugs accumulate: digoxin, DOACs, morphine metabolites); sensitivity (sedatives, anticholinergics and antipsychotics cause confusion and falls). Beneath: start low, go slow.",
+  "description": [
+   "Distribution: more body fat, less body water.",
+   "Liver metabolism slows for some drugs.",
+   "Kidney function declines; renally cleared drugs accumulate.",
+   "Increased sensitivity to sedatives, anticholinergics and antipsychotics.",
+   "Start low, go slow."
+  ],
+  "course": "nursing",
+  "lesson": "Ageing physiology",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Ageing physiology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-antiemetic-choice": {
+  "title": "Choosing an anti-emetic by cause",
+  "caption": "Match the drug to the likely cause, following palliative care guidelines, and treat reversible causes such as constipation and hypercalcaemia.",
+  "alt": "Three columns, each a cause and a usual choice. Chemical or metabolic (medicines, kidney failure, hypercalcaemia): haloperidol. Gastric stasis: metoclopramide, unless there is complete bowel obstruction. Raised intracranial pressure or vestibular: cyclizine.",
+  "description": [
+   "Chemical or metabolic: often haloperidol.",
+   "Gastric stasis: often metoclopramide, unless complete bowel obstruction.",
+   "Raised intracranial pressure or vestibular: often cyclizine."
+  ],
+  "course": "nursing",
+  "lesson": "Symptom management",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Symptom management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-breathlessness": {
+  "title": "Managing breathlessness at the end of life",
+  "caption": "Oxygen only helps if the person is hypoxic. A fan, positioning and prescribed low-dose opioids often help more.",
+  "alt": "Non-drug measures across the top: positioning, a handheld fan, breathing techniques and pacing, calm reassurance. Below: treat causes where appropriate (effusions, infection, anaemia); low-dose opioids as prescribed; oxygen only if hypoxic.",
+  "description": [
+   "Positioning, handheld fan, breathing techniques, pacing, reassurance.",
+   "Treat causes such as effusions, infection, anaemia.",
+   "Low-dose opioids, as prescribed.",
+   "Oxygen only helps if the person is hypoxic."
+  ],
+  "course": "nursing",
+  "lesson": "Symptom management",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Symptom management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-care-home-types": {
+  "title": "Residential and nursing homes",
+  "caption": "Residential homes have no registered nurses on site: residents' nursing comes from community teams.",
+  "alt": "Two boxes. Residential care home: personal care and support, no on-site registered nurses; nursing from community teams. Nursing home: 24-hour registered nursing care. Beneath, the regulators: CQC (England), Care Inspectorate (Scotland), Care Inspectorate Wales, RQIA (Northern Ireland).",
+  "description": [
+   "Residential care homes: no on-site registered nurses.",
+   "Nursing homes: 24-hour registered nursing.",
+   "Regulated by the CQC, Care Inspectorate, Care Inspectorate Wales and RQIA."
+  ],
+  "course": "nursing",
+  "lesson": "Care homes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Care homes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-carer-support": {
+  "title": "Supporting carers",
+  "caption": "Many carers are older or unwell themselves, and some are young carers. Anticipatory grief, guilt and exhaustion are common: normalise and support them.",
+  "alt": "Four boxes: information and involvement (with consent, updated when things change); practical help (carer's assessment, respite, equipment, out-of-hours numbers); financial (Attendance Allowance, Carer's Allowance, fast-track at end of life); emotional (anticipatory grief, guilt, bereavement support).",
+  "description": [
+   "Information and involvement.",
+   "Carer's assessments and respite.",
+   "Attendance Allowance and Carer's Allowance; fast-track processes at the end of life.",
+   "Anticipatory grief; bereavement support."
+  ],
+  "course": "nursing",
+  "lesson": "Family support",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Family support"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-constipation-effects": {
+  "title": "What constipation causes in older people",
+  "caption": "Constipation is common and causes more than discomfort. Check bowels whenever an older person becomes confused or incontinent.",
+  "alt": "Constipation in the centre with four effects: discomfort; delirium; overflow faecal incontinence; urinary retention.",
+  "description": [
+   "Discomfort.",
+   "Delirium.",
+   "Overflow faecal incontinence.",
+   "Urinary retention.",
+   "Prevent: fluids, fibre, activity, routine, privacy, position, medicine review."
+  ],
+  "course": "nursing",
+  "lesson": "Continence",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Continence"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Discomfort, Delirium, Overflow incontinence, Urinary retention"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-deprescribing": {
+  "title": "Deprescribing safely",
+  "caption": "Stopping several medicines at once makes it impossible to tell what caused a problem. Some medicines must be reduced gradually.",
+  "alt": "A chain: review with STOPP/START and anticholinergic burden; discuss with the person and family (goals, life expectancy, burden); stop one medicine at a time; reduce gradually where needed (benzodiazepines, antidepressants, beta-blockers); monitor for withdrawal or returning symptoms.",
+  "description": [
+   "STOPP/START criteria.",
+   "Anticholinergic burden.",
+   "Discuss with the person and family.",
+   "Stop one medicine at a time.",
+   "Benzodiazepines, antidepressants and beta-blockers need gradual reduction.",
+   "Monitor for withdrawal or return of symptoms."
+  ],
+  "course": "nursing",
+  "lesson": "Polypharmacy",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Polypharmacy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ehch": {
+  "title": "Enhanced Health in Care Homes",
+  "caption": "NHS support brought to the home, so residents get proactive care rather than waiting for a crisis and a hospital admission.",
+  "alt": "Enhanced Health in Care Homes in the centre with five elements: an aligned GP practice; weekly multidisciplinary home rounds; medication reviews; personalised care plans and advance care planning; tools such as RESTORE2 to recognise deterioration.",
+  "description": [
+   "Aligned GP practices.",
+   "Weekly multidisciplinary home rounds.",
+   "Medication reviews.",
+   "Personalised care plans.",
+   "RESTORE2 to recognise and escalate deterioration."
+  ],
+  "course": "nursing",
+  "lesson": "Care homes",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Care homes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Aligned GP practice, Weekly home round, Medication reviews, Care plans, RESTORE2"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-family-meeting": {
+  "title": "Running a family meeting",
+  "caption": "Check first who the person wants to receive information. Focus disagreements back on the person's wishes and best interests.",
+  "alt": "A chain: plan and agree the goals; include the right people, with the person's consent; give clear information; allow questions; agree a plan; record it.",
+  "description": [
+   "Plan, agree goals, include the right people.",
+   "Give clear information.",
+   "Allow questions.",
+   "Agree a plan and record it."
+  ],
+  "course": "nursing",
+  "lesson": "Family support",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Family support"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-food-first": {
+  "title": "Nutritional support: food first",
+  "caption": "Start with ordinary food made richer. Supplements come in when food first isn't enough, and every step needs accurate charts that are acted on.",
+  "alt": "Three steps: food first (fortify food with energy and protein); small, frequent meals, snacks and nourishing drinks; oral nutritional supplements as prescribed when food first isn't enough.",
+  "description": [
+   "Food first: fortifying food.",
+   "Small frequent meals, snacks and nourishing drinks.",
+   "Oral nutritional supplements when food first isn't enough."
+  ],
+  "course": "nursing",
+  "lesson": "Nutrition and hydration",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Nutrition and hydration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Food first > Little and often > Supplements"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-homeostenosis": {
+  "title": "Homeostenosis: why small stresses cause big problems",
+  "caption": "An older person can be stable at rest yet tip over with a minor stress. Expect atypical presentations: a new fall or confusion may be the only sign of infection.",
+  "alt": "A chain: stable at rest, but with narrow reserve; a minor stress such as an infection, a new medicine or dehydration; reserve is exceeded; an atypical presentation such as delirium, a fall or immobility rather than the classic symptoms.",
+  "description": [
+   "Homeostenosis: progressive narrowing of the body's ability to maintain balance under stress.",
+   "Minor stresses: infection, a new medicine, dehydration.",
+   "Older people may not mount a fever."
+  ],
+  "course": "nursing",
+  "lesson": "Ageing physiology",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Ageing physiology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-iad-vs-pressure": {
+  "title": "Incontinence-associated dermatitis or pressure damage?",
+  "caption": "They need different prevention, so tell them apart: moisture damage is diffuse and superficial, pressure damage sits over a bony prominence.",
+  "alt": "Two columns. Incontinence-associated dermatitis: diffuse, shiny and red, in skin folds and areas in contact with moisture; prevent with prompt cleansing and barrier products. Pressure damage: over bony prominences, localised; prevent with repositioning and pressure relief.",
+  "description": [
+   "Incontinence-associated dermatitis: usually diffuse, shiny and red, in skin folds and moist areas.",
+   "Different from pressure damage."
+  ],
+  "course": "nursing",
+  "lesson": "Continence",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Continence"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-intermediate-care": {
+  "title": "Types of intermediate care",
+  "caption": "Short-term, time-limited services to help people recover, avoid admission or get home sooner. Delays waiting for them cause deconditioning.",
+  "alt": "Four boxes: bed-based (community hospitals, rehabilitation units, care home beds); home-based (therapy and nursing at home); reablement (relearning daily living skills, often free for up to six weeks); crisis response (urgent support to prevent admission).",
+  "description": [
+   "Bed-based.",
+   "Home-based.",
+   "Reablement, often free for up to six weeks in England.",
+   "Crisis response."
+  ],
+  "course": "nursing",
+  "lesson": "Rehabilitation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Rehabilitation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-mealtime-support": {
+  "title": "Mealtime support",
+  "caption": "Help with eating is basic care, given with dignity. A red tray or similar flags people who need help.",
+  "alt": "Eating well in the centre with six supports: protected mealtimes; sitting upright; hand hygiene; food within reach and packaging opened; adapted cutlery; help to eat with dignity, flagged by a red tray or similar.",
+  "description": [
+   "Protected mealtimes.",
+   "Sitting upright.",
+   "Hand hygiene.",
+   "Food within reach, help opening packaging.",
+   "Adapted cutlery.",
+   "Assistance with eating with dignity; red tray."
+  ],
+  "course": "nursing",
+  "lesson": "Nutrition and hydration",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Nutrition and hydration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Protected mealtimes, Upright, Hand hygiene, Within reach, Adapted cutlery, Help to eat"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-mobility-support": {
+  "title": "Keeping older people moving in hospital",
+  "caption": "Bed rest causes rapid deconditioning. Get up, get dressed, get moving, and do with, not for.",
+  "alt": "Six boxes: get up and dressed (End PJ paralysis); sit out for meals; walking aids of the right type and height, within reach; well-fitting footwear with backs and non-slip soles, not socks; chairs at the right height and clear paths to the toilet; do with, not for.",
+  "description": [
+   "End PJ paralysis: get up, get dressed, get moving.",
+   "Sit out for meals and walk regularly.",
+   "Walking aids: correct type and height, within reach.",
+   "Footwear: non-slip soles; avoid socks.",
+   "Chairs at the right height, clear pathways.",
+   "Doing with, not for."
+  ],
+  "course": "nursing",
+  "lesson": "Mobility",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Mobility"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-older-abuse-indicators": {
+  "title": "Indicators of abuse in older people",
+  "caption": "About 1 in 6 people aged 60 and over experience abuse each year in community settings, much of it hidden. People with dementia must still be listened to.",
+  "alt": "Five groups. Physical: unexplained injuries, unusual bruises, weight loss, dehydration, poor hygiene. Emotional: fear, withdrawal, anxiety around a person. Financial: sudden changes, missing possessions, unpaid bills. Carer behaviour: refusing access, speaking for the person. Care settings: rigid routines, overuse of sedation or restraint.",
+  "description": [
+   "Unexplained injuries, bruises, weight loss, dehydration, poor hygiene.",
+   "Fear, withdrawal, anxiety around a particular person.",
+   "Sudden changes in finances, missing possessions, unpaid bills.",
+   "Carers who refuse access or speak for the person.",
+   "In care settings: rigid routines, overuse of sedation or restraint."
+  ],
+  "course": "nursing",
+  "lesson": "Safeguarding older people",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Safeguarding older people"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-rehab-goals": {
+  "title": "Goal-focused rehabilitation",
+  "caption": "Goals are the person's own, in their words: make a cup of tea, walk to the post box, manage the stairs to bed. Dementia and delirium don't rule rehabilitation out.",
+  "alt": "A cycle: agree goals with the person; assess function; MDT interventions, with family involvement and equipment; track progress; address pain, fatigue, low mood and fear of falling; review goals.",
+  "description": [
+   "Agree goals with the person.",
+   "Functional assessments; track progress.",
+   "Multidisciplinary team.",
+   "Involve families and carers.",
+   "Address pain, fatigue, low mood and fear of falling."
+  ],
+  "course": "nursing",
+  "lesson": "Rehabilitation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Rehabilitation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Remove barriers → Agree goals"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-seven-steps": {
+  "title": "The 7 steps of a medication review",
+  "caption": "From the Scottish polypharmacy guidance: start with what matters to the person, and end by checking they are willing and able to take what remains.",
+  "alt": "A chain of seven steps: aims (what matters to the person); need (essential medicines); effectiveness; safety; cost-effectiveness; adherence; patient-centred (is the person willing and able?).",
+  "description": [
+   "Aims.",
+   "Need.",
+   "Effectiveness.",
+   "Safety.",
+   "Cost-effectiveness.",
+   "Adherence.",
+   "Patient-centred."
+  ],
+  "course": "nursing",
+  "lesson": "Polypharmacy",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u15.js: Polypharmacy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "7 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

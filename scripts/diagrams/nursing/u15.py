@@ -141,4 +141,207 @@ B.mk("u15-22", "nurs-four-quadrants", "blocks", "The four quadrants of clinical 
              {"label": "Quality of life", "col": 0, "row": 1, "note": "in the person's own view", "colour": "a4"},
              {"label": "Contextual features", "col": 1, "row": 1, "note": "family, resources, law, culture, guidance", "colour": "a3"}])
 
+B.mk("u15-01", "nurs-homeostenosis", "process", "Homeostenosis: why small stresses cause big problems",
+     "An older person can be stable at rest yet tip over with a minor stress. Expect atypical presentations: a new fall or confusion may be the only sign of infection.",
+     "A chain: stable at rest, but with narrow reserve; a minor stress such as an infection, a new medicine or dehydration; reserve is exceeded; an atypical presentation such as delirium, a fall or immobility rather than the classic symptoms.",
+     ["Homeostenosis: progressive narrowing of the body's ability to maintain balance under stress.", "Minor stresses: infection, a new medicine, dehydration.", "Older people may not mount a fever."],
+     terms=["Homeostenosis", "infection", "new medicine", "dehydration", "may not mount a fever"],
+     kind="chain", end="look for the cause: a new fall or confusion may be the only sign of illness",
+     steps=[{"label": "Stable at rest", "note": "but narrow reserve"}, {"label": "Minor stress", "note": "infection, new medicine, dehydration"},
+            {"label": "Reserve exceeded"}, {"label": "Atypical presentation", "note": "delirium, falls, immobility; often no fever"}])
+
+B.mk("u15-01", "nurs-ageing-medicines", "blocks", "How ageing changes medicines",
+     "Low muscle mass can make creatinine look normal despite reduced kidney function. Start low, go slow.",
+     "Four boxes: distribution (more fat, less water: fat-soluble drugs last longer); liver (metabolism slows for some drugs); kidneys (renally cleared drugs accumulate: digoxin, DOACs, morphine metabolites); sensitivity (sedatives, anticholinergics and antipsychotics cause confusion and falls). Beneath: start low, go slow.",
+     ["Distribution: more body fat, less body water.", "Liver metabolism slows for some drugs.", "Kidney function declines; renally cleared drugs accumulate.", "Increased sensitivity to sedatives, anticholinergics and antipsychotics.", "Start low, go slow."],
+     terms=["distribution", "Liver metabolism", "Kidney function", "digoxin", "DOACs", "Increased sensitivity", "anticholinergics", "Start low, go slow"],
+     cols=4, rows=2, cover=True, rowH=96,
+     blocks=[{"label": "Distribution", "col": 0, "row": 0, "note": "more fat, less water: fat-soluble drugs linger", "colour": "a1"},
+             {"label": "Liver", "col": 1, "row": 0, "note": "slower metabolism for some", "colour": "a3"},
+             {"label": "Kidneys", "col": 2, "row": 0, "note": "digoxin, DOACs, morphine metabolites build up", "colour": "a4"},
+             {"label": "Sensitivity", "col": 3, "row": 0, "note": "sedatives, anticholinergics: confusion, falls", "colour": "bad"},
+             {"label": "Start low, go slow", "col": 0, "row": 1, "cs": 4, "colour": "good"}])
+
+B.mk("u15-06", "nurs-seven-steps", "process", "The 7 steps of a medication review",
+     "From the Scottish polypharmacy guidance: start with what matters to the person, and end by checking they are willing and able to take what remains.",
+     "A chain of seven steps: aims (what matters to the person); need (essential medicines); effectiveness; safety; cost-effectiveness; adherence; patient-centred (is the person willing and able?).",
+     ["Aims.", "Need.", "Effectiveness.", "Safety.", "Cost-effectiveness.", "Adherence.", "Patient-centred."],
+     terms=["7 steps", "aims", "need", "effectiveness", "safety", "cost-effectiveness", "adherence"],
+     kind="chain",
+     steps=[{"label": "Aims", "note": "what matters"}, {"label": "Need", "note": "essential?"}, {"label": "Effective?"}, {"label": "Safe?"},
+            {"label": "Cost-effective?"}, {"label": "Adherence", "note": "able to take it?"}, {"label": "Person-centred", "note": "agreed plan"}])
+
+B.mk("u15-06", "nurs-deprescribing", "process", "Deprescribing safely",
+     "Stopping several medicines at once makes it impossible to tell what caused a problem. Some medicines must be reduced gradually.",
+     "A chain: review with STOPP/START and anticholinergic burden; discuss with the person and family (goals, life expectancy, burden); stop one medicine at a time; reduce gradually where needed (benzodiazepines, antidepressants, beta-blockers); monitor for withdrawal or returning symptoms.",
+     ["STOPP/START criteria.", "Anticholinergic burden.", "Discuss with the person and family.", "Stop one medicine at a time.", "Benzodiazepines, antidepressants and beta-blockers need gradual reduction.", "Monitor for withdrawal or return of symptoms."],
+     terms=["STOPP/START", "Anticholinergic burden", "Deprescribing", "one medicine at a time", "gradual reduction", "withdrawal"],
+     kind="chain",
+     steps=[{"label": "Review", "note": "STOPP/START, anticholinergic burden"}, {"label": "Discuss", "note": "goals, burden"},
+            {"label": "One at a time"}, {"label": "Taper if needed", "note": "benzodiazepines, antidepressants, beta-blockers"},
+            {"label": "Monitor", "note": "withdrawal, returning symptoms"}])
+
+B.mk("u15-07", "nurs-iad-vs-pressure", "blocks", "Incontinence-associated dermatitis or pressure damage?",
+     "They need different prevention, so tell them apart: moisture damage is diffuse and superficial, pressure damage sits over a bony prominence.",
+     "Two columns. Incontinence-associated dermatitis: diffuse, shiny and red, in skin folds and areas in contact with moisture; prevent with prompt cleansing and barrier products. Pressure damage: over bony prominences, localised; prevent with repositioning and pressure relief.",
+     ["Incontinence-associated dermatitis: usually diffuse, shiny and red, in skin folds and moist areas.", "Different from pressure damage."],
+     terms=["Incontinence-associated dermatitis", "diffuse", "shiny and red", "skin folds", "pressure damage"],
+     cols=2, rows=1, cover=True, rowH=110,
+     blocks=[{"label": "Incontinence-associated dermatitis", "col": 0, "row": 0, "note": "diffuse, shiny, red; skin folds and moist areas; cleanse promptly, barrier products", "colour": "a4"},
+             {"label": "Pressure damage", "col": 1, "row": 0, "note": "localised over bony prominences; reposition, relieve pressure", "colour": "a5"}])
+
+B.mk("u15-07", "nurs-constipation-effects", "radial", "What constipation causes in older people",
+     "Constipation is common and causes more than discomfort. Check bowels whenever an older person becomes confused or incontinent.",
+     "Constipation in the centre with four effects: discomfort; delirium; overflow faecal incontinence; urinary retention.",
+     ["Discomfort.", "Delirium.", "Overflow faecal incontinence.", "Urinary retention.", "Prevent: fluids, fibre, activity, routine, privacy, position, medicine review."],
+     terms=["Constipation", "discomfort", "delirium", "overflow faecal incontinence", "urinary retention"],
+     count=5, inward=False, centre={"label": "Constipation", "note": "prevent: fluids, fibre, activity, routine"},
+     arms=[{"label": "Discomfort", "dir": "top"}, {"label": "Delirium", "dir": "right"},
+           {"label": "Overflow incontinence", "note": "faecal", "dir": "bottom"}, {"label": "Urinary retention", "dir": "left"}])
+
+B.mk("u15-08", "nurs-food-first", "layers", "Nutritional support: food first",
+     "Start with ordinary food made richer. Supplements come in when food first isn't enough, and every step needs accurate charts that are acted on.",
+     "Three steps: food first (fortify food with energy and protein); small, frequent meals, snacks and nourishing drinks; oral nutritional supplements as prescribed when food first isn't enough.",
+     ["Food first: fortifying food.", "Small frequent meals, snacks and nourishing drinks.", "Oral nutritional supplements when food first isn't enough."],
+     terms=["Food first", "fortifying food", "small frequent meals", "nourishing drinks", "Oral nutritional supplements"],
+     shape="stack", count=3, expect=["Food first", "Little and often", "Supplements"], arrowLabel="step up if intake is still low",
+     items=[{"label": "Food first", "detail": "fortify with energy and protein", "colour": "good"},
+            {"label": "Little and often", "detail": "small meals, snacks, nourishing drinks", "colour": "a3"},
+            {"label": "Supplements", "detail": "oral nutritional supplements, as prescribed", "colour": "a1"}])
+
+B.mk("u15-08", "nurs-mealtime-support", "radial", "Mealtime support",
+     "Help with eating is basic care, given with dignity. A red tray or similar flags people who need help.",
+     "Eating well in the centre with six supports: protected mealtimes; sitting upright; hand hygiene; food within reach and packaging opened; adapted cutlery; help to eat with dignity, flagged by a red tray or similar.",
+     ["Protected mealtimes.", "Sitting upright.", "Hand hygiene.", "Food within reach, help opening packaging.", "Adapted cutlery.", "Assistance with eating with dignity; red tray."],
+     terms=["Mealtime support", "protected mealtimes", "sitting upright", "hand hygiene", "within reach", "adapted cutlery", "red tray"],
+     count=7, centre={"label": "Eating well", "note": "with dignity"},
+     arms=[{"label": "Protected mealtimes", "dir": 0}, {"label": "Upright", "dir": 60}, {"label": "Hand hygiene", "dir": 120},
+           {"label": "Within reach", "note": "packaging opened", "dir": 180}, {"label": "Adapted cutlery", "dir": 240},
+           {"label": "Help to eat", "note": "red tray flags need", "dir": 300}])
+
+B.mk("u15-10", "nurs-mobility-support", "blocks", "Keeping older people moving in hospital",
+     "Bed rest causes rapid deconditioning. Get up, get dressed, get moving, and do with, not for.",
+     "Six boxes: get up and dressed (End PJ paralysis); sit out for meals; walking aids of the right type and height, within reach; well-fitting footwear with backs and non-slip soles, not socks; chairs at the right height and clear paths to the toilet; do with, not for.",
+     ["End PJ paralysis: get up, get dressed, get moving.", "Sit out for meals and walk regularly.", "Walking aids: correct type and height, within reach.", "Footwear: non-slip soles; avoid socks.", "Chairs at the right height, clear pathways.", "Doing with, not for."],
+     terms=["End PJ paralysis", "sitting out for meals", "Walking aids", "Footwear", "non-slip soles", "clear pathways", "doing with, not for"],
+     cols=3, rows=2, cover=True, rowH=96,
+     blocks=[{"label": "Up and dressed", "col": 0, "row": 0, "note": "End PJ paralysis", "colour": "good"},
+             {"label": "Sit out, walk", "col": 1, "row": 0, "note": "meals in a chair; walk regularly", "colour": "good"},
+             {"label": "Walking aid", "col": 2, "row": 0, "note": "right type and height, within reach", "colour": "a1"},
+             {"label": "Footwear", "col": 0, "row": 1, "note": "backs, non-slip soles; not socks", "colour": "a3"},
+             {"label": "Environment", "col": 1, "row": 1, "note": "right chair height, clear path to toilet", "colour": "a4"},
+             {"label": "Do with, not for", "col": 2, "row": 1, "note": "as much as they safely can", "colour": "a5"}])
+
+B.mk("u15-11", "nurs-intermediate-care", "blocks", "Types of intermediate care",
+     "Short-term, time-limited services to help people recover, avoid admission or get home sooner. Delays waiting for them cause deconditioning.",
+     "Four boxes: bed-based (community hospitals, rehabilitation units, care home beds); home-based (therapy and nursing at home); reablement (relearning daily living skills, often free for up to six weeks); crisis response (urgent support to prevent admission).",
+     ["Bed-based.", "Home-based.", "Reablement, often free for up to six weeks in England.", "Crisis response."],
+     terms=["Intermediate care", "Bed-based", "Home-based", "Reablement", "six weeks", "Crisis response"],
+     cols=4, rows=1, cover=True, rowH=110,
+     blocks=[{"label": "Bed-based", "col": 0, "row": 0, "note": "community hospital, rehab unit, care home bed", "colour": "a1"},
+             {"label": "Home-based", "col": 1, "row": 0, "note": "therapy and nursing at home", "colour": "a3"},
+             {"label": "Reablement", "col": 2, "row": 0, "note": "relearn daily skills; often free up to 6 weeks", "colour": "good"},
+             {"label": "Crisis response", "col": 3, "row": 0, "note": "urgent help to prevent admission", "colour": "a4"}])
+
+B.mk("u15-11", "nurs-rehab-goals", "process", "Goal-focused rehabilitation",
+     "Goals are the person's own, in their words: make a cup of tea, walk to the post box, manage the stairs to bed. Dementia and delirium don't rule rehabilitation out.",
+     "A cycle: agree goals with the person; assess function; MDT interventions, with family involvement and equipment; track progress; address pain, fatigue, low mood and fear of falling; review goals.",
+     ["Agree goals with the person.", "Functional assessments; track progress.", "Multidisciplinary team.", "Involve families and carers.", "Address pain, fatigue, low mood and fear of falling."],
+     terms=["Agree goals", "functional assessments", "track progress", "Multidisciplinary team", "families and carers", "fear of falling"],
+     kind="cycle",
+     steps=[{"label": "Agree goals", "note": "\"walk to the post box\""}, {"label": "Assess function"},
+            {"label": "MDT therapy", "note": "family, equipment"}, {"label": "Track progress"},
+            {"label": "Remove barriers", "note": "pain, fatigue, mood, fear"}])
+
+B.mk("u15-12", "nurs-care-home-types", "blocks", "Residential and nursing homes",
+     "Residential homes have no registered nurses on site: residents' nursing comes from community teams.",
+     "Two boxes. Residential care home: personal care and support, no on-site registered nurses; nursing from community teams. Nursing home: 24-hour registered nursing care. Beneath, the regulators: CQC (England), Care Inspectorate (Scotland), Care Inspectorate Wales, RQIA (Northern Ireland).",
+     ["Residential care homes: no on-site registered nurses.", "Nursing homes: 24-hour registered nursing.", "Regulated by the CQC, Care Inspectorate, Care Inspectorate Wales and RQIA."],
+     terms=["Residential care homes", "Nursing homes", "24-hour registered nursing", "Care Quality Commission", "Care Inspectorate", "Regulation and Quality Improvement Authority"],
+     cols=4, rows=2, cover=True, rowH=90,
+     blocks=[{"label": "Residential home", "col": 0, "row": 0, "cs": 2, "note": "personal care; nursing from community teams", "colour": "a1"},
+             {"label": "Nursing home", "col": 2, "row": 0, "cs": 2, "note": "24-hour registered nursing on site", "colour": "a5"},
+             {"label": "CQC", "col": 0, "row": 1, "note": "England", "colour": "muted"}, {"label": "Care Inspectorate", "col": 1, "row": 1, "note": "Scotland", "colour": "muted"},
+             {"label": "CIW", "col": 2, "row": 1, "note": "Wales", "colour": "muted"}, {"label": "RQIA", "col": 3, "row": 1, "note": "Northern Ireland", "colour": "muted"}])
+
+B.mk("u15-12", "nurs-ehch", "radial", "Enhanced Health in Care Homes",
+     "NHS support brought to the home, so residents get proactive care rather than waiting for a crisis and a hospital admission.",
+     "Enhanced Health in Care Homes in the centre with five elements: an aligned GP practice; weekly multidisciplinary home rounds; medication reviews; personalised care plans and advance care planning; tools such as RESTORE2 to recognise deterioration.",
+     ["Aligned GP practices.", "Weekly multidisciplinary home rounds.", "Medication reviews.", "Personalised care plans.", "RESTORE2 to recognise and escalate deterioration."],
+     terms=["Enhanced Health in Care Homes", "aligned GP practices", "home rounds", "medication reviews", "personalised care plans", "RESTORE2"],
+     count=6, centre={"label": "Enhanced Health in Care Homes"},
+     arms=[{"label": "Aligned GP practice", "dir": 0}, {"label": "Weekly home round", "note": "multidisciplinary", "dir": 72},
+           {"label": "Medication reviews", "dir": 144}, {"label": "Care plans", "note": "and advance care planning", "dir": 216},
+           {"label": "RESTORE2", "note": "spot deterioration", "dir": 288}])
+
+B.mk("u15-13", "nurs-older-abuse-indicators", "blocks", "Indicators of abuse in older people",
+     "About 1 in 6 people aged 60 and over experience abuse each year in community settings, much of it hidden. People with dementia must still be listened to.",
+     "Five groups. Physical: unexplained injuries, unusual bruises, weight loss, dehydration, poor hygiene. Emotional: fear, withdrawal, anxiety around a person. Financial: sudden changes, missing possessions, unpaid bills. Carer behaviour: refusing access, speaking for the person. Care settings: rigid routines, overuse of sedation or restraint.",
+     ["Unexplained injuries, bruises, weight loss, dehydration, poor hygiene.", "Fear, withdrawal, anxiety around a particular person.", "Sudden changes in finances, missing possessions, unpaid bills.", "Carers who refuse access or speak for the person.", "In care settings: rigid routines, overuse of sedation or restraint."],
+     terms=["1 in 6", "Unexplained injuries", "Fear, withdrawal", "Sudden changes in finances", "refuse access", "rigid routines", "sedation or restraint"],
+     cols=3, rows=2, cover=False, rowH=96,
+     blocks=[{"label": "Physical", "col": 0, "row": 0, "note": "unexplained injuries, weight loss, dehydration, poor hygiene", "colour": "bad"},
+             {"label": "Emotional", "col": 1, "row": 0, "note": "fear, withdrawal around a person", "colour": "a5"},
+             {"label": "Financial", "col": 2, "row": 0, "note": "sudden changes, missing items, unpaid bills, scams", "colour": "a4"},
+             {"label": "Carer behaviour", "col": 0, "row": 1, "note": "refuses access, speaks for the person", "colour": "a1"},
+             {"label": "Care settings", "col": 1, "row": 1, "note": "rigid routines, sedation, restraint", "colour": "a3"},
+             {"label": "Carer strain", "col": 2, "row": 1, "note": "a risk factor: support carers", "colour": "muted"}])
+
+B.mk("u15-16", "nurs-antiemetic-choice", "blocks", "Choosing an anti-emetic by cause",
+     "Match the drug to the likely cause, following palliative care guidelines, and treat reversible causes such as constipation and hypercalcaemia.",
+     "Three columns, each a cause and a usual choice. Chemical or metabolic (medicines, kidney failure, hypercalcaemia): haloperidol. Gastric stasis: metoclopramide, unless there is complete bowel obstruction. Raised intracranial pressure or vestibular: cyclizine.",
+     ["Chemical or metabolic: often haloperidol.", "Gastric stasis: often metoclopramide, unless complete bowel obstruction.", "Raised intracranial pressure or vestibular: often cyclizine."],
+     terms=["Chemical or metabolic", "haloperidol", "Gastric stasis", "metoclopramide", "complete bowel obstruction", "Raised intracranial pressure", "cyclizine"],
+     cols=3, rows=2, cover=True, rowH=84, narrowGrid=True, narrowRowH=96,
+     blocks=[{"label": "Chemical, metabolic", "col": 0, "row": 0, "note": "medicines, kidney failure, hypercalcaemia", "colour": "a1"},
+             {"label": "Gastric stasis", "col": 1, "row": 0, "note": "slow emptying", "colour": "a3"},
+             {"label": "ICP, vestibular", "col": 2, "row": 0, "note": "raised pressure, balance", "colour": "a5"},
+             {"label": "Haloperidol", "col": 0, "row": 1, "colour": "a1"},
+             {"label": "Metoclopramide", "col": 1, "row": 1, "note": "not if completely obstructed", "colour": "a3"},
+             {"label": "Cyclizine", "col": 2, "row": 1, "colour": "a5"}])
+
+B.mk("u15-16", "nurs-breathlessness", "blocks", "Managing breathlessness at the end of life",
+     "Oxygen only helps if the person is hypoxic. A fan, positioning and prescribed low-dose opioids often help more.",
+     "Non-drug measures across the top: positioning, a handheld fan, breathing techniques and pacing, calm reassurance. Below: treat causes where appropriate (effusions, infection, anaemia); low-dose opioids as prescribed; oxygen only if hypoxic.",
+     ["Positioning, handheld fan, breathing techniques, pacing, reassurance.", "Treat causes such as effusions, infection, anaemia.", "Low-dose opioids, as prescribed.", "Oxygen only helps if the person is hypoxic."],
+     terms=["Positioning", "handheld fan", "breathing techniques", "pacing", "Low-dose opioids", "hypoxic", "Anxiety"],
+     cols=4, rows=2, cover=True, rowH=84,
+     blocks=[{"label": "Positioning", "col": 0, "row": 0, "colour": "good"}, {"label": "Handheld fan", "col": 1, "row": 0, "colour": "good"},
+             {"label": "Breathing, pacing", "col": 2, "row": 0, "colour": "good"}, {"label": "Calm reassurance", "col": 3, "row": 0, "note": "anxiety worsens it", "colour": "good"},
+             {"label": "Treat causes", "col": 0, "row": 1, "note": "effusion, infection, anaemia", "colour": "a1"},
+             {"label": "Low-dose opioids", "col": 1, "row": 1, "cs": 2, "note": "reduce the sensation, as prescribed", "colour": "a5"},
+             {"label": "Oxygen", "col": 3, "row": 1, "note": "only if hypoxic", "colour": "a4"}])
+
+B.mk("u15-21", "nurs-family-meeting", "process", "Running a family meeting",
+     "Check first who the person wants to receive information. Focus disagreements back on the person's wishes and best interests.",
+     "A chain: plan and agree the goals; include the right people, with the person's consent; give clear information; allow questions; agree a plan; record it.",
+     ["Plan, agree goals, include the right people.", "Give clear information.", "Allow questions.", "Agree a plan and record it."],
+     terms=["Family meetings", "agree goals", "right people", "clear information", "questions", "record it"],
+     kind="chain",
+     steps=[{"label": "Plan", "note": "agree the goals"}, {"label": "Right people", "note": "with consent"},
+            {"label": "Clear information"}, {"label": "Questions"}, {"label": "Agree a plan"}, {"label": "Record it"}])
+
+B.mk("u15-21", "nurs-carer-support", "blocks", "Supporting carers",
+     "Many carers are older or unwell themselves, and some are young carers. Anticipatory grief, guilt and exhaustion are common: normalise and support them.",
+     "Four boxes: information and involvement (with consent, updated when things change); practical help (carer's assessment, respite, equipment, out-of-hours numbers); financial (Attendance Allowance, Carer's Allowance, fast-track at end of life); emotional (anticipatory grief, guilt, bereavement support).",
+     ["Information and involvement.", "Carer's assessments and respite.", "Attendance Allowance and Carer's Allowance; fast-track processes at the end of life.", "Anticipatory grief; bereavement support."],
+     terms=["Carer's assessments", "respite", "Attendance Allowance", "Carer's Allowance", "Anticipatory grief", "young carers"],
+     cols=2, rows=2, cover=True, rowH=96,
+     blocks=[{"label": "Information", "col": 0, "row": 0, "note": "with consent; updates when things change", "colour": "a1"},
+             {"label": "Practical help", "col": 1, "row": 0, "note": "carer's assessment, respite, equipment, out-of-hours", "colour": "a3"},
+             {"label": "Money", "col": 0, "row": 1, "note": "Attendance Allowance, Carer's Allowance, fast-track", "colour": "a4"},
+             {"label": "Emotional", "col": 1, "row": 1, "note": "anticipatory grief, guilt; bereavement support", "colour": "a5"}])
+
+B.reuse("u15-01", "nurs-older-age-changes", "How the body changes with age")
+B.reuse("u15-06", "nurs-prescribing-cascade", "The prescribing cascade")
+B.reuse("u15-07", "nurs-incontinence-types", "Types of urinary incontinence")
+B.reuse("u15-07", "nurs-continence-pathway", "A continence assessment")
+B.reuse("u15-08", "nurs-must-steps", "MUST screening")
+B.reuse("u15-10", "nurs-bed-rest-harms", "What bed rest does")
+B.reuse("u15-11", "nurs-rehab-pathways", "Rehabilitation pathways")
+B.reuse("u15-13", "nurs-adult-abuse-types", "Types of adult abuse")
+B.reuse("u15-13", "nurs-safeguarding-response", "Responding to a safeguarding concern")
+B.reuse("u15-16", "nurs-anticipatory-medicines", "Anticipatory medicines")
+B.reuse("u15-21", "nurs-bereavement-support", "Bereavement support")
+
 B.save()

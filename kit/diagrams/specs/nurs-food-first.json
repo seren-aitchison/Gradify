@@ -1,0 +1,47 @@
+{
+ "id": "nurs-food-first",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Nutrition and hydration",
+ "title": "Nutritional support: food first",
+ "caption": "Start with ordinary food made richer. Supplements come in when food first isn't enough, and every step needs accurate charts that are acted on.",
+ "alt": "Three steps: food first (fortify food with energy and protein); small, frequent meals, snacks and nourishing drinks; oral nutritional supplements as prescribed when food first isn't enough.",
+ "description": [
+  "Food first: fortifying food.",
+  "Small frequent meals, snacks and nourishing drinks.",
+  "Oral nutritional supplements when food first isn't enough."
+ ],
+ "terms": [
+  "Food first",
+  "fortifying food",
+  "small frequent meals",
+  "nourishing drinks",
+  "Oral nutritional supplements"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "expect": [
+  "Food first",
+  "Little and often",
+  "Supplements"
+ ],
+ "arrowLabel": "step up if intake is still low",
+ "items": [
+  {
+   "label": "Food first",
+   "detail": "fortify with energy and protein",
+   "colour": "good"
+  },
+  {
+   "label": "Little and often",
+   "detail": "small meals, snacks, nourishing drinks",
+   "colour": "a3"
+  },
+  {
+   "label": "Supplements",
+   "detail": "oral nutritional supplements, as prescribed",
+   "colour": "a1"
+  }
+ ]
+}

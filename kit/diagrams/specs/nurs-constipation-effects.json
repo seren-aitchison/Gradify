@@ -1,0 +1,49 @@
+{
+ "id": "nurs-constipation-effects",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Continence",
+ "title": "What constipation causes in older people",
+ "caption": "Constipation is common and causes more than discomfort. Check bowels whenever an older person becomes confused or incontinent.",
+ "alt": "Constipation in the centre with four effects: discomfort; delirium; overflow faecal incontinence; urinary retention.",
+ "description": [
+  "Discomfort.",
+  "Delirium.",
+  "Overflow faecal incontinence.",
+  "Urinary retention.",
+  "Prevent: fluids, fibre, activity, routine, privacy, position, medicine review."
+ ],
+ "terms": [
+  "Constipation",
+  "discomfort",
+  "delirium",
+  "overflow faecal incontinence",
+  "urinary retention"
+ ],
+ "count": 5,
+ "inward": false,
+ "centre": {
+  "label": "Constipation",
+  "note": "prevent: fluids, fibre, activity, routine"
+ },
+ "arms": [
+  {
+   "label": "Discomfort",
+   "dir": "top"
+  },
+  {
+   "label": "Delirium",
+   "dir": "right"
+  },
+  {
+   "label": "Overflow incontinence",
+   "note": "faecal",
+   "dir": "bottom"
+  },
+  {
+   "label": "Urinary retention",
+   "dir": "left"
+  }
+ ]
+}

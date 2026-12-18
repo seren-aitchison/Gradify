@@ -1,0 +1,54 @@
+{
+ "id": "nurs-ehch",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u15",
+ "lesson": "Care homes",
+ "title": "Enhanced Health in Care Homes",
+ "caption": "NHS support brought to the home, so residents get proactive care rather than waiting for a crisis and a hospital admission.",
+ "alt": "Enhanced Health in Care Homes in the centre with five elements: an aligned GP practice; weekly multidisciplinary home rounds; medication reviews; personalised care plans and advance care planning; tools such as RESTORE2 to recognise deterioration.",
+ "description": [
+  "Aligned GP practices.",
+  "Weekly multidisciplinary home rounds.",
+  "Medication reviews.",
+  "Personalised care plans.",
+  "RESTORE2 to recognise and escalate deterioration."
+ ],
+ "terms": [
+  "Enhanced Health in Care Homes",
+  "aligned GP practices",
+  "home rounds",
+  "medication reviews",
+  "personalised care plans",
+  "RESTORE2"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "Enhanced Health in Care Homes"
+ },
+ "arms": [
+  {
+   "label": "Aligned GP practice",
+   "dir": 0
+  },
+  {
+   "label": "Weekly home round",
+   "note": "multidisciplinary",
+   "dir": 72
+  },
+  {
+   "label": "Medication reviews",
+   "dir": 144
+  },
+  {
+   "label": "Care plans",
+   "note": "and advance care planning",
+   "dir": 216
+  },
+  {
+   "label": "RESTORE2",
+   "note": "spot deterioration",
+   "dir": 288
+  }
+ ]
+}
