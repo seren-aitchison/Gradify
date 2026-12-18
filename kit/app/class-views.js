@@ -8,6 +8,7 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY } from "../../gradify.config.js";
 import { cloudConfigured, loadSupabase } from "../data/store.js";
 import { nameProblem } from "../core/names.js";
 import { makeExam, markWork } from "../ai/tools.js";
+import { seatingEditor } from "./seating-view.js";
 import { buildQuestions, isRight, points } from "../live/game.js";
 import { teacher, student, savedToken, saveToken, dashboardCsv, taskStats, shuffle, taskState, needsAttention, sees, tagStats, trend, parseRoster, summaryHtml, fastFinish, activeDays, parseAnswers, markingSummary } from "../data/classes.js";
 import { qrSvg } from "../wallet/qr.js";
@@ -88,7 +89,7 @@ async function renderClass(view, c, api, id) {
       <label class="field"><span>Message to the class (students see it at the top)</span><textarea id="cl-ann" maxlength="500" rows="2" placeholder="e.g. Quiz on Friday. Do the cells set twice.">${esc(d.announcement || "")}</textarea></label>
       <label class="field" style="flex-direction:row;gap:8px;align-items:center"><input id="cl-lock" type="checkbox"${d.locked ? " checked" : ""}> <span>Lock the class: nobody new can join</span></label>
       <p>${btn("Save", 'type="submit"', true)} ${btn("Get a new join code", 'data-act="newcode"')} ${btn("Copy this class for next term", 'data-act="dup"')}</p><p id="cl-umsg" class="sub" aria-live="polite"></p></form>${posts.length > 1 ? `<details><summary>Earlier messages (${posts.length})</summary><ul class="cl-list">${posts.map((x) => `<li><span class="sub">${esc(String(x.at).slice(0, 10))}</span> ${esc(x.body)}</li>`).join("")}</ul></details>` : ""}</details>
-    ${d.role === "assistant" ? "" : `<details class="panel glass cl-set"><summary><b>Seating plan</b> <span class="sub">place students on a grid, print it</span></summary><div id="cl-seat"></div></details>
+    ${d.role === "assistant" ? "" : `<details class="panel glass cl-set" id="cl-seatbox"><summary><b>Seating plans</b> <span class="sub">drag students onto desks, pairs, tables, random, print</span></summary><div id="cl-seat"></div></details>
     <details class="panel glass cl-set"><summary><b>Assistants</b> <span class="sub">${mate.staff.length} in this class</span></summary>
       <ul class="cl-list">${mate.staff.map((a) => `<li>${esc(a.who)} <span class="sub">since ${esc(String(a.since).slice(0, 10))}</span> ${btn("Remove", `data-rmstaff="${esc(a.user)}"`)}</li>`).join("") || `<li class="sub">None yet.</li>`}</ul>
       <p>${btn("Invite an assistant", 'data-act="invite"')}</p><p id="cl-invmsg" class="sub" aria-live="polite">They sign in to Gradify, choose Classes, and enter the code you get here. It works once, for a week. They can see results and comment; they can't set or remove work.</p></details>
@@ -108,7 +109,7 @@ async function renderClass(view, c, api, id) {
       ${d.tasks.length ? `<h3 class="cl-owner">Edit tasks</h3><ul class="cl-list">${d.tasks.map((t) => `<li class="panel glass"><form data-edit="${esc(t.id)}"><label class="field"><span>Title</span><input name="title" maxlength="80" value="${esc(t.title)}" required></label><label class="field"><span>Note for students</span><input name="note" maxlength="500" value="${esc(t.note || "")}" placeholder="What to focus on, how many times to do it"></label><label class="field"><span>Due</span><input name="due" type="date" value="${esc(t.due || "")}"></label><label class="field"><span>Opens for students on (blank = now)</span><input name="opens" type="date" value="${esc(t.opens || "")}"></label><p>${btn("Save task", 'type="submit"')} ${btn("Save as template", `data-tplsave="${esc(t.id)}"`)}</p></form></li>`).join("")}</ul>` : ""}
       <p>${btn("Print the join poster", 'data-act="poster"')} ${btn("Download results (CSV)", 'data-act="csv"')} ${btn("Finish this class", 'data-act="archive"')}</p></div></section>`;
   const $ = (s) => view.querySelector(s);
-  if (d.role !== "assistant") seatEditor(view.querySelector("#cl-seat"), d, api, id);
+  if (d.role !== "assistant") { const sd = view.querySelector("#cl-seatbox"); sd?.addEventListener("toggle", () => { if (sd.open && !sd.dataset.loaded) { sd.dataset.loaded = "1"; seatingEditor(view.querySelector("#cl-seat"), api, id, ok); } }); }
   $("#cl-task")?.addEventListener("submit", async (e) => {
     e.preventDefault(); const msg = $("#cl-msg"), set = $("#cl-set").value; if (!set) return;
     const cards = (await c.store.listCards({ documentId: set })).filter((k) => k.front && k.back), title = docs.find((x) => x.id === set)?.title || "Task";
@@ -359,28 +360,6 @@ export function runTask(view, api, token, m, task) {
   draw();
 }
 
-// the seating plan: choose a student, then a seat; choose a seated student's seat to send them back. Saved as you go.
-const COLS = 10, ROWS = 6;
-export function seatEditor(host, d, api, id) {
-  if (!host) return;
-  const at = new Map(d.students.filter((s) => s.x != null && s.y != null).map((s) => [`${s.x},${s.y}`, s])); let pick = null, msg = "";
-  const draw = () => {
-    const seated = new Set([...at.values()].map((s) => s.id)), loose = d.students.filter((s) => !seated.has(s.id));
-    host.innerHTML = `<p class="sub">${esc(msg || "Choose a student below, then a seat. Choose a taken seat to send that student back.")}</p>
-      <p class="lg-chips" style="justify-content:flex-start">${loose.map((s) => `<button type="button" class="cl-chip${pick === s.id ? " ok" : ""}" data-pick="${esc(s.id)}" aria-pressed="${pick === s.id}">${esc(s.nick)}</button>`).join("") || `<span class="sub">Everyone has a seat.</span>`}</p>
-      <div class="cl-seats" role="grid" aria-label="Seating plan" style="display:grid;grid-template-columns:repeat(${COLS},minmax(0,1fr));gap:4px;margin:8px 0"><div style="grid-column:1/-1;text-align:center;font-size:12px;opacity:.6">Front of the room</div>
-      ${Array.from({ length: ROWS * COLS }, (_, n) => { const x = n % COLS, y = Math.floor(n / COLS), s = at.get(`${x},${y}`); return `<button type="button" role="gridcell" class="cl-seat" data-seat="${x},${y}" aria-label="Row ${y + 1}, seat ${x + 1}${s ? `: ${esc(s.nick)}` : ", empty"}" style="min-height:44px;padding:2px;border-radius:10px;border:1px solid var(--line,rgba(127,127,127,.3));background:${s ? "color-mix(in oklab,var(--accent,#4641ff) 14%,var(--panel,#fff))" : "transparent"};color:inherit;font:inherit;font-size:12px;overflow:hidden;text-overflow:ellipsis">${s ? esc(s.nick) : ""}</button>`; }).join("")}</div>
-      <p>${btn("Print the plan", 'data-seatprint')}</p>`;
-  };
-  const save = async () => { const r = await api.seats(id, [...at.entries()].map(([k, s]) => { const [x, y] = k.split(",").map(Number); return { id: s.id, x, y }; })); msg = r?.ok ? "Saved." : "Couldn't save the plan. Try again."; draw(); };
-  host.onclick = (e) => {
-    const p = e.target.closest("[data-pick]"), seat = e.target.closest("[data-seat]");
-    if (p) { pick = pick === p.dataset.pick ? null : p.dataset.pick; msg = ""; draw(); }
-    else if (seat) { const here = at.get(seat.dataset.seat); if (here) { at.delete(seat.dataset.seat); save(); } else if (pick) { at.set(seat.dataset.seat, d.students.find((s) => s.id === pick)); pick = null; save(); } }
-    else if (e.target.closest("[data-seatprint]")) { const w = window.open("", "_blank"); if (w) { w.document.write(`<!doctype html><title>Seating: ${esc(d.name)}</title><body style="font:14px system-ui;margin:16px"><h2>${esc(d.name)}</h2><p style="text-align:center">Front of the room</p><table style="border-collapse:collapse;width:100%">${Array.from({ length: ROWS }, (_, y) => `<tr>${Array.from({ length: COLS }, (_, x) => `<td style="border:1px solid #bbb;height:48px;text-align:center;width:${100 / COLS}%">${esc(at.get(`${x},${y}`)?.nick || "")}</td>`).join("")}</tr>`).join("")}</table>`); w.document.close(); w.print(); } }
-  };
-  draw();
-}
 
 // marking a written task: every answer with criterion-by-criterion AI suggestions, a mark box and feedback; the teacher approves each mark (or all the suggestions at once)
 export async function renderMarking(view, c, api, classId, taskId, note = "") {

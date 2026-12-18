@@ -22,7 +22,7 @@
 | Several classes in one view, year groups, subjects, archive and restore | 🟡 | P1 |
 | Duplicate a class for next term; carry the work over | ✅ (tasks copy over; students, results and dates stay behind) | P1 |
 | Student groups / sets inside a class (differentiated work) | ✅ (group per student; task for everyone or one group) | P1 |
-| Seating plan | ✅ (10 by 6 grid, saved, printable) | P2 |
+| Seating plan | ✅ (several saved plans per class; room size and layout: rows, pairs, tables of 3, 4 or 6; desks switched off for aisles and pillars; drag and drop; random seating that keeps pins; pinned students; private note per student; print and CSV) | P2 |
 | Parent/guardian: printable summary per student | ✅ (email/portal need decisions) | P1 |
 
 ## 2. Setting work

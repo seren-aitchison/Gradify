@@ -49,6 +49,10 @@ export const teacher = (store) => ({
   useTemplate: (tpl, id, due) => rpc(store, "class_template_use", { p_template: tpl, p_class: id, p_due: due || null }),
   removeTemplate: (tpl) => rpc(store, "class_template_remove", { p_template: tpl }),
   revision: (id, title, mode, due) => rpc(store, "class_revision", { p_class: id, p_title: title || "", p_mode: mode, p_due: due || null }),
+  seatingList: (id) => rpc(store, "class_seating_list", { p_class: id }),
+  seatingSave: (id, plan, name, cols, rows, layout, tableSize, blocked, seats) => rpc(store, "class_seating_save", { p_class: id, p_plan: plan, p_name: name, p_cols: cols, p_rows: rows, p_layout: layout, p_table_size: tableSize, p_blocked: blocked, p_seats: seats }),
+  seatingDelete: (plan) => rpc(store, "class_seating_delete", { p_plan: plan }),
+  seatNote: (student, note) => rpc(store, "class_seat_note", { p_student: student, p_note: note || "" }),
   editTask: (id, title, note, due) => rpc(store, "class_task_edit", { p_task: id, p_title: title, p_note: note || "", p_due: due || null }),
 });
 /** a student's calls; `client` is a Supabase client with no sign-in */
