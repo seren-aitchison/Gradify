@@ -60,8 +60,8 @@ def masculinise(V, N, chin_y, top_y, axis_z, strength=1.0):
     V[:, 1] -= 0.003 * strength * g(y, 0.02, 0.05) * g(ax, 0.0, 0.03) * front
     # 4b. longer and narrower, not bulbous: the whole head slims, the chin and lower face drop
     head = st(y, -0.06, 0.08)
-    V[:, 0] *= 1 - 0.07 * strength * head
-    V[:, 1] -= 0.020 * strength * st(1 - y, 0.35, 1.0) * head
+    V[:, 0] *= 1 - 0.035 * strength * head
+    V[:, 1] -= 0.010 * strength * st(1 - y, 0.35, 1.0) * head
     # 5. a thick neck: scaled out from its own axis below the jaw, tapering to nothing at the jaw
     below = st(np.clip((chin_y - 0.012 - V[:, 1]) / 0.09, 0, 1), 0, 1)
     ax0 = np.array([0.0, axis_z - 0.05]); k = 1 + 0.30 * strength * below

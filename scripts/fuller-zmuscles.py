@@ -27,7 +27,7 @@ MALE_LIMBS = {
     "thigh": (["quadriceps", "hamstrings"], {"quadriceps": (0.55, 0.30, 0.10), "hamstrings": (0.66, 0.28, 0.05)}),
     "calf": (["calf"], {"calf": (0.70, 0.20, 0.12)}),
 }
-MALE_NORMAL_MM = {"deltoid": 6, "trapezius": 5, "chest_muscles": 3, "back_muscles": 2, "shoulder_muscles": 3, "rotator_cuff": 2, "upper_arm_muscles": 3, "gluteal": 4}
+MALE_NORMAL_MM = {"deltoid": 6, "trapezius": 5, "chest_muscles": 3, "back_muscles": 2, "shoulder_muscles": 3, "rotator_cuff": 2, "upper_arm_muscles": 3}
 MALE_SHIFT = {"deltoid": 0.003, "upper_arm_muscles": 0.003, "forearm_muscles": 0.003, "hand_muscles": 0.003}
 
 def read(path):
@@ -79,6 +79,9 @@ def main(src, dst, k=1.0, male=False):
             sh = MALE_SHIFT.get(base_key(name), 0) * k
             if sh and name[-2:] in ("_l", "_r"): m["P"][:, 0] += sh * (1 if name.endswith("_l") else -1)
     limbs(LIMBS); push(NORMAL_MM)
+    if male:   # the gluteals stuck out at the sides like wings: draw them in towards the midline and keep them smooth
+        for name, m in mesh.items():
+            if base_key(name) == "gluteal": m["P"][:, 0] *= 0.91
     if male: limbs(MALE_LIMBS); push(MALE_NORMAL_MM)
 
     for name, m in mesh.items():
