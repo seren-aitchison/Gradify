@@ -59,3 +59,18 @@ test("in the phone app, checkout and the billing portal refuse instead of openin
     await assert.rejects(() => startCheckout({}, "plus"), { message: IN_APP_BILLING }); await assert.rejects(() => openPortal({}), { message: IN_APP_BILLING });
   } finally { delete globalThis.Capacitor; delete globalThis.location; }
 });
+
+test("phones only for now: the iPhone project targets iPhone alone, and there is no custom native router", () => {
+  const proj = readFileSync(new URL("../ios/App/App.xcodeproj/project.pbxproj", import.meta.url), "utf8");
+  assert.ok(!/TARGETED_DEVICE_FAMILY = "?1,2/.test(proj)); assert.equal((proj.match(/TARGETED_DEVICE_FAMILY = 1;/g) || []).length, 2);
+  assert.ok(!existsSync(new URL("../ios/App/App/AppViewController.swift", import.meta.url)), "the website build names every file, so stock Capacitor serves it");
+  assert.ok(!/UISupportedInterfaceOrientations~ipad/.test(readFileSync(new URL("../ios/App/App/Info.plist", import.meta.url), "utf8")));
+});
+
+test("both phone builds install the plugins the site uses, and Sign in with Apple is iPhone-only", () => {
+  const y = readFileSync(new URL("../.github/workflows/native.yml", import.meta.url), "utf8"), [android, ios] = y.split(/\n  ios:/);
+  for (const p of ["haptics", "share", "status-bar", "keyboard", "app"]) { assert.match(android, new RegExp(`@capacitor/${p}@`), `android: ${p}`); assert.match(ios, new RegExp(`@capacitor/${p}@`), `ios: ${p}`); }
+  assert.ok(!/apple-sign-in/.test(android) && /apple-sign-in/.test(ios));
+  const m = readFileSync(new URL("../kit/app/main.js", import.meta.url), "utf8"); assert.equal((m.match(/id="(save-)?apple" data-ios-only/g) || []).length, 2);
+  assert.match(readFileSync(new URL("../kit/styles/components.css", import.meta.url), "utf8"), /html:not\(\[data-platform="ios"\]\) \[data-ios-only\]/);
+});

@@ -38,9 +38,12 @@ export async function keepAwake() {
   try { const l = await globalThis.navigator?.wakeLock?.request("screen"); return () => l?.release().catch(() => {}); } catch { return () => {}; }
 }
 
+/** The bundled site names every file (scripts/build-app.mjs nameFiles), because the app's server turns a folder address into the home
+ *  screen. Links that scripts make at run time go through here: /subjects/?x=1#a → /subjects/index.html?x=1#a. */
+export const appPath = (href) => String(href ?? "").replace(/^([^#?]*\/)([#?].*)?$/, (all, path, rest = "") => (path === "/" || /^(https?:|mailto:|tel:|data:|\/\/)/.test(path) ? all : `${path}index.html${rest}`));
 const SITE_HOST = /^https?:\/\/(www\.)?getgradify\.com(?=[/?#]|$)/i;
 /** an address on getgradify.com as the same page inside the app (/subjects/, /app.html#/x), or null for anywhere else */
-export const localPath = (href) => (SITE_HOST.test(String(href || "")) ? String(href).replace(SITE_HOST, "") || "/" : null);
+export const localPath = (href) => (SITE_HOST.test(String(href || "")) ? appPath(String(href).replace(SITE_HOST, "") || "/") : null);
 
 // The page's CSP doesn't allow fetch() of blob: addresses (and shouldn't), so the blob behind an object URL is remembered as it's made.
 const blobs = new Map();
@@ -75,6 +78,8 @@ function wireNative() {
   document.addEventListener("click", (e) => {
     const a = e.target?.closest?.("a[href]"); if (!a || e.defaultPrevented || e.button) return;
     if (a.hasAttribute("download") && /^(blob|data):/.test(a.href)) { e.preventDefault(); saveDownload(a).then((ok) => { if (!ok) click.call(a); }); return; }
+    const raw = a.getAttribute("href") || "";   // a link a script made at run time, still pointing at a folder
+    if (!a.target && /^\/[^/]/.test(raw) && appPath(raw) !== raw) { e.preventDefault(); location.assign(appPath(raw)); return; }
     const local = localPath(a.href);   // a link to getgradify.com opens the bundled copy: it works offline and keeps the person signed in
     if (local !== null && !a.target) { e.preventDefault(); location.assign(local); }
   }, true);
@@ -83,7 +88,7 @@ function wireNative() {
 }
 
 /** the "app" look: the page is told it's in the app (the CSS hides website-only chrome, adds safe-area padding) */
-export function markNative() { if (native()) { document.documentElement.dataset.native = "1"; wireNative(); const S = plug("StatusBar"); try { S?.setStyle?.({ style: "DARK" }); } catch { /* optional */ } } }
+export function markNative() { if (native()) { document.documentElement.dataset.native = "1"; document.documentElement.dataset.platform = String(cap()?.getPlatform?.() || ""); wireNative(); const S = plug("StatusBar"); try { S?.setStyle?.({ style: "DARK" }); } catch { /* optional */ } } }
 
 /** Sign in with Apple, the phone's own sheet (App Store rule 4.8: offered wherever Google sign-in is). Resolves { idToken, nonce }
  *  for supabase.auth.signInWithIdToken, or null if the person cancelled. The nonce Apple signs is the SHA-256 of a random one;

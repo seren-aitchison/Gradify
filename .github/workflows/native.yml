@@ -30,7 +30,8 @@ jobs:
           java-version: 21
       - run: npm ci --no-audit --no-fund
       - run: node scripts/build-app.mjs
-      - run: npm i --no-save --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/android@$CAP
+      # a normal install, not --no-save: `cap sync` only links plugins listed in package.json (the runner's copy only; nothing is committed)
+      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/android@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP
       - run: npx cap add android
       - run: npx cap sync android
       - name: Build the debug APK

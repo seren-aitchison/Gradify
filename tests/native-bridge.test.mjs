@@ -23,7 +23,7 @@ test("sharing: the app's sheet, then the browser's, then says so; a cancelled sh
 });
 
 test("a link to getgradify.com is the same page inside the app; other sites are left alone", () => {
-  assert.equal(localPath("https://getgradify.com/subjects/"), "/subjects/"); assert.equal(localPath("https://www.getgradify.com/app.html#/today"), "/app.html#/today");
+  assert.equal(localPath("https://getgradify.com/subjects/"), "/subjects/index.html"); assert.equal(localPath("https://www.getgradify.com/app.html#/today"), "/app.html#/today");
   assert.equal(localPath("https://getgradify.com"), "/"); assert.equal(localPath("https://getgradify.com.evil.example/x"), null);
   assert.equal(localPath("https://example.com/getgradify.com"), null); assert.equal(localPath(""), null); assert.equal(localPath(undefined), null);
 });
