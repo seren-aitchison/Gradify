@@ -1,0 +1,70 @@
+{
+ "id": "nurs-adrt-check",
+ "renderer": "decision-tree",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Advance decisions",
+ "title": "Is this advance decision binding? (England and Wales)",
+ "caption": "A valid, applicable advance decision has the same effect as a refusal made today. If there is genuine doubt, life-sustaining treatment can be given while the Court of Protection decides.",
+ "alt": "A decision. Was it made at 18 or over with capacity, and not withdrawn, overridden by a later LPA or contradicted by the person's actions? If not, it isn't valid: decide in best interests, taking it into account. Does it apply to this treatment and these circumstances? If not, it isn't applicable. Does it refuse life-sustaining treatment? If not, it is binding. If it does, is it in writing, signed, witnessed and stating 'even if life is at risk'? If yes, it is binding; if not, it doesn't bind for life-sustaining treatment.",
+ "description": [
+  "Made at 18 or over with capacity.",
+  "Valid: not withdrawn, not overridden by a later LPA, not acted against.",
+  "Applicable to the treatment and circumstances.",
+  "Life-sustaining treatment: in writing, signed, witnessed, 'even if life is at risk'.",
+  "Same effect as a contemporaneous refusal."
+ ],
+ "terms": [
+  "18 or over",
+  "valid",
+  "applicable",
+  "life-sustaining treatment",
+  "in writing",
+  "witnessed",
+  "even if life is at risk",
+  "contemporaneous refusal"
+ ],
+ "start": "v",
+ "nodes": {
+  "v": {
+   "q": "Made at 18+ with capacity, and not withdrawn, overridden or acted against?",
+   "yes": "a",
+   "no": "nv"
+  },
+  "nv": {
+   "outcome": "Not valid: best interests, taking it into account",
+   "tone": "neutral"
+  },
+  "a": {
+   "q": "Does it apply to this treatment and these circumstances?",
+   "yes": "l",
+   "no": "na"
+  },
+  "na": {
+   "outcome": "Not applicable: best interests",
+   "tone": "neutral"
+  },
+  "l": {
+   "q": "Does it refuse life-sustaining treatment?",
+   "yes": "f",
+   "no": "b1"
+  },
+  "b1": {
+   "outcome": "Binding: treating against it may be battery",
+   "tone": "good"
+  },
+  "f": {
+   "q": "In writing, signed, witnessed, and 'even if life is at risk'?",
+   "yes": "b2",
+   "no": "nb"
+  },
+  "b2": {
+   "outcome": "Binding",
+   "tone": "good"
+  },
+  "nb": {
+   "outcome": "Not binding for life-sustaining treatment",
+   "tone": "warn"
+  }
+ }
+}

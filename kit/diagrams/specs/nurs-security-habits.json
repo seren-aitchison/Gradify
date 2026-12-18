@@ -1,0 +1,61 @@
+{
+ "id": "nurs-security-habits",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Information governance",
+ "title": "Information security in practice",
+ "caption": "Access is personal and audited. Sharing a smartcard or password, even once, is a security breach and a disciplinary matter.",
+ "alt": "Secure information in the centre with six habits: your own login and smartcard; lock screens and position them for privacy; approved, secure methods such as NHS email; no personal devices or messaging apps unless approved; report phishing; confidential waste bins.",
+ "description": [
+  "Use your own login and smartcard.",
+  "Lock screens.",
+  "Use secure, approved methods.",
+  "No personal devices or messaging apps unless approved.",
+  "Report phishing.",
+  "Confidential waste bins."
+ ],
+ "terms": [
+  "own login and smartcard",
+  "Lock screens",
+  "secure NHS email",
+  "messaging apps",
+  "phishing",
+  "confidential waste"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Secure information",
+  "note": "access is personal and audited"
+ },
+ "arms": [
+  {
+   "label": "Own login",
+   "note": "never share a smartcard",
+   "dir": 0
+  },
+  {
+   "label": "Lock screens",
+   "note": "and position them",
+   "dir": 60
+  },
+  {
+   "label": "Approved channels",
+   "note": "secure NHS email",
+   "dir": 120
+  },
+  {
+   "label": "No personal apps",
+   "note": "unless approved",
+   "dir": 180
+  },
+  {
+   "label": "Report phishing",
+   "dir": 240
+  },
+  {
+   "label": "Confidential waste",
+   "dir": 300
+  }
+ ]
+}

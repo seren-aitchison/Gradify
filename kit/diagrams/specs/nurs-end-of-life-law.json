@@ -1,0 +1,72 @@
+{
+ "id": "nurs-end-of-life-law",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "End-of-life law",
+ "title": "What the law allows at the end of life",
+ "caption": "Proportionate symptom control intended to relieve suffering is lawful and good practice, even if it might shorten life.",
+ "alt": "Two columns. Lawful: withholding or withdrawing treatment not in the person's best interests (Bland); respecting a capable refusal; double effect: proportionate symptom relief intended to relieve suffering. Unlawful: euthanasia (murder or manslaughter); assisting suicide (Suicide Act 1961, section 2), unless and until a new law is in force.",
+ "description": [
+  "Withdrawing treatment not in best interests is lawful (Airedale NHS Trust v Bland).",
+  "Double effect.",
+  "Euthanasia is murder or manslaughter.",
+  "Assisting suicide: section 2 of the Suicide Act 1961."
+ ],
+ "terms": [
+  "Airedale NHS Trust v Bland",
+  "Double effect",
+  "intention",
+  "Euthanasia",
+  "murder",
+  "Suicide Act 1961"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 80,
+ "narrowGrid": true,
+ "narrowRowH": 96,
+ "blocks": [
+  {
+   "label": "Lawful",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Unlawful",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Withholding or withdrawing",
+   "col": 0,
+   "row": 1,
+   "note": "not in best interests, or refused (Bland)",
+   "colour": "good"
+  },
+  {
+   "label": "Euthanasia",
+   "col": 1,
+   "row": 1,
+   "note": "murder or manslaughter",
+   "colour": "bad"
+  },
+  {
+   "label": "Double effect",
+   "col": 0,
+   "row": 2,
+   "note": "proportionate relief; intention to relieve",
+   "colour": "good"
+  },
+  {
+   "label": "Assisting suicide",
+   "col": 1,
+   "row": 2,
+   "note": "Suicide Act 1961 s2 (check reform status)",
+   "colour": "bad"
+  }
+ ]
+}

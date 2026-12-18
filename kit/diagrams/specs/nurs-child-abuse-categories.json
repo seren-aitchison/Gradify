@@ -1,0 +1,77 @@
+{
+ "id": "nurs-child-abuse-categories",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Safeguarding children",
+ "title": "Categories of child abuse",
+ "caption": "The welfare of the child is paramount. Children are recognised as victims of domestic abuse in their own right.",
+ "alt": "Four main categories across the top: physical, emotional, sexual and neglect. Below, wider forms: child sexual and criminal exploitation including county lines; female genital mutilation; domestic abuse.",
+ "description": [
+  "Physical, emotional, sexual and neglect.",
+  "Child sexual and criminal exploitation, including county lines.",
+  "Female genital mutilation.",
+  "Domestic abuse."
+ ],
+ "terms": [
+  "Physical",
+  "emotional",
+  "sexual",
+  "neglect",
+  "county lines",
+  "female genital mutilation",
+  "Domestic Abuse Act"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 84,
+ "blocks": [
+  {
+   "label": "Physical",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Emotional",
+   "col": 1,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Sexual",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Neglect",
+   "col": 3,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Exploitation",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "note": "sexual, criminal, county lines",
+   "colour": "a3"
+  },
+  {
+   "label": "FGM",
+   "col": 2,
+   "row": 1,
+   "note": "mandatory reporting",
+   "colour": "a3"
+  },
+  {
+   "label": "Domestic abuse",
+   "col": 3,
+   "row": 1,
+   "note": "children are victims",
+   "colour": "a3"
+  }
+ ]
+}

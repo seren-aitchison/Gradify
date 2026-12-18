@@ -44,5 +44,12 @@
    "detail": "stop: escalate now",
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Raising concerns",
+   "unit": "u17"
+  }
  ]
 }

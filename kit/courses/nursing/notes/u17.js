@@ -19,6 +19,7 @@ H: Functions
 - Setting the **Code** of professional standards.
 - **Revalidation**: renewing registration every three years.
 - **Fitness to practise**: investigating concerns and taking action.
+D: nurs-nmc-functions
 H: Registration and protected titles
 - "Registered nurse" is a **protected title**; it is a criminal offence to falsely claim to be on the register.
 - The register has four fields of nursing (adult, children's, mental health, learning disability), and parts for midwives and nursing associates.
@@ -31,8 +32,10 @@ H: Revalidation (every three years)
 - A **reflective discussion** with another NMC registrant.
 - A **health and character declaration** and **professional indemnity arrangement**.
 - **Confirmation** by an appropriate person, usually the line manager.
+D: nurs-revalidation
 H: Other regulators
 P: **Systems regulators** inspect services rather than individuals: the Care Quality Commission (England), Healthcare Improvement Scotland and the Care Inspectorate (Scotland), Healthcare Inspectorate Wales, and the Regulation and Quality Improvement Authority (Northern Ireland). **Employers** manage performance, conduct and capability locally, and refer to the NMC when concerns about fitness to practise arise.
+D: nurs-regulator-union-inspector
 K: The NMC protects the public through standards, the register, the Code, revalidation and fitness to practise; systems regulators inspect services, and employers manage locally.
 !: Thinking the NMC's main purpose is to represent nurses. It regulates to protect the public; trade unions and professional bodies such as the RCN represent nurses.
 T: Nursing and Midwifery Order 2001 | The legislation establishing the NMC and its powers
@@ -99,12 +102,15 @@ H: The standard of care
 - In **Bolam v Friern Hospital Management Committee [1957] 1 WLR 582**, a professional isn't negligent if they acted in accordance with a practice accepted as proper by a responsible body of professional opinion.
 - In **Bolitho v City and Hackney Health Authority [1998] AC 232**, the House of Lords added that the professional opinion must be capable of withstanding **logical analysis**.
 - The standard relates to the **post**, not the person's experience: in **Wilsher v Essex Area Health Authority [1988] AC 1074** (Court of Appeal stage), an inexperienced doctor was expected to meet the standard of the post they held, while recognising that seeking help from a senior can discharge the duty.
+D: nurs-negligence-elements
+D: nurs-standard-of-care-cases
 H: Students and newly qualified nurses
 P: Students practise under supervision, and the supervising registrant is accountable for delegation and supervision. Students must still act within their competence, seek help and not undertake tasks they aren't prepared for. Newly qualified nurses are expected to meet the standard of a registered nurse, and should ask for support when unsure.
 H: Different kinds of duty
 - **Legal**: under the law of negligence and statute.
 - **Professional**: under the NMC Code; breach can lead to fitness to practise action even without legal liability.
 - **Contractual**: to the employer, under the contract of employment and policies.
+D: nurs-duty-kinds
 K: A duty of care arises when you accept responsibility for someone; the standard is that of a reasonably competent practitioner in your role, judged by Bolam and Bolitho.
 !: Thinking inexperience lowers the standard expected. The standard is that of the post; seek help when unsure.
 T: Duty of care | A legal obligation to take reasonable care to avoid causing foreseeable harm
@@ -322,6 +328,7 @@ H: The law
 - **Scotland**: the **Children (Scotland) Act 1995**, the **Children and Young People (Scotland) Act 2014**, the **National Guidance for Child Protection in Scotland**, and the **Getting it right for every child (GIRFEC)** approach.
 - **Northern Ireland**: the **Children (Northern Ireland) Order 1995** and **Co-operating to Safeguard Children and Young People in Northern Ireland**.
 - The **welfare of the child is paramount**.
+D: nurs-child-abuse-categories
 H: Categories of abuse
 - **Physical**, **emotional**, **sexual** and **neglect**.
 - Other forms include child sexual and criminal exploitation (including county lines), female genital mutilation (FGM), domestic abuse (children are recognised as victims in their own right under the Domestic Abuse Act 2021 in England and Wales), radicalisation, online abuse and fabricated or induced illness.
@@ -330,11 +337,14 @@ H: Indicators
 - Changes in behaviour, withdrawal, fearfulness, sexualised behaviour.
 - Poor growth, hygiene or missed health appointments suggesting neglect.
 - Parental factors such as substance misuse, domestic abuse and mental illness increase risk ("think family").
+D: nurs-neglect-signs
 H: Responding
 - Act on concerns; don't wait for proof. Discuss with the named or designated safeguarding nurse and refer to children's social care (or the police in an emergency) according to local procedures.
 - **FGM mandatory reporting** (England and Wales): regulated health professionals must report to the police known cases of FGM in girls under 18 (visual confirmation or disclosure).
 - Record facts, the child's words, and who you shared information with.
 - Information sharing to protect a child is lawful and expected; fears about data protection shouldn't stop it.
+D: nurs-child-protection-process
+D: nurs-child-concern-response
 K: Know your nation's child protection law, recognise the four main categories of abuse and wider risks, think family, and refer promptly.
 !: Waiting for certainty before raising a child safeguarding concern. Raise and discuss concerns early; assessment is the role of the safeguarding system.
 T: Significant harm | The threshold under the Children Act 1989 for compulsory intervention to protect a child
@@ -413,14 +423,17 @@ H: Types of rights
 - **Absolute** rights can never be limited: Article 3, prohibition of torture and inhuman or degrading treatment.
 - **Limited** rights can be restricted only in specific circumstances set out in the Convention: Article 5, right to liberty (for example, lawful detention under mental health law).
 - **Qualified** rights can be interfered with if the interference is lawful, pursues a legitimate aim, and is **necessary and proportionate**: Article 8 (private and family life), Article 9 (thought, conscience and religion), Article 10 (expression).
+D: nurs-rights-types
 H: Rights most relevant to healthcare
 - **Article 2**: right to life (including duties to protect life, such as preventing suicide of detained patients).
 - **Article 3**: degrading treatment (such as leaving people in soiled bedding or without food).
 - **Article 5**: liberty (DoLS, Mental Health Act).
 - **Article 8**: private and family life (privacy, confidentiality, family visiting, autonomy over one's body).
 - **Article 14**: freedom from discrimination in the enjoyment of other Convention rights.
+D: nurs-echr-articles
 H: A human rights-based approach
 P: The **FREDA** principles (Fairness, Respect, Equality, Dignity and Autonomy) translate human rights into everyday care. Asking "would this be degrading?", "is this restriction proportionate?" or "have we respected family life?" helps nurses spot and challenge practice that falls short.
+D: nurs-freda
 K: The Human Rights Act makes Convention rights enforceable against public authorities; know which rights are absolute, limited or qualified, and use FREDA in practice.
 !: Thinking human rights are only about extreme cases. Everyday care, such as dignity, privacy and family contact, engages Articles 3 and 8.
 T: Absolute right | A right that can never be limited, such as freedom from torture or degrading treatment
@@ -448,6 +461,7 @@ PRE: Individualised care (School 7)
 H: The Equality Act 2010 (Great Britain)
 - **Nine protected characteristics**: age, disability, gender reassignment, marriage and civil partnership, pregnancy and maternity, race, religion or belief, sex, and sexual orientation.
 - Applies to services (including healthcare), employment and education.
+D: nurs-protected-characteristics
 H: Prohibited conduct
 - **Direct discrimination**: treating someone less favourably because of a protected characteristic.
 - **Indirect discrimination**: applying a provision, criterion or practice that puts people with a protected characteristic at a particular disadvantage, unless it is a proportionate means of achieving a legitimate aim.
@@ -455,6 +469,7 @@ H: Prohibited conduct
 - **Failure to make reasonable adjustments** for disabled people.
 - **Harassment**: unwanted conduct related to a protected characteristic that violates dignity or creates a hostile environment.
 - **Victimisation**: treating someone badly because they have made or supported a discrimination complaint.
+D: nurs-discrimination-types
 H: Reasonable adjustments
 P: The duty is **anticipatory** in services: providers must think in advance about what disabled people may need, not wait for individuals to ask. Examples include longer appointments, accessible information, a quiet waiting area, or allowing a carer to stay.
 H: Public sector equality duty (section 149)
@@ -582,6 +597,8 @@ H: Roles
 - **Senior Information Risk Owner (SIRO)**: owns the organisation's information risk.
 - **Data Protection Officer (DPO)**: advises on and monitors data protection compliance.
 - Every member of staff is responsible for handling information properly and completing mandatory training.
+D: nurs-caldicott
+D: nurs-ig-roles
 H: Assurance
 P: In England, organisations with access to NHS data complete the **Data Security and Protection Toolkit** each year to show they meet the National Data Guardian's data security standards. The other nations have equivalent frameworks.
 H: Security in practice
@@ -591,6 +608,7 @@ H: Security in practice
 - Don't use personal devices or messaging apps for patient information unless the organisation has approved and secured them.
 - Be alert to **phishing** emails and report suspicious messages.
 - Dispose of confidential paper waste in confidential waste bins.
+D: nurs-security-habits
 H: Freedom of information
 P: The **Freedom of Information Act 2000** (and the **Freedom of Information (Scotland) Act 2002**) gives anyone the right to request recorded information held by public authorities, usually answered within 20 working days. It doesn't cover a person's own personal data (that is a subject access request) or other people's personal data, which is protected.
 K: Information governance combines data protection, confidentiality, records, security and freedom of information; everyone must keep information secure and use approved systems.
@@ -626,15 +644,18 @@ H: NMC standards (Code, standard 10)
 - Attribute entries to yourself, making sure they are clearly written, dated and timed, and don't include unnecessary abbreviations, jargon or speculation.
 - Take all steps to make sure records are kept securely.
 - Collect, treat and store information in line with confidentiality requirements.
+D: nurs-good-record
 H: Electronic records and corrections
 - Log in with your own credentials; entries are audited.
 - Never alter or delete an entry so it can't be read; corrections should leave the original visible (single line through on paper; amendment function electronically), with the reason, date, time and your name.
 - **Late entries** must be clearly labelled as such, with the time of writing and the time of the event.
 - **Falsifying records** is serious misconduct and may be a criminal offence.
+D: nurs-record-corrections
 H: Access and retention
 - People have a right of access to their records under data protection law (subject access).
 - Access to the records of deceased people is governed by the **Access to Health Records Act 1990** (England, Wales and Scotland) and equivalent law in Northern Ireland.
 - Retention periods are set by records management codes of practice: for example, many adult records are kept for around eight years after the end of treatment, and children's, maternity and mental health records for longer. Check the current code for your nation and record type.
+D: nurs-record-lifecycle
 K: Records are legal documents: write them accurately, at the time, attributably and securely; never falsify; label late entries; follow retention rules.
 !: Writing up observations you didn't do, or backdating an entry. Falsification is serious misconduct and can be criminal.
 T: Contemporaneous record | A record made at the time of the event or as soon as possible afterwards
@@ -788,14 +809,17 @@ H: Reporting and learning systems
 - In England, the **Learn from Patient Safety Events (LFPSE)** service collects incident reports nationally, and the **Patient Safety Incident Response Framework (PSIRF)** (2022) sets how organisations respond, replacing the earlier Serious Incident Framework. PSIRF emphasises proportionate responses, involving patients and families, and system-based learning, using approaches such as after-action reviews and patient safety incident investigations.
 - Scotland, Wales and Northern Ireland have their own frameworks.
 - Some incidents also need reporting externally, such as to the HSE under **RIDDOR**, the MHRA for medical device and medicine problems (**Yellow Card** scheme), or the coroner.
+D: nurs-incident-reporting-routes
 H: Just culture
 P: Most incidents result from system factors (workload, equipment design, communication, processes), not individual carelessness. A **just culture** treats people fairly: it supports staff involved in honest mistakes, while holding people accountable for reckless or deliberate wrongdoing. NHS England's just culture guide helps managers decide on a fair response. Staff are more likely to report when they trust the response.
+D: nurs-error-types
 H: After an incident
 - Make the patient safe and get help.
 - Be open with the patient and family (duty of candour).
 - Report and record the facts.
 - Take part in the review honestly; reflect and seek support.
 - Support colleagues involved, who may be "second victims" experiencing distress.
+D: nurs-after-incident
 K: Report incidents and near misses promptly and factually; organisations respond under national frameworks focused on system learning within a just culture.
 !: Not reporting a near miss because no harm occurred. Near misses reveal risks before anyone is hurt.
 T: Near miss | An incident that didn't reach the patient or cause harm
@@ -834,11 +858,13 @@ H: Routes
 - **Escalate further** if not resolved: senior managers, the board, and external bodies such as the **CQC**, the **NMC** or the relevant health or inspection body.
 - Safeguarding concerns follow safeguarding procedures.
 - Emergencies need immediate action.
+D: nurs-concern-escalation
 H: How to raise a concern well
 - Be clear and factual: what you saw, when, who was affected, and the risk.
 - Put it in writing where possible and keep a copy.
 - Focus on patient safety rather than personalities.
 - Seek advice from a trade union or professional body if unsure.
+D: nurs-graded-assertiveness
 H: Barriers
 P: Fear of reprisal, not being believed, loyalty to colleagues, hierarchy, and feeling it isn't your place are common barriers. Inquiries such as Mid Staffordshire and other maternity and learning disability service failures found that staff concerns were ignored or not raised. Organisations are expected to listen, act and protect those who speak up.
 K: Raising concerns is a duty; raise them locally where safe, use Freedom to Speak Up guardians, escalate if unresolved, and document clearly.
@@ -871,6 +897,7 @@ H: Qualifying disclosures
 - Disclosure of information that the worker **reasonably believes** tends to show one of the following: a criminal offence; a failure to comply with a legal obligation; a miscarriage of justice; danger to health and safety; damage to the environment; or deliberate concealment of any of these.
 - The worker must reasonably believe the disclosure is **in the public interest**.
 - The worker doesn't need to be right, only to hold a reasonable belief.
+D: nurs-protected-disclosure
 H: To whom
 - To the **employer** (or under its whistleblowing procedure).
 - To a **prescribed person**: bodies listed in regulations, including the **NMC**, **CQC** and other regulators, about matters within their remit, if the worker reasonably believes the information is substantially true.
@@ -1000,11 +1027,13 @@ H: Hastening death
 - **Reform**: bills to legalise assisted dying for terminally ill adults have been considered by the UK and Scottish Parliaments. Check their current status; unless and until a law is in force, assisting suicide remains unlawful.
 H: Double effect
 P: Giving medicines to relieve pain or distress is lawful even if they might, as a side effect, shorten life, provided the **intention** is to relieve symptoms, the dose is proportionate and clinically justified (**R v Adams [1957]**). In practice, appropriately titrated opioids and sedatives rarely shorten life.
+D: nurs-end-of-life-law
 H: After death
 - **Verification of death** can be carried out by registered nurses who are trained and authorised under local policy.
 - **Certification** of the cause of death (the medical certificate of cause of death) is completed by a doctor; in England and Wales the **medical examiner** system scrutinises deaths not referred to the coroner.
 - Deaths that are sudden, unexplained, violent, unnatural, in state detention, or linked to care must be referred to the **coroner** (England, Wales and Northern Ireland) or the **procurator fiscal** (Scotland).
 - Respect the person's cultural and religious wishes, and support families.
+D: nurs-after-death
 K: Withholding or withdrawing treatment that isn't in the person's best interests is lawful; deliberately ending life or assisting suicide isn't; double effect allows proportionate symptom relief.
 !: Thinking giving morphine to a dying patient is "euthanasia". Proportionate symptom control intended to relieve suffering is lawful and good practice.
 T: Doctrine of double effect | The principle that an action intended to relieve suffering is lawful even if it has a foreseen but unintended effect of shortening life
@@ -1038,10 +1067,12 @@ H: Advance decisions to refuse treatment (England and Wales)
 - They must be **valid** (not withdrawn, not overridden by a later lasting power of attorney covering the same treatment, and the person hasn't acted inconsistently with it) and **applicable** (to the treatment and circumstances in question).
 - A valid and applicable advance decision has the **same effect as a contemporaneous refusal**: treating against it may be battery.
 - Treatment for mental disorder under the Mental Health Act can be given despite an advance decision, with specific exceptions.
+D: nurs-adrt-check
 H: Related instruments
 - **Advance statement**: wishes and preferences (such as preferred place of care or religious practices); not legally binding but must be taken into account in best interests decisions.
 - **Lasting power of attorney (health and welfare)**: appoints someone to make decisions when the person lacks capacity; must be registered with the Office of the Public Guardian; the attorney can refuse life-sustaining treatment only if the LPA expressly allows it.
 - **ReSPECT** and **DNACPR** forms record clinical recommendations; they are different from advance decisions.
+D: nurs-advance-instruments
 H: Across the UK
 P: In **Scotland** there is no statutory advance decision, but advance directives are likely to be respected and must be taken into account under the Adults with Incapacity (Scotland) Act 2000 principles; welfare powers of attorney exist. In **Northern Ireland**, advance decisions are recognised under the common law; check the status of provisions in the Mental Capacity Act (Northern Ireland) 2016.
 H: In practice
@@ -1120,6 +1151,7 @@ H: Grounds for allegations
 - **Physical or mental health** affecting practice.
 - **Not having the necessary knowledge of English**.
 - A **determination by another health or social care regulator**.
+D: nurs-ftp-grounds
 H: Types of misconduct
 - **Dishonesty**: falsifying records, theft, fraudulent timesheets or qualifications, dishonest sickness absence. Regulators apply the test of dishonesty from **Ivey v Genting Casinos [2017] UKSC 67** (what the person actually knew or believed, then whether the conduct was dishonest by the standards of ordinary decent people).
 - **Abuse of position**: sexual misconduct, financial exploitation, boundary violations.
@@ -1129,8 +1161,11 @@ H: Types of misconduct
 - **Conduct outside work** that undermines trust, such as violence or serious criminal offences.
 H: Current impairment
 P: The question isn't only "what happened?" but "is the registrant's fitness to practise impaired **today**?" Panels consider whether the concern is **remediable**, whether it **has been remedied**, and the **risk of repetition**, along with the need to **uphold public confidence** and **professional standards**. The registrant's **insight** (understanding what went wrong, its impact, and what they would do differently), reflection, training and testimonials are important.
+D: nurs-current-impairment
 H: Self-referral and cooperation
 P: Registrants must tell the NMC promptly if they are charged with or convicted of an offence or cautioned (the Code requires this, and health and character are declared at revalidation). They must cooperate with investigations. Seeking advice from a trade union or professional body early is wise.
+D: nurs-ftp-sanctions
+D: nurs-ftp-stages
 K: The NMC acts on misconduct, lack of competence, convictions, health and language; panels focus on current impairment, insight and remediation, and dishonesty is treated very seriously.
 !: Thinking a clinical mistake automatically leads to removal from the register. Most errors are handled locally; panels focus on risk, insight and remediation, and honesty after an error matters greatly.
 T: Misconduct | A serious departure from the standards expected of a registered professional

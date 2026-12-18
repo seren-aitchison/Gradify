@@ -162,4 +162,224 @@ B.mk("u17-28", "nurs-ftp-sanctions", "layers", "NMC sanctions, from least to mos
             {"label": "Conditions of practice", "detail": "up to 3 years", "colour": "a5"}, {"label": "Suspension", "detail": "up to 1 year, reviewed", "colour": "a3"},
             {"label": "Striking-off", "detail": "usually no restoration application for 5 years", "colour": "bad"}])
 
+B.mk("u17-03", "nurs-standard-of-care-cases", "process", "The cases that set the standard of care",
+     "Inexperience doesn't lower the standard: it is set by the post. If you are unsure, seek help.",
+     "A chain of four cases: Donoghue v Stevenson (1932): a duty to take reasonable care for those you could foresee harming; Bolam (1957): acting in line with a responsible body of professional opinion; Bolitho (1998): that opinion must withstand logical analysis; Wilsher (1988): the standard is that of the post, not the person's experience.",
+     ["Donoghue v Stevenson [1932].", "Bolam v Friern Hospital Management Committee [1957].", "Bolitho v City and Hackney Health Authority [1998]: logical analysis.", "Wilsher v Essex Area Health Authority [1988]: the standard of the post."],
+     terms=["Donoghue v Stevenson", "Bolam", "responsible body of professional opinion", "Bolitho", "logical analysis", "Wilsher", "post"],
+     kind="chain", end="the standard: a reasonably competent practitioner in that post",
+     steps=[{"label": "Donoghue v Stevenson", "note": "1932: a duty of reasonable care"}, {"label": "Bolam", "note": "1957: a responsible body of opinion"},
+            {"label": "Bolitho", "note": "1998: opinion must be logical"}, {"label": "Wilsher", "note": "1988: standard of the post"}])
+
+B.mk("u17-03", "nurs-duty-kinds", "blocks", "Three kinds of duty",
+     "A nurse can face fitness to practise action for breaching the Code even when there is no legal liability.",
+     "Three boxes: legal (negligence and statute: the courts); professional (the NMC Code: fitness to practise); contractual (the employer: contract and policies).",
+     ["Legal: negligence and statute.", "Professional: the NMC Code.", "Contractual: to the employer."],
+     terms=["Legal", "Professional", "Contractual", "NMC Code", "fitness to practise"],
+     cols=3, rows=1, cover=True, rowH=110,
+     blocks=[{"label": "Legal", "col": 0, "row": 0, "note": "negligence and statute: the courts", "colour": "a1"},
+             {"label": "Professional", "col": 1, "row": 0, "note": "the NMC Code: fitness to practise", "colour": "a5"},
+             {"label": "Contractual", "col": 2, "row": 0, "note": "the employer: contract, policies", "colour": "a3"}])
+
+B.mk("u17-08", "nurs-child-abuse-categories", "blocks", "Categories of child abuse",
+     "The welfare of the child is paramount. Children are recognised as victims of domestic abuse in their own right.",
+     "Four main categories across the top: physical, emotional, sexual and neglect. Below, wider forms: child sexual and criminal exploitation including county lines; female genital mutilation; domestic abuse.",
+     ["Physical, emotional, sexual and neglect.", "Child sexual and criminal exploitation, including county lines.", "Female genital mutilation.", "Domestic abuse."],
+     terms=["Physical", "emotional", "sexual", "neglect", "county lines", "female genital mutilation", "Domestic Abuse Act"],
+     cols=4, rows=2, cover=True, rowH=84,
+     blocks=[{"label": "Physical", "col": 0, "row": 0, "colour": "bad"}, {"label": "Emotional", "col": 1, "row": 0, "colour": "a5"},
+             {"label": "Sexual", "col": 2, "row": 0, "colour": "a4"}, {"label": "Neglect", "col": 3, "row": 0, "colour": "a1"},
+             {"label": "Exploitation", "col": 0, "row": 1, "cs": 2, "note": "sexual, criminal, county lines", "colour": "a3"},
+             {"label": "FGM", "col": 2, "row": 1, "note": "mandatory reporting", "colour": "a3"},
+             {"label": "Domestic abuse", "col": 3, "row": 1, "note": "children are victims", "colour": "a3"}])
+
+B.mk("u17-08", "nurs-child-concern-response", "process", "Acting on a child safeguarding concern",
+     "Don't wait for proof: assessment is the safeguarding system's job. For known FGM in a girl under 18, regulated professionals in England and Wales must report to the police themselves.",
+     "A chain: notice a concern; discuss with the named or designated safeguarding nurse; refer to children's social care, or the police in an emergency; record the facts, the child's words and who you told; share information to protect the child.",
+     ["Act on concerns; don't wait for proof.", "Discuss with the named or designated safeguarding nurse.", "Refer to children's social care or police.", "Record facts, the child's words, who you shared with.", "FGM mandatory reporting to the police."],
+     terms=["don't wait for proof", "named or designated safeguarding nurse", "children's social care", "police", "child's words", "FGM mandatory reporting"],
+     kind="chain", end="known FGM in a girl under 18: you must report to the police yourself",
+     steps=[{"label": "Concern", "note": "don't wait for proof"}, {"label": "Discuss", "note": "named safeguarding nurse"},
+            {"label": "Refer", "note": "children's social care; police if urgent"}, {"label": "Record", "note": "facts, the child's words"}])
+
+B.mk("u17-10", "nurs-rights-types", "layers", "Absolute, limited and qualified rights",
+     "Qualified rights can be interfered with only if the interference is lawful, pursues a legitimate aim, and is necessary and proportionate.",
+     "Three layers from strongest protection down: absolute rights (Article 3: never limited); limited rights (Article 5: only in set circumstances such as lawful detention); qualified rights (Articles 8 and 9: may be interfered with if lawful, legitimate, necessary and proportionate).",
+     ["Absolute: Article 3.", "Limited: Article 5, such as lawful detention under mental health law.", "Qualified: Articles 8 and 9, if lawful, legitimate aim, necessary and proportionate."],
+     terms=["Absolute", "Article 3", "Limited", "Article 5", "Qualified", "Article 8", "necessary and proportionate"],
+     shape="stack", count=3, expect=["Absolute", "Limited", "Qualified"], arrowLabel="more room for lawful interference",
+     items=[{"label": "Absolute", "detail": "Article 3: never limited", "colour": "bad"},
+            {"label": "Limited", "detail": "Article 5: only in set circumstances, such as lawful detention", "colour": "a4"},
+            {"label": "Qualified", "detail": "Articles 8, 9: lawful, legitimate, necessary, proportionate", "colour": "a1"}])
+
+B.mk("u17-11", "nurs-discrimination-types", "blocks", "Prohibited conduct under the Equality Act 2010",
+     "A neutral-looking blanket rule can still be unlawful if it disadvantages a group and can't be justified.",
+     "Six boxes: direct discrimination; indirect discrimination; discrimination arising from disability; failure to make reasonable adjustments; harassment; victimisation.",
+     ["Direct discrimination.", "Indirect discrimination unless proportionate.", "Discrimination arising from disability.", "Failure to make reasonable adjustments.", "Harassment.", "Victimisation."],
+     terms=["Direct discrimination", "Indirect discrimination", "Discrimination arising from disability", "reasonable adjustments", "Harassment", "Victimisation", "anticipatory"],
+     cols=3, rows=2, cover=True, rowH=96,
+     blocks=[{"label": "Direct", "col": 0, "row": 0, "note": "less favourable because of a characteristic", "colour": "bad"},
+             {"label": "Indirect", "col": 1, "row": 0, "note": "a neutral rule that disadvantages a group, unless justified", "colour": "a4"},
+             {"label": "Arising from disability", "col": 2, "row": 0, "note": "because of something linked to it, unless justified", "colour": "a4"},
+             {"label": "No reasonable adjustments", "col": 0, "row": 1, "note": "the duty is anticipatory", "colour": "a5"},
+             {"label": "Harassment", "col": 1, "row": 1, "note": "violates dignity, hostile environment", "colour": "a5"},
+             {"label": "Victimisation", "col": 2, "row": 1, "note": "punished for complaining", "colour": "a5"}])
+
+B.mk("u17-14", "nurs-ig-roles", "blocks", "Who owns information governance",
+     "Three named roles carry organisational responsibility, but every member of staff is responsible for handling information properly.",
+     "Three boxes: Caldicott Guardian (protects confidentiality, enables appropriate sharing); Senior Information Risk Owner (owns information risk); Data Protection Officer (advises on and monitors compliance). Beneath: every member of staff, with mandatory training.",
+     ["Caldicott Guardian.", "Senior Information Risk Owner (SIRO).", "Data Protection Officer (DPO).", "Every member of staff."],
+     terms=["Caldicott Guardian", "Senior Information Risk Owner", "Data Protection Officer", "Every member of staff", "mandatory training"],
+     cols=3, rows=2, cover=True, rowH=90,
+     blocks=[{"label": "Caldicott Guardian", "col": 0, "row": 0, "note": "confidentiality and sharing", "colour": "a1"},
+             {"label": "SIRO", "col": 1, "row": 0, "note": "owns information risk", "colour": "a3"},
+             {"label": "DPO", "col": 2, "row": 0, "note": "advises, monitors compliance", "colour": "a5"},
+             {"label": "Everyone: handle information properly and complete training", "col": 0, "row": 1, "cs": 3, "colour": "good"}])
+
+B.mk("u17-14", "nurs-security-habits", "radial", "Information security in practice",
+     "Access is personal and audited. Sharing a smartcard or password, even once, is a security breach and a disciplinary matter.",
+     "Secure information in the centre with six habits: your own login and smartcard; lock screens and position them for privacy; approved, secure methods such as NHS email; no personal devices or messaging apps unless approved; report phishing; confidential waste bins.",
+     ["Use your own login and smartcard.", "Lock screens.", "Use secure, approved methods.", "No personal devices or messaging apps unless approved.", "Report phishing.", "Confidential waste bins."],
+     terms=["own login and smartcard", "Lock screens", "secure NHS email", "messaging apps", "phishing", "confidential waste"],
+     count=7, centre={"label": "Secure information", "note": "access is personal and audited"},
+     arms=[{"label": "Own login", "note": "never share a smartcard", "dir": 0}, {"label": "Lock screens", "note": "and position them", "dir": 60},
+           {"label": "Approved channels", "note": "secure NHS email", "dir": 120}, {"label": "No personal apps", "note": "unless approved", "dir": 180},
+           {"label": "Report phishing", "dir": 240}, {"label": "Confidential waste", "dir": 300}])
+
+B.mk("u17-15", "nurs-record-corrections", "blocks", "Correcting records and late entries",
+     "The original must always stay readable. Falsifying records is serious misconduct and may be a crime.",
+     "Three boxes. Corrections: leave the original visible (a single line on paper, the amendment function electronically), with reason, date, time and name. Late entries: clearly labelled, with the time of writing and the time of the event. Falsification: never write up care you didn't give or backdate an entry.",
+     ["Corrections leave the original visible, with reason, date, time and name.", "Late entries labelled with both times.", "Falsifying records is serious misconduct and may be a criminal offence."],
+     terms=["original visible", "single line", "amendment function", "Late entries", "Falsifying records", "criminal offence"],
+     cols=3, rows=1, cover=True, rowH=120,
+     blocks=[{"label": "Corrections", "col": 0, "row": 0, "note": "original visible; reason, date, time, name", "colour": "a1"},
+             {"label": "Late entries", "col": 1, "row": 0, "note": "labelled; time written and time of event", "colour": "a3"},
+             {"label": "Never falsify", "col": 2, "row": 0, "note": "no backdating, no obs you didn't do", "colour": "bad"}])
+
+B.mk("u17-19", "nurs-after-incident", "process", "After a patient safety incident",
+     "Report near misses too: they reveal risks before anyone is hurt. Most incidents come from system factors, so the response focuses on learning.",
+     "A chain: make the patient safe and get help; be open with the patient and family (duty of candour); report and record the facts, without blame; take part in the review honestly and reflect; support colleagues who may be second victims.",
+     ["Make the patient safe and get help.", "Be open: duty of candour.", "Report and record the facts.", "Take part in the review honestly.", "Support colleagues involved: second victims."],
+     terms=["Make the patient safe", "duty of candour", "Report and record", "review", "second victims", "Near miss"],
+     kind="chain",
+     steps=[{"label": "Make safe", "note": "get help"}, {"label": "Be open", "note": "duty of candour"},
+            {"label": "Report", "note": "facts, no blame"}, {"label": "Review", "note": "honestly; reflect"}, {"label": "Support", "note": "second victims"}])
+
+B.mk("u17-19", "nurs-incident-reporting-routes", "blocks", "Where incidents are reported",
+     "Report locally first. Some incidents must also go to external bodies.",
+     "Top: the local reporting system, feeding LFPSE nationally, with organisations responding under PSIRF in England. Below, external routes: HSE under RIDDOR; MHRA Yellow Card for medicines and devices; the coroner.",
+     ["Local system; LFPSE nationally.", "PSIRF (2022) sets the response.", "RIDDOR to the HSE.", "Yellow Card to the MHRA.", "The coroner."],
+     terms=["Learn from Patient Safety Events", "Patient Safety Incident Response Framework", "RIDDOR", "Yellow Card", "coroner"],
+     cols=3, rows=2, cover=True, rowH=90,
+     blocks=[{"label": "Local system → LFPSE", "col": 0, "row": 0, "cs": 3, "note": "response under PSIRF (England)", "colour": "a1"},
+             {"label": "HSE: RIDDOR", "col": 0, "row": 1, "note": "certain injuries, dangerous occurrences", "colour": "a4"},
+             {"label": "MHRA: Yellow Card", "col": 1, "row": 1, "note": "medicines, devices", "colour": "a3"},
+             {"label": "Coroner", "col": 2, "row": 1, "note": "deaths that must be referred", "colour": "a5"}])
+
+B.mk("u17-20", "nurs-concern-escalation", "layers", "Routes for raising a concern",
+     "Start locally where it's safe, and escalate if it isn't resolved. Emergencies and safeguarding concerns follow their own immediate routes.",
+     "Four steps: locally (nurse in charge, line manager; for students, practice supervisor, assessor and university); a Freedom to Speak Up guardian; senior managers and the board; external bodies such as the CQC or NMC.",
+     ["Locally first, where safe.", "Freedom to Speak Up guardians.", "Senior managers, the board.", "External bodies such as the CQC or NMC."],
+     terms=["Locally first", "Freedom to Speak Up guardians", "board", "CQC", "NMC"],
+     shape="stack", count=4, expect=["Locally", "Speak Up guardian", "Senior managers, board", "External"], arrowLabel="escalate if not resolved",
+     items=[{"label": "Locally", "detail": "nurse in charge, manager; students: supervisor, university", "colour": "a1"},
+            {"label": "Speak Up guardian", "detail": "independent, confidential support", "colour": "a3"},
+            {"label": "Senior managers, board", "colour": "a4", "detail": "if still unresolved"},
+            {"label": "External", "detail": "CQC, NMC, other regulators", "colour": "a5"}])
+
+B.mk("u17-21", "nurs-protected-disclosure", "process", "What makes a disclosure protected",
+     "You don't need to be right, only to hold a reasonable belief. Any clause that tries to stop a protected disclosure is void.",
+     "A chain: information the worker reasonably believes shows wrongdoing (a crime, a breach of legal obligation, a miscarriage of justice, danger to health and safety, environmental damage, or concealment); a reasonable belief it is in the public interest; disclosed to the employer or a prescribed person such as the NMC or CQC; protected from detriment and dismissal.",
+     ["Reasonably believes the information shows wrongdoing.", "In the public interest.", "To the employer or a prescribed person (NMC, CQC).", "Protected from detriment and dismissal."],
+     terms=["reasonably believes", "public interest", "employer", "prescribed person", "detr", "Public Interest Disclosure Act 1998"],
+     kind="chain", end="a grievance about your own employment is different: use the grievance procedure",
+     steps=[{"label": "Wrongdoing", "note": "reasonably believed"}, {"label": "Public interest"},
+            {"label": "Right recipient", "note": "employer, or NMC/CQC"}, {"label": "Protected", "note": "from detriment, dismissal"}])
+
+B.mk("u17-24", "nurs-end-of-life-law", "blocks", "What the law allows at the end of life",
+     "Proportionate symptom control intended to relieve suffering is lawful and good practice, even if it might shorten life.",
+     "Two columns. Lawful: withholding or withdrawing treatment not in the person's best interests (Bland); respecting a capable refusal; double effect: proportionate symptom relief intended to relieve suffering. Unlawful: euthanasia (murder or manslaughter); assisting suicide (Suicide Act 1961, section 2), unless and until a new law is in force.",
+     ["Withdrawing treatment not in best interests is lawful (Airedale NHS Trust v Bland).", "Double effect.", "Euthanasia is murder or manslaughter.", "Assisting suicide: section 2 of the Suicide Act 1961."],
+     terms=["Airedale NHS Trust v Bland", "Double effect", "intention", "Euthanasia", "murder", "Suicide Act 1961"],
+     cols=2, rows=3, cover=True, rowH=80, narrowGrid=True, narrowRowH=96,
+     blocks=[{"label": "Lawful", "col": 0, "row": 0, "colour": "good"}, {"label": "Unlawful", "col": 1, "row": 0, "colour": "bad"},
+             {"label": "Withholding or withdrawing", "col": 0, "row": 1, "note": "not in best interests, or refused (Bland)", "colour": "good"},
+             {"label": "Euthanasia", "col": 1, "row": 1, "note": "murder or manslaughter", "colour": "bad"},
+             {"label": "Double effect", "col": 0, "row": 2, "note": "proportionate relief; intention to relieve", "colour": "good"},
+             {"label": "Assisting suicide", "col": 1, "row": 2, "note": "Suicide Act 1961 s2 (check reform status)", "colour": "bad"}])
+
+B.mk("u17-24", "nurs-after-death", "process", "After a death",
+     "Registered nurses can verify an expected death if trained and authorised. Some deaths must go to the coroner or procurator fiscal.",
+     "A chain: verification of death by a trained, authorised registered nurse or doctor; certification of the cause by a doctor, scrutinised by a medical examiner in England and Wales; referral to the coroner or procurator fiscal if sudden, unexplained, violent, unnatural, in state detention or linked to care; care for the family and respect for cultural and religious wishes.",
+     ["Verification of death by trained, authorised registered nurses.", "Certification by a doctor; medical examiner.", "Coroner or procurator fiscal referral.", "Respect cultural and religious wishes."],
+     terms=["Verification of death", "Certification", "medical examiner", "coroner", "procurator fiscal", "cultural and religious wishes"],
+     kind="chain",
+     steps=[{"label": "Verify", "note": "trained, authorised RN"}, {"label": "Certify", "note": "doctor; medical examiner"},
+            {"label": "Refer if needed", "note": "coroner or procurator fiscal"}, {"label": "Family", "note": "cultural, religious wishes"}])
+
+B.mk("u17-25", "nurs-adrt-check", "decision-tree", "Is this advance decision binding? (England and Wales)",
+     "A valid, applicable advance decision has the same effect as a refusal made today. If there is genuine doubt, life-sustaining treatment can be given while the Court of Protection decides.",
+     "A decision. Was it made at 18 or over with capacity, and not withdrawn, overridden by a later LPA or contradicted by the person's actions? If not, it isn't valid: decide in best interests, taking it into account. Does it apply to this treatment and these circumstances? If not, it isn't applicable. Does it refuse life-sustaining treatment? If not, it is binding. If it does, is it in writing, signed, witnessed and stating 'even if life is at risk'? If yes, it is binding; if not, it doesn't bind for life-sustaining treatment.",
+     ["Made at 18 or over with capacity.", "Valid: not withdrawn, not overridden by a later LPA, not acted against.", "Applicable to the treatment and circumstances.", "Life-sustaining treatment: in writing, signed, witnessed, 'even if life is at risk'.", "Same effect as a contemporaneous refusal."],
+     terms=["18 or over", "valid", "applicable", "life-sustaining treatment", "in writing", "witnessed", "even if life is at risk", "contemporaneous refusal"],
+     start="v", nodes={"v": {"q": "Made at 18+ with capacity, and not withdrawn, overridden or acted against?", "yes": "a", "no": "nv"},
+                       "nv": {"outcome": "Not valid: best interests, taking it into account", "tone": "neutral"},
+                       "a": {"q": "Does it apply to this treatment and these circumstances?", "yes": "l", "no": "na"},
+                       "na": {"outcome": "Not applicable: best interests", "tone": "neutral"},
+                       "l": {"q": "Does it refuse life-sustaining treatment?", "yes": "f", "no": "b1"},
+                       "b1": {"outcome": "Binding: treating against it may be battery", "tone": "good"},
+                       "f": {"q": "In writing, signed, witnessed, and 'even if life is at risk'?", "yes": "b2", "no": "nb"},
+                       "b2": {"outcome": "Binding", "tone": "good"},
+                       "nb": {"outcome": "Not binding for life-sustaining treatment", "tone": "warn"}})
+
+B.mk("u17-25", "nurs-advance-instruments", "blocks", "Advance decisions and related documents",
+     "Only an advance decision or an attorney can refuse treatment for the person. An advance decision can only refuse, never demand.",
+     "Four boxes. Advance decision to refuse treatment: legally binding if valid and applicable. Advance statement: wishes and preferences, not binding but must be considered. Lasting power of attorney (health and welfare): an attorney decides, registered with the Office of the Public Guardian. ReSPECT and DNACPR: clinical recommendations, not advance decisions.",
+     ["Advance decision: binding if valid and applicable.", "Advance statement: not legally binding.", "Lasting power of attorney (health and welfare): registered with the Office of the Public Guardian.", "ReSPECT and DNACPR are clinical recommendations."],
+     terms=["Advance statement", "not legally binding", "Lasting power of attorney", "Office of the Public Guardian", "ReSPECT", "DNACPR"],
+     cols=2, rows=2, cover=True, rowH=96,
+     blocks=[{"label": "Advance decision", "col": 0, "row": 0, "note": "refuses specified treatment; binding if valid and applicable", "colour": "a5"},
+             {"label": "Advance statement", "col": 1, "row": 0, "note": "wishes, preferences; not binding but considered", "colour": "a3"},
+             {"label": "LPA (health and welfare)", "col": 0, "row": 1, "note": "an attorney decides; registered with the OPG", "colour": "a1"},
+             {"label": "ReSPECT, DNACPR", "col": 1, "row": 1, "note": "clinical recommendations, not advance decisions", "colour": "muted"}])
+
+B.mk("u17-27", "nurs-ftp-grounds", "blocks", "Grounds for a fitness to practise allegation",
+     "Most clinical errors are handled locally. Dishonesty is treated very seriously, judged by the Ivey v Genting test.",
+     "Six grounds: misconduct; lack of competence; a criminal conviction or caution; physical or mental health; not having the necessary knowledge of English; a determination by another regulator.",
+     ["Misconduct.", "Lack of competence.", "Criminal conviction or caution.", "Physical or mental health.", "Knowledge of English.", "Determination by another regulator."],
+     terms=["Misconduct", "Lack of competence", "criminal conviction or caution", "Physical or mental health", "knowledge of English", "another health or social care regulator"],
+     cols=3, rows=2, cover=True, rowH=90,
+     blocks=[{"label": "Misconduct", "col": 0, "row": 0, "note": "dishonesty, abuse of position", "colour": "bad"},
+             {"label": "Lack of competence", "col": 1, "row": 0, "colour": "a4"},
+             {"label": "Conviction or caution", "col": 2, "row": 0, "note": "tell the NMC promptly", "colour": "a5"},
+             {"label": "Health", "col": 0, "row": 1, "note": "physical or mental, affecting practice", "colour": "a1"},
+             {"label": "English language", "col": 1, "row": 1, "colour": "a3"},
+             {"label": "Another regulator", "col": 2, "row": 1, "note": "its determination", "colour": "a2"}])
+
+B.mk("u17-27", "nurs-current-impairment", "process", "Is fitness to practise impaired today?",
+     "Panels look forward, not just back. Honesty after an error, insight and remediation matter greatly.",
+     "A chain of questions: what happened; is the concern remediable; has it been remedied (training, reflection); does the registrant show insight; what is the risk of repetition; would public confidence require a finding anyway.",
+     ["Is the concern remediable?", "Has it been remedied?", "Insight.", "Risk of repetition.", "Public interest."],
+     terms=["impaired", "remediable", "remedied", "insight", "risk of rep"],
+     kind="chain",
+     steps=[{"label": "What happened?"}, {"label": "Remediable?"}, {"label": "Remedied?", "note": "training, reflection"},
+            {"label": "Insight?"}, {"label": "Risk of repetition?"}, {"label": "Public confidence?"}])
+
+B.reuse("u17-01", "nurs-nmc-functions", "What the NMC does")
+B.reuse("u17-01", "nurs-revalidation", "Revalidation")
+B.reuse("u17-01", "nurs-regulator-union-inspector", "Regulators, unions and inspectors")
+B.reuse("u17-03", "nurs-negligence-elements", "The four elements of negligence")
+B.reuse("u17-08", "nurs-neglect-signs", "Signs of neglect")
+B.reuse("u17-08", "nurs-child-protection-process", "The child protection process")
+B.reuse("u17-10", "nurs-echr-articles", "Convention rights in healthcare")
+B.reuse("u17-10", "nurs-freda", "FREDA")
+B.reuse("u17-11", "nurs-protected-characteristics", "The nine protected characteristics")
+B.reuse("u17-14", "nurs-caldicott", "The eight Caldicott principles")
+B.reuse("u17-15", "nurs-good-record", "What makes a good record")
+B.reuse("u17-15", "nurs-record-lifecycle", "The life of a record")
+B.reuse("u17-19", "nurs-error-types", "Types of error and the right response")
+B.reuse("u17-20", "nurs-graded-assertiveness", "Graded assertiveness")
+B.reuse("u17-27", "nurs-ftp-stages", "NMC fitness to practise: the stages")
+B.reuse("u17-27", "nurs-ftp-sanctions", "NMC sanctions")
+
 B.save()

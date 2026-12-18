@@ -1,0 +1,45 @@
+{
+ "id": "nurs-child-concern-response",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Safeguarding children",
+ "title": "Acting on a child safeguarding concern",
+ "caption": "Don't wait for proof: assessment is the safeguarding system's job. For known FGM in a girl under 18, regulated professionals in England and Wales must report to the police themselves.",
+ "alt": "A chain: notice a concern; discuss with the named or designated safeguarding nurse; refer to children's social care, or the police in an emergency; record the facts, the child's words and who you told; share information to protect the child.",
+ "description": [
+  "Act on concerns; don't wait for proof.",
+  "Discuss with the named or designated safeguarding nurse.",
+  "Refer to children's social care or police.",
+  "Record facts, the child's words, who you shared with.",
+  "FGM mandatory reporting to the police."
+ ],
+ "terms": [
+  "don't wait for proof",
+  "named or designated safeguarding nurse",
+  "children's social care",
+  "police",
+  "child's words",
+  "FGM mandatory reporting"
+ ],
+ "kind": "chain",
+ "end": "known FGM in a girl under 18: you must report to the police yourself",
+ "steps": [
+  {
+   "label": "Concern",
+   "note": "don't wait for proof"
+  },
+  {
+   "label": "Discuss",
+   "note": "named safeguarding nurse"
+  },
+  {
+   "label": "Refer",
+   "note": "children's social care; police if urgent"
+  },
+  {
+   "label": "Record",
+   "note": "facts, the child's words"
+  }
+ ]
+}

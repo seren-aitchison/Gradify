@@ -60,5 +60,12 @@
    "label": "Secure",
    "dir": 300
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Record keeping",
+   "unit": "u17"
+  }
  ]
 }

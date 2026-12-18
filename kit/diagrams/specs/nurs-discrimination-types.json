@@ -1,0 +1,75 @@
+{
+ "id": "nurs-discrimination-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Equality law",
+ "title": "Prohibited conduct under the Equality Act 2010",
+ "caption": "A neutral-looking blanket rule can still be unlawful if it disadvantages a group and can't be justified.",
+ "alt": "Six boxes: direct discrimination; indirect discrimination; discrimination arising from disability; failure to make reasonable adjustments; harassment; victimisation.",
+ "description": [
+  "Direct discrimination.",
+  "Indirect discrimination unless proportionate.",
+  "Discrimination arising from disability.",
+  "Failure to make reasonable adjustments.",
+  "Harassment.",
+  "Victimisation."
+ ],
+ "terms": [
+  "Direct discrimination",
+  "Indirect discrimination",
+  "Discrimination arising from disability",
+  "reasonable adjustments",
+  "Harassment",
+  "Victimisation",
+  "anticipatory"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Direct",
+   "col": 0,
+   "row": 0,
+   "note": "less favourable because of a characteristic",
+   "colour": "bad"
+  },
+  {
+   "label": "Indirect",
+   "col": 1,
+   "row": 0,
+   "note": "a neutral rule that disadvantages a group, unless justified",
+   "colour": "a4"
+  },
+  {
+   "label": "Arising from disability",
+   "col": 2,
+   "row": 0,
+   "note": "because of something linked to it, unless justified",
+   "colour": "a4"
+  },
+  {
+   "label": "No reasonable adjustments",
+   "col": 0,
+   "row": 1,
+   "note": "the duty is anticipatory",
+   "colour": "a5"
+  },
+  {
+   "label": "Harassment",
+   "col": 1,
+   "row": 1,
+   "note": "violates dignity, hostile environment",
+   "colour": "a5"
+  },
+  {
+   "label": "Victimisation",
+   "col": 2,
+   "row": 1,
+   "note": "punished for complaining",
+   "colour": "a5"
+  }
+ ]
+}

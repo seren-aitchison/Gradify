@@ -120566,7 +120566,7 @@
    {
     "course": "nursing",
     "lesson": "Duty of care",
-    "unit": "u01"
+    "unit": "u17"
    }
   ],
   "renderer": "process",
@@ -120585,7 +120585,7 @@
    {
     "name": "also placed in nursing: Duty of care",
     "ok": true,
-    "detail": "kit/courses/nursing/notes/u01.js"
+    "detail": "kit/courses/nursing/notes/u17.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -122294,7 +122294,7 @@
    {
     "course": "nursing",
     "lesson": "Safeguarding children",
-    "unit": "u11"
+    "unit": "u17"
    }
   ],
   "renderer": "process",
@@ -122313,7 +122313,7 @@
    {
     "name": "also placed in nursing: Safeguarding children",
     "ok": true,
-    "detail": "kit/courses/nursing/notes/u11.js"
+    "detail": "kit/courses/nursing/notes/u17.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -125883,7 +125883,13 @@
   ],
   "course": "nursing",
   "lesson": "Patient safety",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Clinical incidents",
+    "unit": "u17"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -125896,6 +125902,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Clinical incidents",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -126908,7 +126919,13 @@
   ],
   "course": "nursing",
   "lesson": "Confidentiality",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Information governance",
+    "unit": "u17"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -126921,6 +126938,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Information governance",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -127084,6 +127106,11 @@
     "course": "nursing",
     "lesson": "The NMC and professional regulation",
     "unit": "u01"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Professional misconduct",
+    "unit": "u17"
    }
   ],
   "renderer": "layers",
@@ -127103,6 +127130,11 @@
     "name": "also placed in nursing: The NMC and professional regulation",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u01.js"
+   },
+   {
+    "name": "also placed in nursing: Professional misconduct",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -127148,7 +127180,13 @@
   ],
   "course": "nursing",
   "lesson": "Regulatory investigations",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Professional misconduct",
+    "unit": "u17"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -127161,6 +127199,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Professional misconduct",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -136303,7 +136346,13 @@
   ],
   "course": "nursing",
   "lesson": "Emergency escalation",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Raising concerns",
+    "unit": "u17"
+   }
+  ],
   "renderer": "layers",
   "status": "validated",
   "review": null,
@@ -136316,6 +136365,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Raising concerns",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -137275,7 +137329,13 @@
   ],
   "course": "nursing",
   "lesson": "Documentation",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Record keeping",
+    "unit": "u17"
+   }
+  ],
   "renderer": "radial",
   "status": "validated",
   "review": null,
@@ -137288,6 +137348,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Record keeping",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -137333,7 +137398,13 @@
   ],
   "course": "nursing",
   "lesson": "The NMC and professional regulation",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Professional regulation",
+    "unit": "u17"
+   }
+  ],
   "renderer": "radial",
   "status": "validated",
   "review": null,
@@ -137346,6 +137417,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Professional regulation",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -137451,7 +137527,13 @@
   ],
   "course": "nursing",
   "lesson": "Equality, diversity and inclusion",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Equality law",
+    "unit": "u17"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -137464,6 +137546,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Equality law",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -137559,7 +137646,13 @@
   ],
   "course": "nursing",
   "lesson": "The nursing profession",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Professional regulation",
+    "unit": "u17"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -137572,6 +137665,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Professional regulation",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -137676,7 +137774,13 @@
   ],
   "course": "nursing",
   "lesson": "Continuing professional development",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Professional regulation",
+    "unit": "u17"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -137689,6 +137793,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Professional regulation",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -147434,6 +147543,997 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-adrt-check": {
+  "title": "Is this advance decision binding? (England and Wales)",
+  "caption": "A valid, applicable advance decision has the same effect as a refusal made today. If there is genuine doubt, life-sustaining treatment can be given while the Court of Protection decides.",
+  "alt": "A decision. Was it made at 18 or over with capacity, and not withdrawn, overridden by a later LPA or contradicted by the person's actions? If not, it isn't valid: decide in best interests, taking it into account. Does it apply to this treatment and these circumstances? If not, it isn't applicable. Does it refuse life-sustaining treatment? If not, it is binding. If it does, is it in writing, signed, witnessed and stating 'even if life is at risk'? If yes, it is binding; if not, it doesn't bind for life-sustaining treatment.",
+  "description": [
+   "Made at 18 or over with capacity.",
+   "Valid: not withdrawn, not overridden by a later LPA, not acted against.",
+   "Applicable to the treatment and circumstances.",
+   "Life-sustaining treatment: in writing, signed, witnessed, 'even if life is at risk'.",
+   "Same effect as a contemporaneous refusal."
+  ],
+  "course": "nursing",
+  "lesson": "Advance decisions",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js: Advance decisions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "nurs-advance-instruments": {
+  "title": "Advance decisions and related documents",
+  "caption": "Only an advance decision or an attorney can refuse treatment for the person. An advance decision can only refuse, never demand.",
+  "alt": "Four boxes. Advance decision to refuse treatment: legally binding if valid and applicable. Advance statement: wishes and preferences, not binding but must be considered. Lasting power of attorney (health and welfare): an attorney decides, registered with the Office of the Public Guardian. ReSPECT and DNACPR: clinical recommendations, not advance decisions.",
+  "description": [
+   "Advance decision: binding if valid and applicable.",
+   "Advance statement: not legally binding.",
+   "Lasting power of attorney (health and welfare): registered with the Office of the Public Guardian.",
+   "ReSPECT and DNACPR are clinical recommendations."
+  ],
+  "course": "nursing",
+  "lesson": "Advance decisions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js: Advance decisions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-after-death": {
+  "title": "After a death",
+  "caption": "Registered nurses can verify an expected death if trained and authorised. Some deaths must go to the coroner or procurator fiscal.",
+  "alt": "A chain: verification of death by a trained, authorised registered nurse or doctor; certification of the cause by a doctor, scrutinised by a medical examiner in England and Wales; referral to the coroner or procurator fiscal if sudden, unexplained, violent, unnatural, in state detention or linked to care; care for the family and respect for cultural and religious wishes.",
+  "description": [
+   "Verification of death by trained, authorised registered nurses.",
+   "Certification by a doctor; medical examiner.",
+   "Coroner or procurator fiscal referral.",
+   "Respect cultural and religious wishes."
+  ],
+  "course": "nursing",
+  "lesson": "End-of-life law",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js: End-of-life law"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-after-incident": {
+  "title": "After a patient safety incident",
+  "caption": "Report near misses too: they reveal risks before anyone is hurt. Most incidents come from system factors, so the response focuses on learning.",
+  "alt": "A chain: make the patient safe and get help; be open with the patient and family (duty of candour); report and record the facts, without blame; take part in the review honestly and reflect; support colleagues who may be second victims.",
+  "description": [
+   "Make the patient safe and get help.",
+   "Be open: duty of candour.",
+   "Report and record the facts.",
+   "Take part in the review honestly.",
+   "Support colleagues involved: second victims."
+  ],
+  "course": "nursing",
+  "lesson": "Clinical incidents",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js: Clinical incidents"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-child-abuse-categories": {
+  "title": "Categories of child abuse",
+  "caption": "The welfare of the child is paramount. Children are recognised as victims of domestic abuse in their own right.",
+  "alt": "Four main categories across the top: physical, emotional, sexual and neglect. Below, wider forms: child sexual and criminal exploitation including county lines; female genital mutilation; domestic abuse.",
+  "description": [
+   "Physical, emotional, sexual and neglect.",
+   "Child sexual and criminal exploitation, including county lines.",
+   "Female genital mutilation.",
+   "Domestic abuse."
+  ],
+  "course": "nursing",
+  "lesson": "Safeguarding children",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js: Safeguarding children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-child-concern-response": {
+  "title": "Acting on a child safeguarding concern",
+  "caption": "Don't wait for proof: assessment is the safeguarding system's job. For known FGM in a girl under 18, regulated professionals in England and Wales must report to the police themselves.",
+  "alt": "A chain: notice a concern; discuss with the named or designated safeguarding nurse; refer to children's social care, or the police in an emergency; record the facts, the child's words and who you told; share information to protect the child.",
+  "description": [
+   "Act on concerns; don't wait for proof.",
+   "Discuss with the named or designated safeguarding nurse.",
+   "Refer to children's social care or police.",
+   "Record facts, the child's words, who you shared with.",
+   "FGM mandatory reporting to the police."
+  ],
+  "course": "nursing",
+  "lesson": "Safeguarding children",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js: Safeguarding children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-concern-escalation": {
+  "title": "Routes for raising a concern",
+  "caption": "Start locally where it's safe, and escalate if it isn't resolved. Emergencies and safeguarding concerns follow their own immediate routes.",
+  "alt": "Four steps: locally (nurse in charge, line manager; for students, practice supervisor, assessor and university); a Freedom to Speak Up guardian; senior managers and the board; external bodies such as the CQC or NMC.",
+  "description": [
+   "Locally first, where safe.",
+   "Freedom to Speak Up guardians.",
+   "Senior managers, the board.",
+   "External bodies such as the CQC or NMC."
+  ],
+  "course": "nursing",
+  "lesson": "Raising concerns",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js: Raising concerns"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Locally > Speak Up guardian > Senior managers, board > External"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-current-impairment": {
+  "title": "Is fitness to practise impaired today?",
+  "caption": "Panels look forward, not just back. Honesty after an error, insight and remediation matter greatly.",
+  "alt": "A chain of questions: what happened; is the concern remediable; has it been remedied (training, reflection); does the registrant show insight; what is the risk of repetition; would public confidence require a finding anyway.",
+  "description": [
+   "Is the concern remediable?",
+   "Has it been remedied?",
+   "Insight.",
+   "Risk of repetition.",
+   "Public interest."
+  ],
+  "course": "nursing",
+  "lesson": "Professional misconduct",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js: Professional misconduct"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-discrimination-types": {
+  "title": "Prohibited conduct under the Equality Act 2010",
+  "caption": "A neutral-looking blanket rule can still be unlawful if it disadvantages a group and can't be justified.",
+  "alt": "Six boxes: direct discrimination; indirect discrimination; discrimination arising from disability; failure to make reasonable adjustments; harassment; victimisation.",
+  "description": [
+   "Direct discrimination.",
+   "Indirect discrimination unless proportionate.",
+   "Discrimination arising from disability.",
+   "Failure to make reasonable adjustments.",
+   "Harassment.",
+   "Victimisation."
+  ],
+  "course": "nursing",
+  "lesson": "Equality law",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js: Equality law"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-duty-kinds": {
+  "title": "Three kinds of duty",
+  "caption": "A nurse can face fitness to practise action for breaching the Code even when there is no legal liability.",
+  "alt": "Three boxes: legal (negligence and statute: the courts); professional (the NMC Code: fitness to practise); contractual (the employer: contract and policies).",
+  "description": [
+   "Legal: negligence and statute.",
+   "Professional: the NMC Code.",
+   "Contractual: to the employer."
+  ],
+  "course": "nursing",
+  "lesson": "Duty of care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js: Duty of care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-end-of-life-law": {
+  "title": "What the law allows at the end of life",
+  "caption": "Proportionate symptom control intended to relieve suffering is lawful and good practice, even if it might shorten life.",
+  "alt": "Two columns. Lawful: withholding or withdrawing treatment not in the person's best interests (Bland); respecting a capable refusal; double effect: proportionate symptom relief intended to relieve suffering. Unlawful: euthanasia (murder or manslaughter); assisting suicide (Suicide Act 1961, section 2), unless and until a new law is in force.",
+  "description": [
+   "Withdrawing treatment not in best interests is lawful (Airedale NHS Trust v Bland).",
+   "Double effect.",
+   "Euthanasia is murder or manslaughter.",
+   "Assisting suicide: section 2 of the Suicide Act 1961."
+  ],
+  "course": "nursing",
+  "lesson": "End-of-life law",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js: End-of-life law"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ftp-grounds": {
+  "title": "Grounds for a fitness to practise allegation",
+  "caption": "Most clinical errors are handled locally. Dishonesty is treated very seriously, judged by the Ivey v Genting test.",
+  "alt": "Six grounds: misconduct; lack of competence; a criminal conviction or caution; physical or mental health; not having the necessary knowledge of English; a determination by another regulator.",
+  "description": [
+   "Misconduct.",
+   "Lack of competence.",
+   "Criminal conviction or caution.",
+   "Physical or mental health.",
+   "Knowledge of English.",
+   "Determination by another regulator."
+  ],
+  "course": "nursing",
+  "lesson": "Professional misconduct",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js: Professional misconduct"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ig-roles": {
+  "title": "Who owns information governance",
+  "caption": "Three named roles carry organisational responsibility, but every member of staff is responsible for handling information properly.",
+  "alt": "Three boxes: Caldicott Guardian (protects confidentiality, enables appropriate sharing); Senior Information Risk Owner (owns information risk); Data Protection Officer (advises on and monitors compliance). Beneath: every member of staff, with mandatory training.",
+  "description": [
+   "Caldicott Guardian.",
+   "Senior Information Risk Owner (SIRO).",
+   "Data Protection Officer (DPO).",
+   "Every member of staff."
+  ],
+  "course": "nursing",
+  "lesson": "Information governance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js: Information governance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-incident-reporting-routes": {
+  "title": "Where incidents are reported",
+  "caption": "Report locally first. Some incidents must also go to external bodies.",
+  "alt": "Top: the local reporting system, feeding LFPSE nationally, with organisations responding under PSIRF in England. Below, external routes: HSE under RIDDOR; MHRA Yellow Card for medicines and devices; the coroner.",
+  "description": [
+   "Local system; LFPSE nationally.",
+   "PSIRF (2022) sets the response.",
+   "RIDDOR to the HSE.",
+   "Yellow Card to the MHRA.",
+   "The coroner."
+  ],
+  "course": "nursing",
+  "lesson": "Clinical incidents",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js: Clinical incidents"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-protected-disclosure": {
+  "title": "What makes a disclosure protected",
+  "caption": "You don't need to be right, only to hold a reasonable belief. Any clause that tries to stop a protected disclosure is void.",
+  "alt": "A chain: information the worker reasonably believes shows wrongdoing (a crime, a breach of legal obligation, a miscarriage of justice, danger to health and safety, environmental damage, or concealment); a reasonable belief it is in the public interest; disclosed to the employer or a prescribed person such as the NMC or CQC; protected from detriment and dismissal.",
+  "description": [
+   "Reasonably believes the information shows wrongdoing.",
+   "In the public interest.",
+   "To the employer or a prescribed person (NMC, CQC).",
+   "Protected from detriment and dismissal."
+  ],
+  "course": "nursing",
+  "lesson": "Whistleblowing",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js: Whistleblowing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-record-corrections": {
+  "title": "Correcting records and late entries",
+  "caption": "The original must always stay readable. Falsifying records is serious misconduct and may be a crime.",
+  "alt": "Three boxes. Corrections: leave the original visible (a single line on paper, the amendment function electronically), with reason, date, time and name. Late entries: clearly labelled, with the time of writing and the time of the event. Falsification: never write up care you didn't give or backdate an entry.",
+  "description": [
+   "Corrections leave the original visible, with reason, date, time and name.",
+   "Late entries labelled with both times.",
+   "Falsifying records is serious misconduct and may be a criminal offence."
+  ],
+  "course": "nursing",
+  "lesson": "Record keeping",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js: Record keeping"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-rights-types": {
+  "title": "Absolute, limited and qualified rights",
+  "caption": "Qualified rights can be interfered with only if the interference is lawful, pursues a legitimate aim, and is necessary and proportionate.",
+  "alt": "Three layers from strongest protection down: absolute rights (Article 3: never limited); limited rights (Article 5: only in set circumstances such as lawful detention); qualified rights (Articles 8 and 9: may be interfered with if lawful, legitimate, necessary and proportionate).",
+  "description": [
+   "Absolute: Article 3.",
+   "Limited: Article 5, such as lawful detention under mental health law.",
+   "Qualified: Articles 8 and 9, if lawful, legitimate aim, necessary and proportionate."
+  ],
+  "course": "nursing",
+  "lesson": "Human rights",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js: Human rights"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Absolute > Limited > Qualified"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-security-habits": {
+  "title": "Information security in practice",
+  "caption": "Access is personal and audited. Sharing a smartcard or password, even once, is a security breach and a disciplinary matter.",
+  "alt": "Secure information in the centre with six habits: your own login and smartcard; lock screens and position them for privacy; approved, secure methods such as NHS email; no personal devices or messaging apps unless approved; report phishing; confidential waste bins.",
+  "description": [
+   "Use your own login and smartcard.",
+   "Lock screens.",
+   "Use secure, approved methods.",
+   "No personal devices or messaging apps unless approved.",
+   "Report phishing.",
+   "Confidential waste bins."
+  ],
+  "course": "nursing",
+  "lesson": "Information governance",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js: Information governance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Own login, Lock screens, Approved channels, No personal apps, Report phishing, Confidential waste"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-standard-of-care-cases": {
+  "title": "The cases that set the standard of care",
+  "caption": "Inexperience doesn't lower the standard: it is set by the post. If you are unsure, seek help.",
+  "alt": "A chain of four cases: Donoghue v Stevenson (1932): a duty to take reasonable care for those you could foresee harming; Bolam (1957): acting in line with a responsible body of professional opinion; Bolitho (1998): that opinion must withstand logical analysis; Wilsher (1988): the standard is that of the post, not the person's experience.",
+  "description": [
+   "Donoghue v Stevenson [1932].",
+   "Bolam v Friern Hospital Management Committee [1957].",
+   "Bolitho v City and Hackney Health Authority [1998]: logical analysis.",
+   "Wilsher v Essex Area Health Authority [1988]: the standard of the post."
+  ],
+  "course": "nursing",
+  "lesson": "Duty of care",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u17.js: Duty of care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

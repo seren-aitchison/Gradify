@@ -1,0 +1,48 @@
+{
+ "id": "nurs-after-incident",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Clinical incidents",
+ "title": "After a patient safety incident",
+ "caption": "Report near misses too: they reveal risks before anyone is hurt. Most incidents come from system factors, so the response focuses on learning.",
+ "alt": "A chain: make the patient safe and get help; be open with the patient and family (duty of candour); report and record the facts, without blame; take part in the review honestly and reflect; support colleagues who may be second victims.",
+ "description": [
+  "Make the patient safe and get help.",
+  "Be open: duty of candour.",
+  "Report and record the facts.",
+  "Take part in the review honestly.",
+  "Support colleagues involved: second victims."
+ ],
+ "terms": [
+  "Make the patient safe",
+  "duty of candour",
+  "Report and record",
+  "review",
+  "second victims",
+  "Near miss"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Make safe",
+   "note": "get help"
+  },
+  {
+   "label": "Be open",
+   "note": "duty of candour"
+  },
+  {
+   "label": "Report",
+   "note": "facts, no blame"
+  },
+  {
+   "label": "Review",
+   "note": "honestly; reflect"
+  },
+  {
+   "label": "Support",
+   "note": "second victims"
+  }
+ ]
+}

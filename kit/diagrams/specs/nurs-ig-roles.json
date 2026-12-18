@@ -1,0 +1,57 @@
+{
+ "id": "nurs-ig-roles",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Information governance",
+ "title": "Who owns information governance",
+ "caption": "Three named roles carry organisational responsibility, but every member of staff is responsible for handling information properly.",
+ "alt": "Three boxes: Caldicott Guardian (protects confidentiality, enables appropriate sharing); Senior Information Risk Owner (owns information risk); Data Protection Officer (advises on and monitors compliance). Beneath: every member of staff, with mandatory training.",
+ "description": [
+  "Caldicott Guardian.",
+  "Senior Information Risk Owner (SIRO).",
+  "Data Protection Officer (DPO).",
+  "Every member of staff."
+ ],
+ "terms": [
+  "Caldicott Guardian",
+  "Senior Information Risk Owner",
+  "Data Protection Officer",
+  "Every member of staff",
+  "mandatory training"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Caldicott Guardian",
+   "col": 0,
+   "row": 0,
+   "note": "confidentiality and sharing",
+   "colour": "a1"
+  },
+  {
+   "label": "SIRO",
+   "col": 1,
+   "row": 0,
+   "note": "owns information risk",
+   "colour": "a3"
+  },
+  {
+   "label": "DPO",
+   "col": 2,
+   "row": 0,
+   "note": "advises, monitors compliance",
+   "colour": "a5"
+  },
+  {
+   "label": "Everyone: handle information properly and complete training",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "good"
+  }
+ ]
+}

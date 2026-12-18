@@ -1,0 +1,46 @@
+{
+ "id": "nurs-current-impairment",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Professional misconduct",
+ "title": "Is fitness to practise impaired today?",
+ "caption": "Panels look forward, not just back. Honesty after an error, insight and remediation matter greatly.",
+ "alt": "A chain of questions: what happened; is the concern remediable; has it been remedied (training, reflection); does the registrant show insight; what is the risk of repetition; would public confidence require a finding anyway.",
+ "description": [
+  "Is the concern remediable?",
+  "Has it been remedied?",
+  "Insight.",
+  "Risk of repetition.",
+  "Public interest."
+ ],
+ "terms": [
+  "impaired",
+  "remediable",
+  "remedied",
+  "insight",
+  "risk of rep"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "What happened?"
+  },
+  {
+   "label": "Remediable?"
+  },
+  {
+   "label": "Remedied?",
+   "note": "training, reflection"
+  },
+  {
+   "label": "Insight?"
+  },
+  {
+   "label": "Risk of repetition?"
+  },
+  {
+   "label": "Public confidence?"
+  }
+ ]
+}

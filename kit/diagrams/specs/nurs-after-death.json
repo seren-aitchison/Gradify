@@ -1,0 +1,43 @@
+{
+ "id": "nurs-after-death",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "End-of-life law",
+ "title": "After a death",
+ "caption": "Registered nurses can verify an expected death if trained and authorised. Some deaths must go to the coroner or procurator fiscal.",
+ "alt": "A chain: verification of death by a trained, authorised registered nurse or doctor; certification of the cause by a doctor, scrutinised by a medical examiner in England and Wales; referral to the coroner or procurator fiscal if sudden, unexplained, violent, unnatural, in state detention or linked to care; care for the family and respect for cultural and religious wishes.",
+ "description": [
+  "Verification of death by trained, authorised registered nurses.",
+  "Certification by a doctor; medical examiner.",
+  "Coroner or procurator fiscal referral.",
+  "Respect cultural and religious wishes."
+ ],
+ "terms": [
+  "Verification of death",
+  "Certification",
+  "medical examiner",
+  "coroner",
+  "procurator fiscal",
+  "cultural and religious wishes"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Verify",
+   "note": "trained, authorised RN"
+  },
+  {
+   "label": "Certify",
+   "note": "doctor; medical examiner"
+  },
+  {
+   "label": "Refer if needed",
+   "note": "coroner or procurator fiscal"
+  },
+  {
+   "label": "Family",
+   "note": "cultural, religious wishes"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "nurs-standard-of-care-cases",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Duty of care",
+ "title": "The cases that set the standard of care",
+ "caption": "Inexperience doesn't lower the standard: it is set by the post. If you are unsure, seek help.",
+ "alt": "A chain of four cases: Donoghue v Stevenson (1932): a duty to take reasonable care for those you could foresee harming; Bolam (1957): acting in line with a responsible body of professional opinion; Bolitho (1998): that opinion must withstand logical analysis; Wilsher (1988): the standard is that of the post, not the person's experience.",
+ "description": [
+  "Donoghue v Stevenson [1932].",
+  "Bolam v Friern Hospital Management Committee [1957].",
+  "Bolitho v City and Hackney Health Authority [1998]: logical analysis.",
+  "Wilsher v Essex Area Health Authority [1988]: the standard of the post."
+ ],
+ "terms": [
+  "Donoghue v Stevenson",
+  "Bolam",
+  "responsible body of professional opinion",
+  "Bolitho",
+  "logical analysis",
+  "Wilsher",
+  "post"
+ ],
+ "kind": "chain",
+ "end": "the standard: a reasonably competent practitioner in that post",
+ "steps": [
+  {
+   "label": "Donoghue v Stevenson",
+   "note": "1932: a duty of reasonable care"
+  },
+  {
+   "label": "Bolam",
+   "note": "1957: a responsible body of opinion"
+  },
+  {
+   "label": "Bolitho",
+   "note": "1998: opinion must be logical"
+  },
+  {
+   "label": "Wilsher",
+   "note": "1988: standard of the post"
+  }
+ ]
+}

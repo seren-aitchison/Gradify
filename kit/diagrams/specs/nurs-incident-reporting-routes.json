@@ -1,0 +1,59 @@
+{
+ "id": "nurs-incident-reporting-routes",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Clinical incidents",
+ "title": "Where incidents are reported",
+ "caption": "Report locally first. Some incidents must also go to external bodies.",
+ "alt": "Top: the local reporting system, feeding LFPSE nationally, with organisations responding under PSIRF in England. Below, external routes: HSE under RIDDOR; MHRA Yellow Card for medicines and devices; the coroner.",
+ "description": [
+  "Local system; LFPSE nationally.",
+  "PSIRF (2022) sets the response.",
+  "RIDDOR to the HSE.",
+  "Yellow Card to the MHRA.",
+  "The coroner."
+ ],
+ "terms": [
+  "Learn from Patient Safety Events",
+  "Patient Safety Incident Response Framework",
+  "RIDDOR",
+  "Yellow Card",
+  "coroner"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Local system → LFPSE",
+   "col": 0,
+   "row": 0,
+   "cs": 3,
+   "note": "response under PSIRF (England)",
+   "colour": "a1"
+  },
+  {
+   "label": "HSE: RIDDOR",
+   "col": 0,
+   "row": 1,
+   "note": "certain injuries, dangerous occurrences",
+   "colour": "a4"
+  },
+  {
+   "label": "MHRA: Yellow Card",
+   "col": 1,
+   "row": 1,
+   "note": "medicines, devices",
+   "colour": "a3"
+  },
+  {
+   "label": "Coroner",
+   "col": 2,
+   "row": 1,
+   "note": "deaths that must be referred",
+   "colour": "a5"
+  }
+ ]
+}

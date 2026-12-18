@@ -1,0 +1,49 @@
+{
+ "id": "nurs-rights-types",
+ "renderer": "layers",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Human rights",
+ "title": "Absolute, limited and qualified rights",
+ "caption": "Qualified rights can be interfered with only if the interference is lawful, pursues a legitimate aim, and is necessary and proportionate.",
+ "alt": "Three layers from strongest protection down: absolute rights (Article 3: never limited); limited rights (Article 5: only in set circumstances such as lawful detention); qualified rights (Articles 8 and 9: may be interfered with if lawful, legitimate, necessary and proportionate).",
+ "description": [
+  "Absolute: Article 3.",
+  "Limited: Article 5, such as lawful detention under mental health law.",
+  "Qualified: Articles 8 and 9, if lawful, legitimate aim, necessary and proportionate."
+ ],
+ "terms": [
+  "Absolute",
+  "Article 3",
+  "Limited",
+  "Article 5",
+  "Qualified",
+  "Article 8",
+  "necessary and proportionate"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "expect": [
+  "Absolute",
+  "Limited",
+  "Qualified"
+ ],
+ "arrowLabel": "more room for lawful interference",
+ "items": [
+  {
+   "label": "Absolute",
+   "detail": "Article 3: never limited",
+   "colour": "bad"
+  },
+  {
+   "label": "Limited",
+   "detail": "Article 5: only in set circumstances, such as lawful detention",
+   "colour": "a4"
+  },
+  {
+   "label": "Qualified",
+   "detail": "Articles 8, 9: lawful, legitimate, necessary, proportionate",
+   "colour": "a1"
+  }
+ ]
+}

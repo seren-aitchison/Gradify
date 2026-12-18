@@ -1,0 +1,58 @@
+{
+ "id": "nurs-advance-instruments",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Advance decisions",
+ "title": "Advance decisions and related documents",
+ "caption": "Only an advance decision or an attorney can refuse treatment for the person. An advance decision can only refuse, never demand.",
+ "alt": "Four boxes. Advance decision to refuse treatment: legally binding if valid and applicable. Advance statement: wishes and preferences, not binding but must be considered. Lasting power of attorney (health and welfare): an attorney decides, registered with the Office of the Public Guardian. ReSPECT and DNACPR: clinical recommendations, not advance decisions.",
+ "description": [
+  "Advance decision: binding if valid and applicable.",
+  "Advance statement: not legally binding.",
+  "Lasting power of attorney (health and welfare): registered with the Office of the Public Guardian.",
+  "ReSPECT and DNACPR are clinical recommendations."
+ ],
+ "terms": [
+  "Advance statement",
+  "not legally binding",
+  "Lasting power of attorney",
+  "Office of the Public Guardian",
+  "ReSPECT",
+  "DNACPR"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Advance decision",
+   "col": 0,
+   "row": 0,
+   "note": "refuses specified treatment; binding if valid and applicable",
+   "colour": "a5"
+  },
+  {
+   "label": "Advance statement",
+   "col": 1,
+   "row": 0,
+   "note": "wishes, preferences; not binding but considered",
+   "colour": "a3"
+  },
+  {
+   "label": "LPA (health and welfare)",
+   "col": 0,
+   "row": 1,
+   "note": "an attorney decides; registered with the OPG",
+   "colour": "a1"
+  },
+  {
+   "label": "ReSPECT, DNACPR",
+   "col": 1,
+   "row": 1,
+   "note": "clinical recommendations, not advance decisions",
+   "colour": "muted"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "nurs-protected-disclosure",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u17",
+ "lesson": "Whistleblowing",
+ "title": "What makes a disclosure protected",
+ "caption": "You don't need to be right, only to hold a reasonable belief. Any clause that tries to stop a protected disclosure is void.",
+ "alt": "A chain: information the worker reasonably believes shows wrongdoing (a crime, a breach of legal obligation, a miscarriage of justice, danger to health and safety, environmental damage, or concealment); a reasonable belief it is in the public interest; disclosed to the employer or a prescribed person such as the NMC or CQC; protected from detriment and dismissal.",
+ "description": [
+  "Reasonably believes the information shows wrongdoing.",
+  "In the public interest.",
+  "To the employer or a prescribed person (NMC, CQC).",
+  "Protected from detriment and dismissal."
+ ],
+ "terms": [
+  "reasonably believes",
+  "public interest",
+  "employer",
+  "prescribed person",
+  "detr",
+  "Public Interest Disclosure Act 1998"
+ ],
+ "kind": "chain",
+ "end": "a grievance about your own employment is different: use the grievance procedure",
+ "steps": [
+  {
+   "label": "Wrongdoing",
+   "note": "reasonably believed"
+  },
+  {
+   "label": "Public interest"
+  },
+  {
+   "label": "Right recipient",
+   "note": "employer, or NMC/CQC"
+  },
+  {
+   "label": "Protected",
+   "note": "from detriment, dismissal"
+  }
+ ]
+}
