@@ -9,6 +9,7 @@
 import { LEVELS } from "../curriculum/levels.js";
 import { studying, choose, forget } from "../core/studying.js";
 import { esc } from "../core/text.js";
+import { icon } from "../core/icons.js";
 
 
 const specHref = (key) => `/explore.html#/spec/${encodeURIComponent(key)}`;
@@ -38,12 +39,16 @@ export function pickerOptions(g, { level, subject = null }) {
   return [...by.values()].sort((a, b) => order[a.kind] - order[b.kind] || a.board.localeCompare(b.board));
 }
 
+// each level's icon and colour on the first step (knowt-style tiles; the word carries the meaning, the colour only helps)
+const LOOK = { gcse: ["pencil", "#4641ff"], "a-level": ["book", "#c2338f"], scotland: ["landmark", "#0a7fa8"], international: ["globe", "#0f8a5f"],
+  vocational: ["cog", "#c2570c"], university: ["cap", "#7a3fd1"], professional: ["briefcase", "#a8650a"], school: ["backpack", "#d13b4c"] };
+
 const CSS = `
 .sp{border:1.5px solid var(--line-strong,var(--line,#ddd));border-radius:12px;padding:18px;background:rgba(var(--surface-rgb,255,255,255),.92);text-align:left;margin:0 0 20px}
 .sp h2{margin:0 0 4px;font-size:clamp(20px,4.6vw,26px);letter-spacing:-.01em}
 .sp>p{margin:0 0 12px;color:var(--mute,#666);font-size:15px}
 .sp-mine{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
-.sp-mine a{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 6px 0 14px;border-radius:999px;background:var(--a,#4641ff);color:#fff;text-decoration:none;font:600 14px var(--sans,inherit)}
+.sp-mine a{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 6px 0 14px;border-radius:12px;background:var(--a,#4641ff);color:#fff;text-decoration:none;font:600 14px var(--sans,inherit)}
 .sp-mine button{border:0;background:rgba(255,255,255,.22);color:#fff;width:28px;height:28px;border-radius:99px;cursor:pointer;font-size:15px;line-height:1}
 .sp-crumbs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 10px;font-size:14px;color:var(--mute,#666)}
 .sp-crumbs button{border:0;background:none;padding:6px 2px;color:var(--fg,#111);text-decoration:underline;cursor:pointer;font:inherit}
@@ -58,7 +63,26 @@ const CSS = `
 .sp-more{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin:14px 0 0;font-size:14px}.sp-more a{display:inline-flex;align-items:center;min-height:24px;padding:2px 0}
 .sp-more a{color:var(--fg,#111)}
 .sp-wait{color:var(--mute,#666);font-size:14px;padding:8px 0}
-:root[data-theme="dark"] .sp-tag{color:#9fd88a}`;
+:root[data-theme="dark"] .sp-tag{color:#9fd88a}
+.sp-opt{background:rgb(var(--surface-rgb,255,255,255));border-width:1px;box-shadow:0 2px 0 var(--gl-line-ledge,rgba(0,0,0,.08));transition:transform .15s,border-color .15s,box-shadow .15s}
+.sp-opt:hover,.sp-opt:focus-visible{border-color:var(--k,var(--a,#4641ff));transform:translateY(-2px);box-shadow:0 4px 0 color-mix(in srgb,var(--k,#4641ff) 35%,transparent)}
+.sp-opt:active{transform:translateY(1px);box-shadow:0 0 0 transparent}
+.sp-lv{grid-template-columns:44px 1fr;grid-template-rows:auto auto;column-gap:12px;align-items:center;min-height:76px;padding:14px 16px}
+.sp-lv .sp-ic{grid-row:1/3;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;color:var(--k);background:color-mix(in srgb,var(--k) 13%,transparent)}
+.sp-lv .sp-ic svg{width:22px;height:22px}
+.sp-lv b{align-self:end;font-size:16px;font-weight:650}.sp-lv small{align-self:start}
+:root[data-theme="dark"] .sp-lv .sp-ic{color:color-mix(in srgb,var(--k) 55%,#fff);background:color-mix(in srgb,var(--k) 26%,transparent)}
+.sp-browse{gap:8px 10px;margin-top:26px;padding-top:18px;border-top:1px solid color-mix(in srgb,var(--fg,#111) 8%,transparent)}.sp-browse span{margin-right:4px;color:var(--mute,#555);font-size:13.5px;font-weight:600}
+.sp-browse a{min-height:34px;padding:0 13px;border-radius:12px;background:color-mix(in srgb,var(--g-accent,#4641ff) 9%,transparent);color:color-mix(in srgb,var(--g-accent,#4641ff) 82%,#111);font-size:13.5px;font-weight:650;text-decoration:none;transition:background .15s,transform .15s}
+.sp-browse a:hover{background:color-mix(in srgb,var(--g-accent,#4641ff) 16%,transparent);transform:translateY(-1px)}.sp-browse a:active{transform:translateY(1px)}
+.sp-browse a:focus-visible{outline:3px solid var(--g-accent,#4641ff);outline-offset:2px}
+.sp-browse a:nth-of-type(2){background:color-mix(in srgb,#0f8a6b 11%,transparent);color:#0b6b53}.sp-browse a:nth-of-type(3){background:color-mix(in srgb,#c4490a 11%,transparent);color:#9a3a08}.sp-browse a:nth-of-type(4){background:color-mix(in srgb,#c22a63 10%,transparent);color:#a3204f}
+:root[data-theme="dark"] .sp-browse a{color:#c9c7ff}:root[data-theme="dark"] .sp-browse a:nth-of-type(2){color:#7fe0c3}:root[data-theme="dark"] .sp-browse a:nth-of-type(3){color:#ffb48a}:root[data-theme="dark"] .sp-browse a:nth-of-type(4){color:#ff9cc0}
+@media (prefers-reduced-motion:reduce){.sp-browse a{transition:none}.sp-browse a:hover,.sp-browse a:active{transform:none}}
+@media (min-width:900px){.sp-pane>.sp-grid:has(.sp-lv){grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}}
+@media (max-width:640px){.sp-pane>.sp-grid:has(.sp-lv){grid-template-columns:1fr 1fr;gap:8px}.sp-lv{grid-template-columns:1fr;grid-template-rows:auto;row-gap:6px;align-items:start;min-height:0;padding:12px}.sp-lv .sp-ic{grid-row:auto;width:34px;height:34px;border-radius:10px}.sp-lv .sp-ic svg{width:18px;height:18px}.sp-lv b{font-size:15px;line-height:1.2}.sp-lv small{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:12.5px;line-height:1.35}}
+@media (max-width:640px){.sp-lv{grid-template-columns:28px 1fr;align-items:center;column-gap:10px;min-height:52px;padding:8px 12px}.sp-lv .sp-ic{width:28px;height:28px;border-radius:8px}.sp-lv .sp-ic svg{width:16px;height:16px}.sp-lv b{align-self:center;font-size:14.5px}.sp-lv small{display:none}}
+@media (prefers-reduced-motion:reduce){.sp-opt{transition:none}.sp-opt:hover,.sp-opt:active{transform:none}}`;
 
 export function mountStudyPicker(el, { title = "What are you studying?", sub = "Pick your level, subject and exam board to see exactly what's on your specification, and the lessons for each part.", more = true } = {}) {
   if (!el) return;
@@ -66,7 +90,7 @@ export function mountStudyPicker(el, { title = "What are you studying?", sub = "
   let level = null, subject = null, subjectName = "";
   const mine = () => { const list = studying(); return list.length ? `<div class="sp-mine" aria-label="Your courses">${list.map((x) => `<a href="${esc(specHref(x.spec))}">${esc(x.name)}<button type="button" data-forget="${esc(x.spec)}" aria-label="Remove ${esc(x.name)} from your courses">×</button></a>`).join("")}</div>` : ""; };
   const crumbs = () => level ? `<nav class="sp-crumbs" aria-label="Your choices"><button type="button" data-to="levels">All levels</button>›${subject ? `<button type="button" data-to="subjects">${esc(LEVELS.find((l) => l.key === level).name)}</button>›<span aria-current="step">${esc(subjectName)}</span>` : `<span aria-current="step">${esc(LEVELS.find((l) => l.key === level).name)}</span>`}</nav>` : "";
-  const moreHtml = more ? `<p class="sp-more">Or browse: <a href="/explore.html#/subjects">by subject</a><a href="/explore.html#/boards">by exam board</a><a href="/explore.html#/countries">by country</a><a href="/explore.html#/pathways">everything</a></p>` : "";
+  const moreHtml = more ? `<p class="sp-more sp-browse"><span>Or browse</span><a href="/explore.html#/subjects">By subject</a><a href="/explore.html#/boards">By exam board</a><a href="/explore.html#/countries">By country</a><a href="/explore.html#/pathways">Everything</a></p>` : "";
   const frame = (inner, step) => {
     el.innerHTML = `<section class="sp" aria-labelledby="sp-h"><h2 id="sp-h">${esc(title)}</h2><p>${esc(sub)}</p>${mine()}${crumbs()}<div class="sp-pane" aria-live="polite" data-step="${step}">${inner}</div>${moreHtml}</section>`;
     el.querySelectorAll("[data-forget]").forEach((b) => b.addEventListener("click", (e) => { e.preventDefault(); forget(b.dataset.forget); draw(); }));
@@ -75,7 +99,7 @@ export function mountStudyPicker(el, { title = "What are you studying?", sub = "
   const focusPane = () => el.querySelector(".sp-pane .sp-opt, .sp-pane input")?.focus({ preventScroll: true });
   async function draw(moved = false) {
     if (!level) {
-      frame(`<div class="sp-grid">${LEVELS.map((l) => `<button type="button" class="sp-opt" data-level="${l.key}"><b>${esc(l.name)}</b><small>${esc(l.sub)}</small></button>`).join("")}</div>`, "level");
+      frame(`<div class="sp-grid">${LEVELS.map((l) => `<button type="button" class="sp-opt sp-lv" data-level="${l.key}" style="--k:${(LOOK[l.key] || ["", "#4641ff"])[1]}">${LOOK[l.key] ? `<span class="sp-ic">${icon(LOOK[l.key][0])}</span>` : ""}<b>${esc(l.name)}</b><small>${esc(l.sub)}</small></button>`).join("")}</div>`, "level");
       el.querySelectorAll("[data-level]").forEach((b) => b.addEventListener("click", () => { level = b.dataset.level; draw(true); }));
       // warm the catalogue as soon as the student shows interest
       el.querySelector(".sp-grid").addEventListener("pointerover", () => loadGraph(), { once: true });

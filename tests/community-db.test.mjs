@@ -1,6 +1,6 @@
 // Community (supabase/migrations/20261119120000_community_and_more_tools.sql) against a real PostgreSQL: profiles are
 // private, chats refuse links and contact details, groups are members-only, three reports hide a message, help
-// requests go only to tutors and mentors, and the leaderboards show only who they should.
+// requests go only to tutors and mentors, and the shared week shows only your own row and an unnamed total.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readdir, readFile } from "node:fs/promises";
@@ -76,13 +76,17 @@ test("community: profiles, chats, groups, reports, help and leaderboards", async
   assert.equal(f.display_name, "Ben");
   await as(A, `insert into public.follows (followee) values ('${B}')`);
   await d.sql(`insert into public.activity (user_id, kind, xp) values ('${A}', 'review', 30), ('${B}', 'review', 50), ('${C}', 'review', 90)`);
-  const friends = (await as(A, "select * from public.leaderboard('friends')")).filter((x) => x.display_name);
-  assert.deepEqual(friends.map((x) => [x.display_name, Number(x.xp_week), x.me]), [["Ben", 50, false], ["Ann", 30, true]]);
-  const school = (await as(A, "select * from public.leaderboard('school')")).filter((x) => x.display_name);
-  assert.equal(school.length, 4, "everyone at the same school");
+  // the shared week: your own row with your name, and everyone else added together with none (20261231130000)
+  const week = (rows) => rows.map((x) => [x.display_name, Number(x.xp_week), x.me]);
+  assert.deepEqual(week(await as(A, "select * from public.leaderboard('friends')")), [["Ann", 30, true], [null, 50, false]]);
+  const school = await as(A, "select * from public.leaderboard('school')");
+  assert.equal(school.filter((x) => x.display_name).length, 1, "nobody else's name, even at the same school");
+  const others = () => as(A, "select * from public.leaderboard('school')").then((r) => Number(r.find((x) => !x.me)?.xp_week ?? 0));
+  const before = await others();
+  assert.ok(before >= 140, "everyone else at the school, added together");
   await as(C, "update public.community_profiles set on_leaderboards = false");
-  assert.ok(!(await as(A, "select * from public.leaderboard('school')")).some((x) => x.display_name === "Cat"), "opting out hides you");
-  assert.equal((await as(D, "select * from public.leaderboard('friends')")).filter((x) => x.display_name).length, 1, "no friends: just you");
+  assert.equal(await others(), before - 90, "opting out takes you out of the total");
+  assert.deepEqual((await as(D, "select * from public.leaderboard('friends')")).map((x) => x.me), [true], "no friends: just you");
 
   // notebook pages are tool items now
   await as(A, "insert into public.tool_items (id, kind, title, body) values ('n1abc', 'note', 'Page', '{}')").catch(() => {});

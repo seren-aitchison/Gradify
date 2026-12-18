@@ -5,6 +5,7 @@ import { SITES, nameHtml, accentOf, pathOf } from "./site.js";
 import { KINDS, SITES_CONTENT } from "./site-content.js";
 import { icon } from "./icons.js";
 import { ink } from "./colour.js";
+import { applyHarmony } from "./harmony.js";
 import { modelOf } from "../models/index.js";
 import { applyPrefs } from "../data/profile.js";
 import { trackView } from "./analytics.js";
@@ -32,6 +33,8 @@ export function renderHome(el, siteName) {
   const site = SITES.find((s) => s.n === siteName), c = SITES_CONTENT[siteName];
   if (!site || !c) return;
   trackView(site.n);
+  // every site colours its page from its brand colour's harmonies (harmony: false in kit/core/sites.js opts one out)
+  if (site.harmony !== false) applyHarmony(document.body, `#${site.c}`);
   // the footer (Privacy, Terms and the rest) is written into every page: scripts/sync-headers.mjs
   const k = KINDS[c.kind], model = modelOf(siteName);
   const who = (site.who || "learners").replace(/^./, (x) => x.toLowerCase());
@@ -50,7 +53,7 @@ export function renderHome(el, siteName) {
     `<section class="sm-continue" hidden></section>`,
     // the subject's 3D icon set, floating (kit/core/glass-icons.js)
     `<section class="sm-iconbar" aria-hidden="true"><div class="g3d-cluster sm-cluster"></div></section>`,
-    section("how", fill(k.stepsTitle), "", `<ol class="sm-steps">${(() => { const used = new Set(); return k.steps.map(([t, d]) => { let a = artFor(`${t} ${d}`, ""); if (!a || used.has(a)) a = ["lesson", "cards", "progress", "path", "plan", "target"].find((x) => !used.has(x)); used.add(a); return a; }); })().map((a, i) => [a, ...k.steps[i]]).map(([a, t, d], i) => `<li class="glass">${art(a, { cls: "sm-art" })}<em>${i + 1}</em><b>${fill(t)}</b><p>${fill(d)}</p></li>`).join("")}</ol>`),
+    section("how", fill(k.stepsTitle), "", `<ol class="sm-steps" tabindex="0" aria-label="${fill(k.stepsTitle)}">${(() => { const used = new Set(); return k.steps.map(([t, d]) => { let a = artFor(`${t} ${d}`, ""); if (!a || used.has(a)) a = ["lesson", "cards", "progress", "path", "plan", "target"].find((x) => !used.has(x)); used.add(a); return a; }); })().map((a, i) => [a, ...k.steps[i]]).map(([a, t, d], i) => `<li class="glass">${art(a, { cls: "sm-art" })}<em>${i + 1}</em><b>${fill(t)}</b><p>${fill(d)}</p></li>`).join("")}</ol>`),
 
     // sites with a 3D model get a section for it
     model ? `<section class="sm-sec sm-3d glass"><div><span class="sm-kicker">New · 3D model</span><h2>${esc(model.title)}</h2><p>${esc(model.blurb)}</p><div class="sub-ctas"><a class="btn btn-light lg" href="3d.html"><span>Open ${esc(model.nav)}</span> <span aria-hidden="true">→</span></a></div></div><a class="sm-3d-art" href="3d.html" aria-label="Open the 3D model"><picture><source type="image/avif" srcset="${pv(model, "avif")}" sizes="(max-width: 760px) 100vw, 50vw"><img src="../kit/models/previews/${model.file.replace(".js", ".webp")}" srcset="${pv(model, "webp")}" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" decoding="async"></picture><span></span></a></section>` : "",

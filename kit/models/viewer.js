@@ -220,6 +220,7 @@ export async function mountModel(root, siteName, model, opts = {}) {
   root.classList.add("mv"); if (studio) root.classList.add("mv-studio");
   root.innerHTML = `
     <div class="mv-top-row">
+      <div class="mv-stage-col">
       <div class="mv-stage">
         ${opts.poster ? `<picture class="mv-poster" aria-hidden="true"><source type="image/avif" srcset="${opts.poster}-1920.avif 1920w, ${opts.poster}-3840.avif 3840w" sizes="100vw"><img src="${opts.poster}.webp" srcset="${opts.poster}-1920.webp 1920w, ${opts.poster}-3840.webp 3840w" sizes="100vw" alt="" fetchpriority="high"></picture><span class="mv-loading">Loading the 3D model…</span>` : ""}
         <canvas class="mv-canvas" aria-label="${esc(model.title)}: a 3D model. Drag to turn, scroll or pinch to zoom, double-click to fly in, click a part to learn about it."></canvas>
@@ -230,6 +231,7 @@ export async function mountModel(root, siteName, model, opts = {}) {
         <div class="mv-zoom" role="group" aria-label="Zoom"><button type="button" data-zoom="in" aria-label="Zoom in">+</button><button type="button" data-zoom="out" aria-label="Zoom out">−</button><button type="button" data-zoom="reset" aria-label="Reset the view">⟲</button></div>
         <div class="mv-views">${Object.keys(model.views || {}).map((v) => `<button type="button" data-view="${esc(v)}">${esc(v)}</button>`).join("")}</div>
         <p class="mv-hint">Drag to turn · scroll or pinch to zoom · double-click to fly in</p>
+      </div>
         ${model.credit ? `<p class="mv-credit">${esc(model.credit)} <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p>` : ""}
       </div>
       <aside class="mv-side">
@@ -399,6 +401,51 @@ export async function mountModel(root, siteName, model, opts = {}) {
     p.objs.forEach((m) => { m.userData.home = m.position.clone(); });
     p.meshes.forEach((m) => { m.userData.mat = m.material; });
   }
+
+  // ---------- framing ----------
+  // The starting view keeps the model's own angle and target, but the camera's distance is worked out from the
+  // model itself and the stage's shape, so the whole model is in view (clear of the buttons along the top and
+  // bottom) on any screen: wide, square or a phone held upright. Points sampled from every mesh, not the bounding
+  // box, so a long, angled model isn't framed for corners it doesn't have.
+  const samples = [];
+  body.traverse((o) => {
+    const pos = o.geometry?.attributes?.position;
+    if (!pos || !(o.isMesh || o.isLine)) return;   // not points: star fields and drifting particles are scenery, not the model
+    if (o.isInstancedMesh) { const b = new THREE.Box3().setFromObject(o); for (const x of [b.min.x, b.max.x]) for (const y of [b.min.y, b.max.y]) for (const z of [b.min.z, b.max.z]) samples.push(V(x, y, z)); return; }
+    const step = Math.max(1, Math.floor(pos.count / 300));
+    for (let i = 0; i < pos.count; i += step) samples.push(new THREE.Vector3().fromBufferAttribute(pos, i).applyMatrix4(o.matrixWorld));
+  });
+  const designed = { pos: [...cam.pos], max: cam.max };
+  let userMoved = false;
+  // the space the stage's own buttons leave free, as fractions of the half-height (1 = the edge)
+  function freeSpace() {
+    const st = $(".mv-stage").getBoundingClientRect(), half = Math.max(1, st.height / 2);
+    const grp = $(".mv-groups").getBoundingClientRect(), views = $(".mv-views"), bottomEl = views.children.length ? views : $(".mv-hint");
+    const top = grp.height ? (grp.bottom - st.top + 10) : 16, bottom = st.bottom - bottomEl.getBoundingClientRect().top + 10;
+    return { up: Math.max(0.5, 1 - top / half), down: Math.max(0.5, 1 - bottom / half), side: 0.9 };
+  }
+  // how far back the camera has to be, looking from `dir` at `target`, for every sample to be in the free space
+  function fitDistance(target, dir) {
+    if (!samples.length) return 0;
+    const tanV = Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2), tanH = tanV * camera.aspect, free = freeSpace();
+    const fwd = dir.clone().negate(), right = new THREE.Vector3().crossVectors(fwd, camera.up).normalize(), up = new THREE.Vector3().crossVectors(right, fwd);
+    let need = 0; const v = new THREE.Vector3();
+    for (const p of samples) {
+      v.subVectors(p, target); const x = Math.abs(v.dot(right)), y = v.dot(up), z = v.dot(fwd);
+      need = Math.max(need, x / (tanH * free.side) - z, y > 0 ? y / (tanV * free.up) - z : -y / (tanV * free.down) - z);
+    }
+    return need;
+  }
+  // the home view: the designed one, moved back if the model wouldn't fit, or in if it would sit small in the middle
+  function fitHome() {
+    const target = V(...cam.target), off = V(...designed.pos).sub(target), d0 = off.length(), need = fitDistance(target, off.clone().normalize());
+    if (!need) return;
+    const d = need > d0 ? need : d0 > need * 1.45 ? need * 1.2 : d0;
+    cam.pos = target.clone().add(off.setLength(d)).toArray();
+    cam.max = Math.max(designed.max, d * 1.6); controls.maxDistance = cam.max;
+    if (!userMoved) camera.position.set(...cam.pos);
+  }
+  controls.addEventListener("start", () => { userMoved = true; });
 
   // ---------- state ----------
   const state = { visible: new Set(Object.keys(G).filter((g) => !G[g].off)), selected: null, hovered: null, explode: 0, motion: !reduce, labels: false, spin: false, quiz: null, tab: Object.keys(G)[0] };
@@ -640,6 +687,7 @@ export async function mountModel(root, siteName, model, opts = {}) {
     else { res.ceiling = maxPixelRatio(tier, r.width, r.height); composer.setPixelRatio(res.ratio); }
     composer.setSize(r.width, r.height);
     camera.aspect = r.width / Math.max(1, r.height); camera.updateProjectionMatrix();
+    if (!userMoved && !tween) fitHome();
   }
   // without a GPU (SwiftShader, llvmpipe, a VM) every pixel is drawn by the CPU: draw at 1x
   const software = (() => { try { const gl = renderer.getContext(), d = gl.getExtension("WEBGL_debug_renderer_info"); return /swiftshader|llvmpipe|softpipe|software|basic render/i.test(String(gl.getParameter(d ? d.UNMASKED_RENDERER_WEBGL : gl.RENDERER))); } catch { return false; } })();

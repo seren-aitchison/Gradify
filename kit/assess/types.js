@@ -30,7 +30,7 @@ export const shuffle = (a, seed) => { const r = seeded(seed); a = [...a]; for (l
 const choice = {
   render(Q, ctx) {
     const opts = Q.type === "tf" ? Q.options : shuffle(Q.options, ctx.key);
-    return `<div class="aq-opts" role="group" aria-label="Answer options">${opts.map((o) => `<button type="button" data-v="${esc(o.text)}" aria-pressed="false">${inline(o.text)}</button>`).join("")}</div>`;
+    return `<div class="aq-opts" role="group" aria-label="Answer options">${opts.map((o) => `<button type="button" data-v="${esc(o.text)}" aria-pressed="false"><span class="aq-ot">${inline(o.text)}</span></button>`).join("")}</div>`;
   },
   wire(box, Q, emit) {
     box.querySelectorAll(".aq-opts button").forEach((b) => b.addEventListener("click", () => {

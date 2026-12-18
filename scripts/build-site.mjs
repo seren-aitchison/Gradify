@@ -24,7 +24,7 @@ export const PUBLISH = {
     ".nojekyll", "CNAME", "404.html", "index.html", "app.html", "journey.html", "explore.html", "privacy.html", "terms.html", "quality.html", "pricing.html", "status.html", "ai-usage.html",
     "robots.txt", "favicon.ico", "sitemap.xml", "manifest.webmanifest", "sw.js", "gradify.config.js",
     // search pages and files written by scripts/build-seo.mjs (the IndexNow key file proves the site owns the key)
-    "about.html", "ambassadors.html", "site-map.html", "llms.txt", "llms-full.txt", "feed.xml", "send.html", "pack.html", "proof.html", "household.html", "institution.html", "verify.html", "community-policy.html", "e0ae881afb2339548688d1f7ff91a66c.txt",
+    "about.html", "ambassadors.html", "teachers.html", "site-map.html", "llms.txt", "llms-full.txt", "feed.xml", "send.html", "pack.html", "proof.html", "household.html", "institution.html", "verify.html", "community-policy.html", "e0ae881afb2339548688d1f7ff91a66c.txt",
   ],
   // folders published whole, apart from EXCLUDE.inside. Sub-site folders (lawgradify/, medgradify/ …) are matched by
   // name and must each be registered in kit/core/site.js.
@@ -44,6 +44,9 @@ export const EXCLUDE = {
     ".gitignore": "repository settings",
     ".mcp.json": "Claude Code MCP server settings",
     "README.md": "repository documentation",
+    "ios": "the iPhone app's Xcode project and Swift (docs/APPLE-APP-PLAN.md), built with Xcode, not the website",
+    "capacitor.config.json": "the iPhone and Android app wrapper's settings (scripts/build-app.mjs, docs/APP-STORE.md), not the website",
+    "extension": "the Chrome extension: packaged and published through the Chrome Web Store, not the website",
     "docs": "internal documentation, plans and audit records",
     "campaign": "marketing: ad copy, video scripts and ad creatives",
     "scripts": "operational and deployment scripts",
@@ -103,6 +106,7 @@ export function classify(files) {
   return { publish, excluded, unclassified: [...unclassified].sort() };
 }
 
+import { aasa } from "./aasa.mjs";
 export async function build(out, { root = REPO, files = tracked(root) } = {}) {
   const { publish, unclassified } = classify(files);
   if (unclassified.length) throw new Error(`not in the allowlist or the exclusions: ${unclassified.join(", ")}. Add each to PUBLISH or EXCLUDE in scripts/build-site.mjs`);
@@ -115,6 +119,8 @@ export async function build(out, { root = REPO, files = tracked(root) } = {}) {
     if (f !== "sw.js") digests.push([f, createHash("sha256").update(await readFile(join(out, f))).digest("hex")]);
   }
   for (const [f, hash] of await bundlePages(out, { root, publish, evalOf })) digests.push([f, hash]);
+  // universal links: only with a real Apple Team ID (scripts/aasa.mjs); never a placeholder
+  const link = aasa(); if (link) { await mkdir(join(out, ".well-known"), { recursive: true }); await writeFile(join(out, ".well-known", "apple-app-site-association"), link); digests.push([".well-known/apple-app-site-association", createHash("sha256").update(link).digest("hex")]); }
   await stampServiceWorker(out, deployVersion(digests));
   return publish;
 }

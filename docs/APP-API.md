@@ -41,6 +41,8 @@ Request bodies are documented at the top of each function (`supabase/functions/c
   `study-pack` again for the same deck. Sending exactly the same notes again returns a copy of the saved pack with
   `reused: true`, free.
 
+**Study tools.** `POST {SUPABASE_URL}/functions/v1/study-tools` with `{ mode: "summarise" | "predict" | "exam" | "podcast" | "rewrite" | "gaps", text, ...options }` (options are listed at the top of `supabase/functions/study-tools/index.ts`) returns `{ result, model, usage }`. The result shapes are `SCHEMAS` in `supabase/functions/_shared/tools.js`; `clean()` there guarantees bounded, typed results, so a client can render them without defending against malformed output. All six count against one `tools` allowance. Refusals are the same as above.
+
 Every successful reply carries the learner's position:
 
 ```json

@@ -315,7 +315,7 @@ export function welcomeHtml(name) {
     <div class="cp-welcome-copy">
       <span class="kicker">Welcome to Gradify</span>
       <h2>${name ? `Let's make your first study pack, ${esc(name)}.` : "Let's make your first study pack."}</h2>
-      <p class="sub">Bring one lecture's notes. In about a minute you'll have flashcards checked against what you wrote, and Gradify will plan when to revise them.</p>
+      <p class="sub">One lecture's notes in. Checked practice out, in about a minute.</p>
       <div class="start-cards">
         <a class="start-card primary" href="#/new"><span class="start-icon" aria-hidden="true">${icon("upload")}</span><b>Upload your notes</b><span>A PDF, a .txt file, or paste them in. One topic at a time works best.</span></a>
         <a class="start-card" href="#/new/sample"><span class="start-icon" aria-hidden="true">${icon("sparkles")}</span><b>Try it with sample notes</b><span>Notes on the cardiac cycle. See a whole pack in 30 seconds.</span></a>

@@ -128,7 +128,7 @@ a { color: inherit; }
   background: var(--inset);
   border: 1px solid rgba(var(--ink-rgb), .05);
   box-shadow: inset 0 1px 2px rgba(0, 0, 0, .35);
-  border-radius: 999px;
+  border-radius: 12px;
 }
 /* ---------- Liquid glass: thick glossy rim, specular top, coloured light underneath ---------- */
 .lg, .btn:not(.lg) {
@@ -163,7 +163,7 @@ a { color: inherit; }
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   font: 600 15px var(--sans); text-decoration: none; cursor: pointer;
-  padding: 13px 24px; border-radius: 999px;
+  padding: 13px 24px; border-radius: 12px;
   transition: transform .15s;
 }
 .btn:hover { transform: translateY(-1px); }
@@ -213,13 +213,13 @@ a { color: inherit; }
 .badge {
   display: inline-flex; align-items: center; gap: 6px;
   font: 500 12px var(--sans); white-space: nowrap;
-  padding: 3px 10px; border-radius: 999px;
+  padding: 3px 10px; border-radius: 12px;
   color: var(--fg); background: rgba(var(--ink-rgb), .06); border: 1px solid var(--line-strong);
 }
 .badge .spark { width: 8px; height: 8px; border-radius: 50%; background: conic-gradient(#4641ff, #f055dd, #ff5600, #ffc002, #40d4b1, #4641ff); }
 .pill-white, .pill-dark {
   display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;
-  font: 600 13px var(--sans); padding: 5px 12px; border-radius: 999px;
+  font: 600 13px var(--sans); padding: 5px 12px; border-radius: 12px;
 }
 .pill-white { background: var(--invert-bg); color: var(--invert-fg); box-shadow: 0 4px 14px -6px rgba(0, 0, 0, .5); }
 .pill-dark { background: rgba(var(--sink-rgb), .3); color: var(--mute); border: 1px solid var(--line); font-weight: 500; }
@@ -369,7 +369,7 @@ header.bar.glass, header.sub-nav.glass {
    ISLANDS in scripts/theme-tokens.mjs. */
 :root:not([data-theme="dark"]) :is(.earth-map, .tree-wrap, .isle3d, .forest, .fs-key, .mv-stage, .mv-studio, .sm-3d-art, .tablet, .shot-frame,
   .vc-stage, .vc-timeline, .vc-props, .holo, .spotlight, .bi-stage, .mv-labels, .mv-tip, .mv-controls, .mv-info,
-  .cx-fcard, .cx-bcover, .cx-rings, .cx-wok, .i-profile, .sub-course, .notify-ask, [class*="tone-"], .co-lvbadge, .r-n, .dk-teal, .ng-tile, .cp-hero, .wd-funnel .s1, .wd-funnel .s2, .wd-funnel .s3, .wd-funnel .s4) {
+  .cx-bcover, .cx-rings, .cx-wok, .i-profile, .sub-course, .notify-ask, [class*="tone-"], .co-lvbadge, .r-n, .dk-teal, .ng-tile, .cp-hero, .wd-funnel .s1, .wd-funnel .s2, .wd-funnel .s3, .wd-funnel .s4) {
   --fg: #fff; --mute: rgba(255, 255, 255, .78); --faint: rgba(255, 255, 255, .62);
   --ink-rgb: 255, 255, 255; --surface-rgb: 20, 20, 20; --sink-rgb: 0, 0, 0; --invert-bg: #fff; --invert-fg: #000;
   --line: rgba(255, 255, 255, .14); --line-strong: rgba(255, 255, 255, .26); --edge: rgba(255, 255, 255, .1);
@@ -470,7 +470,7 @@ header.bar.glass, header.sub-nav.glass {
 .a-lead, .a-note { margin: 0; color: var(--mute); font-size: 14px; }
 .a-suggest { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 13px; color: var(--mute); }
 .a-suggest span { flex-basis: 100%; }
-.a-chip { padding: 6px 12px; border-radius: 99px; border: 1px dashed var(--line-strong); background: transparent; color: var(--fg); font: inherit; font-size: 13px; cursor: pointer; }
+.a-chip { padding: 6px 12px; border-radius: 12px; border: 1px dashed var(--line-strong); background: transparent; color: var(--fg); font: inherit; font-size: 13px; cursor: pointer; }
 .a-set { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 0; display: grid; gap: 8px; }
 .a-set legend { font-weight: 700; padding: 0 4px; }
 .a-more { display: grid; gap: 12px; }
@@ -484,9 +484,9 @@ header.bar.glass, header.sub-nav.glass {
 .a-opt input:checked + span { background: var(--invert-bg); color: var(--invert-fg); border-color: var(--invert-bg); font-weight: 700; }
 .a-opt input:focus-visible + span { outline: 3px solid #8b9bff; outline-offset: 2px; }
 .a-foot { display: flex; justify-content: space-between; gap: 10px; }
-.a-reset, .a-done { padding: 10px 16px; border-radius: 99px; border: 1px solid var(--line-strong); background: transparent; color: var(--fg); font: inherit; font-weight: 600; cursor: pointer; }
+.a-reset, .a-done { padding: 10px 16px; border-radius: 12px; border: 1px solid var(--line-strong); background: transparent; color: var(--fg); font: inherit; font-weight: 600; cursor: pointer; }
 .a-done { background: var(--invert-bg); color: var(--invert-fg); }
-.a-read { position: fixed; z-index: 2147483050; padding: 8px 12px; border-radius: 99px; border: 0; background: var(--invert-bg); color: var(--invert-fg); font: 600 14px var(--sans); box-shadow: 0 6px 20px rgba(0, 0, 0, .35); cursor: pointer; }
+.a-read { position: fixed; z-index: 2147483050; padding: 8px 12px; border-radius: 12px; border: 0; background: var(--invert-bg); color: var(--invert-fg); font: 600 14px var(--sans); box-shadow: 0 6px 20px rgba(0, 0, 0, .35); cursor: pointer; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 .access-float { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 90; width: 46px; height: 46px; border-radius: 50%; background: var(--panel-strong); border: 1px solid var(--line-strong); color: var(--fg); display: grid; place-items: center; cursor: pointer; }
 
@@ -501,7 +501,7 @@ header.bar.glass, header.sub-nav.glass {
   transition: transform .15s, box-shadow .2s, background .2s;
 }
 :is(.icon-btn, .theme-btn, .a11y-btn, .cx-ib:not(.off), .cx-ob, .cx-flowbtn, .co-x, .cx-fclose, .gai-ib, .gx-totop):hover { transform: translateY(-1px); box-shadow: inset 0 1px 0 rgba(var(--spec-rgb), .7), inset 0 -8px 14px -11px rgba(var(--spec-rgb), .4), 0 10px 18px -10px rgba(0, 0, 0, .5) !important; }
-.cx-ib:not(.off) { border-radius: 999px; }
+.cx-ib:not(.off) { border-radius: 12px; }
 :root:not([data-theme="dark"]) :is(.icon-btn, .theme-btn, .a11y-btn, .cx-ib:not(.off), .cx-ob, .cx-flowbtn, .co-x, .cx-fclose, .gai-ib, .gx-totop) { border-color: rgba(var(--spec-rgb), .95) !important; box-shadow: inset 0 1px 0 rgb(var(--spec-rgb)), 0 0 0 1px rgba(22, 22, 48, .06), 0 6px 14px -10px rgba(22, 22, 48, .3) !important; }
 @media (prefers-reduced-transparency: reduce) { :is(.icon-btn, .theme-btn, .a11y-btn, .cx-ib:not(.off), .cx-ob, .cx-flowbtn, .co-x, .cx-fclose, .gai-ib, .gx-totop) { background: rgb(var(--surface-rgb)) !important; } }
 :root[data-a-contrast="high"] :is(.icon-btn, .theme-btn, .a11y-btn, .cx-ib:not(.off), .cx-ob, .cx-flowbtn, .co-x, .cx-fclose, .gai-ib, .gx-totop) { background: var(--bg) !important; border-color: var(--fg) !important; box-shadow: none !important; }
@@ -526,7 +526,7 @@ header.bar.glass, header.sub-nav.glass {
 @media (prefers-reduced-motion: reduce) { #course:empty::before { animation: none; } }
 
 /* the reading-settings button, named until it's first opened (kit/core/theme-boot.js) */
-.access-btn.access-named { width: auto !important; gap: 6px; padding: 0 12px 0 9px; border-radius: 999px; display: inline-flex; align-items: center; }
+.access-btn.access-named { width: auto !important; gap: 6px; padding: 0 12px 0 9px; border-radius: 12px; display: inline-flex; align-items: center; }
 .access-name { font: 600 13.5px var(--sans); }
 @media (max-width: 760px) { .access-btn.access-named { width: 36px !important; padding: 0; justify-content: center; } .access-name { display: none; } }
 @media (prefers-reduced-transparency: reduce) { .glass { background: linear-gradient(rgb(var(--surface-rgb)), rgb(var(--surface-rgb))) padding-box, var(--gg-rim) border-box; -webkit-backdrop-filter: none; backdrop-filter: none; } }
@@ -555,7 +555,7 @@ header.bar.glass, header.sub-nav.glass {
 .g-action-text b, .g-action-text .g-title { display: block; margin: 0; font-size: 19px; font-weight: 700; letter-spacing: -.01em; line-height: 1.3; color: var(--g-ink); }
 .g-action-text p { margin: 6px 0 0; font-size: 15px; line-height: 1.5; color: var(--g-sub) !important; }
 .g-action-buttons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-.g-act { all: unset; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 16px; border-radius: 99px; font-size: 15px; font-weight: 600; line-height: 1.2; cursor: pointer; color: #fff; background: var(--g-btn, var(--g-accent)); }
+.g-act { all: unset; box-sizing: border-box; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 16px; border-radius: 12px; font-size: 15px; font-weight: 600; line-height: 1.2; cursor: pointer; color: #fff; background: var(--g-btn, var(--g-accent)); }
 .g-act svg { width: 18px; height: 18px; flex: none; }
 .g-act.soft { color: var(--g-accent); background: color-mix(in srgb, var(--g-accent) 13%, transparent); }
 .g-act:hover { filter: brightness(1.06); } .g-act:focus-visible { outline: 2px solid var(--g-accent); outline-offset: 2px; }
@@ -896,7 +896,7 @@ body.ds { font-family: var(--ds-font-text); }
 :root :is(header.bar, header.sub-nav) :is(.icon-btn, .theme-btn, .a11y-btn, .access-btn, .menu-btn) svg { width: 18px; height: 18px; }
 @media (pointer: coarse) { :root :is(header.bar, header.sub-nav) :is(.icon-btn, .theme-btn, .a11y-btn, .access-btn:not(.access-named), .menu-btn) { width: 44px !important; height: 44px !important; } }
 /* search: a soft field on wide screens, and on a phone the same round icon button as the others */
-:is(header.bar, header.sub-nav) .gx-searchbtn { height: 38px; border: 1px solid transparent; background: rgba(var(--ink-rgb), .05); border-radius: 999px; padding: 0 10px 0 14px; box-shadow: none; }
+:is(header.bar, header.sub-nav) .gx-searchbtn { height: 38px; border: 1px solid transparent; background: rgba(var(--ink-rgb), .05); border-radius: 12px; padding: 0 10px 0 14px; box-shadow: none; }
 :is(header.bar, header.sub-nav) .gx-searchbtn:hover { background: rgba(var(--ink-rgb), .08); border-color: transparent; }
 @media (max-width: 640px) { :is(header.bar, header.sub-nav) .gx-searchbtn { width: 44px; height: 44px; min-width: 44px; padding: 0; justify-content: center; background: transparent; border-radius: 50%; } }
 /* sign in: readable, not faint */
@@ -936,3 +936,317 @@ body.ds { font-family: var(--ds-font-text); }
    One base colour the learner picked: the main action and the accent take its solid for this theme, checked to 4.5:1. */
 :root[data-studio="on"] { --calm-solid: var(--studio-l); --calm-on-solid: var(--studio-l-on); --g-accent: var(--studio-l); --g-btn: var(--studio-l); }
 :root[data-studio="on"][data-theme="dark"] { --calm-solid: var(--studio-d); --calm-on-solid: var(--studio-d-on); --g-accent: var(--studio-d); --g-btn: var(--studio-d); }
+
+/* =====================================================================================================================
+   The Gradify look, December 2026: friendlier and more tactile, closer to Duolingo, knowt and Proton Mail, on the same
+   Apple base (Inter, hairline borders, 12px corners, generous space). docs/DESIGN-SYSTEM.md, "The Gradify look (December
+   2026)". Every rule starts at :root (scripts/theme-tokens.mjs leaves them alone) and :not(#gl) lifts it past the
+   older layers, the way :not(#calm) does above.
+   - Buttons press (Duolingo): the main action is Gradify indigo standing on a darker ledge, and sinks onto it when
+     pressed; every other button is the outline with a ledge in the line colour. The learner's Studio colour still leads.
+   - Tiles answer the pointer (knowt): a clickable tile's hairline turns the accent colour and it lifts a little.
+   - Labels and chips are soft tints of their colour; progress bars are thick and rounded, with a highlight.
+   ===================================================================================================================== */
+:root {
+  --gl-ink-btn: #5b55ff; --gl-ledge: #3a35c4; --gl-on: #fff;
+  --gl-line-ledge: rgba(255, 255, 255, .16);
+  --gl-canvas: #0b0b10; --gl-sheet: #000; --gl-sheet-edge: rgba(255, 255, 255, .09);
+  --gl-hover-tint: rgba(91, 85, 255, .14);
+    --gl-track: rgba(255, 255, 255, .1);
+}
+:root:not([data-theme="dark"]) {
+  --gl-ink-btn: #4641ff; --gl-ledge: #2f2ab8; --gl-on: #fff;
+  --gl-line-ledge: rgba(22, 22, 48, .16);
+  --gl-canvas: #f4f4f8; --gl-sheet: #fff; --gl-sheet-edge: rgba(22, 22, 48, .08);
+  --gl-hover-tint: rgba(70, 65, 255, .08);
+  --gl-track: rgba(22, 22, 48, .08);
+}
+/* the main action takes Gradify indigo (it was ink); a Studio colour still wins, with its own ledge */
+:root:not([data-studio="on"]) { --calm-solid: var(--gl-ink-btn); --calm-on-solid: var(--gl-on); --g-btn: var(--gl-ink-btn); }
+:root[data-studio="on"] { --gl-ledge: color-mix(in oklab, var(--calm-solid) 72%, #000); }
+
+/* ---- buttons that press ---- */
+:root:not(#gl) :is(.btn, .ds-btn, .g-act) {
+  position: relative; border-radius: 12px; transition: transform .12s cubic-bezier(.3, .7, .4, 1), box-shadow .12s, background-color .15s, border-color .15s, filter .15s;
+}
+:root:not(#gl) :is(.btn.btn-primary, .btn.btn-light, .ds-btn:not(.secondary), .g-act:not(.soft)) {
+  background: var(--calm-solid); color: var(--calm-on-solid); border: 1px solid var(--calm-solid);
+  box-shadow: 0 3px 0 var(--gl-ledge); opacity: 1;
+}
+:root:not(#gl) :is(.btn.btn-primary, .btn.btn-light, .ds-btn:not(.secondary), .g-act:not(.soft)):hover { background: var(--calm-solid); filter: brightness(1.08); opacity: 1; transform: none; }
+:root:not(#gl) :is(.btn.btn-primary, .btn.btn-light, .ds-btn:not(.secondary), .g-act:not(.soft)):active { transform: translateY(3px); box-shadow: 0 0 0 var(--gl-ledge); }
+/* the outline: the same hairline, standing on a ledge of the line colour */
+:root:not(#gl) :is(.btn:not(.btn-primary):not(.btn-light), .ds-btn.secondary) {
+  background: rgb(var(--surface-rgb)); color: var(--fg); border: 1px solid var(--line-strong); box-shadow: 0 2px 0 var(--gl-line-ledge);
+}
+:root[data-theme="dark"]:not(#gl) :is(.btn:not(.btn-primary):not(.btn-light), .ds-btn.secondary) { background: rgba(var(--ink-rgb), .06); }
+:root:not(#gl) :is(.btn:not(.btn-primary):not(.btn-light), .ds-btn.secondary):hover { background: var(--gl-hover-tint); color: var(--fg); border-color: color-mix(in srgb, var(--g-accent) 45%, var(--line-strong)); transform: none; }
+:root:not(#gl) :is(.btn:not(.btn-primary):not(.btn-light), .ds-btn.secondary):active { transform: translateY(2px); box-shadow: 0 0 0 var(--gl-line-ledge); }
+:root:not(#gl) .g-act.soft { box-shadow: none; }
+:root:not(#gl) .g-act.soft:active { transform: translateY(1px); }
+:root:not(#gl) :is(.btn, .ds-btn, .g-act):is([disabled], [aria-disabled="true"]) { filter: saturate(.3); opacity: .55; box-shadow: none; transform: none; cursor: not-allowed; }
+/* the top bar's buttons stay compact: a smaller ledge */
+:root:not(#gl) :is(header.bar, header.sub-nav) :is(.btn.btn-primary, .btn.btn-light) { box-shadow: 0 2px 0 var(--gl-ledge) !important; }
+:root:not(#gl) :is(header.bar, header.sub-nav) :is(.btn.btn-primary, .btn.btn-light):active { transform: translateY(2px); box-shadow: none !important; }
+
+/* ---- tiles that answer the pointer (link tiles, the action card's own tiles, design-system cards) ---- */
+:root:not(#gl) .g-tiles a, :root:not(#gl) .ds-card:has(.ds-card-link) { transition: transform .2s cubic-bezier(.3, .7, .4, 1), border-color .2s, box-shadow .2s; }
+:root:not(#gl) .g-tiles a:hover, :root:not(#gl) .ds-card:has(.ds-card-link):hover { border-color: color-mix(in srgb, var(--k, var(--g-accent)) 55%, transparent); transform: translateY(-2px); box-shadow: 0 2px 0 color-mix(in srgb, var(--k, var(--g-accent)) 30%, transparent), var(--g-shadow); }
+
+/* ---- labels and chips: soft tints ---- */
+:root:not(#gl) .ds-badge { border-radius: 12px; }
+:root:not(#gl) .g-kicker { letter-spacing: .06em; }
+
+/* ---- progress bars: thick, rounded, with a highlight along the fill (Duolingo) ---- */
+:root:not(#gl) .goal-bar { display: block; height: 14px; border-radius: 12px; background: var(--gl-track); overflow: hidden; }
+:root:not(#gl) .goal-bar > i { position: relative; display: block; height: 100%; min-width: 14px; border-radius: inherit; transition: width .35s cubic-bezier(.3, .7, .4, 1); }
+:root:not(#gl) .goal-bar > i::after { content: ""; position: absolute; left: 8px; right: 8px; top: 3px; height: 4px; border-radius: 12px; background: rgba(255, 255, 255, .35); }
+@media (prefers-reduced-motion: reduce) { :root:not(#gl) :is(.btn, .ds-btn, .g-act, .g-tiles a, .goal-bar > i) { transition: none; } :root:not(#gl) :is(.btn, .ds-btn, .g-act):active, :root:not(#gl) .g-tiles a:hover { transform: none; } }
+:root[data-motion="reduce"]:not(#gl) :is(.btn, .ds-btn, .g-act):active, :root[data-motion="reduce"]:not(#gl) .g-tiles a:hover { transform: none; }
+:root[data-a-contrast="high"]:not(#gl) :is(.btn, .ds-btn, .g-act) { box-shadow: none; }
+
+/* ---- headings: a little heavier, Duolingo and knowt's friendly weight, still Inter ---- */
+:root :where(.app-body h1, .ds-title, .ds-hero) { font-weight: 800; }
+
+/* ---- the December look, second pass: the same marks everywhere ----
+   Where you are is the accent tint (Proton and knowt), on every subject site's course tabs and filters as in the app's
+   sidebar; the last solid-ink buttons (Your Year's board, the welcome's upload tile) take the indigo on its ledge. */
+:root:not(#gl) .co .co-tabs > a[aria-current], :root:not(#gl) .co-tabs > a[aria-current] { color: var(--g-accent); background: color-mix(in srgb, var(--g-accent) 13%, transparent); font-weight: 650; box-shadow: none; }
+:root:not(#gl) .cx-chips button[aria-pressed="true"] { color: var(--g-accent); background: color-mix(in srgb, var(--g-accent) 13%, transparent); border-color: color-mix(in srgb, var(--g-accent) 40%, transparent); font-weight: 650; }
+:root:not(#gl) .dt-btn:not(.soft) { background: var(--calm-solid); color: var(--calm-on-solid); border-radius: 12px; box-shadow: 0 3px 0 var(--gl-ledge); transition: transform .12s, box-shadow .12s, filter .15s; }
+:root:not(#gl) .dt-btn:not(.soft):hover { filter: brightness(1.08); }
+:root:not(#gl) .dt-btn:not(.soft):active { transform: translateY(3px); box-shadow: none; }
+:root:not(#gl) .start-card.primary { background: var(--calm-solid); color: var(--calm-on-solid); border-color: var(--calm-solid); box-shadow: 0 4px 0 var(--gl-ledge); }
+:root:not(#gl) .start-card.primary span:last-child { color: color-mix(in srgb, var(--calm-on-solid) 82%, transparent); }
+:root:not(#gl) .start-card.primary:active { transform: translateY(4px); box-shadow: none; }
+@media (prefers-reduced-motion: reduce) { :root:not(#gl) :is(.dt-btn, .start-card.primary):active { transform: none; } }
+
+/* ---------- more contrast, December 2026 (owner: "much more contrast"): grey text darker, hairlines firmer ----------
+   Pages that set their own tones on an element (the dark-on-light art, the course's reading mode) keep them: these
+   are only the page-wide defaults. High contrast mode still wins (it sets them to the text colour). */
+:root:not([data-theme="dark"]):not([data-a-contrast="high"]) {
+  --mute: #3e3e52;     /* 10:1 on white */
+  --faint: #55556a;    /* 7.4:1 */
+  --line: rgba(22, 22, 48, .14);
+  --line-strong: rgba(22, 22, 48, .3);
+}
+:root[data-theme="dark"]:not([data-a-contrast="high"]) {
+  --mute: #c2c2cc;
+  --faint: #a2a2ae;
+  --line: rgba(255, 255, 255, .15);
+  --line-strong: rgba(255, 255, 255, .32);
+}
+:root:not([data-theme="dark"]):not([data-a-contrast="high"]) { --g-sub: #3a3a52; --g-edge: rgba(22, 22, 48, .14); --ds-fg-2: #4a4a52; --ds-line: #b9b9c2; }
+:root[data-theme="dark"]:not([data-a-contrast="high"]) { --g-edge: rgba(255, 255, 255, .14); --ds-fg-2: #c0c0c6; --ds-line: #56565c; }
+
+/* ---------- iPhone, December 2026 ----------
+   Safari zooms into any field under 16px when you tap it: fields are 16px on touch screens. Taps answer at once (no
+   double-tap zoom wait) and don't flash grey. Lifts that are hover effects don't stick after a tap. */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+:root :is(a, button, summary, label, [role="button"], [role="tab"]) { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+@media (hover: none) and (pointer: coarse) {
+  :root:not(#gl) :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), select, textarea) { font-size: max(16px, 1em); }
+  :root:not(#gl) :is(.cx-sess, .qx-prompt, .g-tiles a, .ds-card, .sp-opt, .how-step):hover { transform: none; }
+}
+
+/* ---------- breadcrumbs, one look everywhere (December 2026): the same steps as the trail (kit/ui/trail.js) ----------
+   Each step a soft pill you can see is a link, the chevron between them, where you are in bold on a tint. */
+:root:not(#gl) nav.crumbs ol { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 0; margin: 0 0 10px; padding: 0; list-style: none; font-size: 13.5px; }
+:root:not(#gl) nav.crumbs li { display: inline-flex; align-items: center; color: var(--fg); }
+:root:not(#gl) nav.crumbs li + li::before { content: none; }
+:root:not(#gl) nav.crumbs li:not(:last-child)::after { content: ""; flex: none; width: 7px; height: 7px; margin: 0 10px 0 6px; border-right: 2px solid color-mix(in srgb, var(--fg) 35%, transparent); border-top: 2px solid color-mix(in srgb, var(--fg) 35%, transparent); transform: rotate(45deg); }
+:root:not(#gl) nav.crumbs a { display: inline-flex; align-items: center; min-height: 30px; padding: 0 10px; border-radius: 12px; color: color-mix(in srgb, var(--fg) 74%, transparent); font-weight: 600; text-decoration: none; transition: background .15s, color .15s; }
+:root:not(#gl) nav.crumbs a:hover { background: color-mix(in srgb, var(--g-accent, #4641ff) 10%, transparent); color: var(--fg); }
+:root:not(#gl) nav.crumbs li:first-child a { color: var(--g-accent, #4641ff); padding-left: 2px; }
+:root:not(#gl) nav.crumbs li:first-child a:hover { padding-left: 10px; }
+:root:not(#gl) nav.crumbs li[aria-current] { min-height: 30px; padding: 0 12px; border-radius: 12px; background: color-mix(in srgb, var(--g-accent, #4641ff) 12%, transparent); font-weight: 750; }
+@media (max-width: 640px) {
+  /* one line that scrolls on a phone, ending where you are */
+  :root:not(#gl) nav.crumbs ol { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; white-space: nowrap; -webkit-mask: linear-gradient(90deg, #000 88%, transparent); mask: linear-gradient(90deg, #000 88%, transparent); }
+  :root:not(#gl) nav.crumbs ol::-webkit-scrollbar { display: none; }
+}
+:root:not(#gl) .co .cx-crumbs a { border-radius: 12px; padding: 4px 8px; margin: -4px -2px; transition: background .15s; }
+:root:not(#gl) .co .cx-crumbs a:hover { background: color-mix(in srgb, var(--g-accent, #4641ff) 10%, transparent); }
+:root:not(#gl) .co .cx-crumbs a:first-child { color: var(--g-accent, #4641ff); font-weight: 650; }
+:root:not(#gl) .co .cx-crumbs [aria-current] { font-weight: 750; }
+
+/* ---------- a shorter footer (December 2026): four link columns in one row, the long one in two ----------
+   On a phone the links wrap as rows of words instead of one tall list. */
+:root:not(#gl) .hub-foot-cols { grid-template-columns: minmax(200px, 1.3fr) .8fr 1.7fr .9fr .8fr; gap: 24px 28px; }
+:root:not(#gl) .hub-foot nav[aria-label="Free resources"] { display: grid; grid-template-columns: 1fr 1fr; column-gap: 18px; align-content: start; }
+:root:not(#gl) .hub-foot nav[aria-label="Free resources"] > b { grid-column: 1 / -1; }
+:root:not(#gl) .hub-foot nav a { padding: 3px 0; line-height: 1.35; }
+@media (max-width: 1000px) {
+  :root:not(#gl) .hub-foot-cols { grid-template-columns: 1fr 1fr 1fr; }
+  :root:not(#gl) .hub-foot-brand { grid-column: 1 / -1; }
+  :root:not(#gl) .hub-foot nav[aria-label="Free resources"] { grid-row: span 2; }
+}
+@media (max-width: 640px) {
+  :root:not(#gl) .hub-foot-cols { grid-template-columns: 1fr; gap: 18px; }
+  :root:not(#gl) .hub-foot nav, :root:not(#gl) .hub-foot nav[aria-label="Free resources"] { display: flex; flex-flow: row wrap; gap: 0 4px; }
+  :root:not(#gl) .hub-foot nav > b { flex-basis: 100%; margin-bottom: 2px; }
+  :root:not(#gl) .hub-foot nav a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 10px; margin-left: -10px; margin-right: 6px; border-radius: 12px; }
+  :root:not(#gl) .hub-foot nav a:active { background: color-mix(in srgb, var(--fg) 7%, transparent); }
+}
+
+/* ---------- one type scale (December 2026): calmer weights, the Apple feel ----------
+   Headings were 680 to 800 from page to page; now 700 for a page's title, 650 for a section, 630 below that, so
+   size does the shouting and weight stays even. Kickers and labels set their own small caps weight after this. */
+:root:not(#gl) h1 { font-weight: 700; }
+:root:not(#gl) h2 { font-weight: 650; }
+:root:not(#gl) :is(h3, h4) { font-weight: 630; }
+:root:not(#gl) main.seo h1 { letter-spacing: -.025em; line-height: 1.08; }
+:root:not(#gl) main.seo h2 { letter-spacing: -.015em; }
+@media (max-width: 640px) { :root:not(#gl) main.seo h1 { font-size: clamp(30px, 8.4vw, 36px); } :root:not(#gl) main.seo h2 { font-size: 21px; } }
+/* a course keeps its lighter titles (650), and its section headings come down from 800 */
+:root:not(#gl) #course :is(h1, h2) { font-weight: 650; }
+:root:not(#gl) #course :is(h3, h4) { font-weight: 640; }
+
+/* Gradify's footer on a phone: under half a screen. The tagline is its first line only; each group of links is one
+   row you swipe sideways, its name held at the left; the team line is small. (Was 1.6 screens on an iPhone 15.) */
+@media (max-width: 640px) {
+  :root:not(#gl) .hub-foot { padding: 16px 0 14px; }
+  :root:not(#gl) .hub-foot-cols { gap: 6px; }
+  :root:not(#gl) .hub-foot-brand { display: flex; align-items: baseline; gap: 8px; padding: 0 16px 6px; }
+  :root:not(#gl) .hub-foot-brand p, :root:not(#gl) .hub-foot-brand p b { margin: 0; font-size: 14px; font-weight: 650; }
+  :root:not(#gl) .hub-foot-brand > b { font-size: 15px; }
+  :root:not(#gl) .hub-foot-why { display: none; }
+  :root:not(#gl) .hub-foot { margin-top: 28px; }
+  :root:not(#gl) .hub-foot nav, :root:not(#gl) .hub-foot nav[aria-label="Free resources"] { display: flex; flex-flow: row nowrap; align-items: center; gap: 4px; overflow-x: auto; scrollbar-width: none; padding: 0 16px; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); }
+  :root:not(#gl) .hub-foot nav::-webkit-scrollbar { display: none; }
+  :root:not(#gl) .hub-foot nav > b { flex: none; flex-basis: auto; margin: 0 4px 0 0; min-height: 36px; display: inline-flex; align-items: center; font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: color-mix(in srgb, var(--fg) 62%, transparent); }
+  :root:not(#gl) .hub-foot nav a { flex: none; min-height: 36px; margin: 0; padding: 0 12px; border-radius: 12px; background: color-mix(in srgb, var(--fg) 5%, transparent); color: var(--fg); font-size: 14px; white-space: nowrap; }
+  :root:not(#gl) .hub-foot-base { margin: 10px 16px 0; padding-top: 10px; gap: 4px 12px; font-size: 12px; }
+}
+
+/* subject illustrations (kit/ui/subject-art.js): full colour, so none of the line-art tints apply. On a dark page a hair of
+   light round the outline keeps the darker objects (a cap, a laptop, a chart) from sinking into the background. */
+:root[data-theme="dark"] .g-sart { filter: drop-shadow(0 0 .7px rgba(255, 255, 255, .55)); }
+.g-sart { animation: g-sart-in .5s cubic-bezier(.2, .8, .2, 1) both; }
+@keyframes g-sart-in { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .g-sart { animation: none; } }
+/* on a subject site's course banner the full illustration fits the banner's height, with room above and below */
+.sub-course .sc-art.g-sart { height: calc(100% - 28px); max-height: 240px; width: auto; aspect-ratio: 240 / 200; z-index: 2; }
+@media (max-width: 760px) { .sub-course .sc-art.g-sart { height: 150px; } }
+/* a narrow banner (several courses side by side): the drawing sits small in the top corner, clear of the words */
+.sub-course:has(> .sc-art.g-sart) { container-type: inline-size; }
+@media (min-width: 761px) { @container (max-width: 620px) { .sub-course .sc-art.g-sart { top: 14px; right: 14px; transform: none; height: 84px; max-height: none; } } }
+
+/* pricing on a phone: Pro's and Ultra's feature names only (the comparison tables below set out every limit); Free keeps
+   its notes, since they say what Free does and doesn't do */
+@media (max-width: 560px) {
+  :root:not(#gl) .plan:is(.plus, .later) li > span > small { display: none; }
+  :root:not(#gl) .plan:is(.plus, .later) li { padding-block: 1px; }
+}
+
+/* a site with its own palette (kit/core/harmony.js, harmony: true in kit/core/sites.js): its solid buttons and their
+   ledge take its colour, at 4.5:1 for white words, on its home and its course alike */
+:root .gx-harmony { --gl-ledge: var(--hx-800); --gl-ink-btn: var(--hx-ink); --calm-solid: var(--hx-ink); --calm-on-solid: #fff; --g-btn: var(--hx-ink); --g-accent: var(--hx-ink); }
+
+/* ---------- Action tiles and the Gradify accent range. The icon on something you press (upload, start, open a
+   level or a course) wears the book covers' finish in one of Gradify's colours: a light top, the colour, a deeper
+   foot, a bloom of a second colour from the top right, a top highlight and a sheen. Not the liquid-glass icons
+   (.g3d-pane), which stay glass. A tile takes its colour from --gt (and --gt2 for the bloom), else from the card's
+   own --k, else indigo. The accent range is for thin borders and tiles, never for body text. */
+:root {
+  --ga-indigo: #4641ff; --ga-orange: #ff6a1a; --ga-coral: #ff4d6d; --ga-pink: #f055dd; --ga-lime: #6fd12f;
+  --ga-sun: #ffb800; --ga-teal: #14c4a0; --ga-sky: #2fa8ff; --ga-violet: #8b5cf6;
+}
+.gx-tile, :root .sp-lv .sp-ic, :root .app-body .dz-ico, :root .start-icon, .g-sq {
+  --gt-c: var(--gt, var(--k, var(--ga-indigo))); --gt-c: oklch(from var(--gt, var(--k, var(--ga-indigo))) max(l, .6) max(c, .18) h);
+  position: relative; overflow: hidden; color: #fff;
+  background: radial-gradient(85% 60% at 88% 6%, color-mix(in oklch, var(--gt2, var(--ga-pink)) 65%, white), transparent 68%),
+    linear-gradient(165deg, color-mix(in oklch, var(--gt-c) 72%, white), var(--gt-c) 46%, color-mix(in oklch, var(--gt-c) 68%, #1a1240));
+  box-shadow: inset 0 1px 0 rgba(255, 250, 246, .55), inset 0 -1px 0 rgba(10, 8, 30, .18), 0 6px 14px -7px var(--gt-c);
+}
+.gx-tile::after, :root .sp-lv .sp-ic::after, :root .app-body .dz-ico::after, :root .start-icon::after, .g-sq::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(105deg, transparent 38%, rgba(255, 250, 246, .26) 50%, transparent 62%);
+}
+:root[data-theme="dark"] .sp-lv .sp-ic { color: #fff; }
+.gx-tile > svg, :root .sp-lv .sp-ic > svg, :root .start-icon > svg, .g-sq > svg { position: relative; z-index: 1; filter: drop-shadow(0 1px 1px rgba(10, 8, 30, .25)); }
+.gx-tile { display: inline-grid; place-items: center; width: 40px; height: 40px; flex: none; border-radius: 12px; }
+.gx-tile svg { width: 20px; height: 20px; }
+/* every choice card in the course finder gets a small arrow tile on the right, and a fine border in its colour;
+   cards without a colour of their own take the next in the range */
+:root .sp-opt { --kk: var(--k, var(--ga-indigo)); --kk: oklch(from var(--k, var(--ga-indigo)) max(l, .6) max(c, .18) h); position: relative; padding-right: 52px; border-color: color-mix(in srgb, var(--k, var(--ga-indigo)) 30%, var(--line, #ddd)); }
+:root .sp-opt:hover { border-color: color-mix(in srgb, var(--k, var(--ga-indigo)) 70%, transparent); }
+:root .sp-opt::after {
+  content: ""; position: absolute; right: 12px; top: 50%; width: 28px; height: 28px; margin-top: -14px; border-radius: 9px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h13M13 6l6 6-6 6'/%3E%3C/svg%3E") center / 15px no-repeat,
+    radial-gradient(85% 60% at 88% 6%, color-mix(in oklch, var(--ga-pink) 60%, white), transparent 68%),
+    linear-gradient(165deg, color-mix(in oklch, var(--kk) 72%, white), var(--kk) 46%, color-mix(in oklch, var(--kk) 68%, #1a1240));
+  box-shadow: inset 0 1px 0 rgba(255, 250, 246, .5), 0 4px 10px -5px var(--kk); transition: transform .15s;
+}
+:root .sp-opt:hover::after { transform: translateX(2px); }
+:root .sp-grid > .sp-opt:not([style*="--k"]):nth-child(7n+1) { --k: var(--ga-indigo); }
+:root .sp-grid > .sp-opt:not([style*="--k"]):nth-child(7n+2) { --k: var(--ga-orange); }
+:root .sp-grid > .sp-opt:not([style*="--k"]):nth-child(7n+3) { --k: var(--ga-coral); }
+:root .sp-grid > .sp-opt:not([style*="--k"]):nth-child(7n+4) { --k: #3fa514; }
+:root .sp-grid > .sp-opt:not([style*="--k"]):nth-child(7n+5) { --k: var(--ga-pink); }
+:root .sp-grid > .sp-opt:not([style*="--k"]):nth-child(7n+6) { --k: #0e9f83; }
+:root .sp-grid > .sp-opt:not([style*="--k"]):nth-child(7n+7) { --k: var(--ga-violet); }
+@media (max-width: 640px) { :root .sp-lv { padding-right: 44px; } :root .sp-opt::after { width: 24px; height: 24px; margin-top: -12px; right: 10px; border-radius: 8px; background-size: 13px auto, auto, auto; } }
+@media (prefers-contrast: more) {
+  .gx-tile, :root .sp-lv .sp-ic, :root .app-body .dz-ico, :root .start-icon, .g-sq { background: var(--gt-c); box-shadow: none; }
+  .gx-tile::after, :root .sp-lv .sp-ic::after, :root .app-body .dz-ico::after, :root .start-icon::after, .g-sq::after { display: none; }
+}
+:root[data-a-contrast="high"] :is(.gx-tile, .sp-lv .sp-ic, .start-icon, .g-sq)::after { display: none; }
+/* the shared "go" arrow on rows and cards is an action tile too: a rounded square in the card's colour (--c), else
+   the next colour in the Gradify range, with a white arrow */
+:root .go:not(.wait) {
+  --gt: var(--c, var(--ga-indigo)); --gt-c: var(--gt); --gt-c: oklch(from var(--gt) max(l, .6) max(c, .18) h);
+  border-radius: 10px; border: 0; color: #fff;
+  background: radial-gradient(85% 60% at 88% 6%, color-mix(in oklch, var(--gt2, var(--ga-pink)) 60%, white), transparent 68%),
+    linear-gradient(165deg, color-mix(in oklch, var(--gt-c) 72%, white), var(--gt-c) 46%, color-mix(in oklch, var(--gt-c) 68%, #1a1240));
+  box-shadow: inset 0 1px 0 rgba(255, 250, 246, .5), 0 4px 10px -5px var(--gt-c);
+}
+:root .go:not(.wait) svg, :root .go:not(.wait) .ico { filter: drop-shadow(0 1px 1px rgba(10, 8, 30, .25)); }
+:root :is(.row, .card.live, a):hover > .go:not(.wait), :root .row:hover .go:not(.wait), :root .card.live:hover .go:not(.wait) { color: #fff; transform: translateX(2px); }
+:root .tl-tile .go { display: grid; place-items: center; width: 30px; height: 30px; font-size: 15px; font-weight: 700; color: #fff; }
+:root .tl-grid > :nth-child(6n+1) .go { --c: var(--ga-sky); } :root .tl-grid > :nth-child(6n+2) .go { --c: var(--ga-pink); }
+:root .tl-grid > :nth-child(6n+3) .go { --c: var(--ga-teal); } :root .tl-grid > :nth-child(6n+4) .go { --c: var(--ga-coral); }
+:root .tl-grid > :nth-child(6n+5) .go { --c: var(--ga-orange); } :root .tl-grid > :nth-child(6n+6) .go { --c: var(--ga-violet); }
+@media (prefers-contrast: more) { :root .go:not(.wait) { background: var(--gt-c); } }
+/* suggestion chips (Gradify AI and the like): white, a fine border in the next colour of the range */
+:root .i-chips > :nth-child(6n+1) { --ac: var(--ga-indigo); } :root .i-chips > :nth-child(6n+2) { --ac: var(--ga-orange); }
+:root .i-chips > :nth-child(6n+3) { --ac: var(--ga-coral); } :root .i-chips > :nth-child(6n+4) { --ac: #3fa514; }
+:root .i-chips > :nth-child(6n+5) { --ac: var(--ga-pink); } :root .i-chips > :nth-child(6n+6) { --ac: #0e9f83; }
+:root .i-chips > .i-chip { background: var(--gl-sheet, #fff); border: 1px solid color-mix(in srgb, var(--ac, var(--ga-indigo)) 38%, transparent); }
+:root .i-chips > .i-chip:hover { border-color: var(--ac, var(--ga-indigo)); background: color-mix(in srgb, var(--ac, var(--ga-indigo)) 6%, var(--gl-sheet, #fff)); }
+/* the course finder's "Or browse" links: white 12px buttons with a fine border and a small gradient mark in their
+   own colour (indigo, green, orange, pink), like the set-up chips */
+:root .sp-browse a { --bc: var(--ga-indigo); gap: 8px; min-height: 36px; padding: 0 14px 0 12px; background: var(--gl-sheet, #fff); border: 1px solid color-mix(in srgb, var(--bc) 35%, transparent); box-shadow: 0 2px 0 color-mix(in srgb, var(--bc) 14%, transparent); }
+:root .sp-browse a::before { content: ""; width: 10px; height: 10px; flex: none; border-radius: 4px; background: linear-gradient(160deg, color-mix(in oklch, var(--bc) 55%, white), var(--bc)); box-shadow: inset 0 1px 0 rgba(255, 250, 246, .6); }
+:root .sp-browse a:hover { background: color-mix(in srgb, var(--bc) 6%, var(--gl-sheet, #fff)); border-color: var(--bc); }
+:root .sp-browse a:nth-of-type(2) { --bc: #0f9a76; background: var(--gl-sheet, #fff); } :root .sp-browse a:nth-of-type(3) { --bc: var(--ga-orange); background: var(--gl-sheet, #fff); } :root .sp-browse a:nth-of-type(4) { --bc: var(--ga-coral); background: var(--gl-sheet, #fff); }
+:root .sp p.sp-browse, :root .sp .sp-pane ~ .sp-browse { margin-top: 26px; }
+/* breadcrumbs on the free pages take the app's finer look (Gradify › Library › Add notes): plain steps that tint on
+   hover, the chevron between, where you are in bold without a pill */
+:root:not(#gl) nav.crumbs a { min-height: 28px; padding: 0 6px; font-weight: 500; color: var(--mute); }
+:root:not(#gl) nav.crumbs li:first-child a { padding-left: 0; font-weight: 600; }
+:root:not(#gl) nav.crumbs li:first-child a:hover { padding-left: 6px; }
+:root:not(#gl) nav.crumbs li[aria-current] { min-height: 28px; padding: 0 6px; background: none; font-weight: 650; }
+:root:not(#gl) nav.crumbs li:not(:last-child)::after { width: 6px; height: 6px; margin: 0 6px 0 4px; }
+/* the course finder's heading is its own, wherever it's placed: no article heading spacing or square mark */
+:root .sp > h2:first-child, :root .sp h2:first-of-type { margin-top: 0; }
+:root .sp h2::before { content: none !important; display: none !important; }
+/* finer edges: the gleaming edge on cards is a fine 1.5px line (it was 3px), still in the card's colour with the
+   glint travelling round */
+:root :is(#groups .card, .sub-page .sm-topic, .sub-page .sm-steps li, .g-tiles a, .g-gleam)::before { padding: 1.5px; }
+/* Explore's "Start" cards: white, the icon an action tile in the card's colour, the chevron a gradient arrow tile */
+:root .gx-pw-card { background: var(--gl-sheet, #fff); }
+:root .gx-pw-card:hover { background: color-mix(in srgb, var(--c) 5%, var(--gl-sheet, #fff)); }
+:root .gx-pw-card .gx-ex-tile { --gt: var(--c); --gt-c: var(--c); --gt-c: oklch(from var(--c) max(l, .6) max(c, .18) h); position: relative; overflow: hidden; border-radius: 12px; color: #fff;
+  background: radial-gradient(85% 60% at 88% 6%, color-mix(in oklch, var(--ga-pink) 60%, white), transparent 68%), linear-gradient(165deg, color-mix(in oklch, var(--gt-c) 72%, white), var(--gt-c) 46%, color-mix(in oklch, var(--gt-c) 68%, #1a1240));
+  box-shadow: inset 0 1px 0 rgba(255, 250, 246, .55), 0 6px 14px -7px var(--gt-c); }
+:root .gx-pw-card .gx-pw-go { --gt-c: var(--c); --gt-c: oklch(from var(--c) max(l, .6) max(c, .18) h); border-radius: 9px; color: #fff;
+  background: radial-gradient(85% 60% at 88% 6%, color-mix(in oklch, var(--ga-pink) 55%, white), transparent 68%), linear-gradient(165deg, color-mix(in oklch, var(--gt-c) 72%, white), var(--gt-c) 46%, color-mix(in oklch, var(--gt-c) 68%, #1a1240));
+  box-shadow: inset 0 1px 0 rgba(255, 250, 246, .5), 0 4px 10px -5px var(--gt-c); }
+:root .gx-pw-card:hover .gx-pw-go { color: #fff; }
+/* the gleam edge without its near-black band: the run is pink, sun, orange and Gradify indigo, so the edge reads as
+   colour all the way round rather than a dark corner (the glint still runs over it; still when motion is reduced) */
+:root:not([data-theme="dark"]) .g-action::before {
+  background:
+    linear-gradient(115deg, transparent 34%, var(--g-glint) 48%, transparent 62%) 0 0 / 260% 100% no-repeat,
+    linear-gradient(115deg, #ff2e88 0%, #ffc400 22%, #ff6a00 44%, #4641ff 66%, #ff2e88 88%, #ffc400 100%) 0 0 / 220% 100%; }

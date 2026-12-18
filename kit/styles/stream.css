@@ -288,10 +288,10 @@
 .st-chev { display: inline-block; width: 7px; height: 7px; margin: 0 2px 3px 4px; border: solid currentColor; border-width: 0 1.75px 1.75px 0; transform: rotate(45deg); transition: transform .18s ease; }
 .st-chev.up { transform: translateY(3px) rotate(-135deg); }
 .st-lhead { position: relative; } .st-lfold { margin-left: auto; display: grid; place-items: center; width: 32px; height: 32px; border: 0; border-radius: 9px; cursor: pointer; color: var(--g-sub); background: transparent; }
-.st-livef { padding: 0; background: transparent; } .st-lpill { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border: 0; border-radius: 999px; cursor: pointer; font: inherit; color: inherit; background: color-mix(in srgb, #1fae8c 10%, transparent); }
+.st-livef { padding: 0; background: transparent; } .st-lpill { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border: 0; border-radius: 12px; cursor: pointer; font: inherit; color: inherit; background: color-mix(in srgb, #1fae8c 10%, transparent); }
 .st-lpill b { font-size: 13.5px; } .st-lpill small { font-size: 12px; color: var(--g-sub); }
 .st-topic { color: inherit; text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); text-underline-offset: 2px; } .st-topic:hover { text-decoration-color: currentColor; }
-.st-psum { display: none; align-items: center; gap: 6px; min-height: 32px; padding: 0 12px; border: 1px solid var(--line-strong); border-radius: 999px; cursor: pointer; font-family: inherit; font-weight: 600; font-size: 12.5px; color: var(--g-sub); background: transparent; margin-left: auto; }
+.st-psum { display: none; align-items: center; gap: 6px; min-height: 32px; padding: 0 12px; border: 1px solid var(--line-strong); border-radius: 12px; cursor: pointer; font-family: inherit; font-weight: 600; font-size: 12.5px; color: var(--g-sub); background: transparent; margin-left: auto; }
 .st-psum svg { width: 13px; height: 13px; }
 @media (max-width: 560px) { .st-psum { display: inline-flex; } .st-bhead.folded .st-pseg, .st-bhead.folded .st-vseg { display: none; } .st-bhead:not(.folded) .st-psum { order: 0; } }
 .st-pillars ol { grid-template-columns: 1fr; gap: 6px; }
@@ -299,7 +299,7 @@
 .st-pillars li.me { background: color-mix(in srgb, var(--c) 12%, transparent); }
 .st-pillars .st-rank { font-weight: 700; font-size: 13px; color: var(--g-sub); text-align: center; }
 .st-pillars .st-pname { display: grid; min-width: 0; } .st-pillars .st-pname small { font-size: 12px; }
-.st-pillars .st-bar { height: 6px; border-radius: 99px; background: color-mix(in srgb, var(--g-ink, currentColor) 10%, transparent); overflow: hidden; }
+.st-pillars .st-bar { height: 6px; border-radius: 12px; background: color-mix(in srgb, var(--g-ink, currentColor) 10%, transparent); overflow: hidden; }
 .st-pillars .st-bar i { display: block; height: 100%; border-radius: inherit; background: var(--c); }
 .st-ctabs { position: relative; isolation: isolate; }
 .st-ctpill { position: absolute; z-index: -1; top: 4px; bottom: 4px; left: 4px; width: calc((100% - 8px - (var(--n, 3) - 1) * 4px) / var(--n, 3)); border-radius: 9px; background: var(--g-tile); box-shadow: 0 1px 3px rgb(0 0 0 / 10%), 0 0 0 1px color-mix(in srgb, var(--c) 24%, transparent);
@@ -333,17 +333,17 @@
 /* hand round: buttons are 12px squircles in the stream (chips and status pills stay round), so a button reads as one by shape */
 .st .btn { border-radius: 12px; }
 /* a club title: one pill, add on the left, search on the right behind a hairline, each its own 36px target */
-.st-tchip { display: inline-flex; align-items: stretch; gap: 0; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--g-tile); overflow: hidden; transition: border-color .15s, background-color .15s; }
+.st-tchip { display: inline-flex; align-items: stretch; gap: 0; border: 1px solid var(--line-strong); border-radius: 12px; background: var(--g-tile); overflow: hidden; transition: border-color .15s, background-color .15s; }
 .st-tchip:hover { border-color: color-mix(in srgb, var(--c) 45%, var(--line-strong)); }
 .st-tadd { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 12px; border: 0; background: none; color: var(--g-ink, inherit); cursor: pointer; font-family: inherit; font-size: 13.5px; font-weight: 600; }
-.st-tadd b { font-weight: 600; font-size: 12px; padding: 1px 7px; border-radius: 99px; color: var(--g-sub); background: color-mix(in srgb, var(--c) 12%, transparent); }
+.st-tadd b { font-weight: 600; font-size: 12px; padding: 1px 7px; border-radius: 12px; color: var(--g-sub); background: color-mix(in srgb, var(--c) 12%, transparent); }
 .st-tadd em { display: none; font-style: normal; }
 .st-tchip .st-tsearch { width: 38px; height: auto; min-height: 36px; border-radius: 0; border-left: 1px solid var(--line); }
 .st-tchip.on { border-color: color-mix(in srgb, var(--c) 55%, transparent); background: color-mix(in srgb, var(--c) 10%, var(--g-tile)); }
 .st-tchip.on .st-tplus { color: var(--c); } .st-tchip.on .st-tadd em { display: inline; }
 .st-tchip .st-tadd:focus-visible, .st-tchip .st-tsearch:focus-visible { outline: 2px solid var(--c); outline-offset: -3px; }
 /* "Same topic" on a friend's row */
-.st-same { display: inline-block; margin-left: 6px; padding: 0 7px; border-radius: 99px; font-size: 11px; font-weight: 600; line-height: 18px; color: #12775f; background: color-mix(in srgb, #1fae8c 14%, transparent); }
+.st-same { display: inline-block; margin-left: 6px; padding: 0 7px; border-radius: 12px; font-size: 11px; font-weight: 600; line-height: 18px; color: #12775f; background: color-mix(in srgb, #1fae8c 14%, transparent); }
 :root[data-theme="dark"] .st-same { color: #6fe0c3; }
 /* duels and partners: one row until there's something in them, one pill when folded */
 .st-duo0 { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 12px 14px; }

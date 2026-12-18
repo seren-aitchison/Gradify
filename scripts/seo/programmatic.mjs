@@ -15,12 +15,16 @@ import { TERM_SERP } from "./term-serp.mjs";
 import { termQuestion, termHeading } from "./term-grammar.mjs";
 import { coverageOf, QUALIFICATIONS, STATUS } from "../../kit/curriculum/coverage.js";
 import { starterKit, stagesBlock, coreRule } from "./links.mjs";
+import { notation } from "./coursepages.mjs";
 import { parseNotes, inline } from "../../kit/course/notes.js";
 import { qualPhrase, qualTitle, audience, firstFit, titleCase } from "./serp.mjs";
 
 const root = new URL("../../", import.meta.url);
 const json = async (p) => JSON.parse(await readFile(new URL(p, root), "utf8"));
-const plain = (s) => String(s ?? "").replace(/\*\*|`|\{|\}|\^|_(?=\{)/g, "").replace(/\*(\S[^*]*)\*/g, "$1").trim();
+// x^{2} and v_{0} as real superscripts and subscripts (as the course pages show them), then any stray markup dropped
+// the same without the superscripts: for keys and addresses, which stay as they were (vo2-max, not vo₂-max)
+const flat = (s) => String(s ?? "").replace(/\*\*|`|\{|\}|\^|_(?=\{)/g, "").replace(/\*(\S[^*]*)\*/g, "$1").trim();
+const plain = (s) => notation(String(s ?? "")).replace(/\*\*|`|\{|\}|\^|_(?=\{)/g, "").replace(/\*(\S[^*]*)\*/g, "$1").trim();
 const firstSentence = (s) => { const m = plain(s).match(/^.{20,220}?[.!?](\s|$)/); return m ? m[0].trim() : plain(s).slice(0, 200); };
 const plural = (n, w) => `${n.toLocaleString("en-GB")} ${w}${n === 1 ? "" : "s"}`;
 
@@ -141,7 +145,7 @@ function unitPage(c, u) {
       ...(mcq.length ? [{ "@type": "Quiz", name: `${u.title} quick quiz`, about: u.title, educationalLevel: c.name, hasPart: mcq.map((m) => ({ "@type": "Question", eduQuestionType: "Multiple choice", text: plain(m.q), acceptedAnswer: { "@type": "Answer", text: plain(m.right) } })) }] : [])],
     body: `<div data-topic>
     <h1>${esc(u.title)}: revision notes</h1>
-    <p class="answer">${esc(c.unitWord)} ${u.n} of ${esc(c.site)}'s free ${esc(c.name)} course: ${plural(u.lessons.length, "lesson")}${modules.length ? ` covering ${esc(modules.join("; "))}` : ""}, with ${cards ? plural(cards, "flashcard") : "flashcards"}, practice questions and five mind maps for every lesson.</p>
+    <p class="answer">${esc(c.unitWord)} ${u.n} of ${esc(c.site)}'s free ${esc(c.name)} course: ${plural(u.lessons.length, "lesson")}${modules.length ? ` covering ${esc(modules.join("; "))}` : ""}, with ${cards ? plural(cards, "review card") : "review cards"}, practice questions and five mind maps for every lesson.</p>
     ${eqs[0] ? coreRule(`${esc(plain(eqs[0][0]))}${eqs[0][1] ? ` (${esc(plain(eqs[0][1]))})` : ""}`, "Key formula") : keys[0] ? coreRule(inline(keys[0]), "Key idea") : ""}
     <p><a class="btn btn-primary lg" href="${c.page}#/learn/${u.id}"><span>Practise all ${cards || ""} cards free</span> <span aria-hidden="true">→</span></a></p>
     <div class="topic-bar no-print" aria-label="Study tools for this topic">
@@ -149,9 +153,9 @@ function unitPage(c, u) {
       <details class="more-tools"><summary class="mini">More</summary><div><button type="button" class="mini" data-focus>Focus mode</button><button type="button" class="mini" data-print="blurting">Print blurting sheet</button><button type="button" class="mini" data-print="cards">Print index cards</button><button type="button" class="mini" data-t="md">Copy as Markdown</button><button type="button" class="mini" data-t="slides">Copy as slide bullets</button><button type="button" class="mini" data-t="prompt">Copy a study prompt</button><button type="button" class="mini" data-t="embed">Embed this deck</button></div></details>
       <span class="topic-msg" role="status" aria-live="polite"></span>
     </div>
-    ${toc([["glance", "Key terms"], ["cards", "Flashcards"], ["quiz", "Quiz"], ["drill", "60-second drill"], ["map", "Mind map"], ["lessons", "Lessons"], ["check-in", "Check-in"]])}
+    ${toc([["glance", "Key terms"], ["cards", "Cards"], ["quiz", "Quiz"], ["drill", "60-second drill"], ["map", "Mind map"], ["lessons", "Lessons"], ["check-in", "Check-in"]])}
     ${glance.length ? `<section class="glance" id="glance"><h2>Key terms and formulas at a glance</h2><dl>${glance.slice(0, 12).map(([t, d]) => { const ge = c.terms?.get(termKey(t)); return `<div><dt>${ge?.indexed ? `<a href="/terms/${ge.slug}/">${esc(t)}</a>` : esc(t)}</dt>${d ? `<dd>${esc(d)}</dd>` : ""}<dd class="glance-copy no-print"><button type="button" class="mini" data-copy="${esc(d ? `${t}: ${d}` : t)}" aria-label="Copy ${esc(t)}">Copy</button></dd></div>`; }).join("")}</dl></section>` : ""}
-    ${sample.length ? `<section id="cards"><h2>Five sample flashcards</h2><p>Answer each from memory, then open it to check. Still foggy? Each card has the plain-English version.</p>${sample.map((s, k) => `<details class="flash" id="card-${k + 1}"><summary>${inline(s.q)}</summary><p>${inline(s.a)} <a href="${at(s.lesson)}">From “${esc(s.lesson.title)}” →</a></p>${s.lesson.lead ? `<p class="plain"><b>In plain English:</b> ${esc(firstSentence(s.lesson.lead))}${s.lesson.keys[0] ? ` <b>Key idea:</b> ${esc(plain(s.lesson.keys[0]))}` : ""}</p>` : ""}</details>`).join("")}</section>` : ""}
+    ${sample.length ? `<section id="cards"><h2>Five sample cards</h2><p>Answer each from memory, then open it to check. Still foggy? Each card has the plain-English version.</p>${sample.map((s, k) => `<details class="flash" id="card-${k + 1}"><summary>${inline(s.q)}</summary><p>${inline(s.a)} <a href="${at(s.lesson)}">From “${esc(s.lesson.title)}” →</a></p>${s.lesson.lead ? `<p class="plain"><b>In plain English:</b> ${esc(firstSentence(s.lesson.lead))}${s.lesson.keys[0] ? ` <b>Key idea:</b> ${esc(plain(s.lesson.keys[0]))}` : ""}</p>` : ""}</details>`).join("")}</section>` : ""}
     ${(() => { // exam-style questions from the unit's lessons, each with its mark scheme folded under it (one per lesson, up to three)
       const ex = u.lessons.flatMap((l) => l.exam.slice(0, 1).map((q) => ({ q, l }))).slice(0, 3);
       return ex.length ? `<section class="lesson-exam topic-exam" id="exam"><h2>Exam-style questions on ${esc(u.title)}</h2><p>Written in the style of exam questions, with a mark scheme for each. Answer first, then open the mark scheme and count your points.</p><ol class="qbank exambank">${ex.map(({ q, l }) => `<li><p class="ex-meta"><span class="ex-marks">${q.marks} mark${q.marks === 1 ? "" : "s"}</span>${q.command ? `<span class="ex-cmd"><b>${esc(q.command)}</b></span>` : ""}<span class="ex-from">From <a href="${c.page}#/lesson/${esc(l.id)}">${esc(l.title)}</a></span></p><b>${inline(q.q)}</b><details><summary>Show the mark scheme</summary><p class="ex-k">One mark for each point, up to ${q.marks}${q.links?.length ? "; full marks need the linking point" : ""}:</p><ul class="ex-points">${q.points.map((pt, i) => `<li>${inline(pt)}${q.links?.includes(i) ? ` <em class="ex-link">linking mark</em>` : ""}</li>`).join("")}</ul><p class="ex-k">Model answer</p><p>${inline(q.model)}</p><p class="ex-prov">Written by Gradify${q.checked ? ` · checked by ${esc(q.checked)}` : " · not yet checked by a teacher"}. Not from a past paper.</p></details></li>`).join("")}</ol></section>` : "";
@@ -282,7 +286,7 @@ function subjectsIndex(all) {
   const rank = ["verified", "mapped", "aligned", "gradify"];
   const label = (c) => { const sv = coverageOf(c.slug).serves, best = [...sv].sort((a, b) => rank.indexOf(a.status) - rank.indexOf(b.status))[0];
     return best.status === "gradify" ? "Gradify curriculum" : `${STATUS[best.status].name}: ${sv.filter((x) => x.status === best.status).map((x) => QUALIFICATIONS[x.q]?.name.replace(/ \(.*\)$/, "") || x.q).join(", ")}`; };
-  const row = (c) => `<li><a href="/topics/${c.slug}/">${esc(c.name)}</a><span>${plural(c.units.reduce((n, u) => n + u.lessons.length, 0), "lesson")} · <a href="${c.page}">course</a>${c.hasQ ? ` · <a href="/questions/${c.slug}/">questions</a>` : ""}${c.hasTraps ? ` · <a href="/exam-traps/${c.slug}/">exam traps</a>` : ""}${c.paths.length ? ` · ${plural(c.paths.length, "study plan")}` : ""} · ${esc(label(c))}</span></li>`;
+  const row = (c) => `<li><a href="/topics/${c.slug}/">${esc(c.name)}</a><span>${plural(c.units.reduce((n, u) => n + u.lessons.length, 0), "lesson")}${c.paths.length ? ` · ${plural(c.paths.length, "study plan")}` : ""}</span><p class="sj-links"><a href="${c.page}">course</a>${c.hasQ ? `<a href="/questions/${c.slug}/">questions</a>` : ""}${c.hasTraps ? `<a href="/exam-traps/${c.slug}/">exam traps</a>` : ""}</p><small class="sj-fit">${esc(label(c))}</small></li>`;
   const placed = new Set(SUBJECT_GROUPS().flatMap(([, l]) => l));
   const groups = [...SUBJECT_GROUPS().map(([h, l]) => [h, all.filter((c) => l.includes(c.slug))]), ["Study skills, school and careers", all.filter((c) => !placed.has(c.slug))]].filter(([, l]) => l.length);
   const lessons = all.reduce((n, c) => n + c.units.reduce((m, u) => m + u.lessons.length, 0), 0);
@@ -292,7 +296,7 @@ function subjectsIndex(all) {
     crumbs: [["Subjects", "subjects/"]],
     // Google's course list: an ItemList on a summary page, each item the URL of a course page that has its own Course data
     schema: [{ "@type": "ItemList", name: "Free Gradify courses", itemListElement: all.filter((c) => c.page).map((c, i) => ({ "@type": "ListItem", position: i + 1, url: `https://getgradify.com${c.page}` })) }],
-    body: `<h1>All subjects</h1><p class="answer">${all.length} free courses with ${lessons.toLocaleString("en-GB")} lessons. Each subject has revision notes by topic, flashcards, practice questions with answers, its common exam mistakes and week-by-week study plans. Each also says honestly how closely it matches a qualification.</p>
+    body: `<h1>All subjects</h1><p class="answer">${all.length} free courses with ${lessons.toLocaleString("en-GB")} lessons. Each subject has revision notes by topic, review cards, practice questions with answers, its common exam mistakes and week-by-week study plans. Each also says honestly how closely it matches a qualification.</p>
     <div data-study-picker><p><a href="/explore.html#/pathways">Find your exact specification by level, subject and exam board</a> · <a href="/exam-boards/">Browse by exam board</a></p></div>
     ${groups.map(([h, list]) => `<h2>${esc(h)}</h2><ul class="cards">${list.map(row).join("")}</ul>`).join("\n    ")}
     <p class="small">What the labels mean: <a href="/exam-boards/">exam boards and qualifications</a>. Verified means checked outcome by outcome against the official specification; no course is verified yet.</p>`,
@@ -415,7 +419,7 @@ function planPage(c, p) {
 }
 
 // ---------- key terms across every course: term pages (getgradify.com/terms/…) and "same topic elsewhere" links ----------
-export const termKey = (t) => plain(t).replace(/\([^)]*\)/g, "").replace(/\s+/g, " ").trim().toLowerCase();
+export const termKey = (t) => flat(t).replace(/\([^)]*\)/g, "").replace(/\s+/g, " ").trim().toLowerCase();
 export const termSlug = (k) => k.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9\s-]/g, "").trim().replace(/[\s-]+/g, "-").slice(0, 60).replace(/-$/, "");
 // study methods with their own /glossary/ page: the override above mustn't add a second page competing for the same search
 const GLOSSARY_TWIN = new Set(["dual-coding", "forgetting-curve", "metacognition", "retrieval-practice", "spaced-repetition", "spacing-effect", "active-recall", "interleaving", "feynman-technique", "leitner-system", "cornell-notes", "desirable-difficulties", "elaborative-interrogation", "pomodoro-technique", "fsrs"]);

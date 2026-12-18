@@ -61,3 +61,9 @@ test("actions are found by what they do, and Resume appears only with somewhere 
   assert.equal(matchActions(all, "mock exam")[0].t, "Start a timed test");    // by its other names too
   assert.match(matchActions(all, "plan")[0].html, /<mark>/);
 });
+
+test("set-up screens are never a place in Recent", async () => {
+  const { SETUP } = await import("../kit/app/app-nav.js");
+  for (const h of ["#/welcome", "#/welcome/one", "#/start", "#/offer"]) assert.ok(SETUP.test(h), h);
+  for (const h of ["#/today", "#/library", "#/new", "#/startup-ideas"]) assert.ok(!SETUP.test(h), h);
+});
