@@ -1,0 +1,95 @@
+{
+ "id": "pha-hp-test-washout",
+ "renderer": "graph",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Peptic ulcer disease and Helicobacter pylori",
+ "title": "Washout before an H. pylori test",
+ "caption": "Stop PPIs for 2 weeks and antibiotics for 4 weeks before testing.",
+ "alt": "A timeline in weeks before the test. A bar for PPIs covers the last 2 weeks; a bar for antibiotics covers the last 4 weeks; the test is at week 0.",
+ "description": [
+  "PPIs: 2 weeks off.",
+  "Antibiotics: 4 weeks off.",
+  "Test at 0."
+ ],
+ "terms": [
+  "stop PPIs for 2 weeks and antibiotics for 4 weeks",
+  "false negatives"
+ ],
+ "range": {
+  "x": [
+   -6,
+   0.5
+  ],
+  "y": [
+   0,
+   3
+  ]
+ },
+ "ticks": [
+  [
+   -6,
+   -4,
+   -2,
+   0
+  ],
+  []
+ ],
+ "grid": false,
+ "height": 220,
+ "axisLabels": [
+  "weeks before the test",
+  ""
+ ],
+ "xLabelBelow": true,
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "2",
+   "domain": [
+    -2,
+    0
+   ],
+   "colour": "a1",
+   "width": 6,
+   "label": "no PPI",
+   "labelAt": [
+    -1,
+    2.35
+   ]
+  },
+  {
+   "expr": "1",
+   "domain": [
+    -4,
+    0
+   ],
+   "colour": "a2",
+   "width": 6,
+   "label": "no antibiotic",
+   "labelAt": [
+    -2,
+    1.35
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 0,
+   "y": 0,
+   "label": "test"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "2",
+   "x": -1,
+   "between": [
+    1.9,
+    2.1
+   ],
+   "name": "PPI bar"
+  }
+ ]
+}

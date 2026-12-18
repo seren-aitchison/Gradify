@@ -71,5 +71,12 @@
    "note": "vomiting",
    "colour": "a4"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Peptic ulcer disease and Helicobacter pylori",
+   "unit": "u12"
+  }
  ]
 }

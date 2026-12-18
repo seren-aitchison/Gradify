@@ -1,0 +1,79 @@
+{
+ "id": "pha-alcohol-meds",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Alcohol-related liver disease",
+ "title": "Medicines in alcohol dependence",
+ "caption": "Stopping suddenly risks seizures: withdrawal is medically managed.",
+ "alt": "Four roles. Withdrawal: reducing chlordiazepoxide. Wernicke's prevention: thiamine (oral, or IV Pabrinex if high risk). Relapse prevention: acamprosate, naltrexone, disulfiram with psychosocial support. Brief intervention: AUDIT.",
+ "description": [
+  "Chlordiazepoxide.",
+  "Thiamine.",
+  "Relapse prevention.",
+  "AUDIT."
+ ],
+ "terms": [
+  "chlordiazepoxide",
+  "Thiamine",
+  "Pabrinex",
+  "acamprosate, naltrexone, or disulfiram",
+  "AUDIT"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Withdrawal",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Reducing chlordiazepoxide",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Wernicke's prevention",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Thiamine; IV Pabrinex if high risk",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Relapse prevention",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Acamprosate, naltrexone, disulfiram",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Brief intervention",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "AUDIT; ≤ 14 units a week",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

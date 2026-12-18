@@ -1,0 +1,92 @@
+{
+ "id": "pha-liver-caution-drugs",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Liver disease and drug handling",
+ "title": "Medicines to use with care in liver disease",
+ "caption": "Lactulose and rifaximin treat encephalopathy.",
+ "alt": "Five groups. Sedatives and opioids: precipitate encephalopathy. NSAIDs: bleeding, kidney injury, fluid. Constipating drugs: worsen encephalopathy. Hepatotoxic drugs: avoid. Paracetamol: usually preferred, sometimes reduced dose.",
+ "description": [
+  "Sedatives, opioids.",
+  "NSAIDs.",
+  "Constipating.",
+  "Hepatotoxic.",
+  "Paracetamol preferred."
+ ],
+ "terms": [
+  "Sedatives and opioids",
+  "encephalopathy",
+  "Constipating drugs",
+  "Hepatotoxic drugs",
+  "usually preferred analgesic"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Sedatives, opioids",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Encephalopathy",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "NSAIDs",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Bleeding, AKI, fluid",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Constipating drugs",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Worsen encephalopathy",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Hepatotoxic drugs",
+   "col": 0,
+   "row": 3,
+   "colour": "a2"
+  },
+  {
+   "label": "Avoid where possible",
+   "col": 1,
+   "row": 3,
+   "colour": "a2"
+  },
+  {
+   "label": "Paracetamol",
+   "col": 0,
+   "row": 4,
+   "colour": "good"
+  },
+  {
+   "label": "Preferred; ↓ dose if low weight",
+   "col": 1,
+   "row": 4,
+   "colour": "good"
+  }
+ ]
+}

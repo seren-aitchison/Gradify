@@ -1,0 +1,47 @@
+{
+ "id": "pha-constipation-drugs",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Constipation",
+ "title": "Medicines that constipate",
+ "caption": "Children: macrogols first line (NICE CG99).",
+ "alt": "Constipation in the centre with five causes: opioids; antimuscarinics; iron; calcium channel blockers; aluminium antacids.",
+ "description": [
+  "Opioids.",
+  "Antimuscarinics.",
+  "Iron.",
+  "CCBs.",
+  "Aluminium antacids."
+ ],
+ "terms": [
+  "opioids, antimuscarinics, iron, calcium channel blockers, aluminium antacids"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Constipation"
+ },
+ "arms": [
+  {
+   "label": "Opioids",
+   "dir": 0
+  },
+  {
+   "label": "Antimuscarinics",
+   "dir": 72
+  },
+  {
+   "label": "Iron",
+   "dir": 144
+  },
+  {
+   "label": "CCBs",
+   "dir": 216
+  },
+  {
+   "label": "Aluminium antacids",
+   "dir": 288
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "pha-maintenance-calc",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Fluid therapy",
+ "title": "Maintenance water, worked",
+ "caption": "Illustrative NICE figure: about 25 to 30 ml/kg/day.",
+ "alt": "A worked example for 60 kg: 25 ml/kg/day gives 1500 ml; 30 ml/kg/day gives 1800 ml; so about 1.5 to 1.8 litres a day with sodium, potassium and glucose.",
+ "description": [
+  "60 kg.",
+  "× 25 = 1500 ml.",
+  "× 30 = 1800 ml."
+ ],
+ "terms": [
+  "25 to 30 ml/kg/day",
+  "Routine maintenance"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "60 kg",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "× 25–30 ml/kg/day",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "1500–1800 ml/day",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

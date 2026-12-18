@@ -1,0 +1,40 @@
+{
+ "id": "pha-dili-response",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Drug-induced liver injury",
+ "title": "Responding to suspected DILI",
+ "caption": "Jaundice, dark urine, pale stools, itching.",
+ "alt": "A chain: recognise symptoms; stop the suspected drug; check liver function tests; refer severe or worsening cases; report on Yellow Card.",
+ "description": [
+  "Recognise.",
+  "Stop drug.",
+  "LFTs.",
+  "Refer.",
+  "Yellow Card."
+ ],
+ "terms": [
+  "Stop the suspected drug",
+  "liver function tests",
+  "Yellow Card",
+  "pale stools"
+ ],
+ "kind": "chain",
+ "end": "report: Yellow Card",
+ "steps": [
+  {
+   "label": "Recognise",
+   "note": "jaundice, dark urine"
+  },
+  {
+   "label": "Stop the drug"
+  },
+  {
+   "label": "Check LFTs"
+  },
+  {
+   "label": "Refer if severe"
+  }
+ ]
+}

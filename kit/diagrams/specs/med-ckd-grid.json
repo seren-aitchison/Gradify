@@ -203,5 +203,12 @@
    "row": 6,
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Chronic kidney disease",
+   "unit": "u12"
+  }
  ]
 }

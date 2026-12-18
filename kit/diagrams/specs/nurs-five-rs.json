@@ -80,6 +80,11 @@
    "course": "medicine",
    "lesson": "Fluid prescribing",
    "unit": "u10"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Fluid therapy",
+   "unit": "u12"
   }
  ]
 }

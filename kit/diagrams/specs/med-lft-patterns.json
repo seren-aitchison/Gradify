@@ -47,5 +47,12 @@
    "note": "albumin ↓, INR ↑: severity",
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Drug-induced liver injury",
+   "unit": "u12"
+  }
  ]
 }

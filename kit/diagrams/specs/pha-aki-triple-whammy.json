@@ -1,0 +1,54 @@
+{
+ "id": "pha-aki-triple-whammy",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Acute kidney injury",
+ "title": "The triple whammy",
+ "caption": "Together these greatly increase the risk of acute kidney injury.",
+ "alt": "Three drugs combine: an NSAID (constricts the afferent arteriole), an ACE inhibitor or ARB (dilates the efferent arteriole), and a diuretic (reduces volume). Together, filtration pressure collapses.",
+ "description": [
+  "NSAID.",
+  "ACE inhibitor or ARB.",
+  "Diuretic.",
+  "AKI."
+ ],
+ "terms": [
+  "triple whammy",
+  "NSAID with ACE inhibitor or ARB and a diuretic"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "NSAID",
+   "note": "afferent narrows",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "ACEi or ARB",
+   "note": "efferent widens",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Diuretic",
+   "note": "less volume",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Filtration pressure falls: acute kidney injury",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "bad"
+  }
+ ]
+}

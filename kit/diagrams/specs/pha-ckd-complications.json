@@ -1,0 +1,78 @@
+{
+ "id": "pha-ckd-complications",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Chronic kidney disease",
+ "title": "CKD complications and treatments",
+ "caption": "Narrow-margin drugs: dose by creatinine clearance where the SPC says.",
+ "alt": "Four complications. Anaemia: iron, erythropoiesis-stimulating agents. Mineral and bone disorder: phosphate binders, vitamin D. Acidosis. Hyperkalaemia: take care with potassium-raising drugs.",
+ "description": [
+  "Anaemia.",
+  "Bone.",
+  "Acidosis.",
+  "Potassium."
+ ],
+ "terms": [
+  "erythropoiesis-stimulating agents",
+  "phosphate binders",
+  "acidosis",
+  "hyperkalaemia"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Anaemia",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Iron, ESAs",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Mineral and bone",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Phosphate binders, vitamin D",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Acidosis",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Specialist correction",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hyperkalaemia",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Avoid K⁺-raising drugs",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

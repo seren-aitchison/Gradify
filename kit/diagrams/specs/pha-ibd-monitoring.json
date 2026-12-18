@@ -1,0 +1,79 @@
+{
+ "id": "pha-ibd-monitoring",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Inflammatory bowel disease",
+ "title": "IBD medicines and their checks",
+ "caption": "Corticosteroids induce remission but aren't for maintenance.",
+ "alt": "Four groups. Mesalazine: prescribe by brand; report bleeding, bruising, sore throat, fever; renal function. Corticosteroids: induction only; bone protection, steroid card. Thiopurines: check TPMT first; blood monitoring. Biologics: specialist; infection screening first.",
+ "description": [
+  "Mesalazine: brand, blood.",
+  "Steroids: induction only.",
+  "Thiopurines: TPMT.",
+  "Biologics: screen."
+ ],
+ "terms": [
+  "mesalazine",
+  "prescribe by brand",
+  "Corticosteroids",
+  "check TPMT",
+  "infection screening"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Mesalazine",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "By brand; blood disorder signs; renal",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Corticosteroids",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Induction only; bone, steroid card",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Azathioprine, mercaptopurine",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "TPMT first; blood tests",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Biologics, JAK inhibitors",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Specialist; infection screen",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

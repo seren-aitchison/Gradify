@@ -52,5 +52,12 @@
    "label": "Iron-deficiency anaemia",
    "dir": 300
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Dyspepsia and gastro-oesophageal reflux",
+   "unit": "u12"
+  }
  ]
 }

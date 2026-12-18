@@ -54,5 +54,12 @@
    "label": "Raised CRP",
    "dir": 300
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Irritable bowel syndrome",
+   "unit": "u12"
+  }
  ]
 }

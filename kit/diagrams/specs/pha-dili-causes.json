@@ -1,0 +1,78 @@
+{
+ "id": "pha-dili-causes",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Drug-induced liver injury",
+ "title": "Drug-induced liver injury: causes",
+ "caption": "Co-amoxiclav injury can appear weeks after stopping.",
+ "alt": "Three types. Dose-dependent: paracetamol overdose (acetylcysteine by nomogram). Idiosyncratic: co-amoxiclav, flucloxacillin, isoniazid, methotrexate, valproate, nitrofurantoin. Herbal and dietary supplements.",
+ "description": [
+  "Paracetamol: dose-dependent.",
+  "Idiosyncratic list.",
+  "Herbals."
+ ],
+ "terms": [
+  "Paracetamol overdose",
+  "acetylcysteine",
+  "Idiosyncratic",
+  "co-amoxiclav",
+  "Herbal and dietary supplements"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Dose-dependent",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Paracetamol: acetylcysteine",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Idiosyncratic",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Co-amoxiclav, flucloxacillin, isoniazid",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Also",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Methotrexate, valproate, nitrofurantoin",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Herbal, supplements",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Increasingly recognised",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

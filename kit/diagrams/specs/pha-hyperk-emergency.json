@@ -1,0 +1,36 @@
+{
+ "id": "pha-hyperk-emergency",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Electrolyte disorders",
+ "title": "Severe hyperkalaemia: three jobs",
+ "caption": "Correct sodium slowly to avoid brain damage; potassium is the urgent one.",
+ "alt": "A chain: calcium gluconate protects the heart; insulin with glucose and salbutamol shift potassium into cells; then remove potassium and the cause.",
+ "description": [
+  "Protect heart.",
+  "Shift in.",
+  "Remove cause."
+ ],
+ "terms": [
+  "calcium gluconate protects the heart",
+  "insulin with glucose",
+  "salbutamol"
+ ],
+ "kind": "chain",
+ "end": "remove the cause",
+ "steps": [
+  {
+   "label": "Calcium gluconate",
+   "note": "protect heart"
+  },
+  {
+   "label": "Insulin + glucose",
+   "note": "shift in"
+  },
+  {
+   "label": "Salbutamol",
+   "note": "shift in"
+  }
+ ]
+}

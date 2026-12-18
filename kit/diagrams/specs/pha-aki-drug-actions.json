@@ -1,0 +1,76 @@
+{
+ "id": "pha-aki-drug-actions",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Acute kidney injury",
+ "title": "AKI: what to do with each medicine",
+ "caption": "Restart paused medicines when kidneys recover.",
+ "alt": "Three groups. Nephrotoxic or risk-increasing (NSAIDs, ACE inhibitors, ARBs, diuretics, aminoglycosides, vancomycin, contrast, lithium): pause or avoid. Renally cleared (metformin, DOACs, gentamicin): review dose. All others: review on admission; restart on recovery.",
+ "description": [
+  "Nephrotoxic: pause.",
+  "Renally cleared: adjust.",
+  "Restart on recovery."
+ ],
+ "terms": [
+  "Nephrotoxic or risk-increasing",
+  "Dose adjustments",
+  "restart those paused"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "NSAIDs, ACEi, ARBs, diuretics",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pause or avoid",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Aminoglycosides, vancomycin, lithium",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Avoid; monitor levels",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Metformin, DOACs, gentamicin",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Adjust as function falls",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "When kidneys recover",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Restart what was paused",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

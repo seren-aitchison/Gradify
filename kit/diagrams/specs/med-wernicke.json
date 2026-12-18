@@ -37,5 +37,12 @@
    "label": "Korsakoff's",
    "note": "if untreated"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Alcohol-related liver disease",
+   "unit": "u12"
+  }
  ]
 }

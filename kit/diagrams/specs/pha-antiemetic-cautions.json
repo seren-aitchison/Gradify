@@ -1,0 +1,48 @@
+{
+ "id": "pha-antiemetic-cautions",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Nausea and vomiting",
+ "title": "Antiemetic safety limits (MHRA)",
+ "caption": "Refer dehydration, blood in vomit, severe pain, headache with vomiting, infants.",
+ "alt": "Three cautions. Metoclopramide: maximum 5 days in adults (extrapyramidal effects); avoid in young people. Domperidone: QT prolongation; restricted doses. Ondansetron: constipation, QT prolongation.",
+ "description": [
+  "Metoclopramide: 5 days.",
+  "Domperidone: QT.",
+  "Ondansetron: constipation, QT."
+ ],
+ "terms": [
+  "maximum 5 days in adults",
+  "extrapyramidal",
+  "Domperidone",
+  "QT prolongation"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Metoclopramide",
+   "note": "max 5 days; EPSE",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Domperidone",
+   "note": "QT; restricted dose",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Ondansetron",
+   "note": "constipation; QT",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  }
+ ]
+}

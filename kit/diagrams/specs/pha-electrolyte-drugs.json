@@ -1,0 +1,92 @@
+{
+ "id": "pha-electrolyte-drugs",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Electrolyte disorders",
+ "title": "Medicines behind electrolyte disorders",
+ "caption": "Hypokalaemia increases digoxin toxicity.",
+ "alt": "Five disorders. High potassium: ACE inhibitors, ARBs, spironolactone, trimethoprim, potassium supplements. Low potassium: loop and thiazide diuretics. Low sodium: thiazides, SSRIs, carbamazepine, PPIs. High calcium: thiazides, vitamin D. Low magnesium: long-term PPIs, diuretics.",
+ "description": [
+  "K⁺ high.",
+  "K⁺ low.",
+  "Na⁺ low.",
+  "Ca²⁺ high.",
+  "Mg²⁺ low."
+ ],
+ "terms": [
+  "Hyperkalaemia",
+  "Hypokalaemia",
+  "Hyponatraemia",
+  "Hypercalcaemia",
+  "Hypomagnesaemia"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "K⁺ high",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "ACEi, ARB, spironolactone, trimethoprim",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "K⁺ low",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Loop, thiazide diuretics",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Na⁺ low",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Thiazides, SSRIs, carbamazepine, PPIs",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Ca²⁺ high",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Thiazides, vitamin D",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Mg²⁺ low",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Long-term PPIs, diuretics",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

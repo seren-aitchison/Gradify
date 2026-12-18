@@ -1,0 +1,35 @@
+{
+ "id": "pha-ald-progression",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Alcohol-related liver disease",
+ "title": "Alcohol-related liver disease progression",
+ "caption": "Stopping drinking can reverse early stages.",
+ "alt": "A chain: fatty liver; alcoholic hepatitis; cirrhosis. Complications: ascites, varices, encephalopathy, infections.",
+ "description": [
+  "Fatty liver.",
+  "Hepatitis.",
+  "Cirrhosis."
+ ],
+ "terms": [
+  "fatty liver",
+  "alcoholic hepatitis",
+  "cirrhosis",
+  "can reverse early stages"
+ ],
+ "kind": "chain",
+ "end": "ascites · varices · encephalopathy",
+ "steps": [
+  {
+   "label": "Fatty liver",
+   "note": "reversible"
+  },
+  {
+   "label": "Alcoholic hepatitis"
+  },
+  {
+   "label": "Cirrhosis"
+  }
+ ]
+}

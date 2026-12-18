@@ -61,5 +61,12 @@
    "row": 2,
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Fluid therapy",
+   "unit": "u12"
+  }
  ]
 }

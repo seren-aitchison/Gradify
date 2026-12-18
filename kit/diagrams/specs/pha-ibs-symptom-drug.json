@@ -1,0 +1,77 @@
+{
+ "id": "pha-ibs-symptom-drug",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Irritable bowel syndrome",
+ "title": "IBS: treat the main symptom",
+ "caption": "Low-dose tricyclics second line; psychological therapy if refractory.",
+ "alt": "Three symptoms. Pain and spasm: mebeverine, peppermint oil, hyoscine butylbromide. Constipation: laxatives but not lactulose; linaclotide if others fail. Diarrhoea: loperamide.",
+ "description": [
+  "Pain: antispasmodic.",
+  "Constipation: not lactulose.",
+  "Diarrhoea: loperamide."
+ ],
+ "terms": [
+  "antispasmodics",
+  "avoid lactulose",
+  "linaclotide",
+  "Low-dose tricyclic"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Pain, spasm",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Mebeverine, peppermint oil",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Constipation",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Laxative (not lactulose); linaclotide",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Diarrhoea",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Loperamide",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Refractory",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Low-dose TCA; psychological therapy",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

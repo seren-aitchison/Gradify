@@ -1,0 +1,92 @@
+{
+ "id": "pha-antiemetic-cause",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Nausea and vomiting",
+ "title": "Matching the antiemetic to the cause",
+ "caption": "Pregnancy: lifestyle first, then cyclizine or promethazine.",
+ "alt": "Five causes. Drugs, toxins, metabolic: haloperidol or metoclopramide. Gastric stasis: metoclopramide or domperidone. Motion and vestibular: hyoscine hydrobromide, cyclizine, promethazine. Chemotherapy and post-operative: ondansetron with dexamethasone. Pregnancy: cyclizine or promethazine after lifestyle.",
+ "description": [
+  "Toxic: dopamine antagonist.",
+  "Stasis: prokinetic.",
+  "Motion: antihistamine, hyoscine.",
+  "Chemo: ondansetron.",
+  "Pregnancy: cyclizine."
+ ],
+ "terms": [
+  "Drugs, toxins, metabolic causes",
+  "Gastric stasis",
+  "Motion sickness",
+  "ondansetron",
+  "Pregnancy"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Drugs, toxins, metabolic",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Haloperidol, metoclopramide",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Gastric stasis",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Metoclopramide, domperidone",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Motion, vestibular",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hyoscine hydrobromide, cyclizine",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Chemotherapy, post-op",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Ondansetron ± dexamethasone",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Pregnancy",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Lifestyle, then cyclizine",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

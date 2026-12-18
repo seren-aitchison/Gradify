@@ -1,0 +1,39 @@
+{
+ "id": "pha-ckd-protect",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Chronic kidney disease",
+ "title": "Slowing CKD",
+ "caption": "Staged by eGFR (G1 to G5) and ACR (A1 to A3).",
+ "alt": "A chain: control blood pressure; ACE inhibitor or ARB if albuminuria; SGLT2 inhibitor such as dapagliflozin; atorvastatin for cardiovascular protection.",
+ "description": [
+  "Blood pressure.",
+  "ACEi or ARB.",
+  "SGLT2 inhibitor.",
+  "Atorvastatin."
+ ],
+ "terms": [
+  "control blood pressure",
+  "ACE inhibitor or ARB if albuminuria",
+  "dapagliflozin",
+  "atorvastatin"
+ ],
+ "kind": "chain",
+ "end": "manage anaemia, bone, acidosis, potassium",
+ "steps": [
+  {
+   "label": "BP control"
+  },
+  {
+   "label": "ACEi or ARB",
+   "note": "if albuminuria"
+  },
+  {
+   "label": "SGLT2 inhibitor"
+  },
+  {
+   "label": "Atorvastatin"
+  }
+ ]
+}

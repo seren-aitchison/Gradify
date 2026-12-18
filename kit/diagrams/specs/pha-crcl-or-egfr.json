@@ -32,5 +32,12 @@
    "outcome": "eGFR usually acceptable",
    "tone": "good"
   }
- }
+ },
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Chronic kidney disease",
+   "unit": "u12"
+  }
+ ]
 }

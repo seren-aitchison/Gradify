@@ -54,5 +54,12 @@
    "note": "≥3 ×, ≥354 µmol/L, or RRT",
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Acute kidney injury",
+   "unit": "u12"
+  }
  ]
 }

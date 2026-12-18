@@ -48,6 +48,11 @@
    "course": "medicine",
    "lesson": "Hyperkalaemia and hyponatraemia",
    "unit": "u06"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Electrolyte disorders",
+   "unit": "u12"
   }
  ]
 }

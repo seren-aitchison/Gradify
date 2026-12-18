@@ -182162,7 +182162,13 @@
   ],
   "course": "pharmacy",
   "lesson": "Pharmacokinetics in hepatic impairment",
-  "also": [],
+  "also": [
+   {
+    "course": "pharmacy",
+    "lesson": "Liver disease and drug handling",
+    "unit": "u12"
+   }
+  ],
   "renderer": "radial",
   "status": "validated",
   "review": null,
@@ -182175,6 +182181,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in pharmacy: Liver disease and drug handling",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -188528,7 +188539,13 @@
   ],
   "course": "pharmacy",
   "lesson": "Estimating renal function",
-  "also": [],
+  "also": [
+   {
+    "course": "pharmacy",
+    "lesson": "Chronic kidney disease",
+    "unit": "u12"
+   }
+  ],
   "renderer": "decision-tree",
   "status": "validated",
   "review": null,
@@ -188541,6 +188558,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in pharmacy: Chronic kidney disease",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -198434,6 +198456,1513 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-aki-drug-actions": {
+  "title": "AKI: what to do with each medicine",
+  "caption": "Restart paused medicines when kidneys recover.",
+  "alt": "Three groups. Nephrotoxic or risk-increasing (NSAIDs, ACE inhibitors, ARBs, diuretics, aminoglycosides, vancomycin, contrast, lithium): pause or avoid. Renally cleared (metformin, DOACs, gentamicin): review dose. All others: review on admission; restart on recovery.",
+  "description": [
+   "Nephrotoxic: pause.",
+   "Renally cleared: adjust.",
+   "Restart on recovery."
+  ],
+  "course": "pharmacy",
+  "lesson": "Acute kidney injury",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Acute kidney injury"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-aki-triple-whammy": {
+  "title": "The triple whammy",
+  "caption": "Together these greatly increase the risk of acute kidney injury.",
+  "alt": "Three drugs combine: an NSAID (constricts the afferent arteriole), an ACE inhibitor or ARB (dilates the efferent arteriole), and a diuretic (reduces volume). Together, filtration pressure collapses.",
+  "description": [
+   "NSAID.",
+   "ACE inhibitor or ARB.",
+   "Diuretic.",
+   "AKI."
+  ],
+  "course": "pharmacy",
+  "lesson": "Acute kidney injury",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Acute kidney injury"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-alcohol-meds": {
+  "title": "Medicines in alcohol dependence",
+  "caption": "Stopping suddenly risks seizures: withdrawal is medically managed.",
+  "alt": "Four roles. Withdrawal: reducing chlordiazepoxide. Wernicke's prevention: thiamine (oral, or IV Pabrinex if high risk). Relapse prevention: acamprosate, naltrexone, disulfiram with psychosocial support. Brief intervention: AUDIT.",
+  "description": [
+   "Chlordiazepoxide.",
+   "Thiamine.",
+   "Relapse prevention.",
+   "AUDIT."
+  ],
+  "course": "pharmacy",
+  "lesson": "Alcohol-related liver disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Alcohol-related liver disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ald-progression": {
+  "title": "Alcohol-related liver disease progression",
+  "caption": "Stopping drinking can reverse early stages.",
+  "alt": "A chain: fatty liver; alcoholic hepatitis; cirrhosis. Complications: ascites, varices, encephalopathy, infections.",
+  "description": [
+   "Fatty liver.",
+   "Hepatitis.",
+   "Cirrhosis."
+  ],
+  "course": "pharmacy",
+  "lesson": "Alcohol-related liver disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Alcohol-related liver disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-antiemetic-cause": {
+  "title": "Matching the antiemetic to the cause",
+  "caption": "Pregnancy: lifestyle first, then cyclizine or promethazine.",
+  "alt": "Five causes. Drugs, toxins, metabolic: haloperidol or metoclopramide. Gastric stasis: metoclopramide or domperidone. Motion and vestibular: hyoscine hydrobromide, cyclizine, promethazine. Chemotherapy and post-operative: ondansetron with dexamethasone. Pregnancy: cyclizine or promethazine after lifestyle.",
+  "description": [
+   "Toxic: dopamine antagonist.",
+   "Stasis: prokinetic.",
+   "Motion: antihistamine, hyoscine.",
+   "Chemo: ondansetron.",
+   "Pregnancy: cyclizine."
+  ],
+  "course": "pharmacy",
+  "lesson": "Nausea and vomiting",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Nausea and vomiting"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-antiemetic-cautions": {
+  "title": "Antiemetic safety limits (MHRA)",
+  "caption": "Refer dehydration, blood in vomit, severe pain, headache with vomiting, infants.",
+  "alt": "Three cautions. Metoclopramide: maximum 5 days in adults (extrapyramidal effects); avoid in young people. Domperidone: QT prolongation; restricted doses. Ondansetron: constipation, QT prolongation.",
+  "description": [
+   "Metoclopramide: 5 days.",
+   "Domperidone: QT.",
+   "Ondansetron: constipation, QT."
+  ],
+  "course": "pharmacy",
+  "lesson": "Nausea and vomiting",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Nausea and vomiting"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ckd-complications": {
+  "title": "CKD complications and treatments",
+  "caption": "Narrow-margin drugs: dose by creatinine clearance where the SPC says.",
+  "alt": "Four complications. Anaemia: iron, erythropoiesis-stimulating agents. Mineral and bone disorder: phosphate binders, vitamin D. Acidosis. Hyperkalaemia: take care with potassium-raising drugs.",
+  "description": [
+   "Anaemia.",
+   "Bone.",
+   "Acidosis.",
+   "Potassium."
+  ],
+  "course": "pharmacy",
+  "lesson": "Chronic kidney disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Chronic kidney disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ckd-protect": {
+  "title": "Slowing CKD",
+  "caption": "Staged by eGFR (G1 to G5) and ACR (A1 to A3).",
+  "alt": "A chain: control blood pressure; ACE inhibitor or ARB if albuminuria; SGLT2 inhibitor such as dapagliflozin; atorvastatin for cardiovascular protection.",
+  "description": [
+   "Blood pressure.",
+   "ACEi or ARB.",
+   "SGLT2 inhibitor.",
+   "Atorvastatin."
+  ],
+  "course": "pharmacy",
+  "lesson": "Chronic kidney disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Chronic kidney disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-constipation-drugs": {
+  "title": "Medicines that constipate",
+  "caption": "Children: macrogols first line (NICE CG99).",
+  "alt": "Constipation in the centre with five causes: opioids; antimuscarinics; iron; calcium channel blockers; aluminium antacids.",
+  "description": [
+   "Opioids.",
+   "Antimuscarinics.",
+   "Iron.",
+   "CCBs.",
+   "Aluminium antacids."
+  ],
+  "course": "pharmacy",
+  "lesson": "Constipation",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Constipation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Opioids, Antimuscarinics, Iron, CCBs, Aluminium antacids"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "1 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-dili-causes": {
+  "title": "Drug-induced liver injury: causes",
+  "caption": "Co-amoxiclav injury can appear weeks after stopping.",
+  "alt": "Three types. Dose-dependent: paracetamol overdose (acetylcysteine by nomogram). Idiosyncratic: co-amoxiclav, flucloxacillin, isoniazid, methotrexate, valproate, nitrofurantoin. Herbal and dietary supplements.",
+  "description": [
+   "Paracetamol: dose-dependent.",
+   "Idiosyncratic list.",
+   "Herbals."
+  ],
+  "course": "pharmacy",
+  "lesson": "Drug-induced liver injury",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Drug-induced liver injury"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-dili-response": {
+  "title": "Responding to suspected DILI",
+  "caption": "Jaundice, dark urine, pale stools, itching.",
+  "alt": "A chain: recognise symptoms; stop the suspected drug; check liver function tests; refer severe or worsening cases; report on Yellow Card.",
+  "description": [
+   "Recognise.",
+   "Stop drug.",
+   "LFTs.",
+   "Refer.",
+   "Yellow Card."
+  ],
+  "course": "pharmacy",
+  "lesson": "Drug-induced liver injury",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Drug-induced liver injury"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-dyspepsia-drugs": {
+  "title": "Medicines that cause dyspepsia",
+  "caption": "Review these before treating the symptom.",
+  "alt": "Six medicines or groups: NSAIDs; bisphosphonates; calcium channel blockers; nitrates; theophylline; corticosteroids.",
+  "description": [
+   "NSAIDs.",
+   "Bisphosphonates.",
+   "CCBs.",
+   "Nitrates.",
+   "Theophylline.",
+   "Corticosteroids."
+  ],
+  "course": "pharmacy",
+  "lesson": "Dyspepsia and gastro-oesophageal reflux",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Dyspepsia and gastro-oesophageal reflux"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "1 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-dyspepsia-steps": {
+  "title": "Managing dyspepsia and reflux",
+  "caption": "Use the lowest effective PPI dose and review long-term use.",
+  "alt": "A chain: lifestyle (weight, meals, triggers, smoking, head of bed); review causative medicines; antacids or alginates for occasional symptoms; a PPI for 4 weeks or H. pylori test and treat; review long-term PPI.",
+  "description": [
+   "Lifestyle.",
+   "Review medicines.",
+   "Antacid, alginate.",
+   "PPI 4 weeks.",
+   "Review."
+  ],
+  "course": "pharmacy",
+  "lesson": "Dyspepsia and gastro-oesophageal reflux",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Dyspepsia and gastro-oesophageal reflux"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-electrolyte-drugs": {
+  "title": "Medicines behind electrolyte disorders",
+  "caption": "Hypokalaemia increases digoxin toxicity.",
+  "alt": "Five disorders. High potassium: ACE inhibitors, ARBs, spironolactone, trimethoprim, potassium supplements. Low potassium: loop and thiazide diuretics. Low sodium: thiazides, SSRIs, carbamazepine, PPIs. High calcium: thiazides, vitamin D. Low magnesium: long-term PPIs, diuretics.",
+  "description": [
+   "K⁺ high.",
+   "K⁺ low.",
+   "Na⁺ low.",
+   "Ca²⁺ high.",
+   "Mg²⁺ low."
+  ],
+  "course": "pharmacy",
+  "lesson": "Electrolyte disorders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Electrolyte disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-fluid-risks": {
+  "title": "Fluid therapy risks",
+  "caption": "Concentrated potassium is a high-risk medicine: use pre-mixed bags.",
+  "alt": "Three risks. Overload: heart failure, kidney disease, older people. Hyponatraemia: hypotonic fluids. Hyperchloraemic acidosis: large volumes of sodium chloride 0.9%.",
+  "description": [
+   "Overload.",
+   "Hyponatraemia.",
+   "Hyperchloraemic acidosis."
+  ],
+  "course": "pharmacy",
+  "lesson": "Fluid therapy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Fluid therapy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-hp-test-washout": {
+  "title": "Washout before an H. pylori test",
+  "caption": "Stop PPIs for 2 weeks and antibiotics for 4 weeks before testing.",
+  "alt": "A timeline in weeks before the test. A bar for PPIs covers the last 2 weeks; a bar for antibiotics covers the last 4 weeks; the test is at week 0.",
+  "description": [
+   "PPIs: 2 weeks off.",
+   "Antibiotics: 4 weeks off.",
+   "Test at 0."
+  ],
+  "course": "pharmacy",
+  "lesson": "Peptic ulcer disease and Helicobacter pylori",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Peptic ulcer disease and Helicobacter pylori"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "PPI bar",
+    "ok": true,
+    "detail": "2 at -1 = 2; expected 1.9–2.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "pha-hyperk-emergency": {
+  "title": "Severe hyperkalaemia: three jobs",
+  "caption": "Correct sodium slowly to avoid brain damage; potassium is the urgent one.",
+  "alt": "A chain: calcium gluconate protects the heart; insulin with glucose and salbutamol shift potassium into cells; then remove potassium and the cause.",
+  "description": [
+   "Protect heart.",
+   "Shift in.",
+   "Remove cause."
+  ],
+  "course": "pharmacy",
+  "lesson": "Electrolyte disorders",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Electrolyte disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ibd-flare": {
+  "title": "Severe IBD flare: refer urgently",
+  "caption": "Avoid NSAIDs and live vaccines on immunosuppression.",
+  "alt": "Urgent referral in the centre with three signs: bloody diarrhoea more than 6 times a day; fever; fast heart rate.",
+  "description": [
+   "Bloody diarrhoea > 6/day.",
+   "Fever.",
+   "Fast heart rate."
+  ],
+  "course": "pharmacy",
+  "lesson": "Inflammatory bowel disease",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Inflammatory bowel disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Bloody diarrhoea, Fever, Fast heart rate"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ibd-monitoring": {
+  "title": "IBD medicines and their checks",
+  "caption": "Corticosteroids induce remission but aren't for maintenance.",
+  "alt": "Four groups. Mesalazine: prescribe by brand; report bleeding, bruising, sore throat, fever; renal function. Corticosteroids: induction only; bone protection, steroid card. Thiopurines: check TPMT first; blood monitoring. Biologics: specialist; infection screening first.",
+  "description": [
+   "Mesalazine: brand, blood.",
+   "Steroids: induction only.",
+   "Thiopurines: TPMT.",
+   "Biologics: screen."
+  ],
+  "course": "pharmacy",
+  "lesson": "Inflammatory bowel disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Inflammatory bowel disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ibs-not": {
+  "title": "When it might not be IBS",
+  "caption": "Persistent bloating in women over 50: think ovarian cancer (CA125).",
+  "alt": "Referral in the centre with six features: over 50 with new symptoms; weight loss; rectal bleeding; anaemia; family history of bowel or ovarian cancer; nocturnal symptoms.",
+  "description": [
+   "Over 50.",
+   "Weight loss.",
+   "Bleeding.",
+   "Anaemia.",
+   "Family history.",
+   "Nocturnal."
+  ],
+  "course": "pharmacy",
+  "lesson": "Irritable bowel syndrome",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Irritable bowel syndrome"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "> 50, new, Weight loss, Rectal bleeding, Anaemia, Family history, Nocturnal"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ibs-symptom-drug": {
+  "title": "IBS: treat the main symptom",
+  "caption": "Low-dose tricyclics second line; psychological therapy if refractory.",
+  "alt": "Three symptoms. Pain and spasm: mebeverine, peppermint oil, hyoscine butylbromide. Constipation: laxatives but not lactulose; linaclotide if others fail. Diarrhoea: loperamide.",
+  "description": [
+   "Pain: antispasmodic.",
+   "Constipation: not lactulose.",
+   "Diarrhoea: loperamide."
+  ],
+  "course": "pharmacy",
+  "lesson": "Irritable bowel syndrome",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Irritable bowel syndrome"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-laxative-ladder": {
+  "title": "The laxative sequence",
+  "caption": "Opioid-induced: osmotic plus stimulant, avoid bulk-forming.",
+  "alt": "A chain: lifestyle (fibre, fluids, activity); bulk-forming (ispaghula); osmotic (macrogol); add a stimulant (senna, bisacodyl) if stools are soft but hard to pass.",
+  "description": [
+   "Lifestyle.",
+   "Bulk-forming.",
+   "Osmotic.",
+   "Stimulant."
+  ],
+  "course": "pharmacy",
+  "lesson": "Constipation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Constipation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-liver-caution-drugs": {
+  "title": "Medicines to use with care in liver disease",
+  "caption": "Lactulose and rifaximin treat encephalopathy.",
+  "alt": "Five groups. Sedatives and opioids: precipitate encephalopathy. NSAIDs: bleeding, kidney injury, fluid. Constipating drugs: worsen encephalopathy. Hepatotoxic drugs: avoid. Paracetamol: usually preferred, sometimes reduced dose.",
+  "description": [
+   "Sedatives, opioids.",
+   "NSAIDs.",
+   "Constipating.",
+   "Hepatotoxic.",
+   "Paracetamol preferred."
+  ],
+  "course": "pharmacy",
+  "lesson": "Liver disease and drug handling",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Liver disease and drug handling"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-liver-effects": {
+  "title": "Why low albumin matters: free fraction, worked",
+  "caption": "A small fall in binding can double the active, free drug.",
+  "alt": "A worked example. A drug 99% protein-bound has 1% free. If low albumin drops binding to 98%, 2% is free: the active concentration doubles, though total levels look unchanged.",
+  "description": [
+   "99% bound: 1% free.",
+   "98% bound: 2% free.",
+   "Free drug doubles."
+  ],
+  "course": "pharmacy",
+  "lesson": "Liver disease and drug handling",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Liver disease and drug handling"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-loperamide-ok": {
+  "title": "Can loperamide be used?",
+  "caption": "Rehydration with ORS comes first.",
+  "alt": "Is there blood, fever or suspected C. difficile? If yes, avoid loperamide and refer. If no, is the person a young child? If yes, no loperamide: ORS. If no, loperamide is suitable for uncomplicated adult diarrhoea.",
+  "description": [
+   "Blood, fever, C. diff: avoid.",
+   "Young child: no.",
+   "Adult uncomplicated: yes."
+  ],
+  "course": "pharmacy",
+  "lesson": "Diarrhoea",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Diarrhoea"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "pha-maintenance-calc": {
+  "title": "Maintenance water, worked",
+  "caption": "Illustrative NICE figure: about 25 to 30 ml/kg/day.",
+  "alt": "A worked example for 60 kg: 25 ml/kg/day gives 1500 ml; 30 ml/kg/day gives 1800 ml; so about 1.5 to 1.8 litres a day with sodium, potassium and glucose.",
+  "description": [
+   "60 kg.",
+   "× 25 = 1500 ml.",
+   "× 30 = 1800 ml."
+  ],
+  "course": "pharmacy",
+  "lesson": "Fluid therapy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Fluid therapy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ppi-longterm": {
+  "title": "Risks of long-term PPIs",
+  "caption": "Many people stay on PPIs long after the reason has gone.",
+  "alt": "Long-term PPI in the centre with four risks: C. difficile; fractures; low magnesium; B12 deficiency.",
+  "description": [
+   "C. difficile.",
+   "Fractures.",
+   "Low magnesium.",
+   "Low B12."
+  ],
+  "course": "pharmacy",
+  "lesson": "Dyspepsia and gastro-oesophageal reflux",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Dyspepsia and gastro-oesophageal reflux"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "C. difficile, Fractures, Low magnesium, Low B12"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "1 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-pud-treatment": {
+  "title": "Treating a peptic ulcer",
+  "caption": "Bleeding ulcers (black stools, vomiting blood, collapse) are emergencies.",
+  "alt": "Is H. pylori positive? If yes, eradication: a PPI plus two antibiotics for 7 days. If no, is it an NSAID ulcer? If yes, stop the NSAID and give a PPI, or gastroprotect if it must continue. If no, investigate further.",
+  "description": [
+   "H. pylori: eradicate.",
+   "NSAID: stop, PPI.",
+   "Else investigate."
+  ],
+  "course": "pharmacy",
+  "lesson": "Peptic ulcer disease and Helicobacter pylori",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Peptic ulcer disease and Helicobacter pylori"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "pha-sick-day-pause": {
+  "title": "Sick day rules: medicines to pause",
+  "caption": "Restart once eating and drinking normally, following local guidance.",
+  "alt": "Six medicines to pause in dehydrating illness: metformin; ACE inhibitors; ARBs; diuretics; NSAIDs; SGLT2 inhibitors.",
+  "description": [
+   "Metformin.",
+   "ACEi.",
+   "ARBs.",
+   "Diuretics.",
+   "NSAIDs.",
+   "SGLT2i."
+  ],
+  "course": "pharmacy",
+  "lesson": "Diarrhoea",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u12.js: Diarrhoea"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

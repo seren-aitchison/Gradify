@@ -1,0 +1,46 @@
+{
+ "id": "pha-loperamide-ok",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Diarrhoea",
+ "title": "Can loperamide be used?",
+ "caption": "Rehydration with ORS comes first.",
+ "alt": "Is there blood, fever or suspected C. difficile? If yes, avoid loperamide and refer. If no, is the person a young child? If yes, no loperamide: ORS. If no, loperamide is suitable for uncomplicated adult diarrhoea.",
+ "description": [
+  "Blood, fever, C. diff: avoid.",
+  "Young child: no.",
+  "Adult uncomplicated: yes."
+ ],
+ "terms": [
+  "Loperamide",
+  "blood, fever or suspected C. difficile",
+  "not for young children",
+  "ORS"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "No blood, fever or C. diff?",
+   "yes": "b",
+   "no": "ref"
+  },
+  "ref": {
+   "outcome": "Avoid; refer",
+   "tone": "warn"
+  },
+  "b": {
+   "q": "Adult?",
+   "yes": "ok",
+   "no": "kid"
+  },
+  "ok": {
+   "outcome": "Loperamide suitable",
+   "tone": "good"
+  },
+  "kid": {
+   "outcome": "No loperamide: ORS",
+   "tone": "neutral"
+  }
+ }
+}

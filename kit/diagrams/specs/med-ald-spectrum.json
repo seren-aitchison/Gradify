@@ -34,5 +34,12 @@
    "label": "Cirrhosis",
    "note": "irreversible"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Alcohol-related liver disease",
+   "unit": "u12"
+  }
  ]
 }

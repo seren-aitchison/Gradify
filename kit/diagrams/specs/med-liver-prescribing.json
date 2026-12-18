@@ -59,6 +59,11 @@
    "course": "pharmacy",
    "lesson": "Pharmacokinetics in hepatic impairment",
    "unit": "u03"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Liver disease and drug handling",
+   "unit": "u12"
   }
  ]
 }

@@ -43,6 +43,11 @@
    "course": "pharmacy",
    "lesson": "Substance misuse and harm reduction",
    "unit": "u10"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Alcohol-related liver disease",
+   "unit": "u12"
   }
  ]
 }

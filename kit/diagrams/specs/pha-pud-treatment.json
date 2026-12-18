@@ -1,0 +1,47 @@
+{
+ "id": "pha-pud-treatment",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Peptic ulcer disease and Helicobacter pylori",
+ "title": "Treating a peptic ulcer",
+ "caption": "Bleeding ulcers (black stools, vomiting blood, collapse) are emergencies.",
+ "alt": "Is H. pylori positive? If yes, eradication: a PPI plus two antibiotics for 7 days. If no, is it an NSAID ulcer? If yes, stop the NSAID and give a PPI, or gastroprotect if it must continue. If no, investigate further.",
+ "description": [
+  "H. pylori: eradicate.",
+  "NSAID: stop, PPI.",
+  "Else investigate."
+ ],
+ "terms": [
+  "Eradication",
+  "two antibiotics",
+  "for 7 days",
+  "NSAID ulcers",
+  "gastroprotection"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "H. pylori negative?",
+   "yes": "b",
+   "no": "erad"
+  },
+  "erad": {
+   "outcome": "PPI + 2 antibiotics, 7 days",
+   "tone": "good"
+  },
+  "b": {
+   "q": "NSAID ulcer?",
+   "yes": "ns",
+   "no": "inv"
+  },
+  "ns": {
+   "outcome": "Stop NSAID; PPI",
+   "tone": "good"
+  },
+  "inv": {
+   "outcome": "Investigate further",
+   "tone": "neutral"
+  }
+ }
+}

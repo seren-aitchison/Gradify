@@ -45,5 +45,12 @@
    "label": "Urinary retention",
    "dir": "left"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Constipation",
+   "unit": "u12"
+  }
  ]
 }

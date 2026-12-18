@@ -1,0 +1,48 @@
+{
+ "id": "pha-fluid-risks",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Fluid therapy",
+ "title": "Fluid therapy risks",
+ "caption": "Concentrated potassium is a high-risk medicine: use pre-mixed bags.",
+ "alt": "Three risks. Overload: heart failure, kidney disease, older people. Hyponatraemia: hypotonic fluids. Hyperchloraemic acidosis: large volumes of sodium chloride 0.9%.",
+ "description": [
+  "Overload.",
+  "Hyponatraemia.",
+  "Hyperchloraemic acidosis."
+ ],
+ "terms": [
+  "Overload",
+  "hypotonic fluids",
+  "hyperchloraemic acidosis",
+  "pre-mixed bags"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Overload",
+   "note": "HF, CKD, elderly",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hyponatraemia",
+   "note": "hypotonic fluids",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Hyperchloraemic acidosis",
+   "note": "lots of 0.9% NaCl",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

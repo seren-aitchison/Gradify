@@ -1,0 +1,42 @@
+{
+ "id": "pha-ppi-longterm",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Dyspepsia and gastro-oesophageal reflux",
+ "title": "Risks of long-term PPIs",
+ "caption": "Many people stay on PPIs long after the reason has gone.",
+ "alt": "Long-term PPI in the centre with four risks: C. difficile; fractures; low magnesium; B12 deficiency.",
+ "description": [
+  "C. difficile.",
+  "Fractures.",
+  "Low magnesium.",
+  "Low B12."
+ ],
+ "terms": [
+  "C. difficile, fractures, low magnesium and B12 deficiency"
+ ],
+ "count": 5,
+ "inward": false,
+ "centre": {
+  "label": "Long-term PPI"
+ },
+ "arms": [
+  {
+   "label": "C. difficile",
+   "dir": 45
+  },
+  {
+   "label": "Fractures",
+   "dir": 135
+  },
+  {
+   "label": "Low magnesium",
+   "dir": 225
+  },
+  {
+   "label": "Low B12",
+   "dir": 315
+  }
+ ]
+}

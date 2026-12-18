@@ -1,0 +1,56 @@
+{
+ "id": "pha-ibs-not",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Irritable bowel syndrome",
+ "title": "When it might not be IBS",
+ "caption": "Persistent bloating in women over 50: think ovarian cancer (CA125).",
+ "alt": "Referral in the centre with six features: over 50 with new symptoms; weight loss; rectal bleeding; anaemia; family history of bowel or ovarian cancer; nocturnal symptoms.",
+ "description": [
+  "Over 50.",
+  "Weight loss.",
+  "Bleeding.",
+  "Anaemia.",
+  "Family history.",
+  "Nocturnal."
+ ],
+ "terms": [
+  "age over 50",
+  "weight loss",
+  "rectal bleeding",
+  "nocturnal symptoms",
+  "CA125"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Refer"
+ },
+ "arms": [
+  {
+   "label": "> 50, new",
+   "dir": 0
+  },
+  {
+   "label": "Weight loss",
+   "dir": 60
+  },
+  {
+   "label": "Rectal bleeding",
+   "dir": 120
+  },
+  {
+   "label": "Anaemia",
+   "dir": 180
+  },
+  {
+   "label": "Family history",
+   "dir": 240
+  },
+  {
+   "label": "Nocturnal",
+   "dir": 300
+  }
+ ]
+}

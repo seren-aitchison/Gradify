@@ -45,5 +45,12 @@
    "label": "Retest",
    "note": "if symptoms persist"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Peptic ulcer disease and Helicobacter pylori",
+   "unit": "u12"
+  }
  ]
 }

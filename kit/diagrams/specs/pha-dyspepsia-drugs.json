@@ -1,0 +1,63 @@
+{
+ "id": "pha-dyspepsia-drugs",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Dyspepsia and gastro-oesophageal reflux",
+ "title": "Medicines that cause dyspepsia",
+ "caption": "Review these before treating the symptom.",
+ "alt": "Six medicines or groups: NSAIDs; bisphosphonates; calcium channel blockers; nitrates; theophylline; corticosteroids.",
+ "description": [
+  "NSAIDs.",
+  "Bisphosphonates.",
+  "CCBs.",
+  "Nitrates.",
+  "Theophylline.",
+  "Corticosteroids."
+ ],
+ "terms": [
+  "NSAIDs, bisphosphonates, calcium channel blockers, nitrates, theophylline, corticosteroids"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 70,
+ "blocks": [
+  {
+   "label": "NSAIDs",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Bisphosphonates",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Calcium channel blockers",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Nitrates",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Theophylline",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Corticosteroids",
+   "col": 2,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

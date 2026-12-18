@@ -1,0 +1,44 @@
+{
+ "id": "pha-laxative-ladder",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Constipation",
+ "title": "The laxative sequence",
+ "caption": "Opioid-induced: osmotic plus stimulant, avoid bulk-forming.",
+ "alt": "A chain: lifestyle (fibre, fluids, activity); bulk-forming (ispaghula); osmotic (macrogol); add a stimulant (senna, bisacodyl) if stools are soft but hard to pass.",
+ "description": [
+  "Lifestyle.",
+  "Bulk-forming.",
+  "Osmotic.",
+  "Stimulant."
+ ],
+ "terms": [
+  "Bulk-forming",
+  "ispaghula",
+  "osmotic",
+  "macrogol",
+  "stimulant",
+  "Opioid-induced"
+ ],
+ "kind": "chain",
+ "end": "opioid-induced: skip bulk-forming",
+ "steps": [
+  {
+   "label": "Lifestyle",
+   "note": "fibre, fluids"
+  },
+  {
+   "label": "Bulk-forming",
+   "note": "ispaghula"
+  },
+  {
+   "label": "Osmotic",
+   "note": "macrogol"
+  },
+  {
+   "label": "Stimulant",
+   "note": "senna"
+  }
+ ]
+}

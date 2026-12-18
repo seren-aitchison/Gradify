@@ -1,0 +1,46 @@
+{
+ "id": "pha-liver-effects",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Liver disease and drug handling",
+ "title": "Why low albumin matters: free fraction, worked",
+ "caption": "A small fall in binding can double the active, free drug.",
+ "alt": "A worked example. A drug 99% protein-bound has 1% free. If low albumin drops binding to 98%, 2% is free: the active concentration doubles, though total levels look unchanged.",
+ "description": [
+  "99% bound: 1% free.",
+  "98% bound: 2% free.",
+  "Free drug doubles."
+ ],
+ "terms": [
+  "Low albumin increases free drug",
+  "highly protein-bound"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Normal albumin",
+   "note": "99% bound → 1% free",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Low albumin",
+   "note": "98% bound → 2% free",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Free drug × 2",
+   "note": "total level looks normal",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

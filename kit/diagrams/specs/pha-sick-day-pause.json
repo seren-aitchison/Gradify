@@ -1,0 +1,64 @@
+{
+ "id": "pha-sick-day-pause",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Diarrhoea",
+ "title": "Sick day rules: medicines to pause",
+ "caption": "Restart once eating and drinking normally, following local guidance.",
+ "alt": "Six medicines to pause in dehydrating illness: metformin; ACE inhibitors; ARBs; diuretics; NSAIDs; SGLT2 inhibitors.",
+ "description": [
+  "Metformin.",
+  "ACEi.",
+  "ARBs.",
+  "Diuretics.",
+  "NSAIDs.",
+  "SGLT2i."
+ ],
+ "terms": [
+  "Sick day rules",
+  "metformin, ACE inhibitors, ARBs, diuretics, NSAIDs or SGLT2 inhibitors"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 70,
+ "blocks": [
+  {
+   "label": "Metformin",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "ACE inhibitors",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "ARBs",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Diuretics",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "NSAIDs",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "SGLT2 inhibitors",
+   "col": 2,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

@@ -61,5 +61,12 @@
    "cs": 4,
    "colour": "muted"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Inflammatory bowel disease",
+   "unit": "u12"
+  }
  ]
 }

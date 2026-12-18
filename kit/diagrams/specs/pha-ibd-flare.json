@@ -1,0 +1,40 @@
+{
+ "id": "pha-ibd-flare",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Inflammatory bowel disease",
+ "title": "Severe IBD flare: refer urgently",
+ "caption": "Avoid NSAIDs and live vaccines on immunosuppression.",
+ "alt": "Urgent referral in the centre with three signs: bloody diarrhoea more than 6 times a day; fever; fast heart rate.",
+ "description": [
+  "Bloody diarrhoea > 6/day.",
+  "Fever.",
+  "Fast heart rate."
+ ],
+ "terms": [
+  "more than 6 times a day",
+  "fast heart rate",
+  "live vaccines"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Urgent referral"
+ },
+ "arms": [
+  {
+   "label": "Bloody diarrhoea",
+   "note": "> 6 a day",
+   "dir": 90
+  },
+  {
+   "label": "Fever",
+   "dir": 210
+  },
+  {
+   "label": "Fast heart rate",
+   "dir": 330
+  }
+ ]
+}

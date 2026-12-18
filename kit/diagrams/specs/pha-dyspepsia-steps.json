@@ -1,0 +1,42 @@
+{
+ "id": "pha-dyspepsia-steps",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u12",
+ "lesson": "Dyspepsia and gastro-oesophageal reflux",
+ "title": "Managing dyspepsia and reflux",
+ "caption": "Use the lowest effective PPI dose and review long-term use.",
+ "alt": "A chain: lifestyle (weight, meals, triggers, smoking, head of bed); review causative medicines; antacids or alginates for occasional symptoms; a PPI for 4 weeks or H. pylori test and treat; review long-term PPI.",
+ "description": [
+  "Lifestyle.",
+  "Review medicines.",
+  "Antacid, alginate.",
+  "PPI 4 weeks.",
+  "Review."
+ ],
+ "terms": [
+  "Lifestyle",
+  "Review medicines",
+  "Antacids and alginates",
+  "for 4 weeks",
+  "lowest effective PPI dose"
+ ],
+ "kind": "chain",
+ "end": "review long-term PPI",
+ "steps": [
+  {
+   "label": "Lifestyle"
+  },
+  {
+   "label": "Review medicines"
+  },
+  {
+   "label": "Antacid, alginate",
+   "note": "occasional"
+  },
+  {
+   "label": "PPI 4 weeks",
+   "note": "or test and treat"
+  }
+ ]
+}
