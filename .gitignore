@@ -35,5 +35,6 @@ data/curriculum/board-specs/
 
 # the phone apps: the built web folder and the generated native projects (docs/APP-STORE.md)
 app-www/
-ios/
+# ios/ is committed: it holds the app's own Swift (Sign in with Apple, entitlements, privacy manifest). Its own .gitignore leaves out the bundled
+# web folder, Pods and build output. android/ is still generated each time.
 android/

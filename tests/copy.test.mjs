@@ -12,7 +12,7 @@ test("the lint catches the banned phrases and leaves the brand voice alone", () 
   for (const s of ["Don't break your streak!", "Your 5-day streak ends at midnight", "I noticed you study late", "Last chance to save", "Hurry, offer ends tonight", "Only 3 spots left", "Unlock your potential", "You haven't studied today"]) {
     assert.ok(hit(s), s);
   }
-  for (const s of ["Checked, not generated", "We check, we don't guess.", "Nothing is due right now.", "The bed is fine. You're fine."]) {
+  for (const s of ["Checked, not generated", "Built with AI, checked against the evidence", "We check, we don't guess.", "Nothing is due right now.", "The bed is fine. You're fine."]) {
     assert.ok(!hit(s), s);
   }
 });

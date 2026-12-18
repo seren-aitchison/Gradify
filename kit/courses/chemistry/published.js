@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 21,
  "id": "u21",
  "title": "Chemistry lessons",
- "syllabus": "21. Chemistry lessons\n> Atomic structure and the periodic table\n* Atoms, elements and compounds\n* Mixtures and how to separate them\n* How the model of the atom developed\n* Structure and size of the atom\n* Relative atomic mass and electronic structure\n* The periodic table and how it developed\n* Metals, non-metals and the noble gases\n* The alkali metals of Group 1\n* The halogens\n* Transition metals\n> Bonding, structure, and the properties of matter\n* Types of chemical bonding\n* Ionic bonding and ionic compounds\n* Covalent and metallic bonding\n* States of matter and changes of state\n* State symbols and ionic compounds\n* Properties of small molecules\n* Polymers, giant covalent structures and metals\n* Diamond and graphite\n* Graphene, fullerenes and nanotubes\n* Nanoparticles and their uses\n> Quantitative chemistry\n* Conservation of mass and relative formula mass\n* Mass changes and uncertainty\n* Moles and reacting masses\n* Moles in equations, limiting reactants and concentration\n* Percentage yield and atom economy\n* Concentration in moles per cubic decimetre\n* Gas volumes and moles\n> Chemical changes\n* The reactivity series of metals\n* Extracting metals\n* Reactions of acids with metals and bases\n* Making soluble salts\n* Acids, alkalis and the pH scale\n* Titrations and acid strength\n* The process of electrolysis\n* Extracting metals and electrolysis of solutions\n* Half equations at the electrodes\n> Energy changes\n* Exothermic and endothermic reactions\n* Reaction profiles and bond energies\n* Cells and batteries\n* Fuel cells\n> The rate and extent of chemical change\n* Rates of reaction\n* Collision theory and catalysts\n* Reversible reactions and equilibrium\n* Shifting the position of equilibrium\n> Organic chemistry\n* Crude oil, hydrocarbons and alkanes\n* Fractional distillation and petrochemicals\n* Properties and combustion of hydrocarbons\n* Cracking and alkenes\n* Structure and reactions of alkenes\n* Alcohols\n* Carboxylic acids\n* Addition and condensation polymers\n* Natural polymers and amino acids\n> Chemical analysis\n* Pure substances and formulations\n* Chromatography\n* Tests for common gases\n* Flame tests and metal hydroxides\n* Tests for carbonates, halides and sulfates\n* Flame emission spectroscopy\n> Chemistry of the atmosphere\n* Today's atmosphere and the early Earth\n* How oxygen increased and carbon dioxide decreased\n* Greenhouse gases and climate change\n* Climate change and the carbon footprint\n* Air pollution from burning fuels\n> Using resources\n* Earth's resources and sustainable development\n* Potable water\n* Waste water and alternative methods of extracting metals\n* Life cycle assessment and using fewer resources\n* Corrosion and how to prevent it\n* Alloys and their uses\n* Ceramics, polymers and composites\n* The Haber process\n* Production and uses of NPK fertilisers\n> Atomic structure\n* Protons, neutrons and electrons\n* Mass number and isotopes\n* Electron configuration and ionisation energy\n> Amount of substance\n* Relative masses and the mole\n* The ideal gas equation and empirical formulae\n* Balanced equations and reacting quantities\n> Bonding\n* Ionic and covalent bonding\n* Metallic bonding, crystal structures and molecular shape\n* Bond polarity and intermolecular forces\n> Energetics\n* Enthalpy changes and calorimetry\n* Hess's law and bond enthalpies\n> Kinetics\n* Collision theory and molecular energy distributions\n* Reaction rates and collision theory\n* Catalysts\n> Chemical equilibria, Le Chatelier’s principle and Kc\n* Chemical equilibrium and Kc\n> Oxidation, reduction and redox equations\n* Oxidation, reduction and redox equations\n> Thermodynamics\n* Born–Haber cycles and lattice enthalpy\n* Entropy and Gibbs free-energy change\n> Rate equations\n* Rate equations and orders of reaction\n> Equilibrium constant Kp for homogeneous systems\n* The equilibrium constant Kp\n> Electrode potentials and electrochemical cells\n* Electrode potentials and electrochemical cells\n* Commercial electrochemical cells\n> Acids and bases\n* Acids, bases and pH\n* Weak acids, titrations and buffers\n> Periodicity\n* The periodic table's blocks and the Period 3 elements\n> Group 2, the alkaline earth metals\n* Group 2 and its compounds\n> Group 7(17), the halogens\n* The halogens and halide ions\n* Uses of chlorine and chlorate(I)\n> Properties of Period 3 elements and their oxides\n* Period 3 elements and their oxides\n> Transition metals\n* General properties of transition metals\n* Ligand substitution and the chelate effect\n* Shapes and colours of complex ions\n* Variable oxidation states and redox titrations\n* Transition metal catalysts\n> Reactions of ions in aqueous solution\n* Reactions of metal ions in solution\n> Introduction to organic chemistry\n* Organic formulae, naming and mechanisms\n* Isomerism\n> Alkanes\n* Crude oil and cracking\n* Combustion and chlorination of alkanes\n> Halogenoalkanes\n* Halogenoalkanes and the ozone layer\n> Alkenes\n* Alkenes and electrophilic addition\n* Addition polymers\n> Alcohols\n* Making and oxidising alcohols\n* Eliminating water from alcohols\n> Organic analysis\n* Identifying organic compounds by tests and mass spectra\n* Infrared spectroscopy\n> Optical isomerism\n* Optical isomerism\n> Aldehydes and ketones\n* Aldehydes and ketones\n> Carboxylic acids and derivatives\n* Carboxylic acids and esters\n* Acylation\n> Aromatic chemistry\n* Benzene and electrophilic substitution\n> Amines\n* Preparing amines and their basic properties\n* Amines as nucleophiles\n> Polymers\n* Condensation polymers and the disposal of polymers\n> Amino acids, proteins and DNA\n* Amino acids and proteins\n* Enzymes\n* DNA\n* Action of anticancer drugs\n> Organic synthesis\n* Organic synthesis\n> Nuclear magnetic resonance spectroscopy\n* Nuclear magnetic resonance spectroscopy\n> Chromatography\n* Chromatography at A level: TLC, column and gas",
+ "syllabus": "21. Chemistry lessons\n> Atomic structure and the periodic table\n* Atoms, elements and compounds\n* Mixtures and how to separate them\n* How the model of the atom developed\n* Structure and size of the atom\n* Relative atomic mass and electronic structure\n* The periodic table and how it developed\n* Metals, non-metals and the noble gases\n* The alkali metals of Group 1\n* The halogens\n* Transition metals\n* Nitrogen, an unreactive gas\n* Properties of alpha, beta and gamma radiation\n> Bonding, structure, and the properties of matter\n* Types of chemical bonding\n* Ionic bonding and ionic compounds\n* Covalent and metallic bonding\n* Hexagonal and cubic boron nitride\n* Tectonic plate boundaries\n* The layers of the Earth\n* Continental drift and plate tectonics\n* States of matter and changes of state\n* State symbols and ionic compounds\n* Properties of small molecules\n* Polymers, giant covalent structures and metals\n* Diamond and graphite\n* Graphene, fullerenes and nanotubes\n* Nanoparticles and their uses\n> Quantitative chemistry\n* Conservation of mass and relative formula mass\n* Mass changes and uncertainty\n* Moles and reacting masses\n* Moles in equations, limiting reactants and concentration\n* Percentage yield and atom economy\n* Concentration in moles per cubic decimetre\n* Gas volumes and moles\n> Chemical changes\n* The reactivity series of metals\n* Extracting metals\n* Reactions of acids with metals and bases\n* Making soluble salts\n* Acids, alkalis and the pH scale\n* Titrations and acid strength\n* The process of electrolysis\n* Extracting metals and electrolysis of solutions\n* Half equations at the electrodes\n> Energy changes\n* Exothermic and endothermic reactions\n* Reaction profiles and bond energies\n* Cells and batteries\n* Fuel cells\n> The rate and extent of chemical change\n* Rates of reaction\n* Collision theory and catalysts\n* Reversible reactions and equilibrium\n* Shifting the position of equilibrium\n> Organic chemistry\n* Crude oil, hydrocarbons and alkanes\n* Fractional distillation and petrochemicals\n* Properties and combustion of hydrocarbons\n* Cracking and alkenes\n* Structure and reactions of alkenes\n* Alcohols\n* Carboxylic acids\n* Addition and condensation polymers\n* Natural polymers and amino acids\n> Chemical analysis\n* Pure substances and formulations\n* Chromatography\n* Tests for common gases\n* Flame tests and metal hydroxides\n* Tests for carbonates, halides and sulfates\n* Flame emission spectroscopy\n> Chemistry of the atmosphere\n* Today's atmosphere and the early Earth\n* How oxygen increased and carbon dioxide decreased\n* Greenhouse gases and climate change\n* Climate change and the carbon footprint\n* Air pollution from burning fuels\n> Using resources\n* Earth's resources and sustainable development\n* Potable water\n* Waste water and alternative methods of extracting metals\n* Life cycle assessment and using fewer resources\n* Corrosion and how to prevent it\n* Alloys and their uses\n* Ceramics, polymers and composites\n* The Haber process\n* Production and uses of NPK fertilisers\n> Atomic structure\n* Protons, neutrons and electrons\n* Mass number and isotopes\n* Electron configuration and ionisation energy\n> Amount of substance\n* Relative masses and the mole\n* The ideal gas equation and empirical formulae\n* Balanced equations and reacting quantities\n> Bonding\n* Ionic and covalent bonding\n* Metallic bonding, crystal structures and molecular shape\n* Bond polarity and intermolecular forces\n> Energetics\n* Enthalpy changes and calorimetry\n* Hess's law and bond enthalpies\n> Kinetics\n* Collision theory and molecular energy distributions\n* Reaction rates and collision theory\n* Catalysts\n> Chemical equilibria, Le Chatelier’s principle and Kc\n* Chemical equilibrium and Kc\n> Oxidation, reduction and redox equations\n* Oxidation, reduction and redox equations\n> Thermodynamics\n* Born–Haber cycles and lattice enthalpy\n* Entropy and Gibbs free-energy change\n> Rate equations\n* Rate equations and orders of reaction\n> Equilibrium constant Kp for homogeneous systems\n* The equilibrium constant Kp\n> Electrode potentials and electrochemical cells\n* Electrode potentials and electrochemical cells\n* Commercial electrochemical cells\n> Acids and bases\n* Acids, bases and pH\n* Weak acids, titrations and buffers\n> Periodicity\n* The periodic table's blocks and the Period 3 elements\n> Group 2, the alkaline earth metals\n* Group 2 and its compounds\n> Group 7(17), the halogens\n* The halogens and halide ions\n* Uses of chlorine and chlorate(I)\n> Properties of Period 3 elements and their oxides\n* Period 3 elements and their oxides\n> Transition metals\n* General properties of transition metals\n* Ligand substitution and the chelate effect\n* Shapes and colours of complex ions\n* Variable oxidation states and redox titrations\n* Transition metal catalysts\n> Reactions of ions in aqueous solution\n* Reactions of metal ions in solution\n> Introduction to organic chemistry\n* Organic formulae, naming and mechanisms\n* Isomerism\n> Alkanes\n* Crude oil and cracking\n* Combustion and chlorination of alkanes\n> Halogenoalkanes\n* Halogenoalkanes and the ozone layer\n> Alkenes\n* Alkenes and electrophilic addition\n* Addition polymers\n> Alcohols\n* Making and oxidising alcohols\n* Eliminating water from alcohols\n> Organic analysis\n* Identifying organic compounds by tests and mass spectra\n* Infrared spectroscopy\n> Optical isomerism\n* Optical isomerism\n> Aldehydes and ketones\n* Aldehydes and ketones\n> Carboxylic acids and derivatives\n* Carboxylic acids and esters\n* Acylation\n> Aromatic chemistry\n* Benzene and electrophilic substitution\n> Amines\n* Preparing amines and their basic properties\n* Amines as nucleophiles\n> Polymers\n* Condensation polymers and the disposal of polymers\n> Amino acids, proteins and DNA\n* Amino acids and proteins\n* Enzymes\n* DNA\n* Action of anticancer drugs\n> Organic synthesis\n* Organic synthesis\n> Nuclear magnetic resonance spectroscopy\n* Nuclear magnetic resonance spectroscopy\n> Chromatography\n* Chromatography at A level: TLC, column and gas",
  "ids": {
   "u21-01": "Atoms, elements and compounds",
   "u21-02": "Mixtures and how to separate them",
@@ -139,7 +139,13 @@ export const PUBLISHED = {
   "u21-131": "Action of anticancer drugs",
   "u21-132": "Organic synthesis",
   "u21-133": "Nuclear magnetic resonance spectroscopy",
-  "u21-134": "Chromatography at A level: TLC, column and gas"
+  "u21-134": "Chromatography at A level: TLC, column and gas",
+  "u21-135": "Nitrogen, an unreactive gas",
+  "u21-136": "Hexagonal and cubic boron nitride",
+  "u21-137": "Tectonic plate boundaries",
+  "u21-138": "The layers of the Earth",
+  "u21-139": "Continental drift and plate tectonics",
+  "u21-140": "Properties of alpha, beta and gamma radiation"
  },
  "lessons": {
   "u21-01": {
@@ -164,11 +170,12 @@ export const PUBLISHED = {
    "topic": "chemistry/mixtures-and-how-to-separate-them",
    "module": "Atomic structure and the periodic table",
    "tier": "AI-checked",
-   "hash": "cec184a0bdbb1d54",
+   "hash": "444cbed2562520f7",
    "reqs": [
     "aqa-gcse-chemistry:4.1.1.2.a",
     "aqa-gcse-chemistry:4.1.1.2.b",
-    "aqa-gcse-chemistry:4.1.1.2.c"
+    "aqa-gcse-chemistry:4.1.1.2.c",
+    "ccea-gcse-chemistry:3.1.160"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2545,6 +2552,67 @@ export const PUBLISHED = {
    "approvedBy": "Seren Aitchison",
    "approvedOn": "2026-12-12",
    "approvedHash": "a24e72d2fa967fe6"
+  },
+  "u21-135": {
+   "topic": "chemistry/nitrogen-an-unreactive-gas",
+   "module": "Atomic structure and the periodic table",
+   "tier": "AI-checked",
+   "hash": "f83d0687699d7f32",
+   "reqs": [
+    "ccea-gcse-chemistry:3.2.120"
+   ],
+   "publishedOn": "2026-12-17"
+  },
+  "u21-136": {
+   "topic": "chemistry/hexagonal-and-cubic-boron-nitride",
+   "module": "Bonding, structure, and the properties of matter",
+   "tier": "AI-checked",
+   "hash": "fc5a2f295a4cf19f",
+   "reqs": [
+    "eduqas-a-level-chemistry:topic-pi2.8"
+   ],
+   "publishedOn": "2026-12-17"
+  },
+  "u21-137": {
+   "topic": "chemistry/tectonic-plate-boundaries",
+   "module": "Bonding, structure, and the properties of matter",
+   "tier": "AI-checked",
+   "hash": "420b7cfcde2085af",
+   "reqs": [
+    "wjec-gcse-chemistry:1.4.7"
+   ],
+   "publishedOn": "2026-12-17"
+  },
+  "u21-138": {
+   "topic": "chemistry/the-layers-of-the-earth",
+   "module": "Bonding, structure, and the properties of matter",
+   "tier": "AI-checked",
+   "hash": "d4ec650c627c3363",
+   "reqs": [
+    "wjec-gcse-chemistry:1.4.5"
+   ],
+   "publishedOn": "2026-12-17"
+  },
+  "u21-139": {
+   "topic": "chemistry/continental-drift-and-plate-tectonics",
+   "module": "Bonding, structure, and the properties of matter",
+   "tier": "AI-checked",
+   "hash": "74f1bfaadaeee762",
+   "reqs": [
+    "wjec-gcse-chemistry:1.4.6",
+    "wjec-gcse-chemistry:1.4.6"
+   ],
+   "publishedOn": "2026-12-17"
+  },
+  "u21-140": {
+   "topic": "chemistry/properties-of-alpha-beta-and-gamma-radiation",
+   "module": "Atomic structure and the periodic table",
+   "tier": "AI-checked",
+   "hash": "a120721b8102a6c9",
+   "reqs": [
+    "eduqas-a-level-chemistry:c1.2.6"
+   ],
+   "publishedOn": "2026-12-17"
   }
  },
  "blurb": "Lessons written at exam level, each teaching the requirements of the qualifications that need it, and checked against cited sources. Each one says whether AI or a subject expert checked it.",

@@ -4,6 +4,7 @@
 // ai_claim() in supabase/migrations/20261110120000_billing_and_ai_allowances.sql. planOf() mirrors is_pro() so the
 // page shows what the server will enforce; tests/billing-client.test.mjs keeps the two, and these numbers, in step.
 import { callFunction } from "./functions.js";
+import { inApp } from "../core/origin.js";
 
 /** The plans, cheapest first. Free; Gradify Pro (Gradify organises and manages your learning); Gradify Ultra (Pro and
  *  Gradify AI). Prices in pence a month (GBP, VAT included). Must match the Stripe prices: scripts/check-stripe.mjs. */
@@ -111,17 +112,21 @@ export async function myAllowance(store) {
   return data || [];
 }
 
+/** shown if anything tries to open Stripe inside the phone app (the buttons are hidden there too, components.css) */
+export const IN_APP_BILLING = "Subscriptions aren't available in the app yet.";
 const here = () => `${location.pathname}${location.hash || ""}`.replace(/^\/\//, "/");
 /** Send the learner to Stripe Checkout for a plan ("plus" or "pro"), billed monthly. With a promotion code, checkout
  *  opens with it applied when Stripe accepts it for this learner, and with "Add promotion code" otherwise.
  *  Resolves only on an error. */
 export async function startCheckout(store, plan = "plus", interval = "month", from = here(), promo = undefined) {
+  if (inApp()) throw new Error(IN_APP_BILLING);   // in the phone app, subscriptions go through the App Store (docs/APPLE-APP-PLAN.md), never Stripe
   const { url } = await callFunction(store, "billing-checkout", { plan, interval, from, ...(promo ? { promo } : {}) }, { fallback: "Checkout couldn't be started. Please try again in a minute." });
   globalThis.gradifyConsent?.event("begin_checkout", { plan, billing_interval: interval, currency: "GBP" });   // Google Analytics, with consent (kit/core/consent.js)
   location.assign(url);
 }
 /** Send the learner to Stripe's billing portal: card, plan, invoices, cancel. */
 export async function openPortal(store, from = here()) {
+  if (inApp()) throw new Error(IN_APP_BILLING);
   const { url } = await callFunction(store, "billing-portal", { from }, { fallback: "The billing page couldn't be opened. Please try again in a minute." });
   location.assign(url);
 }

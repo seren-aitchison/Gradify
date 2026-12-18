@@ -1,6 +1,6 @@
-// YouTube to notes (app.html#/tools/youtube): paste a YouTube link and get notes in chapters, flashcards, a mind map
-// and a chat about the video. The captions come through Gradify's youtube-notes function
-// (supabase/functions/youtube-notes), because browsers can't read them from YouTube directly; or paste the transcript.
+// YouTube to notes (app.html#/tools/youtube): paste a video's transcript (the main way, since it always works) and get notes
+// in chapters, flashcards, a mind map and a chat about the video. With a link, Gradify can also try to read the captions
+// through its youtube-notes function (supabase/functions/youtube-notes); YouTube doesn't always allow that.
 // Notes, cards and the map are made in the browser by Gradify's extractor (kit/tools/convert.js), and the chat answers
 // only from what's said in the video, with the moment it's said, so it never makes anything up.
 import { SUPABASE_URL, SUPABASE_ANON_KEY } from "../../gradify.config.js";
@@ -55,9 +55,9 @@ export async function fetchCaptions(url) {
 }
 
 export async function renderYouTube(view, ctx) {
-  view.innerHTML = `<div class="tl">${backLink()}<div class="deck-head"><div><span class="kicker lo-kicker">Notes and creation</span><h1>YouTube to notes</h1><p class="sub">Paste a YouTube link (or the video's transcript) and Gradify makes notes in chapters, flashcards and a mind map, and you can ask questions about it: every answer comes from what's said in the video, with the moment it's said. YouTube doesn't always let Gradify read a video; when it doesn't, paste the transcript below.</p></div></div>
-    <form class="tl-search panel glass yt-form"><input type="url" placeholder="https://www.youtube.com/watch?v=…" aria-label="YouTube link" required><button class="btn btn-primary lg btn-sm"><span>Make notes</span></button></form>
-    <details class="panel glass yt-paste"><summary>Paste the transcript instead</summary><p class="sub">On YouTube, open the video's description, press <b>Show transcript</b>, select it all and paste it here.</p><textarea rows="6" aria-label="Transcript"></textarea><button type="button" class="btn btn-light lg btn-sm" data-paste><span>Use this transcript</span></button></details>
+  view.innerHTML = `<div class="tl">${backLink()}<div class="deck-head"><div><span class="kicker lo-kicker">Notes and creation</span><h1>YouTube to notes</h1><p class="sub">Paste a video's transcript and Gradify makes notes in chapters, flashcards and a mind map, and you can ask questions about it: every answer comes from what's said in the video, with the moment it's said. Add the video's link too, to watch it beside your notes.</p></div></div>
+    <form class="tl-search panel glass yt-form"><input type="url" placeholder="The video's link (optional): https://www.youtube.com/watch?v=…" aria-label="YouTube link (optional)" required><button class="btn btn-ghost lg btn-sm" title="Gradify tries to read the video's captions for you. YouTube doesn't always allow it; pasting the transcript always works."><span>Try reading it for me</span></button></form>
+    <details class="panel glass yt-paste" open><summary>Paste the transcript</summary><p class="sub">On YouTube, open the video's description, press <b>Show transcript</b>, select it all and paste it here.</p><textarea rows="6" aria-label="Transcript"></textarea><button type="button" class="btn btn-primary lg btn-sm" data-paste><span>Make notes</span></button></details>
     <p class="sub yt-msg" aria-live="polite"></p><div class="yt-out"></div></div>`;
   const msg = view.querySelector(".yt-msg"), out = view.querySelector(".yt-out"), input = view.querySelector(".yt-form input");
   let lastId = null, lastTitle = "";

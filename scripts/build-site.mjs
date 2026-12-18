@@ -44,6 +44,7 @@ export const EXCLUDE = {
     ".gitignore": "repository settings",
     ".mcp.json": "Claude Code MCP server settings",
     "README.md": "repository documentation",
+    "ios": "the iPhone app's Xcode project and Swift (docs/APPLE-APP-PLAN.md), built with Xcode, not the website",
     "capacitor.config.json": "the iPhone and Android app wrapper's settings (scripts/build-app.mjs, docs/APP-STORE.md), not the website",
     "extension": "the Chrome extension: packaged and published through the Chrome Web Store, not the website",
     "docs": "internal documentation, plans and audit records",
@@ -269,8 +270,8 @@ export function cspFor(html, { evalFree = false } = {}) {
   return [
     "default-src 'self'",
     `script-src 'self'${evalFree ? "" : " 'unsafe-eval'"}${handlers.size ? " 'unsafe-hashes'" : ""} ${[...scripts, ...handlers].join(" ")} ${CSP_SCRIPT_HOSTS.join(" ")} ${CSP_ANALYTICS_HOSTS.join(" ")}`.replace(/\s+/g, " "),
-    "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net/npm/katex@0.16.11/",
-    "font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net/npm/katex@0.16.11/",
+    "style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net/npm/katex@0.16.11/",
+    "font-src 'self' data: https://cdn.jsdelivr.net/npm/katex@0.16.11/",
     "img-src 'self' data: blob: https:",
     "media-src 'self' data: blob: https:",
     `connect-src 'self' https:${supabase}`,

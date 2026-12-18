@@ -25,13 +25,33 @@ test("the built folder: the app first, the website's own home page kept as site.
     for (const f of ["supabase", "tests", "docs", "capacitor.config.json"]) assert.ok(!existsSync(join(out, "www", f)), `${f} isn't in the app`);
   } finally { await rm(out, { recursive: true, force: true }); }
 });
-test("the build workflow is manual, uses no secrets, and doesn't touch the lockfile", () => {
+test("the build workflow is manual, uses no secrets, and never commits anything back (the iOS job installs plugins in the runner only)", () => {
   const y = readFileSync(new URL("../.github/workflows/native.yml", import.meta.url), "utf8");
-  assert.match(y, /workflow_dispatch:/); assert.ok(!/secrets\./.test(y)); assert.match(y, /--no-save/); assert.ok(!/^\s+(push|pull_request):/m.test(y));
+  assert.match(y, /workflow_dispatch:/); assert.ok(!/secrets\./.test(y)); assert.ok(!/git (commit|push)/.test(y) && /contents: read/.test(y), "read-only: nothing is committed back"); assert.ok(!/^\s+(push|pull_request):/m.test(y));
 });
 
 test("links to share use the public site inside the phone apps, and the page's own address on the website", async () => {
   const { publicOrigin } = await import("../kit/core/origin.js"), o = (origin) => publicOrigin({ origin });
   assert.equal(o("https://getgradify.com"), "https://getgradify.com"); assert.equal(o("capacitor://localhost"), "https://getgradify.com");
   assert.equal(o("https://localhost"), "https://getgradify.com"); assert.equal(o("null"), "https://getgradify.com"); assert.equal(o("http://localhost:8080"), "http://localhost:8080");
+});
+
+test("the iPhone project: Sign in with Apple is wired end to end, and Stripe never opens in the app", async () => {
+  const f = (p) => readFileSync(new URL(`../${p}`, import.meta.url), "utf8");
+  const proj = f("ios/App/App.xcodeproj/project.pbxproj");
+  for (const n of ["App.entitlements", "PrivacyInfo.xcprivacy"]) { assert.ok(existsSync(new URL(`../ios/App/App/${n}`, import.meta.url)), n); assert.ok(proj.includes(n), `${n} is in the Xcode project`); }
+  assert.match(proj, /CODE_SIGN_ENTITLEMENTS = "?App\/App\.entitlements/); assert.match(f("ios/App/App/App.entitlements"), /com\.apple\.developer\.applesignin/);
+  assert.ok(!existsSync(new URL("../ios/App/App/AppleSignInPlugin.swift", import.meta.url)), "Sign in with Apple uses the community plugin, not our own Swift");
+  assert.match(f(".github/workflows/native.yml"), /@capacitor-community\/apple-sign-in/);
+  assert.match(f("ios/App/App/PrivacyInfo.xcprivacy"), /NSPrivacyTracking<\/key>\s*<false\/>/);
+  assert.match(f("kit/native/bridge.js"), /plug\("SignInWithApple"\)/); assert.match(f("kit/data/store.js"), /signInWithIdToken\(\{ provider: "apple"/);
+  assert.match(f("kit/styles/components.css"), /html\[data-native\] \[data-buy\]/);
+});
+
+test("in the phone app, checkout and the billing portal refuse instead of opening Stripe", async () => {
+  globalThis.Capacitor = { isNativePlatform: () => true }; globalThis.location = { pathname: "/app.html", hash: "", protocol: "capacitor:", origin: "capacitor://localhost" };
+  try {
+    const { startCheckout, openPortal, IN_APP_BILLING } = await import("../kit/data/billing.js");
+    await assert.rejects(() => startCheckout({}, "plus"), { message: IN_APP_BILLING }); await assert.rejects(() => openPortal({}), { message: IN_APP_BILLING });
+  } finally { delete globalThis.Capacitor; delete globalThis.location; }
 });
