@@ -2,6 +2,7 @@
 // function; no table is read directly. Teachers use their account; students use no account at all, only a secret token
 // kept on their device (localStorage "gradify.class") that reads that one student's own tasks and results.
 import { rpc } from "./social.js";
+import { esc } from "../core/text.js";
 
 const list = (r) => (Array.isArray(r) ? r : []);
 export const teacher = (store) => ({
@@ -133,7 +134,7 @@ export function parseRoster(text) {
 
 /** The page a teacher can print for a student's parent or carer: nickname, how each task went, comments, the trend. Everything is escaped. */
 export function summaryHtml(r, { today = new Date().toISOString().slice(0, 10) } = {}) {
-  const e = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  const e = (v) => esc(String(v ?? ""));
   const done = (r.tasks || []).filter((t) => t.result && !t.excused), tr = trend(r.tasks || []);
   const avg = done.length ? Math.round((done.reduce((a, t) => a + t.result.score / t.result.total, 0) / done.length) * 100) : null;
   const rows = (r.tasks || []).map((t) => `<tr><td>${e(t.title)}${t.tags?.length ? `<br><small>${t.tags.map(e).join(" · ")}</small>` : ""}</td><td>${t.excused ? "Excused" : t.due ? e(t.due) : ""}</td><td>${t.excused ? "" : t.result ? `${t.result.score}/${t.result.total}${t.mark ? ` (${e(t.mark)})` : ""}` : t.due && t.due < today ? "Not done (late)" : "Not done yet"}</td><td>${e(t.comment || "")}</td></tr>`).join("");
