@@ -2,7 +2,7 @@
 """The male head surface: the female model's head (MakeHuman, CC0: ears, lips, eyelids, a finely modelled face)
 warped onto the male skull with a thin-plate spline, so the face takes the male skull's brow, jaw and proportions.
 The male standard model's own head is a coarse 20k-triangle scan surface with no ears.
-Usage: make-male-head.py plain-male.glb plain-female.glb out.glb
+Usage: make-male-head.py plain-male.glb plain-female.glb out.glb [masculinity, default 1.0]
 Writes one mesh, "head_surface", in the male model's world frame (metres, Y up, facing +z), trimmed to the head and a
 short neck (the body view fades it out below the jaw)."""
 import json, struct, sys
@@ -26,7 +26,25 @@ def meshes(path):
         out[n["name"]] = (P, acc(p["indices"], {5125: np.uint32, 5123: np.uint16}[ia["componentType"]], 1).reshape(-1, 3).astype(np.int64))
     return out
 
-def main(pm, pf, out, cut_below_jaw=0.045, radius=0.062):
+def masculinise(V, N, chin_y, top_y, strength=1.0):
+    """Push the borrowed MakeHuman face towards a male one, in the male frame: a heavier brow ridge, a squarer and wider
+    jaw with prominent angles, a stronger chin, a broader lower face and nose bridge. Normal-direction bumps on Gaussian
+    patches (positions as fractions of the head height from chin to crown), so the surface stays smooth."""
+    H = top_y - chin_y; g = lambda x, mu, sd: np.exp(-0.5 * ((x - mu) / sd) ** 2)
+    y = (V[:, 1] - chin_y) / H; ax = np.abs(V[:, 0]); front = np.clip((V[:, 2] - 0.0) / 0.05, 0, 1)
+    d = np.zeros(len(V))
+    d += 0.0060 * g(y, 0.635, 0.045) * g(ax, 0.0, 0.040) * front          # brow ridge
+    d += 0.0035 * g(y, 0.575, 0.030) * g(ax, 0.0, 0.012) * front          # nasion / nose bridge
+    d += 0.0070 * g(y, 0.040, 0.050) * g(ax, 0.0, 0.020) * front          # chin
+    d += 0.0050 * g(y, 0.130, 0.060) * g(ax, 0.052, 0.020)                # jaw angles, both sides
+    d += 0.0040 * g(y, 0.300, 0.080) * g(ax, 0.070, 0.025) * front        # cheekbones / masseter
+    V = V + N * (d * strength)[:, None]
+    wide = 1.0 + 0.07 * strength * g(y, 0.14, 0.12)                        # a broader lower face
+    V[:, 0] *= wide
+    V[:, 1] -= 0.004 * strength * g(y, 0.02, 0.05) * g(ax, 0.0, 0.03) * front   # chin a touch lower
+    return V
+
+def main(pm, pf, out, cut_below_jaw=0.045, radius=0.062, strength=1.0):
     M, F = meshes(pm), meshes(pf)
     ms = np.concatenate([M["skull"][0], M["mandible"][0]]); fs = np.concatenate([F["skull"][0], F["mandible"][0]])
     # 1. per-axis box fit of the female skull + jaw onto the male's
@@ -51,6 +69,10 @@ def main(pm, pf, out, cut_below_jaw=0.045, radius=0.062):
     fn = np.cross(V[T[:, 1]] - V[T[:, 0]], V[T[:, 2]] - V[T[:, 0]]); N = np.zeros_like(V)
     for c in range(3): np.add.at(N, T[:, c], fn)
     N /= np.maximum(np.linalg.norm(N, axis=1, keepdims=True), 1e-12)
+    V = masculinise(V, N, float(M["mandible"][0][:, 1].min()), float(M["skull"][0][:, 1].max()), strength)
+    fn = np.cross(V[T[:, 1]] - V[T[:, 0]], V[T[:, 2]] - V[T[:, 0]]); N = np.zeros_like(V)
+    for c in range(3): np.add.at(N, T[:, c], fn)
+    N /= np.maximum(np.linalg.norm(N, axis=1, keepdims=True), 1e-12)
     # how well does it sit on the skull? male skull points that end up outside the new surface would poke through
     print("head_surface", len(V), "verts", len(T), "tris; y", V[:, 1].min().round(3), V[:, 1].max().round(3), "x", V[:, 0].min().round(3), V[:, 0].max().round(3))
     pts = np.concatenate([V.astype(np.float32).ravel().view(np.uint8), N.astype(np.float32).ravel().view(np.uint8), T.astype(np.uint32).ravel().view(np.uint8)]).tobytes()
@@ -63,4 +85,4 @@ def main(pm, pf, out, cut_below_jaw=0.045, radius=0.062):
     js = json.dumps(j, separators=(",", ":")).encode(); js += b" " * (-len(js) % 4); pts += b"\0" * (-len(pts) % 4)
     open(out, "wb").write(struct.pack("<III", 0x46546C67, 2, 12 + 8 + len(js) + 8 + len(pts)) + struct.pack("<II", len(js), 0x4E4F534A) + js + struct.pack("<II", len(pts), 0x004E4942) + pts)
 
-if __name__ == "__main__": main(*sys.argv[1:4])
+if __name__ == "__main__": main(*sys.argv[1:4], strength=float(sys.argv[4]) if len(sys.argv) > 4 else 1.0)
