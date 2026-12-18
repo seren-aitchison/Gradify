@@ -79,5 +79,12 @@
    "colour": "a3",
    "cs": 2
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Digital health",
+   "unit": "u16"
+  }
  ]
 }

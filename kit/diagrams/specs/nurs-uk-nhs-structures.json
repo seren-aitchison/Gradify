@@ -1,0 +1,57 @@
+{
+ "id": "nurs-uk-nhs-structures",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Healthcare policy",
+ "title": "Health is devolved",
+ "caption": "NHS structures differ between the four nations, and change often: check the latest official sources.",
+ "alt": "Four boxes. England: 42 integrated care systems, with integrated care boards replacing clinical commissioning groups (Health and Care Act 2022). Scotland: integrated health boards. Wales: integrated health boards. Northern Ireland: integrated health and social care trusts.",
+ "description": [
+  "England: Health and Care Act 2022, 42 integrated care systems, integrated care boards.",
+  "Scotland and Wales: integrated health boards.",
+  "Northern Ireland: integrated health and social care trusts."
+ ],
+ "terms": [
+  "devolved",
+  "Health and Care Act 2022",
+  "integrated care systems",
+  "integrated care boards",
+  "health boards",
+  "health and social care trusts"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "England",
+   "col": 0,
+   "row": 0,
+   "note": "42 ICSs; ICBs replaced CCGs (2022 Act)",
+   "colour": "a1"
+  },
+  {
+   "label": "Scotland",
+   "col": 1,
+   "row": 0,
+   "note": "integrated health boards",
+   "colour": "a3"
+  },
+  {
+   "label": "Wales",
+   "col": 2,
+   "row": 0,
+   "note": "integrated health boards",
+   "colour": "a4"
+  },
+  {
+   "label": "Northern Ireland",
+   "col": 3,
+   "row": 0,
+   "note": "health and social care trusts",
+   "colour": "a5"
+  }
+ ]
+}

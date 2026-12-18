@@ -1,0 +1,67 @@
+{
+ "id": "nurs-digital-safety",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Digital health",
+ "title": "Making digital health safe (England)",
+ "caption": "Software can harm patients like any other intervention, so it carries clinical risk management. AI outputs are checked and a human stays accountable.",
+ "alt": "Four boxes: DCB0129 for manufacturers and DCB0160 for organisations deploying systems, with a clinical safety officer; DTAC (clinical safety, data protection, security, interoperability, usability); MHRA approval for software that is a medical device; UK GDPR. Beneath: digital inclusion, offering non-digital alternatives.",
+ "description": [
+  "DCB0129 and DCB0160; clinical safety officer.",
+  "DTAC.",
+  "MHRA approval for software medical devices.",
+  "UK GDPR.",
+  "Digital inclusion: offer non-digital alternatives."
+ ],
+ "terms": [
+  "DCB0129",
+  "DCB0160",
+  "clinical safety officer",
+  "Digital Technology Assessment Criteria",
+  "MHRA",
+  "UK GDPR",
+  "non-digital alternatives"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "DCB0129 / 0160",
+   "col": 0,
+   "row": 0,
+   "note": "clinical risk; safety officer",
+   "colour": "a1"
+  },
+  {
+   "label": "DTAC",
+   "col": 1,
+   "row": 0,
+   "note": "safety, data, security, interoperability, usability",
+   "colour": "a3"
+  },
+  {
+   "label": "MHRA",
+   "col": 2,
+   "row": 0,
+   "note": "if the software is a medical device",
+   "colour": "a5"
+  },
+  {
+   "label": "UK GDPR",
+   "col": 3,
+   "row": 0,
+   "note": "data protection",
+   "colour": "a4"
+  },
+  {
+   "label": "Digital inclusion: offer non-digital alternatives and support",
+   "col": 0,
+   "row": 1,
+   "cs": 4,
+   "colour": "good"
+  }
+ ]
+}

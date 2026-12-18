@@ -1,0 +1,48 @@
+{
+ "id": "nurs-research-or-audit",
+ "renderer": "decision-tree",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Research ethics",
+ "title": "Research, audit or service evaluation?",
+ "caption": "Research needs Research Ethics Committee review; audits and service evaluations usually don't. If unsure, use the HRA decision tool.",
+ "alt": "A decision. Does it only describe or measure current care, rather than create new, generalisable knowledge? If no, it is research: REC review through IRAS. If yes, does it measure care against a standard? If yes, it is audit; if no, it is service evaluation. Neither usually needs REC review.",
+ "description": [
+  "Research Ethics Committees review studies involving NHS patients.",
+  "Service evaluations and audits usually don't need REC review.",
+  "The HRA decision tool helps distinguish them."
+ ],
+ "terms": [
+  "Research Ethics Committees",
+  "Health Research Authority",
+  "IRAS",
+  "Service evaluations",
+  "audits",
+  "HRA decision tool"
+ ],
+ "start": "g",
+ "nodes": {
+  "g": {
+   "q": "Does it only describe or measure current care, rather than create new, generalisable knowledge?",
+   "yes": "s",
+   "no": "r"
+  },
+  "r": {
+   "outcome": "Research: REC review through IRAS",
+   "tone": "warn"
+  },
+  "s": {
+   "q": "Does it measure care against a set standard?",
+   "yes": "a",
+   "no": "e"
+  },
+  "a": {
+   "outcome": "Audit: usually no REC review",
+   "tone": "good"
+  },
+  "e": {
+   "outcome": "Service evaluation: usually no REC review",
+   "tone": "good"
+  }
+ }
+}

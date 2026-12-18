@@ -1,0 +1,43 @@
+{
+ "id": "nurs-research-capacity",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Informed consent in research",
+ "title": "Research with adults who lack capacity (England and Wales)",
+ "caption": "Sections 30–34 of the Mental Capacity Act set strict conditions. Medicine trials follow the Clinical Trials Regulations instead.",
+ "alt": "A chain: approval by an appropriate body; the research relates to the person's condition; consult a personal or nominated consultee about the person's likely wishes; include only if they agree; stop if the person shows any sign of objecting.",
+ "description": [
+  "Sections 30–34 of the Mental Capacity Act 2005.",
+  "Approval by an appropriate body.",
+  "Research relates to the person's condition.",
+  "Consult a consultee.",
+  "Any sign of objection must be respected."
+ ],
+ "terms": [
+  "Sections 30–34",
+  "appropriate body",
+  "consultee",
+  "objects",
+  "Clinical Trials Regulations"
+ ],
+ "kind": "chain",
+ "end": "any sign of objection is respected",
+ "steps": [
+  {
+   "label": "Approval",
+   "note": "an appropriate body"
+  },
+  {
+   "label": "Relates to condition"
+  },
+  {
+   "label": "Consultee",
+   "note": "personal or nominated"
+  },
+  {
+   "label": "Likely wishes",
+   "note": "would they agree?"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "nurs-validity-reliability",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Quantitative research",
+ "title": "Reliability and validity",
+ "caption": "A measure can be reliable without being valid: a scale that always reads 2 kg heavy is consistent but wrong.",
+ "alt": "Four boxes: reliability (consistent results under the same conditions); validity (measures what it claims to); internal validity (results due to the intervention, not bias or confounding); external validity (findings apply to other people and settings).",
+ "description": [
+  "Reliability: consistency of a measure.",
+  "Validity: measures what it claims to.",
+  "Internal validity: results due to the intervention rather than bias or confounding.",
+  "External validity: generalisability."
+ ],
+ "terms": [
+  "Reliability",
+  "Validity",
+  "Internal validity",
+  "External validity",
+  "generalisability"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Reliability",
+   "col": 0,
+   "row": 0,
+   "note": "same result under the same conditions",
+   "colour": "a1"
+  },
+  {
+   "label": "Validity",
+   "col": 1,
+   "row": 0,
+   "note": "measures what it claims to",
+   "colour": "a3"
+  },
+  {
+   "label": "Internal validity",
+   "col": 0,
+   "row": 1,
+   "note": "due to the intervention, not bias or confounding",
+   "colour": "a5"
+  },
+  {
+   "label": "External validity",
+   "col": 1,
+   "row": 1,
+   "note": "applies to other people and settings",
+   "colour": "a4"
+  }
+ ]
+}

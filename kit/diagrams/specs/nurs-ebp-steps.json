@@ -61,6 +61,11 @@
    "course": "nursing",
    "lesson": "Evidence-based care",
    "unit": "u07"
+  },
+  {
+   "course": "nursing",
+   "lesson": "Clinical guidelines",
+   "unit": "u16"
   }
  ]
 }

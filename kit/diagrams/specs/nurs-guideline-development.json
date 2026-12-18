@@ -1,0 +1,48 @@
+{
+ "id": "nurs-guideline-development",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Clinical guidelines",
+ "title": "How a guideline is made",
+ "caption": "NICE wording signals strength: \"offer\" for strong recommendations, \"consider\" for weaker ones.",
+ "alt": "A chain: scoping; review questions; systematic reviews of evidence and economic evaluation; committee deliberation including lay members; consultation; publication and later updating.",
+ "description": [
+  "Scoping, review questions, systematic reviews, economic evaluation, committee deliberation, consultation, publication.",
+  "\"Offer\" for strong recommendations, \"consider\" for weaker ones."
+ ],
+ "terms": [
+  "Scoping",
+  "review questions",
+  "systematic reviews",
+  "economic evaluation",
+  "lay members",
+  "consultation",
+  "offer",
+  "consider"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Scope"
+  },
+  {
+   "label": "Review questions"
+  },
+  {
+   "label": "Evidence",
+   "note": "systematic reviews, economics"
+  },
+  {
+   "label": "Committee",
+   "note": "including lay members"
+  },
+  {
+   "label": "Consultation"
+  },
+  {
+   "label": "Publish, update",
+   "note": "'offer' vs 'consider'"
+  }
+ ]
+}

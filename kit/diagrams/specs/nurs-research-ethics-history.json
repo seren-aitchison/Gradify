@@ -1,0 +1,43 @@
+{
+ "id": "nurs-research-ethics-history",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Research ethics",
+ "title": "How research ethics developed",
+ "caption": "Modern research ethics grew out of abuses. Each one added a protection that is still in force.",
+ "alt": "A timeline: the Nuremberg Code (1947): voluntary consent; the Declaration of Helsinki (1964, revised); the Tuskegee study (1932–1972) exposed; Alder Hey organ retention leading to the Human Tissue Act 2004.",
+ "description": [
+  "Nuremberg Code (1947).",
+  "Declaration of Helsinki (1964).",
+  "Tuskegee syphilis study (1932–1972).",
+  "Alder Hey and the Human Tissue Act 2004."
+ ],
+ "terms": [
+  "Nuremberg Code",
+  "Declaration of Helsinki",
+  "Tuskegee",
+  "Alder Hey",
+  "Human Tissue Act 2004"
+ ],
+ "kind": "chain",
+ "end": "today: Research Ethics Committees and the HRA review studies",
+ "steps": [
+  {
+   "label": "Nuremberg Code",
+   "note": "1947: voluntary consent"
+  },
+  {
+   "label": "Helsinki",
+   "note": "1964, revised"
+  },
+  {
+   "label": "Tuskegee",
+   "note": "1932–72: treatment withheld"
+  },
+  {
+   "label": "Alder Hey",
+   "note": "Human Tissue Act 2004"
+  }
+ ]
+}

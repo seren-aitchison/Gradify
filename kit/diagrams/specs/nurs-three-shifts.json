@@ -1,0 +1,46 @@
+{
+ "id": "nurs-three-shifts",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Healthcare policy",
+ "title": "The 10 Year Health Plan's three shifts",
+ "caption": "England's 2025 plan, following the Darzi investigation. Check current status: plans and targets change frequently.",
+ "alt": "Three shifts: hospital to community; analogue to digital; sickness to prevention.",
+ "description": [
+  "Hospital to community.",
+  "Analogue to digital.",
+  "Sickness to prevention."
+ ],
+ "terms": [
+  "10 Year Health Plan",
+  "hospital to community",
+  "analogue to digital",
+  "sickness to prevention",
+  "Darzi"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Hospital → community",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Analogue → digital",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Sickness → prevention",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

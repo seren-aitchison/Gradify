@@ -1,0 +1,73 @@
+{
+ "id": "nurs-research-consent",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Informed consent in research",
+ "title": "Valid consent to research",
+ "caption": "Consent is a process, not a signature. Participants can withdraw at any time, without a reason, and their care is unaffected.",
+ "alt": "Five elements: information (a plain-language participant information sheet); understanding (time and questions); voluntariness (no pressure, care unaffected); capacity; documentation. Beneath: ongoing, and can be withdrawn at any time.",
+ "description": [
+  "Information: participant information sheet.",
+  "Understanding.",
+  "Voluntariness.",
+  "Capacity.",
+  "Documentation.",
+  "Withdraw at any time."
+ ],
+ "terms": [
+  "participant information sheet",
+  "Understanding",
+  "Voluntariness",
+  "Capacity",
+  "Documentation",
+  "withdraw at any time"
+ ],
+ "cols": 5,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Information",
+   "col": 0,
+   "row": 0,
+   "note": "plain-language sheet",
+   "colour": "a1"
+  },
+  {
+   "label": "Understanding",
+   "col": 1,
+   "row": 0,
+   "note": "time, questions",
+   "colour": "a2"
+  },
+  {
+   "label": "Voluntary",
+   "col": 2,
+   "row": 0,
+   "note": "no pressure; care unaffected",
+   "colour": "a3"
+  },
+  {
+   "label": "Capacity",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Recorded",
+   "col": 4,
+   "row": 0,
+   "note": "signed or approved form",
+   "colour": "a5"
+  },
+  {
+   "label": "Ongoing: check willingness, and they can withdraw at any time without a reason",
+   "col": 0,
+   "row": 1,
+   "cs": 5,
+   "colour": "good"
+  }
+ ]
+}

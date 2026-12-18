@@ -51,6 +51,11 @@
    "course": "nursing",
    "lesson": "School nursing",
    "unit": "u14"
+  },
+  {
+   "course": "nursing",
+   "lesson": "Informed consent in research",
+   "unit": "u16"
   }
  ]
 }

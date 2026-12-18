@@ -1,0 +1,77 @@
+{
+ "id": "nurs-significance",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Quantitative research",
+ "title": "Statistical and clinical significance",
+ "caption": "A tiny difference can be statistically significant in a large study. Ask how big the effect is and whether it matters to patients.",
+ "alt": "Four boxes: p-value (below 0.05 is conventionally significant, but says nothing about size); confidence interval (excludes no effect, such as a relative risk of 1, and its width shows precision); effect size, absolute risk reduction and number needed to treat (how large); clinical significance (does it matter to patients?). Beneath: type I error is a false positive, type II error a false negative.",
+ "description": [
+  "p below 0.05 is conventionally statistically significant.",
+  "Confidence interval: excludes no effect; width shows precision.",
+  "Effect size, absolute risk reduction, number needed to treat.",
+  "Clinical significance.",
+  "Type I error: false positive. Type II error: false negative."
+ ],
+ "terms": [
+  "p-value",
+  "0.05",
+  "Confidence interval",
+  "Effect size",
+  "number needed to treat",
+  "Clinical significance",
+  "Type I error",
+  "Type II error"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "p < 0.05",
+   "col": 0,
+   "row": 0,
+   "note": "significant, but not how big",
+   "colour": "a1"
+  },
+  {
+   "label": "95% CI",
+   "col": 1,
+   "row": 0,
+   "note": "excludes 1? width = precision",
+   "colour": "a3"
+  },
+  {
+   "label": "Effect size",
+   "col": 2,
+   "row": 0,
+   "note": "ARR, NNT: how large",
+   "colour": "a5"
+  },
+  {
+   "label": "Clinical significance",
+   "col": 3,
+   "row": 0,
+   "note": "does it matter to patients?",
+   "colour": "good"
+  },
+  {
+   "label": "Type I: false positive",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "note": "an effect that isn't there",
+   "colour": "bad"
+  },
+  {
+   "label": "Type II: false negative",
+   "col": 2,
+   "row": 1,
+   "cs": 2,
+   "note": "a real effect missed, often a small sample",
+   "colour": "a4"
+  }
+ ]
+}

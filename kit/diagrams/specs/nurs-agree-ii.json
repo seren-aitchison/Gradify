@@ -1,0 +1,74 @@
+{
+ "id": "nurs-agree-ii",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Clinical guidelines",
+ "title": "Appraising a guideline: AGREE II",
+ "caption": "A good guideline is transparent about its evidence, methods and conflicts of interest. Even then, it supports judgement rather than replacing it.",
+ "alt": "Six domains: scope and purpose; stakeholder involvement; rigour of development; clarity of presentation; applicability; editorial independence.",
+ "description": [
+  "Scope and purpose.",
+  "Stakeholder involvement.",
+  "Rigour of development.",
+  "Clarity of presentation.",
+  "Applicability.",
+  "Editorial independence."
+ ],
+ "terms": [
+  "AGREE II",
+  "scope and purpose",
+  "stakeholder involvement",
+  "rigour of development",
+  "clarity of presentation",
+  "applicability",
+  "editorial independence"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Scope and purpose",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Stakeholders",
+   "col": 1,
+   "row": 0,
+   "note": "including patients",
+   "colour": "a2"
+  },
+  {
+   "label": "Rigour",
+   "col": 2,
+   "row": 0,
+   "note": "systematic evidence, methods",
+   "colour": "a5"
+  },
+  {
+   "label": "Clarity",
+   "col": 0,
+   "row": 1,
+   "note": "of presentation",
+   "colour": "a3"
+  },
+  {
+   "label": "Applicability",
+   "col": 1,
+   "row": 1,
+   "note": "can it be used?",
+   "colour": "a4"
+  },
+  {
+   "label": "Independence",
+   "col": 2,
+   "row": 1,
+   "note": "conflicts of interest",
+   "colour": "bad"
+  }
+ ]
+}

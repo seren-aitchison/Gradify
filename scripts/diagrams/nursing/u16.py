@@ -219,4 +219,198 @@ B.mk("u16-27", "nurs-risk-matrix", "blocks", "The 5×5 risk matrix",
      cols=6, rows=6, cover=True, rowH=52, narrowGrid=True, narrowRowH=46,
      blocks=[{'label': 'L × C', 'col': 0, 'row': 0, 'colour': 'a5'}, {'label': 'C1', 'col': 1, 'row': 0, 'colour': 'a5'}, {'label': 'C2', 'col': 2, 'row': 0, 'colour': 'a5'}, {'label': 'C3', 'col': 3, 'row': 0, 'colour': 'a5'}, {'label': 'C4', 'col': 4, 'row': 0, 'colour': 'a5'}, {'label': 'C5', 'col': 5, 'row': 0, 'colour': 'a5'}, {'label': 'L5', 'col': 0, 'row': 1, 'colour': 'a5'}, {'label': '5', 'col': 1, 'row': 1, 'colour': 'a4'}, {'label': '10', 'col': 2, 'row': 1, 'colour': 'a3'}, {'label': '15', 'col': 3, 'row': 1, 'colour': 'bad'}, {'label': '20', 'col': 4, 'row': 1, 'colour': 'bad'}, {'label': '25', 'col': 5, 'row': 1, 'colour': 'bad'}, {'label': 'L4', 'col': 0, 'row': 2, 'colour': 'a5'}, {'label': '4', 'col': 1, 'row': 2, 'colour': 'a4'}, {'label': '8', 'col': 2, 'row': 2, 'colour': 'a3'}, {'label': '12', 'col': 3, 'row': 2, 'colour': 'a3'}, {'label': '16', 'col': 4, 'row': 2, 'colour': 'bad'}, {'label': '20', 'col': 5, 'row': 2, 'colour': 'bad'}, {'label': 'L3', 'col': 0, 'row': 3, 'colour': 'a5'}, {'label': '3', 'col': 1, 'row': 3, 'colour': 'good'}, {'label': '6', 'col': 2, 'row': 3, 'colour': 'a4'}, {'label': '9', 'col': 3, 'row': 3, 'colour': 'a3'}, {'label': '12', 'col': 4, 'row': 3, 'colour': 'a3'}, {'label': '15', 'col': 5, 'row': 3, 'colour': 'bad'}, {'label': 'L2', 'col': 0, 'row': 4, 'colour': 'a5'}, {'label': '2', 'col': 1, 'row': 4, 'colour': 'good'}, {'label': '4', 'col': 2, 'row': 4, 'colour': 'a4'}, {'label': '6', 'col': 3, 'row': 4, 'colour': 'a4'}, {'label': '8', 'col': 4, 'row': 4, 'colour': 'a3'}, {'label': '10', 'col': 5, 'row': 4, 'colour': 'a3'}, {'label': 'L1', 'col': 0, 'row': 5, 'colour': 'a5'}, {'label': '1', 'col': 1, 'row': 5, 'colour': 'good'}, {'label': '2', 'col': 2, 'row': 5, 'colour': 'good'}, {'label': '3', 'col': 3, 'row': 5, 'colour': 'good'}, {'label': '4', 'col': 4, 'row': 5, 'colour': 'a4'}, {'label': '5', 'col': 5, 'row': 5, 'colour': 'a4'}])
 
+B.mk("u16-02", "nurs-validity-reliability", "blocks", "Reliability and validity",
+     "A measure can be reliable without being valid: a scale that always reads 2 kg heavy is consistent but wrong.",
+     "Four boxes: reliability (consistent results under the same conditions); validity (measures what it claims to); internal validity (results due to the intervention, not bias or confounding); external validity (findings apply to other people and settings).",
+     ["Reliability: consistency of a measure.", "Validity: measures what it claims to.", "Internal validity: results due to the intervention rather than bias or confounding.", "External validity: generalisability."],
+     terms=["Reliability", "Validity", "Internal validity", "External validity", "generalisability"],
+     cols=2, rows=2, cover=True, rowH=96,
+     blocks=[{"label": "Reliability", "col": 0, "row": 0, "note": "same result under the same conditions", "colour": "a1"},
+             {"label": "Validity", "col": 1, "row": 0, "note": "measures what it claims to", "colour": "a3"},
+             {"label": "Internal validity", "col": 0, "row": 1, "note": "due to the intervention, not bias or confounding", "colour": "a5"},
+             {"label": "External validity", "col": 1, "row": 1, "note": "applies to other people and settings", "colour": "a4"}])
+
+B.mk("u16-02", "nurs-significance", "blocks", "Statistical and clinical significance",
+     "A tiny difference can be statistically significant in a large study. Ask how big the effect is and whether it matters to patients.",
+     "Four boxes: p-value (below 0.05 is conventionally significant, but says nothing about size); confidence interval (excludes no effect, such as a relative risk of 1, and its width shows precision); effect size, absolute risk reduction and number needed to treat (how large); clinical significance (does it matter to patients?). Beneath: type I error is a false positive, type II error a false negative.",
+     ["p below 0.05 is conventionally statistically significant.", "Confidence interval: excludes no effect; width shows precision.", "Effect size, absolute risk reduction, number needed to treat.", "Clinical significance.", "Type I error: false positive. Type II error: false negative."],
+     terms=["p-value", "0.05", "Confidence interval", "Effect size", "number needed to treat", "Clinical significance", "Type I error", "Type II error"],
+     cols=4, rows=2, cover=True, rowH=96,
+     blocks=[{"label": "p < 0.05", "col": 0, "row": 0, "note": "significant, but not how big", "colour": "a1"},
+             {"label": "95% CI", "col": 1, "row": 0, "note": "excludes 1? width = precision", "colour": "a3"},
+             {"label": "Effect size", "col": 2, "row": 0, "note": "ARR, NNT: how large", "colour": "a5"},
+             {"label": "Clinical significance", "col": 3, "row": 0, "note": "does it matter to patients?", "colour": "good"},
+             {"label": "Type I: false positive", "col": 0, "row": 1, "cs": 2, "note": "an effect that isn't there", "colour": "bad"},
+             {"label": "Type II: false negative", "col": 2, "row": 1, "cs": 2, "note": "a real effect missed, often a small sample", "colour": "a4"}])
+
+B.mk("u16-04", "nurs-mixed-designs", "blocks", "Mixed methods designs",
+     "The value lies in integration: connecting, building on or merging findings, not two studies reported side by side.",
+     "Four designs. Convergent: quantitative and qualitative at the same time, then merged. Explanatory sequential: quantitative first, then qualitative to explain. Exploratory sequential: qualitative first, then quantitative to test or measure. Embedded: such as a process evaluation within a trial.",
+     ["Convergent (parallel).", "Explanatory sequential: quantitative then qualitative.", "Exploratory sequential: qualitative then quantitative.", "Embedded designs.", "Integration."],
+     terms=["Convergent", "Explanatory sequential", "Exploratory sequential", "Embedded", "integration"],
+     cols=2, rows=3, cover=True, rowH=90,
+     blocks=[{"label": "Convergent", "col": 0, "row": 0, "note": "QUAN + QUAL together → merge", "colour": "a1"},
+             {"label": "Explanatory sequential", "col": 1, "row": 0, "note": "QUAN → QUAL to explain results", "colour": "a3"},
+             {"label": "Exploratory sequential", "col": 0, "row": 1, "note": "QUAL → QUAN to test or measure", "colour": "a5"},
+             {"label": "Embedded", "col": 1, "row": 1, "note": "process evaluation inside a trial", "colour": "a4"},
+             {"label": "Integration is the point: joint displays show how findings fit", "col": 0, "row": 2, "cs": 2, "colour": "good"}])
+
+B.mk("u16-12", "nurs-research-ethics-history", "process", "How research ethics developed",
+     "Modern research ethics grew out of abuses. Each one added a protection that is still in force.",
+     "A timeline: the Nuremberg Code (1947): voluntary consent; the Declaration of Helsinki (1964, revised); the Tuskegee study (1932–1972) exposed; Alder Hey organ retention leading to the Human Tissue Act 2004.",
+     ["Nuremberg Code (1947).", "Declaration of Helsinki (1964).", "Tuskegee syphilis study (1932–1972).", "Alder Hey and the Human Tissue Act 2004."],
+     terms=["Nuremberg Code", "Declaration of Helsinki", "Tuskegee", "Alder Hey", "Human Tissue Act 2004"],
+     kind="chain", end="today: Research Ethics Committees and the HRA review studies",
+     steps=[{"label": "Nuremberg Code", "note": "1947: voluntary consent"}, {"label": "Helsinki", "note": "1964, revised"},
+            {"label": "Tuskegee", "note": "1932–72: treatment withheld"}, {"label": "Alder Hey", "note": "Human Tissue Act 2004"}])
+
+B.mk("u16-12", "nurs-research-or-audit", "decision-tree", "Research, audit or service evaluation?",
+     "Research needs Research Ethics Committee review; audits and service evaluations usually don't. If unsure, use the HRA decision tool.",
+     "A decision. Does it only describe or measure current care, rather than create new, generalisable knowledge? If no, it is research: REC review through IRAS. If yes, does it measure care against a standard? If yes, it is audit; if no, it is service evaluation. Neither usually needs REC review.",
+     ["Research Ethics Committees review studies involving NHS patients.", "Service evaluations and audits usually don't need REC review.", "The HRA decision tool helps distinguish them."],
+     terms=["Research Ethics Committees", "Health Research Authority", "IRAS", "Service evaluations", "audits", "HRA decision tool"],
+     start="g", nodes={"g": {"q": "Does it only describe or measure current care, rather than create new, generalisable knowledge?", "yes": "s", "no": "r"},
+                       "r": {"outcome": "Research: REC review through IRAS", "tone": "warn"},
+                       "s": {"q": "Does it measure care against a set standard?", "yes": "a", "no": "e"},
+                       "a": {"outcome": "Audit: usually no REC review", "tone": "good"},
+                       "e": {"outcome": "Service evaluation: usually no REC review", "tone": "good"}})
+
+B.mk("u16-13", "nurs-research-consent", "blocks", "Valid consent to research",
+     "Consent is a process, not a signature. Participants can withdraw at any time, without a reason, and their care is unaffected.",
+     "Five elements: information (a plain-language participant information sheet); understanding (time and questions); voluntariness (no pressure, care unaffected); capacity; documentation. Beneath: ongoing, and can be withdrawn at any time.",
+     ["Information: participant information sheet.", "Understanding.", "Voluntariness.", "Capacity.", "Documentation.", "Withdraw at any time."],
+     terms=["participant information sheet", "Understanding", "Voluntariness", "Capacity", "Documentation", "withdraw at any time"],
+     cols=5, rows=2, cover=True, rowH=90,
+     blocks=[{"label": "Information", "col": 0, "row": 0, "note": "plain-language sheet", "colour": "a1"},
+             {"label": "Understanding", "col": 1, "row": 0, "note": "time, questions", "colour": "a2"},
+             {"label": "Voluntary", "col": 2, "row": 0, "note": "no pressure; care unaffected", "colour": "a3"},
+             {"label": "Capacity", "col": 3, "row": 0, "colour": "a4"},
+             {"label": "Recorded", "col": 4, "row": 0, "note": "signed or approved form", "colour": "a5"},
+             {"label": "Ongoing: check willingness, and they can withdraw at any time without a reason", "col": 0, "row": 1, "cs": 5, "colour": "good"}])
+
+B.mk("u16-13", "nurs-research-capacity", "process", "Research with adults who lack capacity (England and Wales)",
+     "Sections 30–34 of the Mental Capacity Act set strict conditions. Medicine trials follow the Clinical Trials Regulations instead.",
+     "A chain: approval by an appropriate body; the research relates to the person's condition; consult a personal or nominated consultee about the person's likely wishes; include only if they agree; stop if the person shows any sign of objecting.",
+     ["Sections 30–34 of the Mental Capacity Act 2005.", "Approval by an appropriate body.", "Research relates to the person's condition.", "Consult a consultee.", "Any sign of objection must be respected."],
+     terms=["Sections 30–34", "appropriate body", "consultee", "objects", "Clinical Trials Regulations"],
+     kind="chain", end="any sign of objection is respected",
+     steps=[{"label": "Approval", "note": "an appropriate body"}, {"label": "Relates to condition"},
+            {"label": "Consultee", "note": "personal or nominated"}, {"label": "Likely wishes", "note": "would they agree?"}])
+
+B.mk("u16-15", "nurs-agree-ii", "blocks", "Appraising a guideline: AGREE II",
+     "A good guideline is transparent about its evidence, methods and conflicts of interest. Even then, it supports judgement rather than replacing it.",
+     "Six domains: scope and purpose; stakeholder involvement; rigour of development; clarity of presentation; applicability; editorial independence.",
+     ["Scope and purpose.", "Stakeholder involvement.", "Rigour of development.", "Clarity of presentation.", "Applicability.", "Editorial independence."],
+     terms=["AGREE II", "scope and purpose", "stakeholder involvement", "rigour of development", "clarity of presentation", "applicability", "editorial independence"],
+     cols=3, rows=2, cover=True, rowH=90,
+     blocks=[{"label": "Scope and purpose", "col": 0, "row": 0, "colour": "a1"}, {"label": "Stakeholders", "col": 1, "row": 0, "note": "including patients", "colour": "a2"},
+             {"label": "Rigour", "col": 2, "row": 0, "note": "systematic evidence, methods", "colour": "a5"},
+             {"label": "Clarity", "col": 0, "row": 1, "note": "of presentation", "colour": "a3"}, {"label": "Applicability", "col": 1, "row": 1, "note": "can it be used?", "colour": "a4"},
+             {"label": "Independence", "col": 2, "row": 1, "note": "conflicts of interest", "colour": "bad"}])
+
+B.mk("u16-15", "nurs-guideline-development", "process", "How a guideline is made",
+     "NICE wording signals strength: \"offer\" for strong recommendations, \"consider\" for weaker ones.",
+     "A chain: scoping; review questions; systematic reviews of evidence and economic evaluation; committee deliberation including lay members; consultation; publication and later updating.",
+     ["Scoping, review questions, systematic reviews, economic evaluation, committee deliberation, consultation, publication.", "\"Offer\" for strong recommendations, \"consider\" for weaker ones."],
+     terms=["Scoping", "review questions", "systematic reviews", "economic evaluation", "lay members", "consultation", "offer", "consider"],
+     kind="chain",
+     steps=[{"label": "Scope"}, {"label": "Review questions"}, {"label": "Evidence", "note": "systematic reviews, economics"},
+            {"label": "Committee", "note": "including lay members"}, {"label": "Consultation"}, {"label": "Publish, update", "note": "'offer' vs 'consider'"}])
+
+B.mk("u16-20", "nurs-leadership-styles", "blocks", "Leadership styles",
+     "No style is always right. A directive style suits a cardiac arrest; coaching suits a new team member learning a skill.",
+     "Six styles: situational (adapt to competence and commitment); transactional (rewards and correction for routine tasks); transformational (vision, stimulation, role modelling); compassionate (attending, understanding, empathising, helping); collective (shared across the team); autocratic, democratic or laissez-faire depending on the situation.",
+     ["Situational leadership.", "Transactional.", "Transformational.", "Compassionate leadership (West).", "Collective leadership.", "Autocratic, democratic and laissez-faire."],
+     terms=["Situational leadership", "Transactional leadership", "Transformational leadership", "Compassionate leadership", "Collective leadership", "Autocratic"],
+     cols=3, rows=2, cover=True, rowH=96,
+     blocks=[{"label": "Situational", "col": 0, "row": 0, "note": "directing, coaching, supporting, delegating", "colour": "a1"},
+             {"label": "Transactional", "col": 1, "row": 0, "note": "rewards, correction: routine tasks", "colour": "a4"},
+             {"label": "Transformational", "col": 2, "row": 0, "note": "vision, stimulation, role modelling", "colour": "a5"},
+             {"label": "Compassionate", "col": 0, "row": 1, "note": "attend, understand, empathise, help", "colour": "good"},
+             {"label": "Collective", "col": 1, "row": 1, "note": "shared across the team", "colour": "a3"},
+             {"label": "Directive when needed", "col": 2, "row": 1, "note": "e.g. leading a cardiac arrest", "colour": "bad"}])
+
+B.mk("u16-21", "nurs-safe-staffing", "blocks", "Safe staffing across the UK",
+     "Wales and Scotland have staffing law; England relies on guidance. Everywhere, unsafe staffing is reported, escalated and recorded.",
+     "Top row: the Safer Nursing Care Tool (acuity and dependency to set establishments) and NICE SG1 red flags (delays in pain relief, missed vital signs). Second row by nation: Nurse Staffing Levels (Wales) Act 2016; Health and Care (Staffing) (Scotland) Act 2019; National Quality Board guidance in England. Bottom: escalate unsafe staffing.",
+     ["Safer Nursing Care Tool.", "NICE SG1 red flags.", "Nurse Staffing Levels (Wales) Act 2016.", "Health and Care (Staffing) (Scotland) Act 2019.", "National Quality Board (England).", "Report, escalate and record unsafe staffing."],
+     terms=["Safer Nursing Care Tool", "NICE SG1", "red flag", "Nurse Staffing Levels (Wales) Act 2016", "Health and Care (Staffing) (Scotland) Act 2019", "National Quality Board", "escalate"],
+     cols=3, rows=3, cover=True, rowH=84,
+     blocks=[{"label": "Safer Nursing Care Tool", "col": 0, "row": 0, "cs": 2, "note": "acuity and dependency set the establishment", "colour": "a1"},
+             {"label": "NICE SG1 red flags", "col": 2, "row": 0, "note": "late pain relief, missed obs", "colour": "bad"},
+             {"label": "Wales", "col": 0, "row": 1, "note": "Nurse Staffing Levels Act 2016", "colour": "a3"},
+             {"label": "Scotland", "col": 1, "row": 1, "note": "Health and Care (Staffing) Act 2019", "colour": "a3"},
+             {"label": "England", "col": 2, "row": 1, "note": "National Quality Board guidance", "colour": "a5"},
+             {"label": "Unsafe? Report, escalate and record the impact on care", "col": 0, "row": 2, "cs": 3, "colour": "a4"}])
+
+B.mk("u16-28", "nurs-policy-cycle", "process", "The policy cycle",
+     "Policy changes when problems, policies and politics align (Kingdon's policy windows), shaped by evidence, media, inquiries and interest groups.",
+     "A cycle: agenda setting; policy formulation; decision-making; implementation; evaluation; back to agenda setting.",
+     ["Agenda setting.", "Policy formulation.", "Decision-making.", "Implementation.", "Evaluation.", "Kingdon's multiple streams: policy windows."],
+     terms=["policy cycle", "agenda setting", "policy formulation", "decision-making", "implementation", "evaluation", "multiple streams"],
+     kind="cycle",
+     steps=[{"label": "Agenda setting"}, {"label": "Formulation"}, {"label": "Decision"}, {"label": "Implementation"}, {"label": "Evaluation"}])
+
+B.mk("u16-28", "nurs-uk-nhs-structures", "blocks", "Health is devolved",
+     "NHS structures differ between the four nations, and change often: check the latest official sources.",
+     "Four boxes. England: 42 integrated care systems, with integrated care boards replacing clinical commissioning groups (Health and Care Act 2022). Scotland: integrated health boards. Wales: integrated health boards. Northern Ireland: integrated health and social care trusts.",
+     ["England: Health and Care Act 2022, 42 integrated care systems, integrated care boards.", "Scotland and Wales: integrated health boards.", "Northern Ireland: integrated health and social care trusts."],
+     terms=["devolved", "Health and Care Act 2022", "integrated care systems", "integrated care boards", "health boards", "health and social care trusts"],
+     cols=4, rows=1, cover=True, rowH=110,
+     blocks=[{"label": "England", "col": 0, "row": 0, "note": "42 ICSs; ICBs replaced CCGs (2022 Act)", "colour": "a1"},
+             {"label": "Scotland", "col": 1, "row": 0, "note": "integrated health boards", "colour": "a3"},
+             {"label": "Wales", "col": 2, "row": 0, "note": "integrated health boards", "colour": "a4"},
+             {"label": "Northern Ireland", "col": 3, "row": 0, "note": "health and social care trusts", "colour": "a5"}])
+
+B.mk("u16-28", "nurs-three-shifts", "blocks", "The 10 Year Health Plan's three shifts",
+     "England's 2025 plan, following the Darzi investigation. Check current status: plans and targets change frequently.",
+     "Three shifts: hospital to community; analogue to digital; sickness to prevention.",
+     ["Hospital to community.", "Analogue to digital.", "Sickness to prevention."],
+     terms=["10 Year Health Plan", "hospital to community", "analogue to digital", "sickness to prevention", "Darzi"],
+     cols=3, rows=1, cover=True, rowH=100,
+     blocks=[{"label": "Hospital → community", "col": 0, "row": 0, "colour": "a1"},
+             {"label": "Analogue → digital", "col": 1, "row": 0, "colour": "a3"},
+             {"label": "Sickness → prevention", "col": 2, "row": 0, "colour": "good"}])
+
+B.mk("u16-29", "nurs-digital-safety", "blocks", "Making digital health safe (England)",
+     "Software can harm patients like any other intervention, so it carries clinical risk management. AI outputs are checked and a human stays accountable.",
+     "Four boxes: DCB0129 for manufacturers and DCB0160 for organisations deploying systems, with a clinical safety officer; DTAC (clinical safety, data protection, security, interoperability, usability); MHRA approval for software that is a medical device; UK GDPR. Beneath: digital inclusion, offering non-digital alternatives.",
+     ["DCB0129 and DCB0160; clinical safety officer.", "DTAC.", "MHRA approval for software medical devices.", "UK GDPR.", "Digital inclusion: offer non-digital alternatives."],
+     terms=["DCB0129", "DCB0160", "clinical safety officer", "Digital Technology Assessment Criteria", "MHRA", "UK GDPR", "non-digital alternatives"],
+     cols=4, rows=2, cover=True, rowH=90,
+     blocks=[{"label": "DCB0129 / 0160", "col": 0, "row": 0, "note": "clinical risk; safety officer", "colour": "a1"},
+             {"label": "DTAC", "col": 1, "row": 0, "note": "safety, data, security, interoperability, usability", "colour": "a3"},
+             {"label": "MHRA", "col": 2, "row": 0, "note": "if the software is a medical device", "colour": "a5"},
+             {"label": "UK GDPR", "col": 3, "row": 0, "note": "data protection", "colour": "a4"},
+             {"label": "Digital inclusion: offer non-digital alternatives and support", "col": 0, "row": 1, "cs": 4, "colour": "good"}])
+
+B.mk("u16-30", "nurs-health-data-standards", "blocks", "Health data standards",
+     "Coded data can be shared and searched; free text can't. The NHS number links records safely.",
+     "Five boxes: SNOMED CT (clinical terminology in records); dm+d (medicines and devices); ICD-10 (hospital diagnoses); OPCS-4 (procedures); NHS number (unique identifier). Beneath: HL7 FHIR lets systems exchange structured data.",
+     ["SNOMED CT.", "dm+d.", "ICD-10.", "OPCS-4.", "NHS number.", "HL7 FHIR."],
+     terms=["SNOMED CT", "dm+d", "ICD-10", "OPCS-4", "NHS number", "HL7 FHIR", "interoperability"],
+     cols=5, rows=2, cover=True, rowH=90,
+     blocks=[{"label": "SNOMED CT", "col": 0, "row": 0, "note": "clinical terms", "colour": "a1"},
+             {"label": "dm+d", "col": 1, "row": 0, "note": "medicines, devices", "colour": "a2"},
+             {"label": "ICD-10", "col": 2, "row": 0, "note": "diagnoses", "colour": "a3"},
+             {"label": "OPCS-4", "col": 3, "row": 0, "note": "procedures", "colour": "a4"},
+             {"label": "NHS number", "col": 4, "row": 0, "note": "links records", "colour": "a5"},
+             {"label": "HL7 FHIR: systems exchange structured data (interoperability)", "col": 0, "row": 1, "cs": 5, "colour": "good"}])
+
+B.mk("u16-30", "nurs-data-quality", "radial", "Good-quality data",
+     "Poor data causes harm, such as a wrong allergy record, and distorts planning and research. Accurate, contemporaneous documentation at the point of care fixes it at source.",
+     "Good-quality data in the centre with five qualities: accurate, complete, timely, consistent and valid.",
+     ["Accurate.", "Complete.", "Timely.", "Consistent.", "Valid."],
+     terms=["accurate", "complete", "timely", "consistent", "valid", "Data quality"],
+     count=6, centre={"label": "Good-quality data", "note": "recorded at the point of care"},
+     arms=[{"label": "Accurate", "dir": 0}, {"label": "Complete", "dir": 72}, {"label": "Timely", "dir": 144},
+           {"label": "Consistent", "dir": 216}, {"label": "Valid", "dir": 288}])
+
+B.reuse("u16-04", "nurs-qual-approaches", "Qualitative approaches")
+B.reuse("u16-12", "nurs-four-principles", "Four ethical principles")
+B.reuse("u16-13", "nurs-child-consent", "Consent and young people")
+B.reuse("u16-15", "nurs-ebp-steps", "Five steps of evidence-based practice")
+B.reuse("u16-21", "nurs-delegation-checks", "Six checks before you delegate")
+B.reuse("u16-29", "nurs-data-protection-principles", "Data protection principles")
+
 B.save()

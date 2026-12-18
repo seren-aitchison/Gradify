@@ -1,0 +1,52 @@
+{
+ "id": "nurs-data-quality",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Health informatics",
+ "title": "Good-quality data",
+ "caption": "Poor data causes harm, such as a wrong allergy record, and distorts planning and research. Accurate, contemporaneous documentation at the point of care fixes it at source.",
+ "alt": "Good-quality data in the centre with five qualities: accurate, complete, timely, consistent and valid.",
+ "description": [
+  "Accurate.",
+  "Complete.",
+  "Timely.",
+  "Consistent.",
+  "Valid."
+ ],
+ "terms": [
+  "accurate",
+  "complete",
+  "timely",
+  "consistent",
+  "valid",
+  "Data quality"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "Good-quality data",
+  "note": "recorded at the point of care"
+ },
+ "arms": [
+  {
+   "label": "Accurate",
+   "dir": 0
+  },
+  {
+   "label": "Complete",
+   "dir": 72
+  },
+  {
+   "label": "Timely",
+   "dir": 144
+  },
+  {
+   "label": "Consistent",
+   "dir": 216
+  },
+  {
+   "label": "Valid",
+   "dir": 288
+  }
+ ]
+}

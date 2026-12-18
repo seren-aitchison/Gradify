@@ -1,0 +1,74 @@
+{
+ "id": "nurs-leadership-styles",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Leadership",
+ "title": "Leadership styles",
+ "caption": "No style is always right. A directive style suits a cardiac arrest; coaching suits a new team member learning a skill.",
+ "alt": "Six styles: situational (adapt to competence and commitment); transactional (rewards and correction for routine tasks); transformational (vision, stimulation, role modelling); compassionate (attending, understanding, empathising, helping); collective (shared across the team); autocratic, democratic or laissez-faire depending on the situation.",
+ "description": [
+  "Situational leadership.",
+  "Transactional.",
+  "Transformational.",
+  "Compassionate leadership (West).",
+  "Collective leadership.",
+  "Autocratic, democratic and laissez-faire."
+ ],
+ "terms": [
+  "Situational leadership",
+  "Transactional leadership",
+  "Transformational leadership",
+  "Compassionate leadership",
+  "Collective leadership",
+  "Autocratic"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Situational",
+   "col": 0,
+   "row": 0,
+   "note": "directing, coaching, supporting, delegating",
+   "colour": "a1"
+  },
+  {
+   "label": "Transactional",
+   "col": 1,
+   "row": 0,
+   "note": "rewards, correction: routine tasks",
+   "colour": "a4"
+  },
+  {
+   "label": "Transformational",
+   "col": 2,
+   "row": 0,
+   "note": "vision, stimulation, role modelling",
+   "colour": "a5"
+  },
+  {
+   "label": "Compassionate",
+   "col": 0,
+   "row": 1,
+   "note": "attend, understand, empathise, help",
+   "colour": "good"
+  },
+  {
+   "label": "Collective",
+   "col": 1,
+   "row": 1,
+   "note": "shared across the team",
+   "colour": "a3"
+  },
+  {
+   "label": "Directive when needed",
+   "col": 2,
+   "row": 1,
+   "note": "e.g. leading a cardiac arrest",
+   "colour": "bad"
+  }
+ ]
+}

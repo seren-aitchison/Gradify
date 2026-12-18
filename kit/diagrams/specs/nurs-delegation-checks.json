@@ -83,5 +83,12 @@
    "note": "How will you check the outcome?",
    "colour": "good"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Management",
+   "unit": "u16"
+  }
  ]
 }

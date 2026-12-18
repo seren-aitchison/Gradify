@@ -117179,7 +117179,13 @@
   ],
   "course": "nursing",
   "lesson": "Delegation",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Management",
+    "unit": "u16"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -117192,6 +117198,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Management",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -117242,6 +117253,11 @@
     "course": "nursing",
     "lesson": "Evidence-based care",
     "unit": "u07"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Clinical guidelines",
+    "unit": "u16"
    }
   ],
   "renderer": "process",
@@ -117261,6 +117277,11 @@
     "name": "also placed in nursing: Evidence-based care",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u07.js"
+   },
+   {
+    "name": "also placed in nursing: Clinical guidelines",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -117305,6 +117326,11 @@
     "course": "nursing",
     "lesson": "Ethical dilemmas",
     "unit": "u17"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Research ethics",
+    "unit": "u16"
    }
   ],
   "renderer": "blocks",
@@ -117324,6 +117350,11 @@
     "name": "also placed in nursing: Ethical dilemmas",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u17.js"
+   },
+   {
+    "name": "also placed in nursing: Research ethics",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -122180,6 +122211,11 @@
     "course": "nursing",
     "lesson": "School nursing",
     "unit": "u14"
+   },
+   {
+    "course": "nursing",
+    "lesson": "Informed consent in research",
+    "unit": "u16"
    }
   ],
   "renderer": "decision-tree",
@@ -122199,6 +122235,11 @@
     "name": "also placed in nursing: School nursing",
     "ok": true,
     "detail": "kit/courses/nursing/notes/u14.js"
+   },
+   {
+    "name": "also placed in nursing: Informed consent in research",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -126283,7 +126324,13 @@
   ],
   "course": "nursing",
   "lesson": "Qualitative research",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Mixed methods",
+    "unit": "u16"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -126296,6 +126343,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Mixed methods",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -126911,7 +126963,13 @@
   ],
   "course": "nursing",
   "lesson": "Data protection",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Digital health",
+    "unit": "u16"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -126924,6 +126982,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Digital health",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -146475,6 +146538,902 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-agree-ii": {
+  "title": "Appraising a guideline: AGREE II",
+  "caption": "A good guideline is transparent about its evidence, methods and conflicts of interest. Even then, it supports judgement rather than replacing it.",
+  "alt": "Six domains: scope and purpose; stakeholder involvement; rigour of development; clarity of presentation; applicability; editorial independence.",
+  "description": [
+   "Scope and purpose.",
+   "Stakeholder involvement.",
+   "Rigour of development.",
+   "Clarity of presentation.",
+   "Applicability.",
+   "Editorial independence."
+  ],
+  "course": "nursing",
+  "lesson": "Clinical guidelines",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Clinical guidelines"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-data-quality": {
+  "title": "Good-quality data",
+  "caption": "Poor data causes harm, such as a wrong allergy record, and distorts planning and research. Accurate, contemporaneous documentation at the point of care fixes it at source.",
+  "alt": "Good-quality data in the centre with five qualities: accurate, complete, timely, consistent and valid.",
+  "description": [
+   "Accurate.",
+   "Complete.",
+   "Timely.",
+   "Consistent.",
+   "Valid."
+  ],
+  "course": "nursing",
+  "lesson": "Health informatics",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Health informatics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Accurate, Complete, Timely, Consistent, Valid"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-digital-safety": {
+  "title": "Making digital health safe (England)",
+  "caption": "Software can harm patients like any other intervention, so it carries clinical risk management. AI outputs are checked and a human stays accountable.",
+  "alt": "Four boxes: DCB0129 for manufacturers and DCB0160 for organisations deploying systems, with a clinical safety officer; DTAC (clinical safety, data protection, security, interoperability, usability); MHRA approval for software that is a medical device; UK GDPR. Beneath: digital inclusion, offering non-digital alternatives.",
+  "description": [
+   "DCB0129 and DCB0160; clinical safety officer.",
+   "DTAC.",
+   "MHRA approval for software medical devices.",
+   "UK GDPR.",
+   "Digital inclusion: offer non-digital alternatives."
+  ],
+  "course": "nursing",
+  "lesson": "Digital health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Digital health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-guideline-development": {
+  "title": "How a guideline is made",
+  "caption": "NICE wording signals strength: \"offer\" for strong recommendations, \"consider\" for weaker ones.",
+  "alt": "A chain: scoping; review questions; systematic reviews of evidence and economic evaluation; committee deliberation including lay members; consultation; publication and later updating.",
+  "description": [
+   "Scoping, review questions, systematic reviews, economic evaluation, committee deliberation, consultation, publication.",
+   "\"Offer\" for strong recommendations, \"consider\" for weaker ones."
+  ],
+  "course": "nursing",
+  "lesson": "Clinical guidelines",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Clinical guidelines"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-health-data-standards": {
+  "title": "Health data standards",
+  "caption": "Coded data can be shared and searched; free text can't. The NHS number links records safely.",
+  "alt": "Five boxes: SNOMED CT (clinical terminology in records); dm+d (medicines and devices); ICD-10 (hospital diagnoses); OPCS-4 (procedures); NHS number (unique identifier). Beneath: HL7 FHIR lets systems exchange structured data.",
+  "description": [
+   "SNOMED CT.",
+   "dm+d.",
+   "ICD-10.",
+   "OPCS-4.",
+   "NHS number.",
+   "HL7 FHIR."
+  ],
+  "course": "nursing",
+  "lesson": "Health informatics",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Health informatics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-leadership-styles": {
+  "title": "Leadership styles",
+  "caption": "No style is always right. A directive style suits a cardiac arrest; coaching suits a new team member learning a skill.",
+  "alt": "Six styles: situational (adapt to competence and commitment); transactional (rewards and correction for routine tasks); transformational (vision, stimulation, role modelling); compassionate (attending, understanding, empathising, helping); collective (shared across the team); autocratic, democratic or laissez-faire depending on the situation.",
+  "description": [
+   "Situational leadership.",
+   "Transactional.",
+   "Transformational.",
+   "Compassionate leadership (West).",
+   "Collective leadership.",
+   "Autocratic, democratic and laissez-faire."
+  ],
+  "course": "nursing",
+  "lesson": "Leadership",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Leadership"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-mixed-designs": {
+  "title": "Mixed methods designs",
+  "caption": "The value lies in integration: connecting, building on or merging findings, not two studies reported side by side.",
+  "alt": "Four designs. Convergent: quantitative and qualitative at the same time, then merged. Explanatory sequential: quantitative first, then qualitative to explain. Exploratory sequential: qualitative first, then quantitative to test or measure. Embedded: such as a process evaluation within a trial.",
+  "description": [
+   "Convergent (parallel).",
+   "Explanatory sequential: quantitative then qualitative.",
+   "Exploratory sequential: qualitative then quantitative.",
+   "Embedded designs.",
+   "Integration."
+  ],
+  "course": "nursing",
+  "lesson": "Mixed methods",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Mixed methods"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-policy-cycle": {
+  "title": "The policy cycle",
+  "caption": "Policy changes when problems, policies and politics align (Kingdon's policy windows), shaped by evidence, media, inquiries and interest groups.",
+  "alt": "A cycle: agenda setting; policy formulation; decision-making; implementation; evaluation; back to agenda setting.",
+  "description": [
+   "Agenda setting.",
+   "Policy formulation.",
+   "Decision-making.",
+   "Implementation.",
+   "Evaluation.",
+   "Kingdon's multiple streams: policy windows."
+  ],
+  "course": "nursing",
+  "lesson": "Healthcare policy",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Healthcare policy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Evaluation → Agenda setting"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-research-capacity": {
+  "title": "Research with adults who lack capacity (England and Wales)",
+  "caption": "Sections 30–34 of the Mental Capacity Act set strict conditions. Medicine trials follow the Clinical Trials Regulations instead.",
+  "alt": "A chain: approval by an appropriate body; the research relates to the person's condition; consult a personal or nominated consultee about the person's likely wishes; include only if they agree; stop if the person shows any sign of objecting.",
+  "description": [
+   "Sections 30–34 of the Mental Capacity Act 2005.",
+   "Approval by an appropriate body.",
+   "Research relates to the person's condition.",
+   "Consult a consultee.",
+   "Any sign of objection must be respected."
+  ],
+  "course": "nursing",
+  "lesson": "Informed consent in research",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Informed consent in research"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-research-consent": {
+  "title": "Valid consent to research",
+  "caption": "Consent is a process, not a signature. Participants can withdraw at any time, without a reason, and their care is unaffected.",
+  "alt": "Five elements: information (a plain-language participant information sheet); understanding (time and questions); voluntariness (no pressure, care unaffected); capacity; documentation. Beneath: ongoing, and can be withdrawn at any time.",
+  "description": [
+   "Information: participant information sheet.",
+   "Understanding.",
+   "Voluntariness.",
+   "Capacity.",
+   "Documentation.",
+   "Withdraw at any time."
+  ],
+  "course": "nursing",
+  "lesson": "Informed consent in research",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Informed consent in research"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-research-ethics-history": {
+  "title": "How research ethics developed",
+  "caption": "Modern research ethics grew out of abuses. Each one added a protection that is still in force.",
+  "alt": "A timeline: the Nuremberg Code (1947): voluntary consent; the Declaration of Helsinki (1964, revised); the Tuskegee study (1932–1972) exposed; Alder Hey organ retention leading to the Human Tissue Act 2004.",
+  "description": [
+   "Nuremberg Code (1947).",
+   "Declaration of Helsinki (1964).",
+   "Tuskegee syphilis study (1932–1972).",
+   "Alder Hey and the Human Tissue Act 2004."
+  ],
+  "course": "nursing",
+  "lesson": "Research ethics",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Research ethics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-research-or-audit": {
+  "title": "Research, audit or service evaluation?",
+  "caption": "Research needs Research Ethics Committee review; audits and service evaluations usually don't. If unsure, use the HRA decision tool.",
+  "alt": "A decision. Does it only describe or measure current care, rather than create new, generalisable knowledge? If no, it is research: REC review through IRAS. If yes, does it measure care against a standard? If yes, it is audit; if no, it is service evaluation. Neither usually needs REC review.",
+  "description": [
+   "Research Ethics Committees review studies involving NHS patients.",
+   "Service evaluations and audits usually don't need REC review.",
+   "The HRA decision tool helps distinguish them."
+  ],
+  "course": "nursing",
+  "lesson": "Research ethics",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Research ethics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "nurs-safe-staffing": {
+  "title": "Safe staffing across the UK",
+  "caption": "Wales and Scotland have staffing law; England relies on guidance. Everywhere, unsafe staffing is reported, escalated and recorded.",
+  "alt": "Top row: the Safer Nursing Care Tool (acuity and dependency to set establishments) and NICE SG1 red flags (delays in pain relief, missed vital signs). Second row by nation: Nurse Staffing Levels (Wales) Act 2016; Health and Care (Staffing) (Scotland) Act 2019; National Quality Board guidance in England. Bottom: escalate unsafe staffing.",
+  "description": [
+   "Safer Nursing Care Tool.",
+   "NICE SG1 red flags.",
+   "Nurse Staffing Levels (Wales) Act 2016.",
+   "Health and Care (Staffing) (Scotland) Act 2019.",
+   "National Quality Board (England).",
+   "Report, escalate and record unsafe staffing."
+  ],
+  "course": "nursing",
+  "lesson": "Management",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-significance": {
+  "title": "Statistical and clinical significance",
+  "caption": "A tiny difference can be statistically significant in a large study. Ask how big the effect is and whether it matters to patients.",
+  "alt": "Four boxes: p-value (below 0.05 is conventionally significant, but says nothing about size); confidence interval (excludes no effect, such as a relative risk of 1, and its width shows precision); effect size, absolute risk reduction and number needed to treat (how large); clinical significance (does it matter to patients?). Beneath: type I error is a false positive, type II error a false negative.",
+  "description": [
+   "p below 0.05 is conventionally statistically significant.",
+   "Confidence interval: excludes no effect; width shows precision.",
+   "Effect size, absolute risk reduction, number needed to treat.",
+   "Clinical significance.",
+   "Type I error: false positive. Type II error: false negative."
+  ],
+  "course": "nursing",
+  "lesson": "Quantitative research",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Quantitative research"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-three-shifts": {
+  "title": "The 10 Year Health Plan's three shifts",
+  "caption": "England's 2025 plan, following the Darzi investigation. Check current status: plans and targets change frequently.",
+  "alt": "Three shifts: hospital to community; analogue to digital; sickness to prevention.",
+  "description": [
+   "Hospital to community.",
+   "Analogue to digital.",
+   "Sickness to prevention."
+  ],
+  "course": "nursing",
+  "lesson": "Healthcare policy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Healthcare policy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-uk-nhs-structures": {
+  "title": "Health is devolved",
+  "caption": "NHS structures differ between the four nations, and change often: check the latest official sources.",
+  "alt": "Four boxes. England: 42 integrated care systems, with integrated care boards replacing clinical commissioning groups (Health and Care Act 2022). Scotland: integrated health boards. Wales: integrated health boards. Northern Ireland: integrated health and social care trusts.",
+  "description": [
+   "England: Health and Care Act 2022, 42 integrated care systems, integrated care boards.",
+   "Scotland and Wales: integrated health boards.",
+   "Northern Ireland: integrated health and social care trusts."
+  ],
+  "course": "nursing",
+  "lesson": "Healthcare policy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Healthcare policy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-validity-reliability": {
+  "title": "Reliability and validity",
+  "caption": "A measure can be reliable without being valid: a scale that always reads 2 kg heavy is consistent but wrong.",
+  "alt": "Four boxes: reliability (consistent results under the same conditions); validity (measures what it claims to); internal validity (results due to the intervention, not bias or confounding); external validity (findings apply to other people and settings).",
+  "description": [
+   "Reliability: consistency of a measure.",
+   "Validity: measures what it claims to.",
+   "Internal validity: results due to the intervention rather than bias or confounding.",
+   "External validity: generalisability."
+  ],
+  "course": "nursing",
+  "lesson": "Quantitative research",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u16.js: Quantitative research"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

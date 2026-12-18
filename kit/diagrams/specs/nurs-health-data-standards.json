@@ -1,0 +1,75 @@
+{
+ "id": "nurs-health-data-standards",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Health informatics",
+ "title": "Health data standards",
+ "caption": "Coded data can be shared and searched; free text can't. The NHS number links records safely.",
+ "alt": "Five boxes: SNOMED CT (clinical terminology in records); dm+d (medicines and devices); ICD-10 (hospital diagnoses); OPCS-4 (procedures); NHS number (unique identifier). Beneath: HL7 FHIR lets systems exchange structured data.",
+ "description": [
+  "SNOMED CT.",
+  "dm+d.",
+  "ICD-10.",
+  "OPCS-4.",
+  "NHS number.",
+  "HL7 FHIR."
+ ],
+ "terms": [
+  "SNOMED CT",
+  "dm+d",
+  "ICD-10",
+  "OPCS-4",
+  "NHS number",
+  "HL7 FHIR",
+  "interoperability"
+ ],
+ "cols": 5,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "SNOMED CT",
+   "col": 0,
+   "row": 0,
+   "note": "clinical terms",
+   "colour": "a1"
+  },
+  {
+   "label": "dm+d",
+   "col": 1,
+   "row": 0,
+   "note": "medicines, devices",
+   "colour": "a2"
+  },
+  {
+   "label": "ICD-10",
+   "col": 2,
+   "row": 0,
+   "note": "diagnoses",
+   "colour": "a3"
+  },
+  {
+   "label": "OPCS-4",
+   "col": 3,
+   "row": 0,
+   "note": "procedures",
+   "colour": "a4"
+  },
+  {
+   "label": "NHS number",
+   "col": 4,
+   "row": 0,
+   "note": "links records",
+   "colour": "a5"
+  },
+  {
+   "label": "HL7 FHIR: systems exchange structured data (interoperability)",
+   "col": 0,
+   "row": 1,
+   "cs": 5,
+   "colour": "good"
+  }
+ ]
+}

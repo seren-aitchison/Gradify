@@ -1,0 +1,76 @@
+{
+ "id": "nurs-safe-staffing",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Management",
+ "title": "Safe staffing across the UK",
+ "caption": "Wales and Scotland have staffing law; England relies on guidance. Everywhere, unsafe staffing is reported, escalated and recorded.",
+ "alt": "Top row: the Safer Nursing Care Tool (acuity and dependency to set establishments) and NICE SG1 red flags (delays in pain relief, missed vital signs). Second row by nation: Nurse Staffing Levels (Wales) Act 2016; Health and Care (Staffing) (Scotland) Act 2019; National Quality Board guidance in England. Bottom: escalate unsafe staffing.",
+ "description": [
+  "Safer Nursing Care Tool.",
+  "NICE SG1 red flags.",
+  "Nurse Staffing Levels (Wales) Act 2016.",
+  "Health and Care (Staffing) (Scotland) Act 2019.",
+  "National Quality Board (England).",
+  "Report, escalate and record unsafe staffing."
+ ],
+ "terms": [
+  "Safer Nursing Care Tool",
+  "NICE SG1",
+  "red flag",
+  "Nurse Staffing Levels (Wales) Act 2016",
+  "Health and Care (Staffing) (Scotland) Act 2019",
+  "National Quality Board",
+  "escalate"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 84,
+ "blocks": [
+  {
+   "label": "Safer Nursing Care Tool",
+   "col": 0,
+   "row": 0,
+   "cs": 2,
+   "note": "acuity and dependency set the establishment",
+   "colour": "a1"
+  },
+  {
+   "label": "NICE SG1 red flags",
+   "col": 2,
+   "row": 0,
+   "note": "late pain relief, missed obs",
+   "colour": "bad"
+  },
+  {
+   "label": "Wales",
+   "col": 0,
+   "row": 1,
+   "note": "Nurse Staffing Levels Act 2016",
+   "colour": "a3"
+  },
+  {
+   "label": "Scotland",
+   "col": 1,
+   "row": 1,
+   "note": "Health and Care (Staffing) Act 2019",
+   "colour": "a3"
+  },
+  {
+   "label": "England",
+   "col": 2,
+   "row": 1,
+   "note": "National Quality Board guidance",
+   "colour": "a5"
+  },
+  {
+   "label": "Unsafe? Report, escalate and record the impact on care",
+   "col": 0,
+   "row": 2,
+   "cs": 3,
+   "colour": "a4"
+  }
+ ]
+}

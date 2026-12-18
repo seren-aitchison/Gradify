@@ -1,0 +1,45 @@
+{
+ "id": "nurs-policy-cycle",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Healthcare policy",
+ "title": "The policy cycle",
+ "caption": "Policy changes when problems, policies and politics align (Kingdon's policy windows), shaped by evidence, media, inquiries and interest groups.",
+ "alt": "A cycle: agenda setting; policy formulation; decision-making; implementation; evaluation; back to agenda setting.",
+ "description": [
+  "Agenda setting.",
+  "Policy formulation.",
+  "Decision-making.",
+  "Implementation.",
+  "Evaluation.",
+  "Kingdon's multiple streams: policy windows."
+ ],
+ "terms": [
+  "policy cycle",
+  "agenda setting",
+  "policy formulation",
+  "decision-making",
+  "implementation",
+  "evaluation",
+  "multiple streams"
+ ],
+ "kind": "cycle",
+ "steps": [
+  {
+   "label": "Agenda setting"
+  },
+  {
+   "label": "Formulation"
+  },
+  {
+   "label": "Decision"
+  },
+  {
+   "label": "Implementation"
+  },
+  {
+   "label": "Evaluation"
+  }
+ ]
+}

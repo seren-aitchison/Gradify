@@ -1,0 +1,65 @@
+{
+ "id": "nurs-mixed-designs",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u16",
+ "lesson": "Mixed methods",
+ "title": "Mixed methods designs",
+ "caption": "The value lies in integration: connecting, building on or merging findings, not two studies reported side by side.",
+ "alt": "Four designs. Convergent: quantitative and qualitative at the same time, then merged. Explanatory sequential: quantitative first, then qualitative to explain. Exploratory sequential: qualitative first, then quantitative to test or measure. Embedded: such as a process evaluation within a trial.",
+ "description": [
+  "Convergent (parallel).",
+  "Explanatory sequential: quantitative then qualitative.",
+  "Exploratory sequential: qualitative then quantitative.",
+  "Embedded designs.",
+  "Integration."
+ ],
+ "terms": [
+  "Convergent",
+  "Explanatory sequential",
+  "Exploratory sequential",
+  "Embedded",
+  "integration"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Convergent",
+   "col": 0,
+   "row": 0,
+   "note": "QUAN + QUAL together → merge",
+   "colour": "a1"
+  },
+  {
+   "label": "Explanatory sequential",
+   "col": 1,
+   "row": 0,
+   "note": "QUAN → QUAL to explain results",
+   "colour": "a3"
+  },
+  {
+   "label": "Exploratory sequential",
+   "col": 0,
+   "row": 1,
+   "note": "QUAL → QUAN to test or measure",
+   "colour": "a5"
+  },
+  {
+   "label": "Embedded",
+   "col": 1,
+   "row": 1,
+   "note": "process evaluation inside a trial",
+   "colour": "a4"
+  },
+  {
+   "label": "Integration is the point: joint displays show how findings fit",
+   "col": 0,
+   "row": 2,
+   "cs": 2,
+   "colour": "good"
+  }
+ ]
+}

@@ -63,6 +63,7 @@ H: Validity and reliability
 - **Validity**: whether a measure assesses what it claims to.
 - **Internal validity**: whether the results are due to the intervention rather than bias or confounding.
 - **External validity** (generalisability): whether the findings apply to other people and settings.
+D: nurs-validity-reliability
 H: Statistics
 - **Descriptive statistics**: mean, median, mode, range, standard deviation.
 - **p-value**: the probability of results at least as extreme as those observed if there were truly no effect; p below 0.05 is conventionally called "statistically significant", but it doesn't show the size or importance of an effect.
@@ -72,6 +73,7 @@ H: Statistics
 H: Errors
 - **Type I error**: concluding there is an effect when there isn't (a false positive).
 - **Type II error**: missing a real effect (a false negative), often from a small sample.
+D: nurs-significance
 K: Quantitative research measures variables in samples; judge validity and reliability, and interpret p-values with confidence intervals, effect sizes and clinical significance.
 !: Treating "statistically significant" as meaning "clinically important". A tiny difference can be statistically significant in a large study.
 T: Reliability | The consistency of a measurement
@@ -141,6 +143,7 @@ PRE: Qualitative research
 H: Rationale
 - Complex health problems often need both measurement (how much, how often, does it work?) and understanding (why, how, what is it like?).
 - Mixed methods can explain unexpected results, inform intervention design, or test whether qualitative findings generalise.
+D: nurs-qual-approaches
 H: Main designs
 - **Convergent (parallel)**: quantitative and qualitative data collected at the same time and compared or merged.
 - **Explanatory sequential**: quantitative first, then qualitative to explain the results (such as interviewing staff after a trial showed mixed effects).
@@ -150,6 +153,7 @@ H: Integration
 - The strength of mixed methods lies in **integration**: connecting, building on or merging the findings.
 - Weak studies simply report two separate studies side by side.
 - Tools such as joint displays help show how findings fit together.
+D: nurs-mixed-designs
 H: Appraisal
 P: Ask whether mixed methods were justified, whether each component was done well by its own standards, and whether integration added insight. The Mixed Methods Appraisal Tool (MMAT) can help.
 K: Mixed methods combine numbers and meaning in convergent, explanatory sequential or exploratory sequential designs; their value depends on integration.
@@ -481,16 +485,19 @@ H: History
 - The **Declaration of Helsinki** (World Medical Association, first adopted 1964, revised regularly) sets ethical principles for medical research.
 - The **Tuskegee syphilis study** (USA, 1932–1972) withheld treatment from Black men, leading to reforms in research ethics.
 - UK examples, such as the retention of organs without consent revealed at Alder Hey (leading to the Human Tissue Act 2004), shaped UK law.
+D: nurs-research-ethics-history
 H: Principles
 - **Respect for persons** (autonomy and protection of those with reduced autonomy).
 - **Beneficence** and **non-maleficence**: maximise benefits and minimise harms.
 - **Justice**: fair selection of participants and fair distribution of burdens and benefits.
 - Scientific validity: poor research that can't answer its question is itself unethical.
+D: nurs-four-principles
 H: UK review and governance
 - **Research Ethics Committees** (RECs) review studies involving NHS patients, their data or tissue.
 - The **Health Research Authority** (HRA) oversees research approvals in England (with equivalent arrangements in the other nations), through the **IRAS** application system.
 - The **UK Policy Framework for Health and Social Care Research** sets responsibilities for researchers, sponsors and organisations.
 - **Service evaluations** and **audits** usually don't need REC review, but research does; the HRA decision tool helps distinguish them.
+D: nurs-research-or-audit
 H: Specific issues
 - **Vulnerable groups**: children, people who lack capacity, prisoners and others need extra protection without being excluded unfairly.
 - **Confidentiality and data protection**: anonymisation, secure storage, UK GDPR compliance.
@@ -528,15 +535,18 @@ H: Elements
 H: Ongoing consent and withdrawal
 - Consent is a process, not a single signature; check that participants are still willing.
 - Participants can **withdraw at any time** without giving a reason and without affecting their care; the information sheet explains what happens to data already collected.
+D: nurs-research-consent
 H: Children
 - For medicine trials, specific legal rules apply about who can consent (people with parental responsibility), with the child's **assent** sought.
 - For other research, Gillick-competent young people may consent for themselves, depending on the study and approvals.
+D: nurs-child-consent
 H: Adults who lack capacity (England and Wales)
 - **Sections 30–34 of the Mental Capacity Act 2005** allow research involving people who lack capacity only under strict conditions: approval by an appropriate body, the research relates to the person's condition, it can't be done as effectively with people who have capacity, and risks are minimal or justified by potential benefit.
 - Researchers must consult a **consultee** (personal, such as a family member, or nominated) about the person's likely wishes.
 - Any sign that the person objects must be respected.
 - Clinical trials of medicines follow separate rules under the Clinical Trials Regulations (legal representatives).
 - Scotland and Northern Ireland have their own legislation.
+D: nurs-research-capacity
 K: Valid research consent needs information, understanding, voluntariness and capacity; it is ongoing and can be withdrawn; strict legal rules govern research with children and adults who lack capacity.
 !: Treating a signed consent form as the end of consent. Check ongoing willingness throughout participation.
 T: Participant information sheet | A plain-language document explaining a study to potential participants
@@ -612,14 +622,17 @@ H: Development
 - Scoping, review questions, systematic reviews of evidence, economic evaluation, committee deliberation (including lay members), consultation and publication.
 - Recommendations reflect the **strength of evidence**, often signalled by wording (such as "offer" for strong recommendations and "consider" for weaker ones in NICE guidelines).
 - Guidelines are reviewed and updated as evidence changes.
+D: nurs-guideline-development
 H: Appraising guidelines: AGREE II
 - Domains: **scope and purpose**, **stakeholder involvement**, **rigour of development**, **clarity of presentation**, **applicability** and **editorial independence**.
 - High-quality guidelines are transparent about evidence, methods and conflicts of interest.
+D: nurs-agree-ii
 H: Using guidelines
 - Guidelines support but don't replace professional judgement.
 - Consider the individual's circumstances, preferences, comorbidities and values.
 - Depart from guidance when justified, and record the reasons.
 - Legally, guidelines can be relevant evidence of reasonable practice, but deviation can be justified.
+D: nurs-ebp-steps
 K: UK guidelines from NICE, SIGN and professional bodies are developed systematically; appraise them with AGREE II and apply them with judgement and the person's preferences.
 !: Following a guideline rigidly when it doesn't fit the individual person. Use judgement and record reasons for any departure.
 T: Clinical guideline | Systematically developed recommendations to support decisions about care
@@ -820,6 +833,7 @@ H: Theories and styles
 - **Transformational leadership**: inspiring vision, intellectual stimulation, individual consideration and role modelling.
 - **Authentic** and **servant leadership**: values, integrity and serving the team.
 - Autocratic, democratic and laissez-faire styles each fit different situations (such as a directive style in a cardiac arrest).
+D: nurs-leadership-styles
 H: Compassionate and collective leadership
 - **Compassionate leadership** (West): attending, understanding, empathising and helping team members.
 - Linked to better staff wellbeing, engagement and patient care.
@@ -864,6 +878,7 @@ H: Safe staffing
 - **Nurse Staffing Levels (Wales) Act 2016**: places duties on health boards to calculate and maintain nurse staffing levels in specified settings.
 - **Health and Care (Staffing) (Scotland) Act 2019**: places duties on health and care services to ensure appropriate staffing.
 - In England, the **National Quality Board** guidance sets expectations; boards review staffing regularly.
+D: nurs-safe-staffing
 H: Day-to-day management
 - **Rostering**: fair, safe rotas with appropriate skill mix; e-rostering systems; avoid excessive consecutive long shifts.
 - **Budgets**: understanding establishment, temporary staffing spend and resources.
@@ -871,6 +886,7 @@ H: Day-to-day management
 - **Escalation**: when staffing is unsafe, report, escalate and record, using incident systems.
 H: Managing yourself and your time
 P: Prioritisation, delegation and time management apply at every level. Managers model wellbeing practices such as taking breaks.
+D: nurs-delegation-checks
 K: Management plans and organises resources; safe staffing relies on acuity tools, red flags and, in Wales and Scotland, legislation; escalate unsafe staffing.
 !: Accepting unsafe staffing without escalation. Report it and record the impact on care.
 T: Skill mix | The combination of grades and roles in a team
@@ -1146,15 +1162,18 @@ H: How policy is made
 - The **policy cycle**: agenda setting, policy formulation, decision-making, implementation and evaluation.
 - Influences: evidence, ideology, public opinion, media, professional bodies, inquiries, economics and interest groups.
 - Kingdon's **multiple streams** idea: policy changes when problems, policies and politics align ("policy windows").
+D: nurs-policy-cycle
 H: The NHS across the UK
 - Health is **devolved**: England, Scotland, Wales and Northern Ireland each organise their own health services.
 - **England**: the **Health and Care Act 2022** created 42 **integrated care systems**, with integrated care boards replacing clinical commissioning groups.
 - **Scotland** and **Wales**: integrated health boards plan and deliver care.
 - **Northern Ireland**: integrated health and social care trusts.
+D: nurs-uk-nhs-structures
 H: Recent direction (England)
 - The **Darzi investigation** (2024) described serious challenges facing the NHS in England, including waiting times and productivity.
 - The government's **10 Year Health Plan** (2025) described three shifts: **hospital to community**, **analogue to digital**, and **sickness to prevention**.
 - **Check current status**: plans, structures (such as the planned abolition of NHS England) and targets change frequently, so check the latest official sources.
+D: nurs-three-shifts
 H: Nurses influencing policy
 P: Nurses can respond to consultations, join professional bodies and unions such as the RCN, contribute evidence, take part in local governance, and develop in policy roles such as chief nursing officer teams. Patient advocacy at the bedside connects to advocacy at system level.
 K: Policy follows a cycle shaped by evidence and politics; health is devolved across the UK; recent English policy emphasises community, digital and prevention; nurses can influence policy.
@@ -1193,9 +1212,11 @@ H: Safety and standards (England)
 - The **Digital Technology Assessment Criteria (DTAC)** cover clinical safety, data protection, technical security, interoperability, and usability and accessibility.
 - Software that meets the definition of a medical device needs regulatory approval (MHRA).
 - Data protection law (UK GDPR) applies.
+D: nurs-data-protection-principles
 H: Digital inclusion
 - Many people lack devices, connectivity, skills or confidence; digital exclusion is more common among older people, disabled people and those on low incomes.
 - Offer non-digital alternatives and support; design services that don't widen inequalities.
+D: nurs-digital-safety
 H: Artificial intelligence
 P: AI tools can save time and improve accuracy but can be biased, opaque or wrong. Use only approved tools, check outputs, keep human accountability for decisions, protect data, and tell patients when AI is used in their care where appropriate. Nurses remain accountable under the NMC Code.
 K: Digital tools include EPRs, apps, remote monitoring and AI; they must meet clinical safety standards (DCB0129/0160, DTAC); protect inclusion and keep human accountability for AI.
@@ -1232,10 +1253,12 @@ H: Interoperability
 - The ability of systems to exchange and use information.
 - Standards such as **HL7 FHIR** allow different systems to share structured data.
 - Shared care records give clinicians across organisations access to key information.
+D: nurs-health-data-standards
 H: Data quality
 - Data should be **accurate**, **complete**, **timely**, **consistent** and **valid**.
 - Poor data quality causes harm (such as wrong allergies) and distorts planning and research.
 - Nurses improve data quality through accurate, contemporaneous documentation and correct coding at the point of care.
+D: nurs-data-quality
 H: Uses of data
 - **Direct care**: supporting decisions for the individual.
 - **Secondary uses**: service planning, audit, research and population health, subject to governance, the national data opt-out and data protection law.
