@@ -49,6 +49,7 @@ export function loadAnatomy(sex = "male") {
         const { pos, nor } = toWorld(at.position, at.normal, m.matrixWorld, c);
         g.setAttribute("position", new THREE.BufferAttribute(pos, 3)); g.setAttribute("normal", new THREE.BufferAttribute(nor, 3));
         g.setAttribute("uv", new THREE.BufferAttribute(boxUVArrays(pos, nor), 2));
+        g.setAttribute("color", shadeOf(at.color, at.position.count));
         g.boundingBox = null;
       } else {
         // (no normals in the file: the general route)
@@ -56,6 +57,7 @@ export function loadAnatomy(sex = "male") {
         g.applyMatrix4(m.matrixWorld); if (!g.attributes.normal) g.computeVertexNormals();
         g.computeBoundingBox(); g.boundingBox.getCenter(c); g.translate(-c.x, -c.y, -c.z);
         g.setAttribute("uv", new THREE.BufferAttribute(boxUVArrays(g.attributes.position.array, g.attributes.normal.array), 2));
+        g.setAttribute("color", shadeOf(at.color, at.position.count));
       }
       const mesh = new THREE.Mesh(g); mesh.position.copy(c); mesh.name = key;
       (byKey[key] ||= []).push(mesh); if (sex === "male") centres[key] ||= c;   // the HD layer (upgradeHD) uses the same frame
@@ -114,10 +116,17 @@ export function upgradeHD() {
   return hdLoading;
 }
 
+// the baked shading (anatomy-<sex>-smooth.glb carries cavity and between-muscle occlusion in COLOR_0, 8 bits, 1 = lit),
+// or plain white where the file has none, so every mesh has the attribute the vertex-colour materials read
+function shadeOf(a, count) {
+  if (a && a.count === count) { const u = new Uint8Array(count * 3); for (let i = 0; i < count; i++) u[i * 3] = u[i * 3 + 1] = u[i * 3 + 2] = Math.round(a.getX(i) * 255); return new THREE.BufferAttribute(u, 3, true); }
+  return new THREE.BufferAttribute(new Uint8Array(count * 3).fill(255), 3, true);
+}
 function toFloat(src) {
   const g = new THREE.BufferGeometry(); g.setIndex(src.index);
   for (const name of ["position", "normal"]) { const at = src.attributes[name]; if (!at) continue; const f = new Float32Array(at.count * 3); for (let i = 0; i < at.count; i++) { f[i * 3] = at.getX(i); f[i * 3 + 1] = at.getY(i); f[i * 3 + 2] = at.getZ(i); } g.setAttribute(name, new THREE.BufferAttribute(f, 3)); }
   if (!g.attributes.normal) g.computeVertexNormals();
+  g.setAttribute("color", shadeOf(null, g.attributes.position.count));
   return g;
 }
 

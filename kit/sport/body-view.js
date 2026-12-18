@@ -61,7 +61,7 @@ function splitParts(mesh, group) {
     const remap = new Map(), newIdx = [];
     for (const i of tris) for (let k = 0; k < 3; k++) { const v = idx[i + k]; let nv = remap.get(v); if (nv === undefined) remap.set(v, (nv = remap.size)); newIdx.push(nv); }
     const sub = new THREE.BufferGeometry();
-    for (const [name, at] of Object.entries(g.attributes)) { const arr = new Float32Array(remap.size * at.itemSize); for (const [o, nv] of remap) for (let j = 0; j < at.itemSize; j++) arr[nv * at.itemSize + j] = at.array[o * at.itemSize + j]; sub.setAttribute(name, new THREE.BufferAttribute(arr, at.itemSize)); }
+    for (const [name, at] of Object.entries(g.attributes)) { const arr = new Float32Array(remap.size * at.itemSize), k = at.normalized && at.array instanceof Uint8Array ? 1 / 255 : 1; for (const [o, nv] of remap) for (let j = 0; j < at.itemSize; j++) arr[nv * at.itemSize + j] = at.array[o * at.itemSize + j] * k; sub.setAttribute(name, new THREE.BufferAttribute(arr, at.itemSize)); }
     sub.setIndex(newIdx); sub.computeBoundingSphere(); sub.computeBoundingBox();
     return { part, geometry: sub };
   });
@@ -141,7 +141,7 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   // faint edge light, which separates overlapping muscles and reads their shape
   function muscleMat() {
     // low clearcoat and sheen: strong white reflections would wash the heat colours out to pastels
-    const m = new THREE.MeshPhysicalMaterial({ color: MUSCLE_BASE.clone(), roughness: 0.58, metalness: 0, clearcoat: 0.12, clearcoatRoughness: 0.45, sheen: 0.04, sheenRoughness: 0.7, sheenColor: new THREE.Color("#ffd2c6"), emissive: new THREE.Color("#000000") });
+    const m = new THREE.MeshPhysicalMaterial({ color: MUSCLE_BASE.clone(), roughness: 0.58, metalness: 0, clearcoat: 0.12, clearcoatRoughness: 0.45, sheen: 0.04, sheenRoughness: 0.7, sheenColor: new THREE.Color("#ffd2c6"), emissive: new THREE.Color("#000000"), vertexColors: true });   // vertexColors: the baked cavity / occlusion shading
     m.bumpMap = fibre; m.bumpScale = 0.55;
     m.userData.rim = { value: new THREE.Color("#8a96ad").multiplyScalar(0.22) };
     m.onBeforeCompile = (sh) => {
@@ -152,8 +152,8 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
     m.customProgramCacheKey = () => "bi-muscle-rim";
     return m;
   }
-  const boneMat = new THREE.MeshPhysicalMaterial({ color: "#a39a86", roughness: 0.66, clearcoat: 0.1, bumpMap: boneTex, bumpScale: 0.7 });
-  const organMat = (c) => new THREE.MeshPhysicalMaterial({ color: c, roughness: 0.4, clearcoat: 0.6, clearcoatRoughness: 0.25, sheen: 0.3, sheenColor: new THREE.Color("#ffd0c8") });
+  const boneMat = new THREE.MeshPhysicalMaterial({ color: "#a39a86", roughness: 0.66, clearcoat: 0.1, bumpMap: boneTex, bumpScale: 0.7, vertexColors: true });
+  const organMat = (c) => new THREE.MeshPhysicalMaterial({ color: c, roughness: 0.4, clearcoat: 0.6, clearcoatRoughness: 0.25, sheen: 0.3, sheenColor: new THREE.Color("#ffd0c8"), vertexColors: true });
   // selection outline: the selected muscle drawn again, slightly inflated, back faces only
   const outlineMat = new THREE.MeshBasicMaterial({ color: "#ffffff", side: THREE.BackSide, transparent: true, opacity: 0.9, depthWrite: false });
   outlineMat.onBeforeCompile = (sh) => { sh.vertexShader = sh.vertexShader.replace("#include <begin_vertex>", "vec3 transformed = position + normal * 0.0035;"); };
@@ -201,7 +201,7 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   // the head surface: the same skin geometry, kept only above the jaw (discarded below in the shader)
   const jaw = new THREE.Box3(); for (const m of take(byKey, "mandible")) jaw.expandByObject(m);
   const headCut = { value: jaw.isEmpty() ? 1.55 : jaw.min.y - 0.015 };
-  const headMat = new THREE.MeshPhysicalMaterial({ color: clean ? "#9a9a9f" : "#7d7471", roughness: 0.62, clearcoat: 0.08, sheen: 0.2, sheenColor: new THREE.Color("#e8d6cc") });
+  const headMat = new THREE.MeshPhysicalMaterial({ color: clean ? "#9a9a9f" : "#7d7471", roughness: 0.62, clearcoat: 0.08, sheen: 0.2, sheenColor: new THREE.Color("#e8d6cc"), vertexColors: true });
   headMat.onBeforeCompile = (sh) => {
     sh.uniforms.uCut = headCut;
     sh.vertexShader = sh.vertexShader.replace("void main() {", "varying float vWY;\nvoid main() {").replace("#include <project_vertex>", "#include <project_vertex>\n  vWY = (modelMatrix * vec4(transformed, 1.0)).y;");
