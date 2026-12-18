@@ -487,7 +487,8 @@ export function termDesc(name, def, courseNames = [], depth = false) {
 const TERM_TOOLS = { concentration: ["molarity-calculator", "Molarity calculator"], buffer: ["ph-calculator", "pH calculator"], "standard-deviation": ["standard-deviation-calculator", "Standard deviation calculator"],
   magnification: ["magnification-calculator", "Magnification calculator"], "specific-heat-capacity": ["specific-heat-capacity-calculator", "Specific heat capacity calculator"],
   "significant-figures": ["significant-figures-calculator", "Significant figures calculator"], "standard-form": ["significant-figures-calculator", "Significant figures and standard form calculator"],
-  velocity: ["speed-distance-time-calculator", "Speed, distance and time calculator"], "percentage-change": ["percentage-change-calculator", "Percentage change calculator"] };
+  velocity: ["speed-distance-time-calculator", "Speed, distance and time calculator"], "percentage-change": ["percentage-change-calculator", "Percentage change calculator"],
+  news2: ["news2-score-calculator", "NEWS2 score calculator"], acvpu: ["news2-score-calculator", "NEWS2 score calculator"] };
 // the revision hub(s) a term belongs to: the whole topic, with calculators and practice questions
 const termHubs = (slug) => clustersOfTerm(slug).map((c) => `<p class="term-tool"><b>Revise the whole topic:</b> <a href="/revision/${c.slug}/" data-cta="term-hub">${esc(c.h1)}</a>, with ${c.questions.length} practice questions and answers.</p>`).join("");
 const termTool = (slug) => (TERM_TOOLS[slug] ? `<p class="term-tool"><b>Work it out:</b> <a href="/tools/${TERM_TOOLS[slug][0]}/" data-cta="term-tool">${esc(TERM_TOOLS[slug][1])}</a>, free, with every step of the working.</p>` : "");

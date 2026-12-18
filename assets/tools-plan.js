@@ -291,6 +291,38 @@ export function ucasPoints(picks) {
   return { rows, total: rows.reduce((a, r) => a + r.pts, 0) };
 }
 
+// ---------- NEWS2 (Royal College of Physicians, National Early Warning Score 2, 2017) ----------
+// The chart's bands, parameter by parameter. Scale 2 is only for patients with hypercapnic respiratory failure whose
+// target saturation (88–92%) a clinician has prescribed; on it, readings of 93% or more score only when on oxygen.
+const band = (v, cuts) => { for (const [max, pts] of cuts) if (v <= max) return pts; return cuts.at(-1)[1]; };
+/** the NEWS2 score for one set of observations, or { error } if a reading is missing or impossible */
+export function news2(o) {
+  const num = (k) => (o[k] === "" || o[k] === undefined || o[k] === null ? NaN : Number(o[k]));
+  const rr = num("rr"), spo2 = num("spo2"), sbp = num("sbp"), hr = num("hr"), temp = num("temp");
+  const oxygen = o.oxygen === "oxygen" || o.oxygen === true, scale2 = o.scale === "2" || o.scale === 2, acvpu = o.acvpu || "A";
+  const bad = [["respiration rate", rr, 0, 80], ["SpO₂", spo2, 50, 100], ["systolic blood pressure", sbp, 30, 300], ["pulse", hr, 20, 250], ["temperature", temp, 30, 45]].find(([, v, lo, hi]) => !(v >= lo && v <= hi));
+  if (bad) return { error: `Enter the ${bad[0]} (between ${bad[2]} and ${bad[3]}).` };
+  const s1 = band(spo2, [[91, 3], [93, 2], [95, 1], [100, 0]]);
+  const s2 = spo2 <= 83 ? 3 : spo2 <= 85 ? 2 : spo2 <= 87 ? 1 : spo2 <= 92 || !oxygen ? 0 : spo2 <= 94 ? 1 : spo2 <= 96 ? 2 : 3;
+  const parts = [
+    ["Respiration rate", `${rr} per minute`, band(rr, [[8, 3], [11, 1], [20, 0], [24, 2], [Infinity, 3]])],
+    [`SpO₂ (scale ${scale2 ? 2 : 1})`, `${spo2}%`, scale2 ? s2 : s1],
+    ["Air or oxygen", oxygen ? "Oxygen" : "Air", oxygen ? 2 : 0],
+    ["Systolic blood pressure", `${sbp} mmHg`, band(sbp, [[90, 3], [100, 2], [110, 1], [219, 0], [Infinity, 3]])],
+    ["Pulse", `${hr} per minute`, band(hr, [[40, 3], [50, 1], [90, 0], [110, 1], [130, 2], [Infinity, 3]])],
+    ["Consciousness", { A: "Alert", C: "New confusion", V: "Responds to voice", P: "Responds to pain", U: "Unresponsive" }[acvpu] || "Alert", acvpu === "A" ? 0 : 3],
+    ["Temperature", `${temp} °C`, band(temp, [[35, 3], [36, 1], [38, 0], [39, 1], [Infinity, 2]])],
+  ];
+  const total = parts.reduce((a, p) => a + p[2], 0), red = parts.some((p) => p[2] === 3);
+  const risk = total >= 7 ? "high" : total >= 5 ? "medium" : red ? "low–medium" : "low";
+  const response = total >= 7 ? "Continuous monitoring of vital signs. The registered nurse immediately informs the medical team (at least specialist registrar level) for an emergency assessment by a team with critical care competencies, including airway management. Consider transfer to a higher level of care."
+    : total >= 5 ? "Monitoring at least every hour. The registered nurse immediately informs the medical team, for an urgent assessment by a clinician or team with competence in acute illness, with care in an environment with monitoring facilities."
+    : red ? "Monitoring at least every hour. The registered nurse informs the medical team, who review the patient and decide whether to escalate care."
+    : total >= 1 ? "Monitoring at least every 4 to 6 hours. The registered nurse assesses the patient and decides whether monitoring should be more frequent or care escalated."
+    : "Monitoring at least every 12 hours: continue routine NEWS2 monitoring.";
+  return { parts, total, red, risk, response };
+}
+
 // ---------- formulae: relative formula mass, empirical formula, balancing equations ----------
 // relative atomic masses as rounded on GCSE and A level data sheets (Cl 35.5, Cu 63.5)
 export const AR = { H: 1, He: 4, Li: 7, Be: 9, B: 11, C: 12, N: 14, O: 16, F: 19, Ne: 20, Na: 23, Mg: 24, Al: 27, Si: 28, P: 31, S: 32, Cl: 35.5, Ar: 40, K: 39, Ca: 40,
@@ -686,6 +718,14 @@ const TOOLS = {
       if (!r) { out(root).textContent = "Enter how many individuals of each species you counted, separated by commas (whole numbers, at least 2 in total)."; return; }
       out(root).innerHTML = `<span class="big">D = ${r.D.toFixed(3)}</span>${r.species} species, ${r.N} individuals. D = 1 − Σn(n − 1) ÷ N(N − 1) = 1 − ${r.sum} ÷ (${r.N} × ${r.N - 1}). Closer to 1 means more diverse: more species, more evenly spread.`;
       setNext(root, `estimate a population size with the <a href="/tools/lincoln-index-calculator/">Lincoln index calculator</a>.${saveLink("Simpson's diversity index")}`);
+    });
+  },
+  news2(root) {
+    formTool(root, "news2", (f) => {
+      const r = news2(f);
+      if (r.error) { out(root).textContent = r.error; return; }
+      out(root).innerHTML = `<span class="big">NEWS2 score ${r.total}: ${r.risk} clinical risk</span><ul class="small">${r.parts.map(([k, v, p]) => `<li>${esc(k)}: ${esc(v)} → ${p}${p === 3 ? " (red score)" : ""}</li>`).join("")}</ul><p><b>Response on the chart:</b> ${esc(r.response)}</p><p class="small">For learning and practice. In clinical practice, use your organisation's NEWS2 chart and escalation policy, and your own clinical judgement. NEWS2 isn't used for children under 16 or in pregnancy.</p>`;
+      setNext(root, `revise the observations behind each score in the free <a href="/topics/nursing/u03/">health assessment topic</a>.${saveLink("NEWS2 score")}`);
     });
   },
   ucas(root) {
