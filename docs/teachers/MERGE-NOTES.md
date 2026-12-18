@@ -7,7 +7,7 @@
 - **Full test suite on the merged tree:** 2,549 pass, 2 failed; the sitemap failure is fixed. One remains.
 
 ## Open on the merged branch
-`tests/secrets.test.mjs`: `supabase/functions/delete-account/index.ts` uses `SUPABASE_SERVICE_ROLE_KEY`, which that test only permits for an approved list ("owner approved" comments). The function genuinely needs it to delete the sign-in. I did not edit the allow-list: approving a new service-role function is your decision. Options:
+**Resolved:** `delete-account` no longer uses a service-role key (the secrets test passes). The function runs as the signed-in learner: it reads their own subscription row, cancels Stripe, then calls `public.delete_my_account()` (migration `20261231230000`), a security-definer function that can only delete the caller. If the subscription can't be looked up, nothing is deleted. The two options below are kept for the record; option 2 was chosen.
 1. **Approve it:** add `supabase/functions/delete-account/index.ts` to `SERVICE_ROLE_ALLOWED` with a comment, and assert in the test that it identifies the user from their own token and takes no user id from the body.
 2. **Avoid the key:** the function (signed in as the learner) cancels Stripe, then calls a `security definer` SQL function `delete_my_account()` that deletes the caller's `auth.users` row. No service-role key at all.
 I recommend 2; it is stricter, and I can do it on request.

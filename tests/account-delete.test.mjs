@@ -30,3 +30,27 @@ test("the Account page offers it only when signed in, and every learner table is
   const sql = ["supabase/migrations"].flatMap((d) => readFileSync(new URL(`../${d}/20261028120000_gradify_core.sql`, import.meta.url), "utf8")).join("");
   assert.match(sql, /references auth\.users \(id\) on delete cascade/);
 });
+
+test("if the subscription can't be looked up, nothing is deleted", async () => {
+  const d = deps(); d.subscriptionOf = async () => { throw new Error("rls"); };
+  const r = await deleteAccount({ id: "u1" }, { confirm: "DELETE" }, d); assert.equal(r.status, 502); assert.deepEqual(d.calls, []);
+});
+test("the function holds no elevated key, and the database function deletes only the caller", async () => {
+  const src = readFileSync(new URL("../supabase/functions/delete-account/index.ts", import.meta.url), "utf8");
+  assert.doesNotMatch(src, /SERVICE_ROLE|auth\.admin/); assert.match(src, /delete_my_account/);
+  const { readdir, readFile } = await import("node:fs/promises"), { tempDb } = await import("../scripts/pg-rehearsal.mjs");
+  const A = "00000000-0000-4000-8000-0000000000d1", B = "00000000-0000-4000-8000-0000000000d2", one = async (p) => Object.values((await p)[0])[0];
+  const d = await tempDb();
+  await d.sql(`grant usage on schema public to anon, authenticated, service_role; alter default privileges in schema public grant execute on functions to anon, authenticated, service_role;`);
+  const dir = new URL("../supabase/migrations/", import.meta.url);
+  for (const f of (await readdir(dir)).filter((f) => f.endsWith(".sql")).sort()) await d.sql(await readFile(new URL(f, dir), "utf8"));
+  await d.sql(`insert into auth.users (id, email) values ('${A}', 'a@x'), ('${B}', 'b@x')`);
+  await d.sql(`set role authenticated; set request.jwt.claim.sub = '${A}'; select public.register_device('${"a".repeat(40)}', 'ios'); reset role; reset request.jwt.claim.sub;`);
+  const call = (uid) => d.sql(`set role authenticated; set request.jwt.claim.sub = '${uid}'; select public.delete_my_account();`).finally(() => d.sql("reset role; reset request.jwt.claim.sub;"));
+  assert.equal((await one(call(A))).ok, true);
+  const left = async (t, col, id) => Number(await one(d.sql(`select count(*) from ${t} where ${col} = '${id}'`)));
+  assert.equal(await left("auth.users", "id", A), 0, "A is gone"); assert.equal(await left("auth.users", "id", B), 1, "B is untouched");
+  assert.equal(await left("public.device_tokens", "user_id", A), 0, "A's data went with them");
+  await assert.rejects(d.sql(`set role anon; select public.delete_my_account();`), "signed-out callers can't");
+  await d.close();
+});

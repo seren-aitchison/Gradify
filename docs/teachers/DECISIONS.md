@@ -8,7 +8,7 @@
 | 6. Spec-point tags | **Built** for AQA GCSE Biology 8461 (97 points; pick one to tag a task). Other boards need their specification files (`kit/specs/`). A reusable question bank is still a content decision. |
 | 1. Data retention | **Built:** `class_purge_old(months)` deletes classes finished more than N months ago. It must be run from a schedule (see `docs/CLASSES.md`); I can't set that up from here. |
 | 1, 2, 5, 7, 8 | Waiting on you (see each section and the summary at the bottom). |
-| Account deletion | Built on the app branch (`delete-account` function). Its use of the service-role key currently fails `tests/secrets.test.mjs`: see the note under "Open on the merged branch" in `docs/teachers/MERGE-NOTES.md`. |
+| Account deletion | Built, with no service-role key: the `delete-account` function acts as the learner and calls `delete_my_account()`. **Needs migration `20261231230000` applied and the function deployed.** |
 
 These are the audit items I did not build, because each one commits you legally, commercially or to a vendor. For each: what it is, the options, **my recommendation**, and what I can build the moment you decide. None of this is legal advice: have a UK education-data solicitor review anything contractual.
 

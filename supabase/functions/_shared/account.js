@@ -16,7 +16,9 @@ const ENDED = new Set(["canceled", "incomplete_expired"]);
 export async function deleteAccount(user, body, deps) {
   if (!user?.id) return { status: 401, body: { error: "Please sign in." } };
   if (body?.confirm !== CONFIRM_WORD) return { status: 400, body: { error: `Type ${CONFIRM_WORD} to confirm.` } };
-  const sub = await deps.subscriptionOf(user.id).catch(() => null);
+  // if the subscription can't be looked up, delete nothing: guessing "none" could leave someone being charged for a deleted account
+  let sub;
+  try { sub = await deps.subscriptionOf(user.id); } catch { return { status: 502, body: { error: "Couldn't check your subscription, so nothing was deleted. Try again in a minute." } }; }
   // stop the billing first, so nobody is charged for an account that no longer exists; if Stripe can't be reached, delete nothing
   if (sub?.stripe_subscription_id && !ENDED.has(sub.status ?? "")) {
     try { await deps.cancelSubscription(sub.stripe_subscription_id); }
