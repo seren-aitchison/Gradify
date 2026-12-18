@@ -14,7 +14,7 @@ These are the audit items I did not build, because each one commits you legally,
 
 ## To do on the real Supabase project (reminder)
 Nothing below has been applied yet; this session couldn't reach the project. Run in this order:
-1. `supabase db push`: applies every pending migration, up to `20261231260000_class_stream_streaks.sql` (includes `20261231230000_delete_my_account.sql`).
+1. `supabase db push`: applies every pending migration, up to `20261231270000_class_staff_seats_audit.sql` (includes `20261231230000_delete_my_account.sql`).
 2. `supabase functions deploy delete-account`.
 Until step 1 is done, the newest class screens (copy a class, opens-on date, student questions, game tasks) and "Delete my account" will show errors.
 
@@ -66,3 +66,7 @@ Today Gradify holds almost nothing about a class student: a nickname, scores and
 3. Decide CSV-only roster import vs Wonde.
 4. Whether to build the per-student summary for parents (print/PDF).
 5. A solicitor for the DPA.
+
+## Chosen by me, to confirm: assistants
+Assistants (invited by a one-time code, up to 5 a class) can see the dashboard and student pages, write comments and marks, and reply to student questions. They cannot set, edit or remove tasks, change settings, remove students, see the activity log or invite others. The owner can remove them; they can leave. If you want a second teacher who can set work too, say so: it means widening about ten functions.
+The activity log records task, student, feedback, setting and assistant changes with who did it (you, an assistant, or a student). It does not record every read, so it is not yet a full compliance audit trail.

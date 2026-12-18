@@ -31,6 +31,13 @@ export const teacher = (store) => ({
   questions: async (id) => list(await rpc(store, "class_questions_list", { p_class: id })),
   reply: (q, text) => rpc(store, "class_reply", { p_question: q, p_reply: text }),
   posts: async (id) => list(await rpc(store, "class_posts_list", { p_class: id })),
+  invite: (id) => rpc(store, "class_invite_assistant", { p_class: id }),
+  joinStaff: (code) => rpc(store, "class_join_staff", { p_code: code }),
+  staff: async (id) => list(await rpc(store, "class_staff_list", { p_class: id })),
+  removeStaff: (id, user) => rpc(store, "class_staff_remove", { p_class: id, p_user: user }),
+  seats: (id, seats) => rpc(store, "class_set_seats", { p_class: id, p_seats: seats }),
+  audit: async (id) => list(await rpc(store, "class_audit_list", { p_class: id })),
+  exportAll: () => rpc(store, "class_export"),
   editTask: (id, title, note, due) => rpc(store, "class_task_edit", { p_task: id, p_title: title, p_note: note || "", p_due: due || null }),
 });
 /** a student's calls; `client` is a Supabase client with no sign-in */

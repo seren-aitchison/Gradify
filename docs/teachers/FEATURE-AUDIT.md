@@ -18,11 +18,11 @@
 | Remove a student, finish a class | ✅ | P0 |
 | Join through Google Classroom / Microsoft sign-in so real names appear | ❌ | P0 for schools |
 | Roster import: paste a register, per-student login slips | ✅ (Google Classroom, Microsoft, Wonde/MIS sync: need decisions) | P0 for schools |
-| Co-teachers and teaching assistants, with roles | ❌ | P0 |
+| Co-teachers and teaching assistants, with roles | 🟡 (one-time invite code; an assistant sees results, comments and answers questions, but can't set or remove work. Only these two roles; I chose them as the safe default, see DECISIONS.md) | P0 |
 | Several classes in one view, year groups, subjects, archive and restore | 🟡 | P1 |
 | Duplicate a class for next term; carry the work over | ✅ (tasks copy over; students, results and dates stay behind) | P1 |
 | Student groups / sets inside a class (differentiated work) | ✅ (group per student; task for everyone or one group) | P1 |
-| Seating plan | ❌ | P2 |
+| Seating plan | ✅ (10 by 6 grid, saved, printable) | P2 |
 | Parent/guardian: printable summary per student | ✅ (email/portal need decisions) | P1 |
 
 ## 2. Setting work
@@ -86,7 +86,7 @@
 | Safeguarding: report a concern from a student name/message; profanity filter on all free text | 🟡 (names only) | P0 |
 | Accessibility statement (WCAG 2.2 AA), VPAT | 🟡 (docs/ACCESSIBILITY.md) | P0 |
 | School-wide analytics: department, year group, subject, intervention lists | ❌ | P1 |
-| Audit log; export all data | ❌ | P1 |
+| Audit log; export all data | ✅ (log of task, student, feedback, setting and assistant changes, kept by the database; one-click JSON export of everything a teacher holds) | P1 |
 | Uptime/status page; SLA; support route | ❌ | P1 |
 | Invoice / purchase-order billing and a quote page | ❌ | P0 sales |
 
