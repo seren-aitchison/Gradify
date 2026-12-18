@@ -1,0 +1,56 @@
+{
+ "id": "pha-cough-selfcare",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Cough and respiratory infections",
+ "title": "Self-care and OTC cautions",
+ "caption": "Codeine cough medicines are restricted and not for children.",
+ "alt": "Self-care: honey (over 1 year), fluids, rest, paracetamol or ibuprofen. Expect a cough to last about 3 weeks, a cold 7 to 10 days. OTC cautions: decongestants with high blood pressure; sedating antihistamines in older people and drivers; codeine products restricted.",
+ "description": [
+  "Honey, fluids, rest.",
+  "Cough ~3 weeks.",
+  "Decongestant: BP.",
+  "Sedating: drivers."
+ ],
+ "terms": [
+  "Honey (for people over 1 year)",
+  "about 3 weeks",
+  "7 to 10 days",
+  "Codeine-containing cough medicines"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Self-care",
+   "note": "honey (> 1 year), fluids, rest",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "How long",
+   "note": "cough ~3 wk; cold 7–10 d",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Decongestants",
+   "note": "not with high BP",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Sedating antihistamines",
+   "note": "older people, drivers",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

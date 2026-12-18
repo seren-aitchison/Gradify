@@ -1,0 +1,52 @@
+{
+ "id": "pha-ics-adrs",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Inhaled corticosteroids",
+ "title": "ICS adverse effects: local and systemic",
+ "caption": "Rinse the mouth and use a spacer; reduce to the lowest effective dose when controlled.",
+ "alt": "Local: oral thrush, hoarseness. Systemic at higher doses: adrenal suppression; reduced growth in children; bone density loss; cataracts and glaucoma; pneumonia in COPD. High-dose users may need a steroid emergency card and sick-day advice.",
+ "description": [
+  "Local: thrush, hoarseness.",
+  "Systemic: adrenal, growth, bone, eyes, pneumonia."
+ ],
+ "terms": [
+  "oral thrush",
+  "adrenal suppression",
+  "steroid emergency card",
+  "lowest effective dose"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "narrowGrid": true,
+ "narrowRowH": 120,
+ "blocks": [
+  {
+   "label": "Local",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Systemic (high doses)",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Thrush, hoarseness: rinse, spacer",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Adrenal, growth, bone, eyes, pneumonia: steroid card",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  }
+ ]
+}

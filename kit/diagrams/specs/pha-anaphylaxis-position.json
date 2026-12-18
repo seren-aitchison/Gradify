@@ -1,0 +1,35 @@
+{
+ "id": "pha-anaphylaxis-position",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Anaphylaxis",
+ "title": "How to position someone in anaphylaxis",
+ "caption": "Don't stand or walk: collapse can follow.",
+ "alt": "Is breathing difficult? If yes, sit up. If no, lie flat with legs raised. Never stand or walk.",
+ "description": [
+  "Breathing hard: sit up.",
+  "Otherwise lie flat, legs up."
+ ],
+ "terms": [
+  "lie flat with legs raised",
+  "sit up if breathing is difficult",
+  "don't stand or walk"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Breathing difficult?",
+   "yes": "s",
+   "no": "l"
+  },
+  "s": {
+   "outcome": "Sit up",
+   "tone": "neutral"
+  },
+  "l": {
+   "outcome": "Lie flat, legs raised",
+   "tone": "good"
+  }
+ }
+}

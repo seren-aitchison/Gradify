@@ -1,0 +1,36 @@
+{
+ "id": "pha-rhinitis-steps",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Allergic rhinitis and allergy",
+ "title": "Treating allergic rhinitis",
+ "caption": "Decongestant sprays for no more than 7 days: rebound congestion.",
+ "alt": "Mild or intermittent symptoms? If yes, an oral second-generation antihistamine (cetirizine, loratadine, fexofenadine). If no (persistent or moderate to severe), a regular intranasal corticosteroid with correct technique; add an antihistamine if needed.",
+ "description": [
+  "Mild: antihistamine.",
+  "Persistent: nasal steroid."
+ ],
+ "terms": [
+  "second-generation antihistamine",
+  "intranasal corticosteroid",
+  "no more than 7",
+  "rebound congestion"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Mild or intermittent?",
+   "yes": "ah",
+   "no": "ns"
+  },
+  "ah": {
+   "outcome": "Oral antihistamine",
+   "tone": "good"
+  },
+  "ns": {
+   "outcome": "Regular nasal steroid ± antihistamine",
+   "tone": "neutral"
+  }
+ }
+}

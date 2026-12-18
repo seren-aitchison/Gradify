@@ -33,5 +33,12 @@
    "label": "Act",
    "note": "refer"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Smoking cessation",
+   "unit": "u08"
+  }
  ]
 }

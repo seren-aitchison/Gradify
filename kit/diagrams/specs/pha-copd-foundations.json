@@ -1,0 +1,62 @@
+{
+ "id": "pha-copd-foundations",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Chronic obstructive pulmonary disease",
+ "title": "COPD foundations, before any inhaler",
+ "caption": "Stopping smoking is the single most effective intervention.",
+ "alt": "Five foundations: stop smoking; pulmonary rehabilitation; vaccinations (influenza, pneumococcal); a self-management plan; optimise other conditions, with a short-acting bronchodilator for symptoms.",
+ "description": [
+  "Stop smoking.",
+  "Pulmonary rehab.",
+  "Vaccines.",
+  "Self-management.",
+  "Comorbidities."
+ ],
+ "terms": [
+  "Stop smoking",
+  "Pulmonary rehabilitation",
+  "vaccinations",
+  "self-management plan"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Stop smoking",
+   "note": "most effective",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Pulmonary rehab",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Vaccines",
+   "note": "flu, pneumococcal",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Self-management plan",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "SABA or SAMA",
+   "note": "for symptoms",
+   "col": 4,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

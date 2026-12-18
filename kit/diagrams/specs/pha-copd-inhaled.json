@@ -1,0 +1,47 @@
+{
+ "id": "pha-copd-inhaled",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Chronic obstructive pulmonary disease",
+ "title": "COPD inhaled treatment",
+ "caption": "ICS raises pneumonia risk in COPD: use it for the right people and review.",
+ "alt": "Asthmatic features? If yes, LABA plus ICS. If no, LAMA plus LABA. Still symptomatic or exacerbating on either? Triple therapy (LAMA, LABA, ICS), reviewed regularly.",
+ "description": [
+  "Asthmatic features: LABA + ICS.",
+  "Otherwise LAMA + LABA.",
+  "Then triple."
+ ],
+ "terms": [
+  "asthmatic features",
+  "LAMA plus a LABA",
+  "LABA plus an ICS",
+  "Triple therapy",
+  "pneumonia"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Asthmatic features?",
+   "yes": "b",
+   "no": "ll"
+  },
+  "b": {
+   "q": "Controlled on LABA + ICS?",
+   "yes": "ok",
+   "no": "t"
+  },
+  "ll": {
+   "outcome": "LAMA + LABA (then triple)",
+   "tone": "neutral"
+  },
+  "ok": {
+   "outcome": "Continue; review",
+   "tone": "good"
+  },
+  "t": {
+   "outcome": "Triple therapy",
+   "tone": "warn"
+  }
+ }
+}

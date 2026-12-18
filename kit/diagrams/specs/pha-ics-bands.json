@@ -1,0 +1,54 @@
+{
+ "id": "pha-ics-bands",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Inhaled corticosteroids",
+ "title": "ICS dose bands",
+ "caption": "Beclometasone products differ in potency (extra-fine is more potent): prescribe by brand.",
+ "alt": "Three bands: low, moderate and high. Potency differs between drugs and devices, so check bands in the BNF and national guidance. Step down to the lowest effective dose after sustained control.",
+ "description": [
+  "Low.",
+  "Moderate.",
+  "High.",
+  "Step down."
+ ],
+ "terms": [
+  "low, moderate and high bands",
+  "Beclometasone",
+  "extra-fine particle",
+  "prescribe by brand"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Low",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Moderate",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "High",
+   "note": "steroid card?",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Bands differ by drug and device: check the BNF · extra-fine beclometasone is more potent",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "muted"
+  }
+ ]
+}

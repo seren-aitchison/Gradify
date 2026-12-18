@@ -1,0 +1,89 @@
+{
+ "id": "pha-pmdi-dpi-steps",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Inhaler devices and technique",
+ "title": "pMDI and DPI technique side by side",
+ "caption": "The breath is the opposite: slow and steady for a pMDI, quick and deep for a DPI.",
+ "alt": "Two columns of steps. pMDI: shake; breathe out; seal lips; press and breathe in slowly over a few seconds; hold up to 10 seconds. DPI: load; breathe out away from the device; seal lips; breathe in quickly and deeply; hold. Don't shake a DPI or breathe into it.",
+ "description": [
+  "pMDI: slow.",
+  "DPI: fast.",
+  "Both: hold breath."
+ ],
+ "terms": [
+  "shake, breathe out, seal lips",
+  "breathe in quickly and deeply",
+  "up to 10 seconds",
+  "Don't shake or breathe into it"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 50,
+ "narrowGrid": true,
+ "narrowRowH": 62,
+ "blocks": [
+  {
+   "label": "pMDI",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "DPI",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Shake",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Load (don't shake)",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Breathe out, seal lips",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Breathe out away, seal lips",
+   "col": 1,
+   "row": 2,
+   "colour": "a2"
+  },
+  {
+   "label": "Press + slow, steady breath",
+   "col": 0,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "Quick, deep breath",
+   "col": 1,
+   "row": 3,
+   "colour": "a2"
+  },
+  {
+   "label": "Hold up to 10 s",
+   "col": 0,
+   "row": 4,
+   "colour": "a1"
+  },
+  {
+   "label": "Hold",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "pha-quit-options",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Smoking cessation",
+ "title": "Stop smoking treatments (NICE NG209)",
+ "caption": "Very brief advice and referral to stop smoking services raise quit rates.",
+ "alt": "Three options. Combination NRT: patch plus a fast-acting form; better than one product. Varenicline: start before the quit date; nausea, sleep disturbance; ask about mood. Nicotine e-cigarettes: with behavioural support. In pregnancy: NRT is an option; varenicline isn't recommended.",
+ "description": [
+  "Combination NRT.",
+  "Varenicline.",
+  "E-cigarettes.",
+  "Pregnancy: NRT."
+ ],
+ "terms": [
+  "Combination NRT",
+  "Varenicline",
+  "e-cigarettes",
+  "varenicline isn't recommended"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Combination NRT",
+   "note": "patch + fast form",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Varenicline",
+   "note": "start before quit date",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Nicotine e-cigarette",
+   "note": "+ support",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Pregnancy: NRT with support; not varenicline",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "muted"
+  }
+ ]
+}

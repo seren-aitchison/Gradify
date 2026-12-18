@@ -1,0 +1,54 @@
+{
+ "id": "pha-autoinjector-rules",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Anaphylaxis",
+ "title": "Adrenaline auto-injectors",
+ "caption": "Symptoms can return: always call 999 after using one.",
+ "alt": "Four rules: carry two at all times (MHRA); know how to use them; check expiry dates; after use, call 999 and say 'anaphylaxis' even if better.",
+ "description": [
+  "Carry two.",
+  "Know how.",
+  "Check expiry.",
+  "Call 999 after."
+ ],
+ "terms": [
+  "two auto-injectors at all times",
+  "check expiry dates",
+  "say \"anaphylaxis\""
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Carry two",
+   "note": "always",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Know how",
+   "note": "practise",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Check expiry",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Used one?",
+   "note": "999: 'anaphylaxis'",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "pha-child-asthma-ages",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Asthma in children",
+ "title": "Asthma treatment by age",
+ "caption": "Share a written personalised action plan with the school.",
+ "alt": "Three age bands. Under 5: trial of paediatric ICS, then review; refer if uncertain. 5 to 11: paediatric low-dose ICS with a SABA reliever; then MART (if the child can use the device) or add an LTRA; refer if uncontrolled. 12 and over: as adults.",
+ "description": [
+  "Under 5: ICS trial.",
+  "5–11: ICS + SABA, then MART or LTRA.",
+  "12+: adult."
+ ],
+ "terms": [
+  "Under 5",
+  "5 to 11",
+  "12 and over",
+  "LTRA"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Under 5",
+   "note": "ICS trial, review; refer if unsure",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "5 to 11",
+   "note": "low-dose ICS + SABA → MART or LTRA",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "12 and over",
+   "note": "as adults: AIR, MART",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

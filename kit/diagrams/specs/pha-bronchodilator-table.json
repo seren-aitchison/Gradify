@@ -1,0 +1,79 @@
+{
+ "id": "pha-bronchodilator-table",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Bronchodilators",
+ "title": "Bronchodilators compared",
+ "caption": "In asthma, a LABA must always be used with an inhaled corticosteroid.",
+ "alt": "Four groups. SABA (salbutamol, terbutaline): quick relief; tremor, palpitations, low potassium. LABA (salmeterol, formoterol): formoterol's fast onset suits AIR and MART. SAMA and LAMA (ipratropium; tiotropium, umeclidinium, glycopyrronium): dry mouth, urinary retention, glaucoma; mainly COPD. Theophylline: narrow index, CYP1A2 interactions.",
+ "description": [
+  "SABA.",
+  "LABA.",
+  "SAMA, LAMA.",
+  "Theophylline."
+ ],
+ "terms": [
+  "SABAs",
+  "LABAs",
+  "SAMAs and LAMAs",
+  "Theophylline",
+  "formoterol has a fast onset"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 56,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "SABA: salbutamol",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Tremor, palpitations, K⁺ ↓",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "LABA: formoterol",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Fast onset: AIR, MART; always with ICS",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "LAMA: tiotropium",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Dry mouth, retention, glaucoma",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Theophylline",
+   "col": 0,
+   "row": 3,
+   "colour": "a2"
+  },
+  {
+   "label": "Narrow index; CYP1A2",
+   "col": 1,
+   "row": 3,
+   "colour": "a2"
+  }
+ ]
+}

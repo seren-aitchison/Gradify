@@ -1,0 +1,51 @@
+{
+ "id": "pha-rhinitis-refer",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Allergic rhinitis and allergy",
+ "title": "When to refer rhinitis",
+ "caption": "Check age limits of OTC products and decongestants with uncontrolled hypertension.",
+ "alt": "Referral in the centre with five triggers: not controlled by treatment; one-sided symptoms or nosebleeds; nasal polyps; uncontrolled asthma; a contraindicating condition or medicine.",
+ "description": [
+  "Uncontrolled.",
+  "One-sided, nosebleeds.",
+  "Polyps.",
+  "Asthma.",
+  "Contraindication."
+ ],
+ "terms": [
+  "one-sided symptoms or nosebleeds",
+  "nasal polyps",
+  "Uncontrolled asthma",
+  "uncontrolled hypertension"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Refer"
+ },
+ "arms": [
+  {
+   "label": "Uncontrolled",
+   "dir": 0
+  },
+  {
+   "label": "One-sided",
+   "note": "nosebleeds",
+   "dir": 72
+  },
+  {
+   "label": "Nasal polyps",
+   "dir": 144
+  },
+  {
+   "label": "Asthma uncontrolled",
+   "dir": 216
+  },
+  {
+   "label": "Contraindication",
+   "dir": 288
+  }
+ ]
+}

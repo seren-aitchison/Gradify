@@ -1,0 +1,53 @@
+{
+ "id": "pha-child-inhaler-safety",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Asthma in children",
+ "title": "Children's inhalers: safety checks",
+ "caption": "Montelukast: MHRA warning about neuropsychiatric effects.",
+ "alt": "A child's asthma treatment in the centre with five checks: pMDI with a spacer (mask for the youngest); technique and which inhaler is which; height (high-dose ICS); montelukast sleep and mood changes; a written action plan shared with school.",
+ "description": [
+  "Spacer.",
+  "Technique.",
+  "Height.",
+  "Montelukast mood.",
+  "Action plan."
+ ],
+ "terms": [
+  "spacer",
+  "face mask",
+  "growth",
+  "montelukast",
+  "personalised asthma action plan"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "Child with asthma"
+ },
+ "arms": [
+  {
+   "label": "Spacer ± mask",
+   "dir": 0
+  },
+  {
+   "label": "Which inhaler?",
+   "dir": 72
+  },
+  {
+   "label": "Height",
+   "note": "high-dose ICS",
+   "dir": 144
+  },
+  {
+   "label": "Montelukast",
+   "note": "sleep, mood",
+   "dir": 216
+  },
+  {
+   "label": "Action plan",
+   "note": "share with school",
+   "dir": 288
+  }
+ ]
+}

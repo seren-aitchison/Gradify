@@ -14,10 +14,13 @@ H: Diagnosis and treatment (BTS/NICE/SIGN NG245)
 - **For people aged 12 and over**: as-needed low-dose ICS/formoterol (AIR therapy) for newly diagnosed asthma; low-dose MART if highly symptomatic or with severe exacerbations.
 - **Step up**: low-dose to moderate-dose MART; if still uncontrolled, check FeNO and eosinophils and refer for specialist care (for example biologics).
 - Short-acting beta-agonist (SABA) alone, without an inhaled corticosteroid, is no longer recommended.
+D: med-asthma-steps
+D: pha-air-mart
 H: Poor control
 - Reliever use more than usual, night waking, limiting activity, or exacerbations needing oral steroids.
 - Overuse of SABA (for example more than 12 reliever inhalers a year) is linked to asthma deaths (National Review of Asthma Deaths).
 - Before stepping up, check adherence, inhaler technique, triggers, smoking and other conditions.
+D: pha-poor-control
 K: Under NG245, adults and young people use ICS/formoterol (AIR or MART) rather than SABA alone; frequent reliever use signals poor control.
 !: Supplying repeated salbutamol inhalers to someone without an inhaled corticosteroid, without referring them for review.
 Q: What is AIR therapy? | Using a combined ICS and formoterol inhaler as needed for relief.
@@ -50,11 +53,14 @@ H: Approach by age (NG245)
 - **Under 5**: diagnosis is often uncertain; suspected asthma may be treated with a trial of paediatric ICS, then reviewed; refer if uncertain.
 - **5 to 11**: paediatric low-dose ICS with a SABA reliever; then options include MART (if the child can use the device) or adding an LTRA; refer if uncontrolled.
 - **12 and over**: as adults.
+D: med-wheeze-or-asthma
+D: pha-child-asthma-ages
 H: Practical points
 - Children under about 5 to 7 use a pressurised metered-dose inhaler with a spacer, with a face mask for the youngest.
 - Check technique and that the child and family understand which inhaler is which.
 - Monitor height, as high-dose ICS can affect growth; montelukast can cause neuropsychiatric effects (sleep disturbance, mood changes), so parents should know what to watch for (MHRA).
 - Agree a written personalised asthma action plan, and share it with the school.
+D: pha-child-inhaler-safety
 K: Children's asthma uses paediatric ICS doses, age-appropriate devices with spacers, growth monitoring and a written action plan.
 !: Giving a child a dry powder inhaler they can't inhale through forcefully enough to use.
 Q: What device is usual for a 4-year-old? | A pressurised metered-dose inhaler with a spacer and face mask.
@@ -88,12 +94,16 @@ H: Foundations (NICE NG115)
 - Stop smoking: the single most effective intervention.
 - Pulmonary rehabilitation, vaccinations (influenza, pneumococcal, and others as recommended), and a self-management plan.
 - Optimise other conditions and offer a short-acting bronchodilator for symptoms.
+D: med-copd-fundamentals
+D: pha-copd-foundations
 H: Inhaled treatment
 - **Without asthmatic features**: a LAMA plus a LABA if still breathless or having exacerbations.
 - **With asthmatic features**: a LABA plus an ICS.
 - **Triple therapy** (LAMA, LABA and ICS) if symptoms or exacerbations continue, reviewed regularly.
 - ICS increases pneumonia risk in COPD: use it for the right people and review.
 - Theophylline only after trials of inhaled therapy, with level monitoring and interaction checks.
+D: med-copd-inhaler-tree
+D: pha-copd-inhaled
 K: Smoking cessation, pulmonary rehabilitation and vaccination first; then LAMA plus LABA, or LABA plus ICS if asthmatic features, escalating to triple therapy.
 !: Starting an ICS in COPD without asthmatic features or frequent exacerbations, adding pneumonia risk without clear benefit.
 Q: Which intervention most changes the course of COPD? | Stopping smoking.
@@ -127,11 +137,14 @@ H: Technique by device
 - **DPI**: load, breathe out away from the device, seal lips, breathe in quickly and deeply, hold. Don't shake or breathe into it.
 - **Soft mist inhalers**: slow inhalation, less coordination needed.
 - Rinse the mouth after inhaled corticosteroids to reduce oral thrush and hoarseness.
+D: nurs-inhaler-devices
+D: pha-pmdi-dpi-steps
 H: Choosing and reviewing
 - Choose a device the person can use (inspiratory flow, coordination, dexterity) and prefer one device type for all their inhalers where possible.
 - Prescribe inhalers by brand: devices and doses aren't interchangeable.
 - pMDIs have a much larger carbon footprint than DPIs; switching suitable people to DPIs (with their agreement) reduces it.
 - Check technique at every review and new supply, and return used inhalers for proper disposal.
+D: pha-device-choice
 K: pMDIs need slow, steady breaths (ideally with a spacer); DPIs need quick, deep breaths. Check technique every time and prescribe by brand.
 !: Assuming someone knows how to use an inhaler because they've had it for years.
 Q: How should someone inhale through a DPI? | Quickly and deeply.
@@ -165,9 +178,11 @@ H: The classes
 - **LABAs** (salmeterol, formoterol): formoterol has a fast onset, which is why it's used in AIR and MART regimens. In asthma, LABAs must always be used with an inhaled corticosteroid.
 - **SAMAs and LAMAs** (ipratropium; tiotropium, umeclidinium, glycopyrronium): dry mouth, urinary retention and glaucoma risk; mainly used in COPD.
 - **Theophylline**: narrow therapeutic index, many interactions (CYP1A2: ciprofloxacin and clarithromycin raise levels; smoking lowers them); levels and toxicity monitoring.
+D: pha-bronchodilator-table
 H: Safety
 - LABA without ICS in asthma increases the risk of severe attacks: check every asthma regimen contains an ICS.
 - Combination inhalers reduce the number of devices and help adherence.
+D: pha-theophylline-levels
 K: SABAs for relief, LABAs and LAMAs for maintenance; in asthma a LABA is always paired with an ICS. Theophylline needs level and interaction checks.
 !: Supplying a LABA-only inhaler for asthma without an inhaled corticosteroid.
 Q: Why is formoterol used for AIR and MART? | It has a fast onset as well as a long duration.
@@ -200,11 +215,13 @@ H: Use
 - ICS are the cornerstone of asthma treatment, reducing exacerbations and deaths.
 - Doses are grouped into low, moderate and high bands; potency differs between drugs and devices, so check the bands in the BNF and national guidance.
 - **Beclometasone** products differ in potency (extra-fine particle products are more potent): prescribe by brand.
+D: pha-ics-bands
 H: Adverse effects and safety
 - Local: oral thrush, hoarseness (rinse the mouth, use a spacer).
 - Systemic, at higher doses: adrenal suppression, reduced growth in children, bone density loss, cataracts and glaucoma, and pneumonia in COPD.
 - People on high-dose ICS may need a steroid emergency card and sick-day advice, following national guidance.
 - Reduce the dose when asthma has been well controlled for a sustained period, to the lowest effective dose.
+D: pha-ics-adrs
 DRUG: Beclometasone dipropionate (inhaled) | Inhaled corticosteroid: anti-inflammatory action in the airways via glucocorticoid receptors | Asthma (alone or combined with formoterol); COPD in combination | Oral candidiasis, hoarseness; at high doses adrenal suppression, growth effects in children, pneumonia in COPD | Prescribe by brand (products differ in potency); rinse mouth after use; check technique; steroid card if on high doses (check the BNF)
 K: ICS reduce asthma attacks; use the lowest effective dose, prescribe beclometasone by brand, and watch for local and high-dose systemic effects.
 !: Switching between beclometasone brands as if equivalent, when extra-fine products are more potent.
@@ -238,10 +255,14 @@ H: Acute asthma
 - Severe features: can't complete sentences, peak flow 33 to 50% of best, respiratory rate 25 or more, heart rate 110 or more. Life-threatening features as in the term above: call 999.
 - Treatment: salbutamol via a spacer (repeated) or nebulised, oxygen to target saturations, oral prednisolone for at least 5 days (see the BNF for doses), and ipratropium for severe attacks in hospital.
 - Follow-up within 2 working days; review the cause, technique, adherence and action plan.
+D: pha-acute-asthma-tx
+D: med-acute-asthma
 H: COPD exacerbations (NICE NG114 and NG115)
 - Increased breathlessness, cough and sputum; oral prednisolone for 5 days and antibiotics when the sputum is purulent or there are signs of infection, following NICE NG114.
 - Some people keep a rescue pack and tell their clinician when they start it.
 - Oxygen in COPD is given to a lower target (88 to 92%) in people at risk of hypercapnia.
+D: med-oxygen-targets
+D: pha-copd-exac
 K: Recognise severe and life-threatening features and call 999; treat with bronchodilators, oxygen to target and oral steroids, and follow up promptly.
 !: Advising someone in a severe asthma attack who can't finish sentences to try their inhaler and wait.
 Q: Name three life-threatening features of acute asthma. | For example SpO₂ below 92%, silent chest and confusion or exhaustion.
@@ -276,10 +297,12 @@ H: Treatment
 - **Eye symptoms**: antihistamine or sodium cromoglicate eye drops.
 - Decongestant sprays only for a few days (no more than 7) to avoid rebound congestion.
 - Allergen avoidance and saline rinses help.
+D: pha-rhinitis-steps
 H: Referral
 - Symptoms not controlled with treatment, one-sided symptoms or nosebleeds, or nasal polyps.
 - Uncontrolled asthma alongside rhinitis.
 - Children under the age limits of OTC products, pregnancy where the product isn't suitable, and people with conditions or medicines that contraindicate treatments (for example decongestants with uncontrolled hypertension).
+D: pha-rhinitis-refer
 K: Antihistamines for mild symptoms, regular intranasal corticosteroids for persistent ones; limit decongestants to a few days and refer red flags.
 !: Recommending a decongestant spray for weeks of hay fever, causing rebound congestion.
 Q: What is the most effective treatment for persistent allergic rhinitis? | An intranasal corticosteroid used regularly.
@@ -313,10 +336,14 @@ H: Recognition and treatment (Resuscitation Council UK)
 - Call 999. Give intramuscular adrenaline into the outer thigh, using the age-based dose in the Resuscitation Council UK guideline and the BNF; repeat after 5 minutes if there's no improvement.
 - Position: lie flat with legs raised; sit up if breathing is difficult; don't stand or walk.
 - Antihistamines and steroids are not first-line treatment.
+D: pha-anaphylaxis-position
+D: med-paeds-adrenaline
+D: med-anaphylaxis-steps
 H: Auto-injectors
 - People at risk should carry two auto-injectors at all times (MHRA), know how to use them, and check expiry dates.
 - After using one, call 999 and say "anaphylaxis", even if symptoms improve, because symptoms can return.
 - Pharmacies can supply adrenaline for emergency use under specific exemptions and with training; know your pharmacy's procedure.
+D: pha-autoinjector-rules
 K: Anaphylaxis: call 999 and give IM adrenaline promptly, repeating after 5 minutes if needed; people at risk carry two auto-injectors.
 !: Giving an oral antihistamine and waiting to see if symptoms improve in someone with throat swelling and wheeze.
 Q: What is the first-line treatment for anaphylaxis? | Intramuscular adrenaline.
@@ -350,11 +377,13 @@ H: Self-care
 - Honey (for people over 1 year), fluids and rest; some OTC cough products have limited evidence.
 - Codeine-containing cough medicines are restricted because of misuse and toxicity, and aren't for children: check current classification and guidance.
 - Paracetamol or ibuprofen for fever or discomfort where suitable.
+D: pha-cough-selfcare
 H: When to refer
 - Cough over 3 weeks, coughing up blood, breathlessness or chest pain, unexplained weight loss, or signs of pneumonia (high fever, fast breathing, confusion).
 - Children with breathing difficulty, high fever or reduced feeding.
 - NICE NG120 recommends no antibiotic for most acute coughs; a back-up prescription may be considered in some cases.
 - Check OTC products for suitability: decongestants with high blood pressure, and sedating antihistamines for older people or drivers.
+D: pha-cough-refer
 K: Most coughs are viral and self-limiting; give self-care advice, avoid unnecessary antibiotics, and refer red flags.
 !: Selling a cough remedy to someone with a 6-week cough and haemoptysis instead of referring.
 Q: How long can an acute cough last? | About 3 weeks.
@@ -388,9 +417,13 @@ H: Treatments (NICE NG209)
 - **Varenicline**: started before the quit date; counsel about nausea and sleep disturbance; ask about mood changes.
 - **Nicotine-containing e-cigarettes**: can help people quit, with behavioural support.
 - Very brief advice (ask, advise, act) and referral to stop smoking services increase quit rates.
+D: nurs-quit-medicines
+D: med-vba
+D: pha-quit-options
 H: Interactions after stopping
 - Tobacco smoke induces CYP1A2. When someone stops, levels of clozapine, olanzapine and theophylline can rise, sometimes to toxic levels: monitor and adjust doses.
 - Nicotine replacement doesn't induce CYP1A2; the inducers are the hydrocarbons in smoke.
+D: pha-quit-cyp1a2
 DRUG: Varenicline | Partial agonist at alpha-4 beta-2 nicotinic acetylcholine receptors | Smoking cessation in adults, with behavioural support | Nausea, abnormal dreams, insomnia, headache; monitor for mood changes | Start before the quit date and titrate; take after food with water; report mood changes or agitation; reduce the dose in severe renal impairment (check the BNF)
 - Smoking in pregnancy: NRT is an option with behavioural support; varenicline isn't recommended.
 K: Combination NRT, varenicline and e-cigarettes, with behavioural support, work best; when people stop smoking, check CYP1A2 substrates such as clozapine.

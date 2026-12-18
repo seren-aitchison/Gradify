@@ -42,5 +42,12 @@
    "label": "Refractory",
    "note": "infusion, critical care"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Anaphylaxis",
+   "unit": "u08"
+  }
  ]
 }

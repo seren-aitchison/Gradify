@@ -60,5 +60,12 @@
    "row": 2,
    "colour": "a1"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Asthma in children",
+   "unit": "u08"
+  }
  ]
 }

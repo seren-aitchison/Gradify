@@ -1,0 +1,54 @@
+{
+ "id": "pha-quit-cyp1a2",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Smoking cessation",
+ "title": "Smoke, not nicotine, induces CYP1A2",
+ "caption": "Monitor levels and adjust doses when someone stops smoking.",
+ "alt": "Two columns. Tobacco smoke (hydrocarbons): induces CYP1A2, so clozapine, olanzapine and theophylline levels are lower. Nicotine replacement: doesn't induce CYP1A2. On quitting, levels of clozapine, olanzapine and theophylline can rise, sometimes to toxic levels.",
+ "description": [
+  "Smoke induces.",
+  "NRT doesn't.",
+  "Quitting: levels rise."
+ ],
+ "terms": [
+  "Tobacco smoke induces CYP1A2",
+  "clozapine, olanzapine and theophylline",
+  "Nicotine replacement doesn't induce CYP1A2",
+  "hydrocarbons"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Tobacco smoke",
+   "note": "hydrocarbons",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Nicotine (NRT, vape)",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Induces CYP1A2",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "No induction: levels rise on quitting",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  }
+ ]
+}

@@ -191935,5 +191935,1182 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "pha-acute-asthma-tx": {
+  "title": "Treating acute asthma",
+  "caption": "Follow up within 2 working days.",
+  "alt": "A chain: salbutamol via spacer (repeated) or nebulised; oxygen to target saturations; oral prednisolone for at least 5 days; ipratropium for severe attacks in hospital; follow up within 2 working days (cause, technique, adherence, action plan).",
+  "description": [
+   "Salbutamol.",
+   "Oxygen.",
+   "Prednisolone ≥ 5 days.",
+   "Ipratropium if severe.",
+   "Follow-up."
+  ],
+  "course": "pharmacy",
+  "lesson": "Acute exacerbations",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Acute exacerbations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-air-mart": {
+  "title": "Asthma treatment from 12 years (NG245)",
+  "caption": "SABA alone, without an inhaled corticosteroid, is no longer recommended.",
+  "alt": "A chain: as-needed low-dose ICS/formoterol (AIR); low-dose MART (if highly symptomatic or with severe exacerbations); moderate-dose MART; still uncontrolled: check FeNO and eosinophils and refer for specialist care such as biologics.",
+  "description": [
+   "AIR.",
+   "Low-dose MART.",
+   "Moderate-dose MART.",
+   "Specialist."
+  ],
+  "course": "pharmacy",
+  "lesson": "Asthma in adults",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Asthma in adults"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-anaphylaxis-position": {
+  "title": "How to position someone in anaphylaxis",
+  "caption": "Don't stand or walk: collapse can follow.",
+  "alt": "Is breathing difficult? If yes, sit up. If no, lie flat with legs raised. Never stand or walk.",
+  "description": [
+   "Breathing hard: sit up.",
+   "Otherwise lie flat, legs up."
+  ],
+  "course": "pharmacy",
+  "lesson": "Anaphylaxis",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Anaphylaxis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "pha-autoinjector-rules": {
+  "title": "Adrenaline auto-injectors",
+  "caption": "Symptoms can return: always call 999 after using one.",
+  "alt": "Four rules: carry two at all times (MHRA); know how to use them; check expiry dates; after use, call 999 and say 'anaphylaxis' even if better.",
+  "description": [
+   "Carry two.",
+   "Know how.",
+   "Check expiry.",
+   "Call 999 after."
+  ],
+  "course": "pharmacy",
+  "lesson": "Anaphylaxis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Anaphylaxis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-bronchodilator-table": {
+  "title": "Bronchodilators compared",
+  "caption": "In asthma, a LABA must always be used with an inhaled corticosteroid.",
+  "alt": "Four groups. SABA (salbutamol, terbutaline): quick relief; tremor, palpitations, low potassium. LABA (salmeterol, formoterol): formoterol's fast onset suits AIR and MART. SAMA and LAMA (ipratropium; tiotropium, umeclidinium, glycopyrronium): dry mouth, urinary retention, glaucoma; mainly COPD. Theophylline: narrow index, CYP1A2 interactions.",
+  "description": [
+   "SABA.",
+   "LABA.",
+   "SAMA, LAMA.",
+   "Theophylline."
+  ],
+  "course": "pharmacy",
+  "lesson": "Bronchodilators",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Bronchodilators"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-child-asthma-ages": {
+  "title": "Asthma treatment by age",
+  "caption": "Share a written personalised action plan with the school.",
+  "alt": "Three age bands. Under 5: trial of paediatric ICS, then review; refer if uncertain. 5 to 11: paediatric low-dose ICS with a SABA reliever; then MART (if the child can use the device) or add an LTRA; refer if uncontrolled. 12 and over: as adults.",
+  "description": [
+   "Under 5: ICS trial.",
+   "5–11: ICS + SABA, then MART or LTRA.",
+   "12+: adult."
+  ],
+  "course": "pharmacy",
+  "lesson": "Asthma in children",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Asthma in children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-child-inhaler-safety": {
+  "title": "Children's inhalers: safety checks",
+  "caption": "Montelukast: MHRA warning about neuropsychiatric effects.",
+  "alt": "A child's asthma treatment in the centre with five checks: pMDI with a spacer (mask for the youngest); technique and which inhaler is which; height (high-dose ICS); montelukast sleep and mood changes; a written action plan shared with school.",
+  "description": [
+   "Spacer.",
+   "Technique.",
+   "Height.",
+   "Montelukast mood.",
+   "Action plan."
+  ],
+  "course": "pharmacy",
+  "lesson": "Asthma in children",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Asthma in children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Spacer ± mask, Which inhaler?, Height, Montelukast, Action plan"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-copd-exac": {
+  "title": "COPD exacerbations",
+  "caption": "Some people keep a rescue pack and tell their clinician when they start it.",
+  "alt": "Three parts. Prednisolone: oral, 5 days. Antibiotics: when sputum is purulent or there are signs of infection (NICE NG114). Oxygen: lower target 88 to 92% in people at risk of hypercapnia.",
+  "description": [
+   "Prednisolone 5 days.",
+   "Antibiotic if purulent.",
+   "O₂ target 88–92%."
+  ],
+  "course": "pharmacy",
+  "lesson": "Acute exacerbations",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Acute exacerbations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-copd-foundations": {
+  "title": "COPD foundations, before any inhaler",
+  "caption": "Stopping smoking is the single most effective intervention.",
+  "alt": "Five foundations: stop smoking; pulmonary rehabilitation; vaccinations (influenza, pneumococcal); a self-management plan; optimise other conditions, with a short-acting bronchodilator for symptoms.",
+  "description": [
+   "Stop smoking.",
+   "Pulmonary rehab.",
+   "Vaccines.",
+   "Self-management.",
+   "Comorbidities."
+  ],
+  "course": "pharmacy",
+  "lesson": "Chronic obstructive pulmonary disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Chronic obstructive pulmonary disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-copd-inhaled": {
+  "title": "COPD inhaled treatment",
+  "caption": "ICS raises pneumonia risk in COPD: use it for the right people and review.",
+  "alt": "Asthmatic features? If yes, LABA plus ICS. If no, LAMA plus LABA. Still symptomatic or exacerbating on either? Triple therapy (LAMA, LABA, ICS), reviewed regularly.",
+  "description": [
+   "Asthmatic features: LABA + ICS.",
+   "Otherwise LAMA + LABA.",
+   "Then triple."
+  ],
+  "course": "pharmacy",
+  "lesson": "Chronic obstructive pulmonary disease",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Chronic obstructive pulmonary disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "pha-cough-refer": {
+  "title": "Cough: when to refer",
+  "caption": "NICE NG120: no antibiotic for most acute coughs.",
+  "alt": "Referral in the centre with six triggers: cough over 3 weeks; coughing up blood; breathlessness or chest pain; unexplained weight loss; signs of pneumonia (high fever, fast breathing, confusion); children with breathing difficulty, high fever or poor feeding.",
+  "description": [
+   "> 3 weeks.",
+   "Blood.",
+   "Breathless, chest pain.",
+   "Weight loss.",
+   "Pneumonia signs.",
+   "Unwell child."
+  ],
+  "course": "pharmacy",
+  "lesson": "Cough and respiratory infections",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Cough and respiratory infections"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "> 3 weeks, Coughing blood, Breathless, chest pain, Weight loss, Pneumonia signs, Unwell child"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-cough-selfcare": {
+  "title": "Self-care and OTC cautions",
+  "caption": "Codeine cough medicines are restricted and not for children.",
+  "alt": "Self-care: honey (over 1 year), fluids, rest, paracetamol or ibuprofen. Expect a cough to last about 3 weeks, a cold 7 to 10 days. OTC cautions: decongestants with high blood pressure; sedating antihistamines in older people and drivers; codeine products restricted.",
+  "description": [
+   "Honey, fluids, rest.",
+   "Cough ~3 weeks.",
+   "Decongestant: BP.",
+   "Sedating: drivers."
+  ],
+  "course": "pharmacy",
+  "lesson": "Cough and respiratory infections",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Cough and respiratory infections"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-device-choice": {
+  "title": "Choosing an inhaler device",
+  "caption": "pMDIs have a much larger carbon footprint than DPIs.",
+  "alt": "Device choice in the centre with five factors: inspiratory flow; coordination; dexterity; one device type for all inhalers; carbon footprint. Prescribe by brand: devices aren't interchangeable.",
+  "description": [
+   "Inspiratory flow.",
+   "Coordination.",
+   "Dexterity.",
+   "One device type.",
+   "Carbon."
+  ],
+  "course": "pharmacy",
+  "lesson": "Inhaler devices and technique",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Inhaler devices and technique"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Inspiratory flow, Coordination, Dexterity, Same type for all, Carbon footprint"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ics-adrs": {
+  "title": "ICS adverse effects: local and systemic",
+  "caption": "Rinse the mouth and use a spacer; reduce to the lowest effective dose when controlled.",
+  "alt": "Local: oral thrush, hoarseness. Systemic at higher doses: adrenal suppression; reduced growth in children; bone density loss; cataracts and glaucoma; pneumonia in COPD. High-dose users may need a steroid emergency card and sick-day advice.",
+  "description": [
+   "Local: thrush, hoarseness.",
+   "Systemic: adrenal, growth, bone, eyes, pneumonia."
+  ],
+  "course": "pharmacy",
+  "lesson": "Inhaled corticosteroids",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Inhaled corticosteroids"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ics-bands": {
+  "title": "ICS dose bands",
+  "caption": "Beclometasone products differ in potency (extra-fine is more potent): prescribe by brand.",
+  "alt": "Three bands: low, moderate and high. Potency differs between drugs and devices, so check bands in the BNF and national guidance. Step down to the lowest effective dose after sustained control.",
+  "description": [
+   "Low.",
+   "Moderate.",
+   "High.",
+   "Step down."
+  ],
+  "course": "pharmacy",
+  "lesson": "Inhaled corticosteroids",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Inhaled corticosteroids"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-pmdi-dpi-steps": {
+  "title": "pMDI and DPI technique side by side",
+  "caption": "The breath is the opposite: slow and steady for a pMDI, quick and deep for a DPI.",
+  "alt": "Two columns of steps. pMDI: shake; breathe out; seal lips; press and breathe in slowly over a few seconds; hold up to 10 seconds. DPI: load; breathe out away from the device; seal lips; breathe in quickly and deeply; hold. Don't shake a DPI or breathe into it.",
+  "description": [
+   "pMDI: slow.",
+   "DPI: fast.",
+   "Both: hold breath."
+  ],
+  "course": "pharmacy",
+  "lesson": "Inhaler devices and technique",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Inhaler devices and technique"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-poor-control": {
+  "title": "Signs of poor asthma control, and what to check",
+  "caption": "More than 12 reliever inhalers a year is linked to asthma deaths.",
+  "alt": "Signs: more reliever use than usual; night waking; limited activity; exacerbations needing oral steroids. Before stepping up check: adherence; inhaler technique; triggers; smoking; other conditions.",
+  "description": [
+   "Reliever use ↑.",
+   "Night waking.",
+   "Check technique, adherence."
+  ],
+  "course": "pharmacy",
+  "lesson": "Asthma in adults",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Asthma in adults"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-quit-cyp1a2": {
+  "title": "Smoke, not nicotine, induces CYP1A2",
+  "caption": "Monitor levels and adjust doses when someone stops smoking.",
+  "alt": "Two columns. Tobacco smoke (hydrocarbons): induces CYP1A2, so clozapine, olanzapine and theophylline levels are lower. Nicotine replacement: doesn't induce CYP1A2. On quitting, levels of clozapine, olanzapine and theophylline can rise, sometimes to toxic levels.",
+  "description": [
+   "Smoke induces.",
+   "NRT doesn't.",
+   "Quitting: levels rise."
+  ],
+  "course": "pharmacy",
+  "lesson": "Smoking cessation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Smoking cessation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-quit-options": {
+  "title": "Stop smoking treatments (NICE NG209)",
+  "caption": "Very brief advice and referral to stop smoking services raise quit rates.",
+  "alt": "Three options. Combination NRT: patch plus a fast-acting form; better than one product. Varenicline: start before the quit date; nausea, sleep disturbance; ask about mood. Nicotine e-cigarettes: with behavioural support. In pregnancy: NRT is an option; varenicline isn't recommended.",
+  "description": [
+   "Combination NRT.",
+   "Varenicline.",
+   "E-cigarettes.",
+   "Pregnancy: NRT."
+  ],
+  "course": "pharmacy",
+  "lesson": "Smoking cessation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Smoking cessation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-rhinitis-refer": {
+  "title": "When to refer rhinitis",
+  "caption": "Check age limits of OTC products and decongestants with uncontrolled hypertension.",
+  "alt": "Referral in the centre with five triggers: not controlled by treatment; one-sided symptoms or nosebleeds; nasal polyps; uncontrolled asthma; a contraindicating condition or medicine.",
+  "description": [
+   "Uncontrolled.",
+   "One-sided, nosebleeds.",
+   "Polyps.",
+   "Asthma.",
+   "Contraindication."
+  ],
+  "course": "pharmacy",
+  "lesson": "Allergic rhinitis and allergy",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Allergic rhinitis and allergy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Uncontrolled, One-sided, Nasal polyps, Asthma uncontrolled, Contraindication"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-rhinitis-steps": {
+  "title": "Treating allergic rhinitis",
+  "caption": "Decongestant sprays for no more than 7 days: rebound congestion.",
+  "alt": "Mild or intermittent symptoms? If yes, an oral second-generation antihistamine (cetirizine, loratadine, fexofenadine). If no (persistent or moderate to severe), a regular intranasal corticosteroid with correct technique; add an antihistamine if needed.",
+  "description": [
+   "Mild: antihistamine.",
+   "Persistent: nasal steroid."
+  ],
+  "course": "pharmacy",
+  "lesson": "Allergic rhinitis and allergy",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Allergic rhinitis and allergy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "pha-theophylline-levels": {
+  "title": "What moves theophylline levels",
+  "caption": "Narrow therapeutic index: monitor levels and toxicity.",
+  "alt": "Two columns. Levels up: ciprofloxacin, clarithromycin (CYP1A2 inhibition); stopping smoking. Levels down: smoking (CYP1A2 induction).",
+  "description": [
+   "Up: ciprofloxacin, clarithromycin, quitting.",
+   "Down: smoking."
+  ],
+  "course": "pharmacy",
+  "lesson": "Bronchodilators",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u08.js: Bronchodilators"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

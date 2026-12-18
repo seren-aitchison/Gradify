@@ -1,0 +1,56 @@
+{
+ "id": "pha-cough-refer",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Cough and respiratory infections",
+ "title": "Cough: when to refer",
+ "caption": "NICE NG120: no antibiotic for most acute coughs.",
+ "alt": "Referral in the centre with six triggers: cough over 3 weeks; coughing up blood; breathlessness or chest pain; unexplained weight loss; signs of pneumonia (high fever, fast breathing, confusion); children with breathing difficulty, high fever or poor feeding.",
+ "description": [
+  "> 3 weeks.",
+  "Blood.",
+  "Breathless, chest pain.",
+  "Weight loss.",
+  "Pneumonia signs.",
+  "Unwell child."
+ ],
+ "terms": [
+  "Cough over 3 weeks",
+  "coughing up blood",
+  "unexplained weight loss",
+  "signs of pneumonia",
+  "reduced feeding"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Refer"
+ },
+ "arms": [
+  {
+   "label": "> 3 weeks",
+   "dir": 0
+  },
+  {
+   "label": "Coughing blood",
+   "dir": 60
+  },
+  {
+   "label": "Breathless, chest pain",
+   "dir": 120
+  },
+  {
+   "label": "Weight loss",
+   "dir": 180
+  },
+  {
+   "label": "Pneumonia signs",
+   "dir": 240
+  },
+  {
+   "label": "Unwell child",
+   "dir": 300
+  }
+ ]
+}

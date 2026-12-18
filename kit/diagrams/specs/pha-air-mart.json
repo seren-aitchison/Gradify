@@ -1,0 +1,40 @@
+{
+ "id": "pha-air-mart",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Asthma in adults",
+ "title": "Asthma treatment from 12 years (NG245)",
+ "caption": "SABA alone, without an inhaled corticosteroid, is no longer recommended.",
+ "alt": "A chain: as-needed low-dose ICS/formoterol (AIR); low-dose MART (if highly symptomatic or with severe exacerbations); moderate-dose MART; still uncontrolled: check FeNO and eosinophils and refer for specialist care such as biologics.",
+ "description": [
+  "AIR.",
+  "Low-dose MART.",
+  "Moderate-dose MART.",
+  "Specialist."
+ ],
+ "terms": [
+  "AIR therapy",
+  "low-dose MART",
+  "moderate-dose MART",
+  "biologics"
+ ],
+ "kind": "chain",
+ "end": "check adherence and technique before each step",
+ "steps": [
+  {
+   "label": "AIR",
+   "note": "ICS/formoterol as needed"
+  },
+  {
+   "label": "Low-dose MART"
+  },
+  {
+   "label": "Moderate-dose MART"
+  },
+  {
+   "label": "Refer",
+   "note": "FeNO, eosinophils"
+  }
+ ]
+}

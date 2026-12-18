@@ -56,5 +56,12 @@
    "note": "raised PaCO₂ or needs ventilation",
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Acute exacerbations",
+   "unit": "u08"
+  }
  ]
 }

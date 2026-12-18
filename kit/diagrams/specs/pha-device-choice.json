@@ -1,0 +1,51 @@
+{
+ "id": "pha-device-choice",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Inhaler devices and technique",
+ "title": "Choosing an inhaler device",
+ "caption": "pMDIs have a much larger carbon footprint than DPIs.",
+ "alt": "Device choice in the centre with five factors: inspiratory flow; coordination; dexterity; one device type for all inhalers; carbon footprint. Prescribe by brand: devices aren't interchangeable.",
+ "description": [
+  "Inspiratory flow.",
+  "Coordination.",
+  "Dexterity.",
+  "One device type.",
+  "Carbon."
+ ],
+ "terms": [
+  "inspiratory flow",
+  "coordination",
+  "dexterity",
+  "Prescribe inhalers by brand",
+  "carbon footprint"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Which device?"
+ },
+ "arms": [
+  {
+   "label": "Inspiratory flow",
+   "dir": 0
+  },
+  {
+   "label": "Coordination",
+   "dir": 72
+  },
+  {
+   "label": "Dexterity",
+   "dir": 144
+  },
+  {
+   "label": "Same type for all",
+   "dir": 216
+  },
+  {
+   "label": "Carbon footprint",
+   "dir": 288
+  }
+ ]
+}

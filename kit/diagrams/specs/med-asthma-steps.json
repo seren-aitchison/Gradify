@@ -43,5 +43,12 @@
    "label": "Specialist",
    "note": "biologics"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Asthma in adults",
+   "unit": "u08"
+  }
  ]
 }

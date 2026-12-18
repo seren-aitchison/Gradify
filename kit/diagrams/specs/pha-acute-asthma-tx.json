@@ -1,0 +1,43 @@
+{
+ "id": "pha-acute-asthma-tx",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Acute exacerbations",
+ "title": "Treating acute asthma",
+ "caption": "Follow up within 2 working days.",
+ "alt": "A chain: salbutamol via spacer (repeated) or nebulised; oxygen to target saturations; oral prednisolone for at least 5 days; ipratropium for severe attacks in hospital; follow up within 2 working days (cause, technique, adherence, action plan).",
+ "description": [
+  "Salbutamol.",
+  "Oxygen.",
+  "Prednisolone ≥ 5 days.",
+  "Ipratropium if severe.",
+  "Follow-up."
+ ],
+ "terms": [
+  "salbutamol via a spacer",
+  "oral prednisolone for at least 5 days",
+  "ipratropium",
+  "within 2 working days"
+ ],
+ "kind": "chain",
+ "end": "follow up within 2 working days",
+ "steps": [
+  {
+   "label": "Salbutamol",
+   "note": "spacer or neb"
+  },
+  {
+   "label": "Oxygen",
+   "note": "to target"
+  },
+  {
+   "label": "Prednisolone",
+   "note": "≥ 5 days"
+  },
+  {
+   "label": "Ipratropium",
+   "note": "if severe"
+  }
+ ]
+}

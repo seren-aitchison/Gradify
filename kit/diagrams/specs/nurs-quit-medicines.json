@@ -69,5 +69,12 @@
    "cs": 5,
    "colour": "muted"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Smoking cessation",
+   "unit": "u08"
+  }
  ]
 }

@@ -1,0 +1,51 @@
+{
+ "id": "pha-theophylline-levels",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Bronchodilators",
+ "title": "What moves theophylline levels",
+ "caption": "Narrow therapeutic index: monitor levels and toxicity.",
+ "alt": "Two columns. Levels up: ciprofloxacin, clarithromycin (CYP1A2 inhibition); stopping smoking. Levels down: smoking (CYP1A2 induction).",
+ "description": [
+  "Up: ciprofloxacin, clarithromycin, quitting.",
+  "Down: smoking."
+ ],
+ "terms": [
+  "ciprofloxacin and clarithromycin raise levels",
+  "smoking lowers them",
+  "CYP1A2"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Level ↑ (toxicity)",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Level ↓",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ciprofloxacin, clarithromycin; stopping smoking",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Smoking",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  }
+ ]
+}

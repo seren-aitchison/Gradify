@@ -1,0 +1,53 @@
+{
+ "id": "pha-poor-control",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Asthma in adults",
+ "title": "Signs of poor asthma control, and what to check",
+ "caption": "More than 12 reliever inhalers a year is linked to asthma deaths.",
+ "alt": "Signs: more reliever use than usual; night waking; limited activity; exacerbations needing oral steroids. Before stepping up check: adherence; inhaler technique; triggers; smoking; other conditions.",
+ "description": [
+  "Reliever use ↑.",
+  "Night waking.",
+  "Check technique, adherence."
+ ],
+ "terms": [
+  "night waking",
+  "more than 12 reliever inhalers a year",
+  "National Review of Asthma Deaths",
+  "inhaler technique"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "narrowGrid": true,
+ "narrowRowH": 120,
+ "blocks": [
+  {
+   "label": "Warning signs",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Check first",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Reliever use ↑ · night waking · limited activity · oral steroids · >12 relievers/year",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Adherence · technique · triggers · smoking · other conditions",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  }
+ ]
+}

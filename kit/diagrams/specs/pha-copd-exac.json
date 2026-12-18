@@ -1,0 +1,48 @@
+{
+ "id": "pha-copd-exac",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u08",
+ "lesson": "Acute exacerbations",
+ "title": "COPD exacerbations",
+ "caption": "Some people keep a rescue pack and tell their clinician when they start it.",
+ "alt": "Three parts. Prednisolone: oral, 5 days. Antibiotics: when sputum is purulent or there are signs of infection (NICE NG114). Oxygen: lower target 88 to 92% in people at risk of hypercapnia.",
+ "description": [
+  "Prednisolone 5 days.",
+  "Antibiotic if purulent.",
+  "O₂ target 88–92%."
+ ],
+ "terms": [
+  "oral prednisolone for 5 days",
+  "purulent",
+  "88 to 92%",
+  "rescue pack"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Prednisolone",
+   "note": "5 days",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Antibiotic",
+   "note": "if purulent sputum",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Oxygen",
+   "note": "target 88–92%",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

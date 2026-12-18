@@ -31,5 +31,12 @@
    "outcome": "LAMA + LABA",
    "tone": "good"
   }
- }
+ },
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Chronic obstructive pulmonary disease",
+   "unit": "u08"
+  }
+ ]
 }
