@@ -1,0 +1,78 @@
+{
+ "id": "vet-pituitary-disease",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "The hypothalamus and pituitary",
+ "title": "Pituitary disease in animals",
+ "caption": "Feline acromegaly often presents as diabetes needing high insulin doses.",
+ "alt": "Four diseases. Pituitary-dependent hyperadrenocorticism in dogs: excess ACTH, bilateral adrenal enlargement. Feline acromegaly: growth hormone adenoma, insulin resistance. Central diabetes insipidus: no ADH, dilute urine. Pituitary dwarfism in German Shepherds (LHX3).",
+ "description": [
+  "PDH: ACTH.",
+  "Acromegaly: GH.",
+  "Central DI: ADH.",
+  "Dwarfism: LHX3."
+ ],
+ "terms": [
+  "Pituitary-dependent hyperadrenocorticism",
+  "Feline acromegaly",
+  "Central diabetes insipidus",
+  "Pituitary dwarfism"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "PDH (dog)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Excess ACTH; both adrenals large",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Acromegaly (cat)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Excess GH; insulin resistance",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Central DI",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "No ADH: dilute urine, thirst",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Dwarfism (GSD)",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "LHX3 mutation",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

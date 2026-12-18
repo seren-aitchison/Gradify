@@ -1,0 +1,41 @@
+{
+ "id": "vet-parturition-trigger",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Pregnancy, parturition and lactation",
+ "title": "The fetus starts birth (ruminants)",
+ "caption": "Stage 1 dilation, stage 2 expulsion of the fetus, stage 3 membranes.",
+ "alt": "A chain: the fetal hypothalamic–pituitary–adrenal axis matures; fetal cortisol rises; the placenta converts progesterone to oestrogen and releases PGF2α; PGF2α causes luteolysis and contractions; fetal pressure on the cervix releases oxytocin (Ferguson reflex).",
+ "description": [
+  "Fetal HPA axis.",
+  "Fetal cortisol.",
+  "Oestrogen, PGF2α.",
+  "Oxytocin."
+ ],
+ "terms": [
+  "fetal hypothalamic–pituitary–adrenal axis",
+  "cortisol",
+  "PGF2α",
+  "relaxin",
+  "Ferguson reflex"
+ ],
+ "kind": "chain",
+ "end": "oxytocin: Ferguson reflex",
+ "steps": [
+  {
+   "label": "Fetal HPA axis matures"
+  },
+  {
+   "label": "Fetal cortisol ↑"
+  },
+  {
+   "label": "Progesterone → oestrogen",
+   "note": "PGF2α released"
+  },
+  {
+   "label": "Contractions",
+   "note": "relaxin softens cervix"
+  }
+ ]
+}

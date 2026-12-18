@@ -1,0 +1,65 @@
+{
+ "id": "vet-progesterone-source",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Pregnancy, parturition and lactation",
+ "title": "Where pregnancy progesterone comes from",
+ "caption": "Where the CL is the only source, removing it ends pregnancy.",
+ "alt": "Three patterns. Bitch, goat, sow: corpus luteum throughout. Ewe: CL early, then the placenta from about 50 days (partly in the cow). Mare: endometrial cups make eCG from about day 35–40, supporting extra corpora lutea before the placenta takes over.",
+ "description": [
+  "Bitch, goat, sow: CL.",
+  "Ewe: placenta from 50 days.",
+  "Mare: eCG."
+ ],
+ "terms": [
+  "corpus luteum throughout",
+  "about 50 days",
+  "endometrial cups",
+  "eCG"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Bitch, goat, sow",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "CL throughout",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ewe (cow partly)",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "CL, then placenta from ~50 days",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Mare",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Endometrial cups: eCG, extra CLs",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  }
+ ]
+}

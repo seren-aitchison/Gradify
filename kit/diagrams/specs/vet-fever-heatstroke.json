@@ -1,0 +1,70 @@
+{
+ "id": "vet-fever-heatstroke",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Thermoregulation",
+ "title": "Fever is not heatstroke",
+ "caption": "Antipyretics do not help hyperthermia; active cooling does.",
+ "alt": "Two columns. Fever: pyrogens (IL-1, IL-6, TNF) make PGE2, which raises the set point; the animal feels cold and shivers; NSAIDs lower it. Hyperthermia: set point normal; heat gain overwhelms loss (heatstroke, exercise, malignant hyperthermia); cool actively.",
+ "description": [
+  "Fever: set point raised.",
+  "Hyperthermia: set point normal.",
+  "NSAIDs vs cooling."
+ ],
+ "terms": [
+  "fever",
+  "prostaglandin E2",
+  "set point",
+  "hyperthermia",
+  "active cooling"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 62,
+ "narrowGrid": true,
+ "narrowRowH": 74,
+ "blocks": [
+  {
+   "label": "Fever",
+   "note": "pyrogens → PGE2",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Hyperthermia",
+   "note": "heatstroke, exercise",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Set point raised",
+   "note": "feels cold, shivers",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Set point normal",
+   "note": "heat gain > loss",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "NSAIDs help",
+   "col": 0,
+   "row": 2,
+   "colour": "good"
+  },
+  {
+   "label": "Active cooling; NSAIDs don't help",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  }
+ ]
+}

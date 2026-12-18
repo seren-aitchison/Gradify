@@ -1,0 +1,44 @@
+{
+ "id": "vet-monogastric-digestion",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Monogastric and hindgut digestion",
+ "title": "Enzymatic digestion, stage by stage",
+ "caption": "Dogs and cats have little salivary amylase.",
+ "alt": "A chain: stomach (HCl, pepsin); pancreas (bicarbonate, amylase, lipase, trypsin and chymotrypsin activated in the duodenum); liver (bile salts emulsify fat, form micelles); brush border (disaccharidases, peptidases; sodium-linked absorption).",
+ "description": [
+  "Stomach: pepsin.",
+  "Pancreas: enzymes.",
+  "Bile salts.",
+  "Brush border."
+ ],
+ "terms": [
+  "pepsin",
+  "amylase",
+  "lipase",
+  "Bile salts",
+  "Brush border",
+  "sodium-linked transport"
+ ],
+ "kind": "chain",
+ "end": "absorption: Na⁺-linked sugars and amino acids",
+ "steps": [
+  {
+   "label": "Stomach",
+   "note": "HCl, pepsin"
+  },
+  {
+   "label": "Pancreas",
+   "note": "amylase, lipase, proteases"
+  },
+  {
+   "label": "Bile salts",
+   "note": "emulsify, micelles"
+  },
+  {
+   "label": "Brush border",
+   "note": "disaccharidases, peptidases"
+  }
+ ]
+}

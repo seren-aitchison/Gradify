@@ -1,0 +1,53 @@
+{
+ "id": "vet-adrenal-zones",
+ "renderer": "layers",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Thyroid, adrenal and endocrine pancreas",
+ "title": "Layers of the adrenal gland",
+ "caption": "Addison's: lose aldosterone (low Na:K) and cortisol.",
+ "alt": "From outside in: zona glomerulosa (aldosterone); zona fasciculata (cortisol); zona reticularis (sex steroids); medulla (adrenaline and noradrenaline).",
+ "description": [
+  "Glomerulosa: aldosterone.",
+  "Fasciculata: cortisol.",
+  "Reticularis: sex steroids.",
+  "Medulla: adrenaline."
+ ],
+ "terms": [
+  "Zona glomerulosa",
+  "Zona fasciculata",
+  "Zona reticularis",
+  "Medulla"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "outside → inside",
+ "expect": [
+  "Zona glomerulosa",
+  "Zona fasciculata",
+  "Zona reticularis",
+  "Medulla"
+ ],
+ "items": [
+  {
+   "label": "Zona glomerulosa",
+   "detail": "aldosterone",
+   "colour": "a1"
+  },
+  {
+   "label": "Zona fasciculata",
+   "detail": "cortisol (ACTH)",
+   "colour": "a3"
+  },
+  {
+   "label": "Zona reticularis",
+   "detail": "sex steroids",
+   "colour": "a4"
+  },
+  {
+   "label": "Medulla",
+   "detail": "adrenaline, noradrenaline",
+   "colour": "a5"
+  }
+ ]
+}

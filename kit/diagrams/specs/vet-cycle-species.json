@@ -1,0 +1,106 @@
+{
+ "id": "vet-cycle-species",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Reproductive cycles in domestic species",
+ "title": "Cycles of the domestic species",
+ "caption": "Cats, rabbits, ferrets and camelids are induced ovulators.",
+ "alt": "Six species. Cow: all year, 21 days. Ewe: short-day breeder, 17 days. Mare: long-day breeder, 21 days, oestrus 5–7 days. Sow: all year, 21 days, oestrus within a week of weaning. Bitch: monoestrous, one or two cycles a year. Queen: long-day, induced ovulator.",
+ "description": [
+  "Cow 21 d.",
+  "Ewe 17 d, short-day.",
+  "Mare 21 d, long-day.",
+  "Sow 21 d.",
+  "Bitch monoestrous.",
+  "Queen induced."
+ ],
+ "terms": [
+  "21 days",
+  "short-day breeder",
+  "long-day breeder",
+  "17 days",
+  "monoestrous",
+  "induced (reflex) ovulator"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cow",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "All year; 21 days",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ewe",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Short-day breeder; 17 days",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Mare",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Long-day breeder; 21 days",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sow",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "All year; 21 days",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Bitch",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Monoestrous; 1–2 cycles a year",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Queen",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Long-day; induced ovulator",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

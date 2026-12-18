@@ -1,0 +1,48 @@
+{
+ "id": "vet-oestrous-cycle",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Reproductive cycles in domestic species",
+ "title": "The oestrous cycle",
+ "caption": "Pregnancy blocks luteolysis: maternal recognition of pregnancy.",
+ "alt": "A cycle: FSH grows follicles, which secrete oestrogen; high oestrogen switches to positive feedback and triggers the LH surge and ovulation; the corpus luteum secretes progesterone; in the non-pregnant cow, ewe, mare and sow, PGF2α from the uterus destroys the CL.",
+ "description": [
+  "FSH: follicles.",
+  "Oestrogen, LH surge.",
+  "CL: progesterone.",
+  "PGF2α: luteolysis."
+ ],
+ "terms": [
+  "FSH",
+  "LH surge",
+  "corpus luteum",
+  "progesterone",
+  "PGF2α",
+  "Luteolysis"
+ ],
+ "kind": "cycle",
+ "end": "",
+ "steps": [
+  {
+   "label": "FSH",
+   "note": "follicles grow"
+  },
+  {
+   "label": "Oestrogen",
+   "note": "oestrus"
+  },
+  {
+   "label": "LH surge",
+   "note": "ovulation"
+  },
+  {
+   "label": "Corpus luteum",
+   "note": "progesterone"
+  },
+  {
+   "label": "PGF2α",
+   "note": "luteolysis"
+  }
+ ]
+}

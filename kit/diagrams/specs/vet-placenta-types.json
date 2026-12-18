@@ -1,0 +1,67 @@
+{
+ "id": "vet-placenta-types",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Pregnancy, parturition and lactation",
+ "title": "Placental types and antibody transfer",
+ "caption": "Epitheliochorial placentas pass no IgG: the newborn depends on colostrum.",
+ "alt": "Three types. Diffuse, epitheliochorial (mare, sow): six layers, no antibody transfer. Cotyledonary, synepitheliochorial (cow, ewe, goat): cotyledons on caruncles form placentomes; no antibody transfer. Zonary, endotheliochorial (bitch, queen): a band; a small proportion of antibody crosses.",
+ "description": [
+  "Diffuse: mare, sow.",
+  "Cotyledonary: ruminants.",
+  "Zonary: bitch, queen."
+ ],
+ "terms": [
+  "epitheliochorial",
+  "Cotyledonary",
+  "caruncles",
+  "placentomes",
+  "Zonary",
+  "endotheliochorial"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Diffuse, epitheliochorial",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Mare, sow: no IgG crosses",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Cotyledonary, synepitheliochorial",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Cow, ewe, goat: placentomes",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Zonary, endotheliochorial",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Bitch, queen: a little IgG crosses",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  }
+ ]
+}

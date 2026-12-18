@@ -1,0 +1,65 @@
+{
+ "id": "vet-mrp",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Reproductive cycles in domestic species",
+ "title": "How pregnancy stops luteolysis",
+ "caption": "Each species has its own maternal recognition signal.",
+ "alt": "Three signals: ruminants, interferon-tau from the conceptus; pig, oestrogens from the conceptus; mare, migration of the conceptus around the uterus.",
+ "description": [
+  "Ruminant: interferon-tau.",
+  "Pig: oestrogens.",
+  "Mare: migration."
+ ],
+ "terms": [
+  "maternal recognition of pregnancy",
+  "interferon-tau",
+  "oestrogens",
+  "migration"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Ruminant",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Interferon-tau",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Pig",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Conceptus oestrogens",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Mare",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Conceptus migrates around the uterus",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  }
+ ]
+}

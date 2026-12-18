@@ -1,0 +1,79 @@
+{
+ "id": "vet-ans-species",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "The autonomic nervous system",
+ "title": "Autonomic quirks by species",
+ "caption": "Doses of α2-agonists differ greatly between species.",
+ "alt": "Four differences. Ruminants are much more sensitive to xylazine than horses. Many rabbits make atropinesterase, so glycopyrronium is used. Horse sweating is driven by adrenaline on β2 receptors. Ruminant forestomachs depend on vagal reflexes: vagal indigestion.",
+ "description": [
+  "Ruminants: xylazine-sensitive.",
+  "Rabbits: atropinesterase.",
+  "Horse: β2 sweating.",
+  "Ruminant: vagal indigestion."
+ ],
+ "terms": [
+  "xylazine",
+  "atropinesterase",
+  "glycopyrronium",
+  "β2 receptors",
+  "vagal indigestion"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Ruminants",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Very sensitive to xylazine",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Rabbits",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Atropinesterase: use glycopyrronium",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Horse",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sweats via adrenaline on β2",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cattle",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Vagal damage: vagal indigestion",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

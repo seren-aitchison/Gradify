@@ -30,6 +30,11 @@
    "course": "medicine",
    "lesson": "Myasthenia gravis and muscle disease",
    "unit": "u07"
+  },
+  {
+   "course": "veterinary",
+   "lesson": "The neuromuscular junction and muscle contraction",
+   "unit": "u02"
   }
  ]
 }

@@ -1,0 +1,106 @@
+{
+ "id": "vet-pituitary-axes",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "The hypothalamus and pituitary",
+ "title": "Hypothalamic and pituitary hormones",
+ "caption": "Most axes are governed by negative feedback.",
+ "alt": "Six axes: TRH → TSH → thyroxine; CRH → ACTH → cortisol; GnRH → FSH, LH → gonads; GHRH → growth hormone → IGF-1; prolactin (held down by dopamine) → lactation; posterior: ADH → kidney, oxytocin → uterus and milk let-down.",
+ "description": [
+  "TRH, TSH.",
+  "CRH, ACTH.",
+  "GnRH, FSH, LH.",
+  "GH.",
+  "Prolactin.",
+  "ADH, oxytocin."
+ ],
+ "terms": [
+  "TSH",
+  "ACTH",
+  "GnRH",
+  "growth hormone",
+  "Prolactin",
+  "oxytocin"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "TRH → TSH",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Thyroxine",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "CRH → ACTH",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cortisol",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "GnRH → FSH, LH",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Gonads, ovulation",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "GHRH → GH",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "IGF-1",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Prolactin (dopamine ↓)",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Lactation",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Posterior: ADH, oxytocin",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Water; uterus, let-down",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

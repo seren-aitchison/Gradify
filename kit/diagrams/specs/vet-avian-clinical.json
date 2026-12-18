@@ -1,0 +1,49 @@
+{
+ "id": "vet-avian-clinical",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Avian respiration",
+ "title": "Clinical consequences of the bird lung",
+ "caption": "Holding a bird so the keel cannot move stops it breathing.",
+ "alt": "Efficient avian gas exchange in the centre with four consequences: airborne toxins absorbed fast (PTFE fumes); inhalant anaesthetic depth changes quickly; air sacculitis clears slowly (Mycoplasma, Aspergillus); respiratory viruses spread (avian influenza, notifiable).",
+ "description": [
+  "PTFE fumes.",
+  "Anaesthesia.",
+  "Air sacculitis.",
+  "Avian influenza."
+ ],
+ "terms": [
+  "PTFE",
+  "Inhalant anaesthesia",
+  "Air sacculitis",
+  "Avian influenza"
+ ],
+ "count": 5,
+ "inward": false,
+ "centre": {
+  "label": "Bird lung"
+ },
+ "arms": [
+  {
+   "label": "PTFE fumes",
+   "note": "kill in minutes",
+   "dir": 45
+  },
+  {
+   "label": "Inhalant anaesthesia",
+   "note": "depth changes fast",
+   "dir": 135
+  },
+  {
+   "label": "Air sacculitis",
+   "note": "slow to clear",
+   "dir": 225
+  },
+  {
+   "label": "Avian influenza",
+   "note": "notifiable",
+   "dir": 315
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "vet-blood-groups",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Blood: cells, clotting and blood groups in animals",
+ "title": "Blood groups that matter",
+ "caption": "Every cat must be typed before transfusion.",
+ "alt": "Three species. Cat: AB system; type B cats have strong anti-A antibodies, so one mismatched transfusion can kill. Dog: DEA 1 is most antigenic; no natural antibodies, but the first transfusion sensitises. Horse: neonatal isoerythrolysis when a sensitised mare's colostrum attacks the foal's Aa or Qa red cells.",
+ "description": [
+  "Cat: type B has anti-A.",
+  "Dog: DEA 1 sensitises.",
+  "Horse: neonatal isoerythrolysis."
+ ],
+ "terms": [
+  "type B",
+  "anti-A",
+  "DEA 1",
+  "neonatal isoerythrolysis",
+  "Aa or Qa"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cat (A, B, AB)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Type B: strong anti-A, fatal reaction",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dog (DEA)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "DEA 1: first transfusion sensitises",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Horse (Aa, Qa)",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Neonatal isoerythrolysis after suckling",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

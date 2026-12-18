@@ -1,0 +1,79 @@
+{
+ "id": "vet-excitability-changes",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Membrane potentials and nerve conduction",
+ "title": "Drugs, toxins and electrolytes at the membrane",
+ "caption": "Hypocalcaemia makes nerves more excitable: eclampsia in the nursing bitch.",
+ "alt": "Four effects. Local anaesthetics block sodium channels from inside. Tetrodotoxin blocks them from outside (paralysis). Hyperkalaemia partly depolarises the membrane, inactivating sodium channels, so cells are less excitable (bradycardia, arrhythmia; the blocked male cat). Hypocalcaemia lowers the threshold: twitching and tetany.",
+ "description": [
+  "Local anaesthetic: Na⁺ block.",
+  "TTX: Na⁺ block.",
+  "Hyperkalaemia: less excitable.",
+  "Hypocalcaemia: more excitable."
+ ],
+ "terms": [
+  "Local anaesthetics",
+  "Tetrodotoxin",
+  "Hyperkalaemia",
+  "Hypocalcaemia",
+  "eclampsia"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Local anaesthetic",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Blocks Na⁺ channels from inside",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Tetrodotoxin",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Blocks Na⁺ channels from outside",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Hyperkalaemia",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Less excitable: slow heart, arrhythmia",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hypocalcaemia",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "More excitable: tetany, eclampsia",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

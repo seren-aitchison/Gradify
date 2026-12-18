@@ -1,0 +1,41 @@
+{
+ "id": "vet-nmj-steps",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "The neuromuscular junction and muscle contraction",
+ "title": "Neuromuscular transmission",
+ "caption": "Acetylcholinesterase ends the signal within milliseconds.",
+ "alt": "A chain: action potential at the motor terminal opens voltage-gated calcium channels; calcium triggers release of acetylcholine; ACh binds nicotinic receptors on the end-plate; the end-plate potential triggers a muscle action potential; acetylcholinesterase breaks ACh down.",
+ "description": [
+  "Ca²⁺ in.",
+  "ACh released.",
+  "Nicotinic receptors.",
+  "Muscle AP.",
+  "ACh broken down."
+ ],
+ "terms": [
+  "voltage-gated calcium channels",
+  "acetylcholine",
+  "nicotinic receptors",
+  "Acetylcholinesterase"
+ ],
+ "kind": "chain",
+ "end": "acetylcholinesterase ends it",
+ "steps": [
+  {
+   "label": "Ca²⁺ channels open",
+   "note": "nerve terminal"
+  },
+  {
+   "label": "ACh released"
+  },
+  {
+   "label": "Nicotinic receptors",
+   "note": "end-plate"
+  },
+  {
+   "label": "Muscle action potential"
+  }
+ ]
+}

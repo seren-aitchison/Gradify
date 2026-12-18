@@ -1,0 +1,70 @@
+{
+ "id": "vet-haemostasis",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Blood: cells, clotting and blood groups in animals",
+ "title": "Primary and secondary haemostasis",
+ "caption": "The pattern of bleeding points to the defect.",
+ "alt": "Three stages. Primary: vessel constricts; platelets adhere via von Willebrand factor; defects give mucosal bleeding and petechiae. Secondary: the cascade makes thrombin, which turns fibrinogen into fibrin; defects give cavity, joint and haematoma bleeding. Fibrinolysis: plasmin dissolves the clot.",
+ "description": [
+  "Primary: platelet plug.",
+  "Secondary: fibrin.",
+  "Fibrinolysis: plasmin."
+ ],
+ "terms": [
+  "Primary haemostasis",
+  "von Willebrand factor",
+  "petechiae",
+  "Secondary haemostasis",
+  "fibrin",
+  "Fibrinolysis"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 62,
+ "narrowGrid": true,
+ "narrowRowH": 74,
+ "blocks": [
+  {
+   "label": "Primary",
+   "note": "platelets + vWF → plug",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Defect: petechiae, mucosal bleeding",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Secondary",
+   "note": "thrombin: fibrinogen → fibrin",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Defect: cavities, joints, haematomas",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Fibrinolysis",
+   "note": "plasmin dissolves",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Clot removed",
+   "col": 1,
+   "row": 2,
+   "colour": "muted"
+  }
+ ]
+}

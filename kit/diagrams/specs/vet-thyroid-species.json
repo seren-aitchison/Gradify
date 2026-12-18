@@ -1,0 +1,40 @@
+{
+ "id": "vet-thyroid-species",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Thyroid, adrenal and endocrine pancreas",
+ "title": "Thyroid disease: dog against cat",
+ "caption": "Iodine deficiency causes goitre in newborn lambs, kids and calves.",
+ "alt": "Two common diseases. Hypothyroidism in dogs: immune-mediated destruction; lethargy, weight gain, cold intolerance, coat changes. Hyperthyroidism in older cats: benign hyperplasia or adenoma; weight loss despite appetite, hyperactivity, tachycardia, hypertension.",
+ "description": [
+  "Dog: hypothyroid.",
+  "Cat: hyperthyroid."
+ ],
+ "terms": [
+  "Hypothyroidism",
+  "Hyperthyroidism",
+  "older cats",
+  "goitre"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Dog: hypothyroidism",
+   "note": "lethargy, weight gain, coat changes",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Older cat: hyperthyroidism",
+   "note": "weight loss, tachycardia, hypertension",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

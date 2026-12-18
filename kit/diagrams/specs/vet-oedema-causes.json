@@ -1,0 +1,50 @@
+{
+ "id": "vet-oedema-causes",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Homeostasis and body fluids",
+ "title": "Four routes to oedema",
+ "caption": "Oedema forms when filtration exceeds lymphatic return.",
+ "alt": "Oedema in the centre with four causes: raised venous pressure (right-sided heart failure, ascites in the dog); low plasma albumin (protein-losing enteropathy, liver failure, bottle jaw with Haemonchus or Fasciola); increased capillary permeability (inflammation); blocked lymphatics.",
+ "description": [
+  "Raised venous pressure.",
+  "Low albumin.",
+  "Leaky capillaries.",
+  "Blocked lymphatics."
+ ],
+ "terms": [
+  "Oedema",
+  "raised venous pressure",
+  "low plasma albumin",
+  "bottle jaw",
+  "capillary permeability",
+  "blocked lymphatics"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Oedema"
+ },
+ "arms": [
+  {
+   "label": "Venous pressure ↑",
+   "note": "right heart failure",
+   "dir": 45
+  },
+  {
+   "label": "Albumin ↓",
+   "note": "bottle jaw, PLE",
+   "dir": 135
+  },
+  {
+   "label": "Permeability ↑",
+   "note": "inflammation",
+   "dir": 225
+  },
+  {
+   "label": "Lymph blocked",
+   "dir": 315
+  }
+ ]
+}

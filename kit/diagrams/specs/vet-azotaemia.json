@@ -1,0 +1,65 @@
+{
+ "id": "vet-azotaemia",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Renal function and urine concentration",
+ "title": "Three kinds of azotaemia",
+ "caption": "Urine concentration separates prerenal from renal azotaemia.",
+ "alt": "Three types. Prerenal: reduced perfusion (dehydration, shock), concentrated urine. Renal: loss of functioning nephrons, inadequately concentrated urine. Postrenal: obstruction or rupture of the urinary tract.",
+ "description": [
+  "Prerenal: concentrated.",
+  "Renal: not concentrated.",
+  "Postrenal: obstruction."
+ ],
+ "terms": [
+  "Azotaemia",
+  "Prerenal",
+  "Renal",
+  "Postrenal"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Prerenal",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Low perfusion; urine concentrated",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Renal",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Nephrons lost; urine not concentrated",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Postrenal",
+   "col": 0,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Obstruction or rupture",
+   "col": 1,
+   "row": 2,
+   "colour": "a5"
+  }
+ ]
+}

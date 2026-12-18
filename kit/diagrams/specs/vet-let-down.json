@@ -1,0 +1,54 @@
+{
+ "id": "vet-let-down",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Pregnancy, parturition and lactation",
+ "title": "Milk let-down",
+ "caption": "Fear and pain release adrenaline, which blocks let-down.",
+ "alt": "Three steps: suckling or milking stimulates release of oxytocin; oxytocin contracts the myoepithelial cells around the alveoli; milk is let down. Adrenaline blocks it.",
+ "description": [
+  "Suckling.",
+  "Oxytocin.",
+  "Myoepithelial cells.",
+  "Adrenaline blocks."
+ ],
+ "terms": [
+  "Oxytocin",
+  "myoepithelial cells",
+  "milk let-down",
+  "adrenaline"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Suckling, milking",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Oxytocin",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Myoepithelial cells contract",
+   "note": "milk let-down",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Adrenaline",
+   "note": "blocks it",
+   "col": 3,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

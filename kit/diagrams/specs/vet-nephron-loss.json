@@ -1,0 +1,100 @@
+{
+ "id": "vet-nephron-loss",
+ "renderer": "graph",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Renal function and urine concentration",
+ "title": "Nephron loss and what the tests show",
+ "caption": "Kidney disease is advanced by the time creatinine rises; SDMA may rise earlier.",
+ "alt": "Percentage of nephrons lost on a scale of 0 to 100. Concentrating ability fails at about two-thirds lost; azotaemia appears at about three-quarters lost.",
+ "description": [
+  "Two-thirds: concentrating fails.",
+  "Three-quarters: azotaemia."
+ ],
+ "terms": [
+  "two-thirds of nephrons",
+  "three-quarters",
+  "SDMA"
+ ],
+ "range": {
+  "x": [
+   0,
+   100
+  ],
+  "y": [
+   0,
+   3
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   25,
+   50,
+   67,
+   75,
+   100
+  ],
+  []
+ ],
+ "grid": false,
+ "height": 220,
+ "axisLabels": [
+  "nephrons lost (%)",
+  ""
+ ],
+ "xLabelBelow": true,
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "2",
+   "domain": [
+    67,
+    100
+   ],
+   "colour": "a3",
+   "width": 7,
+   "label": "dilute urine",
+   "labelAt": [
+    40,
+    2
+   ]
+  },
+  {
+   "expr": "1",
+   "domain": [
+    75,
+    100
+   ],
+   "colour": "a2",
+   "width": 7,
+   "label": "azotaemia",
+   "labelAt": [
+    45,
+    1
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "x": 67,
+   "to": 2
+  },
+  {
+   "x": 75,
+   "to": 1
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "2",
+   "x": 80,
+   "between": [
+    1.9,
+    2.1
+   ],
+   "name": "concentrating bar"
+  }
+ ]
+}

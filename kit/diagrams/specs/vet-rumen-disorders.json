@@ -1,0 +1,78 @@
+{
+ "id": "vet-rumen-disorders",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Rumen fermentation and volatile fatty acids",
+ "title": "Fermentation gone wrong",
+ "caption": "Frothy bloat distends the left flank.",
+ "alt": "Three disorders. Frothy bloat: legume pasture makes stable foam, gas cannot be belched. Free-gas bloat: eructation blocked, e.g. oesophageal obstruction. SARA: reduced intake, loose faeces, lameness. Milk fat depression: low fibre or unsaturated fat alters biohydrogenation.",
+ "description": [
+  "Frothy bloat.",
+  "Free-gas bloat.",
+  "SARA.",
+  "Milk fat depression."
+ ],
+ "terms": [
+  "Frothy bloat",
+  "Free-gas bloat",
+  "SARA",
+  "Milk fat depression"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Frothy bloat",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Legume foam traps gas",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Free-gas bloat",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Eructation physically blocked",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "SARA",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Low intake, loose faeces, lameness",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Milk fat depression",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Low fibre; altered biohydrogenation",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "vet-adrenergic-receptors",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "The autonomic nervous system",
+ "title": "The main adrenergic receptors",
+ "caption": "α2-agonists sedate by cutting central noradrenaline release.",
+ "alt": "Four receptors: β1 in the heart raises rate and force; α1 in vessels constricts; β2 in bronchi and some vessels relaxes; α2 presynaptic and central reduces noradrenaline release and sedates.",
+ "description": [
+  "β1: heart.",
+  "α1: constriction.",
+  "β2: relaxation.",
+  "α2: sedation."
+ ],
+ "terms": [
+  "β1",
+  "α1",
+  "β2",
+  "α2"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "β1 (heart)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "↑ rate and force",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "α1 (vessels)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Constriction",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "β2 (bronchi)",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Relaxation; horse sweating",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "α2 (central)",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "↓ noradrenaline release, sedation",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

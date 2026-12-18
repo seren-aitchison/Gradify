@@ -1,0 +1,47 @@
+{
+ "id": "vet-conduction",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "The cardiac cycle",
+ "title": "The conduction system",
+ "caption": "The AV node delays the impulse so the atria finish first.",
+ "alt": "A chain: sinoatrial node (pacemaker, right atrium); atria; atrioventricular node (delay); bundle of His and bundle branches; Purkinje fibres excite the ventricles from apex to base. On the ECG: P wave, QRS complex, T wave.",
+ "description": [
+  "SA node.",
+  "Atria: P wave.",
+  "AV node delay.",
+  "His, Purkinje: QRS."
+ ],
+ "terms": [
+  "sinoatrial (SA) node",
+  "atrioventricular (AV) node",
+  "bundle of His",
+  "Purkinje fibres",
+  "P wave",
+  "QRS complex"
+ ],
+ "kind": "chain",
+ "end": "ventricles contract; T wave = repolarisation",
+ "steps": [
+  {
+   "label": "SA node",
+   "note": "pacemaker"
+  },
+  {
+   "label": "Atria",
+   "note": "P wave"
+  },
+  {
+   "label": "AV node",
+   "note": "delay"
+  },
+  {
+   "label": "Bundle of His"
+  },
+  {
+   "label": "Purkinje fibres",
+   "note": "QRS"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "vet-ans-divisions",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "The autonomic nervous system",
+ "title": "Sympathetic and parasympathetic compared",
+ "caption": "In both divisions the ganglionic synapse is ACh on nicotinic receptors.",
+ "alt": "Two columns. Sympathetic: thoracolumbar outflow; ganglia in the paravertebral chain; long postganglionic fibres; noradrenaline on α and β receptors; fight or flight. Parasympathetic: craniosacral outflow (cranial nerves III, VII, IX, X and sacral); ganglia near the organ; short postganglionic fibres; ACh on muscarinic receptors; rest and digest.",
+ "description": [
+  "Thoracolumbar vs craniosacral.",
+  "Noradrenaline vs ACh.",
+  "α, β vs muscarinic.",
+  "Fight or flight vs rest and digest."
+ ],
+ "terms": [
+  "thoracolumbar",
+  "craniosacral",
+  "noradrenaline",
+  "muscarinic receptors",
+  "fight or flight",
+  "rest and digest"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 58,
+ "narrowGrid": true,
+ "narrowRowH": 70,
+ "blocks": [
+  {
+   "label": "Sympathetic",
+   "note": "thoracolumbar",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Parasympathetic",
+   "note": "craniosacral: III, VII, IX, X, sacral",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Ganglia in the chain",
+   "note": "long postganglionic",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Ganglia at the organ",
+   "note": "short postganglionic",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Noradrenaline",
+   "note": "α and β receptors",
+   "col": 0,
+   "row": 2,
+   "colour": "a2"
+  },
+  {
+   "label": "Acetylcholine",
+   "note": "muscarinic receptors",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fight or flight",
+   "col": 0,
+   "row": 3,
+   "colour": "a2"
+  },
+  {
+   "label": "Rest and digest",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  }
+ ]
+}

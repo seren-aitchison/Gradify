@@ -1,0 +1,79 @@
+{
+ "id": "vet-air-sacs",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Avian respiration",
+ "title": "The nine air sacs of a chicken",
+ "caption": "Air sacs are bellows, with few vessels: no significant gas exchange.",
+ "alt": "Nine sacs. Cranial group: paired cervical, single clavicular, paired cranial thoracic. Caudal group: paired caudal thoracic, paired abdominal. They extend into pneumatic bones. The lung is small, rigid and fixed to the ribs.",
+ "description": [
+  "Cranial: cervical, clavicular, cranial thoracic.",
+  "Caudal: caudal thoracic, abdominal.",
+  "Lung fixed."
+ ],
+ "terms": [
+  "nine",
+  "air sacs",
+  "cervical",
+  "clavicular",
+  "abdominal",
+  "pneumatic bones"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 56,
+ "narrowGrid": true,
+ "narrowRowH": 62,
+ "blocks": [
+  {
+   "label": "Cranial sacs",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Caudal sacs",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Cervical ×2",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Caudal thoracic ×2",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Clavicular ×1",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Abdominal ×2",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Cranial thoracic ×2",
+   "col": 0,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "Lung: rigid, fixed to ribs",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  }
+ ]
+}

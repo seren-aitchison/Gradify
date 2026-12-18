@@ -1,0 +1,75 @@
+{
+ "id": "vet-fluid-compartments",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Homeostasis and body fluids",
+ "title": "Where the body's water is",
+ "caption": "Neonates hold more water (70–80%); fat animals hold less.",
+ "alt": "Total body water is about 60% of body weight. Two-thirds is intracellular fluid (about 40%); one-third is extracellular fluid (about 20%), split into interstitial fluid (about 15%) and plasma (about 5%). In herbivores the rumen or equine colon adds a large transcellular reservoir.",
+ "description": [
+  "Total water 60%.",
+  "ICF 40%.",
+  "ECF 20%.",
+  "Interstitial 15%, plasma 5%."
+ ],
+ "terms": [
+  "60%",
+  "intracellular fluid",
+  "extracellular fluid",
+  "interstitial fluid",
+  "plasma",
+  "transcellular"
+ ],
+ "cols": 4,
+ "rows": 3,
+ "cover": true,
+ "rowH": 64,
+ "blocks": [
+  {
+   "label": "Total body water",
+   "note": "≈ 60% of body weight",
+   "col": 0,
+   "row": 0,
+   "cs": 4,
+   "colour": "a1"
+  },
+  {
+   "label": "ICF",
+   "note": "≈ 40%: K⁺, phosphate, protein",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "ECF",
+   "note": "≈ 20%: Na⁺, Cl⁻",
+   "col": 2,
+   "row": 1,
+   "cs": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cells",
+   "col": 0,
+   "row": 2,
+   "cs": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Interstitial",
+   "note": "≈ 15%",
+   "col": 2,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Plasma",
+   "note": "≈ 5%",
+   "col": 3,
+   "row": 2,
+   "colour": "a2"
+  }
+ ]
+}

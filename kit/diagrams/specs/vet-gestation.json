@@ -1,0 +1,151 @@
+{
+ "id": "vet-gestation",
+ "renderer": "graph",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Pregnancy, parturition and lactation",
+ "title": "Gestation lengths",
+ "caption": "The sow's is \"three months, three weeks and three days\".",
+ "alt": "Approximate gestation in days: bitch about 63 (from ovulation); queen 63–65; sow about 114; ewe about 147; goat about 150; cow about 283; mare about 340, with wide variation.",
+ "description": [
+  "Bitch 63.",
+  "Sow 114.",
+  "Ewe 147.",
+  "Cow 283.",
+  "Mare 340."
+ ],
+ "terms": [
+  "63 days",
+  "114 days",
+  "147 days",
+  "283 days",
+  "340 days"
+ ],
+ "range": {
+  "x": [
+   0,
+   360
+  ],
+  "y": [
+   0,
+   7
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   63,
+   114,
+   147,
+   283,
+   340
+  ],
+  []
+ ],
+ "grid": false,
+ "height": 280,
+ "axisLabels": [
+  "days of gestation",
+  ""
+ ],
+ "xLabelBelow": true,
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "6",
+   "domain": [
+    0,
+    63
+   ],
+   "colour": "a1",
+   "width": 8,
+   "label": "bitch, queen",
+   "labelAt": [
+    120,
+    6
+   ]
+  },
+  {
+   "expr": "5",
+   "domain": [
+    0,
+    114
+   ],
+   "colour": "a5",
+   "width": 8,
+   "label": "sow",
+   "labelAt": [
+    150,
+    5
+   ]
+  },
+  {
+   "expr": "4",
+   "domain": [
+    0,
+    147
+   ],
+   "colour": "a4",
+   "width": 8,
+   "label": "ewe",
+   "labelAt": [
+    180,
+    4
+   ]
+  },
+  {
+   "expr": "3",
+   "domain": [
+    0,
+    150
+   ],
+   "colour": "a4",
+   "width": 8,
+   "label": "goat",
+   "labelAt": [
+    185,
+    3
+   ]
+  },
+  {
+   "expr": "2",
+   "domain": [
+    0,
+    283
+   ],
+   "colour": "a3",
+   "width": 8,
+   "label": "cow",
+   "labelAt": [
+    318,
+    2
+   ]
+  },
+  {
+   "expr": "1",
+   "domain": [
+    0,
+    340
+   ],
+   "colour": "a2",
+   "width": 8,
+   "label": "mare",
+   "labelAt": [
+    300,
+    0.45
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "2",
+   "x": 280,
+   "between": [
+    1.9,
+    2.1
+   ],
+   "name": "cow bar"
+  }
+ ]
+}

@@ -16,8 +16,10 @@ P: **Homeostasis**, Cannon's term (1929), is the maintenance of a stable interna
 - **Negative feedback** opposes the change and is how most variables are controlled: a rise in plasma osmolality triggers antidiuretic hormone (ADH) release, the kidney retains water, and osmolality falls back.
 - **Positive feedback** amplifies a change until an event is complete: in parturition, pressure of the fetus on the cervix releases oxytocin, which strengthens contractions, which push the fetus harder (the Ferguson reflex).
 - **Feedforward** control anticipates a change: the cephalic phase of gastric secretion begins at the sight and smell of food.
+D: med-positive-feedback
 H: Body fluid compartments
 P: Water makes up about 60% of an adult animal's body weight, more in neonates (around 70–80%) and less in fat animals, because fat holds little water. About two-thirds of it is **intracellular fluid** (ICF, about 40% of body weight) and one-third **extracellular fluid** (ECF, about 20%). The ECF is mostly **interstitial fluid** (about 15% of body weight) with the **plasma** (about 5%) and small transcellular volumes such as CSF and synovial fluid. In herbivores the gut contents add a large transcellular reservoir: the rumen or equine colon can hold many litres that the animal can draw on, or lose, in disease.
+D: vet-fluid-compartments
 E: Total body water ≈ 0.6 × body weight (kg) :: litres, in an adult of normal body condition
 E: ECF ≈ 0.2 × body weight; plasma ≈ 0.05 × body weight :: plasma is about a quarter of the ECF
 X: Illustrative numbers for a 20 kg adult dog (not reference values for any real animal).
@@ -27,6 +29,7 @@ X: Illustrative numbers for a 20 kg adult dog (not reference values for any real
 P: The compartments differ in composition: the ECF is rich in **sodium** and **chloride**; the ICF is rich in **potassium**, phosphate and proteins, the gradient kept by the Na⁺/K⁺-ATPase. Water moves freely across most cell membranes by osmosis, so all compartments share the same **osmolality** (about 300 mOsm/kg in most domestic mammals, a little higher in the cat). Sodium, the main ECF solute, therefore determines ECF volume.
 H: Moving water: Starling forces
 P: Across the capillary wall, filtration depends on the balance of **hydrostatic pressure** (pushing fluid out) and **colloid osmotic (oncotic) pressure**, mainly from albumin (holding fluid in). Fluid filtered out of capillaries is returned by the lymphatics. **Oedema** develops when filtration exceeds lymphatic return: raised venous pressure (right-sided heart failure, giving ascites in the dog), low plasma albumin (protein-losing enteropathy, liver failure, heavy parasite burdens such as the "bottle jaw" of sheep with *Haemonchus* or *Fasciola*), increased capillary permeability (inflammation) or blocked lymphatics.
+D: vet-oedema-causes
 K: Water follows osmolality between cells and ECF, and follows Starling forces between plasma and interstitium. Sodium sets ECF volume; albumin holds water in the vessels.
 !: Thinking a dehydrated animal has lost only plasma. Most fluid losses (vomiting, diarrhoea, reduced intake) come from the whole ECF and, with time, the ICF; plasma volume is a small part of the deficit.
 EV: established | Body water is about 60% of adult body weight, divided about two-thirds intracellular and one-third extracellular, with plasma about a quarter of the ECF; values vary with age and body condition.
@@ -62,12 +65,15 @@ H: The action potential
 - During the **absolute refractory period** no new action potential can start, because the sodium channels are inactivated; during the **relative refractory period** a stronger stimulus is needed. This makes the impulse travel one way and limits firing frequency.
 - The action potential is **all-or-none**: stimulus strength is coded by frequency, not size.
 P: The impulse spreads as local currents depolarise the next patch. In **myelinated** axons the myelin (Schwann cells in peripheral nerve, oligodendrocytes centrally) insulates the axon and the action potential jumps between **nodes of Ranvier** (saltatory conduction), much faster than in unmyelinated fibres. Large myelinated A fibres carry touch and motor signals; thin Aδ fibres fast, sharp pain; unmyelinated C fibres slow, burning pain.
+D: vet-action-potential
+D: vet-fibre-classes
 IX: action-potential
 H: Drugs, toxins and electrolytes
 - **Local anaesthetics** (lidocaine, bupivacaine) block voltage-gated sodium channels from inside the axon; thin fibres are blocked first, so pain goes before touch and motor function. Cats are more sensitive to their toxic effects than dogs.
 - **Tetrodotoxin** (puffer fish) blocks sodium channels from outside, causing paralysis.
 - **Hyperkalaemia** (as in a blocked male cat) partly depolarises the resting membrane, which inactivates some sodium channels: cells become less excitable, and the heart slows and develops arrhythmias.
 - **Hypocalcaemia** makes nerves *more* excitable, because extracellular calcium normally stabilises sodium channels; a lower threshold produces twitching and tetany, as in puerperal tetany (eclampsia) of the nursing bitch.
+D: vet-excitability-changes
 X: Why does a hypocalcaemic bitch have tetany while a hypocalcaemic dairy cow with milk fever is weak and recumbent?
 > In both, low extracellular calcium lowers the threshold of nerve membranes, increasing excitability.
 > But calcium is also needed for acetylcholine release at the neuromuscular junction and for contraction of smooth and cardiac muscle.
@@ -103,10 +109,13 @@ H: Neuromuscular transmission
 - Calcium triggers fusion of vesicles and release of **acetylcholine** (ACh) into the synaptic cleft.
 - ACh binds **nicotinic receptors** on the motor end-plate, opening cation channels; the end-plate potential triggers a muscle action potential.
 - **Acetylcholinesterase** in the cleft breaks ACh down within milliseconds, ending the signal.
+D: vet-nmj-steps
+D: bio-nmj-al
 IX: synapse
 H: Excitation–contraction coupling
 P: The muscle action potential runs along the sarcolemma and down the **T-tubules**, where voltage sensors (dihydropyridine receptors) are linked to **ryanodine receptors** (RYR1) on the sarcoplasmic reticulum. These release calcium into the cytoplasm. Calcium binds **troponin C**, which shifts **tropomyosin** off the myosin-binding sites on actin. Myosin heads then bind actin, pivot (the power stroke) and, after binding **ATP**, detach and re-cock: the **cross-bridge cycle**. The filaments slide past each other and the sarcomere shortens; the filaments themselves do not shorten. Relaxation needs ATP to pump calcium back into the sarcoplasmic reticulum.
 P: After death, ATP runs out and cross-bridges cannot detach: **rigor mortis**, whose timing affects meat quality. **Smooth muscle** uses calmodulin and myosin light-chain kinase rather than troponin; **cardiac muscle** depends on calcium entering from outside the cell to trigger calcium release (calcium-induced calcium release).
+D: vet-ec-coupling
 K: ACh released by calcium opens nicotinic receptors; acetylcholinesterase ends the signal. In the muscle fibre, calcium released through ryanodine receptors binds troponin, and ATP both powers the stroke and detaches myosin.
 H: When it goes wrong
 - **Acquired myasthenia gravis** (dogs, occasionally cats): antibodies against nicotinic receptors cause weakness that worsens with exercise and often megaoesophagus with regurgitation.
@@ -114,6 +123,7 @@ H: When it goes wrong
 - **Tetanus**: tetanus toxin blocks release of inhibitory transmitters (glycine and GABA) in the spinal cord, so motor neurones fire uncontrolled: rigid spastic paralysis, "sawhorse" stance and third eyelid prolapse. Horses are highly susceptible, which is why they are vaccinated.
 - **Organophosphates and carbamates** inhibit acetylcholinesterase: ACh accumulates, causing muscle twitching then paralysis, with muscarinic signs (salivation, diarrhoea, constricted pupils).
 - **Neuromuscular blocking drugs** used under anaesthesia (atracurium, rocuronium) compete with ACh at nicotinic receptors; their effect can be reversed by anticholinesterases such as neostigmine.
+D: vet-nmj-disorders
 X: A pig collapses during transport with very high temperature, rigid muscles and rapid breathing. What is the mechanism of porcine stress syndrome?
 > Affected pigs carry a mutation in the ryanodine receptor RYR1 (the halothane gene), inherited as a recessive trait.
 > Stress, or halothane anaesthesia, causes uncontrolled calcium release from the sarcoplasmic reticulum, so muscles contract continuously and generate heat, consuming ATP and producing lactic acid.
@@ -148,12 +158,15 @@ H: Two divisions
 - **Parasympathetic** (craniosacral): preganglionic fibres leave in cranial nerves III, VII, IX and X and sacral nerves, synapsing in ganglia near or in the target organ; short postganglionic fibres release **acetylcholine** onto **muscarinic receptors**. The vagus (X) supplies the heart and most of the gut.
 - In both, preganglionic fibres release ACh onto **nicotinic** receptors in the ganglia.
 P: The sympathetic system prepares for "fight or flight": it raises heart rate and contractility (β1), constricts skin and gut vessels (α1), relaxes bronchi (β2), dilates pupils, mobilises glucose, and inhibits gut motility. The parasympathetic system supports "rest and digest": it slows the heart, increases salivation and gut motility and secretion, constricts the pupil and bronchi, and empties the bladder. Most organs receive both, with a resting **tone**; the heart of a fit horse at rest is dominated by vagal tone.
+D: vet-adrenergic-receptors
+D: vet-ans-divisions
 E: β1 (heart): ↑ rate and force; α1 (vessels): constriction; β2 (bronchi, some vessels): relaxation; α2 (presynaptic and central): ↓ noradrenaline release, sedation :: the main adrenergic receptors
 H: Species differences
 - **α2-agonists** (xylazine, detomidine, medetomidine and dexmedetomidine) sedate and relieve pain by reducing central noradrenaline release, and cause bradycardia and initial hypertension. Ruminants are much more sensitive to xylazine than horses, so doses differ greatly between species; they also cause hyperglycaemia and, in pregnant cattle, can increase uterine tone.
 - Many **rabbits** produce atropinesterase, an enzyme that breaks atropine down quickly, so atropine may be ineffective; glycopyrronium is often used instead.
 - The **horse's sweating** is driven mainly by adrenaline acting on β2 receptors, not by cholinergic nerves as in human sweat glands; horses sweat when frightened or in pain, and an anhidrotic horse cannot sweat.
 - The ruminant forestomachs depend on vagal reflexes: damage to the vagus produces **vagal indigestion**, with a distended, poorly emptying rumen.
+D: vet-ans-species
 X: A dog under anaesthesia has a heart rate that falls steeply after an α2-agonist. Explain the physiology (illustrative, not a treatment plan).
 > α2-agonists reduce central sympathetic outflow and, initially, constrict vessels (peripheral α2), raising blood pressure.
 > The baroreceptor reflex responds to the high pressure with increased vagal activity, and reduced sympathetic tone removes support for heart rate, so bradycardia follows.
@@ -190,12 +203,14 @@ H: Electrical activity
 - The impulse spreads across the atria to the **atrioventricular (AV) node**, which delays it so the atria finish contracting before the ventricles start.
 - It then passes down the **bundle of His**, the bundle branches and the **Purkinje fibres** to excite the ventricles from apex to base.
 P: On the **electrocardiogram** (ECG) the **P wave** is atrial depolarisation, the **QRS complex** ventricular depolarisation and the **T wave** ventricular repolarisation. In horses and cattle the Purkinje network penetrates the ventricular wall deeply, so ventricular depolarisation is less useful for estimating chamber size from the ECG than in dogs.
+D: vet-conduction
 H: The cycle
 - **Atrial systole**: the atria contract, topping up ventricular filling (more important at high heart rates).
 - **Isovolumetric contraction**: the ventricles contract, AV valves close (first heart sound, S1), and pressure rises with all valves shut.
 - **Ejection**: ventricular pressure exceeds aortic and pulmonary pressure, the semilunar valves open and blood is ejected (the **stroke volume**).
 - **Isovolumetric relaxation**: the ventricles relax, the semilunar valves close (second heart sound, S2), and pressure falls with all valves shut.
 - **Filling**: when ventricular pressure falls below atrial pressure, the AV valves open and the ventricles fill, rapidly at first (the third sound, S3, may be heard) then slowly; atrial contraction (S4) completes it.
+D: med-cardiac-cycle-phases
 E: Cardiac output = heart rate × stroke volume :: litres per minute
 P: Stroke volume rises with **preload** (end-diastolic filling, the Frank–Starling mechanism: a more stretched ventricle contracts more forcefully) and **contractility** (sympathetic stimulation), and falls with **afterload** (the pressure the ventricle must eject against).
 IX: heart
@@ -208,6 +223,7 @@ H: Species differences
 - Approximate resting heart rates: horse about 28–44, adult cattle about 48–84, dog about 60–160 (lower in large breeds), cat about 140–220 beats per minute; values in a clinic are often higher because of stress.
 - Small mammals have higher rates because their metabolic rate per kilogram is higher.
 - **Sinus arrhythmia**, a rate that rises with inspiration and falls with expiration, is normal in dogs, reflecting changes in vagal tone; it is uncommon in cats in the clinic.
+D: vet-heart-rates
 !: Treating every irregular rhythm as disease. Sinus arrhythmia in dogs and second-degree AV block in resting horses are normal vagal effects; atrial fibrillation, by contrast, is the commonest pathological arrhythmia affecting performance in horses.
 EV: established | Second-degree AV block at rest that resolves with exercise is common and usually physiological in horses.
 EV: contested | The upper limit of a normal heart rate for a cat examined in a clinic is uncertain, because stress raises rates and home recordings are lower than clinic values.
@@ -246,10 +262,13 @@ H: Control
 - **Renin–angiotensin–aldosterone system** (minutes to days): reduced renal perfusion releases **renin** from the juxtaglomerular cells; renin converts angiotensinogen to angiotensin I, and angiotensin-converting enzyme (ACE) makes **angiotensin II**, a vasoconstrictor that stimulates **aldosterone** (sodium retention) and thirst.
 - **ADH** (vasopressin) retains water and, at high levels, constricts vessels.
 - **Natriuretic peptides** (ANP from the atria, BNP from the ventricles) are released by stretch and promote sodium loss; NT-proBNP is measured in dogs and cats as a marker of heart disease.
+D: med-raas
+D: vet-bp-control
 K: Arterial pressure is cardiac output times resistance. The baroreceptor reflex corrects it within seconds; the kidney, through renin–angiotensin–aldosterone and sodium balance, sets it in the long term.
 H: Hypertension and hypotension
 P: In cats and dogs, systemic hypertension is usually **secondary**, most often to chronic kidney disease, hyperthyroidism in cats and hyperadrenocorticism in dogs. Sustained high pressure damages **target organs**: the eye (retinal haemorrhage and detachment, causing sudden blindness), kidney, heart (left ventricular hypertrophy) and brain. The ACVIM consensus (2018) classifies risk of target-organ damage by systolic pressure measured carefully under standard conditions, with values of 160 mmHg or more considered hypertensive. Measurements are repeated because stress ("white-coat" effect) raises pressure.
 P: Under general anaesthesia most anaesthetic drugs cause vasodilation and depress the heart, so **hypotension** is common; it reduces kidney and gut perfusion and, in horses, contributes to post-anaesthetic myopathy.
+D: vet-hypertension-targets
 !: Relying on one blood pressure reading in a nervous cat. Stress can raise systolic pressure markedly; readings are taken after acclimatisation, repeated, and interpreted with the clinical findings.
 EV: established | Systemic hypertension in cats and dogs causes target-organ damage, especially to the eyes, kidneys, heart and brain, and is usually secondary to another disease.
 EV: contested | The best method for measuring blood pressure in conscious cats (Doppler or oscillometric) and how closely either agrees with direct arterial pressure is debated.
@@ -282,14 +301,18 @@ P: Blood cells are made in the bone marrow from stem cells (**haematopoiesis**).
 - The **spleen** stores red cells: in an excited horse (and to a lesser extent the dog) splenic contraction can raise the PCV markedly, so a sample from a frightened animal may overestimate it.
 - Horse red cells form **rouleaux** (stacks) and settle quickly in a tube; horses rarely release reticulocytes into the blood, so regeneration is judged by other means.
 P: **Neutrophils** are the main phagocytes in most species; in birds, reptiles and rabbits the equivalent cell is the **heterophil**. Ruminants normally have more lymphocytes than neutrophils, whereas dogs and cats have more neutrophils. **Eosinophils** rise with parasites and allergy; **monocytes** become tissue macrophages; **lymphocytes** run the adaptive immune response. **Platelets** (thrombocytes in birds, which are nucleated) start haemostasis.
+D: vet-blood-species
 H: Haemostasis
 - **Primary haemostasis**: the vessel constricts; platelets adhere to exposed collagen via **von Willebrand factor** and aggregate into a plug. Defects cause mucosal bleeding and petechiae.
 - **Secondary haemostasis**: the coagulation cascade generates **thrombin**, which turns fibrinogen into **fibrin**, stabilising the plug. Defects cause bleeding into body cavities, joints and haematomas.
 - **Fibrinolysis**: plasmin later dissolves the clot.
 P: Factors II, VII, IX and X need **vitamin K** to become active. Anticoagulant rodenticides block the recycling of vitamin K, so after a delay of a few days, as existing factors run out, a poisoned dog bleeds, often into the chest. **Haemophilia A** (factor VIII deficiency) is X-linked, so it is seen mostly in males; **von Willebrand disease** is common in Dobermanns and other breeds.
+D: vet-rodenticide
+D: vet-haemostasis
 H: Blood groups
 P: **Cats** have the AB system: types A, B and the rare AB. Type B cats have strong naturally occurring anti-A antibodies, so a single transfusion of type A blood into a type B cat can cause a fatal reaction; type A cats have weaker anti-B. Every cat must be blood typed (and ideally cross-matched) before transfusion. The frequency of type B varies by breed and region, being higher in breeds such as the British Shorthair and Devon Rex.
 P: **Dogs** have the dog erythrocyte antigen (DEA) system; **DEA 1** is the most antigenic. Dogs have no clinically important naturally occurring antibodies against DEA 1, so a first mismatched transfusion rarely causes an immediate reaction, but it sensitises the recipient and later transfusions can be dangerous. Typing before the first transfusion is still recommended.
+D: vet-blood-groups
 X: A litter of type A kittens is born to a type B queen. Why do some kittens become jaundiced and die within days of suckling?
 > The queen's colostrum contains strong anti-A antibodies.
 > Newborn kittens absorb intact antibodies from colostrum across the gut for about the first day.
@@ -325,8 +348,10 @@ H: Ventilation
 P: Inspiration is active: the **diaphragm** contracts and flattens and the external intercostals lift the ribs, lowering pressure in the pleural space so the lungs expand. Quiet expiration is mostly passive recoil; horses also have an active phase of expiration using the abdominal muscles, seen as a "heave line" in horses with severe equine asthma. **Tidal volume** in most mammals is roughly 10–15 mL/kg. Part of each breath fills the airways where no exchange occurs (**dead space**), so **alveolar ventilation** is what matters for gas exchange.
 - Breathing is driven by the brainstem; its main chemical stimulus is **carbon dioxide** acting through pH at the central chemoreceptors in the medulla. Low oxygen stimulates the **peripheral chemoreceptors** of the carotid and aortic bodies, important only when PaO₂ falls substantially.
 - Horses are **obligate nasal breathers**, so nasal obstruction is serious; dogs pant to lose heat, moving air over the nasal and oral mucosa with little alveolar ventilation.
+D: vet-breathing-drive
 H: Diffusion and the oxygen dissociation curve
 P: Oxygen and carbon dioxide cross the alveolar wall by **diffusion**, at a rate proportional to the area and the partial pressure difference and inversely proportional to the thickness (Fick's law). Each haemoglobin molecule binds up to four oxygen molecules, cooperatively, so the dissociation curve is **sigmoid**: it is flat at high PO₂, so saturation stays high even if alveolar PO₂ falls a little, and steep in the tissue range, so a small fall in PO₂ releases a lot of oxygen.
+D: bio-oxygen-dissociation
 E: PAO₂ ≈ FiO₂ × (Patm − PH₂O) − PaCO₂ / 0.8 :: the alveolar gas equation (0.8 is the usual respiratory quotient)
 X: Illustrative calculation at sea level breathing air (Patm 760 mmHg, water vapour 47 mmHg, PaCO₂ 40 mmHg).
 > FiO₂ × (Patm − PH₂O) = 0.21 × 713 ≈ 150 mmHg.
@@ -336,6 +361,7 @@ P: The curve shifts **right** (lower affinity, easier unloading) with higher CO�
 IX: gas
 H: Ventilation–perfusion matching
 P: Gas exchange works only where ventilation (V) and blood flow (Q) are matched. **Low V/Q** units (perfused but poorly ventilated) and **shunt** (perfused but not ventilated) lower arterial oxygen; **high V/Q** units add to dead space.
+D: vet-vq
 X: Why do large horses become hypoxaemic under general anaesthesia in dorsal recumbency?
 > The large abdominal organs press on the diaphragm and the dependent lung collapses (atelectasis), while blood flow continues to it.
 > These dependent areas become low V/Q or shunt units, so blood passes through without being oxygenated.
@@ -369,12 +395,14 @@ PRE: Avian anatomy
 H: Lungs and air sacs
 P: The avian lung is small, rigid and fixed to the ribs; it does not inflate and deflate. Gas exchange happens in **parabronchi**, tubes surrounded by a mesh of tiny air capillaries and blood capillaries with a very thin barrier. Most domestic birds, including the chicken, have nine **air sacs**: paired cervical, a single clavicular, paired cranial thoracic, paired caudal thoracic and paired abdominal. The air sacs have few blood vessels and take no significant part in gas exchange; they act as bellows, and extend into pneumatic bones.
 P: Birds have **no diaphragm**. Breathing is driven by muscles that move the sternum and ribs: inspiration moves the keel ventrally and cranially, enlarging the body cavity and drawing air into the sacs; expiration is also active. Holding a bird so tightly that the keel cannot move stops it breathing.
+D: vet-air-sacs
 H: One-way flow
 - **First inspiration**: most inhaled air goes past the lung through the primary bronchus into the **caudal air sacs** (caudal thoracic and abdominal).
 - **First expiration**: air from the caudal sacs is pushed forward through the **parabronchi** of the lung, where exchange occurs.
 - **Second inspiration**: that air moves from the lung into the **cranial air sacs** (cervical, clavicular, cranial thoracic).
 - **Second expiration**: air from the cranial sacs leaves through the trachea.
 P: So air passes through the parabronchi in the same direction during both inspiration and expiration, and a given breath takes two cycles to pass through. Blood flows across the parabronchi at an angle (**cross-current exchange**), so arterial PO₂ can exceed that of the exhaled air, which a mammalian alveolus cannot achieve. Birds have a larger tracheal dead space than mammals of the same size, compensated by a slower, deeper breathing pattern.
+D: vet-avian-airflow
 X: A cockatiel is caught in a towel and held firmly around the body for a long examination. It becomes weak and gasps. What has happened?
 > A bird has no diaphragm and ventilates by moving its sternum and ribs.
 > Firm pressure on the body prevents keel movement, so the air sacs cannot fill and empty and the lung is not ventilated.
@@ -385,6 +413,7 @@ H: Clinical consequences
 - **Inhalant anaesthesia**: depth changes quickly with the inspired concentration, and anaesthetised birds hypoventilate easily, so careful monitoring is essential.
 - **Air sacculitis**: infections such as *Mycoplasma gallisepticum* in poultry and *Aspergillus* in many birds involve the air sacs, which have poor blood supply and clear infection slowly.
 - **Avian influenza** and other respiratory viruses spread readily in flocks; highly pathogenic avian influenza is notifiable in the UK.
+D: vet-avian-clinical
 !: Picturing bird lungs as small mammalian lungs that inflate. The lung is fixed in volume; the air sacs are the bellows, and gas exchange does not occur in them.
 EV: established | Air flows unidirectionally through the parabronchi of birds during both inspiration and expiration, driven by the air sacs.
 EV: contested | Exactly how aerodynamic valving at the bronchial openings achieves one-way flow without anatomical valves is still being studied, and models differ.
@@ -415,15 +444,18 @@ P: The rumen is a continuous, warm (about 39 °C), anaerobic fermentation vat. I
 - **Saliva**: a cow produces over 100 litres a day, rich in bicarbonate and phosphate, buffering the acids of fermentation. Long fibre stimulates chewing and so saliva.
 - **Rumination**: boluses of coarse digesta are regurgitated, re-chewed and re-swallowed ("chewing the cud"), reducing particle size so microbes can attack them.
 - **Contractions**: primary (mixing) cycles roughly one to two times a minute and secondary (eructation) cycles move gas to the cardia so it can be belched.
+D: vet-rumen-buffers
 H: Fermentation products
 P: Microbes break carbohydrates into sugars and ferment them to **volatile fatty acids** (VFAs) plus CO₂ and methane. VFAs are absorbed through the rumen papillae and supply the ruminant with most of its energy, roughly 70% in cattle.
 - **Acetate**: the main VFA on forage diets; used for energy and for milk fat synthesis in the udder.
 - **Propionate**: increased by starch; the main substrate for **gluconeogenesis** in the liver, because a ruminant absorbs very little glucose from its gut.
 - **Butyrate**: largely converted to β-hydroxybutyrate by the rumen wall; stimulates papilla growth.
+D: vet-vfa
 E: Typical molar proportions on forage: acetate ≈ 65–70%, propionate ≈ 15–20%, butyrate ≈ 10–15% :: concentrates shift the balance towards propionate
 P: Methane is the main sink for hydrogen; it is energy lost to the animal (a few per cent of gross energy intake) and a greenhouse gas. Microbes also **biohydrogenate** unsaturated dietary fats, so ruminant meat and milk fats are more saturated than the diet.
 H: Nitrogen
 P: Dietary protein is partly degraded to peptides, amino acids and **ammonia**, which microbes use to make **microbial protein**. Microbes leaving the rumen are digested in the abomasum and small intestine and supply most of the ruminant's amino acids. Non-protein nitrogen such as **urea** can be converted to ammonia and used, provided energy is available for microbial growth; the liver recycles urea back to the rumen in saliva and across the rumen wall. Too much urea, too fast, overwhelms the liver and causes **ammonia toxicity**.
+D: vet-rumen-nitrogen
 X: A group of beef cattle break into a store and eat a large quantity of wheat. Two days later several are depressed, with diarrhoea, dehydration and lameness. Explain.
 > Rapid fermentation of starch produces VFAs faster than they can be absorbed and buffered, so rumen pH falls.
 > Below about pH 5.5, lactate-producing bacteria (*Streptococcus bovis*, then lactobacilli) multiply, and lactic acid, a stronger acid, accumulates: **acute rumen acidosis** (grain overload).
@@ -433,6 +465,7 @@ H: Other disorders
 - **Frothy bloat**: on lush legume pasture (clover, lucerne), soluble proteins create a stable foam that traps gas so it cannot be belched; the left flank distends. **Free-gas bloat** occurs when eructation is physically blocked, for example by an oesophageal obstruction.
 - **Subacute ruminal acidosis** (SARA) in dairy herds causes reduced intake, loose faeces and lameness.
 - **Milk fat depression**: low-fibre, high-starch diets, or unsaturated fats, alter biohydrogenation so intermediate fatty acids that inhibit milk fat synthesis reach the udder.
+D: vet-rumen-disorders
 !: Thinking cattle absorb glucose like dogs. Very little dietary carbohydrate reaches the small intestine as glucose; the ruminant depends on hepatic gluconeogenesis from propionate, which is why energy shortage around calving leads to ketosis.
 EV: established | Volatile fatty acids from microbial fermentation supply the majority of the energy absorbed by ruminants.
 EV: contested | The best dietary and additive strategies to reduce enteric methane from cattle without harming productivity or welfare are under active research, and their long-term effects are uncertain.
@@ -464,12 +497,14 @@ H: Enzymatic digestion
 - **Liver**: bile salts emulsify fat so lipase can act, and form micelles that carry fatty acids and fat-soluble vitamins to the enterocytes.
 - **Brush border**: disaccharidases (maltase, sucrase, lactase) and peptidases finish digestion; sugars and amino acids are absorbed by sodium-linked transport, which is why oral rehydration solutions contain glucose and sodium.
 P: In **exocrine pancreatic insufficiency** (EPI), common in German Shepherd dogs from pancreatic acinar atrophy, too few enzymes are secreted; the dog loses weight despite a ravenous appetite and passes large volumes of pale, fatty faeces. Lactase activity declines after weaning in many animals, so large amounts of cow's milk can cause diarrhoea in adult dogs and cats.
+D: vet-monogastric-digestion
 H: The cat as an obligate carnivore
 - High **protein** requirement, because the liver's enzymes for breaking down amino acids for gluconeogenesis stay active all the time, even on a low-protein diet.
 - Requires **taurine** in the diet: cats conjugate bile acids only with taurine and synthesise little; deficiency causes retinal degeneration and dilated cardiomyopathy.
 - Requires **arginine**: a single meal lacking it can cause hyperammonaemia, because arginine is needed for the urea cycle.
 - Requires preformed **vitamin A** (cannot convert β-carotene), **arachidonic acid** and **niacin**.
 - Limited **glucuronidation** in the liver, so drugs such as paracetamol are dangerous to cats (see School 7).
+D: vet-cat-nutrients
 X: In the 1970s and 1980s cats fed some commercial diets developed blindness and heart failure. What was the link?
 > Hayes and colleagues (1975) linked feline central retinal degeneration to taurine deficiency.
 > Pion and colleagues (1987) showed that dilated cardiomyopathy in cats was associated with low plasma taurine and could be reversed by supplementation.
@@ -478,6 +513,7 @@ K: Cats need dietary taurine, arginine, preformed vitamin A, arachidonic acid an
 H: Hindgut fermenters
 P: The **horse** digests starch and protein enzymatically in the small intestine and ferments fibre in the caecum and colon, absorbing VFAs there. Its small-intestinal capacity to digest starch is limited. A large starch meal overflows to the hindgut, where rapid fermentation produces lactic acid; hindgut pH falls, bacteria die and release endotoxin, and the gut wall becomes leaky, which is one recognised route to colic and **laminitis**. Feeding little and often, and keeping starch per meal low, protects the hindgut.
 P: The **rabbit** separates digesta in the proximal colon: large fibre particles pass out as hard faecal pellets, while fluid and small particles are returned to the caecum and fermented. The caecum then produces soft **caecotrophs**, rich in microbial protein and B vitamins, which the rabbit eats directly from the anus, usually at night (**caecotrophy**). A rabbit that cannot reach its anus (obesity, dental or spinal disease) or is fed too little fibre develops caecal dysbiosis and gut stasis.
+D: vet-starch-overload
 !: Thinking a rabbit eating its droppings is abnormal. Caecotrophy is essential for its nutrition; a build-up of uneaten caecotrophs around the tail is the abnormal sign, and suggests the rabbit cannot reach or is overproducing them.
 EV: established | Taurine deficiency causes retinal degeneration and dilated cardiomyopathy in cats, and dietary taurine prevents them.
 EV: contested | The role of grain-free and pulse-rich diets in a form of dilated cardiomyopathy reported in some dogs is unresolved; investigations have not established a cause.
@@ -507,6 +543,7 @@ H: Control
 P: The **preoptic area of the hypothalamus** integrates signals from central and skin thermoreceptors and compares them with a set point. When the animal is too warm, it increases skin blood flow, sweating or panting and seeks shade; when too cold, it constricts skin vessels, raises its coat (piloerection), shivers, increases non-shivering thermogenesis (brown fat, especially in neonates) and huddles or shelters. The range of environmental temperature over which an animal needs no extra energy to stay warm or cool is its **thermoneutral zone**.
 - Heat is exchanged by **radiation**, **conduction**, **convection** and **evaporation**. Only evaporation removes heat when the air is hotter than the body, and it fails when humidity is high.
 - Approximate normal rectal temperatures: dog 38.3–39.2 °C, cat 38.0–39.2 °C, horse 37.5–38.5 °C, cattle about 38.0–39.0 °C, sheep about 38.5–40.0 °C, pig about 38.5–39.5 °C; birds are higher, around 41 °C. Exercise, excitement and hot weather raise them.
+D: vet-heat-routes
 H: Species strategies
 - **Dog**: pants, evaporating water from the tongue, nasal mucosa and upper airway; shallow, rapid panting moves air over these surfaces with little extra alveolar ventilation. Footpad sweat glands play a minor role.
 - **Cat**: pants less readily; grooms saliva onto its coat; open-mouth breathing in a cat is a warning sign.
@@ -515,8 +552,10 @@ H: Species strategies
 - **Pig**: has few functional sweat glands and wallows; housed pigs need cooling such as sprinklers.
 - **Birds**: no sweat glands; they pant and use **gular flutter** (fast vibration of the throat).
 - **Selective brain cooling**: in cats, sheep and cattle a **carotid rete**, a network of arteries bathed in venous blood cooled in the nose, cools the blood reaching the brain during heat or exercise.
+D: vet-cooling-species
 H: Fever and heatstroke
 P: In **fever**, pyrogens (bacterial products, and the cytokines IL-1, IL-6 and TNF) cause the hypothalamus to make **prostaglandin E2**, which raises the set point: the animal feels cold, shivers and conserves heat until its temperature reaches the new set point. NSAIDs lower fever by blocking prostaglandin synthesis. In **hyperthermia**, the set point is normal but heat gain overwhelms heat loss, as in heatstroke, exercise in hot weather or malignant hyperthermia; antipyretic drugs do not help, and active cooling does.
+D: vet-fever-heatstroke
 X: A bulldog collapses after a walk on a hot, humid day with a rectal temperature far above normal. Explain the physiology.
 > Dogs rely on evaporation from the upper airway; a brachycephalic dog's narrowed nostrils, long soft palate and crowded airway reduce this, and the extra work of breathing makes more heat.
 > High humidity reduces evaporation, so heat gain exceeds heat loss and core temperature rises without any change in set point: heatstroke.
@@ -555,6 +594,7 @@ H: Along the tubule
 - **Proximal tubule**: reabsorbs about two-thirds of filtered sodium and water, and normally all filtered glucose and amino acids, by sodium-linked transport; secretes many drugs.
 - **Loop of Henle**: the thin descending limb is permeable to water; the thick ascending limb pumps sodium, potassium and chloride out but is impermeable to water. This builds a concentration gradient in the medullary interstitium (the **countercurrent multiplier**), helped by urea recycling.
 - **Distal tubule and collecting duct**: fine adjustment. **Aldosterone** increases sodium reabsorption and potassium secretion; **ADH** inserts aquaporin-2 water channels into the collecting duct, so water leaves into the hypertonic medulla and the urine is concentrated.
+D: med-nephron-segments
 IX: kidney
 E: Glucose appears in urine when filtered glucose exceeds the tubular transport maximum :: the renal threshold, roughly 10–12 mmol/L in the dog and higher, about 14–16 mmol/L, in the cat
 P: The kidney also makes **erythropoietin**, **renin** and active vitamin D (**calcitriol**), and excretes acid (see Acid–base balance).
@@ -562,6 +602,9 @@ H: Interpreting urine and blood
 P: **Urine specific gravity** (USG) measures concentration. A healthy dehydrated dog should produce urine above about 1.030 and a cat above about 1.035; cats, descended from desert-dwelling ancestors, concentrate urine very efficiently. Urine of 1.008–1.012, the same as filtrate, is **isosthenuric**: the kidney is neither concentrating nor diluting. A sample is interpreted with the animal's hydration and any drugs (diuretics, corticosteroids) in mind.
 - **Azotaemia** is a raised blood urea and creatinine. **Prerenal**: reduced renal perfusion (dehydration, shock) with concentrated urine. **Renal**: loss of functioning nephrons, with inadequately concentrated urine. **Postrenal**: obstruction or rupture of the urinary tract.
 - About two-thirds of nephrons are lost before concentrating ability fails, and about three-quarters before azotaemia appears, so kidney disease is advanced by the time creatinine rises; symmetric dimethylarginine (SDMA) may rise earlier.
+D: vet-usg
+D: vet-nephron-loss
+D: vet-azotaemia
 X: A dehydrated, vomiting dog has raised urea and creatinine. Its USG is 1.010. How is the azotaemia classified?
 > Dehydration should make healthy kidneys concentrate urine well above 1.030.
 > Isosthenuric urine in a dehydrated, azotaemic dog means the kidneys cannot concentrate: the azotaemia has a renal component.
@@ -594,6 +637,7 @@ O: Apply acid–base physiology to common veterinary conditions, including diarr
 PRE: Renal function and urine concentration
 H: Buffers and regulation
 P: Normal arterial pH is about 7.35–7.45. Metabolism produces large amounts of CO₂ (volatile acid) and smaller amounts of fixed acids. The main extracellular buffer is bicarbonate:
+D: vet-hh-curve
 E: CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻ :: the reaction is speeded by carbonic anhydrase
 E: pH = 6.1 + log₁₀ ( [HCO₃⁻] / (0.03 × PCO₂) ) :: the Henderson–Hasselbalch equation, with HCO₃⁻ in mmol/L and PCO₂ in mmHg
 P: The **lungs** control PCO₂ (in minutes), and the **kidneys** control bicarbonate by reclaiming filtered bicarbonate and excreting acid as ammonium and phosphate (over hours to days). Haemoglobin, proteins and phosphate are other buffers.
@@ -603,6 +647,7 @@ H: The four primary disorders
 - **Respiratory acidosis**: high PCO₂ from hypoventilation; compensated over days by renal bicarbonate retention.
 - **Respiratory alkalosis**: low PCO₂ from hyperventilation (pain, anxiety, hypoxaemia, heat); compensated by renal bicarbonate loss.
 P: Compensation moves the pH back towards normal but rarely all the way; overcompensation does not occur. Mixed disorders are common in sick animals. The **anion gap** (Na⁺ + K⁺ − Cl⁻ − HCO₃⁻) helps classify metabolic acidosis: it rises when unmeasured acids such as lactate, ketones or uraemic acids accumulate.
+D: med-acid-base-disorders
 X: A calf with diarrhoea has a venous pH of 7.15, PCO₂ 35 mmHg and HCO₃⁻ 12 mmol/L (illustrative values). Interpret it.
 > pH is low: acidaemia.
 > HCO₃⁻ is low, so the primary process is metabolic acidosis; PCO₂ is slightly low, showing partial respiratory compensation.
@@ -613,6 +658,7 @@ H: Veterinary examples
 - **Acute rumen acidosis**, **diabetic ketoacidosis** and **shock** (lactic acidosis) cause metabolic acidosis with a high anion gap.
 - **Urethral obstruction** in a male cat causes metabolic acidosis with hyperkalaemia because the kidney cannot excrete acid or potassium.
 - **Anaesthesia** depresses breathing, causing respiratory acidosis; a **panting** dog may develop respiratory alkalosis.
+D: vet-acid-base-cases
 !: Expecting vomiting always to cause alkalosis. Loss of gastric acid alone does, but many vomiting dogs also lose duodenal bicarbonate, become dehydrated and produce lactate, and are acidotic.
 EV: established | Abomasal displacement and volvulus in cattle are characteristically associated with hypochloraemic, hypokalaemic metabolic alkalosis.
 EV: contested | Whether the traditional bicarbonate approach or Stewart's strong ion approach better explains and guides treatment of acid–base disorders is debated; both are used in veterinary medicine.
@@ -649,12 +695,14 @@ H: The hormones
 - **Prolactin**, held down by hypothalamic **dopamine**, → mammary gland (lactation) and maternal behaviour.
 - **ADH** → kidney (water retention); **oxytocin** → uterus and myoepithelial cells of the mammary gland (milk let-down).
 P: Most axes are governed by **negative feedback**: cortisol inhibits CRH and ACTH, thyroxine inhibits TRH and TSH. Daylength acts on the reproductive axis through **melatonin** from the pineal gland, which is how seasonal breeders time their cycles (see Reproductive cycles in domestic species).
+D: vet-pituitary-axes
 K: The hypothalamus controls the anterior pituitary by hormones in portal blood and releases ADH and oxytocin directly from the posterior pituitary; target-gland hormones feed back to switch the axis off.
 H: Pituitary disease
 - **Pituitary-dependent hyperadrenocorticism** (Cushing's disease) in dogs: a pituitary tumour secretes excess ACTH, causing bilateral adrenal enlargement and cortisol excess; it accounts for most canine hyperadrenocorticism.
 - **Feline acromegaly** (hypersomatotropism): a growth hormone–secreting adenoma causes insulin resistance, so many affected cats present as diabetics needing high insulin doses, with broad faces, enlarged paws and organomegaly.
 - **Central diabetes insipidus**: lack of ADH causes large volumes of dilute urine and great thirst.
 - **Pituitary dwarfism**, in German Shepherd dogs and related breeds, from a recessive mutation affecting pituitary development (LHX3).
+D: vet-pituitary-disease
 X: An older pony has a long, curly coat that fails to shed, muscle loss along the topline, a pot belly and recurrent laminitis. What is the physiology of pituitary pars intermedia dysfunction (PPID)?
 > With age, the dopaminergic neurones from the hypothalamus that inhibit the pars intermedia degenerate.
 > Released from inhibition, the pars intermedia enlarges and overproduces POMC-derived peptides, including ACTH and MSH.
@@ -686,16 +734,20 @@ O: Apply this physiology to hypothyroidism, hyperthyroidism, hyper- and hypoadre
 PRE: The hypothalamus and pituitary
 H: The thyroid
 P: The thyroid makes **thyroxine** (T4) and the more active **triiodothyronine** (T3), using iodine; most T3 is made from T4 in the tissues. They raise metabolic rate, heat production, heart rate and the effects of catecholamines. **Hypothyroidism** is common in middle-aged dogs, usually from immune-mediated destruction of the gland, causing lethargy, weight gain, cold intolerance and skin and coat changes. **Hyperthyroidism** is common in older cats, usually from benign nodular hyperplasia or adenoma, causing weight loss despite a good appetite, hyperactivity, tachycardia and often hypertension. Iodine deficiency causes **goitre** in newborn lambs, kids and calves in deficient areas.
+D: vet-thyroid-species
 H: The adrenal glands
 - **Zona glomerulosa** → **aldosterone**: sodium retention and potassium excretion, controlled mainly by angiotensin II and potassium.
 - **Zona fasciculata** → **cortisol**: raises blood glucose by gluconeogenesis, breaks down protein, suppresses inflammation and immunity, controlled by ACTH.
 - **Zona reticularis** → small amounts of sex steroids.
 - **Medulla** → **adrenaline** and noradrenaline, released by sympathetic stimulation.
 P: **Hyperadrenocorticism** (Cushing's syndrome) in dogs causes increased thirst and urination, a pot belly, panting, thin skin and hair loss. **Hypoadrenocorticism** (Addison's disease) in dogs, often young to middle-aged, destroys the adrenal cortex: lack of aldosterone causes sodium loss and potassium retention (a low sodium to potassium ratio), and lack of cortisol causes weakness and gastrointestinal signs. A dog may present in an **Addisonian crisis** with collapse, bradycardia from hyperkalaemia and shock: an emergency.
+D: vet-adrenal-zones
 H: The endocrine pancreas
 P: In the islets of Langerhans, **β cells** secrete **insulin**, which promotes glucose uptake and storage; **α cells** secrete **glucagon**, which raises glucose by glycogenolysis and gluconeogenesis; **δ cells** secrete somatostatin. **Diabetes mellitus** in dogs usually resembles human type 1 (loss of β cells, insulin-dependent for life); in cats it usually resembles type 2 (insulin resistance with β-cell dysfunction, linked to obesity), and some cats go into remission with good glucose control and diet. Uncontrolled diabetes leads to ketoacidosis. In horses, **insulin dysregulation** in equine metabolic syndrome is a major risk factor for laminitis. Ruminants normally have lower blood glucose than monogastric animals and rely on gluconeogenesis from propionate.
+D: vet-diabetes-species
 H: Calcium
 P: Blood calcium is held stable by **parathyroid hormone** (PTH), which releases calcium from bone, increases renal reabsorption and stimulates the kidney to make **calcitriol** (active vitamin D), which increases gut absorption; **calcitonin** has a smaller lowering effect.
+D: vet-calcium-control
 X: Why do high-yielding dairy cows develop milk fever around calving?
 > At the start of lactation, colostrum and milk suddenly draw large amounts of calcium from the blood.
 > PTH and calcitriol take a day or two to increase bone resorption and gut absorption, especially if the cow was fed a high-calcium, high-potassium (alkalogenic) diet before calving, which blunts the response.
@@ -731,6 +783,8 @@ H: Hormonal control
 - **Luteal phase**: the ruptured follicle becomes the **corpus luteum** (CL), secreting **progesterone**, which prepares the uterus for pregnancy and suppresses further ovulation.
 - **Luteolysis**: in the non-pregnant cow, ewe, mare and sow, the uterus releases **prostaglandin F2α** (PGF2α), which destroys the CL and starts a new cycle. Pregnancy prevents this (maternal recognition of pregnancy): interferon-tau from the ruminant conceptus, oestrogens from the pig conceptus, and migration of the equine conceptus around the uterus.
 P: The cycle's phases are **proestrus**, **oestrus** (sexual receptivity), **metoestrus**, **dioestrus** (CL active) and, in seasonal or monoestrous species, **anoestrus** (inactivity).
+D: vet-mrp
+D: vet-oestrous-cycle
 H: Species patterns
 - **Cow**: polyoestrous all year; cycle about 21 days; standing oestrus about 12–18 hours; ovulation roughly 10–14 hours after oestrus ends.
 - **Ewe**: seasonally polyoestrous, a **short-day breeder** (breeding in autumn as days shorten, via melatonin); cycle about 17 days.
@@ -738,6 +792,7 @@ H: Species patterns
 - **Sow**: polyoestrous all year; cycle about 21 days; oestrus 2–3 days; returns to oestrus within about a week of weaning.
 - **Bitch**: **monoestrous**, not seasonal; usually one or two cycles a year. Proestrus and oestrus each last about 9 days on average but vary widely; ovulation follows the LH surge by about two days, and canine oocytes need a further 2–3 days to mature. The luteal phase lasts about two months whether or not she is pregnant, followed by anoestrus.
 - **Queen**: seasonally polyoestrous, a long-day breeder; an **induced (reflex) ovulator**: mating triggers the LH surge. Rabbits, ferrets and camelids are also induced ovulators.
+D: vet-cycle-species
 X: Why does a bitch's long progesterone phase matter clinically?
 > After every oestrus the bitch has about two months of high progesterone, pregnant or not.
 > Progesterone stimulates the endometrium and suppresses local immunity and myometrial contraction, so bacteria from the vagina can colonise the uterus: **pyometra**, typically weeks after a season in an older entire bitch. It is a life-threatening emergency.
@@ -773,14 +828,18 @@ H: Placentation
 - **Cotyledonary, synepitheliochorial** (cow, ewe, goat): fetal **cotyledons** attach to maternal **caruncles**, forming **placentomes**.
 - **Zonary, endotheliochorial** (bitch, queen): a band around the middle of the conceptus, with fewer layers.
 P: Antibodies (immunoglobulin G) cannot cross the epitheliochorial or synepitheliochorial placenta, so foals, piglets, calves and lambs are born with almost no antibodies and depend entirely on **colostrum**, absorbed intact across the gut for roughly the first 24 hours (gut closure). Puppies and kittens receive a small proportion of their maternal antibody across the placenta but still depend mainly on colostrum. Failure of passive transfer leaves the newborn highly susceptible to infection.
+D: vet-placenta-types
 H: Maintaining pregnancy
 - **Progesterone** keeps the uterus quiet and the cervix closed. Its source varies: the corpus luteum throughout in the bitch, goat and sow (removing the CL ends pregnancy); the CL early and then the placenta in the ewe (from about 50 days) and partly in the cow; in the mare, **endometrial cups** produce equine chorionic gonadotrophin (eCG) from about day 35–40, supporting extra corpora lutea before the placenta takes over.
 - Approximate gestation lengths: bitch about 63 days from ovulation; queen about 63–65 days; sow about 114 days ("three months, three weeks and three days"); ewe about 147 days; goat about 150 days; cow about 283 days; mare about 340 days, with wide variation.
+D: vet-gestation
+D: vet-progesterone-source
 H: Parturition
 P: In ruminants the fetus decides when birth begins: maturing of the **fetal hypothalamic–pituitary–adrenal axis** raises fetal cortisol, which makes the placenta convert progesterone to **oestrogen** and release **PGF2α**; PGF2α causes luteolysis where the CL is still needed and stimulates uterine contraction; **relaxin** softens the cervix and pelvic ligaments. Pressure of the fetus on the cervix and vagina releases **oxytocin** (the Ferguson reflex), a positive feedback loop.
 - **Stage 1**: cervical dilation and uterine contractions; restlessness and nesting.
 - **Stage 2**: expulsion of the fetus, with abdominal straining.
 - **Stage 3**: expulsion of the fetal membranes.
+D: vet-parturition-trigger
 X: A mare foals normally, but four hours later her placenta has not been passed. Why does this need a vet, when a cow could be monitored for longer?
 > In the mare, membranes are usually passed within about three hours; retention beyond that is abnormal.
 > Mares with retained membranes are prone to metritis, endotoxaemia and laminitis, which can be fatal or crippling, so a vet should be called.
@@ -788,6 +847,7 @@ X: A mare foals normally, but four hours later her placenta has not been passed.
 K: Epitheliochorial and synepitheliochorial placentas block antibody transfer, so foals, calves, lambs and piglets depend on colostrum in their first day. In ruminants the fetal adrenal axis triggers birth.
 H: Lactation
 P: The mammary gland develops during pregnancy under oestrogen, progesterone, prolactin and placental hormones. At birth the fall in progesterone allows **prolactin** to initiate copious milk secretion; continued milking or suckling maintains it. **Oxytocin**, released when the teat is stimulated, contracts the myoepithelial cells around the alveoli, causing **milk let-down**; fear and pain release adrenaline, which blocks let-down. **Colostrum** is the first secretion, rich in immunoglobulins, energy and vitamins; its antibody content falls quickly after birth.
+D: vet-let-down
 !: Assuming a newborn calf will drink enough colostrum on its own. Many do not suckle enough, or early enough; colostrum quality, quantity and speed of feeding all matter, and herd protocols, agreed with the vet, set how this is managed.
 EV: established | Antibodies are not transferred across the epitheliochorial and synepitheliochorial placentas, so calves, lambs, foals and piglets depend on colostrum absorbed before gut closure.
 EV: contested | The exact signal that initiates parturition in species other than sheep (in which the fetal adrenal mechanism was shown experimentally) is less clear, and may differ between species.

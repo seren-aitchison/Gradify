@@ -1,0 +1,92 @@
+{
+ "id": "vet-nmj-disorders",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "The neuromuscular junction and muscle contraction",
+ "title": "Where each disorder acts",
+ "caption": "Horses are vaccinated because they are highly susceptible to tetanus.",
+ "alt": "Five disorders. Myasthenia gravis: antibodies to nicotinic receptors; weakness and megaoesophagus. Botulism: blocks ACh release; flaccid paralysis. Tetanus: blocks inhibitory glycine and GABA in the cord; spastic paralysis. Organophosphates: inhibit acetylcholinesterase; twitching, then paralysis. Neuromuscular blockers: compete at nicotinic receptors; reversed by neostigmine.",
+ "description": [
+  "MG: receptor antibodies.",
+  "Botulism: flaccid.",
+  "Tetanus: spastic.",
+  "OP: AChE inhibited.",
+  "Blockers: reversed by neostigmine."
+ ],
+ "terms": [
+  "myasthenia gravis",
+  "Botulism",
+  "Tetanus",
+  "Organophosphates",
+  "neostigmine"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Myasthenia gravis",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Receptor antibodies: weak, megaoesophagus",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Botulism",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "No ACh release: flaccid paralysis",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Tetanus",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "No glycine/GABA: spastic, sawhorse",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Organophosphates",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "AChE blocked: ACh builds up",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Atracurium, rocuronium",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Compete at nicotinic; neostigmine reverses",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

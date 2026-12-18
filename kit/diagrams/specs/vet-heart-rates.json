@@ -1,0 +1,123 @@
+{
+ "id": "vet-heart-rates",
+ "renderer": "graph",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "The cardiac cycle",
+ "title": "Resting heart rates by species",
+ "caption": "Values in a clinic are often higher because of stress.",
+ "alt": "Ranges in beats per minute: horse about 28–44; adult cattle about 48–84; dog about 60–160; cat about 140–220. Smaller animals have higher rates because their metabolic rate per kilogram is higher.",
+ "description": [
+  "Horse 28–44.",
+  "Cattle 48–84.",
+  "Dog 60–160.",
+  "Cat 140–220."
+ ],
+ "terms": [
+  "28–44",
+  "48–84",
+  "60–160",
+  "140–220",
+  "metabolic rate"
+ ],
+ "range": {
+  "x": [
+   0,
+   240
+  ],
+  "y": [
+   0,
+   5
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   40,
+   80,
+   120,
+   160,
+   200,
+   240
+  ],
+  []
+ ],
+ "grid": false,
+ "height": 240,
+ "axisLabels": [
+  "beats per minute",
+  ""
+ ],
+ "xLabelBelow": true,
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "4",
+   "domain": [
+    28,
+    44
+   ],
+   "colour": "a3",
+   "width": 8,
+   "label": "horse",
+   "labelAt": [
+    70,
+    4
+   ]
+  },
+  {
+   "expr": "3",
+   "domain": [
+    48,
+    84
+   ],
+   "colour": "a4",
+   "width": 8,
+   "label": "cattle",
+   "labelAt": [
+    108,
+    3
+   ]
+  },
+  {
+   "expr": "2",
+   "domain": [
+    60,
+    160
+   ],
+   "colour": "a1",
+   "width": 8,
+   "label": "dog",
+   "labelAt": [
+    180,
+    2
+   ]
+  },
+  {
+   "expr": "1",
+   "domain": [
+    140,
+    220
+   ],
+   "colour": "a2",
+   "width": 8,
+   "label": "cat",
+   "labelAt": [
+    120,
+    1
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "4",
+   "x": 36,
+   "between": [
+    3.9,
+    4.1
+   ],
+   "name": "horse bar"
+  }
+ ]
+}

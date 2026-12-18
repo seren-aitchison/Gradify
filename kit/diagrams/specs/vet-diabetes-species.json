@@ -1,0 +1,48 @@
+{
+ "id": "vet-diabetes-species",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Thyroid, adrenal and endocrine pancreas",
+ "title": "Diabetes mellitus by species",
+ "caption": "Some diabetic cats go into remission with good control and diet.",
+ "alt": "Three patterns. Dog: like type 1, loss of β cells, insulin-dependent for life. Cat: like type 2, insulin resistance linked to obesity; remission possible. Horse: insulin dysregulation in equine metabolic syndrome, a major risk for laminitis.",
+ "description": [
+  "Dog: type 1-like.",
+  "Cat: type 2-like.",
+  "Horse: EMS."
+ ],
+ "terms": [
+  "insulin-dependent",
+  "insulin resistance",
+  "remission",
+  "equine metabolic syndrome"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Dog",
+   "note": "β cells lost; insulin for life",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cat",
+   "note": "insulin resistance; remission possible",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Horse",
+   "note": "EMS: insulin dysregulation → laminitis",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

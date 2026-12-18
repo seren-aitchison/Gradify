@@ -1,0 +1,48 @@
+{
+ "id": "vet-fibre-classes",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Membrane potentials and nerve conduction",
+ "title": "Nerve fibre classes",
+ "caption": "Local anaesthetics block thin fibres first, so pain goes before touch and motor function.",
+ "alt": "Three classes: large myelinated A fibres carry touch and motor signals; thin Aδ fibres carry fast, sharp pain; unmyelinated C fibres carry slow, burning pain.",
+ "description": [
+  "A: touch, motor.",
+  "Aδ: sharp pain.",
+  "C: burning pain."
+ ],
+ "terms": [
+  "Large myelinated A fibres",
+  "Aδ fibres",
+  "unmyelinated C fibres",
+  "saltatory conduction"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "A fibres",
+   "note": "large, myelinated: touch, motor",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Aδ fibres",
+   "note": "thin, myelinated: sharp pain",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "C fibres",
+   "note": "unmyelinated: burning pain",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

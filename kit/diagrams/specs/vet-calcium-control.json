@@ -1,0 +1,42 @@
+{
+ "id": "vet-calcium-control",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Thyroid, adrenal and endocrine pancreas",
+ "title": "Parathyroid hormone raises calcium",
+ "caption": "Calcitonin has a smaller role.",
+ "alt": "PTH in the centre with three actions: releases calcium from bone; increases renal reabsorption; stimulates the kidney to make calcitriol, which increases gut absorption.",
+ "description": [
+  "Bone.",
+  "Kidney.",
+  "Calcitriol: gut."
+ ],
+ "terms": [
+  "parathyroid hormone",
+  "calcitriol",
+  "calcitonin"
+ ],
+ "count": 4,
+ "inward": false,
+ "centre": {
+  "label": "PTH"
+ },
+ "arms": [
+  {
+   "label": "Bone",
+   "note": "releases Ca²⁺",
+   "dir": 90
+  },
+  {
+   "label": "Kidney",
+   "note": "reabsorbs Ca²⁺",
+   "dir": 210
+  },
+  {
+   "label": "Calcitriol",
+   "note": "gut absorbs Ca²⁺",
+   "dir": 330
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "vet-rodenticide",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Blood: cells, clotting and blood groups in animals",
+ "title": "Why rodenticide bleeding is delayed",
+ "caption": "A poisoned dog often bleeds into the chest.",
+ "alt": "A chain: anticoagulant rodenticide blocks vitamin K recycling; factors II, VII, IX and X cannot be activated; existing factors run out over a few days; the dog bleeds.",
+ "description": [
+  "Vitamin K recycling blocked.",
+  "II, VII, IX, X not made active.",
+  "Stores run out.",
+  "Bleeding."
+ ],
+ "terms": [
+  "Anticoagulant rodenticides",
+  "vitamin K",
+  "II, VII, IX and X",
+  "a few days"
+ ],
+ "kind": "chain",
+ "end": "bleeding, often into the chest",
+ "steps": [
+  {
+   "label": "Rodenticide"
+  },
+  {
+   "label": "Vitamin K recycling blocked"
+  },
+  {
+   "label": "Factors II, VII, IX, X",
+   "note": "not activated"
+  },
+  {
+   "label": "Existing factors run out",
+   "note": "a few days"
+  }
+ ]
+}

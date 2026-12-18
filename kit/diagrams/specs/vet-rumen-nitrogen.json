@@ -1,0 +1,39 @@
+{
+ "id": "vet-rumen-nitrogen",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Rumen fermentation and volatile fatty acids",
+ "title": "Nitrogen in the rumen",
+ "caption": "Too much urea, too fast, causes ammonia toxicity.",
+ "alt": "A chain: dietary protein and urea are degraded to ammonia; microbes use ammonia, if energy is available, to make microbial protein; microbes flow to the abomasum and small intestine and are digested, supplying most of the ruminant's amino acids. The liver recycles urea back to the rumen.",
+ "description": [
+  "Protein, urea → ammonia.",
+  "Microbial protein.",
+  "Digested downstream."
+ ],
+ "terms": [
+  "ammonia",
+  "microbial protein",
+  "urea",
+  "ammonia toxicity"
+ ],
+ "kind": "chain",
+ "end": "most of the ruminant's amino acids",
+ "steps": [
+  {
+   "label": "Protein, urea"
+  },
+  {
+   "label": "Ammonia",
+   "note": "needs energy to use"
+  },
+  {
+   "label": "Microbial protein"
+  },
+  {
+   "label": "Abomasum, small intestine",
+   "note": "digested"
+  }
+ ]
+}

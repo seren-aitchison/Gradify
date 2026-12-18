@@ -183,6 +183,11 @@
    "course": "medicine",
    "lesson": "Ventilation, gas exchange and oxygen transport",
    "unit": "u04"
+  },
+  {
+   "course": "veterinary",
+   "lesson": "Respiration and gas exchange",
+   "unit": "u02"
   }
  ]
 }

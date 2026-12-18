@@ -1,0 +1,157 @@
+{
+ "id": "vet-action-potential",
+ "renderer": "graph",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Membrane potentials and nerve conduction",
+ "title": "An action potential in a neurone",
+ "caption": "All-or-none: stimulus strength is coded by frequency, not size.",
+ "alt": "Membrane potential against time. Resting at about −70 mV; a stimulus reaches threshold at about −55 mV; sodium channels open and the inside rises to about +30 mV; sodium channels inactivate and potassium channels open, so it repolarises and briefly overshoots below rest (hyperpolarisation) before recovering. The time axis is schematic.",
+ "description": [
+  "Rest −70 mV.",
+  "Threshold −55 mV.",
+  "Peak +30 mV.",
+  "Repolarise.",
+  "Hyperpolarise."
+ ],
+ "terms": [
+  "−70 mV",
+  "threshold",
+  "−55 mV",
+  "+30 mV",
+  "repolarises",
+  "hyperpolarisation"
+ ],
+ "range": {
+  "x": [
+   0,
+   5
+  ],
+  "y": [
+   -90,
+   45
+  ]
+ },
+ "ticks": [
+  [],
+  [
+   -70,
+   -55,
+   0,
+   30
+  ]
+ ],
+ "height": 300,
+ "axisLabels": [
+  "time (schematic)",
+  "membrane potential (mV)"
+ ],
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "-70",
+   "domain": [
+    0,
+    1
+   ],
+   "colour": "a1",
+   "width": 3
+  },
+  {
+   "expr": "-70+200*(x-1)",
+   "domain": [
+    1,
+    1.5
+   ],
+   "colour": "a2",
+   "width": 3,
+   "label": "Na⁺ in",
+   "labelAt": [
+    0.9,
+    -25
+   ]
+  },
+  {
+   "expr": "30-110*(x-1.5)",
+   "domain": [
+    1.5,
+    2.5
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "K⁺ out",
+   "labelAt": [
+    2.5,
+    -25
+   ]
+  },
+  {
+   "expr": "-80+10*(x-2.5)",
+   "domain": [
+    2.5,
+    3.5
+   ],
+   "colour": "a1",
+   "width": 3
+  },
+  {
+   "expr": "-70",
+   "domain": [
+    3.5,
+    5
+   ],
+   "colour": "a1",
+   "width": 3
+  },
+  {
+   "expr": "-55",
+   "domain": [
+    0,
+    5
+   ],
+   "colour": "a3",
+   "width": 2,
+   "label": "threshold",
+   "labelAt": [
+    4.3,
+    -50
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 1.5,
+   "y": 30,
+   "label": "+30",
+   "dy": -10
+  },
+  {
+   "x": 2.5,
+   "y": -80,
+   "label": "hyperpolarised",
+   "dy": 14
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "-70+200*(x-1)",
+   "x": 1.5,
+   "between": [
+    29,
+    31
+   ],
+   "name": "peak +30 mV"
+  },
+  {
+   "type": "value",
+   "expr": "30-110*(x-1.5)",
+   "x": 2.5,
+   "between": [
+    -81,
+    -79
+   ],
+   "name": "undershoot below rest"
+  }
+ ]
+}

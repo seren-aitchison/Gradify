@@ -1,0 +1,87 @@
+{
+ "id": "vet-hh-curve",
+ "renderer": "graph",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Acid–base balance",
+ "title": "pH against the bicarbonate ratio",
+ "caption": "pH depends on the ratio of bicarbonate to dissolved CO₂, not on either alone.",
+ "alt": "pH = 6.1 + log₁₀ of the ratio of HCO₃⁻ to 0.03 × PCO₂. A ratio of 20 gives pH 7.4; halving the ratio to 10 lowers pH by 0.3 to 7.1.",
+ "description": [
+  "Ratio 20: pH 7.4.",
+  "Ratio 10: pH 7.1."
+ ],
+ "terms": [
+  "Henderson–Hasselbalch",
+  "6.1"
+ ],
+ "range": {
+  "x": [
+   5,
+   40
+  ],
+  "y": [
+   6.8,
+   7.8
+  ]
+ },
+ "ticks": [
+  [
+   5,
+   10,
+   20,
+   30,
+   40
+  ],
+  [
+   6.8,
+   7.1,
+   7.4,
+   7.7
+  ]
+ ],
+ "height": 280,
+ "axisLabels": [
+  "[HCO₃⁻] / (0.03 × PCO₂)",
+  "pH"
+ ],
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "6.1+log(x)/log(10)",
+   "domain": [
+    5,
+    40
+   ],
+   "colour": "a1",
+   "width": 3
+  }
+ ],
+ "points": [
+  {
+   "x": 20,
+   "y": 7.401,
+   "label": "normal 7.4",
+   "dy": -12
+  },
+  {
+   "x": 10,
+   "y": 7.1,
+   "label": "7.1",
+   "dy": -12,
+   "colour": "a2"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "6.1+log(x)/log(10)",
+   "x": 20,
+   "between": [
+    7.39,
+    7.41
+   ],
+   "name": "ratio 20 gives 7.4"
+  }
+ ]
+}

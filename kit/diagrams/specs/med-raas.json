@@ -48,6 +48,11 @@
    "course": "medicine",
    "lesson": "Primary hyperaldosteronism and phaeochromocytoma",
    "unit": "u06"
+  },
+  {
+   "course": "veterinary",
+   "lesson": "Blood pressure and its control",
+   "unit": "u02"
   }
  ]
 }

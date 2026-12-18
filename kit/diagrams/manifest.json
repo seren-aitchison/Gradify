@@ -212532,5 +212532,2697 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "vet-acid-base-cases": {
+  "title": "Acid–base disorders in practice",
+  "caption": "Abomasal outflow obstruction can give paradoxical aciduria.",
+  "alt": "Five cases. Pyloric obstruction in a dog, abomasal displacement in cattle: hypochloraemic metabolic alkalosis. Rumen acidosis, ketoacidosis, shock: high anion gap metabolic acidosis. Blocked male cat: metabolic acidosis with hyperkalaemia. Anaesthesia: respiratory acidosis. Panting: respiratory alkalosis.",
+  "description": [
+   "Vomiting, LDA: alkalosis.",
+   "Ketoacidosis: high gap.",
+   "Blocked cat: acidosis + K⁺.",
+   "Anaesthesia: resp. acidosis.",
+   "Panting: resp. alkalosis."
+  ],
+  "course": "veterinary",
+  "lesson": "Acid–base balance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Acid–base balance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-action-potential": {
+  "title": "An action potential in a neurone",
+  "caption": "All-or-none: stimulus strength is coded by frequency, not size.",
+  "alt": "Membrane potential against time. Resting at about −70 mV; a stimulus reaches threshold at about −55 mV; sodium channels open and the inside rises to about +30 mV; sodium channels inactivate and potassium channels open, so it repolarises and briefly overshoots below rest (hyperpolarisation) before recovering. The time axis is schematic.",
+  "description": [
+   "Rest −70 mV.",
+   "Threshold −55 mV.",
+   "Peak +30 mV.",
+   "Repolarise.",
+   "Hyperpolarise."
+  ],
+  "course": "veterinary",
+  "lesson": "Membrane potentials and nerve conduction",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Membrane potentials and nerve conduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "peak +30 mV",
+    "ok": true,
+    "detail": "-70+200*(x-1) at 1.5 = 30; expected 29–31"
+   },
+   {
+    "name": "undershoot below rest",
+    "ok": true,
+    "detail": "30-110*(x-1.5) at 2.5 = -80; expected -81–-79"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "vet-adrenal-zones": {
+  "title": "Layers of the adrenal gland",
+  "caption": "Addison's: lose aldosterone (low Na:K) and cortisol.",
+  "alt": "From outside in: zona glomerulosa (aldosterone); zona fasciculata (cortisol); zona reticularis (sex steroids); medulla (adrenaline and noradrenaline).",
+  "description": [
+   "Glomerulosa: aldosterone.",
+   "Fasciculata: cortisol.",
+   "Reticularis: sex steroids.",
+   "Medulla: adrenaline."
+  ],
+  "course": "veterinary",
+  "lesson": "Thyroid, adrenal and endocrine pancreas",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Thyroid, adrenal and endocrine pancreas"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Zona glomerulosa > Zona fasciculata > Zona reticularis > Medulla"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-adrenergic-receptors": {
+  "title": "The main adrenergic receptors",
+  "caption": "α2-agonists sedate by cutting central noradrenaline release.",
+  "alt": "Four receptors: β1 in the heart raises rate and force; α1 in vessels constricts; β2 in bronchi and some vessels relaxes; α2 presynaptic and central reduces noradrenaline release and sedates.",
+  "description": [
+   "β1: heart.",
+   "α1: constriction.",
+   "β2: relaxation.",
+   "α2: sedation."
+  ],
+  "course": "veterinary",
+  "lesson": "The autonomic nervous system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: The autonomic nervous system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-air-sacs": {
+  "title": "The nine air sacs of a chicken",
+  "caption": "Air sacs are bellows, with few vessels: no significant gas exchange.",
+  "alt": "Nine sacs. Cranial group: paired cervical, single clavicular, paired cranial thoracic. Caudal group: paired caudal thoracic, paired abdominal. They extend into pneumatic bones. The lung is small, rigid and fixed to the ribs.",
+  "description": [
+   "Cranial: cervical, clavicular, cranial thoracic.",
+   "Caudal: caudal thoracic, abdominal.",
+   "Lung fixed."
+  ],
+  "course": "veterinary",
+  "lesson": "Avian respiration",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Avian respiration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ans-divisions": {
+  "title": "Sympathetic and parasympathetic compared",
+  "caption": "In both divisions the ganglionic synapse is ACh on nicotinic receptors.",
+  "alt": "Two columns. Sympathetic: thoracolumbar outflow; ganglia in the paravertebral chain; long postganglionic fibres; noradrenaline on α and β receptors; fight or flight. Parasympathetic: craniosacral outflow (cranial nerves III, VII, IX, X and sacral); ganglia near the organ; short postganglionic fibres; ACh on muscarinic receptors; rest and digest.",
+  "description": [
+   "Thoracolumbar vs craniosacral.",
+   "Noradrenaline vs ACh.",
+   "α, β vs muscarinic.",
+   "Fight or flight vs rest and digest."
+  ],
+  "course": "veterinary",
+  "lesson": "The autonomic nervous system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: The autonomic nervous system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ans-species": {
+  "title": "Autonomic quirks by species",
+  "caption": "Doses of α2-agonists differ greatly between species.",
+  "alt": "Four differences. Ruminants are much more sensitive to xylazine than horses. Many rabbits make atropinesterase, so glycopyrronium is used. Horse sweating is driven by adrenaline on β2 receptors. Ruminant forestomachs depend on vagal reflexes: vagal indigestion.",
+  "description": [
+   "Ruminants: xylazine-sensitive.",
+   "Rabbits: atropinesterase.",
+   "Horse: β2 sweating.",
+   "Ruminant: vagal indigestion."
+  ],
+  "course": "veterinary",
+  "lesson": "The autonomic nervous system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: The autonomic nervous system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-avian-airflow": {
+  "title": "One breath takes two cycles",
+  "caption": "Air crosses the parabronchi in the same direction on inspiration and expiration.",
+  "alt": "A cycle: first inspiration, air goes to the caudal air sacs; first expiration, from caudal sacs through the parabronchi; second inspiration, from the lung into the cranial air sacs; second expiration, out of the cranial sacs through the trachea.",
+  "description": [
+   "Insp 1: caudal sacs.",
+   "Exp 1: parabronchi.",
+   "Insp 2: cranial sacs.",
+   "Exp 2: trachea."
+  ],
+  "course": "veterinary",
+  "lesson": "Avian respiration",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Avian respiration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Expiration 2 → Inspiration 1"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-avian-clinical": {
+  "title": "Clinical consequences of the bird lung",
+  "caption": "Holding a bird so the keel cannot move stops it breathing.",
+  "alt": "Efficient avian gas exchange in the centre with four consequences: airborne toxins absorbed fast (PTFE fumes); inhalant anaesthetic depth changes quickly; air sacculitis clears slowly (Mycoplasma, Aspergillus); respiratory viruses spread (avian influenza, notifiable).",
+  "description": [
+   "PTFE fumes.",
+   "Anaesthesia.",
+   "Air sacculitis.",
+   "Avian influenza."
+  ],
+  "course": "veterinary",
+  "lesson": "Avian respiration",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Avian respiration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "PTFE fumes, Inhalant anaesthesia, Air sacculitis, Avian influenza"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-azotaemia": {
+  "title": "Three kinds of azotaemia",
+  "caption": "Urine concentration separates prerenal from renal azotaemia.",
+  "alt": "Three types. Prerenal: reduced perfusion (dehydration, shock), concentrated urine. Renal: loss of functioning nephrons, inadequately concentrated urine. Postrenal: obstruction or rupture of the urinary tract.",
+  "description": [
+   "Prerenal: concentrated.",
+   "Renal: not concentrated.",
+   "Postrenal: obstruction."
+  ],
+  "course": "veterinary",
+  "lesson": "Renal function and urine concentration",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Renal function and urine concentration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-blood-groups": {
+  "title": "Blood groups that matter",
+  "caption": "Every cat must be typed before transfusion.",
+  "alt": "Three species. Cat: AB system; type B cats have strong anti-A antibodies, so one mismatched transfusion can kill. Dog: DEA 1 is most antigenic; no natural antibodies, but the first transfusion sensitises. Horse: neonatal isoerythrolysis when a sensitised mare's colostrum attacks the foal's Aa or Qa red cells.",
+  "description": [
+   "Cat: type B has anti-A.",
+   "Dog: DEA 1 sensitises.",
+   "Horse: neonatal isoerythrolysis."
+  ],
+  "course": "veterinary",
+  "lesson": "Blood: cells, clotting and blood groups in animals",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Blood: cells, clotting and blood groups in animals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-blood-species": {
+  "title": "Red cells across species",
+  "caption": "Excitement can raise a horse's PCV markedly through splenic contraction.",
+  "alt": "Approximate PCV and red cell lifespan: dog 37–55%, about 110–120 days; cat 30–45%, about 70 days; horse 32–52%, about 140–160 days; cattle 24–46%, about 140–160 days. Birds and reptiles have nucleated red cells.",
+  "description": [
+   "Dog 37–55%.",
+   "Cat 30–45%, 70 days.",
+   "Horse 32–52%.",
+   "Cattle 24–46%."
+  ],
+  "course": "veterinary",
+  "lesson": "Blood: cells, clotting and blood groups in animals",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Blood: cells, clotting and blood groups in animals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-bp-control": {
+  "title": "Four controllers of blood pressure",
+  "caption": "The baroreceptor reflex buffers rapid changes, such as haemorrhage.",
+  "alt": "Four systems by speed. Baroreceptor reflex: seconds, carotid sinus and aortic arch. Renin–angiotensin–aldosterone system: minutes to days. ADH: water retention, vasoconstriction at high levels. Natriuretic peptides (ANP, BNP): sodium loss; NT-proBNP marks heart disease.",
+  "description": [
+   "Baroreceptors: seconds.",
+   "RAAS: minutes to days.",
+   "ADH: water.",
+   "ANP, BNP: sodium loss."
+  ],
+  "course": "veterinary",
+  "lesson": "Blood pressure and its control",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Blood pressure and its control"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-breathing-drive": {
+  "title": "What drives breathing",
+  "caption": "Horses are obligate nasal breathers; panting dogs move air with little alveolar ventilation.",
+  "alt": "Three drivers. Central chemoreceptors in the medulla respond to carbon dioxide through pH: the main stimulus. Peripheral chemoreceptors in the carotid and aortic bodies respond to low oxygen, only when PaO₂ falls substantially. Alveolar ventilation, not tidal volume, determines gas exchange because of dead space.",
+  "description": [
+   "CO₂: central, main.",
+   "Low O₂: peripheral.",
+   "Dead space."
+  ],
+  "course": "veterinary",
+  "lesson": "Respiration and gas exchange",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Respiration and gas exchange"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-calcium-control": {
+  "title": "Parathyroid hormone raises calcium",
+  "caption": "Calcitonin has a smaller role.",
+  "alt": "PTH in the centre with three actions: releases calcium from bone; increases renal reabsorption; stimulates the kidney to make calcitriol, which increases gut absorption.",
+  "description": [
+   "Bone.",
+   "Kidney.",
+   "Calcitriol: gut."
+  ],
+  "course": "veterinary",
+  "lesson": "Thyroid, adrenal and endocrine pancreas",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Thyroid, adrenal and endocrine pancreas"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Bone, Kidney, Calcitriol"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cat-nutrients": {
+  "title": "Why the cat is an obligate carnivore",
+  "caption": "Limited glucuronidation makes paracetamol dangerous to cats.",
+  "alt": "The cat in the centre with five needs: high protein (gluconeogenic enzymes always on); taurine (retinal degeneration, dilated cardiomyopathy); arginine (hyperammonaemia after one meal); preformed vitamin A (cannot convert β-carotene); arachidonic acid and niacin.",
+  "description": [
+   "Protein.",
+   "Taurine.",
+   "Arginine.",
+   "Vitamin A.",
+   "Arachidonic acid, niacin."
+  ],
+  "course": "veterinary",
+  "lesson": "Monogastric and hindgut digestion",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Monogastric and hindgut digestion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "High protein, Taurine, Arginine, Vitamin A, Arachidonic acid, niacin"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-conduction": {
+  "title": "The conduction system",
+  "caption": "The AV node delays the impulse so the atria finish first.",
+  "alt": "A chain: sinoatrial node (pacemaker, right atrium); atria; atrioventricular node (delay); bundle of His and bundle branches; Purkinje fibres excite the ventricles from apex to base. On the ECG: P wave, QRS complex, T wave.",
+  "description": [
+   "SA node.",
+   "Atria: P wave.",
+   "AV node delay.",
+   "His, Purkinje: QRS."
+  ],
+  "course": "veterinary",
+  "lesson": "The cardiac cycle",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: The cardiac cycle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cooling-species": {
+  "title": "How each species stays cool",
+  "caption": "A carotid rete cools blood to the brain in cats, sheep and cattle.",
+  "alt": "Six strategies: dog pants; cat grooms saliva onto its coat (open-mouth breathing is a warning); horse sweats profusely; cattle sweat moderately and pant, heat-stressed at moderate temperatures; pig wallows (few sweat glands); birds pant and use gular flutter.",
+  "description": [
+   "Dog: pant.",
+   "Cat: groom.",
+   "Horse: sweat.",
+   "Cattle: heat stress.",
+   "Pig: wallow.",
+   "Birds: gular flutter."
+  ],
+  "course": "veterinary",
+  "lesson": "Thermoregulation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Thermoregulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cycle-species": {
+  "title": "Cycles of the domestic species",
+  "caption": "Cats, rabbits, ferrets and camelids are induced ovulators.",
+  "alt": "Six species. Cow: all year, 21 days. Ewe: short-day breeder, 17 days. Mare: long-day breeder, 21 days, oestrus 5–7 days. Sow: all year, 21 days, oestrus within a week of weaning. Bitch: monoestrous, one or two cycles a year. Queen: long-day, induced ovulator.",
+  "description": [
+   "Cow 21 d.",
+   "Ewe 17 d, short-day.",
+   "Mare 21 d, long-day.",
+   "Sow 21 d.",
+   "Bitch monoestrous.",
+   "Queen induced."
+  ],
+  "course": "veterinary",
+  "lesson": "Reproductive cycles in domestic species",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Reproductive cycles in domestic species"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-diabetes-species": {
+  "title": "Diabetes mellitus by species",
+  "caption": "Some diabetic cats go into remission with good control and diet.",
+  "alt": "Three patterns. Dog: like type 1, loss of β cells, insulin-dependent for life. Cat: like type 2, insulin resistance linked to obesity; remission possible. Horse: insulin dysregulation in equine metabolic syndrome, a major risk for laminitis.",
+  "description": [
+   "Dog: type 1-like.",
+   "Cat: type 2-like.",
+   "Horse: EMS."
+  ],
+  "course": "veterinary",
+  "lesson": "Thyroid, adrenal and endocrine pancreas",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Thyroid, adrenal and endocrine pancreas"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ec-coupling": {
+  "title": "From muscle action potential to contraction",
+  "caption": "After death ATP runs out and cross-bridges cannot detach: rigor mortis.",
+  "alt": "A chain: the action potential runs down the T-tubules; dihydropyridine receptors open ryanodine receptors (RYR1); calcium leaves the sarcoplasmic reticulum; calcium binds troponin C and tropomyosin moves off actin; myosin heads bind, pivot and, after binding ATP, detach (the cross-bridge cycle).",
+  "description": [
+   "T-tubules.",
+   "RYR1.",
+   "Ca²⁺ released.",
+   "Troponin C.",
+   "Cross-bridges."
+  ],
+  "course": "veterinary",
+  "lesson": "The neuromuscular junction and muscle contraction",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: The neuromuscular junction and muscle contraction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-excitability-changes": {
+  "title": "Drugs, toxins and electrolytes at the membrane",
+  "caption": "Hypocalcaemia makes nerves more excitable: eclampsia in the nursing bitch.",
+  "alt": "Four effects. Local anaesthetics block sodium channels from inside. Tetrodotoxin blocks them from outside (paralysis). Hyperkalaemia partly depolarises the membrane, inactivating sodium channels, so cells are less excitable (bradycardia, arrhythmia; the blocked male cat). Hypocalcaemia lowers the threshold: twitching and tetany.",
+  "description": [
+   "Local anaesthetic: Na⁺ block.",
+   "TTX: Na⁺ block.",
+   "Hyperkalaemia: less excitable.",
+   "Hypocalcaemia: more excitable."
+  ],
+  "course": "veterinary",
+  "lesson": "Membrane potentials and nerve conduction",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Membrane potentials and nerve conduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-fever-heatstroke": {
+  "title": "Fever is not heatstroke",
+  "caption": "Antipyretics do not help hyperthermia; active cooling does.",
+  "alt": "Two columns. Fever: pyrogens (IL-1, IL-6, TNF) make PGE2, which raises the set point; the animal feels cold and shivers; NSAIDs lower it. Hyperthermia: set point normal; heat gain overwhelms loss (heatstroke, exercise, malignant hyperthermia); cool actively.",
+  "description": [
+   "Fever: set point raised.",
+   "Hyperthermia: set point normal.",
+   "NSAIDs vs cooling."
+  ],
+  "course": "veterinary",
+  "lesson": "Thermoregulation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Thermoregulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-fibre-classes": {
+  "title": "Nerve fibre classes",
+  "caption": "Local anaesthetics block thin fibres first, so pain goes before touch and motor function.",
+  "alt": "Three classes: large myelinated A fibres carry touch and motor signals; thin Aδ fibres carry fast, sharp pain; unmyelinated C fibres carry slow, burning pain.",
+  "description": [
+   "A: touch, motor.",
+   "Aδ: sharp pain.",
+   "C: burning pain."
+  ],
+  "course": "veterinary",
+  "lesson": "Membrane potentials and nerve conduction",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Membrane potentials and nerve conduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-fluid-compartments": {
+  "title": "Where the body's water is",
+  "caption": "Neonates hold more water (70–80%); fat animals hold less.",
+  "alt": "Total body water is about 60% of body weight. Two-thirds is intracellular fluid (about 40%); one-third is extracellular fluid (about 20%), split into interstitial fluid (about 15%) and plasma (about 5%). In herbivores the rumen or equine colon adds a large transcellular reservoir.",
+  "description": [
+   "Total water 60%.",
+   "ICF 40%.",
+   "ECF 20%.",
+   "Interstitial 15%, plasma 5%."
+  ],
+  "course": "veterinary",
+  "lesson": "Homeostasis and body fluids",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Homeostasis and body fluids"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-gestation": {
+  "title": "Gestation lengths",
+  "caption": "The sow's is \"three months, three weeks and three days\".",
+  "alt": "Approximate gestation in days: bitch about 63 (from ovulation); queen 63–65; sow about 114; ewe about 147; goat about 150; cow about 283; mare about 340, with wide variation.",
+  "description": [
+   "Bitch 63.",
+   "Sow 114.",
+   "Ewe 147.",
+   "Cow 283.",
+   "Mare 340."
+  ],
+  "course": "veterinary",
+  "lesson": "Pregnancy, parturition and lactation",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Pregnancy, parturition and lactation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "cow bar",
+    "ok": true,
+    "detail": "2 at 280 = 2; expected 1.9–2.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "vet-haemostasis": {
+  "title": "Primary and secondary haemostasis",
+  "caption": "The pattern of bleeding points to the defect.",
+  "alt": "Three stages. Primary: vessel constricts; platelets adhere via von Willebrand factor; defects give mucosal bleeding and petechiae. Secondary: the cascade makes thrombin, which turns fibrinogen into fibrin; defects give cavity, joint and haematoma bleeding. Fibrinolysis: plasmin dissolves the clot.",
+  "description": [
+   "Primary: platelet plug.",
+   "Secondary: fibrin.",
+   "Fibrinolysis: plasmin."
+  ],
+  "course": "veterinary",
+  "lesson": "Blood: cells, clotting and blood groups in animals",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Blood: cells, clotting and blood groups in animals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-heart-rates": {
+  "title": "Resting heart rates by species",
+  "caption": "Values in a clinic are often higher because of stress.",
+  "alt": "Ranges in beats per minute: horse about 28–44; adult cattle about 48–84; dog about 60–160; cat about 140–220. Smaller animals have higher rates because their metabolic rate per kilogram is higher.",
+  "description": [
+   "Horse 28–44.",
+   "Cattle 48–84.",
+   "Dog 60–160.",
+   "Cat 140–220."
+  ],
+  "course": "veterinary",
+  "lesson": "The cardiac cycle",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: The cardiac cycle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "horse bar",
+    "ok": true,
+    "detail": "4 at 36 = 4; expected 3.9–4.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "vet-heat-routes": {
+  "title": "Four ways to exchange heat",
+  "caption": "Only evaporation removes heat when the air is hotter than the body.",
+  "alt": "Four routes: radiation; conduction; convection; evaporation (fails when humidity is high).",
+  "description": [
+   "Radiation.",
+   "Conduction.",
+   "Convection.",
+   "Evaporation."
+  ],
+  "course": "veterinary",
+  "lesson": "Thermoregulation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Thermoregulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-hh-curve": {
+  "title": "pH against the bicarbonate ratio",
+  "caption": "pH depends on the ratio of bicarbonate to dissolved CO₂, not on either alone.",
+  "alt": "pH = 6.1 + log₁₀ of the ratio of HCO₃⁻ to 0.03 × PCO₂. A ratio of 20 gives pH 7.4; halving the ratio to 10 lowers pH by 0.3 to 7.1.",
+  "description": [
+   "Ratio 20: pH 7.4.",
+   "Ratio 10: pH 7.1."
+  ],
+  "course": "veterinary",
+  "lesson": "Acid–base balance",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Acid–base balance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "ratio 20 gives 7.4",
+    "ok": true,
+    "detail": "6.1+log(x)/log(10) at 20 = 7.4; expected 7.39–7.41"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "vet-hypertension-targets": {
+  "title": "Target organs of hypertension",
+  "caption": "Usually secondary: CKD, feline hyperthyroidism, canine hyperadrenocorticism.",
+  "alt": "Systemic hypertension in the centre (160 mmHg or more systolic) with four target organs: eye (retinal haemorrhage and detachment, sudden blindness); kidney; heart (left ventricular hypertrophy); brain.",
+  "description": [
+   "Eye.",
+   "Kidney.",
+   "Heart.",
+   "Brain."
+  ],
+  "course": "veterinary",
+  "lesson": "Blood pressure and its control",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Blood pressure and its control"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Eye, Kidney, Heart, Brain"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-let-down": {
+  "title": "Milk let-down",
+  "caption": "Fear and pain release adrenaline, which blocks let-down.",
+  "alt": "Three steps: suckling or milking stimulates release of oxytocin; oxytocin contracts the myoepithelial cells around the alveoli; milk is let down. Adrenaline blocks it.",
+  "description": [
+   "Suckling.",
+   "Oxytocin.",
+   "Myoepithelial cells.",
+   "Adrenaline blocks."
+  ],
+  "course": "veterinary",
+  "lesson": "Pregnancy, parturition and lactation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Pregnancy, parturition and lactation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-monogastric-digestion": {
+  "title": "Enzymatic digestion, stage by stage",
+  "caption": "Dogs and cats have little salivary amylase.",
+  "alt": "A chain: stomach (HCl, pepsin); pancreas (bicarbonate, amylase, lipase, trypsin and chymotrypsin activated in the duodenum); liver (bile salts emulsify fat, form micelles); brush border (disaccharidases, peptidases; sodium-linked absorption).",
+  "description": [
+   "Stomach: pepsin.",
+   "Pancreas: enzymes.",
+   "Bile salts.",
+   "Brush border."
+  ],
+  "course": "veterinary",
+  "lesson": "Monogastric and hindgut digestion",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Monogastric and hindgut digestion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-mrp": {
+  "title": "How pregnancy stops luteolysis",
+  "caption": "Each species has its own maternal recognition signal.",
+  "alt": "Three signals: ruminants, interferon-tau from the conceptus; pig, oestrogens from the conceptus; mare, migration of the conceptus around the uterus.",
+  "description": [
+   "Ruminant: interferon-tau.",
+   "Pig: oestrogens.",
+   "Mare: migration."
+  ],
+  "course": "veterinary",
+  "lesson": "Reproductive cycles in domestic species",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Reproductive cycles in domestic species"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-nephron-loss": {
+  "title": "Nephron loss and what the tests show",
+  "caption": "Kidney disease is advanced by the time creatinine rises; SDMA may rise earlier.",
+  "alt": "Percentage of nephrons lost on a scale of 0 to 100. Concentrating ability fails at about two-thirds lost; azotaemia appears at about three-quarters lost.",
+  "description": [
+   "Two-thirds: concentrating fails.",
+   "Three-quarters: azotaemia."
+  ],
+  "course": "veterinary",
+  "lesson": "Renal function and urine concentration",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Renal function and urine concentration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "concentrating bar",
+    "ok": true,
+    "detail": "2 at 80 = 2; expected 1.9–2.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "vet-nmj-disorders": {
+  "title": "Where each disorder acts",
+  "caption": "Horses are vaccinated because they are highly susceptible to tetanus.",
+  "alt": "Five disorders. Myasthenia gravis: antibodies to nicotinic receptors; weakness and megaoesophagus. Botulism: blocks ACh release; flaccid paralysis. Tetanus: blocks inhibitory glycine and GABA in the cord; spastic paralysis. Organophosphates: inhibit acetylcholinesterase; twitching, then paralysis. Neuromuscular blockers: compete at nicotinic receptors; reversed by neostigmine.",
+  "description": [
+   "MG: receptor antibodies.",
+   "Botulism: flaccid.",
+   "Tetanus: spastic.",
+   "OP: AChE inhibited.",
+   "Blockers: reversed by neostigmine."
+  ],
+  "course": "veterinary",
+  "lesson": "The neuromuscular junction and muscle contraction",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: The neuromuscular junction and muscle contraction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-nmj-steps": {
+  "title": "Neuromuscular transmission",
+  "caption": "Acetylcholinesterase ends the signal within milliseconds.",
+  "alt": "A chain: action potential at the motor terminal opens voltage-gated calcium channels; calcium triggers release of acetylcholine; ACh binds nicotinic receptors on the end-plate; the end-plate potential triggers a muscle action potential; acetylcholinesterase breaks ACh down.",
+  "description": [
+   "Ca²⁺ in.",
+   "ACh released.",
+   "Nicotinic receptors.",
+   "Muscle AP.",
+   "ACh broken down."
+  ],
+  "course": "veterinary",
+  "lesson": "The neuromuscular junction and muscle contraction",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: The neuromuscular junction and muscle contraction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-oedema-causes": {
+  "title": "Four routes to oedema",
+  "caption": "Oedema forms when filtration exceeds lymphatic return.",
+  "alt": "Oedema in the centre with four causes: raised venous pressure (right-sided heart failure, ascites in the dog); low plasma albumin (protein-losing enteropathy, liver failure, bottle jaw with Haemonchus or Fasciola); increased capillary permeability (inflammation); blocked lymphatics.",
+  "description": [
+   "Raised venous pressure.",
+   "Low albumin.",
+   "Leaky capillaries.",
+   "Blocked lymphatics."
+  ],
+  "course": "veterinary",
+  "lesson": "Homeostasis and body fluids",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Homeostasis and body fluids"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Venous pressure ↑, Albumin ↓, Permeability ↑, Lymph blocked"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-oestrous-cycle": {
+  "title": "The oestrous cycle",
+  "caption": "Pregnancy blocks luteolysis: maternal recognition of pregnancy.",
+  "alt": "A cycle: FSH grows follicles, which secrete oestrogen; high oestrogen switches to positive feedback and triggers the LH surge and ovulation; the corpus luteum secretes progesterone; in the non-pregnant cow, ewe, mare and sow, PGF2α from the uterus destroys the CL.",
+  "description": [
+   "FSH: follicles.",
+   "Oestrogen, LH surge.",
+   "CL: progesterone.",
+   "PGF2α: luteolysis."
+  ],
+  "course": "veterinary",
+  "lesson": "Reproductive cycles in domestic species",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Reproductive cycles in domestic species"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "PGF2α → FSH"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-parturition-trigger": {
+  "title": "The fetus starts birth (ruminants)",
+  "caption": "Stage 1 dilation, stage 2 expulsion of the fetus, stage 3 membranes.",
+  "alt": "A chain: the fetal hypothalamic–pituitary–adrenal axis matures; fetal cortisol rises; the placenta converts progesterone to oestrogen and releases PGF2α; PGF2α causes luteolysis and contractions; fetal pressure on the cervix releases oxytocin (Ferguson reflex).",
+  "description": [
+   "Fetal HPA axis.",
+   "Fetal cortisol.",
+   "Oestrogen, PGF2α.",
+   "Oxytocin."
+  ],
+  "course": "veterinary",
+  "lesson": "Pregnancy, parturition and lactation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Pregnancy, parturition and lactation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-pituitary-axes": {
+  "title": "Hypothalamic and pituitary hormones",
+  "caption": "Most axes are governed by negative feedback.",
+  "alt": "Six axes: TRH → TSH → thyroxine; CRH → ACTH → cortisol; GnRH → FSH, LH → gonads; GHRH → growth hormone → IGF-1; prolactin (held down by dopamine) → lactation; posterior: ADH → kidney, oxytocin → uterus and milk let-down.",
+  "description": [
+   "TRH, TSH.",
+   "CRH, ACTH.",
+   "GnRH, FSH, LH.",
+   "GH.",
+   "Prolactin.",
+   "ADH, oxytocin."
+  ],
+  "course": "veterinary",
+  "lesson": "The hypothalamus and pituitary",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: The hypothalamus and pituitary"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-pituitary-disease": {
+  "title": "Pituitary disease in animals",
+  "caption": "Feline acromegaly often presents as diabetes needing high insulin doses.",
+  "alt": "Four diseases. Pituitary-dependent hyperadrenocorticism in dogs: excess ACTH, bilateral adrenal enlargement. Feline acromegaly: growth hormone adenoma, insulin resistance. Central diabetes insipidus: no ADH, dilute urine. Pituitary dwarfism in German Shepherds (LHX3).",
+  "description": [
+   "PDH: ACTH.",
+   "Acromegaly: GH.",
+   "Central DI: ADH.",
+   "Dwarfism: LHX3."
+  ],
+  "course": "veterinary",
+  "lesson": "The hypothalamus and pituitary",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: The hypothalamus and pituitary"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-placenta-types": {
+  "title": "Placental types and antibody transfer",
+  "caption": "Epitheliochorial placentas pass no IgG: the newborn depends on colostrum.",
+  "alt": "Three types. Diffuse, epitheliochorial (mare, sow): six layers, no antibody transfer. Cotyledonary, synepitheliochorial (cow, ewe, goat): cotyledons on caruncles form placentomes; no antibody transfer. Zonary, endotheliochorial (bitch, queen): a band; a small proportion of antibody crosses.",
+  "description": [
+   "Diffuse: mare, sow.",
+   "Cotyledonary: ruminants.",
+   "Zonary: bitch, queen."
+  ],
+  "course": "veterinary",
+  "lesson": "Pregnancy, parturition and lactation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Pregnancy, parturition and lactation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-progesterone-source": {
+  "title": "Where pregnancy progesterone comes from",
+  "caption": "Where the CL is the only source, removing it ends pregnancy.",
+  "alt": "Three patterns. Bitch, goat, sow: corpus luteum throughout. Ewe: CL early, then the placenta from about 50 days (partly in the cow). Mare: endometrial cups make eCG from about day 35–40, supporting extra corpora lutea before the placenta takes over.",
+  "description": [
+   "Bitch, goat, sow: CL.",
+   "Ewe: placenta from 50 days.",
+   "Mare: eCG."
+  ],
+  "course": "veterinary",
+  "lesson": "Pregnancy, parturition and lactation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Pregnancy, parturition and lactation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-rodenticide": {
+  "title": "Why rodenticide bleeding is delayed",
+  "caption": "A poisoned dog often bleeds into the chest.",
+  "alt": "A chain: anticoagulant rodenticide blocks vitamin K recycling; factors II, VII, IX and X cannot be activated; existing factors run out over a few days; the dog bleeds.",
+  "description": [
+   "Vitamin K recycling blocked.",
+   "II, VII, IX, X not made active.",
+   "Stores run out.",
+   "Bleeding."
+  ],
+  "course": "veterinary",
+  "lesson": "Blood: cells, clotting and blood groups in animals",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Blood: cells, clotting and blood groups in animals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-rumen-buffers": {
+  "title": "Keeping the rumen working",
+  "caption": "Long fibre stimulates chewing and so saliva.",
+  "alt": "Three supports: saliva (over 100 litres a day, bicarbonate and phosphate buffer); rumination (regurgitate, re-chew, re-swallow); contractions (primary mixing one to two a minute; secondary eructation cycles).",
+  "description": [
+   "Saliva: buffer.",
+   "Rumination.",
+   "Contractions."
+  ],
+  "course": "veterinary",
+  "lesson": "Rumen fermentation and volatile fatty acids",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Rumen fermentation and volatile fatty acids"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-rumen-disorders": {
+  "title": "Fermentation gone wrong",
+  "caption": "Frothy bloat distends the left flank.",
+  "alt": "Three disorders. Frothy bloat: legume pasture makes stable foam, gas cannot be belched. Free-gas bloat: eructation blocked, e.g. oesophageal obstruction. SARA: reduced intake, loose faeces, lameness. Milk fat depression: low fibre or unsaturated fat alters biohydrogenation.",
+  "description": [
+   "Frothy bloat.",
+   "Free-gas bloat.",
+   "SARA.",
+   "Milk fat depression."
+  ],
+  "course": "veterinary",
+  "lesson": "Rumen fermentation and volatile fatty acids",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Rumen fermentation and volatile fatty acids"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-rumen-nitrogen": {
+  "title": "Nitrogen in the rumen",
+  "caption": "Too much urea, too fast, causes ammonia toxicity.",
+  "alt": "A chain: dietary protein and urea are degraded to ammonia; microbes use ammonia, if energy is available, to make microbial protein; microbes flow to the abomasum and small intestine and are digested, supplying most of the ruminant's amino acids. The liver recycles urea back to the rumen.",
+  "description": [
+   "Protein, urea → ammonia.",
+   "Microbial protein.",
+   "Digested downstream."
+  ],
+  "course": "veterinary",
+  "lesson": "Rumen fermentation and volatile fatty acids",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Rumen fermentation and volatile fatty acids"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-starch-overload": {
+  "title": "Starch overload in the horse",
+  "caption": "Feed little and often, keeping starch per meal low.",
+  "alt": "A chain: a large starch meal overflows the small intestine to the hindgut; rapid fermentation produces lactic acid; hindgut pH falls and bacteria die, releasing endotoxin; the gut wall becomes leaky; colic and laminitis.",
+  "description": [
+   "Overflow.",
+   "Lactic acid.",
+   "pH falls, endotoxin.",
+   "Leaky gut.",
+   "Laminitis."
+  ],
+  "course": "veterinary",
+  "lesson": "Monogastric and hindgut digestion",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Monogastric and hindgut digestion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-thyroid-species": {
+  "title": "Thyroid disease: dog against cat",
+  "caption": "Iodine deficiency causes goitre in newborn lambs, kids and calves.",
+  "alt": "Two common diseases. Hypothyroidism in dogs: immune-mediated destruction; lethargy, weight gain, cold intolerance, coat changes. Hyperthyroidism in older cats: benign hyperplasia or adenoma; weight loss despite appetite, hyperactivity, tachycardia, hypertension.",
+  "description": [
+   "Dog: hypothyroid.",
+   "Cat: hyperthyroid."
+  ],
+  "course": "veterinary",
+  "lesson": "Thyroid, adrenal and endocrine pancreas",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Thyroid, adrenal and endocrine pancreas"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-usg": {
+  "title": "Reading urine specific gravity",
+  "caption": "Read USG with hydration and drugs in mind.",
+  "alt": "Three readings. A dehydrated dog should exceed about 1.030 and a cat about 1.035. 1.008–1.012 is isosthenuric: neither concentrating nor diluting.",
+  "description": [
+   "Dog > 1.030.",
+   "Cat > 1.035.",
+   "1.008–1.012 isosthenuric."
+  ],
+  "course": "veterinary",
+  "lesson": "Renal function and urine concentration",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Renal function and urine concentration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-vfa": {
+  "title": "Volatile fatty acids and their jobs",
+  "caption": "VFAs supply roughly 70% of a cow's energy; concentrates shift towards propionate.",
+  "alt": "Three VFAs on forage. Acetate (65–70%): energy and milk fat. Propionate (15–20%, rises with starch): gluconeogenesis in the liver. Butyrate (10–15%): converted to β-hydroxybutyrate; papilla growth.",
+  "description": [
+   "Acetate: milk fat.",
+   "Propionate: glucose.",
+   "Butyrate: BHB."
+  ],
+  "course": "veterinary",
+  "lesson": "Rumen fermentation and volatile fatty acids",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Rumen fermentation and volatile fatty acids"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-vq": {
+  "title": "Ventilation–perfusion mismatch",
+  "caption": "Low V/Q and shunt lower arterial oxygen.",
+  "alt": "Three kinds of unit. Low V/Q: perfused but poorly ventilated; lowers PaO₂. Shunt: perfused but not ventilated; lowers PaO₂. High V/Q: ventilated but poorly perfused; adds to dead space.",
+  "description": [
+   "Low V/Q.",
+   "Shunt.",
+   "High V/Q."
+  ],
+  "course": "veterinary",
+  "lesson": "Respiration and gas exchange",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u02.js: Respiration and gas exchange"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

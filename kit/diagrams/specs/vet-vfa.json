@@ -1,0 +1,67 @@
+{
+ "id": "vet-vfa",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Rumen fermentation and volatile fatty acids",
+ "title": "Volatile fatty acids and their jobs",
+ "caption": "VFAs supply roughly 70% of a cow's energy; concentrates shift towards propionate.",
+ "alt": "Three VFAs on forage. Acetate (65–70%): energy and milk fat. Propionate (15–20%, rises with starch): gluconeogenesis in the liver. Butyrate (10–15%): converted to β-hydroxybutyrate; papilla growth.",
+ "description": [
+  "Acetate: milk fat.",
+  "Propionate: glucose.",
+  "Butyrate: BHB."
+ ],
+ "terms": [
+  "Acetate",
+  "Propionate",
+  "gluconeogenesis",
+  "Butyrate",
+  "β-hydroxybutyrate",
+  "65–70%"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Acetate 65–70%",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Energy; milk fat",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Propionate 15–20%",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Gluconeogenesis (↑ with starch)",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Butyrate 10–15%",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "→ β-hydroxybutyrate; papillae",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

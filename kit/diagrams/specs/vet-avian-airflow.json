@@ -1,0 +1,44 @@
+{
+ "id": "vet-avian-airflow",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Avian respiration",
+ "title": "One breath takes two cycles",
+ "caption": "Air crosses the parabronchi in the same direction on inspiration and expiration.",
+ "alt": "A cycle: first inspiration, air goes to the caudal air sacs; first expiration, from caudal sacs through the parabronchi; second inspiration, from the lung into the cranial air sacs; second expiration, out of the cranial sacs through the trachea.",
+ "description": [
+  "Insp 1: caudal sacs.",
+  "Exp 1: parabronchi.",
+  "Insp 2: cranial sacs.",
+  "Exp 2: trachea."
+ ],
+ "terms": [
+  "First inspiration",
+  "caudal air sacs",
+  "First expiration",
+  "parabronchi",
+  "cranial air sacs",
+  "Second expiration"
+ ],
+ "kind": "cycle",
+ "end": "",
+ "steps": [
+  {
+   "label": "Inspiration 1",
+   "note": "to caudal air sacs"
+  },
+  {
+   "label": "Expiration 1",
+   "note": "through parabronchi"
+  },
+  {
+   "label": "Inspiration 2",
+   "note": "to cranial air sacs"
+  },
+  {
+   "label": "Expiration 2",
+   "note": "out via trachea"
+  }
+ ]
+}

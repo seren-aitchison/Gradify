@@ -1,0 +1,55 @@
+{
+ "id": "vet-cat-nutrients",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Monogastric and hindgut digestion",
+ "title": "Why the cat is an obligate carnivore",
+ "caption": "Limited glucuronidation makes paracetamol dangerous to cats.",
+ "alt": "The cat in the centre with five needs: high protein (gluconeogenic enzymes always on); taurine (retinal degeneration, dilated cardiomyopathy); arginine (hyperammonaemia after one meal); preformed vitamin A (cannot convert β-carotene); arachidonic acid and niacin.",
+ "description": [
+  "Protein.",
+  "Taurine.",
+  "Arginine.",
+  "Vitamin A.",
+  "Arachidonic acid, niacin."
+ ],
+ "terms": [
+  "taurine",
+  "arginine",
+  "vitamin A",
+  "arachidonic acid",
+  "niacin",
+  "dilated cardiomyopathy"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Cat"
+ },
+ "arms": [
+  {
+   "label": "High protein",
+   "dir": 0
+  },
+  {
+   "label": "Taurine",
+   "note": "DCM, retina",
+   "dir": 72
+  },
+  {
+   "label": "Arginine",
+   "note": "hyperammonaemia",
+   "dir": 144
+  },
+  {
+   "label": "Vitamin A",
+   "note": "no β-carotene use",
+   "dir": 216
+  },
+  {
+   "label": "Arachidonic acid, niacin",
+   "dir": 288
+  }
+ ]
+}

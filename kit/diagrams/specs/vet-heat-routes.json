@@ -1,0 +1,53 @@
+{
+ "id": "vet-heat-routes",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Thermoregulation",
+ "title": "Four ways to exchange heat",
+ "caption": "Only evaporation removes heat when the air is hotter than the body.",
+ "alt": "Four routes: radiation; conduction; convection; evaporation (fails when humidity is high).",
+ "description": [
+  "Radiation.",
+  "Conduction.",
+  "Convection.",
+  "Evaporation."
+ ],
+ "terms": [
+  "radiation",
+  "conduction",
+  "convection",
+  "evaporation"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Radiation",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Conduction",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Convection",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Evaporation",
+   "note": "works when air > body",
+   "col": 3,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

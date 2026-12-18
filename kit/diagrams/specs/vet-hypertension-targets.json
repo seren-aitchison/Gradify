@@ -1,0 +1,47 @@
+{
+ "id": "vet-hypertension-targets",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Blood pressure and its control",
+ "title": "Target organs of hypertension",
+ "caption": "Usually secondary: CKD, feline hyperthyroidism, canine hyperadrenocorticism.",
+ "alt": "Systemic hypertension in the centre (160 mmHg or more systolic) with four target organs: eye (retinal haemorrhage and detachment, sudden blindness); kidney; heart (left ventricular hypertrophy); brain.",
+ "description": [
+  "Eye.",
+  "Kidney.",
+  "Heart.",
+  "Brain."
+ ],
+ "terms": [
+  "target organs",
+  "retinal haemorrhage",
+  "left ventricular hypertrophy",
+  "160 mmHg"
+ ],
+ "count": 5,
+ "inward": false,
+ "centre": {
+  "label": "Hypertension ≥160 mmHg"
+ },
+ "arms": [
+  {
+   "label": "Eye",
+   "note": "retinal detachment",
+   "dir": 45
+  },
+  {
+   "label": "Kidney",
+   "dir": 135
+  },
+  {
+   "label": "Heart",
+   "note": "LV hypertrophy",
+   "dir": 225
+  },
+  {
+   "label": "Brain",
+   "dir": 315
+  }
+ ]
+}

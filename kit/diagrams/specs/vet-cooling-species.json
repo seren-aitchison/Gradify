@@ -1,0 +1,106 @@
+{
+ "id": "vet-cooling-species",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Thermoregulation",
+ "title": "How each species stays cool",
+ "caption": "A carotid rete cools blood to the brain in cats, sheep and cattle.",
+ "alt": "Six strategies: dog pants; cat grooms saliva onto its coat (open-mouth breathing is a warning); horse sweats profusely; cattle sweat moderately and pant, heat-stressed at moderate temperatures; pig wallows (few sweat glands); birds pant and use gular flutter.",
+ "description": [
+  "Dog: pant.",
+  "Cat: groom.",
+  "Horse: sweat.",
+  "Cattle: heat stress.",
+  "Pig: wallow.",
+  "Birds: gular flutter."
+ ],
+ "terms": [
+  "pants",
+  "grooms",
+  "sweats profusely",
+  "heat stress",
+  "wallows",
+  "gular flutter"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Dog",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pants",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cat",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Grooms saliva; open mouth = warning",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Horse",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sweats profusely; loses electrolytes",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Dairy cow",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Heat stress at moderate temperatures",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Pig",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Few sweat glands: wallows",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Birds",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Pant; gular flutter",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

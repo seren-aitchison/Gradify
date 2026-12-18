@@ -1,0 +1,65 @@
+{
+ "id": "vet-usg",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Renal function and urine concentration",
+ "title": "Reading urine specific gravity",
+ "caption": "Read USG with hydration and drugs in mind.",
+ "alt": "Three readings. A dehydrated dog should exceed about 1.030 and a cat about 1.035. 1.008–1.012 is isosthenuric: neither concentrating nor diluting.",
+ "description": [
+  "Dog > 1.030.",
+  "Cat > 1.035.",
+  "1.008–1.012 isosthenuric."
+ ],
+ "terms": [
+  "1.030",
+  "1.035",
+  "1.008–1.012",
+  "isosthenuric"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Dog, dehydrated",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Should be > 1.030",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cat, dehydrated",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Should be > 1.035",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "1.008–1.012",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "Isosthenuric",
+   "col": 1,
+   "row": 2,
+   "colour": "muted"
+  }
+ ]
+}

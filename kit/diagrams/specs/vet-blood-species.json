@@ -1,0 +1,92 @@
+{
+ "id": "vet-blood-species",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Blood: cells, clotting and blood groups in animals",
+ "title": "Red cells across species",
+ "caption": "Excitement can raise a horse's PCV markedly through splenic contraction.",
+ "alt": "Approximate PCV and red cell lifespan: dog 37–55%, about 110–120 days; cat 30–45%, about 70 days; horse 32–52%, about 140–160 days; cattle 24–46%, about 140–160 days. Birds and reptiles have nucleated red cells.",
+ "description": [
+  "Dog 37–55%.",
+  "Cat 30–45%, 70 days.",
+  "Horse 32–52%.",
+  "Cattle 24–46%."
+ ],
+ "terms": [
+  "37–55%",
+  "30–45%",
+  "32–52%",
+  "24–46%",
+  "about 70 days",
+  "nucleated"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Dog",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "PCV 37–55%; ~110–120 days",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cat",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "PCV 30–45%; ~70 days",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Horse",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "PCV 32–52%; ~140–160 days",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cattle",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "PCV 24–46%; ~140–160 days",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Birds, reptiles",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Nucleated red cells",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "vet-rumen-buffers",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Rumen fermentation and volatile fatty acids",
+ "title": "Keeping the rumen working",
+ "caption": "Long fibre stimulates chewing and so saliva.",
+ "alt": "Three supports: saliva (over 100 litres a day, bicarbonate and phosphate buffer); rumination (regurgitate, re-chew, re-swallow); contractions (primary mixing one to two a minute; secondary eructation cycles).",
+ "description": [
+  "Saliva: buffer.",
+  "Rumination.",
+  "Contractions."
+ ],
+ "terms": [
+  "Saliva",
+  "100 litres",
+  "bicarbonate",
+  "Rumination",
+  "eructation"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Saliva",
+   "note": ">100 L/day; bicarbonate",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Rumination",
+   "note": "re-chew the cud",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Contractions",
+   "note": "mixing; eructation",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

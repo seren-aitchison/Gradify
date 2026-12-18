@@ -1,0 +1,42 @@
+{
+ "id": "vet-starch-overload",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Monogastric and hindgut digestion",
+ "title": "Starch overload in the horse",
+ "caption": "Feed little and often, keeping starch per meal low.",
+ "alt": "A chain: a large starch meal overflows the small intestine to the hindgut; rapid fermentation produces lactic acid; hindgut pH falls and bacteria die, releasing endotoxin; the gut wall becomes leaky; colic and laminitis.",
+ "description": [
+  "Overflow.",
+  "Lactic acid.",
+  "pH falls, endotoxin.",
+  "Leaky gut.",
+  "Laminitis."
+ ],
+ "terms": [
+  "starch",
+  "lactic acid",
+  "endotoxin",
+  "laminitis",
+  "colic"
+ ],
+ "kind": "chain",
+ "end": "colic, laminitis",
+ "steps": [
+  {
+   "label": "Large starch meal"
+  },
+  {
+   "label": "Hindgut overflow"
+  },
+  {
+   "label": "Lactic acid",
+   "note": "pH falls"
+  },
+  {
+   "label": "Endotoxin",
+   "note": "leaky gut wall"
+  }
+ ]
+}

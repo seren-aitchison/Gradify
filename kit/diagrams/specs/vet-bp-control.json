@@ -1,0 +1,79 @@
+{
+ "id": "vet-bp-control",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Blood pressure and its control",
+ "title": "Four controllers of blood pressure",
+ "caption": "The baroreceptor reflex buffers rapid changes, such as haemorrhage.",
+ "alt": "Four systems by speed. Baroreceptor reflex: seconds, carotid sinus and aortic arch. Renin–angiotensin–aldosterone system: minutes to days. ADH: water retention, vasoconstriction at high levels. Natriuretic peptides (ANP, BNP): sodium loss; NT-proBNP marks heart disease.",
+ "description": [
+  "Baroreceptors: seconds.",
+  "RAAS: minutes to days.",
+  "ADH: water.",
+  "ANP, BNP: sodium loss."
+ ],
+ "terms": [
+  "Baroreceptor reflex",
+  "Renin–angiotensin–aldosterone system",
+  "ADH",
+  "Natriuretic peptides",
+  "NT-proBNP"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Baroreceptor reflex",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Seconds: carotid sinus, aortic arch",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "RAAS",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Minutes to days: angiotensin II, aldosterone",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "ADH (vasopressin)",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Retains water; constricts at high levels",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "ANP, BNP",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Stretch → sodium loss; NT-proBNP test",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

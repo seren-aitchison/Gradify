@@ -1,0 +1,92 @@
+{
+ "id": "vet-acid-base-cases",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "Acid–base balance",
+ "title": "Acid–base disorders in practice",
+ "caption": "Abomasal outflow obstruction can give paradoxical aciduria.",
+ "alt": "Five cases. Pyloric obstruction in a dog, abomasal displacement in cattle: hypochloraemic metabolic alkalosis. Rumen acidosis, ketoacidosis, shock: high anion gap metabolic acidosis. Blocked male cat: metabolic acidosis with hyperkalaemia. Anaesthesia: respiratory acidosis. Panting: respiratory alkalosis.",
+ "description": [
+  "Vomiting, LDA: alkalosis.",
+  "Ketoacidosis: high gap.",
+  "Blocked cat: acidosis + K⁺.",
+  "Anaesthesia: resp. acidosis.",
+  "Panting: resp. alkalosis."
+ ],
+ "terms": [
+  "hypochloraemic metabolic alkalosis",
+  "anion gap",
+  "hyperkalaemia",
+  "respiratory acidosis",
+  "respiratory alkalosis"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Pyloric obstruction, abomasal displacement",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hypochloraemic metabolic alkalosis",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Rumen acidosis, DKA, shock",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Metabolic acidosis, high anion gap",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Blocked male cat",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Metabolic acidosis + hyperkalaemia",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Anaesthesia",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Respiratory acidosis",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Panting dog",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Respiratory alkalosis",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

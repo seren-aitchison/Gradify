@@ -1,0 +1,43 @@
+{
+ "id": "vet-ec-coupling",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u02",
+ "lesson": "The neuromuscular junction and muscle contraction",
+ "title": "From muscle action potential to contraction",
+ "caption": "After death ATP runs out and cross-bridges cannot detach: rigor mortis.",
+ "alt": "A chain: the action potential runs down the T-tubules; dihydropyridine receptors open ryanodine receptors (RYR1); calcium leaves the sarcoplasmic reticulum; calcium binds troponin C and tropomyosin moves off actin; myosin heads bind, pivot and, after binding ATP, detach (the cross-bridge cycle).",
+ "description": [
+  "T-tubules.",
+  "RYR1.",
+  "Ca²⁺ released.",
+  "Troponin C.",
+  "Cross-bridges."
+ ],
+ "terms": [
+  "T-tubules",
+  "ryanodine receptors",
+  "troponin C",
+  "tropomyosin",
+  "cross-bridge cycle",
+  "rigor mortis"
+ ],
+ "kind": "chain",
+ "end": "cross-bridge cycling (needs ATP)",
+ "steps": [
+  {
+   "label": "T-tubules",
+   "note": "voltage sensors"
+  },
+  {
+   "label": "RYR1 opens",
+   "note": "sarcoplasmic reticulum"
+  },
+  {
+   "label": "Ca²⁺ binds troponin C"
+  },
+  {
+   "label": "Tropomyosin moves"
+  }
+ ]
+}
