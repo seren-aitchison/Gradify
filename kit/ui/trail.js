@@ -53,8 +53,9 @@ export function shortHead(text, page = "") {
   let t = clean(text);
   const pg = clean(page);
   if (pg && pg.length > 2) {
-    const re = new RegExp(`\\s*(?:\\b(?:in|on|for|of|about)\\s+)?${pg.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\s*:?\\s*`, "i");
-    const cut = t.replace(re, " ").trim();
+    // only where the name starts or ends the heading: taken from the middle it leaves a broken phrase ("The and regulators")
+    const name = pg.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const cut = t.replace(new RegExp(`^${name}\\s*:?\\s*`, "i"), "").replace(new RegExp(`(?:\\s+(?:in|on|for|of|about))?\\s+${name}\\s*(?=[?.!]?$)`, "i"), "").trim();
     if (cut.length >= 3) t = cut;
   }
   if (t.includes(":")) { const head = t.split(":")[0].trim(); if (head.length >= 3) t = head; }

@@ -1161,3 +1161,8 @@ html.has-wf .cx-player { bottom: calc(84px + env(safe-area-inset-bottom)); }
 :root:not(#gl) .gx-ex-site li a:hover .gx-ic { transform: translateX(2px); }
 :root[data-theme="dark"]:not(#gl) .gx-ex-site { box-shadow: none; }
 @media (prefers-reduced-motion: reduce) { :root:not(#gl) .gx-ex-site li a:hover .gx-ic { transform: none; } }
+/* Explore site cards carry their site's colour in the edge, as the picker cards do: a tinted hairline and a 2px ledge */
+:root:not(#gl) .gx-ex-site { border-color: color-mix(in srgb, var(--k, #4641ff) 30%, var(--line, #ddd)); box-shadow: 0 2px 0 color-mix(in srgb, var(--k, #4641ff) 22%, rgba(22, 22, 48, .1)), 0 6px 18px rgba(22, 22, 48, .04); }
+:root:not(#gl) .gx-ex-site:hover { border-color: color-mix(in srgb, var(--k, #4641ff) 70%, transparent); }
+:root:not(#gl) .gx-ex-site li a:hover, :root:not(#gl) .gx-ex-site li a:focus-visible { border-color: color-mix(in srgb, var(--k, #4641ff) 55%, var(--line, #ddd)); }
+:root[data-theme="dark"]:not(#gl) .gx-ex-site { box-shadow: 0 2px 0 color-mix(in srgb, var(--k, #4641ff) 35%, transparent); }

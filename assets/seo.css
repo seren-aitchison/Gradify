@@ -1134,3 +1134,46 @@ main.seo .topic-exam .ex-from { font-size: 13px; color: rgba(var(--ink-rgb), .7)
 :root:not(#gl) main.seo ul.cards > li > .sj-fit { margin-top: auto; }
 @media (max-width: 640px) { :root:not(#gl) main.seo ul.cards > li > :is(.sj-links, .sj-fit) { margin-right: -30px; } }
 @media (min-width: 641px) { :root:not(#gl) main.seo ul.cards > li > .sj-links { gap: 5px; } :root:not(#gl) main.seo ul.cards > li > .sj-links a { padding: 4px 8px; font-size: 12px; } }
+
+/* Coloured edges: every card in a card grid takes its arrow tile's colour in a tinted hairline and a 2px ledge, as the Explore picker does */
+:root:not(#gl) main.seo .cards > li { border-color: color-mix(in srgb, var(--k) 30%, var(--tile-edge, #ddd)); box-shadow: 0 2px 0 color-mix(in srgb, var(--k) 22%, rgba(22, 22, 48, .1)), 0 6px 18px rgba(22, 22, 48, .04); }
+:root:not(#gl) main.seo .cards > li:hover { border-color: color-mix(in srgb, var(--k) 65%, transparent); box-shadow: 0 2px 0 color-mix(in srgb, var(--k) 40%, transparent), 0 12px 28px rgba(22, 22, 48, .08); }
+:root[data-theme="dark"]:not(#gl) main.seo .cards > li { box-shadow: 0 2px 0 color-mix(in srgb, var(--k) 35%, transparent); }
+:root:not(#gl) main.seo ul.cards > li > .sj-fit { border-top-color: color-mix(in srgb, var(--k) 18%, var(--tile-edge, #ddd)); }
+
+/* Link lists (exam boards, GCSE and A level hubs, guides): a grid of white cards, each with a coloured edge and arrow tile, cycling the accent range */
+:root:not(#gl) main.seo ul.link-list { list-style: none; margin: 14px 0 10px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 10px; }
+:root:not(#gl) main.seo ul.link-list > li { --k: var(--k1); position: relative; margin: 0; padding: 12px 48px 12px 14px; border-radius: 12px; background: var(--tile, #fff); font-size: 13.5px; line-height: 1.45; color: var(--sub);
+  border: 1px solid color-mix(in srgb, var(--k) 30%, var(--tile-edge, #ddd)); box-shadow: 0 2px 0 color-mix(in srgb, var(--k) 22%, rgba(22, 22, 48, .1)); transition: border-color .15s, box-shadow .15s, transform .2s; }
+:root:not(#gl) main.seo ul.link-list > li:nth-child(4n+2) { --k: var(--k2); } :root:not(#gl) main.seo ul.link-list > li:nth-child(4n+3) { --k: var(--k3); } :root:not(#gl) main.seo ul.link-list > li:nth-child(4n+4) { --k: var(--k4); }
+:root:not(#gl) main.seo ul.link-list > li > a:first-child { display: block; color: var(--ink); font-size: 15px; font-weight: 650; text-decoration: none; line-height: 1.35; }
+:root:not(#gl) main.seo ul.link-list > li > a:first-child::before { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+:root:not(#gl) main.seo ul.link-list > li > a:not(:first-child) { position: relative; z-index: 1; }
+:root:not(#gl) main.seo ul.link-list > li::after { content: ""; position: absolute; top: 12px; right: 12px; width: 24px; height: 24px; border-radius: 8px; pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / 13px no-repeat, var(--k); }
+:root:not(#gl) main.seo ul.link-list > li:hover { border-color: color-mix(in srgb, var(--k) 65%, transparent); transform: translateY(-1px); }
+:root:not(#gl) main.seo ul.link-list > li:has(> a:first-child:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
+:root:not(#gl) main.seo ul.link-list > li > a:first-child:focus-visible { outline: none; }
+:root[data-theme="dark"]:not(#gl) main.seo ul.link-list > li { box-shadow: 0 2px 0 color-mix(in srgb, var(--k) 35%, transparent); }
+:root:not(#gl) main.seo h2 + ul.link-list { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+:root:not(#gl) main.seo h3:has(> a:only-child) > a { color: var(--ink); text-decoration: none; }
+:root:not(#gl) main.seo h3:has(> a:only-child) > a::after { content: " \2192"; color: var(--accent); }
+:root:not(#gl) main.seo h3:has(> a:only-child) > a:hover { color: var(--accent); }
+@media (max-width: 640px) { :root:not(#gl) main.seo ul.link-list, :root:not(#gl) main.seo h2 + ul.link-list { grid-template-columns: 1fr; gap: 8px; } }
+@media (prefers-reduced-motion: reduce) { :root:not(#gl) main.seo ul.link-list > li:hover { transform: none; } }
+:root:not(#gl) main.seo ul.link-list > li > span { display: block; margin-top: 3px; }
+
+/* Qualification fit lists (exam boards page): one grouped card, each subject a row with its fit as a coloured chip and the note under it */
+:root:not(#gl) main.seo ul.fit-list { list-style: none; margin: 12px 0 8px; padding: 0; border: 1px solid var(--tile-edge, #ddd); border-radius: 12px; background: var(--tile, #fff); overflow: hidden; box-shadow: 0 2px 0 rgba(22, 22, 48, .06); }
+:root:not(#gl) main.seo ul.fit-list > li { --fk: #8a5cff; position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 0; padding: 12px 16px 12px 20px; }
+:root:not(#gl) main.seo ul.fit-list > li + li { border-top: 1px solid var(--tile-edge, #ddd); }
+:root:not(#gl) main.seo ul.fit-list > li::before { content: ""; position: absolute; left: 0; top: 10px; bottom: 10px; width: 3px; border-radius: 0 3px 3px 0; background: var(--fk); }
+:root:not(#gl) main.seo ul.fit-list > li > a { color: var(--ink); font-weight: 650; font-size: 15px; text-decoration: none; }
+:root:not(#gl) main.seo ul.fit-list > li > a:hover { color: var(--accent); text-decoration: underline; }
+:root:not(#gl) main.seo ul.fit-list .fit { display: inline-block; padding: 2px 8px; border-radius: 8px; font-size: 12px; font-weight: 650; line-height: 1.5; color: color-mix(in srgb, var(--fk) 75%, #120c2a); background: color-mix(in srgb, var(--fk) 12%, transparent); border: 1px solid color-mix(in srgb, var(--fk) 30%, transparent); }
+:root:not(#gl) main.seo ul.fit-list > li > small { flex-basis: 100%; font-size: 13px; line-height: 1.5; color: var(--sub); }
+:root:not(#gl) main.seo ul.fit-list > li:has(.fit-verified) { --fk: #0fa889; }
+:root:not(#gl) main.seo ul.fit-list > li:has(.fit-mapped) { --fk: #e1540f; }
+:root:not(#gl) main.seo ul.fit-list > li:has(.fit-aligned) { --fk: #4641ff; }
+:root:not(#gl) main.seo ul.fit-list > li:has(.fit-gradify) { --fk: #c42a8c; }
+:root[data-theme="dark"]:not(#gl) main.seo ul.fit-list .fit { color: color-mix(in srgb, var(--fk) 45%, #fff); }

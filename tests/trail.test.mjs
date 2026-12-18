@@ -31,6 +31,7 @@ test("section headings are short in the trail: the page's name and the tail afte
   assert.equal(shortHead("Common mistakes in Number and Arithmetic", p), "Common mistakes");
   assert.equal(shortHead("How confident are you on Number and Arithmetic?", p), "How confident are you?");
   assert.equal(shortHead("Number and Arithmetic: questions students ask", p), "Questions students ask");
+  assert.equal(shortHead("The exam boards and regulators, by nation", "Exam boards"), "The exam boards and regulators, by…", "a name mid-heading stays");
   assert.equal(shortHead("Key terms and formulas at a glance", p), "Key terms and formulas at a glance");
   assert.ok(shortHead("A very long heading that goes on and on well past where any bar has room", p).length <= 36);
 });
