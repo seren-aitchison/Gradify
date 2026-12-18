@@ -80,7 +80,7 @@
 | Feature | Status | Tier |
 |---|---|---|
 | Single sign-on: Google Workspace, Microsoft Entra, Clever/ClassLink-style, Apple School Manager | ❌ | P0 |
-| School accounts, admin console, bulk invite, licences by seat | 🟡 (school accounts with admin and teacher roles; one-time invite codes; admin overview of every linked class with counts and averages, never individual students; move a class to another teacher; school-only shared templates. Not built: bulk invite by email list, licences by seat (needs billing, phase 9), school-wide policies) | P0 |
+| School accounts, admin console, bulk invite, licences by seat | 🟡 (school accounts with admin and teacher roles; one-time invite codes; admin overview of every linked class with counts and averages, never individual students; move a class to another teacher; school-only shared templates. Not built: bulk invite by email list, licences by seat are in (see invoice billing), school-wide policies) | P0 |
 | Data protection: DPA, data map, retention, delete on request, UK-GDPR / Age-Appropriate Design Code statement | 🟡 (nothing stored beyond nickname) | P0 |
 | DfE filtering and monitoring compatibility; no third-party trackers on student pages | 🟡 | P0 |
 | Safeguarding: report a concern from a student name/message; profanity filter on all free text | 🟡 (names only) | P0 |
@@ -88,7 +88,7 @@
 | School-wide analytics: department, year group, subject, intervention lists | ✅ (admin tables by department, year group and subject with classes, students, average, share active in 14 days and number needing attention; 8-week trend; intervention list: counts for every class, nicknames only where the teacher opts in; each teacher also gets their own list across classes) | P1 |
 | Audit log; export all data | ✅ (log of task, student, feedback, setting and staff changes; search by text, date and person; CSV download; kept 365 days, or the school's choice from 30 days to 3 years; staff sign-in history for each teacher and, for school admins, last sign-in per teacher; school-wide change log for admins that leaves out entries naming students; one-click JSON export of everything a teacher holds) | P1 |
 | Uptime/status page; SLA; support route | ❌ | P1 |
-| Invoice / purchase-order billing and a quote page | ❌ | P0 sales |
+| Invoice / purchase-order billing and a quote page | 🟡 (schools request seats with a PO number and billing details; a billing person issues numbered invoices by hand and marks them paid, which switches the seats on; printable invoice. No public quote page, no email sending, no VAT handling, no payment provider) | P0 sales |
 
 ## 7. Student side of homework
 | Feature | Status | Tier |

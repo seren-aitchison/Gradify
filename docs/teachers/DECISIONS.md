@@ -14,7 +14,7 @@ These are the audit items I did not build, because each one commits you legally,
 
 ## To do on the real Supabase project (reminder)
 Nothing below has been applied yet; this session couldn't reach the project. Run in this order:
-1. `supabase db push`: applies every pending migration, up to `20261231370000_audit_extras.sql` (includes `20261231230000_delete_my_account.sql`).
+1. `supabase db push`: applies every pending migration, up to `20261231380000_school_billing.sql` (includes `20261231230000_delete_my_account.sql`).
 2. `supabase functions deploy delete-account`.
 Until step 1 is done, the newest class screens (copy a class, opens-on date, student questions, game tasks) and "Delete my account" will show errors.
 
@@ -121,3 +121,11 @@ The activity log records task, student, feedback, setting and assistant changes 
 - **Retention** is applied when a log is next read or the setting changes, not by a timer. Default 365 days; school admins can choose 30 to 1095 days for linked classes.
 - The class log is owner-only and searchable. The **school change log** drops entries that mention a student (removed or moved students, feedback), so admins never see nicknames there.
 - Not built: tamper-proof storage (a database administrator can still edit rows), exporting the school log, alerts on unusual sign-ins.
+
+## Invoice and purchase-order billing (manual)
+
+- Chosen by the owner: invoices are issued by hand. A school admin requests seats (number, months, PO number, billing name, address and email). Someone in `billing_admins` (added in the SQL editor, like moderators) opens the Billing desk (`#/classes/billing`), types the amount and the payment instructions, and the system numbers the invoice `GR-<year>-<n>`. When the money arrives they mark it paid, which sets the school's seats and runs the licence for the ordered months (a renewal adds to the end of the current licence).
+- **No prices are set in code.** The amount is whatever the billing person types, including VAT if it applies. The payment instructions (bank details, remittance email) are typed per invoice, so nothing about the business is hard-coded.
+- Free tier: a school can have 5 people. Paid seats raise that; when the licence lapses the cap returns to 5, which stops new people joining but never removes anyone or any class.
+- The school sees only its own orders. No card details are taken or stored.
+- Not built: sending the invoice by email (the admin prints it from the page), credit notes, tax handling, automatic reminders, or any payment provider.
