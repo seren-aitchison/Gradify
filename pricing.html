@@ -51,7 +51,11 @@
     .plan.plus { border: 1px solid transparent; background: linear-gradient(var(--panel-strong), var(--panel-strong)) padding-box, var(--spectrum) border-box; box-shadow: 0 30px 80px -40px rgba(240, 85, 221, .55); }
     .plan .tag { font: 600 11px var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--mute); }
     .plan h3 { margin: 6px 0 -4px; font-size: 13px; letter-spacing: .02em; color: var(--fg); }
-    .plan .soon { font: 600 11px var(--sans); letter-spacing: .04em; padding: 2px 8px; border-radius: 99px; border: 1px solid var(--line-strong); color: var(--mute); }
+    /* the Pro list's groups ("No limits", "Exam preparation"…) with room above, a small coloured label */
+    #plus-list h3 { margin: 22px 0 10px; font-size: 11.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: color-mix(in srgb, var(--g-accent, #4641ff) 75%, #111); }
+    #plus-list h3:first-child { margin-top: 4px; }
+    :root[data-theme="dark"] #plus-list h3 { color: #b9b6ff; }
+    .plan .soon { font: 600 11px var(--sans); letter-spacing: .04em; padding: 2px 8px; border-radius: 8px; border: 1px solid var(--line-strong); color: var(--mute); }
     .plan { position: relative; padding: 28px; border-radius: 12px; display: flex; flex-direction: column; gap: 18px; }
     .plan h2 { margin: 0; font-size: 22px; letter-spacing: -.01em; display: flex; align-items: center; gap: 10px; }
     .plan .for { margin: 4px 0 0; color: var(--mute); line-height: 1.5; }
@@ -77,7 +81,7 @@
     .share-parent svg { width: 16px; height: 16px; }
     .notify label { display: block; font-size: 14px; color: var(--mute); margin-bottom: 8px; text-align: center; }
     .notify-row { display: flex; gap: 8px; }
-    .notify-row input { flex: 1; min-width: 0; padding: 12px 16px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--inset); color: var(--fg); font: 15px var(--sans); }
+    .notify-row input { flex: 1; min-width: 0; padding: 12px 16px; border-radius: 12px; border: 1px solid var(--line-strong); background: var(--inset); color: var(--fg); font: 15px var(--sans); }
     .notify-row .btn { width: auto !important; }
     .notify p { margin: 8px 0 0; color: var(--mute); font-size: 13px; text-align: center; }
     .notify p a { color: inherit; }
@@ -90,8 +94,8 @@
     .table-wrap { overflow-x: auto; border-radius: var(--radius); border: 1px solid var(--line); background: var(--panel); }
     table { width: 100%; border-collapse: collapse; font-size: 15px; }
     th, td { text-align: left; padding: 13px 16px; border-bottom: 1px solid var(--line); }
-    tr:last-child td { border-bottom: 0; }
-    thead th { font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--mute); }
+    tr:last-child :is(td, th) { border-bottom: 0; }
+    thead th { font: 700 11.5px var(--sans); text-transform: uppercase; letter-spacing: .06em; color: var(--mute); background: color-mix(in srgb, var(--fg) 3%, transparent); }
     td.n { font-variant-numeric: tabular-nums; white-space: nowrap; }
     tbody th { font-weight: 500; }
     .faq { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
@@ -109,8 +113,18 @@
     .faq details p { color: var(--mute); line-height: 1.55; margin: 10px 0 0; }
     .foot { max-width: 980px; margin: 56px auto 32px; padding-top: 18px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px 22px; justify-content: space-between; color: var(--mute); font-size: 14px; }
     .foot a { color: inherit; }
-    @media (max-width: 1020px) { .plans, .plans.three { grid-template-columns: 1fr; max-width: 560px; } .plan.later { grid-template-columns: 1fr; } .plan.later > *, .plan.later > ul { grid-column: 1; grid-row: auto; } }
+    @media (max-width: 1020px) { .plans, .plans.three { grid-template-columns: 1fr; max-width: 560px; } .plan.later { grid-template-columns: 1fr; } .plan.later > *, .plan.later > ul, .plan.later > .cta { grid-column: 1; grid-row: auto; } }
     @media (max-width: 760px) { .faq { grid-template-columns: 1fr; } .plan { padding: 22px; } main { padding-top: 32px; } }
+    /* the finer finish: Free and Ultra on white sheets with a fine edge (Pro keeps its spectrum border), the ticks in
+       gradient tiles (Free teal, Pro indigo), the email field a white 12px sheet */
+    .plan.glass { background: var(--gl-sheet, #fff) !important; border: 1px solid color-mix(in srgb, var(--fg) 10%, transparent) !important; box-shadow: 0 1px 2px rgba(20, 20, 43, .04), 0 18px 40px -30px rgba(20, 20, 43, .35) !important; }
+    .plan li > svg:first-child:not([stroke="#f055dd"]) { box-sizing: border-box; width: 20px; height: 20px; margin-top: 1px; padding: 3px; border-radius: 6px; stroke: #fff; background: #0f9a76; background: linear-gradient(150deg, #3ed6a6, #0f9a76); box-shadow: inset 0 1px 0 rgba(255, 250, 246, .4); }
+    #plus-list li > svg:first-child:not([stroke="#f055dd"]) { background: #4641ff; background: linear-gradient(150deg, #6e6bff, #4641ff); }
+    .notify-row input { background: var(--gl-sheet, #fff); border-color: color-mix(in srgb, var(--fg) 16%, transparent); box-shadow: inset 0 1px 2px rgba(20, 20, 43, .05); }
+    .notify-row input:focus { outline: none; border-color: var(--g-accent, #4641ff); box-shadow: 0 0 0 4px color-mix(in srgb, var(--g-accent, #4641ff) 15%, transparent); }
+    .table-wrap { background: var(--gl-sheet, #fff); border-color: color-mix(in srgb, var(--fg) 10%, transparent); }
+    /* Ultra's left column stays together at the top while its list runs down the right */
+    @media (min-width: 1021px) { .plan.later { grid-template-rows: auto auto auto 1fr auto; align-items: start; } .plan.later > ul { grid-row: 1 / span 4; } .plan.later > .cta { grid-row: 5; } }
   </style>
 
   <!-- module-preload: written by scripts/preload-modules.mjs; run it after changing imports -->
@@ -154,13 +168,13 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="bar glass hub-bar">
       <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4641ff"/><stop offset=".35" stop-color="#f055dd"/><stop offset=".7" stop-color="#ff5600"/><stop offset="1" stop-color="#ffc002"/></linearGradient></defs><rect x=".75" y=".75" width="30.5" height="30.5" rx="9" fill="#0b0b0b" stroke="rgba(255,255,255,.22)" stroke-width="1.5"/><path d="M22.9 10.9A8.6 8.6 0 1 0 24.6 16H16.4" fill="none" stroke="url(#gg)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Gradify</a>
-      <nav class="sections" aria-label="Gradify"><a href="/subjects/">Subjects</a><a href="/exam-boards/">Exam boards</a><a href="/explore.html">Explore</a><a href="/pricing.html" class="active" aria-current="page">Pricing</a></nav>
+      <nav class="sections" aria-label="Gradify"><a href="/subjects/">Subjects</a><a href="/explore.html#/pathways">Courses</a><a href="/explore.html">Explore</a><a href="/pricing.html" class="active" aria-current="page">Pricing</a></nav>
       <div class="right">
         <a class="link hub-signin" href="/app.html#/account">Sign in</a>
         <a class="btn btn-primary btn-sm lg hub-open" href="/app.html">Open Gradify</a>
         <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
       </div>
-      <nav class="menu" id="menu" aria-label="Menu" hidden><a href="/subjects/">Subjects</a><a href="/exam-boards/">Exam boards</a><a href="/explore.html">Explore</a><a href="/pricing.html" class="active" aria-current="page">Pricing</a><a class="hub-signin" href="/app.html#/account">Sign in</a><a class="btn btn-primary lg hub-open" href="/app.html">Open Gradify</a></nav>
+      <nav class="menu" id="menu" aria-label="Menu" hidden><a href="/subjects/">Subjects</a><a href="/explore.html#/pathways">Courses</a><a href="/explore.html">Explore</a><a href="/pricing.html" class="active" aria-current="page">Pricing</a><a class="hub-signin" href="/app.html#/account">Sign in</a><a class="btn btn-primary lg hub-open" href="/app.html">Open Gradify</a></nav>
     </header>
     <script type="module" src="/kit/core/hubnav.js"></script>
     <!-- /hub-header -->
@@ -257,8 +271,8 @@
     <!-- hub-footer: written by scripts/sync-headers.mjs; edit it there -->
     <footer class="hub-foot glass">
       <div class="hub-foot-cols">
-        <div class="hub-foot-brand"><b>Gradify™</b><p><b>Built with AI, checked against the evidence.</b> Every flashcard matched to the line of your notes it came from, every course lesson automatically audited. Then you revise them at the right time.</p></div>
-        <nav aria-label="Gradify"><b>Gradify</b><a href="/subjects/">Subjects</a><a href="/exam-boards/">Exam boards</a><a href="/explore.html">Explore</a><a href="/pricing.html">Pricing</a><a href="/explore.html#/sites">Gradify sites</a><a href="/journey.html">Journey</a><a href="/app.html">Open Gradify</a></nav>
+        <div class="hub-foot-brand"><b>Gradify™</b><p><b>Built with AI, checked against the evidence.</b> <span class="hub-foot-why">One app for everything you’re learning. What you make from your notes is matched to the line it came from, and every course lesson is automatically audited.</span></p></div>
+        <nav aria-label="Gradify"><b>Gradify</b><a href="/subjects/">Subjects</a><a href="/explore.html#/pathways">Courses</a><a href="/explore.html">Explore</a><a href="/pricing.html">Pricing</a><a href="/exam-boards/">Exam boards</a><a href="/explore.html#/sites">Gradify sites</a><a href="/journey.html">Journey</a><a href="/app.html">Open Gradify</a></nav>
         <nav aria-label="Free resources"><b>Free resources</b><a href="/features/">Every feature</a><a href="/tools/">Study tools</a><a href="/guides/">Study guides</a><a href="/revision/">Topic revision hubs</a><a href="/library/">Student library</a><a href="/subjects/">All subjects</a><a href="/topics/">Revision topics</a><a href="/study-plan/">Study plans</a><a href="/checklists/">Checklists</a><a href="/questions/">Practice questions</a><a href="/exam-prep/">Exam preparation</a><a href="/exam-traps/">Exam traps</a><a href="/glossary/">Glossary</a><a href="/terms/">Key terms A–Z</a><a href="/vs/">Concept comparisons</a><a href="/research/">Research</a><a href="/templates/">Templates</a><a href="/compare/">Compare apps</a><a href="/changelog/">What's new</a></nav>
         <nav aria-label="Popular tools"><b>Popular tools</b><a href="/tools/degree-classification-calculator/">Degree calculator</a><a href="/tools/final-grade-calculator/">Final grade needed</a><a href="/tools/cram-planner/">Cram planner</a><a href="/tools/study-timer/">Study timer</a><a href="/tools/citation-helper/">Citation helper</a><a href="/pdf-to-flashcards/">PDF to flashcards</a></nav>
         <nav aria-label="About Gradify"><b>About</b><a href="/about.html">About</a><a href="/quality.html">Quality</a><a href="/ambassadors.html">Ambassadors</a><a href="/teachers.html">Teachers</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/site-map.html">Site map</a><a href="mailto:hello@getgradify.com">Contact</a><a href="https://www.tiktok.com/@gradify7" rel="me noopener" target="_blank">TikTok</a></nav>

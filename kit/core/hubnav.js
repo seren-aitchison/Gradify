@@ -25,6 +25,9 @@ if (bar && btn && menu && !bar.dataset.wired) {
   // search everything from any page: the button sits first on the right of the bar
   mountGlobalNav({ button: bar.querySelector(".right") });
 
+  // every subject one click from the header ("Subjects" opens them all; on a phone, a fold-out in the menu)
+  import("../ui/jump.js").then((m) => m.mountJump(bar)).catch(() => {});
+
   // signed in (a Supabase session in this browser): the link goes to the account, under that name
   const signedIn = (() => { try { return Object.keys(localStorage).some((k) => /^sb-.*-auth-token$/.test(k) && localStorage.getItem(k)); } catch { return false; } })();
   if (signedIn) document.querySelectorAll(".hub-signin").forEach((a) => { a.textContent = "Account"; });

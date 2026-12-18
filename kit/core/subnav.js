@@ -17,7 +17,7 @@ export function mountSubNav(doc = document) {
   menu.id = "sub-menu";
   menu.hidden = true;
   menu.setAttribute("aria-label", `${links.getAttribute("aria-label") || "Site"} menu`);
-  for (const a of links.querySelectorAll("a")) menu.append(a.cloneNode(true));
+  for (const a of links.querySelectorAll("a")) if (!a.closest(".gj-m")) menu.append(a.cloneNode(true));
   const signin = right.querySelector(".signin");
   if (signin) { const s = signin.cloneNode(true); s.className = "sub-menu-signin"; menu.append(s); }
   const cta = right.querySelector(".sub-cta");

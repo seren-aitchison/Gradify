@@ -107,7 +107,7 @@ details[open] > summary .ll-chev::before { transform: translate(-50%, -30%) rota
 .ll-more > :not(summary) { margin-inline: 16px !important; }
 .ll-more[open] > summary { border-bottom: 1px solid rgba(var(--ink-rgb), .14); border-radius: var(--ll-r) var(--ll-r) 0 0; margin-bottom: 12px; }
 .ll-working { margin-top: 10px; }
-.ll-working > summary { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 14px; border-radius: 980px; cursor: pointer; list-style: none;
+.ll-working > summary { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 14px; border-radius: 12px; cursor: pointer; list-style: none;
   font-size: 14px; font-weight: 650; color: var(--fg); background: var(--bg); border: 1px solid rgba(var(--ink-rgb), .28); }
 .ll-working > summary::-webkit-details-marker { display: none; }
 .ll-working > summary small { font-weight: 500; color: rgba(var(--ink-rgb), .7); }
@@ -125,7 +125,7 @@ details[open] > summary .ll-chev::before { transform: translate(-50%, -30%) rota
 .ll-fname { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .ll-fname b { font-size: 15px; font-weight: 650; color: var(--fg); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .ll-fname small { font-size: 13px; color: rgba(var(--ink-rgb), .74); }
-.ll-fget { flex: none; display: inline-flex; align-items: center; min-height: 36px; padding: 0 16px; border-radius: 980px; border: 0; cursor: pointer; text-decoration: none;
+.ll-fget { flex: none; display: inline-flex; align-items: center; min-height: 36px; padding: 0 16px; border-radius: 12px; border: 0; cursor: pointer; text-decoration: none;
   font: 650 14px var(--sans, inherit); color: #fff; background: #1d1d1f; }
 :root[data-theme="dark"] .ll-fget { color: #000; background: #f5f5f7; }
 .ll-fget:hover { opacity: .86; }
