@@ -75,6 +75,11 @@
    "course": "nursing",
    "lesson": "Fluid resuscitation principles",
    "unit": "u09"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Fluid prescribing",
+   "unit": "u10"
   }
  ]
 }

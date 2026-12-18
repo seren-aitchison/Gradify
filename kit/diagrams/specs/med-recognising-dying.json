@@ -1,0 +1,56 @@
+{
+ "id": "med-recognising-dying",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Care in the last days of life",
+ "title": "Signs that someone may be dying",
+ "caption": "Recognising dying is uncertain: review regularly and be open to improvement.",
+ "alt": "Recognising dying in the centre with six arms: increasing weakness, mostly in bed; reduced intake; drowsiness; changes in breathing; cool peripheries; mottled skin.",
+ "description": [
+  "Weakness, in bed.",
+  "Reduced intake.",
+  "Drowsiness.",
+  "Breathing changes.",
+  "Cool, mottled skin."
+ ],
+ "terms": [
+  "increasing weakness",
+  "reduced intake",
+  "drowsiness",
+  "changes in breathing",
+  "mottled skin"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "May be dying",
+  "note": "review regularly"
+ },
+ "arms": [
+  {
+   "label": "Weak, mostly in bed",
+   "dir": 0
+  },
+  {
+   "label": "Reduced intake",
+   "dir": 60
+  },
+  {
+   "label": "Drowsy",
+   "dir": 120
+  },
+  {
+   "label": "Breathing changes",
+   "dir": 180
+  },
+  {
+   "label": "Cool peripheries",
+   "dir": 240
+  },
+  {
+   "label": "Mottled skin",
+   "dir": 300
+  }
+ ]
+}

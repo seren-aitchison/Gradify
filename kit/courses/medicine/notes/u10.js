@@ -14,13 +14,17 @@ H: The approach
 - **D, disability**: consciousness (ACVPU or GCS), pupils, blood glucose; treat hypoglycaemia.
 - **E, exposure**: examine the whole body for rashes, bleeding, swelling or wounds, while preserving dignity and preventing heat loss.
 - **Reassess** after every intervention and call for help early.
+D: med-abcde-actions
+D: nurs-abcde
 H: Recognising deterioration
 P: **NEWS2** scores respiratory rate, oxygen saturation, supplemental oxygen, systolic blood pressure, pulse, consciousness (including new confusion) and temperature. A score of 5 or more, or 3 in any single parameter, should prompt an urgent clinical review; 7 or more an emergency response, often including critical care. Scores support, but do not replace, clinical judgement.
+D: med-news2-worked
 H: Escalation with SBAR
 - **Situation**: who you are, the patient and the problem.
 - **Background**: relevant history and diagnosis.
 - **Assessment**: ABCDE findings and NEWS2 score.
 - **Recommendation**: what you need, by when.
+D: nurs-sbar
 X: A deteriorating patient on the ward.
 > A 70-year-old after hip surgery is drowsy. Respiratory rate 28, SpO2 89% on air, BP 92/50, pulse 118, new confusion, temperature 38.4 °C. NEWS2 is high.
 > A: talking, airway clear. B: oxygen started; crackles at the right base. C: cannula, bloods, blood cultures, fluid bolus. D: glucose normal. E: no wound or calf problems.
@@ -58,12 +62,15 @@ H: Types of shock
 - **Distributive**: abnormal vasodilatation, as in **sepsis**, **anaphylaxis** and **neurogenic** shock after spinal cord injury.
 - **Cardiogenic**: pump failure, such as after a large myocardial infarction.
 - **Obstructive**: blocked flow, as in **tension pneumothorax**, **cardiac tamponade** or massive **pulmonary embolism**.
+D: nurs-shock-types
 H: Recognising shock
 - Tachycardia, tachypnoea, hypotension (often late, especially in the young), prolonged capillary refill, cool peripheries (warm in early sepsis), reduced urine output and confusion.
 - A raised **lactate** reflects tissue hypoperfusion.
 - Clues to type: raised jugular venous pressure suggests cardiogenic or obstructive shock; flat neck veins suggest hypovolaemia or distributive shock.
+D: med-shock-jvp
 H: Management principles
 P: Use ABCDE, give oxygen, gain large-bore access and treat the cause. **Hypovolaemic**: stop bleeding and replace volume, using blood products in haemorrhage. **Septic**: early antibiotics and fluid, then vasopressors in critical care if needed. **Anaphylactic**: intramuscular adrenaline. **Cardiogenic**: cautious fluid, treat the cause, inotropes in critical care. **Obstructive**: relieve the obstruction, for example needle decompression of a tension pneumothorax. Monitor response with observations, urine output and lactate.
+D: med-shock-treat
 X: Hypotension after a fall.
 > A 30-year-old falls from a ladder: pulse 130, BP 88/60, cool and pale, abdominal tenderness.
 > This suggests haemorrhagic, hypovolaemic shock.
@@ -102,12 +109,14 @@ H: Recognition
 - **Breathing**: wheeze, breathlessness, hypoxia.
 - **Circulation**: hypotension, tachycardia, collapse.
 - Skin or mucosal changes (urticaria, flushing, angioedema) are common but can be absent.
+D: med-anaphylaxis-abc
 H: Emergency treatment
 - Call for help, remove the trigger if possible, and lie the patient flat (or sitting if breathing is difficult; never stand them up).
 - Give **intramuscular adrenaline** into the anterolateral thigh as soon as anaphylaxis is suspected; repeat after five minutes if there is no improvement.
 - High-flow oxygen, IV access and fluid bolus for hypotension.
 - If the patient does not respond to two doses of intramuscular adrenaline (**refractory anaphylaxis**), get senior and critical care help for an adrenaline infusion.
 - Antihistamines and corticosteroids are **not** first-line treatments and must not delay adrenaline.
+D: med-anaphylaxis-steps
 H: After the reaction
 P: Take blood for **mast cell tryptase** as soon as possible after the start of treatment and again later, to support the diagnosis. Observe patients, as reactions can recur (biphasic reactions). Before discharge, patients at risk should receive two adrenaline **auto-injectors**, training, a written action plan and referral to an allergy service.
 X: A reaction in clinic.
@@ -146,12 +155,16 @@ H: Recognition and CPR
 - An unresponsive patient who is not breathing normally is in cardiac arrest: call the arrest team and start CPR.
 - **High-quality CPR**: compressions 5 to 6 cm deep at 100 to 120 a minute, allowing full recoil, with a ratio of **30 compressions to 2 breaths** until the airway is secured, minimising interruptions.
 - Attach a defibrillator as soon as possible.
+D: med-cpr-numbers
+D: nurs-adult-bls
 H: The ALS algorithm
 - **Shockable rhythms**: ventricular fibrillation (VF) and pulseless ventricular tachycardia (pVT). Give a shock, then resume CPR immediately for two minutes before rechecking the rhythm. Adrenaline and amiodarone are given after the third shock.
 - **Non-shockable rhythms**: pulseless electrical activity (PEA) and asystole. Give adrenaline as soon as IV or intraosseous access is obtained and continue CPR, rechecking the rhythm every two minutes.
 - Airway management, waveform **capnography** and treatment of reversible causes continue throughout.
+D: med-als-tree
 H: Reversible causes and decisions
 P: The **4 Hs and 4 Ts**: hypoxia, hypovolaemia, hypo- or hyperkalaemia and other metabolic disorders, hypothermia; thrombosis (coronary or pulmonary), tension pneumothorax, tamponade and toxins. Where CPR would not succeed or is not wanted, a **DNACPR** decision, often recorded within a wider **ReSPECT** plan, should be discussed with the patient or those close to them in advance.
+D: med-4h4t
 X: VF arrest on the ward.
 > A patient collapses; there is no breathing or pulse. The team starts CPR and attaches the defibrillator.
 > The monitor shows VF: a shock is given and CPR resumes immediately for two minutes.
@@ -190,9 +203,12 @@ H: General approach
 - Look for **toxidromes**: opioid (pinpoint pupils, reduced breathing, drowsiness); anticholinergic (dilated pupils, dry hot skin, tachycardia, confusion); sympathomimetic (agitation, hypertension, sweating).
 - Consult **TOXBASE**, the UK National Poisons Information Service database, or the NPIS telephone service for specific advice.
 - **Activated charcoal** may be considered for some poisons if given within about an hour of ingestion and the airway is protected.
+D: med-toxidromes
 H: Paracetamol and opioids
 - **Paracetamol** overdose may cause no early symptoms, then liver failure days later. Measure a plasma level at **4 hours** after a single acute ingestion and plot it on the treatment nomogram; give **acetylcysteine** if above the line, or immediately if the timing is unknown, the overdose was staggered, or presentation is late.
 - **Opioid** toxicity: support breathing and give **naloxone**, titrated to restore adequate breathing; its effect may wear off before a long-acting opioid's, so observe closely.
+D: med-paracetamol-line
+D: med-paracetamol-od
 H: After the overdose
 P: Every person who has self-harmed should have a **psychosocial assessment** by a trained professional, covering intent, risk, mental health, social circumstances and safety planning, as recommended by NICE. Consider safeguarding for children and vulnerable adults. Mental capacity must be assessed if the person refuses treatment.
 X: A staggered paracetamol overdose.
@@ -229,6 +245,7 @@ O: Outline the management of major haemorrhage, including tranexamic acid
 PRE: Shock
 H: Trauma systems
 P: Since 2012, England has organised trauma care into regional **trauma networks** with **major trauma centres** that provide specialist care around the clock. Ambulance triage tools take seriously injured patients directly to a major trauma centre where possible, which has been associated with improved survival.
+D: nurs-lethal-triad
 H: Primary survey
 - **<C> catastrophic haemorrhage**: control external bleeding first with pressure, haemostatic dressings or a tourniquet.
 - **A**: airway with cervical spine protection where indicated.
@@ -236,12 +253,15 @@ H: Primary survey
 - **C**: circulation and control of bleeding; look for blood loss "on the floor and four more" (chest, abdomen, pelvis, long bones).
 - **D**: disability, including GCS and pupils.
 - **E**: exposure, preventing hypothermia.
+D: med-hidden-bleeding
+D: nurs-cabcde
 H: Major haemorrhage and secondary survey
 - Activate the **major haemorrhage protocol** for balanced transfusion of red cells, plasma and platelets.
 - Give **tranexamic acid** as early as possible and within three hours of injury, based on the CRASH-2 trial.
 - Consider **permissive hypotension** (aiming for a lower blood pressure until bleeding is controlled) in some patients without head injury.
 - Bleeding may need surgery or interventional radiology; a pelvic binder for suspected pelvic fracture.
 - The **secondary survey** is a head-to-toe examination once the patient is stable, followed by a tertiary survey later to find missed injuries.
+D: med-major-haemorrhage
 X: A motorcyclist.
 > A motorcyclist hits a car at speed; he has a pulsing thigh wound and is pale and tachycardic.
 > A tourniquet controls the catastrophic bleeding; the airway is clear with spinal precautions.
@@ -277,12 +297,15 @@ H: First aid and assessment
 - Stop the burning process and cool the burn with **cool running water for 20 minutes**, ideally within three hours, while keeping the patient warm. Cover with cling film.
 - Assess with ABCDE. **Inhalation injury** is suggested by burns in an enclosed space, facial burns, singed nasal hairs, soot in the mouth, hoarse voice or stridor; get early anaesthetic help as the airway can swell rapidly.
 - **Circumferential** full-thickness burns of the chest or limbs may restrict breathing or circulation and need **escharotomy**.
+D: med-burn-depth
 H: Size and depth
 - Estimate **total body surface area (TBSA)** with a **Lund and Browder** chart; the **rule of nines** is a rough guide in adults; the patient's palm and fingers are about 1%. Do not include simple erythema.
 - **Superficial** (epidermal): red, painful, no blisters.
 - **Partial thickness**: superficial dermal burns are pink, blistered and painful; deep dermal burns are mottled with reduced sensation.
 - **Full thickness**: white, leathery or charred, painless; needs surgical treatment.
+D: med-rule-nines
 H: Fluids and referral
+D: med-parkland
 E: Parkland formula: 4 mL × body weight (kg) × %TBSA over 24 hours, half in the first 8 hours from the time of burn :: a starting estimate for crystalloid in large burns
 P: Large burns (generally over 15% TBSA in adults, lower in children) need fluid resuscitation guided by urine output. Refer to a specialist burns service according to national referral guidance: for example, large burns, full-thickness burns, burns to the face, hands, feet, genitals or joints, inhalation injury, electrical and chemical burns, and suspected non-accidental injury.
 X: Estimating fluids.
@@ -322,6 +345,8 @@ H: History and examination
 - **Colicky** pain suggests obstruction of a hollow tube (bowel, ureter, biliary tree); **constant** pain suggests inflammation.
 - **Peritonitis**: the patient lies still; there is guarding, rebound tenderness and a rigid abdomen. Generalised peritonitis suggests perforation.
 - Examine hernial orifices and, where indicated, perform a rectal examination.
+D: med-colic-constant
+D: nurs-abdo-exam-order
 H: Causes by site
 - **Right upper quadrant**: biliary colic, cholecystitis, cholangitis.
 - **Epigastric**: pancreatitis, peptic ulcer perforation, myocardial infarction.
@@ -329,6 +354,7 @@ H: Causes by site
 - **Left iliac fossa**: diverticulitis.
 - **Loin to groin**: renal colic, pyelonephritis.
 - **Central with collapse**: ruptured **abdominal aortic aneurysm** and mesenteric ischaemia (pain out of proportion to signs).
+D: med-abdo-quadrants
 H: Investigations
 P: Bloods include full blood count, CRP, renal and liver function, **amylase or lipase**, lactate and group and save. Every woman of reproductive age needs a **pregnancy test** to exclude ectopic pregnancy. Urinalysis helps but can mislead. An erect chest X-ray can show free air under the diaphragm; **CT** is the main imaging test for many adults, and ultrasound for biliary and gynaecological causes and in pregnancy and children.
 X: Pain and collapse.
@@ -366,11 +392,13 @@ H: Presentation
 - Typically, **central abdominal pain** that **migrates to the right iliac fossa**, with anorexia, nausea and low-grade fever.
 - Tenderness at **McBurney's point** (two-thirds of the way from umbilicus to the anterior superior iliac spine); pain in the right iliac fossa when the left is pressed (**Rovsing's sign**).
 - **Atypical** presentations are common in young children, older people, pregnant women and with a retrocaecal or pelvic appendix.
+D: med-appendicitis-story
 H: Diagnosis
 - Raised white cell count and CRP support the diagnosis but are not specific.
 - Scores such as the **Alvarado** score or the Appendicitis Inflammatory Response score help stratify risk.
 - **Ultrasound** is preferred in children and pregnant women; **CT** in many adults; MRI in pregnancy if ultrasound is inconclusive.
 - Always exclude ectopic pregnancy in women of reproductive age.
+D: med-appendix-imaging
 H: Management
 P: The standard treatment is **appendicectomy**, now usually laparoscopic, with antibiotics. In selected adults with uncomplicated appendicitis on CT, **antibiotics alone** are an option, though some patients go on to need surgery later. **Complications** include perforation with peritonitis and an **appendix mass** or abscess, which may be treated with antibiotics and drainage before interval surgery.
 X: A teenager with abdominal pain.
@@ -413,8 +441,10 @@ H: Features
 - Tinkling bowel sounds may be heard early.
 - **Strangulation** (compromised blood supply) causes constant pain, fever, tachycardia, peritonism and raised lactate; it needs urgent surgery.
 - In large bowel obstruction with a competent ileocaecal valve, a **closed loop** forms and the caecum may perforate.
+D: med-sbo-lbo
 H: Investigation and management
 P: Bloods (including lactate and electrolytes) and **CT** with contrast confirm the level and cause. Initial management is "**drip and suck**": IV fluids, nasogastric decompression, analgesia, correction of electrolytes and nil by mouth. Adhesional obstruction often settles with this, sometimes helped by water-soluble contrast. Surgery is needed for strangulation, closed loop obstruction, hernias, tumours or failure to settle. Sigmoid volvulus is often decompressed endoscopically first.
+D: med-strangulation
 X: Adhesional small bowel obstruction.
 > A woman who had a hysterectomy years ago has colicky pain, vomiting and distension, with no flatus for a day.
 > CT shows small bowel obstruction from adhesions, with no signs of ischaemia.
@@ -450,12 +480,14 @@ H: Inguinal and femoral hernias
 - **Inguinal** hernias are the commonest, especially in men. They emerge **above and medial** to the pubic tubercle.
 - **Indirect** inguinal hernias pass through the deep inguinal ring, lateral to the inferior epigastric vessels, along the inguinal canal; **direct** hernias push through the posterior wall (Hesselbach's triangle), medial to the vessels. The distinction is made reliably at surgery.
 - **Femoral** hernias emerge **below and lateral** to the pubic tubercle, are commoner in women, and have a high risk of **strangulation** because the femoral canal is narrow.
+D: med-groin-hernias
 H: Other hernias
 - **Umbilical** and **paraumbilical** hernias.
 - **Incisional** hernias through previous surgical scars.
 - **Hiatus** hernias, where the stomach passes through the diaphragm, are internal and cause reflux rather than a lump.
 H: Complications and management
 P: A hernia is **reducible** if it can be pushed back, **incarcerated** (irreducible) if it cannot, and **strangulated** if its blood supply is cut off: tender, red, irreducible and often with bowel obstruction. Strangulation needs **emergency surgery**. Elective repair, often with **mesh** and by open or laparoscopic surgery, is offered for symptomatic hernias; femoral hernias should be repaired promptly because of the high strangulation risk. Some minimally symptomatic inguinal hernias in men can be watched.
+D: med-hernia-states
 X: A painful groin lump.
 > An 80-year-old woman has vomiting and a tender, irreducible lump in her groin below and lateral to the pubic tubercle.
 > This is a strangulated femoral hernia causing small bowel obstruction.
@@ -492,11 +524,14 @@ H: Assessing risk
 - **Functional capacity**: being able to climb two flights of stairs without stopping suggests reasonable reserve.
 - **ASA physical status** grades from I (healthy) to V (moribund), with VI for organ donors.
 - Surgical risk depends on the patient, the operation and urgency; risk calculators and shared decision-making help.
+D: med-asa
 H: Investigations and medicines
 - NICE NG45 recommends tests according to the patient's ASA grade and the size of surgery, rather than routine testing for everyone; for example, ECG and kidney function in many older or comorbid patients having major surgery.
 - **Medicines**: plan for anticoagulants and antiplatelets (balancing bleeding and clotting risk), diabetes medicines, and drugs such as some antihypertensives; continue most others. Follow local perioperative medicines guidance.
+D: nurs-preop-pathway
 H: Fasting, VTE and consent
 P: Fasting is usually about **6 hours** for food and **2 hours** for clear fluids before elective anaesthesia, following current anaesthetic guidance and local policy. Assess **venous thromboembolism** risk and offer mechanical or drug prophylaxis as indicated (NICE NG89). **Consent** must be voluntary, informed and given by a person with capacity. Since *Montgomery v Lanarkshire Health Board* [2015] UKSC 11, doctors must disclose **material risks** a reasonable person in the patient's position would want to know, and reasonable alternatives.
+D: med-fasting
 X: A patient for hip replacement.
 > A 78-year-old with hypertension and type 2 diabetes is listed for a hip replacement.
 > She can climb one flight of stairs slowly; ASA III.
@@ -535,14 +570,17 @@ H: Types of anaesthesia
 - **Regional anaesthesia**: spinal or epidural blocks, or peripheral nerve blocks, numbing part of the body.
 - **Local anaesthesia**: infiltration of a small area.
 - **Sedation**: reduced awareness while breathing spontaneously; it can tip into general anaesthesia.
+D: med-anaesthesia-types
 H: Airway management
 - **Basic**: head tilt and chin lift, or **jaw thrust** if cervical injury is possible; suction; oropharyngeal (Guedel) and nasopharyngeal adjuncts; bag-valve-mask ventilation.
 - **Supraglottic airway devices**, such as a laryngeal mask, sit above the larynx.
 - **Tracheal intubation** secures the airway with a cuffed tube; **rapid sequence induction** is used when there is a risk of aspiration.
 - Difficult airway guidelines from the Difficult Airway Society set out plans, ending in a front-of-neck airway when the patient "can't intubate, can't oxygenate".
 - Tube position must be confirmed with **waveform capnography**: "no trace, wrong place".
+D: med-airway-ladder
 H: Safety
 P: The **WHO Surgical Safety Checklist** (sign in, time out, sign out) reduces avoidable harm. Anaesthetists also watch for rare emergencies such as **malignant hyperthermia** (a reaction to volatile agents and suxamethonium, treated with dantrolene), anaphylaxis and awareness. These skills are taught for study and performed only by trained clinicians within their competence.
+D: med-who-checklist
 X: Confirming tube placement.
 > After intubation in the emergency department, the chest moves and the tube mists.
 > These signs can be misleading.
@@ -580,14 +618,18 @@ H: By timing
 - **Immediate** (within 24 hours): bleeding, airway problems, hypotension, pain, nausea and vomiting, urinary retention.
 - **Early** (days): atelectasis and pneumonia, wound infection, anastomotic leak (often days 3 to 7), ileus, delirium, acute kidney injury, VTE.
 - **Late** (weeks to months): incisional hernia, adhesions, chronic pain.
+D: nurs-postop-complications
+D: med-postop-timing
 H: Postoperative fever
 - **Day 1 to 2**: often physiological inflammatory response or atelectasis.
 - **Day 3 to 5**: urinary tract or chest infection, line infections.
 - **Day 5 to 7**: wound infection, anastomotic leak, collection or abscess.
 - **Any time after day 5 or so**: deep vein thrombosis or pulmonary embolism.
 - Drugs and transfusion can also cause fever. Always assess fully, as sepsis can start at any time.
+D: med-postop-fever
 H: Prevention and detection
 P: Enhanced recovery programmes encourage early mobilisation, early eating and drinking, good pain control and minimal drains and lines. Chest physiotherapy and breathing exercises reduce atelectasis; VTE prophylaxis reduces clots; good glucose control and antibiotic prophylaxis reduce infection. Regular observations with NEWS2, fluid balance monitoring and early senior review catch deterioration.
+D: nurs-postop-prevention
 X: Day 5 after bowel surgery.
 > A man is 5 days after a bowel resection with a new fever, tachycardia, worsening abdominal pain and a rising CRP.
 > An anastomotic leak is the main concern.
@@ -623,14 +665,18 @@ H: Assessment
 - Ask whether the patient needs IV fluids at all: can they drink?
 - Assess fluid status from history, observations (pulse, blood pressure, capillary refill), JVP, oedema, urine output, fluid balance charts, weight and blood results.
 - Consider ongoing losses (vomiting, drains, fistulas) and redistribution (oedema, sepsis).
+D: nurs-fluid-picture
 H: The 5 Rs (NICE CG174)
 - **Resuscitation**: for hypovolaemia, NICE suggests a crystalloid bolus of **500 mL** containing sodium in the range 130 to 154 mmol/L over less than 15 minutes, then reassess.
 - **Routine maintenance**: NICE suggests about **25 to 30 mL/kg/day** of water, about **1 mmol/kg/day** each of sodium, potassium and chloride, and **50 to 100 g/day** of glucose to limit starvation ketosis.
 - **Replacement**: add to maintenance for ongoing losses, matching their content.
 - **Redistribution**: account for fluid shifts in sepsis, oedema or after major surgery.
 - **Reassessment**: review fluids at least daily, and more often when unwell.
+D: med-maintenance-worked
+D: nurs-five-rs
 H: Harms
 P: Too little fluid causes acute kidney injury and poor perfusion; too much causes pulmonary oedema, tissue oedema and impaired wound healing. Large volumes of 0.9% sodium chloride can cause hyperchloraemic acidosis; balanced solutions such as Hartmann's are often preferred. Hypotonic fluids can cause dangerous **hyponatraemia**, especially in children and after surgery. Older people and those with heart or kidney failure need extra care.
+D: med-resus-bolus
 X: Maintenance fluids for one day.
 > A 70 kg patient is nil by mouth for 24 hours and has no extra losses.
 > Water: 25 to 30 mL/kg/day gives about 1,750 to 2,100 mL.
@@ -669,9 +715,12 @@ H: Acute urinary retention
 - Confirm with a **bladder scan**, then insert a **urethral catheter** and record the residual volume.
 - Treat the cause; men with prostatic enlargement are often started on an **alpha-blocker** before a **trial without catheter**.
 - Retention with neurological symptoms raises concern for **cauda equina syndrome**.
+D: nurs-catheter-indications
+D: med-retention-plan
 H: Renal colic and obstructed infected kidney
 - **Renal colic**: severe loin-to-groin pain, restlessness and haematuria; **CT KUB** (non-contrast) confirms stones. **NSAIDs** are first-line analgesia unless contraindicated. Small stones often pass spontaneously.
 - An **obstructed, infected kidney** (stone with fever or sepsis) is a urological emergency: give antibiotics and arrange urgent decompression with a nephrostomy or ureteric stent.
+D: med-uro-emergencies
 H: Testicular torsion and others
 P: **Testicular torsion** typically causes sudden severe testicular pain in teenagers and young men, with a high-riding, tender testis and an absent cremasteric reflex. Surgical exploration is needed **immediately**, ideally within six hours; do not delay for imaging if the diagnosis is likely. Other emergencies include **Fournier's gangrene** (necrotising infection of the perineum), **priapism** and **paraphimosis**. Visible haematuria in adults needs investigation for cancer under suspected cancer guidance.
 X: Retention after surgery.
@@ -710,12 +759,14 @@ H: Triple assessment
 - **Imaging**: mammography (usually in women aged around 40 and over) and ultrasound (especially in younger women).
 - **Pathology**: core needle biopsy or fine-needle aspiration.
 - NICE recommends a suspected cancer referral for people aged **30 and over** with an unexplained breast lump, and for those aged **50 and over** with nipple discharge, retraction or other concerning changes in one nipple.
+D: med-triple-assessment
 H: Benign conditions
 - **Fibroadenoma**: a smooth, mobile lump in younger women.
 - **Cysts**: common around the menopause.
 - **Mastitis and breast abscess**: usually during breastfeeding; antibiotics and drainage.
 - **Fat necrosis**: after trauma, can mimic cancer.
 - **Benign breast pain** related to the menstrual cycle.
+D: med-benign-breast
 H: Breast cancer
 P: Risk factors include female sex, increasing age, family history and inherited mutations such as **BRCA1** and **BRCA2**, early menarche, late menopause, hormone therapy, alcohol and obesity. The **NHS Breast Screening Programme** invites women aged 50 to 71 for mammography every three years. Treatment is planned by a multidisciplinary team: **surgery** (breast-conserving surgery with radiotherapy, or mastectomy) with **sentinel lymph node** biopsy; **endocrine therapy** for oestrogen receptor-positive cancers; **HER2-targeted therapy** such as trastuzumab for HER2-positive cancers; and chemotherapy where indicated. Men can also develop breast cancer.
 X: A new lump.
@@ -754,10 +805,14 @@ H: What frailty is
 - The **frailty phenotype** (Fried) includes unintentional weight loss, exhaustion, weakness, slow walking speed and low physical activity.
 - The **Clinical Frailty Scale** (Rockwood) grades people from very fit (1) to terminally ill (9), based on function.
 - Frailty presents with the **frailty syndromes**: falls, immobility, delirium, incontinence and susceptibility to medication side effects.
+D: med-frailty-syndromes
+D: nurs-clinical-frailty-scale
+D: nurs-frailty-models
 H: Comprehensive geriatric assessment
 - A **multidimensional, multidisciplinary** assessment of an older person's medical, functional, psychological, social and environmental needs.
 - It produces a coordinated plan, including **medication review** (for example using STOPP/START criteria to reduce inappropriate polypharmacy), rehabilitation, social support and advance care planning.
 - A Cochrane review found that CGA in hospital increases the chance that older people are alive and living at home months later.
+D: med-cga
 H: Changing decisions
 P: Recognising frailty helps match treatment to what matters to the person: weighing the benefits and burdens of surgery or intensive treatment, deprescribing, planning for future deterioration, and involving the person and family in shared decisions. Frailty is not inevitable with age, and can sometimes be improved by exercise, nutrition and treating reversible problems.
 X: A "funny turn".
@@ -795,6 +850,8 @@ H: Assessing a fall
 - Ask exactly what happened: trip, dizziness, blackout or "legs gave way"; witness account; injuries; time on the floor (a **long lie** can cause pressure damage, dehydration and rhabdomyolysis).
 - Distinguish **syncope** (transient loss of consciousness), which needs cardiovascular assessment including ECG, from mechanical falls.
 - Check for injury, especially hip fracture and head injury in people on anticoagulants.
+D: med-postural-bp
+D: med-fall-or-syncope
 H: Multifactorial assessment
 - **Gait, balance and strength**, for example the Timed Up and Go test.
 - **Medicines**: sedatives, antipsychotics, antidepressants, antihypertensives and diuretics; consider deprescribing.
@@ -802,6 +859,7 @@ H: Multifactorial assessment
 - **Vision**, **cognition**, **continence**, **foot problems** and footwear.
 - **Home hazards** and fear of falling.
 - **Bone health**: assess osteoporosis and fracture risk.
+D: nurs-falls-factors
 H: Interventions
 P: **Strength and balance exercise** programmes (such as the Otago programme) reduce falls. Other interventions are targeted at risk factors found: medication review, treating postural hypotension, cataract surgery, home hazard modification by an occupational therapist, footwear advice and continence care. Bone protection treatment reduces fracture risk. Personal alarms and planning for getting up after a fall reduce the harm of a long lie.
 X: Recurrent falls.
@@ -845,8 +903,12 @@ H: Symptom control
 - **Nausea and vomiting**: choose an antiemetic by likely cause, for example a prokinetic for gastric stasis, haloperidol for chemical or metabolic causes, and cyclizine for raised intracranial pressure or vestibular causes.
 - **Breathlessness**: treat reversible causes; use a fan, positioning and breathing techniques; low-dose opioids can relieve the sensation of breathlessness.
 - Address anxiety, low mood and spiritual distress.
+D: nurs-breathlessness
+D: med-opioid-start
+D: med-antiemetic-choice
 H: Advance care planning
 P: **Advance care planning** is a voluntary process of discussion about future care, recording wishes, preferences and values. It may include a **lasting power of attorney** for health and welfare, an **advance decision to refuse treatment** (legally binding if valid and applicable under the Mental Capacity Act 2005 in England and Wales), a preferred place of care and death, and a **DNACPR** or **ReSPECT** form.
+D: nurs-acp-outputs
 X: Pain in advanced cancer.
 > A man with metastatic prostate cancer has constant bone pain that wakes him at night.
 > He starts regular oral morphine with an as-needed dose for breakthrough pain, and a laxative.
@@ -884,11 +946,15 @@ H: Recognising dying
 - Signs may include increasing weakness, spending most of the time in bed, reduced intake, drowsiness, changes in breathing, cool peripheries and mottled skin.
 - Recognising dying is uncertain; the team should review regularly and be open to the person improving.
 - Discuss with the person, where possible, and those close to them, and record decisions.
+D: med-recognising-dying
 H: Individualised care
 - Review and stop **non-essential** medicines, observations and investigations.
 - Prescribe **anticipatory medicines** ("just in case") for the common symptoms of **pain**, **breathlessness**, **nausea and vomiting**, **anxiety and agitation**, and **noisy respiratory secretions**, usually by the subcutaneous route.
 - Support **drinking** if the person wants to and is able; assess whether clinically assisted hydration may help, discussing risks and benefits.
 - Provide **mouth care**, positioning, pressure area care and emotional and spiritual support.
+D: nurs-anticipatory-medicines
+D: med-last-days-care
+D: nurs-five-priorities
 H: Lessons and principles
 P: The **Liverpool Care Pathway** was phased out in England by 2014 after the Neuberger review ("More Care, Less Pathway", 2013) found it had too often been applied as a tick-box protocol, with poor communication and inappropriate withdrawal of food, fluids and medicines. The **Five Priorities for Care** (2014) and NICE NG31 now emphasise recognising dying, sensitive communication, involving the person and family, supporting their needs and an **individualised plan of care**. After death, care continues with verification of death, respectful care of the body and support for the bereaved.
 X: The last days in hospital.

@@ -1,0 +1,49 @@
+{
+ "id": "med-postop-timing",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Postoperative complications",
+ "title": "Complications by timing",
+ "caption": "Anastomotic leaks typically show on days 3 to 7.",
+ "alt": "Three columns. Immediate, within 24 hours: bleeding, airway, hypotension, pain, nausea, retention. Early, days: atelectasis, pneumonia, wound infection, anastomotic leak, ileus, delirium, AKI, VTE. Late, weeks to months: incisional hernia, adhesions, chronic pain.",
+ "description": [
+  "Immediate: bleeding, airway, retention.",
+  "Early: chest, wound, leak, VTE.",
+  "Late: hernia, adhesions, chronic pain."
+ ],
+ "terms": [
+  "Immediate",
+  "Early",
+  "Late",
+  "incisional hernia",
+  "ileus"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 160,
+ "blocks": [
+  {
+   "label": "Immediate (<24 h)",
+   "note": "bleeding, airway, hypotension, retention",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Early (days)",
+   "note": "atelectasis, wound, leak, ileus, delirium, AKI, VTE",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Late (weeks+)",
+   "note": "incisional hernia, adhesions, chronic pain",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  }
+ ]
+}

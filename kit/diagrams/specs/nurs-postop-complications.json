@@ -65,5 +65,12 @@
    "note": "ileus; anastomotic leak after bowel surgery",
    "colour": "a5"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Postoperative complications",
+   "unit": "u10"
+  }
  ]
 }

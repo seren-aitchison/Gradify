@@ -76,6 +76,11 @@
    "course": "nursing",
    "lesson": "Cardiac arrest",
    "unit": "u09"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Cardiac arrest and advanced life support",
+   "unit": "u10"
   }
  ]
 }

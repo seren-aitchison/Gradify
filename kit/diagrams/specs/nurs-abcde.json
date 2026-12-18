@@ -79,6 +79,11 @@
    "course": "nursing",
    "lesson": "Adult health assessment",
    "unit": "u10"
+  },
+  {
+   "course": "medicine",
+   "lesson": "The ABCDE assessment of the acutely ill patient",
+   "unit": "u10"
   }
  ]
 }

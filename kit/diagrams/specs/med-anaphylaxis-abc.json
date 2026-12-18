@@ -1,0 +1,57 @@
+{
+ "id": "med-anaphylaxis-abc",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Anaphylaxis",
+ "title": "Anaphylaxis is an A, B or C problem",
+ "caption": "Skin changes are common but can be absent; their absence does not rule it out.",
+ "alt": "Three boxes plus a fourth. Airway: tongue or throat swelling, hoarseness, stridor. Breathing: wheeze, breathlessness, hypoxia. Circulation: hypotension, tachycardia, collapse. Skin: urticaria, flushing, angioedema, common but can be absent.",
+ "description": [
+  "Airway swelling.",
+  "Wheeze, hypoxia.",
+  "Hypotension, collapse.",
+  "Skin changes may be absent."
+ ],
+ "terms": [
+  "Airway",
+  "Breathing",
+  "Circulation",
+  "urticaria",
+  "can be absent"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Airway",
+   "note": "swelling, hoarse, stridor",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Breathing",
+   "note": "wheeze, hypoxia",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Circulation",
+   "note": "hypotension, collapse",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Skin and mucosa: urticaria, flushing, angioedema; often present, can be absent",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "muted"
+  }
+ ]
+}

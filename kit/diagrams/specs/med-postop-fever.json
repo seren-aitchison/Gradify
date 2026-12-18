@@ -1,0 +1,57 @@
+{
+ "id": "med-postop-fever",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Postoperative complications",
+ "title": "Postoperative fever by day",
+ "caption": "A guide, not a rule: sepsis can start any time, so always assess fully.",
+ "alt": "A timeline of four bands: days 1–2, inflammatory response or atelectasis; days 3–5, urinary, chest or line infection; days 5–7, wound infection, anastomotic leak, collection; after about day 5, DVT or PE.",
+ "description": [
+  "Days 1–2: inflammation, atelectasis.",
+  "Days 3–5: UTI, chest, line.",
+  "Days 5–7: wound, leak, collection.",
+  "After day 5: VTE."
+ ],
+ "terms": [
+  "Day 1 to 2",
+  "Day 3 to 5",
+  "Day 5 to 7",
+  "anastomotic leak",
+  "deep vein thrombosis"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Days 1–2",
+   "note": "inflammatory response, atelectasis",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Days 3–5",
+   "note": "urine, chest, line infection",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Days 5–7",
+   "note": "wound, anastomotic leak, abscess",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "After ~day 5",
+   "note": "DVT or PE",
+   "col": 3,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

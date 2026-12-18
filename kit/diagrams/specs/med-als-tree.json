@@ -1,0 +1,38 @@
+{
+ "id": "med-als-tree",
+ "renderer": "decision-tree",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Cardiac arrest and advanced life support",
+ "title": "The ALS loop: shockable or not?",
+ "caption": "Either way, CPR resumes immediately for two minutes before the next rhythm check.",
+ "alt": "A decision tree at each rhythm check. Shockable rhythm (VF or pulseless VT)? If yes, shock, then CPR for 2 minutes. If no (PEA or asystole), give adrenaline as soon as access is obtained and continue CPR for 2 minutes.",
+ "description": [
+  "Shockable: VF, pVT → shock.",
+  "Non-shockable: PEA, asystole → adrenaline.",
+  "CPR 2 minutes, then reassess."
+ ],
+ "terms": [
+  "Shockable rhythms",
+  "ventricular fibrillation",
+  "Non-shockable rhythms",
+  "asystole",
+  "adrenaline"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Shockable rhythm (VF or pulseless VT)?",
+   "yes": "o1",
+   "no": "o2"
+  },
+  "o1": {
+   "outcome": "Shock → CPR 2 min → recheck",
+   "tone": "warn"
+  },
+  "o2": {
+   "outcome": "PEA/asystole: adrenaline ASAP, CPR 2 min",
+   "tone": "neutral"
+  }
+ }
+}

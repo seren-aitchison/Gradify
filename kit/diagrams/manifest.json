@@ -152715,7 +152715,13 @@
   ],
   "course": "medicine",
   "lesson": "Vital signs and the early warning score (NEWS2)",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "The ABCDE assessment of the acutely ill patient",
+    "unit": "u10"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -152728,6 +152734,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: The ABCDE assessment of the acutely ill patient",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -162874,7 +162885,13 @@
   ],
   "course": "medicine",
   "lesson": "Self-harm and suicide risk assessment",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Poisoning and overdose",
+    "unit": "u10"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -162887,6 +162904,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Poisoning and overdose",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -168355,6 +168377,2300 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-4h4t": {
+  "title": "The 4 Hs and 4 Ts",
+  "caption": "Look for and treat reversible causes throughout the arrest.",
+  "alt": "Two columns. Hs: hypoxia; hypovolaemia; hypo- or hyperkalaemia and other metabolic; hypothermia. Ts: thrombosis (coronary or pulmonary); tension pneumothorax; tamponade; toxins.",
+  "description": [
+   "Hypoxia, hypovolaemia, potassium, hypothermia.",
+   "Thrombosis, tension, tamponade, toxins."
+  ],
+  "course": "medicine",
+  "lesson": "Cardiac arrest and advanced life support",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Cardiac arrest and advanced life support"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-abcde-actions": {
+  "title": "ABCDE: what you check and what you do",
+  "caption": "Fix each problem before moving on, and reassess after every intervention.",
+  "alt": "Five rows pairing assessment with action. Airway: talking? stridor, gurgling; head tilt and chin lift or jaw thrust, suction, call anaesthetics. Breathing: rate, saturations, chest; oxygen to target (94–98%, or 88–92% if at risk of CO₂ retention). Circulation: pulse, BP, capillary refill, urine; IV access, bloods, cultures, fluid bolus. Disability: ACVPU or GCS, pupils, glucose; treat hypoglycaemia. Exposure: rashes, bleeding, wounds; keep warm and preserve dignity.",
+  "description": [
+   "Airway: open and clear.",
+   "Breathing: oxygen to target.",
+   "Circulation: access, bloods, fluids.",
+   "Disability: consciousness, glucose.",
+   "Exposure: look everywhere."
+  ],
+  "course": "medicine",
+  "lesson": "The ABCDE assessment of the acutely ill patient",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: The ABCDE assessment of the acutely ill patient"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-abdo-quadrants": {
+  "title": "Acute abdominal pain by site",
+  "caption": "Central pain with collapse: think ruptured AAA. Any woman of reproductive age needs a pregnancy test.",
+  "alt": "A three by three grid of the abdomen. Right upper: biliary colic, cholecystitis, cholangitis. Epigastric: pancreatitis, perforated ulcer, MI. Left upper: blank. Right flank and left flank: loin to groin, renal colic, pyelonephritis. Central: AAA, mesenteric ischaemia. Right iliac fossa: appendicitis, ectopic, ovarian torsion. Left iliac fossa: diverticulitis. Suprapubic: retention, UTI.",
+  "description": [
+   "RUQ: biliary.",
+   "Epigastric: pancreatitis, perforation, MI.",
+   "RIF: appendicitis, ectopic.",
+   "LIF: diverticulitis.",
+   "Central with collapse: AAA."
+  ],
+  "course": "medicine",
+  "lesson": "The acute abdomen",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: The acute abdomen"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-airway-ladder": {
+  "title": "Escalating airway management",
+  "caption": "Confirm any tube with waveform capnography: no trace, wrong place.",
+  "alt": "A chain of escalating steps: head tilt and chin lift or jaw thrust, suction; oropharyngeal or nasopharyngeal adjunct; bag-valve-mask; supraglottic airway; tracheal intubation; front-of-neck airway if can't intubate, can't oxygenate.",
+  "description": [
+   "Basic manoeuvres.",
+   "Adjuncts.",
+   "Bag-valve-mask.",
+   "Supraglottic device.",
+   "Intubation.",
+   "Front of neck."
+  ],
+  "course": "medicine",
+  "lesson": "Anaesthesia and airway management",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Anaesthesia and airway management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-als-tree": {
+  "title": "The ALS loop: shockable or not?",
+  "caption": "Either way, CPR resumes immediately for two minutes before the next rhythm check.",
+  "alt": "A decision tree at each rhythm check. Shockable rhythm (VF or pulseless VT)? If yes, shock, then CPR for 2 minutes. If no (PEA or asystole), give adrenaline as soon as access is obtained and continue CPR for 2 minutes.",
+  "description": [
+   "Shockable: VF, pVT → shock.",
+   "Non-shockable: PEA, asystole → adrenaline.",
+   "CPR 2 minutes, then reassess."
+  ],
+  "course": "medicine",
+  "lesson": "Cardiac arrest and advanced life support",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Cardiac arrest and advanced life support"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "med-anaesthesia-types": {
+  "title": "Types of anaesthesia",
+  "caption": "Sedation can tip into general anaesthesia, so it needs the same vigilance.",
+  "alt": "Four boxes: general (hypnosis, analgesia, often muscle relaxation); regional (spinal, epidural, nerve blocks); local (small-area infiltration); sedation (reduced awareness, breathing spontaneously).",
+  "description": [
+   "General.",
+   "Regional.",
+   "Local.",
+   "Sedation."
+  ],
+  "course": "medicine",
+  "lesson": "Anaesthesia and airway management",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Anaesthesia and airway management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-anaphylaxis-abc": {
+  "title": "Anaphylaxis is an A, B or C problem",
+  "caption": "Skin changes are common but can be absent; their absence does not rule it out.",
+  "alt": "Three boxes plus a fourth. Airway: tongue or throat swelling, hoarseness, stridor. Breathing: wheeze, breathlessness, hypoxia. Circulation: hypotension, tachycardia, collapse. Skin: urticaria, flushing, angioedema, common but can be absent.",
+  "description": [
+   "Airway swelling.",
+   "Wheeze, hypoxia.",
+   "Hypotension, collapse.",
+   "Skin changes may be absent."
+  ],
+  "course": "medicine",
+  "lesson": "Anaphylaxis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Anaphylaxis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-anaphylaxis-steps": {
+  "title": "Treating anaphylaxis",
+  "caption": "Adrenaline first: antihistamines and steroids are not first-line and must not delay it.",
+  "alt": "A chain: call for help, remove trigger, lie flat (sit if breathless); IM adrenaline into the anterolateral thigh; repeat after 5 minutes if no improvement; oxygen, IV access, fluid bolus; refractory after two doses, adrenaline infusion with critical care.",
+  "description": [
+   "Help, remove trigger, position.",
+   "IM adrenaline, thigh.",
+   "Repeat at 5 minutes.",
+   "Oxygen, fluids.",
+   "Refractory: infusion."
+  ],
+  "course": "medicine",
+  "lesson": "Anaphylaxis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Anaphylaxis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-antiemetic-choice": {
+  "title": "Choosing an antiemetic by cause",
+  "caption": "Match the drug to the mechanism of the nausea.",
+  "alt": "Three rows. Gastric stasis: a prokinetic such as metoclopramide. Chemical or metabolic (drugs, hypercalcaemia, uraemia): haloperidol. Raised intracranial pressure or vestibular causes: cyclizine.",
+  "description": [
+   "Gastric stasis: prokinetic.",
+   "Chemical, metabolic: haloperidol.",
+   "Intracranial, vestibular: cyclizine."
+  ],
+  "course": "medicine",
+  "lesson": "Palliative care and symptom control",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Palliative care and symptom control"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-appendicitis-story": {
+  "title": "The classic story of appendicitis",
+  "caption": "Atypical presentations are common in children, older people, pregnancy and retrocaecal appendices.",
+  "alt": "A chain: vague central abdominal pain; anorexia and nausea; pain migrates to the right iliac fossa; tenderness at McBurney's point and low-grade fever; if missed, perforation and peritonitis.",
+  "description": [
+   "Central pain.",
+   "Anorexia, nausea.",
+   "Migrates to RIF.",
+   "McBurney's point tenderness.",
+   "Perforation if missed."
+  ],
+  "course": "medicine",
+  "lesson": "Appendicitis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Appendicitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-appendix-imaging": {
+  "title": "Imaging suspected appendicitis",
+  "caption": "Always exclude ectopic pregnancy in women of reproductive age.",
+  "alt": "Three boxes: children and pregnant women, ultrasound first; most adults, CT; pregnancy with inconclusive ultrasound, MRI.",
+  "description": [
+   "Children, pregnancy: ultrasound.",
+   "Most adults: CT.",
+   "Pregnancy, unclear: MRI."
+  ],
+  "course": "medicine",
+  "lesson": "Appendicitis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Appendicitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-asa": {
+  "title": "ASA physical status",
+  "caption": "ASA grade and the size of surgery together guide which preoperative tests are needed (NICE NG45).",
+  "alt": "Six grades: I healthy; II mild systemic disease; III severe systemic disease; IV severe disease that is a constant threat to life; V moribund, not expected to survive without the operation; VI brain-dead organ donor.",
+  "description": [
+   "I: healthy.",
+   "II: mild disease.",
+   "III: severe disease.",
+   "IV: constant threat to life.",
+   "V: moribund.",
+   "VI: organ donor."
+  ],
+  "course": "medicine",
+  "lesson": "Preoperative assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Preoperative assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-benign-breast": {
+  "title": "Benign breast conditions",
+  "caption": "Fat necrosis can mimic cancer, so it still needs triple assessment.",
+  "alt": "Five boxes: fibroadenoma, smooth mobile lump in younger women; cysts, around the menopause; mastitis and abscess, breastfeeding; fat necrosis, after trauma, can mimic cancer; cyclical breast pain.",
+  "description": [
+   "Fibroadenoma: young, mobile.",
+   "Cysts: perimenopause.",
+   "Mastitis: breastfeeding.",
+   "Fat necrosis: mimics cancer.",
+   "Cyclical pain."
+  ],
+  "course": "medicine",
+  "lesson": "Breast disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Breast disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-burn-depth": {
+  "title": "Burn depth",
+  "caption": "Painless burns are the deepest: nerve endings are destroyed.",
+  "alt": "Four layers. Superficial (epidermal): red, painful, no blisters. Superficial dermal: pink, blistered, painful. Deep dermal: mottled, reduced sensation. Full thickness: white, leathery or charred, painless; needs surgery.",
+  "description": [
+   "Superficial: red, no blisters.",
+   "Superficial dermal: blisters, painful.",
+   "Deep dermal: mottled.",
+   "Full thickness: painless, leathery."
+  ],
+  "course": "medicine",
+  "lesson": "Burns",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Burns"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cga": {
+  "title": "Comprehensive geriatric assessment",
+  "caption": "CGA in hospital increases the chance of being alive and at home months later (Cochrane).",
+  "alt": "CGA in the centre with five domains: medical (including STOPP/START medication review); functional; psychological; social; environmental. Output: a coordinated multidisciplinary plan.",
+  "description": [
+   "Medical, medicines.",
+   "Function.",
+   "Psychological.",
+   "Social.",
+   "Environment."
+  ],
+  "course": "medicine",
+  "lesson": "Frailty and comprehensive geriatric assessment",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Frailty and comprehensive geriatric assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Medical, Function, Psychological, Social, Environment"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-colic-constant": {
+  "title": "Colicky or constant pain?",
+  "caption": "The character of the pain points to the mechanism.",
+  "alt": "Two columns. Colicky: obstruction of a hollow tube (bowel, ureter, biliary tree); restless patient. Constant: inflammation; peritonitis makes the patient lie still, with guarding, rebound and rigidity.",
+  "description": [
+   "Colicky: obstructed tube, restless.",
+   "Constant: inflammation; peritonitis, lies still."
+  ],
+  "course": "medicine",
+  "lesson": "The acute abdomen",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: The acute abdomen"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cpr-numbers": {
+  "title": "High-quality CPR in numbers",
+  "caption": "Minimise every pause: perfusion stops the moment compressions do.",
+  "alt": "Four boxes: depth 5 to 6 cm; rate 100 to 120 a minute; full recoil; 30 compressions to 2 breaths until the airway is secured.",
+  "description": [
+   "5–6 cm deep.",
+   "100–120 a minute.",
+   "Full recoil.",
+   "30:2."
+  ],
+  "course": "medicine",
+  "lesson": "Cardiac arrest and advanced life support",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Cardiac arrest and advanced life support"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-fall-or-syncope": {
+  "title": "Fall or blackout?",
+  "caption": "Simplified. Transient loss of consciousness changes the whole work-up.",
+  "alt": "A decision tree. Was there no loss of consciousness? If there was, treat as syncope: ECG and cardiovascular assessment. If not: injury, such as hip fracture or head injury on anticoagulants? If yes, treat the injury first. If not, multifactorial falls assessment.",
+  "description": [
+   "Loss of consciousness: syncope work-up with ECG.",
+   "Injury: treat first.",
+   "Otherwise: multifactorial assessment."
+  ],
+  "course": "medicine",
+  "lesson": "Falls",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Falls"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "med-fasting": {
+  "title": "Fasting before elective anaesthesia",
+  "caption": "Clear fluids are allowed much closer to surgery than food; check local policy.",
+  "alt": "Two boxes: food, about 6 hours before; clear fluids, about 2 hours before.",
+  "description": [
+   "Food: 6 hours.",
+   "Clear fluids: 2 hours."
+  ],
+  "course": "medicine",
+  "lesson": "Preoperative assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Preoperative assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-frailty-syndromes": {
+  "title": "The frailty syndromes",
+  "caption": "A minor stressor, such as a UTI, presents as one of these rather than with typical signs.",
+  "alt": "Frailty in the centre with five arms: falls; immobility; delirium; incontinence; susceptibility to medication side effects.",
+  "description": [
+   "Falls.",
+   "Immobility.",
+   "Delirium.",
+   "Incontinence.",
+   "Medication side effects."
+  ],
+  "course": "medicine",
+  "lesson": "Frailty and comprehensive geriatric assessment",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Frailty and comprehensive geriatric assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Falls, Immobility, Delirium, Incontinence, Drug side effects"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-groin-hernias": {
+  "title": "Inguinal or femoral hernia?",
+  "caption": "Femoral hernias have a narrow neck and a high strangulation risk: repair promptly.",
+  "alt": "Two columns related to the pubic tubercle. Inguinal: above and medial; commonest, especially men; indirect through the deep ring lateral to the inferior epigastric vessels, direct through the posterior wall medial to them. Femoral: below and lateral; commoner in women; high strangulation risk.",
+  "description": [
+   "Inguinal: above and medial to the pubic tubercle.",
+   "Femoral: below and lateral; strangulates."
+  ],
+  "course": "medicine",
+  "lesson": "Hernias",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Hernias"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-hernia-states": {
+  "title": "Reducible, incarcerated, strangulated",
+  "caption": "A tender, red, irreducible hernia with obstruction needs emergency surgery.",
+  "alt": "A chain of worsening states: reducible (pushes back); incarcerated (irreducible); strangulated (blood supply cut off: tender, red, systemically unwell), emergency surgery.",
+  "description": [
+   "Reducible.",
+   "Incarcerated: irreducible.",
+   "Strangulated: emergency."
+  ],
+  "course": "medicine",
+  "lesson": "Hernias",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Hernias"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-hidden-bleeding": {
+  "title": "On the floor and four more",
+  "caption": "Where a trauma patient can hide a lethal bleed.",
+  "alt": "Blood loss in the centre with five arms: on the floor (external); chest; abdomen; pelvis; long bones.",
+  "description": [
+   "Floor (external).",
+   "Chest.",
+   "Abdomen.",
+   "Pelvis.",
+   "Long bones."
+  ],
+  "course": "medicine",
+  "lesson": "Major trauma",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Major trauma"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "On the floor, Chest, Abdomen, Pelvis, Long bones"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-last-days-care": {
+  "title": "Individualised care in the last days",
+  "caption": "The Liverpool Care Pathway was phased out because it was applied as a tick-box; care must be individual.",
+  "alt": "Four boxes: stop non-essential medicines, observations and tests; anticipatory medicines for pain, breathlessness, nausea, agitation and secretions; support drinking and consider assisted hydration; mouth care, positioning, pressure care, emotional and spiritual support.",
+  "description": [
+   "Stop non-essentials.",
+   "Anticipatory medicines.",
+   "Support drinking.",
+   "Comfort care."
+  ],
+  "course": "medicine",
+  "lesson": "Care in the last days of life",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Care in the last days of life"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-maintenance-worked": {
+  "title": "Routine maintenance fluids, worked for 70 kg",
+  "caption": "Per NICE CG174. Check whether the patient can simply drink first.",
+  "alt": "Daily needs for a 70 kg adult: water 25–30 mL/kg/day = 1750–2100 mL; sodium, potassium and chloride about 1 mmol/kg/day = about 70 mmol each; glucose 50–100 g/day to limit starvation ketosis.",
+  "description": [
+   "Water 1750–2100 mL.",
+   "Na⁺, K⁺, Cl⁻ about 70 mmol each.",
+   "Glucose 50–100 g."
+  ],
+  "course": "medicine",
+  "lesson": "Fluid prescribing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Fluid prescribing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-major-haemorrhage": {
+  "title": "Managing major haemorrhage",
+  "caption": "Tranexamic acid helps only if given early: within three hours of injury.",
+  "alt": "Four boxes: activate the major haemorrhage protocol for balanced red cells, plasma and platelets; tranexamic acid within three hours (CRASH-2); permissive hypotension in some patients without head injury; definitive control by surgery, interventional radiology or a pelvic binder.",
+  "description": [
+   "Major haemorrhage protocol.",
+   "TXA within 3 hours.",
+   "Permissive hypotension.",
+   "Stop the bleeding."
+  ],
+  "course": "medicine",
+  "lesson": "Major trauma",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Major trauma"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-opioid-start": {
+  "title": "Starting regular opioids in palliative care",
+  "caption": "Always prescribe a laxative with regular opioids.",
+  "alt": "Three boxes: regular analgesia with a breakthrough dose available; a laxative whenever regular opioids start; adjuvants for neuropathic or bone pain.",
+  "description": [
+   "Regular dose plus breakthrough.",
+   "Laxative with every opioid.",
+   "Adjuvants."
+  ],
+  "course": "medicine",
+  "lesson": "Palliative care and symptom control",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Palliative care and symptom control"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-paracetamol-line": {
+  "title": "The paracetamol treatment line",
+  "caption": "Illustrative shape of the UK treatment line: 100 mg/L at 4 hours, halving every 4 hours. Levels before 4 hours can't be interpreted.",
+  "alt": "A graph of plasma paracetamol against hours since a single acute ingestion. The treatment line starts at 100 mg/L at 4 hours and falls, halving every 4 hours, to about 6 mg/L at 20 hours. A patient level of 150 mg/L at 4 hours lies above the line: treat with acetylcysteine.",
+  "description": [
+   "Measure at 4 hours.",
+   "Plot against the treatment line.",
+   "On or above the line: treat."
+  ],
+  "course": "medicine",
+  "lesson": "Poisoning and overdose",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Poisoning and overdose"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "50 at 8 h",
+    "ok": true,
+    "detail": "100*0.5^((x-4)/4) at 8 = 50; expected 49–51"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-parkland": {
+  "title": "Parkland formula, worked",
+  "caption": "A starting estimate only: titrate to urine output. Worked for a 70 kg adult with 20% TBSA.",
+  "alt": "Calculation: 4 mL × 70 kg × 20% = 5600 mL over 24 hours from the time of burn. Half, 2800 mL, in the first 8 hours; the other 2800 mL over the next 16 hours. Titrate to urine output.",
+  "description": [
+   "4 × 70 × 20 = 5600 mL in 24 h.",
+   "2800 mL in first 8 h.",
+   "2800 mL over next 16 h.",
+   "Adjust to urine output."
+  ],
+  "course": "medicine",
+  "lesson": "Burns",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Burns"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-postop-fever": {
+  "title": "Postoperative fever by day",
+  "caption": "A guide, not a rule: sepsis can start any time, so always assess fully.",
+  "alt": "A timeline of four bands: days 1–2, inflammatory response or atelectasis; days 3–5, urinary, chest or line infection; days 5–7, wound infection, anastomotic leak, collection; after about day 5, DVT or PE.",
+  "description": [
+   "Days 1–2: inflammation, atelectasis.",
+   "Days 3–5: UTI, chest, line.",
+   "Days 5–7: wound, leak, collection.",
+   "After day 5: VTE."
+  ],
+  "course": "medicine",
+  "lesson": "Postoperative complications",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Postoperative complications"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-postop-timing": {
+  "title": "Complications by timing",
+  "caption": "Anastomotic leaks typically show on days 3 to 7.",
+  "alt": "Three columns. Immediate, within 24 hours: bleeding, airway, hypotension, pain, nausea, retention. Early, days: atelectasis, pneumonia, wound infection, anastomotic leak, ileus, delirium, AKI, VTE. Late, weeks to months: incisional hernia, adhesions, chronic pain.",
+  "description": [
+   "Immediate: bleeding, airway, retention.",
+   "Early: chest, wound, leak, VTE.",
+   "Late: hernia, adhesions, chronic pain."
+  ],
+  "course": "medicine",
+  "lesson": "Postoperative complications",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Postoperative complications"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-postural-bp": {
+  "title": "Lying and standing blood pressure, worked",
+  "caption": "Orthostatic hypotension: a fall of 20 mmHg systolic or 10 mmHg diastolic within 3 minutes of standing.",
+  "alt": "A worked example. Lying 142/84; standing at 1 minute 118/76; at 3 minutes 116/74. The systolic falls by 26 mmHg: orthostatic hypotension. Review antihypertensives, diuretics and other culprits.",
+  "description": [
+   "Lying 142/84.",
+   "Standing 116/74.",
+   "Systolic fall 26: orthostatic hypotension."
+  ],
+  "course": "medicine",
+  "lesson": "Falls",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Falls"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-recognising-dying": {
+  "title": "Signs that someone may be dying",
+  "caption": "Recognising dying is uncertain: review regularly and be open to improvement.",
+  "alt": "Recognising dying in the centre with six arms: increasing weakness, mostly in bed; reduced intake; drowsiness; changes in breathing; cool peripheries; mottled skin.",
+  "description": [
+   "Weakness, in bed.",
+   "Reduced intake.",
+   "Drowsiness.",
+   "Breathing changes.",
+   "Cool, mottled skin."
+  ],
+  "course": "medicine",
+  "lesson": "Care in the last days of life",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Care in the last days of life"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Weak, mostly in bed, Reduced intake, Drowsy, Breathing changes, Cool peripheries, Mottled skin"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-resus-bolus": {
+  "title": "Fluid resuscitation cycle",
+  "caption": "Reassess after every bolus; get expert help if more than 2000 mL is needed.",
+  "alt": "A cycle: assess (ABCDE, signs of hypovolaemia); give a 500 mL crystalloid bolus with sodium 130–154 mmol/L over under 15 minutes; reassess; repeat if still hypovolaemic.",
+  "description": [
+   "Assess.",
+   "500 mL bolus under 15 minutes.",
+   "Reassess.",
+   "Repeat or seek help."
+  ],
+  "course": "medicine",
+  "lesson": "Fluid prescribing",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Fluid prescribing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Repeat → Assess"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-retention-plan": {
+  "title": "Acute urinary retention",
+  "caption": "Retention with neurological symptoms raises concern for cauda equina syndrome.",
+  "alt": "A chain: painful inability to pass urine, tender palpable bladder; confirm with a bladder scan; urethral catheter, record residual volume; treat the cause; alpha-blocker for prostatic enlargement before trial without catheter.",
+  "description": [
+   "Recognise.",
+   "Bladder scan.",
+   "Catheter, residual volume.",
+   "Treat cause.",
+   "Alpha-blocker, then TWOC."
+  ],
+  "course": "medicine",
+  "lesson": "Urological emergencies and urinary retention",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Urological emergencies and urinary retention"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-rule-nines": {
+  "title": "Rule of nines (adult)",
+  "caption": "A rough guide; a Lund and Browder chart is more accurate, especially in children.",
+  "alt": "Body regions with their percentage of total body surface area: head 9%; each arm 9%; front of trunk 18%; back of trunk 18%; each leg 18%; perineum 1%.",
+  "description": [
+   "Head 9.",
+   "Each arm 9.",
+   "Front 18, back 18.",
+   "Each leg 18.",
+   "Perineum 1."
+  ],
+  "course": "medicine",
+  "lesson": "Burns",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Burns"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-sbo-lbo": {
+  "title": "Small or large bowel obstruction?",
+  "caption": "Vomiting comes early in small bowel and late in large bowel obstruction.",
+  "alt": "Two columns. Small bowel: adhesions (commonest), hernias, Crohn's strictures; early vomiting, less distension. Large bowel: colorectal cancer (commonest), volvulus, diverticular stricture; late vomiting, marked distension, closed loop risk with caecal perforation.",
+  "description": [
+   "Small: adhesions, hernias; early vomiting.",
+   "Large: cancer, volvulus; distension, late vomiting."
+  ],
+  "course": "medicine",
+  "lesson": "Bowel obstruction",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Bowel obstruction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-shock-jvp": {
+  "title": "Using the neck veins to type shock",
+  "caption": "Simplified. A raised JVP points to a pump or a blockage; flat veins to an empty or dilated circulation.",
+  "alt": "A decision tree. Is the JVP raised? If yes: cardiogenic or obstructive shock (MI, tension pneumothorax, tamponade, massive PE). If no: are the peripheries warm? If yes, distributive shock (sepsis, anaphylaxis, neurogenic). If no, hypovolaemic shock (bleeding, vomiting, diarrhoea, burns).",
+  "description": [
+   "Raised JVP: cardiogenic or obstructive.",
+   "Flat JVP and warm: distributive.",
+   "Flat JVP and cold: hypovolaemic."
+  ],
+  "course": "medicine",
+  "lesson": "Shock",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Shock"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "med-shock-treat": {
+  "title": "Treating shock by type",
+  "caption": "Treat the cause: fluids alone will not fix a tension pneumothorax or a failing pump.",
+  "alt": "Four boxes. Hypovolaemic: stop bleeding, replace volume, blood products in haemorrhage. Distributive: antibiotics and fluids then vasopressors in sepsis; adrenaline in anaphylaxis. Cardiogenic: cautious fluids, inotropes, revascularise. Obstructive: decompress the pneumothorax, drain tamponade, thrombolyse massive PE.",
+  "description": [
+   "Hypovolaemic: stop bleeding, replace.",
+   "Distributive: treat cause, vasopressors.",
+   "Cardiogenic: inotropes, revascularise.",
+   "Obstructive: relieve the obstruction."
+  ],
+  "course": "medicine",
+  "lesson": "Shock",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Shock"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-strangulation": {
+  "title": "Signs of strangulation",
+  "caption": "Any of these means compromised blood supply and urgent surgery.",
+  "alt": "Strangulation in the centre with five arms: constant pain (replacing colic); fever; tachycardia; peritonism; raised lactate.",
+  "description": [
+   "Constant pain.",
+   "Fever.",
+   "Tachycardia.",
+   "Peritonism.",
+   "Raised lactate."
+  ],
+  "course": "medicine",
+  "lesson": "Bowel obstruction",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Bowel obstruction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Constant pain, Fever, Tachycardia, Peritonism, Lactate ↑"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-toxidromes": {
+  "title": "Toxidromes",
+  "caption": "Pupils are the quickest clue: pinpoint for opioids, dilated for anticholinergic and sympathomimetic.",
+  "alt": "Three columns. Opioid: pinpoint pupils, reduced breathing, drowsiness; naloxone. Anticholinergic: dilated pupils, dry hot skin, tachycardia, confusion. Sympathomimetic: dilated pupils, sweating, tachycardia, hypertension, agitation.",
+  "description": [
+   "Opioid: pinpoint pupils, slow breathing.",
+   "Anticholinergic: dry, hot, confused.",
+   "Sympathomimetic: sweaty, agitated."
+  ],
+  "course": "medicine",
+  "lesson": "Poisoning and overdose",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Poisoning and overdose"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-triple-assessment": {
+  "title": "Triple assessment of a breast lump",
+  "caption": "All three must agree before a lump is called benign.",
+  "alt": "Three boxes: clinical (history and examination of both breasts and axillae); imaging (mammography around 40 and over, ultrasound in younger women); pathology (core biopsy or fine-needle aspiration).",
+  "description": [
+   "Clinical.",
+   "Imaging.",
+   "Pathology."
+  ],
+  "course": "medicine",
+  "lesson": "Breast disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Breast disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-uro-emergencies": {
+  "title": "Urological emergencies",
+  "caption": "An obstructed, infected kidney needs decompression, not just antibiotics.",
+  "alt": "Three boxes. Obstructed infected kidney: stone with fever or sepsis; antibiotics and urgent nephrostomy or stent. Testicular torsion: sudden pain, high-riding tender testis, absent cremasteric reflex; emergency surgery. Renal colic: loin to groin, CT KUB, NSAIDs.",
+  "description": [
+   "Obstructed infected kidney: decompress.",
+   "Torsion: theatre now.",
+   "Renal colic: CT KUB, NSAID."
+  ],
+  "course": "medicine",
+  "lesson": "Urological emergencies and urinary retention",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Urological emergencies and urinary retention"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-who-checklist": {
+  "title": "The WHO Surgical Safety Checklist",
+  "caption": "Three pauses that catch wrong-site, wrong-patient and missing-equipment errors.",
+  "alt": "A chain: sign in, before induction; time out, before incision; sign out, before the patient leaves theatre.",
+  "description": [
+   "Sign in.",
+   "Time out.",
+   "Sign out."
+  ],
+  "course": "medicine",
+  "lesson": "Anaesthesia and airway management",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u10.js: Anaesthesia and airway management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

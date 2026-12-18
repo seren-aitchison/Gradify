@@ -1,0 +1,64 @@
+{
+ "id": "med-benign-breast",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Breast disease",
+ "title": "Benign breast conditions",
+ "caption": "Fat necrosis can mimic cancer, so it still needs triple assessment.",
+ "alt": "Five boxes: fibroadenoma, smooth mobile lump in younger women; cysts, around the menopause; mastitis and abscess, breastfeeding; fat necrosis, after trauma, can mimic cancer; cyclical breast pain.",
+ "description": [
+  "Fibroadenoma: young, mobile.",
+  "Cysts: perimenopause.",
+  "Mastitis: breastfeeding.",
+  "Fat necrosis: mimics cancer.",
+  "Cyclical pain."
+ ],
+ "terms": [
+  "Fibroadenoma",
+  "Cysts",
+  "Mastitis",
+  "Fat necrosis",
+  "Benign breast pain"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Fibroadenoma",
+   "note": "young; smooth, mobile",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cyst",
+   "note": "around menopause",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Mastitis, abscess",
+   "note": "breastfeeding",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Fat necrosis",
+   "note": "after trauma; mimics cancer",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Cyclical pain",
+   "col": 4,
+   "row": 0,
+   "colour": "muted"
+  }
+ ]
+}

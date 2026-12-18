@@ -1,0 +1,56 @@
+{
+ "id": "med-anaesthesia-types",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Anaesthesia and airway management",
+ "title": "Types of anaesthesia",
+ "caption": "Sedation can tip into general anaesthesia, so it needs the same vigilance.",
+ "alt": "Four boxes: general (hypnosis, analgesia, often muscle relaxation); regional (spinal, epidural, nerve blocks); local (small-area infiltration); sedation (reduced awareness, breathing spontaneously).",
+ "description": [
+  "General.",
+  "Regional.",
+  "Local.",
+  "Sedation."
+ ],
+ "terms": [
+  "General anaesthesia",
+  "Regional anaesthesia",
+  "Local anaesthesia",
+  "Sedation"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "General",
+   "note": "hypnosis, analgesia, relaxation",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Regional",
+   "note": "spinal, epidural, nerve block",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Local",
+   "note": "infiltration",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Sedation",
+   "note": "can tip into GA",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

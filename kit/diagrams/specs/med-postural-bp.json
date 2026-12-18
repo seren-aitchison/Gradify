@@ -1,0 +1,53 @@
+{
+ "id": "med-postural-bp",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Falls",
+ "title": "Lying and standing blood pressure, worked",
+ "caption": "Orthostatic hypotension: a fall of 20 mmHg systolic or 10 mmHg diastolic within 3 minutes of standing.",
+ "alt": "A worked example. Lying 142/84; standing at 1 minute 118/76; at 3 minutes 116/74. The systolic falls by 26 mmHg: orthostatic hypotension. Review antihypertensives, diuretics and other culprits.",
+ "description": [
+  "Lying 142/84.",
+  "Standing 116/74.",
+  "Systolic fall 26: orthostatic hypotension."
+ ],
+ "terms": [
+  "Orthostatic (postural) hypotension",
+  "lying and standing blood pressure"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Lying",
+   "note": "142/84",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Standing 1 min",
+   "note": "118/76",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Standing 3 min",
+   "note": "116/74",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Systolic drop 26 mmHg (≥20) → orthostatic hypotension: review medicines",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "bad"
+  }
+ ]
+}

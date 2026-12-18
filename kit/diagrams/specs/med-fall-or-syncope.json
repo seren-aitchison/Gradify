@@ -1,0 +1,47 @@
+{
+ "id": "med-fall-or-syncope",
+ "renderer": "decision-tree",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Falls",
+ "title": "Fall or blackout?",
+ "caption": "Simplified. Transient loss of consciousness changes the whole work-up.",
+ "alt": "A decision tree. Was there no loss of consciousness? If there was, treat as syncope: ECG and cardiovascular assessment. If not: injury, such as hip fracture or head injury on anticoagulants? If yes, treat the injury first. If not, multifactorial falls assessment.",
+ "description": [
+  "Loss of consciousness: syncope work-up with ECG.",
+  "Injury: treat first.",
+  "Otherwise: multifactorial assessment."
+ ],
+ "terms": [
+  "syncope",
+  "ECG",
+  "hip fracture",
+  "head injury",
+  "Multifactorial assessment"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "No loss of consciousness?",
+   "yes": "b",
+   "no": "o1"
+  },
+  "b": {
+   "q": "No injury (hip, head on anticoagulant)?",
+   "yes": "o3",
+   "no": "o2"
+  },
+  "o1": {
+   "outcome": "Syncope: ECG, cardiovascular assessment",
+   "tone": "warn"
+  },
+  "o2": {
+   "outcome": "Treat the injury first",
+   "tone": "warn"
+  },
+  "o3": {
+   "outcome": "Multifactorial falls assessment",
+   "tone": "good"
+  }
+ }
+}

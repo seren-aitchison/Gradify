@@ -1,0 +1,35 @@
+{
+ "id": "med-hernia-states",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Hernias",
+ "title": "Reducible, incarcerated, strangulated",
+ "caption": "A tender, red, irreducible hernia with obstruction needs emergency surgery.",
+ "alt": "A chain of worsening states: reducible (pushes back); incarcerated (irreducible); strangulated (blood supply cut off: tender, red, systemically unwell), emergency surgery.",
+ "description": [
+  "Reducible.",
+  "Incarcerated: irreducible.",
+  "Strangulated: emergency."
+ ],
+ "terms": [
+  "reducible",
+  "incarcerated",
+  "strangulated"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Reducible",
+   "note": "pushes back"
+  },
+  {
+   "label": "Incarcerated",
+   "note": "won't reduce"
+  },
+  {
+   "label": "Strangulated",
+   "note": "ischaemic: operate now"
+  }
+ ]
+}

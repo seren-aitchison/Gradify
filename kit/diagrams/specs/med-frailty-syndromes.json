@@ -1,0 +1,52 @@
+{
+ "id": "med-frailty-syndromes",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Frailty and comprehensive geriatric assessment",
+ "title": "The frailty syndromes",
+ "caption": "A minor stressor, such as a UTI, presents as one of these rather than with typical signs.",
+ "alt": "Frailty in the centre with five arms: falls; immobility; delirium; incontinence; susceptibility to medication side effects.",
+ "description": [
+  "Falls.",
+  "Immobility.",
+  "Delirium.",
+  "Incontinence.",
+  "Medication side effects."
+ ],
+ "terms": [
+  "frailty syndromes",
+  "falls",
+  "immobility",
+  "delirium",
+  "incontinence"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Frailty",
+  "note": "low reserve"
+ },
+ "arms": [
+  {
+   "label": "Falls",
+   "dir": 0
+  },
+  {
+   "label": "Immobility",
+   "dir": 72
+  },
+  {
+   "label": "Delirium",
+   "dir": 144
+  },
+  {
+   "label": "Incontinence",
+   "dir": 216
+  },
+  {
+   "label": "Drug side effects",
+   "dir": 288
+  }
+ ]
+}

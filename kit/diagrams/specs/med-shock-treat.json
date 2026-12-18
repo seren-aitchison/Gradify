@@ -1,0 +1,58 @@
+{
+ "id": "med-shock-treat",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Shock",
+ "title": "Treating shock by type",
+ "caption": "Treat the cause: fluids alone will not fix a tension pneumothorax or a failing pump.",
+ "alt": "Four boxes. Hypovolaemic: stop bleeding, replace volume, blood products in haemorrhage. Distributive: antibiotics and fluids then vasopressors in sepsis; adrenaline in anaphylaxis. Cardiogenic: cautious fluids, inotropes, revascularise. Obstructive: decompress the pneumothorax, drain tamponade, thrombolyse massive PE.",
+ "description": [
+  "Hypovolaemic: stop bleeding, replace.",
+  "Distributive: treat cause, vasopressors.",
+  "Cardiogenic: inotropes, revascularise.",
+  "Obstructive: relieve the obstruction."
+ ],
+ "terms": [
+  "Hypovolaemic",
+  "Distributive",
+  "Cardiogenic",
+  "Obstructive",
+  "tension pneumothorax",
+  "cardiac tamponade"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Hypovolaemic",
+   "note": "stop bleeding; blood products",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Distributive",
+   "note": "antibiotics, vasopressors; adrenaline in anaphylaxis",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Cardiogenic",
+   "note": "careful fluids, inotropes, revascularise",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Obstructive",
+   "note": "decompress, drain, thrombolyse",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

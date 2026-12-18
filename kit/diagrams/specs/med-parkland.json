@@ -1,0 +1,56 @@
+{
+ "id": "med-parkland",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Burns",
+ "title": "Parkland formula, worked",
+ "caption": "A starting estimate only: titrate to urine output. Worked for a 70 kg adult with 20% TBSA.",
+ "alt": "Calculation: 4 mL × 70 kg × 20% = 5600 mL over 24 hours from the time of burn. Half, 2800 mL, in the first 8 hours; the other 2800 mL over the next 16 hours. Titrate to urine output.",
+ "description": [
+  "4 × 70 × 20 = 5600 mL in 24 h.",
+  "2800 mL in first 8 h.",
+  "2800 mL over next 16 h.",
+  "Adjust to urine output."
+ ],
+ "terms": [
+  "Parkland formula",
+  "4 mL × body weight (kg) × %TBSA",
+  "first 8 hours",
+  "urine output"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "blocks": [
+  {
+   "label": "4 mL × 70 kg × 20% = 5600 mL over 24 h",
+   "col": 0,
+   "row": 0,
+   "cs": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "First 8 h from burn",
+   "note": "2800 mL",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Next 16 h",
+   "note": "2800 mL",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Titrate to urine output",
+   "col": 0,
+   "row": 2,
+   "cs": 2,
+   "colour": "muted"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "med-uro-emergencies",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Urological emergencies and urinary retention",
+ "title": "Urological emergencies",
+ "caption": "An obstructed, infected kidney needs decompression, not just antibiotics.",
+ "alt": "Three boxes. Obstructed infected kidney: stone with fever or sepsis; antibiotics and urgent nephrostomy or stent. Testicular torsion: sudden pain, high-riding tender testis, absent cremasteric reflex; emergency surgery. Renal colic: loin to groin, CT KUB, NSAIDs.",
+ "description": [
+  "Obstructed infected kidney: decompress.",
+  "Torsion: theatre now.",
+  "Renal colic: CT KUB, NSAID."
+ ],
+ "terms": [
+  "obstructed, infected kidney",
+  "nephrostomy",
+  "Testicular torsion",
+  "cremasteric reflex",
+  "CT KUB",
+  "NSAIDs"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Obstructed + infected kidney",
+   "note": "antibiotics + nephrostomy or stent",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Testicular torsion",
+   "note": "high-riding testis; theatre now",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Renal colic",
+   "note": "CT KUB; NSAID first",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

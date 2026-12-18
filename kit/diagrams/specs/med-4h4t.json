@@ -1,0 +1,77 @@
+{
+ "id": "med-4h4t",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Cardiac arrest and advanced life support",
+ "title": "The 4 Hs and 4 Ts",
+ "caption": "Look for and treat reversible causes throughout the arrest.",
+ "alt": "Two columns. Hs: hypoxia; hypovolaemia; hypo- or hyperkalaemia and other metabolic; hypothermia. Ts: thrombosis (coronary or pulmonary); tension pneumothorax; tamponade; toxins.",
+ "description": [
+  "Hypoxia, hypovolaemia, potassium, hypothermia.",
+  "Thrombosis, tension, tamponade, toxins."
+ ],
+ "terms": [
+  "4 Hs and 4 Ts",
+  "hypoxia",
+  "hypovolaemia",
+  "hypothermia",
+  "thrombosis",
+  "tension pneum"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 56,
+ "blocks": [
+  {
+   "label": "Hypoxia",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Thrombosis",
+   "note": "coronary or pulmonary",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Hypovolaemia",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Tension pneumothorax",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Hypo/hyperkalaemia, metabolic",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Tamponade",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hypothermia",
+   "col": 0,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "Toxins",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  }
+ ]
+}

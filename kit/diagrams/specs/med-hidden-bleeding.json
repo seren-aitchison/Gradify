@@ -1,0 +1,48 @@
+{
+ "id": "med-hidden-bleeding",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Major trauma",
+ "title": "On the floor and four more",
+ "caption": "Where a trauma patient can hide a lethal bleed.",
+ "alt": "Blood loss in the centre with five arms: on the floor (external); chest; abdomen; pelvis; long bones.",
+ "description": [
+  "Floor (external).",
+  "Chest.",
+  "Abdomen.",
+  "Pelvis.",
+  "Long bones."
+ ],
+ "terms": [
+  "on the floor and four more",
+  "chest, abdomen, pelvis, long bones"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "Where is the blood?"
+ },
+ "arms": [
+  {
+   "label": "On the floor",
+   "dir": 0
+  },
+  {
+   "label": "Chest",
+   "dir": 72
+  },
+  {
+   "label": "Abdomen",
+   "dir": 144
+  },
+  {
+   "label": "Pelvis",
+   "note": "binder",
+   "dir": 216
+  },
+  {
+   "label": "Long bones",
+   "dir": 288
+  }
+ ]
+}

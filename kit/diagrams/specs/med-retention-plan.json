@@ -1,0 +1,45 @@
+{
+ "id": "med-retention-plan",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Urological emergencies and urinary retention",
+ "title": "Acute urinary retention",
+ "caption": "Retention with neurological symptoms raises concern for cauda equina syndrome.",
+ "alt": "A chain: painful inability to pass urine, tender palpable bladder; confirm with a bladder scan; urethral catheter, record residual volume; treat the cause; alpha-blocker for prostatic enlargement before trial without catheter.",
+ "description": [
+  "Recognise.",
+  "Bladder scan.",
+  "Catheter, residual volume.",
+  "Treat cause.",
+  "Alpha-blocker, then TWOC."
+ ],
+ "terms": [
+  "bladder scan",
+  "urethral catheter",
+  "residual volume",
+  "alpha-blocker",
+  "trial without catheter"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Can't pass urine",
+   "note": "tender bladder"
+  },
+  {
+   "label": "Bladder scan"
+  },
+  {
+   "label": "Catheter",
+   "note": "record residual"
+  },
+  {
+   "label": "Treat cause"
+  },
+  {
+   "label": "Alpha-blocker",
+   "note": "then TWOC"
+  }
+ ]
+}

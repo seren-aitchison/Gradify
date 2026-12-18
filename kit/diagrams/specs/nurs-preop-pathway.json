@@ -55,5 +55,12 @@
    "label": "WHO checklist",
    "note": "sign in, time out, sign out"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Preoperative assessment",
+   "unit": "u10"
+  }
  ]
 }

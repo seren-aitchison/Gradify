@@ -1,0 +1,93 @@
+{
+ "id": "med-abcde-actions",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "The ABCDE assessment of the acutely ill patient",
+ "title": "ABCDE: what you check and what you do",
+ "caption": "Fix each problem before moving on, and reassess after every intervention.",
+ "alt": "Five rows pairing assessment with action. Airway: talking? stridor, gurgling; head tilt and chin lift or jaw thrust, suction, call anaesthetics. Breathing: rate, saturations, chest; oxygen to target (94–98%, or 88–92% if at risk of CO₂ retention). Circulation: pulse, BP, capillary refill, urine; IV access, bloods, cultures, fluid bolus. Disability: ACVPU or GCS, pupils, glucose; treat hypoglycaemia. Exposure: rashes, bleeding, wounds; keep warm and preserve dignity.",
+ "description": [
+  "Airway: open and clear.",
+  "Breathing: oxygen to target.",
+  "Circulation: access, bloods, fluids.",
+  "Disability: consciousness, glucose.",
+  "Exposure: look everywhere."
+ ],
+ "terms": [
+  "A, airway",
+  "B, breathing",
+  "C, circulation",
+  "D, disability",
+  "E, exposure",
+  "Reassess"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "A: talking? stridor?",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Head tilt, jaw thrust, suction",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "B: rate, SpO₂, chest",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "O₂ to 94–98% (88–92% if CO₂ risk)",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "C: pulse, BP, refill, urine",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "IV access, bloods, cultures, bolus",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "D: ACVPU/GCS, pupils",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Check and treat glucose",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "E: rashes, bleeding, wounds",
+   "col": 0,
+   "row": 4,
+   "colour": "muted"
+  },
+  {
+   "label": "Keep warm; preserve dignity",
+   "col": 1,
+   "row": 4,
+   "colour": "muted"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "id": "med-asa",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Preoperative assessment",
+ "title": "ASA physical status",
+ "caption": "ASA grade and the size of surgery together guide which preoperative tests are needed (NICE NG45).",
+ "alt": "Six grades: I healthy; II mild systemic disease; III severe systemic disease; IV severe disease that is a constant threat to life; V moribund, not expected to survive without the operation; VI brain-dead organ donor.",
+ "description": [
+  "I: healthy.",
+  "II: mild disease.",
+  "III: severe disease.",
+  "IV: constant threat to life.",
+  "V: moribund.",
+  "VI: organ donor."
+ ],
+ "terms": [
+  "ASA physical status",
+  "I (healthy)",
+  "V (moribund)",
+  "organ donors"
+ ],
+ "cols": 6,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "I",
+   "note": "healthy",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "II",
+   "note": "mild systemic disease",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "III",
+   "note": "severe systemic disease",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "IV",
+   "note": "constant threat to life",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "V",
+   "note": "moribund",
+   "col": 4,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "VI",
+   "note": "organ donor",
+   "col": 5,
+   "row": 0,
+   "colour": "muted"
+  }
+ ]
+}

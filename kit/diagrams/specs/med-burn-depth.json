@@ -1,0 +1,57 @@
+{
+ "id": "med-burn-depth",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Burns",
+ "title": "Burn depth",
+ "caption": "Painless burns are the deepest: nerve endings are destroyed.",
+ "alt": "Four layers. Superficial (epidermal): red, painful, no blisters. Superficial dermal: pink, blistered, painful. Deep dermal: mottled, reduced sensation. Full thickness: white, leathery or charred, painless; needs surgery.",
+ "description": [
+  "Superficial: red, no blisters.",
+  "Superficial dermal: blisters, painful.",
+  "Deep dermal: mottled.",
+  "Full thickness: painless, leathery."
+ ],
+ "terms": [
+  "Superficial",
+  "Partial thickness",
+  "superficial dermal",
+  "deep dermal",
+  "Full thickness"
+ ],
+ "cols": 1,
+ "rows": 4,
+ "cover": true,
+ "rowH": 56,
+ "blocks": [
+  {
+   "label": "Superficial (epidermal)",
+   "note": "red, painful, no blisters",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Superficial dermal",
+   "note": "pink, blistered, painful",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Deep dermal",
+   "note": "mottled, reduced sensation",
+   "col": 0,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Full thickness",
+   "note": "white or charred, painless: surgery",
+   "col": 0,
+   "row": 3,
+   "colour": "bad"
+  }
+ ]
+}

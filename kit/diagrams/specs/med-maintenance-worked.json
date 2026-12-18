@@ -1,0 +1,67 @@
+{
+ "id": "med-maintenance-worked",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Fluid prescribing",
+ "title": "Routine maintenance fluids, worked for 70 kg",
+ "caption": "Per NICE CG174. Check whether the patient can simply drink first.",
+ "alt": "Daily needs for a 70 kg adult: water 25–30 mL/kg/day = 1750–2100 mL; sodium, potassium and chloride about 1 mmol/kg/day = about 70 mmol each; glucose 50–100 g/day to limit starvation ketosis.",
+ "description": [
+  "Water 1750–2100 mL.",
+  "Na⁺, K⁺, Cl⁻ about 70 mmol each.",
+  "Glucose 50–100 g."
+ ],
+ "terms": [
+  "Routine maintenance",
+  "25 to 30 mL/kg/day",
+  "1 mmol/kg/day"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "narrowGrid": true,
+ "narrowRowH": 90,
+ "blocks": [
+  {
+   "label": "Water",
+   "note": "25–30 mL/kg/day",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Na⁺, K⁺, Cl⁻",
+   "note": "≈1 mmol/kg/day each",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Glucose",
+   "note": "50–100 g/day",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "70 kg: 1750–2100 mL",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "≈70 mmol each",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "50–100 g",
+   "col": 2,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

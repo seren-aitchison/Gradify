@@ -1,0 +1,51 @@
+{
+ "id": "med-cga",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Frailty and comprehensive geriatric assessment",
+ "title": "Comprehensive geriatric assessment",
+ "caption": "CGA in hospital increases the chance of being alive and at home months later (Cochrane).",
+ "alt": "CGA in the centre with five domains: medical (including STOPP/START medication review); functional; psychological; social; environmental. Output: a coordinated multidisciplinary plan.",
+ "description": [
+  "Medical, medicines.",
+  "Function.",
+  "Psychological.",
+  "Social.",
+  "Environment."
+ ],
+ "terms": [
+  "Comprehensive geriatric assessment",
+  "multidimensional, multidisciplinary",
+  "STOPP/START",
+  "medication review"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "CGA",
+  "note": "coordinated plan"
+ },
+ "arms": [
+  {
+   "label": "Medical",
+   "note": "STOPP/START",
+   "dir": 0
+  },
+  {
+   "label": "Function",
+   "dir": 72
+  },
+  {
+   "label": "Psychological",
+   "dir": 144
+  },
+  {
+   "label": "Social",
+   "dir": 216
+  },
+  {
+   "label": "Environment",
+   "dir": 288
+  }
+ ]
+}

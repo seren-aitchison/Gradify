@@ -1,0 +1,40 @@
+{
+ "id": "med-resus-bolus",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Fluid prescribing",
+ "title": "Fluid resuscitation cycle",
+ "caption": "Reassess after every bolus; get expert help if more than 2000 mL is needed.",
+ "alt": "A cycle: assess (ABCDE, signs of hypovolaemia); give a 500 mL crystalloid bolus with sodium 130–154 mmol/L over under 15 minutes; reassess; repeat if still hypovolaemic.",
+ "description": [
+  "Assess.",
+  "500 mL bolus under 15 minutes.",
+  "Reassess.",
+  "Repeat or seek help."
+ ],
+ "terms": [
+  "Resuscitation",
+  "500 mL",
+  "130 to 154 mmol/L",
+  "15 minutes"
+ ],
+ "kind": "cycle",
+ "steps": [
+  {
+   "label": "Assess",
+   "note": "hypovolaemic?"
+  },
+  {
+   "label": "500 mL bolus",
+   "note": "<15 min"
+  },
+  {
+   "label": "Reassess"
+  },
+  {
+   "label": "Repeat",
+   "note": "or get help"
+  }
+ ]
+}

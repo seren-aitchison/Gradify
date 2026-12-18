@@ -1,0 +1,41 @@
+{
+ "id": "med-colic-constant",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "The acute abdomen",
+ "title": "Colicky or constant pain?",
+ "caption": "The character of the pain points to the mechanism.",
+ "alt": "Two columns. Colicky: obstruction of a hollow tube (bowel, ureter, biliary tree); restless patient. Constant: inflammation; peritonitis makes the patient lie still, with guarding, rebound and rigidity.",
+ "description": [
+  "Colicky: obstructed tube, restless.",
+  "Constant: inflammation; peritonitis, lies still."
+ ],
+ "terms": [
+  "Colicky",
+  "constant",
+  "Peritonitis",
+  "guarding",
+  "rebound tenderness"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Colicky",
+   "note": "obstructed bowel, ureter or bile duct; restless",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Constant",
+   "note": "inflammation; peritonitis: lies still, guarding, rigid",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

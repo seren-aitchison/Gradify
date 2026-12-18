@@ -65,5 +65,12 @@
    "note": "flow blocked: massive PE, tension pneumothorax, cardiac tamponade",
    "colour": "a1"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Shock",
+   "unit": "u10"
+  }
  ]
 }

@@ -1,0 +1,78 @@
+{
+ "id": "med-rule-nines",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Burns",
+ "title": "Rule of nines (adult)",
+ "caption": "A rough guide; a Lund and Browder chart is more accurate, especially in children.",
+ "alt": "Body regions with their percentage of total body surface area: head 9%; each arm 9%; front of trunk 18%; back of trunk 18%; each leg 18%; perineum 1%.",
+ "description": [
+  "Head 9.",
+  "Each arm 9.",
+  "Front 18, back 18.",
+  "Each leg 18.",
+  "Perineum 1."
+ ],
+ "terms": [
+  "rule of nines",
+  "Lund and Browder",
+  "total body surface area"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Head",
+   "note": "9%",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Each arm",
+   "note": "9%",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Front of trunk",
+   "note": "18%",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Back of trunk",
+   "note": "18%",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Each leg",
+   "note": "18%",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Perineum",
+   "note": "1%",
+   "col": 2,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "Total",
+   "note": "100%",
+   "col": 3,
+   "row": 1,
+   "colour": "muted"
+  }
+ ]
+}

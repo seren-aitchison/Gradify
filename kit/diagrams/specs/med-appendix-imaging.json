@@ -1,0 +1,48 @@
+{
+ "id": "med-appendix-imaging",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Appendicitis",
+ "title": "Imaging suspected appendicitis",
+ "caption": "Always exclude ectopic pregnancy in women of reproductive age.",
+ "alt": "Three boxes: children and pregnant women, ultrasound first; most adults, CT; pregnancy with inconclusive ultrasound, MRI.",
+ "description": [
+  "Children, pregnancy: ultrasound.",
+  "Most adults: CT.",
+  "Pregnancy, unclear: MRI."
+ ],
+ "terms": [
+  "Ultrasound",
+  "CT",
+  "MRI in pregnancy",
+  "ectopic pregnancy"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Ultrasound",
+   "note": "children, pregnant women",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "CT",
+   "note": "most adults",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "MRI",
+   "note": "pregnancy, ultrasound unclear",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

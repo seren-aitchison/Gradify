@@ -1,0 +1,50 @@
+{
+ "id": "med-airway-ladder",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Anaesthesia and airway management",
+ "title": "Escalating airway management",
+ "caption": "Confirm any tube with waveform capnography: no trace, wrong place.",
+ "alt": "A chain of escalating steps: head tilt and chin lift or jaw thrust, suction; oropharyngeal or nasopharyngeal adjunct; bag-valve-mask; supraglottic airway; tracheal intubation; front-of-neck airway if can't intubate, can't oxygenate.",
+ "description": [
+  "Basic manoeuvres.",
+  "Adjuncts.",
+  "Bag-valve-mask.",
+  "Supraglottic device.",
+  "Intubation.",
+  "Front of neck."
+ ],
+ "terms": [
+  "jaw thrust",
+  "Guedel",
+  "Supraglottic airway devices",
+  "Tracheal intubation",
+  "front-of-neck airway",
+  "waveform capnography"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Manoeuvres",
+   "note": "tilt, thrust, suction"
+  },
+  {
+   "label": "Adjuncts",
+   "note": "OPA, NPA"
+  },
+  {
+   "label": "Bag-valve-mask"
+  },
+  {
+   "label": "Supraglottic"
+  },
+  {
+   "label": "Intubation"
+  },
+  {
+   "label": "Front of neck",
+   "note": "CICO"
+  }
+ ]
+}

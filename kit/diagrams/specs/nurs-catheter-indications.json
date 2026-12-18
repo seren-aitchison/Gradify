@@ -53,5 +53,12 @@
    "note": "bladder scan, intermittent catheter, sheath device, toileting programme",
    "colour": "a1"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Urological emergencies and urinary retention",
+   "unit": "u10"
+  }
  ]
 }

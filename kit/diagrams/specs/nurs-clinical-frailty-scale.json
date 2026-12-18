@@ -79,5 +79,12 @@
    "detail": "life expectancy under 6 months",
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Frailty and comprehensive geriatric assessment",
+   "unit": "u10"
+  }
  ]
 }

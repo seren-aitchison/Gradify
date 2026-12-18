@@ -63,6 +63,11 @@
    "course": "nursing",
    "lesson": "End-of-life care",
    "unit": "u07"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Care in the last days of life",
+   "unit": "u10"
   }
  ]
 }

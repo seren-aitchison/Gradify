@@ -1,0 +1,56 @@
+{
+ "id": "med-cpr-numbers",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Cardiac arrest and advanced life support",
+ "title": "High-quality CPR in numbers",
+ "caption": "Minimise every pause: perfusion stops the moment compressions do.",
+ "alt": "Four boxes: depth 5 to 6 cm; rate 100 to 120 a minute; full recoil; 30 compressions to 2 breaths until the airway is secured.",
+ "description": [
+  "5–6 cm deep.",
+  "100–120 a minute.",
+  "Full recoil.",
+  "30:2."
+ ],
+ "terms": [
+  "High-quality CPR",
+  "5 to 6 cm",
+  "100 to 120 a minute",
+  "full recoil",
+  "30 compressions to 2 breaths"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "5–6 cm",
+   "note": "depth",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "100–120/min",
+   "note": "rate",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Full recoil",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "30 : 2",
+   "note": "until airway secured",
+   "col": 3,
+   "row": 0,
+   "colour": "a1"
+  }
+ ]
+}

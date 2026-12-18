@@ -1,0 +1,70 @@
+{
+ "id": "med-toxidromes",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Poisoning and overdose",
+ "title": "Toxidromes",
+ "caption": "Pupils are the quickest clue: pinpoint for opioids, dilated for anticholinergic and sympathomimetic.",
+ "alt": "Three columns. Opioid: pinpoint pupils, reduced breathing, drowsiness; naloxone. Anticholinergic: dilated pupils, dry hot skin, tachycardia, confusion. Sympathomimetic: dilated pupils, sweating, tachycardia, hypertension, agitation.",
+ "description": [
+  "Opioid: pinpoint pupils, slow breathing.",
+  "Anticholinergic: dry, hot, confused.",
+  "Sympathomimetic: sweaty, agitated."
+ ],
+ "terms": [
+  "toxidromes",
+  "opioid",
+  "pinpoint pupils",
+  "anticholinergic",
+  "dry hot skin",
+  "sympathom"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Opioid",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Anticholinergic",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Sympathomimetic",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "pinpoint pupils",
+   "note": "slow breathing, drowsy",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "dilated pupils",
+   "note": "dry hot skin, confused",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "dilated pupils",
+   "note": "sweaty, hypertensive, agitated",
+   "col": 2,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

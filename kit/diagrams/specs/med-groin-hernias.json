@@ -1,0 +1,67 @@
+{
+ "id": "med-groin-hernias",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Hernias",
+ "title": "Inguinal or femoral hernia?",
+ "caption": "Femoral hernias have a narrow neck and a high strangulation risk: repair promptly.",
+ "alt": "Two columns related to the pubic tubercle. Inguinal: above and medial; commonest, especially men; indirect through the deep ring lateral to the inferior epigastric vessels, direct through the posterior wall medial to them. Femoral: below and lateral; commoner in women; high strangulation risk.",
+ "description": [
+  "Inguinal: above and medial to the pubic tubercle.",
+  "Femoral: below and lateral; strangulates."
+ ],
+ "terms": [
+  "Inguinal",
+  "above and medial",
+  "Indirect",
+  "direct",
+  "Femoral",
+  "below and lateral",
+  "strangulation"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "narrowGrid": true,
+ "narrowRowH": 84,
+ "blocks": [
+  {
+   "label": "Inguinal",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Femoral",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Above and medial to pubic tubercle",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Below and lateral",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Commonest; indirect or direct",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Women; high strangulation risk",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  }
+ ]
+}

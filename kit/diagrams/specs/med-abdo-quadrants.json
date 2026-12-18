@@ -1,0 +1,96 @@
+{
+ "id": "med-abdo-quadrants",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "The acute abdomen",
+ "title": "Acute abdominal pain by site",
+ "caption": "Central pain with collapse: think ruptured AAA. Any woman of reproductive age needs a pregnancy test.",
+ "alt": "A three by three grid of the abdomen. Right upper: biliary colic, cholecystitis, cholangitis. Epigastric: pancreatitis, perforated ulcer, MI. Left upper: blank. Right flank and left flank: loin to groin, renal colic, pyelonephritis. Central: AAA, mesenteric ischaemia. Right iliac fossa: appendicitis, ectopic, ovarian torsion. Left iliac fossa: diverticulitis. Suprapubic: retention, UTI.",
+ "description": [
+  "RUQ: biliary.",
+  "Epigastric: pancreatitis, perforation, MI.",
+  "RIF: appendicitis, ectopic.",
+  "LIF: diverticulitis.",
+  "Central with collapse: AAA."
+ ],
+ "terms": [
+  "Right upper quadrant",
+  "Epigastric",
+  "Right iliac fossa",
+  "Left iliac fossa",
+  "Loin to groin",
+  "abdominal aortic aneurysm"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 80,
+ "narrowGrid": true,
+ "narrowRowH": 90,
+ "blocks": [
+  {
+   "label": "RUQ",
+   "note": "biliary colic, cholecystitis",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Epigastric",
+   "note": "pancreatitis, perforation, MI",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "LUQ",
+   "note": "",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Loin to groin",
+   "note": "renal colic",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Central + collapse",
+   "note": "AAA, mesenteric ischaemia",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Loin to groin",
+   "note": "pyelonephritis",
+   "col": 2,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "RIF",
+   "note": "appendicitis, ectopic, torsion",
+   "col": 0,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Suprapubic",
+   "note": "retention, UTI",
+   "col": 1,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "LIF",
+   "note": "diverticulitis",
+   "col": 2,
+   "row": 2,
+   "colour": "a3"
+  }
+ ]
+}

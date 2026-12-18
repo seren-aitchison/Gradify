@@ -75,5 +75,12 @@
    "note": "footwear, clutter, bed height",
    "dir": 315
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Falls",
+   "unit": "u10"
+  }
  ]
 }

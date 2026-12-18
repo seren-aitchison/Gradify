@@ -1,0 +1,47 @@
+{
+ "id": "med-opioid-start",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Palliative care and symptom control",
+ "title": "Starting regular opioids in palliative care",
+ "caption": "Always prescribe a laxative with regular opioids.",
+ "alt": "Three boxes: regular analgesia with a breakthrough dose available; a laxative whenever regular opioids start; adjuvants for neuropathic or bone pain.",
+ "description": [
+  "Regular dose plus breakthrough.",
+  "Laxative with every opioid.",
+  "Adjuvants."
+ ],
+ "terms": [
+  "breakthrough",
+  "laxative",
+  "regular opioids",
+  "adjuvants"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Regular + breakthrough",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Laxative",
+   "note": "with every regular opioid",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Adjuvants",
+   "note": "neuropathic, bone pain",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

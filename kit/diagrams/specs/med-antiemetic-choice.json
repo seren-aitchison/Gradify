@@ -1,0 +1,66 @@
+{
+ "id": "med-antiemetic-choice",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Palliative care and symptom control",
+ "title": "Choosing an antiemetic by cause",
+ "caption": "Match the drug to the mechanism of the nausea.",
+ "alt": "Three rows. Gastric stasis: a prokinetic such as metoclopramide. Chemical or metabolic (drugs, hypercalcaemia, uraemia): haloperidol. Raised intracranial pressure or vestibular causes: cyclizine.",
+ "description": [
+  "Gastric stasis: prokinetic.",
+  "Chemical, metabolic: haloperidol.",
+  "Intracranial, vestibular: cyclizine."
+ ],
+ "terms": [
+  "Nausea and vomiting",
+  "prokinetic",
+  "gastric stasis",
+  "haloperidol",
+  "cycli"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 64,
+ "narrowGrid": true,
+ "narrowRowH": 80,
+ "blocks": [
+  {
+   "label": "Gastric stasis",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Prokinetic (metoclopramide)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Chemical, metabolic",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Haloperidol",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Intracranial, vestibular",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cyclizine",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

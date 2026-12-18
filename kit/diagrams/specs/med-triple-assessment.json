@@ -1,0 +1,50 @@
+{
+ "id": "med-triple-assessment",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Breast disease",
+ "title": "Triple assessment of a breast lump",
+ "caption": "All three must agree before a lump is called benign.",
+ "alt": "Three boxes: clinical (history and examination of both breasts and axillae); imaging (mammography around 40 and over, ultrasound in younger women); pathology (core biopsy or fine-needle aspiration).",
+ "description": [
+  "Clinical.",
+  "Imaging.",
+  "Pathology."
+ ],
+ "terms": [
+  "Triple assessment",
+  "Clinical",
+  "Imaging",
+  "mammography",
+  "Pathology",
+  "core needle biopsy"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Clinical",
+   "note": "both breasts and axillae",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Imaging",
+   "note": "mammogram ≥40; ultrasound if younger",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Pathology",
+   "note": "core biopsy or FNA",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

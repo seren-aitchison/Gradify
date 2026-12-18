@@ -61,6 +61,11 @@
    "course": "medicine",
    "lesson": "Presenting a patient and documenting care",
    "unit": "u02"
+  },
+  {
+   "course": "medicine",
+   "lesson": "The ABCDE assessment of the acutely ill patient",
+   "unit": "u10"
   }
  ]
 }

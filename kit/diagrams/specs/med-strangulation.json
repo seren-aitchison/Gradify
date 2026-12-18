@@ -1,0 +1,52 @@
+{
+ "id": "med-strangulation",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Bowel obstruction",
+ "title": "Signs of strangulation",
+ "caption": "Any of these means compromised blood supply and urgent surgery.",
+ "alt": "Strangulation in the centre with five arms: constant pain (replacing colic); fever; tachycardia; peritonism; raised lactate.",
+ "description": [
+  "Constant pain.",
+  "Fever.",
+  "Tachycardia.",
+  "Peritonism.",
+  "Raised lactate."
+ ],
+ "terms": [
+  "Strangulation",
+  "constant pain",
+  "fever",
+  "tachycardia",
+  "peritonism",
+  "raised lactate"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "Strangulation?",
+  "note": "urgent surgery"
+ },
+ "arms": [
+  {
+   "label": "Constant pain",
+   "dir": 0
+  },
+  {
+   "label": "Fever",
+   "dir": 72
+  },
+  {
+   "label": "Tachycardia",
+   "dir": 144
+  },
+  {
+   "label": "Peritonism",
+   "dir": 216
+  },
+  {
+   "label": "Lactate ↑",
+   "dir": 288
+  }
+ ]
+}

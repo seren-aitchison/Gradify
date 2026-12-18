@@ -43,5 +43,12 @@
    "label": "Acidosis",
    "note": "poor perfusion; clots worse"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Major trauma",
+   "unit": "u10"
+  }
  ]
 }

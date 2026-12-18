@@ -1,0 +1,46 @@
+{
+ "id": "med-shock-jvp",
+ "renderer": "decision-tree",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Shock",
+ "title": "Using the neck veins to type shock",
+ "caption": "Simplified. A raised JVP points to a pump or a blockage; flat veins to an empty or dilated circulation.",
+ "alt": "A decision tree. Is the JVP raised? If yes: cardiogenic or obstructive shock (MI, tension pneumothorax, tamponade, massive PE). If no: are the peripheries warm? If yes, distributive shock (sepsis, anaphylaxis, neurogenic). If no, hypovolaemic shock (bleeding, vomiting, diarrhoea, burns).",
+ "description": [
+  "Raised JVP: cardiogenic or obstructive.",
+  "Flat JVP and warm: distributive.",
+  "Flat JVP and cold: hypovolaemic."
+ ],
+ "terms": [
+  "jugular venous pressure",
+  "cardiogenic or obstructive",
+  "hypovolaemia or distributive",
+  "warm in early sepsis"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "JVP flat?",
+   "yes": "b",
+   "no": "o1"
+  },
+  "b": {
+   "q": "Cold peripheries?",
+   "yes": "o2",
+   "no": "o3"
+  },
+  "o1": {
+   "outcome": "Raised JVP: cardiogenic or obstructive",
+   "tone": "warn"
+  },
+  "o2": {
+   "outcome": "Hypovolaemic: bleeding, losses, burns",
+   "tone": "warn"
+  },
+  "o3": {
+   "outcome": "Distributive: sepsis, anaphylaxis, neurogenic",
+   "tone": "warn"
+  }
+ }
+}

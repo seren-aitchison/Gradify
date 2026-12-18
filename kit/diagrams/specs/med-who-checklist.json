@@ -1,0 +1,36 @@
+{
+ "id": "med-who-checklist",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Anaesthesia and airway management",
+ "title": "The WHO Surgical Safety Checklist",
+ "caption": "Three pauses that catch wrong-site, wrong-patient and missing-equipment errors.",
+ "alt": "A chain: sign in, before induction; time out, before incision; sign out, before the patient leaves theatre.",
+ "description": [
+  "Sign in.",
+  "Time out.",
+  "Sign out."
+ ],
+ "terms": [
+  "WHO Surgical Safety Checklist",
+  "sign in",
+  "time out",
+  "sign out"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Sign in",
+   "note": "before induction"
+  },
+  {
+   "label": "Time out",
+   "note": "before incision"
+  },
+  {
+   "label": "Sign out",
+   "note": "before leaving theatre"
+  }
+ ]
+}

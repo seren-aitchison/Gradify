@@ -1,0 +1,66 @@
+{
+ "id": "med-sbo-lbo",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Bowel obstruction",
+ "title": "Small or large bowel obstruction?",
+ "caption": "Vomiting comes early in small bowel and late in large bowel obstruction.",
+ "alt": "Two columns. Small bowel: adhesions (commonest), hernias, Crohn's strictures; early vomiting, less distension. Large bowel: colorectal cancer (commonest), volvulus, diverticular stricture; late vomiting, marked distension, closed loop risk with caecal perforation.",
+ "description": [
+  "Small: adhesions, hernias; early vomiting.",
+  "Large: cancer, volvulus; distension, late vomiting."
+ ],
+ "terms": [
+  "Small bowel",
+  "adhesions",
+  "Large bowel",
+  "colorectal cancer",
+  "volvulus",
+  "closed loop"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "narrowGrid": true,
+ "narrowRowH": 84,
+ "blocks": [
+  {
+   "label": "Small bowel",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Large bowel",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Adhesions, hernias, Crohn's",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Cancer, volvulus, diverticular",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Early vomiting",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Distension; late vomiting; closed loop",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

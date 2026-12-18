@@ -36,5 +36,12 @@
    "note": "national guidance"
   }
  ],
- "end": "Untreated: liver failure days later"
+ "end": "Untreated: liver failure days later",
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Poisoning and overdose",
+   "unit": "u10"
+  }
+ ]
 }

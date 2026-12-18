@@ -1,0 +1,43 @@
+{
+ "id": "med-appendicitis-story",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Appendicitis",
+ "title": "The classic story of appendicitis",
+ "caption": "Atypical presentations are common in children, older people, pregnancy and retrocaecal appendices.",
+ "alt": "A chain: vague central abdominal pain; anorexia and nausea; pain migrates to the right iliac fossa; tenderness at McBurney's point and low-grade fever; if missed, perforation and peritonitis.",
+ "description": [
+  "Central pain.",
+  "Anorexia, nausea.",
+  "Migrates to RIF.",
+  "McBurney's point tenderness.",
+  "Perforation if missed."
+ ],
+ "terms": [
+  "central abdominal pain",
+  "migrates to the right iliac fossa",
+  "McBurney's point",
+  "anorexia"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Central pain"
+  },
+  {
+   "label": "Anorexia, nausea"
+  },
+  {
+   "label": "Moves to RIF"
+  },
+  {
+   "label": "McBurney's point",
+   "note": "low fever"
+  },
+  {
+   "label": "Perforation",
+   "note": "if delayed"
+  }
+ ]
+}

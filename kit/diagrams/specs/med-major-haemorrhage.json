@@ -1,0 +1,57 @@
+{
+ "id": "med-major-haemorrhage",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Major trauma",
+ "title": "Managing major haemorrhage",
+ "caption": "Tranexamic acid helps only if given early: within three hours of injury.",
+ "alt": "Four boxes: activate the major haemorrhage protocol for balanced red cells, plasma and platelets; tranexamic acid within three hours (CRASH-2); permissive hypotension in some patients without head injury; definitive control by surgery, interventional radiology or a pelvic binder.",
+ "description": [
+  "Major haemorrhage protocol.",
+  "TXA within 3 hours.",
+  "Permissive hypotension.",
+  "Stop the bleeding."
+ ],
+ "terms": [
+  "major haemorrhage protocol",
+  "tranexamic acid",
+  "CRASH-2",
+  "permissive hypotension",
+  "pelvic binder"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "MHP",
+   "note": "red cells, plasma, platelets",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Tranexamic acid",
+   "note": "within 3 h (CRASH-2)",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Permissive hypotension",
+   "note": "if no head injury",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Stop bleeding",
+   "note": "surgery, IR, pelvic binder",
+   "col": 3,
+   "row": 0,
+   "colour": "a1"
+  }
+ ]
+}

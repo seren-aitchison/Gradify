@@ -1,0 +1,57 @@
+{
+ "id": "med-last-days-care",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Care in the last days of life",
+ "title": "Individualised care in the last days",
+ "caption": "The Liverpool Care Pathway was phased out because it was applied as a tick-box; care must be individual.",
+ "alt": "Four boxes: stop non-essential medicines, observations and tests; anticipatory medicines for pain, breathlessness, nausea, agitation and secretions; support drinking and consider assisted hydration; mouth care, positioning, pressure care, emotional and spiritual support.",
+ "description": [
+  "Stop non-essentials.",
+  "Anticipatory medicines.",
+  "Support drinking.",
+  "Comfort care."
+ ],
+ "terms": [
+  "non-essential",
+  "anticipatory medicines",
+  "drinking",
+  "mouth care",
+  "Liverpool Care Pathway"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Stop non-essentials",
+   "note": "drugs, obs, tests",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Anticipatory medicines",
+   "note": "pain, breath, nausea, agitation, secretions",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hydration",
+   "note": "support drinking; discuss assisted",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Comfort",
+   "note": "mouth, position, pressure, spirit",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "id": "med-paracetamol-line",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Poisoning and overdose",
+ "title": "The paracetamol treatment line",
+ "caption": "Illustrative shape of the UK treatment line: 100 mg/L at 4 hours, halving every 4 hours. Levels before 4 hours can't be interpreted.",
+ "alt": "A graph of plasma paracetamol against hours since a single acute ingestion. The treatment line starts at 100 mg/L at 4 hours and falls, halving every 4 hours, to about 6 mg/L at 20 hours. A patient level of 150 mg/L at 4 hours lies above the line: treat with acetylcysteine.",
+ "description": [
+  "Measure at 4 hours.",
+  "Plot against the treatment line.",
+  "On or above the line: treat."
+ ],
+ "terms": [
+  "Paracetamol",
+  "4 hours",
+  "plot"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   24
+  ],
+  "y": [
+   0,
+   200
+  ]
+ },
+ "ticks": [
+  [
+   4,
+   8,
+   12,
+   16,
+   20,
+   24
+  ],
+  [
+   50,
+   100,
+   150,
+   200
+  ]
+ ],
+ "grid": [
+  4,
+  50
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "hours since ingestion",
+  "plasma paracetamol (mg/L)"
+ ],
+ "curves": [
+  {
+   "expr": "100*0.5^((x-4)/4)",
+   "domain": [
+    4,
+    24
+   ],
+   "colour": "bad",
+   "width": 3,
+   "label": "treatment line",
+   "labelAt": [
+    11,
+    52
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 4,
+   "y": 150,
+   "label": "patient: 150 at 4 h → treat",
+   "anchor": "start",
+   "dx": 10,
+   "colour": "a1"
+  }
+ ],
+ "marks": [
+  {
+   "x": 4,
+   "to": 200
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "100*0.5^((x-4)/4)",
+   "x": 8,
+   "between": [
+    49,
+    51
+   ],
+   "name": "50 at 8 h"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "med-anaphylaxis-steps",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u10",
+ "lesson": "Anaphylaxis",
+ "title": "Treating anaphylaxis",
+ "caption": "Adrenaline first: antihistamines and steroids are not first-line and must not delay it.",
+ "alt": "A chain: call for help, remove trigger, lie flat (sit if breathless); IM adrenaline into the anterolateral thigh; repeat after 5 minutes if no improvement; oxygen, IV access, fluid bolus; refractory after two doses, adrenaline infusion with critical care.",
+ "description": [
+  "Help, remove trigger, position.",
+  "IM adrenaline, thigh.",
+  "Repeat at 5 minutes.",
+  "Oxygen, fluids.",
+  "Refractory: infusion."
+ ],
+ "terms": [
+  "intramuscular adrenaline",
+  "anterolateral thigh",
+  "five minutes",
+  "refractory anaphylaxis",
+  "not** first-line"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Help, lie flat",
+   "note": "remove trigger"
+  },
+  {
+   "label": "IM adrenaline",
+   "note": "anterolateral thigh"
+  },
+  {
+   "label": "Repeat at 5 min",
+   "note": "if no better"
+  },
+  {
+   "label": "O₂, IV fluids"
+  },
+  {
+   "label": "Refractory",
+   "note": "infusion, critical care"
+  }
+ ]
+}

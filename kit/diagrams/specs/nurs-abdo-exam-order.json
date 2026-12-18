@@ -47,5 +47,12 @@
    "label": "Palpate",
    "note": "light then deep; away from pain"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "The acute abdomen",
+   "unit": "u10"
+  }
  ]
 }
