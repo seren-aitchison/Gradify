@@ -45,3 +45,11 @@ The screens use Gradify's own look (indigo, soft tiles, the brand tints for the 
 - **Results:** on the host's game-over screen, "Download results (CSV)" gives one row per player (rank, nickname, score, right, then a tick or cross for each question) and a last row with the share of players who got each question right. Nicknames only: nothing else is held. Nicknames that start with `=`, `+`, `-` or `@` are defused so a spreadsheet can't run them as formulas.
 - **Revise the hardest:** "Make a revision set from the hardest" saves the five questions the room got wrong most as a flashcard set in the host's own library, to go over together or set as homework.
 - **Share my result:** a player's finish screen can make a 1080 × 1350 picture (nickname, rank, score, a Gradify link) and share it with the phone's share sheet, or save it as an image. Only what the player already showed in the game is on it.
+
+## Question types
+Chosen with "Question style" when starting a game (plus an optional poll):
+- **Multiple choice**, **true or false**, **mixed**: as before.
+- **Type the answer**: players type it. Capitals, accents and punctuation are ignored, one slip is forgiven on answers of 6+ letters (two on 12+), short answers and numbers must be exact. A card answer written "a / b" or "a; b" accepts either. The host sees the most common wrong answers.
+- **Variety**: choice, true or false, type-in, and **put in order** wherever a card's answer is a list of 3 to 8 items (lines, "a; b; c", "a → b → c" or "1. … 2. …"). Ordering is all-or-nothing; players tap the items first to last.
+- **Poll** (optional, asked first): a question and 2 to 6 options, no right answer, no points, no effect on streaks; the room sees the votes. Shown as a dot in the results CSV.
+The accepted answers and the right order stay on the host's device until the question closes.

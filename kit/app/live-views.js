@@ -7,7 +7,7 @@ import { icon } from "../core/icons.js";
 import { SUPABASE_URL, SUPABASE_ANON_KEY } from "../../gradify.config.js";
 import { cloudConfigured, loadSupabase } from "../data/store.js";
 import { nameProblem, NAME_MESSAGE } from "../core/names.js";
-import { Game, buildQuestions, makeCode, normCode, cleanName, MAX_PLAYERS, TEAM_NAMES } from "../live/game.js";
+import { Game, buildQuestions, pollQuestion, makeCode, normCode, cleanName, MAX_PLAYERS, TEAM_NAMES } from "../live/game.js";
 import { realtimeTransport } from "../live/net.js";
 import { startHost } from "../live/host.js";
 import { joinGame, randomId } from "../live/player.js";
@@ -97,7 +97,9 @@ async function renderHostSetup(view, c) {
   view.innerHTML = `${CSS}<section class="sup live" aria-labelledby="lv-h">${head("Live quiz", "Run a quiz from one of your flashcard sets. Players join on their own phones with a code: no accounts, just a nickname. Nothing is saved when it ends.")}
     <form id="lv-form" class="panel glass"><label class="field"><span>Flashcard set</span><select id="lv-set">${docs.length ? docs.map((d) => `<option value="${esc(d.id)}">${esc(d.title)}</option>`).join("") : `<option value="">You have no sets yet</option>`}</select></label>
     <label class="field"><span>Questions</span><select id="lv-n">${[5, 10, 15, 20].map((n) => `<option value="${n}" ${n === 10 ? "selected" : ""}>${n}</option>`).join("")}</select></label>
-    <label class="field"><span>Question style</span><select id="lv-style"><option value="choice">Multiple choice</option><option value="mixed">Mixed with true or false</option><option value="truefalse">True or false only</option></select></label>
+    <label class="field"><span>Question style</span><select id="lv-style"><option value="choice">Multiple choice</option><option value="mixed">Mixed with true or false</option><option value="truefalse">True or false only</option><option value="typein">Type the answer</option><option value="variety">Variety: choice, true or false, type-in, and put-in-order</option></select></label>
+    <label class="field"><span>Poll question first (optional, no points)</span><input id="lv-poll" maxlength="200" placeholder="e.g. How confident are you with this topic?"></label>
+    <label class="field"><span>Poll options (one per line)</span><textarea id="lv-pollopts" rows="3" maxlength="300" placeholder="Not at all&#10;A bit&#10;Very"></textarea></label>
     <label class="field"><span>Play in teams</span><select id="lv-teams"><option value="0">No: everyone for themselves</option><option value="2">2 teams</option><option value="3">3 teams</option><option value="4">4 teams</option></select></label>
     <label class="field"><span>Time for each</span><select id="lv-t">${[10, 20, 30, 45].map((n) => `<option value="${n}" ${n === 20 ? "selected" : ""}>${n} seconds</option>`).join("")}</select></label>
     <p>${btn("Start a game", 'type="submit"', true)}</p><p id="lv-status" class="sub" aria-live="polite"></p>${docs.length ? "" : `<p><a href="#/new">Make a set from your notes</a> first.</p>`}</form>
@@ -110,7 +112,10 @@ async function renderHostSetup(view, c) {
     try {
       const cards = await c.store.listCards({ documentId: $("#lv-set").value });
       const { questions, reason } = buildQuestions(cards, { count: Number($("#lv-n").value), style: $("#lv-style").value });
+      const poll = pollQuestion($("#lv-poll").value, $("#lv-pollopts").value.split("\n"));
       if (!questions.length) { status.textContent = reason || "That set can't make a quiz."; return; }
+      if ($("#lv-poll").value.trim() && !poll) { status.textContent = "A poll needs a question and at least two options."; return; }
+      if (poll) questions.unshift(poll);
       const code = makeCode(), client = await anonClient(), transport = await realtimeTransport(client, code);
       const game = new Game({ questions, limitMs: Number($("#lv-t").value) * 1000, teams: Number($("#lv-teams").value) });
       runHost(view, c, { game, code, transport });
@@ -130,14 +135,16 @@ export function runHost(view, c, { game, code, transport }) {
         <p>${btn("Copy the link", 'data-act="copy"')}</p></div><div class="lg-qr">${qrSvg(joinLink(code), { label: `QR code to join game ${code}`, size: 184 })}</div></div><h3>${st.players.length} player${st.players.length === 1 ? "" : "s"} <small>(up to ${MAX_PLAYERS})</small></h3><div class="lg-chips" aria-live="polite">${st.players.map((n) => `<span class="lg-chip">${esc(n)} ${teamChip(st.teamOf?.[n])}<button type="button" data-kick="${esc(n)}" aria-label="Remove ${esc(n)}">×</button></span>`).join("") || `<span class="sub">Waiting for players <span class="lg-dots" aria-hidden="true"><i></i><i></i><i></i></span></span>`}</div>
         <p>${btn("Start the quiz", `data-act="start" ${st.players.length ? "" : "disabled"}`, true)} ${btn("Cancel", 'data-act="end"')}</p></div></section>`;
     } else if (st.phase === "question") {
-      view.innerHTML = `${CSS}<section class="sup live">${head(`Question ${st.q + 1} of ${st.total}`, "", "#/live")}<div class="panel glass"><div class="lg-top"><span class="lg-clock" id="lg-clock" aria-hidden="true">${Math.round(game.limitMs / 1000)}</span><div class="lg-bar" role="progressbar" aria-label="Time left"><i id="lg-time" style="width:100%"></i></div></div><p class="lg-big">${esc(q.prompt)}</p><div class="lg-opts">${q.options.map((o, i) => `<div class="lg-opt">${badge(i)}<span>${esc(o)}</span></div>`).join("")}</div><p id="lg-ans" aria-live="polite">${st.answered} of ${st.players.length} answered</p><p>${btn("Show the answer now", 'data-act="close"')}</p><p class="lg-kbd">Press <kbd>Space</kbd> to show the answer</p></div></section>`;
+      view.innerHTML = `${CSS}<section class="sup live">${head(`Question ${st.q + 1} of ${st.total}`, "", "#/live")}<div class="panel glass"><div class="lg-top"><span class="lg-clock" id="lg-clock" aria-hidden="true">${Math.round(game.limitMs / 1000)}</span><div class="lg-bar" role="progressbar" aria-label="Time left"><i id="lg-time" style="width:100%"></i></div></div><p class="lg-big">${esc(q.prompt)}</p>${q.kind === "type" ? `<p class="sub">Players are typing their answers.</p>` : q.kind === "poll" ? `<p class="sub">A poll: no right answer, no points.</p>` : ""}${q.kind === "order" ? `<p class="sub">Players tap the items in the right order.</p>` : ""}<div class="lg-opts">${q.options.map((o, i) => `<div class="lg-opt">${badge(i)}<span>${esc(o)}</span></div>`).join("")}</div><p id="lg-ans" aria-live="polite">${st.answered} of ${st.players.length} answered</p><p>${btn("Show the answer now", 'data-act="close"')}</p><p class="lg-kbd">Press <kbd>Space</kbd> to show the answer</p></div></section>`;
       const t0 = Date.now(); tick = setInterval(() => { const left = Math.max(0, 1 - (Date.now() - t0) / game.limitMs), el = $("#lg-time"), ck = $("#lg-clock"); if (el) el.style.width = `${left * 100}%`; if (ck) { const sec = Math.ceil(left * game.limitMs / 1000); ck.textContent = sec; ck.classList.toggle("low", sec <= 5); } }, 200);
     } else if (st.phase === "reveal") {
       const r = game.last, max = Math.max(1, ...r.counts), got = r.counts[r.answer] || 0;
-      if (hostKey !== shownReveal) { shownReveal = hostKey; if (got * 2 >= r.counts.reduce((x, y) => x + y, 0) && got > 0) setTimeout(() => confetti({ count: 70, y: 0.3 }), 250); }
-      view.innerHTML = `${CSS}<section class="sup live">${head(`Question ${r.i + 1} of ${st.total}`, "", "#/live")}<div class="panel glass"><p class="lg-big">${esc(q.prompt)}</p><div class="lg-opts">${q.options.map((o, i) => `<div class="lg-opt ${i === r.answer ? "right" : "dim"}">${badge(i)}<span>${esc(o)}</span>${i === r.answer ? `<span class="lg-tick" aria-label="Correct answer">✓ Correct</span>` : ""}</div>`).join("")}</div>
-        <div class="lg-count" aria-label="How many chose each option">${r.counts.map((n, i) => `<span><i style="height:${Math.round((n / max) * 70)}px;background:${SHAPES[i][1]}"></i>${n}</span>`).join("")}</div>
-        <div class="lg-split">${art(got * 2 >= (r.counts.reduce((x, y) => x + y, 0) || 1) ? "done" : "target", { gleam: true })}<p class="lg-big" style="margin:0">${got} of ${r.counts.reduce((x, y) => x + y, 0)} got it right</p></div>${fastestLine(r.fastest)}${teamRows(r.teams)}<h3>Leaderboard</h3><ol class="lg-board">${r.board.map((b) => `<li data-rank="${b.rank}"><span><i class="lg-rank">${b.rank}</i>${esc(b.name)}</span><b>${b.score}</b></li>`).join("")}</ol><p>${btn(r.last ? "Finish" : "Next question", 'data-act="next"', true)}</p><p class="lg-kbd">Press <kbd>Space</kbd> to continue</p></div></section>`;
+      if (hostKey !== shownReveal) { shownReveal = hostKey; if (r.kind !== "poll" && got * 2 >= r.counts.reduce((x, y) => x + y, 0) && got > 0) setTimeout(() => confetti({ count: 70, y: 0.3 }), 250); }
+      view.innerHTML = `${CSS}<section class="sup live">${head(`Question ${r.i + 1} of ${st.total}`, "", "#/live")}<div class="panel glass"><p class="lg-big">${esc(q.prompt)}</p>${r.kind === "type" ? `<p>The answer: <span class="lg-answer">${esc(r.correct)}</span></p>${r.common?.length ? `<p class="sub">Most common wrong answers: ${r.common.map((x) => `${esc(x.text)} (${x.n})`).join(", ")}</p>` : ""}`
+          : r.kind === "order" ? `<ol class="lg-board">${r.correct.map((x) => `<li><span>${esc(x)}</span></li>`).join("")}</ol>`
+          : `<div class="lg-opts">${q.options.map((o, i) => `<div class="lg-opt ${r.kind === "poll" ? "" : i === r.answer ? "right" : "dim"}">${badge(i)}<span>${esc(o)}</span>${r.kind !== "poll" && i === r.answer ? `<span class="lg-tick" aria-label="Correct answer">✓ Correct</span>` : ""}</div>`).join("")}</div>
+        <div class="lg-count" aria-label="How many chose each option">${r.counts.map((n, i) => `<span><i style="height:${Math.round((n / max) * 70)}px;background:${SHAPES[i][1]}"></i>${n}</span>`).join("")}</div>`}
+        <div class="lg-split">${art(r.kind === "poll" || got * 2 >= (r.counts.reduce((x, y) => x + y, 0) || 1) ? "done" : "target", { gleam: true })}<p class="lg-big" style="margin:0">${r.kind === "poll" ? `${r.counts.reduce((x, y) => x + y, 0)} voted` : `${got} of ${r.counts.reduce((x, y) => x + y, 0)} got it right`}</p></div>${fastestLine(r.fastest)}${teamRows(r.teams)}<h3>Leaderboard</h3><ol class="lg-board">${r.board.map((b) => `<li data-rank="${b.rank}"><span><i class="lg-rank">${b.rank}</i>${esc(b.name)}</span><b>${b.score}</b></li>`).join("")}</ol><p>${btn(r.last ? "Finish" : "Next question", 'data-act="next"', true)}</p><p class="lg-kbd">Press <kbd>Space</kbd> to continue</p></div></section>`;
     } else {
       const top = host.status().board, hard = game.hardest();
       view.innerHTML = `${CSS}<section class="sup live">${head("Game over", "", "#/live")}<div class="panel glass"><div class="lg-hero">${art("done", { gleam: true })}</div><div class="lg-spec"></div><h2>${top[0] ? `${esc(top[0].name)} wins with ${top[0].score}` : "Finished"}</h2>${teamRows(game.teamBoard())}${podium(top)}<ol class="lg-board">${top.slice(3, 10).map((b) => `<li data-rank="${b.rank}"><span><i class="lg-rank">${b.rank}</i>${esc(b.name)}</span><b>${b.score} <small>(${b.correct}/${st.total})</small></b></li>`).join("")}</ol>
@@ -193,7 +200,7 @@ async function renderPlayer(view, code) {
 }
 
 export function drawPlayer(view, player, s) {
-  const key = `${s.phase}:${s.i ?? s.q ?? ""}`, snd = cueFor(view._lgKey || "", key, { right: s.result ? !!s.result.right : null, streak: s.result?.streak || 0 }); view._lgKey = key; if (snd) cue(snd);
+  const key = `${s.phase}:${s.i ?? s.q ?? ""}`, snd = cueFor(view._lgKey || "", key, { right: s.result ? !!s.result.right : null, streak: s.result?.streak || 0 }); if (view._lgKey !== key) view._ord = []; view._lgKey = key; if (snd) cue(snd);
   if (snd === "correct" || snd === "streak" || snd === "wrong" || snd === "done") haptic(snd === "wrong" ? "bad" : snd === "done" ? "win" : "good");
   if (snd === "correct" || snd === "streak") confetti({ count: snd === "streak" ? 170 : 90, y: 0.55 }); else if (snd === "done" && s.result && s.result.rank <= 3) confetti({ big: true });
   const wrap = (inner) => { view.innerHTML = `${CSS}<section class="sup live" aria-live="polite">${head(`Game · ${esc(s.name || "")}`, s.team != null ? teamChip(s.team) : "", "#/live")}<div class="panel glass" style="text-align:center">${inner}</div></section>`; };
@@ -201,12 +208,16 @@ export function drawPlayer(view, player, s) {
     case "joining": return wrap("<p class='lg-big'>Joining…</p>");
     case "refused": return wrap(`<p class="lg-big">${esc(s.reason)}</p><p><a class="btn btn-ghost pp-btn" href="#/live">Back</a></p>`);
     case "lobby": return wrap(`<p class="lg-big">You're in, ${esc(s.name)}!</p><p>Watch the screen: the game starts when the host presses start.</p><div class="lg-chips">${(s.players || []).map((n) => `<span class="lg-chip">${esc(n)}</span>`).join("")}</div>`);
-    case "question": return wrap(`<p class="sub">Question ${s.i + 1} of ${s.total}</p><p class="lg-big">${esc(s.prompt)}</p><div class="lg-opts">${s.options.map((o, i) => `<button type="button" class="lg-opt" data-pick="${i}">${badge(i)}<span>${esc(o)}</span></button>`).join("")}</div>`);
-    case "answered": return wrap(`<p class="lg-big">Locked in ✓</p><p>${esc(s.options?.[s.picked] ?? "")}</p><p class="sub">Waiting for everyone <span class="lg-dots" aria-hidden="true"><i></i><i></i><i></i></span></p>`);
+    case "question": if (s.kind === "type") return wrap(`<p class="sub">Question ${s.i + 1} of ${s.total}</p><p class="lg-big">${esc(s.prompt)}</p><form data-type><label class="field"><span>Type your answer</span><input name="a" maxlength="80" autocomplete="off" autocapitalize="off" spellcheck="false" required></label><p>${btn("Send", 'type="submit"', true)}</p></form>`);
+      if (s.kind === "order") { const ord = view._ord || []; return wrap(`<p class="sub">Question ${s.i + 1} of ${s.total}</p><p class="lg-big">${esc(s.prompt)}</p><p class="sub">Tap them in the right order, first to last.</p><ol class="lg-board">${ord.map((i) => `<li><span>${esc(s.options[i])}</span></li>`).join("")}</ol><div class="lg-opts">${s.options.map((o, i) => ord.includes(i) ? "" : `<button type="button" class="lg-opt" data-ord="${i}">${badge(i)}<span>${esc(o)}</span></button>`).join("")}</div>${ord.length ? `<p>${btn("Start again", "data-ordclear")}</p>` : ""}`); }
+      return wrap(`<p class="sub">Question ${s.i + 1} of ${s.total}</p><p class="lg-big">${esc(s.prompt)}</p><div class="lg-opts">${s.options.map((o, i) => `<button type="button" class="lg-opt" data-pick="${i}">${badge(i)}<span>${esc(o)}</span></button>`).join("")}</div>`);
+    case "answered": return wrap(`<p class="lg-big">Locked in ✓</p><p>${esc(typeof s.picked === "string" ? s.picked : Array.isArray(s.picked) ? s.picked.map((i) => s.options?.[i]).join(" → ") : s.options?.[s.picked] ?? "")}</p><p class="sub">Waiting for everyone <span class="lg-dots" aria-hidden="true"><i></i><i></i><i></i></span></p>`);
     case "reveal": { const r = s.result, rank = (r ? `<p>You're ${ordinal(r.rank)} with ${r.score} points.</p>` : "") + fastestLine(s.fastest) + (s.team != null && s.teams?.length ? `<p>${teamChip(s.team)} is ${ordinal(s.teams.find((x) => x.team === s.team)?.rank ?? 1)} of ${s.teams.length} teams</p>` : "");
-      if (!r) return wrap(`<p class="lg-big">Time's up</p><p>The answer was <span class="lg-answer">${esc(s.options?.[s.answer] ?? "")}</span></p><div class="lg-hero">${art("target")}</div>`);
+      const shown = s.kind === "type" ? s.correct : s.kind === "order" ? (s.correct || []).join(" → ") : s.options?.[s.answer] ?? "";
+      if (s.kind === "poll") return wrap(`<p class="lg-big">Thanks for voting</p><p class="sub">${(s.counts || []).reduce((x, y) => x + y, 0)} votes: ${(s.options || []).map((o, i) => `${esc(o)} ${s.counts?.[i] ?? 0}`).join(" · ")}</p>${rank}`);
+      if (!r) return wrap(`<p class="lg-big">Time's up</p><p>The answer was <span class="lg-answer">${esc(shown)}</span></p><div class="lg-hero">${art("target")}</div>`);
       if (r.right) return wrap(`<p class="lg-big">Correct!</p><p class="lg-gain">+${r.gain}</p>${r.streak > 1 ? `<p><span class="lg-flame">${art("streak")}${r.streak} in a row</span></p>` : ""}${rank}<div class="lg-spec"></div><div class="lg-hero">${art(r.streak > 1 ? "streak" : "done", { gleam: true })}</div>`);
-      return wrap(`<p class="lg-big">${r.picked == null ? "Too slow" : "Not this time"}</p><p>The answer was <span class="lg-answer">${esc(s.options?.[s.answer] ?? "")}</span></p>${rank}<div class="lg-hero">${art("target")}</div>`); }
+      return wrap(`<p class="lg-big">${r.picked == null ? "Too slow" : "Not this time"}</p><p>The answer was <span class="lg-answer">${esc(shown)}</span></p>${rank}<div class="lg-hero">${art("target")}</div>`); }
     case "done": { const r = s.result; return wrap(`<div class="lg-spec"></div><p class="lg-big">${r ? `You finished ${ordinal(r.rank)}!` : "That's the game"}</p>${s.team != null && s.teams?.length ? `<p>${teamChip(s.team)} finished ${ordinal(s.teams.find((x) => x.team === s.team)?.rank ?? 1)}${s.teams[0]?.team === s.team ? ": your team won! 🎉" : ""}</p>` : ""}${r ? `<p>${r.score} points · ${r.correct} of ${s.total} right</p>` : ""}<ol class="lg-board">${(s.board || []).slice(0, 5).map((b) => `<li data-rank="${b.rank}"><span><i class="lg-rank">${b.rank}</i>${esc(b.name)}</span><b>${b.score}</b></li>`).join("")}</ol><div class="lg-hero">${art("done", { gleam: true })}</div><p>${r ? btn("Share my result", "data-share") + " " : ""}<a class="btn btn-primary pp-btn" href="#/live">Done</a></p><p class="sub" id="lg-share-note" aria-live="polite"></p>`); }
     case "ended": return wrap(`<p class="lg-big">${esc(s.reason)}</p>${s.canRejoin ? `<p>${btn("I'm still playing: rejoin", 'data-rejoin')}</p>` : ""}<p><a href="#/live">Leave</a></p>`);
   }
@@ -220,8 +231,18 @@ document.addEventListener("click", (e) => {
     import("../live/share.js").then(({ shareResult }) => shareResult({ name: st.name, rank: r.rank, score: r.score, correct: r.correct, total: st.total })).then((o) => { const n = document.getElementById("lg-share-note"); if (n) n.textContent = o === "saved" ? "Saved as a picture: share it from your photos." : o === "failed" ? "Couldn't share from this browser." : ""; }); return; }
   const snd = e.target.closest?.("[data-sound]");
   if (snd) { setMuted(!isMuted()); snd.textContent = isMuted() ? "Sound off" : "Sound on"; snd.setAttribute("aria-pressed", String(!isMuted())); cue("tap"); return; }
+  const ord = e.target.closest?.("[data-ord]"), clr = e.target.closest?.("[data-ordclear]");
+  if (ord || clr) { const p = globalThis.__gradifyPlayer, v = ord?.closest?.(".live")?.parentElement || clr?.closest?.(".live")?.parentElement; if (!p || !v || p.state.phase !== "question") return;
+    if (clr) v._ord = []; else { v._ord = [...(v._ord || []), Number(ord.dataset.ord)]; cue("tap"); haptic("tap"); }
+    if (v._ord.length === p.state.options.length) { p.answer(v._ord); v._ord = []; } else drawPlayer(v, p, p.state);
+    return; }
   const pick = e.target.closest?.("[data-pick]"), re = e.target.closest?.("[data-rejoin]");
   if (!pick && !re) return;
   const p = globalThis.__gradifyPlayer; if (!p) return;
   if (pick) { cue("tap"); haptic("tap"); p.answer(Number(pick.dataset.pick)); } else p.rejoin();
+});
+
+document.addEventListener("submit", (e) => {
+  const f = e.target.closest?.("[data-type]"); if (!f) return; e.preventDefault();
+  const p = globalThis.__gradifyPlayer; if (p && f.a.value.trim()) { cue("tap"); haptic("tap"); p.answer(f.a.value); }
 });

@@ -2,7 +2,7 @@
 // against each other over an in-memory network (kit/live/net.js), with a manual clock. No browser, no Supabase.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { Game, buildQuestions, points, makeCode, normCode, cleanName, ALPHABET, GRACE_MS } from "../kit/live/game.js";
+import { Game, buildQuestions, typedMatch, typedKey, listItems, pollQuestion, acceptedAnswers, points, makeCode, normCode, cleanName, ALPHABET, GRACE_MS } from "../kit/live/game.js";
 import { startHost } from "../kit/live/host.js";
 import { joinGame } from "../kit/live/player.js";
 import { memoryHub, realtimeTransport, MAX_MESSAGE } from "../kit/live/net.js";
@@ -288,4 +288,58 @@ test("teams: players are dealt into the smallest team, the team board is by aver
   assert.equal(r.teams.length, 2); assert.equal(r.teams[0].team, g2.players.get("player-fastaa").team, "the quicker player's team leads"); assert.equal(r.per.Fast.team, g2.players.get("player-fastaa").team);
   assert.deepEqual(new Game({ questions }).teamBoard(), [], "no teams, no team board");
   assert.equal(new Game({ questions, teams: 7 }).teams, 0, "only 2, 3 or 4 teams");
+});
+
+test("typed answers: accents, capitals and punctuation don't matter, one slip is forgiven on a longer answer, short ones are exact", () => {
+  assert.equal(typedKey("  Mitochóndria! "), "mitochondria");
+  assert.equal(typedMatch("MITOCHONDRIA", ["mitochondria"]), true);
+  assert.equal(typedMatch("mitocondria", ["Mitochondria"]), true, "one letter off, long answer");
+  assert.equal(typedMatch("nucleous", ["nucleus"]), true);
+  assert.equal(typedMatch("11", ["10"]), false, "numbers must be exact");
+  assert.equal(typedMatch("cat", ["cut"]), false, "short answers must be exact");
+  assert.equal(typedMatch("", ["x"]), false); assert.equal(typedMatch("ribosome", ["mitochondria"]), false);
+  assert.deepEqual(acceptedAnswers("mitochondria / mitochondrion"), ["mitochondria / mitochondrion", "mitochondria", "mitochondrion"]);
+});
+
+test("a list becomes an ordering question; other answers don't", () => {
+  assert.deepEqual(listItems("1. Prophase 2. Metaphase 3. Anaphase 4. Telophase"), ["Prophase", "Metaphase", "Anaphase", "Telophase"]);
+  assert.deepEqual(listItems("a; b; c"), ["a", "b", "c"]); assert.deepEqual(listItems("x → y → z"), ["x", "y", "z"]); assert.deepEqual(listItems("one\ntwo\nthree"), ["one", "two", "three"]);
+  assert.equal(listItems("just a sentence"), null); assert.equal(listItems("a; b"), null, "two items is not an order"); assert.equal(listItems("a; a; b"), null);
+  const deck = [...cards, { id: "l1", front: "Stages of mitosis", back: "Prophase; Metaphase; Anaphase; Telophase", topic: "" }];
+  const { questions: qs } = buildQuestions(deck, { count: 20, style: "variety", rand: rng(4) });
+  const ord = qs.find((q) => q.kind === "order"); assert.ok(ord, "the list card is an ordering question");
+  assert.deepEqual(ord.order.map((i) => ord.options[i]), ["Prophase", "Metaphase", "Anaphase", "Telophase"]);
+  assert.ok(qs.some((q) => q.kind === "type") || qs.length < 4); assert.ok(qs.filter((q) => !q.kind || q.kind === "truefalse").every((q) => q.options.every((o) => !o.includes(";"))), "a list is never a wrong option");
+  assert.ok(buildQuestions(cards, { count: 6, style: "typein", rand: rng(2) }).questions.every((q) => q.kind === "type" && q.options.length === 0));
+  assert.equal(buildQuestions(deck, { count: 20, rand: rng(4) }).questions.some((q) => q.kind === "order"), false, "ordering only in the variety style");
+});
+
+test("type-in, ordering and poll rounds: scored, validated, and nothing secret sent with the question", async () => {
+  const qs = [
+    { id: "t", kind: "type", prompt: "Powerhouse of the cell?", options: [], accept: ["mitochondria"], right: "Mitochondria", front: "Powerhouse of the cell?" },
+    { id: "o", kind: "order", prompt: "Put in order: stages", options: ["C", "A", "B"], order: [1, 2, 0], right: "A → B → C", front: "stages" },
+    pollQuestion("How sure are you?", ["Not", "Mostly", "Very"]),
+  ];
+  const hub = memoryHub(), clk = clock(), game = new Game({ questions: qs, limitMs: 20000, now: clk.now }), code = makeCode(rng(5));
+  const host = startHost({ game, transport: hub.transport(), code, timers: clk });
+  const ps = ["P1", "P2"].map((n, i) => joinGame({ transport: hub.transport(), code, name: n, pid: `player-id-${i + 1}`, timers: clk })); await flush();
+  host.start(); await flush();
+  assert.equal(ps[0].state.kind, "type"); assert.deepEqual(ps[0].state.options, []); assert.ok(!JSON.stringify(ps[0].state).includes("mitochondria"), "the accepted answers are not sent");
+  assert.equal(game.answer("player-id-1", 0, 5).ok, false, "a number is not a typed answer"); assert.equal(game.answer("player-id-1", 0, "   ").ok, false);
+  await clk.tick(1000); assert.equal(ps[0].answer("Mitocondria"), true); ps[1].answer("ribosome"); await flush();
+  assert.equal(ps[0].state.result.right, true); assert.equal(ps[1].state.result.right, false); assert.equal(ps[0].state.kind, "type"); assert.equal(ps[0].state.correct, "Mitochondria");
+  assert.deepEqual(ps[1].state.common.map((x) => x.text), ["ribosome"]); assert.ok(ps[0].state.result.gain > 0);
+  host.next(); await flush();
+  assert.equal(ps[0].state.kind, "order"); assert.ok(!JSON.stringify(ps[0].state).includes('"order":'), "the right order is not sent");
+  assert.equal(game.answer("player-id-1", 1, [0, 1]).ok, false, "not every item"); assert.equal(game.answer("player-id-1", 1, [0, 0, 1]).ok, false, "no repeats"); assert.equal(game.answer("player-id-1", 1, [0, 1, 7]).ok, false);
+  ps[0].answer([1, 2, 0]); ps[1].answer([0, 1, 2]); await flush();
+  assert.equal(ps[0].state.result.right, true); assert.equal(ps[1].state.result.right, false); assert.deepEqual(ps[1].state.correct, ["A", "B", "C"]);
+  const before = game.players.get("player-id-1").score, streak = game.players.get("player-id-1").streak;
+  host.next(); await flush();
+  assert.equal(ps[0].state.kind, "poll"); ps[0].answer(2); ps[1].answer(2); await flush();
+  assert.equal(ps[0].state.result.right, null); assert.equal(ps[0].state.result.gain, 0); assert.deepEqual(ps[0].state.counts, [0, 0, 2]);
+  assert.equal(game.players.get("player-id-1").score, before, "a poll scores nothing"); assert.equal(game.players.get("player-id-1").streak, streak, "and keeps the streak");
+  host.next(); await flush();
+  assert.ok(!game.hardest(5).some((h) => /sure/.test(h.prompt)), "polls are never 'hardest'"); assert.equal(game.hardest(5).length, 2);
+  const csv = game.resultsCsv(); assert.match(csv, /•/, "a poll shows as a dot in the CSV"); assert.equal(pollQuestion("Only one option", ["a"]), null);
 });

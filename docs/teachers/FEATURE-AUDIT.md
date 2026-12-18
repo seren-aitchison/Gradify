@@ -62,9 +62,9 @@
 | Names filter (no inappropriate names), kick a player | ✅ | P0 |
 | Quiz from any set; true/false and mixed | ✅ | P1 |
 | Pause, skip, show-the-answer-explanation, re-ask missed questions at the end | ❌ | P1 |
-| Question types: type-in answer, order, match, image-based | ❌ | P1 |
+| Question types: type-in answer, order, match, image-based | 🟡 (type-in and ordering built; match and image questions not) | P1 |
 | Self-paced "game" mode and assign it as homework | ❌ | P1 |
-| Exit tickets / polls / word cloud / "show me you get it" with no scores | ❌ | P1 |
+| Exit tickets / polls / word cloud / "show me you get it" with no scores | 🟡 (a poll question with no points; word cloud not built) | P1 |
 | Present mode for a whiteboard, large type, colour-blind safe, screen-reader friendly | 🟡 | P0 |
 | Accounts-free for students under 13, COPPA/UK-GDPR safe | ✅ (nickname only) | P0 |
 
@@ -116,7 +116,7 @@ Kahoot!'s own page; marketing claims, not a test of the product.
 | Real-time class reporting; reports showing where each student needs support | 🟡 (class dashboard, hardest cards, worth-a-word list, per-student page; not real-time during a live game) | P0 |
 | Create with AI from any topic or existing material | 🟡 (AI exam from material for class tasks; AI quiz-from-topic for live games not built) | P1 |
 | Import slides (Canva, Google, PowerPoint) into a quiz | 🟡 (PowerPoint, PDF and Google links turn into flashcards, which make live games and tasks; slides themselves are not imported) | P1 |
-| More question types: type-answer, puzzle (ordering), poll, scale, drop-pin | ❌ (multiple choice and true/false only) | P1 |
+| More question types: type-answer, puzzle (ordering), poll, scale, drop-pin | 🟡 (type-answer, ordering and poll built; scale and drop-pin not) | P1 |
 | Assign independent practice (self-paced) | ✅ (class tasks: cards, quiz, exam, link) | P0 |
 | Flashcards with spaced repetition for independent study | ✅ (FSRS, a stronger scheduler than a plain flashcard mode) | P0 |
 | Accessibility: read aloud, extended time, dynamic font sizes, WCAG 2.2 AA | 🟡 (read-aloud exists in the app for cards; per-student extended time on due dates is built, not extra time inside a timed live question; no host-set "more time" per player) | P0 |

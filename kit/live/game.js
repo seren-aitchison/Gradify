@@ -32,15 +32,46 @@ const norm = (s) => String(s ?? "").replace(/\s+/g, " ").trim();
 const key = (s) => norm(s).toLowerCase();
 function shuffled(list, rand) { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
+// ---- other kinds of question: type-in answers, putting things in order, and polls ----
+/** What was typed, made comparable: no accents, capitals or punctuation, one space between words. */
+export const typedKey = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, " ").replace(/\s+/g, " ").trim();
+function distance(a, b) {
+  const m = a.length, n = b.length; if (!m || !n) return Math.max(m, n);
+  let prev = Array.from({ length: n + 1 }, (_, j) => j);
+  for (let i = 1; i <= m; i++) { const row = [i]; for (let j = 1; j <= n; j++) row[j] = Math.min(prev[j] + 1, row[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = row; }
+  return prev[n];
+}
+/** Is what was typed one of the accepted answers? Exactly (ignoring accents, capitals, punctuation), or one slip away for a longer answer (two for a long one): "mitocondria" counts, "10" never matches "11". */
+export function typedMatch(guess, accepts = []) {
+  const g = typedKey(guess); if (!g) return false;
+  return accepts.some((a) => { const k = typedKey(a); if (!k) return false; if (g === k) return true; const tol = k.length >= 12 ? 2 : k.length >= 6 ? 1 : 0; return tol > 0 && distance(g, k) <= tol; });
+}
+/** Alternatives on a card's answer ("mitochondria / mitochondrion", or "a; b"): each is accepted, and so is the whole thing. */
+export function acceptedAnswers(back) { const b = norm(back); return [...new Set([b, ...b.split(/\s+\/\s+|\s*;\s*/).map(norm).filter(Boolean)])]; }
+/** An answer that is a short list in order ("1. x 2. y 3. z", lines, "a; b; c" or "a → b → c") as its items; null when it isn't one (3 to 8 different items). */
+export function listItems(text) {
+  const t = String(text ?? "").trim(); let parts;
+  if (/\n/.test(t)) parts = t.split(/\n+/); else if (/;/.test(t)) parts = t.split(/\s*;\s*/); else if (/→|->/.test(t)) parts = t.split(/\s*(?:→|->)\s*/);
+  else if (/(^|\s)1[.)]\s.*\s2[.)]\s/.test(t)) parts = t.split(/(?:^|\s)\d{1,2}[.)]\s+/); else return null;
+  parts = parts.map((x) => norm(x.replace(/^\s*(?:\d{1,2}[.)]|[-•*])\s*/, ""))).filter(Boolean);
+  return parts.length >= 3 && parts.length <= 8 && new Set(parts.map(key)).size === parts.length && parts.every((x) => x.length <= 60) ? parts : null;
+}
+/** A poll question: no right answer, no points; the room sees how everyone voted. */
+export function pollQuestion(prompt, options, id = "poll") {
+  const opts = [...new Set((options || []).map(norm).filter(Boolean))].slice(0, 6), pr = norm(prompt).slice(0, 240);
+  return pr && opts.length >= 2 ? { id, kind: "poll", prompt: pr, options: opts, answer: null, topic: "" } : null;
+}
+
 /** Flashcards ({ id, front, back, topic? }) → { questions, dropped }. `style`: "choice" (default), "truefalse" or "mixed" (every third question true or false). A card makes a question when its answer is short enough
  *  to be an option and there are at least three different answers in the set to choose between; wrong options come from other
  *  cards, preferring the same topic and a similar length so the right one doesn't stand out. */
-export function buildQuestions(cards = [], { count = 10, options = 4, style = "choice", rand = defaultRand } = {}) {
+export function buildQuestions(cards = [], { count = 10, options = 4, style = "choice", rand = defaultRand } = {}) {   // style also: "typein" (type the answer) or "variety" (choice, true/false, type-in, and ordering where a card's answer is a list)
   const seen = new Set(), pool = [];
   for (const c of cards) {
     const front = norm(c?.front), back = norm(c?.back);
-    if (!front || !back || back.length > 100 || front.length > 240 || seen.has(key(front))) continue;
-    seen.add(key(front)); pool.push({ id: c.id ?? null, front, back, topic: norm(c.topic) });
+    const list = style === "variety" ? listItems(c?.back) : null;
+    if (!front || !back || back.length > (list ? 400 : 100) || front.length > 240 || seen.has(key(front))) continue;
+    seen.add(key(front)); pool.push({ id: c.id ?? null, front, back, topic: norm(c.topic), list });
   }
   const backs = [...new Map(pool.map((c) => [key(c.back), c.back])).values()];
   const want = Math.max(2, Math.min(options, 6));
@@ -48,12 +79,14 @@ export function buildQuestions(cards = [], { count = 10, options = 4, style = "c
   const picked = shuffled(pool, rand).slice(0, Math.max(1, Math.min(count, 50)));
   const questions = picked.map((c, i) => {
     // wrong options: other cards on the same topic first, then those whose answers are about as long (so the right one doesn't stand out)
-    const others = pool.filter((o) => key(o.back) !== key(c.back)), same = shuffled(others.filter((o) => o.topic && o.topic === c.topic), rand);
+    const others = pool.filter((o) => !o.list && key(o.back) !== key(c.back)), same = shuffled(others.filter((o) => o.topic && o.topic === c.topic), rand);
     const rest = shuffled(others.filter((o) => !(o.topic && o.topic === c.topic)), rand).sort((a, b) => Math.floor(Math.abs(a.back.length - c.back.length) / 10) - Math.floor(Math.abs(b.back.length - c.back.length) / 10));
     const wrong = [], used = new Set([key(c.back)]);
     for (const o of [...same, ...rest]) { if (wrong.length >= want - 1) break; if (!used.has(key(o.back))) { used.add(key(o.back)); wrong.push(o.back); } }
+    if (c.list) { const opts = shuffled(c.list, rand); return { id: `q${i + 1}`, cardId: c.id, prompt: `Put in order: ${c.front}`, options: opts, order: c.list.map((x) => opts.indexOf(x)), kind: "order", topic: c.topic || "", right: c.list.join(" → "), front: c.front }; }
+    if (style === "typein" || (style === "variety" && i % 4 === 3 && c.back.length <= 40)) return { id: `q${i + 1}`, cardId: c.id, prompt: c.front, options: [], accept: acceptedAnswers(c.back), kind: "type", topic: c.topic || "", right: c.back, front: c.front };
     // true or false: "front → an answer", which is the right one half the time (a third of a mixed game's questions are these)
-    if ((style === "truefalse" || (style === "mixed" && i % 3 === 2)) && wrong.length) {
+    if ((style === "truefalse" || (style === "mixed" && i % 3 === 2) || (style === "variety" && i % 4 === 1)) && wrong.length) {
       const isTrue = rand() < 0.5, shown = isTrue ? c.back : wrong[0];
       return { id: `q${i + 1}`, cardId: c.id, prompt: `True or false? ${c.front} → ${shown}`, options: ["True", "False"], answer: isTrue ? 0 : 1, topic: c.topic || "", kind: "truefalse", right: c.back, front: c.front };
     }
@@ -108,7 +141,10 @@ export class Game {
     if (!p) return { ok: false, reason: "unknown" };
     if (this.phase !== "question" || qi !== this.q) return { ok: false, reason: "closed" };
     if (p.answer) return { ok: false, reason: "already" };
-    if (!Number.isInteger(choice) || choice < 0 || choice >= this.current.options.length) return { ok: false, reason: "bad_choice" };
+    const qn = this.current, kind = qn.kind || "choice";
+    if (kind === "type") { if (typeof choice !== "string") return { ok: false, reason: "bad_choice" }; choice = norm(choice).slice(0, 80); if (!choice) return { ok: false, reason: "bad_choice" }; }
+    else if (kind === "order") { const n = qn.options.length; if (!Array.isArray(choice) || choice.length !== n || !choice.every((v) => Number.isInteger(v) && v >= 0 && v < n) || new Set(choice).size !== n) return { ok: false, reason: "bad_choice" }; }
+    else if (!Number.isInteger(choice) || choice < 0 || choice >= qn.options.length) return { ok: false, reason: "bad_choice" };
     const ms = at - this.startedAt;
     if (ms > this.limitMs + GRACE_MS) return { ok: false, reason: "late" };
     p.answer = { choice, ms: Math.max(0, ms) };
@@ -119,19 +155,26 @@ export class Game {
   /** Close the question: score everyone and return what to show. */
   close() {
     if (this.phase !== "question") return this.last;
-    const qn = this.current, counts = qn.options.map(() => 0), per = {}; let fastest = null;
+    const qn = this.current, kind = qn.kind || "choice", poll = kind === "poll", wide = kind === "type" || kind === "order";
+    const counts = wide ? [0, 0] : qn.options.map(() => 0), per = {}, wrongTyped = new Map(); let fastest = null;
     for (const p of this.players.values()) {
-      const a = p.answer, right = Boolean(a) && a.choice === qn.answer;
-      if (a) counts[a.choice]++;
+      const a = p.answer;
+      const right = poll ? null : !a ? false : kind === "type" ? typedMatch(a.choice, qn.accept) : kind === "order" ? a.choice.every((v, i) => v === qn.order[i]) : a.choice === qn.answer;
+      if (a) { if (wide) counts[right ? 0 : 1]++; else counts[a.choice]++; }
+      if (a && kind === "type" && !right) wrongTyped.set(typedKey(a.choice), { text: a.choice, n: (wrongTyped.get(typedKey(a.choice))?.n || 0) + 1 });
       const gain = right ? points(a.ms, this.limitMs, p.streak) : 0;
-      p.streak = right ? p.streak + 1 : 0; p.score += gain; p.results.push({ right, gain, ms: a?.ms ?? null });
-      this.tally[this.q].asked++; if (right) this.tally[this.q].right++;
-      per[p.name] = { right, gain, score: p.score, streak: p.streak, picked: a ? a.choice : null, team: p.team };
+      if (!poll) p.streak = right ? p.streak + 1 : 0;
+      p.score += gain; p.results.push({ right, gain, ms: a?.ms ?? null });
+      if (!poll) { this.tally[this.q].asked++; if (right) this.tally[this.q].right++; }
+      per[p.name] = { right, gain, score: p.score, streak: p.streak, picked: a ? (typeof a.choice === "number" ? a.choice : -1) : null, team: p.team };
       if (right && (!fastest || a.ms < fastest.ms)) fastest = { name: p.name, ms: a.ms };
     }
     this.phase = "reveal";
     const board = this.board(); for (const row of board) Object.assign(per[row.name], { rank: row.rank });
-    return (this.last = { i: this.q, answer: qn.answer, counts, board: board.slice(0, 5), per, last: this.q === this.total - 1, fastest, teams: this.teamBoard() });
+    const extra = { kind };
+    if (kind === "type") Object.assign(extra, { correct: qn.right, common: [...wrongTyped.values()].sort((x, y) => y.n - x.n).slice(0, 5) });
+    if (kind === "order") Object.assign(extra, { correct: qn.order.map((i) => qn.options[i]) });
+    return (this.last = { ...extra, i: this.q, answer: wide ? 0 : qn.answer, counts, board: board.slice(0, 5), per, last: this.q === this.total - 1, fastest, teams: this.teamBoard() });
   }
   /** Next question, or the end. */
   next() { if (this.phase !== "reveal") return false; if (this.q + 1 < this.total) { this.q++; this.#open(); } else this.phase = "done"; return true; }
@@ -154,11 +197,11 @@ export class Game {
     const q = (v) => { v = String(v); if (/^[=+\-@\t\r]/.test(v)) v = `'${v}`; return /[",\n\r]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v; };   // quoted, and never read as a formula
     const head = ["Rank", "Name", "Score", "Correct", ...this.questions.map((_, i) => `Q${i + 1}`)];
     const byName = new Map([...this.players.values()].map((p) => [p.name, p]));
-    const rows = this.board().map((r) => { const p = byName.get(r.name); return [r.rank, r.name, r.score, `${r.correct}/${this.total}`, ...this.questions.map((_, i) => (p.results[i] ? (p.results[i].right ? "✓" : "✗") : "–"))]; });
+    const rows = this.board().map((r) => { const p = byName.get(r.name); return [r.rank, r.name, r.score, `${r.correct}/${this.total}`, ...this.questions.map((_, i) => (p.results[i] ? (p.results[i].right === null ? "•" : p.results[i].right ? "✓" : "✗") : "–"))]; });
     const pct = ["", "Share right", "", "", ...this.tally.map((t) => (t.asked ? `${Math.round((t.right / t.asked) * 100)}%` : ""))];
     const qs = ["", "Question", "", "", ...this.questions.map((x) => x.prompt)];
     return [head, ...rows, pct, qs].map((r) => r.map(q).join(",")).join("\r\n");
   }
   /** What a player is told when a question opens: the question and its options, never the answer. */
-  publicQuestion() { const q = this.current; return q ? { t: "q", i: this.q, total: this.total, prompt: q.prompt, options: q.options, limitMs: this.limitMs } : null; }
+  publicQuestion() { const q = this.current; return q ? { t: "q", i: this.q, total: this.total, kind: q.kind || "choice", prompt: q.prompt, options: q.options, limitMs: this.limitMs } : null; }
 }
