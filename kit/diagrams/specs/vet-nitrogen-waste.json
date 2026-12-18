@@ -1,0 +1,48 @@
+{
+ "id": "vet-nitrogen-waste",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Protein and nitrogen metabolism",
+ "title": "Nitrogen waste by animal group",
+ "caption": "Uric acid needs little water: it suits an egg-bound embryo and flight.",
+ "alt": "Three strategies. Ammonotelic: most fish excrete ammonia. Ureotelic: mammals excrete urea. Uricotelic: birds and most reptiles excrete insoluble uric acid; in dehydration or kidney disease it precipitates as gout.",
+ "description": [
+  "Fish: ammonia.",
+  "Mammals: urea.",
+  "Birds, reptiles: uric acid."
+ ],
+ "terms": [
+  "ammonotelic",
+  "ureotelic",
+  "uricotelic",
+  "gout"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Ammonotelic",
+   "note": "fish: ammonia",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Ureotelic",
+   "note": "mammals: urea",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Uricotelic",
+   "note": "birds, reptiles: uric acid → gout",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "vet-membrane-transport",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "The animal cell and its organelles",
+ "title": "Four ways across the membrane",
+ "caption": "Secondary active transport uses the sodium gradient to move glucose and amino acids.",
+ "alt": "Four mechanisms. Simple diffusion: small lipid-soluble molecules (O₂, CO₂, anaesthetic agents). Facilitated diffusion: channels and carriers (glucose via GLUT). Active transport: ATP-driven pumps (Na⁺/K⁺-ATPase). Endocytosis and exocytosis: vesicles (phagocytosis, secretion).",
+ "description": [
+  "Simple diffusion.",
+  "Facilitated diffusion.",
+  "Active transport.",
+  "Endo- and exocytosis."
+ ],
+ "terms": [
+  "Simple diffusion",
+  "Facilitated diffusion",
+  "Active transport",
+  "secondary active transport",
+  "Endocytosis"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Simple diffusion",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "O₂, CO₂, anaesthetic agents",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Facilitated diffusion",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Channels, GLUT carriers; down gradient",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Active transport",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "ATP pumps: Na⁺/K⁺-ATPase",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Endo-, exocytosis",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Phagocytosis; secretion",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

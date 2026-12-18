@@ -1,0 +1,64 @@
+{
+ "id": "vet-selection-costs",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Animal breeding and selection",
+ "title": "The welfare cost of narrow selection",
+ "caption": "The fix: broader indices and breed standards that prioritise health.",
+ "alt": "Three examples. Broilers: fast growth, leg disorders and heart failure. High-yielding dairy cows: fertility declined until added to indices. Brachycephalic dogs and cats: airway disease.",
+ "description": [
+  "Broilers.",
+  "Dairy fertility.",
+  "Brachycephaly."
+ ],
+ "terms": [
+  "broiler",
+  "fertility",
+  "brachycephalic"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Broiler chickens",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Leg disorders, heart failure",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "High-yield dairy cows",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Fertility fell",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Brachycephalic breeds",
+   "col": 0,
+   "row": 2,
+   "colour": "a2"
+  },
+  {
+   "label": "Airway disease",
+   "col": 1,
+   "row": 2,
+   "colour": "a2"
+  }
+ ]
+}

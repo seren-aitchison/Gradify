@@ -215224,5 +215224,2425 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "vet-breeders-equation": {
+  "title": "The breeder's equation, worked",
+  "caption": "Illustrative numbers.",
+  "alt": "R = h² × S. Illustrative: herd mean 300 kg, selected parents average 340 kg, so S = 40 kg; with h² = 0.3, R = 12 kg, so the next generation averages about 312 kg.",
+  "description": [
+   "S = 40 kg.",
+   "h² = 0.3.",
+   "R = 12 kg."
+  ],
+  "course": "veterinary",
+  "lesson": "Animal breeding and selection",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Animal breeding and selection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-breeding-tools": {
+  "title": "Tools for faster genetic gain",
+  "caption": "Heterosis is strongest for low-heritability traits such as fertility.",
+  "alt": "Five tools. EBVs and selection indices (the Profitable Lifetime Index weighs fertility, health, longevity). Artificial insemination multiplies the best males. Embryo transfer multiplies females. Sexed semen gives more heifers. Crossbreeding gives heterosis.",
+  "description": [
+   "EBVs, indices.",
+   "AI.",
+   "Embryo transfer.",
+   "Sexed semen.",
+   "Crossbreeding."
+  ],
+  "course": "veterinary",
+  "lesson": "Animal breeding and selection",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Animal breeding and selection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-carb-clinical": {
+  "title": "Carbohydrate metabolism in the clinic",
+  "caption": "Cat haemoglobin is especially susceptible to oxidation.",
+  "alt": "Four conditions. Xylitol: massive insulin release in dogs, hypoglycaemia and liver failure. PSSM1: GYS1 mutation, abnormal muscle glycogen, tying up. Heinz body anaemia: onions, garlic, paracetamol overwhelm NADPH–glutathione. Thiamine deficiency: link reaction blocked; brain damaged first.",
+  "description": [
+   "Xylitol: hypoglycaemia.",
+   "PSSM1: tying up.",
+   "Heinz bodies.",
+   "Thiamine: brain."
+  ],
+  "course": "veterinary",
+  "lesson": "Carbohydrate metabolism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Carbohydrate metabolism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-carrier-mating": {
+  "title": "Carrier × clear: no affected pups",
+  "caption": "A carrier passes the variant to about half its offspring.",
+  "alt": "A Punnett square: a carrier (N/m) mated with a clear dog (N/N). Offspring: half clear (N/N), half carriers (N/m), none affected. Two carriers mated would give a quarter affected.",
+  "description": [
+   "Half clear.",
+   "Half carriers.",
+   "None affected."
+  ],
+  "course": "veterinary",
+  "lesson": "Genetic testing in animals",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Genetic testing in animals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-chromosome-numbers": {
+  "title": "Diploid chromosome numbers",
+  "caption": "Dogs have long stretches of shared DNA within breeds, so single-gene diseases map efficiently.",
+  "alt": "Diploid numbers: dog 78, chicken 78, horse 64, cattle 60, sheep 54, pig 38, cat 38.",
+  "description": [
+   "Dog, chicken 78.",
+   "Horse 64.",
+   "Cattle 60.",
+   "Sheep 54.",
+   "Pig, cat 38."
+  ],
+  "course": "veterinary",
+  "lesson": "DNA, genes and gene expression",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: DNA, genes and gene expression"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "dog bar",
+    "ok": true,
+    "detail": "5 at 70 = 5; expected 4.9–5.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "vet-common-defects": {
+  "title": "Common congenital defects in practice",
+  "caption": "Milk from the nose of a suckling puppy suggests cleft palate.",
+  "alt": "Six. Cleft palate. Umbilical and inguinal hernias. Cryptorchidism. Atresia ani in calves and piglets. Congenital heart defects (PDA, pulmonic and subaortic stenosis in dogs; VSD in calves and foals). Portosystemic shunts and hydrocephalus in toy breeds.",
+  "description": [
+   "Cleft palate.",
+   "Hernias.",
+   "Cryptorchidism.",
+   "Atresia ani.",
+   "Heart defects.",
+   "Shunts, hydrocephalus."
+  ],
+  "course": "veterinary",
+  "lesson": "Congenital abnormalities",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Congenital abnormalities"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-conformation-harm": {
+  "title": "When the breed standard causes disease",
+  "caption": "The Animal Welfare Act 2006 applies to breeders.",
+  "alt": "Breed-defining features in the centre with four harms: short muzzles cause BOAS, eye problems and dental crowding; folded ears come from a cartilage defect; skin folds cause infections; large heads cause birth difficulty and caesareans.",
+  "description": [
+   "Short muzzle.",
+   "Folded ears.",
+   "Skin folds.",
+   "Large heads."
+  ],
+  "course": "veterinary",
+  "lesson": "Inherited diseases and breed health schemes",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Inherited diseases and breed health schemes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Short muzzle, Folded ears, Skin folds, Large head"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-dominance-types": {
+  "title": "Beyond simple dominance",
+  "caption": "Merle × merle matings produce double merles, often deaf or blind.",
+  "alt": "Four patterns. Incomplete dominance: cream dilution in horses (palomino with one copy, cremello with two). Codominance: AB cats show both antigens. Epistasis: the E locus in Labradors. Lethal alleles: Manx, homozygotes die, two tailless to one tailed.",
+  "description": [
+   "Incomplete: cream.",
+   "Codominance: AB cat.",
+   "Epistasis: E locus.",
+   "Lethal: Manx."
+  ],
+  "course": "veterinary",
+  "lesson": "Mendelian inheritance in domestic animals",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Mendelian inheritance in domestic animals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-early-embryo": {
+  "title": "The first days",
+  "caption": "In the mare only fertilised embryos enter the uterus, around day 6.",
+  "alt": "A chain: fertilisation in the uterine tube; cleavage to a morula; blastocyst with trophoblast and inner cell mass; hatching from the zona pellucida (cattle days 9–11); elongation in ungulates, or a spherical capsule that moves around the uterus in the horse until about day 16.",
+  "description": [
+   "Fertilisation.",
+   "Morula.",
+   "Blastocyst.",
+   "Hatching.",
+   "Elongation."
+  ],
+  "course": "veterinary",
+  "lesson": "Embryology and organogenesis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Embryology and organogenesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-energy-partition": {
+  "title": "From gross to net energy",
+  "caption": "ME, in MJ per kg of dry matter, is the basis of the UK ruminant feeding system.",
+  "alt": "Gross energy minus faecal energy is digestible energy; minus urine and methane energy is metabolisable energy; minus heat increment is net energy, available for maintenance and production.",
+  "description": [
+   "GE.",
+   "DE: minus faeces.",
+   "ME: minus urine, methane.",
+   "NE: minus heat increment."
+  ],
+  "course": "veterinary",
+  "lesson": "Energy metabolism in the ruminant",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Energy metabolism in the ruminant"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Gross energy (GE) > Digestible energy (DE) > Metabolisable energy (ME) > Net energy (NE)"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-enzyme-species": {
+  "title": "Which enzyme, which tissue, which species",
+  "caption": "Tissue distribution differs between species: ALT is of little use in horses and cattle.",
+  "alt": "Five enzymes. ALT: liver-specific in dogs and cats. SDH or GLDH: liver in large animals. AST: liver or muscle, read with CK, which is muscle-specific. ALP: cholestasis, bone growth, and a steroid-induced isoenzyme in dogs. GGT: cholestasis, useful in horses and ruminants; high in calves that have suckled colostrum.",
+  "description": [
+   "ALT: dog, cat liver.",
+   "SDH, GLDH: large animals.",
+   "AST with CK.",
+   "ALP: steroids in dogs.",
+   "GGT: colostrum."
+  ],
+  "course": "veterinary",
+  "lesson": "Proteins and enzymes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Proteins and enzymes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-extraembryonic": {
+  "title": "Extraembryonic membranes",
+  "caption": "Allantois and chorion fuse to form the chorioallantoic placenta.",
+  "alt": "Four membranes: amnion encloses the embryo in fluid; chorion forms the outer placenta; allantois collects waste; yolk sac is important early in the horse, dog and cat.",
+  "description": [
+   "Amnion.",
+   "Chorion.",
+   "Allantois.",
+   "Yolk sac."
+  ],
+  "course": "veterinary",
+  "lesson": "Embryology and organogenesis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Embryology and organogenesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-fatty-liver-species": {
+  "title": "Fat-mobilisation diseases by species",
+  "caption": "Prolonged anorexia in a cat is never ignored.",
+  "alt": "Four diseases. Pregnancy toxaemia: ewes with twins or triplets in late pregnancy. Feline hepatic lipidosis: overweight cats that stop eating. Equine hyperlipaemia: fat ponies, donkeys and miniature horses that stop eating; milky plasma. Diabetic ketoacidosis: lipolysis unchecked without insulin.",
+  "description": [
+   "Ewe: twin lamb disease.",
+   "Cat: hepatic lipidosis.",
+   "Pony: hyperlipaemia.",
+   "Diabetic: ketoacidosis."
+  ],
+  "course": "veterinary",
+  "lesson": "Lipid metabolism and ketogenesis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Lipid metabolism and ketogenesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-freemartin": {
+  "title": "How a freemartin forms",
+  "caption": "Confirm with Y-chromosome DNA in her blood or by vaginal length.",
+  "alt": "A chain: twin calves' placentas fuse and vessels anastomose; anti-Müllerian hormone, testosterone and cells from the bull calf reach the heifer; her ovaries and female tract fail to develop; she is an infertile blood chimera (XX and XY cells). Around nine in ten such heifers are freemartins.",
+  "description": [
+   "Placentas fuse.",
+   "Male hormones reach her.",
+   "Tract undeveloped.",
+   "Chimera, infertile."
+  ],
+  "course": "veterinary",
+  "lesson": "Congenital abnormalities",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Congenital abnormalities"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-genomic-selection": {
+  "title": "Genomic selection in dairy cattle",
+  "caption": "Roughly halving the generation interval greatly speeds progress.",
+  "alt": "A chain: a reference population with genotypes and performance records; a young bull or heifer is SNP-genotyped; its breeding value is predicted; it is selected before it has offspring.",
+  "description": [
+   "Reference population.",
+   "Genotype the young animal.",
+   "Predict value.",
+   "Select early."
+  ],
+  "course": "veterinary",
+  "lesson": "Genetic testing in animals",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Genetic testing in animals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-glucose-atp": {
+  "title": "From glucose to ATP",
+  "caption": "Without oxygen pyruvate becomes lactate: lactic acidosis in shock.",
+  "alt": "A chain: glycolysis in the cytoplasm (2 pyruvate, 2 ATP net); link reaction (pyruvate to acetyl-CoA, needs thiamine); Krebs cycle (CO₂, NADH, FADH₂); oxidative phosphorylation (electron transport chain, ATP synthase; blocked by cyanide). Total about 30–32 ATP aerobically against 2 anaerobically.",
+  "description": [
+   "Glycolysis: 2 ATP.",
+   "Link: thiamine.",
+   "Krebs.",
+   "Oxidative phosphorylation.",
+   "30–32 ATP."
+  ],
+  "course": "veterinary",
+  "lesson": "Carbohydrate metabolism",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Carbohydrate metabolism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-glucose-hormones": {
+  "title": "Hormones that store and release glucose",
+  "caption": "Ruminants and fasting carnivores depend on gluconeogenesis.",
+  "alt": "Insulin promotes glycogen synthesis and glucose uptake. Glucagon, adrenaline and cortisol promote glycogen breakdown and gluconeogenesis from lactate, glycerol, propionate and most amino acids.",
+  "description": [
+   "Insulin: store.",
+   "Glucagon, adrenaline, cortisol: release."
+  ],
+  "course": "veterinary",
+  "lesson": "Carbohydrate metabolism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Carbohydrate metabolism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-heritability": {
+  "title": "Typical heritabilities",
+  "caption": "Selection works fastest on highly heritable traits.",
+  "alt": "Narrow-sense heritability on a 0–1 scale: fertility traits low, often under 0.1; growth and milk yield moderate, about 0.2–0.4; carcass and conformation moderate to high (shown schematically as 0.3–0.6).",
+  "description": [
+   "Fertility < 0.1.",
+   "Growth, milk 0.2–0.4.",
+   "Carcass moderate–high."
+  ],
+  "course": "veterinary",
+  "lesson": "Sex-linked and polygenic traits",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Sex-linked and polygenic traits"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "growth bar",
+    "ok": true,
+    "detail": "2 at 0.3 = 2; expected 1.9–2.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "vet-inbreeding-f": {
+  "title": "Coefficient of inbreeding by mating",
+  "caption": "Inbreeding raises homozygosity and exposes recessive disease.",
+  "alt": "F for the offspring of: full siblings or parent and offspring 0.25; half-siblings 0.125; first cousins 0.0625. A conservation aim is under about 1% (0.01) per generation.",
+  "description": [
+   "Full sibs 0.25.",
+   "Half sibs 0.125.",
+   "Cousins 0.0625."
+  ],
+  "course": "veterinary",
+  "lesson": "Population genetics and inbreeding",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Population genetics and inbreeding"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "full sib bar",
+    "ok": true,
+    "detail": "3 at 0.2 = 3; expected 2.9–3.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "vet-inherited-species": {
+  "title": "Inherited diseases by species",
+  "caption": "BLAD and CVM spread through popular AI sires; testing now controls them.",
+  "alt": "Four species. Dog: PRA, hip and elbow dysplasia, MMVD and Chiari-like malformation in Cavaliers, BOAS. Cat: PKD in Persians, HCM in Maine Coons, osteochondrodysplasia in Scottish Folds. Horse: HYPP, SCID, overo lethal white. Cattle: BLAD and CVM in Holsteins.",
+  "description": [
+   "Dog.",
+   "Cat.",
+   "Horse.",
+   "Cattle."
+  ],
+  "course": "veterinary",
+  "lesson": "Inherited diseases and breed health schemes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Inherited diseases and breed health schemes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ketogenesis": {
+  "title": "Why ketones form",
+  "caption": "A herd cut-off of about 1.2 mmol/L BHB is often used to detect subclinical ketosis.",
+  "alt": "A chain: fat mobilised as NEFA; liver β-oxidation to acetyl-CoA; oxaloacetate scarce because it is diverted to gluconeogenesis; acetyl-CoA cannot enter the Krebs cycle; ketone bodies form (acetoacetate, β-hydroxybutyrate, acetone).",
+  "description": [
+   "NEFA.",
+   "β-oxidation.",
+   "Oxaloacetate scarce.",
+   "Ketones."
+  ],
+  "course": "veterinary",
+  "lesson": "Lipid metabolism and ketogenesis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Lipid metabolism and ketogenesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-labrador-epistasis": {
+  "title": "Labrador colour: 9 black : 3 chocolate : 4 yellow",
+  "caption": "ee dogs are yellow whatever their B genotype.",
+  "alt": "From BbEe × BbEe. Out of 16: B_E_ black 9; bbE_ chocolate 3; B_ee and bbee yellow, 3 + 1 = 4. The E locus is epistatic to the B locus.",
+  "description": [
+   "Black 9.",
+   "Chocolate 3.",
+   "Yellow 4."
+  ],
+  "course": "veterinary",
+  "lesson": "Mendelian inheritance in domestic animals",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Mendelian inheritance in domestic animals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "32 of 32 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-lipolysis-control": {
+  "title": "What controls fat release",
+  "caption": "Glycerol released with the fatty acids can feed gluconeogenesis.",
+  "alt": "Hormone-sensitive lipase in adipose tissue in the centre, releasing NEFA and glycerol. Insulin inhibits it; glucagon, adrenaline and cortisol stimulate it.",
+  "description": [
+   "Insulin inhibits.",
+   "Glucagon stimulates.",
+   "Adrenaline stimulates.",
+   "Cortisol stimulates."
+  ],
+  "course": "veterinary",
+  "lesson": "Lipid metabolism and ketogenesis",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Lipid metabolism and ketogenesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Insulin, Glucagon, Adrenaline, Cortisol"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-major-minerals": {
+  "title": "Major minerals and their failures",
+  "caption": "Magnesium has no large store, so supply must be continuous.",
+  "alt": "Three. A meat-only diet (high phosphorus, low calcium): nutritional secondary hyperparathyroidism, folding bones. Hypocalcaemia around calving: milk fever. Low magnesium on lush spring grass: hypomagnesaemic tetany (grass staggers).",
+  "description": [
+   "Meat diet: NSHP.",
+   "Calving: milk fever.",
+   "Spring grass: grass staggers."
+  ],
+  "course": "veterinary",
+  "lesson": "Minerals, trace elements and vitamins",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Minerals, trace elements and vitamins"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-membrane-transport": {
+  "title": "Four ways across the membrane",
+  "caption": "Secondary active transport uses the sodium gradient to move glucose and amino acids.",
+  "alt": "Four mechanisms. Simple diffusion: small lipid-soluble molecules (O₂, CO₂, anaesthetic agents). Facilitated diffusion: channels and carriers (glucose via GLUT). Active transport: ATP-driven pumps (Na⁺/K⁺-ATPase). Endocytosis and exocytosis: vesicles (phagocytosis, secretion).",
+  "description": [
+   "Simple diffusion.",
+   "Facilitated diffusion.",
+   "Active transport.",
+   "Endo- and exocytosis."
+  ],
+  "course": "veterinary",
+  "lesson": "The animal cell and its organelles",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: The animal cell and its organelles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-monohybrid": {
+  "title": "A monohybrid cross: Aa × Aa",
+  "caption": "Genotypes 1 AA : 2 Aa : 1 aa; phenotypes 3 dominant : 1 recessive.",
+  "alt": "A Punnett square. Each parent gives A or a. Offspring: AA, Aa, Aa, aa. Three show the dominant trait; one, aa, shows the recessive trait.",
+  "description": [
+   "AA.",
+   "Aa ×2.",
+   "aa.",
+   "3 : 1."
+  ],
+  "course": "veterinary",
+  "lesson": "Mendelian inheritance in domestic animals",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Mendelian inheritance in domestic animals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-mutation-types": {
+  "title": "Kinds of mutation, with dog examples",
+  "caption": "A SINE insertion in PMEL makes the merle coat.",
+  "alt": "Four kinds. Point mutations: missense, nonsense or silent. Insertions and deletions: a frameshift if not a multiple of three. Mobile element insertions: SINE in PMEL (merle); FGF4 retrogene (chondrodystrophy). Copy number and chromosomal changes.",
+  "description": [
+   "Point.",
+   "Frameshift.",
+   "Mobile element.",
+   "Chromosomal."
+  ],
+  "course": "veterinary",
+  "lesson": "DNA, genes and gene expression",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: DNA, genes and gene expression"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ne-erosion": {
+  "title": "What shrinks effective population size",
+  "caption": "Many pedigree breeds have an Ne below 100 despite tens of thousands of dogs.",
+  "alt": "Two drivers and one tool. Popular-sire effect: one male's alleles spread through a breed. Closed stud books: no new genes enter. Mate Select calculates the inbreeding coefficient of a proposed mating.",
+  "description": [
+   "Popular sire.",
+   "Closed stud book.",
+   "Mate Select."
+  ],
+  "course": "veterinary",
+  "lesson": "Population genetics and inbreeding",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Population genetics and inbreeding"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-nitrogen-balance": {
+  "title": "Nitrogen balance",
+  "caption": "Pig and poultry diets are formulated around lysine and methionine.",
+  "alt": "Nitrogen eaten compared with nitrogen excreted. Positive balance: growing, pregnant, lactating. Negative balance: starving or catabolic animals losing body protein.",
+  "description": [
+   "Positive: growth, pregnancy, lactation.",
+   "Negative: starvation."
+  ],
+  "course": "veterinary",
+  "lesson": "Protein and nitrogen metabolism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Protein and nitrogen metabolism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-nitrogen-species": {
+  "title": "Nitrogen diseases by species",
+  "caption": "A backcross programme brought the normal urate gene into some Dalmatian lines.",
+  "alt": "Four. Cat: a meal without arginine causes hyperammonaemia within hours. Dalmatian: SLC2A9 mutation, uric acid not converted to allantoin, urate stones. Birds and reptiles: gout. Ruminants: urea poisoning.",
+  "description": [
+   "Cat: arginine.",
+   "Dalmatian: urate stones.",
+   "Birds: gout.",
+   "Ruminant: urea poisoning."
+  ],
+  "course": "veterinary",
+  "lesson": "Protein and nitrogen metabolism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Protein and nitrogen metabolism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-nitrogen-waste": {
+  "title": "Nitrogen waste by animal group",
+  "caption": "Uric acid needs little water: it suits an egg-bound embryo and flight.",
+  "alt": "Three strategies. Ammonotelic: most fish excrete ammonia. Ureotelic: mammals excrete urea. Uricotelic: birds and most reptiles excrete insoluble uric acid; in dehydration or kidney disease it precipitates as gout.",
+  "description": [
+   "Fish: ammonia.",
+   "Mammals: urea.",
+   "Birds, reptiles: uric acid."
+  ],
+  "course": "veterinary",
+  "lesson": "Protein and nitrogen metabolism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Protein and nitrogen metabolism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-organelle-jobs": {
+  "title": "Organelles with a clinical angle",
+  "caption": "Phenobarbital makes the hepatocyte's smooth ER proliferate.",
+  "alt": "Six organelles. Rough ER: secreted proteins (plasma cells, pancreatic acinar cells). Smooth ER: lipids, steroids, drug metabolism in hepatocytes. Golgi: packages proteins. Mitochondria: ATP; maternal genome. Lysosomes: acid hydrolases. Cilia: clear airway mucus.",
+  "description": [
+   "RER.",
+   "SER.",
+   "Golgi.",
+   "Mitochondria.",
+   "Lysosomes.",
+   "Cilia."
+  ],
+  "course": "veterinary",
+  "lesson": "The animal cell and its organelles",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: The animal cell and its organelles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-outbreak-clues": {
+  "title": "Investigating a cluster of defects",
+  "caption": "Schmallenberg emerged in 2011, spread by biting midges; bluetongue is notifiable.",
+  "alt": "Four lines of enquiry: timing (which stage of pregnancy coincided with exposure); the defects (arthrogryposis and hydranencephaly suggest a virus); new animals, feeds, plants or drugs; pedigrees (a common sire suggests a genetic cause). Then sample newborns and dams; serology.",
+  "description": [
+   "Timing.",
+   "Defect pattern.",
+   "Exposures.",
+   "Pedigree."
+  ],
+  "course": "veterinary",
+  "lesson": "Congenital abnormalities",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Congenital abnormalities"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-pcd": {
+  "title": "Primary ciliary dyskinesia",
+  "caption": "Sperm tails share the structure of cilia.",
+  "alt": "Primary ciliary dyskinesia, an inherited defect of cilia in several dog breeds, in the centre with three effects: recurrent respiratory infection (mucus not cleared); infertility; situs inversus.",
+  "description": [
+   "Respiratory infection.",
+   "Infertility.",
+   "Situs inversus."
+  ],
+  "course": "veterinary",
+  "lesson": "The animal cell and its organelles",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: The animal cell and its organelles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Respiratory infection, Infertility, Situs inversus"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-protein-levels": {
+  "title": "Four levels of protein structure",
+  "caption": "Heat, extreme pH and some chemicals denature proteins: why heatstroke damages tissue.",
+  "alt": "Primary: amino acid sequence. Secondary: α-helices and β-sheets (hydrogen bonds). Tertiary: overall 3D shape (side-chain interactions, disulfide bridges). Quaternary: several subunits, as in haemoglobin's four chains.",
+  "description": [
+   "Primary.",
+   "Secondary.",
+   "Tertiary.",
+   "Quaternary."
+  ],
+  "course": "veterinary",
+  "lesson": "Proteins and enzymes",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Proteins and enzymes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Primary > Secondary > Tertiary > Quaternary"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-selection-costs": {
+  "title": "The welfare cost of narrow selection",
+  "caption": "The fix: broader indices and breed standards that prioritise health.",
+  "alt": "Three examples. Broilers: fast growth, leg disorders and heart failure. High-yielding dairy cows: fertility declined until added to indices. Brachycephalic dogs and cats: airway disease.",
+  "description": [
+   "Broilers.",
+   "Dairy fertility.",
+   "Brachycephaly."
+  ],
+  "course": "veterinary",
+  "lesson": "Animal breeding and selection",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Animal breeding and selection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-sex-determination": {
+  "title": "Building a male",
+  "caption": "The gubernaculum guides testicular descent.",
+  "alt": "A chain: SRY on the Y chromosome; indifferent gonads become testes; anti-Müllerian hormone makes female ducts regress; testosterone builds the male tract; the testes descend.",
+  "description": [
+   "SRY.",
+   "Testes.",
+   "AMH.",
+   "Testosterone.",
+   "Descent."
+  ],
+  "course": "veterinary",
+  "lesson": "Embryology and organogenesis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Embryology and organogenesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-sex-traits": {
+  "title": "Sex-linked, sex-limited, sex-influenced",
+  "caption": "In birds females are ZW and males ZZ.",
+  "alt": "Four. X-linked recessive: mostly males; haemophilia A and B in dogs. Sex-limited: carried by both, expressed in one (milk yield, cryptorchidism). Sex-influenced: horned allele dominant in rams, recessive in ewes. Autosexing: Z-linked barring lets chicks be sexed.",
+  "description": [
+   "X-linked: haemophilia.",
+   "Sex-limited: milk yield.",
+   "Sex-influenced: horns.",
+   "Autosexing: barring."
+  ],
+  "course": "veterinary",
+  "lesson": "Sex-linked and polygenic traits",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Sex-linked and polygenic traits"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-teratogen-causes": {
+  "title": "Five causes of congenital defects",
+  "caption": "Arthrogryposis and hydranencephaly suggest Schmallenberg.",
+  "alt": "Congenital defect in the centre with five causes: genetic (complex vertebral malformation); infectious (BVD, Schmallenberg, bluetongue, panleucopenia); toxic and drug (Veratrum, griseofulvin); nutritional (iodine, copper, vitamin A); physical (high temperature, crowding).",
+  "description": [
+   "Genetic.",
+   "Infectious.",
+   "Toxic, drug.",
+   "Nutritional.",
+   "Physical."
+  ],
+  "course": "veterinary",
+  "lesson": "Congenital abnormalities",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Congenital abnormalities"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Genetic, Infectious, Toxic, drug, Nutritional, Physical"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-test-kinds": {
+  "title": "Kinds of DNA test",
+  "caption": "A direct mutation test is the most reliable.",
+  "alt": "Four kinds. Direct mutation test: detects the variant itself. Linked-marker test: a nearby variant; recombination can make it wrong. Parentage: microsatellite or SNP panels. Genomic panels: tens of thousands of SNPs estimate breeding values.",
+  "description": [
+   "Direct.",
+   "Linked marker.",
+   "Parentage.",
+   "Genomic panel."
+  ],
+  "course": "veterinary",
+  "lesson": "Genetic testing in animals",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Genetic testing in animals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-test-limits": {
+  "title": "Limits of a DNA result",
+  "caption": "A result describes risk, not certainty.",
+  "alt": "A DNA test result in the centre with four limits: penetrance (many SOD1 homozygotes never develop degenerative myelopathy); breed specificity; direct-to-owner panels not validated for the breed; only known variants are covered.",
+  "description": [
+   "Penetrance.",
+   "Breed specificity.",
+   "Owner panels.",
+   "Known variants only."
+  ],
+  "course": "veterinary",
+  "lesson": "Genetic testing in animals",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Genetic testing in animals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Penetrance, Breed specificity, Owner panels, Known variants only"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-trace-elements": {
+  "title": "Trace elements: deficiency and excess",
+  "caption": "Never feed sheep cattle or pig feeds with added copper.",
+  "alt": "Six elements. Copper: deficiency causes swayback; sheep are very susceptible to toxicity (haemolytic crisis). Selenium with vitamin E: white muscle disease, mulberry heart disease. Cobalt: vitamin B12, pine in lambs. Iodine: goitre. Iron: piglet anaemia. Zinc: zinc-responsive dermatosis in Huskies.",
+  "description": [
+   "Copper.",
+   "Selenium.",
+   "Cobalt.",
+   "Iodine.",
+   "Iron.",
+   "Zinc."
+  ],
+  "course": "veterinary",
+  "lesson": "Minerals, trace elements and vitamins",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Minerals, trace elements and vitamins"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-transition-risks": {
+  "title": "Risks of the overconditioned transition cow",
+  "caption": "Herds monitor BCS, NEFA before calving and BHB after.",
+  "alt": "An overconditioned cow at calving eats less and mobilises more fat; six risks around her: fatty liver; ketosis; displaced abomasum; retained fetal membranes; metritis; poor fertility.",
+  "description": [
+   "Fatty liver.",
+   "Ketosis.",
+   "Displaced abomasum.",
+   "Retained membranes.",
+   "Metritis.",
+   "Poor fertility."
+  ],
+  "course": "veterinary",
+  "lesson": "Energy metabolism in the ruminant",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Energy metabolism in the ruminant"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Fatty liver, Ketosis, Displaced abomasum, Retained membranes, Metritis, Poor fertility"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-uk-schemes": {
+  "title": "UK breed health schemes",
+  "caption": "Use breeding dogs with hip scores well below the breed median.",
+  "alt": "Five schemes. Hip: nine features per hip, 0–53 a hip, 0–106 total; lower is better. Elbow: graded 0–3, the worse elbow counts. Eye scheme: panellist examination, gonioscopy. CM/SM: MRI. BOAS: exercise test grading. EBVs combine relatives' results.",
+  "description": [
+   "Hip 0–106.",
+   "Elbow 0–3.",
+   "Eye.",
+   "CM/SM MRI.",
+   "BOAS grade."
+  ],
+  "course": "veterinary",
+  "lesson": "Inherited diseases and breed health schemes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Inherited diseases and breed health schemes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-urea-cycle-path": {
+  "title": "Disposing of amino nitrogen",
+  "caption": "Cats cannot make enough arginine for the urea cycle.",
+  "alt": "A chain: transamination moves the amino group to α-ketoglutarate, forming glutamate (ALT, AST, vitamin B6); deamination releases ammonia; the urea cycle in the liver combines ammonia and CO₂ into urea, using arginine; the kidney excretes urea.",
+  "description": [
+   "Transamination.",
+   "Deamination: ammonia.",
+   "Urea cycle.",
+   "Excretion."
+  ],
+  "course": "veterinary",
+  "lesson": "Protein and nitrogen metabolism",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Protein and nitrogen metabolism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-vfa-fates": {
+  "title": "Where each VFA goes",
+  "caption": "Lactose draws water into milk, so glucose supply sets milk volume.",
+  "alt": "Acetate escapes the liver for muscle, adipose and milk fat. Propionate is taken up by the liver and made into glucose. Butyrate becomes β-hydroxybutyrate in the rumen wall and fuels many tissues.",
+  "description": [
+   "Acetate: peripheral tissues.",
+   "Propionate: liver glucose.",
+   "Butyrate: BHB."
+  ],
+  "course": "veterinary",
+  "lesson": "Energy metabolism in the ruminant",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Energy metabolism in the ruminant"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-vitamin-species": {
+  "title": "Vitamin needs differ by species",
+  "caption": "Fat-soluble: A, D, E, K. Water-soluble: B group and C.",
+  "alt": "Four differences. Cats need preformed vitamin A and niacin. Guinea pigs cannot make vitamin C: scurvy. Ruminant microbes make B vitamins and vitamin K. Cats and dogs make little vitamin D in skin; indoor reptiles need UVB.",
+  "description": [
+   "Cat: vitamin A.",
+   "Guinea pig: vitamin C.",
+   "Ruminant: B, K made.",
+   "Vitamin D: diet or UVB."
+  ],
+  "course": "veterinary",
+  "lesson": "Minerals, trace elements and vitamins",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u03.js: Minerals, trace elements and vitamins"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

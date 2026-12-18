@@ -1,0 +1,81 @@
+{
+ "id": "vet-mutation-types",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "DNA, genes and gene expression",
+ "title": "Kinds of mutation, with dog examples",
+ "caption": "A SINE insertion in PMEL makes the merle coat.",
+ "alt": "Four kinds. Point mutations: missense, nonsense or silent. Insertions and deletions: a frameshift if not a multiple of three. Mobile element insertions: SINE in PMEL (merle); FGF4 retrogene (chondrodystrophy). Copy number and chromosomal changes.",
+ "description": [
+  "Point.",
+  "Frameshift.",
+  "Mobile element.",
+  "Chromosomal."
+ ],
+ "terms": [
+  "Point mutations",
+  "missense",
+  "nonsense",
+  "frameshift",
+  "PMEL",
+  "merle",
+  "FGF4"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Point mutation",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Missense, nonsense, silent",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Insertion, deletion",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Frameshift unless ×3",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Mobile element",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "SINE in PMEL: merle; FGF4: chondrodystrophy",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Chromosomal",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Aneuploidy, translocation",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

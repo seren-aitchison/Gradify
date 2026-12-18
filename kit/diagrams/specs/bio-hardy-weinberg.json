@@ -24,6 +24,11 @@
    "course": "biology",
    "unit": "u15",
    "lesson": "Populations, gene pools and the Hardy–Weinberg principle"
+  },
+  {
+   "course": "veterinary",
+   "lesson": "Population genetics and inbreeding",
+   "unit": "u03"
   }
  ],
  "range": {

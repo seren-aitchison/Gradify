@@ -1,0 +1,42 @@
+{
+ "id": "vet-sex-determination",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Embryology and organogenesis",
+ "title": "Building a male",
+ "caption": "The gubernaculum guides testicular descent.",
+ "alt": "A chain: SRY on the Y chromosome; indifferent gonads become testes; anti-Müllerian hormone makes female ducts regress; testosterone builds the male tract; the testes descend.",
+ "description": [
+  "SRY.",
+  "Testes.",
+  "AMH.",
+  "Testosterone.",
+  "Descent."
+ ],
+ "terms": [
+  "SRY",
+  "anti-Müllerian hormone",
+  "testosterone",
+  "gubernaculum"
+ ],
+ "kind": "chain",
+ "end": "testes descend (gubernaculum)",
+ "steps": [
+  {
+   "label": "SRY",
+   "note": "Y chromosome"
+  },
+  {
+   "label": "Testes form"
+  },
+  {
+   "label": "Anti-Müllerian hormone",
+   "note": "female ducts regress"
+  },
+  {
+   "label": "Testosterone",
+   "note": "male tract"
+  }
+ ]
+}

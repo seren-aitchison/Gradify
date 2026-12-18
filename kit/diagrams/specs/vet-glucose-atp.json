@@ -1,0 +1,46 @@
+{
+ "id": "vet-glucose-atp",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Carbohydrate metabolism",
+ "title": "From glucose to ATP",
+ "caption": "Without oxygen pyruvate becomes lactate: lactic acidosis in shock.",
+ "alt": "A chain: glycolysis in the cytoplasm (2 pyruvate, 2 ATP net); link reaction (pyruvate to acetyl-CoA, needs thiamine); Krebs cycle (CO₂, NADH, FADH₂); oxidative phosphorylation (electron transport chain, ATP synthase; blocked by cyanide). Total about 30–32 ATP aerobically against 2 anaerobically.",
+ "description": [
+  "Glycolysis: 2 ATP.",
+  "Link: thiamine.",
+  "Krebs.",
+  "Oxidative phosphorylation.",
+  "30–32 ATP."
+ ],
+ "terms": [
+  "Glycolysis",
+  "Link reaction",
+  "thiamine",
+  "Krebs",
+  "Oxidative phosphorylation",
+  "Cyanide",
+  "30–32 ATP"
+ ],
+ "kind": "chain",
+ "end": "≈ 30–32 ATP per glucose",
+ "steps": [
+  {
+   "label": "Glycolysis",
+   "note": "2 ATP; no O₂ needed"
+  },
+  {
+   "label": "Link reaction",
+   "note": "needs thiamine (B1)"
+  },
+  {
+   "label": "Krebs cycle",
+   "note": "NADH, FADH₂"
+  },
+  {
+   "label": "Electron transport",
+   "note": "cyanide blocks"
+  }
+ ]
+}

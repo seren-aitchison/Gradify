@@ -1,0 +1,106 @@
+{
+ "id": "vet-common-defects",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Congenital abnormalities",
+ "title": "Common congenital defects in practice",
+ "caption": "Milk from the nose of a suckling puppy suggests cleft palate.",
+ "alt": "Six. Cleft palate. Umbilical and inguinal hernias. Cryptorchidism. Atresia ani in calves and piglets. Congenital heart defects (PDA, pulmonic and subaortic stenosis in dogs; VSD in calves and foals). Portosystemic shunts and hydrocephalus in toy breeds.",
+ "description": [
+  "Cleft palate.",
+  "Hernias.",
+  "Cryptorchidism.",
+  "Atresia ani.",
+  "Heart defects.",
+  "Shunts, hydrocephalus."
+ ],
+ "terms": [
+  "cleft palate",
+  "umbilical and inguinal hernias",
+  "cryptorchidism",
+  "atresia ani",
+  "patent ductus arteriosus",
+  "portosystemic shunts"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cleft palate",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Milk from the nose",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hernias",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Umbilical, inguinal",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cryptorchidism",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": null,
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Atresia ani",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Calves, piglets",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Heart",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "PDA, PS, SAS (dog); VSD (calf, foal)",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Toy breeds",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Shunts, hydrocephalus",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

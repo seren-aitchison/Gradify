@@ -1,0 +1,107 @@
+{
+ "id": "vet-organelle-jobs",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "The animal cell and its organelles",
+ "title": "Organelles with a clinical angle",
+ "caption": "Phenobarbital makes the hepatocyte's smooth ER proliferate.",
+ "alt": "Six organelles. Rough ER: secreted proteins (plasma cells, pancreatic acinar cells). Smooth ER: lipids, steroids, drug metabolism in hepatocytes. Golgi: packages proteins. Mitochondria: ATP; maternal genome. Lysosomes: acid hydrolases. Cilia: clear airway mucus.",
+ "description": [
+  "RER.",
+  "SER.",
+  "Golgi.",
+  "Mitochondria.",
+  "Lysosomes.",
+  "Cilia."
+ ],
+ "terms": [
+  "Rough endoplasmic reticulum",
+  "Smooth endoplasmic reticulum",
+  "phenobarbital",
+  "Golgi apparatus",
+  "Mitochondria",
+  "Lysosomes",
+  "cilia"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Rough ER",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Secreted proteins: plasma, acinar cells",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Smooth ER",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Steroids; drug metabolism (phenobarbital)",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Golgi",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sorts and packages proteins",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mitochondria",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "ATP; inherited through the mother",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Lysosomes",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Acid hydrolases",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Cilia",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Clear mucus from airways",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

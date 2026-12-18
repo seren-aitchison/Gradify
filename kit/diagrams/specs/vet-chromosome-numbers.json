@@ -1,0 +1,136 @@
+{
+ "id": "vet-chromosome-numbers",
+ "renderer": "graph",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "DNA, genes and gene expression",
+ "title": "Diploid chromosome numbers",
+ "caption": "Dogs have long stretches of shared DNA within breeds, so single-gene diseases map efficiently.",
+ "alt": "Diploid numbers: dog 78, chicken 78, horse 64, cattle 60, sheep 54, pig 38, cat 38.",
+ "description": [
+  "Dog, chicken 78.",
+  "Horse 64.",
+  "Cattle 60.",
+  "Sheep 54.",
+  "Pig, cat 38."
+ ],
+ "terms": [
+  "dog 78",
+  "horse 64",
+  "cattle 60",
+  "sheep 54",
+  "cat 38"
+ ],
+ "range": {
+  "x": [
+   0,
+   90
+  ],
+  "y": [
+   0,
+   6
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   38,
+   54,
+   64,
+   78
+  ],
+  []
+ ],
+ "grid": false,
+ "height": 260,
+ "axisLabels": [
+  "diploid chromosome number",
+  ""
+ ],
+ "xLabelBelow": true,
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "5",
+   "domain": [
+    0,
+    78
+   ],
+   "colour": "a1",
+   "width": 8,
+   "label": "dog, chicken",
+   "labelAt": [
+    84,
+    5.4
+   ]
+  },
+  {
+   "expr": "4",
+   "domain": [
+    0,
+    64
+   ],
+   "colour": "a3",
+   "width": 8,
+   "label": "horse",
+   "labelAt": [
+    72,
+    4
+   ]
+  },
+  {
+   "expr": "3",
+   "domain": [
+    0,
+    60
+   ],
+   "colour": "a4",
+   "width": 8,
+   "label": "cattle",
+   "labelAt": [
+    69,
+    3
+   ]
+  },
+  {
+   "expr": "2",
+   "domain": [
+    0,
+    54
+   ],
+   "colour": "a5",
+   "width": 8,
+   "label": "sheep",
+   "labelAt": [
+    62,
+    2
+   ]
+  },
+  {
+   "expr": "1",
+   "domain": [
+    0,
+    38
+   ],
+   "colour": "a2",
+   "width": 8,
+   "label": "pig, cat",
+   "labelAt": [
+    48,
+    1
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "5",
+   "x": 70,
+   "between": [
+    4.9,
+    5.1
+   ],
+   "name": "dog bar"
+  }
+ ]
+}

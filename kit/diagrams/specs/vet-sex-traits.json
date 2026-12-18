@@ -1,0 +1,79 @@
+{
+ "id": "vet-sex-traits",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Sex-linked and polygenic traits",
+ "title": "Sex-linked, sex-limited, sex-influenced",
+ "caption": "In birds females are ZW and males ZZ.",
+ "alt": "Four. X-linked recessive: mostly males; haemophilia A and B in dogs. Sex-limited: carried by both, expressed in one (milk yield, cryptorchidism). Sex-influenced: horned allele dominant in rams, recessive in ewes. Autosexing: Z-linked barring lets chicks be sexed.",
+ "description": [
+  "X-linked: haemophilia.",
+  "Sex-limited: milk yield.",
+  "Sex-influenced: horns.",
+  "Autosexing: barring."
+ ],
+ "terms": [
+  "X-linked recessive",
+  "Haemophilia A",
+  "Sex-limited",
+  "Sex-influenced",
+  "Autosexing"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "X-linked recessive",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Haemophilia A, B: mostly males",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sex-limited",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Milk yield; cryptorchidism",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sex-influenced",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Horns: dominant in rams",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Autosexing (poultry)",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Z-linked barring, feathering",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "vet-test-limits",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Genetic testing in animals",
+ "title": "Limits of a DNA result",
+ "caption": "A result describes risk, not certainty.",
+ "alt": "A DNA test result in the centre with four limits: penetrance (many SOD1 homozygotes never develop degenerative myelopathy); breed specificity; direct-to-owner panels not validated for the breed; only known variants are covered.",
+ "description": [
+  "Penetrance.",
+  "Breed specificity.",
+  "Owner panels.",
+  "Known variants only."
+ ],
+ "terms": [
+  "Penetrance",
+  "SOD1",
+  "degenerative myelopathy",
+  "Breed specificity",
+  "known variants"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "DNA test result"
+ },
+ "arms": [
+  {
+   "label": "Penetrance",
+   "note": "SOD1 and DM",
+   "dir": 45
+  },
+  {
+   "label": "Breed specificity",
+   "dir": 135
+  },
+  {
+   "label": "Owner panels",
+   "note": "not validated",
+   "dir": 225
+  },
+  {
+   "label": "Known variants only",
+   "dir": 315
+  }
+ ]
+}

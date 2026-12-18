@@ -1,0 +1,54 @@
+{
+ "id": "vet-energy-partition",
+ "renderer": "layers",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Energy metabolism in the ruminant",
+ "title": "From gross to net energy",
+ "caption": "ME, in MJ per kg of dry matter, is the basis of the UK ruminant feeding system.",
+ "alt": "Gross energy minus faecal energy is digestible energy; minus urine and methane energy is metabolisable energy; minus heat increment is net energy, available for maintenance and production.",
+ "description": [
+  "GE.",
+  "DE: minus faeces.",
+  "ME: minus urine, methane.",
+  "NE: minus heat increment."
+ ],
+ "terms": [
+  "Gross energy",
+  "digestible energy",
+  "metabolisable energy",
+  "net energy",
+  "heat increment"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "losses at each step",
+ "expect": [
+  "Gross energy (GE)",
+  "Digestible energy (DE)",
+  "Metabolisable energy (ME)",
+  "Net energy (NE)"
+ ],
+ "items": [
+  {
+   "label": "Gross energy (GE)",
+   "detail": "all energy in the feed",
+   "colour": "a1"
+  },
+  {
+   "label": "Digestible energy (DE)",
+   "detail": "− faecal energy",
+   "colour": "a3"
+  },
+  {
+   "label": "Metabolisable energy (ME)",
+   "detail": "− urine and methane",
+   "colour": "a4"
+  },
+  {
+   "label": "Net energy (NE)",
+   "detail": "− heat increment",
+   "colour": "a5"
+  }
+ ]
+}

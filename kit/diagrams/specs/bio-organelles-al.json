@@ -53,6 +53,11 @@
    "course": "medicine",
    "lesson": "Cell structure and function in health",
    "unit": "u01"
+  },
+  {
+   "course": "veterinary",
+   "lesson": "The animal cell and its organelles",
+   "unit": "u03"
   }
  ]
 }

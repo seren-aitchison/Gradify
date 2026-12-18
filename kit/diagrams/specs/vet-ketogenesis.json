@@ -1,0 +1,42 @@
+{
+ "id": "vet-ketogenesis",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Lipid metabolism and ketogenesis",
+ "title": "Why ketones form",
+ "caption": "A herd cut-off of about 1.2 mmol/L BHB is often used to detect subclinical ketosis.",
+ "alt": "A chain: fat mobilised as NEFA; liver β-oxidation to acetyl-CoA; oxaloacetate scarce because it is diverted to gluconeogenesis; acetyl-CoA cannot enter the Krebs cycle; ketone bodies form (acetoacetate, β-hydroxybutyrate, acetone).",
+ "description": [
+  "NEFA.",
+  "β-oxidation.",
+  "Oxaloacetate scarce.",
+  "Ketones."
+ ],
+ "terms": [
+  "β-oxidation",
+  "carnitine",
+  "oxaloacetate",
+  "ketone bodies",
+  "β-hydroxybutyrate",
+  "acetone"
+ ],
+ "kind": "chain",
+ "end": "ketone bodies: acetoacetate, BHB, acetone",
+ "steps": [
+  {
+   "label": "NEFA to liver"
+  },
+  {
+   "label": "β-oxidation",
+   "note": "carnitine carries in"
+  },
+  {
+   "label": "Acetyl-CoA"
+  },
+  {
+   "label": "Oxaloacetate scarce",
+   "note": "used for gluconeogenesis"
+  }
+ ]
+}

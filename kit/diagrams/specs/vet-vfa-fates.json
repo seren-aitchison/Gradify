@@ -1,0 +1,65 @@
+{
+ "id": "vet-vfa-fates",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Energy metabolism in the ruminant",
+ "title": "Where each VFA goes",
+ "caption": "Lactose draws water into milk, so glucose supply sets milk volume.",
+ "alt": "Acetate escapes the liver for muscle, adipose and milk fat. Propionate is taken up by the liver and made into glucose. Butyrate becomes β-hydroxybutyrate in the rumen wall and fuels many tissues.",
+ "description": [
+  "Acetate: peripheral tissues.",
+  "Propionate: liver glucose.",
+  "Butyrate: BHB."
+ ],
+ "terms": [
+  "Acetate",
+  "Propionate",
+  "Butyrate",
+  "lactose"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Acetate",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Passes liver → muscle, fat, milk fat",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Propionate",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Liver → glucose (main precursor)",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Butyrate",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Rumen wall → BHB fuel",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

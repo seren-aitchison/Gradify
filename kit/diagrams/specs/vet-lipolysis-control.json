@@ -1,0 +1,48 @@
+{
+ "id": "vet-lipolysis-control",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Lipid metabolism and ketogenesis",
+ "title": "What controls fat release",
+ "caption": "Glycerol released with the fatty acids can feed gluconeogenesis.",
+ "alt": "Hormone-sensitive lipase in adipose tissue in the centre, releasing NEFA and glycerol. Insulin inhibits it; glucagon, adrenaline and cortisol stimulate it.",
+ "description": [
+  "Insulin inhibits.",
+  "Glucagon stimulates.",
+  "Adrenaline stimulates.",
+  "Cortisol stimulates."
+ ],
+ "terms": [
+  "hormone-sensitive lipase",
+  "non-esterified fatty acids",
+  "insulin inhibits it"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Hormone-sensitive lipase"
+ },
+ "arms": [
+  {
+   "label": "Insulin",
+   "note": "inhibits",
+   "dir": 45
+  },
+  {
+   "label": "Glucagon",
+   "note": "stimulates",
+   "dir": 135
+  },
+  {
+   "label": "Adrenaline",
+   "note": "stimulates",
+   "dir": 225
+  },
+  {
+   "label": "Cortisol",
+   "note": "stimulates",
+   "dir": 315
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "vet-breeders-equation",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Animal breeding and selection",
+ "title": "The breeder's equation, worked",
+ "caption": "Illustrative numbers.",
+ "alt": "R = h² × S. Illustrative: herd mean 300 kg, selected parents average 340 kg, so S = 40 kg; with h² = 0.3, R = 12 kg, so the next generation averages about 312 kg.",
+ "description": [
+  "S = 40 kg.",
+  "h² = 0.3.",
+  "R = 12 kg."
+ ],
+ "terms": [
+  "R = h² × S",
+  "selection differential"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 76,
+ "blocks": [
+  {
+   "label": "S = 340 − 300 = 40 kg",
+   "note": "selection differential",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "h² = 0.3",
+   "note": "heritability",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "R = 0.3 × 40 = 12 kg",
+   "note": "response",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Next generation ≈ 312 kg",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "muted"
+  }
+ ]
+}

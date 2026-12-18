@@ -1,0 +1,65 @@
+{
+ "id": "vet-major-minerals",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Minerals, trace elements and vitamins",
+ "title": "Major minerals and their failures",
+ "caption": "Magnesium has no large store, so supply must be continuous.",
+ "alt": "Three. A meat-only diet (high phosphorus, low calcium): nutritional secondary hyperparathyroidism, folding bones. Hypocalcaemia around calving: milk fever. Low magnesium on lush spring grass: hypomagnesaemic tetany (grass staggers).",
+ "description": [
+  "Meat diet: NSHP.",
+  "Calving: milk fever.",
+  "Spring grass: grass staggers."
+ ],
+ "terms": [
+  "nutritional secondary hyperparathyroidism",
+  "milk fever",
+  "hypomagnesaemic tetany",
+  "grass staggers"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "All-meat diet",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Ca:P wrong → folding bones (NSHP)",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Calving cow",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Hypocalcaemia: milk fever",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Lush spring grass",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Low Mg: grass staggers",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

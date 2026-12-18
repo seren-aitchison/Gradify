@@ -1,0 +1,79 @@
+{
+ "id": "vet-carb-clinical",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Carbohydrate metabolism",
+ "title": "Carbohydrate metabolism in the clinic",
+ "caption": "Cat haemoglobin is especially susceptible to oxidation.",
+ "alt": "Four conditions. Xylitol: massive insulin release in dogs, hypoglycaemia and liver failure. PSSM1: GYS1 mutation, abnormal muscle glycogen, tying up. Heinz body anaemia: onions, garlic, paracetamol overwhelm NADPH–glutathione. Thiamine deficiency: link reaction blocked; brain damaged first.",
+ "description": [
+  "Xylitol: hypoglycaemia.",
+  "PSSM1: tying up.",
+  "Heinz bodies.",
+  "Thiamine: brain."
+ ],
+ "terms": [
+  "Xylitol",
+  "PSSM1",
+  "Heinz body",
+  "glutathione",
+  "Thiamine deficiency"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Xylitol (dog)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Insulin surge → hypoglycaemia",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "PSSM1 (horse)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "GYS1: abnormal glycogen, tying up",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Heinz body anaemia",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Onion, garlic, paracetamol: NADPH overwhelmed",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Thiamine deficiency",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Link reaction blocked; brain first",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

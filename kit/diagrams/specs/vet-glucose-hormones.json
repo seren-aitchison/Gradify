@@ -1,0 +1,57 @@
+{
+ "id": "vet-glucose-hormones",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Carbohydrate metabolism",
+ "title": "Hormones that store and release glucose",
+ "caption": "Ruminants and fasting carnivores depend on gluconeogenesis.",
+ "alt": "Insulin promotes glycogen synthesis and glucose uptake. Glucagon, adrenaline and cortisol promote glycogen breakdown and gluconeogenesis from lactate, glycerol, propionate and most amino acids.",
+ "description": [
+  "Insulin: store.",
+  "Glucagon, adrenaline, cortisol: release."
+ ],
+ "terms": [
+  "Insulin",
+  "glucagon",
+  "adrenaline",
+  "cortisol",
+  "Gluconeogenesis",
+  "propionate"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 70,
+ "narrowGrid": true,
+ "narrowRowH": 80,
+ "blocks": [
+  {
+   "label": "Insulin",
+   "note": "store",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Glucagon, adrenaline, cortisol",
+   "note": "release",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Glycogen synthesis, glucose uptake",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Glycogen breakdown, gluconeogenesis",
+   "note": "lactate, glycerol, propionate, amino acids",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "vet-outbreak-clues",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Congenital abnormalities",
+ "title": "Investigating a cluster of defects",
+ "caption": "Schmallenberg emerged in 2011, spread by biting midges; bluetongue is notifiable.",
+ "alt": "Four lines of enquiry: timing (which stage of pregnancy coincided with exposure); the defects (arthrogryposis and hydranencephaly suggest a virus); new animals, feeds, plants or drugs; pedigrees (a common sire suggests a genetic cause). Then sample newborns and dams; serology.",
+ "description": [
+  "Timing.",
+  "Defect pattern.",
+  "Exposures.",
+  "Pedigree."
+ ],
+ "terms": [
+  "timing",
+  "arthrogryposis",
+  "hydranencephaly",
+  "pedigrees",
+  "serology"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Timing",
+   "note": "stage of pregnancy",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Defect pattern",
+   "note": "arthrogryposis → virus",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Exposures",
+   "note": "animals, feed, plants, drugs",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Pedigree",
+   "note": "common sire → genetic",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

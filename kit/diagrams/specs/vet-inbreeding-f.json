@@ -1,0 +1,104 @@
+{
+ "id": "vet-inbreeding-f",
+ "renderer": "graph",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Population genetics and inbreeding",
+ "title": "Coefficient of inbreeding by mating",
+ "caption": "Inbreeding raises homozygosity and exposes recessive disease.",
+ "alt": "F for the offspring of: full siblings or parent and offspring 0.25; half-siblings 0.125; first cousins 0.0625. A conservation aim is under about 1% (0.01) per generation.",
+ "description": [
+  "Full sibs 0.25.",
+  "Half sibs 0.125.",
+  "Cousins 0.0625."
+ ],
+ "terms": [
+  "F = 0.25",
+  "0.125",
+  "0.0625",
+  "1% per generation"
+ ],
+ "range": {
+  "x": [
+   0,
+   0.3
+  ],
+  "y": [
+   0,
+   4
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   0.0625,
+   0.125,
+   0.25
+  ],
+  []
+ ],
+ "grid": false,
+ "height": 220,
+ "axisLabels": [
+  "coefficient of inbreeding F",
+  ""
+ ],
+ "xLabelBelow": true,
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "3",
+   "domain": [
+    0,
+    0.25
+   ],
+   "colour": "a2",
+   "width": 8,
+   "label": "full sibs, parent–offspring",
+   "labelAt": [
+    0.13,
+    3.45
+   ]
+  },
+  {
+   "expr": "2",
+   "domain": [
+    0,
+    0.125
+   ],
+   "colour": "a3",
+   "width": 8,
+   "label": "half sibs",
+   "labelAt": [
+    0.17,
+    2
+   ]
+  },
+  {
+   "expr": "1",
+   "domain": [
+    0,
+    0.0625
+   ],
+   "colour": "a1",
+   "width": 8,
+   "label": "first cousins",
+   "labelAt": [
+    0.12,
+    1
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "3",
+   "x": 0.2,
+   "between": [
+    2.9,
+    3.1
+   ],
+   "name": "full sib bar"
+  }
+ ]
+}

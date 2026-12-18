@@ -1,0 +1,38 @@
+{
+ "id": "vet-freemartin",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Congenital abnormalities",
+ "title": "How a freemartin forms",
+ "caption": "Confirm with Y-chromosome DNA in her blood or by vaginal length.",
+ "alt": "A chain: twin calves' placentas fuse and vessels anastomose; anti-Müllerian hormone, testosterone and cells from the bull calf reach the heifer; her ovaries and female tract fail to develop; she is an infertile blood chimera (XX and XY cells). Around nine in ten such heifers are freemartins.",
+ "description": [
+  "Placentas fuse.",
+  "Male hormones reach her.",
+  "Tract undeveloped.",
+  "Chimera, infertile."
+ ],
+ "terms": [
+  "anastomose",
+  "anti-Müllerian hormone",
+  "freemartins",
+  "chimera",
+  "nine in ten"
+ ],
+ "kind": "chain",
+ "end": "infertile XX/XY chimera (~9 in 10)",
+ "steps": [
+  {
+   "label": "Twin placentas fuse",
+   "note": "vessels anastomose"
+  },
+  {
+   "label": "AMH, testosterone, cells",
+   "note": "from the bull"
+  },
+  {
+   "label": "Ovaries, tract suppressed"
+  }
+ ]
+}

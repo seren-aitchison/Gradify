@@ -1,0 +1,54 @@
+{
+ "id": "vet-protein-levels",
+ "renderer": "layers",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Proteins and enzymes",
+ "title": "Four levels of protein structure",
+ "caption": "Heat, extreme pH and some chemicals denature proteins: why heatstroke damages tissue.",
+ "alt": "Primary: amino acid sequence. Secondary: α-helices and β-sheets (hydrogen bonds). Tertiary: overall 3D shape (side-chain interactions, disulfide bridges). Quaternary: several subunits, as in haemoglobin's four chains.",
+ "description": [
+  "Primary.",
+  "Secondary.",
+  "Tertiary.",
+  "Quaternary."
+ ],
+ "terms": [
+  "Primary",
+  "Secondary",
+  "Tertiary",
+  "Quaternary",
+  "denature"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "sequence → assembly",
+ "expect": [
+  "Primary",
+  "Secondary",
+  "Tertiary",
+  "Quaternary"
+ ],
+ "items": [
+  {
+   "label": "Primary",
+   "detail": "amino acid sequence",
+   "colour": "a1"
+  },
+  {
+   "label": "Secondary",
+   "detail": "α-helix, β-sheet",
+   "colour": "a3"
+  },
+  {
+   "label": "Tertiary",
+   "detail": "3D shape; disulfide bridges",
+   "colour": "a4"
+  },
+  {
+   "label": "Quaternary",
+   "detail": "subunits: haemoglobin ×4",
+   "colour": "a5"
+  }
+ ]
+}

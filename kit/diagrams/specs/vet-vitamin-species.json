@@ -1,0 +1,79 @@
+{
+ "id": "vet-vitamin-species",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Minerals, trace elements and vitamins",
+ "title": "Vitamin needs differ by species",
+ "caption": "Fat-soluble: A, D, E, K. Water-soluble: B group and C.",
+ "alt": "Four differences. Cats need preformed vitamin A and niacin. Guinea pigs cannot make vitamin C: scurvy. Ruminant microbes make B vitamins and vitamin K. Cats and dogs make little vitamin D in skin; indoor reptiles need UVB.",
+ "description": [
+  "Cat: vitamin A.",
+  "Guinea pig: vitamin C.",
+  "Ruminant: B, K made.",
+  "Vitamin D: diet or UVB."
+ ],
+ "terms": [
+  "vitamin A",
+  "guinea pigs",
+  "vitamin C",
+  "Vitamin D",
+  "UVB"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cat",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Preformed vitamin A, niacin",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Guinea pig",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Needs vitamin C: scurvy",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Adult ruminant",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Microbes make B vitamins, K",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cat, dog, reptile",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Vitamin D from diet; reptiles UVB",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

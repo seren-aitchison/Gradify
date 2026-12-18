@@ -45,5 +45,12 @@
     "pancreas"
    ]
   }
+ ],
+ "also": [
+  {
+   "course": "veterinary",
+   "lesson": "Embryology and organogenesis",
+   "unit": "u03"
+  }
  ]
 }

@@ -1,0 +1,65 @@
+{
+ "id": "vet-labrador-epistasis",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Mendelian inheritance in domestic animals",
+ "title": "Labrador colour: 9 black : 3 chocolate : 4 yellow",
+ "caption": "ee dogs are yellow whatever their B genotype.",
+ "alt": "From BbEe × BbEe. Out of 16: B_E_ black 9; bbE_ chocolate 3; B_ee and bbee yellow, 3 + 1 = 4. The E locus is epistatic to the B locus.",
+ "description": [
+  "Black 9.",
+  "Chocolate 3.",
+  "Yellow 4."
+ ],
+ "terms": [
+  "9 black : 3 chocolate : 4 yellow",
+  "Epistasis",
+  "ee",
+  "BbEe"
+ ],
+ "cols": 16,
+ "rows": 2,
+ "cover": true,
+ "rowH": 70,
+ "blocks": [
+  {
+   "label": "B_E_: black",
+   "note": "9/16",
+   "col": 0,
+   "row": 0,
+   "cs": 9,
+   "colour": "muted"
+  },
+  {
+   "label": "bbE_: chocolate",
+   "note": "3/16",
+   "col": 9,
+   "row": 0,
+   "cs": 3,
+   "colour": "a3"
+  },
+  {
+   "label": "ee: yellow",
+   "note": "4/16",
+   "col": 12,
+   "row": 0,
+   "cs": 4,
+   "colour": "a4"
+  },
+  {
+   "label": "E needed to show B or b pigment",
+   "col": 0,
+   "row": 1,
+   "cs": 12,
+   "colour": "a1"
+  },
+  {
+   "label": "B_ee 3 + bbee 1",
+   "col": 12,
+   "row": 1,
+   "cs": 4,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "vet-fatty-liver-species",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Lipid metabolism and ketogenesis",
+ "title": "Fat-mobilisation diseases by species",
+ "caption": "Prolonged anorexia in a cat is never ignored.",
+ "alt": "Four diseases. Pregnancy toxaemia: ewes with twins or triplets in late pregnancy. Feline hepatic lipidosis: overweight cats that stop eating. Equine hyperlipaemia: fat ponies, donkeys and miniature horses that stop eating; milky plasma. Diabetic ketoacidosis: lipolysis unchecked without insulin.",
+ "description": [
+  "Ewe: twin lamb disease.",
+  "Cat: hepatic lipidosis.",
+  "Pony: hyperlipaemia.",
+  "Diabetic: ketoacidosis."
+ ],
+ "terms": [
+  "Pregnancy toxaemia",
+  "Feline hepatic lipidosis",
+  "Equine hyperlipaemia",
+  "Diabetic ketoacidosis"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Ewe, late pregnancy",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pregnancy toxaemia (twin lamb)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Overweight cat, anorexic",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Hepatic lipidosis",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pony, donkey, miniature",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hyperlipaemia: milky plasma",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Diabetic",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Ketoacidosis",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

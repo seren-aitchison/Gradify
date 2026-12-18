@@ -1,0 +1,57 @@
+{
+ "id": "vet-transition-risks",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Energy metabolism in the ruminant",
+ "title": "Risks of the overconditioned transition cow",
+ "caption": "Herds monitor BCS, NEFA before calving and BHB after.",
+ "alt": "An overconditioned cow at calving eats less and mobilises more fat; six risks around her: fatty liver; ketosis; displaced abomasum; retained fetal membranes; metritis; poor fertility.",
+ "description": [
+  "Fatty liver.",
+  "Ketosis.",
+  "Displaced abomasum.",
+  "Retained membranes.",
+  "Metritis.",
+  "Poor fertility."
+ ],
+ "terms": [
+  "negative energy balance",
+  "fatty liver",
+  "ketosis",
+  "displaced abomasum",
+  "retained fetal membranes",
+  "metritis"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "Fat cow at calving"
+ },
+ "arms": [
+  {
+   "label": "Fatty liver",
+   "dir": 0
+  },
+  {
+   "label": "Ketosis",
+   "dir": 60
+  },
+  {
+   "label": "Displaced abomasum",
+   "dir": 120
+  },
+  {
+   "label": "Retained membranes",
+   "dir": 180
+  },
+  {
+   "label": "Metritis",
+   "dir": 240
+  },
+  {
+   "label": "Poor fertility",
+   "dir": 300
+  }
+ ]
+}

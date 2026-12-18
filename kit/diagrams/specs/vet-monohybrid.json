@@ -1,0 +1,84 @@
+{
+ "id": "vet-monohybrid",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Mendelian inheritance in domestic animals",
+ "title": "A monohybrid cross: Aa × Aa",
+ "caption": "Genotypes 1 AA : 2 Aa : 1 aa; phenotypes 3 dominant : 1 recessive.",
+ "alt": "A Punnett square. Each parent gives A or a. Offspring: AA, Aa, Aa, aa. Three show the dominant trait; one, aa, shows the recessive trait.",
+ "description": [
+  "AA.",
+  "Aa ×2.",
+  "aa.",
+  "3 : 1."
+ ],
+ "terms": [
+  "1 AA : 2 Aa : 1 aa",
+  "3 dominant : 1 recessive",
+  "Segregation"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 64,
+ "narrowGrid": true,
+ "narrowRowH": 64,
+ "blocks": [
+  {
+   "label": "×",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "A",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "a",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "A",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "AA",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Aa",
+   "col": 2,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "a",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Aa",
+   "col": 1,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "aa",
+   "note": "recessive",
+   "col": 2,
+   "row": 2,
+   "colour": "a3"
+  }
+ ]
+}

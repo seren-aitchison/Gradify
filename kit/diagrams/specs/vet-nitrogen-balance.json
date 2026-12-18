@@ -1,0 +1,39 @@
+{
+ "id": "vet-nitrogen-balance",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Protein and nitrogen metabolism",
+ "title": "Nitrogen balance",
+ "caption": "Pig and poultry diets are formulated around lysine and methionine.",
+ "alt": "Nitrogen eaten compared with nitrogen excreted. Positive balance: growing, pregnant, lactating. Negative balance: starving or catabolic animals losing body protein.",
+ "description": [
+  "Positive: growth, pregnancy, lactation.",
+  "Negative: starvation."
+ ],
+ "terms": [
+  "Nitrogen balance",
+  "positive balance",
+  "negative balance"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Positive balance",
+   "note": "growing, pregnant, lactating",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Negative balance",
+   "note": "starving, catabolic",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

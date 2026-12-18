@@ -1,0 +1,79 @@
+{
+ "id": "vet-nitrogen-species",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Protein and nitrogen metabolism",
+ "title": "Nitrogen diseases by species",
+ "caption": "A backcross programme brought the normal urate gene into some Dalmatian lines.",
+ "alt": "Four. Cat: a meal without arginine causes hyperammonaemia within hours. Dalmatian: SLC2A9 mutation, uric acid not converted to allantoin, urate stones. Birds and reptiles: gout. Ruminants: urea poisoning.",
+ "description": [
+  "Cat: arginine.",
+  "Dalmatian: urate stones.",
+  "Birds: gout.",
+  "Ruminant: urea poisoning."
+ ],
+ "terms": [
+  "hyperammonaemia",
+  "SLC2A9",
+  "urate stones",
+  "gout",
+  "Urea poisoning"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cat",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "No arginine → hyperammonaemia",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dalmatian",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "SLC2A9: urate stones",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Birds, reptiles",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Uric acid precipitates: gout",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Ruminant",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Urea poisoning: ammonia",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

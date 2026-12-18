@@ -1,0 +1,56 @@
+{
+ "id": "vet-test-kinds",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Genetic testing in animals",
+ "title": "Kinds of DNA test",
+ "caption": "A direct mutation test is the most reliable.",
+ "alt": "Four kinds. Direct mutation test: detects the variant itself. Linked-marker test: a nearby variant; recombination can make it wrong. Parentage: microsatellite or SNP panels. Genomic panels: tens of thousands of SNPs estimate breeding values.",
+ "description": [
+  "Direct.",
+  "Linked marker.",
+  "Parentage.",
+  "Genomic panel."
+ ],
+ "terms": [
+  "direct mutation test",
+  "linked-marker test",
+  "Parentage",
+  "Genomic panels"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Direct mutation",
+   "note": "most reliable",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Linked marker",
+   "note": "recombination errors",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Parentage",
+   "note": "microsatellites, SNPs",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Genomic panel",
+   "note": "breeding values",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

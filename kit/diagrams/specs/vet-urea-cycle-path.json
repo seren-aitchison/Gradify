@@ -1,0 +1,43 @@
+{
+ "id": "vet-urea-cycle-path",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Protein and nitrogen metabolism",
+ "title": "Disposing of amino nitrogen",
+ "caption": "Cats cannot make enough arginine for the urea cycle.",
+ "alt": "A chain: transamination moves the amino group to α-ketoglutarate, forming glutamate (ALT, AST, vitamin B6); deamination releases ammonia; the urea cycle in the liver combines ammonia and CO₂ into urea, using arginine; the kidney excretes urea.",
+ "description": [
+  "Transamination.",
+  "Deamination: ammonia.",
+  "Urea cycle.",
+  "Excretion."
+ ],
+ "terms": [
+  "Transamination",
+  "glutamate",
+  "Deamination",
+  "ammonia",
+  "Urea cycle",
+  "arginine"
+ ],
+ "kind": "chain",
+ "end": "urea excreted by the kidney",
+ "steps": [
+  {
+   "label": "Transamination",
+   "note": "ALT, AST; vitamin B6"
+  },
+  {
+   "label": "Glutamate"
+  },
+  {
+   "label": "Deamination",
+   "note": "ammonia: toxic"
+  },
+  {
+   "label": "Urea cycle",
+   "note": "liver; needs arginine"
+  }
+ ]
+}

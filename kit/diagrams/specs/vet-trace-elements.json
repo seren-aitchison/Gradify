@@ -1,0 +1,108 @@
+{
+ "id": "vet-trace-elements",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Minerals, trace elements and vitamins",
+ "title": "Trace elements: deficiency and excess",
+ "caption": "Never feed sheep cattle or pig feeds with added copper.",
+ "alt": "Six elements. Copper: deficiency causes swayback; sheep are very susceptible to toxicity (haemolytic crisis). Selenium with vitamin E: white muscle disease, mulberry heart disease. Cobalt: vitamin B12, pine in lambs. Iodine: goitre. Iron: piglet anaemia. Zinc: zinc-responsive dermatosis in Huskies.",
+ "description": [
+  "Copper.",
+  "Selenium.",
+  "Cobalt.",
+  "Iodine.",
+  "Iron.",
+  "Zinc."
+ ],
+ "terms": [
+  "swayback",
+  "copper toxicity",
+  "white muscle disease",
+  "mulberry heart disease",
+  "Cobalt",
+  "goitre",
+  "Piglets",
+  "zinc-responsive dermatosis"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Copper",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Low: swayback; sheep: toxicity",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Selenium + vit E",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "White muscle; mulberry heart",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cobalt",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "B12: pine in lambs",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Iodine",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Goitre, weak lambs",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Iron",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Piglet anaemia: inject early",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Zinc",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Dermatosis in Huskies",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

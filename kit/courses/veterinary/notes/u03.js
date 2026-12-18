@@ -17,6 +17,7 @@ P: The **plasma membrane** is a phospholipid bilayer with embedded proteins, cho
 - **Facilitated diffusion**: channels and carriers let ions and polar molecules (glucose via GLUT transporters) cross down their gradient.
 - **Active transport**: pumps use ATP to move substances against their gradient (the Na⁺/K⁺-ATPase); **secondary active transport** uses the sodium gradient to move glucose and amino acids into gut and kidney cells.
 - **Endocytosis and exocytosis**: bulk transport in vesicles, including phagocytosis of bacteria by neutrophils and secretion of hormones and enzymes.
+D: vet-membrane-transport
 H: The organelles
 - **Nucleus**: holds the DNA as chromatin within a double nuclear envelope; the nucleolus makes ribosomal RNA.
 - **Rough endoplasmic reticulum** (RER): studded with ribosomes, makes proteins for secretion and membranes; abundant in plasma cells and pancreatic acinar cells.
@@ -26,8 +27,11 @@ H: The organelles
 - **Lysosomes**: membrane-bound sacs of acid hydrolases that break down worn-out organelles and engulfed material.
 - **Peroxisomes**: oxidise very long-chain fatty acids and break down hydrogen peroxide.
 - **Cytoskeleton**: microfilaments (actin), intermediate filaments and microtubules give shape and movement; **cilia** (microtubule-based) clear mucus from airways.
+D: vet-organelle-jobs
+D: bio-organelles-al
 K: Each organelle has one main job: the nucleus stores the code, the RER and Golgi make and package proteins, the SER makes lipids and metabolises drugs, mitochondria make ATP, lysosomes digest, and cilia move fluid.
 H: When an organelle fails
+D: vet-pcd
 X: A young Border Collie develops progressive blindness, behavioural change and incoordination. Why is a lysosomal storage disease suspected?
 > Lysosomal storage diseases are inherited deficiencies of a single lysosomal enzyme or protein.
 > Undigested material accumulates inside lysosomes, especially in long-lived cells such as neurones, which slowly fail.
@@ -64,8 +68,10 @@ H: Protein structure
 - **Tertiary**: the overall three-dimensional shape, held by interactions between side chains, including disulfide bridges.
 - **Quaternary**: assembly of several subunits, as in haemoglobin's four chains.
 P: Shape determines function. Heat, extremes of pH and some chemicals **denature** proteins, unfolding them; this is why very high body temperatures in heatstroke damage tissues, and why fever above a certain point is dangerous.
+D: vet-protein-levels
 H: How enzymes work
 P: Enzymes lower the **activation energy** of a reaction without being used up. The substrate binds the **active site**; many enzymes need cofactors (metal ions) or coenzymes (often derived from B vitamins). Reaction rate rises with substrate concentration until the enzyme is saturated.
+D: bio-enzyme-inhibition
 E: v = Vmax [S] / (Km + [S]) :: the Michaelis–Menten equation; Km is the substrate concentration at half-maximal rate, so a low Km means high affinity
 - **Competitive inhibitors** resemble the substrate and bind the active site; they raise the apparent Km and can be overcome by more substrate.
 - **Non-competitive inhibitors** bind elsewhere and lower Vmax; more substrate does not overcome them.
@@ -82,6 +88,7 @@ P: Damaged cells leak enzymes into the blood, and which enzyme rises tells the v
 - **AST** (aspartate aminotransferase) rises with liver or muscle damage; interpret with **CK** (creatine kinase), which is specific to muscle and rises and falls fast.
 - **ALP** (alkaline phosphatase) rises with cholestasis and bone growth; in dogs, corticosteroids induce a specific ALP isoenzyme, so it rises in hyperadrenocorticism and with steroid treatment.
 - **GGT** rises with cholestasis and is useful in horses and ruminants; colostrum is rich in GGT, so it is high in calves that have suckled.
+D: vet-enzyme-species
 !: Reading a liver enzyme rise as liver failure. Enzymes measure cell damage or induction, not function; a dog with high ALT may have normal liver function, and an end-stage liver may have normal enzymes. Function is tested with bile acids, albumin, glucose, urea and clotting.
 EV: established | ALT is a liver-specific marker in dogs and cats but not in horses and ruminants, in which hepatic ALT activity is low.
 EV: contested | How reliably the newer markers and bile acid tests detect early liver disease in horses compared with GGT and GLDH is still debated.
@@ -113,9 +120,11 @@ H: Making ATP from glucose
 - **Link reaction** (mitochondria): pyruvate → acetyl-CoA, needing thiamine (vitamin B1) as a coenzyme.
 - **Krebs (citric acid) cycle**: acetyl-CoA is oxidised to CO₂, producing NADH and FADH₂.
 - **Oxidative phosphorylation**: the electron transport chain passes electrons from NADH and FADH₂ to oxygen, pumping protons; ATP synthase makes ATP. Cyanide blocks the chain, so cells cannot use oxygen.
+D: vet-glucose-atp
 E: Total yield ≈ 30–32 ATP per glucose aerobically, against 2 anaerobically :: older textbooks give 36–38, using older P/O ratios
 H: Storing and making glucose
 P: **Glycogen**, a branched glucose polymer, is stored in liver (to supply the blood) and muscle (for its own use). **Gluconeogenesis**, mainly in the liver and kidney, makes glucose from lactate, glycerol, propionate and most amino acids; it is essential in ruminants and in fasting carnivores. **Insulin** promotes glycogen synthesis and glucose uptake; **glucagon**, **adrenaline** and **cortisol** promote glycogen breakdown and gluconeogenesis. The **pentose phosphate pathway** makes **NADPH**, which red cells need to keep glutathione reduced and protect haemoglobin from oxidation.
+D: vet-glucose-hormones
 X: A toy-breed puppy that has not eaten for a day becomes weak, trembles and has a seizure. Why are such puppies prone to hypoglycaemia?
 > Puppies have small glycogen stores and a high metabolic rate per kilogram, with a relatively large brain that relies on glucose.
 > Their capacity for gluconeogenesis is still immature, so a short fast exhausts liver glycogen.
@@ -126,6 +135,7 @@ H: Clinical examples
 - **Polysaccharide storage myopathy type 1** (PSSM1) in Quarter Horses, draught breeds and others: a dominant mutation in glycogen synthase (GYS1) causes abnormal glycogen to accumulate in muscle, with exertional rhabdomyolysis ("tying up").
 - **Heinz body anaemia**: oxidants such as onions, garlic and paracetamol overwhelm the red cell's NADPH–glutathione defence, denaturing haemoglobin into Heinz bodies; cat haemoglobin is especially susceptible.
 - **Thiamine deficiency** blocks the link reaction and parts of the Krebs cycle; the brain, dependent on glucose, is damaged first (see Minerals, trace elements and vitamins).
+D: vet-carb-clinical
 !: Assuming sugar-free means safe for pets. Xylitol is highly toxic to dogs even in small amounts; any ingestion needs prompt veterinary advice.
 EV: established | PSSM1 is caused by a dominant gain-of-function mutation in the GYS1 gene, for which a DNA test is available.
 EV: contested | How much diet and exercise management, rather than genotype, determines the severity of signs in horses with PSSM1, and the cause of PSSM type 2, are still being studied.
@@ -154,8 +164,10 @@ PRE: Carbohydrate metabolism
 H: Absorption, transport and storage
 P: Dietary triglycerides are emulsified by bile salts, digested by pancreatic lipase and absorbed as fatty acids and monoglycerides, which are reassembled in enterocytes and exported in **chylomicrons** through the lymph. The liver packages triglyceride into **very-low-density lipoproteins** (VLDL) for export. Excess energy is stored as triglyceride in adipose tissue.
 P: When energy is short, **hormone-sensitive lipase** in adipose tissue releases **non-esterified fatty acids** (NEFA) and glycerol into the blood; insulin inhibits it, while glucagon, adrenaline and cortisol stimulate it. Glycerol can be used for gluconeogenesis.
+D: vet-lipolysis-control
 H: β-oxidation and ketone bodies
 P: Fatty acids are carried into mitochondria by **carnitine** and broken down two carbons at a time by **β-oxidation** into acetyl-CoA, which normally enters the Krebs cycle by joining **oxaloacetate**. When fatty acid oxidation is high and oxaloacetate is scarce (diverted to gluconeogenesis because glucose is in demand), acetyl-CoA is converted in the liver into **ketone bodies**: acetoacetate, **β-hydroxybutyrate** (BHB) and acetone. Ketones are good fuels for muscle, heart and, in time, brain, but in excess they are acids.
+D: vet-ketogenesis
 X: Why does a high-yielding dairy cow develop ketosis a few weeks after calving?
 > Milk yield rises faster than feed intake after calving, so she is in **negative energy balance** and needs large amounts of glucose for lactose synthesis.
 > Glucose comes from hepatic gluconeogenesis; oxaloacetate is drawn into it, while fat mobilisation floods the liver with NEFA.
@@ -166,6 +178,7 @@ H: Other fatty-liver diseases
 - **Feline hepatic lipidosis**: an overweight cat that stops eating mobilises fat faster than its liver can export it, and the liver fills with fat; cats are especially vulnerable, so prolonged anorexia in a cat is never ignored.
 - **Equine hyperlipaemia**: ponies, donkeys and miniature horses, especially if fat, pregnant, lactating or ill, mobilise fat massively when they stop eating; milky plasma and organ failure follow, with high mortality.
 - **Diabetic ketoacidosis**: without insulin, lipolysis is unchecked and gluconeogenesis maximal, causing severe ketoacidosis.
+D: vet-fatty-liver-species
 !: Assuming a fat animal can safely go without food. Obese cats, ponies and donkeys are the most at risk of fatal lipid mobilisation disorders when they stop eating; inappetence in these animals needs a vet promptly.
 EV: established | Negative energy balance and fat mobilisation in early lactation underlie ketosis and fatty liver in dairy cows, and BHB is the standard marker of hyperketonaemia.
 EV: contested | The best BHB cut-off for defining subclinical ketosis, and how strongly it predicts later disease, varies between studies and populations.
@@ -194,11 +207,14 @@ PRE: Carbohydrate metabolism
 H: Amino acids and protein quality
 P: Twenty amino acids build proteins. **Essential** amino acids cannot be made by the body in sufficient amounts and must be eaten; the list varies by species: cats need **taurine** (an amino sulfonic acid) and have a high requirement for **arginine**; pigs and poultry diets are formulated around **lysine** and methionine, the first limiting amino acids in cereal-based feeds. **Protein quality** is how well a protein supplies essential amino acids. In ruminants, microbes make much of the amino acid supply (see Rumen fermentation and volatile fatty acids).
 P: **Nitrogen balance** compares nitrogen eaten with nitrogen excreted: growing, pregnant and lactating animals are in positive balance; starving or catabolic animals lose body protein and are in negative balance.
+D: vet-nitrogen-balance
 H: Disposing of nitrogen
 - **Transamination**: an amino group is moved to α-ketoglutarate to form glutamate, by aminotransferases such as ALT and AST, which need vitamin B6.
 - **Deamination**: glutamate releases **ammonia**, which is toxic, especially to the brain.
 - **Urea cycle** (liver): ammonia and CO₂ are combined into **urea**, using aspartate and **arginine** as intermediates; urea is excreted by the kidney.
 P: Animals differ in their nitrogen waste. Most fish excrete ammonia (**ammonotelic**); mammals excrete urea (**ureotelic**); birds and most reptiles excrete **uric acid** (**uricotelic**), which is insoluble and needs little water, suiting an egg-bound embryo and flight.
+D: vet-nitrogen-waste
+D: vet-urea-cycle-path
 X: A young Yorkshire Terrier is small, behaves strangely and seems blind or circles after meals. Why is a portosystemic shunt suspected?
 > In a portosystemic shunt an abnormal vessel carries portal blood from the gut past the liver into the systemic circulation.
 > Ammonia and other toxins absorbed from the gut, especially after a protein meal, are not removed by the liver's urea cycle.
@@ -209,6 +225,7 @@ H: Species diseases
 - **Dalmatians** almost all carry a homozygous mutation in the urate transporter gene **SLC2A9**, so they excrete uric acid rather than converting it to allantoin, and are prone to **urate stones**; a backcross programme has introduced the normal gene into some Dalmatian lines.
 - **Birds and reptiles** with dehydration or kidney disease cannot excrete uric acid; it precipitates in joints and on viscera as **gout**.
 - **Urea poisoning** in ruminants releases ammonia faster than the liver can handle it (see the rumen lesson).
+D: vet-nitrogen-species
 !: Thinking a high blood urea always means kidney disease. Urea also rises with a high-protein meal, gastrointestinal bleeding, dehydration and catabolism, and is low in liver failure because the urea cycle is impaired.
 EV: established | Hyperuricosuria in Dalmatians is caused by a mutation in SLC2A9, for which a DNA test is available, and the low-uric-acid backcross programme introduces the normal allele.
 EV: contested | How much dietary protein restriction should be used in dogs with liver disease is debated; current opinion favours adequate high-quality protein rather than severe restriction.
@@ -239,7 +256,9 @@ H: Using the volatile fatty acids
 - **Propionate** is almost entirely taken up by the liver and converted to **glucose**; it is the main glucose precursor, with amino acids, lactate and glycerol also contributing.
 - **Butyrate** is converted to β-hydroxybutyrate in the rumen wall and used as a fuel by many tissues.
 P: Very little glucose is absorbed from the ruminant gut, because microbes ferment most starch first, so blood glucose is lower than in monogastric animals and the liver makes glucose almost continuously. A dairy cow at peak lactation may need several kilograms of glucose a day, mostly for lactose, which draws water into milk and so sets milk volume.
+D: vet-vfa-fates
 H: Describing energy
+D: vet-energy-partition
 E: Gross energy (GE) − faecal energy = digestible energy (DE) :: energy lost in faeces is the largest loss on fibrous diets
 E: DE − urine and methane energy = metabolisable energy (ME) :: ME is the basis of the UK feeding system for ruminants, in MJ per kg of dry matter
 E: ME − heat increment = net energy (NE) :: energy actually available for maintenance and production
@@ -251,6 +270,7 @@ X: Illustrative ration check (numbers invented for practice, not a ration for an
 K: Ruminants absorb VFAs, not glucose: acetate fuels tissues and milk fat, propionate makes glucose in the liver, butyrate becomes BHB. Rations are balanced on metabolisable energy.
 H: The transition cow
 P: In the three weeks before and after calving, intake falls while demand for glucose, protein and calcium rises sharply. Every cow enters negative energy balance after calving; the question is how deep and how long. Cows that were overconditioned at calving eat less and mobilise more fat, so they are at higher risk of fatty liver, ketosis, displaced abomasum, retained fetal membranes, metritis and poor fertility. Herds monitor transition success with body condition scores, blood NEFA before calving and BHB after calving in a sample of cows, alongside disease records.
+D: vet-transition-risks
 !: Treating ketosis, displaced abomasum, milk fever and metritis as separate problems. They share causes in the transition period and often occur in the same cows; prevention addresses the whole transition, planned with the herd's vet and nutritionist.
 EV: established | Glucose supply in ruminants depends on hepatic gluconeogenesis, principally from propionate.
 EV: contested | How tightly body condition at calving should be controlled, and the relative importance of dry-period length, dietary energy density and grouping in preventing transition disease, is debated.
@@ -279,6 +299,7 @@ PRE: Proteins and enzymes
 H: Major minerals
 - **Calcium and phosphorus**: bone, muscle contraction, nerve function, blood clotting. A diet of meat alone (high phosphorus, low calcium) causes **nutritional secondary hyperparathyroidism** with weak, folding bones in puppies, kittens and reptiles; hypocalcaemia around calving causes milk fever (see School 2).
 - **Magnesium**: enzyme cofactor and nerve stability; there is no large store, so supply must be continuous. Lush, fast-growing spring grass, low in magnesium and high in potassium, causes **hypomagnesaemic tetany** ("grass staggers") in grazing cows and ewes: excitability, convulsions and sudden death.
+D: vet-major-minerals
 H: Trace elements
 - **Copper**: enzymes for pigment, connective tissue and myelin. Deficiency (often induced by molybdenum and sulfur in the diet) causes **swayback** (enzootic ataxia) in lambs, poor growth and faded fleece. **Sheep are very susceptible to copper toxicity**: they accumulate copper in the liver until a stress triggers its release and a haemolytic crisis with jaundice and haemoglobinuria. Never feed sheep cattle or pig feeds or minerals with added copper. Bedlington Terriers have an inherited copper storage hepatopathy.
 - **Selenium** (with vitamin E): antioxidant defence through glutathione peroxidase. Deficiency causes **nutritional myopathy** ("white muscle disease") in lambs and calves, with stiffness or sudden cardiac death, and **mulberry heart disease** in pigs.
@@ -286,8 +307,10 @@ H: Trace elements
 - **Iodine**: thyroid hormones; deficiency causes goitre and weak or stillborn lambs and kids.
 - **Iron**: haemoglobin. **Piglets** are born with small iron stores, sow's milk is low in iron, and indoor piglets grow fast, so they become anaemic within weeks unless given iron, routinely in the first days of life.
 - **Zinc**: skin and immune function; zinc-responsive dermatosis occurs in some dog breeds such as Siberian Huskies.
+D: vet-trace-elements
 H: Vitamins
 P: Fat-soluble vitamins are A, D, E and K; water-soluble vitamins are the B group and C. Requirements differ by species: cats need preformed **vitamin A** and niacin; **guinea pigs** (and primates) cannot make **vitamin C** and develop scurvy without it; ruminant microbes make B vitamins and vitamin K, so adult ruminants rarely need them in the diet. **Vitamin D** is made in skin exposed to UVB in most species, but cats and dogs make little and rely on their diet, and indoor reptiles need UVB lighting.
+D: vet-vitamin-species
 X: A group of weaned lambs on a cereal-based ration develop blindness, head pressing and recumbency. Why is thiamine deficiency suspected?
 > Thiamine (vitamin B1) is a coenzyme for the link reaction and the Krebs cycle; the brain depends on glucose oxidation and is damaged first.
 > Ruminant microbes normally make thiamine, but high-concentrate diets can favour bacteria producing **thiaminase**, and high sulfur intake causes similar lesions.
@@ -322,12 +345,14 @@ H: From DNA to protein
 P: **DNA** is a double helix of two antiparallel strands of nucleotides, each with a sugar, a phosphate and one of four bases: adenine pairs with thymine and guanine with cytosine. Replication is **semi-conservative**: each strand is a template for a new one. A **gene** is a stretch of DNA that codes for a functional product, usually a protein.
 - **Transcription**: RNA polymerase copies a gene into messenger RNA (mRNA) in the nucleus; **introns** are spliced out and **exons** joined.
 - **Translation**: ribosomes read the mRNA in three-base **codons**; transfer RNAs bring the matching amino acids. The genetic code is nearly universal, which is why a bacterium can make a protein from a mammalian gene.
+D: bio-translation
 H: Regulation and mutation
 P: Every cell has the same genome, but each expresses a different set of genes. Expression is controlled by **promoters** and **enhancers**, transcription factors and hormones (steroid hormones act on nuclear receptors that bind DNA), and by **epigenetic** marks such as DNA methylation, which can be stable through cell divisions. **X-inactivation** in female mammals silences one X chromosome in each cell.
 - **Point mutations**: a single base change; **missense** (one amino acid changed), **nonsense** (a premature stop codon) or **silent**.
 - **Insertions and deletions**: if not a multiple of three, they cause a **frameshift** that scrambles the protein downstream.
 - **Insertions of mobile elements**: in dogs, a SINE insertion in the **PMEL** gene produces the **merle** coat pattern, and an inserted copy of **FGF4** (a retrogene) causes chondrodystrophy.
 - **Copy number** and chromosomal changes (aneuploidy, translocations).
+D: vet-mutation-types
 X: Why does a single amino acid change in the ryanodine receptor cause porcine stress syndrome?
 > A point mutation (a missense change, Arg615Cys) alters one amino acid in the RYR1 calcium-release channel.
 > The change makes the channel open too readily, so calcium floods the cytoplasm under stress or halothane.
@@ -336,6 +361,7 @@ K: DNA is transcribed to mRNA and translated to protein; which genes are express
 H: The domestic genomes
 - Chromosome numbers (diploid): dog 78, chicken 78, horse 64, cattle 60, sheep 54, pig 38, cat 38.
 - The dog genome was published in 2005, followed by those of the horse, cow, pig, cat, sheep and chicken. Because breeds were formed from small founder groups, dogs have long stretches of shared DNA within breeds, which makes mapping single-gene diseases efficient.
+D: vet-chromosome-numbers
 !: Thinking "a gene for" a trait means one gene always causes it. Many traits involve many genes and the environment, and even single-gene variants may show incomplete penetrance or variable expression.
 EV: established | The merle pattern in dogs is caused by a SINE insertion in PMEL, and chondrodystrophy in many breeds by an FGF4 retrogene insertion.
 EV: hypothetical | Epigenetic changes induced by a dam's nutrition or stress in pregnancy may influence her offspring's later health and productivity; evidence in livestock is growing but mechanisms and sizes of effect are not established.
@@ -365,6 +391,7 @@ H: Mendel's laws
 P: Each animal carries two copies (**alleles**) of each autosomal gene, one from each parent. The **genotype** is the alleles present; the **phenotype** is the observed trait. A **dominant** allele shows its effect in a heterozygote; a **recessive** allele only when homozygous.
 - **Segregation**: the two alleles separate at meiosis, so each gamete carries one.
 - **Independent assortment**: alleles of genes on different chromosomes are inherited independently (genes close together on one chromosome are **linked** and tend to travel together).
+D: vet-monohybrid
 X: In cattle the polled (hornless) allele P is dominant to horned p. A heterozygous polled bull is mated to horned cows. What do you expect?
 > Bull Pp produces P and p gametes in equal numbers; cows pp produce only p.
 > Offspring: half Pp (polled) and half pp (horned).
@@ -375,6 +402,8 @@ H: Beyond simple dominance
 - **Codominance**: both alleles are expressed; the AB blood type in cats shows both antigens. Roan Shorthorn cattle, with red and white hairs intermixed, are often given as an example.
 - **Epistasis**: one gene masks another. In Labradors, the B locus gives black (B_) or chocolate (bb) pigment, but dogs homozygous ee at the E locus are yellow whatever their B genotype, giving a 9 black : 3 chocolate : 4 yellow ratio from a cross of two BbEe dogs.
 - **Lethal alleles**: the Manx tailless allele is dominant, but homozygous embryos die, so Manx × Manx matings give about two tailless to one tailed kitten among survivors. Merle × merle matings produce double merles, often deaf or blind.
+D: vet-labrador-epistasis
+D: vet-dominance-types
 E: Monohybrid cross Aa × Aa: genotypes 1 AA : 2 Aa : 1 aa; phenotypes 3 dominant : 1 recessive :: if A is completely dominant
 E: Dihybrid cross AaBb × AaBb: 9 : 3 : 3 : 1 :: unlinked genes, complete dominance; epistasis modifies it (9 : 3 : 4 in Labradors)
 K: A recessive disease appears only in animals with two copies; two healthy carriers have a one in four chance of each offspring being affected and a two in three chance that any healthy offspring is a carrier.
@@ -406,6 +435,7 @@ PRE: Mendelian inheritance in domestic animals
 H: Sex chromosomes
 P: In mammals females are **XX** and males **XY**; the **SRY** gene on the Y chromosome triggers testis development. In birds the system is reversed: males are **ZZ** and females **ZW**, so the hen is the sex that passes different sex chromosomes to her offspring.
 P: **X-linked recessive** traits appear mostly in males, who have only one X: an affected male inherits the allele from his carrier mother and passes it to all his daughters (who become carriers) but none of his sons. **Haemophilia A** (factor VIII) and **haemophilia B** (factor IX) in dogs are X-linked recessive.
+D: bio-xlinked-cross
 X: Why are almost all tortoiseshell and calico cats female?
 > The orange gene (O) lies on the X chromosome; one allele gives orange, the other non-orange (black or brown) pigment.
 > A female with one of each (X^O X^o) shows both colours, because one X is randomly inactivated in each cell early in development, giving patches.
@@ -415,8 +445,10 @@ H: Sex-limited and sex-influenced traits
 - **Sex-limited**: genes carried by both sexes but expressed in one, such as milk yield (bulls carry and pass on genes for milk) and cryptorchidism (expressed only in males).
 - **Sex-influenced**: the same genotype is expressed differently in the two sexes; in some sheep breeds the horned allele is dominant in rams and recessive in ewes.
 - **Autosexing** in poultry uses Z-linked genes such as barring or feathering rate, so day-old chicks can be sexed by appearance.
+D: vet-sex-traits
 H: Polygenic traits and heritability
 P: Growth rate, milk yield, fertility, temperament and hip conformation are **quantitative traits**, controlled by many genes of small effect plus environment, and vary continuously. Some diseases are **threshold traits**: an underlying continuous liability from many genes and environment, with disease appearing above a threshold (hip and elbow dysplasia).
+D: vet-heritability
 E: Phenotypic variance = genetic variance + environmental variance :: VP = VG + VE
 E: Heritability (narrow sense) h² = VA / VP :: the proportion of phenotypic variation due to additive genetic effects, which selection can act on
 P: Typical heritabilities: fertility traits are low (often under 0.1), growth and milk yield moderate (about 0.2–0.4), and carcass and conformation traits moderate to high. Hip dysplasia scores in dogs are moderately heritable, which is why selecting on parents' scores, and better still on estimated breeding values, makes progress.
@@ -451,12 +483,14 @@ H: Inherited disease by species
 - **Cats**: polycystic kidney disease in Persians and related breeds (autosomal dominant, PKD1), hypertrophic cardiomyopathy in Maine Coons and Ragdolls (MYBPC3 variants), osteochondrodysplasia in Scottish Folds (the gene for folded ears causes painful cartilage and bone disease).
 - **Horses**: hyperkalaemic periodic paralysis (HYPP) in Quarter Horses descended from the stallion Impressive (dominant), severe combined immunodeficiency (SCID) in Arabians (recessive), overo lethal white foal syndrome in Paints (recessive lethal), warmblood fragile foal syndrome.
 - **Cattle**: bovine leucocyte adhesion deficiency (BLAD) and complex vertebral malformation (CVM) in Holsteins, both recessive and spread by popular AI sires; now controlled by testing.
+D: vet-inherited-species
 H: Screening schemes in the UK
 - **BVA/KC Hip Dysplasia Scheme**: a radiograph of the hips is scored by a panel on nine features per hip, 0–53 per hip and 0–106 in total; lower is better. Breeders are advised to use dogs with scores well below the **breed median**.
 - **BVA/KC Elbow Dysplasia Scheme**: elbows are graded 0–3, and the dog's grade is its worse elbow; grade 0 dogs are preferred for breeding.
 - **BVA/KC/ISDS Eye Scheme**: clinical examination by an ophthalmology panellist for listed inherited eye diseases, including gonioscopy for glaucoma risk in some breeds.
 - **Chiari malformation/syringomyelia scheme** (MRI) and **BOAS Respiratory Function Grading Scheme** (an exercise test grading airway noise and effort) for brachycephalic breeds.
 - The Kennel Club publishes **estimated breeding values** (EBVs) for hips and elbows in several breeds, combining a dog's own results with its relatives', and DNA test results for single-gene diseases.
+D: vet-uk-schemes
 X: A breeder of Labradors asks how to use the hip scheme. What principles apply?
 > The hip score measures radiographic hip conformation; the trait is polygenic with moderate heritability.
 > Using dogs with scores well below the breed median, and preferably high-ranking EBVs, moves the breed's genetic merit in the right direction faster than using one's own dog's score alone.
@@ -464,6 +498,7 @@ X: A breeder of Labradors asks how to use the hip scheme. What principles apply?
 K: Single-gene diseases are controlled by DNA testing; polygenic ones by screening and EBVs. Many breed problems come from selection for appearance, so reducing them may mean changing breed standards and breeding goals.
 H: Conformation and welfare
 P: Some breed-defining features cause disease directly: very short muzzles cause BOAS, eye problems and dental crowding; folded ears in cats come from a cartilage defect; excessive skin folds cause skin infections; large heads in some breeds cause birth difficulty and caesarean sections. The Animal Welfare Act 2006 and the Animal Welfare (Licensing of Activities Involving Animals) (England) Regulations 2018 apply to breeders, and the veterinary profession, through the BVA, has campaigned to reduce extremes.
+D: vet-conformation-harm
 !: Assuming a health-tested parent means a healthy puppy. Screening reduces risk but does not remove it, especially for polygenic diseases, and tests cover only listed conditions.
 EV: established | Brachycephalic dogs are at increased risk of BOAS and several other disorders, and risk rises as the muzzle becomes shorter.
 EV: contested | How fast breed health schemes have reduced disease in practice is debated; voluntary participation is low in some breeds, and progress for hips in some breeds has been slow.
@@ -491,10 +526,12 @@ O: Evaluate the limitations of genetic tests, including penetrance, breed specif
 PRE: Mendelian inheritance in domestic animals
 H: How tests work
 P: DNA is extracted from a cheek swab, blood or hair roots and the relevant region is amplified by the **polymerase chain reaction** (PCR) or read on a genotyping array. A **direct mutation test** detects the disease-causing variant itself and is the most reliable. A **linked-marker test** detects a nearby variant usually inherited with the mutation; recombination can make it wrong. **Parentage** is verified with panels of microsatellites or single nucleotide polymorphisms (SNPs), used by breed registries and in cattle recording. **Genomic panels** of tens of thousands of SNPs estimate breeding values.
+D: vet-test-kinds
 H: Interpreting results
 - **Clear** (normal/normal): two normal copies; will not pass the variant on.
 - **Carrier** (normal/mutant) for a recessive disease: healthy, passes the variant to about half its offspring.
 - **Affected** or at risk (mutant/mutant): expected to develop the disease if penetrance is complete.
+D: vet-carrier-mating
 X: A breeder wants to use a carrier bitch for an autosomal recessive eye disease. How can affected puppies be avoided?
 > Mate the carrier only to a clear dog: offspring are half clear and half carriers, and none is affected.
 > Test the puppies, or at least those kept for breeding, so carriers can again be mated to clears.
@@ -505,8 +542,10 @@ H: Limitations
 - **Breed specificity**: a variant proven to cause disease in one breed may not in another, or the breed may have a different cause.
 - **Panels sold directly to owners** test many variants at once; results for breeds in which a variant has not been validated can mislead, and should be discussed with a vet.
 - Tests cover only known variants; a clear result for one test says nothing about other diseases.
+D: vet-test-limits
 H: Genomic selection
 P: In dairy cattle, genomic evaluations predict a young bull's or heifer's breeding value from SNP genotypes, using a reference population of animals with both genotypes and performance records. Accuracy is high enough to select young animals before they have offspring, roughly halving the generation interval and greatly speeding genetic progress. The same approach is used in beef cattle, sheep, pigs and poultry, and is being explored for dog health traits.
+D: vet-genomic-selection
 !: Treating every positive DNA result as a diagnosis. A genotype estimates risk; disease is diagnosed clinically, and the test's validation in that breed and its penetrance must be considered.
 EV: established | Genomic selection in dairy cattle has substantially increased the rate of genetic gain since its adoption in the late 2000s, chiefly by shortening the generation interval.
 EV: contested | The value of broad direct-to-consumer DNA panels for dogs and cats is debated, because many variants are reported in breeds where they have not been validated.
@@ -534,6 +573,7 @@ O: Evaluate how breeding practices such as popular sires and closed stud books a
 PRE: Mendelian inheritance in domestic animals
 H: Hardy–Weinberg
 P: In a large, randomly mating population with no selection, mutation or migration, allele frequencies stay constant and genotype frequencies follow a simple rule.
+D: bio-hardy-weinberg
 E: p + q = 1 :: p and q are the frequencies of the two alleles
 E: p² + 2pq + q² = 1 :: frequencies of the two homozygotes and the heterozygote
 X: Illustrative calculation: 1 in 400 puppies of a breed is affected by an autosomal recessive disease. How common are carriers?
@@ -547,6 +587,8 @@ P: **Effective population size** (Ne) is the size of an idealised population tha
 - **Popular-sire effect**: one male (a show champion or AI bull) siring very many offspring spreads his alleles, including hidden recessives, through a breed in a few generations.
 - **Closed stud books**: no new genes can enter a breed, so inbreeding rises steadily even without close matings.
 - The Kennel Club's **Mate Select** tool calculates the expected inbreeding coefficient of a proposed mating.
+D: vet-ne-erosion
+D: vet-inbreeding-f
 !: Thinking avoiding close relatives is enough. In a closed breed with a small Ne all animals become related, so inbreeding rises even with unrelated-looking pedigrees; limiting sire use and considering outcrossing are also needed.
 EV: established | Inbreeding increases homozygosity and is associated with reduced fertility, survival and litter size in domestic animals (inbreeding depression).
 EV: contested | Whether, and how, to open closed stud books or cross breeds to restore diversity is debated among breed societies, breeders and vets.
@@ -573,6 +615,7 @@ O: Describe estimated breeding values, selection indices, reproductive technolog
 O: Evaluate the welfare consequences of selection for production or appearance and the case for balanced breeding goals
 PRE: Population genetics and inbreeding
 H: Response to selection
+D: vet-breeders-equation
 E: R = h² × S :: the breeder's equation: response per generation R equals heritability times the selection differential S (how far selected parents are from the population mean)
 E: Genetic gain per year = (i × r × σA) / L :: selection intensity i, accuracy r, additive genetic standard deviation σA and generation interval L
 X: Illustrative calculation (invented numbers).
@@ -583,9 +626,11 @@ H: Tools
 - **Estimated breeding values** (EBVs) and, in dairy cattle, predicted transmitting abilities combine an animal's records with those of relatives; **selection indices** weight several traits by their economic or welfare value (in the UK the AHDB's **Profitable Lifetime Index** for dairy cattle includes fertility, health and longevity as well as yield).
 - **Artificial insemination** multiplies the use of the best males; **embryo transfer** and in vitro embryo production do the same for females; **sexed semen** shifts the sex ratio towards heifers in dairy herds.
 - **Crossbreeding** produces **heterosis** (hybrid vigour): crossbred offspring outperform the parental average, especially for low-heritability traits such as fertility and survival. Commercial pigs, poultry, beef cattle and lambs are mostly crossbreds.
+D: vet-breeding-tools
 K: Genetic gain depends on intensity, accuracy, genetic variation and generation interval; indices that include health, fertility and longevity prevent selection for one trait from harming others.
 H: Selection and welfare
 P: Narrow selection has produced impressive gains and serious welfare costs. Fast-growing broiler chickens reach slaughter weight in a few weeks but are prone to leg disorders and heart failure; very high-yielding dairy cows suffered declining fertility until fertility was added to indices; selection for appearance has produced brachycephalic dogs and cats with airway disease. Correcting these requires balanced goals: in livestock, broader indices and slower-growing breeds for some markets; in companion animals, breed standards that prioritise health and function.
+D: vet-selection-costs
 !: Assuming genetic progress is always progress. A trait improved in isolation can carry unfavourable correlated responses (yield against fertility, growth against leg health); the goal must be defined with welfare in mind.
 EV: established | Selection for high milk yield alone was associated with declining fertility in Holstein cattle, and including fertility in breeding indices has since helped reverse the decline.
 EV: contested | Whether slower-growing broiler breeds should replace conventional fast-growing ones, given welfare benefits against higher feed use and cost, is debated between welfare organisations and industry.
@@ -616,6 +661,7 @@ H: The first days
 - **Cleavage** divides the zygote into smaller cells, forming a **morula**, then a **blastocyst** with an outer **trophoblast** (which forms placental tissue) and an **inner cell mass** (which forms the embryo).
 - The blastocyst **hatches** from the zona pellucida (in cattle around days 9–11) and, in ungulates, elongates greatly before attaching; the equine embryo instead stays spherical inside a glycoprotein capsule and moves around the uterus until about day 16.
 - In the mare, only fertilised embryos pass through the oviduct into the uterus (around day 6), because the embryo itself secretes prostaglandin E2 to relax the oviduct; unfertilised ova stay behind.
+D: vet-early-embryo
 H: Germ layers and organs
 P: In **gastrulation** the inner cell mass forms three germ layers:
 - **Ectoderm**: epidermis, hair, hooves, the nervous system and the neural crest.
@@ -625,6 +671,9 @@ P: In **neurulation** the ectoderm over the notochord folds into the **neural tu
 - **Extraembryonic membranes**: the **amnion** encloses the embryo in fluid; the **chorion** forms the outer layer of the placenta; the **allantois** collects waste and fuses with the chorion to form the chorioallantoic placenta; the **yolk sac** is important early, especially in the horse, dog and cat.
 - **Heart**: a tube that loops and divides into four chambers, with fetal shunts (foramen ovale, ductus arteriosus) bypassing the lungs; failure of these steps causes congenital heart defects.
 - **Gonads**: indifferent at first; **SRY** on the Y chromosome turns them into testes, whose anti-Müllerian hormone makes the female ducts regress and whose testosterone builds the male tract. Testes later descend, guided by the **gubernaculum**.
+D: vet-sex-determination
+D: vet-extraembryonic
+D: bio-germ-layers
 X: Why does a calf infected with bovine viral diarrhoea virus at a particular stage of pregnancy become persistently infected for life?
 > Before the fetal immune system matures (roughly before days 110–125 of gestation), the fetus cannot recognise the virus as foreign.
 > Infection then induces immune tolerance: the calf is born carrying and shedding virus for life without producing antibody against it.
@@ -661,9 +710,12 @@ H: Causes
 - **Toxic and drug**: certain plants (in North America *Veratrum californicum* causes cyclopia in lambs whose ewes eat it early in pregnancy); drugs such as griseofulvin in pregnant queens.
 - **Nutritional**: iodine deficiency (goitre), copper deficiency (swayback), vitamin A deficiency.
 - **Physical**: high body temperature in early pregnancy and uterine crowding.
+D: vet-teratogen-causes
 H: Common defects
 P: In practice the most common are **cleft palate** (milk from the nose of a suckling puppy or kitten), **umbilical and inguinal hernias**, **cryptorchidism**, **atresia ani** (no anal opening) in calves and piglets, **congenital heart defects** (patent ductus arteriosus, pulmonic and subaortic stenosis in dogs, ventricular septal defects in calves and foals), **portosystemic shunts**, **hydrocephalus** in toy breeds and **angular limb deformities** in foals.
+D: vet-common-defects
 H: The freemartin
+D: vet-freemartin
 X: A heifer born twin to a bull calf fails to come into season. Why?
 > In cattle, the placentas of twins usually fuse and their blood vessels connect (anastomose) early in pregnancy.
 > Hormones (anti-Müllerian hormone and testosterone) and cells from the male twin reach the female, suppressing the development of her ovaries and female tract; she is also a blood chimera with both XX and XY cells.
@@ -671,6 +723,7 @@ X: A heifer born twin to a bull calf fails to come into season. Why?
 K: Freemartinism follows placental vascular fusion between twin calves: male hormones and cells reach the female, who is usually infertile and is a blood chimera.
 H: Investigating an outbreak
 P: When several newborns in a herd or flock have similar defects, the vet considers timing (which stage of pregnancy coincided with exposure), the species and defects (arthrogryposis and hydranencephaly suggest a viral teratogen such as Schmallenberg), new animals, feeds or plants, drugs given, and pedigrees (a common sire suggests a genetic cause). Samples from affected newborns and dams, and serology, help confirm the cause. Schmallenberg virus emerged in Europe in 2011, spread by biting midges, and caused outbreaks of deformed lambs and calves in the UK from 2012; bluetongue is notifiable in the UK.
+D: vet-outbreak-clues
 !: Assuming defects in many lambs mean a genetic problem. A cluster of similar defects in one lambing season, especially across different sires, more often points to an infectious or toxic cause acting at a shared stage of pregnancy.
 EV: established | Schmallenberg virus, an orthobunyavirus transmitted by Culicoides midges, causes arthrogryposis and brain malformations when ruminant fetuses are infected in early to mid-pregnancy.
 EV: contested | How often the causes of sporadic congenital defects in individual animals can be identified is limited; many remain unexplained, and the relative contributions of genes and environment are uncertain.

@@ -1,0 +1,105 @@
+{
+ "id": "vet-uk-schemes",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Inherited diseases and breed health schemes",
+ "title": "UK breed health schemes",
+ "caption": "Use breeding dogs with hip scores well below the breed median.",
+ "alt": "Five schemes. Hip: nine features per hip, 0–53 a hip, 0–106 total; lower is better. Elbow: graded 0–3, the worse elbow counts. Eye scheme: panellist examination, gonioscopy. CM/SM: MRI. BOAS: exercise test grading. EBVs combine relatives' results.",
+ "description": [
+  "Hip 0–106.",
+  "Elbow 0–3.",
+  "Eye.",
+  "CM/SM MRI.",
+  "BOAS grade."
+ ],
+ "terms": [
+  "Hip Dysplasia Scheme",
+  "0–106",
+  "breed median",
+  "Elbow Dysplasia Scheme",
+  "Eye Scheme",
+  "BOAS Respiratory Function Grading"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Hip scheme",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "0–53 per hip, 0–106 total; lower better",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Elbow scheme",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "0–3; worse elbow counts",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Eye scheme",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Panellist exam; gonioscopy",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "CM/SM scheme",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "MRI",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "BOAS grading",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Exercise test",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "EBVs",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Own + relatives' results",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

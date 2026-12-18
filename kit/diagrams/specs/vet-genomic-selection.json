@@ -1,0 +1,36 @@
+{
+ "id": "vet-genomic-selection",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Genetic testing in animals",
+ "title": "Genomic selection in dairy cattle",
+ "caption": "Roughly halving the generation interval greatly speeds progress.",
+ "alt": "A chain: a reference population with genotypes and performance records; a young bull or heifer is SNP-genotyped; its breeding value is predicted; it is selected before it has offspring.",
+ "description": [
+  "Reference population.",
+  "Genotype the young animal.",
+  "Predict value.",
+  "Select early."
+ ],
+ "terms": [
+  "reference population",
+  "SNP genotypes",
+  "generation interval"
+ ],
+ "kind": "chain",
+ "end": "select before offspring: generation interval halved",
+ "steps": [
+  {
+   "label": "Reference population",
+   "note": "genotypes + records"
+  },
+  {
+   "label": "Genotype young animal",
+   "note": "SNPs"
+  },
+  {
+   "label": "Predict breeding value"
+  }
+ ]
+}

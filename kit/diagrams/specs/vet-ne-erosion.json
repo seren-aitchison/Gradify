@@ -1,0 +1,48 @@
+{
+ "id": "vet-ne-erosion",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Population genetics and inbreeding",
+ "title": "What shrinks effective population size",
+ "caption": "Many pedigree breeds have an Ne below 100 despite tens of thousands of dogs.",
+ "alt": "Two drivers and one tool. Popular-sire effect: one male's alleles spread through a breed. Closed stud books: no new genes enter. Mate Select calculates the inbreeding coefficient of a proposed mating.",
+ "description": [
+  "Popular sire.",
+  "Closed stud book.",
+  "Mate Select."
+ ],
+ "terms": [
+  "Popular-sire effect",
+  "Closed stud books",
+  "Mate Select",
+  "Effective population size"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Popular-sire effect",
+   "note": "hidden recessives spread",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Closed stud book",
+   "note": "inbreeding rises steadily",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Mate Select",
+   "note": "checks F of a mating",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

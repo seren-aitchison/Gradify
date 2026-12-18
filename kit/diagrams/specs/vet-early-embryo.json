@@ -1,0 +1,44 @@
+{
+ "id": "vet-early-embryo",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Embryology and organogenesis",
+ "title": "The first days",
+ "caption": "In the mare only fertilised embryos enter the uterus, around day 6.",
+ "alt": "A chain: fertilisation in the uterine tube; cleavage to a morula; blastocyst with trophoblast and inner cell mass; hatching from the zona pellucida (cattle days 9–11); elongation in ungulates, or a spherical capsule that moves around the uterus in the horse until about day 16.",
+ "description": [
+  "Fertilisation.",
+  "Morula.",
+  "Blastocyst.",
+  "Hatching.",
+  "Elongation."
+ ],
+ "terms": [
+  "Fertilisation",
+  "morula",
+  "blastocyst",
+  "trophoblast",
+  "inner cell mass",
+  "zona pellucida"
+ ],
+ "kind": "chain",
+ "end": "elongation (ungulates) or capsule (horse)",
+ "steps": [
+  {
+   "label": "Fertilisation",
+   "note": "uterine tube"
+  },
+  {
+   "label": "Morula"
+  },
+  {
+   "label": "Blastocyst",
+   "note": "trophoblast + inner cell mass"
+  },
+  {
+   "label": "Hatching",
+   "note": "cattle days 9–11"
+  }
+ ]
+}

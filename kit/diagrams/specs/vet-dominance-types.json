@@ -1,0 +1,79 @@
+{
+ "id": "vet-dominance-types",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Mendelian inheritance in domestic animals",
+ "title": "Beyond simple dominance",
+ "caption": "Merle × merle matings produce double merles, often deaf or blind.",
+ "alt": "Four patterns. Incomplete dominance: cream dilution in horses (palomino with one copy, cremello with two). Codominance: AB cats show both antigens. Epistasis: the E locus in Labradors. Lethal alleles: Manx, homozygotes die, two tailless to one tailed.",
+ "description": [
+  "Incomplete: cream.",
+  "Codominance: AB cat.",
+  "Epistasis: E locus.",
+  "Lethal: Manx."
+ ],
+ "terms": [
+  "Incomplete dominance",
+  "palomino",
+  "Codominance",
+  "Epistasis",
+  "Manx"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Incomplete dominance",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cream: palomino ×1, cremello ×2",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Codominance",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "AB cat; roan Shorthorn",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Epistasis",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "ee Labrador is yellow",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Lethal allele",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Manx: 2 tailless : 1 tailed",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

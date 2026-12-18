@@ -1,0 +1,49 @@
+{
+ "id": "vet-conformation-harm",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Inherited diseases and breed health schemes",
+ "title": "When the breed standard causes disease",
+ "caption": "The Animal Welfare Act 2006 applies to breeders.",
+ "alt": "Breed-defining features in the centre with four harms: short muzzles cause BOAS, eye problems and dental crowding; folded ears come from a cartilage defect; skin folds cause infections; large heads cause birth difficulty and caesareans.",
+ "description": [
+  "Short muzzle.",
+  "Folded ears.",
+  "Skin folds.",
+  "Large heads."
+ ],
+ "terms": [
+  "short muzzles",
+  "folded ears",
+  "skin folds",
+  "caesarean"
+ ],
+ "count": 5,
+ "inward": false,
+ "centre": {
+  "label": "Extreme conformation"
+ },
+ "arms": [
+  {
+   "label": "Short muzzle",
+   "note": "BOAS, eyes, teeth",
+   "dir": 45
+  },
+  {
+   "label": "Folded ears",
+   "note": "cartilage defect",
+   "dir": 135
+  },
+  {
+   "label": "Skin folds",
+   "note": "infection",
+   "dir": 225
+  },
+  {
+   "label": "Large head",
+   "note": "caesarean",
+   "dir": 315
+  }
+ ]
+}

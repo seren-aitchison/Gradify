@@ -1,0 +1,42 @@
+{
+ "id": "vet-pcd",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "The animal cell and its organelles",
+ "title": "Primary ciliary dyskinesia",
+ "caption": "Sperm tails share the structure of cilia.",
+ "alt": "Primary ciliary dyskinesia, an inherited defect of cilia in several dog breeds, in the centre with three effects: recurrent respiratory infection (mucus not cleared); infertility; situs inversus.",
+ "description": [
+  "Respiratory infection.",
+  "Infertility.",
+  "Situs inversus."
+ ],
+ "terms": [
+  "Primary ciliary dyskinesia",
+  "recurrent respiratory infection",
+  "infertility",
+  "situs inversus"
+ ],
+ "count": 4,
+ "inward": false,
+ "centre": {
+  "label": "Ciliary dyskinesia"
+ },
+ "arms": [
+  {
+   "label": "Respiratory infection",
+   "note": "mucus not cleared",
+   "dir": 90
+  },
+  {
+   "label": "Infertility",
+   "note": "sperm tails",
+   "dir": 210
+  },
+  {
+   "label": "Situs inversus",
+   "dir": 330
+  }
+ ]
+}

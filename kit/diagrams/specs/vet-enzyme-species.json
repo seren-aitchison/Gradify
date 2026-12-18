@@ -1,0 +1,93 @@
+{
+ "id": "vet-enzyme-species",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Proteins and enzymes",
+ "title": "Which enzyme, which tissue, which species",
+ "caption": "Tissue distribution differs between species: ALT is of little use in horses and cattle.",
+ "alt": "Five enzymes. ALT: liver-specific in dogs and cats. SDH or GLDH: liver in large animals. AST: liver or muscle, read with CK, which is muscle-specific. ALP: cholestasis, bone growth, and a steroid-induced isoenzyme in dogs. GGT: cholestasis, useful in horses and ruminants; high in calves that have suckled colostrum.",
+ "description": [
+  "ALT: dog, cat liver.",
+  "SDH, GLDH: large animals.",
+  "AST with CK.",
+  "ALP: steroids in dogs.",
+  "GGT: colostrum."
+ ],
+ "terms": [
+  "ALT",
+  "SDH",
+  "GLDH",
+  "CK",
+  "ALP",
+  "GGT"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "ALT",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Liver in dogs and cats only",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "SDH, GLDH",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Liver in horses, cattle",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "AST + CK",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "AST liver or muscle; CK muscle only",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "ALP",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Cholestasis, bone; steroid isoenzyme (dog)",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "GGT",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Cholestasis; high after colostrum",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

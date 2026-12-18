@@ -1,0 +1,106 @@
+{
+ "id": "vet-heritability",
+ "renderer": "graph",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Sex-linked and polygenic traits",
+ "title": "Typical heritabilities",
+ "caption": "Selection works fastest on highly heritable traits.",
+ "alt": "Narrow-sense heritability on a 0–1 scale: fertility traits low, often under 0.1; growth and milk yield moderate, about 0.2–0.4; carcass and conformation moderate to high (shown schematically as 0.3–0.6).",
+ "description": [
+  "Fertility < 0.1.",
+  "Growth, milk 0.2–0.4.",
+  "Carcass moderate–high."
+ ],
+ "terms": [
+  "h² = VA / VP",
+  "under 0.1",
+  "0.2–0.4",
+  "moderate to high"
+ ],
+ "range": {
+  "x": [
+   0,
+   1
+  ],
+  "y": [
+   0,
+   4
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   0.1,
+   0.2,
+   0.4,
+   0.6,
+   1
+  ],
+  []
+ ],
+ "grid": false,
+ "height": 220,
+ "axisLabels": [
+  "heritability h²",
+  ""
+ ],
+ "xLabelBelow": true,
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "3",
+   "domain": [
+    0,
+    0.1
+   ],
+   "colour": "a2",
+   "width": 8,
+   "label": "fertility",
+   "labelAt": [
+    0.22,
+    3
+   ]
+  },
+  {
+   "expr": "2",
+   "domain": [
+    0.2,
+    0.4
+   ],
+   "colour": "a1",
+   "width": 8,
+   "label": "growth, milk yield",
+   "labelAt": [
+    0.58,
+    2
+   ]
+  },
+  {
+   "expr": "1",
+   "domain": [
+    0.3,
+    0.6
+   ],
+   "colour": "a4",
+   "width": 8,
+   "label": "carcass, conformation",
+   "labelAt": [
+    0.84,
+    1.35
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "2",
+   "x": 0.3,
+   "between": [
+    1.9,
+    2.1
+   ],
+   "name": "growth bar"
+  }
+ ]
+}

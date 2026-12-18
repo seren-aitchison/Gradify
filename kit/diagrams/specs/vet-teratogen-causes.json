@@ -1,0 +1,57 @@
+{
+ "id": "vet-teratogen-causes",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Congenital abnormalities",
+ "title": "Five causes of congenital defects",
+ "caption": "Arthrogryposis and hydranencephaly suggest Schmallenberg.",
+ "alt": "Congenital defect in the centre with five causes: genetic (complex vertebral malformation); infectious (BVD, Schmallenberg, bluetongue, panleucopenia); toxic and drug (Veratrum, griseofulvin); nutritional (iodine, copper, vitamin A); physical (high temperature, crowding).",
+ "description": [
+  "Genetic.",
+  "Infectious.",
+  "Toxic, drug.",
+  "Nutritional.",
+  "Physical."
+ ],
+ "terms": [
+  "Genetic",
+  "Infectious",
+  "Toxic and drug",
+  "Nutritional",
+  "Physical",
+  "Schmallenberg"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Congenital defect"
+ },
+ "arms": [
+  {
+   "label": "Genetic",
+   "note": "CVM",
+   "dir": 0
+  },
+  {
+   "label": "Infectious",
+   "note": "BVD, Schmallenberg",
+   "dir": 72
+  },
+  {
+   "label": "Toxic, drug",
+   "note": "griseofulvin",
+   "dir": 144
+  },
+  {
+   "label": "Nutritional",
+   "note": "iodine, copper",
+   "dir": 216
+  },
+  {
+   "label": "Physical",
+   "note": "heat, crowding",
+   "dir": 288
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "vet-breeding-tools",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u03",
+ "lesson": "Animal breeding and selection",
+ "title": "Tools for faster genetic gain",
+ "caption": "Heterosis is strongest for low-heritability traits such as fertility.",
+ "alt": "Five tools. EBVs and selection indices (the Profitable Lifetime Index weighs fertility, health, longevity). Artificial insemination multiplies the best males. Embryo transfer multiplies females. Sexed semen gives more heifers. Crossbreeding gives heterosis.",
+ "description": [
+  "EBVs, indices.",
+  "AI.",
+  "Embryo transfer.",
+  "Sexed semen.",
+  "Crossbreeding."
+ ],
+ "terms": [
+  "Estimated breeding values",
+  "Profitable Lifetime Index",
+  "Artificial insemination",
+  "embryo transfer",
+  "sexed semen",
+  "heterosis"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "EBVs, indices",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "PLI: fertility, health, longevity",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Artificial insemination",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "More use of best males",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Embryo transfer",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "More use of best females",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sexed semen",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "More heifers",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Crossbreeding",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Heterosis: fertility, survival",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}
