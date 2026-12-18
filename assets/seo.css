@@ -1089,3 +1089,27 @@ main.seo .topic-exam .ex-from { font-size: 13px; color: rgba(var(--ink-rgb), .7)
 :root:not(#gl) main.seo .quiz-live .opt.wrong::before { color: #fff; border-color: transparent; background: linear-gradient(150deg, #ff7a8a, #e5484d); }
 :root[data-theme="dark"]:not(#gl) main.seo .quiz-live .opt::before { color: color-mix(in srgb, var(--sk, #8b87ff) 40%, #fff); }
 :root[data-theme="dark"]:not(#gl) main.seo .quiz-live .opt:is(.right, .wrong)::before { color: #fff; }
+/* the topic cover, quieter (as the lesson covers): indigo with a soft violet lift and a faint coral corner */
+:root:not(#gl) main.seo:has(#glance) .answer { padding-right: 24px;
+  background: radial-gradient(48% 90% at 100% 100%, rgba(255, 77, 109, .28), transparent 72%), radial-gradient(40% 70% at 100% 0%, rgba(240, 85, 221, .22), transparent 72%), linear-gradient(100deg, #241a8c 0%, #2a1f9e 55%, #3a2bb8 100%); }
+@media (max-width: 640px) { :root:not(#gl) main.seo:has(#glance) .answer { padding: 18px;
+  background: radial-gradient(70% 40% at 100% 100%, rgba(255, 77, 109, .28), transparent 75%), linear-gradient(180deg, #241a8c 0%, #2a1f9e 60%, #3a2bb8 100%); } }
+
+/* ---------- Glossary and guides in the finish: the A to Z as a grid of white cards, each with its first letter in a
+   gradient tile from the Gradify range and an arrow tile, the whole card one link; the related lists' chevrons
+   become small gradient arrow tiles ---------- */
+:root:not(#gl) main.seo dl.az { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 10px; margin: 22px 0; }
+:root:not(#gl) main.seo dl.az > div { --c: var(--ga-indigo, #4641ff); position: relative; display: grid; grid-template-columns: 38px 1fr 28px; gap: 4px 12px; align-items: start; padding: 14px; border-radius: 12px; background: var(--tile, #fff); border: 1px solid color-mix(in srgb, var(--c) 24%, var(--tile-edge, #e3e3ee)); box-shadow: 0 1px 2px rgba(20, 20, 43, .04); transition: border-color .15s, box-shadow .15s; }
+:root:not(#gl) main.seo dl.az > div:nth-child(6n+2) { --c: var(--ga-coral, #ff4d6d); } :root:not(#gl) main.seo dl.az > div:nth-child(6n+3) { --c: var(--ga-teal, #14c4a0); }
+:root:not(#gl) main.seo dl.az > div:nth-child(6n+4) { --c: var(--ga-orange, #ff6a1a); } :root:not(#gl) main.seo dl.az > div:nth-child(6n+5) { --c: var(--ga-violet, #8b5cf6); }
+:root:not(#gl) main.seo dl.az > div:nth-child(6n+6) { --c: var(--ga-sky, #2fa8ff); }
+:root:not(#gl) main.seo dl.az > div:hover { border-color: var(--c); box-shadow: 0 0 0 3px color-mix(in srgb, var(--c) 12%, transparent); }
+:root:not(#gl) main.seo dl.az > div::before { content: attr(data-l); grid-row: 1 / 3; width: 38px; height: 38px; border-radius: 10px; background: var(--c); background: radial-gradient(80% 80% at 85% 10%, var(--ga-pink, #f055dd), transparent 70%), linear-gradient(150deg, oklch(from var(--c) calc(l + .08) c h), var(--c)); box-shadow: inset 0 1px 0 rgba(255, 250, 246, .45), 0 6px 14px -8px var(--c); }
+:root:not(#gl) main.seo dl.az > div::after { content: ""; grid-column: 3; grid-row: 1; width: 26px; height: 26px; border-radius: 8px; background: var(--c) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / 14px no-repeat; }
+:root:not(#gl) main.seo dl.az dt { grid-column: 2; margin: 0; font-weight: 700; }
+:root:not(#gl) main.seo dl.az dt a { color: var(--ink, var(--fg)); text-decoration: none; }
+:root:not(#gl) main.seo dl.az dt a::before { content: ""; position: absolute; inset: 0; border-radius: 12px; }
+:root:not(#gl) main.seo dl.az dd { grid-column: 2 / 4; margin: 0; font-size: 14px; line-height: 1.5; color: var(--sub, var(--mute)); }
+:root:not(#gl) main.seo .related li::after { content: ""; right: 0; width: 26px; height: 26px; border-radius: 8px; font-size: 0; background: var(--sk, var(--accent, #4641ff)); background: var(--sk, var(--accent, #4641ff)) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / 14px no-repeat; }
+:root:not(#gl) main.seo .related li { padding-right: 40px; }
+:root:not(#gl) main.seo dl.az > div::before { display: grid; place-items: center; color: #fff; font: 750 16px var(--sans); text-shadow: 0 1px 4px rgba(0, 0, 0, .2); }

@@ -4320,3 +4320,25 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
       linear-gradient(in oklch 180deg, var(--ci) 0%, var(--ci) 66%, var(--hx-sb-base, #4641ff) 90%, var(--hx-sb-warm, #ff6a1a) 100%); }
   :root:not(#gl) .ls-cover > :is(.ls-title, .ls-lead), :root:not(#gl) .ls-body .ls-cover .ls-kicker { max-width: 100%; }
 }
+/* the cover, quieter: the ink with a soft lift towards the site colour on the right and a faint warm glow in the
+   corner, rather than the full sherbet run. A sheen and a light top edge keep it reading as a cover. */
+:root:not(#gl) .ls-cover { background: var(--ci);
+  background: radial-gradient(48% 90% at 100% 100%, color-mix(in oklch, var(--hx-sb-warm, #ff6a1a) 30%, transparent), transparent 72%),
+    radial-gradient(40% 70% at 100% 0%, color-mix(in oklch, var(--hx-sb-base, #4641ff) 28%, transparent), transparent 72%),
+    linear-gradient(in oklch 100deg, var(--ci) 0%, var(--ci) 55%, color-mix(in oklch, var(--ci) 78%, var(--hx-sb-base, #4641ff)) 100%); }
+@media (max-width: 640px) {
+  :root:not(#gl) .ls-cover { padding-bottom: 26px;
+    background: radial-gradient(70% 40% at 100% 100%, color-mix(in oklch, var(--hx-sb-warm, #ff6a1a) 30%, transparent), transparent 75%),
+      linear-gradient(in oklch 180deg, var(--ci) 0%, var(--ci) 60%, color-mix(in oklch, var(--ci) 80%, var(--hx-sb-base, #4641ff)) 100%); }
+}
+:root:not(#gl) .ls-cover > :is(.ls-title, .ls-lead) { max-width: 62ch; }
+:root:not(#gl) .ls-body .ls-cover .ls-kicker { max-width: 100%; }
+/* the quiet cover's lift kept low enough that a light brand colour (JuniorGradify's lime) never lightens the words */
+:root:not(#gl) .ls-cover { background: var(--ci);
+  background: radial-gradient(48% 90% at 100% 100%, color-mix(in oklch, var(--hx-sb-warm, #ff6a1a) 24%, transparent), transparent 72%),
+    radial-gradient(36% 60% at 100% 0%, color-mix(in oklch, var(--hx-sb-base, #4641ff) 16%, transparent), transparent 72%),
+    linear-gradient(in oklch 100deg, var(--ci) 0%, var(--ci) 60%, color-mix(in oklch, var(--ci) 90%, var(--hx-sb-base, #4641ff)) 100%); }
+:root:not(#gl) .ls-cover { background: var(--ci);
+  background: radial-gradient(48% 90% at 100% 100%, color-mix(in oklch, var(--hx-sb-warm, #ff6a1a) 22%, transparent), transparent 72%),
+    linear-gradient(in oklch 100deg, var(--ci) 0%, var(--ci) 66%, color-mix(in oklch, var(--ci) 92%, var(--hx-sb-base, #4641ff)) 100%); }
+:root:not(#gl) .ls-cover { --ci: color-mix(in oklch, var(--hx-sb-ink, #2a1f9e) 70%, #0a0618); }

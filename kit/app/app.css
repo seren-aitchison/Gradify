@@ -2945,3 +2945,23 @@ html.onb .app-body main#view, html.onb body.app-body main#view { background: non
 :root:not(#gl) .study-session .sure-skip kbd { border-radius: 7px; }
 /* the deck's numbers: white sheets, fine edge, the figure in the accent */
 :root:not(#gl) .app-body .deck-stats > *, :root:not(#gl) .app-body .dk-stats > * { background: var(--gl-sheet, #fff) !important; border: 1px solid color-mix(in srgb, var(--fg) 10%, transparent) !important; box-shadow: 0 1px 2px rgba(20, 20, 43, .04) !important; }
+
+/* ---------- Today and Smart Plan in the finish ---------- */
+/* Today: empty slots take no gap, so the question card and the welcome sit at the column's rhythm */
+:root:not(#gl) section.today > div:empty { display: none; }
+:root:not(#gl) section.today .ctx-q { margin: 0; }
+/* "Or start with": white chips with a fine edge in their colour and a gradient dot, as the course finder's Or browse */
+:root:not(#gl) .quick-jobs a { --bc: var(--ga-indigo, #4641ff); background: var(--gl-sheet, #fff); border: 1px solid color-mix(in srgb, var(--bc) 32%, transparent); box-shadow: 0 1px 2px rgba(20, 20, 43, .04); font-weight: 600; }
+:root:not(#gl) .quick-jobs a:nth-of-type(4n+2) { --bc: var(--ga-teal, #14c4a0); } :root:not(#gl) .quick-jobs a:nth-of-type(4n+3) { --bc: var(--ga-orange, #ff6a1a); } :root:not(#gl) .quick-jobs a:nth-of-type(4n+4) { --bc: var(--ga-coral, #ff4d6d); }
+:root:not(#gl) .quick-jobs a svg { color: var(--bc); }
+:root:not(#gl) .quick-jobs a:hover { border-color: var(--bc); background: color-mix(in srgb, var(--bc) 6%, var(--gl-sheet, #fff)); }
+/* the week: white day sheets with a fine edge; today in the accent, with a lit top edge and its own label */
+:root:not(#gl) .pc-day { background: var(--gl-sheet, #fff); border: 1px solid color-mix(in srgb, var(--fg) 9%, transparent); box-shadow: 0 1px 2px rgba(20, 20, 43, .04); }
+:root:not(#gl) .pc-day.today { border-color: color-mix(in srgb, var(--g-accent, #4641ff) 45%, transparent); background: color-mix(in srgb, var(--g-accent, #4641ff) 4%, var(--gl-sheet, #fff)); box-shadow: inset 0 3px 0 var(--g-accent, #4641ff), 0 10px 24px -18px var(--g-accent, #4641ff); }
+:root:not(#gl) .pc-day.today .pc-dname b { color: var(--g-accent, #4641ff); }
+:root:not(#gl) .pc-day.today .pc-dname b::after { content: "Today"; display: block; width: fit-content; margin: 3px 0 1px; padding: 1px 7px; border-radius: 6px; font-size: 11px; font-weight: 700; color: #fff; background: var(--g-accent, #4641ff); background: linear-gradient(150deg, oklch(from var(--g-accent, #4641ff) calc(l + .1) c h), var(--g-accent, #4641ff)); }
+:root:not(#gl) .pc-day .pc-empty { border-radius: 10px; border-color: color-mix(in srgb, var(--fg) 14%, transparent); background: transparent; }
+:root:not(#gl) .pc-day .pc-empty:hover { border-color: var(--g-accent, #4641ff); color: var(--g-accent, #4641ff); background: color-mix(in srgb, var(--g-accent, #4641ff) 5%, transparent); }
+:root[data-theme="dark"]:not(#gl) .pc-day.today .pc-dname b { color: color-mix(in srgb, var(--g-accent, #8b87ff) 55%, #fff); }
+/* the primary start card's description stays readable on its indigo in both themes */
+:root:not(#gl) .start-card.primary > span:nth-child(3) { color: rgba(255, 250, 246, .96); }
