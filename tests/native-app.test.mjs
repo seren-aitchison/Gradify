@@ -46,6 +46,10 @@ test("the iPhone project: Sign in with Apple is wired end to end, and Stripe nev
   assert.match(f("ios/App/App/PrivacyInfo.xcprivacy"), /NSPrivacyTracking<\/key>\s*<false\/>/);
   assert.match(f("kit/native/bridge.js"), /plug\("SignInWithApple"\)/); assert.match(f("kit/data/store.js"), /signInWithIdToken\(\{ provider: "apple"/);
   assert.match(f("kit/styles/components.css"), /html\[data-native\] \[data-buy\]/);
+  // links back into the app, and the two things the web view can't do: Google sign-in and file downloads
+  assert.match(f("ios/App/App/App.entitlements"), /applinks:getgradify\.com/); assert.match(f(".github/workflows/native.yml"), /@capacitor\/app@/);
+  assert.match(f("kit/core/site.js"), /markNative\(\)/); assert.match(f("kit/data/store.js"), /authBack = \(\) => publicOrigin\(\)/); assert.ok(!/emailRedirectTo: location\.origin/.test(f("kit/data/store.js")));
+  assert.equal((f("kit/app/main.js").match(/id="(save-)?google" data-web-only/g) || []).length, 2);
 });
 
 test("in the phone app, checkout and the billing portal refuse instead of opening Stripe", async () => {

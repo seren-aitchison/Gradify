@@ -548,7 +548,7 @@ const pickBtn = (s) => `<button type="button" class="site-pick ${profile.site ==
 function savePanel(title, line) {
   return `<article class="panel glass save-panel" id="save-panel"><div><h3>${title}</h3><p class="sub">${line}</p></div>
     <form id="save-signin" class="signin"><label class="sr-only" for="save-email">Email</label><input id="save-email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg btn-sm" type="submit"><span>Email me a link</span></button></form>
-    <button type="button" class="btn btn-light lg btn-sm" id="save-google"><span>Continue with Google</span></button>
+    <button type="button" class="btn btn-light lg btn-sm" id="save-google" data-web-only><span>Continue with Google</span></button>
     <button type="button" class="btn btn-light lg btn-sm" id="save-apple" data-native-only><span>Continue with Apple</span></button>
     ${passwordFormHtml("save", { esc })}
     <p class="sub save-fine">Free. No card. Everything on this device moves into your account.</p></article>`;
@@ -2394,7 +2394,7 @@ async function renderAccount() {
         <form id="newpw" class="signin pw-form" novalidate><label for="newpw-pass">Set or change your password</label><span class="pw-wrap"><input id="newpw-pass" type="password" minlength="8" autocomplete="new-password" aria-describedby="newpw-hint"><button type="button" class="btn btn-ghost btn-sm" id="newpw-show" aria-controls="newpw-pass" aria-pressed="false">Show password</button></span><p class="sub" id="newpw-hint">At least 8 characters. This is also where you land after a password reset email.</p><p class="pw-err" role="alert"></p><button class="btn btn-primary lg btn-sm" type="submit"><span>Save password</span></button></form>`
         : cloudConfigured() ? `<h3>Save your progress to a Gradify account</h3><p class="sub">Sign in to keep your notes on every device and to use Gradify AI. Anything on this device moves across.</p>
           <form id="signin" class="signin"><label class="sr-only" for="email">Email</label><input id="email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg btn-sm" type="submit"><span>Email me a sign-in link</span></button></form>
-          <button type="button" class="btn btn-ghost lg btn-sm" id="google"><span>Continue with Google</span></button>
+          <button type="button" class="btn btn-ghost lg btn-sm" id="google" data-web-only><span>Continue with Google</span></button>
           <button type="button" class="btn btn-ghost lg btn-sm" id="apple" data-native-only><span>Continue with Apple</span></button>
           ${passwordFormHtml("acct", { esc })}`
         : `<h3>Saved on this device</h3><p class="sub">Gradify accounts aren't switched on yet, so your notes and progress are saved in this browser${store.persistent ? "" : " for this visit only (this browser is blocking storage)"}. Export a copy below to keep it safe.</p>`}

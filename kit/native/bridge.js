@@ -38,8 +38,52 @@ export async function keepAwake() {
   try { const l = await globalThis.navigator?.wakeLock?.request("screen"); return () => l?.release().catch(() => {}); } catch { return () => {}; }
 }
 
+const SITE_HOST = /^https?:\/\/(www\.)?getgradify\.com(?=[/?#]|$)/i;
+/** an address on getgradify.com as the same page inside the app (/subjects/, /app.html#/x), or null for anywhere else */
+export const localPath = (href) => (SITE_HOST.test(String(href || "")) ? String(href).replace(SITE_HOST, "") || "/" : null);
+
+// The page's CSP doesn't allow fetch() of blob: addresses (and shouldn't), so the blob behind an object URL is remembered as it's made.
+const blobs = new Map();
+let tracking = false;
+export function trackBlobs() {
+  if (tracking || typeof URL?.createObjectURL !== "function") return; tracking = true;
+  const make = URL.createObjectURL.bind(URL), drop = URL.revokeObjectURL.bind(URL);
+  URL.createObjectURL = (o) => { const u = make(o); if (o instanceof Blob) blobs.set(u, o); return u; };
+  URL.revokeObjectURL = (u) => { setTimeout(() => blobs.delete(u), 5000); return drop(u); };   // the share sheet is opened after the page's own revoke
+}
+const dataUrlBlob = (u) => { const m = /^data:([^;,]*)(;base64)?,(.*)$/s.exec(u); if (!m) return null; const raw = m[2] ? atob(m[3]) : decodeURIComponent(m[3]); return new Blob([Uint8Array.from(raw, (c) => c.charCodeAt(0))], { type: m[1] || "application/octet-stream" }); };
+
+/** Save a blob/data download. An iPhone web view ignores <a download>, so the file goes to the share sheet (Save to Files, AirDrop,
+ *  Mail). Returns true if handled; false means "let the browser try". */
+export async function saveDownload(a) {
+  try {
+    const blob = blobs.get(a.href) ?? dataUrlBlob(a.href); if (!blob) return false;
+    const file = new File([blob], a.getAttribute("download") || "gradify-file", { type: blob.type || "application/octet-stream" });
+    return (await share({ title: file.name, file })) !== "unsupported";
+  } catch { return false; }
+}
+
+let wired = false;
+/** the page behaves like an app: downloads, links to the website and links from outside all stay in the app */
+function wireNative() {
+  if (wired) return; wired = true; trackBlobs();
+  const click = HTMLAnchorElement.prototype.click;
+  HTMLAnchorElement.prototype.click = function () {   // the site's ~20 export buttons make an <a download> and click it
+    if (this.hasAttribute("download") && /^(blob|data):/.test(this.href)) { saveDownload(this).then((ok) => { if (!ok) click.call(this); }); return; }
+    return click.call(this);
+  };
+  document.addEventListener("click", (e) => {
+    const a = e.target?.closest?.("a[href]"); if (!a || e.defaultPrevented || e.button) return;
+    if (a.hasAttribute("download") && /^(blob|data):/.test(a.href)) { e.preventDefault(); saveDownload(a).then((ok) => { if (!ok) click.call(a); }); return; }
+    const local = localPath(a.href);   // a link to getgradify.com opens the bundled copy: it works offline and keeps the person signed in
+    if (local !== null && !a.target) { e.preventDefault(); location.assign(local); }
+  }, true);
+  // a getgradify.com link opened from outside (a sign-in email, a class invite) arrives as a universal link: show it here
+  plug("App")?.addListener?.("appUrlOpen", ({ url }) => { const l = localPath(url); if (l !== null) location.assign(l); });
+}
+
 /** the "app" look: the page is told it's in the app (the CSS hides website-only chrome, adds safe-area padding) */
-export function markNative() { if (native()) { document.documentElement.dataset.native = "1"; const S = plug("StatusBar"); try { S?.setStyle?.({ style: "DARK" }); } catch { /* optional */ } } }
+export function markNative() { if (native()) { document.documentElement.dataset.native = "1"; wireNative(); const S = plug("StatusBar"); try { S?.setStyle?.({ style: "DARK" }); } catch { /* optional */ } } }
 
 /** Sign in with Apple, the phone's own sheet (App Store rule 4.8: offered wherever Google sign-in is). Resolves { idToken, nonce }
  *  for supabase.auth.signInWithIdToken, or null if the person cancelled. The nonce Apple signs is the SHA-256 of a random one;

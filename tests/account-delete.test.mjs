@@ -25,6 +25,13 @@ test("if Stripe can't be reached, nothing is deleted; if deletion fails, the lea
   const r = await deleteAccount({ id: "u1" }, { confirm: "DELETE" }, d); assert.equal(r.status, 502); assert.deepEqual(d.calls, [["cancel", "sub_1"]]);
   assert.equal((await deleteAccount({ id: "u1" }, { confirm: "DELETE" }, deps({ deleteErr: new Error("x") }))).status, 500);
 });
+test("the function acts as the learner: no service role, and the delete is the caller's own row only", () => {
+  const fn = readFileSync(new URL("../supabase/functions/delete-account/index.ts", import.meta.url), "utf8");
+  assert.ok(!/SERVICE_ROLE/.test(fn)); assert.match(fn, /auth\.getUser\(\)/); assert.match(fn, /rpc\("delete_my_account"\)/);
+  const sql = readFileSync(new URL("../supabase/migrations/20261231220000_delete_my_account.sql", import.meta.url), "utf8");
+  assert.match(sql, /security definer set search_path = public/); assert.match(sql, /delete from auth\.users where id = uid/); assert.match(sql, /uid uuid := auth\.uid\(\)/);
+  assert.match(sql, /revoke all on function public\.delete_my_account\(\) from public, anon/); assert.match(sql, /grant execute on function public\.delete_my_account\(\) to authenticated/);
+});
 test("the Account page offers it only when signed in, and every learner table is removed with the user", () => {
   assert.match(readFileSync(new URL("../kit/app/main.js", import.meta.url), "utf8"), /\$\{user \? `<button[^`]*id="delete-account"/);
   const sql = ["supabase/migrations"].flatMap((d) => readFileSync(new URL(`../${d}/20261028120000_gradify_core.sql`, import.meta.url), "utf8")).join("");

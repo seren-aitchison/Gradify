@@ -1,7 +1,7 @@
 // The app/web bridge (kit/native/bridge.js): uses the phone's plugins when present, the web's own features otherwise, never throws.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { haptic, share, native, keepAwake } from "../kit/native/bridge.js";
+import { haptic, share, native, keepAwake, localPath, saveDownload, trackBlobs } from "../kit/native/bridge.js";
 
 const reset = () => { delete globalThis.Capacitor; delete globalThis.matchMedia; try { delete globalThis.navigator; } catch { /* readonly */ } };
 test("haptics: the app's plugin first, the browser's vibration second, quiet when neither", () => {
@@ -20,4 +20,21 @@ test("sharing: the app's sheet, then the browser's, then says so; a cancelled sh
   assert.equal(await share({ text: "hi" }), "cancelled");
   Object.defineProperty(globalThis, "navigator", { value: {}, configurable: true }); assert.equal(await share({ text: "hi" }), "unsupported");
   assert.equal(typeof (await keepAwake()), "function", "no wake lock: a release that does nothing");
+});
+
+test("a link to getgradify.com is the same page inside the app; other sites are left alone", () => {
+  assert.equal(localPath("https://getgradify.com/subjects/"), "/subjects/"); assert.equal(localPath("https://www.getgradify.com/app.html#/today"), "/app.html#/today");
+  assert.equal(localPath("https://getgradify.com"), "/"); assert.equal(localPath("https://getgradify.com.evil.example/x"), null);
+  assert.equal(localPath("https://example.com/getgradify.com"), null); assert.equal(localPath(""), null); assert.equal(localPath(undefined), null);
+});
+test("a download (an <a download> with a blob) goes to the share sheet in the app; if sharing isn't possible the browser is let try", async () => {
+  const shared = []; globalThis.Capacitor = { isNativePlatform: () => true, Plugins: {} };
+  trackBlobs(); const href = URL.createObjectURL(new Blob(["hello"], { type: "text/plain" }));
+  Object.defineProperty(globalThis, "navigator", { value: { canShare: () => true, share: async (a) => { shared.push([a.files[0].name, a.files[0].type, a.files[0].size]); } }, configurable: true });
+  const a = { href, getAttribute: (n) => (n === "download" ? "gradify-data.json" : null) };
+  assert.equal(await saveDownload(a), true); assert.deepEqual(shared, [["gradify-data.json", "text/plain", 5]]);
+  Object.defineProperty(globalThis, "navigator", { value: {}, configurable: true }); assert.equal(await saveDownload(a), false, "nothing to share with: the browser's own save is tried");
+  assert.equal(await saveDownload({ href: "blob:unknown", getAttribute: () => "x" }), false, "a blob it never saw: the browser is let try, no error");
+  Object.defineProperty(globalThis, "navigator", { value: { canShare: () => true, share: async (a) => { shared.push(a.files[0].name); } }, configurable: true });
+  assert.equal(await saveDownload({ href: "data:text/csv;base64,YSxiCg==", getAttribute: () => "t.csv" }), true); assert.equal(shared.at(-1), "t.csv"); reset();
 });

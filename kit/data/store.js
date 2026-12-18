@@ -6,6 +6,7 @@ import { PLUS_ON_SALE } from "./billing.js";
 import { deviceId } from "./plan.js";
 import { canonicalSites, canonicalSite } from "../core/sites.js";
 import { savePromptSignup } from "../core/save-prompt.js";
+import { publicOrigin, inApp } from "../core/origin.js";
 
 // a random UUID (the goals table needs one; older browsers without crypto.randomUUID get the same v4 format)
 const uid = () => (crypto.randomUUID ? crypto.randomUUID() : "10000000-1000-4000-8000-100000000000".replace(/[018]/g, (c) => (c ^ (crypto.getRandomValues(new Uint8Array(1))[0] & (15 >> (c / 4)))).toString(16)));
@@ -47,6 +48,11 @@ export function authProviders({ fetch: f = globalThis.fetch } = {}) {
     } catch { providersP = null; return { email: true, google: false, apple: false, checked: false }; }   // unknown: offer email only, ask again next time
   })());
 }
+
+// Where an emailed sign-in or reset link comes back to. On the website that's this page. In the phone app the page's own address
+// (capacitor://localhost) can't be opened from an email, so it's the public one: opened from the email, iOS hands it to the app
+// (universal link, kit/native/bridge.js appUrlOpen) when it's installed, and to the website otherwise.
+export const authBack = () => publicOrigin() + location.pathname;
 
 // ---------- This device ----------
 const KEY = "gradify.v1";
@@ -187,7 +193,7 @@ export class CloudStore {
   // a new access token from the refresh token, when the old one has expired; null if the sign-in has ended
   async refreshSession() { const { data, error } = await this.db.auth.refreshSession(); return error ? null : data.session; }
   async signInWithEmail(email) {
-    const { error } = await this.db.auth.signInWithOtp({ email, options: { emailRedirectTo: location.origin + location.pathname } });
+    const { error } = await this.db.auth.signInWithOtp({ email, options: { emailRedirectTo: authBack() } });
     if (error) throw error;
     // the funnel step between "clicked a button" and sign_up / login: an email link was sent (never the address)
     globalThis.gradifyConsent?.event("signup_started", { method: "email" });
@@ -197,7 +203,7 @@ export class CloudStore {
   // project asks new accounts to confirm their email, there is no session yet: { confirm: true } says to check email.
   async signUpWithPassword(email, password) {
     globalThis.gradifyConsent?.event("signup_started", { method: "password" });
-    const { data, error } = await this.db.auth.signUp({ email, password, options: { emailRedirectTo: location.origin + location.pathname } });
+    const { data, error } = await this.db.auth.signUp({ email, password, options: { emailRedirectTo: authBack() } });
     if (error) throw error;
     if (data?.session) { globalThis.gradifyConsent?.event("sign_up", { method: "password" }); savePromptSignup(); }
     return { confirm: !data?.session };
@@ -208,7 +214,7 @@ export class CloudStore {
   }
   // Supabase's reset email. The link brings them back signed in to set a new password (updatePassword).
   async resetPassword(email) {
-    const { error } = await this.db.auth.resetPasswordForEmail(email, { redirectTo: location.origin + location.pathname });
+    const { error } = await this.db.auth.resetPasswordForEmail(email, { redirectTo: authBack() });
     if (error) throw error;
   }
   async updatePassword(password) {
@@ -216,6 +222,7 @@ export class CloudStore {
     if (error) throw error;
   }
   async signInWithGoogle() {
+    if (inApp()) throw new Error("Google sign-in isn't available in the app. Use Apple or the email link.");   // Google refuses sign-in inside an embedded web view
     const p = await authProviders();
     if (!p.google) throw Object.assign(new Error(p.checked ? "Google sign-in isn't switched on for Gradify yet. Use the email link: it takes a few seconds." : "Couldn't check Google sign-in just now. Use the email link, or try again in a moment."), { disabled: true });
     globalThis.gradifyConsent?.event("signup_started", { method: "google" });
