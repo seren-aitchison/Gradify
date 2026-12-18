@@ -1,0 +1,45 @@
+{
+ "id": "pha-remote-risks",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Remote prescribing",
+ "title": "Risks of remote prescribing",
+ "caption": "Online questionnaires can be \"gamed\".",
+ "alt": "Remote prescribing in the centre with four risks: no examination and few non-verbal cues; identity, age and consent hard to verify; incomplete or inaccurate information; misuse and overuse.",
+ "description": [
+  "No exam.",
+  "Identity.",
+  "Bad information.",
+  "Misuse."
+ ],
+ "terms": [
+  "No physical examination",
+  "Identity, age and consent",
+  "gamed",
+  "Misuse and overuse"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Remote Rx"
+ },
+ "arms": [
+  {
+   "label": "No examination",
+   "dir": 45
+  },
+  {
+   "label": "Identity, age",
+   "dir": 135
+  },
+  {
+   "label": "Gamed answers",
+   "dir": 225
+  },
+  {
+   "label": "Misuse",
+   "dir": 315
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "pha-bias-fixes",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Diagnostic reasoning",
+ "title": "Four biases and the fix",
+ "caption": "Always ask about the \"can't miss\" diagnosis.",
+ "alt": "Four biases: anchoring (first impression); premature closure (stopping once it fits); availability (recent cases); confirmation (only supporting evidence). Fix: diagnostic timeout, \"what else could this be?\", second opinion, safety net.",
+ "description": [
+  "Anchoring.",
+  "Premature closure.",
+  "Availability.",
+  "Confirmation.",
+  "Fix: what else?"
+ ],
+ "terms": [
+  "Anchoring",
+  "Premature closure",
+  "Availability bias",
+  "Confirmation bias",
+  "what else could this be"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "narrowGrid": true,
+ "narrowRowH": 70,
+ "blocks": [
+  {
+   "label": "Anchoring",
+   "note": "first impression",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Premature closure",
+   "note": "stop once it fits",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Availability",
+   "note": "seen recently",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Confirmation",
+   "note": "only supporting",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Fix: timeout · \"what else could this be?\" · second opinion · safety net",
+   "col": 0,
+   "row": 1,
+   "cs": 4,
+   "colour": "good"
+  }
+ ]
+}

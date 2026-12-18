@@ -1,0 +1,47 @@
+{
+ "id": "pha-news2-bands",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Vital signs and red flags",
+ "title": "NEWS2 response thresholds",
+ "caption": "Escalate promptly and document.",
+ "alt": "Three triggers: 3 in any single parameter needs urgent review; a total of 5 or more needs an urgent response; 7 or more is an emergency.",
+ "description": [
+  "3 in one.",
+  "5+.",
+  "7+."
+ ],
+ "terms": [
+  "3 in any one parameter",
+  "a total of 5 or more",
+  "7 or more is an emergency"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "3 in one parameter",
+   "note": "urgent review",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Total ≥ 5",
+   "note": "urgent response",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Total ≥ 7",
+   "note": "emergency",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

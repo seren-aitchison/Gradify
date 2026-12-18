@@ -1,0 +1,55 @@
+{
+ "id": "pha-exam-scope",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Clinical examination skills",
+ "title": "Examinations within a pharmacist's scope",
+ "caption": "Use calibrated, maintained equipment.",
+ "alt": "Examinations in the centre with six types: otoscopy; throat; chest auscultation; skin; abdomen; cardiovascular signs and blood pressure, plus peak flow.",
+ "description": [
+  "Ears.",
+  "Throat.",
+  "Chest.",
+  "Skin.",
+  "Abdomen.",
+  "CV, BP, peak flow."
+ ],
+ "terms": [
+  "otoscopy",
+  "chest auscultation",
+  "peak flow",
+  "blood pressure checks"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Examine"
+ },
+ "arms": [
+  {
+   "label": "Ears",
+   "note": "otoscopy",
+   "dir": 0
+  },
+  {
+   "label": "Throat",
+   "dir": 60
+  },
+  {
+   "label": "Chest",
+   "dir": 120
+  },
+  {
+   "label": "Skin",
+   "dir": 180
+  },
+  {
+   "label": "Abdomen",
+   "dir": 240
+  },
+  {
+   "label": "BP, peak flow",
+   "dir": 300
+  }
+ ]
+}

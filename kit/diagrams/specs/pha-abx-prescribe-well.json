@@ -1,0 +1,52 @@
+{
+ "id": "pha-abx-prescribe-well",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Antimicrobial prescribing",
+ "title": "Prescribing an antibiotic well",
+ "caption": "Review cultures and switch or stop as results allow.",
+ "alt": "Four elements: narrowest effective spectrum; right dose; shortest effective duration; documented indication and duration or review date.",
+ "description": [
+  "Narrow.",
+  "Right dose.",
+  "Short.",
+  "Documented."
+ ],
+ "terms": [
+  "narrowest effective antibiotic",
+  "shortest effective duration",
+  "Document indication and duration"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Narrowest",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Right dose",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Shortest",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Document",
+   "note": "indication, duration",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

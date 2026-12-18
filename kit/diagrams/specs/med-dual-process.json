@@ -45,5 +45,12 @@
    "cs": 2,
    "colour": "muted"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Diagnostic reasoning",
+   "unit": "u18"
+  }
  ]
 }

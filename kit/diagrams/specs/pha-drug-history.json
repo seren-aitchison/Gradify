@@ -1,0 +1,54 @@
+{
+ "id": "pha-drug-history",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "History taking",
+ "title": "A full drug history",
+ "caption": "For allergies: what reaction, and when.",
+ "alt": "Drug history in the centre with six parts: prescribed; OTC; herbal; recreational; adherence; allergies (reaction and when).",
+ "description": [
+  "Prescribed.",
+  "OTC.",
+  "Herbal.",
+  "Recreational.",
+  "Adherence.",
+  "Allergies."
+ ],
+ "terms": [
+  "prescribed, OTC, herbal, recreational, adherence",
+  "what reaction, when"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Drug history"
+ },
+ "arms": [
+  {
+   "label": "Prescribed",
+   "dir": 0
+  },
+  {
+   "label": "OTC",
+   "dir": 60
+  },
+  {
+   "label": "Herbal",
+   "dir": 120
+  },
+  {
+   "label": "Recreational",
+   "dir": 180
+  },
+  {
+   "label": "Adherence",
+   "dir": 240
+  },
+  {
+   "label": "Allergies",
+   "note": "what, when",
+   "dir": 300
+  }
+ ]
+}

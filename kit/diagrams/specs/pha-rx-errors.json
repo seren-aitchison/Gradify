@@ -1,0 +1,52 @@
+{
+ "id": "pha-rx-errors",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Prescribing safety and common errors",
+ "title": "Common prescribing errors",
+ "caption": "Avoid prescribing when tired or rushed; seek a second check.",
+ "alt": "Prescribing error in the centre with five types: wrong dose (tenfold), frequency or formulation; missed allergy or interaction; inadequate monitoring; omissions and duplicates at transitions; no renal adjustment.",
+ "description": [
+  "Wrong dose.",
+  "Missed allergy.",
+  "No monitoring.",
+  "Transitions.",
+  "Renal."
+ ],
+ "terms": [
+  "tenfold errors",
+  "Missed allergies and interactions",
+  "Inadequate monitoring",
+  "duplicate therapy",
+  "renal impairment without adjustment"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Rx error"
+ },
+ "arms": [
+  {
+   "label": "Wrong dose",
+   "note": "× 10",
+   "dir": 0
+  },
+  {
+   "label": "Missed allergy",
+   "dir": 72
+  },
+  {
+   "label": "No monitoring",
+   "dir": 144
+  },
+  {
+   "label": "Omission, duplicate",
+   "dir": 216
+  },
+  {
+   "label": "No renal adjustment",
+   "dir": 288
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "pha-abx-decide",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Antimicrobial prescribing",
+ "title": "Does this person need an antibiotic?",
+ "caption": "Explain why not when they aren't needed (TARGET).",
+ "alt": "Likely bacterial and not self-limiting, using scoring tools? If no, no antibiotic: self-care and safety net. If yes, is it severe or high risk? If yes, immediate narrowest effective antibiotic. If no, consider a back-up prescription with clear advice.",
+ "description": [
+  "Viral: none.",
+  "Severe: immediate.",
+  "Else back-up."
+ ],
+ "terms": [
+  "Many infections are viral or self-limiting",
+  "back-up prescriptions",
+  "narrowest effective antibiotic",
+  "TARGET"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Likely bacterial, not self-limiting?",
+   "yes": "b",
+   "no": "none"
+  },
+  "none": {
+   "outcome": "No antibiotic; safety net",
+   "tone": "good"
+  },
+  "b": {
+   "q": "Severe or high risk?",
+   "yes": "now",
+   "no": "backup"
+  },
+  "now": {
+   "outcome": "Narrowest effective, now",
+   "tone": "warn"
+  },
+  "backup": {
+   "outcome": "Consider back-up Rx",
+   "tone": "neutral"
+  }
+ }
+}

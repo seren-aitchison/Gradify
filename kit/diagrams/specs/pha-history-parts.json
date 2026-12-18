@@ -1,0 +1,45 @@
+{
+ "id": "pha-history-parts",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "History taking",
+ "title": "The structure of a history",
+ "caption": "Clarify vague answers such as \"tablets for my heart\".",
+ "alt": "A chain: presenting complaint and its history (SOCRATES for pain); past medical history; drug history and allergies; family and social history; systems review.",
+ "description": [
+  "PC, HPC.",
+  "PMH.",
+  "DH, allergies.",
+  "FH, SH.",
+  "Systems."
+ ],
+ "terms": [
+  "Presenting complaint",
+  "Past medical history",
+  "drug history",
+  "Family history",
+  "Systems review"
+ ],
+ "kind": "chain",
+ "end": "pregnancy and breastfeeding where relevant",
+ "steps": [
+  {
+   "label": "PC, HPC",
+   "note": "SOCRATES"
+  },
+  {
+   "label": "PMH"
+  },
+  {
+   "label": "Drug history",
+   "note": "OTC, herbal, allergies"
+  },
+  {
+   "label": "Family, social"
+  },
+  {
+   "label": "Systems review"
+  }
+ ]
+}

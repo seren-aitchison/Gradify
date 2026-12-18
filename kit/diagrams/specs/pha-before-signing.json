@@ -1,0 +1,43 @@
+{
+ "id": "pha-before-signing",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Writing a prescription",
+ "title": "Before you sign",
+ "caption": "Clear dose, frequency, route, duration and indication.",
+ "alt": "Signing in the centre with four checks: allergies; interactions; renal function; dose checked in the BNF and SPC.",
+ "description": [
+  "Allergies.",
+  "Interactions.",
+  "Renal.",
+  "BNF dose."
+ ],
+ "terms": [
+  "Check allergies, interactions and renal function before signing",
+  "duration and indication"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Before signing"
+ },
+ "arms": [
+  {
+   "label": "Allergies",
+   "dir": 45
+  },
+  {
+   "label": "Interactions",
+   "dir": 135
+  },
+  {
+   "label": "Renal function",
+   "dir": 225
+  },
+  {
+   "label": "Dose in BNF",
+   "dir": 315
+  }
+ ]
+}

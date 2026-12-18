@@ -72,6 +72,11 @@
    "course": "pharmacy",
    "lesson": "Prescriptions and prescription requirements",
    "unit": "u16"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Writing a prescription",
+   "unit": "u18"
   }
  ]
 }

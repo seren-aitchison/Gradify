@@ -43,5 +43,12 @@
    "label": "Housekeeping",
    "note": "your own state"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Consultation models",
+   "unit": "u18"
+  }
  ]
 }

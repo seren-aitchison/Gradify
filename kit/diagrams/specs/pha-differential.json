@@ -1,0 +1,36 @@
+{
+ "id": "pha-differential",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Diagnostic reasoning",
+ "title": "Testing a differential",
+ "caption": "Use NICE CKS to support differential diagnosis.",
+ "alt": "A chain: form a differential; include can't-miss diagnoses; test with history, examination and investigations; safety net and follow up.",
+ "description": [
+  "Differential.",
+  "Can't miss.",
+  "Test.",
+  "Safety net."
+ ],
+ "terms": [
+  "differential diagnosis",
+  "can't miss",
+  "safety netting",
+  "NICE CKS"
+ ],
+ "kind": "chain",
+ "end": "safety net and follow up",
+ "steps": [
+  {
+   "label": "Form differential"
+  },
+  {
+   "label": "Add can't-miss"
+  },
+  {
+   "label": "Test",
+   "note": "history, exam, tests"
+  }
+ ]
+}

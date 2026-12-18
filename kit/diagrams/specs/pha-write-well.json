@@ -1,0 +1,78 @@
+{
+ "id": "pha-write-well",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Writing a prescription",
+ "title": "Prescription writing: write this, not that",
+ "caption": "Brands matter for modified-release, narrow-margin and biological medicines.",
+ "alt": "Four rules. Units: write \"units\" in full, not U. Micrograms: in full, not mcg or µg. No trailing zero: 5 mg, not 5.0 mg. Leading zero: 0.5 mg, not .5 mg.",
+ "description": [
+  "units.",
+  "micrograms.",
+  "5 mg.",
+  "0.5 mg."
+ ],
+ "terms": [
+  "\"units\" and \"micrograms\" in full",
+  "no trailing zeros",
+  "leading zeros",
+  "Generic names"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "units",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "not U or IU",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "micrograms",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "not mcg or µg",
+   "col": 1,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "5 mg",
+   "col": 0,
+   "row": 2,
+   "colour": "good"
+  },
+  {
+   "label": "not 5.0 mg (reads as 50)",
+   "col": 1,
+   "row": 2,
+   "colour": "good"
+  },
+  {
+   "label": "0.5 mg",
+   "col": 0,
+   "row": 3,
+   "colour": "good"
+  },
+  {
+   "label": "not .5 mg (reads as 5)",
+   "col": 1,
+   "row": 3,
+   "colour": "good"
+  }
+ ]
+}

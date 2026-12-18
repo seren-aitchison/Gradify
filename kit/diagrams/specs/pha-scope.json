@@ -1,0 +1,44 @@
+{
+ "id": "pha-scope",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Prescribing governance and scope",
+ "title": "Defining a scope of practice",
+ "caption": "Extending scope needs training, supervised practice, evidence and employer agreement.",
+ "alt": "Scope in the centre with four dimensions: conditions; patient groups; settings; medicines. All agreed with the employer.",
+ "description": [
+  "Conditions.",
+  "Patient groups.",
+  "Settings.",
+  "Medicines."
+ ],
+ "terms": [
+  "conditions, patient groups, settings and medicines",
+  "Extending scope",
+  "employer agreement"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Scope"
+ },
+ "arms": [
+  {
+   "label": "Conditions",
+   "dir": 45
+  },
+  {
+   "label": "Patient groups",
+   "dir": 135
+  },
+  {
+   "label": "Settings",
+   "dir": 225
+  },
+  {
+   "label": "Medicines",
+   "dir": 315
+  }
+ ]
+}

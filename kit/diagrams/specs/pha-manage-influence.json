@@ -1,0 +1,55 @@
+{
+ "id": "pha-manage-influence",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Influences on prescribing",
+ "title": "Managing influences",
+ "caption": "Record your reasons when departing from the formulary.",
+ "alt": "Four strategies: declare and manage conflicts of interest; use independent sources (NICE, BNF, SPS); explore expectations with ICE; audit and peer review your own patterns.",
+ "description": [
+  "Declare.",
+  "Independent sources.",
+  "ICE.",
+  "Audit."
+ ],
+ "terms": [
+  "conflicts of interest",
+  "independent evidence sources",
+  "audit and peer review"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Declare",
+   "note": "conflicts",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Independent sources",
+   "note": "NICE, BNF, SPS",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "ICE",
+   "note": "explain reasoning",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Audit",
+   "note": "peer review",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

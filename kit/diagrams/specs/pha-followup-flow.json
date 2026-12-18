@@ -1,0 +1,35 @@
+{
+ "id": "pha-followup-flow",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Monitoring and follow-up",
+ "title": "Follow-up after starting a medicine",
+ "caption": "Shared care: accept only within competence.",
+ "alt": "A chain: start; early review (for example blood pressure medicines in 2 to 4 weeks); regular review; stop medicines that aren't working or cause harm.",
+ "description": [
+  "Start.",
+  "2–4 weeks.",
+  "Regular.",
+  "Stop if not working."
+ ],
+ "terms": [
+  "2 to 4 weeks",
+  "Shared care",
+  "Stop medicines that aren't working"
+ ],
+ "kind": "chain",
+ "end": "stop if ineffective or harmful",
+ "steps": [
+  {
+   "label": "Start"
+  },
+  {
+   "label": "Early review",
+   "note": "BP: 2–4 weeks"
+  },
+  {
+   "label": "Regular review"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "pha-framework-uses",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "The RPS competency framework for all prescribers",
+ "title": "Using the framework",
+ "caption": "Statements under each competency describe expected behaviours.",
+ "alt": "Three uses: self-assessment and development planning; evidence for revalidation, appraisal and supervision; designing training and assessing competence.",
+ "description": [
+  "Self-assessment.",
+  "Revalidation.",
+  "Training design."
+ ],
+ "terms": [
+  "Self-assessment",
+  "revalidation and appraisal",
+  "Designing training"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Self-assessment",
+   "note": "development plan",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Revalidation",
+   "note": "appraisal, supervision",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Training",
+   "note": "design and assessment",
+   "col": 2,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

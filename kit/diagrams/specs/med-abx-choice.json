@@ -56,6 +56,11 @@
    "course": "pharmacy",
    "lesson": "Choosing an antibiotic",
    "unit": "u11"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Antimicrobial prescribing",
+   "unit": "u18"
   }
  ]
 }

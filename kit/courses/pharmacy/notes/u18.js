@@ -13,11 +13,13 @@ H: History and law
 - Pharmacist supplementary prescribing began in 2003; independent prescribing in 2006.
 - The Human Medicines Regulations 2012 set prescribing rights; the Misuse of Drugs Regulations 2001 allow pharmacist independent prescribers to prescribe most controlled drugs (except diamorphine, dipipanone and cocaine for addiction).
 - Pharmacists must be annotated on the GPhC register as independent prescribers.
+D: pha-ip-timeline
 H: Changes to training
 - GPhC's 2021 initial education and training standards integrate prescribing into the MPharm and foundation year, so newly registered pharmacists from 2026 are prescribers.
 - Prescribers must work within their competence and scope of practice, developing it with evidence and supervision.
 - Settings include general practice, hospital, community (such as Pharmacy First and independent prescribing pathfinder sites), urgent care and specialist clinics.
 - Prescribing is backed by NICE guidance, the BNF, local formularies and governance.
+D: pha-ip-settings
 K: Pharmacist independent prescribers can prescribe within their competence, including most controlled drugs; from 2026, new pharmacists register as prescribers.
 !: Prescribing outside your area of competence because the law technically allows it.
 Q: When did pharmacist independent prescribing begin? | 2006.
@@ -42,11 +44,13 @@ H: Structure
 - The consultation: assess the patient; identify evidence-based treatment options; present options and reach a shared decision; prescribe; provide information; monitor and review.
 - Prescribing governance: prescribe safely; prescribe professionally; improve prescribing practice; prescribe as part of a team.
 - Each competency has statements describing expected behaviours.
+D: pha-rps-framework
 H: Using the framework
 - Self-assessment and development planning.
 - Evidence for revalidation and appraisal; supervision discussions.
 - Designing training and assessing competence in prescribing programmes.
 - Updated in 2021 to strengthen equality, diversity, inclusion and sustainability, alongside NICE shared decision-making guidance (NG197).
+D: pha-framework-uses
 K: The RPS framework has two domains and ten competencies covering the consultation and prescribing governance; use it to reflect and develop.
 !: Treating the framework as a one-off checklist rather than a tool for ongoing development.
 Q: What are the two domains of the RPS framework? | The consultation and prescribing governance.
@@ -70,12 +74,14 @@ H: Scope of practice
 - Extending scope needs training, supervised practice, evidence of competence and employer agreement.
 - Prescribers are accountable for their decisions, regardless of who asks them to prescribe.
 - Avoid prescribing for yourself, family or friends except in emergencies (GPhC guidance).
+D: pha-scope
 H: Governance
 - Organisational policies, formularies, audit of prescribing, incident reporting and learning.
 - Indemnity insurance appropriate to prescribing activities.
 - Peer review and supervision; continuing professional development.
 - Separation of prescribing and supply where possible, with safeguards where the same pharmacist does both.
 - Follow GPhC standards, NICE guidance, local formularies and the BNF.
+D: pha-prescribing-governance
 K: Define and extend scope with training and evidence; work within governance, indemnity and audit; separate prescribing and supply where possible.
 !: Prescribing for a friend at a social event without a proper assessment.
 Q: What is scope of practice? | The areas in which a prescriber is competent to prescribe safely.
@@ -99,12 +105,16 @@ H: Models
 - **Neighbour's inner consultation**: connecting, summarising, handing over, safety netting, housekeeping.
 - **Pendleton**: understanding the problem, its effects, the patient's ideas, concerns and expectations.
 - **ICE**: Ideas, Concerns and Expectations.
+D: med-neighbour
+D: pha-consult-models
+D: med-calgary-cambridge
 H: Skills
 - Open questions first, then focused ones; active listening; summarising.
 - Explore ICE to understand what matters to the person.
 - Share decisions using evidence and preferences; check understanding with teach-back.
 - Always safety net: red flags and when to seek help.
 - Document consultations accurately, following professional and local guidance.
+D: pha-ice
 K: Use consultation models (Calgary-Cambridge, Neighbour, ICE) to structure care; listen actively, share decisions and always safety net.
 !: Ending a consultation without telling the person what to do if symptoms worsen.
 Q: What does ICE stand for? | Ideas, Concerns and Expectations.
@@ -129,6 +139,8 @@ H: Structure
 - **Family history** and **social history** (smoking, alcohol, occupation, living situation, driving).
 - **Systems review**: brief questions about other body systems.
 - Pregnancy and breastfeeding status where relevant.
+D: pha-drug-history
+D: pha-history-parts
 H: Skills and pitfalls
 - Use open, then closed questions; avoid leading questions.
 - Clarify vague answers ("tablets for my heart").
@@ -159,6 +171,9 @@ H: Principles
 - Systematic approach: general inspection, then the relevant system.
 - Compare both sides; recognise normal before abnormal.
 - Examinations relevant to scope: ears (otoscopy), throat, chest auscultation, skin, abdomen, cardiovascular signs, and peak flow.
+D: pha-exam-scope
+D: med-exam-sequence
+D: pha-exam-principles
 H: Learning and governance
 - Learn through supervised practice, assessed competence and simulation.
 - Know your limits: refer if findings are unclear or outside your competence.
@@ -191,11 +206,14 @@ H: Vital signs (illustrative adult ranges; check local guidance)
 - **Blood pressure**: systolic below 90 mmHg is concerning.
 - **Temperature**: about 36.1 to 38.0°C.
 - **Consciousness**: alert, or new confusion, voice, pain or unresponsive (ACVPU).
+D: pha-vitals-ranges
 H: NEWS2 and red flags
 - NEWS2 scores each sign; higher scores trigger urgent clinical review (a total of 5 or more, or 3 in any one parameter, needs urgent response; 7 or more is an emergency).
 - Red flags vary by presentation: chest pain with breathlessness, new neurological symptoms, sepsis signs, unexplained weight loss, bleeding.
 - Paediatric ranges differ: use age-appropriate tools.
 - Escalate promptly and document; follow NICE and local escalation policies.
+D: med-news2-worked
+D: pha-news2-bands
 K: Measure vital signs and use NEWS2 to judge deterioration; respiratory rate is an early warning sign; recognise red flags and escalate promptly.
 !: Ignoring a respiratory rate of 26 because the blood pressure is normal.
 Q: Which vital sign is often the earliest sign of deterioration? | Respiratory rate.
@@ -219,11 +237,14 @@ H: Common tests
 - **LFTs**: ALT (liver cell damage), ALP and bilirubin (cholestasis), albumin (synthetic function).
 - **FBC**: haemoglobin, white cells (neutrophils with clozapine and DMARDs), platelets.
 - **INR** (warfarin), **HbA1c** (diabetes), **TFTs** (TSH and free T4), **lipids**, **CRP** (inflammation), **drug levels** (lithium, digoxin, gentamicin, phenytoin).
+D: med-lft-patterns
 H: Interpreting results
 - Compare with the local laboratory reference range and the person's previous results: trends matter.
 - Consider timing (drug levels: trough or peak; lithium 12 hours after dose).
 - Urgent action: very high potassium, very low sodium, low neutrophils on clozapine or DMARDs, high INR, toxic drug levels.
 - Act within your competence and local protocols; check the BNF and SPC for monitoring.
+D: pha-bloods-urgent
+D: pha-lithium-timing
 K: Know what common tests show, compare with local ranges and trends, time drug levels correctly, and act on dangerous results quickly.
 !: Interpreting a lithium level taken 2 hours after the dose as toxic.
 Q: When should lithium levels be taken? | 12 hours after the dose.
@@ -246,6 +267,8 @@ H: Reasoning
 - **Pattern recognition** (fast, experience-based) and **analytical reasoning** (slow, systematic): good clinicians use both (dual process theory).
 - Form a differential diagnosis, then test it with history, examination and investigations.
 - Always consider "can't miss" diagnoses: serious conditions to exclude even if unlikely.
+D: pha-differential
+D: med-dual-process
 H: Biases and safety
 - **Anchoring**: sticking with the first impression.
 - **Premature closure**: stopping the search once a diagnosis seems to fit.
@@ -253,6 +276,8 @@ H: Biases and safety
 - **Confirmation bias**: looking only for supporting evidence.
 - Strategies: diagnostic timeouts, checklists, asking "what else could this be?", seeking a second opinion, safety netting, and following up.
 - Use NICE CKS and local guidance to support differential diagnosis.
+D: med-biases
+D: pha-bias-fixes
 K: Combine pattern recognition with analytical thinking, keep a differential including can't-miss diagnoses, and guard against anchoring and premature closure.
 !: Diagnosing a chest infection and stopping there, missing a pulmonary embolism.
 Q: What is anchoring bias? | Sticking with the first impression despite new information.
@@ -277,6 +302,7 @@ H: Legal requirements (Human Medicines Regulations 2012)
 - Patient's name and address; age if under 12.
 - Controlled drugs have extra requirements (see School 16).
 - Prescriptions are usually valid for 6 months from the date (28 days for Schedule 2, 3 and 4 controlled drugs).
+D: med-rx-anatomy
 H: Good practice
 - Generic names (except where brands matter: modified-release, narrow-margin and biological medicines).
 - Avoid abbreviations: write "units" and "micrograms" in full; no trailing zeros (5 mg not 5.0 mg); leading zeros (0.5 mg).
@@ -284,6 +310,8 @@ H: Good practice
 - Check allergies, interactions and renal function before signing.
 - Use the BNF prescription-writing guidance and local policies.
 - Dose examples here are illustrative: always check the BNF and SPC.
+D: pha-before-signing
+D: pha-write-well
 K: Prescriptions must meet legal requirements; write generically, avoid abbreviations and trailing zeros, and include dose, route, frequency, duration and indication.
 !: Writing "5.0 mg" or "U" for units.
 Q: Why avoid trailing zeros? | They can be misread as a tenfold larger dose.
@@ -308,6 +336,7 @@ H: Common errors
 - Inadequate monitoring (lithium, warfarin, methotrexate).
 - Omissions at transitions of care; duplicate therapy.
 - Prescribing in renal impairment without adjustment.
+D: pha-rx-errors
 H: Safety strategies
 - Use the BNF, decision support, checklists and standard dose tables.
 - Take an accurate drug and allergy history; reconcile medicines.
@@ -316,6 +345,7 @@ H: Safety strategies
 - Report errors and near misses; learn from them (NHS Learning from Patient Safety Events).
 - Follow WHO Medication Without Harm principles and local monitoring protocols.
 - Monitor high-risk medicines as the BNF and SPC require, and refer suspected harm promptly.
+D: pha-high-risk-a-pinch
 K: Errors involve dose, allergies, interactions, monitoring and transitions; focus on high-risk medicines, use decision support and report errors.
 !: Prescribing a weekly medicine as daily because it wasn't checked.
 Q: Name three high-risk medicines. | For example anticoagulants, insulin and opioids.
@@ -338,6 +368,8 @@ H: Deciding
 - Is an antibiotic needed? Many infections are viral or self-limiting.
 - Use scoring tools (FeverPAIN, CRB-65), NICE guidelines and local formularies reflecting resistance.
 - Consider allergy history, interactions, renal function and pregnancy.
+D: med-abx-choice
+D: pha-abx-decide
 H: Prescribing well
 - Choose the narrowest effective antibiotic, at the right dose, for the shortest effective duration.
 - Document indication and duration or review date.
@@ -346,6 +378,7 @@ H: Prescribing well
 - Explain why antibiotics aren't needed when they aren't, using TARGET resources.
 - Pharmacy First in England uses patient group directions for 7 conditions; independent prescribers use clinical judgement within scope. Check the BNF.
 - Follow up people with back-up prescriptions or worsening symptoms, and refer red flags such as sepsis signs.
+D: pha-abx-prescribe-well
 K: Prescribe antibiotics only when needed, narrow and short, following NICE and local guidance; document, review and safety net.
 !: Prescribing an antibiotic to satisfy a patient's expectation for a viral infection.
 Q: What does a back-up prescription mean? | Use only if symptoms don't improve or worsen.
@@ -369,12 +402,14 @@ H: Risks
 - Identity, age and consent are harder to verify.
 - Information can be incomplete or inaccurate; online questionnaires can be "gamed".
 - Misuse and overuse of some medicines.
+D: pha-remote-risks
 H: Safeguards
 - Follow the multi-regulator **High level principles for good practice in remote consultations and prescribing** and GPhC guidance for pharmacies providing services at a distance.
 - Verify identity; obtain and share information with the person's GP (with consent) for medicines needing monitoring.
 - Don't prescribe high-risk medicines (opioids, gabapentinoids, injectable weight-loss medicines) without robust safeguards, two-way consultation and independent verification.
 - Know when face-to-face assessment is needed; refer.
 - Keep full records; follow up.
+D: pha-remote-highrisk
 K: Remote prescribing needs identity checks, information sharing, extra safeguards for high-risk medicines, and face-to-face referral when needed.
 !: Prescribing weight-loss injections online based only on a self-reported weight in a questionnaire.
 Q: Name two risks of remote prescribing. | For example no physical examination and difficulty verifying identity.
@@ -399,6 +434,7 @@ H: Influences
 - **Colleagues and organisation**: habits, protocols, budgets.
 - **Industry**: marketing, sponsored education, samples (regulated by the ABPI Code of Practice).
 - **Media and personal experience**.
+D: pha-rx-influences
 H: Managing influences
 - Declare and manage conflicts of interest (GPhC standards and employer policies).
 - Use independent evidence sources (NICE, BNF, Specialist Pharmacy Service).
@@ -406,6 +442,7 @@ H: Managing influences
 - Reflect on your own patterns through audit and peer review.
 - Cost-effectiveness matters in a publicly funded NHS; follow local formularies.
 - Follow local formulary and prescribing guidance, and record your reasons when departing from them.
+D: pha-manage-influence
 K: Prescribing is influenced by evidence, patients, colleagues, industry and cost; declare conflicts, use independent evidence and reflect on your own patterns.
 !: Choosing a new branded medicine because of a sponsored lunch, not the evidence.
 Q: What regulates pharmaceutical promotion in the UK? | The ABPI Code of Practice and the Human Medicines Regulations.
@@ -429,12 +466,14 @@ H: Planning monitoring
 - **Safety**: adverse effects, blood tests (U&Es, LFTs, FBC), drug levels, ECGs where needed.
 - Set a schedule and responsibilities; record them clearly.
 - Agree with the person what to watch for and when to seek help.
+D: pha-monitor-plan
 H: Follow-up and shared care
 - Review new medicines early (for example blood pressure medicines in 2 to 4 weeks), and regularly afterwards.
 - Shared care: specialists start, primary care continues with clear responsibilities; prescribers should only accept shared care within competence.
 - Stop medicines that aren't working or cause harm.
 - Use the BNF, SPC and local shared care protocols for monitoring requirements.
 - Make sure results are seen and acted on: a test ordered but never reviewed gives false reassurance.
+D: pha-followup-flow
 K: Plan monitoring for effectiveness and safety, set clear responsibilities, follow up early, and accept shared care only within competence.
 !: Starting an ACE inhibitor without checking kidney function and potassium afterwards.
 Q: What is a shared care agreement? | A documented agreement sharing prescribing and monitoring between specialist and primary care.
@@ -459,11 +498,13 @@ H: A structured approach
 - **Which medicine**: evidence, guidelines, safety, interactions, cost.
 - **Negotiate**: shared decision; information and safety netting.
 - **Review**: monitoring and follow-up plan.
+D: pha-case-structure
 H: Example cases
 - A woman with uncomplicated UTI symptoms and a penicillin allergy label: check pregnancy, renal function, allergy details, local guidance (nitrofurantoin if eGFR adequate), safety net for upper UTI.
 - An older man with hypertension and gout on a thiazide: consider switching to a calcium channel blocker or ARB (losartan lowers urate), monitor.
 - A person with type 2 diabetes and heart failure: SGLT2 inhibitor per NICE, check renal function and sick day rules.
 - Reflect: what went well, what you'd do differently; record for revalidation. Check doses in the BNF.
+D: pha-case-examples
 K: Use a structured process (patient, strategy, medicine, negotiate, review) for every case, and reflect to improve.
 !: Jumping straight to "which drug" without considering whether a medicine is needed.
 Q: What are the steps of the prescribing pyramid? | Consider the patient, which strategy, which medicine, negotiate, review.

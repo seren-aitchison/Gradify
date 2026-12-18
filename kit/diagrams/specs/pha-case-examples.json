@@ -1,0 +1,65 @@
+{
+ "id": "pha-case-examples",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Prescribing in practice: case reviews",
+ "title": "Three cases, three key decisions",
+ "caption": "Check doses in the BNF.",
+ "alt": "Three cases. UTI with penicillin allergy label: check pregnancy and eGFR; nitrofurantoin if eGFR adequate; safety net for upper UTI. Hypertension and gout on a thiazide: switch to a CCB or losartan (lowers urate). Type 2 diabetes with heart failure: SGLT2 inhibitor; check renal function and sick day rules.",
+ "description": [
+  "UTI: nitrofurantoin.",
+  "Gout + thiazide: switch.",
+  "T2DM + HF: SGLT2i."
+ ],
+ "terms": [
+  "penicillin allergy label",
+  "losartan lowers urate",
+  "SGLT2 inhibitor per NICE",
+  "safety net for upper UTI"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "UTI, penicillin label",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Nitrofurantoin if eGFR OK; safety net",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Gout on a thiazide",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Switch: CCB or losartan",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "T2DM + heart failure",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "SGLT2 inhibitor; sick day rules",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "pha-rx-influences",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Influences on prescribing",
+ "title": "What influences prescribing",
+ "caption": "Use independent evidence and declare conflicts of interest.",
+ "alt": "Prescribing decision in the centre with five influences: evidence and guidelines; patients' expectations; colleagues and organisation; industry (ABPI Code); media and personal experience.",
+ "description": [
+  "Evidence.",
+  "Patients.",
+  "Colleagues.",
+  "Industry.",
+  "Media."
+ ],
+ "terms": [
+  "Evidence and guidelines",
+  "expectations, preferences",
+  "ABPI Code of Practice",
+  "Media and personal experience"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Prescribing choice"
+ },
+ "arms": [
+  {
+   "label": "Evidence",
+   "note": "NICE, SIGN",
+   "dir": 0
+  },
+  {
+   "label": "Patients",
+   "note": "expectations",
+   "dir": 72
+  },
+  {
+   "label": "Colleagues",
+   "note": "habits, budgets",
+   "dir": 144
+  },
+  {
+   "label": "Industry",
+   "note": "ABPI Code",
+   "dir": 216
+  },
+  {
+   "label": "Media, experience",
+   "dir": 288
+  }
+ ]
+}

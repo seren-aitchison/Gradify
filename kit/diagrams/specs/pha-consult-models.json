@@ -1,0 +1,65 @@
+{
+ "id": "pha-consult-models",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Consultation models",
+ "title": "Three consultation models compared",
+ "caption": "Always safety net: red flags and when to seek help.",
+ "alt": "Three models. Calgary-Cambridge: initiate, gather, examine, explain and plan, close; relationship and structure throughout. Neighbour: connect, summarise, hand over, safety net, housekeeping. Pendleton: the problem, its effects, the patient's ideas, concerns, expectations.",
+ "description": [
+  "Calgary-Cambridge.",
+  "Neighbour.",
+  "Pendleton."
+ ],
+ "terms": [
+  "Calgary-Cambridge",
+  "Neighbour's inner consultation",
+  "Pendleton",
+  "safety net"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Calgary-Cambridge",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Initiate, gather, examine, explain, close",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Neighbour",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Connect, summarise, hand over, safety net",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pendleton",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Problem, effects, ideas, concerns",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "pha-prescribing-governance",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Prescribing governance and scope",
+ "title": "Prescribing governance safeguards",
+ "caption": "Avoid prescribing for yourself, family or friends except in emergencies.",
+ "alt": "Six safeguards: formularies and policies; prescribing audit; incident reporting; indemnity insurance; peer review and supervision; separation of prescribing and supply where possible.",
+ "description": [
+  "Formularies.",
+  "Audit.",
+  "Incidents.",
+  "Indemnity.",
+  "Peer review.",
+  "Separation."
+ ],
+ "terms": [
+  "audit of prescribing",
+  "Indemnity insurance",
+  "Peer review",
+  "Separation of prescribing and supply"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Formularies",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Audit",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Incident learning",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Indemnity",
+   "col": 0,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "Peer review",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Separate prescribe / supply",
+   "col": 2,
+   "row": 1,
+   "colour": "muted"
+  }
+ ]
+}

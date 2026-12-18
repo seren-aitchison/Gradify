@@ -42,5 +42,12 @@
   {
    "label": "Auscultate"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Clinical examination skills",
+   "unit": "u18"
+  }
  ]
 }

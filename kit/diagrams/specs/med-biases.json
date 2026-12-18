@@ -59,5 +59,12 @@
    "note": "base-rate neglect",
    "dir": 300
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Diagnostic reasoning",
+   "unit": "u18"
+  }
  ]
 }

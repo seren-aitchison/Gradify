@@ -1,0 +1,51 @@
+{
+ "id": "pha-ip-settings",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "The independent prescriber",
+ "title": "Where pharmacists prescribe",
+ "caption": "Always within competence and scope, developed with evidence and supervision.",
+ "alt": "Pharmacist prescriber in the centre with five settings: general practice; hospital; community (Pharmacy First, pathfinder sites); urgent care; specialist clinics.",
+ "description": [
+  "GP.",
+  "Hospital.",
+  "Community.",
+  "Urgent care.",
+  "Specialist."
+ ],
+ "terms": [
+  "general practice",
+  "pathfinder sites",
+  "urgent care",
+  "specialist clinics"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Pharmacist IP"
+ },
+ "arms": [
+  {
+   "label": "General practice",
+   "dir": 0
+  },
+  {
+   "label": "Hospital",
+   "dir": 72
+  },
+  {
+   "label": "Community",
+   "note": "pathfinders",
+   "dir": 144
+  },
+  {
+   "label": "Urgent care",
+   "dir": 216
+  },
+  {
+   "label": "Specialist clinics",
+   "dir": 288
+  }
+ ]
+}

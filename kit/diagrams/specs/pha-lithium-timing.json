@@ -1,0 +1,111 @@
+{
+ "id": "pha-lithium-timing",
+ "renderer": "graph",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Interpreting blood tests",
+ "title": "Why drug level timing matters: lithium",
+ "caption": "Illustrative curve: lithium levels are taken 12 hours after the dose.",
+ "alt": "Lithium concentration after a dose, rising to a peak at about 6 hours then falling. The standard sample is at 12 hours; a sample taken near the peak would read falsely high.",
+ "description": [
+  "Peak early.",
+  "Sample at 12 h.",
+  "Too early reads high."
+ ],
+ "terms": [
+  "lithium 12 hours after dose",
+  "trough or peak",
+  "trends matter"
+ ],
+ "range": {
+  "x": [
+   0,
+   24
+  ],
+  "y": [
+   0,
+   1.5
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   6,
+   12,
+   18,
+   24
+  ],
+  [
+   0.5,
+   1.0
+  ]
+ ],
+ "grid": true,
+ "height": 300,
+ "axisLabels": [
+  "hours after dose",
+  "lithium mmol/L"
+ ],
+ "xLabelBelow": true,
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "1.6*(exp(-0.035*x)-exp(-0.5*x))",
+   "domain": [
+    0,
+    24
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "level",
+   "labelAt": [
+    18,
+    0.95
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 6,
+   "y": 1.22,
+   "label": "peak: too early",
+   "dy": -12,
+   "colour": "bad"
+  },
+  {
+   "x": 12,
+   "y": 1.05,
+   "label": "12-hour sample",
+   "dy": 22,
+   "colour": "good"
+  }
+ ],
+ "marks": [
+  {
+   "x": 12,
+   "to": 1.05
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "1.6*(exp(-0.035*x)-exp(-0.5*x))",
+   "x": 12,
+   "between": [
+    1.0,
+    1.1
+   ],
+   "name": "12 h level"
+  },
+  {
+   "type": "value",
+   "expr": "1.6*(exp(-0.035*x)-exp(-0.5*x))",
+   "x": 6,
+   "between": [
+    1.15,
+    1.3
+   ],
+   "name": "peak"
+  }
+ ]
+}

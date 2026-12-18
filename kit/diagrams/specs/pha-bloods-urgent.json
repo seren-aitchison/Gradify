@@ -1,0 +1,92 @@
+{
+ "id": "pha-bloods-urgent",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Interpreting blood tests",
+ "title": "Results that need urgent action",
+ "caption": "Compare with the reference range and previous results: trends matter.",
+ "alt": "Five results. Very high potassium; very low sodium; low neutrophils on clozapine or DMARDs; high INR; toxic drug levels.",
+ "description": [
+  "K⁺ very high.",
+  "Na⁺ very low.",
+  "Neutrophils low.",
+  "INR high.",
+  "Toxic level."
+ ],
+ "terms": [
+  "very high potassium",
+  "very low sodium",
+  "low neutrophils on clozapine or DMARDs",
+  "high INR",
+  "toxic drug levels"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Potassium",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Very high",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Sodium",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Very low",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Neutrophils",
+   "col": 0,
+   "row": 2,
+   "colour": "a2"
+  },
+  {
+   "label": "Low on clozapine or DMARD",
+   "col": 1,
+   "row": 2,
+   "colour": "a2"
+  },
+  {
+   "label": "INR",
+   "col": 0,
+   "row": 3,
+   "colour": "a2"
+  },
+  {
+   "label": "High",
+   "col": 1,
+   "row": 3,
+   "colour": "a2"
+  },
+  {
+   "label": "Drug level",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Toxic",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

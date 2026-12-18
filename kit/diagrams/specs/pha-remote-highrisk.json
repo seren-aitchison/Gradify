@@ -1,0 +1,40 @@
+{
+ "id": "pha-remote-highrisk",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Remote prescribing",
+ "title": "High-risk medicines remotely: robust safeguards",
+ "caption": "Follow the multi-regulator high level principles and GPhC distance-selling guidance.",
+ "alt": "Two panels. High-risk medicines: opioids, gabapentinoids, injectable weight-loss medicines. Safeguards needed: two-way consultation, independent verification, sharing with the GP, face-to-face when needed.",
+ "description": [
+  "High-risk list.",
+  "Safeguards."
+ ],
+ "terms": [
+  "opioids, gabapentinoids, injectable weight-loss medicines",
+  "two-way consultation",
+  "independent verification",
+  "High level principles"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "High-risk remotely",
+   "note": "opioids · gabapentinoids · injectable weight-loss",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Safeguards",
+   "note": "two-way consult · verify independently · tell GP",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

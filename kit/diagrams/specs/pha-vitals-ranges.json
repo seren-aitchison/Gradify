@@ -1,0 +1,107 @@
+{
+ "id": "pha-vitals-ranges",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Vital signs and red flags",
+ "title": "Adult vital signs (illustrative)",
+ "caption": "Paediatric ranges differ: use age-appropriate tools.",
+ "alt": "Six signs. Respiratory rate 12 to 20 (a rise is an early warning). SpO2 96% or above (88 to 92% for some with COPD). Heart rate 51 to 90. Systolic BP below 90 is concerning. Temperature 36.1 to 38.0 °C. Consciousness: ACVPU.",
+ "description": [
+  "RR 12–20.",
+  "SpO2 ≥ 96%.",
+  "HR 51–90.",
+  "SBP < 90 concern.",
+  "Temp 36.1–38.0.",
+  "ACVPU."
+ ],
+ "terms": [
+  "12 to 20 breaths",
+  "96% or above",
+  "88 to 92%",
+  "51 to 90",
+  "below 90 mmHg",
+  "36.1 to 38.0°C",
+  "ACVPU"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Respiratory rate",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "12–20 /min",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "SpO2",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "≥ 96% (88–92% some COPD)",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Heart rate",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "51–90 /min",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Systolic BP",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "< 90 mmHg: concern",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Temperature",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "36.1–38.0 °C",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Consciousness",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "ACVPU: new confusion counts",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

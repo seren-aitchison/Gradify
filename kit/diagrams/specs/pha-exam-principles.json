@@ -1,0 +1,40 @@
+{
+ "id": "pha-exam-principles",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Clinical examination skills",
+ "title": "Before and during an examination",
+ "caption": "Know your limits: refer unclear findings.",
+ "alt": "A chain: consent, privacy, dignity, chaperone if needed; hand hygiene; general inspection; the relevant system, comparing both sides; document, including relevant normal findings.",
+ "description": [
+  "Consent.",
+  "Hand hygiene.",
+  "Inspect.",
+  "System.",
+  "Document."
+ ],
+ "terms": [
+  "Consent, privacy, dignity and a chaperone",
+  "hand hygiene",
+  "general inspection",
+  "Compare both sides"
+ ],
+ "kind": "chain",
+ "end": "document, incl. relevant normals",
+ "steps": [
+  {
+   "label": "Consent, chaperone"
+  },
+  {
+   "label": "Hand hygiene"
+  },
+  {
+   "label": "General inspection"
+  },
+  {
+   "label": "System",
+   "note": "compare sides"
+  }
+ ]
+}

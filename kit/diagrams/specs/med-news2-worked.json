@@ -93,6 +93,11 @@
    "course": "medicine",
    "lesson": "The ABCDE assessment of the acutely ill patient",
    "unit": "u10"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Vital signs and red flags",
+   "unit": "u18"
   }
  ]
 }

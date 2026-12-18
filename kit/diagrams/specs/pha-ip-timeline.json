@@ -1,0 +1,42 @@
+{
+ "id": "pha-ip-timeline",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "The independent prescriber",
+ "title": "Pharmacist prescribing: a timeline",
+ "caption": "Independent prescribers can prescribe most CDs, not diamorphine, dipipanone or cocaine for addiction.",
+ "alt": "A chain: 2003 supplementary prescribing; 2006 independent prescribing; 2021 GPhC education standards integrate prescribing; 2026 newly registered pharmacists are prescribers.",
+ "description": [
+  "2003.",
+  "2006.",
+  "2021.",
+  "2026."
+ ],
+ "terms": [
+  "began in 2003",
+  "independent prescribing in 2006",
+  "2021 initial education and training standards",
+  "from 2026"
+ ],
+ "kind": "chain",
+ "end": "annotated on the GPhC register",
+ "steps": [
+  {
+   "label": "2003",
+   "note": "supplementary"
+  },
+  {
+   "label": "2006",
+   "note": "independent"
+  },
+  {
+   "label": "2021",
+   "note": "new standards"
+  },
+  {
+   "label": "2026",
+   "note": "all new registrants"
+  }
+ ]
+}

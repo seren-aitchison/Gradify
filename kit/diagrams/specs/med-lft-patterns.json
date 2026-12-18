@@ -53,6 +53,11 @@
    "course": "pharmacy",
    "lesson": "Drug-induced liver injury",
    "unit": "u12"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Interpreting blood tests",
+   "unit": "u18"
   }
  ]
 }

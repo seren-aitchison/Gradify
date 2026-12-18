@@ -1,0 +1,45 @@
+{
+ "id": "pha-case-structure",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u18",
+ "lesson": "Prescribing in practice: case reviews",
+ "title": "A structured approach to a prescribing case",
+ "caption": "Reflect and record for revalidation.",
+ "alt": "A chain: consider the patient (history, exam, tests, ICE); which strategy (none, lifestyle, referral, medicine); which medicine (evidence, safety, cost); negotiate (shared decision, safety net); review.",
+ "description": [
+  "Patient.",
+  "Strategy.",
+  "Medicine.",
+  "Negotiate.",
+  "Review."
+ ],
+ "terms": [
+  "Consider the patient",
+  "Which strategy",
+  "Which medicine",
+  "Negotiate",
+  "Review"
+ ],
+ "kind": "chain",
+ "end": "monitoring and follow-up plan",
+ "steps": [
+  {
+   "label": "Patient",
+   "note": "ICE"
+  },
+  {
+   "label": "Strategy",
+   "note": "or no drug"
+  },
+  {
+   "label": "Medicine"
+  },
+  {
+   "label": "Negotiate"
+  },
+  {
+   "label": "Review"
+  }
+ ]
+}
