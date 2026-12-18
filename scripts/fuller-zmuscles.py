@@ -26,7 +26,8 @@ MALE_LIMBS = {
     "neck": (["neck_muscles"], {"neck_muscles": (0.2, 0.35, 0.22)}),   # both sides scale about one centre line
     "thigh": (["quadriceps", "hamstrings"], {"quadriceps": (0.55, 0.30, 0.10), "hamstrings": (0.66, 0.28, 0.05)}),
     "calf": (["calf"], {"calf": (0.70, 0.20, 0.12)}),
-    "hamup": (["hamstrings"], {"hamstrings": (0.95, 0.14, 0.22)}),   # the upper hamstrings fill out where they meet the glutes
+    "hamlean": (["hamstrings"], {"hamstrings": (0.60, 0.40, -0.10)}),   # toned and lean, not bulbous: take back most of the shared fullness
+    "hamup": (["hamstrings"], {"hamstrings": (0.95, 0.12, 0.08)}),   # the upper hamstrings still meet the glutes
 }
 MALE_NORMAL_MM = {"deltoid": 6, "trapezius": 5, "chest_muscles": 3, "back_muscles": 2, "shoulder_muscles": 3, "rotator_cuff": 2, "upper_arm_muscles": 3}
 MALE_SHIFT = {"deltoid": 0.003, "upper_arm_muscles": 0.003, "forearm_muscles": 0.003, "hand_muscles": 0.003}
@@ -84,6 +85,12 @@ def main(src, dst, k=1.0, male=False):
         for name, m in mesh.items():
             if base_key(name) in ("abdominal_muscles", "back_muscles", "intercostals", "chest_muscles"):
                 y = m["P"][:, 1]; m["P"][:, 0] *= 1 + k * 0.09 * g(y, 1.09, 0.09)
+    if male:   # lower abdominals / inguinal fill: the pelvis showed as grey triangles beside the lower abs, so the lowest
+        # part of the abdominal layer is widened and carried a little forward and down to cover it
+        for name, m in mesh.items():
+            if base_key(name) == "abdominal_muscles":
+                y = m["P"][:, 1]; w = np.clip((0.99 - y) / 0.14, 0, 1); w = w * w * (3 - 2 * w)
+                m["P"][:, 0] *= 1 + 0.42 * w; m["P"][:, 2] += 0.016 * w; m["P"][:, 1] -= 0.050 * w
     if male:   # the gluteals stuck out at the sides like wings: draw them in towards the midline and keep them smooth
         for name, m in mesh.items():
             if base_key(name) == "gluteal": m["P"][:, 0] *= 0.91

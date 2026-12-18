@@ -50,19 +50,19 @@ def masculinise(V, N, chin_y, top_y, axis_z, strength=1.0):
     d -= 0.0022 * g(y, 0.300, 0.022) * g(ax, 0.0, 0.020) * front            # thinner upper lip
     d -= 0.0026 * g(y, 0.232, 0.024) * g(ax, 0.0, 0.020) * front            # thinner lower lip
     d += 0.0060 * g(y, 0.040, 0.050) * g(ax, 0.0, 0.022) * front            # chin
-    d += 0.0055 * g(y, 0.130, 0.060) * g(ax, 0.056, 0.024)                  # jaw angles, both sides
-    d += 0.0025 * g(y, 0.290, 0.060) * g(ax, 0.060, 0.022) * front          # masseter / jawline
+    d += 0.0028 * g(y, 0.130, 0.060) * g(ax, 0.056, 0.024)                  # jaw angles, both sides
+    d += 0.0010 * g(y, 0.290, 0.060) * g(ax, 0.060, 0.022) * front          # masseter / jawline
     d += 0.0060 * g(y, 0.440, 0.045) * g(ax, 0.075, 0.025) * front          # high cheekbones
     d -= 0.0030 * g(y, 0.320, 0.050) * g(ax, 0.068, 0.025) * front          # hollow beneath them: chiselled
     V = V + N * (d * strength)[:, None]
     # 4. a strong lower face without the box: broad, but the chin and jaw line taper a little
-    V[:, 0] *= 1.0 + 0.0 * strength * g(y, 0.14, 0.11) - 0.05 * strength * g(y, 0.03, 0.04)
+    V[:, 0] *= 1.0 - 0.045 * strength * g(y, 0.13, 0.08) - 0.07 * strength * g(y, 0.03, 0.04)
     V[:, 0] *= 1.0 - 0.03 * strength * g(y, 0.275, 0.030) * g(ax, 0.0, 0.03) * front   # narrower mouth
     V[:, 1] -= 0.003 * strength * g(y, 0.02, 0.05) * g(ax, 0.0, 0.03) * front
     # 4b. longer and narrower, not bulbous: the whole head slims, the chin and lower face drop
     head = st(y, -0.06, 0.08)
     V[:, 0] *= 1 - 0.035 * strength * head
-    V[:, 1] -= 0.010 * strength * st(1 - y, 0.35, 1.0) * head
+    V[:, 1] -= 0.004 * strength * st(1 - y, 0.35, 1.0) * head
     # 5. a thick neck: scaled out from its own axis below the jaw, tapering to nothing at the jaw
     below = st(np.clip((chin_y - 0.012 - V[:, 1]) / 0.09, 0, 1), 0, 1)
     ax0 = np.array([0.0, axis_z - 0.05]); k = 1 + 0.30 * strength * below
