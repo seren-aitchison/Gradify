@@ -31,7 +31,7 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: node scripts/build-app.mjs
       # a normal install, not --no-save: `cap sync` only links plugins listed in package.json (the runner's copy only; nothing is committed)
-      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/android@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP
+      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/android@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP @revenuecat/purchases-capacitor@11.3.3
       - run: npx cap add android
       - run: npx cap sync android
       - name: Build the debug APK
@@ -53,7 +53,7 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: node scripts/build-app.mjs
       # a normal install (not --no-save): `cap sync` only links plugins listed in package.json. This changes the runner's copy only; nothing is committed.
-      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/ios@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP @capacitor-community/apple-sign-in@7
+      - run: npm i --no-audit --no-fund @capacitor/cli@$CAP @capacitor/core@$CAP @capacitor/ios@$CAP @capacitor/haptics@$CAP @capacitor/share@$CAP @capacitor/status-bar@$CAP @capacitor/keyboard@$CAP @capacitor/app@$CAP @revenuecat/purchases-capacitor@11.3.3 @capacitor-community/apple-sign-in@7
       # the Xcode project is committed (ios/), with its entitlement and privacy manifest; only add it if it's missing
       - run: test -d ios || npx cap add ios
       - run: npx cap sync ios

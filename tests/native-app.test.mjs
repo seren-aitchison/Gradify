@@ -45,7 +45,7 @@ test("the iPhone project: Sign in with Apple is wired end to end, and Stripe nev
   assert.match(f(".github/workflows/native.yml"), /@capacitor-community\/apple-sign-in/);
   assert.match(f("ios/App/App/PrivacyInfo.xcprivacy"), /NSPrivacyTracking<\/key>\s*<false\/>/);
   assert.match(f("kit/native/bridge.js"), /plug\("SignInWithApple"\)/); assert.match(f("kit/data/store.js"), /signInWithIdToken\(\{ provider: "apple"/);
-  assert.match(f("kit/styles/components.css"), /html\[data-native\] \[data-buy\]/);
+  assert.match(f("kit/styles/components.css"), /html\[data-native\]:not\(\[data-iap\]\) \[data-buy\]/);
   // links back into the app, and the two things the web view can't do: Google sign-in and file downloads
   assert.match(f("ios/App/App/App.entitlements"), /applinks:getgradify\.com/); assert.match(f(".github/workflows/native.yml"), /@capacitor\/app@/);
   assert.match(f("kit/core/site.js"), /markNative\(\)/); assert.match(f("kit/data/store.js"), /authBack = \(\) => publicOrigin\(\)/); assert.ok(!/emailRedirectTo: location\.origin/.test(f("kit/data/store.js")));
@@ -71,6 +71,7 @@ test("both phone builds install the plugins the site uses, and Sign in with Appl
   const y = readFileSync(new URL("../.github/workflows/native.yml", import.meta.url), "utf8"), [android, ios] = y.split(/\n  ios:/);
   for (const p of ["haptics", "share", "status-bar", "keyboard", "app"]) { assert.match(android, new RegExp(`@capacitor/${p}@`), `android: ${p}`); assert.match(ios, new RegExp(`@capacitor/${p}@`), `ios: ${p}`); }
   assert.ok(!/apple-sign-in/.test(android) && /apple-sign-in/.test(ios));
+  for (const job of [android, ios]) assert.match(job, /@revenuecat\/purchases-capacitor@11\.3\.3/, "in-app purchase (Capacitor 7 needs the 11.x plugin)");
   const m = readFileSync(new URL("../kit/app/main.js", import.meta.url), "utf8"); assert.equal((m.match(/id="(save-)?apple" data-ios-only/g) || []).length, 2);
   assert.match(readFileSync(new URL("../kit/styles/components.css", import.meta.url), "utf8"), /html:not\(\[data-platform="ios"\]\) \[data-ios-only\]/);
 });

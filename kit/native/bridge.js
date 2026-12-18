@@ -1,3 +1,4 @@
+import { available as purchasesOn } from "./purchases.js";
 // What the phone app can do that a web page can't, with a sensible fallback on the web, so every screen asks for the
 // same thing and the app and the website behave alike. Capacitor plugins are used when they're there (the wrapper adds
 // @capacitor/haptics, @capacitor/share, @capacitor/status-bar, @capacitor/keyboard); nothing here needs them.
@@ -88,7 +89,7 @@ function wireNative() {
 }
 
 /** the "app" look: the page is told it's in the app (the CSS hides website-only chrome, adds safe-area padding) */
-export function markNative() { if (native()) { document.documentElement.dataset.native = "1"; document.documentElement.dataset.platform = String(cap()?.getPlatform?.() || ""); wireNative(); const S = plug("StatusBar"); try { S?.setStyle?.({ style: "DARK" }); } catch { /* optional */ } } }
+export function markNative() { if (native()) { document.documentElement.dataset.native = "1"; document.documentElement.dataset.platform = String(cap()?.getPlatform?.() || ""); if (purchasesOn()) document.documentElement.dataset.iap = "1"; wireNative(); const S = plug("StatusBar"); try { S?.setStyle?.({ style: "DARK" }); } catch { /* optional */ } } }
 
 /** Sign in with Apple, the phone's own sheet (App Store rule 4.8: offered wherever Google sign-in is). Resolves { idToken, nonce }
  *  for supabase.auth.signInWithIdToken, or null if the person cancelled. The nonce Apple signs is the SHA-256 of a random one;

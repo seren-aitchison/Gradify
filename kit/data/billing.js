@@ -5,6 +5,7 @@
 // page shows what the server will enforce; tests/billing-client.test.mjs keeps the two, and these numbers, in step.
 import { callFunction } from "./functions.js";
 import { inApp } from "../core/origin.js";
+import * as iap from "../native/purchases.js";
 
 /** The plans, cheapest first. Free; Gradify Pro (Gradify organises and manages your learning); Gradify Ultra (Pro and
  *  Gradify AI). Prices in pence a month (GBP, VAT included). Must match the Stripe prices: scripts/check-stripe.mjs. */
@@ -68,6 +69,10 @@ export function planOf(row, now = Date.now()) {
 /** Whether a plan includes another: Ultra includes Pro, and both include Free. */
 export const includes = (plan, needed) => PLANS.indexOf(plan) >= PLANS.indexOf(needed);
 
+/** "apple" | "google" when the App Store or Google Play bills this learner (a row with a Stripe subscription is Stripe's whatever "store" says), else null */
+export const storeOf = (row) => (row && !row.stripe_subscription_id && (row.store === "apple" || row.store === "google") ? row.store : null);
+const STORE_NAME = { apple: "the App Store", google: "Google Play" };
+
 const day = (iso) => new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 
 /** A plain-English line about the learner's plan, and what (if anything) they need to do. */
@@ -77,7 +82,8 @@ export function describePlan(row, now = Date.now()) {
   if (plan !== "free") {
     const short = plan === "plus" ? "Pro" : "Ultra";
     const title = `${PLAN_NAME[plan]}${every ? `, billed ${every}` : ""}`;
-    if (row.status === "past_due") return { plan, title, tone: "warn", line: `Your last payment didn't go through. Update your card in Manage billing to keep ${short}; Stripe will try again automatically.`, manage: true };
+    const via = storeOf(row);
+    if (row.status === "past_due") return { plan, title, tone: "warn", line: via ? `Your last payment didn't go through. Update your payment method in ${STORE_NAME[via]} to keep ${short}; they will try again automatically.` : `Your last payment didn't go through. Update your card in Manage billing to keep ${short}; Stripe will try again automatically.`, manage: true };
     if (row.cancel_at_period_end) return { plan, title, tone: "info", line: row.current_period_end ? `Cancelled. You keep ${short} until ${day(row.current_period_end)}, then move to Free. You can resume any time before then.` : `Cancelled. You keep ${short} until the end of the period you've paid for.`, manage: true };
     if (row.status === "trialing") return { plan, title, tone: "ok", line: row.current_period_end ? `Free trial until ${day(row.current_period_end)}.` : "Free trial.", manage: true };
     return { plan, title, tone: "ok", line: row.current_period_end ? `Renews on ${day(row.current_period_end)}.` : "Active.", manage: true };
@@ -119,14 +125,48 @@ const here = () => `${location.pathname}${location.hash || ""}`.replace(/^\/\//,
  *  opens with it applied when Stripe accepts it for this learner, and with "Add promotion code" otherwise.
  *  Resolves only on an error. */
 export async function startCheckout(store, plan = "plus", interval = "month", from = here(), promo = undefined) {
-  if (inApp()) throw new Error(IN_APP_BILLING);   // in the phone app, subscriptions go through the App Store (docs/APPLE-APP-PLAN.md), never Stripe
+  if (inApp()) return buyInApp(store, plan);   // in the phone app, subscriptions go through the App Store or Google Play, never Stripe
   const { url } = await callFunction(store, "billing-checkout", { plan, interval, from, ...(promo ? { promo } : {}) }, { fallback: "Checkout couldn't be started. Please try again in a minute." });
   globalThis.gradifyConsent?.event("begin_checkout", { plan, billing_interval: interval, currency: "GBP" });   // Google Analytics, with consent (kit/core/consent.js)
   location.assign(url);
 }
 /** Send the learner to Stripe's billing portal: card, plan, invoices, cancel. */
 export async function openPortal(store, from = here()) {
-  if (inApp()) throw new Error(IN_APP_BILLING);
+  if (inApp()) { if (!iap.available()) throw new Error(IN_APP_BILLING); location.assign(iap.manageUrl()); return; }   // the store's own subscriptions page
   const { url } = await callFunction(store, "billing-portal", { from }, { fallback: "The billing page couldn't be opened. Please try again in a minute." });
   location.assign(url);
+}
+
+// ---------- In the phone apps: the App Store and Google Play (kit/native/purchases.js) ----------
+/** whether subscriptions can be bought in this app (the store keys are set and the plugin is there) */
+export const inAppPurchases = () => inApp() && iap.available();
+/** the store's own prices for the plans, { plus: "£9.99", pro: "£14.99" }, or {} on the website or when purchases are off */
+export const storePrices = () => (inAppPurchases() ? iap.prices().catch(() => ({})) : Promise.resolve({}));
+
+async function identified(store) {
+  const user = await store?.user?.().catch(() => null);
+  if (!user?.id) throw Object.assign(new Error("Sign in first, so your plan is added to your account."), { signin: true });
+  await iap.identify(user.id);
+}
+/** the server hears of a purchase from RevenueCat's webhook a moment later: wait (up to ~30 s) for the plan to show up */
+async function waitForPlan(store, plan, { tries = 15, every = 2000, sleep = (ms) => new Promise((r) => setTimeout(r, ms)) } = {}) {
+  for (let i = 0; i < tries; i++) { if (includes(planOf(await mySubscription(store).catch(() => null)), plan)) return true; await sleep(every); }
+  return false;
+}
+async function buyInApp(store, plan) {
+  if (!iap.available()) throw new Error(IN_APP_BILLING);
+  await identified(store);
+  const r = await iap.purchase(plan);
+  if (r.cancelled) throw Object.assign(new Error("No problem. You haven't been charged."), { cancelled: true });
+  globalThis.gradifyConsent?.event("begin_checkout", { plan, billing_interval: "month", currency: "store" });
+  await waitForPlan(store, plan);
+  location.reload();   // the page shows the plan the server now has (if the webhook is slow, it appears within a minute)
+}
+/** "Restore purchases" (required by the App Store): re-links an earlier purchase to this account, then reloads */
+export async function restorePurchases(store) {
+  if (!iap.available()) throw new Error(IN_APP_BILLING);
+  await identified(store);
+  await iap.restore();
+  await waitForPlan(store, "plus", { tries: 5 });
+  location.reload();
 }
