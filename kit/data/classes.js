@@ -1,4 +1,4 @@
-// Teacher classes' calls (supabase/migrations/20261231130000_classes.sql). Every call goes through a security-definer
+// Teacher classes' calls (supabase/migrations/20261231130001_classes.sql). Every call goes through a security-definer
 // function; no table is read directly. Teachers use their account; students use no account at all, only a secret token
 // kept on their device (localStorage "gradify.class") that reads that one student's own tasks and results.
 import { rpc } from "./social.js";

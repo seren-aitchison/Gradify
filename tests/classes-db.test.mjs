@@ -1,4 +1,4 @@
-// Teacher classes (supabase/migrations/20261231130000_classes.sql) against real PostgreSQL: a teacher's own classes
+// Teacher classes (supabase/migrations/20261231130001_classes.sql) against real PostgreSQL: a teacher's own classes
 // only, students join with a code and nickname and no account, see only their own tasks, and send back a score the
 // server checks; the teacher sees nicknames and scores and never a student's secret.
 import { test } from "node:test";
@@ -24,7 +24,7 @@ const one = async (p) => Object.values((await p)[0])[0];
 const cards = (n) => JSON.stringify(Array.from({ length: n }, (_, i) => ({ front: `Q${i}`, back: `A${i}`, junk: "dropped" })));
 
 test("the migration passes the safety allowlist", async () => {
-  assert.deepEqual(destructive(await readFile(new URL("../supabase/migrations/20261231130000_classes.sql", import.meta.url), "utf8")), []);
+  assert.deepEqual(destructive(await readFile(new URL("../supabase/migrations/20261231130001_classes.sql", import.meta.url), "utf8")), []);
 });
 
 test("a class: made by a signed-in teacher, joined with its code and a nickname, tasks set and done, results seen", async () => {

@@ -4,7 +4,7 @@
 --   * A student's secret is a random token kept on their device; it only ever reads that student's own tasks and results.
 --   * Teachers see nicknames, task titles and scores. Never a token, never anything else about a student.
 --   * Limits: 10 classes a teacher, 60 students a class, 30 tasks a class, 3 to 60 cards a task.
--- Run after 20261231120000_study_tools.sql.
+-- Run after 20261231120001_study_tools.sql.
 
 create table if not exists public.classes (
   id uuid primary key default gen_random_uuid(),

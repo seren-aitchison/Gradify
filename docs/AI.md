@@ -43,7 +43,7 @@ Six more modes, in one function (`supabase/functions/study-tools`), for the thin
 
 Free to the learner, with no Claude call and no allowance: the **voice quiz** (`#/ai/voice`, flashcards read aloud, answers heard and marked by key words) and lecture recording. They use the browser's own speech tools.
 
-**Allowance and model.** All six share one new allowance, `tools` (starting Free 2, Pro 20 a month; the migration `20261231120000_study_tools.sql` adds it, and `kit/data/billing.js` and `pricing.html` show it), on Sonnet 5.5 (`ai_feature_models`). Both are proposals like the others: change them row by row, and change `AI_ALLOWANCES` in the same go (a test compares them). A request is claimed, capped, rate-limited and settled exactly like a study pack; the plan's `pack_chars` caps how much material one request may carry.
+**Allowance and model.** All six share one new allowance, `tools` (starting Free 2, Pro 20 a month; the migration `20261231120001_study_tools.sql` adds it, and `kit/data/billing.js` and `pricing.html` show it), on Sonnet 5.5 (`ai_feature_models`). Both are proposals like the others: change them row by row, and change `AI_ALLOWANCES` in the same go (a test compares them). A request is claimed, capped, rate-limited and settled exactly like a study pack; the plan's `pack_chars` caps how much material one request may carry.
 
 **Switching it on** (nothing is deployed or live until you do all of this; today every request is refused with `ai_off`, the app says so, and nothing else changes):
 

@@ -11,6 +11,7 @@
 // account and a community profile (a display name, and confirming you're 13 or over). Safety rules are enforced by
 // the database: no links, email addresses or phone numbers in chats or requests, at most 8 messages a minute, and a
 // message reported by three people is hidden for everyone. Blocking someone hides them on this device.
+import { communityOpen, pausedPanel } from "./community-switch.js";
 import { icon } from "../core/icons.js";
 import { esc } from "../core/text.js";
 import { confirmDestructive, askText } from "../ui/overlay.js";
@@ -62,6 +63,7 @@ export async function renderCommunity(ctx, arg) {
   const body = view.querySelector(".cm-body");
   if (tab === "internships") return internships(body, ctx);
   if (!db) { body.innerHTML = `<article class="panel glass"><h3>Sign in to join the community</h3><p class="sub">Chats, groups, tutors and mentors need a free Gradify account, so everyone is a real learner. Internships work without one.</p><a class="btn btn-light lg btn-sm" href="#/account"><span>Sign in</span></a></article>`; return; }
+  if (!(await communityOpen(db))) { body.innerHTML = pausedPanel(); return; }   // the owners' switch (kit/app/community-switch.js)
   const { data: me, error } = await db.from("community_profiles").select("*").maybeSingle();
   if (error && /community_profiles|schema cache|42P01/.test(`${error.code} ${error.message}`)) { body.innerHTML = `<article class="panel glass"><h3>Community is being switched on</h3><p class="sub">Try again in a few minutes.</p></article>`; return; }
   if (!me || arg === "profile") return profileForm(body, ctx, db, me, tab);
@@ -139,14 +141,15 @@ async function chats(C) {
 }
 
 // the shared week: one total for the group or your circle, and your part of it. Never a ranked list, never anyone
-// else's number (the server still returns rows; only the sum and your own row are shown).
+// else's number (the server returns only your own row and one unnamed row for everyone else).
 async function board(el, C, scope, empty) {
   const { data, error } = await C.db.rpc("leaderboard", { p_scope: scope });
   if (error) { el.innerHTML = `<p class="sub">${esc(error.message)}</p>`; return; }
   const rows = data || [], total = rows.reduce((a, r) => a + (Number(r.xp_week) || 0), 0), mine = Number(rows.find((r) => r.me)?.xp_week) || 0;
-  if (!total || rows.length < 2) { el.innerHTML = `<p class="sub">${esc(empty)}</p>`; return; }
+  // the server returns two rows at most: yours, and everyone else's added together (no names)
+  if (!total || !rows.some((r) => !r.me)) { el.innerHTML = `<p class="sub">${esc(empty)}</p>`; return; }
   const share = Math.round((mine / total) * 100);
-  el.innerHTML = `<div class="cm-shared"><b>${total.toLocaleString("en-GB")} XP</b><span class="sub">together this week, across ${rows.length} people</span>
+  el.innerHTML = `<div class="cm-shared"><b>${total.toLocaleString("en-GB")} XP</b><span class="sub">together this week</span>
     <div class="cm-sharebar" role="img" aria-label="Your part: ${mine.toLocaleString("en-GB")} XP"><i style="width:${share}%"></i></div>
     <span class="sub">${mine ? `You added ${mine.toLocaleString("en-GB")}. Every bit of it counts.` : "Anything you do this week adds to it."}</span></div>`;
 }

@@ -15,7 +15,7 @@ The teacher sees a grid of nicknames × tasks, averages, and can download a CSV.
 
 ## Where it lives
 
-- Database: `supabase/migrations/20261231130000_classes.sql` (four tables with no direct access; everything goes through
+- Database: `supabase/migrations/20261231130001_classes.sql` (four tables with no direct access; everything goes through
   security-definer functions). Tested against real PostgreSQL in `tests/classes-db.test.mjs`.
 - Client: `kit/data/classes.js`, `kit/app/class-views.js`; tests in `tests/classes.test.mjs`.
 - **Owner action:** run the migration (`docs/SETUP.md`). Until then the screens say classes need the online service.

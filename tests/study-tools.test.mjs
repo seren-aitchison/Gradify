@@ -1,5 +1,5 @@
 // Gradify AI study tools: summarise, predict, exam, podcast, rewrite and gaps (supabase/functions/_shared/tools.js,
-// supabase/functions/study-tools, kit/ai/tools.js, kit/ai/voice.js, migration 20261231120000_study_tools.sql).
+// supabase/functions/study-tools, kit/ai/tools.js, kit/ai/voice.js, migration 20261231120001_study_tools.sql).
 // No Claude call is made: the prompts, answer cleaning and no-AI helpers are tested directly, and the allowance and
 // model are checked against the real database. The tools only run once the owner has switched Gradify AI on.
 import { test } from "node:test";
@@ -130,7 +130,7 @@ test("in the database: the new modes count against their own allowance, on Sonne
 });
 
 test("the migration passes the safety allowlist", async () => {
-  assert.deepEqual(destructive(await readFile(new URL("../supabase/migrations/20261231120000_study_tools.sql", import.meta.url), "utf8")), []);
+  assert.deepEqual(destructive(await readFile(new URL("../supabase/migrations/20261231120001_study_tools.sql", import.meta.url), "utf8")), []);
 });
 
 test("mock grades: boundaries are read from pasted text, a mark earns its grade, a shorter mock scales them, nothing is guessed", async () => {

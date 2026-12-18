@@ -287,9 +287,9 @@ const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/
 const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a, more, view) => renderWelcome(a, welcomeDeps(view)), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
   habits: () => renderSupport(renderHabits), wellbeing: () => renderSupport(renderWellbeing), fitness: () => renderSupport(renderFitness), admin: () => renderSupport(renderAdmin),
   // the optional social layer and the Learn swipe feed (kit/app/social-views.js)
-  social: () => renderSupport(renderSocial), id: () => renderSupport(renderId), connect: (a) => renderSupport((v, c) => renderConnect(v, c, a)),
-  people: () => renderSupport(renderPeople), circles: (a) => renderSupport((v, c) => renderCircles(v, c, a)), "proof-of-day": () => renderSupport(renderProofOfDay),
-  swipe: (a) => renderSupport((v, c) => renderSwipe(v, c, a)),
+  social: () => renderSupport(social(renderSocial)), id: () => renderSupport(social(renderId)), connect: (a) => renderSupport(social((v, c) => renderConnect(v, c, a))),
+  people: () => renderSupport(social(renderPeople)), circles: (a) => renderSupport(social((v, c) => renderCircles(v, c, a))), "proof-of-day": () => renderSupport(social(renderProofOfDay)),
+  swipe: (a) => renderSupport(social((v, c) => renderSwipe(v, c, a))),
   print: () => renderSupport(renderPrint),
   // the Work card: cards from a school, college or employer the learner joined (kit/app/work-views.js)
   work: (a) => renderSupport((v, c) => renderWork(v, c, a)),
@@ -2143,6 +2143,12 @@ async function renderWalletRoute() {
   if (location.hash.endsWith("#seasons")) $("#seasons")?.scrollIntoView({ block: "start" });
 }
 // the support cards (kit/app/support-views.js): Habits, Wellbeing, Fitness, Life Admin
+// the social screens, unless the owners have paused the community features (kit/app/community-switch.js)
+const social = (draw) => async (view, c) => {
+  const { communityOpen, pausedPanel } = await import("./community-switch.js");
+  if (await communityOpen(store?.mode === "cloud" ? store.db : null)) return draw(view, c);
+  view.innerHTML = `<section class="community-route cm">${pausedPanel()}</section>`;
+};
 async function renderSupport(draw) {
   const view = routeStage;   // the route's own view, taken before anything loads (see route)
   const mine = routeSeq, { x, reviews, attempts, names } = await spineData(); if (mine !== routeSeq) return;

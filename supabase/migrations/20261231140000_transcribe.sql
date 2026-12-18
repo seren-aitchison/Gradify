@@ -1,7 +1,7 @@
 -- Transcribing a recording (an audio or video file added as a source): how much a learner may send a day.
 -- The transcription itself is the transcribe Edge Function (off until the owner sets TRANSCRIBE_ENABLED and a speech-to-text
 -- key). This only counts seconds: 30 minutes a learner a day and 100 hours a day across everyone, so a run of uploads
--- can't run up a bill. Counts hold no audio and no text. Run after 20261231130000_classes.sql.
+-- can't run up a bill. Counts hold no audio and no text. Run after 20261231130001_classes.sql.
 
 create table if not exists public.transcribe_usage (
   user_id uuid not null references auth.users (id) on delete cascade,
