@@ -32,5 +32,12 @@
    "id": "myelinated",
    "text": "the axon is myelinated"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Multiple sclerosis",
+   "unit": "u07"
+  }
  ]
 }

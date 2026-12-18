@@ -79,5 +79,12 @@
    "cs": 3,
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Psychiatry of childhood and adolescence",
+   "unit": "u07"
+  }
  ]
 }

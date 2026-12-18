@@ -1,0 +1,56 @@
+{
+ "id": "med-ms-presentations",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Multiple sclerosis",
+ "title": "How MS presents",
+ "caption": "Plaques can be anywhere in the brain or cord, so symptoms vary, but these are classic.",
+ "alt": "MS in the centre with five arms: optic neuritis (painful visual loss, pain on eye movement); sensory symptoms; weakness, ataxia and double vision; Lhermitte's sign (electric sensation on neck flexion); Uhthoff's phenomenon (worse with heat).",
+ "description": [
+  "Optic neuritis.",
+  "Numbness and tingling.",
+  "Weakness, ataxia, double vision.",
+  "Lhermitte's sign.",
+  "Uhthoff's phenomenon."
+ ],
+ "terms": [
+  "Optic neuritis",
+  "Sensory symptoms",
+  "ataxia",
+  "Lhermitte's sign",
+  "Uhthoff's phenomenon"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "Multiple sclerosis",
+  "note": "demyelinating plaques"
+ },
+ "arms": [
+  {
+   "label": "Optic neuritis",
+   "note": "painful visual loss",
+   "dir": 0
+  },
+  {
+   "label": "Sensory",
+   "note": "numbness, tingling",
+   "dir": 72
+  },
+  {
+   "label": "Weakness, ataxia",
+   "note": "double vision, bladder",
+   "dir": 144
+  },
+  {
+   "label": "Lhermitte's",
+   "note": "shock on neck flexion",
+   "dir": 216
+  },
+  {
+   "label": "Uhthoff's",
+   "note": "worse with heat",
+   "dir": 288
+  }
+ ]
+}

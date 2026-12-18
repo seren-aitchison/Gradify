@@ -74,6 +74,11 @@
    "course": "nursing",
    "lesson": "Mental capacity",
    "unit": "u13"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Mental health law in the UK",
+   "unit": "u07"
   }
  ]
 }

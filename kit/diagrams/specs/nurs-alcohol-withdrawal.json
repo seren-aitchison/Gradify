@@ -49,5 +49,12 @@
    "note": "CIWA-Ar scale; benzodiazepine as prescribed"
   }
  ],
- "end": "Thiamine: prevents Wernicke's encephalopathy (and Korsakoff's syndrome)"
+ "end": "Thiamine: prevents Wernicke's encephalopathy (and Korsakoff's syndrome)",
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Alcohol and substance misuse",
+   "unit": "u07"
+  }
+ ]
 }

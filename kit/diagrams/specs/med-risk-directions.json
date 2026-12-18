@@ -1,0 +1,43 @@
+{
+ "id": "med-risk-directions",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "The psychiatric assessment and mental state examination",
+ "title": "Three directions of risk",
+ "caption": "Risk is assessed through needs and a safety plan, not a score.",
+ "alt": "A person in the centre with three arms: risk to self (self-harm, suicide, self-neglect); risk to others; risk from others (vulnerability, exploitation).",
+ "description": [
+  "To self.",
+  "To others.",
+  "From others."
+ ],
+ "terms": [
+  "risk to **self**",
+  "risk to **others**",
+  "risk **from others**",
+  "safety planning"
+ ],
+ "count": 4,
+ "inward": false,
+ "centre": {
+  "label": "Risk",
+  "note": "needs-based"
+ },
+ "arms": [
+  {
+   "label": "To self",
+   "note": "self-harm, suicide, neglect",
+   "dir": 0
+  },
+  {
+   "label": "To others",
+   "dir": 120
+  },
+  {
+   "label": "From others",
+   "note": "vulnerability, exploitation",
+   "dir": 240
+  }
+ ]
+}

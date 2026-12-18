@@ -48,5 +48,12 @@
    "note": "about 21 mL of pure alcohol"
   }
  ],
- "end": "Low-risk: no more than 14 units a week, over three or more days"
+ "end": "Low-risk: no more than 14 units a week, over three or more days",
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Alcohol and substance misuse",
+   "unit": "u07"
+  }
+ ]
 }

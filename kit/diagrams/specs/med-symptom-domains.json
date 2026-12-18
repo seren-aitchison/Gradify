@@ -1,0 +1,50 @@
+{
+ "id": "med-symptom-domains",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Schizophrenia and psychosis",
+ "title": "Three symptom domains of schizophrenia",
+ "caption": "Negative and cognitive symptoms often disable more than hallucinations, and respond less to medication.",
+ "alt": "Three boxes. Positive: hallucinations, delusions, disorganised thinking. Negative: reduced motivation, emotional flatness, withdrawal, poverty of speech. Cognitive: attention and memory problems.",
+ "description": [
+  "Positive.",
+  "Negative.",
+  "Cognitive."
+ ],
+ "terms": [
+  "Positive",
+  "Negative",
+  "Cognitive",
+  "hallucinations",
+  "delusions",
+  "emotional flatness"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Positive",
+   "note": "hallucinations, delusions, disorganised thinking",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Negative",
+   "note": "low motivation, flat affect, withdrawal",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cognitive",
+   "note": "attention, memory",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

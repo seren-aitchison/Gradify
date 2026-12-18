@@ -1,0 +1,38 @@
+{
+ "id": "med-spine-urgency",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Spinal cord compression and cauda equina syndrome",
+ "title": "Acting on spinal red flags",
+ "caption": "Outcome depends on function at treatment: act before walking or bladder control is lost.",
+ "alt": "A chain: red flag symptoms; emergency MRI; specialist surgical or oncological assessment; treatment before loss of walking or bladder control. Alongside: safety-net every patient with back pain.",
+ "description": [
+  "Red flags.",
+  "Emergency MRI.",
+  "Specialist assessment.",
+  "Treat before function is lost."
+ ],
+ "terms": [
+  "emergency MRI",
+  "safety-netting",
+  "loss of walking or bladder control"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Red flags"
+  },
+  {
+   "label": "Emergency MRI"
+  },
+  {
+   "label": "Surgeon or oncologist"
+  },
+  {
+   "label": "Treat early",
+   "note": "before walking, bladder lost"
+  }
+ ],
+ "end": "Safety-net every back pain patient"
+}

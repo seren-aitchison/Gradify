@@ -1,0 +1,51 @@
+{
+ "id": "med-weakness-sites",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Myasthenia gravis and muscle disease",
+ "title": "Where the weakness comes from",
+ "caption": "Creatine kinase is high when muscle itself is damaged, and normal in myasthenia.",
+ "alt": "Three boxes. Neuromuscular junction, myasthenia gravis: acetylcholine receptor antibodies, fatigable ptosis and double vision, normal CK, check for thymoma. Muscle, Duchenne muscular dystrophy: X-linked, no dystrophin, calf enlargement, very high CK. Muscle, inflammatory myositis: proximal weakness, raised CK; dermatomyositis adds a rash and cancer link.",
+ "description": [
+  "Myasthenia: junction; fatigable; thymoma.",
+  "Duchenne: X-linked; very high CK.",
+  "Myositis: proximal; raised CK."
+ ],
+ "terms": [
+  "acetylcholine receptor",
+  "thymoma",
+  "Duchenne muscular dystrophy",
+  "dystrophin",
+  "creatine kinase",
+  "Inflammatory myositis",
+  "dermatomyositis"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 160,
+ "blocks": [
+  {
+   "label": "Myasthenia gravis",
+   "note": "junction: ACh receptor antibodies; fatigable ptosis; thymoma",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Duchenne",
+   "note": "X-linked, no dystrophin; calves; CK very high",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Myositis",
+   "note": "proximal weakness, CK raised; dermatomyositis rash",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

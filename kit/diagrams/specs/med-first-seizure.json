@@ -1,0 +1,42 @@
+{
+ "id": "med-first-seizure",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Epilepsy and seizures",
+ "title": "Assessing a first seizure",
+ "caption": "Syncope is the great mimic, so an ECG and a witness matter as much as the EEG.",
+ "alt": "A chain: get a witness account and any video; check for a provoking cause such as low glucose, alcohol withdrawal or head injury; ECG to look for cardiac syncope; specialist review within 2 weeks.",
+ "description": [
+  "Witness account or video.",
+  "Look for provoking causes.",
+  "ECG.",
+  "Epilepsy specialist within 2 weeks."
+ ],
+ "terms": [
+  "witness account",
+  "video",
+  "ECG",
+  "syncope",
+  "2 weeks",
+  "Provoked seizures"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Witness, video"
+  },
+  {
+   "label": "Provoked?",
+   "note": "glucose, alcohol, head injury"
+  },
+  {
+   "label": "ECG",
+   "note": "exclude syncope"
+  },
+  {
+   "label": "Specialist",
+   "note": "within 2 weeks"
+  }
+ ]
+}

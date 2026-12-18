@@ -1,0 +1,53 @@
+{
+ "id": "med-men-vaccines",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Meningitis and encephalitis",
+ "title": "Vaccines that prevent bacterial meningitis",
+ "caption": "Freshers are offered MenACWY because close living raises carriage and spread.",
+ "alt": "Four boxes: Hib; pneumococcal; MenB; MenACWY, offered to students starting university.",
+ "description": [
+  "Hib.",
+  "Pneumococcal.",
+  "MenB.",
+  "MenACWY for students."
+ ],
+ "terms": [
+  "Hib",
+  "pneumococcus",
+  "meningococcal groups B and ACWY",
+  "MenACWY"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Hib",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pneumococcal",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "MenB",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "MenACWY",
+   "note": "students starting university",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

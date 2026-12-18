@@ -1,0 +1,51 @@
+{
+ "id": "med-bipolar-safety",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Bipolar affective disorder",
+ "title": "Bipolar treatment safety",
+ "caption": "Antidepressants alone can tip a person into mania.",
+ "alt": "Three boxes. Lithium: narrow therapeutic range; monitor levels, kidney and thyroid; toxicity causes coarse tremor, vomiting, diarrhoea, confusion and ataxia; NSAIDs and dehydration raise levels. Valproate: not for women of childbearing potential unless strict conditions are met. Antidepressants: not alone.",
+ "description": [
+  "Lithium: monitor levels, kidneys, thyroid; watch toxicity.",
+  "Valproate: strict pregnancy rules.",
+  "No antidepressant alone."
+ ],
+ "terms": [
+  "Lithium",
+  "narrow therapeutic range",
+  "coarse tremor",
+  "NSAIDs",
+  "Valproate",
+  "childbearing potential",
+  "Antidepressants should not be used alone"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 160,
+ "blocks": [
+  {
+   "label": "Lithium",
+   "note": "levels, kidney, thyroid; toxicity: coarse tremor, vomiting, confusion",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Valproate",
+   "note": "not in women who could become pregnant unless strict conditions met",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Antidepressant alone",
+   "note": "may trigger mania",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  }
+ ]
+}

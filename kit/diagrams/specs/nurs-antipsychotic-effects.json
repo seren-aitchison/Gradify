@@ -61,5 +61,12 @@
    "note": "ECG",
    "dir": 300
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Schizophrenia and psychosis",
+   "unit": "u07"
+  }
  ]
 }

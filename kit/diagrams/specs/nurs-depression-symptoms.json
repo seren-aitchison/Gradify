@@ -87,5 +87,12 @@
    "note": "always ask about suicide",
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Depression",
+   "unit": "u07"
+  }
  ]
 }

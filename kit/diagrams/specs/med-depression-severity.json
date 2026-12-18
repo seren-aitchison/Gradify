@@ -1,0 +1,49 @@
+{
+ "id": "med-depression-severity",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Depression",
+ "title": "Matching treatment to severity (NICE NG222)",
+ "caption": "For less severe depression, medication is not routinely first choice unless the person prefers it.",
+ "alt": "Three columns. Less severe: guided self-help, group CBT, behavioural activation, group exercise, mindfulness, counselling. More severe: individual CBT or behavioural activation, antidepressant, or both. Severe, psychotic or high risk: urgent specialist referral; ECT may be considered.",
+ "description": [
+  "Less severe: low-intensity therapies.",
+  "More severe: individual therapy and/or antidepressant.",
+  "Severe or psychotic: urgent specialist, consider ECT."
+ ],
+ "terms": [
+  "Less severe",
+  "More severe",
+  "behavioural activation",
+  "antidepressant",
+  "electroconvulsive therapy"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Less severe",
+   "note": "guided self-help, group CBT, exercise",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "More severe",
+   "note": "individual CBT, antidepressant, or both",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Severe, psychotic, high risk",
+   "note": "urgent specialist; ECT may be considered",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

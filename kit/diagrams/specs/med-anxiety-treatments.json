@@ -1,0 +1,68 @@
+{
+ "id": "med-anxiety-treatments",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Anxiety disorders and obsessive-compulsive disorder",
+ "title": "First-line treatment by disorder",
+ "caption": "Benzodiazepines are avoided except short-term in a crisis because of dependence.",
+ "alt": "Three rows. GAD and panic (NICE CG113): stepped care, CBT, SSRI if needed. PTSD (NICE NG116): trauma-focused CBT or EMDR. OCD (NICE CG31): CBT with exposure and response prevention, plus SSRI if more severe.",
+ "description": [
+  "GAD, panic: stepped care, CBT, SSRI.",
+  "PTSD: trauma-focused CBT or EMDR.",
+  "OCD: ERP, SSRI if severe."
+ ],
+ "terms": [
+  "GAD and panic",
+  "stepped care",
+  "PTSD",
+  "EMDR",
+  "OCD",
+  "exposure and response prevention",
+  "Benzodiazepines"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "narrowGrid": true,
+ "narrowRowH": 84,
+ "blocks": [
+  {
+   "label": "GAD, panic",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Stepped care: CBT, then SSRI",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "PTSD",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Trauma-focused CBT or EMDR",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "OCD",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "CBT with ERP; SSRI if severe",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

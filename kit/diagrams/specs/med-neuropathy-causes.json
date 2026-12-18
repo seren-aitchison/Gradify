@@ -1,0 +1,53 @@
+{
+ "id": "med-neuropathy-causes",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Peripheral neuropathy",
+ "title": "Causes of peripheral neuropathy",
+ "caption": "Glucose, B12 and thyroid tests cover the common treatable causes.",
+ "alt": "Peripheral neuropathy in the centre with five arms: diabetes, the commonest UK cause; alcohol and vitamin B12 deficiency; chemotherapy and other drugs; chronic kidney disease and hypothyroidism; inherited neuropathies.",
+ "description": [
+  "Diabetes.",
+  "Alcohol, B12 deficiency.",
+  "Chemotherapy.",
+  "CKD, hypothyroidism.",
+  "Inherited."
+ ],
+ "terms": [
+  "Diabetes",
+  "Alcohol",
+  "vitamin B12",
+  "Chemotherapy",
+  "Chronic kidney disease",
+  "inherited neuropathies"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "Neuropathy",
+  "note": "glove and stocking"
+ },
+ "arms": [
+  {
+   "label": "Diabetes",
+   "note": "commonest",
+   "dir": 0
+  },
+  {
+   "label": "Alcohol, B12",
+   "dir": 72
+  },
+  {
+   "label": "Chemotherapy",
+   "dir": 144
+  },
+  {
+   "label": "CKD, hypothyroid",
+   "dir": 216
+  },
+  {
+   "label": "Inherited",
+   "dir": 288
+  }
+ ]
+}

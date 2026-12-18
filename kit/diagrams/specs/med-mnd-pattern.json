@@ -1,0 +1,49 @@
+{
+ "id": "med-mnd-pattern",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Motor neurone disease",
+ "title": "The MND signature",
+ "caption": "A mix of upper and lower motor neurone signs, with normal sensation, should make you think of MND.",
+ "alt": "Two boxes side by side: upper motor neurone signs (spasticity, brisk reflexes, upgoing plantars) and lower motor neurone signs (wasting, fasciculations, reduced tone and reflexes). A box beneath: no sensory loss.",
+ "description": [
+  "UMN signs.",
+  "LMN signs.",
+  "In the same patient, with no sensory loss."
+ ],
+ "terms": [
+  "Upper motor neurone",
+  "Lower motor neurone",
+  "fasciculations",
+  "mix of both",
+  "no sensory loss"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Upper motor neurone",
+   "note": "spasticity, brisk reflexes, upgoing plantars",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lower motor neurone",
+   "note": "wasting, fasciculations, low tone",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Both together + no sensory loss = think MND",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "a4"
+  }
+ ]
+}

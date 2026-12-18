@@ -61,6 +61,11 @@
    "course": "medicine",
    "lesson": "Atrial fibrillation",
    "unit": "u03"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Stroke and transient ischaemic attack",
+   "unit": "u07"
   }
  ]
 }

@@ -1,0 +1,49 @@
+{
+ "id": "med-meningitis-signs",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Meningitis and encephalitis",
+ "title": "Recognising meningitis and meningococcal disease",
+ "caption": "Septicaemia can kill before meningeal signs appear: look for the rash, cold peripheries and shock.",
+ "alt": "Three boxes. Meningitis: fever, headache, neck stiffness, photophobia, vomiting, drowsiness. Meningococcal septicaemia: non-blanching rash, cold hands and feet, limb pain, shock. Infants: irritability, poor feeding, bulging fontanelle.",
+ "description": [
+  "Meningitis: neck stiffness, photophobia.",
+  "Septicaemia: non-blanching rash, shock.",
+  "Infants: bulging fontanelle, poor feeding."
+ ],
+ "terms": [
+  "neck stiffness",
+  "photophobia",
+  "Meningococcal septicaemia",
+  "non-blanching rash",
+  "bulging fontanelle"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Meningitis",
+   "note": "fever, headache, neck stiffness, photophobia",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Septicaemia",
+   "note": "non-blanching rash, cold hands, shock",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Infants",
+   "note": "irritable, poor feeding, bulging fontanelle",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

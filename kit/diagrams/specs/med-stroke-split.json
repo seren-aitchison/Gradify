@@ -1,0 +1,48 @@
+{
+ "id": "med-stroke-split",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Stroke and transient ischaemic attack",
+ "title": "Ischaemic or haemorrhagic stroke",
+ "caption": "Clinically they look alike; only imaging tells them apart, and thrombolysis would be disastrous in a bleed.",
+ "alt": "Two boxes sized to their share: ischaemic stroke from a blocked artery, about 85%; haemorrhagic stroke from bleeding, about 15%. Below: CT straight away to tell them apart.",
+ "description": [
+  "Ischaemic: about 85%, blocked artery.",
+  "Haemorrhagic: bleeding.",
+  "CT tells them apart."
+ ],
+ "terms": [
+  "ischaemic",
+  "haemorrhagic",
+  "brain imaging"
+ ],
+ "cols": 7,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Ischaemic ≈85%",
+   "note": "blocked artery",
+   "col": 0,
+   "row": 0,
+   "cs": 6,
+   "colour": "a1"
+  },
+  {
+   "label": "Bleed",
+   "note": "≈15%",
+   "col": 6,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Same symptoms: immediate CT decides treatment",
+   "col": 0,
+   "row": 1,
+   "cs": 7,
+   "colour": "muted"
+  }
+ ]
+}

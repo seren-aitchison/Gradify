@@ -1,0 +1,40 @@
+{
+ "id": "med-paracetamol-od",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Self-harm and suicide risk assessment",
+ "title": "Why paracetamol overdose needs hospital",
+ "caption": "Looking well early proves nothing: liver damage shows days later.",
+ "alt": "A chain: overdose taken; few early symptoms; timed blood levels in hospital; treatment according to national guidance; without it, risk of liver failure.",
+ "description": [
+  "Few early symptoms.",
+  "Timed blood levels.",
+  "Treat per national guidance.",
+  "Otherwise liver failure risk."
+ ],
+ "terms": [
+  "Paracetamol",
+  "few early symptoms",
+  "liver failure",
+  "timed blood levels"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Overdose"
+  },
+  {
+   "label": "Looks well",
+   "note": "few early symptoms"
+  },
+  {
+   "label": "Timed levels"
+  },
+  {
+   "label": "Treat",
+   "note": "national guidance"
+  }
+ ],
+ "end": "Untreated: liver failure days later"
+}

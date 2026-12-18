@@ -1,0 +1,117 @@
+{
+ "id": "med-ms-courses",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Multiple sclerosis",
+ "title": "Patterns of multiple sclerosis over time",
+ "caption": "Illustrative shapes. In relapsing–remitting MS each attack may leave a little residual disability; primary progressive worsens from the start.",
+ "alt": "A graph of disability against years. A purple line spikes with relapses and recovers almost fully, stepping up slightly each time, then becomes a steady climb: relapsing–remitting turning secondary progressive. A dashed orange line climbs steadily from the start: primary progressive.",
+ "description": [
+  "Relapsing–remitting: attacks and recovery.",
+  "Secondary progressive: steady worsening after a relapsing phase.",
+  "Primary progressive: worsening from the start."
+ ],
+ "terms": [
+  "Relapsing–remitting MS",
+  "Secondary progressive",
+  "Primary progressive"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   12
+  ],
+  "y": [
+   0,
+   10
+  ]
+ },
+ "ticks": [
+  [
+   2,
+   4,
+   6,
+   8,
+   10,
+   12
+  ],
+  [
+   2,
+   4,
+   6,
+   8
+  ]
+ ],
+ "grid": [
+  2,
+  2
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "years",
+  "disability (illustrative)"
+ ],
+ "curves": [
+  {
+   "expr": "1+0.25*floor(x/2)+3*exp(-((x-1)^2)*6)+3*exp(-((x-3)^2)*6)+3*exp(-((x-5)^2)*6)",
+   "domain": [
+    0,
+    7
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "relapsing–remitting",
+   "labelAt": [
+    1.2,
+    5.2
+   ]
+  },
+  {
+   "expr": "1.75+0.8*(x-7)",
+   "domain": [
+    7,
+    12
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "secondary progressive",
+   "labelAt": [
+    8.4,
+    6.6
+   ]
+  },
+  {
+   "expr": "1+0.6*x",
+   "domain": [
+    0,
+    12
+   ],
+   "colour": "a4",
+   "width": 2.4,
+   "dash": true,
+   "label": "primary progressive",
+   "labelAt": [
+    10.4,
+    8.9
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "1+0.6*x",
+   "x": 10,
+   "between": [
+    6.9,
+    7.1
+   ],
+   "name": "PP at 10 years"
+  }
+ ]
+}

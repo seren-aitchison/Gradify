@@ -128,5 +128,17 @@
    "note": "can mimic dementia",
    "colour": "a5"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Dementia",
+   "unit": "u07"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Delirium",
+   "unit": "u07"
+  }
  ]
 }

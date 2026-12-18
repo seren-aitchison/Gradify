@@ -58,6 +58,11 @@
    "course": "nursing",
    "lesson": "Neurological and psychiatric medicines",
    "unit": "u04"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Parkinson's disease and movement disorders",
+   "unit": "u07"
   }
  ]
 }

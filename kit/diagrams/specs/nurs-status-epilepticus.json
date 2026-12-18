@@ -50,5 +50,12 @@
    "label": "Second line",
    "note": "IV levetiracetam, phenytoin, valproate; critical care"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Epilepsy and seizures",
+   "unit": "u07"
+  }
  ]
 }

@@ -64,6 +64,11 @@
    "course": "nursing",
    "lesson": "Suicide risk assessment",
    "unit": "u12"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Self-harm and suicide risk assessment",
+   "unit": "u07"
   }
  ]
 }

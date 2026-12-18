@@ -1,0 +1,56 @@
+{
+ "id": "med-pd-compare",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Personality disorders",
+ "title": "Borderline and antisocial personality disorder",
+ "caption": "Medication is not recommended for borderline personality disorder itself.",
+ "alt": "Two columns. Borderline: unstable relationships and self-image, fear of abandonment, impulsivity, self-harm, mood shifts, emptiness; treat with DBT or mentalisation-based therapy. Antisocial: disregard for others' rights, deceit, aggression, no remorse, childhood conduct disorder; group cognitive and behavioural interventions.",
+ "description": [
+  "Borderline: instability, self-harm; DBT.",
+  "Antisocial: disregard, aggression; group CBT-type work."
+ ],
+ "terms": [
+  "Borderline personality disorder",
+  "fear of abandonment",
+  "Antisocial personality disorder",
+  "conduct disorder",
+  "dialectical behaviour therapy",
+  "mentalisation-based therapy"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "narrowGrid": true,
+ "narrowRowH": 130,
+ "blocks": [
+  {
+   "label": "Borderline",
+   "note": "unstable relationships, abandonment fear, self-harm, emptiness",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Antisocial",
+   "note": "disregard for others, deceit, no remorse; conduct disorder",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "DBT, mentalisation-based therapy",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Group cognitive-behavioural work",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

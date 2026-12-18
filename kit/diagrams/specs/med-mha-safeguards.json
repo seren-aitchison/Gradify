@@ -1,0 +1,45 @@
+{
+ "id": "med-mha-safeguards",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Mental health law in the UK",
+ "title": "Safeguards for detained patients",
+ "caption": "Detention removes liberty, so the Act builds in checks.",
+ "alt": "A detained patient in the centre with four arms: appeal to a Mental Health Tribunal; an independent mental health advocate; rights of the nearest relative; second opinions for certain treatments.",
+ "description": [
+  "Tribunal appeal.",
+  "Advocate.",
+  "Nearest relative.",
+  "Second opinions."
+ ],
+ "terms": [
+  "Mental Health Tribunal",
+  "independent mental health advocate",
+  "nearest relative",
+  "Second opinions"
+ ],
+ "count": 5,
+ "inward": false,
+ "centre": {
+  "label": "Detained patient"
+ },
+ "arms": [
+  {
+   "label": "Tribunal appeal",
+   "dir": 45
+  },
+  {
+   "label": "IMHA advocate",
+   "dir": 135
+  },
+  {
+   "label": "Nearest relative",
+   "dir": 225
+  },
+  {
+   "label": "Second opinion",
+   "dir": 315
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "id": "med-mood-course",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Bipolar affective disorder",
+ "title": "Bipolar I and bipolar II",
+ "caption": "Illustrative. Both have depressive episodes, which are usually longer and more frequent than the highs.",
+ "alt": "A graph of mood over time with bands. Above the normal range are hypomania and, higher still, mania; below is depression. The bipolar I line rises into mania and falls into depression. The bipolar II line rises only into hypomania and falls into depression.",
+ "description": [
+  "Bipolar I: at least one manic episode.",
+  "Bipolar II: hypomania and depression, no full mania."
+ ],
+ "terms": [
+  "Bipolar I",
+  "Bipolar II",
+  "Mania",
+  "Hypomania",
+  "Depressive episodes"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   12
+  ],
+  "y": [
+   -4,
+   4
+  ]
+ },
+ "ticks": [
+  [
+   2,
+   4,
+   6,
+   8,
+   10,
+   12
+  ],
+  [
+   -3,
+   0,
+   2,
+   3
+  ]
+ ],
+ "grid": [
+  2,
+  1
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "time (illustrative)",
+  "mood"
+ ],
+ "curves": [
+  {
+   "expr": "3.4*sin(x*0.9)-0.5",
+   "domain": [
+    0,
+    12
+   ],
+   "colour": "a4",
+   "width": 3,
+   "label": "bipolar I",
+   "labelAt": [
+    1.7,
+    3.6
+   ]
+  },
+  {
+   "expr": "2.3*sin(x*0.9+1.5)-0.9",
+   "domain": [
+    0,
+    12
+   ],
+   "colour": "a1",
+   "width": 2.4,
+   "dash": true,
+   "label": "bipolar II",
+   "labelAt": [
+    3.6,
+    -3.7
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "y": 2.5,
+   "to": 12
+  },
+  {
+   "y": 1.3,
+   "to": 12
+  },
+  {
+   "y": -1.3,
+   "to": 12
+  }
+ ],
+ "points": [
+  {
+   "x": 12,
+   "y": 2.5,
+   "label": "mania",
+   "anchor": "end",
+   "dy": -8,
+   "colour": "muted"
+  },
+  {
+   "x": 12,
+   "y": 1.3,
+   "label": "hypomania",
+   "anchor": "end",
+   "dy": -8,
+   "colour": "muted"
+  },
+  {
+   "x": 12,
+   "y": -1.3,
+   "label": "depression",
+   "anchor": "end",
+   "dy": 16,
+   "colour": "muted"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "3.4*sin(x*0.9)-0.5",
+   "x": 1.745,
+   "between": [
+    2.8,
+    3.0
+   ],
+   "name": "BPI peak"
+  }
+ ]
+}

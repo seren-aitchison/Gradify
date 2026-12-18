@@ -1,0 +1,40 @@
+{
+ "id": "med-cushing-triad",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Raised intracranial pressure and head injury",
+ "title": "Cushing's triad: a late sign of raised ICP",
+ "caption": "By the time the triad appears, the brain may be about to herniate.",
+ "alt": "Raised intracranial pressure in the centre with three outward arms: hypertension, bradycardia and irregular breathing. Earlier signs: headache, vomiting, falling consciousness, a dilating pupil.",
+ "description": [
+  "Hypertension.",
+  "Bradycardia.",
+  "Irregular breathing."
+ ],
+ "terms": [
+  "Cushing's triad",
+  "hypertension, bradycardia and irregular breathing",
+  "brain herniation"
+ ],
+ "count": 4,
+ "inward": false,
+ "centre": {
+  "label": "Raised ICP",
+  "note": "late: impending herniation"
+ },
+ "arms": [
+  {
+   "label": "Hypertension",
+   "dir": 0
+  },
+  {
+   "label": "Bradycardia",
+   "dir": 120
+  },
+  {
+   "label": "Irregular breathing",
+   "dir": 240
+  }
+ ]
+}

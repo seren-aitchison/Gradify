@@ -1,0 +1,67 @@
+{
+ "id": "med-cord-cauda",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Spinal cord compression and cauda equina syndrome",
+ "title": "Cord compression or cauda equina?",
+ "caption": "Both are emergencies needing MRI; the clue is cancer history and level versus saddle and bladder symptoms.",
+ "alt": "Two columns. Metastatic spinal cord compression: known cancer (breast, lung, prostate); new spinal pain, often thoracic, worse at night or on coughing; then limb weakness, sensory change, bladder problems. Cauda equina syndrome: nerve roots below the cord, often a large disc prolapse; bilateral sciatica, saddle anaesthesia, bladder, bowel and sexual dysfunction.",
+ "description": [
+  "Cord compression: cancer, spinal pain, then weakness.",
+  "Cauda equina: disc prolapse, saddle anaesthesia, bladder."
+ ],
+ "terms": [
+  "breast, lung and prostate",
+  "new spinal pain",
+  "cauda equina",
+  "disc prolapse",
+  "Bilateral sciatica",
+  "Saddle anaesthesia",
+  "Bladder dysfunction"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 80,
+ "narrowGrid": true,
+ "narrowRowH": 100,
+ "blocks": [
+  {
+   "label": "Metastatic cord compression",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Cauda equina syndrome",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Breast, lung, prostate cancer",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Large disc prolapse",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Spinal pain → weakness, sensory, bladder",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Bilateral sciatica, saddle numbness, bladder",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  }
+ ]
+}

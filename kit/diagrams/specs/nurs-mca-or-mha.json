@@ -46,5 +46,12 @@
    "outcome": "Not the MHA: consent, or the MCA if they lack capacity",
    "tone": "good"
   }
- }
+ },
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Mental health law in the UK",
+   "unit": "u07"
+  }
+ ]
 }

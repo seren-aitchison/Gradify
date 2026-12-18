@@ -1,0 +1,81 @@
+{
+ "id": "med-headache-flags",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Headache",
+ "title": "Headache red flags and what they suggest",
+ "caption": "Each red flag points to a specific dangerous cause and a specific urgency.",
+ "alt": "Four rows pairing a feature with a diagnosis. Thunderclap headache peaking within a minute: subarachnoid haemorrhage. Fever, neck stiffness or rash: meningitis. Focal deficit, papilloedema, worse lying or coughing: raised intracranial pressure. Over 50 with jaw claudication or scalp tenderness: giant cell arteritis.",
+ "description": [
+  "Thunderclap: subarachnoid haemorrhage.",
+  "Fever, neck stiffness, rash: meningitis.",
+  "Focal signs, papilloedema: raised ICP.",
+  "Over 50, jaw claudication: giant cell arteritis."
+ ],
+ "terms": [
+  "Thunderclap headache",
+  "subarachnoid haemorrhage",
+  "neck stiffness",
+  "meningitis",
+  "papilloedema",
+  "jaw claudication",
+  "giant cell arteritis"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 64,
+ "narrowGrid": true,
+ "narrowRowH": 80,
+ "blocks": [
+  {
+   "label": "Thunderclap: peak within a minute",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Subarachnoid haemorrhage",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Fever, neck stiffness, rash",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "Meningitis",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Focal deficit, papilloedema, worse lying",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "Raised intracranial pressure",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "Over 50, jaw claudication, scalp tender",
+   "col": 0,
+   "row": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "Giant cell arteritis (sight risk)",
+   "col": 1,
+   "row": 3,
+   "colour": "bad"
+  }
+ ]
+}

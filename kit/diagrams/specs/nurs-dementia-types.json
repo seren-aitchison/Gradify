@@ -70,6 +70,11 @@
    "course": "nursing",
    "lesson": "Older adult mental health",
    "unit": "u12"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Dementia",
+   "unit": "u07"
   }
  ]
 }

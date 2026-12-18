@@ -1,0 +1,66 @@
+{
+ "id": "med-ed-therapy",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Eating disorders",
+ "title": "Psychological treatment for eating disorders (NICE NG69)",
+ "caption": "Severe cases also need medical monitoring and safe refeeding.",
+ "alt": "Three rows. Anorexia, adults: CBT-ED, MANTRA or SSCM. Anorexia, children and young people: family therapy. Bulimia and binge eating: guided self-help or CBT-ED.",
+ "description": [
+  "Adult anorexia: CBT-ED, MANTRA, SSCM.",
+  "Young people: family therapy.",
+  "Bulimia, binge eating: guided self-help, CBT-ED."
+ ],
+ "terms": [
+  "CBT-ED",
+  "MANTRA",
+  "SSCM",
+  "family therapy",
+  "guided self-help"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "narrowGrid": true,
+ "narrowRowH": 84,
+ "blocks": [
+  {
+   "label": "Anorexia, adults",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "CBT-ED, MANTRA or SSCM",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Children, young people",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Family therapy",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Bulimia, binge eating",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Guided self-help or CBT-ED",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

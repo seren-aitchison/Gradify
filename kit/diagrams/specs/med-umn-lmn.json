@@ -136,5 +136,12 @@
    "row": 5,
    "colour": "a4"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Motor neurone disease",
+   "unit": "u07"
+  }
  ]
 }

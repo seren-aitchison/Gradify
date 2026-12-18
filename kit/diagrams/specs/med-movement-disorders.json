@@ -1,0 +1,58 @@
+{
+ "id": "med-movement-disorders",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Parkinson's disease and movement disorders",
+ "title": "Telling movement disorders apart",
+ "caption": "Rest tremor that eases with movement suggests Parkinson's; action tremor eased by alcohol suggests essential tremor.",
+ "alt": "Four boxes: Parkinson's disease, rest tremor with bradykinesia; essential tremor, action tremor of the hands, family history, better with alcohol; drug-induced parkinsonism, from dopamine-blocking medicines; Huntington's disease, inherited chorea with cognitive and psychiatric change.",
+ "description": [
+  "Parkinson's: rest tremor, bradykinesia.",
+  "Essential tremor: action tremor.",
+  "Drug-induced: dopamine blockers.",
+  "Huntington's: chorea."
+ ],
+ "terms": [
+  "Essential tremor",
+  "action tremor",
+  "Drug-induced parkinsonism",
+  "dopamine-blocking",
+  "Huntington's disease",
+  "chorea"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Parkinson's",
+   "note": "rest tremor + bradykinesia",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Essential tremor",
+   "note": "action tremor; family history; eased by alcohol",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Drug-induced",
+   "note": "dopamine-blocking medicines",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Huntington's",
+   "note": "inherited chorea, cognitive decline",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "med-gbs",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Peripheral neuropathy",
+ "title": "Guillain–Barré syndrome",
+ "caption": "Monitor forced vital capacity: oxygen saturations fall late in neuromuscular respiratory failure.",
+ "alt": "A chain: infection such as Campylobacter gastroenteritis; immune attack on peripheral nerves; rapidly ascending weakness from the legs with loss of reflexes; risk of respiratory failure, monitored with forced vital capacity.",
+ "description": [
+  "Preceding infection.",
+  "Immune attack on nerves.",
+  "Ascending weakness, areflexia.",
+  "Watch FVC for respiratory failure."
+ ],
+ "terms": [
+  "Guillain–Barré syndrome",
+  "Campylobacter",
+  "rapidly ascending weakness",
+  "loss of reflexes",
+  "respiratory failure",
+  "forced vital capacity"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Infection",
+   "note": "e.g. Campylobacter"
+  },
+  {
+   "label": "Immune attack",
+   "note": "peripheral nerves"
+  },
+  {
+   "label": "Ascending weakness",
+   "note": "reflexes lost"
+  },
+  {
+   "label": "Respiratory risk",
+   "note": "monitor FVC"
+  }
+ ]
+}

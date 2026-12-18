@@ -1,0 +1,40 @@
+{
+ "id": "med-risk-tools",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Self-harm and suicide risk assessment",
+ "title": "Why NICE says no to suicide risk scales",
+ "caption": "A 'low risk' score has falsely reassured clinicians; needs-based assessment does not.",
+ "alt": "Two columns. Do not: use risk tools or scales to predict suicide or repeat self-harm, or to decide who gets care. Do: a psychosocial assessment of needs, circumstances and risks, with respect and compassion, and a safety plan.",
+ "description": [
+  "Don't: predict or ration with scales.",
+  "Do: psychosocial assessment and safety planning."
+ ],
+ "terms": [
+  "psychosocial assessment",
+  "risk assessment tools or scales",
+  "respect and compassion",
+  "falsely reassure"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Don't",
+   "note": "use scales to predict suicide or decide who gets care",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Do",
+   "note": "psychosocial assessment of needs; compassion; safety plan",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

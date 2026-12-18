@@ -1,0 +1,42 @@
+{
+ "id": "med-psychosis-pathway",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Schizophrenia and psychosis",
+ "title": "Treating schizophrenia",
+ "caption": "Clozapine is the only antipsychotic with good evidence in treatment-resistant illness, but needs blood monitoring.",
+ "alt": "A chain: Early Intervention in Psychosis service; antipsychotic chosen with the person; CBT for psychosis and family intervention; if two antipsychotics have not worked, clozapine. Throughout: metabolic and movement monitoring.",
+ "description": [
+  "Early Intervention in Psychosis.",
+  "Shared choice of antipsychotic.",
+  "CBTp and family intervention.",
+  "Clozapine after two failed."
+ ],
+ "terms": [
+  "Early Intervention in Psychosis",
+  "Antipsychotic medication",
+  "CBT for psychosis",
+  "family intervention",
+  "Clozapine",
+  "treatment-resistant schizophrenia"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Early Intervention"
+  },
+  {
+   "label": "Antipsychotic",
+   "note": "chosen together"
+  },
+  {
+   "label": "CBTp, family work"
+  },
+  {
+   "label": "Clozapine",
+   "note": "after 2 failed"
+  }
+ ],
+ "end": "Monitor weight, glucose, lipids, movement"
+}

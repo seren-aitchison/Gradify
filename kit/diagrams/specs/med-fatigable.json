@@ -1,0 +1,118 @@
+{
+ "id": "med-fatigable",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Myasthenia gravis and muscle disease",
+ "title": "Fatigable weakness in myasthenia gravis",
+ "caption": "Illustrative. Repeated effort drains the reduced pool of working acetylcholine receptors; rest restores strength.",
+ "alt": "A graph of strength against repeated movements. A normal muscle stays near full strength. In myasthenia, strength falls steadily with each repetition, then recovers after a rest.",
+ "description": [
+  "Normal muscle holds its strength.",
+  "Myasthenic muscle weakens with repetition.",
+  "Rest restores strength."
+ ],
+ "terms": [
+  "fatigable weakness",
+  "worsens with activity",
+  "improves with rest"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   30
+  ],
+  "y": [
+   0,
+   110
+  ]
+ },
+ "ticks": [
+  [
+   5,
+   10,
+   15,
+   20,
+   25,
+   30
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "grid": [
+  5,
+  25
+ ],
+ "height": [
+  280,
+  260
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "repeated movements",
+  "strength (% of first)"
+ ],
+ "curves": [
+  {
+   "expr": "100-0.15*x",
+   "domain": [
+    0,
+    30
+   ],
+   "colour": "a1",
+   "width": 2.4,
+   "label": "normal",
+   "labelAt": [
+    3,
+    92
+   ]
+  },
+  {
+   "expr": "100*exp(-0.08*x)",
+   "domain": [
+    0,
+    15
+   ],
+   "colour": "a4",
+   "width": 3,
+   "label": "myasthenia",
+   "labelAt": [
+    9,
+    36
+   ]
+  },
+  {
+   "expr": "95*exp(-0.08*(x-20))",
+   "domain": [
+    20,
+    30
+   ],
+   "colour": "a4",
+   "width": 3
+  }
+ ],
+ "marks": [
+  {
+   "x": 17.5,
+   "to": 105,
+   "label": "rest"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "100*exp(-0.08*x)",
+   "x": 10,
+   "between": [
+    44,
+    46
+   ],
+   "name": "MG after 10"
+  }
+ ]
+}

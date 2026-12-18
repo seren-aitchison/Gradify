@@ -53,5 +53,12 @@
    "label": "Motor symptoms",
    "note": "slowness, rigidity, tremor, instability"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Parkinson's disease and movement disorders",
+   "unit": "u07"
+  }
  ]
 }

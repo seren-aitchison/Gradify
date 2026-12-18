@@ -1,0 +1,44 @@
+{
+ "id": "med-dementia-workup",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Dementia",
+ "title": "Assessing suspected dementia (NICE NG97)",
+ "caption": "Blood tests look for reversible contributors, not for dementia itself.",
+ "alt": "A chain: history from the person and someone who knows them well; cognitive testing with a validated tool; examination; blood tests to exclude reversible causes such as hypothyroidism and B12 deficiency, and consider depression; referral to a specialist diagnostic service.",
+ "description": [
+  "History plus informant.",
+  "Validated cognitive test.",
+  "Examination.",
+  "Bloods for reversible causes.",
+  "Specialist referral."
+ ],
+ "terms": [
+  "someone who knows them well",
+  "cognitive testing",
+  "reversible causes",
+  "hypothyroidism",
+  "B12 deficiency"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "History",
+   "note": "+ informant"
+  },
+  {
+   "label": "Cognitive test"
+  },
+  {
+   "label": "Examine"
+  },
+  {
+   "label": "Bloods",
+   "note": "thyroid, B12; depression?"
+  },
+  {
+   "label": "Specialist"
+  }
+ ]
+}

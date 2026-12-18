@@ -1,0 +1,57 @@
+{
+ "id": "med-parkinson-signs",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Parkinson's disease and movement disorders",
+ "title": "The motor features of Parkinson's",
+ "caption": "Bradykinesia is essential; at least one of the others is needed alongside it.",
+ "alt": "A wide box for bradykinesia, essential, above three boxes: rest tremor (pill-rolling, one-sided at first); rigidity (cogwheel); postural instability (later).",
+ "description": [
+  "Bradykinesia: essential.",
+  "Plus rest tremor, rigidity or postural instability."
+ ],
+ "terms": [
+  "Bradykinesia",
+  "Rest tremor",
+  "pill-rolling",
+  "Rigidity",
+  "cogwheel",
+  "Postural instability"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Bradykinesia",
+   "note": "slow, shrinking movements: essential",
+   "col": 0,
+   "row": 0,
+   "cs": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Rest tremor",
+   "note": "pill-rolling, one side first",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Rigidity",
+   "note": "cogwheel",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Postural instability",
+   "note": "later",
+   "col": 2,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

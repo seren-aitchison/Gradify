@@ -1,0 +1,70 @@
+{
+ "id": "med-ct-head",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Raised intracranial pressure and head injury",
+ "title": "CT head within 1 hour after injury (NICE NG232)",
+ "caption": "Anticoagulated patients need CT within 8 hours even without these features.",
+ "alt": "Six boxes, any one of which means CT of the head within 1 hour in adults: GCS below 13 on initial assessment; GCS below 15 two hours after injury; suspected skull fracture; post-traumatic seizure; focal neurological deficit; more than one episode of vomiting.",
+ "description": [
+  "GCS under 13, or under 15 at 2 hours.",
+  "Skull fracture.",
+  "Seizure.",
+  "Focal deficit.",
+  "Repeated vomiting."
+ ],
+ "terms": [
+  "within 1 hour",
+  "GCS below 13",
+  "skull fracture",
+  "post-traumatic seizure",
+  "focal neurological deficit",
+  "more than one episode of vomiting",
+  "anticoagulants"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "GCS <13",
+   "note": "on first assessment",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "GCS <15",
+   "note": "2 hours after injury",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Suspected skull fracture",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Post-traumatic seizure",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Focal deficit",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Vomiting more than once",
+   "col": 2,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

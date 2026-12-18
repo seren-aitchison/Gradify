@@ -1,0 +1,76 @@
+{
+ "id": "med-gcs-worked",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Raised intracranial pressure and head injury",
+ "title": "Scoring a GCS",
+ "caption": "Example: opens eyes to voice (3), confused (4), localises pain (5) gives GCS 12, written E3 V4 M5.",
+ "alt": "Three columns. Eye opening scored 1–4, spontaneous 4. Verbal 1–5, orientated 5. Motor 1–6, obeys commands 6. Example row: E3 + V4 + M5 = 12. Below: total 3 to 15; 8 or less, protect the airway.",
+ "description": [
+  "Eyes 1–4, verbal 1–5, motor 1–6.",
+  "Worked example E3 V4 M5 = 12.",
+  "8 or less: protect the airway."
+ ],
+ "terms": [
+  "Eye opening",
+  "Verbal response",
+  "Motor response",
+  "3 to 15",
+  "8 or less"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 76,
+ "narrowGrid": true,
+ "narrowRowH": 80,
+ "blocks": [
+  {
+   "label": "Eyes 1–4",
+   "note": "spontaneous = 4",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Verbal 1–5",
+   "note": "orientated = 5",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Motor 1–6",
+   "note": "obeys = 6",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "E3 to voice",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "V4 confused",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "M5 localises",
+   "col": 2,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Total 12 of 15; at 8 or less, protect the airway",
+   "col": 0,
+   "row": 2,
+   "cs": 3,
+   "colour": "muted"
+  }
+ ]
+}

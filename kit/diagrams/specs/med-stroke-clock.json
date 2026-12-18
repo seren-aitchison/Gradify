@@ -1,0 +1,47 @@
+{
+ "id": "med-stroke-clock",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Stroke and transient ischaemic attack",
+ "title": "The acute stroke pathway",
+ "caption": "Time is brain: every step races the clock from symptom onset.",
+ "alt": "A chain: recognise with FAST and call 999; immediate CT; thrombolysis for eligible ischaemic stroke within 4.5 hours; mechanical thrombectomy for large-vessel occlusion, usually within 6 hours, up to 24 hours in selected patients; specialist stroke unit with swallow screen and early rehabilitation.",
+ "description": [
+  "FAST, 999.",
+  "Immediate CT.",
+  "Thrombolysis within 4.5 hours.",
+  "Thrombectomy within 6 (up to 24) hours.",
+  "Stroke unit."
+ ],
+ "terms": [
+  "FAST",
+  "brain imaging",
+  "Thrombolysis",
+  "4.5 hours",
+  "Mechanical thrombectomy",
+  "specialist stroke unit",
+  "swallow screening"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "FAST, 999"
+  },
+  {
+   "label": "CT now"
+  },
+  {
+   "label": "Thrombolysis",
+   "note": "≤4.5 h, ischaemic"
+  },
+  {
+   "label": "Thrombectomy",
+   "note": "≤6 h (≤24 h selected)"
+  },
+  {
+   "label": "Stroke unit",
+   "note": "swallow screen, rehab"
+  }
+ ]
+}

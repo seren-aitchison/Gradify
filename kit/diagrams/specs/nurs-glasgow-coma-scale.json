@@ -136,6 +136,11 @@
    "course": "nursing",
    "lesson": "Neurological nursing",
    "unit": "u10"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Raised intracranial pressure and head injury",
+   "unit": "u07"
   }
  ]
 }

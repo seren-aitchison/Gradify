@@ -1,0 +1,50 @@
+{
+ "id": "med-child-mh",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Psychiatry of childhood and adolescence",
+ "title": "Mental health in children and young people",
+ "caption": "About 1 in 5 aged 8 to 16 in England had a probable disorder in 2023.",
+ "alt": "Three boxes: neurodevelopmental, ADHD and autism, needing specialist assessment; emotional, anxiety, depression, self-harm, eating disorders; behavioural, conduct and oppositional defiant disorder, with parenting programmes first-line.",
+ "description": [
+  "Neurodevelopmental: ADHD, autism.",
+  "Emotional: anxiety, depression, self-harm.",
+  "Behavioural: parenting programmes first."
+ ],
+ "terms": [
+  "ADHD",
+  "Autism",
+  "Conduct disorder",
+  "oppositional defiant disorder",
+  "parenting programmes",
+  "1 in 5"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Neurodevelopmental",
+   "note": "ADHD, autism",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Emotional",
+   "note": "anxiety, depression, self-harm, eating",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Behavioural",
+   "note": "conduct, ODD: parenting programmes",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

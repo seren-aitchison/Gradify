@@ -83,6 +83,11 @@
    "course": "nursing",
    "lesson": "Infection and infectious disease",
    "unit": "u10"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Meningitis and encephalitis",
+   "unit": "u07"
   }
  ]
 }

@@ -1,0 +1,46 @@
+{
+ "id": "med-mg-crisis",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Myasthenia gravis and muscle disease",
+ "title": "Triggers of myasthenic crisis",
+ "caption": "Check before prescribing: some antibiotics and magnesium worsen neuromuscular transmission.",
+ "alt": "Myasthenic crisis, weakness of breathing or swallowing, in the centre, with arrows in from four triggers: infection; surgery; aminoglycoside antibiotics; magnesium.",
+ "description": [
+  "Infection.",
+  "Surgery.",
+  "Aminoglycosides.",
+  "Magnesium."
+ ],
+ "terms": [
+  "Myasthenic crisis",
+  "infection",
+  "surgery",
+  "aminoglycosides",
+  "magnesium"
+ ],
+ "count": 5,
+ "centre": {
+  "label": "Myasthenic crisis",
+  "note": "breathing, swallowing fail"
+ },
+ "arms": [
+  {
+   "label": "Infection",
+   "dir": 45
+  },
+  {
+   "label": "Surgery",
+   "dir": 135
+  },
+  {
+   "label": "Aminoglycosides",
+   "dir": 225
+  },
+  {
+   "label": "Magnesium",
+   "dir": 315
+  }
+ ]
+}

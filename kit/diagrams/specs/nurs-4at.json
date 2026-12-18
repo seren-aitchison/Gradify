@@ -75,6 +75,11 @@
    "course": "nursing",
    "lesson": "Mental state examination",
    "unit": "u03"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Delirium",
+   "unit": "u07"
   }
  ]
 }

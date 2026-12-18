@@ -1,0 +1,41 @@
+{
+ "id": "med-meningitis-actions",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Meningitis and encephalitis",
+ "title": "Suspected bacterial meningitis (NICE NG240)",
+ "caption": "Antibiotics are not delayed for a lumbar puncture or for transfer.",
+ "alt": "A chain: recognise; urgent transfer to hospital; in the community, parenteral antibiotics if meningococcal disease is suspected and transfer would be delayed; in hospital, blood cultures and lumbar puncture when safe; antibiotics; for suspected herpes simplex encephalitis, intravenous antiviral promptly.",
+ "description": [
+  "Recognise.",
+  "Urgent transfer.",
+  "Parenteral antibiotics if transfer delayed.",
+  "Blood cultures, LP when safe."
+ ],
+ "terms": [
+  "urgent transfer to hospital",
+  "parenteral antibiotics",
+  "blood cultures",
+  "lumbar puncture",
+  "Herpes simplex encephalitis"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Recognise"
+  },
+  {
+   "label": "Transfer urgently"
+  },
+  {
+   "label": "Antibiotics",
+   "note": "don't wait if delayed"
+  },
+  {
+   "label": "Cultures, LP",
+   "note": "when safe"
+  }
+ ],
+ "end": "Encephalitis: start IV antiviral promptly"
+}

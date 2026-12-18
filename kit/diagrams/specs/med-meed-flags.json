@@ -1,0 +1,54 @@
+{
+ "id": "med-meed-flags",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Eating disorders",
+ "title": "Medical red flags in eating disorders (MEED)",
+ "caption": "Any of these can mean admission; a normal ECG or bloods do not exclude danger.",
+ "alt": "Medical risk in the centre with five arms: very low BMI; rapid weight loss; low heart rate; low blood pressure; low temperature; electrolyte abnormalities.",
+ "description": [
+  "Very low BMI, rapid weight loss.",
+  "Low heart rate, blood pressure, temperature.",
+  "Electrolyte problems."
+ ],
+ "terms": [
+  "MEED",
+  "very low BMI",
+  "rapid weight loss",
+  "low heart rate",
+  "low blood pressure",
+  "low temperature"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Medical risk",
+  "note": "MEED red flags"
+ },
+ "arms": [
+  {
+   "label": "Very low BMI",
+   "dir": 0
+  },
+  {
+   "label": "Rapid weight loss",
+   "dir": 60
+  },
+  {
+   "label": "Low heart rate",
+   "dir": 120
+  },
+  {
+   "label": "Low blood pressure",
+   "dir": 180
+  },
+  {
+   "label": "Low temperature",
+   "dir": 240
+  },
+  {
+   "label": "Electrolytes",
+   "dir": 300
+  }
+ ]
+}

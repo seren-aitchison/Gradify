@@ -1,0 +1,57 @@
+{
+ "id": "med-delirium-types",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Delirium",
+ "title": "Three types of delirium",
+ "caption": "Hypoactive delirium is the commonest to be missed: the quiet, sleepy patient.",
+ "alt": "Three boxes: hyperactive, agitation, restlessness, hallucinations; hypoactive, withdrawn, sleepy, quiet, often missed; mixed, features of both. Above: core features are inattention, altered awareness, disorganised thinking and fluctuation.",
+ "description": [
+  "Core: inattention, fluctuation.",
+  "Hyperactive.",
+  "Hypoactive: often missed.",
+  "Mixed."
+ ],
+ "terms": [
+  "inattention",
+  "fluctuation",
+  "Hyperactive",
+  "Hypoactive",
+  "Mixed"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Acute inattention, altered awareness, disorganised thinking, fluctuating",
+   "col": 0,
+   "row": 0,
+   "cs": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "Hyperactive",
+   "note": "agitated, restless",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Hypoactive",
+   "note": "sleepy, quiet; often missed",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Mixed",
+   "note": "both",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

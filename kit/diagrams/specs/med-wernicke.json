@@ -1,0 +1,41 @@
+{
+ "id": "med-wernicke",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Alcohol and substance misuse",
+ "title": "Wernicke's to Korsakoff's",
+ "caption": "Give thiamine before glucose where possible; don't wait for all three features.",
+ "alt": "A chain: thiamine deficiency; Wernicke's encephalopathy with confusion, ataxia and eye movement abnormalities, often not all three; emergency parenteral thiamine; untreated, Korsakoff syndrome with permanent memory loss.",
+ "description": [
+  "Thiamine deficiency.",
+  "Confusion, ataxia, eye signs.",
+  "Parenteral thiamine now.",
+  "Untreated: Korsakoff's."
+ ],
+ "terms": [
+  "Thiamine deficiency",
+  "Wernicke's encephalopathy",
+  "ataxia",
+  "parenteral thiamine",
+  "Korsakoff syndrome"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Thiamine deficiency"
+  },
+  {
+   "label": "Wernicke's",
+   "note": "confusion, ataxia, eye signs"
+  },
+  {
+   "label": "IV/IM thiamine",
+   "note": "before glucose"
+  },
+  {
+   "label": "Korsakoff's",
+   "note": "if untreated"
+  }
+ ]
+}

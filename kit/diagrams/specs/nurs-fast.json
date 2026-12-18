@@ -58,6 +58,11 @@
    "course": "nursing",
    "lesson": "Neurological nursing",
    "unit": "u10"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Stroke and transient ischaemic attack",
+   "unit": "u07"
   }
  ]
 }

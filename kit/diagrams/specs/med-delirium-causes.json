@@ -1,0 +1,64 @@
+{
+ "id": "med-delirium-causes",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Delirium",
+ "title": "Causes of delirium",
+ "caption": "Usually several at once: look for all of them.",
+ "alt": "Delirium in the centre with arrows in from eight causes: infection; medicines (opioids, anticholinergics, sedatives); dehydration and electrolytes; pain; constipation and urinary retention; hypoxia; alcohol withdrawal; surgery and unfamiliar surroundings.",
+ "description": [
+  "Infection, medicines.",
+  "Dehydration, electrolytes.",
+  "Pain, constipation, retention.",
+  "Hypoxia, alcohol withdrawal, surgery."
+ ],
+ "terms": [
+  "infection",
+  "anticholinergics",
+  "dehydration",
+  "constipation",
+  "urinary retention",
+  "hypoxia",
+  "alcohol withdrawal"
+ ],
+ "count": 9,
+ "centre": {
+  "label": "Delirium",
+  "note": "often several causes"
+ },
+ "arms": [
+  {
+   "label": "Infection",
+   "dir": 0
+  },
+  {
+   "label": "Medicines",
+   "dir": 45
+  },
+  {
+   "label": "Dehydration, Na⁺",
+   "dir": 90
+  },
+  {
+   "label": "Pain",
+   "dir": 135
+  },
+  {
+   "label": "Constipation, retention",
+   "dir": 180
+  },
+  {
+   "label": "Hypoxia",
+   "dir": 225
+  },
+  {
+   "label": "Alcohol withdrawal",
+   "dir": 270
+  },
+  {
+   "label": "Surgery, new place",
+   "dir": 315
+  }
+ ]
+}

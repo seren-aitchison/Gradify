@@ -1,0 +1,53 @@
+{
+ "id": "med-mnd-mdt",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Motor neurone disease",
+ "title": "MND care (NICE NG42)",
+ "caption": "Riluzole extends life modestly; most benefit comes from coordinated support.",
+ "alt": "A multidisciplinary team in the centre with five arms: riluzole; nutrition, often a gastrostomy; non-invasive ventilation for respiratory weakness; communication aids; physiotherapy and psychological support.",
+ "description": [
+  "Riluzole.",
+  "Nutrition and gastrostomy.",
+  "Non-invasive ventilation.",
+  "Communication aids.",
+  "Physiotherapy and psychological support."
+ ],
+ "terms": [
+  "multidisciplinary team",
+  "Riluzole",
+  "gastrostomy",
+  "non-invasive ventilation",
+  "communication aids"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "MDT",
+  "note": "coordinated care"
+ },
+ "arms": [
+  {
+   "label": "Riluzole",
+   "dir": 0
+  },
+  {
+   "label": "Gastrostomy",
+   "note": "nutrition",
+   "dir": 72
+  },
+  {
+   "label": "NIV",
+   "note": "breathing",
+   "dir": 144
+  },
+  {
+   "label": "Communication aids",
+   "dir": 216
+  },
+  {
+   "label": "Physio, psychology",
+   "dir": 288
+  }
+ ]
+}

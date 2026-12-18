@@ -1,0 +1,44 @@
+{
+ "id": "med-antidepressant-safety",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Depression",
+ "title": "Starting and stopping antidepressants safely",
+ "caption": "Under 25s are reviewed early because suicidal thoughts may increase when treatment starts.",
+ "alt": "An SSRI in the centre with three arms: under 25s, early review for suicidal thoughts; serotonin syndrome with other serotonergic drugs (agitation, tremor, fever, clonus); discontinuation symptoms, so taper gradually.",
+ "description": [
+  "Under 25s: early review.",
+  "Serotonin syndrome.",
+  "Taper to avoid discontinuation symptoms."
+ ],
+ "terms": [
+  "under 25",
+  "Serotonin syndrome",
+  "clonus",
+  "Discontinuation symptoms"
+ ],
+ "count": 4,
+ "inward": false,
+ "centre": {
+  "label": "SSRI",
+  "note": "usual first-line"
+ },
+ "arms": [
+  {
+   "label": "Under 25s",
+   "note": "review early",
+   "dir": 0
+  },
+  {
+   "label": "Serotonin syndrome",
+   "note": "agitation, fever, clonus",
+   "dir": 120
+  },
+  {
+   "label": "Stopping",
+   "note": "taper; discontinuation",
+   "dir": 240
+  }
+ ]
+}

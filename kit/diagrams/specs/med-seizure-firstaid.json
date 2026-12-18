@@ -1,0 +1,50 @@
+{
+ "id": "med-seizure-firstaid",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Epilepsy and seizures",
+ "title": "Seizure first aid",
+ "caption": "Five minutes is the line: from then it is status epilepticus.",
+ "alt": "Three boxes: during, keep safe, cushion the head, do not restrain or put anything in the mouth, time it; after, recovery position; call 999 if it lasts 5 minutes or more, repeats without recovery, or happens with injury or in water.",
+ "description": [
+  "Keep safe, cushion head, time it.",
+  "Recovery position after.",
+  "999 at 5 minutes or repeated seizures."
+ ],
+ "terms": [
+  "cushion the head",
+  "do not restrain",
+  "Time the seizure",
+  "recovery position",
+  "5 minutes or more",
+  "status epilepticus"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "During",
+   "note": "keep safe, cushion head, nothing in mouth, time it",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "After",
+   "note": "recovery position, stay",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Call 999",
+   "note": "≥5 min, repeated, injury, in water",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

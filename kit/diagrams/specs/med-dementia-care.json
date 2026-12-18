@@ -1,0 +1,57 @@
+{
+ "id": "med-dementia-care",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Dementia",
+ "title": "Managing dementia",
+ "caption": "In Lewy body dementia antipsychotics can cause severe, even fatal, reactions.",
+ "alt": "Four boxes: acetylcholinesterase inhibitors for mild to moderate Alzheimer's and Lewy body dementia, memantine for some; non-drug approaches such as cognitive stimulation, carer support and advance care planning; avoid antipsychotics; assess capacity decision by decision under the Mental Capacity Act 2005.",
+ "description": [
+  "Acetylcholinesterase inhibitors, memantine.",
+  "Cognitive stimulation, carer support.",
+  "Avoid antipsychotics.",
+  "Capacity per decision."
+ ],
+ "terms": [
+  "Acetylcholinesterase inhibitors",
+  "memantine",
+  "cognitive stimulation",
+  "antipsychotics",
+  "Mental Capacity Act 2005"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "AChE inhibitors",
+   "note": "Alzheimer's, Lewy body; memantine",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Non-drug",
+   "note": "cognitive stimulation, carers, advance plans",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Avoid antipsychotics",
+   "note": "dangerous in Lewy body",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Capacity",
+   "note": "each decision, MCA 2005",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

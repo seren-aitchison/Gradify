@@ -1,0 +1,49 @@
+{
+ "id": "med-tia-plan",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Stroke and transient ischaemic attack",
+ "title": "After a TIA (NICE NG128)",
+ "caption": "Risk scores such as ABCD2 no longer decide urgency: everyone is seen within 24 hours.",
+ "alt": "Three boxes: start antiplatelet treatment immediately unless contraindicated; specialist assessment within 24 hours; secondary prevention with antiplatelet or anticoagulant for AF, blood pressure, statin, stopping smoking.",
+ "description": [
+  "Antiplatelet now.",
+  "Specialist within 24 hours.",
+  "Secondary prevention."
+ ],
+ "terms": [
+  "transient ischaemic attack",
+  "antiplatelet",
+  "within 24 hours",
+  "ABCD2",
+  "statins"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Antiplatelet now",
+   "note": "unless contraindicated",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Specialist ≤24 h",
+   "note": "no ABCD2 triage",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Prevent recurrence",
+   "note": "anticoagulate if AF; BP, statin, smoking",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

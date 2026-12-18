@@ -1,0 +1,44 @@
+{
+ "id": "med-opioid-care",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Alcohol and substance misuse",
+ "title": "Treating opioid dependence",
+ "caption": "Substitution therapy cuts overdose deaths and infection, not just illicit use.",
+ "alt": "Opioid dependence in the centre with four arms: opioid substitution therapy with methadone or buprenorphine; psychosocial support; naloxone supply; testing for blood-borne viruses.",
+ "description": [
+  "Methadone or buprenorphine.",
+  "Psychosocial support.",
+  "Naloxone.",
+  "Blood-borne virus testing."
+ ],
+ "terms": [
+  "opioid substitution therapy",
+  "methadone or buprenorphine",
+  "naloxone",
+  "blood-borne viruses"
+ ],
+ "count": 5,
+ "centre": {
+  "label": "Opioid dependence"
+ },
+ "arms": [
+  {
+   "label": "Methadone, buprenorphine",
+   "dir": 45
+  },
+  {
+   "label": "Psychosocial support",
+   "dir": 135
+  },
+  {
+   "label": "Naloxone",
+   "dir": 225
+  },
+  {
+   "label": "BBV testing",
+   "dir": 315
+  }
+ ]
+}

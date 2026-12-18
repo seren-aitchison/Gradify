@@ -68,6 +68,11 @@
    "course": "nursing",
    "lesson": "Mental health in children",
    "unit": "u11"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Eating disorders",
+   "unit": "u07"
   }
  ]
 }

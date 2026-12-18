@@ -95,5 +95,12 @@
    "row": 1,
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Psychiatry of childhood and adolescence",
+   "unit": "u07"
+  }
  ]
 }

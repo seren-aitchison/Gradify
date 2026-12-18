@@ -1,0 +1,82 @@
+{
+ "id": "med-psych-history",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "The psychiatric assessment and mental state examination",
+ "title": "The psychiatric history",
+ "caption": "Personal and social history explain why this person is unwell now.",
+ "alt": "Eight boxes in order: presenting complaint; past psychiatric history including self-harm; medical history, medicines, alcohol and drugs; family history; personal history; social circumstances; forensic history; premorbid personality.",
+ "description": [
+  "Presenting complaint, past psychiatric.",
+  "Medical, drugs, alcohol.",
+  "Family and personal history.",
+  "Social, forensic, premorbid personality."
+ ],
+ "terms": [
+  "Presenting complaint",
+  "Past psychiatric history",
+  "Family history",
+  "Personal history",
+  "Social circumstances",
+  "Forensic history",
+  "premorbid personality"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Presenting complaint",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Past psychiatric",
+   "note": "admissions, self-harm",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Medical, drugs, alcohol",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Family history",
+   "col": 3,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Personal history",
+   "note": "childhood to work",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Social",
+   "note": "housing, money, support",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Forensic",
+   "col": 2,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "Premorbid personality",
+   "col": 3,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

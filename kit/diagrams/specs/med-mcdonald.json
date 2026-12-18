@@ -1,0 +1,48 @@
+{
+ "id": "med-mcdonald",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Multiple sclerosis",
+ "title": "The McDonald criteria: space and time",
+ "caption": "One lesion once is not MS: the disease must be shown in more than one place and at more than one time.",
+ "alt": "Two boxes joined by a plus. Dissemination in space: lesions in different parts of the central nervous system. Dissemination in time: lesions of different ages, or new lesions on follow-up MRI; oligoclonal bands in CSF can substitute. Together they support a diagnosis of MS.",
+ "description": [
+  "Lesions in more than one place.",
+  "Lesions at more than one time.",
+  "Usually shown on MRI; CSF oligoclonal bands help."
+ ],
+ "terms": [
+  "McDonald criteria",
+  "space",
+  "time",
+  "oligoclonal bands"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Space",
+   "note": "lesions in different CNS areas",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Time",
+   "note": "lesions of different ages (or CSF bands)",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Both → multiple sclerosis",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "id": "med-headache-types",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Headache",
+ "title": "Three primary headaches",
+ "caption": "Side, character and pattern separate them: cluster headache comes in bouts with same-sided eye signs.",
+ "alt": "Three columns. Tension-type: bilateral, pressing or tightening, mild to moderate, not worse with activity. Migraine: often unilateral and throbbing, with nausea, light and sound sensitivity, sometimes aura. Cluster: severe unilateral pain around the eye, tearing, red eye or nasal congestion on the same side, bouts lasting weeks.",
+ "description": [
+  "Tension-type: bilateral, pressing.",
+  "Migraine: throbbing, nausea, photophobia, aura.",
+  "Cluster: severe, around one eye, autonomic signs, bouts."
+ ],
+ "terms": [
+  "Tension-type",
+  "Migraine",
+  "aura",
+  "Cluster headache",
+  "unilateral",
+  "pressing or tightening"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "narrowGrid": true,
+ "narrowRowH": 130,
+ "blocks": [
+  {
+   "label": "Tension-type",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Migraine",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Cluster",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "both sides, pressing",
+   "note": "mild–moderate; activity no worse",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "one side, throbbing",
+   "note": "nausea, light and sound; ± aura",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "around one eye, severe",
+   "note": "tearing, red eye; bouts of weeks",
+   "col": 2,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

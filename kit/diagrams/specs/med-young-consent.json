@@ -1,0 +1,40 @@
+{
+ "id": "med-young-consent",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Psychiatry of childhood and adolescence",
+ "title": "Consent by age (England and Wales)",
+ "caption": "Confidentiality is respected, but must be broken where there is serious risk.",
+ "alt": "Two boxes. Ages 16 and 17: presumed to have capacity to consent. Under 16: may consent if Gillick competent, understanding fully what is proposed (Gillick v West Norfolk and Wisbech AHA, 1985).",
+ "description": [
+  "16–17: capacity presumed.",
+  "Under 16: Gillick competence."
+ ],
+ "terms": [
+  "16 and 17",
+  "presumed to have capacity",
+  "Gillick competent",
+  "Gillick v West Norfolk"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Under 16",
+   "note": "consent if Gillick competent",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "16 and 17",
+   "note": "capacity presumed",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  }
+ ]
+}

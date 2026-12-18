@@ -1,0 +1,41 @@
+{
+ "id": "med-withdrawal-timeline",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Alcohol and substance misuse",
+ "title": "The timeline of alcohol withdrawal",
+ "caption": "Medically assisted withdrawal is needed when seizures or delirium tremens are a risk.",
+ "alt": "A chain: 6–12 hours after the last drink, tremor, sweating, anxiety, nausea; seizures may occur; 48–72 hours, delirium tremens with confusion, hallucinations and autonomic instability, which can be fatal.",
+ "description": [
+  "6–12 hours: tremor, sweating, anxiety.",
+  "Seizures possible.",
+  "48–72 hours: delirium tremens."
+ ],
+ "terms": [
+  "6 to 12 hours",
+  "tremor",
+  "Seizures",
+  "delirium tremens",
+  "48 to 72 hours"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Last drink"
+  },
+  {
+   "label": "6–12 h",
+   "note": "tremor, sweats, anxiety"
+  },
+  {
+   "label": "Seizures",
+   "note": "may occur"
+  },
+  {
+   "label": "48–72 h",
+   "note": "delirium tremens"
+  }
+ ],
+ "end": "Can be fatal: medically assisted withdrawal"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "med-icd11-pd",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u07",
+ "lesson": "Personality disorders",
+ "title": "How ICD-11 classifies personality disorder",
+ "caption": "ICD-11 replaced named types with a severity rating plus optional descriptors.",
+ "alt": "A chain: decide whether personality disorder is present; rate severity as mild, moderate or severe; add optional trait domains; add a borderline pattern specifier if it applies.",
+ "description": [
+  "Present?",
+  "Severity: mild, moderate, severe.",
+  "Optional trait domains.",
+  "Borderline pattern specifier."
+ ],
+ "terms": [
+  "ICD-11",
+  "severity",
+  "trait domains",
+  "borderline pat"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Personality disorder?"
+  },
+  {
+   "label": "Severity",
+   "note": "mild, moderate, severe"
+  },
+  {
+   "label": "Trait domains",
+   "note": "optional"
+  },
+  {
+   "label": "Borderline pattern",
+   "note": "if present"
+  }
+ ]
+}

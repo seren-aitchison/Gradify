@@ -11,6 +11,7 @@ H: Primary headaches
 - **Tension-type**: bilateral, pressing or tightening, mild to moderate, not worsened by routine activity.
 - **Migraine**: recurrent, often unilateral and throbbing, with nausea, sensitivity to light and sound; may have **aura** (visual or sensory symptoms before the headache).
 - **Cluster headache**: severe unilateral pain around the eye, with tearing and a red eye or nasal congestion on the same side, in bouts lasting weeks.
+D: med-headache-types
 H: Medication overuse headache
 P: Taking simple analgesics on 15 or more days a month, or triptans, opioids or combination analgesics on 10 or more days a month, can cause **medication overuse headache**. Management involves explaining the cause and withdrawing the overused medicine, with support, as NICE CG150 advises.
 H: Red flags
@@ -19,6 +20,8 @@ H: Red flags
 - New headache with **focal neurological deficit**, **papilloedema**, or **worse on lying or coughing**: possible raised intracranial pressure.
 - **Age over 50** with new headache, jaw claudication or scalp tenderness: consider **giant cell arteritis**, which can cause sudden blindness; needs same-day assessment and urgent treatment.
 - New headache in immunosuppressed people or those with cancer.
+D: nurs-neuro-red-flags
+D: med-headache-flags
 X: Applying red flags.
 > A 34-year-old has had recurrent unilateral throbbing headaches with nausea since her teens, with a normal examination: likely migraine.
 > A 45-year-old develops the "worst headache of my life", reaching full intensity within seconds while lifting a box.
@@ -53,13 +56,17 @@ O: Outline the management of TIA and secondary prevention
 PRE: Lipid disorders
 H: Recognition
 P: **FAST**: **F**ace drooping, **A**rm weakness, **S**peech difficulty, **T**ime to call 999. Other features include sudden visual loss, leg weakness and loss of balance. Stroke may be **ischaemic** (about 85%), from a blocked artery, or **haemorrhagic**, from bleeding.
+D: med-stroke-split
+D: nurs-fast
 H: Acute treatment
 - Immediate **brain imaging** (CT) to distinguish ischaemia from haemorrhage.
 - **Thrombolysis** (clot-dissolving medicine) for eligible ischaemic stroke within **4.5 hours** of onset.
 - **Mechanical thrombectomy** for large-vessel occlusion, usually within 6 hours, and up to 24 hours in selected patients with favourable imaging.
 - Admission to a **specialist stroke unit**, swallow screening before oral intake, and early rehabilitation.
+D: med-stroke-clock
 H: TIA
 P: A **transient ischaemic attack** causes stroke-like symptoms that resolve, usually within minutes to hours. NICE NG128 advises starting antiplatelet treatment immediately unless contraindicated and arranging specialist assessment **within 24 hours**. Risk scores such as ABCD2 are no longer recommended to decide urgency.
+D: med-tia-plan
 X: Time is brain.
 > A man aged 68 develops right arm weakness and slurred speech at 10:00.
 > His wife calls 999; he arrives at a hyperacute stroke unit at 10:50.
@@ -67,6 +74,7 @@ X: Time is brain.
 > He receives thrombolysis and thrombectomy, and his weakness improves.
 H: Secondary prevention
 P: Antiplatelet or, for atrial fibrillation, anticoagulant treatment; blood pressure control; statins; stopping smoking; and lifestyle change reduce the risk of recurrence.
+D: nurs-af-stroke
 K: Stroke is recognised with FAST and treated as an emergency; ischaemic stroke may receive thrombolysis within 4.5 hours and thrombectomy for large-vessel occlusion; TIA needs immediate antiplatelet treatment and specialist review within 24 hours, then secondary prevention.
 !: Waiting to see whether stroke symptoms improve before calling 999. Delays reduce the benefit of time-critical treatment.
 EV: established | Thrombolysis and thrombectomy improve outcomes in selected ischaemic stroke when given early.
@@ -98,13 +106,18 @@ H: Seizure types
 - **Focal seizures**: start in one area of the brain; awareness may be retained or impaired; may spread to become bilateral tonic–clonic.
 - **Generalised seizures**: involve both hemispheres from the start, such as tonic–clonic, absence and myoclonic seizures.
 P: Provoked seizures, for example from low glucose, alcohol withdrawal or head injury, are distinguished from epilepsy.
+D: nurs-seizure-types
 H: Assessment
 P: NICE NG217 recommends that people with a suspected first seizure are seen by an epilepsy specialist within **2 weeks**. A witness account, video and ECG are important, as syncope and other conditions can mimic seizures.
+D: med-first-seizure
 H: First aid and status epilepticus
 - Keep the person safe, cushion the head, do not restrain or put anything in the mouth.
 - Time the seizure; place in the recovery position afterwards.
 - Call 999 if a seizure lasts **5 minutes or more**, repeats without recovery, or occurs with injury or in water.
 P: A seizure lasting 5 minutes or more is treated as **status epilepticus** with an emergency benzodiazepine, according to local guidance and any individual care plan.
+D: nurs-antiepileptic-safety
+D: nurs-status-epilepticus
+D: med-seizure-firstaid
 X: Safety advice after diagnosis.
 > A 25-year-old woman is diagnosed with epilepsy.
 > She is told she must stop driving and inform the DVLA, as required.
@@ -142,14 +155,18 @@ P: In MS, immune attack damages **myelin** and nerve fibres in the brain and spi
 - **Relapsing–remitting MS**: the commonest pattern at onset, with attacks followed by recovery.
 - **Secondary progressive**: gradual worsening after a relapsing phase.
 - **Primary progressive**: progressive from the start.
+D: med-ms-courses
+D: bio-motor-neurone-al
 H: Presentations
 - **Optic neuritis**: painful loss of vision in one eye, often with pain on eye movement.
 - **Sensory symptoms**: numbness or tingling.
 - **Weakness**, **ataxia**, **double vision**, **bladder** problems and **fatigue**.
 - **Lhermitte's sign**: an electric sensation down the spine on bending the neck.
 - **Uhthoff's phenomenon**: symptoms temporarily worsen with heat.
+D: med-ms-presentations
 H: Diagnosis and management
 P: Diagnosis uses the **McDonald criteria** (2017), requiring evidence of lesions disseminated in **space** and **time**, typically from MRI and sometimes cerebrospinal fluid oligoclonal bands. Management, under NICE NG220, includes disease-modifying therapies to reduce relapses, treatment of relapses, symptom management, rehabilitation and support from a multidisciplinary team.
+D: med-mcdonald
 X: A typical presentation.
 > A 29-year-old woman has blurred vision and pain on moving her right eye for a week.
 > Two years earlier she had numbness in her legs that resolved.
@@ -189,8 +206,12 @@ H: Features
 - **Postural instability**: later in the disease.
 - **Non-motor**: loss of smell, constipation, sleep disorders, depression, anxiety and cognitive decline.
 P: It results from loss of **dopamine-producing neurons** in the substantia nigra.
+D: nurs-parkinsons-mechanism
+D: nurs-parkinsons-symptoms
+D: med-parkinson-signs
 H: Diagnosis and treatment
 P: Diagnosis is clinical, by a specialist. NICE NG71 recommends referral, untreated, to a specialist when Parkinson's is suspected. Treatment includes **levodopa** and other dopaminergic medicines, physiotherapy, speech and language therapy, and management of non-motor symptoms. Medicines that block dopamine, such as some antipsychotics and anti-sickness drugs, can worsen symptoms and should be avoided.
+D: nurs-parkinsons-medicines
 X: Time-critical medication.
 > A man with Parkinson's is admitted to hospital with a chest infection.
 > His medicines are delayed by several hours because of ward routines.
@@ -200,6 +221,7 @@ H: Other movement disorders
 - **Essential tremor**: action tremor of the hands, often improved by alcohol, with a family history.
 - **Drug-induced parkinsonism**: from dopamine-blocking medicines.
 - **Huntington's disease**: an inherited condition with chorea, cognitive decline and psychiatric symptoms.
+D: med-movement-disorders
 K: Parkinson's disease causes bradykinesia with tremor, rigidity and later postural instability, plus non-motor symptoms; diagnosis is clinical and treatment is dopaminergic with therapy support; medication must be given on time, and dopamine blockers avoided.
 !: Delaying or omitting Parkinson's medicines in hospital. Missed doses can cause rapid deterioration, including inability to swallow.
 EV: established | Bradykinesia is required for a clinical diagnosis of Parkinson's disease.
@@ -233,13 +255,17 @@ H: Types
 - **Dementia with Lewy bodies**: fluctuating cognition, visual hallucinations and parkinsonism.
 - **Frontotemporal dementia**: personality and behaviour change or language problems, often younger onset.
 P: Nearly a million people in the UK are estimated to be living with dementia.
+D: nurs-dementia-types
 H: Assessment
 P: NICE NG97 recommends a history from the person and someone who knows them well, cognitive testing with a validated tool, examination and blood tests to exclude reversible causes (such as hypothyroidism, B12 deficiency and depression), and referral to a specialist diagnostic service such as a memory clinic.
+D: nurs-three-ds
+D: med-dementia-workup
 H: Management
 - **Acetylcholinesterase inhibitors** for mild to moderate Alzheimer's disease and dementia with Lewy bodies; memantine for some.
 - **Non-drug approaches**: cognitive stimulation, support for carers, advance care planning.
 - Avoid **antipsychotics** where possible; people with Lewy body dementia can have severe reactions to them.
 - Assess **capacity** for each decision under the **Mental Capacity Act 2005**.
+D: med-dementia-care
 X: Recognising Lewy body dementia.
 > A 74-year-old man has good days and bad days in his thinking.
 > He sees vivid, detailed people in the room who are not there.
@@ -276,6 +302,8 @@ H: Upper and lower motor neurone signs
 - **Upper motor neurone**: spasticity, brisk reflexes, upgoing plantars, weakness.
 - **Lower motor neurone**: wasting, fasciculations (twitching), reduced tone and reflexes.
 P: MND characteristically shows a **mix of both** in the same patient, with **no sensory loss**.
+D: med-mnd-pattern
+D: med-umn-lmn
 H: Presentations
 - **Limb onset**: weakness, clumsiness or foot drop.
 - **Bulbar onset**: slurred speech and difficulty swallowing.
@@ -283,6 +311,7 @@ H: Presentations
 P: Around 1 in 300 people in the UK will develop MND in their lifetime. Median survival is about 2 to 3 years from symptom onset, though some people live much longer. A minority of cases are inherited.
 H: Management
 P: NICE NG42 recommends care by a coordinated multidisciplinary team. Riluzole may modestly prolong survival. Support includes nutrition (often a gastrostomy), **non-invasive ventilation** for respiratory weakness, communication aids, physiotherapy, psychological support and early, sensitive advance care planning.
+D: med-mnd-mdt
 X: Recognising MND.
 > A 62-year-old has weak hands, wasting of the small hand muscles and visible fasciculations.
 > His leg reflexes are brisk and plantars are upgoing.
@@ -320,10 +349,12 @@ H: Causes
 - **Alcohol** misuse and nutritional deficiency, especially **vitamin B12**.
 - **Chemotherapy** and other drugs.
 - **Chronic kidney disease**, **hypothyroidism** and inherited neuropathies.
+D: med-neuropathy-causes
 H: Pattern and investigation
 P: The commonest pattern is a **length-dependent sensory neuropathy**: numbness, tingling or burning starting in the toes and feet ("glove and stocking"). Investigations include glucose or HbA1c, B12, thyroid and kidney function, and nerve conduction studies if needed. Foot care is important when sensation is reduced.
 H: Guillain–Barré syndrome
 P: **Guillain–Barré syndrome** is an acute immune-mediated neuropathy, often following an infection such as *Campylobacter* gastroenteritis. It causes **rapidly ascending weakness**, starting in the legs, with **loss of reflexes**. It can progress to **respiratory failure**, so breathing is monitored with **forced vital capacity**, and patients may need intensive care. Treatment includes intravenous immunoglobulin or plasma exchange.
+D: med-gbs
 X: Recognising Guillain–Barré syndrome.
 > A 30-year-old had diarrhoea two weeks ago.
 > Over three days, his legs became weak and the weakness is spreading to his arms.
@@ -362,11 +393,15 @@ P: An autoimmune disease in which antibodies, usually against the **acetylcholin
 - Difficulty chewing, swallowing and speaking.
 - Limb and neck weakness.
 P: Acetylcholine receptor antibodies are found in most people with generalised disease. CT of the chest looks for a **thymoma**, a tumour of the thymus.
+D: med-fatigable
+D: bio-nmj-al
 H: Myasthenic crisis
 P: **Myasthenic crisis** is weakness of breathing or swallowing muscles needing urgent hospital care, sometimes ventilation. It can be triggered by infection, surgery or certain medicines, such as some antibiotics (aminoglycosides) and magnesium, which should be avoided or used cautiously.
+D: med-mg-crisis
 H: Muscle diseases
 - **Duchenne muscular dystrophy**: an X-linked condition in boys, caused by lack of dystrophin; progressive weakness from early childhood, with calf enlargement and a very high creatine kinase.
 - **Inflammatory myositis**: proximal muscle weakness, raised creatine kinase; dermatomyositis also causes a rash and is associated with cancer.
+D: med-weakness-sites
 X: Fatigable weakness.
 > A 35-year-old woman notices her eyelids droop by evening and she sees double when watching television.
 > In the clinic, sustained upward gaze makes her ptosis worse.
@@ -403,8 +438,11 @@ H: Meningitis
 - **Features**: fever, headache, neck stiffness, photophobia, vomiting, drowsiness or confusion.
 - **Meningococcal septicaemia**: a **non-blanching rash** (which does not fade under a glass), cold hands and feet, limb pain and shock.
 - In infants: irritability, poor feeding, a bulging fontanelle.
+D: med-meningitis-signs
 H: Emergency management
 P: Suspected bacterial meningitis or meningococcal disease is an emergency. NICE NG240 advises urgent transfer to hospital; in the community, if meningococcal disease is suspected and transfer would be delayed, parenteral antibiotics should be given without delaying transfer. In hospital, blood cultures, lumbar puncture when safe, intravenous antibiotics and supportive care follow.
+D: nurs-sepsis-six
+D: med-meningitis-actions
 H: Encephalitis
 P: **Encephalitis** is inflammation of the brain, often viral. **Herpes simplex encephalitis** causes fever, confusion, behaviour change and seizures. Intravenous antiviral treatment should start promptly, before confirmation, according to guidance.
 X: A student with a rash.
@@ -414,6 +452,7 @@ X: A student with a rash.
 > They call 999 immediately; he receives emergency antibiotics and intensive care.
 H: Prevention
 P: Vaccines against Hib, pneumococcus and meningococcal groups B and ACWY have greatly reduced bacterial meningitis. Students starting university are offered the MenACWY vaccine.
+D: med-men-vaccines
 K: Meningitis causes fever, headache, neck stiffness and photophobia; a non-blanching rash suggests meningococcal septicaemia; both are emergencies needing immediate antibiotics and hospital care; herpes encephalitis needs prompt antivirals; vaccination prevents many cases.
 !: Waiting for a rash before suspecting meningitis. The rash may appear late or not at all.
 EV: established | Early antibiotics reduce death and disability in bacterial meningitis.
@@ -449,8 +488,10 @@ P: The **cauda equina** is the bundle of nerve roots below the end of the spinal
 - **Saddle anaesthesia**: numbness around the anus, genitals and inner thighs.
 - **Bladder dysfunction**: difficulty passing urine, reduced sensation or retention.
 - **Bowel** and **sexual dysfunction**.
+D: med-cord-cauda
 H: Urgency
 P: Both conditions need **emergency MRI** and specialist surgical or oncological assessment. Outcomes are much better if treatment starts before loss of walking or bladder control. Patients with back pain should be given clear safety-netting advice about these red flags.
+D: med-spine-urgency
 X: Safety-netting back pain.
 > A 40-year-old with low back pain is reassured but told to seek emergency help if certain symptoms develop.
 > Two days later he notices numbness when wiping after using the toilet and difficulty passing urine.
@@ -488,10 +529,14 @@ H: The Glasgow Coma Scale
 - **Verbal response**: 1–5 (orientated = 5).
 - **Motor response**: 1–6 (obeys commands = 6).
 P: Total 3 to 15. A score of **8 or less** generally indicates the need to protect the airway.
+D: med-gcs-worked
+D: nurs-glasgow-coma-scale
 H: Raised intracranial pressure
 P: Bleeding, swelling or a mass inside the rigid skull raises pressure. Signs include headache, vomiting, falling consciousness, a dilating pupil, and, late, **Cushing's triad**: hypertension, bradycardia and irregular breathing, a sign of impending brain herniation.
+D: med-cushing-triad
 H: CT after head injury
 P: NICE NG232 recommends CT of the head **within 1 hour** for adults with, for example, GCS below 13 on initial assessment, GCS below 15 two hours after injury, suspected skull fracture, a post-traumatic seizure, focal neurological deficit, or more than one episode of vomiting. People taking anticoagulants need CT within 8 hours even without other features.
+D: med-ct-head
 X: Calculating GCS.
 > After a fall, a man opens his eyes to voice (E3), is confused (V4) and localises to pain (M5).
 > GCS = 3 + 4 + 5 = 12.
@@ -532,6 +577,7 @@ H: The psychiatric history
 - **Personal history**: childhood, education, relationships, work.
 - **Social circumstances**: housing, finances, support.
 - **Forensic history** and **premorbid personality**.
+D: med-psych-history
 H: The mental state examination
 - **Appearance and behaviour**: self-care, eye contact, agitation.
 - **Speech**: rate, volume, tone and quantity.
@@ -541,8 +587,10 @@ H: The mental state examination
 - **Perception**: hallucinations.
 - **Cognition**: orientation, attention, memory.
 - **Insight**: the person's understanding of their condition.
+D: nurs-mse
 H: Risk
 P: Assess risk to **self** (self-harm, suicide, self-neglect), risk to **others** and risk **from others** (vulnerability, exploitation). NICE advises compassionate assessment of needs and safety planning rather than relying on risk scores.
+D: med-risk-directions
 X: Recording a mental state examination.
 > Appearance: unkempt, poor eye contact; behaviour: slowed.
 > Speech: quiet and slow, with long pauses; mood: "empty"; affect: flat.
@@ -577,16 +625,20 @@ O: Identify safety issues in antidepressant treatment
 PRE: The psychiatric assessment and mental state examination
 H: Diagnosis
 P: A depressive episode involves low mood or loss of interest for at least **two weeks**, with other symptoms such as changes in sleep, appetite, energy, concentration, self-worth and thoughts of death. Assessment should exclude physical causes (such as hypothyroidism) and medicines, consider **bipolar disorder** (any history of mania), and assess risk.
+D: nurs-depression-symptoms
 H: Treatment
 P: NICE NG222 distinguishes **less severe** from **more severe** depression:
 - **Less severe**: guided self-help, group CBT, behavioural activation, group exercise, mindfulness or counselling; medication is not routinely first choice unless preferred.
 - **More severe**: individual CBT or behavioural activation, antidepressant medication, or a combination.
 - **Severe or psychotic depression**, or high risk: urgent specialist referral; electroconvulsive therapy may be considered for severe, life-threatening depression.
+D: nurs-stepped-care
+D: med-depression-severity
 H: Antidepressant safety
 - Selective serotonin reuptake inhibitors (SSRIs) are usually first-line medication.
 - **Young people under 25** need closer early review because of a possible increase in suicidal thoughts when starting treatment.
 - **Serotonin syndrome**, from combining serotonergic drugs, causes agitation, tremor, fever and clonus, and needs urgent assessment.
 - **Discontinuation symptoms**: stopping should be gradual and planned.
+D: med-antidepressant-safety
 X: A depressive episode with psychotic features.
 > A 55-year-old man has six weeks of severe low mood, weight loss and early waking.
 > He believes he has ruined his family and deserves punishment, a fixed false belief.
@@ -626,11 +678,14 @@ H: Types
 - **Bipolar I**: at least one manic episode.
 - **Bipolar II**: hypomanic and depressive episodes, without full mania.
 P: Depressive episodes are often more frequent and longer than mood elevation.
+D: med-mood-course
 H: Treatment
 P: NICE CG185 recommends antipsychotics for acute mania, and **lithium** as first-line long-term mood stabiliser. Antidepressants should not be used alone, because they may trigger mania. Psychological therapy and support for self-management are important.
 H: Safety
 - **Lithium** has a narrow therapeutic range; levels, kidney and thyroid function must be monitored. **Toxicity**, causing coarse tremor, vomiting, diarrhoea, confusion and ataxia, needs urgent assessment. Dehydration and some medicines, such as NSAIDs, raise levels.
 - **Valproate** must not be used in women of childbearing potential unless strict regulatory conditions are met, because of serious risks to the fetus.
+D: nurs-lithium-safety
+D: med-bipolar-safety
 X: Recognising lithium toxicity.
 > A woman on lithium develops diarrhoea and vomiting from gastroenteritis.
 > Two days later she has a coarse tremor, unsteadiness and confusion.
@@ -669,11 +724,15 @@ H: The disorders
 - **Phobias** and **social anxiety disorder**.
 - **Post-traumatic stress disorder (PTSD)**: after trauma, with re-experiencing (flashbacks, nightmares), avoidance, negative changes in mood and thinking, and hyperarousal.
 - **Obsessive-compulsive disorder**: **obsessions** (intrusive, unwanted thoughts, images or urges) and **compulsions** (repetitive behaviours or mental acts to reduce anxiety).
+D: nurs-ocd-cycle
+D: nurs-ptsd-clusters
+D: nurs-anxiety-types
 H: Treatment
 - **GAD and panic** (NICE CG113): stepped care, with CBT and, where needed, an SSRI.
 - **PTSD** (NICE NG116): trauma-focused CBT or eye movement desensitisation and reprocessing (EMDR).
 - **OCD** (NICE CG31): CBT including **exposure and response prevention (ERP)**, and SSRIs for more severe cases.
 P: Benzodiazepines are generally avoided except for short-term crisis use, because of dependence.
+D: med-anxiety-treatments
 X: Exposure and response prevention.
 > A man with OCD fears contamination and washes his hands for hours each day.
 > With his therapist, he builds a hierarchy of feared situations.
@@ -711,15 +770,20 @@ H: Symptoms
 - **Negative**: reduced motivation, emotional flatness, social withdrawal, poverty of speech.
 - **Cognitive**: problems with attention and memory.
 P: Kurt Schneider described **first-rank symptoms**, such as hearing voices discussing the person, thought insertion and delusions of control, though these are not specific to schizophrenia.
+D: nurs-psychosis-symptoms
+D: med-symptom-domains
 H: Treatment
 - **Early Intervention in Psychosis** services for first episodes.
 - **Antipsychotic medication**, chosen with the person, considering side effects.
 - **CBT for psychosis**, **family intervention**, and support with work and housing.
 - **Clozapine** for **treatment-resistant schizophrenia**, after at least two other antipsychotics have not worked.
+D: med-psychosis-pathway
 H: Risks and monitoring
 - **Metabolic effects**: weight gain, diabetes and raised lipids; regular checks are needed.
 - **Movement effects**: parkinsonism, akathisia and tardive dyskinesia.
 - **Clozapine**: risk of **neutropenia and agranulocytosis**, requiring regular blood count monitoring; patients should report sore throat or fever urgently. It can also cause severe constipation and myocarditis.
+D: nurs-clozapine-safety
+D: nurs-antipsychotic-effects
 X: Starting clozapine.
 > A 28-year-old has had persistent hallucinations despite two antipsychotics at adequate doses for adequate periods.
 > His team discusses clozapine, which is more effective in treatment-resistant illness.
@@ -754,16 +818,20 @@ O: Describe safety planning and emergency considerations
 PRE: The psychiatric assessment and mental state examination
 H: Psychosocial assessment
 P: NICE NG225 recommends that everyone who self-harms has a **psychosocial assessment** by a trained professional, exploring needs, circumstances, mental health, social problems and risks. People should be treated with **respect and compassion**, involved in decisions, and offered follow-up.
+D: nurs-suicide-explore
 H: Risk scales
 P: NICE advises **not** using risk assessment tools or scales to predict future suicide or repetition of self-harm, or to decide who receives care. Such tools perform poorly for individuals and may falsely reassure. Assessment should focus on needs and on factors the person and clinician can address.
+D: med-risk-tools
 H: Safety planning
 - Recognise personal warning signs.
 - Internal coping strategies.
 - People and places for distraction and support.
 - Professional and crisis contacts.
 - **Reducing access to means**, such as stockpiled medicines.
+D: nurs-safety-plan
 H: Emergency considerations
 P: Overdoses can be life-threatening even if the person seems well. **Paracetamol** overdose may cause few early symptoms but can lead to liver failure, so assessment in hospital, including timed blood levels and treatment according to national guidance, is essential.
+D: med-paracetamol-od
 X: After an overdose.
 > A 19-year-old attends A&E six hours after taking paracetamol tablets following an argument.
 > She is medically assessed and treated according to guidance.
@@ -801,10 +869,14 @@ H: Types
 - **Bulimia nervosa**: recurrent binge eating with compensatory behaviours such as vomiting or laxative misuse, usually at normal weight.
 - **Binge eating disorder**: recurrent binges without compensation, often with distress.
 - **ARFID** (avoidant/restrictive food intake disorder): restricted eating due to sensory issues, fear of consequences or low interest, without body image concerns.
+D: nurs-eating-disorder-types
 H: Screening and risk
 P: The **SCOFF** questionnaire (Morgan, Reid and Lacey, 1999) asks five questions; two or more positive answers suggest an eating disorder. The Royal College of Psychiatrists' **MEED** guidance (2022) sets out medical red flags, such as very low BMI, rapid weight loss, low heart rate, low blood pressure, low temperature, electrolyte disturbance (especially low potassium from vomiting) and muscle weakness. Anorexia nervosa has one of the highest mortality rates of any mental illness.
+D: med-meed-flags
 H: Treatment
 P: NICE NG69 recommends eating-disorder-focused psychological therapies: for adults with anorexia, options include CBT-ED, MANTRA or SSCM; for children and young people, **family therapy**; for bulimia and binge eating, guided self-help or CBT-ED. Medical monitoring and safe refeeding are essential in severe cases.
+D: med-refeeding
+D: med-ed-therapy
 X: Recognising medical risk.
 > A 17-year-old with anorexia nervosa has a BMI of 14, a resting heart rate of 38 and feels faint on standing.
 > Her potassium is low because she has been vomiting.
@@ -839,12 +911,17 @@ O: Describe treatment approaches for opioid dependence
 PRE: Alcohol-related and metabolic liver disease
 H: Assessment
 P: Use **AUDIT** (10 questions; a score of 20 or more suggests possible dependence). Features of **dependence** include craving, loss of control, tolerance, withdrawal symptoms, and continued use despite harm. Ask about other drugs, mental health and social circumstances.
+D: nurs-alcohol-units
 H: Alcohol withdrawal
 P: Withdrawal typically begins 6 to 12 hours after the last drink, with tremor, sweating, anxiety and nausea. **Seizures** may occur, and **delirium tremens** (confusion, hallucinations, autonomic instability) usually appears after 48 to 72 hours and can be fatal. NICE CG100 recommends assessment and medically assisted withdrawal, usually with a benzodiazepine regimen, according to local protocols.
+D: nurs-alcohol-withdrawal
+D: med-withdrawal-timeline
 H: Wernicke's encephalopathy
 P: Thiamine deficiency can cause **Wernicke's encephalopathy**: confusion, ataxia and eye movement abnormalities (though often not all three). It is an emergency treated with **parenteral thiamine** before glucose where possible; untreated, it can progress to Korsakoff syndrome with permanent memory loss.
+D: med-wernicke
 H: Opioid dependence
 P: Treatment includes **opioid substitution therapy** with methadone or buprenorphine, psychosocial support, naloxone supply, and testing for blood-borne viruses. These reduce illicit use, overdose deaths and infection.
+D: med-opioid-care
 X: An admission with withdrawal.
 > A 52-year-old drinking heavily every day is admitted with pneumonia.
 > On day 2, he becomes tremulous, sweaty and confused, seeing insects on the walls.
@@ -879,13 +956,16 @@ O: Describe evidence-based treatments and the importance of avoiding stigma
 PRE: The psychiatric assessment and mental state examination
 H: Definition and classification
 P: A **personality disorder** is an enduring pattern of inner experience and behaviour, starting in adolescence or early adulthood, that is inflexible and causes distress or impairment. **ICD-11** now classifies personality disorder by **severity** (mild, moderate, severe) with optional **trait domains**, plus a **borderline pattern** specifier.
+D: med-icd11-pd
 H: Borderline personality disorder
 P: Features include unstable relationships and self-image, intense fear of abandonment, impulsivity, recurrent self-harm, intense mood shifts, chronic emptiness and anger. Many people have experienced childhood adversity. Risk of suicide is raised.
 H: Antisocial personality disorder
 P: Features include persistent disregard for others' rights, deceitfulness, impulsivity, aggression and lack of remorse, often with a history of conduct disorder in childhood.
+D: med-pd-compare
 H: Treatment
 - **Borderline personality disorder** (NICE CG78): structured psychological therapies such as **dialectical behaviour therapy (DBT)**, developed by Marsha Linehan, and mentalisation-based therapy; medication is not recommended specifically for the disorder.
 - **Antisocial personality disorder** (NICE CG77): group-based cognitive and behavioural interventions.
+D: nurs-pd-care
 X: Responding to a crisis.
 > A woman with borderline personality disorder attends A&E after self-harm following a relationship break-up.
 > Staff treat her injuries with compassion and avoid judgemental language.
@@ -923,10 +1003,14 @@ P: Delirium develops over hours to days, with **inattention**, **altered awarene
 - **Hyperactive**: agitation, restlessness, hallucinations.
 - **Hypoactive**: withdrawn, sleepy and quiet, often missed.
 - **Mixed**: features of both.
+D: med-delirium-types
 H: Causes
 P: Often several causes combine: infection, medicines (such as opioids, anticholinergics and sedatives), dehydration, electrolyte imbalance, pain, constipation, urinary retention, hypoxia, alcohol withdrawal, surgery and unfamiliar environments. Older people and those with dementia are at higher risk.
+D: med-delirium-causes
 H: Screening
 P: The **4AT** tests **alertness**, **orientation** (four questions), **attention** (months of the year backwards) and **acute change or fluctuation**. A score of **4 or more** suggests possible delirium.
+D: nurs-three-ds
+D: nurs-4at
 X: Spotting hypoactive delirium.
 > An 85-year-old woman with hip fracture is quiet and sleepy on day 2 after surgery.
 > Staff think she is "settling in", but her daughter says she is not herself.
@@ -964,12 +1048,16 @@ PRE: Mental health in children and young people
 H: Neurodevelopmental conditions
 - **ADHD**: persistent inattention and/or hyperactivity–impulsivity across settings, starting in childhood. NICE NG87 recommends specialist assessment, parent training and support, and medication where appropriate.
 - **Autism**: differences in social communication and interaction, with restricted or repetitive behaviours and sensory differences. Assessment is by a multidisciplinary team, with support tailored to needs.
+D: nurs-neurodev-conditions
 H: Emotional and behavioural disorders
 - Anxiety, depression, self-harm and eating disorders, increasingly common in adolescence.
 - **Conduct disorder** and **oppositional defiant disorder**: parenting programmes are first-line.
 P: About 1 in 5 children and young people aged 8 to 16 in England had a probable mental disorder in 2023, according to NHS England.
+D: nurs-heeadsss
+D: med-child-mh
 H: Consent and safeguarding
 P: Young people aged 16 and 17 are presumed to have capacity to consent to treatment. Under-16s may consent if they are **Gillick competent**, with enough understanding and intelligence to understand fully what is proposed (Gillick v West Norfolk and Wisbech AHA, 1985). Confidentiality is respected, but must be broken if there is a risk of serious harm. Clinicians have a duty to recognise and act on **safeguarding** concerns.
+D: med-young-consent
 X: A 15-year-old seeking help.
 > A 15-year-old asks her GP for help with low mood and self-harm and does not want her parents told.
 > The GP assesses that she understands her situation and options: she is Gillick competent.
@@ -1010,14 +1098,19 @@ H: Key sections (England and Wales)
 - **Section 5(4)**: a nurse's holding power, up to **6 hours**.
 - **Section 136**: police may take a person who appears to have a mental disorder from a public place to a place of safety for assessment, normally up to 24 hours.
 P: Applications usually require two doctors' recommendations and an **approved mental health professional** (AMHP).
+D: nurs-mha-sections
+D: med-mha-durations
 H: Safeguards
 - The right to appeal to a **Mental Health Tribunal**.
 - Access to an **independent mental health advocate**.
 - Rights of the **nearest relative**.
 - Second opinions for certain treatments.
 P: The Mental Health Act 1983 is being reformed to strengthen patient choice and address racial disparities in detention.
+D: med-mha-safeguards
 H: The Mental Capacity Act 2005
 P: The **Mental Capacity Act** applies to people who lack capacity to make a particular decision, for any reason. Its five principles: presume capacity; support decision-making; unwise decisions do not mean lack of capacity; act in the person's **best interests**; choose the **least restrictive** option. Scotland has its own law, the Mental Health (Care and Treatment) (Scotland) Act 2003.
+D: nurs-mca-or-mha
+D: nurs-mca-principles
 X: Choosing the right legal framework.
 > A man with acute psychosis refuses admission and is at serious risk to himself.
 > Two doctors and an AMHP assess him; he is detained under section 2 for assessment.

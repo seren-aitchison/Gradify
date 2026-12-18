@@ -153126,7 +153126,13 @@
   ],
   "course": "medicine",
   "lesson": "The neurological examination",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Motor neurone disease",
+    "unit": "u07"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -153139,6 +153145,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Motor neurone disease",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -158443,7 +158454,13 @@
   ],
   "course": "medicine",
   "lesson": "Nutrition, malnutrition and refeeding",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Eating disorders",
+    "unit": "u07"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -158456,6 +158473,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Eating disorders",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -160841,6 +160863,2705 @@
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "med-antidepressant-safety": {
+  "title": "Starting and stopping antidepressants safely",
+  "caption": "Under 25s are reviewed early because suicidal thoughts may increase when treatment starts.",
+  "alt": "An SSRI in the centre with three arms: under 25s, early review for suicidal thoughts; serotonin syndrome with other serotonergic drugs (agitation, tremor, fever, clonus); discontinuation symptoms, so taper gradually.",
+  "description": [
+   "Under 25s: early review.",
+   "Serotonin syndrome.",
+   "Taper to avoid discontinuation symptoms."
+  ],
+  "course": "medicine",
+  "lesson": "Depression",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Depression"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Under 25s, Serotonin syndrome, Stopping"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-anxiety-treatments": {
+  "title": "First-line treatment by disorder",
+  "caption": "Benzodiazepines are avoided except short-term in a crisis because of dependence.",
+  "alt": "Three rows. GAD and panic (NICE CG113): stepped care, CBT, SSRI if needed. PTSD (NICE NG116): trauma-focused CBT or EMDR. OCD (NICE CG31): CBT with exposure and response prevention, plus SSRI if more severe.",
+  "description": [
+   "GAD, panic: stepped care, CBT, SSRI.",
+   "PTSD: trauma-focused CBT or EMDR.",
+   "OCD: ERP, SSRI if severe."
+  ],
+  "course": "medicine",
+  "lesson": "Anxiety disorders and obsessive-compulsive disorder",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Anxiety disorders and obsessive-compulsive disorder"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-bipolar-safety": {
+  "title": "Bipolar treatment safety",
+  "caption": "Antidepressants alone can tip a person into mania.",
+  "alt": "Three boxes. Lithium: narrow therapeutic range; monitor levels, kidney and thyroid; toxicity causes coarse tremor, vomiting, diarrhoea, confusion and ataxia; NSAIDs and dehydration raise levels. Valproate: not for women of childbearing potential unless strict conditions are met. Antidepressants: not alone.",
+  "description": [
+   "Lithium: monitor levels, kidneys, thyroid; watch toxicity.",
+   "Valproate: strict pregnancy rules.",
+   "No antidepressant alone."
+  ],
+  "course": "medicine",
+  "lesson": "Bipolar affective disorder",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Bipolar affective disorder"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-child-mh": {
+  "title": "Mental health in children and young people",
+  "caption": "About 1 in 5 aged 8 to 16 in England had a probable disorder in 2023.",
+  "alt": "Three boxes: neurodevelopmental, ADHD and autism, needing specialist assessment; emotional, anxiety, depression, self-harm, eating disorders; behavioural, conduct and oppositional defiant disorder, with parenting programmes first-line.",
+  "description": [
+   "Neurodevelopmental: ADHD, autism.",
+   "Emotional: anxiety, depression, self-harm.",
+   "Behavioural: parenting programmes first."
+  ],
+  "course": "medicine",
+  "lesson": "Psychiatry of childhood and adolescence",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Psychiatry of childhood and adolescence"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cord-cauda": {
+  "title": "Cord compression or cauda equina?",
+  "caption": "Both are emergencies needing MRI; the clue is cancer history and level versus saddle and bladder symptoms.",
+  "alt": "Two columns. Metastatic spinal cord compression: known cancer (breast, lung, prostate); new spinal pain, often thoracic, worse at night or on coughing; then limb weakness, sensory change, bladder problems. Cauda equina syndrome: nerve roots below the cord, often a large disc prolapse; bilateral sciatica, saddle anaesthesia, bladder, bowel and sexual dysfunction.",
+  "description": [
+   "Cord compression: cancer, spinal pain, then weakness.",
+   "Cauda equina: disc prolapse, saddle anaesthesia, bladder."
+  ],
+  "course": "medicine",
+  "lesson": "Spinal cord compression and cauda equina syndrome",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Spinal cord compression and cauda equina syndrome"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ct-head": {
+  "title": "CT head within 1 hour after injury (NICE NG232)",
+  "caption": "Anticoagulated patients need CT within 8 hours even without these features.",
+  "alt": "Six boxes, any one of which means CT of the head within 1 hour in adults: GCS below 13 on initial assessment; GCS below 15 two hours after injury; suspected skull fracture; post-traumatic seizure; focal neurological deficit; more than one episode of vomiting.",
+  "description": [
+   "GCS under 13, or under 15 at 2 hours.",
+   "Skull fracture.",
+   "Seizure.",
+   "Focal deficit.",
+   "Repeated vomiting."
+  ],
+  "course": "medicine",
+  "lesson": "Raised intracranial pressure and head injury",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Raised intracranial pressure and head injury"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cushing-triad": {
+  "title": "Cushing's triad: a late sign of raised ICP",
+  "caption": "By the time the triad appears, the brain may be about to herniate.",
+  "alt": "Raised intracranial pressure in the centre with three outward arms: hypertension, bradycardia and irregular breathing. Earlier signs: headache, vomiting, falling consciousness, a dilating pupil.",
+  "description": [
+   "Hypertension.",
+   "Bradycardia.",
+   "Irregular breathing."
+  ],
+  "course": "medicine",
+  "lesson": "Raised intracranial pressure and head injury",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Raised intracranial pressure and head injury"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Hypertension, Bradycardia, Irregular breathing"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-delirium-causes": {
+  "title": "Causes of delirium",
+  "caption": "Usually several at once: look for all of them.",
+  "alt": "Delirium in the centre with arrows in from eight causes: infection; medicines (opioids, anticholinergics, sedatives); dehydration and electrolytes; pain; constipation and urinary retention; hypoxia; alcohol withdrawal; surgery and unfamiliar surroundings.",
+  "description": [
+   "Infection, medicines.",
+   "Dehydration, electrolytes.",
+   "Pain, constipation, retention.",
+   "Hypoxia, alcohol withdrawal, surgery."
+  ],
+  "course": "medicine",
+  "lesson": "Delirium",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Delirium"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "9 elements including the hub",
+    "ok": true,
+    "detail": "8 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Infection, Medicines, Dehydration, Na⁺, Pain, Constipation, retention, Hypoxia, Alcohol withdrawal, Surgery, new place"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-delirium-types": {
+  "title": "Three types of delirium",
+  "caption": "Hypoactive delirium is the commonest to be missed: the quiet, sleepy patient.",
+  "alt": "Three boxes: hyperactive, agitation, restlessness, hallucinations; hypoactive, withdrawn, sleepy, quiet, often missed; mixed, features of both. Above: core features are inattention, altered awareness, disorganised thinking and fluctuation.",
+  "description": [
+   "Core: inattention, fluctuation.",
+   "Hyperactive.",
+   "Hypoactive: often missed.",
+   "Mixed."
+  ],
+  "course": "medicine",
+  "lesson": "Delirium",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Delirium"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-dementia-care": {
+  "title": "Managing dementia",
+  "caption": "In Lewy body dementia antipsychotics can cause severe, even fatal, reactions.",
+  "alt": "Four boxes: acetylcholinesterase inhibitors for mild to moderate Alzheimer's and Lewy body dementia, memantine for some; non-drug approaches such as cognitive stimulation, carer support and advance care planning; avoid antipsychotics; assess capacity decision by decision under the Mental Capacity Act 2005.",
+  "description": [
+   "Acetylcholinesterase inhibitors, memantine.",
+   "Cognitive stimulation, carer support.",
+   "Avoid antipsychotics.",
+   "Capacity per decision."
+  ],
+  "course": "medicine",
+  "lesson": "Dementia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Dementia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-dementia-workup": {
+  "title": "Assessing suspected dementia (NICE NG97)",
+  "caption": "Blood tests look for reversible contributors, not for dementia itself.",
+  "alt": "A chain: history from the person and someone who knows them well; cognitive testing with a validated tool; examination; blood tests to exclude reversible causes such as hypothyroidism and B12 deficiency, and consider depression; referral to a specialist diagnostic service.",
+  "description": [
+   "History plus informant.",
+   "Validated cognitive test.",
+   "Examination.",
+   "Bloods for reversible causes.",
+   "Specialist referral."
+  ],
+  "course": "medicine",
+  "lesson": "Dementia",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Dementia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-depression-severity": {
+  "title": "Matching treatment to severity (NICE NG222)",
+  "caption": "For less severe depression, medication is not routinely first choice unless the person prefers it.",
+  "alt": "Three columns. Less severe: guided self-help, group CBT, behavioural activation, group exercise, mindfulness, counselling. More severe: individual CBT or behavioural activation, antidepressant, or both. Severe, psychotic or high risk: urgent specialist referral; ECT may be considered.",
+  "description": [
+   "Less severe: low-intensity therapies.",
+   "More severe: individual therapy and/or antidepressant.",
+   "Severe or psychotic: urgent specialist, consider ECT."
+  ],
+  "course": "medicine",
+  "lesson": "Depression",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Depression"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ed-therapy": {
+  "title": "Psychological treatment for eating disorders (NICE NG69)",
+  "caption": "Severe cases also need medical monitoring and safe refeeding.",
+  "alt": "Three rows. Anorexia, adults: CBT-ED, MANTRA or SSCM. Anorexia, children and young people: family therapy. Bulimia and binge eating: guided self-help or CBT-ED.",
+  "description": [
+   "Adult anorexia: CBT-ED, MANTRA, SSCM.",
+   "Young people: family therapy.",
+   "Bulimia, binge eating: guided self-help, CBT-ED."
+  ],
+  "course": "medicine",
+  "lesson": "Eating disorders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Eating disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-fatigable": {
+  "title": "Fatigable weakness in myasthenia gravis",
+  "caption": "Illustrative. Repeated effort drains the reduced pool of working acetylcholine receptors; rest restores strength.",
+  "alt": "A graph of strength against repeated movements. A normal muscle stays near full strength. In myasthenia, strength falls steadily with each repetition, then recovers after a rest.",
+  "description": [
+   "Normal muscle holds its strength.",
+   "Myasthenic muscle weakens with repetition.",
+   "Rest restores strength."
+  ],
+  "course": "medicine",
+  "lesson": "Myasthenia gravis and muscle disease",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Myasthenia gravis and muscle disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "MG after 10",
+    "ok": true,
+    "detail": "100*exp(-0.08*x) at 10 = 44.93; expected 44–46"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-first-seizure": {
+  "title": "Assessing a first seizure",
+  "caption": "Syncope is the great mimic, so an ECG and a witness matter as much as the EEG.",
+  "alt": "A chain: get a witness account and any video; check for a provoking cause such as low glucose, alcohol withdrawal or head injury; ECG to look for cardiac syncope; specialist review within 2 weeks.",
+  "description": [
+   "Witness account or video.",
+   "Look for provoking causes.",
+   "ECG.",
+   "Epilepsy specialist within 2 weeks."
+  ],
+  "course": "medicine",
+  "lesson": "Epilepsy and seizures",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Epilepsy and seizures"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-gbs": {
+  "title": "Guillain–Barré syndrome",
+  "caption": "Monitor forced vital capacity: oxygen saturations fall late in neuromuscular respiratory failure.",
+  "alt": "A chain: infection such as Campylobacter gastroenteritis; immune attack on peripheral nerves; rapidly ascending weakness from the legs with loss of reflexes; risk of respiratory failure, monitored with forced vital capacity.",
+  "description": [
+   "Preceding infection.",
+   "Immune attack on nerves.",
+   "Ascending weakness, areflexia.",
+   "Watch FVC for respiratory failure."
+  ],
+  "course": "medicine",
+  "lesson": "Peripheral neuropathy",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Peripheral neuropathy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-gcs-worked": {
+  "title": "Scoring a GCS",
+  "caption": "Example: opens eyes to voice (3), confused (4), localises pain (5) gives GCS 12, written E3 V4 M5.",
+  "alt": "Three columns. Eye opening scored 1–4, spontaneous 4. Verbal 1–5, orientated 5. Motor 1–6, obeys commands 6. Example row: E3 + V4 + M5 = 12. Below: total 3 to 15; 8 or less, protect the airway.",
+  "description": [
+   "Eyes 1–4, verbal 1–5, motor 1–6.",
+   "Worked example E3 V4 M5 = 12.",
+   "8 or less: protect the airway."
+  ],
+  "course": "medicine",
+  "lesson": "Raised intracranial pressure and head injury",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Raised intracranial pressure and head injury"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-headache-flags": {
+  "title": "Headache red flags and what they suggest",
+  "caption": "Each red flag points to a specific dangerous cause and a specific urgency.",
+  "alt": "Four rows pairing a feature with a diagnosis. Thunderclap headache peaking within a minute: subarachnoid haemorrhage. Fever, neck stiffness or rash: meningitis. Focal deficit, papilloedema, worse lying or coughing: raised intracranial pressure. Over 50 with jaw claudication or scalp tenderness: giant cell arteritis.",
+  "description": [
+   "Thunderclap: subarachnoid haemorrhage.",
+   "Fever, neck stiffness, rash: meningitis.",
+   "Focal signs, papilloedema: raised ICP.",
+   "Over 50, jaw claudication: giant cell arteritis."
+  ],
+  "course": "medicine",
+  "lesson": "Headache",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Headache"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-headache-types": {
+  "title": "Three primary headaches",
+  "caption": "Side, character and pattern separate them: cluster headache comes in bouts with same-sided eye signs.",
+  "alt": "Three columns. Tension-type: bilateral, pressing or tightening, mild to moderate, not worse with activity. Migraine: often unilateral and throbbing, with nausea, light and sound sensitivity, sometimes aura. Cluster: severe unilateral pain around the eye, tearing, red eye or nasal congestion on the same side, bouts lasting weeks.",
+  "description": [
+   "Tension-type: bilateral, pressing.",
+   "Migraine: throbbing, nausea, photophobia, aura.",
+   "Cluster: severe, around one eye, autonomic signs, bouts."
+  ],
+  "course": "medicine",
+  "lesson": "Headache",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Headache"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-icd11-pd": {
+  "title": "How ICD-11 classifies personality disorder",
+  "caption": "ICD-11 replaced named types with a severity rating plus optional descriptors.",
+  "alt": "A chain: decide whether personality disorder is present; rate severity as mild, moderate or severe; add optional trait domains; add a borderline pattern specifier if it applies.",
+  "description": [
+   "Present?",
+   "Severity: mild, moderate, severe.",
+   "Optional trait domains.",
+   "Borderline pattern specifier."
+  ],
+  "course": "medicine",
+  "lesson": "Personality disorders",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Personality disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-mcdonald": {
+  "title": "The McDonald criteria: space and time",
+  "caption": "One lesion once is not MS: the disease must be shown in more than one place and at more than one time.",
+  "alt": "Two boxes joined by a plus. Dissemination in space: lesions in different parts of the central nervous system. Dissemination in time: lesions of different ages, or new lesions on follow-up MRI; oligoclonal bands in CSF can substitute. Together they support a diagnosis of MS.",
+  "description": [
+   "Lesions in more than one place.",
+   "Lesions at more than one time.",
+   "Usually shown on MRI; CSF oligoclonal bands help."
+  ],
+  "course": "medicine",
+  "lesson": "Multiple sclerosis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Multiple sclerosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-meed-flags": {
+  "title": "Medical red flags in eating disorders (MEED)",
+  "caption": "Any of these can mean admission; a normal ECG or bloods do not exclude danger.",
+  "alt": "Medical risk in the centre with five arms: very low BMI; rapid weight loss; low heart rate; low blood pressure; low temperature; electrolyte abnormalities.",
+  "description": [
+   "Very low BMI, rapid weight loss.",
+   "Low heart rate, blood pressure, temperature.",
+   "Electrolyte problems."
+  ],
+  "course": "medicine",
+  "lesson": "Eating disorders",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Eating disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Very low BMI, Rapid weight loss, Low heart rate, Low blood pressure, Low temperature, Electrolytes"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-men-vaccines": {
+  "title": "Vaccines that prevent bacterial meningitis",
+  "caption": "Freshers are offered MenACWY because close living raises carriage and spread.",
+  "alt": "Four boxes: Hib; pneumococcal; MenB; MenACWY, offered to students starting university.",
+  "description": [
+   "Hib.",
+   "Pneumococcal.",
+   "MenB.",
+   "MenACWY for students."
+  ],
+  "course": "medicine",
+  "lesson": "Meningitis and encephalitis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Meningitis and encephalitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-meningitis-actions": {
+  "title": "Suspected bacterial meningitis (NICE NG240)",
+  "caption": "Antibiotics are not delayed for a lumbar puncture or for transfer.",
+  "alt": "A chain: recognise; urgent transfer to hospital; in the community, parenteral antibiotics if meningococcal disease is suspected and transfer would be delayed; in hospital, blood cultures and lumbar puncture when safe; antibiotics; for suspected herpes simplex encephalitis, intravenous antiviral promptly.",
+  "description": [
+   "Recognise.",
+   "Urgent transfer.",
+   "Parenteral antibiotics if transfer delayed.",
+   "Blood cultures, LP when safe."
+  ],
+  "course": "medicine",
+  "lesson": "Meningitis and encephalitis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Meningitis and encephalitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-meningitis-signs": {
+  "title": "Recognising meningitis and meningococcal disease",
+  "caption": "Septicaemia can kill before meningeal signs appear: look for the rash, cold peripheries and shock.",
+  "alt": "Three boxes. Meningitis: fever, headache, neck stiffness, photophobia, vomiting, drowsiness. Meningococcal septicaemia: non-blanching rash, cold hands and feet, limb pain, shock. Infants: irritability, poor feeding, bulging fontanelle.",
+  "description": [
+   "Meningitis: neck stiffness, photophobia.",
+   "Septicaemia: non-blanching rash, shock.",
+   "Infants: bulging fontanelle, poor feeding."
+  ],
+  "course": "medicine",
+  "lesson": "Meningitis and encephalitis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Meningitis and encephalitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-mg-crisis": {
+  "title": "Triggers of myasthenic crisis",
+  "caption": "Check before prescribing: some antibiotics and magnesium worsen neuromuscular transmission.",
+  "alt": "Myasthenic crisis, weakness of breathing or swallowing, in the centre, with arrows in from four triggers: infection; surgery; aminoglycoside antibiotics; magnesium.",
+  "description": [
+   "Infection.",
+   "Surgery.",
+   "Aminoglycosides.",
+   "Magnesium."
+  ],
+  "course": "medicine",
+  "lesson": "Myasthenia gravis and muscle disease",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Myasthenia gravis and muscle disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Infection, Surgery, Aminoglycosides, Magnesium"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-mha-durations": {
+  "title": "Mental Health Act sections, by length",
+  "caption": "Section 2 is for assessment, section 3 for treatment; holding powers buy time for a full assessment.",
+  "alt": "Rows from shortest to longest: section 5(4), nurse's holding power, 6 hours; section 136, police to a place of safety, normally 24 hours; section 4, emergency admission, 72 hours; section 5(2), doctor's holding power, 72 hours; section 2, assessment, 28 days; section 3, treatment, 6 months renewable.",
+  "description": [
+   "5(4): 6 hours.",
+   "136: 24 hours.",
+   "4 and 5(2): 72 hours.",
+   "2: 28 days.",
+   "3: 6 months."
+  ],
+  "course": "medicine",
+  "lesson": "Mental health law in the UK",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Mental health law in the UK"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-mha-safeguards": {
+  "title": "Safeguards for detained patients",
+  "caption": "Detention removes liberty, so the Act builds in checks.",
+  "alt": "A detained patient in the centre with four arms: appeal to a Mental Health Tribunal; an independent mental health advocate; rights of the nearest relative; second opinions for certain treatments.",
+  "description": [
+   "Tribunal appeal.",
+   "Advocate.",
+   "Nearest relative.",
+   "Second opinions."
+  ],
+  "course": "medicine",
+  "lesson": "Mental health law in the UK",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Mental health law in the UK"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Tribunal appeal, IMHA advocate, Nearest relative, Second opinion"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-mnd-mdt": {
+  "title": "MND care (NICE NG42)",
+  "caption": "Riluzole extends life modestly; most benefit comes from coordinated support.",
+  "alt": "A multidisciplinary team in the centre with five arms: riluzole; nutrition, often a gastrostomy; non-invasive ventilation for respiratory weakness; communication aids; physiotherapy and psychological support.",
+  "description": [
+   "Riluzole.",
+   "Nutrition and gastrostomy.",
+   "Non-invasive ventilation.",
+   "Communication aids.",
+   "Physiotherapy and psychological support."
+  ],
+  "course": "medicine",
+  "lesson": "Motor neurone disease",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Motor neurone disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Riluzole, Gastrostomy, NIV, Communication aids, Physio, psychology"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-mnd-pattern": {
+  "title": "The MND signature",
+  "caption": "A mix of upper and lower motor neurone signs, with normal sensation, should make you think of MND.",
+  "alt": "Two boxes side by side: upper motor neurone signs (spasticity, brisk reflexes, upgoing plantars) and lower motor neurone signs (wasting, fasciculations, reduced tone and reflexes). A box beneath: no sensory loss.",
+  "description": [
+   "UMN signs.",
+   "LMN signs.",
+   "In the same patient, with no sensory loss."
+  ],
+  "course": "medicine",
+  "lesson": "Motor neurone disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Motor neurone disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-mood-course": {
+  "title": "Bipolar I and bipolar II",
+  "caption": "Illustrative. Both have depressive episodes, which are usually longer and more frequent than the highs.",
+  "alt": "A graph of mood over time with bands. Above the normal range are hypomania and, higher still, mania; below is depression. The bipolar I line rises into mania and falls into depression. The bipolar II line rises only into hypomania and falls into depression.",
+  "description": [
+   "Bipolar I: at least one manic episode.",
+   "Bipolar II: hypomania and depression, no full mania."
+  ],
+  "course": "medicine",
+  "lesson": "Bipolar affective disorder",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Bipolar affective disorder"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "BPI peak",
+    "ok": true,
+    "detail": "3.4*sin(x*0.9)-0.5 at 1.745 = 2.9; expected 2.8–3"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-movement-disorders": {
+  "title": "Telling movement disorders apart",
+  "caption": "Rest tremor that eases with movement suggests Parkinson's; action tremor eased by alcohol suggests essential tremor.",
+  "alt": "Four boxes: Parkinson's disease, rest tremor with bradykinesia; essential tremor, action tremor of the hands, family history, better with alcohol; drug-induced parkinsonism, from dopamine-blocking medicines; Huntington's disease, inherited chorea with cognitive and psychiatric change.",
+  "description": [
+   "Parkinson's: rest tremor, bradykinesia.",
+   "Essential tremor: action tremor.",
+   "Drug-induced: dopamine blockers.",
+   "Huntington's: chorea."
+  ],
+  "course": "medicine",
+  "lesson": "Parkinson's disease and movement disorders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Parkinson's disease and movement disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ms-courses": {
+  "title": "Patterns of multiple sclerosis over time",
+  "caption": "Illustrative shapes. In relapsing–remitting MS each attack may leave a little residual disability; primary progressive worsens from the start.",
+  "alt": "A graph of disability against years. A purple line spikes with relapses and recovers almost fully, stepping up slightly each time, then becomes a steady climb: relapsing–remitting turning secondary progressive. A dashed orange line climbs steadily from the start: primary progressive.",
+  "description": [
+   "Relapsing–remitting: attacks and recovery.",
+   "Secondary progressive: steady worsening after a relapsing phase.",
+   "Primary progressive: worsening from the start."
+  ],
+  "course": "medicine",
+  "lesson": "Multiple sclerosis",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Multiple sclerosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "PP at 10 years",
+    "ok": true,
+    "detail": "1+0.6*x at 10 = 7; expected 6.9–7.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-ms-presentations": {
+  "title": "How MS presents",
+  "caption": "Plaques can be anywhere in the brain or cord, so symptoms vary, but these are classic.",
+  "alt": "MS in the centre with five arms: optic neuritis (painful visual loss, pain on eye movement); sensory symptoms; weakness, ataxia and double vision; Lhermitte's sign (electric sensation on neck flexion); Uhthoff's phenomenon (worse with heat).",
+  "description": [
+   "Optic neuritis.",
+   "Numbness and tingling.",
+   "Weakness, ataxia, double vision.",
+   "Lhermitte's sign.",
+   "Uhthoff's phenomenon."
+  ],
+  "course": "medicine",
+  "lesson": "Multiple sclerosis",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Multiple sclerosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Optic neuritis, Sensory, Weakness, ataxia, Lhermitte's, Uhthoff's"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-neuropathy-causes": {
+  "title": "Causes of peripheral neuropathy",
+  "caption": "Glucose, B12 and thyroid tests cover the common treatable causes.",
+  "alt": "Peripheral neuropathy in the centre with five arms: diabetes, the commonest UK cause; alcohol and vitamin B12 deficiency; chemotherapy and other drugs; chronic kidney disease and hypothyroidism; inherited neuropathies.",
+  "description": [
+   "Diabetes.",
+   "Alcohol, B12 deficiency.",
+   "Chemotherapy.",
+   "CKD, hypothyroidism.",
+   "Inherited."
+  ],
+  "course": "medicine",
+  "lesson": "Peripheral neuropathy",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Peripheral neuropathy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Diabetes, Alcohol, B12, Chemotherapy, CKD, hypothyroid, Inherited"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-opioid-care": {
+  "title": "Treating opioid dependence",
+  "caption": "Substitution therapy cuts overdose deaths and infection, not just illicit use.",
+  "alt": "Opioid dependence in the centre with four arms: opioid substitution therapy with methadone or buprenorphine; psychosocial support; naloxone supply; testing for blood-borne viruses.",
+  "description": [
+   "Methadone or buprenorphine.",
+   "Psychosocial support.",
+   "Naloxone.",
+   "Blood-borne virus testing."
+  ],
+  "course": "medicine",
+  "lesson": "Alcohol and substance misuse",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Alcohol and substance misuse"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Methadone, buprenorphine, Psychosocial support, Naloxone, BBV testing"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-paracetamol-od": {
+  "title": "Why paracetamol overdose needs hospital",
+  "caption": "Looking well early proves nothing: liver damage shows days later.",
+  "alt": "A chain: overdose taken; few early symptoms; timed blood levels in hospital; treatment according to national guidance; without it, risk of liver failure.",
+  "description": [
+   "Few early symptoms.",
+   "Timed blood levels.",
+   "Treat per national guidance.",
+   "Otherwise liver failure risk."
+  ],
+  "course": "medicine",
+  "lesson": "Self-harm and suicide risk assessment",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Self-harm and suicide risk assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-parkinson-signs": {
+  "title": "The motor features of Parkinson's",
+  "caption": "Bradykinesia is essential; at least one of the others is needed alongside it.",
+  "alt": "A wide box for bradykinesia, essential, above three boxes: rest tremor (pill-rolling, one-sided at first); rigidity (cogwheel); postural instability (later).",
+  "description": [
+   "Bradykinesia: essential.",
+   "Plus rest tremor, rigidity or postural instability."
+  ],
+  "course": "medicine",
+  "lesson": "Parkinson's disease and movement disorders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Parkinson's disease and movement disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-pd-compare": {
+  "title": "Borderline and antisocial personality disorder",
+  "caption": "Medication is not recommended for borderline personality disorder itself.",
+  "alt": "Two columns. Borderline: unstable relationships and self-image, fear of abandonment, impulsivity, self-harm, mood shifts, emptiness; treat with DBT or mentalisation-based therapy. Antisocial: disregard for others' rights, deceit, aggression, no remorse, childhood conduct disorder; group cognitive and behavioural interventions.",
+  "description": [
+   "Borderline: instability, self-harm; DBT.",
+   "Antisocial: disregard, aggression; group CBT-type work."
+  ],
+  "course": "medicine",
+  "lesson": "Personality disorders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Personality disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-psych-history": {
+  "title": "The psychiatric history",
+  "caption": "Personal and social history explain why this person is unwell now.",
+  "alt": "Eight boxes in order: presenting complaint; past psychiatric history including self-harm; medical history, medicines, alcohol and drugs; family history; personal history; social circumstances; forensic history; premorbid personality.",
+  "description": [
+   "Presenting complaint, past psychiatric.",
+   "Medical, drugs, alcohol.",
+   "Family and personal history.",
+   "Social, forensic, premorbid personality."
+  ],
+  "course": "medicine",
+  "lesson": "The psychiatric assessment and mental state examination",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: The psychiatric assessment and mental state examination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-psychosis-pathway": {
+  "title": "Treating schizophrenia",
+  "caption": "Clozapine is the only antipsychotic with good evidence in treatment-resistant illness, but needs blood monitoring.",
+  "alt": "A chain: Early Intervention in Psychosis service; antipsychotic chosen with the person; CBT for psychosis and family intervention; if two antipsychotics have not worked, clozapine. Throughout: metabolic and movement monitoring.",
+  "description": [
+   "Early Intervention in Psychosis.",
+   "Shared choice of antipsychotic.",
+   "CBTp and family intervention.",
+   "Clozapine after two failed."
+  ],
+  "course": "medicine",
+  "lesson": "Schizophrenia and psychosis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Schizophrenia and psychosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-risk-directions": {
+  "title": "Three directions of risk",
+  "caption": "Risk is assessed through needs and a safety plan, not a score.",
+  "alt": "A person in the centre with three arms: risk to self (self-harm, suicide, self-neglect); risk to others; risk from others (vulnerability, exploitation).",
+  "description": [
+   "To self.",
+   "To others.",
+   "From others."
+  ],
+  "course": "medicine",
+  "lesson": "The psychiatric assessment and mental state examination",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: The psychiatric assessment and mental state examination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "To self, To others, From others"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-risk-tools": {
+  "title": "Why NICE says no to suicide risk scales",
+  "caption": "A 'low risk' score has falsely reassured clinicians; needs-based assessment does not.",
+  "alt": "Two columns. Do not: use risk tools or scales to predict suicide or repeat self-harm, or to decide who gets care. Do: a psychosocial assessment of needs, circumstances and risks, with respect and compassion, and a safety plan.",
+  "description": [
+   "Don't: predict or ration with scales.",
+   "Do: psychosocial assessment and safety planning."
+  ],
+  "course": "medicine",
+  "lesson": "Self-harm and suicide risk assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Self-harm and suicide risk assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-seizure-firstaid": {
+  "title": "Seizure first aid",
+  "caption": "Five minutes is the line: from then it is status epilepticus.",
+  "alt": "Three boxes: during, keep safe, cushion the head, do not restrain or put anything in the mouth, time it; after, recovery position; call 999 if it lasts 5 minutes or more, repeats without recovery, or happens with injury or in water.",
+  "description": [
+   "Keep safe, cushion head, time it.",
+   "Recovery position after.",
+   "999 at 5 minutes or repeated seizures."
+  ],
+  "course": "medicine",
+  "lesson": "Epilepsy and seizures",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Epilepsy and seizures"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-spine-urgency": {
+  "title": "Acting on spinal red flags",
+  "caption": "Outcome depends on function at treatment: act before walking or bladder control is lost.",
+  "alt": "A chain: red flag symptoms; emergency MRI; specialist surgical or oncological assessment; treatment before loss of walking or bladder control. Alongside: safety-net every patient with back pain.",
+  "description": [
+   "Red flags.",
+   "Emergency MRI.",
+   "Specialist assessment.",
+   "Treat before function is lost."
+  ],
+  "course": "medicine",
+  "lesson": "Spinal cord compression and cauda equina syndrome",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Spinal cord compression and cauda equina syndrome"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-stroke-clock": {
+  "title": "The acute stroke pathway",
+  "caption": "Time is brain: every step races the clock from symptom onset.",
+  "alt": "A chain: recognise with FAST and call 999; immediate CT; thrombolysis for eligible ischaemic stroke within 4.5 hours; mechanical thrombectomy for large-vessel occlusion, usually within 6 hours, up to 24 hours in selected patients; specialist stroke unit with swallow screen and early rehabilitation.",
+  "description": [
+   "FAST, 999.",
+   "Immediate CT.",
+   "Thrombolysis within 4.5 hours.",
+   "Thrombectomy within 6 (up to 24) hours.",
+   "Stroke unit."
+  ],
+  "course": "medicine",
+  "lesson": "Stroke and transient ischaemic attack",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Stroke and transient ischaemic attack"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-stroke-split": {
+  "title": "Ischaemic or haemorrhagic stroke",
+  "caption": "Clinically they look alike; only imaging tells them apart, and thrombolysis would be disastrous in a bleed.",
+  "alt": "Two boxes sized to their share: ischaemic stroke from a blocked artery, about 85%; haemorrhagic stroke from bleeding, about 15%. Below: CT straight away to tell them apart.",
+  "description": [
+   "Ischaemic: about 85%, blocked artery.",
+   "Haemorrhagic: bleeding.",
+   "CT tells them apart."
+  ],
+  "course": "medicine",
+  "lesson": "Stroke and transient ischaemic attack",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Stroke and transient ischaemic attack"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "14 of 14 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-symptom-domains": {
+  "title": "Three symptom domains of schizophrenia",
+  "caption": "Negative and cognitive symptoms often disable more than hallucinations, and respond less to medication.",
+  "alt": "Three boxes. Positive: hallucinations, delusions, disorganised thinking. Negative: reduced motivation, emotional flatness, withdrawal, poverty of speech. Cognitive: attention and memory problems.",
+  "description": [
+   "Positive.",
+   "Negative.",
+   "Cognitive."
+  ],
+  "course": "medicine",
+  "lesson": "Schizophrenia and psychosis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Schizophrenia and psychosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-tia-plan": {
+  "title": "After a TIA (NICE NG128)",
+  "caption": "Risk scores such as ABCD2 no longer decide urgency: everyone is seen within 24 hours.",
+  "alt": "Three boxes: start antiplatelet treatment immediately unless contraindicated; specialist assessment within 24 hours; secondary prevention with antiplatelet or anticoagulant for AF, blood pressure, statin, stopping smoking.",
+  "description": [
+   "Antiplatelet now.",
+   "Specialist within 24 hours.",
+   "Secondary prevention."
+  ],
+  "course": "medicine",
+  "lesson": "Stroke and transient ischaemic attack",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Stroke and transient ischaemic attack"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-weakness-sites": {
+  "title": "Where the weakness comes from",
+  "caption": "Creatine kinase is high when muscle itself is damaged, and normal in myasthenia.",
+  "alt": "Three boxes. Neuromuscular junction, myasthenia gravis: acetylcholine receptor antibodies, fatigable ptosis and double vision, normal CK, check for thymoma. Muscle, Duchenne muscular dystrophy: X-linked, no dystrophin, calf enlargement, very high CK. Muscle, inflammatory myositis: proximal weakness, raised CK; dermatomyositis adds a rash and cancer link.",
+  "description": [
+   "Myasthenia: junction; fatigable; thymoma.",
+   "Duchenne: X-linked; very high CK.",
+   "Myositis: proximal; raised CK."
+  ],
+  "course": "medicine",
+  "lesson": "Myasthenia gravis and muscle disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Myasthenia gravis and muscle disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-wernicke": {
+  "title": "Wernicke's to Korsakoff's",
+  "caption": "Give thiamine before glucose where possible; don't wait for all three features.",
+  "alt": "A chain: thiamine deficiency; Wernicke's encephalopathy with confusion, ataxia and eye movement abnormalities, often not all three; emergency parenteral thiamine; untreated, Korsakoff syndrome with permanent memory loss.",
+  "description": [
+   "Thiamine deficiency.",
+   "Confusion, ataxia, eye signs.",
+   "Parenteral thiamine now.",
+   "Untreated: Korsakoff's."
+  ],
+  "course": "medicine",
+  "lesson": "Alcohol and substance misuse",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Alcohol and substance misuse"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-withdrawal-timeline": {
+  "title": "The timeline of alcohol withdrawal",
+  "caption": "Medically assisted withdrawal is needed when seizures or delirium tremens are a risk.",
+  "alt": "A chain: 6–12 hours after the last drink, tremor, sweating, anxiety, nausea; seizures may occur; 48–72 hours, delirium tremens with confusion, hallucinations and autonomic instability, which can be fatal.",
+  "description": [
+   "6–12 hours: tremor, sweating, anxiety.",
+   "Seizures possible.",
+   "48–72 hours: delirium tremens."
+  ],
+  "course": "medicine",
+  "lesson": "Alcohol and substance misuse",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Alcohol and substance misuse"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-young-consent": {
+  "title": "Consent by age (England and Wales)",
+  "caption": "Confidentiality is respected, but must be broken where there is serious risk.",
+  "alt": "Two boxes. Ages 16 and 17: presumed to have capacity to consent. Under 16: may consent if Gillick competent, understanding fully what is proposed (Gillick v West Norfolk and Wisbech AHA, 1985).",
+  "description": [
+   "16–17: capacity presumed.",
+   "Under 16: Gillick competence."
+  ],
+  "course": "medicine",
+  "lesson": "Psychiatry of childhood and adolescence",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u07.js: Psychiatry of childhood and adolescence"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
  }
