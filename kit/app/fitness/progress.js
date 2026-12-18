@@ -116,7 +116,7 @@ export async function drawProgress(root, ctx, { go }) {
   </div>
   <div class="fp-tiles"></div>
   <div class="fp-accs"></div>
-  <p class="fp-credit">Your muscles grow on the model as you log more sets. That is a picture of your training volume, not a measurement of muscle size. 3D anatomy: BodyParts3D © DBCLS (CC BY 4.0) via open-anatomy-3d; muscles and HD skull by Z-Anatomy (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>). Modified by Gradify.</p>`;
+  <p class="fp-credit">Your muscles grow on the model as you log more sets. That is a picture of your training volume, not a measurement of muscle size. 3D anatomy: BodyParts3D © DBCLS (CC BY 4.0) via open-anatomy-3d; muscles and HD skull by Z-Anatomy (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>); male head scan by Lee Perry-Smith (<a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>). Modified by Gradify.</p>`;
   const $ = (s) => root.querySelector(s);
 
   // ----- body -----

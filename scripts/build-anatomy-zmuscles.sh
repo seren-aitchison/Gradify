@@ -15,5 +15,5 @@ python3 -I "$here/scripts/fuller-zmuscles.py" "$work/zmuscles-raw.glb" "$work/zm
 npx --yes gltfpack@1.3.0 -i "$here/kit/vendor/anatomy/anatomy-male.glb" -o "$work/plain-male.glb" -noq -kn 2>/dev/null
 npx --yes gltfpack@1.3.0 -i "$here/kit/vendor/anatomy/anatomy-female.glb" -o "$work/plain-female.glb" -noq -kn 2>/dev/null
 python3 -I "$here/scripts/warp-zmuscles-female.py" "$work/plain-male.glb" "$work/plain-female.glb" "$work/zmuscles-base.glb" "$work/zmuscles-female.glb"
-# the male head: the female head warped onto the male skull
-python3 -I "$here/scripts/make-male-head.py" "$work/plain-male.glb" "$work/plain-female.glb" "$work/head-male.glb"
+# the male head: a scanned male head (Lee Perry-Smith, CC BY 3.0) fitted to the male skull
+python3 -I "$here/scripts/make-male-head-scan.py" "$work/plain-male.glb" "$here/scripts/vendor/LeePerrySmith.glb" "$work/head-male.glb"

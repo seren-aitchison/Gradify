@@ -33,6 +33,14 @@ Source: https://cdn.humanatlas.io/digital-objects/ref-organ/united-female/v1.10/
 Used for the female-specific organs: breast (mammary glandular) tissue,
 uterus, ovaries, fallopian tubes and vagina.
 
+### Lee Perry-Smith head scan — male head (CC BY 3.0)
+
+"Infinite" 3D head scan by Lee Perry-Smith (Infinite Realities / Triple Gangers, https://www.triplegangers.com),
+licensed under **CC BY 3.0**, as distributed in the three.js examples (MIT repository; licence text in
+`scripts/vendor/LeePerrySmith_License.txt`). Used for the male head surface in `anatomy-male-smooth.glb`: scaled and
+fitted to the male skull, its neck straightened and thickened, trimmed to the head and a short neck and Loop-subdivided
+twice (`scripts/make-male-head-scan.py`). Modified by Gradify.
+
 ### MakeHuman — female model
 
 hm08 base mesh, female targets and default rig/weights, **CC0 1.0**
@@ -80,7 +88,7 @@ one mesh per structure, and compressed with gltfpack (`EXT_meshopt_compression`)
 
 The models Gradify loads on capable devices (`kit/models/anatomy-glb.js`, `wantsHD()`) replace all 41 muscle meshes
 of the standard model with the individual muscles of Z-Anatomy. Those files therefore combine CC BY material
-(BodyParts3D, open-anatomy-3d, MakeHuman CC0, HRA) with CC BY-SA material and are **shared under CC BY-SA 4.0**.
+(BodyParts3D, open-anatomy-3d, MakeHuman CC0, HRA, and for the male the Lee Perry-Smith head scan, CC BY 3.0) with CC BY-SA material and are **shared under CC BY-SA 4.0**.
 
 > Muscles: Z-Anatomy (Gauthier Kervyn, Marcin Zielinski),
 > https://github.com/Z-Anatomy/Models-of-human-anatomy, CC BY-SA 4.0, derived

@@ -102,6 +102,10 @@ def main(src, dst, k=1.0, male=False):
             if base_key(name) == "hamstrings":   # reach up under the glutes so no bare strip is left above them
                 y = m["P"][:, 1]; t = np.clip((y - y.min()) / (y.max() - y.min()), 0, 1); m["P"][:, 1] += 0.06 * t ** 3
     if male: limbs(MALE_LIMBS); push(MALE_NORMAL_MM)
+    if male:   # a thin sheet at the front of the neck stood proud of the throat, under the chin: flatten whatever is ahead of the skin
+        for name, m in mesh.items():
+            if base_key(name) == "neck_muscles":
+                Pn = m["P"]; f = (Pn[:, 1] > 1.43) & (Pn[:, 2] > 0.04); Pn[f, 2] = 0.04 + (Pn[f, 2] - 0.04) * 0.2
 
     for name, m in mesh.items():
         W = m["P"].astype(np.float32); b[m["o"]:m["o"] + W.nbytes] = W.tobytes(); m["a"]["min"], m["a"]["max"] = [float(x) for x in W.min(0)], [float(x) for x in W.max(0)]
