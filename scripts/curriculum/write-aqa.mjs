@@ -65,11 +65,18 @@ function diagrams() {
   const dir = path.join(root, "kit/diagrams/specs"), pre = { chemistry: "chem-", biology: "bio-", physics: "phys-" }[SUBJECT];
   return fs.readdirSync(dir).filter((f) => f.startsWith(pre)).map((f) => { const j = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")); return { id: j.id, line: `${j.id}: ${j.title}. ${j.caption}`.replace(/\s+/g, " "), w: new Set(tokens(`${j.title} ${j.lesson} ${j.caption}`)) }; });
 }
+// the open textbook a subject's SRC: line cites
+const BOOK = { chemistry: "an OpenStax Chemistry 2e", biology: "an OpenStax Biology 2e", physics: "an OpenStax College Physics 2e (or University Physics)" }[SUBJECT] || "an OpenStax";
+const SOURCE_NOTE = `
+Where a lesson has SOURCE lines, they are Gradify's own published ${SUBJECT} lessons that already teach those statements
+(written for university, so often deeper than needed): reuse their facts, worked examples and D: diagram ids wherever
+they fit this level, rewriting them for this exam course. Reusing them is the point: write new material only
+for what they don't cover. Their text is Gradify's, so copying their sentences is fine.`;
 const BRIEF = (n, fw, draft, template, titles) => `Gradify writer packet ${n}: write the ${fw.includes("gcse") ? "GCSE" : "A level"} ${SUBJECT} lessons below, one lesson per LESSON block.
 
 The STATEMENTS are AQA's specification text (copyright): teach every one, in Gradify's own words, never 8 words in a row
 from them (the checker refuses it). Write to the standard and in exactly the format of the TEMPLATE lesson: same line
-kinds in the same order, the same depth, voice and level of care. Keep the template's chemistry out of yours.
+kinds in the same order, the same depth, voice and level of care. Keep the template's own topic out of yours.${SOURCE_NOTE}
 
 Every lesson has:
 - "## <Title>": a plain topic title, new (not one of these: ${titles.join("; ")}).
@@ -88,7 +95,7 @@ Every lesson has:
   DIAGRAMS below, and only where the caption fits your text and level. If fewer than 3 fit, add at most one
   "DNEED: <exactly what to draw, with every label and value>" line per lesson.
 - EV: 1–3 lines, T: 5–9 terms, Q: 6–8 cards, SUM: 5–6 lines, and two SRC: lines: the AQA section, as in the template
-  (with this specification's title, code, section and URL), and an OpenStax Chemistry 2e section with its real page URL.
+  (with this specification's title, code, section and URL), and ${BOOK} section with its real page URL.
 - Every calculation and every number you state must be right: the checker recomputes them.
 
 Then:
@@ -102,11 +109,14 @@ Read no other file. Do not publish, commit or change anything else.`;
 async function packets() {
   const Pub = await published(), notes = await notesOf(Pub), plan = JSON.parse(fs.readFileSync(path.join(DIR, "plan.json"), "utf8"));
   const per = Number(opt("per", 3)), only = opt("only")?.split(","), lib = diagrams();
-  const template = notes.slice(notes.indexOf("\n## ") + 1).split(/\n(?=## )/)[0].replace(/\\([\\`$])/g, "$1").replace(/^TIER:.*\n/m, "").trim();
+  // a subject without its exam unit yet takes the format from chemistry's first exam lesson
+  const tnotes = notes || fs.readFileSync(path.join(root, "kit/courses/chemistry/notes/u21.js"), "utf8");
+  const template = tnotes.slice(tnotes.indexOf("\n## ") + 1).split(/\n(?=## )/)[0].replace(/\\([\\`$])/g, "$1").replace(/^TIER:.*\n/m, "").trim();
   const titles = Object.values(Pub.ids || {});
   const spec = Object.fromEntries(FWS.map((fw) => [fw, new Map(JSON.parse(fs.readFileSync(path.join(root, `data/curriculum/specs/${fw}.json`), "utf8")).statements.map((x) => [x.ref, x]))]));
   // a packet takes lessons of one specification only, so its brief and level are one
   const groups = []; for (const l of plan) { const g = groups.at(-1); if (g && g.length < per && g[0].fw === l.fw) g.push(l); else groups.push([l]); }
+  const src = await sources();
   let chars = 0;
   groups.forEach((gs, i) => {
     const n = String(i + 1).padStart(2, "0"); if (only && !only.includes(n)) return;
@@ -116,13 +126,36 @@ async function packets() {
       const items = l.refs.map((r) => spec[l.fw].get(r)), w = new Set(items.flatMap((x) => tokens(`${x.title} ${x.text}`)));
       const D = lib.map((d) => ({ d, s: [...d.w].filter((t) => w.has(t)).length / Math.sqrt(d.w.size + 1) })).sort((a, b) => b.s - a.s).slice(0, 10).map((x) => x.d.line.slice(0, 200));
       parts.push(`\n=== LESSON ${l.n} (${l.fw}: ${l.titles.join("; ")})`, "STATEMENTS:", ...items.map((x) => `- ${x.ref}${x.higherTier ? " (Higher tier only)" : ""}${x.aLevelOnly ? " (A level only)" : ""} [${x.kind}]: ${x.text.replace(/\s+/g, " ")}`),
-        "DIAGRAMS (id: title. caption):", ...D.map((x) => `- ${x}`));
+        "DIAGRAMS (id: title. caption):", ...D.map((x) => `- ${x}`), ...src(l.fw, l.refs));
     }
     const text = parts.join("\n") + "\n"; chars += text.length;
     fs.writeFileSync(P(n, "md"), text);
   });
   console.log(`${plan.length} lessons → ${groups.length} packets, about ${Math.round(chars / 4000)}k tokens to read in all, in ${rel(DIR)}/`);
   console.log(`writer prompt: "Read ${rel(DIR)}/write-NN.md in one call and follow it exactly."`);
+}
+
+// the subject's existing lessons (kit/courses/<subject>/reqs.js links them to AQA statements): the two that teach most
+// of a lesson's statements, cut to their teaching lines, so the writer adapts Gradify's own text and diagrams
+async function sources() {
+  const f = path.join(root, `kit/courses/${SUBJECT}/reqs.js`); if (!fs.existsSync(f)) return () => [];
+  const { REQS } = await import(`../../kit/courses/${SUBJECT}/reqs.js`), { splitUnit } = await import("../content/shorthand.mjs");
+  const units = new Map();
+  for (const id of new Set(Object.keys(REQS).map((x) => x.split("-")[0]))) {
+    try { units.set(id, splitUnit((await import(`../../kit/courses/${SUBJECT}/notes/${id}.js`)).default)); } catch { units.set(id, []); }
+  }
+  const text = (id) => { const [u, k] = id.split("-"); return units.get(u)?.[+k - 1]; };
+  return (fw, refs) => {
+    const want = new Set(refs.map((r) => `${fw}:${r}`));
+    const best = Object.entries(REQS).map(([id, v]) => [id, v.reqs.filter((r) => want.has(r)).length]).filter((x) => x[1]).sort((a, b) => b[1] - a[1]).slice(0, 2);
+    const out = [];
+    for (const [id] of best) {
+      const l = text(id); if (!l) continue;
+      const lines = l.text.split("\n").filter((x) => /^(P:|- |X:|> |D:|!:|K:)/.test(x)).join("\n").slice(0, 2500);
+      out.push(`SOURCE ${id} "${l.title}":`, lines);
+    }
+    return out;
+  };
 }
 
 // ---------- status / ship ----------
