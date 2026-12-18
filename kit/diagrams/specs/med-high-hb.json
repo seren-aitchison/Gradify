@@ -1,0 +1,48 @@
+{
+ "id": "med-high-hb",
+ "renderer": "decision-tree",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Myeloproliferative neoplasms",
+ "title": "A raised haemoglobin: primary or secondary?",
+ "caption": "Simplified. Secondary causes are more common than polycythaemia vera.",
+ "alt": "A decision tree. Is there a secondary cause, such as smoking, chronic hypoxia from COPD or sleep apnoea, altitude, testosterone, or an erythropoietin-secreting tumour? If yes, treat the cause. If not, is JAK2 V617F positive? If yes, polycythaemia vera. If not, refer to haematology for further tests.",
+ "description": [
+  "Secondary: smoking, hypoxia, testosterone, tumours.",
+  "No secondary cause: test JAK2.",
+  "JAK2 positive: polycythaemia vera."
+ ],
+ "terms": [
+  "secondary",
+  "smoking",
+  "chronic hypoxia",
+  "testosterone use",
+  "erythrop",
+  "JAK2 V617F"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "No smoking, hypoxia, altitude, testosterone or EPO tumour?",
+   "yes": "b",
+   "no": "o1"
+  },
+  "b": {
+   "q": "JAK2 V617F positive?",
+   "yes": "o2",
+   "no": "o3"
+  },
+  "o1": {
+   "outcome": "Secondary: treat the cause",
+   "tone": "neutral"
+  },
+  "o2": {
+   "outcome": "Polycythaemia vera: venesection, aspirin",
+   "tone": "warn"
+  },
+  "o3": {
+   "outcome": "Haematology for further tests",
+   "tone": "neutral"
+  }
+ }
+}

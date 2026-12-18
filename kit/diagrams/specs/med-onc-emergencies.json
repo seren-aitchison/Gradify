@@ -1,0 +1,57 @@
+{
+ "id": "med-onc-emergencies",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Oncological emergencies",
+ "title": "Four oncological emergencies at a glance",
+ "caption": "Acute oncology services support patients who present acutely.",
+ "alt": "Four boxes: hypercalcaemia of malignancy, bone metastases or PTH-related protein, 'bones, stones, groans and moans'; SVC obstruction, swelling and stridor; tumour lysis syndrome, after treatment of bulky haematological cancer; metastatic spinal cord compression, urgent MRI.",
+ "description": [
+  "Hypercalcaemia.",
+  "SVC obstruction.",
+  "Tumour lysis.",
+  "Cord compression."
+ ],
+ "terms": [
+  "Hypercalcaemia",
+  "parathyroid hormone-related protein",
+  "Superior vena cava obstruction",
+  "Tumour lysis syndrome",
+  "Metastatic spinal cord compression"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Hypercalcaemia",
+   "note": "bone mets or PTHrP",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "SVC obstruction",
+   "note": "swelling, stridor",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Tumour lysis",
+   "note": "after starting treatment",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Cord compression",
+   "note": "urgent MRI",
+   "col": 3,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

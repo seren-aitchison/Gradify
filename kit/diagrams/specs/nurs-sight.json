@@ -66,5 +66,12 @@
    "note": "stool for toxin, now",
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Healthcare-associated infection and infection control",
+   "unit": "u08"
+  }
  ]
 }

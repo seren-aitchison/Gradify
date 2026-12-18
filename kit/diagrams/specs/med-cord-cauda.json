@@ -63,5 +63,12 @@
    "row": 2,
    "colour": "a1"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Oncological emergencies",
+   "unit": "u08"
+  }
  ]
 }

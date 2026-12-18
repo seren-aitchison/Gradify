@@ -54,6 +54,11 @@
    "course": "nursing",
    "lesson": "Haematological disorders",
    "unit": "u05"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Blood transfusion",
+   "unit": "u08"
   }
  ]
 }

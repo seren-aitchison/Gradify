@@ -1,0 +1,41 @@
+{
+ "id": "med-sepsis-defs",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Sepsis",
+ "title": "Sepsis-3 definitions",
+ "caption": "Sepsis is defined by organ dysfunction, not by the organism or a temperature.",
+ "alt": "Two stacked boxes. Sepsis: life-threatening organ dysfunction from a dysregulated host response to infection. Septic shock: sepsis needing vasopressors to keep mean arterial pressure 65 mmHg or more, with lactate above 2 mmol/L despite fluids.",
+ "description": [
+  "Sepsis: organ dysfunction from infection.",
+  "Septic shock: vasopressors and lactate over 2."
+ ],
+ "terms": [
+  "Sepsis-3",
+  "dysregulated host response",
+  "Septic shock",
+  "vasopressors",
+  "65 mmHg"
+ ],
+ "cols": 1,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Sepsis",
+   "note": "life-threatening organ dysfunction from a dysregulated response to infection",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Septic shock",
+   "note": "vasopressors for MAP ≥65 and lactate >2 despite fluids",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  }
+ ]
+}

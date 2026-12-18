@@ -1,0 +1,72 @@
+{
+ "id": "med-ecog",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Principles of cancer staging and treatment",
+ "title": "ECOG performance status",
+ "caption": "Performance status often decides whether intensive treatment is safe.",
+ "alt": "Six bands: 0 fully active; 1 restricted in strenuous activity but walking and able to do light work; 2 walking and self-caring but unable to work, up more than half the day; 3 limited self-care, in bed or chair more than half the day; 4 completely disabled, confined to bed or chair; 5 dead.",
+ "description": [
+  "0: fully active.",
+  "1: light work.",
+  "2: self-caring, can't work.",
+  "3: limited self-care.",
+  "4: bed or chair bound.",
+  "5: dead."
+ ],
+ "terms": [
+  "Performance status",
+  "ECOG",
+  "0 (fully active)",
+  "4 (completely disabled"
+ ],
+ "cols": 6,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "0",
+   "note": "fully active",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "1",
+   "note": "light work only",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "2",
+   "note": "self-caring, can't work",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "3",
+   "note": "bed/chair >50% of day",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "4",
+   "note": "confined to bed or chair",
+   "col": 4,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "5",
+   "note": "dead",
+   "col": 5,
+   "row": 0,
+   "colour": "muted"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "med-doac-warfarin",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Anticoagulation",
+ "title": "DOAC or warfarin?",
+ "caption": "Mechanical valves need warfarin; DOACs are unsuitable.",
+ "alt": "Two columns. DOACs (apixaban, rivaroxaban, edoxaban, dabigatran): first line for most AF and VTE; dose by indication and kidney function; no INR. Warfarin: vitamin K antagonist; INR target usually 2.5 (2–3); many interactions; required for mechanical heart valves.",
+ "description": [
+  "DOACs: first line, kidney-adjusted.",
+  "Warfarin: INR 2–3, interactions; mechanical valves."
+ ],
+ "terms": [
+  "Direct oral anticoagulants (DOACs)",
+  "apixaban",
+  "kidney function",
+  "Warfarin",
+  "INR",
+  "Mechanical heart valves"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 76,
+ "narrowGrid": true,
+ "narrowRowH": 96,
+ "blocks": [
+  {
+   "label": "DOAC",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Warfarin",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "First line for most AF and VTE",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Mechanical valves",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Dose by kidney function",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "INR 2–3; many interactions",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

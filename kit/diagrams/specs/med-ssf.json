@@ -1,0 +1,65 @@
+{
+ "id": "med-ssf",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Antimicrobial therapy and stewardship",
+ "title": "Start Smart then Focus: the 48–72 hour decision",
+ "caption": "Every antibiotic prescription needs an indication and a review date.",
+ "alt": "Start smart: prompt treatment in serious infection, cultures first, document the plan. Then at 48–72 hours, one of five decisions: stop; switch IV to oral; change to a narrower agent; continue; outpatient parenteral therapy.",
+ "description": [
+  "Start smart: treat, culture, document.",
+  "At 48–72 hours: stop, switch, change, continue or OPAT."
+ ],
+ "terms": [
+  "Start Smart then Focus",
+  "48–72 hours",
+  "stop",
+  "IV to oral"
+ ],
+ "cols": 5,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "narrowGrid": true,
+ "narrowRowH": 80,
+ "blocks": [
+  {
+   "label": "Start smart: treat promptly, culture, document",
+   "col": 0,
+   "row": 0,
+   "cs": 5,
+   "colour": "a1"
+  },
+  {
+   "label": "Stop",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "IV → oral",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Narrow",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Continue",
+   "col": 3,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "OPAT",
+   "col": 4,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

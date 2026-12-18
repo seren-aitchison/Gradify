@@ -1,0 +1,58 @@
+{
+ "id": "med-tnm",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Principles of cancer staging and treatment",
+ "title": "TNM staging",
+ "caption": "TNM is combined into stages I to IV; grade is separate and describes the cells.",
+ "alt": "Three boxes: T, size and local extent of the primary tumour; N, regional lymph nodes; M, distant metastasis (M0 or M1). Below: combined into stages I to IV, with IV meaning distant spread. Grade describes how abnormal the cells look.",
+ "description": [
+  "T: primary tumour.",
+  "N: nodes.",
+  "M: metastasis.",
+  "Stage IV = distant spread."
+ ],
+ "terms": [
+  "TNM",
+  "size and local extent",
+  "regional lymph nodes",
+  "distant metastasis",
+  "stages I to IV",
+  "Grade"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "T",
+   "note": "tumour size, local extent",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "N",
+   "note": "regional nodes",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "M",
+   "note": "distant metastasis (M0/M1)",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "→ stage I–IV (IV = distant spread); grade is separate",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "muted"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "med-neo-adjuvant",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Principles of cancer staging and treatment",
+ "title": "Neoadjuvant and adjuvant treatment",
+ "caption": "'Neo' means before surgery; adjuvant means after.",
+ "alt": "A chain: neoadjuvant therapy to shrink the tumour; surgery to remove the tumour and nodes; adjuvant therapy to reduce recurrence risk.",
+ "description": [
+  "Neoadjuvant: shrink first.",
+  "Surgery.",
+  "Adjuvant: reduce recurrence."
+ ],
+ "terms": [
+  "Neoadjuvant",
+  "adjuvant",
+  "Surgery",
+  "recurrence"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Neoadjuvant",
+   "note": "shrink"
+  },
+  {
+   "label": "Surgery",
+   "note": "tumour ± nodes"
+  },
+  {
+   "label": "Adjuvant",
+   "note": "cut recurrence"
+  }
+ ]
+}

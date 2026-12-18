@@ -1,0 +1,97 @@
+{
+ "id": "med-nadir",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Systemic anticancer therapy and its toxicities",
+ "title": "The neutrophil nadir after chemotherapy",
+ "caption": "Illustrative. Neutrophils are lowest about 7–14 days after a cycle: the window of highest sepsis risk.",
+ "alt": "A graph of neutrophil count against days after chemotherapy. The count falls from normal, reaches its lowest point (nadir) between days 7 and 14, dipping below 0.5, then recovers by about day 21. A dashed line marks 0.5 × 10⁹/L, the neutropenic sepsis threshold.",
+ "description": [
+  "Count falls after chemotherapy.",
+  "Nadir at days 7–14.",
+  "Recovery by the next cycle."
+ ],
+ "terms": [
+  "Myelosuppression",
+  "7–14 days",
+  "0.5 × 10^9/L"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   21
+  ],
+  "y": [
+   0,
+   6
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   7,
+   14,
+   21
+  ],
+  [
+   0.5,
+   2,
+   4,
+   6
+  ]
+ ],
+ "grid": [
+  7,
+  1
+ ],
+ "height": [
+  280,
+  260
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "days after chemotherapy",
+  "neutrophils (× 10⁹/L)"
+ ],
+ "curves": [
+  {
+   "expr": "5-4.7*exp(-((x-10.5)^2)/12)",
+   "domain": [
+    0,
+    21
+   ],
+   "colour": "a1",
+   "width": 3
+  }
+ ],
+ "marks": [
+  {
+   "y": 0.5,
+   "to": 21,
+   "label": "0.5 threshold"
+  }
+ ],
+ "points": [
+  {
+   "x": 10.5,
+   "y": 0.3,
+   "label": "nadir (days 7–14)",
+   "dy": -26,
+   "colour": "a4"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "5-4.7*exp(-((x-10.5)^2)/12)",
+   "x": 10.5,
+   "between": [
+    0.25,
+    0.35
+   ],
+   "name": "nadir"
+  }
+ ]
+}

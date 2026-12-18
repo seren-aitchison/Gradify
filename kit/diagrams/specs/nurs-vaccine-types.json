@@ -69,5 +69,12 @@
    "colour": "a2",
    "cs": 2
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Vaccination and immunisation",
+   "unit": "u08"
+  }
  ]
 }

@@ -68,5 +68,12 @@
    "row": 1,
    "colour": "a5"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Anaemia",
+   "unit": "u08"
+  }
  ]
 }

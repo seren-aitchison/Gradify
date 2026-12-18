@@ -1,0 +1,58 @@
+{
+ "id": "med-mpn-types",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Myeloproliferative neoplasms",
+ "title": "Myeloproliferative neoplasms",
+ "caption": "Thrombosis is the main cause of illness in PV and ET.",
+ "alt": "Four boxes. Polycythaemia vera: raised red cell mass, JAK2 V617F in over 95%, aquagenic pruritus, plethora, thrombosis. Essential thrombocythaemia: raised platelets, JAK2, CALR or MPL. Primary myelofibrosis: marrow scarring, huge spleen, teardrop cells. CML: BCR-ABL1.",
+ "description": [
+  "PV: JAK2, red cells up.",
+  "ET: platelets up.",
+  "Myelofibrosis: scarring, big spleen.",
+  "CML: BCR-ABL1."
+ ],
+ "terms": [
+  "Polycythaemia vera",
+  "JAK2 V617F",
+  "Essential thrombocythaemia",
+  "Primary myelofibrosis",
+  "teardrop",
+  "BCR-ABL1"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Polycythaemia vera",
+   "note": "JAK2 V617F; itch after bath; clots",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Essential thrombocythaemia",
+   "note": "platelets ↑; JAK2, CALR, MPL",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Myelofibrosis",
+   "note": "scarred marrow; huge spleen; teardrops",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "CML",
+   "note": "BCR-ABL1",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

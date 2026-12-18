@@ -52,5 +52,12 @@
    "row": 1,
    "colour": "a1"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Cancer screening programmes",
+   "unit": "u08"
+  }
  ]
 }

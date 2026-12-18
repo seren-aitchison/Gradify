@@ -1,0 +1,39 @@
+{
+ "id": "med-thal-vs-iron",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Haemoglobinopathies: sickle cell disease and thalassaemia",
+ "title": "Thalassaemia trait or iron deficiency?",
+ "caption": "Both are microcytic; ferritin tells them apart, and iron won't help a trait.",
+ "alt": "Two columns. Thalassaemia trait: mild microcytic anaemia, normal ferritin, Mediterranean, South Asian, Middle Eastern or South-East Asian heritage. Iron deficiency: microcytic anaemia, low ferritin.",
+ "description": [
+  "Trait: microcytic, normal ferritin.",
+  "Iron deficiency: microcytic, low ferritin."
+ ],
+ "terms": [
+  "Trait",
+  "microcytic anaemia with normal ferritin",
+  "iron deficiency"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Thalassaemia trait",
+   "note": "microcytic, ferritin normal",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Iron deficiency",
+   "note": "microcytic, ferritin low",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

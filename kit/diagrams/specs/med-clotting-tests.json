@@ -1,0 +1,80 @@
+{
+ "id": "med-clotting-tests",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Haemostasis and bleeding disorders",
+ "title": "Reading a clotting screen",
+ "caption": "PT tracks warfarin and the liver; APTT tracks heparin and haemophilia.",
+ "alt": "A grid. PT (extrinsic): prolonged with warfarin, liver disease, vitamin K deficiency. APTT (intrinsic): prolonged in haemophilia A and B and with heparin. Platelets: low in ITP, marrow failure, DIC. Fibrinogen low and D-dimer high: DIC.",
+ "description": [
+  "PT: warfarin, liver, vitamin K.",
+  "APTT: haemophilia, heparin.",
+  "Platelets low: ITP, marrow failure, DIC.",
+  "Low fibrinogen, high D-dimer: DIC."
+ ],
+ "terms": [
+  "Prothrombin time (PT)",
+  "warfarin",
+  "Activated partial thromboplastin time (APTT)",
+  "haemophilia A and B",
+  "heparin",
+  "D-dimer"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 64,
+ "narrowGrid": true,
+ "narrowRowH": 84,
+ "blocks": [
+  {
+   "label": "PT ↑",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "warfarin, liver disease, vitamin K lack",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "APTT ↑",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "haemophilia A/B, heparin",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Platelets ↓",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "ITP, marrow failure, DIC",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fibrinogen ↓, D-dimer ↑",
+   "col": 0,
+   "row": 3,
+   "colour": "bad"
+  },
+  {
+   "label": "DIC",
+   "col": 1,
+   "row": 3,
+   "colour": "bad"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "med-sact-types",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Systemic anticancer therapy and its toxicities",
+ "title": "Four kinds of systemic anticancer therapy",
+ "caption": "Cytotoxics hit all dividing cells; the others are aimed at specific targets.",
+ "alt": "Four boxes: cytotoxic chemotherapy kills dividing cells, including marrow, gut and hair; targeted therapy such as tyrosine kinase inhibitors and anti-HER2; immune checkpoint inhibitors such as anti-PD-1 release T-cell brakes; hormone therapy in breast and prostate cancer.",
+ "description": [
+  "Cytotoxic.",
+  "Targeted.",
+  "Checkpoint inhibitors.",
+  "Hormone therapy."
+ ],
+ "terms": [
+  "Cytotoxic chemotherapy",
+  "Targeted therapy",
+  "tyrosine kinase inhibitors",
+  "Immune checkpoint inhibitors",
+  "anti-PD-1",
+  "Hormone therapy"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Cytotoxic",
+   "note": "dividing cells: marrow, gut, hair",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Targeted",
+   "note": "TKIs, anti-HER2",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Checkpoint inhibitors",
+   "note": "anti-PD-1: release T cells",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Hormone",
+   "note": "breast, prostate",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

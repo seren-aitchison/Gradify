@@ -37,5 +37,12 @@
    "label": "Antibiotics within 1 hour",
    "note": "per protocol"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Systemic anticancer therapy and its toxicities",
+   "unit": "u08"
+  }
  ]
 }

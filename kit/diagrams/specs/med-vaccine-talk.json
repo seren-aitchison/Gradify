@@ -1,0 +1,44 @@
+{
+ "id": "med-vaccine-talk",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Vaccination and immunisation",
+ "title": "A vaccination conversation",
+ "caption": "A presumptive opener increases uptake; listening keeps trust.",
+ "alt": "A chain: presumptive opener; listen to and acknowledge concerns; clear, accurate information; vaccinate; record vaccine, batch and site; report suspected reactions on the Yellow Card scheme.",
+ "description": [
+  "Presumptive opener.",
+  "Listen and acknowledge.",
+  "Inform.",
+  "Record batch and site.",
+  "Yellow Card."
+ ],
+ "terms": [
+  "presumptive approach",
+  "Listen to concerns",
+  "batch and site",
+  "Yellow Card"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "\"Due today\"",
+   "note": "presumptive"
+  },
+  {
+   "label": "Listen, acknowledge"
+  },
+  {
+   "label": "Clear information"
+  },
+  {
+   "label": "Record",
+   "note": "vaccine, batch, site"
+  },
+  {
+   "label": "Yellow Card",
+   "note": "if reaction"
+  }
+ ]
+}

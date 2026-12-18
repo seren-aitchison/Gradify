@@ -1,0 +1,51 @@
+{
+ "id": "med-travel-history",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Fever in the returning traveller",
+ "title": "The travel history",
+ "caption": "Match symptom onset to incubation periods to rule causes in or out.",
+ "alt": "The traveller in the centre with four arms: where (countries, rural or urban, dates); when (onset against incubation periods); what exposure (bites, fresh water, animals, sex, food, healthcare); prevention (vaccines, malaria prophylaxis).",
+ "description": [
+  "Where.",
+  "When.",
+  "What exposure.",
+  "Prevention taken."
+ ],
+ "terms": [
+  "Where",
+  "When",
+  "What exposure",
+  "Prevention",
+  "incubation periods",
+  "malaria prophylaxis"
+ ],
+ "count": 5,
+ "inward": false,
+ "centre": {
+  "label": "Fever after travel"
+ },
+ "arms": [
+  {
+   "label": "Where",
+   "note": "regions, rural/urban",
+   "dir": 45
+  },
+  {
+   "label": "When",
+   "note": "vs incubation",
+   "dir": 135
+  },
+  {
+   "label": "Exposures",
+   "note": "bites, water, sex, food",
+   "dir": 225
+  },
+  {
+   "label": "Prevention",
+   "note": "vaccines, prophylaxis",
+   "dir": 315
+  }
+ ]
+}

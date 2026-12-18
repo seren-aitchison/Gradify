@@ -1,0 +1,57 @@
+{
+ "id": "med-micro-tests",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Principles of microbiology",
+ "title": "Which microbiology test?",
+ "caption": "Culture is slow but gives sensitivities; PCR and serology are fast but don't.",
+ "alt": "Four boxes. Blood cultures: before antibiotics where possible, but never delay antibiotics in sepsis. Source samples: urine, sputum, wound swabs, CSF, joint fluid. PCR: pathogen DNA or RNA, fast. Serology: antibodies or antigens, such as HIV and hepatitis.",
+ "description": [
+  "Blood cultures.",
+  "Source samples.",
+  "PCR.",
+  "Serology."
+ ],
+ "terms": [
+  "blood cultures",
+  "cerebrospinal fluid",
+  "PCR",
+  "Serology",
+  "Contaminants"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Blood cultures",
+   "note": "before antibiotics, but never delay them",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Source samples",
+   "note": "urine, sputum, swabs, CSF, joint",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "PCR",
+   "note": "DNA/RNA, rapid",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Serology",
+   "note": "antibodies or antigens",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

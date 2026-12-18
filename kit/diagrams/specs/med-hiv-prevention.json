@@ -1,0 +1,49 @@
+{
+ "id": "med-hiv-prevention",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "HIV infection",
+ "title": "Treatment as prevention",
+ "caption": "U=U: an undetectable viral load means HIV is not transmitted sexually.",
+ "alt": "Three boxes. ART for everyone with HIV, whatever the CD4, giving near-normal life expectancy and U=U. PrEP for HIV-negative people at higher risk. PEP after a significant exposure, ideally within 24 hours and no later than 72.",
+ "description": [
+  "ART for all: U=U.",
+  "PrEP before exposure.",
+  "PEP within 72 hours."
+ ],
+ "terms": [
+  "Antiretroviral therapy (ART)",
+  "Undetectable = Untransmittable",
+  "PrEP",
+  "PEP",
+  "72 hours"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "ART for all",
+   "note": "any CD4; undetectable = untransmittable",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "PrEP",
+   "note": "before exposure, if higher risk",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "PEP",
+   "note": "ideally ≤24 h, no later than 72 h",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "id": "med-mic",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Principles of microbiology",
+ "title": "Minimum inhibitory concentration",
+ "caption": "Illustrative. The MIC is read against a breakpoint: below it the organism is reported susceptible.",
+ "alt": "A graph of bacterial growth against antibiotic concentration on a doubling scale. Growth stays high at low concentrations, then drops to zero. The MIC is marked as the lowest concentration with no visible growth, at 4 mg/L. A dashed line marks a breakpoint at 8 mg/L.",
+ "description": [
+  "Growth falls as concentration rises.",
+  "MIC: lowest concentration with no visible growth.",
+  "Compared with a breakpoint."
+ ],
+ "terms": [
+  "minimum inhibitory concentration",
+  "lowest concentration",
+  "breakpoints"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   6
+  ],
+  "y": [
+   0,
+   110
+  ]
+ },
+ "ticks": [
+  [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "grid": [
+  1,
+  25
+ ],
+ "height": [
+  280,
+  260
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "concentration step (0.5, 1, 2, 4, 8 … mg/L)",
+  "visible growth (%)"
+ ],
+ "curves": [
+  {
+   "expr": "100/(1+exp(6*(x-2.4)))",
+   "domain": [
+    0,
+    6
+   ],
+   "colour": "a1",
+   "width": 3
+  }
+ ],
+ "points": [
+  {
+   "x": 3,
+   "y": 3,
+   "label": "MIC = 4 mg/L",
+   "dy": -14,
+   "colour": "a4"
+  }
+ ],
+ "marks": [
+  {
+   "x": 4,
+   "to": 100,
+   "label": "breakpoint 8 mg/L"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "100/(1+exp(6*(x-2.4)))",
+   "x": 3,
+   "between": [
+    0,
+    5
+   ],
+   "name": "near zero at MIC"
+  }
+ ]
+}

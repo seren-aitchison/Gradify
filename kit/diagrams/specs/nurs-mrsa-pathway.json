@@ -54,5 +54,12 @@
    "label": "Bacteraemia",
    "note": "bloodstream: serious"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Healthcare-associated infection and infection control",
+   "unit": "u08"
+  }
  ]
 }

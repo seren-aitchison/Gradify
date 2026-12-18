@@ -54,6 +54,11 @@
    "course": "medicine",
    "lesson": "Principles of physical examination",
    "unit": "u02"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Healthcare-associated infection and infection control",
+   "unit": "u08"
   }
  ]
 }

@@ -1,0 +1,48 @@
+{
+ "id": "med-transfusion-threshold",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Blood transfusion",
+ "title": "Restrictive transfusion (NICE NG24)",
+ "caption": "In stable patients give one unit, then reassess.",
+ "alt": "Three boxes: most patients without major bleeding, transfuse at haemoglobin 70 g/L, aiming for 70–90; acute coronary syndrome, threshold 80; stable patients, one unit at a time and reassess.",
+ "description": [
+  "Threshold 70 g/L for most.",
+  "80 g/L in acute coronary syndrome.",
+  "One unit, then reassess."
+ ],
+ "terms": [
+  "restrictive threshold",
+  "70 g/L",
+  "acute coronary syndrome",
+  "one unit"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Hb 70 g/L",
+   "note": "most patients; aim 70–90",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hb 80 g/L",
+   "note": "acute coronary syndrome",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "One unit",
+   "note": "then reassess",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

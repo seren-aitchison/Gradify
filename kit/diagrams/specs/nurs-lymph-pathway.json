@@ -45,5 +45,12 @@
    "label": "Ducts to veins",
    "note": "thoracic duct, near the heart"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Lymphoma",
+   "unit": "u08"
+  }
  ]
 }

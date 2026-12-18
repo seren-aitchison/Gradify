@@ -97,5 +97,12 @@
    "cs": 4,
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Anticoagulation",
+   "unit": "u08"
+  }
  ]
 }

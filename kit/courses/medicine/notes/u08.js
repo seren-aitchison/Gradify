@@ -12,15 +12,18 @@ H: Classifying bacteria
 - **Shape**: cocci (spheres), bacilli (rods) and spirochaetes (spirals); cocci in clusters suggest staphylococci, in chains or pairs streptococci.
 - **Oxygen**: aerobes, anaerobes (such as Bacteroides, important in abdominal sepsis) and facultative organisms.
 - **Atypical organisms**, such as Mycoplasma and Legionella, do not Gram-stain well and are missed by routine culture.
+D: med-bacteria-id
 D: bio-gram-walls
 H: Culture and sensitivity
 P: Samples are cultured to grow and identify the organism, then tested against antibiotics. The **minimum inhibitory concentration (MIC)** is the lowest concentration that prevents visible growth; laboratories report organisms as susceptible or resistant using standard breakpoints. Results take 24–72 hours, so initial treatment is usually **empirical**, guided by local guidelines, then **targeted** once results are known.
+D: med-mic
 H: Samples and modern tests
 - Take **blood cultures** before antibiotics where possible, but never delay antibiotics in suspected sepsis.
 - Send samples from the likely source: urine, sputum, wound swabs, cerebrospinal fluid or joint fluid.
 - **PCR** detects pathogen DNA or RNA rapidly, as for respiratory viruses, meningitis panels and sexually transmitted infections.
 - **Serology** detects antibodies or antigens, such as for HIV and hepatitis.
 - Contaminants, such as skin commensals in a single blood culture bottle, must be interpreted with care.
+D: med-micro-tests
 X: Interpreting a blood culture.
 > A patient with fever after abdominal surgery has blood cultures taken.
 > After 18 hours the laboratory reports Gram-negative bacilli.
@@ -58,13 +61,18 @@ H: Choosing an antibiotic
 - Consider the likely organism, site of infection, severity, allergies, renal and liver function, pregnancy and interactions.
 - Prefer **narrow-spectrum** agents where possible; broad-spectrum agents disrupt normal flora and drive resistance.
 - Document the indication, the agent, the route and a review or stop date.
+D: nurs-antibiotic-groups
+D: med-abx-choice
 D: bio-resistance-selection
 H: Start Smart then Focus
 P: The UKHSA toolkit **Start Smart then Focus** asks prescribers to start appropriate treatment promptly in serious infection, take cultures, and document the plan. At **48–72 hours**, a clinical review should make one of five decisions: **stop**, if there is no infection; switch from **IV to oral**; **change** to a narrower agent based on results; **continue** and set a review date; or move to **outpatient parenteral therapy**. NICE guidance (NG15) supports antimicrobial stewardship teams and audit.
+D: nurs-abx-review
+D: med-ssf
 H: Harms and allergy
 - **Clostridioides difficile** infection is linked especially to broad-spectrum agents such as cephalosporins, co-amoxiclav, clindamycin and quinolones.
 - Around 10% of patients carry a penicillin allergy label, but most are not truly allergic; mislabelling leads to broader, less effective alternatives. History-taking and allergy delabelling pathways help.
 - True allergy history includes the reaction type: rash, angioedema or anaphylaxis versus intolerance such as nausea.
+D: med-penicillin-label
 X: A 48-hour review.
 > A man admitted with suspected pneumonia receives IV antibiotics from the local guideline.
 > At 48 hours he is afebrile, eating and drinking, with improving inflammatory markers; sputum culture grows a sensitive Streptococcus pneumoniae.
@@ -100,17 +108,21 @@ O: Describe initial management and escalation
 PRE: Antimicrobial therapy and stewardship
 H: Definitions
 P: The **Sepsis-3** consensus (2016) defines sepsis as life-threatening organ dysfunction caused by a dysregulated host response to infection. **Septic shock** is sepsis with persisting hypotension needing vasopressors to maintain a mean arterial pressure of 65 mmHg or more, and a lactate above 2 mmol/L despite adequate fluid resuscitation. Mortality from septic shock is high, and every hour of delay in effective treatment increases risk.
+D: med-sepsis-defs
 H: Recognition
 - **NEWS2**, the Royal College of Physicians' early warning score, combines respiratory rate, oxygen saturation, supplemental oxygen, temperature, systolic blood pressure, heart rate and level of consciousness, including new confusion.
 - A NEWS2 of **5 or more** (or 3 in a single parameter) prompts urgent clinical review; 7 or more triggers an emergency response.
 - NICE guidance stratifies risk using features such as new confusion, respiratory rate of 25 or more, systolic pressure of 90 mmHg or less, heart rate over 130, non-blanching rash, mottled skin or not passing urine in 18 hours.
 - Think "could this be sepsis?" in anyone with infection who is unwell, especially at the extremes of age, after surgery, or if immunosuppressed or pregnant.
+D: nurs-news2-response
 H: Initial management
 - Senior review, and escalate early to critical care if there are signs of shock or failing organs.
 - Take blood cultures, measure lactate and check the full blood count, renal function and clotting.
 - Give **broad-spectrum antibiotics within one hour** for high-risk patients, following local guidelines; do not wait for results.
 - **IV fluid** resuscitation if hypotensive or lactate is raised, with oxygen to target saturations and close monitoring of urine output.
 - Identify and control the **source**, such as draining an abscess.
+D: nurs-sepsis-six
+D: med-sepsis-hour
 X: Recognising sepsis on a ward.
 > A 70-year-old woman, two days after hip surgery, becomes confused.
 > Respiratory rate 26, heart rate 118, systolic pressure 88 mmHg, temperature 38.6 °C: NEWS2 is well above 7.
@@ -149,8 +161,10 @@ H: The travel history
 - **When**: onset of symptoms relative to travel, compared with incubation periods.
 - **What exposure**: insect bites, fresh water, animals, sexual contact, unsafe food or water, healthcare abroad.
 - **Prevention**: vaccines received and malaria prophylaxis, and whether it was taken correctly.
+D: med-travel-history
 H: Malaria first
 P: Anyone with fever who has returned from a malaria-endemic area in the past year, especially sub-Saharan Africa, has **malaria until proven otherwise**. Plasmodium falciparum can progress to severe disease within hours. Send blood for **thick and thin films** or rapid diagnostic tests urgently, with results the same day; if negative, repeat over the following days, with three negative tests needed to exclude it. Severe features, such as confusion, high parasitaemia, acidosis or kidney injury, need urgent specialist and critical care input, following UK malaria treatment guidelines.
+D: med-travel-fever
 H: Other causes
 - **Dengue**: fever, severe aches, rash; warning signs include abdominal pain and bleeding.
 - **Enteric fever** (typhoid): gradual fever, abdominal pain, from South Asia especially.
@@ -192,13 +206,17 @@ H: Natural history
 - **Primary HIV infection**: a flu-like illness with fever, rash, sore throat and lymphadenopathy two to six weeks after infection; often missed.
 - **Chronic infection**: years without symptoms as CD4 T cells fall.
 - **Advanced HIV**: a CD4 count below 200 cells/mm³ increases the risk of opportunistic infections such as Pneumocystis pneumonia, and AIDS-defining illnesses.
+D: med-hiv-course
 H: Testing
 P: UK national guidelines recommend offering HIV testing routinely in sexual health and antenatal services, to people from higher-prevalence groups, in areas of high prevalence, and to anyone with an **indicator condition**, such as tuberculosis, lymphoma, hepatitis B or C, unexplained weight loss, recurrent pneumonia, or a sexually transmitted infection. Fourth-generation tests detect both antibodies and p24 antigen. Testing should be offered as a normal part of care, with consent but without lengthy pre-test counselling.
+D: nurs-bbv-compare
 H: Treatment and prevention
 - **Antiretroviral therapy (ART)** is recommended for everyone with HIV, regardless of CD4 count, and allows near-normal life expectancy.
 - **Undetectable = Untransmittable (U=U)**: people on effective treatment with an undetectable viral load do not transmit HIV sexually, as the PARTNER studies showed.
 - **PrEP** (pre-exposure prophylaxis) protects HIV-negative people at higher risk.
 - **PEP** (post-exposure prophylaxis) should start as soon as possible, ideally within 24 hours and no later than 72 hours, after a significant exposure; seek urgent advice from sexual health or the emergency department.
+D: nurs-hiv-prevention
+D: med-hiv-prevention
 X: An indicator condition.
 > A 38-year-old man has a second episode of pneumonia in a year and has lost weight.
 > His clinician offers an HIV test as part of routine investigation.
@@ -238,12 +256,18 @@ H: Common healthcare-associated infections
 - **Clostridioides difficile**: spore-forming bacterium causing diarrhoea and colitis after antibiotics disrupt gut flora.
 - **Multidrug-resistant Gram-negative organisms**, such as carbapenemase-producing Enterobacterales.
 - **Norovirus** and respiratory viruses causing ward outbreaks.
+D: nurs-mrsa-pathway
 H: C. difficile infection
 P: Suspect C. difficile in anyone with new diarrhoea (three or more loose stools in 24 hours) in hospital or after recent antibiotics, especially older people and those on proton pump inhibitors. **Isolate** the patient in a single room with its own toilet, send a stool sample, and use **soap and water** for hand hygiene, as alcohol gel does not kill spores. Review and, where possible, stop the causative antibiotics, and treat according to NICE guidance (NG199). Severe infection, with a high white cell count, rising creatinine, fever, or signs of colitis or ileus, needs senior and surgical review.
+D: nurs-sight
+D: nurs-cdiff-pathway
 H: Precautions
 - **Standard precautions** for all patients: hand hygiene at the WHO five moments, appropriate PPE, safe sharps and waste handling, and clean equipment.
 - **Transmission-based precautions**: contact (C. difficile, MRSA), droplet (influenza) and airborne (tuberculosis, measles), with isolation and appropriate masks.
 - **Device care bundles**: insert only when needed, use aseptic technique, review daily and remove as soon as possible.
+D: med-device-bundle
+D: nurs-five-moments
+D: med-precaution-levels
 X: Preventing a line infection.
 > A patient has had a peripheral cannula for four days but is now on oral medication.
 > The site is red and tender.
@@ -281,6 +305,7 @@ H: Types of vaccine
 - **Inactivated**: killed organisms, such as inactivated polio vaccine.
 - **Subunit, toxoid and conjugate**: parts of organisms, such as tetanus toxoid, hepatitis B and pneumococcal conjugate vaccines.
 - **mRNA** and **viral vector**: deliver genetic instructions for an antigen, as with COVID-19 vaccines.
+D: nurs-vaccine-types
 H: The UK schedule and the Green Book
 P: The UK routine schedule, published by UKHSA in the **Green Book** (*Immunisation against Infectious Disease*), covers infancy (including the 6-in-1 vaccine, pneumococcal, rotavirus and MenB), the first year (MMR and boosters), preschool and adolescence (HPV, MenACWY, tetanus–diphtheria–polio), pregnancy (pertussis, influenza and RSV) and older adults (influenza, pneumococcal, shingles and RSV). Selective programmes cover groups such as healthcare workers (hepatitis B) and those with medical conditions.
 D: bio-immune-response
@@ -289,10 +314,12 @@ H: Contraindications and precautions
 - **Minor illness** without fever is not a reason to delay.
 - Egg allergy is not a contraindication to most influenza vaccines in the UK; follow current Green Book advice.
 - Every vaccination setting must be prepared to manage anaphylaxis, with staff trained and adrenaline available.
+D: med-vaccine-contra
 H: Talking about vaccines
 - Listen to concerns, acknowledge them and give clear, accurate information.
 - Use a presumptive approach ("Your child is due their MMR today"), which increases uptake.
 - Record the vaccine, batch and site, and report suspected adverse reactions through the MHRA Yellow Card scheme.
+D: med-vaccine-talk
 X: A child on immunosuppressants.
 > A 4-year-old taking high-dose corticosteroids is due a preschool MMR booster.
 > MMR is a live vaccine, so the Green Book advises deferring it while she is significantly immunosuppressed.
@@ -329,12 +356,16 @@ H: Classification
 - **Normocytic**: acute blood loss, anaemia of chronic disease, chronic kidney disease, bone marrow failure.
 - **Macrocytic** (high MCV): B12 or folate deficiency, alcohol, liver disease, hypothyroidism, some medicines, myelodysplasia.
 - Symptoms include fatigue, breathlessness and palpitations; signs include pallor and, in iron deficiency, koilonychia and angular stomatitis.
+D: nurs-anaemia-causes
+D: med-anaemia-mcv
 H: Iron deficiency anaemia
 P: A low **ferritin** confirms iron deficiency, though ferritin rises in inflammation. Causes are blood loss (menstrual, gastrointestinal), poor intake, malabsorption (such as coeliac disease) and increased demand, as in pregnancy. The British Society of Gastroenterology recommends testing all adults with iron deficiency anaemia for **coeliac disease** and, in men and postmenopausal women, investigating the upper and lower gastrointestinal tract, because of the risk of **cancer**; NICE NG12 sets referral criteria. Iron is replaced, and haemoglobin is rechecked to confirm a response.
+D: med-iron-causes
 H: B12 and folate deficiency
 - **B12 deficiency**: caused by pernicious anaemia (autoimmune loss of intrinsic factor), dietary lack in vegans, gastric or ileal surgery, and medicines such as metformin. It can cause neurological problems, such as peripheral neuropathy and subacute combined degeneration of the cord.
 - **Folate deficiency**: poor diet, alcohol, pregnancy, malabsorption and some medicines.
 - With neurological symptoms, B12 treatment is urgent; seek haematology advice, and do not give folic acid alone if B12 deficiency is possible.
+D: med-b12-folate
 X: Investigating iron deficiency.
 > A 68-year-old man has fatigue and a haemoglobin of 98 g/L with MCV 72 fL.
 > Ferritin is low, confirming iron deficiency.
@@ -369,16 +400,19 @@ O: Describe screening and long-term care
 PRE: Anaemia
 H: Sickle cell disease
 P: Sickle cell disease is an **autosomal recessive** condition caused by a variant in the β-globin gene producing haemoglobin S. When deoxygenated, HbS polymerises and red cells become rigid and sickle-shaped, blocking small vessels (**vaso-occlusion**) and breaking down early (**haemolysis**). Carriers (sickle cell trait) are usually well. The condition is most common in people of African and Caribbean heritage, and is screened for in pregnancy and at birth in England.
+D: med-sickling
 H: Acute complications
 - **Painful crisis**: the commonest reason for admission. NICE (CG143) advises assessing pain and giving effective analgesia **within 30 minutes** of arrival, reassessing regularly.
 - **Acute chest syndrome**: chest pain, fever, hypoxia and new infiltrates on chest X-ray; a leading cause of death, needing urgent senior and haematology review.
 - **Stroke**, especially in children.
 - **Splenic sequestration** and **aplastic crisis** (often after parvovirus B19), causing a sudden fall in haemoglobin.
 - **Infection**: functional asplenia increases the risk of serious infection, so fever needs urgent assessment.
+D: med-sickle-crises
 H: Thalassaemia
 - Reduced production of α- or β-globin chains, common in people of Mediterranean, South Asian, Middle Eastern and South-East Asian heritage.
 - **Trait** causes a mild microcytic anaemia with normal ferritin, often mistaken for iron deficiency.
 - **β-thalassaemia major** needs regular transfusions from early childhood, with iron chelation to prevent iron overload.
+D: med-thal-vs-iron
 H: Long-term care
 - Specialist haemoglobinopathy services, vaccinations, and prophylactic antibiotics in childhood.
 - Hydroxycarbamide reduces painful crises in many people with sickle cell disease; transcranial Doppler screening in children identifies stroke risk.
@@ -416,11 +450,13 @@ O: Recognise common inherited and acquired bleeding disorders
 PRE: Haemoglobinopathies: sickle cell disease and thalassaemia
 H: Normal haemostasis
 P: **Primary haemostasis** forms a platelet plug: platelets adhere to exposed collagen via **von Willebrand factor** and aggregate. **Secondary haemostasis** forms a stable fibrin clot through the coagulation cascade. Platelet problems tend to cause mucosal bleeding, easy bruising and petechiae; clotting factor problems tend to cause deep bleeding into joints and muscles, and delayed bleeding after surgery.
+D: med-bleeding-pattern
 H: Clotting tests
 - **Prothrombin time (PT)**: tests the extrinsic pathway; prolonged with warfarin, liver disease and vitamin K deficiency.
 - **Activated partial thromboplastin time (APTT)**: tests the intrinsic pathway; prolonged in haemophilia A and B and with heparin.
 - **Platelet count**: low in immune thrombocytopenia, marrow failure and DIC.
 - **Fibrinogen and D-dimer**: low fibrinogen and high D-dimer support DIC.
+D: med-clotting-tests
 H: Bleeding disorders
 - **Von Willebrand disease**: the commonest inherited bleeding disorder, causing heavy menstrual bleeding and nosebleeds.
 - **Haemophilia A** (factor VIII) and **B** (factor IX): X-linked recessive, so mostly affecting males, with joint bleeds; managed in haemophilia centres.
@@ -465,14 +501,19 @@ H: Indications
 - **Prophylaxis** for hospital inpatients at risk of VTE, after risk assessment.
 H: Risk assessment in atrial fibrillation
 P: NICE (NG196) recommends **CHA2DS2-VASc** to estimate stroke risk: Congestive heart failure (1), Hypertension (1), Age 75 or over (2), Diabetes (1), previous Stroke, TIA or thromboembolism (2), Vascular disease (1), Age 65–74 (1) and Sex category female (1). Anticoagulation is offered to people with a score of 2 or more, and considered in men with a score of 1. **ORBIT** is used to assess bleeding risk, so that modifiable risks, such as uncontrolled hypertension or concurrent antiplatelets, can be addressed; a high bleeding score is not on its own a reason to withhold anticoagulation.
+D: med-cha2ds2vasc
 H: Medicines and monitoring
 - **Direct oral anticoagulants (DOACs)**, such as apixaban, rivaroxaban, edoxaban and dabigatran, are first line for most people with AF or VTE; doses depend on indication and kidney function.
 - **Warfarin**, a vitamin K antagonist, needs INR monitoring, usually with a target of 2.5 (range 2–3), and has many drug and food interactions.
 - Review kidney function, weight, interactions and adherence regularly.
+D: med-inr-range
+D: nurs-anticoagulant-types
+D: med-doac-warfarin
 H: Bleeding and escalation
 - **Major bleeding** (such as gastrointestinal haemorrhage or intracranial bleeding): stop the anticoagulant, resuscitate, seek urgent senior and haematology advice; specific reversal agents exist for warfarin and for each DOAC class.
 - **Head injury** in an anticoagulated patient needs CT imaging promptly, following NICE head injury guidance, even if they seem well.
 - Patients should carry an anticoagulant alert card and know to seek urgent help for black stools, vomiting blood or severe headache.
+D: med-anticoag-bleed
 X: Calculating CHA2DS2-VASc.
 > A 76-year-old woman with hypertension has newly diagnosed atrial fibrillation.
 > Age 75 or over scores 2, female sex 1 and hypertension 1: CHA2DS2-VASc is 4.
@@ -507,17 +548,21 @@ O: Recognise and respond to transfusion reactions
 PRE: Anticoagulation
 H: When to transfuse
 P: NICE guidance (NG24) recommends a **restrictive threshold**: consider red cell transfusion at a haemoglobin of **70 g/L**, aiming for 70–90 g/L afterwards, in most patients without major bleeding; use a higher threshold of 80 g/L in acute coronary syndrome. In stable patients, transfuse **one unit** at a time and reassess. Treat the cause of anaemia, such as iron deficiency, where possible, and use **tranexamic acid** in surgery with expected moderate blood loss. In major haemorrhage, follow the local major haemorrhage protocol.
+D: med-transfusion-threshold
 H: Safe administration
 - **Consent**: explain the reasons, risks, benefits and alternatives, and record it.
 - **Positive patient identification** at sampling and at the bedside: full name, date of birth and hospital number, checked against the wristband and the blood component.
 - Observe the patient before, 15 minutes after starting, and at the end of each unit, and more often if unwell.
 - Wrong blood incidents, most often from identification errors, are reported to the UK haemovigilance scheme, **SHOT**.
+D: nurs-transfusion-steps
 H: Reactions
 - **Acute haemolytic reaction** (ABO incompatibility): fever, loin pain, hypotension and dark urine, often early. **Stop the transfusion immediately**, keep the line open, call for senior help and inform the laboratory.
 - **Anaphylaxis**: stop, call for help and follow the anaphylaxis algorithm.
 - **Transfusion-associated circulatory overload (TACO)**: breathlessness and hypertension, especially in older people or those with heart failure.
 - **Transfusion-related acute lung injury (TRALI)**: acute hypoxia within six hours.
 - **Febrile non-haemolytic reactions** are common and usually mild, but serious causes must be excluded.
+D: nurs-transfusion-reaction
+D: med-transfusion-reactions
 X: A reaction on the ward.
 > Ten minutes into a unit of red cells, a patient develops fever, rigors, back pain and falling blood pressure.
 > The nurse stops the transfusion, calls the doctor and checks the identification details.
@@ -555,13 +600,16 @@ H: The four main types
 - **Acute myeloid leukaemia (AML)**: mostly in older adults; may show Auer rods on the blood film.
 - **Chronic myeloid leukaemia (CML)**: defined by the **Philadelphia chromosome**, t(9;22), producing the BCR-ABL1 fusion gene; treated with oral tyrosine kinase inhibitors, transforming survival.
 - **Chronic lymphocytic leukaemia (CLL)**: the commonest leukaemia in Western adults, often found incidentally as a raised lymphocyte count; many people need monitoring only at first.
+D: med-leukaemia-grid
 H: Bone marrow failure
 P: In acute leukaemia, immature blast cells crowd out normal marrow, causing **anaemia** (fatigue, pallor, breathlessness), **neutropenia** (recurrent or severe infections) and **thrombocytopenia** (bruising, petechiae, bleeding gums). Other features include bone pain, lymphadenopathy and hepatosplenomegaly. Acute leukaemia can progress rapidly, so suspected cases need same-day discussion with haematology.
+D: med-marrow-failure
 H: NICE NG12 criteria
 - Offer a **very urgent full blood count** (within 48 hours) to children and young people with unexplained pallor, persistent fatigue, fever, persistent infections, generalised lymphadenopathy, bone pain, bruising or bleeding.
 - **Refer immediately** children and young people with unexplained petechiae or hepatosplenomegaly.
 - In adults, consider a full blood count for similar unexplained symptoms.
 - A blood film showing blasts needs immediate haematology contact.
+D: med-white-cells
 X: A child with bruising.
 > A 4-year-old has been pale and tired for three weeks, with new bruises and petechiae.
 > Examination finds hepatosplenomegaly.
@@ -599,13 +647,16 @@ H: Types
 - **Non-Hodgkin lymphoma (NHL)**: a diverse group, mostly of B-cell origin.
 - **Diffuse large B-cell lymphoma**: the commonest aggressive NHL, growing quickly but often curable.
 - **Follicular lymphoma**: the commonest indolent NHL, slow-growing, sometimes managed by "watch and wait".
+D: med-lymphoma-types
 H: Presentation
 P: The usual presentation is **painless, persistent lymphadenopathy**, often in the neck, armpit or groin. **B symptoms** are fever over 38 °C, drenching night sweats and unexplained weight loss of more than 10% in six months; they indicate more active disease. Other features include itch, fatigue and, rarely in Hodgkin lymphoma, node pain after alcohol. Mediastinal masses can cause breathlessness or superior vena cava obstruction. NICE NG12 advises considering a suspected cancer referral for adults and children with unexplained lymphadenopathy, taking into account associated symptoms such as fever, night sweats and weight loss.
+D: nurs-lymph-pathway
 H: Diagnosis and staging
 - **Excision or core biopsy** of a lymph node is needed for diagnosis; fine-needle aspiration is not enough to classify lymphoma.
 - **PET-CT** is used for staging and assessing response.
 - The **Lugano classification** (based on Ann Arbor) stages disease from I (one node region) to IV (widespread extranodal disease), with "A" or "B" for symptoms.
 - Treatment, planned by a haematology MDT, includes chemotherapy, immunotherapy (such as anti-CD20 antibodies) and radiotherapy.
+D: med-lymphoma-stage
 X: A young adult with a neck lump.
 > A 24-year-old has a painless neck lump for six weeks, with night sweats and itch.
 > Examination finds rubbery cervical and supraclavicular nodes.
@@ -645,10 +696,13 @@ H: CRAB features
 - **A**naemia: fatigue and breathlessness.
 - **B**one disease: lytic lesions, pain and fractures, often in the spine.
 - Recurrent infections are also common because normal antibodies are reduced.
+D: med-calcium-highlow
+D: med-crab
 H: Investigation and MGUS
 - NICE NG35 recommends **serum protein electrophoresis** and a **serum free light chain assay** when myeloma is suspected, alongside full blood count, calcium, kidney function and imaging.
 - Bone marrow biopsy and whole-body imaging confirm and stage the disease.
 - **MGUS** (monoclonal gammopathy of undetermined significance) is a small paraprotein without CRAB features; it progresses to myeloma or a related disorder at about 1% per year, so it is monitored.
+D: med-mgus
 H: Emergencies
 - **Hypercalcaemia**, **acute kidney injury**, **spinal cord compression** from vertebral collapse, and **hyperviscosity** need urgent assessment.
 - New back pain with neurological symptoms in someone with myeloma is an emergency requiring immediate referral.
@@ -689,8 +743,10 @@ H: The main types
 - **Essential thrombocythaemia (ET)**: raised platelets; driven by JAK2, CALR or MPL mutations; risk of both clotting and bleeding.
 - **Primary myelofibrosis**: marrow scarring, leading to anaemia, a very large spleen, teardrop red cells and symptoms such as fatigue, sweats and weight loss.
 - **Chronic myeloid leukaemia**, with BCR-ABL1, is also classed as a myeloproliferative neoplasm.
+D: med-mpn-types
 H: Primary or secondary?
 P: A raised haemoglobin or platelet count is more often **secondary** than due to an MPN. Secondary erythrocytosis can result from smoking, chronic hypoxia (as in COPD or sleep apnoea), high altitude, testosterone use, or erythropoietin-secreting tumours such as renal cancer. A raised platelet count is often **reactive**, due to iron deficiency, infection, inflammation, bleeding or cancer. Testing for JAK2, CALR and MPL mutations, alongside iron studies and clinical assessment, helps distinguish them, and persistent unexplained results need haematology referral.
+D: med-high-hb
 H: Management
 - **PV**: venesection to keep the haematocrit below 0.45, as British Society for Haematology guidance recommends, and low-dose aspirin for most patients; cytoreductive medicines for higher-risk people.
 - **ET**: aspirin and cytoreduction according to thrombotic risk.
@@ -734,8 +790,12 @@ H: Staging and grade
 - TNM categories are combined into **stages I to IV**, with stage IV indicating distant spread.
 - **Grade** describes how abnormal the cells look under the microscope; high-grade tumours tend to grow faster.
 - Staging uses imaging, such as CT, MRI and PET-CT, and pathology from biopsy or surgery.
+D: med-benign-malignant
+D: med-tumour-spread
+D: med-tnm
 H: The patient
 P: **Performance status** describes how a person's daily activity is affected by illness. The ECOG scale runs from 0 (fully active) to 4 (completely disabled, confined to bed or chair), with 5 meaning death. It strongly influences which treatments are safe and helpful. Treatment decisions also consider other illnesses, frailty and, crucially, the patient's own goals. Every cancer is discussed at a **multidisciplinary team (MDT)** meeting.
+D: med-ecog
 H: Intent and modalities
 - **Curative** intent aims to eradicate the cancer; **palliative** intent aims to control it, extend life and relieve symptoms.
 - **Surgery**: removal of the tumour and sometimes nodes.
@@ -743,6 +803,7 @@ H: Intent and modalities
 - **Systemic anticancer therapy**: chemotherapy, targeted therapy, immunotherapy and hormone therapy.
 - **Neoadjuvant** treatment is given before surgery to shrink the tumour; **adjuvant** treatment after surgery to reduce the risk of recurrence.
 - Early **palliative care** involvement improves quality of life in advanced cancer.
+D: med-neo-adjuvant
 X: Staging a colon cancer.
 > A 64-year-old has a colon cancer that has grown through the bowel wall (T3), with cancer in 2 of 18 lymph nodes (N1) and no distant spread (M0).
 > This is stage III disease.
@@ -781,13 +842,17 @@ H: Types of therapy
 - **Targeted therapy** acts on specific molecules, such as tyrosine kinase inhibitors or anti-HER2 antibodies.
 - **Immune checkpoint inhibitors**, such as anti-PD-1 antibodies, release the brakes on T cells so they attack cancer.
 - **Hormone therapy** blocks hormone-driven growth, as in breast and prostate cancer.
+D: med-sact-types
 H: Common toxicities
 - **Myelosuppression**: low neutrophils, anaemia and low platelets, often 7–14 days after chemotherapy.
 - **Nausea and vomiting**, **mucositis**, **diarrhoea**, **fatigue** and **alopecia**.
 - Agent-specific effects: **anthracyclines** can damage the heart; **cisplatin** affects the kidneys and hearing; **vincristine** causes peripheral neuropathy; **bleomycin** can cause lung fibrosis.
 - **Extravasation**: leakage of some agents into tissue can cause severe damage; stop the infusion and follow local policy.
+D: med-agent-toxicity
+D: med-nadir
 H: Emergencies
 P: **Neutropenic sepsis**, a neutrophil count of 0.5 × 10^9/L or lower with a temperature above 38 °C or signs of sepsis, is a medical emergency. NICE (CG151) advises treating suspected neutropenic sepsis immediately and giving empirical antibiotics **within one hour** of arrival, without waiting for the blood count. Patients on SACT should have a 24-hour acute oncology helpline. **Immune-related adverse events** from checkpoint inhibitors can affect almost any organ, causing colitis, pneumonitis, hepatitis, skin rashes or endocrine problems such as thyroiditis and hypophysitis; they can occur weeks or months after treatment and need early discussion with oncology, as some are life-threatening.
+D: nurs-febrile-neutropenia
 X: Fever after chemotherapy.
 > A woman 10 days after chemotherapy for breast cancer calls the acute oncology helpline with a temperature of 38.4 °C.
 > She is told to attend hospital immediately.
@@ -823,19 +888,24 @@ O: Explain the role of acute oncology services
 PRE: Systemic anticancer therapy and its toxicities
 H: Hypercalcaemia of malignancy
 P: Hypercalcaemia is common in myeloma and in breast, lung and kidney cancers, caused by bone metastases or by tumours secreting **parathyroid hormone-related protein**. Symptoms are often non-specific: thirst, polyuria, constipation, abdominal pain, nausea, confusion and drowsiness ("bones, stones, groans and moans"). Check adjusted calcium in any unwell cancer patient. Initial management is **IV fluid rehydration**, then bisphosphonates, guided by senior and oncology advice; severe hypercalcaemia with confusion or arrhythmia is an emergency.
+D: med-onc-emergencies
 H: Superior vena cava obstruction
 - Caused by tumour compressing or invading the SVC, most often lung cancer or lymphoma.
 - Features: facial and arm swelling, breathlessness, headache worse on bending, and distended neck and chest veins.
 - Stridor or airway compromise is an emergency.
 - Management includes urgent imaging, sitting the patient up, oncology input, and often **endovascular stenting**, with treatment of the underlying cancer.
+D: med-svco
 H: Tumour lysis syndrome
 - Rapid breakdown of tumour cells, usually after starting treatment for bulky, fast-growing haematological cancers.
 - Releases potassium, phosphate and uric acid, and causes low calcium.
 - Can cause **acute kidney injury**, **arrhythmias** and seizures.
 - Prevention in high-risk patients includes hydration and medicines that lower uric acid; monitor electrolytes and kidney function closely, and escalate early.
+D: med-tls
 H: Acute oncology
 - Hospitals have **acute oncology services** to support patients presenting acutely with cancer or treatment complications.
 - Metastatic spinal cord compression, covered earlier, is managed following NICE NG234 with urgent MRI.
+D: med-cord-cauda
+D: nurs-oncology-emergencies
 X: Confusion in a patient with lung cancer.
 > A 68-year-old with lung cancer becomes confused, constipated and very thirsty.
 > Adjusted calcium is 3.4 mmol/L, with raised urea and creatinine.
@@ -876,12 +946,17 @@ H: UK cancer screening programmes
 - **Cervical**: HPV testing, with cytology if positive, for women and people with a cervix aged 25 to 64.
 - **Lung**: targeted lung cancer screening for people aged 55 to 74 with a history of smoking, being rolled out across England.
 - There is no national prostate cancer screening programme, because the PSA test does not meet the criteria; men can discuss testing with their GP.
+D: med-fit
+D: med-uk-screening
 H: Accuracy and bias
 - **Sensitivity**: the proportion of people with the disease who test positive. **Specificity**: the proportion without it who test negative.
 - **Positive predictive value** depends on prevalence: in low-prevalence screening, many positives are false.
 - **Lead-time bias**: earlier diagnosis appears to lengthen survival even if death is not delayed.
 - **Length bias**: screening detects more slow-growing cancers.
 - **Overdiagnosis**: finding cancers that would never have caused harm, leading to unnecessary treatment.
+D: med-lead-time
+D: nurs-screening-ppv
+D: med-ppv-prevalence
 X: Positive predictive value in screening.
 > 10,000 people are screened for a cancer with a prevalence of 1%: 100 have it.
 > The test has 90% sensitivity, so 90 true positives; and 95% specificity, so 5% of 9,900, or 495, false positives.

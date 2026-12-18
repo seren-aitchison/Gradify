@@ -1,0 +1,72 @@
+{
+ "id": "med-bacteria-id",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Principles of microbiology",
+ "title": "Identifying bacteria by Gram stain and shape",
+ "caption": "Gram-positive cocci in clusters on a blood culture means staphylococci until proven otherwise.",
+ "alt": "A grid. Gram-positive (purple, thick wall): cocci in clusters, Staphylococcus aureus; cocci in chains or pairs, Streptococcus pneumoniae. Gram-negative (pink, thin wall and outer membrane): bacilli such as Escherichia coli and Pseudomonas aeruginosa. Neither: atypical organisms such as Mycoplasma and Legionella, missed by routine culture.",
+ "description": [
+  "Gram-positive: staphylococci in clusters, streptococci in chains.",
+  "Gram-negative: E. coli, Pseudomonas.",
+  "Atypicals don't Gram-stain."
+ ],
+ "terms": [
+  "Gram-positive",
+  "Gram-negative",
+  "cocci",
+  "bacilli",
+  "clusters",
+  "Escherichia coli",
+  "Atypical organisms",
+  "Legionella"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Gram-positive",
+   "note": "purple; thick wall",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Gram-negative",
+   "note": "pink; outer membrane",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Atypical",
+   "note": "don't Gram-stain well",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Cocci: clusters = Staph, chains = Strep",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Bacilli: E. coli, Pseudomonas",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Mycoplasma, Legionella",
+   "col": 2,
+   "row": 1,
+   "colour": "muted"
+  }
+ ]
+}

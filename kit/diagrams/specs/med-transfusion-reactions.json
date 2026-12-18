@@ -1,0 +1,65 @@
+{
+ "id": "med-transfusion-reactions",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Blood transfusion",
+ "title": "Recognising transfusion reactions",
+ "caption": "Stop the transfusion first for any serious reaction; ABO incompatibility usually comes from identification errors.",
+ "alt": "Five boxes. Acute haemolytic (ABO): fever, loin pain, hypotension, dark urine, early. Anaphylaxis. TACO: breathlessness and hypertension, older or heart failure. TRALI: acute hypoxia within six hours. Febrile non-haemolytic: common, usually mild.",
+ "description": [
+  "Haemolytic: loin pain, dark urine.",
+  "Anaphylaxis.",
+  "TACO: breathless, hypertensive.",
+  "TRALI: hypoxia within 6 h.",
+  "Febrile: usually mild."
+ ],
+ "terms": [
+  "Acute haemolytic reaction",
+  "Anaphylaxis",
+  "TACO",
+  "TRALI",
+  "Febrile non-haemolytic"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "ABO haemolytic",
+   "note": "fever, loin pain, dark urine",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Anaphylaxis",
+   "note": "follow algorithm",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "TACO",
+   "note": "breathless, BP up",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "TRALI",
+   "note": "hypoxia ≤6 h",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Febrile",
+   "note": "common, mild",
+   "col": 4,
+   "row": 0,
+   "colour": "muted"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "med-sepsis-hour",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Sepsis",
+ "title": "The first hour in high-risk sepsis",
+ "caption": "Antibiotics within one hour; do not wait for results.",
+ "alt": "A chain: senior review and early critical care escalation; blood cultures, lactate, full blood count, renal function, clotting; broad-spectrum antibiotics within one hour; IV fluids if hypotensive or lactate raised, oxygen, urine output; control the source.",
+ "description": [
+  "Senior review.",
+  "Cultures and lactate.",
+  "Antibiotics within one hour.",
+  "Fluids and oxygen.",
+  "Source control."
+ ],
+ "terms": [
+  "Senior review",
+  "blood cultures",
+  "lactate",
+  "broad-spectrum antibiotics within one hour",
+  "IV fluid",
+  "source"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Senior review"
+  },
+  {
+   "label": "Cultures, lactate",
+   "note": "FBC, U&E, clotting"
+  },
+  {
+   "label": "Antibiotics",
+   "note": "≤1 hour"
+  },
+  {
+   "label": "Fluids, oxygen",
+   "note": "urine output"
+  },
+  {
+   "label": "Source control"
+  }
+ ]
+}

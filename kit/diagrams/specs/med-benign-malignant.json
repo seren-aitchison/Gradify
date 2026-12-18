@@ -75,5 +75,12 @@
    "row": 3,
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Principles of cancer staging and treatment",
+   "unit": "u08"
+  }
  ]
 }

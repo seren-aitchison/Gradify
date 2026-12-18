@@ -1,0 +1,47 @@
+{
+ "id": "med-inr-range",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Anticoagulation",
+ "title": "Reading an INR on warfarin (target 2.5)",
+ "caption": "Below range risks clotting; above range risks bleeding.",
+ "alt": "Three bands: below 2, under-anticoagulated, clot risk; 2 to 3, in range; above 3, over-anticoagulated, bleeding risk.",
+ "description": [
+  "Under 2: clot risk.",
+  "2–3: target.",
+  "Over 3: bleeding risk."
+ ],
+ "terms": [
+  "INR",
+  "target of 2.5",
+  "range 2–3"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "<2",
+   "note": "clot risk",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "2–3",
+   "note": "in range (target 2.5)",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": ">3",
+   "note": "bleeding risk",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

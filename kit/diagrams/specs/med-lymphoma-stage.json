@@ -1,0 +1,64 @@
+{
+ "id": "med-lymphoma-stage",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Lymphoma",
+ "title": "Staging lymphoma (Lugano)",
+ "caption": "Add B if there are B symptoms: fever over 38 °C, drenching sweats, weight loss over 10% in six months.",
+ "alt": "Four boxes. Stage I: one node region. Stage II: two or more regions on one side of the diaphragm. Stage III: nodes on both sides of the diaphragm. Stage IV: widespread extranodal disease. Each gets A or B for symptoms.",
+ "description": [
+  "I: one region.",
+  "II: one side of the diaphragm.",
+  "III: both sides.",
+  "IV: widespread extranodal."
+ ],
+ "terms": [
+  "Lugano classification",
+  "Ann Arbor",
+  "B symptoms",
+  "drenching night sweats",
+  "PET-CT"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "I",
+   "note": "one node region",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "II",
+   "note": "≥2 regions, same side of diaphragm",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "III",
+   "note": "both sides of diaphragm",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "IV",
+   "note": "widespread extranodal",
+   "col": 3,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "+ A (no symptoms) or B (fever, sweats, weight loss); staged by PET-CT",
+   "col": 0,
+   "row": 1,
+   "cs": 4,
+   "colour": "muted"
+  }
+ ]
+}

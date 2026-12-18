@@ -54,5 +54,12 @@
    "row": 1,
    "colour": "a1"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Myeloma",
+   "unit": "u08"
+  }
  ]
 }

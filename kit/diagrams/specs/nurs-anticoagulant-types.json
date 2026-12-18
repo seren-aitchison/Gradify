@@ -62,6 +62,11 @@
    "course": "medicine",
    "lesson": "Atrial fibrillation",
    "unit": "u03"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Anticoagulation",
+   "unit": "u08"
   }
  ]
 }

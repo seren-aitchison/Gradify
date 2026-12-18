@@ -88,6 +88,11 @@
    "course": "medicine",
    "lesson": "Meningitis and encephalitis",
    "unit": "u07"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Sepsis",
+   "unit": "u08"
   }
  ]
 }

@@ -1,0 +1,45 @@
+{
+ "id": "med-sickling",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Haemoglobinopathies: sickle cell disease and thalassaemia",
+ "title": "How sickle cell disease causes harm",
+ "caption": "Two mechanisms: blocked vessels give pain and organ damage; early breakdown gives anaemia.",
+ "alt": "A chain: β-globin variant makes haemoglobin S; deoxygenated HbS polymerises; red cells become rigid and sickled; vaso-occlusion and haemolysis.",
+ "description": [
+  "HbS from a β-globin variant.",
+  "Polymerises when deoxygenated.",
+  "Rigid sickled cells.",
+  "Vaso-occlusion and haemolysis."
+ ],
+ "terms": [
+  "autosomal recessive",
+  "haemoglobin S",
+  "deoxygenated",
+  "vaso-occlusion",
+  "haemolysis"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "β-globin variant",
+   "note": "HbS"
+  },
+  {
+   "label": "Low oxygen",
+   "note": "HbS polymerises"
+  },
+  {
+   "label": "Rigid sickle cells"
+  },
+  {
+   "label": "Vaso-occlusion",
+   "note": "pain, organ damage"
+  },
+  {
+   "label": "Haemolysis",
+   "note": "anaemia"
+  }
+ ]
+}

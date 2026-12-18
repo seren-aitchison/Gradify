@@ -59,5 +59,12 @@
    "note": "with a review date",
    "colour": "a4"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Antimicrobial therapy and stewardship",
+   "unit": "u08"
+  }
  ]
 }

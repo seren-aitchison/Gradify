@@ -1,0 +1,48 @@
+{
+ "id": "med-travel-fever",
+ "renderer": "decision-tree",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Fever in the returning traveller",
+ "title": "Fever after travel: what to exclude first",
+ "caption": "Simplified. Malaria comes first because falciparum can become severe within hours.",
+ "alt": "A decision tree. In an area with viral haemorrhagic fever within 21 days? If yes, isolate and contact infectious diseases and public health before routine samples. If not: malaria-endemic area in the past year? If yes, urgent thick and thin films or rapid tests, same day. If not, consider dengue, enteric fever and common infections.",
+ "description": [
+  "VHF risk: isolate first.",
+  "Malaria area: urgent films.",
+  "Otherwise: dengue, enteric fever, common infections."
+ ],
+ "terms": [
+  "Viral haemorrhagic fevers",
+  "21 days",
+  "malaria until proven otherwise",
+  "thick and thin films",
+  "Dengue",
+  "Enteric fever"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "No viral haemorrhagic fever risk in 21 days?",
+   "yes": "b",
+   "no": "o1"
+  },
+  "b": {
+   "q": "Malaria-endemic area in the past year?",
+   "yes": "o2",
+   "no": "o3"
+  },
+  "o1": {
+   "outcome": "Isolate; call ID and public health first",
+   "tone": "warn"
+  },
+  "o2": {
+   "outcome": "Urgent thick and thin films, same day",
+   "tone": "warn"
+  },
+  "o3": {
+   "outcome": "Dengue, enteric fever, common infections",
+   "tone": "neutral"
+  }
+ }
+}

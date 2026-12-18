@@ -90,6 +90,11 @@
    "course": "medicine",
    "lesson": "Vital signs and the early warning score (NEWS2)",
    "unit": "u02"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Sepsis",
+   "unit": "u08"
   }
  ]
 }

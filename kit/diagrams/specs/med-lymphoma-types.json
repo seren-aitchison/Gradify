@@ -1,0 +1,50 @@
+{
+ "id": "med-lymphoma-types",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Lymphoma",
+ "title": "Types of lymphoma",
+ "caption": "Aggressive lymphomas grow fast but are often curable; indolent ones grow slowly and may be watched.",
+ "alt": "Hodgkin lymphoma: Reed–Sternberg cells, young adults and older age, EBV link, orderly spread, highly curable. Non-Hodgkin lymphoma, mostly B-cell: diffuse large B-cell, commonest aggressive, often curable; follicular, commonest indolent, sometimes watch and wait.",
+ "description": [
+  "Hodgkin: Reed–Sternberg cells, curable.",
+  "DLBCL: aggressive, often curable.",
+  "Follicular: indolent, watch and wait."
+ ],
+ "terms": [
+  "Hodgkin lymphoma",
+  "Reed–Sternberg cells",
+  "Non-Hodgkin lymphoma",
+  "Diffuse large B-cell lymphoma",
+  "Follicular lymphoma",
+  "watch and wait"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Hodgkin",
+   "note": "Reed–Sternberg cells; EBV; highly curable",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "NHL: diffuse large B-cell",
+   "note": "aggressive, often curable",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "NHL: follicular",
+   "note": "indolent; watch and wait",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

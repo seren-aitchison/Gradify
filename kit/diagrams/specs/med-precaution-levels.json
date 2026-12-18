@@ -1,0 +1,57 @@
+{
+ "id": "med-precaution-levels",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Healthcare-associated infection and infection control",
+ "title": "Transmission-based precautions",
+ "caption": "Standard precautions apply to everyone; these are added on top.",
+ "alt": "Three columns. Contact: C. difficile, MRSA. Droplet: influenza. Airborne: tuberculosis, measles, needing a respirator mask. All sit above standard precautions: hand hygiene, PPE, sharps, waste, clean equipment.",
+ "description": [
+  "Contact: C. difficile, MRSA.",
+  "Droplet: influenza.",
+  "Airborne: TB, measles."
+ ],
+ "terms": [
+  "Standard precautions",
+  "Transmission-based precautions",
+  "contact",
+  "droplet",
+  "airborne",
+  "measles"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Contact",
+   "note": "C. difficile, MRSA",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Droplet",
+   "note": "influenza",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Airborne",
+   "note": "TB, measles: respirator",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Standard precautions for everyone: hand hygiene, PPE, sharps, clean kit",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "muted"
+  }
+ ]
+}

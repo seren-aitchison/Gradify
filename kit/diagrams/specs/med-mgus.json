@@ -1,0 +1,41 @@
+{
+ "id": "med-mgus",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Myeloma",
+ "title": "MGUS or myeloma?",
+ "caption": "MGUS progresses at about 1% a year, so it is monitored rather than treated.",
+ "alt": "Two boxes. MGUS: small paraprotein, no CRAB features; monitor; about 1% a year progress. Myeloma: paraprotein or free light chains with CRAB features; investigated with serum protein electrophoresis, free light chains, marrow biopsy and imaging.",
+ "description": [
+  "MGUS: paraprotein, no CRAB; monitor.",
+  "Myeloma: CRAB present; treat."
+ ],
+ "terms": [
+  "MGUS",
+  "paraprotein",
+  "1% per year",
+  "serum protein electrophoresis",
+  "serum free light chain assay"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "MGUS",
+   "note": "small paraprotein, no CRAB; ~1%/year progress",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Myeloma",
+   "note": "paraprotein + CRAB; electrophoresis, light chains, marrow",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

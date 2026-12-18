@@ -1,0 +1,41 @@
+{
+ "id": "med-tls",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Oncological emergencies",
+ "title": "Tumour lysis syndrome",
+ "caption": "Highest risk when starting treatment for bulky, fast-growing haematological cancers.",
+ "alt": "A chain: treatment starts; tumour cells break down rapidly; potassium, phosphate and uric acid released, calcium falls; acute kidney injury, arrhythmias, seizures. Prevention: hydration and uric acid-lowering medicines.",
+ "description": [
+  "Rapid cell breakdown.",
+  "High potassium, phosphate, uric acid; low calcium.",
+  "AKI, arrhythmia, seizures."
+ ],
+ "terms": [
+  "Tumour lysis syndrome",
+  "potassium, phosphate and uric acid",
+  "low calcium",
+  "acute kidney injury",
+  "arrhythmias",
+  "hydration"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Treatment starts"
+  },
+  {
+   "label": "Cells lyse"
+  },
+  {
+   "label": "K⁺, PO₄, urate ↑",
+   "note": "Ca²⁺ ↓"
+  },
+  {
+   "label": "AKI, arrhythmia",
+   "note": "seizures"
+  }
+ ],
+ "end": "Prevent: hydration and urate-lowering drugs"
+}

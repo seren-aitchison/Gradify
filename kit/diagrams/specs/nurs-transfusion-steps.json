@@ -56,5 +56,12 @@
    "label": "Report",
    "note": "errors and reactions to SHOT"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Blood transfusion",
+   "unit": "u08"
+  }
  ]
 }

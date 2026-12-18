@@ -77,6 +77,11 @@
    "course": "nursing",
    "lesson": "Childhood cancer",
    "unit": "u11"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Oncological emergencies",
+   "unit": "u08"
   }
  ]
 }

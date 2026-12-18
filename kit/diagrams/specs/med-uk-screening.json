@@ -1,0 +1,106 @@
+{
+ "id": "med-uk-screening",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Cancer screening programmes",
+ "title": "UK cancer screening programmes (England)",
+ "caption": "No prostate programme: PSA does not meet screening criteria.",
+ "alt": "Four rows. Bowel: home FIT every two years from 50. Breast: mammography every three years, women 50 to 71. Cervical: HPV testing, cytology if positive, ages 25 to 64. Lung: targeted screening, 55 to 74 with a smoking history.",
+ "description": [
+  "Bowel: FIT every 2 years from 50.",
+  "Breast: mammogram every 3 years, 50–71.",
+  "Cervical: HPV test, 25–64.",
+  "Lung: targeted, 55–74 smokers."
+ ],
+ "terms": [
+  "Bowel",
+  "faecal immunochemical test",
+  "Breast",
+  "mammography",
+  "Cervical",
+  "HPV testing",
+  "Lung",
+  "PSA"
+ ],
+ "cols": 3,
+ "rows": 4,
+ "cover": true,
+ "rowH": 56,
+ "narrowGrid": true,
+ "narrowRowH": 70,
+ "blocks": [
+  {
+   "label": "Bowel",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "FIT at home",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "2-yearly from 50",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Breast",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Mammography",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "3-yearly, 50–71",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cervical",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "HPV test",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "25–64",
+   "col": 2,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Lung",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Targeted CT",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "55–74, smoked",
+   "col": 2,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

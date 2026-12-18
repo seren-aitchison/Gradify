@@ -1,0 +1,59 @@
+{
+ "id": "med-sickle-crises",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Haemoglobinopathies: sickle cell disease and thalassaemia",
+ "title": "Acute complications of sickle cell disease",
+ "caption": "Analgesia within 30 minutes for a painful crisis; acute chest syndrome kills.",
+ "alt": "Sickle cell disease in the centre with five arms: painful crisis; acute chest syndrome; stroke; splenic sequestration and aplastic crisis; infection from functional asplenia.",
+ "description": [
+  "Painful crisis: analgesia within 30 minutes.",
+  "Acute chest syndrome.",
+  "Stroke.",
+  "Sequestration, aplastic crisis.",
+  "Infection."
+ ],
+ "terms": [
+  "Painful crisis",
+  "within 30 minutes",
+  "Acute chest syndrome",
+  "Stroke",
+  "Splenic sequestration",
+  "aplastic crisis",
+  "functional asplenia"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Sickle cell disease",
+  "note": "acute problems"
+ },
+ "arms": [
+  {
+   "label": "Painful crisis",
+   "note": "analgesia ≤30 min",
+   "dir": 0
+  },
+  {
+   "label": "Acute chest syndrome",
+   "note": "hypoxia, infiltrates",
+   "dir": 72
+  },
+  {
+   "label": "Stroke",
+   "note": "children",
+   "dir": 144
+  },
+  {
+   "label": "Sequestration, aplastic",
+   "note": "Hb falls fast",
+   "dir": 216
+  },
+  {
+   "label": "Infection",
+   "note": "functional asplenia",
+   "dir": 288
+  }
+ ]
+}

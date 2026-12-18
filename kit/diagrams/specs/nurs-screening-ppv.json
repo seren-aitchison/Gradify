@@ -69,5 +69,12 @@
    "colour": "a5",
    "cs": 2
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Cancer screening programmes",
+   "unit": "u08"
+  }
  ]
 }

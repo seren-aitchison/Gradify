@@ -105,6 +105,11 @@
    "course": "medicine",
    "lesson": "Viral hepatitis",
    "unit": "u05"
+  },
+  {
+   "course": "medicine",
+   "lesson": "HIV infection",
+   "unit": "u08"
   }
  ]
 }

@@ -1,0 +1,54 @@
+{
+ "id": "med-svco",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Oncological emergencies",
+ "title": "Superior vena cava obstruction",
+ "caption": "Stridor is the emergency: the airway is at risk.",
+ "alt": "SVC obstruction, usually from lung cancer or lymphoma, in the centre with five arms: facial and arm swelling; breathlessness; headache worse on bending; distended neck and chest veins; stridor. Management: urgent imaging, sit up, oncology, endovascular stenting.",
+ "description": [
+  "Facial and arm swelling.",
+  "Breathlessness.",
+  "Headache worse bending.",
+  "Distended veins.",
+  "Stridor: emergency."
+ ],
+ "terms": [
+  "Superior vena cava obstruction",
+  "lung cancer or lymphoma",
+  "facial and arm swelling",
+  "distended neck and chest veins",
+  "Stridor",
+  "endovascular stenting"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "SVC obstruction",
+  "note": "lung cancer, lymphoma"
+ },
+ "arms": [
+  {
+   "label": "Face, arm swelling",
+   "dir": 0
+  },
+  {
+   "label": "Breathless",
+   "dir": 72
+  },
+  {
+   "label": "Headache on bending",
+   "dir": 144
+  },
+  {
+   "label": "Distended veins",
+   "dir": 216
+  },
+  {
+   "label": "Stridor",
+   "note": "emergency",
+   "dir": 288
+  }
+ ]
+}

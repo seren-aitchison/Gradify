@@ -1,0 +1,54 @@
+{
+ "id": "med-abx-choice",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Antimicrobial therapy and stewardship",
+ "title": "Choosing an antibiotic",
+ "caption": "Local guidelines encode local resistance, so they beat memory.",
+ "alt": "The choice in the centre with six arms: likely organism; site of infection; severity; allergy history; kidney and liver function; pregnancy and interactions.",
+ "description": [
+  "Organism, site, severity.",
+  "Allergy.",
+  "Kidney and liver function.",
+  "Pregnancy, interactions."
+ ],
+ "terms": [
+  "local guidelines",
+  "likely organism",
+  "severity",
+  "allergies",
+  "narrow-spectrum"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Narrowest effective",
+  "note": "per local guideline"
+ },
+ "arms": [
+  {
+   "label": "Likely organism",
+   "dir": 0
+  },
+  {
+   "label": "Site",
+   "dir": 60
+  },
+  {
+   "label": "Severity",
+   "dir": 120
+  },
+  {
+   "label": "Allergy",
+   "dir": 180
+  },
+  {
+   "label": "Renal, liver",
+   "dir": 240
+  },
+  {
+   "label": "Pregnancy, interactions",
+   "dir": 300
+  }
+ ]
+}

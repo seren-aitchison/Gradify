@@ -1,0 +1,56 @@
+{
+ "id": "med-agent-toxicity",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Systemic anticancer therapy and its toxicities",
+ "title": "Agent-specific toxicities",
+ "caption": "Each named drug has a signature organ to monitor.",
+ "alt": "Four boxes: anthracyclines, heart; cisplatin, kidneys and hearing; vincristine, peripheral neuropathy; bleomycin, lung fibrosis.",
+ "description": [
+  "Anthracyclines: heart.",
+  "Cisplatin: kidneys, hearing.",
+  "Vincristine: neuropathy.",
+  "Bleomycin: lungs."
+ ],
+ "terms": [
+  "anthracyclines",
+  "cisplatin",
+  "vincristine",
+  "bleomycin"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Anthracyclines",
+   "note": "heart",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Cisplatin",
+   "note": "kidneys, hearing",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Vincristine",
+   "note": "neuropathy",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Bleomycin",
+   "note": "lung fibrosis",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

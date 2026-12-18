@@ -1,0 +1,67 @@
+{
+ "id": "med-b12-folate",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Anaemia",
+ "title": "B12 or folate deficiency?",
+ "caption": "Never give folic acid alone if B12 deficiency is possible: it can worsen cord damage.",
+ "alt": "Two columns. B12: pernicious anaemia, vegan diet, gastric or ileal surgery, metformin; can cause peripheral neuropathy and subacute combined degeneration of the cord; urgent if neurological. Folate: poor diet, alcohol, pregnancy, malabsorption, some medicines.",
+ "description": [
+  "B12: pernicious anaemia, vegans, surgery, metformin; neurological damage.",
+  "Folate: diet, alcohol, pregnancy.",
+  "No folic acid alone if B12 possible."
+ ],
+ "terms": [
+  "B12 deficiency",
+  "pernicious anaemia",
+  "metformin",
+  "subacute combined degeneration",
+  "Folate deficiency",
+  "folic acid alone"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 76,
+ "narrowGrid": true,
+ "narrowRowH": 96,
+ "blocks": [
+  {
+   "label": "B12",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Folate",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Pernicious anaemia, vegan, gut surgery, metformin",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Diet, alcohol, pregnancy, malabsorption",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Neuropathy, cord degeneration",
+   "col": 0,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "Never treat with folate alone if B12 possible",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  }
+ ]
+}

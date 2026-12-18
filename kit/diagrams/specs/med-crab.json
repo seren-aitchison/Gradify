@@ -1,0 +1,56 @@
+{
+ "id": "med-crab",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Myeloma",
+ "title": "CRAB: the damage myeloma does",
+ "caption": "Recurrent infections are common too, because normal antibodies fall.",
+ "alt": "Four boxes. C, calcium raised: thirst, confusion, constipation. R, renal impairment: light chains and calcium. A, anaemia: fatigue, breathlessness. B, bone disease: lytic lesions, pain, fractures, often spinal.",
+ "description": [
+  "Calcium.",
+  "Renal.",
+  "Anaemia.",
+  "Bone."
+ ],
+ "terms": [
+  "CRAB features",
+  "lytic lesions",
+  "light chains",
+  "Recurrent infections"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "C: calcium ↑",
+   "note": "thirst, confusion, constipation",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "R: renal",
+   "note": "light chains, calcium",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "A: anaemia",
+   "note": "fatigue, breathless",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "B: bone",
+   "note": "lytic lesions, fractures",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

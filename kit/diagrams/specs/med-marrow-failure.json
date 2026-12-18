@@ -1,0 +1,43 @@
+{
+ "id": "med-marrow-failure",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Leukaemia",
+ "title": "When blasts crowd out the marrow",
+ "caption": "Each failing cell line gives its own symptoms.",
+ "alt": "Blasts filling the marrow in the centre with three outward arms: anaemia (fatigue, pallor, breathlessness); neutropenia (infections); thrombocytopenia (bruising, petechiae, bleeding).",
+ "description": [
+  "Anaemia.",
+  "Neutropenia.",
+  "Thrombocytopenia."
+ ],
+ "terms": [
+  "anaemia",
+  "neutropenia",
+  "thrombocytopenia",
+  "blast cells"
+ ],
+ "count": 4,
+ "inward": false,
+ "centre": {
+  "label": "Marrow full of blasts"
+ },
+ "arms": [
+  {
+   "label": "Anaemia",
+   "note": "fatigue, pallor",
+   "dir": 0
+  },
+  {
+   "label": "Neutropenia",
+   "note": "infections",
+   "dir": 120
+  },
+  {
+   "label": "Thrombocytopenia",
+   "note": "bruising, petechiae",
+   "dir": 240
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "med-bleeding-pattern",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Haemostasis and bleeding disorders",
+ "title": "Platelet bleeding or factor bleeding?",
+ "caption": "The pattern of bleeding points to the part of haemostasis that has failed.",
+ "alt": "Two columns. Primary haemostasis (platelets and von Willebrand factor): mucosal bleeding, easy bruising, petechiae; von Willebrand disease, ITP. Secondary haemostasis (clotting factors): deep bleeding into joints and muscles; haemophilia A (factor VIII) and B (factor IX).",
+ "description": [
+  "Platelet problems: mucosal, petechiae.",
+  "Factor problems: joints and muscles."
+ ],
+ "terms": [
+  "Primary haemostasis",
+  "von Willebrand factor",
+  "Secondary haemostasis",
+  "petechiae",
+  "Haemophilia A",
+  "joint bleeds"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "narrowGrid": true,
+ "narrowRowH": 120,
+ "blocks": [
+  {
+   "label": "Primary: platelet plug",
+   "note": "mucosal bleeding, bruising, petechiae",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Secondary: fibrin clot",
+   "note": "joint and muscle bleeds",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "von Willebrand disease, ITP",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Haemophilia A (VIII), B (IX)",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "med-vaccine-contra",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Vaccination and immunisation",
+ "title": "Vaccine contraindications: few and specific",
+ "caption": "Many 'reasons to delay' are myths, and each missed dose leaves a child unprotected.",
+ "alt": "Two columns. True contraindications: anaphylaxis to a previous dose or component; live vaccines in significant immunosuppression or pregnancy. Not contraindications: minor illness without fever; egg allergy for most UK flu vaccines.",
+ "description": [
+  "Anaphylaxis to previous dose.",
+  "Live vaccines in immunosuppression or pregnancy.",
+  "Not: minor illness, most egg allergy."
+ ],
+ "terms": [
+  "True contraindications",
+  "anaphylaxis",
+  "immunosuppression",
+  "Minor illness",
+  "Egg allergy"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Contraindicated",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Not a reason to delay",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Anaphylaxis to dose or component; live vaccine in immunosuppression, pregnancy",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Minor illness without fever; egg allergy (most flu vaccines)",
+   "col": 1,
+   "row": 1,
+   "colour": "good"
+  }
+ ]
+}

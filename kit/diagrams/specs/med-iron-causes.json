@@ -1,0 +1,50 @@
+{
+ "id": "med-iron-causes",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Anaemia",
+ "title": "Why someone becomes iron deficient",
+ "caption": "Low ferritin confirms iron deficiency; in an adult, look for gastrointestinal blood loss.",
+ "alt": "Iron deficiency in the centre with four arrows in: blood loss (menstrual, gastrointestinal); poor intake; malabsorption such as coeliac disease; increased demand such as pregnancy.",
+ "description": [
+  "Blood loss.",
+  "Poor intake.",
+  "Malabsorption.",
+  "Increased demand."
+ ],
+ "terms": [
+  "ferritin",
+  "blood loss",
+  "poor intake",
+  "malabsorption",
+  "coeliac disease",
+  "pregnancy"
+ ],
+ "count": 5,
+ "centre": {
+  "label": "Iron deficiency",
+  "note": "low ferritin"
+ },
+ "arms": [
+  {
+   "label": "Blood loss",
+   "note": "menstrual, GI",
+   "dir": 45
+  },
+  {
+   "label": "Poor intake",
+   "dir": 135
+  },
+  {
+   "label": "Malabsorption",
+   "note": "coeliac",
+   "dir": 225
+  },
+  {
+   "label": "Demand",
+   "note": "pregnancy",
+   "dir": 315
+  }
+ ]
+}

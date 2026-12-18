@@ -150024,7 +150024,13 @@
   ],
   "course": "medicine",
   "lesson": "Neoplasia: benign and malignant tumours",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Principles of cancer staging and treatment",
+    "unit": "u08"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -150037,6 +150043,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Principles of cancer staging and treatment",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -151278,7 +151289,13 @@
   ],
   "course": "medicine",
   "lesson": "Neoplasia: benign and malignant tumours",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Principles of cancer staging and treatment",
+    "unit": "u08"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -151291,6 +151308,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Principles of cancer staging and treatment",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -151543,7 +151565,13 @@
   ],
   "course": "medicine",
   "lesson": "Interpreting a full blood count and electrolytes",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Anaemia",
+    "unit": "u08"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -151556,6 +151584,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Anaemia",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -152711,7 +152744,13 @@
   ],
   "course": "medicine",
   "lesson": "Interpreting tests: sensitivity, specificity and predictive values",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Cancer screening programmes",
+    "unit": "u08"
+   }
+  ],
   "renderer": "graph",
   "status": "validated",
   "review": null,
@@ -152724,6 +152763,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Cancer screening programmes",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -153189,7 +153233,13 @@
   ],
   "course": "medicine",
   "lesson": "Interpreting a full blood count and electrolytes",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Leukaemia",
+    "unit": "u08"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -153202,6 +153252,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Leukaemia",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -153857,7 +153912,13 @@
   ],
   "course": "medicine",
   "lesson": "Atrial fibrillation",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Anticoagulation",
+    "unit": "u08"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -153870,6 +153931,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Anticoagulation",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -157368,7 +157434,13 @@
   ],
   "course": "medicine",
   "lesson": "Colorectal cancer and screening",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Cancer screening programmes",
+    "unit": "u08"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -157381,6 +157453,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Cancer screening programmes",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -158967,7 +159044,13 @@
   ],
   "course": "medicine",
   "lesson": "Calcium disorders and the parathyroid glands",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Myeloma",
+    "unit": "u08"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -158980,6 +159063,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Myeloma",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -161085,7 +161173,13 @@
   ],
   "course": "medicine",
   "lesson": "Spinal cord compression and cauda equina syndrome",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Oncological emergencies",
+    "unit": "u08"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -161098,6 +161192,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Oncological emergencies",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -163552,6 +163651,2416 @@
     "name": "the blocks cover the whole grid",
     "ok": true,
     "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-abx-choice": {
+  "title": "Choosing an antibiotic",
+  "caption": "Local guidelines encode local resistance, so they beat memory.",
+  "alt": "The choice in the centre with six arms: likely organism; site of infection; severity; allergy history; kidney and liver function; pregnancy and interactions.",
+  "description": [
+   "Organism, site, severity.",
+   "Allergy.",
+   "Kidney and liver function.",
+   "Pregnancy, interactions."
+  ],
+  "course": "medicine",
+  "lesson": "Antimicrobial therapy and stewardship",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Antimicrobial therapy and stewardship"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Likely organism, Site, Severity, Allergy, Renal, liver, Pregnancy, interactions"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-agent-toxicity": {
+  "title": "Agent-specific toxicities",
+  "caption": "Each named drug has a signature organ to monitor.",
+  "alt": "Four boxes: anthracyclines, heart; cisplatin, kidneys and hearing; vincristine, peripheral neuropathy; bleomycin, lung fibrosis.",
+  "description": [
+   "Anthracyclines: heart.",
+   "Cisplatin: kidneys, hearing.",
+   "Vincristine: neuropathy.",
+   "Bleomycin: lungs."
+  ],
+  "course": "medicine",
+  "lesson": "Systemic anticancer therapy and its toxicities",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Systemic anticancer therapy and its toxicities"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-anticoag-bleed": {
+  "title": "Major bleeding on an anticoagulant",
+  "caption": "Anticoagulated head injury needs prompt CT, even if the patient looks well.",
+  "alt": "A chain: stop the anticoagulant; resuscitate; urgent senior and haematology advice; give the specific reversal agent for warfarin or the DOAC class.",
+  "description": [
+   "Stop it.",
+   "Resuscitate.",
+   "Senior and haematology help.",
+   "Specific reversal."
+  ],
+  "course": "medicine",
+  "lesson": "Anticoagulation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Anticoagulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-b12-folate": {
+  "title": "B12 or folate deficiency?",
+  "caption": "Never give folic acid alone if B12 deficiency is possible: it can worsen cord damage.",
+  "alt": "Two columns. B12: pernicious anaemia, vegan diet, gastric or ileal surgery, metformin; can cause peripheral neuropathy and subacute combined degeneration of the cord; urgent if neurological. Folate: poor diet, alcohol, pregnancy, malabsorption, some medicines.",
+  "description": [
+   "B12: pernicious anaemia, vegans, surgery, metformin; neurological damage.",
+   "Folate: diet, alcohol, pregnancy.",
+   "No folic acid alone if B12 possible."
+  ],
+  "course": "medicine",
+  "lesson": "Anaemia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Anaemia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-bacteria-id": {
+  "title": "Identifying bacteria by Gram stain and shape",
+  "caption": "Gram-positive cocci in clusters on a blood culture means staphylococci until proven otherwise.",
+  "alt": "A grid. Gram-positive (purple, thick wall): cocci in clusters, Staphylococcus aureus; cocci in chains or pairs, Streptococcus pneumoniae. Gram-negative (pink, thin wall and outer membrane): bacilli such as Escherichia coli and Pseudomonas aeruginosa. Neither: atypical organisms such as Mycoplasma and Legionella, missed by routine culture.",
+  "description": [
+   "Gram-positive: staphylococci in clusters, streptococci in chains.",
+   "Gram-negative: E. coli, Pseudomonas.",
+   "Atypicals don't Gram-stain."
+  ],
+  "course": "medicine",
+  "lesson": "Principles of microbiology",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Principles of microbiology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-bleeding-pattern": {
+  "title": "Platelet bleeding or factor bleeding?",
+  "caption": "The pattern of bleeding points to the part of haemostasis that has failed.",
+  "alt": "Two columns. Primary haemostasis (platelets and von Willebrand factor): mucosal bleeding, easy bruising, petechiae; von Willebrand disease, ITP. Secondary haemostasis (clotting factors): deep bleeding into joints and muscles; haemophilia A (factor VIII) and B (factor IX).",
+  "description": [
+   "Platelet problems: mucosal, petechiae.",
+   "Factor problems: joints and muscles."
+  ],
+  "course": "medicine",
+  "lesson": "Haemostasis and bleeding disorders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Haemostasis and bleeding disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-clotting-tests": {
+  "title": "Reading a clotting screen",
+  "caption": "PT tracks warfarin and the liver; APTT tracks heparin and haemophilia.",
+  "alt": "A grid. PT (extrinsic): prolonged with warfarin, liver disease, vitamin K deficiency. APTT (intrinsic): prolonged in haemophilia A and B and with heparin. Platelets: low in ITP, marrow failure, DIC. Fibrinogen low and D-dimer high: DIC.",
+  "description": [
+   "PT: warfarin, liver, vitamin K.",
+   "APTT: haemophilia, heparin.",
+   "Platelets low: ITP, marrow failure, DIC.",
+   "Low fibrinogen, high D-dimer: DIC."
+  ],
+  "course": "medicine",
+  "lesson": "Haemostasis and bleeding disorders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Haemostasis and bleeding disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-crab": {
+  "title": "CRAB: the damage myeloma does",
+  "caption": "Recurrent infections are common too, because normal antibodies fall.",
+  "alt": "Four boxes. C, calcium raised: thirst, confusion, constipation. R, renal impairment: light chains and calcium. A, anaemia: fatigue, breathlessness. B, bone disease: lytic lesions, pain, fractures, often spinal.",
+  "description": [
+   "Calcium.",
+   "Renal.",
+   "Anaemia.",
+   "Bone."
+  ],
+  "course": "medicine",
+  "lesson": "Myeloma",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Myeloma"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-device-bundle": {
+  "title": "A device care bundle",
+  "caption": "Every day a line or catheter stays in adds infection risk.",
+  "alt": "A cycle: insert only when needed; aseptic technique; review daily; remove as soon as possible.",
+  "description": [
+   "Insert only if needed.",
+   "Aseptic technique.",
+   "Review daily.",
+   "Remove early."
+  ],
+  "course": "medicine",
+  "lesson": "Healthcare-associated infection and infection control",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Healthcare-associated infection and infection control"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Remove ASAP → Needed?"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-doac-warfarin": {
+  "title": "DOAC or warfarin?",
+  "caption": "Mechanical valves need warfarin; DOACs are unsuitable.",
+  "alt": "Two columns. DOACs (apixaban, rivaroxaban, edoxaban, dabigatran): first line for most AF and VTE; dose by indication and kidney function; no INR. Warfarin: vitamin K antagonist; INR target usually 2.5 (2–3); many interactions; required for mechanical heart valves.",
+  "description": [
+   "DOACs: first line, kidney-adjusted.",
+   "Warfarin: INR 2–3, interactions; mechanical valves."
+  ],
+  "course": "medicine",
+  "lesson": "Anticoagulation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Anticoagulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ecog": {
+  "title": "ECOG performance status",
+  "caption": "Performance status often decides whether intensive treatment is safe.",
+  "alt": "Six bands: 0 fully active; 1 restricted in strenuous activity but walking and able to do light work; 2 walking and self-caring but unable to work, up more than half the day; 3 limited self-care, in bed or chair more than half the day; 4 completely disabled, confined to bed or chair; 5 dead.",
+  "description": [
+   "0: fully active.",
+   "1: light work.",
+   "2: self-caring, can't work.",
+   "3: limited self-care.",
+   "4: bed or chair bound.",
+   "5: dead."
+  ],
+  "course": "medicine",
+  "lesson": "Principles of cancer staging and treatment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Principles of cancer staging and treatment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-high-hb": {
+  "title": "A raised haemoglobin: primary or secondary?",
+  "caption": "Simplified. Secondary causes are more common than polycythaemia vera.",
+  "alt": "A decision tree. Is there a secondary cause, such as smoking, chronic hypoxia from COPD or sleep apnoea, altitude, testosterone, or an erythropoietin-secreting tumour? If yes, treat the cause. If not, is JAK2 V617F positive? If yes, polycythaemia vera. If not, refer to haematology for further tests.",
+  "description": [
+   "Secondary: smoking, hypoxia, testosterone, tumours.",
+   "No secondary cause: test JAK2.",
+   "JAK2 positive: polycythaemia vera."
+  ],
+  "course": "medicine",
+  "lesson": "Myeloproliferative neoplasms",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Myeloproliferative neoplasms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "med-hiv-course": {
+  "title": "The natural history of untreated HIV",
+  "caption": "Illustrative. CD4 falls silently for years; below 200 cells/mm³ opportunistic infections appear.",
+  "alt": "A graph over years. CD4 count drops sharply during primary infection, partly recovers, then declines slowly over years of chronic infection to below 200, where advanced HIV and opportunistic infection begin. A dashed line marks 200.",
+  "description": [
+   "Primary infection: brief dip.",
+   "Years of slow decline.",
+   "Below 200: advanced HIV."
+  ],
+  "course": "medicine",
+  "lesson": "HIV infection",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: HIV infection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "CD4 at 10 years",
+    "ok": true,
+    "detail": "1000-80*x-450*exp(-((x-0.3)^2)*30) at 10 = 200; expected 190–210"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-hiv-prevention": {
+  "title": "Treatment as prevention",
+  "caption": "U=U: an undetectable viral load means HIV is not transmitted sexually.",
+  "alt": "Three boxes. ART for everyone with HIV, whatever the CD4, giving near-normal life expectancy and U=U. PrEP for HIV-negative people at higher risk. PEP after a significant exposure, ideally within 24 hours and no later than 72.",
+  "description": [
+   "ART for all: U=U.",
+   "PrEP before exposure.",
+   "PEP within 72 hours."
+  ],
+  "course": "medicine",
+  "lesson": "HIV infection",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: HIV infection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-inr-range": {
+  "title": "Reading an INR on warfarin (target 2.5)",
+  "caption": "Below range risks clotting; above range risks bleeding.",
+  "alt": "Three bands: below 2, under-anticoagulated, clot risk; 2 to 3, in range; above 3, over-anticoagulated, bleeding risk.",
+  "description": [
+   "Under 2: clot risk.",
+   "2–3: target.",
+   "Over 3: bleeding risk."
+  ],
+  "course": "medicine",
+  "lesson": "Anticoagulation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Anticoagulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-iron-causes": {
+  "title": "Why someone becomes iron deficient",
+  "caption": "Low ferritin confirms iron deficiency; in an adult, look for gastrointestinal blood loss.",
+  "alt": "Iron deficiency in the centre with four arrows in: blood loss (menstrual, gastrointestinal); poor intake; malabsorption such as coeliac disease; increased demand such as pregnancy.",
+  "description": [
+   "Blood loss.",
+   "Poor intake.",
+   "Malabsorption.",
+   "Increased demand."
+  ],
+  "course": "medicine",
+  "lesson": "Anaemia",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Anaemia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Blood loss, Poor intake, Malabsorption, Demand"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-lead-time": {
+  "title": "Lead-time bias",
+  "caption": "Survival from diagnosis looks longer with screening, even when death happens on the same day.",
+  "alt": "Two timelines. Without screening: cancer starts, diagnosed from symptoms, death; survival measured from symptomatic diagnosis is short. With screening: same start and same death, but diagnosis is earlier, so measured survival is longer without any real gain.",
+  "description": [
+   "Screening moves diagnosis earlier.",
+   "If death is unchanged, survival only looks longer."
+  ],
+  "course": "medicine",
+  "lesson": "Cancer screening programmes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Cancer screening programmes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-leukaemia-grid": {
+  "title": "The four main leukaemias",
+  "caption": "Acute or chronic, lymphoid or myeloid: two questions classify them.",
+  "alt": "A two-by-two grid. Acute lymphoid: ALL, commonest childhood cancer, peak 2–5. Acute myeloid: AML, older adults, Auer rods. Chronic myeloid: CML, Philadelphia chromosome, tyrosine kinase inhibitors. Chronic lymphoid: CLL, commonest in Western adults, often incidental.",
+  "description": [
+   "ALL: children.",
+   "AML: older adults, Auer rods.",
+   "CML: Philadelphia chromosome.",
+   "CLL: incidental lymphocytosis."
+  ],
+  "course": "medicine",
+  "lesson": "Leukaemia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Leukaemia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-lymphoma-stage": {
+  "title": "Staging lymphoma (Lugano)",
+  "caption": "Add B if there are B symptoms: fever over 38 °C, drenching sweats, weight loss over 10% in six months.",
+  "alt": "Four boxes. Stage I: one node region. Stage II: two or more regions on one side of the diaphragm. Stage III: nodes on both sides of the diaphragm. Stage IV: widespread extranodal disease. Each gets A or B for symptoms.",
+  "description": [
+   "I: one region.",
+   "II: one side of the diaphragm.",
+   "III: both sides.",
+   "IV: widespread extranodal."
+  ],
+  "course": "medicine",
+  "lesson": "Lymphoma",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Lymphoma"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-lymphoma-types": {
+  "title": "Types of lymphoma",
+  "caption": "Aggressive lymphomas grow fast but are often curable; indolent ones grow slowly and may be watched.",
+  "alt": "Hodgkin lymphoma: Reed–Sternberg cells, young adults and older age, EBV link, orderly spread, highly curable. Non-Hodgkin lymphoma, mostly B-cell: diffuse large B-cell, commonest aggressive, often curable; follicular, commonest indolent, sometimes watch and wait.",
+  "description": [
+   "Hodgkin: Reed–Sternberg cells, curable.",
+   "DLBCL: aggressive, often curable.",
+   "Follicular: indolent, watch and wait."
+  ],
+  "course": "medicine",
+  "lesson": "Lymphoma",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Lymphoma"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-marrow-failure": {
+  "title": "When blasts crowd out the marrow",
+  "caption": "Each failing cell line gives its own symptoms.",
+  "alt": "Blasts filling the marrow in the centre with three outward arms: anaemia (fatigue, pallor, breathlessness); neutropenia (infections); thrombocytopenia (bruising, petechiae, bleeding).",
+  "description": [
+   "Anaemia.",
+   "Neutropenia.",
+   "Thrombocytopenia."
+  ],
+  "course": "medicine",
+  "lesson": "Leukaemia",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Leukaemia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Anaemia, Neutropenia, Thrombocytopenia"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-mgus": {
+  "title": "MGUS or myeloma?",
+  "caption": "MGUS progresses at about 1% a year, so it is monitored rather than treated.",
+  "alt": "Two boxes. MGUS: small paraprotein, no CRAB features; monitor; about 1% a year progress. Myeloma: paraprotein or free light chains with CRAB features; investigated with serum protein electrophoresis, free light chains, marrow biopsy and imaging.",
+  "description": [
+   "MGUS: paraprotein, no CRAB; monitor.",
+   "Myeloma: CRAB present; treat."
+  ],
+  "course": "medicine",
+  "lesson": "Myeloma",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Myeloma"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-mic": {
+  "title": "Minimum inhibitory concentration",
+  "caption": "Illustrative. The MIC is read against a breakpoint: below it the organism is reported susceptible.",
+  "alt": "A graph of bacterial growth against antibiotic concentration on a doubling scale. Growth stays high at low concentrations, then drops to zero. The MIC is marked as the lowest concentration with no visible growth, at 4 mg/L. A dashed line marks a breakpoint at 8 mg/L.",
+  "description": [
+   "Growth falls as concentration rises.",
+   "MIC: lowest concentration with no visible growth.",
+   "Compared with a breakpoint."
+  ],
+  "course": "medicine",
+  "lesson": "Principles of microbiology",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Principles of microbiology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "near zero at MIC",
+    "ok": true,
+    "detail": "100/(1+exp(6*(x-2.4))) at 3 = 2.66; expected 0–5"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-micro-tests": {
+  "title": "Which microbiology test?",
+  "caption": "Culture is slow but gives sensitivities; PCR and serology are fast but don't.",
+  "alt": "Four boxes. Blood cultures: before antibiotics where possible, but never delay antibiotics in sepsis. Source samples: urine, sputum, wound swabs, CSF, joint fluid. PCR: pathogen DNA or RNA, fast. Serology: antibodies or antigens, such as HIV and hepatitis.",
+  "description": [
+   "Blood cultures.",
+   "Source samples.",
+   "PCR.",
+   "Serology."
+  ],
+  "course": "medicine",
+  "lesson": "Principles of microbiology",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Principles of microbiology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-mpn-types": {
+  "title": "Myeloproliferative neoplasms",
+  "caption": "Thrombosis is the main cause of illness in PV and ET.",
+  "alt": "Four boxes. Polycythaemia vera: raised red cell mass, JAK2 V617F in over 95%, aquagenic pruritus, plethora, thrombosis. Essential thrombocythaemia: raised platelets, JAK2, CALR or MPL. Primary myelofibrosis: marrow scarring, huge spleen, teardrop cells. CML: BCR-ABL1.",
+  "description": [
+   "PV: JAK2, red cells up.",
+   "ET: platelets up.",
+   "Myelofibrosis: scarring, big spleen.",
+   "CML: BCR-ABL1."
+  ],
+  "course": "medicine",
+  "lesson": "Myeloproliferative neoplasms",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Myeloproliferative neoplasms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-nadir": {
+  "title": "The neutrophil nadir after chemotherapy",
+  "caption": "Illustrative. Neutrophils are lowest about 7–14 days after a cycle: the window of highest sepsis risk.",
+  "alt": "A graph of neutrophil count against days after chemotherapy. The count falls from normal, reaches its lowest point (nadir) between days 7 and 14, dipping below 0.5, then recovers by about day 21. A dashed line marks 0.5 × 10⁹/L, the neutropenic sepsis threshold.",
+  "description": [
+   "Count falls after chemotherapy.",
+   "Nadir at days 7–14.",
+   "Recovery by the next cycle."
+  ],
+  "course": "medicine",
+  "lesson": "Systemic anticancer therapy and its toxicities",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Systemic anticancer therapy and its toxicities"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "nadir",
+    "ok": true,
+    "detail": "5-4.7*exp(-((x-10.5)^2)/12) at 10.5 = 0.3; expected 0.25–0.35"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-neo-adjuvant": {
+  "title": "Neoadjuvant and adjuvant treatment",
+  "caption": "'Neo' means before surgery; adjuvant means after.",
+  "alt": "A chain: neoadjuvant therapy to shrink the tumour; surgery to remove the tumour and nodes; adjuvant therapy to reduce recurrence risk.",
+  "description": [
+   "Neoadjuvant: shrink first.",
+   "Surgery.",
+   "Adjuvant: reduce recurrence."
+  ],
+  "course": "medicine",
+  "lesson": "Principles of cancer staging and treatment",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Principles of cancer staging and treatment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-onc-emergencies": {
+  "title": "Four oncological emergencies at a glance",
+  "caption": "Acute oncology services support patients who present acutely.",
+  "alt": "Four boxes: hypercalcaemia of malignancy, bone metastases or PTH-related protein, 'bones, stones, groans and moans'; SVC obstruction, swelling and stridor; tumour lysis syndrome, after treatment of bulky haematological cancer; metastatic spinal cord compression, urgent MRI.",
+  "description": [
+   "Hypercalcaemia.",
+   "SVC obstruction.",
+   "Tumour lysis.",
+   "Cord compression."
+  ],
+  "course": "medicine",
+  "lesson": "Oncological emergencies",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Oncological emergencies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-penicillin-label": {
+  "title": "Is it really a penicillin allergy?",
+  "caption": "About 10% carry the label; most are not allergic, and the label costs them better treatment.",
+  "alt": "Two columns. True allergy: rash, angioedema, anaphylaxis. Intolerance, not allergy: nausea and other side effects. Below: take a careful history and use delabelling pathways.",
+  "description": [
+   "Allergy: rash, angioedema, anaphylaxis.",
+   "Intolerance: nausea.",
+   "Delabel where appropriate."
+  ],
+  "course": "medicine",
+  "lesson": "Antimicrobial therapy and stewardship",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Antimicrobial therapy and stewardship"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-precaution-levels": {
+  "title": "Transmission-based precautions",
+  "caption": "Standard precautions apply to everyone; these are added on top.",
+  "alt": "Three columns. Contact: C. difficile, MRSA. Droplet: influenza. Airborne: tuberculosis, measles, needing a respirator mask. All sit above standard precautions: hand hygiene, PPE, sharps, waste, clean equipment.",
+  "description": [
+   "Contact: C. difficile, MRSA.",
+   "Droplet: influenza.",
+   "Airborne: TB, measles."
+  ],
+  "course": "medicine",
+  "lesson": "Healthcare-associated infection and infection control",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Healthcare-associated infection and infection control"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-sact-types": {
+  "title": "Four kinds of systemic anticancer therapy",
+  "caption": "Cytotoxics hit all dividing cells; the others are aimed at specific targets.",
+  "alt": "Four boxes: cytotoxic chemotherapy kills dividing cells, including marrow, gut and hair; targeted therapy such as tyrosine kinase inhibitors and anti-HER2; immune checkpoint inhibitors such as anti-PD-1 release T-cell brakes; hormone therapy in breast and prostate cancer.",
+  "description": [
+   "Cytotoxic.",
+   "Targeted.",
+   "Checkpoint inhibitors.",
+   "Hormone therapy."
+  ],
+  "course": "medicine",
+  "lesson": "Systemic anticancer therapy and its toxicities",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Systemic anticancer therapy and its toxicities"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-sepsis-defs": {
+  "title": "Sepsis-3 definitions",
+  "caption": "Sepsis is defined by organ dysfunction, not by the organism or a temperature.",
+  "alt": "Two stacked boxes. Sepsis: life-threatening organ dysfunction from a dysregulated host response to infection. Septic shock: sepsis needing vasopressors to keep mean arterial pressure 65 mmHg or more, with lactate above 2 mmol/L despite fluids.",
+  "description": [
+   "Sepsis: organ dysfunction from infection.",
+   "Septic shock: vasopressors and lactate over 2."
+  ],
+  "course": "medicine",
+  "lesson": "Sepsis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Sepsis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-sepsis-hour": {
+  "title": "The first hour in high-risk sepsis",
+  "caption": "Antibiotics within one hour; do not wait for results.",
+  "alt": "A chain: senior review and early critical care escalation; blood cultures, lactate, full blood count, renal function, clotting; broad-spectrum antibiotics within one hour; IV fluids if hypotensive or lactate raised, oxygen, urine output; control the source.",
+  "description": [
+   "Senior review.",
+   "Cultures and lactate.",
+   "Antibiotics within one hour.",
+   "Fluids and oxygen.",
+   "Source control."
+  ],
+  "course": "medicine",
+  "lesson": "Sepsis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Sepsis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-sickle-crises": {
+  "title": "Acute complications of sickle cell disease",
+  "caption": "Analgesia within 30 minutes for a painful crisis; acute chest syndrome kills.",
+  "alt": "Sickle cell disease in the centre with five arms: painful crisis; acute chest syndrome; stroke; splenic sequestration and aplastic crisis; infection from functional asplenia.",
+  "description": [
+   "Painful crisis: analgesia within 30 minutes.",
+   "Acute chest syndrome.",
+   "Stroke.",
+   "Sequestration, aplastic crisis.",
+   "Infection."
+  ],
+  "course": "medicine",
+  "lesson": "Haemoglobinopathies: sickle cell disease and thalassaemia",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Haemoglobinopathies: sickle cell disease and thalassaemia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Painful crisis, Acute chest syndrome, Stroke, Sequestration, aplastic, Infection"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-sickling": {
+  "title": "How sickle cell disease causes harm",
+  "caption": "Two mechanisms: blocked vessels give pain and organ damage; early breakdown gives anaemia.",
+  "alt": "A chain: β-globin variant makes haemoglobin S; deoxygenated HbS polymerises; red cells become rigid and sickled; vaso-occlusion and haemolysis.",
+  "description": [
+   "HbS from a β-globin variant.",
+   "Polymerises when deoxygenated.",
+   "Rigid sickled cells.",
+   "Vaso-occlusion and haemolysis."
+  ],
+  "course": "medicine",
+  "lesson": "Haemoglobinopathies: sickle cell disease and thalassaemia",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Haemoglobinopathies: sickle cell disease and thalassaemia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ssf": {
+  "title": "Start Smart then Focus: the 48–72 hour decision",
+  "caption": "Every antibiotic prescription needs an indication and a review date.",
+  "alt": "Start smart: prompt treatment in serious infection, cultures first, document the plan. Then at 48–72 hours, one of five decisions: stop; switch IV to oral; change to a narrower agent; continue; outpatient parenteral therapy.",
+  "description": [
+   "Start smart: treat, culture, document.",
+   "At 48–72 hours: stop, switch, change, continue or OPAT."
+  ],
+  "course": "medicine",
+  "lesson": "Antimicrobial therapy and stewardship",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Antimicrobial therapy and stewardship"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-svco": {
+  "title": "Superior vena cava obstruction",
+  "caption": "Stridor is the emergency: the airway is at risk.",
+  "alt": "SVC obstruction, usually from lung cancer or lymphoma, in the centre with five arms: facial and arm swelling; breathlessness; headache worse on bending; distended neck and chest veins; stridor. Management: urgent imaging, sit up, oncology, endovascular stenting.",
+  "description": [
+   "Facial and arm swelling.",
+   "Breathlessness.",
+   "Headache worse bending.",
+   "Distended veins.",
+   "Stridor: emergency."
+  ],
+  "course": "medicine",
+  "lesson": "Oncological emergencies",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Oncological emergencies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Face, arm swelling, Breathless, Headache on bending, Distended veins, Stridor"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-thal-vs-iron": {
+  "title": "Thalassaemia trait or iron deficiency?",
+  "caption": "Both are microcytic; ferritin tells them apart, and iron won't help a trait.",
+  "alt": "Two columns. Thalassaemia trait: mild microcytic anaemia, normal ferritin, Mediterranean, South Asian, Middle Eastern or South-East Asian heritage. Iron deficiency: microcytic anaemia, low ferritin.",
+  "description": [
+   "Trait: microcytic, normal ferritin.",
+   "Iron deficiency: microcytic, low ferritin."
+  ],
+  "course": "medicine",
+  "lesson": "Haemoglobinopathies: sickle cell disease and thalassaemia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Haemoglobinopathies: sickle cell disease and thalassaemia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-tls": {
+  "title": "Tumour lysis syndrome",
+  "caption": "Highest risk when starting treatment for bulky, fast-growing haematological cancers.",
+  "alt": "A chain: treatment starts; tumour cells break down rapidly; potassium, phosphate and uric acid released, calcium falls; acute kidney injury, arrhythmias, seizures. Prevention: hydration and uric acid-lowering medicines.",
+  "description": [
+   "Rapid cell breakdown.",
+   "High potassium, phosphate, uric acid; low calcium.",
+   "AKI, arrhythmia, seizures."
+  ],
+  "course": "medicine",
+  "lesson": "Oncological emergencies",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Oncological emergencies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-tnm": {
+  "title": "TNM staging",
+  "caption": "TNM is combined into stages I to IV; grade is separate and describes the cells.",
+  "alt": "Three boxes: T, size and local extent of the primary tumour; N, regional lymph nodes; M, distant metastasis (M0 or M1). Below: combined into stages I to IV, with IV meaning distant spread. Grade describes how abnormal the cells look.",
+  "description": [
+   "T: primary tumour.",
+   "N: nodes.",
+   "M: metastasis.",
+   "Stage IV = distant spread."
+  ],
+  "course": "medicine",
+  "lesson": "Principles of cancer staging and treatment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Principles of cancer staging and treatment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-transfusion-reactions": {
+  "title": "Recognising transfusion reactions",
+  "caption": "Stop the transfusion first for any serious reaction; ABO incompatibility usually comes from identification errors.",
+  "alt": "Five boxes. Acute haemolytic (ABO): fever, loin pain, hypotension, dark urine, early. Anaphylaxis. TACO: breathlessness and hypertension, older or heart failure. TRALI: acute hypoxia within six hours. Febrile non-haemolytic: common, usually mild.",
+  "description": [
+   "Haemolytic: loin pain, dark urine.",
+   "Anaphylaxis.",
+   "TACO: breathless, hypertensive.",
+   "TRALI: hypoxia within 6 h.",
+   "Febrile: usually mild."
+  ],
+  "course": "medicine",
+  "lesson": "Blood transfusion",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Blood transfusion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-transfusion-threshold": {
+  "title": "Restrictive transfusion (NICE NG24)",
+  "caption": "In stable patients give one unit, then reassess.",
+  "alt": "Three boxes: most patients without major bleeding, transfuse at haemoglobin 70 g/L, aiming for 70–90; acute coronary syndrome, threshold 80; stable patients, one unit at a time and reassess.",
+  "description": [
+   "Threshold 70 g/L for most.",
+   "80 g/L in acute coronary syndrome.",
+   "One unit, then reassess."
+  ],
+  "course": "medicine",
+  "lesson": "Blood transfusion",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Blood transfusion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-travel-fever": {
+  "title": "Fever after travel: what to exclude first",
+  "caption": "Simplified. Malaria comes first because falciparum can become severe within hours.",
+  "alt": "A decision tree. In an area with viral haemorrhagic fever within 21 days? If yes, isolate and contact infectious diseases and public health before routine samples. If not: malaria-endemic area in the past year? If yes, urgent thick and thin films or rapid tests, same day. If not, consider dengue, enteric fever and common infections.",
+  "description": [
+   "VHF risk: isolate first.",
+   "Malaria area: urgent films.",
+   "Otherwise: dengue, enteric fever, common infections."
+  ],
+  "course": "medicine",
+  "lesson": "Fever in the returning traveller",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Fever in the returning traveller"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "med-travel-history": {
+  "title": "The travel history",
+  "caption": "Match symptom onset to incubation periods to rule causes in or out.",
+  "alt": "The traveller in the centre with four arms: where (countries, rural or urban, dates); when (onset against incubation periods); what exposure (bites, fresh water, animals, sex, food, healthcare); prevention (vaccines, malaria prophylaxis).",
+  "description": [
+   "Where.",
+   "When.",
+   "What exposure.",
+   "Prevention taken."
+  ],
+  "course": "medicine",
+  "lesson": "Fever in the returning traveller",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Fever in the returning traveller"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Where, When, Exposures, Prevention"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-uk-screening": {
+  "title": "UK cancer screening programmes (England)",
+  "caption": "No prostate programme: PSA does not meet screening criteria.",
+  "alt": "Four rows. Bowel: home FIT every two years from 50. Breast: mammography every three years, women 50 to 71. Cervical: HPV testing, cytology if positive, ages 25 to 64. Lung: targeted screening, 55 to 74 with a smoking history.",
+  "description": [
+   "Bowel: FIT every 2 years from 50.",
+   "Breast: mammogram every 3 years, 50–71.",
+   "Cervical: HPV test, 25–64.",
+   "Lung: targeted, 55–74 smokers."
+  ],
+  "course": "medicine",
+  "lesson": "Cancer screening programmes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Cancer screening programmes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-vaccine-contra": {
+  "title": "Vaccine contraindications: few and specific",
+  "caption": "Many 'reasons to delay' are myths, and each missed dose leaves a child unprotected.",
+  "alt": "Two columns. True contraindications: anaphylaxis to a previous dose or component; live vaccines in significant immunosuppression or pregnancy. Not contraindications: minor illness without fever; egg allergy for most UK flu vaccines.",
+  "description": [
+   "Anaphylaxis to previous dose.",
+   "Live vaccines in immunosuppression or pregnancy.",
+   "Not: minor illness, most egg allergy."
+  ],
+  "course": "medicine",
+  "lesson": "Vaccination and immunisation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Vaccination and immunisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-vaccine-talk": {
+  "title": "A vaccination conversation",
+  "caption": "A presumptive opener increases uptake; listening keeps trust.",
+  "alt": "A chain: presumptive opener; listen to and acknowledge concerns; clear, accurate information; vaccinate; record vaccine, batch and site; report suspected reactions on the Yellow Card scheme.",
+  "description": [
+   "Presumptive opener.",
+   "Listen and acknowledge.",
+   "Inform.",
+   "Record batch and site.",
+   "Yellow Card."
+  ],
+  "course": "medicine",
+  "lesson": "Vaccination and immunisation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u08.js: Vaccination and immunisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
    },
    {
     "name": "every term on the diagram is in the lesson",

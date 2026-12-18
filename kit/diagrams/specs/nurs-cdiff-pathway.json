@@ -52,5 +52,12 @@
    "label": "Colitis",
    "note": "diarrhoea, pain, fever"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Healthcare-associated infection and infection control",
+   "unit": "u08"
+  }
  ]
 }

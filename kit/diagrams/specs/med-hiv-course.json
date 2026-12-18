@@ -1,0 +1,106 @@
+{
+ "id": "med-hiv-course",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "HIV infection",
+ "title": "The natural history of untreated HIV",
+ "caption": "Illustrative. CD4 falls silently for years; below 200 cells/mm³ opportunistic infections appear.",
+ "alt": "A graph over years. CD4 count drops sharply during primary infection, partly recovers, then declines slowly over years of chronic infection to below 200, where advanced HIV and opportunistic infection begin. A dashed line marks 200.",
+ "description": [
+  "Primary infection: brief dip.",
+  "Years of slow decline.",
+  "Below 200: advanced HIV."
+ ],
+ "terms": [
+  "Primary HIV infection",
+  "Chronic infection",
+  "CD4 count below 200",
+  "opportunistic infections"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   12
+  ],
+  "y": [
+   0,
+   1100
+  ]
+ },
+ "ticks": [
+  [
+   2,
+   4,
+   6,
+   8,
+   10,
+   12
+  ],
+  [
+   200,
+   500,
+   800,
+   1000
+  ]
+ ],
+ "grid": [
+  2,
+  200
+ ],
+ "height": [
+  290,
+  270
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "years after infection",
+  "CD4 count (cells/mm³)"
+ ],
+ "curves": [
+  {
+   "expr": "1000-80*x-450*exp(-((x-0.3)^2)*30)",
+   "domain": [
+    0,
+    11
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "CD4",
+   "labelAt": [
+    3,
+    860
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "y": 200,
+   "to": 12,
+   "label": "200: advanced HIV"
+  }
+ ],
+ "points": [
+  {
+   "x": 0.3,
+   "y": 526,
+   "label": "primary infection",
+   "anchor": "start",
+   "dx": 8,
+   "colour": "a4"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "1000-80*x-450*exp(-((x-0.3)^2)*30)",
+   "x": 10,
+   "between": [
+    190,
+    210
+   ],
+   "name": "CD4 at 10 years"
+  }
+ ]
+}

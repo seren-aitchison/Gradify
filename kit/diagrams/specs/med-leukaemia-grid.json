@@ -1,0 +1,89 @@
+{
+ "id": "med-leukaemia-grid",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Leukaemia",
+ "title": "The four main leukaemias",
+ "caption": "Acute or chronic, lymphoid or myeloid: two questions classify them.",
+ "alt": "A two-by-two grid. Acute lymphoid: ALL, commonest childhood cancer, peak 2–5. Acute myeloid: AML, older adults, Auer rods. Chronic myeloid: CML, Philadelphia chromosome, tyrosine kinase inhibitors. Chronic lymphoid: CLL, commonest in Western adults, often incidental.",
+ "description": [
+  "ALL: children.",
+  "AML: older adults, Auer rods.",
+  "CML: Philadelphia chromosome.",
+  "CLL: incidental lymphocytosis."
+ ],
+ "terms": [
+  "Acute lymphoblastic leukaemia (ALL)",
+  "Acute myeloid leukaemia (AML)",
+  "Auer rods",
+  "Philadelphia chromosome",
+  "Chronic lymphocytic leukaemia (CLL)"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 80,
+ "narrowGrid": true,
+ "narrowRowH": 96,
+ "blocks": [
+  {
+   "label": "",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Lymphoid",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Myeloid",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Acute",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "ALL",
+   "note": "children, peak 2–5",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "AML",
+   "note": "older adults; Auer rods",
+   "col": 2,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Chronic",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "CLL",
+   "note": "often incidental",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "CML",
+   "note": "Philadelphia t(9;22); TKIs",
+   "col": 2,
+   "row": 2,
+   "colour": "a1"
+  }
+ ]
+}

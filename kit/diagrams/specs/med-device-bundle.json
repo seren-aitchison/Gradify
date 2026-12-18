@@ -1,0 +1,38 @@
+{
+ "id": "med-device-bundle",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Healthcare-associated infection and infection control",
+ "title": "A device care bundle",
+ "caption": "Every day a line or catheter stays in adds infection risk.",
+ "alt": "A cycle: insert only when needed; aseptic technique; review daily; remove as soon as possible.",
+ "description": [
+  "Insert only if needed.",
+  "Aseptic technique.",
+  "Review daily.",
+  "Remove early."
+ ],
+ "terms": [
+  "Device care bundles",
+  "aseptic technique",
+  "review daily",
+  "remove as soon as possible"
+ ],
+ "kind": "cycle",
+ "steps": [
+  {
+   "label": "Needed?",
+   "note": "insert only if so"
+  },
+  {
+   "label": "Aseptic insertion"
+  },
+  {
+   "label": "Daily review"
+  },
+  {
+   "label": "Remove ASAP"
+  }
+ ]
+}

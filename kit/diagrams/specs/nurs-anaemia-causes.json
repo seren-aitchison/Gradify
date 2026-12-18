@@ -76,5 +76,12 @@
    "note": "too few cells made",
    "colour": "a2"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Anaemia",
+   "unit": "u08"
+  }
  ]
 }

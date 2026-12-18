@@ -1,0 +1,40 @@
+{
+ "id": "med-anticoag-bleed",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u08",
+ "lesson": "Anticoagulation",
+ "title": "Major bleeding on an anticoagulant",
+ "caption": "Anticoagulated head injury needs prompt CT, even if the patient looks well.",
+ "alt": "A chain: stop the anticoagulant; resuscitate; urgent senior and haematology advice; give the specific reversal agent for warfarin or the DOAC class.",
+ "description": [
+  "Stop it.",
+  "Resuscitate.",
+  "Senior and haematology help.",
+  "Specific reversal."
+ ],
+ "terms": [
+  "Major bleeding",
+  "stop the anticoagulant",
+  "resuscitate",
+  "reversal agents",
+  "Head injury"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Stop anticoagulant"
+  },
+  {
+   "label": "Resuscitate"
+  },
+  {
+   "label": "Senior, haematology"
+  },
+  {
+   "label": "Reverse",
+   "note": "agent per drug"
+  }
+ ],
+ "end": "Head injury: prompt CT even if well"
+}

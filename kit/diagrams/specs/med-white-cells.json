@@ -54,5 +54,12 @@
    "note": "chemotherapy, drugs, marrow failure",
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Leukaemia",
+   "unit": "u08"
+  }
  ]
 }
