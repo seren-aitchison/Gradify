@@ -68,13 +68,13 @@ export function hubFooter() {
   return `${FOOT_START}
     <footer class="hub-foot glass">
       <div class="hub-foot-cols">
-        <div class="hub-foot-brand"><b>Gradify™</b><p><b>Checked, not generated.</b> <span class="hub-foot-why">One app for everything you’re learning. What you make from your notes is matched to the line it came from, and every course lesson is audited.</span></p></div>
+        <div class="hub-foot-brand"><b>Gradify™</b><p><b>Built with AI, checked against the evidence.</b> <span class="hub-foot-why">One app for everything you’re learning. What you make from your notes is matched to the line it came from, and every course lesson is automatically audited.</span></p></div>
         <nav aria-label="Gradify"><b>Gradify</b>${HUB_LINKS.map(([, href, label]) => `<a href="${href}">${label}</a>`).join("")}${FOOT_MORE.map(([href, label]) => `<a href="${href}">${label}</a>`).join("")}<a href="/app.html">Open Gradify</a></nav>
         <nav aria-label="Free resources"><b>Free resources</b><a href="/features/">Every feature</a><a href="/tools/">Study tools</a><a href="/guides/">Study guides</a><a href="/revision/">Topic revision hubs</a><a href="/library/">Student library</a><a href="/subjects/">All subjects</a><a href="/topics/">Revision topics</a><a href="/study-plan/">Study plans</a><a href="/checklists/">Checklists</a><a href="/questions/">Practice questions</a><a href="/exam-prep/">Exam preparation</a><a href="/exam-traps/">Exam traps</a><a href="/glossary/">Glossary</a><a href="/terms/">Key terms A–Z</a><a href="/vs/">Concept comparisons</a><a href="/research/">Research</a><a href="/templates/">Templates</a><a href="/compare/">Compare apps</a><a href="/changelog/">What's new</a></nav>
         <nav aria-label="Popular tools"><b>Popular tools</b><a href="/tools/degree-classification-calculator/">Degree calculator</a><a href="/tools/final-grade-calculator/">Final grade needed</a><a href="/tools/cram-planner/">Cram planner</a><a href="/tools/study-timer/">Study timer</a><a href="/tools/citation-helper/">Citation helper</a><a href="/pdf-to-flashcards/">PDF to flashcards</a></nav>
         <nav aria-label="About Gradify"><b>About</b><a href="/about.html">About</a><a href="/quality.html">Quality</a><a href="/ambassadors.html">Ambassadors</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/site-map.html">Site map</a><a href="mailto:hello@getgradify.com">Contact</a><a href="https://www.tiktok.com/@gradify7" rel="me noopener" target="_blank">TikTok</a></nav>
       </div>
-      <div class="hub-foot-base"><p><b>Also from the Gradify team:</b> Seren Aitchison (portfolio blog), BioFrontier, Eirova™, Erya™ and Vizeon™.</p><p>© <span class="hub-year">2026</span> Gradify™</p></div>
+      <div class="hub-foot-base"><p><b>Also from the Gradify team:</b> Seren Aitchison (portfolio blog), BioFrontier, Eirova™, Erya™ and Vizeon™.</p><p>Gradify is independent: it isn't affiliated with or endorsed by any exam board. Board names are used only to say which specifications a course covers; for the official wording, see each board's own specification.</p><p>© <span class="hub-year">2026</span> Gradify™</p></div>
     </footer>
     ${FOOT_END}`;
 }
@@ -168,7 +168,7 @@ export function topicSlug(href, dir) {
 export function subFooter({ name, courses = [], dir = "" }) {
   const topics = courses.map((c) => [topicSlug(c.href, dir), c.label]).filter(([s]) => s).slice(0, 4);
   return `${SFOOT_START}
-    <footer class="sub-foot"><p><span data-site-name>${esc(name)}</span> is part of <a href="/">Gradify</a>. Sign in to keep your progress on every device.</p><nav aria-label="Free study resources">${topics.map(([s, l]) => `<a href="/topics/${s}/">${esc(l === "Course" ? name : l)} topics and flashcards</a>`).join("")}<a href="/study-plan/">Free study plans</a><a href="/tools/">Free study tools</a><a href="/guides/">Study guides</a></nav><nav aria-label="${esc(name)} footer"><a href="/">All Gradify sites</a><a href="/pricing.html">Pricing</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="mailto:hello@getgradify.com">Contact</a></nav></footer>
+    <footer class="sub-foot"><p><span data-site-name>${esc(name)}</span> is part of <a href="/">Gradify</a>. Sign in to keep your progress on every device. Gradify isn't affiliated with or endorsed by any exam board.</p><nav aria-label="Free study resources">${topics.map(([s, l]) => `<a href="/topics/${s}/">${esc(l === "Course" ? name : l)} topics and flashcards</a>`).join("")}<a href="/study-plan/">Free study plans</a><a href="/tools/">Free study tools</a><a href="/guides/">Study guides</a></nav><nav aria-label="${esc(name)} footer"><a href="/">All Gradify sites</a><a href="/pricing.html">Pricing</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="mailto:hello@getgradify.com">Contact</a></nav></footer>
     ${SFOOT_END}`;
 }
 export function withSubFooter(html, items) {

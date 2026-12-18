@@ -281,9 +281,9 @@ const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/
 const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a, more, view) => renderWelcome(a, welcomeDeps(view)), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
   habits: () => renderSupport(renderHabits), wellbeing: () => renderSupport(renderWellbeing), fitness: () => renderSupport(renderFitness), admin: () => renderSupport(renderAdmin),
   // the optional social layer and the Learn swipe feed (kit/app/social-views.js)
-  social: () => renderSupport(renderSocial), id: () => renderSupport(renderId), connect: (a) => renderSupport((v, c) => renderConnect(v, c, a)),
-  people: () => renderSupport(renderPeople), circles: (a) => renderSupport((v, c) => renderCircles(v, c, a)), "proof-of-day": () => renderSupport(renderProofOfDay),
-  swipe: (a) => renderSupport((v, c) => renderSwipe(v, c, a)),
+  social: () => renderSupport(social(renderSocial)), id: () => renderSupport(social(renderId)), connect: (a) => renderSupport(social((v, c) => renderConnect(v, c, a))),
+  people: () => renderSupport(social(renderPeople)), circles: (a) => renderSupport(social((v, c) => renderCircles(v, c, a))), "proof-of-day": () => renderSupport(social(renderProofOfDay)),
+  swipe: (a) => renderSupport(social((v, c) => renderSwipe(v, c, a))),
   print: () => renderSupport(renderPrint),
   // the Work card: cards from a school, college or employer the learner joined (kit/app/work-views.js)
   work: (a) => renderSupport((v, c) => renderWork(v, c, a)),
@@ -767,7 +767,7 @@ async function renderNew(arg) {
   view.innerHTML = `<section class="new">
     ${needsSetup(profile) ? "" : `<span class="kicker">${esc(s.n)}</span>`}
     <h1>Bring your notes</h1>
-    <p class="sub"><b>Checked, not generated.</b> Upload a PDF of your notes or paste them. Gradify turns them into flashcards, each matched to the line it came from, in about a minute.</p>
+    <p class="sub"><b>Checked against your notes.</b> Upload a PDF of your notes or paste them. Gradify turns them into flashcards, each matched to the line it came from, in about a minute.</p>
     ${needsSetup(profile) ? `<p class="try-sample"><button type="button" class="btn btn-ghost lg" data-sample-top><span>${icon("sparkles")} No notes to hand? Try it with sample notes</span></button></p>` : ""}
     <div class="engine-note ${ai ? "ai" : ""}">${ai ? `${icon("sparkles")}<span><b>Gradify AI</b> (Claude) will read your notes. Every flashcard is checked against them. <a href="/privacy.html#ai">How Gradify uses AI</a></span>` : `${icon("lock")}<span><b>Working on this device.</b> The quick extractor runs in your browser. It works best on notes written in full sentences or as “term: definition” lines. ${user ? "Gradify AI, for messy notes and scans, isn't switched on yet." : cloudConfigured() ? '<a href="#/account">Sign in</a> to keep your packs on every device.' : ""}</span>`}</div>
     <form id="upload" class="upload panel glass">
@@ -2041,6 +2041,12 @@ async function renderWalletRoute() {
   if (location.hash.endsWith("#seasons")) $("#seasons")?.scrollIntoView({ block: "start" });
 }
 // the support cards (kit/app/support-views.js): Habits, Wellbeing, Fitness, Life Admin
+// the social screens, unless the owners have paused the community features (kit/app/community-switch.js)
+const social = (draw) => async (view, c) => {
+  const { communityOpen, pausedPanel } = await import("./community-switch.js");
+  if (await communityOpen(store?.mode === "cloud" ? store.db : null)) return draw(view, c);
+  view.innerHTML = `<section class="community-route cm">${pausedPanel()}</section>`;
+};
 async function renderSupport(draw) {
   const view = routeStage;   // the route's own view, taken before anything loads (see route)
   const mine = routeSeq, { x, reviews, attempts, names } = await spineData(); if (mine !== routeSeq) return;

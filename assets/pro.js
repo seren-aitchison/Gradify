@@ -13,7 +13,7 @@ for (const el of document.querySelectorAll(".pro [data-price]")) el.textContent 
 // Ultra's list: its Gradify AI allowances, straight from billing.js ("40 AI tutor conversations a month")
 $("#ultra-list")?.insertAdjacentHTML("beforeend", AI_ALLOWANCES.map((a) => `<li>${CK}<span>${esc(uses(a, a.pro))} a month</span></li>`).join(""));
 
-$("#compare-price").textContent = `Prices include VAT. Gradify AI has a monthly fair-use limit.`;
+$("#compare-price").textContent = `No VAT is added: Gradify isn't VAT-registered. Gradify AI has a monthly fair-use limit.`;
 $("#pro-status").innerHTML = PLUS_ON_SALE
   ? `<span class="tag on">Pro on sale</span> ${PRO_ON_SALE ? "Gradify Ultra is on sale too." : "Ultra opens when Gradify AI launches."} Cancel any time.`
   : `<span class="tag soon">Opening soon</span> Until Gradify Pro opens, everything on Gradify is free.`;

@@ -161,7 +161,7 @@ export default {
       row.sort((a, b) => Math.atan2(Math.abs(a.c.x), a.c.z - archZ) - Math.atan2(Math.abs(b.c.x), b.c.z - archZ));   // from the midline backwards
       row.forEach((t, i) => {
         const m = place(t.g, origin); m.material = enamel; add(KIND[Math.min(i, 7)], m);
-        if (!upper && i >= 3) lowerRoots[sd].push(V(t.c.x, t.box.min.y, t.c.z));
+        if (!upper && i >= 3) lowerRoots[sd].push(V(t.c.x, t.box.min.y, t.c.z).add(origin));   // in the scan's frame, like the mandible (toStage takes origin off)
       });
     }
     const toStage = (p) => p.clone().sub(origin).multiplyScalar(SC).add(at);
