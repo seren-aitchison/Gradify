@@ -1,0 +1,52 @@
+{
+ "id": "med-acs-management",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Acute coronary syndromes",
+ "title": "Managing an acute coronary syndrome",
+ "caption": "Oxygen only if hypoxic. In STEMI, time to reperfusion is muscle.",
+ "alt": "Top: for all, call for help, ECG within 10 minutes, antiplatelets, pain relief, oxygen only if hypoxic. Then two columns. STEMI: urgent reperfusion, primary PCI if within 12 hours of onset and deliverable within 120 minutes of when fibrinolysis could be given. NSTEMI or unstable angina: risk stratify with GRACE; angiography within 72 hours for intermediate or higher risk.",
+ "description": [
+  "All: ECG, antiplatelets, pain relief, oxygen only if hypoxic.",
+  "STEMI: primary PCI within the time window.",
+  "NSTEMI: GRACE risk score; angiography within 72 hours if intermediate or higher risk."
+ ],
+ "terms": [
+  "Antiplatelet therapy",
+  "Oxygen",
+  "only if hypoxic",
+  "primary PCI",
+  "12 hours",
+  "120 minutes",
+  "GRACE",
+  "72 hours"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "All: ECG in 10 min · antiplatelets · pain relief · oxygen only if hypoxic",
+   "col": 0,
+   "row": 0,
+   "cs": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "STEMI",
+   "col": 0,
+   "row": 1,
+   "note": "primary PCI if < 12 h from onset and within 120 min of when lysis could be given",
+   "colour": "bad"
+  },
+  {
+   "label": "NSTEMI, unstable angina",
+   "col": 1,
+   "row": 1,
+   "note": "GRACE score; angiography within 72 h if intermediate+ risk",
+   "colour": "a4"
+  }
+ ]
+}

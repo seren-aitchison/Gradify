@@ -1,0 +1,68 @@
+{
+ "id": "med-angina-classes",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Stable angina",
+ "title": "Typical, atypical or non-anginal?",
+ "caption": "Count the features: all three is typical angina, two is atypical, one or none is non-anginal.",
+ "alt": "Top row: three features. Constricting discomfort in the chest, neck, shoulders, jaw or arms; brought on by exertion; relieved by rest or GTN within about 5 minutes. Bottom row: three features, typical angina; two, atypical angina; one or none, non-anginal chest pain.",
+ "description": [
+  "Constricting discomfort.",
+  "Brought on by exertion.",
+  "Relieved by rest or GTN within 5 minutes.",
+  "Three: typical; two: atypical; one or none: non-anginal."
+ ],
+ "terms": [
+  "Constricting discomfort",
+  "physical exertion",
+  "Relieved by rest or GTN",
+  "typical angina",
+  "atypical angina",
+  "non-anginal"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Constricting",
+   "col": 0,
+   "row": 0,
+   "note": "chest, neck, jaw, arms",
+   "colour": "a1"
+  },
+  {
+   "label": "On exertion",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Eased by rest, GTN",
+   "col": 2,
+   "row": 0,
+   "note": "within ~5 min",
+   "colour": "a1"
+  },
+  {
+   "label": "3: typical",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "2: atypical",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "0–1: non-anginal",
+   "col": 2,
+   "row": 1,
+   "colour": "good"
+  }
+ ]
+}

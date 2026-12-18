@@ -1,0 +1,87 @@
+{
+ "id": "med-htn-stages",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Hypertension",
+ "title": "Diagnosing hypertension (NICE NG136)",
+ "caption": "Clinic readings between 140/90 and 180/120 are confirmed with ambulatory or home monitoring.",
+ "alt": "A table: stage 1, clinic 140/90 or higher and ABPM or home 135/85 or higher; stage 2, clinic 160/100 and ABPM or home 150/95; severe, clinic systolic 180 or diastolic 120 or higher. Same-day referral if severe with retinal haemorrhage or papilloedema, life-threatening symptoms or suspected phaeochromocytoma.",
+ "description": [
+  "Stage 1: clinic ≥ 140/90 and ABPM ≥ 135/85.",
+  "Stage 2: clinic ≥ 160/100 and ABPM ≥ 150/95.",
+  "Severe: clinic ≥ 180 systolic or ≥ 120 diastolic."
+ ],
+ "terms": [
+  "Stage 1",
+  "Stage 2",
+  "Severe",
+  "140/90",
+  "135/85",
+  "160/100",
+  "150/95",
+  "papilloedema"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "narrowGrid": true,
+ "narrowRowH": 84,
+ "blocks": [
+  {
+   "label": "Stage 1",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Stage 2",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Severe",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Clinic ≥ 140/90",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Clinic ≥ 160/100",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Clinic ≥ 180 / ≥ 120",
+   "col": 2,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "ABPM/home ≥ 135/85",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "ABPM/home ≥ 150/95",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Same day if papilloedema etc.",
+   "col": 2,
+   "row": 2,
+   "colour": "bad"
+  }
+ ]
+}

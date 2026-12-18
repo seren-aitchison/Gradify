@@ -1,0 +1,59 @@
+{
+ "id": "med-stroke-volume",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "The cardiac cycle and cardiac output",
+ "title": "What sets cardiac output",
+ "caption": "Stroke volume rises with preload (Frank–Starling) and contractility, and falls with afterload.",
+ "alt": "Three boxes feed stroke volume: preload (end-diastolic stretch, Frank–Starling) raises it; contractility (sympathetic stimulation, inotropes) raises it; afterload (arterial pressure, aortic valve resistance) lowers it. Beneath: cardiac output = heart rate × stroke volume; ejection fraction = stroke volume ÷ end-diastolic volume.",
+ "description": [
+  "Preload: the Frank–Starling mechanism.",
+  "Contractility.",
+  "Afterload.",
+  "CO = HR × SV.",
+  "EF = SV ÷ EDV."
+ ],
+ "terms": [
+  "Preload",
+  "Frank–Starling",
+  "Afterload",
+  "Contractility",
+  "CO = HR × SV",
+  "EF = SV ÷ EDV"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Preload ↑ → SV ↑",
+   "col": 0,
+   "row": 0,
+   "note": "end-diastolic stretch (Frank–Starling)",
+   "colour": "a1"
+  },
+  {
+   "label": "Contractility ↑ → SV ↑",
+   "col": 1,
+   "row": 0,
+   "note": "sympathetic, inotropes",
+   "colour": "a3"
+  },
+  {
+   "label": "Afterload ↑ → SV ↓",
+   "col": 2,
+   "row": 0,
+   "note": "arterial pressure, aortic valve",
+   "colour": "bad"
+  },
+  {
+   "label": "CO = HR × SV · SV = EDV − ESV · EF = SV ÷ EDV",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "muted"
+  }
+ ]
+}

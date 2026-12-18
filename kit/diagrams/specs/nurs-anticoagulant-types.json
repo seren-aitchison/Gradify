@@ -56,5 +56,12 @@
    "note": "UFH IV with blood tests; LMWH SC by weight and kidneys",
    "colour": "a5"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Atrial fibrillation",
+   "unit": "u03"
+  }
  ]
 }

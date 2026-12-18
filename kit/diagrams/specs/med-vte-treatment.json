@@ -1,0 +1,58 @@
+{
+ "id": "med-vte-treatment",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Venous thromboembolism",
+ "title": "Treating venous thromboembolism",
+ "caption": "Treat most people with a DOAC for at least 3 months, and look for a cause when VTE is unprovoked.",
+ "alt": "Four boxes: apixaban or rivaroxaban first-line (alternatives LMWH then another DOAC or warfarin); at least 3 months, longer for unprovoked VTE; massive PE with instability, senior help and thrombolysis; unprovoked VTE, look for cancer by history and examination.",
+ "description": [
+  "Apixaban or rivaroxaban first-line.",
+  "At least 3 months.",
+  "Massive PE: thrombolysis considered.",
+  "Unprovoked: look for cancer."
+ ],
+ "terms": [
+  "apixaban or rivaroxaban",
+  "at least 3 months",
+  "unprovoked",
+  "Massive PE",
+  "thrombolysis",
+  "cancer"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "DOAC",
+   "col": 0,
+   "row": 0,
+   "note": "apixaban or rivaroxaban first-line",
+   "colour": "a1"
+  },
+  {
+   "label": "≥ 3 months",
+   "col": 1,
+   "row": 0,
+   "note": "longer if unprovoked",
+   "colour": "a3"
+  },
+  {
+   "label": "Massive PE",
+   "col": 2,
+   "row": 0,
+   "note": "unstable: senior help, thrombolysis",
+   "colour": "bad"
+  },
+  {
+   "label": "Unprovoked?",
+   "col": 3,
+   "row": 0,
+   "note": "look for cancer",
+   "colour": "a5"
+  }
+ ]
+}

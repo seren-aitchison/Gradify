@@ -61,6 +61,11 @@
    "course": "nursing",
    "lesson": "Acute cardiac conditions",
    "unit": "u09"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Acute coronary syndromes",
+   "unit": "u03"
   }
  ]
 }

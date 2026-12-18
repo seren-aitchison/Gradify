@@ -28,5 +28,12 @@
    "id": "order",
    "text": "SAN, then AVN, then bundle of His"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Cardiac electrophysiology and conduction",
+   "unit": "u03"
+  }
  ]
 }

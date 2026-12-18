@@ -55,5 +55,12 @@
    "label": "Stroke",
    "note": "the clot travels to the brain"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Atrial fibrillation",
+   "unit": "u03"
+  }
  ]
 }

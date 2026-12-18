@@ -206,5 +206,12 @@
    ],
    "name": "ventricle peaks at about 16 kPa"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "The cardiac cycle and cardiac output",
+   "unit": "u03"
+  }
  ]
 }

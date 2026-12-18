@@ -1,0 +1,57 @@
+{
+ "id": "med-aaa-surveillance",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Peripheral arterial disease and aortic aneurysm",
+ "title": "AAA surveillance by size",
+ "caption": "Men are offered one ultrasound scan in the year they turn 65. Rupture presents with pain, collapse and a pulsatile mass.",
+ "alt": "Four boxes along a size scale: under 3.0 cm, normal; 3.0–4.4 cm, yearly scan; 4.5–5.4 cm, every 3 months; 5.5 cm or more, or growth over 1 cm a year, or symptoms, refer to vascular surgery.",
+ "description": [
+  "Under 3.0 cm: not an aneurysm.",
+  "3.0–4.4 cm: yearly.",
+  "4.5–5.4 cm: every 3 months.",
+  "5.5 cm or more: refer."
+ ],
+ "terms": [
+  "3.0 cm",
+  "3.0–4.4 cm",
+  "4.5–5.4 cm",
+  "5.5 cm or more",
+  "year they turn 65"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "< 3.0 cm",
+   "col": 0,
+   "row": 0,
+   "note": "not an AAA",
+   "colour": "good"
+  },
+  {
+   "label": "3.0–4.4 cm",
+   "col": 1,
+   "row": 0,
+   "note": "scan yearly",
+   "colour": "a3"
+  },
+  {
+   "label": "4.5–5.4 cm",
+   "col": 2,
+   "row": 0,
+   "note": "every 3 months",
+   "colour": "a4"
+  },
+  {
+   "label": "≥ 5.5 cm",
+   "col": 3,
+   "row": 0,
+   "note": "or > 1 cm/yr or symptoms: refer",
+   "colour": "bad"
+  }
+ ]
+}

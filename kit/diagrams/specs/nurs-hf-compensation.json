@@ -51,5 +51,12 @@
    "label": "More strain",
    "note": "on the failing heart"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Managing chronic heart failure",
+   "unit": "u03"
+  }
  ]
 }

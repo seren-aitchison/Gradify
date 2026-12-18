@@ -1,0 +1,43 @@
+{
+ "id": "med-cardiac-cycle-phases",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "The cardiac cycle and cardiac output",
+ "title": "The four phases of the cardiac cycle",
+ "caption": "S1 is the AV valves closing at the start of systole; S2 is the semilunar valves closing at its end.",
+ "alt": "A cycle of four phases: ventricular filling (AV valves open, mostly passive, atrial contraction at the end); isovolumetric contraction (mitral and tricuspid close, S1); ejection (semilunar valves open); isovolumetric relaxation (aortic and pulmonary valves close, S2), back to filling.",
+ "description": [
+  "Ventricular filling.",
+  "Isovolumetric contraction: S1.",
+  "Ejection.",
+  "Isovolumetric relaxation: S2."
+ ],
+ "terms": [
+  "Ventricular filling",
+  "Isovolumetric contraction",
+  "S1",
+  "Ejection",
+  "Isovolumetric relaxation",
+  "S2"
+ ],
+ "kind": "cycle",
+ "steps": [
+  {
+   "label": "Filling",
+   "note": "AV valves open; atrial kick last"
+  },
+  {
+   "label": "Isovolumetric contraction",
+   "note": "AV valves shut: S1"
+  },
+  {
+   "label": "Ejection",
+   "note": "semilunar valves open"
+  },
+  {
+   "label": "Isovolumetric relaxation",
+   "note": "semilunar valves shut: S2"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "med-tachy-tree",
+ "renderer": "decision-tree",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Tachyarrhythmias",
+ "title": "Acute management of a tachycardia",
+ "caption": "Unstable patients need synchronised cardioversion with expert help; stable regular narrow-complex tachycardia gets vagal manoeuvres, then adenosine.",
+ "alt": "A decision tree. Is there a pulse? No: cardiac arrest algorithm. Yes: is the patient stable, without adverse features? No: synchronised DC cardioversion under sedation, with expert help. Yes: is the QRS broad? Yes: expert help, treat as VT. No: vagal manoeuvres (modified Valsalva), then adenosine with ECG recording.",
+ "description": [
+  "No pulse: ALS algorithm.",
+  "Adverse features: synchronised DC cardioversion.",
+  "Stable broad-complex: expert help; treat as VT.",
+  "Stable regular narrow-complex: modified Valsalva, then adenosine."
+ ],
+ "terms": [
+  "No pulse",
+  "Adverse features",
+  "synchronised DC cardioversion",
+  "vagal manoeuvres",
+  "modified Valsalva",
+  "adenosine",
+  "treat as VT"
+ ],
+ "start": "p",
+ "nodes": {
+  "p": {
+   "q": "Is there a pulse?",
+   "yes": "s",
+   "no": "als"
+  },
+  "als": {
+   "outcome": "Cardiac arrest: ALS algorithm",
+   "tone": "warn"
+  },
+  "s": {
+   "q": "Stable, with no adverse features?",
+   "yes": "b",
+   "no": "dc"
+  },
+  "dc": {
+   "outcome": "Synchronised DC cardioversion, expert help",
+   "tone": "warn"
+  },
+  "b": {
+   "q": "Broad QRS complexes?",
+   "yes": "vt",
+   "no": "nar"
+  },
+  "vt": {
+   "outcome": "Expert help; treat as VT",
+   "tone": "warn"
+  },
+  "nar": {
+   "outcome": "Regular narrow: modified Valsalva, then adenosine",
+   "tone": "good"
+  }
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "id": "med-cha2ds2vasc",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Atrial fibrillation",
+ "title": "CHA₂DS₂-VASc",
+ "caption": "Offer a DOAC at a score of 2 or more; consider one for men scoring 1, weighing bleeding risk.",
+ "alt": "Eight boxes with points: congestive heart failure 1; hypertension 1; age 75 or over 2; diabetes 1; stroke, TIA or thromboembolism 2; vascular disease 1; age 65–74 1; female sex 1. Beneath: score 2 or more, offer anticoagulation.",
+ "description": [
+  "C: heart failure 1.",
+  "H: hypertension 1.",
+  "A₂: age ≥ 75, 2.",
+  "D: diabetes 1.",
+  "S₂: stroke or TIA 2.",
+  "V: vascular disease 1.",
+  "A: age 65–74, 1.",
+  "Sc: female 1.",
+  "2 or more: offer anticoagulation."
+ ],
+ "terms": [
+  "CHA2DS2-VASc",
+  "Congestive heart failure",
+  "Hypertension",
+  "Age 75 or over",
+  "Diabetes",
+  "Stroke/TIA",
+  "Vascular disease",
+  "Age 65–74",
+  "2 or more"
+ ],
+ "cols": 4,
+ "rows": 3,
+ "cover": true,
+ "rowH": 76,
+ "blocks": [
+  {
+   "label": "C · heart failure",
+   "col": 0,
+   "row": 0,
+   "note": "1",
+   "colour": "a1"
+  },
+  {
+   "label": "H · hypertension",
+   "col": 1,
+   "row": 0,
+   "note": "1",
+   "colour": "a1"
+  },
+  {
+   "label": "A₂ · age ≥ 75",
+   "col": 2,
+   "row": 0,
+   "note": "2",
+   "colour": "a4"
+  },
+  {
+   "label": "D · diabetes",
+   "col": 3,
+   "row": 0,
+   "note": "1",
+   "colour": "a1"
+  },
+  {
+   "label": "S₂ · stroke, TIA",
+   "col": 0,
+   "row": 1,
+   "note": "2",
+   "colour": "a4"
+  },
+  {
+   "label": "V · vascular",
+   "col": 1,
+   "row": 1,
+   "note": "1",
+   "colour": "a1"
+  },
+  {
+   "label": "A · age 65–74",
+   "col": 2,
+   "row": 1,
+   "note": "1",
+   "colour": "a1"
+  },
+  {
+   "label": "Sc · female",
+   "col": 3,
+   "row": 1,
+   "note": "1",
+   "colour": "a1"
+  },
+  {
+   "label": "Score ≥ 2: offer a DOAC · men scoring 1: consider",
+   "col": 0,
+   "row": 2,
+   "cs": 4,
+   "colour": "bad"
+  }
+ ]
+}

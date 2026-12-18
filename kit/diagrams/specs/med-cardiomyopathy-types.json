@@ -1,0 +1,56 @@
+{
+ "id": "med-cardiomyopathy-types",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Cardiomyopathies and pericardial disease",
+ "title": "HCM and DCM",
+ "caption": "HCM is genetic and carries a risk of sudden death; DCM usually presents as heart failure.",
+ "alt": "Two columns. Hypertrophic cardiomyopathy: unexplained LV hypertrophy, autosomal dominant sarcomere genes, about 1 in 500, breathlessness, chest pain, syncope, sudden death. Dilated cardiomyopathy: dilated, poorly contracting LV; genetic, alcohol, myocarditis, peripartum, chemotherapy; heart failure.",
+ "description": [
+  "HCM: autosomal dominant LV hypertrophy, about 1 in 500.",
+  "DCM: dilated, poorly contracting ventricle; presents as heart failure."
+ ],
+ "terms": [
+  "Hypertrophic cardiomyopathy",
+  "autosomal dominant",
+  "1 in 500",
+  "Dilated cardiomyopathy",
+  "peripartum",
+  "alcohol"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "narrowGrid": true,
+ "narrowRowH": 130,
+ "blocks": [
+  {
+   "label": "Hypertrophic (HCM)",
+   "col": 0,
+   "row": 0,
+   "note": "thick LV; sarcomere genes, autosomal dominant; ~1 in 500",
+   "colour": "a4"
+  },
+  {
+   "label": "Dilated (DCM)",
+   "col": 1,
+   "row": 0,
+   "note": "big, weak LV",
+   "colour": "a1"
+  },
+  {
+   "label": "Syncope, chest pain, sudden death",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Causes: genes, alcohol, myocarditis, peripartum, chemo → heart failure",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  }
+ ]
+}

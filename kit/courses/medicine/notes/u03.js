@@ -13,6 +13,8 @@ H: The phases
 - **Ejection**: ventricular pressure exceeds aortic and pulmonary pressure, so the semilunar valves open.
 - **Isovolumetric relaxation**: pressure falls, aortic and pulmonary valves close (**S2**); the AV valves open again when ventricular pressure drops below atrial pressure.
 P: An extra **S3** in early diastole can be normal in young people and athletes but suggests rapid filling of a dilated ventricle in heart failure. **S4** in late diastole reflects atrial contraction into a stiff ventricle.
+D: bio-cardiac-cycle-al
+D: med-cardiac-cycle-phases
 H: Cardiac output
 E: CO = HR × SV :: cardiac output (L/min) = heart rate × stroke volume
 E: SV = EDV − ESV; EF = SV ÷ EDV :: stroke volume and ejection fraction
@@ -25,6 +27,7 @@ H: What sets stroke volume
 - **Preload**: ventricular filling (end-diastolic stretch). The **Frank–Starling mechanism**: greater stretch produces a stronger contraction, matching output to venous return.
 - **Afterload**: the resistance the ventricle pumps against, mainly arterial pressure and aortic valve resistance.
 - **Contractility**: intrinsic strength of contraction at a given preload, increased by sympathetic stimulation and inotropes.
+D: med-stroke-volume
 K: Cardiac output is heart rate times stroke volume; stroke volume rises with preload (Frank–Starling) and contractility and falls with afterload.
 !: Equating ejection fraction with cardiac output. A patient can have a normal ejection fraction and still have heart failure (HFpEF), or a low EF with a resting output maintained by dilation and a fast rate.
 EV: established | The Frank–Starling relationship and pressure–volume description of the cardiac cycle are foundational cardiovascular physiology.
@@ -66,11 +69,14 @@ H: Action potentials
 - **Ventricular myocyte**: phase 0 rapid depolarisation (sodium influx); phase 1 early repolarisation; phase 2 plateau (calcium influx balancing potassium efflux, triggering contraction); phase 3 repolarisation (potassium efflux); phase 4 resting potential.
 - **Sinoatrial (SA) node**: no stable resting potential. Slow depolarisation in phase 4 (the "funny" current I_{f} and calcium currents) reaches threshold, then a calcium-driven upstroke.
 P: Sympathetic stimulation steepens phase 4 and speeds the rate; vagal (parasympathetic) stimulation slows it.
+D: med-myocyte-ap
 H: Conduction and the ECG
 - SA node → atria (**P wave**: atrial depolarisation).
 - **AV node**: conduction is delayed, allowing ventricular filling (**PR interval**, normally 120–200 ms).
 - Bundle of His → left and right bundle branches → Purkinje fibres → ventricles (**QRS complex**, normally under 120 ms).
 - **T wave**: ventricular repolarisation. **QT interval**: from QRS start to T end; varies with rate, so it is corrected (QTc).
+D: bio-heart-conduction-al
+D: med-conduction-ecg
 X: Calculating heart rate on a standard 25 mm/s ECG.
 > One large square = 0.2 s; there are 300 large squares per minute.
 > If the R–R interval is 4 large squares, rate = 300 ÷ 4 = 75/min.
@@ -122,11 +128,13 @@ X: Blood pressure 120/80 mmHg.
 > MAP above about 65 mmHg is a common target for organ perfusion in critical care.
 H: Short-term: the baroreflex
 P: **Baroreceptors** in the carotid sinus (glossopharyngeal nerve) and aortic arch (vagus nerve) sense stretch. A fall in pressure reduces their firing; the medulla increases sympathetic and decreases vagal outflow, raising heart rate, contractility and vasoconstriction within seconds.
+D: med-baroreflex
 H: Long-term: the kidney and hormones
 - **Renin–angiotensin–aldosterone system (RAAS)**: low renal perfusion, reduced sodium at the macula densa or sympathetic stimulation release **renin**, which converts angiotensinogen to angiotensin I. **ACE** (mainly in the lungs) converts it to **angiotensin II**, which constricts arterioles, stimulates thirst and ADH, and releases **aldosterone** (sodium and water retention).
 - **ADH (vasopressin)**: released with high osmolality or low volume; retains water.
 - **Natriuretic peptides** (ANP, BNP): released when the heart is stretched; promote sodium excretion and vasodilation.
 - **Pressure natriuresis**: higher pressure increases renal sodium excretion, setting the long-term level.
+D: med-raas
 K: Pressure equals output times resistance; the baroreflex corrects changes in seconds, while the kidney, RAAS, ADH and natriuretic peptides control volume and set long-term pressure.
 !: Assuming a normal blood pressure rules out significant blood loss. Compensatory tachycardia and vasoconstriction can hold pressure up until a large loss, especially in young people, so falling pressure is a late sign.
 EV: established | The baroreflex and RAAS are well-established mechanisms; their pharmacology underpins ACE inhibitors, angiotensin receptor blockers and aldosterone antagonists.
@@ -170,10 +178,12 @@ H: Pathogenesis
 - Smooth muscle cells migrate and form a **fibrous cap** over a lipid-rich **necrotic core**: a mature plaque.
 - **Stable plaques** narrow the lumen gradually, causing angina or claudication.
 - **Vulnerable plaques** have thin caps and large lipid cores; **rupture or erosion** exposes thrombogenic material, triggering **thrombosis**: the cause of most acute coronary syndromes.
+D: med-plaque-steps
 H: Risk factors
 - **Non-modifiable**: age, male sex, family history of premature cardiovascular disease, ethnicity (higher risk in people of South Asian background).
 - **Modifiable**: smoking, hypertension, raised non-HDL cholesterol, diabetes, obesity, physical inactivity, unhealthy diet, excess alcohol.
 - Others: chronic kidney disease, rheumatoid arthritis and other inflammatory diseases, severe mental illness, deprivation.
+D: med-cv-risk-factors
 H: Estimating risk
 P: In the UK, **QRISK3** estimates 10-year risk of heart attack or stroke for people aged 25–84 without established cardiovascular disease. NICE NG238 (2023) recommends offering a statin for primary prevention when 10-year risk is 10% or more, after discussing lifestyle change and the person's preferences; people with type 1 diabetes, CKD or familial hypercholesterolaemia have separate recommendations, as risk tools underestimate their risk.
 X: A 58-year-old man who smokes, with treated hypertension, has a QRISK3 score of 14%.
@@ -225,6 +235,7 @@ P: NICE CG95 classifies chest pain by three features:
 - Brought on by physical exertion.
 - Relieved by rest or GTN within about 5 minutes.
 P: All three: **typical angina**. Two: **atypical angina**. One or none: **non-anginal** chest pain. Angina is **stable** if it occurs predictably with a level of exertion; new, worsening or rest pain suggests an acute coronary syndrome.
+D: med-angina-classes
 H: Investigation
 - **ECG**, blood tests (full blood count, lipids, HbA1c, renal and thyroid function) and assessment of risk factors.
 - NICE CG95 (updated 2016) recommends **CT coronary angiography (CTCA)** as the first-line diagnostic test when angina can't be excluded clinically, or the ECG shows changes of ischaemia.
@@ -234,6 +245,7 @@ H: Management (NICE CG126)
 - **First-line anti-anginal**: a beta-blocker or a calcium-channel blocker; combine them if needed. Other options include long-acting nitrates, ivabradine, nicorandil and ranolazine.
 - **Secondary prevention**: antiplatelet therapy, statin, blood pressure control, smoking cessation and exercise.
 - **Revascularisation** (PCI or CABG) for symptoms not controlled by optimal medical therapy, or for prognostic anatomy such as significant left main stem disease.
+D: med-angina-plan
 X: A 62-year-old woman has tight chest pain walking uphill, easing with rest in three minutes.
 > All three features: typical angina.
 > ECG at rest is normal; this doesn't exclude angina.
@@ -282,17 +294,21 @@ H: The spectrum
 - **NSTEMI**: myocardial infarction (rise and fall of troponin above the 99th percentile with ischaemic features) without persistent ST elevation.
 - **STEMI**: infarction with persistent ST elevation (or new left bundle branch block in the right clinical context), usually from complete occlusion of a coronary artery.
 P: The **Fourth Universal Definition of Myocardial Infarction** (2018) defines MI as acute myocardial injury (troponin rise) with clinical evidence of ischaemia; it separates type 1 MI (plaque rupture) from type 2 (supply–demand mismatch, for example in sepsis or anaemia).
+D: nurs-mi-sequence
+D: med-acs-spectrum
 H: Recognition
 - Central chest pain or pressure, often radiating to the arm or jaw, lasting over 15 minutes, with sweating, nausea or breathlessness.
 - Atypical presentations are more common in older people, women and people with diabetes.
 - **12-lead ECG** as soon as possible (ideally within 10 minutes of arrival); serial ECGs if the first is non-diagnostic.
 - **High-sensitivity troponin** at presentation and repeated according to local protocol.
+D: nurs-acs-response
 H: Principles of management
 - **Call for help** and follow local ACS pathways; monitor, with resuscitation available.
 - **Antiplatelet therapy** (aspirin, then a second agent as guided) and pain relief.
 - **Oxygen** only if hypoxic (target saturations per BTS guidance), not routinely.
 - **STEMI**: urgent reperfusion. NICE NG185 recommends **primary PCI** if presenting within 12 hours of symptom onset and PCI can be delivered within 120 minutes of the time fibrinolysis could have been given; otherwise **fibrinolysis**.
 - **NSTEMI or unstable angina**: risk stratify (for example with the GRACE score); angiography within 72 hours for intermediate or higher risk.
+D: med-acs-management
 X: A 67-year-old man has had crushing central chest pain for 40 minutes. ECG shows 3 mm ST elevation in V1–V4.
 > Diagnosis: anterior STEMI, likely left anterior descending artery occlusion.
 > Call the emergency team and activate the local primary PCI pathway.
@@ -343,6 +359,7 @@ H: Drug treatment (NICE NG185)
 - **High-intensity statin**, with lipid targets reviewed under NICE NG238.
 - **Aldosterone antagonist** if there is heart failure with reduced ejection fraction.
 P: Check renal function and potassium when starting and titrating ACE inhibitors and aldosterone antagonists. Prescribing follows current guidance, the BNF and local formularies.
+D: med-post-mi
 H: Cardiac rehabilitation
 P: Cardiac rehabilitation combines **supervised exercise**, **education** (about the condition, medicines and risk factors) and **psychological support**. A Cochrane review (Dibben et al., 2021) found exercise-based rehabilitation reduces cardiovascular mortality and hospital admissions and improves quality of life. Uptake in the UK is lower than it should be, especially among women, older people and minority ethnic groups.
 H: Lifestyle and practical advice
@@ -403,11 +420,14 @@ H: Classification
 - **HFmrEF** (mildly reduced): EF 41–49%.
 - **HFpEF** (preserved): EF 50% or more, with evidence of raised filling pressures or structural disease.
 P: The **New York Heart Association (NYHA)** class describes symptoms: I no limitation; II slight limitation with ordinary activity; III marked limitation with less than ordinary activity; IV symptoms at rest.
+D: med-hf-classes
 H: Features and diagnosis
 - **Symptoms**: breathlessness on exertion, orthopnoea, paroxysmal nocturnal dyspnoea, fatigue, ankle swelling.
 - **Signs**: raised JVP, displaced apex, S3, crackles, peripheral oedema.
 - **NICE NG106**: measure **NT-proBNP**. Above 2,000 ng/L: specialist assessment and echocardiography within 2 weeks. 400–2,000 ng/L: within 6 weeks. Below 400 ng/L makes heart failure less likely (in someone not on treatment).
 - **Echocardiography** confirms the diagnosis and measures EF; ECG and blood tests look for causes.
+D: med-ntprobnp
+D: nurs-left-right-hf
 X: A 72-year-old woman has six months of breathlessness on exertion and ankle swelling.
 > Examination: JVP raised, bibasal crackles, pitting oedema.
 > NT-proBNP is 2,600 ng/L.
@@ -457,10 +477,12 @@ P: Four classes reduce mortality and hospitalisation (the "four pillars" in ESC 
 - **Mineralocorticoid receptor antagonist** (spironolactone or eplerenone).
 - **SGLT2 inhibitor** (dapagliflozin or empagliflozin), recommended by NICE technology appraisals.
 P: Monitor renal function, potassium and blood pressure. Prescribing follows NICE, the BNF and specialist advice.
+D: nurs-hf-compensation
 H: Symptoms and devices
 - **Loop diuretics** relieve congestion and breathlessness but don't improve survival; adjust to the lowest dose that keeps the person euvolaemic.
 - **Implantable cardioverter-defibrillator (ICD)** for selected people at high risk of ventricular arrhythmias.
 - **Cardiac resynchronisation therapy (CRT)** for those with low EF and a broad QRS, especially left bundle branch block.
+D: med-four-pillars
 H: HFpEF and general measures
 - **HFpEF**: diuretics for congestion; SGLT2 inhibitors reduce hospitalisation (EMPEROR-Preserved, 2021; DELIVER, 2022); treat hypertension, AF and other conditions.
 - **For all**: cardiac rehabilitation, annual influenza and pneumococcal vaccination, daily weights to spot fluid gain, avoiding drugs that worsen heart failure (NSAIDs; verapamil and diltiazem in HFrEF), and palliative care when appropriate.
@@ -513,11 +535,14 @@ H: Aortic stenosis
 - **Signs**: ejection systolic murmur at the right second intercostal space radiating to the carotids; slow-rising pulse; soft or absent S2 when severe.
 - **Severe**: aortic valve area under 1.0 cm^{2}, mean gradient over 40 mmHg or peak velocity over 4 m/s on echo.
 - **Treatment**: intervention for symptomatic severe AS: surgical valve replacement (SAVR) or **transcatheter aortic valve implantation (TAVI)**, decided by a heart team.
+D: med-as-severity
 H: Other valve lesions
 - **Aortic regurgitation**: early diastolic murmur at the left sternal edge, best heard leaning forward in expiration; collapsing pulse; wide pulse pressure. Causes include aortic root dilatation and endocarditis.
 - **Mitral regurgitation**: pansystolic murmur at the apex radiating to the axilla. Causes: degenerative (prolapse), functional (dilated ventricle), ischaemic, endocarditis.
 - **Mitral stenosis**: mid-diastolic rumbling murmur at the apex, loud S1, opening snap; usually rheumatic. Often causes atrial fibrillation.
 P: Echocardiography is the key investigation for every suspected valve lesion: it confirms the lesion, grades its severity and measures ventricular size and function. NICE NG208 recommends echocardiography for adults with a murmur and symptoms, or a murmur suggestive of significant disease, and regular surveillance for moderate or severe lesions.
+D: bio-gcse-faulty-valves
+D: med-murmurs
 X: An 80-year-old man faints while climbing stairs. He has an ejection systolic murmur radiating to the neck.
 > Exertional syncope and this murmur suggest severe aortic stenosis.
 > Arrange urgent echocardiography and cardiology review; advise him not to drive until assessed.
@@ -571,11 +596,13 @@ H: Clinical features
 - **Vascular phenomena**: splinter haemorrhages, Janeway lesions (painless palm and sole macules), emboli to brain, kidneys, spleen or lungs.
 - **Immunological phenomena**: Osler's nodes (painful finger pulp nodules), Roth spots, glomerulonephritis.
 - Non-specific weight loss, malaise and anaemia in subacute disease.
+D: med-endocarditis-signs
 H: Diagnosis and treatment
 - **Blood cultures**: at least three sets from separate venepunctures, **before antibiotics** if the patient is stable.
 - **Echocardiography**: transthoracic first, transoesophageal if negative but suspicion is high or a prosthetic valve is present.
 - **Modified Duke criteria** (updated as the 2023 Duke–ISCVID criteria): major criteria are typical organisms in blood cultures and imaging evidence of endocardial involvement; minor criteria include predisposition, fever, vascular and immunological phenomena.
 - **Treatment**: prolonged intravenous antibiotics guided by microbiology; surgery for heart failure, uncontrolled infection or high embolic risk; management by an endocarditis team.
+D: med-endocarditis-workup
 X: A 34-year-old who injects drugs has fever, breathlessness and a pansystolic murmur at the left lower sternal edge.
 > A tricuspid regurgitation murmur suggests right-sided endocarditis.
 > Septic pulmonary emboli may explain the breathlessness.
@@ -623,6 +650,7 @@ H: Cardiomyopathies
 - **Hypertrophic cardiomyopathy (HCM)**: unexplained left ventricular hypertrophy, usually autosomal dominant mutations in sarcomere genes. About 1 in 500 people. May cause breathlessness, chest pain, syncope, or sudden cardiac death in young people. Left ventricular outflow tract obstruction causes an ejection systolic murmur that **increases** with Valsalva or standing. First-degree relatives should be offered screening.
 - **Dilated cardiomyopathy (DCM)**: a dilated, poorly contracting left ventricle. Causes include genetic mutations, alcohol, myocarditis, pregnancy (peripartum cardiomyopathy) and chemotherapy. Presents as heart failure or arrhythmia.
 - Others: arrhythmogenic cardiomyopathy and restrictive cardiomyopathy (such as cardiac amyloidosis).
+D: med-cardiomyopathy-types
 H: Acute pericarditis
 - **Pain**: sharp, central, pleuritic, relieved by sitting forward, worse lying flat.
 - **Pericardial rub**: a scratching sound.
@@ -631,6 +659,7 @@ H: Acute pericarditis
 - **Treatment** (ESC 2015 guidance): NSAID or aspirin with colchicine, with gastric protection; exclude high-risk features first.
 H: Cardiac tamponade
 P: Fluid in the pericardium compresses the heart and stops it filling. **Beck's triad**: hypotension, raised JVP and muffled heart sounds. **Pulsus paradoxus** (systolic fall of more than 10 mmHg on inspiration) is typical. It is an emergency: call for senior help immediately; treatment is urgent pericardiocentesis or surgical drainage.
+D: med-pericardial
 X: A 30-year-old man has sharp chest pain for two days after a cold, easing when he leans forward.
 > A rub is heard; ECG shows widespread saddle-shaped ST elevation and PR depression.
 > This suggests acute pericarditis, not STEMI, which typically shows regional, convex ST elevation with reciprocal depression.
@@ -680,6 +709,8 @@ H: Recognition and classification
 - **Causes and associations**: hypertension, ischaemic and valvular heart disease, heart failure, alcohol, thyrotoxicosis, obesity, sleep apnoea, sepsis.
 P: **Unstable** AF (with shock, syncope, myocardial ischaemia or severe heart failure) needs emergency help and electrical cardioversion following the Resuscitation Council UK algorithm.
 H: Stroke and bleeding risk
+D: med-cha2ds2vasc
+D: nurs-af-stroke
 E: CHA2DS2-VASc: Congestive heart failure 1, Hypertension 1, Age 75 or over 2, Diabetes 1, Stroke/TIA/thromboembolism 2, Vascular disease 1, Age 65–74 1, Sex category female 1 :: maximum 9
 P: NICE NG196 (2021): **offer anticoagulation** with a direct oral anticoagulant (DOAC) for a score of **2 or more**, and **consider** it for men with a score of 1, taking bleeding risk into account. Assess bleeding risk with the **ORBIT** score and address modifiable risks such as uncontrolled hypertension and alcohol. Aspirin alone isn't recommended for stroke prevention in AF.
 X: A 78-year-old woman with hypertension has newly found AF.
@@ -691,6 +722,8 @@ H: Rate or rhythm control
 - **Rate control** is first-line for most: a **beta-blocker** or a **rate-limiting calcium-channel blocker** (diltiazem or verapamil, not in heart failure with reduced EF); digoxin for sedentary people or in combination.
 - **Rhythm control** (cardioversion, antiarrhythmic drugs or **catheter ablation**) for AF with a reversible cause, heart failure thought to be caused by AF, new-onset AF, or when rate control fails to control symptoms.
 P: Before elective cardioversion of AF lasting over 48 hours, anticoagulation is needed for at least 3 weeks (or a TOE to exclude thrombus).
+D: med-rate-rhythm
+D: nurs-anticoagulant-types
 K: AF is irregularly irregular with no P waves; stroke risk is scored with CHA2DS2-VASc and anticoagulation offered at 2 or more; most people start with rate control.
 !: Withholding anticoagulation because a person is old or falls occasionally. Older people gain the most absolute benefit; falls alone are rarely a reason to deny anticoagulation once bleeding risk is assessed.
 EV: established | Anticoagulation reduces stroke in AF by about two-thirds; DOACs are at least as effective as warfarin with less intracranial bleeding.
@@ -737,8 +770,10 @@ H: Types
 - **Second-degree, Mobitz II**: constant PR with sudden non-conducted P waves; disease below the AV node, high risk of complete block.
 - **Third-degree (complete) block**: no relationship between P waves and QRS complexes; a slow junctional or ventricular escape rhythm.
 P: Always look for reversible causes before labelling block as permanent: rate-slowing drugs, hyperkalaemia, hypothyroidism, and inferior myocardial infarction (the right coronary artery usually supplies the AV node, so block after inferior MI often recovers).
+D: med-av-block
 H: Acute management
 P: Resuscitation Council UK's bradycardia algorithm asks first about **adverse features**: shock, syncope, myocardial ischaemia and heart failure. If present, treat (initially with atropine, then further drugs or pacing) and seek expert help. Even without adverse features, the **risk of asystole** must be considered: recent asystole, Mobitz II, complete heart block with broad QRS, or a ventricular pause over 3 seconds.
+D: med-adverse-features
 X: An 80-year-old woman has dizzy spells; heart rate is 36/min. The ECG shows regular P waves at 80/min and regular broad QRS complexes at 36/min with no relationship between them.
 > P waves and QRS are dissociated: complete heart block.
 > Broad complexes indicate a ventricular escape rhythm: risk of asystole.
@@ -786,6 +821,7 @@ H: Classification
 - **Narrow-complex irregular**: atrial fibrillation; flutter with variable block.
 - **Broad-complex regular**: ventricular tachycardia (VT) or SVT with bundle branch block; **treat as VT if in doubt**.
 - **Broad-complex irregular**: AF with bundle branch block, pre-excited AF (WPW), polymorphic VT such as torsades de pointes.
+D: med-tachy-grid
 H: Specific rhythms
 - **AVNRT**: the commonest SVT in young people; sudden onset palpitations; regular narrow complexes at 150–250/min.
 - **Atrial flutter**: "sawtooth" flutter waves, best seen in the inferior leads.
@@ -796,6 +832,7 @@ H: Acute management (RCUK 2021)
 - **Adverse features** (shock, syncope, myocardial ischaemia, severe heart failure): **synchronised DC cardioversion** under sedation or anaesthesia, with expert help.
 - **Stable, regular narrow-complex**: **vagal manoeuvres** (the modified Valsalva manoeuvre is more effective than the standard one: REVERT trial, 2015), then **adenosine** with continuous ECG recording.
 - **Stable broad-complex**: seek expert help; treat as VT unless known otherwise.
+D: med-tachy-tree
 X: A 28-year-old woman has sudden palpitations. Pulse 190/min, regular; BP 118/74; no chest pain or breathlessness.
 > ECG: regular narrow-complex tachycardia without visible P waves: likely AVNRT.
 > No adverse features, so attempt the modified Valsalva manoeuvre.
@@ -844,10 +881,12 @@ H: Diagnosis and stages (NICE NG136)
 - **Stage 2**: clinic 160/100 or higher and ABPM or home average 150/95 or higher.
 - **Severe**: clinic systolic 180 or higher, or diastolic 120 or higher.
 P: Refer the same day if severe hypertension comes with retinal haemorrhage or papilloedema (accelerated hypertension), life-threatening symptoms, or suspected phaeochromocytoma.
+D: nurs-bp-thresholds
 H: Assessment
 - **Target organ damage**: urine albumin–creatinine ratio and dipstick for haematuria, renal function, HbA1c, lipids, fundoscopy and a 12-lead ECG (for left ventricular hypertrophy).
 - **Cardiovascular risk**: QRISK3.
 - Consider **secondary causes** in people under 40 or with resistant hypertension, hypokalaemia or other clues (renal disease, primary aldosteronism, renal artery stenosis, phaeochromocytoma, Cushing's syndrome, coarctation).
+D: med-htn-stages
 H: Treatment
 - **Lifestyle** for all: less salt, healthy diet, activity, weight loss, alcohol within guidelines, stopping smoking.
 - **Drugs**: offer for stage 2; for stage 1 if under 80 with target organ damage, cardiovascular or renal disease, diabetes or QRISK3 of 10% or more.
@@ -856,6 +895,7 @@ H: Treatment
 - **Step 3**: ACE inhibitor or ARB + calcium-channel blocker + thiazide-like diuretic.
 - **Step 4** (resistant): check adherence and confirm with ABPM; consider low-dose spironolactone if potassium is 4.5 mmol/L or less, otherwise an alpha- or beta-blocker; seek specialist advice.
 P: **Targets** (clinic): below 140/90 under age 80; below 150/90 aged 80 and over.
+D: med-htn-steps
 X: A 61-year-old white man without diabetes has clinic BP 158/96; ABPM average is 146/90.
 > Clinic 140/90 or more and ABPM 135/85 or more: stage 1 hypertension.
 > Check for target organ damage and calculate QRISK3; his score is 13%.
@@ -902,17 +942,20 @@ H: Peripheral arterial disease
 - **Intermittent claudication**: cramping pain in the calf, thigh or buttock on walking, relieved by rest.
 - **Chronic limb-threatening ischaemia**: rest pain (often at night, eased by hanging the leg down), ulcers or gangrene.
 - **Acute limb ischaemia**: sudden pain, pallor, pulselessness, paraesthesia, paralysis and perishing cold (the "6 Ps"); a surgical emergency.
+D: med-six-ps
 E: ABPI = highest ankle systolic pressure ÷ highest brachial systolic pressure :: below 0.9 indicates PAD
 P: Calcified, incompressible arteries (common in diabetes and CKD) can give falsely high ABPI values above 1.3.
 H: Management (NICE CG147)
 - **Supervised exercise programme** for claudication.
 - **Secondary prevention**: stop smoking, antiplatelet therapy, statin, control of blood pressure and diabetes.
 - **Revascularisation** (angioplasty or bypass) when symptoms persist or the limb is threatened.
+D: med-abpi
 H: Abdominal aortic aneurysm
 - An AAA is an aortic diameter of 3.0 cm or more. Risk factors: age, male sex, smoking, family history, hypertension.
 - **NHS AAA Screening Programme** (England): one ultrasound scan for men in the year they turn 65.
 - **Surveillance**: 3.0–4.4 cm yearly; 4.5–5.4 cm every 3 months; **5.5 cm or more**, or growth over 1 cm a year, or symptoms: refer to a vascular service.
 - **Rupture**: severe abdominal or back pain, collapse and a pulsatile mass; call for emergency help immediately.
+D: med-aaa-surveillance
 X: A 70-year-old smoker gets calf pain after 200 m that eases on standing still.
 > Classic intermittent claudication.
 > Ankle systolic 84 mmHg, brachial 140 mmHg: ABPI = 84 ÷ 140 = 0.6.
@@ -960,16 +1003,19 @@ H: Risk and features
 P: **Virchow's triad**: stasis (immobility, long journeys, surgery), endothelial injury (trauma, surgery) and hypercoagulability (cancer, pregnancy, oestrogen, thrombophilia).
 - **DVT**: unilateral calf or leg swelling, pain, tenderness along the deep veins, warmth.
 - **PE**: sudden breathlessness, pleuritic chest pain, haemoptysis, tachycardia, hypoxia; collapse in massive PE.
+D: med-virchow
 H: Diagnosis (NICE NG158)
 - **Suspected DVT**: two-level DVT Wells score. **Likely** (2 or more): proximal leg vein ultrasound within 4 hours (if not possible, D-dimer and interim anticoagulation). **Unlikely**: D-dimer; if positive, ultrasound.
 - **Suspected PE**: two-level PE Wells score. **Likely** (over 4): CT pulmonary angiogram (CTPA) immediately, or interim anticoagulation if delayed. **Unlikely**: D-dimer; if positive, CTPA.
 - The **PERC rule** can be used where clinical suspicion is low, to avoid testing.
 - D-dimer is sensitive but not specific: it rises with age, infection, pregnancy, cancer and surgery.
+D: med-vte-pathways
 H: Treatment
 - **Anticoagulation**: NICE recommends apixaban or rivaroxaban first-line for most; alternatives include LMWH followed by another DOAC or warfarin.
 - **Duration**: at least 3 months; consider longer for **unprovoked** VTE, balancing recurrence and bleeding risk.
 - **Massive PE** with haemodynamic instability: call for senior help; systemic thrombolysis is considered.
 - Look for underlying causes, such as cancer in unprovoked VTE, by history and examination guided by NICE.
+D: med-vte-treatment
 X: A 52-year-old woman flew from Australia 3 days ago. She has a swollen, tender left calf, 4 cm larger than the right.
 > DVT Wells: entire leg or calf swelling, pitting oedema, tenderness along the deep veins and no more likely alternative diagnosis give a "likely" score.
 > NICE: proximal leg vein ultrasound within 4 hours.

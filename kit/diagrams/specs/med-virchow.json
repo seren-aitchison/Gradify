@@ -39,5 +39,12 @@
    "note": "factor V Leiden; cancer, pregnancy, surgery",
    "dir": 240
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Venous thromboembolism",
+   "unit": "u03"
+  }
  ]
 }

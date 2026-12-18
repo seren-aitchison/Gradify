@@ -1,0 +1,59 @@
+{
+ "id": "med-six-ps",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Peripheral arterial disease and aortic aneurysm",
+ "title": "Acute limb ischaemia: the six Ps",
+ "caption": "Acute limb ischaemia is a surgical emergency.",
+ "alt": "Acute limb ischaemia in the centre with six arms: pain; pallor; pulselessness; paraesthesia; paralysis; perishing cold.",
+ "description": [
+  "Pain.",
+  "Pallor.",
+  "Pulselessness.",
+  "Paraesthesia.",
+  "Paralysis.",
+  "Perishing cold."
+ ],
+ "terms": [
+  "Acute limb ischaemia",
+  "pain",
+  "pallor",
+  "pulselessness",
+  "paraesthesia",
+  "paralysis",
+  "perishing cold"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "Acute limb ischaemia",
+  "note": "emergency"
+ },
+ "arms": [
+  {
+   "label": "Pain",
+   "dir": 0
+  },
+  {
+   "label": "Pallor",
+   "dir": 60
+  },
+  {
+   "label": "Pulselessness",
+   "dir": 120
+  },
+  {
+   "label": "Paraesthesia",
+   "dir": 180
+  },
+  {
+   "label": "Paralysis",
+   "dir": 240
+  },
+  {
+   "label": "Perishing cold",
+   "dir": 300
+  }
+ ]
+}

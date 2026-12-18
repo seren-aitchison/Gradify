@@ -61,5 +61,12 @@
    "x": 128,
    "value": "below threshold"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Hypertension",
+   "unit": "u03"
+  }
  ]
 }

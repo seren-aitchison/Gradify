@@ -1,0 +1,89 @@
+{
+ "id": "med-four-pillars",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Managing chronic heart failure",
+ "title": "Treating HFrEF: four pillars plus symptom relief",
+ "caption": "Diuretics relieve congestion but don't prolong life; the four pillars do.",
+ "alt": "Top row, the four prognostic classes: ACE inhibitor, ARB or sacubitril–valsartan; heart failure beta-blocker (bisoprolol, carvedilol, nebivolol); mineralocorticoid receptor antagonist (spironolactone, eplerenone); SGLT2 inhibitor (dapagliflozin, empagliflozin). Bottom row: loop diuretic for congestion; ICD for selected high arrhythmic risk; CRT for low EF with broad QRS.",
+ "description": [
+  "ACE inhibitor or sacubitril–valsartan.",
+  "Beta-blocker.",
+  "Mineralocorticoid receptor antagonist.",
+  "SGLT2 inhibitor.",
+  "Loop diuretics for symptoms.",
+  "ICD and CRT for selected people."
+ ],
+ "terms": [
+  "sacubitril–valsartan",
+  "Beta-blocker",
+  "Mineralocorticoid receptor antagonist",
+  "SGLT2 inhibitor",
+  "Loop diuretics",
+  "ICD",
+  "CRT"
+ ],
+ "cols": 12,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "ACEi / ARB / ARNI",
+   "col": 0,
+   "row": 0,
+   "cs": 3,
+   "note": "sacubitril–valsartan",
+   "colour": "a1"
+  },
+  {
+   "label": "β-blocker",
+   "col": 3,
+   "row": 0,
+   "cs": 3,
+   "note": "start low, go slow",
+   "colour": "a3"
+  },
+  {
+   "label": "MRA",
+   "col": 6,
+   "row": 0,
+   "cs": 3,
+   "note": "spironolactone, eplerenone",
+   "colour": "a5"
+  },
+  {
+   "label": "SGLT2 inhibitor",
+   "col": 9,
+   "row": 0,
+   "cs": 3,
+   "note": "dapagliflozin, empagliflozin",
+   "colour": "a4"
+  },
+  {
+   "label": "Loop diuretic",
+   "col": 0,
+   "row": 1,
+   "cs": 4,
+   "note": "symptoms only",
+   "colour": "muted"
+  },
+  {
+   "label": "ICD",
+   "col": 4,
+   "row": 1,
+   "cs": 4,
+   "note": "high arrhythmic risk",
+   "colour": "muted"
+  },
+  {
+   "label": "CRT",
+   "col": 8,
+   "row": 1,
+   "cs": 4,
+   "note": "low EF, broad QRS (LBBB)",
+   "colour": "muted"
+  }
+ ]
+}

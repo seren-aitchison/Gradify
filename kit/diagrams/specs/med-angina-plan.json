@@ -1,0 +1,49 @@
+{
+ "id": "med-angina-plan",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Stable angina",
+ "title": "Managing stable angina",
+ "caption": "Every step sits on top of secondary prevention: antiplatelet, statin, blood pressure, smoking and exercise.",
+ "alt": "A chain: CT coronary angiography to diagnose; explain and give GTN for attacks (999 if pain persists); first-line beta-blocker or calcium-channel blocker; combine or add another anti-anginal; revascularisation (PCI or CABG) for uncontrolled symptoms or prognostic anatomy.",
+ "description": [
+  "CTCA first-line.",
+  "GTN for attacks.",
+  "Beta-blocker or calcium-channel blocker.",
+  "Revascularisation: PCI or CABG."
+ ],
+ "terms": [
+  "CT coronary angiography",
+  "GTN",
+  "beta-blocker",
+  "calcium-channel blocker",
+  "Revascularisation",
+  "PCI or CABG",
+  "Secondary prevention"
+ ],
+ "kind": "chain",
+ "end": "throughout: secondary prevention (antiplatelet, statin, BP, smoking, exercise)",
+ "steps": [
+  {
+   "label": "CTCA",
+   "note": "diagnose"
+  },
+  {
+   "label": "GTN",
+   "note": "for attacks"
+  },
+  {
+   "label": "β-blocker or CCB",
+   "note": "first line"
+  },
+  {
+   "label": "Combine, add",
+   "note": "nitrate, ivabradine…"
+  },
+  {
+   "label": "PCI or CABG",
+   "note": "refractory, high-risk anatomy"
+  }
+ ]
+}

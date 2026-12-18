@@ -1,0 +1,49 @@
+{
+ "id": "med-plaque-steps",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Atherosclerosis and cardiovascular risk",
+ "title": "How an atherosclerotic plaque forms and fails",
+ "caption": "Stable plaques narrow arteries slowly; vulnerable plaques rupture and cause most acute coronary syndromes.",
+ "alt": "A chain: endothelial dysfunction; LDL enters the intima and is oxidised; macrophages become foam cells, a fatty streak; smooth muscle forms a fibrous cap over a necrotic core; a thin cap ruptures or erodes and thrombosis follows.",
+ "description": [
+  "Endothelial dysfunction.",
+  "Oxidised LDL; foam cells; fatty streak.",
+  "Fibrous cap over a necrotic core.",
+  "Rupture or erosion triggers thrombosis."
+ ],
+ "terms": [
+  "Endothelial dysfunction",
+  "LDL",
+  "foam cells",
+  "fatty streak",
+  "fibrous cap",
+  "necrotic core",
+  "rupture or erosion"
+ ],
+ "kind": "chain",
+ "end": "stable plaque → angina, claudication · vulnerable plaque → rupture → ACS",
+ "steps": [
+  {
+   "label": "Endothelial damage",
+   "note": "BP, smoking, LDL, diabetes"
+  },
+  {
+   "label": "LDL oxidised",
+   "note": "in the intima"
+  },
+  {
+   "label": "Foam cells",
+   "note": "fatty streak"
+  },
+  {
+   "label": "Fibrous cap",
+   "note": "over necrotic core"
+  },
+  {
+   "label": "Rupture",
+   "note": "thrombosis"
+  }
+ ]
+}

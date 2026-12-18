@@ -1,0 +1,46 @@
+{
+ "id": "med-adverse-features",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Bradyarrhythmias and heart block",
+ "title": "Adverse features in an arrhythmia",
+ "caption": "Any one of these in a brady- or tachyarrhythmia means immediate treatment and expert help.",
+ "alt": "Adverse features in the centre with four arms: shock; syncope; myocardial ischaemia; heart failure.",
+ "description": [
+  "Shock.",
+  "Syncope.",
+  "Myocardial ischaemia.",
+  "Heart failure."
+ ],
+ "terms": [
+  "adverse features",
+  "shock",
+  "syncope",
+  "myocardial ischaemia",
+  "heart failure"
+ ],
+ "count": 5,
+ "centre": {
+  "label": "Adverse features",
+  "note": "treat now"
+ },
+ "arms": [
+  {
+   "label": "Shock",
+   "dir": "top"
+  },
+  {
+   "label": "Syncope",
+   "dir": "right"
+  },
+  {
+   "label": "Myocardial ischaemia",
+   "dir": "bottom"
+  },
+  {
+   "label": "Heart failure",
+   "dir": "left"
+  }
+ ]
+}

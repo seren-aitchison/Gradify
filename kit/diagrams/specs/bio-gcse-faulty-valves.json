@@ -29,5 +29,12 @@
    "id": "leakLetsBack",
    "text": "a leaky valve leaves a gap when closed"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Valvular heart disease",
+   "unit": "u03"
+  }
  ]
 }

@@ -1,0 +1,59 @@
+{
+ "id": "med-cv-risk-factors",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Atherosclerosis and cardiovascular risk",
+ "title": "Cardiovascular risk factors",
+ "caption": "Treatment decisions use absolute 10-year risk (QRISK3), combining all of these.",
+ "alt": "Three columns: non-modifiable (age, male sex, family history of premature CVD, South Asian ethnicity); modifiable (smoking, hypertension, non-HDL cholesterol, diabetes, obesity, inactivity, diet, alcohol); other conditions (CKD, rheumatoid arthritis, severe mental illness, deprivation).",
+ "description": [
+  "Non-modifiable: age, sex, family history, ethnicity.",
+  "Modifiable: smoking, hypertension, cholesterol, diabetes.",
+  "Others: CKD, rheumatoid arthritis, severe mental illness, deprivation.",
+  "QRISK3: 10-year risk."
+ ],
+ "terms": [
+  "Non-modifiable",
+  "Modifiable",
+  "smoking",
+  "hypertension",
+  "chronic kidney disease",
+  "severe mental illness",
+  "QRISK3"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Non-modifiable",
+   "col": 0,
+   "row": 0,
+   "note": "age, male sex, family history, South Asian",
+   "colour": "muted"
+  },
+  {
+   "label": "Modifiable",
+   "col": 1,
+   "row": 0,
+   "note": "smoking, BP, non-HDL, diabetes, weight, activity, diet",
+   "colour": "a1"
+  },
+  {
+   "label": "Other conditions",
+   "col": 2,
+   "row": 0,
+   "note": "CKD, RA, severe mental illness, deprivation",
+   "colour": "a4"
+  },
+  {
+   "label": "Combine into a 10-year risk: QRISK3",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "id": "med-vte-pathways",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Venous thromboembolism",
+ "title": "Suspected DVT or PE: the two-level Wells pathways",
+ "caption": "A negative D-dimer helps rule out VTE only when probability is low; D-dimer rises with age, infection, pregnancy, cancer and surgery.",
+ "alt": "Two columns. DVT: Wells likely (2 or more), proximal leg ultrasound within 4 hours; unlikely, D-dimer, ultrasound if positive. PE: Wells likely (over 4), CTPA immediately, or interim anticoagulation if delayed; unlikely, D-dimer, CTPA if positive.",
+ "description": [
+  "DVT likely (≥ 2): ultrasound within 4 hours.",
+  "DVT unlikely: D-dimer first.",
+  "PE likely (> 4): CTPA.",
+  "PE unlikely: D-dimer, then CTPA if positive."
+ ],
+ "terms": [
+  "Wells score",
+  "ultrasound within 4 hours",
+  "D-dimer",
+  "CT pulmonary angiogram",
+  "Likely",
+  "Unlikely",
+  "PERC rule"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 84,
+ "narrowGrid": true,
+ "narrowRowH": 104,
+ "blocks": [
+  {
+   "label": "Suspected DVT",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Suspected PE",
+   "col": 1,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Wells ≥ 2: ultrasound within 4 h",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Wells > 4: CTPA now (or interim anticoagulation)",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Wells < 2: D-dimer → scan if positive",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Wells ≤ 4: D-dimer → CTPA if positive (PERC if low)",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "med-raas",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Blood pressure regulation",
+ "title": "The renin–angiotensin–aldosterone system",
+ "caption": "ACE inhibitors, ARBs and aldosterone antagonists each block a step in this chain.",
+ "alt": "A chain: low renal perfusion, low sodium at the macula densa or sympathetic stimulation; renin; angiotensinogen to angiotensin I; ACE converts it to angiotensin II; vasoconstriction, aldosterone (sodium and water retention), ADH and thirst.",
+ "description": [
+  "Triggers: low renal perfusion, low macula densa sodium, sympathetic stimulation.",
+  "Renin converts angiotensinogen to angiotensin I.",
+  "ACE makes angiotensin II.",
+  "Angiotensin II: vasoconstriction and aldosterone."
+ ],
+ "terms": [
+  "renin",
+  "angiotensinogen",
+  "angiotensin I",
+  "macula densa",
+  "aldosterone"
+ ],
+ "kind": "chain",
+ "end": "vasoconstriction · aldosterone: Na⁺ and water kept · ADH, thirst",
+ "steps": [
+  {
+   "label": "Trigger",
+   "note": "low perfusion, low Na⁺, sympathetic"
+  },
+  {
+   "label": "Renin",
+   "note": "kidney"
+  },
+  {
+   "label": "Angiotensin I",
+   "note": "from angiotensinogen"
+  },
+  {
+   "label": "ACE",
+   "note": "mainly lung"
+  },
+  {
+   "label": "Angiotensin II"
+  }
+ ]
+}

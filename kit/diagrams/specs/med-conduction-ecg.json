@@ -1,0 +1,52 @@
+{
+ "id": "med-conduction-ecg",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Cardiac electrophysiology and conduction",
+ "title": "From the SA node to the ECG",
+ "caption": "The AV node's delay lets the ventricles fill; that delay is the PR interval.",
+ "alt": "A chain: SA node fires; atria depolarise (P wave); AV node delays (PR interval, 120–200 ms); bundle of His, bundle branches and Purkinje fibres; ventricles depolarise (QRS, under 120 ms); ventricles repolarise (T wave).",
+ "description": [
+  "SA node.",
+  "Atria: P wave.",
+  "AV node delay: PR interval 120–200 ms.",
+  "His–Purkinje to ventricles: QRS under 120 ms.",
+  "Repolarisation: T wave."
+ ],
+ "terms": [
+  "SA node",
+  "P wave",
+  "AV node",
+  "PR interval",
+  "Bundle of His",
+  "Purkinje",
+  "QRS complex",
+  "T wave"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "SA node"
+  },
+  {
+   "label": "Atria",
+   "note": "P wave"
+  },
+  {
+   "label": "AV node",
+   "note": "delay: PR 120–200 ms"
+  },
+  {
+   "label": "His, Purkinje"
+  },
+  {
+   "label": "Ventricles",
+   "note": "QRS < 120 ms"
+  },
+  {
+   "label": "Repolarise",
+   "note": "T wave"
+  }
+ ]
+}

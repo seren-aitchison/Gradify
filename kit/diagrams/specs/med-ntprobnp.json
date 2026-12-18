@@ -1,0 +1,50 @@
+{
+ "id": "med-ntprobnp",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Heart failure: causes and classification",
+ "title": "NT-proBNP: who needs an echo, and how soon",
+ "caption": "NT-proBNP triages suspected heart failure; echocardiography confirms it and measures the ejection fraction.",
+ "alt": "Three boxes along a scale of NT-proBNP: below 400 ng/L, heart failure less likely; 400–2,000 ng/L, specialist assessment and echo within 6 weeks; above 2,000 ng/L, within 2 weeks.",
+ "description": [
+  "Above 2,000 ng/L: within 2 weeks.",
+  "400–2,000 ng/L: within 6 weeks.",
+  "Below 400 ng/L: heart failure less likely."
+ ],
+ "terms": [
+  "NT-proBNP",
+  "2,000 ng/L",
+  "2 weeks",
+  "6 weeks",
+  "400 ng/L",
+  "Echocardiography"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "< 400 ng/L",
+   "col": 0,
+   "row": 0,
+   "note": "heart failure less likely",
+   "colour": "good"
+  },
+  {
+   "label": "400–2,000 ng/L",
+   "col": 1,
+   "row": 0,
+   "note": "specialist and echo within 6 weeks",
+   "colour": "a4"
+  },
+  {
+   "label": "> 2,000 ng/L",
+   "col": 2,
+   "row": 0,
+   "note": "specialist and echo within 2 weeks",
+   "colour": "bad"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "med-abpi",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Peripheral arterial disease and aortic aneurysm",
+ "title": "Reading an ABPI",
+ "caption": "ABPI = highest ankle systolic ÷ highest brachial systolic pressure. Stiff, calcified arteries give falsely high values.",
+ "alt": "Three bands: below 0.9, peripheral arterial disease; 0.9 to 1.3, normal range; above 1.3, incompressible calcified arteries (diabetes, CKD), unreliable.",
+ "description": [
+  "ABPI below 0.9: PAD.",
+  "Above 1.3: calcified, incompressible arteries; falsely high."
+ ],
+ "terms": [
+  "ABPI",
+  "below 0.9",
+  "1.3",
+  "calcified",
+  "incompressible"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "< 0.9",
+   "col": 0,
+   "row": 0,
+   "note": "peripheral arterial disease",
+   "colour": "bad"
+  },
+  {
+   "label": "0.9–1.3",
+   "col": 1,
+   "row": 0,
+   "note": "normal range",
+   "colour": "good"
+  },
+  {
+   "label": "> 1.3",
+   "col": 2,
+   "row": 0,
+   "note": "calcified, incompressible: falsely high",
+   "colour": "a4"
+  }
+ ]
+}

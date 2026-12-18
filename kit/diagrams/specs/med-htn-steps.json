@@ -1,0 +1,45 @@
+{
+ "id": "med-htn-steps",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Hypertension",
+ "title": "Stepwise drug treatment of hypertension",
+ "caption": "Step 1 depends on age, family origin and diabetes. Targets: below 140/90 under 80, below 150/90 at 80 and over.",
+ "alt": "A chain: step 1, ACE inhibitor or ARB (type 2 diabetes, or under 55 and not of Black African or African-Caribbean origin) or calcium-channel blocker (55 or over, or of Black African or African-Caribbean origin); step 2, add the other or a thiazide-like diuretic; step 3, all three; step 4, check adherence, then spironolactone if potassium 4.5 or less, else alpha- or beta-blocker, with specialist advice.",
+ "description": [
+  "Step 1: ACE inhibitor/ARB or CCB by age, ethnicity and diabetes.",
+  "Step 2: add the other or a thiazide-like diuretic.",
+  "Step 3: ACEi/ARB + CCB + thiazide-like diuretic.",
+  "Step 4: spironolactone if K⁺ ≤ 4.5."
+ ],
+ "terms": [
+  "Step 1",
+  "Step 2",
+  "Step 3",
+  "Step 4",
+  "thiazide-like diuretic",
+  "spironolactone",
+  "4.5 mmol/L"
+ ],
+ "kind": "chain",
+ "end": "targets: < 140/90 under 80 · < 150/90 at 80+",
+ "steps": [
+  {
+   "label": "Step 1",
+   "note": "ACEi/ARB (T2DM, < 55) or CCB (≥ 55, Black)"
+  },
+  {
+   "label": "Step 2",
+   "note": "add the other, or thiazide-like"
+  },
+  {
+   "label": "Step 3",
+   "note": "ACEi/ARB + CCB + thiazide-like"
+  },
+  {
+   "label": "Step 4",
+   "note": "adherence; spironolactone if K⁺ ≤ 4.5"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "id": "med-acs-spectrum",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Acute coronary syndromes",
+ "title": "The acute coronary syndromes",
+ "caption": "The ECG and serial high-sensitivity troponin sort the syndrome; STEMI needs immediate reperfusion.",
+ "alt": "A table of three syndromes against troponin and ECG. Unstable angina: troponin not raised; no persistent ST elevation. NSTEMI: troponin rises and falls; no persistent ST elevation. STEMI: troponin rises; persistent ST elevation or new LBBB, usually complete occlusion.",
+ "description": [
+  "Unstable angina: no troponin rise.",
+  "NSTEMI: troponin rise, no persistent ST elevation.",
+  "STEMI: persistent ST elevation."
+ ],
+ "terms": [
+  "Unstable angina",
+  "NSTEMI",
+  "STEMI",
+  "troponin",
+  "ST elevation"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "narrowGrid": true,
+ "narrowRowH": 84,
+ "blocks": [
+  {
+   "label": "Unstable angina",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "NSTEMI",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "STEMI",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Troponin normal",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Troponin rises, falls",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Troponin rises",
+   "col": 2,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "No persistent ST ↑",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "No persistent ST ↑",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Persistent ST ↑ or new LBBB",
+   "col": 2,
+   "row": 2,
+   "colour": "bad"
+  }
+ ]
+}

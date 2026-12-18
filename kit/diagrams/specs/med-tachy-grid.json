@@ -1,0 +1,86 @@
+{
+ "id": "med-tachy-grid",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Tachyarrhythmias",
+ "title": "Classifying a tachycardia",
+ "caption": "Width and regularity sort every tachycardia. A broad regular tachycardia is VT until proven otherwise.",
+ "alt": "A two-by-two grid. Narrow regular: sinus tachycardia, AVNRT, AVRT, flutter with 2:1 block. Narrow irregular: AF, flutter with variable block. Broad regular: VT, or SVT with bundle branch block (treat as VT). Broad irregular: AF with BBB, pre-excited AF, torsades.",
+ "description": [
+  "Narrow regular: AVNRT, AVRT, flutter.",
+  "Narrow irregular: AF.",
+  "Broad regular: VT until proven otherwise.",
+  "Broad irregular: AF with BBB, pre-excited AF, torsades."
+ ],
+ "terms": [
+  "Narrow-complex regular",
+  "Narrow-complex irregular",
+  "Broad-complex regular",
+  "Broad-complex irregular",
+  "treat as VT if in doubt",
+  "AVNRT"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 90,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Regular",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Irregular",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Narrow",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "Sinus, AVNRT, AVRT, flutter 2:1",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "AF; flutter, variable block",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Broad",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "VT (or SVT + BBB): treat as VT",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "AF + BBB, pre-excited AF, torsades",
+   "col": 2,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

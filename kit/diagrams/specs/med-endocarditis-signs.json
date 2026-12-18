@@ -1,0 +1,54 @@
+{
+ "id": "med-endocarditis-signs",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Infective endocarditis",
+ "title": "Signs of infective endocarditis",
+ "caption": "Fever with a new murmur is endocarditis until proven otherwise.",
+ "alt": "Top: fever with a new or changed murmur. Two columns beneath. Vascular phenomena: splinter haemorrhages, Janeway lesions (painless), emboli to brain, kidney, spleen or lung. Immunological phenomena: Osler's nodes (painful), Roth spots, glomerulonephritis.",
+ "description": [
+  "Fever with a new or changed murmur.",
+  "Vascular: splinters, Janeway lesions, emboli.",
+  "Immunological: Osler's nodes, Roth spots, glomerulonephritis."
+ ],
+ "terms": [
+  "Fever",
+  "new or changed murmur",
+  "Vascular phenomena",
+  "Janeway lesions",
+  "Immunological phenomena",
+  "Osler's nodes",
+  "Roth spots",
+  "glomerulonephritis"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "narrowGrid": true,
+ "narrowRowH": 130,
+ "blocks": [
+  {
+   "label": "Fever + new or changed murmur",
+   "col": 0,
+   "row": 0,
+   "cs": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "Vascular",
+   "col": 0,
+   "row": 1,
+   "note": "splinters; Janeway lesions (painless); emboli: brain, kidney, spleen",
+   "colour": "a1"
+  },
+  {
+   "label": "Immunological",
+   "col": 1,
+   "row": 1,
+   "note": "Osler's nodes (painful); Roth spots; glomerulonephritis",
+   "colour": "a5"
+  }
+ ]
+}

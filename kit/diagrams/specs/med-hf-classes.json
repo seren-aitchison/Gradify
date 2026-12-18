@@ -1,0 +1,87 @@
+{
+ "id": "med-hf-classes",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Heart failure: causes and classification",
+ "title": "Classifying heart failure",
+ "caption": "Ejection fraction defines the type; NYHA class describes how limited the person is.",
+ "alt": "Top row by ejection fraction: HFrEF 40% or less; HFmrEF 41–49%; HFpEF 50% or more with raised filling pressures or structural disease. Bottom row, NYHA class: I no limitation; II slight; III marked; IV symptoms at rest.",
+ "description": [
+  "HFrEF: EF ≤ 40%.",
+  "HFmrEF: 41–49%.",
+  "HFpEF: ≥ 50%.",
+  "NYHA I–IV."
+ ],
+ "terms": [
+  "HFrEF",
+  "HFmrEF",
+  "HFpEF",
+  "40% or less",
+  "41–49%",
+  "50% or more",
+  "NYHA"
+ ],
+ "cols": 12,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "HFrEF",
+   "col": 0,
+   "row": 0,
+   "cs": 4,
+   "note": "EF ≤ 40%",
+   "colour": "bad"
+  },
+  {
+   "label": "HFmrEF",
+   "col": 4,
+   "row": 0,
+   "cs": 4,
+   "note": "EF 41–49%",
+   "colour": "a4"
+  },
+  {
+   "label": "HFpEF",
+   "col": 8,
+   "row": 0,
+   "cs": 4,
+   "note": "EF ≥ 50% + raised filling pressure",
+   "colour": "a1"
+  },
+  {
+   "label": "NYHA I",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "note": "no limit",
+   "colour": "good"
+  },
+  {
+   "label": "NYHA II",
+   "col": 3,
+   "row": 1,
+   "cs": 3,
+   "note": "slight",
+   "colour": "a3"
+  },
+  {
+   "label": "NYHA III",
+   "col": 6,
+   "row": 1,
+   "cs": 3,
+   "note": "marked",
+   "colour": "a4"
+  },
+  {
+   "label": "NYHA IV",
+   "col": 9,
+   "row": 1,
+   "cs": 3,
+   "note": "at rest",
+   "colour": "bad"
+  }
+ ]
+}

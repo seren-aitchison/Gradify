@@ -58,5 +58,12 @@
    "label": "Necrosis",
    "note": "starts in minutes, spreads over hours"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Acute coronary syndromes",
+   "unit": "u03"
+  }
  ]
 }

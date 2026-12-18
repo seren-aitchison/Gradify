@@ -1,0 +1,47 @@
+{
+ "id": "med-endocarditis-workup",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Infective endocarditis",
+ "title": "Investigating suspected endocarditis",
+ "caption": "Three sets of blood cultures before antibiotics, if the patient is stable.",
+ "alt": "A chain: at least three sets of blood cultures from separate venepunctures before antibiotics; transthoracic echo, then transoesophageal if negative but suspicion high or a prosthetic valve; apply the Duke criteria; prolonged IV antibiotics, surgery for heart failure, uncontrolled infection or embolic risk.",
+ "description": [
+  "Three sets of blood cultures before antibiotics.",
+  "Transthoracic then transoesophageal echo.",
+  "Duke criteria.",
+  "Prolonged IV antibiotics; surgery when indicated."
+ ],
+ "terms": [
+  "Blood cultures",
+  "three sets",
+  "before antibiotics",
+  "transthoracic",
+  "transoesophageal",
+  "Duke criteria",
+  "intravenous antibiotics"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "3 blood culture sets",
+   "note": "before antibiotics"
+  },
+  {
+   "label": "TTE",
+   "note": "then TOE if needed"
+  },
+  {
+   "label": "Duke criteria"
+  },
+  {
+   "label": "IV antibiotics",
+   "note": "prolonged"
+  },
+  {
+   "label": "Surgery?",
+   "note": "HF, uncontrolled, emboli"
+  }
+ ]
+}

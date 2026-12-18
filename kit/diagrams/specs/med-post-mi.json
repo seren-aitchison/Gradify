@@ -1,0 +1,62 @@
+{
+ "id": "med-post-mi",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Secondary prevention after myocardial infarction",
+ "title": "Secondary prevention after MI",
+ "caption": "Smoking cessation gives the largest single benefit. Check potassium and renal function with ACE inhibitors and aldosterone antagonists.",
+ "alt": "Secondary prevention in the centre with six arms: dual antiplatelet therapy (up to 12 months, then aspirin); ACE inhibitor or ARB; beta-blocker; high-intensity statin; aldosterone antagonist if HFrEF; cardiac rehabilitation and stopping smoking.",
+ "description": [
+  "Dual antiplatelet therapy.",
+  "ACE inhibitor.",
+  "Beta-blocker.",
+  "High-intensity statin.",
+  "Aldosterone antagonist in HFrEF.",
+  "Cardiac rehabilitation; stop smoking."
+ ],
+ "terms": [
+  "Dual antiplatelet therapy",
+  "ACE inhibitor",
+  "Beta-blocker",
+  "High-intensity statin",
+  "Aldosterone antagonist",
+  "Cardiac rehabilitation",
+  "Stop smoking"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "After MI"
+ },
+ "arms": [
+  {
+   "label": "DAPT",
+   "note": "≤ 12 months, then aspirin",
+   "dir": 0
+  },
+  {
+   "label": "ACE inhibitor",
+   "note": "or ARB",
+   "dir": 60
+  },
+  {
+   "label": "β-blocker",
+   "dir": 120
+  },
+  {
+   "label": "Statin",
+   "note": "high intensity",
+   "dir": 180
+  },
+  {
+   "label": "Aldosterone antagonist",
+   "note": "if HFrEF",
+   "dir": 240
+  },
+  {
+   "label": "Rehab, stop smoking",
+   "dir": 300
+  }
+ ]
+}

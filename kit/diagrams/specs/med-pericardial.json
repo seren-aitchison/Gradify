@@ -1,0 +1,68 @@
+{
+ "id": "med-pericardial",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Cardiomyopathies and pericardial disease",
+ "title": "Pericarditis and tamponade",
+ "caption": "Tamponade is an emergency: the heart can't fill.",
+ "alt": "Two columns. Acute pericarditis: sharp pleuritic pain relieved by sitting forward; pericardial rub; widespread saddle-shaped ST elevation with PR depression; NSAID or aspirin with colchicine. Cardiac tamponade: Beck's triad of hypotension, raised JVP and muffled heart sounds, with pulsus paradoxus.",
+ "description": [
+  "Pericarditis: pain eased sitting forward, rub, saddle ST elevation, PR depression.",
+  "Tamponade: Beck's triad, pulsus paradoxus."
+ ],
+ "terms": [
+  "Acute pericarditis",
+  "sitting forward",
+  "Pericardial rub",
+  "saddle-shaped",
+  "PR depression",
+  "colchicine",
+  "Beck's triad",
+  "Pulsus paradoxus"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 80,
+ "narrowGrid": true,
+ "narrowRowH": 100,
+ "blocks": [
+  {
+   "label": "Acute pericarditis",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Cardiac tamponade",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Pleuritic, eased sitting forward; rub",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Beck's triad: low BP, high JVP, muffled sounds",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Saddle ST ↑, PR ↓; NSAID + colchicine",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Pulsus paradoxus > 10 mmHg",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  }
+ ]
+}

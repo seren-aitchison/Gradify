@@ -1,0 +1,59 @@
+{
+ "id": "med-av-block",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Bradyarrhythmias and heart block",
+ "title": "Degrees of AV block",
+ "caption": "Classify by the PR pattern. Mobitz II and complete block risk asystole and usually need pacing.",
+ "alt": "Four boxes from benign to dangerous: first-degree, PR over 200 ms, every P conducted; Mobitz I (Wenckebach), PR lengthens until a P is dropped, usually AV nodal; Mobitz II, constant PR with sudden dropped P waves, below the AV node; third-degree, no relation between P and QRS, slow escape rhythm.",
+ "description": [
+  "First-degree: PR > 200 ms.",
+  "Mobitz I: progressive PR lengthening.",
+  "Mobitz II: constant PR, sudden dropped beats.",
+  "Third-degree: complete dissociation."
+ ],
+ "terms": [
+  "First-degree AV block",
+  "Mobitz I",
+  "Wenckebach",
+  "Mobitz II",
+  "Third-degree",
+  "escape rhythm",
+  "200 ms"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "1st degree",
+   "col": 0,
+   "row": 0,
+   "note": "PR > 200 ms; all conducted",
+   "colour": "good"
+  },
+  {
+   "label": "Mobitz I",
+   "col": 1,
+   "row": 0,
+   "note": "PR lengthens, then a drop (Wenckebach)",
+   "colour": "a3"
+  },
+  {
+   "label": "Mobitz II",
+   "col": 2,
+   "row": 0,
+   "note": "fixed PR, sudden drops: high risk",
+   "colour": "a4"
+  },
+  {
+   "label": "3rd degree",
+   "col": 3,
+   "row": 0,
+   "note": "P and QRS unrelated; escape rhythm",
+   "colour": "bad"
+  }
+ ]
+}

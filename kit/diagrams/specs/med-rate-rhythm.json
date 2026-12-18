@@ -1,0 +1,53 @@
+{
+ "id": "med-rate-rhythm",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Atrial fibrillation",
+ "title": "Rate or rhythm control in AF",
+ "caption": "Most people start with rate control. Before elective cardioversion of AF over 48 hours, anticoagulate for 3 weeks or do a TOE.",
+ "alt": "Two columns. Rate control, first-line for most: beta-blocker or rate-limiting calcium-channel blocker (not in HFrEF); digoxin for sedentary people. Rhythm control (cardioversion, antiarrhythmics, ablation): reversible cause, heart failure caused by AF, new onset, or rate control failing.",
+ "description": [
+  "Rate control first-line: beta-blocker or diltiazem/verapamil.",
+  "Rhythm control: cardioversion, antiarrhythmic drugs, catheter ablation.",
+  "Unstable AF: electrical cardioversion."
+ ],
+ "terms": [
+  "Rate control",
+  "beta-blocker",
+  "rate-limiting calcium-channel blocker",
+  "digoxin",
+  "Rhythm control",
+  "catheter ablation",
+  "48 hours"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "narrowGrid": true,
+ "narrowRowH": 130,
+ "blocks": [
+  {
+   "label": "Rate control (most)",
+   "col": 0,
+   "row": 0,
+   "note": "β-blocker or diltiazem/verapamil (not HFrEF); digoxin if sedentary",
+   "colour": "a1"
+  },
+  {
+   "label": "Rhythm control",
+   "col": 1,
+   "row": 0,
+   "note": "reversible cause, AF-driven HF, new onset, rate control failing",
+   "colour": "a5"
+  },
+  {
+   "label": "Unstable (shock, syncope, ischaemia, HF): emergency electrical cardioversion",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "bad"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "id": "med-as-severity",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Valvular heart disease",
+ "title": "Aortic stenosis: severe, and what then",
+ "caption": "Symptomatic severe aortic stenosis is an indication for intervention, decided by a heart team.",
+ "alt": "Top: the triad of symptoms, exertional breathlessness, angina, syncope. Middle: echo criteria for severe disease, valve area under 1.0 cm², mean gradient over 40 mmHg, peak velocity over 4 m/s. Bottom: surgical valve replacement or TAVI.",
+ "description": [
+  "Symptoms: breathlessness, angina, syncope.",
+  "Severe: area < 1.0 cm², mean gradient > 40 mmHg, velocity > 4 m/s.",
+  "SAVR or TAVI."
+ ],
+ "terms": [
+  "exertional breathlessness, angina, syncope",
+  "1.0 cm",
+  "40 mmHg",
+  "4 m/s",
+  "SAVR",
+  "TAVI"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 76,
+ "blocks": [
+  {
+   "label": "Symptoms: exertional breathlessness · angina · syncope",
+   "col": 0,
+   "row": 0,
+   "cs": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Area < 1.0 cm²",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Mean gradient > 40 mmHg",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Peak velocity > 4 m/s",
+   "col": 2,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Symptomatic and severe → SAVR or TAVI (heart team)",
+   "col": 0,
+   "row": 2,
+   "cs": 3,
+   "colour": "a1"
+  }
+ ]
+}

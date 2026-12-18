@@ -151369,7 +151369,13 @@
   ],
   "course": "medicine",
   "lesson": "Thrombosis, embolism and infarction",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Venous thromboembolism",
+    "unit": "u03"
+   }
+  ],
   "renderer": "radial",
   "status": "validated",
   "review": null,
@@ -151382,6 +151388,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Venous thromboembolism",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -152501,7 +152512,13 @@
   ],
   "course": "medicine",
   "lesson": "The cardiovascular examination",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Valvular heart disease",
+    "unit": "u03"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -152514,6 +152531,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Valvular heart disease",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -153121,6 +153143,1763 @@
     "name": "the lesson exists",
     "ok": true,
     "detail": "kit/courses/medicine/notes/u02.js: Interpreting a full blood count and electrolytes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-aaa-surveillance": {
+  "title": "AAA surveillance by size",
+  "caption": "Men are offered one ultrasound scan in the year they turn 65. Rupture presents with pain, collapse and a pulsatile mass.",
+  "alt": "Four boxes along a size scale: under 3.0 cm, normal; 3.0–4.4 cm, yearly scan; 4.5–5.4 cm, every 3 months; 5.5 cm or more, or growth over 1 cm a year, or symptoms, refer to vascular surgery.",
+  "description": [
+   "Under 3.0 cm: not an aneurysm.",
+   "3.0–4.4 cm: yearly.",
+   "4.5–5.4 cm: every 3 months.",
+   "5.5 cm or more: refer."
+  ],
+  "course": "medicine",
+  "lesson": "Peripheral arterial disease and aortic aneurysm",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Peripheral arterial disease and aortic aneurysm"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-abpi": {
+  "title": "Reading an ABPI",
+  "caption": "ABPI = highest ankle systolic ÷ highest brachial systolic pressure. Stiff, calcified arteries give falsely high values.",
+  "alt": "Three bands: below 0.9, peripheral arterial disease; 0.9 to 1.3, normal range; above 1.3, incompressible calcified arteries (diabetes, CKD), unreliable.",
+  "description": [
+   "ABPI below 0.9: PAD.",
+   "Above 1.3: calcified, incompressible arteries; falsely high."
+  ],
+  "course": "medicine",
+  "lesson": "Peripheral arterial disease and aortic aneurysm",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Peripheral arterial disease and aortic aneurysm"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-acs-management": {
+  "title": "Managing an acute coronary syndrome",
+  "caption": "Oxygen only if hypoxic. In STEMI, time to reperfusion is muscle.",
+  "alt": "Top: for all, call for help, ECG within 10 minutes, antiplatelets, pain relief, oxygen only if hypoxic. Then two columns. STEMI: urgent reperfusion, primary PCI if within 12 hours of onset and deliverable within 120 minutes of when fibrinolysis could be given. NSTEMI or unstable angina: risk stratify with GRACE; angiography within 72 hours for intermediate or higher risk.",
+  "description": [
+   "All: ECG, antiplatelets, pain relief, oxygen only if hypoxic.",
+   "STEMI: primary PCI within the time window.",
+   "NSTEMI: GRACE risk score; angiography within 72 hours if intermediate or higher risk."
+  ],
+  "course": "medicine",
+  "lesson": "Acute coronary syndromes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Acute coronary syndromes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-acs-spectrum": {
+  "title": "The acute coronary syndromes",
+  "caption": "The ECG and serial high-sensitivity troponin sort the syndrome; STEMI needs immediate reperfusion.",
+  "alt": "A table of three syndromes against troponin and ECG. Unstable angina: troponin not raised; no persistent ST elevation. NSTEMI: troponin rises and falls; no persistent ST elevation. STEMI: troponin rises; persistent ST elevation or new LBBB, usually complete occlusion.",
+  "description": [
+   "Unstable angina: no troponin rise.",
+   "NSTEMI: troponin rise, no persistent ST elevation.",
+   "STEMI: persistent ST elevation."
+  ],
+  "course": "medicine",
+  "lesson": "Acute coronary syndromes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Acute coronary syndromes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-adverse-features": {
+  "title": "Adverse features in an arrhythmia",
+  "caption": "Any one of these in a brady- or tachyarrhythmia means immediate treatment and expert help.",
+  "alt": "Adverse features in the centre with four arms: shock; syncope; myocardial ischaemia; heart failure.",
+  "description": [
+   "Shock.",
+   "Syncope.",
+   "Myocardial ischaemia.",
+   "Heart failure."
+  ],
+  "course": "medicine",
+  "lesson": "Bradyarrhythmias and heart block",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Bradyarrhythmias and heart block"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Shock, Syncope, Myocardial ischaemia, Heart failure"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-angina-classes": {
+  "title": "Typical, atypical or non-anginal?",
+  "caption": "Count the features: all three is typical angina, two is atypical, one or none is non-anginal.",
+  "alt": "Top row: three features. Constricting discomfort in the chest, neck, shoulders, jaw or arms; brought on by exertion; relieved by rest or GTN within about 5 minutes. Bottom row: three features, typical angina; two, atypical angina; one or none, non-anginal chest pain.",
+  "description": [
+   "Constricting discomfort.",
+   "Brought on by exertion.",
+   "Relieved by rest or GTN within 5 minutes.",
+   "Three: typical; two: atypical; one or none: non-anginal."
+  ],
+  "course": "medicine",
+  "lesson": "Stable angina",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Stable angina"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-angina-plan": {
+  "title": "Managing stable angina",
+  "caption": "Every step sits on top of secondary prevention: antiplatelet, statin, blood pressure, smoking and exercise.",
+  "alt": "A chain: CT coronary angiography to diagnose; explain and give GTN for attacks (999 if pain persists); first-line beta-blocker or calcium-channel blocker; combine or add another anti-anginal; revascularisation (PCI or CABG) for uncontrolled symptoms or prognostic anatomy.",
+  "description": [
+   "CTCA first-line.",
+   "GTN for attacks.",
+   "Beta-blocker or calcium-channel blocker.",
+   "Revascularisation: PCI or CABG."
+  ],
+  "course": "medicine",
+  "lesson": "Stable angina",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Stable angina"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-as-severity": {
+  "title": "Aortic stenosis: severe, and what then",
+  "caption": "Symptomatic severe aortic stenosis is an indication for intervention, decided by a heart team.",
+  "alt": "Top: the triad of symptoms, exertional breathlessness, angina, syncope. Middle: echo criteria for severe disease, valve area under 1.0 cm², mean gradient over 40 mmHg, peak velocity over 4 m/s. Bottom: surgical valve replacement or TAVI.",
+  "description": [
+   "Symptoms: breathlessness, angina, syncope.",
+   "Severe: area < 1.0 cm², mean gradient > 40 mmHg, velocity > 4 m/s.",
+   "SAVR or TAVI."
+  ],
+  "course": "medicine",
+  "lesson": "Valvular heart disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Valvular heart disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-av-block": {
+  "title": "Degrees of AV block",
+  "caption": "Classify by the PR pattern. Mobitz II and complete block risk asystole and usually need pacing.",
+  "alt": "Four boxes from benign to dangerous: first-degree, PR over 200 ms, every P conducted; Mobitz I (Wenckebach), PR lengthens until a P is dropped, usually AV nodal; Mobitz II, constant PR with sudden dropped P waves, below the AV node; third-degree, no relation between P and QRS, slow escape rhythm.",
+  "description": [
+   "First-degree: PR > 200 ms.",
+   "Mobitz I: progressive PR lengthening.",
+   "Mobitz II: constant PR, sudden dropped beats.",
+   "Third-degree: complete dissociation."
+  ],
+  "course": "medicine",
+  "lesson": "Bradyarrhythmias and heart block",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Bradyarrhythmias and heart block"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-baroreflex": {
+  "title": "The baroreflex: seconds-to-seconds control",
+  "caption": "The baroreflex corrects changes in seconds; the kidney sets the long-term level.",
+  "alt": "A chain: blood pressure falls; carotid sinus (glossopharyngeal) and aortic arch (vagus) baroreceptors fire less; the medulla raises sympathetic and lowers vagal output; heart rate, contractility and vascular tone rise; pressure is restored.",
+  "description": [
+   "Baroreceptors in the carotid sinus and aortic arch.",
+   "The medulla increases sympathetic and decreases vagal output.",
+   "Heart rate and vascular tone rise."
+  ],
+  "course": "medicine",
+  "lesson": "Blood pressure regulation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Blood pressure regulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cardiac-cycle-phases": {
+  "title": "The four phases of the cardiac cycle",
+  "caption": "S1 is the AV valves closing at the start of systole; S2 is the semilunar valves closing at its end.",
+  "alt": "A cycle of four phases: ventricular filling (AV valves open, mostly passive, atrial contraction at the end); isovolumetric contraction (mitral and tricuspid close, S1); ejection (semilunar valves open); isovolumetric relaxation (aortic and pulmonary valves close, S2), back to filling.",
+  "description": [
+   "Ventricular filling.",
+   "Isovolumetric contraction: S1.",
+   "Ejection.",
+   "Isovolumetric relaxation: S2."
+  ],
+  "course": "medicine",
+  "lesson": "The cardiac cycle and cardiac output",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: The cardiac cycle and cardiac output"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Isovolumetric relaxation → Filling"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cardiomyopathy-types": {
+  "title": "HCM and DCM",
+  "caption": "HCM is genetic and carries a risk of sudden death; DCM usually presents as heart failure.",
+  "alt": "Two columns. Hypertrophic cardiomyopathy: unexplained LV hypertrophy, autosomal dominant sarcomere genes, about 1 in 500, breathlessness, chest pain, syncope, sudden death. Dilated cardiomyopathy: dilated, poorly contracting LV; genetic, alcohol, myocarditis, peripartum, chemotherapy; heart failure.",
+  "description": [
+   "HCM: autosomal dominant LV hypertrophy, about 1 in 500.",
+   "DCM: dilated, poorly contracting ventricle; presents as heart failure."
+  ],
+  "course": "medicine",
+  "lesson": "Cardiomyopathies and pericardial disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Cardiomyopathies and pericardial disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cha2ds2vasc": {
+  "title": "CHA₂DS₂-VASc",
+  "caption": "Offer a DOAC at a score of 2 or more; consider one for men scoring 1, weighing bleeding risk.",
+  "alt": "Eight boxes with points: congestive heart failure 1; hypertension 1; age 75 or over 2; diabetes 1; stroke, TIA or thromboembolism 2; vascular disease 1; age 65–74 1; female sex 1. Beneath: score 2 or more, offer anticoagulation.",
+  "description": [
+   "C: heart failure 1.",
+   "H: hypertension 1.",
+   "A₂: age ≥ 75, 2.",
+   "D: diabetes 1.",
+   "S₂: stroke or TIA 2.",
+   "V: vascular disease 1.",
+   "A: age 65–74, 1.",
+   "Sc: female 1.",
+   "2 or more: offer anticoagulation."
+  ],
+  "course": "medicine",
+  "lesson": "Atrial fibrillation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Atrial fibrillation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-conduction-ecg": {
+  "title": "From the SA node to the ECG",
+  "caption": "The AV node's delay lets the ventricles fill; that delay is the PR interval.",
+  "alt": "A chain: SA node fires; atria depolarise (P wave); AV node delays (PR interval, 120–200 ms); bundle of His, bundle branches and Purkinje fibres; ventricles depolarise (QRS, under 120 ms); ventricles repolarise (T wave).",
+  "description": [
+   "SA node.",
+   "Atria: P wave.",
+   "AV node delay: PR interval 120–200 ms.",
+   "His–Purkinje to ventricles: QRS under 120 ms.",
+   "Repolarisation: T wave."
+  ],
+  "course": "medicine",
+  "lesson": "Cardiac electrophysiology and conduction",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Cardiac electrophysiology and conduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cv-risk-factors": {
+  "title": "Cardiovascular risk factors",
+  "caption": "Treatment decisions use absolute 10-year risk (QRISK3), combining all of these.",
+  "alt": "Three columns: non-modifiable (age, male sex, family history of premature CVD, South Asian ethnicity); modifiable (smoking, hypertension, non-HDL cholesterol, diabetes, obesity, inactivity, diet, alcohol); other conditions (CKD, rheumatoid arthritis, severe mental illness, deprivation).",
+  "description": [
+   "Non-modifiable: age, sex, family history, ethnicity.",
+   "Modifiable: smoking, hypertension, cholesterol, diabetes.",
+   "Others: CKD, rheumatoid arthritis, severe mental illness, deprivation.",
+   "QRISK3: 10-year risk."
+  ],
+  "course": "medicine",
+  "lesson": "Atherosclerosis and cardiovascular risk",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Atherosclerosis and cardiovascular risk"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-endocarditis-signs": {
+  "title": "Signs of infective endocarditis",
+  "caption": "Fever with a new murmur is endocarditis until proven otherwise.",
+  "alt": "Top: fever with a new or changed murmur. Two columns beneath. Vascular phenomena: splinter haemorrhages, Janeway lesions (painless), emboli to brain, kidney, spleen or lung. Immunological phenomena: Osler's nodes (painful), Roth spots, glomerulonephritis.",
+  "description": [
+   "Fever with a new or changed murmur.",
+   "Vascular: splinters, Janeway lesions, emboli.",
+   "Immunological: Osler's nodes, Roth spots, glomerulonephritis."
+  ],
+  "course": "medicine",
+  "lesson": "Infective endocarditis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Infective endocarditis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-endocarditis-workup": {
+  "title": "Investigating suspected endocarditis",
+  "caption": "Three sets of blood cultures before antibiotics, if the patient is stable.",
+  "alt": "A chain: at least three sets of blood cultures from separate venepunctures before antibiotics; transthoracic echo, then transoesophageal if negative but suspicion high or a prosthetic valve; apply the Duke criteria; prolonged IV antibiotics, surgery for heart failure, uncontrolled infection or embolic risk.",
+  "description": [
+   "Three sets of blood cultures before antibiotics.",
+   "Transthoracic then transoesophageal echo.",
+   "Duke criteria.",
+   "Prolonged IV antibiotics; surgery when indicated."
+  ],
+  "course": "medicine",
+  "lesson": "Infective endocarditis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Infective endocarditis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-four-pillars": {
+  "title": "Treating HFrEF: four pillars plus symptom relief",
+  "caption": "Diuretics relieve congestion but don't prolong life; the four pillars do.",
+  "alt": "Top row, the four prognostic classes: ACE inhibitor, ARB or sacubitril–valsartan; heart failure beta-blocker (bisoprolol, carvedilol, nebivolol); mineralocorticoid receptor antagonist (spironolactone, eplerenone); SGLT2 inhibitor (dapagliflozin, empagliflozin). Bottom row: loop diuretic for congestion; ICD for selected high arrhythmic risk; CRT for low EF with broad QRS.",
+  "description": [
+   "ACE inhibitor or sacubitril–valsartan.",
+   "Beta-blocker.",
+   "Mineralocorticoid receptor antagonist.",
+   "SGLT2 inhibitor.",
+   "Loop diuretics for symptoms.",
+   "ICD and CRT for selected people."
+  ],
+  "course": "medicine",
+  "lesson": "Managing chronic heart failure",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Managing chronic heart failure"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "24 of 24 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-hf-classes": {
+  "title": "Classifying heart failure",
+  "caption": "Ejection fraction defines the type; NYHA class describes how limited the person is.",
+  "alt": "Top row by ejection fraction: HFrEF 40% or less; HFmrEF 41–49%; HFpEF 50% or more with raised filling pressures or structural disease. Bottom row, NYHA class: I no limitation; II slight; III marked; IV symptoms at rest.",
+  "description": [
+   "HFrEF: EF ≤ 40%.",
+   "HFmrEF: 41–49%.",
+   "HFpEF: ≥ 50%.",
+   "NYHA I–IV."
+  ],
+  "course": "medicine",
+  "lesson": "Heart failure: causes and classification",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Heart failure: causes and classification"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "24 of 24 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-htn-stages": {
+  "title": "Diagnosing hypertension (NICE NG136)",
+  "caption": "Clinic readings between 140/90 and 180/120 are confirmed with ambulatory or home monitoring.",
+  "alt": "A table: stage 1, clinic 140/90 or higher and ABPM or home 135/85 or higher; stage 2, clinic 160/100 and ABPM or home 150/95; severe, clinic systolic 180 or diastolic 120 or higher. Same-day referral if severe with retinal haemorrhage or papilloedema, life-threatening symptoms or suspected phaeochromocytoma.",
+  "description": [
+   "Stage 1: clinic ≥ 140/90 and ABPM ≥ 135/85.",
+   "Stage 2: clinic ≥ 160/100 and ABPM ≥ 150/95.",
+   "Severe: clinic ≥ 180 systolic or ≥ 120 diastolic."
+  ],
+  "course": "medicine",
+  "lesson": "Hypertension",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Hypertension"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-htn-steps": {
+  "title": "Stepwise drug treatment of hypertension",
+  "caption": "Step 1 depends on age, family origin and diabetes. Targets: below 140/90 under 80, below 150/90 at 80 and over.",
+  "alt": "A chain: step 1, ACE inhibitor or ARB (type 2 diabetes, or under 55 and not of Black African or African-Caribbean origin) or calcium-channel blocker (55 or over, or of Black African or African-Caribbean origin); step 2, add the other or a thiazide-like diuretic; step 3, all three; step 4, check adherence, then spironolactone if potassium 4.5 or less, else alpha- or beta-blocker, with specialist advice.",
+  "description": [
+   "Step 1: ACE inhibitor/ARB or CCB by age, ethnicity and diabetes.",
+   "Step 2: add the other or a thiazide-like diuretic.",
+   "Step 3: ACEi/ARB + CCB + thiazide-like diuretic.",
+   "Step 4: spironolactone if K⁺ ≤ 4.5."
+  ],
+  "course": "medicine",
+  "lesson": "Hypertension",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Hypertension"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-myocyte-ap": {
+  "title": "Two kinds of cardiac action potential",
+  "caption": "Sympathetic stimulation steepens the SA node's phase 4 and speeds the rate; vagal stimulation slows it.",
+  "alt": "Top row: the ventricular myocyte's phases, 0 rapid sodium depolarisation, 1 early repolarisation, 2 plateau (calcium in, potassium out, triggering contraction), 3 repolarisation, 4 stable resting potential. Bottom: the SA node has no stable resting potential; slow phase 4 depolarisation (the funny current) reaches threshold, then a calcium-driven upstroke.",
+  "description": [
+   "Phase 0: sodium influx.",
+   "Phase 2: calcium plateau.",
+   "Phase 3: repolarisation.",
+   "SA node: phase 4 funny current, calcium upstroke."
+  ],
+  "course": "medicine",
+  "lesson": "Cardiac electrophysiology and conduction",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Cardiac electrophysiology and conduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ntprobnp": {
+  "title": "NT-proBNP: who needs an echo, and how soon",
+  "caption": "NT-proBNP triages suspected heart failure; echocardiography confirms it and measures the ejection fraction.",
+  "alt": "Three boxes along a scale of NT-proBNP: below 400 ng/L, heart failure less likely; 400–2,000 ng/L, specialist assessment and echo within 6 weeks; above 2,000 ng/L, within 2 weeks.",
+  "description": [
+   "Above 2,000 ng/L: within 2 weeks.",
+   "400–2,000 ng/L: within 6 weeks.",
+   "Below 400 ng/L: heart failure less likely."
+  ],
+  "course": "medicine",
+  "lesson": "Heart failure: causes and classification",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Heart failure: causes and classification"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-pericardial": {
+  "title": "Pericarditis and tamponade",
+  "caption": "Tamponade is an emergency: the heart can't fill.",
+  "alt": "Two columns. Acute pericarditis: sharp pleuritic pain relieved by sitting forward; pericardial rub; widespread saddle-shaped ST elevation with PR depression; NSAID or aspirin with colchicine. Cardiac tamponade: Beck's triad of hypotension, raised JVP and muffled heart sounds, with pulsus paradoxus.",
+  "description": [
+   "Pericarditis: pain eased sitting forward, rub, saddle ST elevation, PR depression.",
+   "Tamponade: Beck's triad, pulsus paradoxus."
+  ],
+  "course": "medicine",
+  "lesson": "Cardiomyopathies and pericardial disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Cardiomyopathies and pericardial disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-plaque-steps": {
+  "title": "How an atherosclerotic plaque forms and fails",
+  "caption": "Stable plaques narrow arteries slowly; vulnerable plaques rupture and cause most acute coronary syndromes.",
+  "alt": "A chain: endothelial dysfunction; LDL enters the intima and is oxidised; macrophages become foam cells, a fatty streak; smooth muscle forms a fibrous cap over a necrotic core; a thin cap ruptures or erodes and thrombosis follows.",
+  "description": [
+   "Endothelial dysfunction.",
+   "Oxidised LDL; foam cells; fatty streak.",
+   "Fibrous cap over a necrotic core.",
+   "Rupture or erosion triggers thrombosis."
+  ],
+  "course": "medicine",
+  "lesson": "Atherosclerosis and cardiovascular risk",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Atherosclerosis and cardiovascular risk"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-post-mi": {
+  "title": "Secondary prevention after MI",
+  "caption": "Smoking cessation gives the largest single benefit. Check potassium and renal function with ACE inhibitors and aldosterone antagonists.",
+  "alt": "Secondary prevention in the centre with six arms: dual antiplatelet therapy (up to 12 months, then aspirin); ACE inhibitor or ARB; beta-blocker; high-intensity statin; aldosterone antagonist if HFrEF; cardiac rehabilitation and stopping smoking.",
+  "description": [
+   "Dual antiplatelet therapy.",
+   "ACE inhibitor.",
+   "Beta-blocker.",
+   "High-intensity statin.",
+   "Aldosterone antagonist in HFrEF.",
+   "Cardiac rehabilitation; stop smoking."
+  ],
+  "course": "medicine",
+  "lesson": "Secondary prevention after myocardial infarction",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Secondary prevention after myocardial infarction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "DAPT, ACE inhibitor, β-blocker, Statin, Aldosterone antagonist, Rehab, stop smoking"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-raas": {
+  "title": "The renin–angiotensin–aldosterone system",
+  "caption": "ACE inhibitors, ARBs and aldosterone antagonists each block a step in this chain.",
+  "alt": "A chain: low renal perfusion, low sodium at the macula densa or sympathetic stimulation; renin; angiotensinogen to angiotensin I; ACE converts it to angiotensin II; vasoconstriction, aldosterone (sodium and water retention), ADH and thirst.",
+  "description": [
+   "Triggers: low renal perfusion, low macula densa sodium, sympathetic stimulation.",
+   "Renin converts angiotensinogen to angiotensin I.",
+   "ACE makes angiotensin II.",
+   "Angiotensin II: vasoconstriction and aldosterone."
+  ],
+  "course": "medicine",
+  "lesson": "Blood pressure regulation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Blood pressure regulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-rate-rhythm": {
+  "title": "Rate or rhythm control in AF",
+  "caption": "Most people start with rate control. Before elective cardioversion of AF over 48 hours, anticoagulate for 3 weeks or do a TOE.",
+  "alt": "Two columns. Rate control, first-line for most: beta-blocker or rate-limiting calcium-channel blocker (not in HFrEF); digoxin for sedentary people. Rhythm control (cardioversion, antiarrhythmics, ablation): reversible cause, heart failure caused by AF, new onset, or rate control failing.",
+  "description": [
+   "Rate control first-line: beta-blocker or diltiazem/verapamil.",
+   "Rhythm control: cardioversion, antiarrhythmic drugs, catheter ablation.",
+   "Unstable AF: electrical cardioversion."
+  ],
+  "course": "medicine",
+  "lesson": "Atrial fibrillation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Atrial fibrillation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-six-ps": {
+  "title": "Acute limb ischaemia: the six Ps",
+  "caption": "Acute limb ischaemia is a surgical emergency.",
+  "alt": "Acute limb ischaemia in the centre with six arms: pain; pallor; pulselessness; paraesthesia; paralysis; perishing cold.",
+  "description": [
+   "Pain.",
+   "Pallor.",
+   "Pulselessness.",
+   "Paraesthesia.",
+   "Paralysis.",
+   "Perishing cold."
+  ],
+  "course": "medicine",
+  "lesson": "Peripheral arterial disease and aortic aneurysm",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Peripheral arterial disease and aortic aneurysm"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Pain, Pallor, Pulselessness, Paraesthesia, Paralysis, Perishing cold"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-stroke-volume": {
+  "title": "What sets cardiac output",
+  "caption": "Stroke volume rises with preload (Frank–Starling) and contractility, and falls with afterload.",
+  "alt": "Three boxes feed stroke volume: preload (end-diastolic stretch, Frank–Starling) raises it; contractility (sympathetic stimulation, inotropes) raises it; afterload (arterial pressure, aortic valve resistance) lowers it. Beneath: cardiac output = heart rate × stroke volume; ejection fraction = stroke volume ÷ end-diastolic volume.",
+  "description": [
+   "Preload: the Frank–Starling mechanism.",
+   "Contractility.",
+   "Afterload.",
+   "CO = HR × SV.",
+   "EF = SV ÷ EDV."
+  ],
+  "course": "medicine",
+  "lesson": "The cardiac cycle and cardiac output",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: The cardiac cycle and cardiac output"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-tachy-grid": {
+  "title": "Classifying a tachycardia",
+  "caption": "Width and regularity sort every tachycardia. A broad regular tachycardia is VT until proven otherwise.",
+  "alt": "A two-by-two grid. Narrow regular: sinus tachycardia, AVNRT, AVRT, flutter with 2:1 block. Narrow irregular: AF, flutter with variable block. Broad regular: VT, or SVT with bundle branch block (treat as VT). Broad irregular: AF with BBB, pre-excited AF, torsades.",
+  "description": [
+   "Narrow regular: AVNRT, AVRT, flutter.",
+   "Narrow irregular: AF.",
+   "Broad regular: VT until proven otherwise.",
+   "Broad irregular: AF with BBB, pre-excited AF, torsades."
+  ],
+  "course": "medicine",
+  "lesson": "Tachyarrhythmias",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Tachyarrhythmias"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-tachy-tree": {
+  "title": "Acute management of a tachycardia",
+  "caption": "Unstable patients need synchronised cardioversion with expert help; stable regular narrow-complex tachycardia gets vagal manoeuvres, then adenosine.",
+  "alt": "A decision tree. Is there a pulse? No: cardiac arrest algorithm. Yes: is the patient stable, without adverse features? No: synchronised DC cardioversion under sedation, with expert help. Yes: is the QRS broad? Yes: expert help, treat as VT. No: vagal manoeuvres (modified Valsalva), then adenosine with ECG recording.",
+  "description": [
+   "No pulse: ALS algorithm.",
+   "Adverse features: synchronised DC cardioversion.",
+   "Stable broad-complex: expert help; treat as VT.",
+   "Stable regular narrow-complex: modified Valsalva, then adenosine."
+  ],
+  "course": "medicine",
+  "lesson": "Tachyarrhythmias",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Tachyarrhythmias"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "med-vte-pathways": {
+  "title": "Suspected DVT or PE: the two-level Wells pathways",
+  "caption": "A negative D-dimer helps rule out VTE only when probability is low; D-dimer rises with age, infection, pregnancy, cancer and surgery.",
+  "alt": "Two columns. DVT: Wells likely (2 or more), proximal leg ultrasound within 4 hours; unlikely, D-dimer, ultrasound if positive. PE: Wells likely (over 4), CTPA immediately, or interim anticoagulation if delayed; unlikely, D-dimer, CTPA if positive.",
+  "description": [
+   "DVT likely (≥ 2): ultrasound within 4 hours.",
+   "DVT unlikely: D-dimer first.",
+   "PE likely (> 4): CTPA.",
+   "PE unlikely: D-dimer, then CTPA if positive."
+  ],
+  "course": "medicine",
+  "lesson": "Venous thromboembolism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Venous thromboembolism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-vte-treatment": {
+  "title": "Treating venous thromboembolism",
+  "caption": "Treat most people with a DOAC for at least 3 months, and look for a cause when VTE is unprovoked.",
+  "alt": "Four boxes: apixaban or rivaroxaban first-line (alternatives LMWH then another DOAC or warfarin); at least 3 months, longer for unprovoked VTE; massive PE with instability, senior help and thrombolysis; unprovoked VTE, look for cancer by history and examination.",
+  "description": [
+   "Apixaban or rivaroxaban first-line.",
+   "At least 3 months.",
+   "Massive PE: thrombolysis considered.",
+   "Unprovoked: look for cancer."
+  ],
+  "course": "medicine",
+  "lesson": "Venous thromboembolism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u03.js: Venous thromboembolism"
    },
    {
     "name": "the lesson places this diagram (D: line)",

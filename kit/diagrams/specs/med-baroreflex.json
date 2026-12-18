@@ -1,0 +1,42 @@
+{
+ "id": "med-baroreflex",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u03",
+ "lesson": "Blood pressure regulation",
+ "title": "The baroreflex: seconds-to-seconds control",
+ "caption": "The baroreflex corrects changes in seconds; the kidney sets the long-term level.",
+ "alt": "A chain: blood pressure falls; carotid sinus (glossopharyngeal) and aortic arch (vagus) baroreceptors fire less; the medulla raises sympathetic and lowers vagal output; heart rate, contractility and vascular tone rise; pressure is restored.",
+ "description": [
+  "Baroreceptors in the carotid sinus and aortic arch.",
+  "The medulla increases sympathetic and decreases vagal output.",
+  "Heart rate and vascular tone rise."
+ ],
+ "terms": [
+  "Baroreceptors",
+  "carotid sinus",
+  "aortic arch",
+  "medulla",
+  "sympathetic"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "BP falls"
+  },
+  {
+   "label": "Baroreceptors fire less",
+   "note": "carotid sinus, aortic arch"
+  },
+  {
+   "label": "Medulla",
+   "note": "sympathetic ↑, vagal ↓"
+  },
+  {
+   "label": "HR, contractility, tone ↑"
+  },
+  {
+   "label": "BP restored"
+  }
+ ]
+}
