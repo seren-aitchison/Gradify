@@ -23,6 +23,8 @@ export const teacher = (store) => ({
   only: (task, student) => rpc(store, "class_task_only", { p_task: task, p_student: student || null }),
   extend: (task, student, due) => rpc(store, "class_extend", { p_task: task, p_student: student, p_due: due || null }),
   report: (student) => rpc(store, "class_student_report", { p_student: student }),
+  rosterAdd: (id, names, group) => rpc(store, "class_roster_add", { p_class: id, p_names: names, p_group: group || "" }),
+  slips: (id) => rpc(store, "class_roster_slips", { p_class: id }),
   newCode: (id) => rpc(store, "class_new_code", { p_class: id }),
   editTask: (id, title, note, due) => rpc(store, "class_task_edit", { p_task: id, p_title: title, p_note: note || "", p_due: due || null }),
 });
@@ -90,4 +92,32 @@ export function trend(tasks = []) {
   const dir = pcts.length < 4 ? "steady" : avg(pcts.slice(half)) - avg(pcts.slice(0, half)) >= 5 ? "up" : avg(pcts.slice(0, half)) - avg(pcts.slice(half)) >= 5 ? "down" : "steady";
   const secs = all.reduce((a, x) => a + (x.seconds || 0), 0), timed = all.filter((x) => x.seconds != null).length;
   return { pcts, dir, minutes: Math.round(secs / 60), timed, attempts: all.length };
+}
+
+/** A register pasted or typed: one student per line, or a spreadsheet column. Takes the first column of CSV/TSV, drops a header row
+ *  ("Name", "Student", "Forename"...), quotes, blanks and repeats (ignoring case); at most 80. */
+export function parseRoster(text) {
+  const seen = new Set(), out = [];
+  const lines = String(text ?? "").split(/\r?\n/);
+  lines.forEach((line, i) => {
+    let first = line.includes("\t") ? line.split("\t")[0] : /^\s*"/.test(line) ? (line.match(/^\s*"((?:[^"]|"")*)"/)?.[1] ?? line).replace(/""/g, '"') : line.split(",")[0];
+    first = first.replace(/^["'\s]+|["'\s]+$/g, "").replace(/\s+/g, " ");
+    if (!first || (i === 0 && /^(names?|students?|pupils?|forenames?|first ?names?|full ?names?)$/i.test(first))) return;
+    const k = first.toLowerCase(); if (seen.has(k)) return; seen.add(k); out.push(first);
+  });
+  return out.slice(0, 80);
+}
+
+/** The page a teacher can print for a student's parent or carer: nickname, how each task went, comments, the trend. Everything is escaped. */
+export function summaryHtml(r, { today = new Date().toISOString().slice(0, 10) } = {}) {
+  const e = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  const done = (r.tasks || []).filter((t) => t.result && !t.excused), tr = trend(r.tasks || []);
+  const avg = done.length ? Math.round((done.reduce((a, t) => a + t.result.score / t.result.total, 0) / done.length) * 100) : null;
+  const rows = (r.tasks || []).map((t) => `<tr><td>${e(t.title)}${t.tags?.length ? `<br><small>${t.tags.map(e).join(" · ")}</small>` : ""}</td><td>${t.excused ? "Excused" : t.due ? e(t.due) : ""}</td><td>${t.excused ? "" : t.result ? `${t.result.score}/${t.result.total}${t.mark ? ` (${e(t.mark)})` : ""}` : t.due && t.due < today ? "Not done (late)" : "Not done yet"}</td><td>${e(t.comment || "")}</td></tr>`).join("");
+  const missed = (r.tasks || []).flatMap((t) => (t.missed || []).map((m) => m.front)).slice(0, 8);
+  return `<h1>${e(r.nick)}: progress summary</h1><p>${e(r.class)} · ${e(today)}</p>
+<p><b>${done.length}</b> of ${(r.tasks || []).filter((t) => !t.excused).length} tasks done${avg != null ? `, average <b>${avg}%</b>` : ""}.${tr.attempts >= 4 ? ` Recent trend: <b>${tr.dir === "up" ? "improving" : tr.dir === "down" ? "slipping" : "steady"}</b>.` : ""}${tr.timed ? ` About ${tr.minutes} minutes of practice.` : ""}</p>
+<table><thead><tr><th>Task</th><th>Due</th><th>Result</th><th>Teacher comment</th></tr></thead><tbody>${rows || `<tr><td colspan="4">No tasks set yet.</td></tr>`}</tbody></table>
+${missed.length ? `<h2>Worth revising</h2><ul>${missed.map((m) => `<li>${e(m)}</li>`).join("")}</ul>` : ""}
+<p><small>Made by Gradify. Only a nickname and scores are held; no email or account.</small></p>`;
 }

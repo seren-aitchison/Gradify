@@ -1,5 +1,15 @@
 # Decisions only you can make (school sign-in, rosters, parents, data protection)
 
+**Status, 18 Dec 2026.** Everything in this list that needed no decision from you is now built. What is left below is only what needs you.
+| Item | State |
+|---|---|
+| 3. CSV roster | **Built.** Paste a register; each student gets a private login link and QR; print slips (`class_roster_add`, `class_roster_slips`). Google Classroom / Microsoft / Wonde sync still need your decision. |
+| 4. Parent summary | **Built** as a print/PDF page per student (no email sent by Gradify). Direct email still waits on Option B. |
+| 6. Spec-point tags | **Built** for AQA GCSE Biology 8461 (97 points; pick one to tag a task). Other boards need their specification files (`kit/specs/`). A reusable question bank is still a content decision. |
+| 1. Data retention | **Built:** `class_purge_old(months)` deletes classes finished more than N months ago. It must be run from a schedule (see `docs/CLASSES.md`); I can't set that up from here. |
+| 1, 2, 5, 7, 8 | Waiting on you (see each section and the summary at the bottom). |
+| Account deletion | Built on the app branch (`delete-account` function). Its use of the service-role key currently fails `tests/secrets.test.mjs`: see the note under "Open on the merged branch" in `docs/teachers/MERGE-NOTES.md`. |
+
 These are the audit items I did not build, because each one commits you legally, commercially or to a vendor. For each: what it is, the options, **my recommendation**, and what I can build the moment you decide. None of this is legal advice: have a UK education-data solicitor review anything contractual.
 
 ## 1. Who is the data controller for student data?

@@ -37,3 +37,8 @@ Each submit records which cards the student marked "Not yet" (`class_submit_v2`,
 - Teacher tools: message to the class, lock joining, new join code, edit a task's title/note/due date. Names are checked (`kit/core/names.js`) when a student joins.
 - Link tasks (an https page: a past paper, a lesson, a video): the student opens it and taps "I've done it".
 - A task can be set for one student; a teacher can give one student more time (their own due date); a mark (e.g. 7/10) can go with a comment.
+
+## Register, summaries, retention
+- **Add your register:** paste names (or a spreadsheet column); each student gets a private link and QR (`#/class/me/<token>`) that opens their tasks with no code or nickname to type. "Print login slips" makes a sheet to cut up. Names go through the same filter as nicknames.
+- **Print a summary for parents** on a student's page: scores, marks, comments, trend, cards worth revising. Escaped, no tokens.
+- **Retention:** `select public.class_purge_old(6)` (service role only) deletes classes finished more than 6 months ago, with all students, tasks and results. Run it on a schedule, for example a Supabase scheduled function or `pg_cron` weekly: `select cron.schedule('class-purge', '0 3 * * 1', $$select public.class_purge_old(6)$$);`. It is not scheduled until you do that.

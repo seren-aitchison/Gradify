@@ -17,13 +17,13 @@
 | Printable QR join poster | ✅ | P1 |
 | Remove a student, finish a class | ✅ | P0 |
 | Join through Google Classroom / Microsoft sign-in so real names appear | ❌ | P0 for schools |
-| Roster import (CSV, Google Classroom, Microsoft, Wonde / ClassCharts / SIMS / Arbor via MIS) | ❌ | P0 for schools |
+| Roster import: paste a register, per-student login slips | ✅ (Google Classroom, Microsoft, Wonde/MIS sync: need decisions) | P0 for schools |
 | Co-teachers and teaching assistants, with roles | ❌ | P0 |
 | Several classes in one view, year groups, subjects, archive and restore | 🟡 | P1 |
 | Duplicate a class for next term; carry the work over | ❌ | P1 |
 | Student groups / sets inside a class (differentiated work) | ✅ (group per student; task for everyone or one group) | P1 |
 | Seating plan | ❌ | P2 |
-| Parent/guardian view and weekly email | ❌ | P1 |
+| Parent/guardian: printable summary per student | ✅ (email/portal need decisions) | P1 |
 
 ## 2. Setting work
 | Feature | Status | Tier |

@@ -1,7 +1,7 @@
 // Teacher classes on the client: the teacher's CSV, per-task stats, and the screens escaping everything a student can type.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { dashboardCsv, taskStats, shuffle, teacher, student, taskState, needsAttention, sees, tagStats, trend, isExcused } from "../kit/data/classes.js";
+import { dashboardCsv, taskStats, shuffle, teacher, student, taskState, needsAttention, sees, tagStats, trend, isExcused, parseRoster, summaryHtml } from "../kit/data/classes.js";
 
 const d = { students: [{ id: "s1", nick: "Ada" }, { id: "s2", nick: "=HYPERLINK(\"x\")" }, { id: "s3", nick: "Bo, Jr" }], tasks: [{ id: "t1", title: "Cells" }, { id: "t2", title: "DNA" }],
   results: [{ task: "t1", student: "s1", score: 4, total: 5 }, { task: "t1", student: "s3", score: 2, total: 5 }, { task: "t2", student: "s1", score: 5, total: 5 }] };
@@ -77,4 +77,14 @@ test("excused students are left out of counts and of who needs a word", () => {
   const d = { students: [{ id: "a", nick: "A" }, { id: "b", nick: "B" }], tasks: [{ id: "t", due: "2020-01-01" }], results: [], excused: [{ task: "t", student: "a" }] };
   assert.equal(isExcused(d, d.tasks[0], d.students[0]), true); assert.deepEqual(taskStats(d), [{ id: "t", done: 0, of: 1, avg: null }]);
   assert.deepEqual(needsAttention(d, "2027-01-10").map((x) => x.nick), ["B"]);
+});
+
+test("a register: first column, no header, no repeats, no quotes", () => {
+  assert.deepEqual(parseRoster("Name\nAda Lovelace\n\"Smith, Bo\",Y10\nCy\tSet 2\nada lovelace\n  \nDee"), ["Ada Lovelace", "Smith, Bo", "Cy", "Dee"]);
+  assert.deepEqual(parseRoster(""), []); assert.equal(parseRoster(Array.from({ length: 200 }, (_, i) => `P${i}`).join("\n")).length, 80);
+});
+test("the parents' summary carries scores and comments, escaped, and never a token", () => {
+  const r = { nick: "<b>Ada</b>", class: "Bio", tasks: [{ title: "Cells", due: "2020-01-01", tags: ["AQA 4.1"], result: { score: 4, total: 5 }, mark: "B", comment: "Good <script>", missed: [{ front: "Mitosis" }], attempts: [] }, { title: "DNA", due: "2020-01-02", result: null, attempts: [] }, { title: "Ex", excused: true, attempts: [] }], token: "secret" };
+  const h = summaryHtml(r, { today: "2027-01-01" });
+  assert.match(h, /&lt;b&gt;Ada/); assert.ok(!h.includes("<script>")); assert.match(h, /4\/5 \(B\)/); assert.match(h, /Not done \(late\)/); assert.match(h, /Excused/); assert.match(h, /average <b>80%<\/b>/); assert.match(h, /Mitosis/); assert.ok(!h.includes("secret"));
 });

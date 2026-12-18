@@ -210,3 +210,26 @@ test("practice-exam tasks, excused work, tags, and attempt history", async () =>
   assert.deepEqual((await one(as(TEA, `select public.class_dashboard('${made.id}')`))).tasks[0].tags, tg.tags);
   await d.close();
 });
+
+test("roster: names added with their own tokens, rude and over-limit names handed back; slips; retention purge", async () => {
+  const { d, as, anon } = await db();
+  const made = await one(as(TEA, `select public.class_create('Reg')`));
+  const r = await one(as(TEA, `select public.class_roster_add('${made.id}', array['Ada Lovelace', 'Bo', 'bo', '  ', 'fuck', 'Cy <b>'], 'Set 1')`));
+  assert.deepEqual(r.added.map((x) => x.nick), ["Ada Lovelace", "Bo", "bo 2", "Cy b"], "duplicates get a number, tags are stripped"); assert.deepEqual(r.skipped, ["fuck"]);
+  assert.ok(r.added.every((x) => /^[0-9a-f]{32}$/.test(x.token)));
+  assert.equal((await one(as(OTH, `select public.class_roster_add('${made.id}', array['X'], null)`))).reason, "not yours");
+  assert.equal((await one(as(OTH, `select public.class_roster_slips('${made.id}')`))).reason, "not yours");
+  const me = await one(anon(`select public.class_mine('${r.added[0].token}')`)); assert.equal(me.nick, "Ada Lovelace");
+  const dash = await one(as(TEA, `select public.class_dashboard('${made.id}')`)); assert.ok(dash.students.every((s) => s.group === "Set 1"));
+  const slips = await one(as(TEA, `select public.class_roster_slips('${made.id}')`)); assert.equal(slips.slips.length, 4); assert.equal(JSON.stringify(dash).includes(r.added[0].token), false, "the dashboard never carries tokens");
+  const many = Array.from({ length: 70 }, (_, i) => `Pupil ${i}`).map((n) => `'${n}'`).join(",");
+  const big = await one(as(TEA, `select public.class_roster_add('${made.id}', array[${many}], null)`)); assert.equal(big.added.length, 56, "stops at 60 students in all"); assert.equal(big.skipped.length, 14);
+  // retention
+  const old = await one(as(TEA, `select public.class_create('Old')`)), fresh = await one(as(TEA, `select public.class_create('Fresh')`));
+  await d.sql(`update public.classes set archived_at = now() - interval '8 months' where id = '${old.id}'`);
+  await assert.rejects(as(TEA, `select public.class_purge_old(6)`), "a teacher can't run the purge");
+  assert.equal(await one(d.sql(`set role service_role; select public.class_purge_old(6)`)), 1);
+  await d.sql("reset role");
+  assert.equal(Number(await one(d.sql(`select count(*) from public.classes where id in ('${old.id}', '${fresh.id}', '${made.id}')`))), 2, "only the old finished class went");
+  await d.close();
+});
