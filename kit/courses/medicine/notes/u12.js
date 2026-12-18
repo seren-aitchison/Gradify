@@ -8,6 +8,7 @@ O: Explain how professional standards apply to medical students
 O: Recognise behaviour that could raise fitness to practise concerns
 H: The GMC and Good medical practice
 P: The **General Medical Council (GMC)** is the independent regulator of doctors in the UK. It keeps the **medical register**, sets standards for education and practice, and investigates concerns through **fitness to practise** procedures. Its core guidance, **Good medical practice** (updated 2024), is organised into four domains: **knowledge, skills and development**; **patients, partnership and communication**; **colleagues, culture and safety**; and **trust and professionalism**. The guidance uses "you must" for overriding duties and "you should" where a duty may not apply in every situation. Doctors also renew their licence through **revalidation**, based on annual appraisal. This content is for study only; always read the current GMC guidance itself.
+D: med-gmp-domains
 H: Professionalism as a student
 - The GMC and the Medical Schools Council guidance **Achieving good medical practice** applies the same values to students.
 - Medical schools run **student fitness to practise** processes, and serious concerns are declared when applying for provisional registration.
@@ -20,6 +21,7 @@ H: Concerns about professionalism
 - Health problems are not misconduct, but you must seek help, for example from occupational health or your GP, and follow advice.
 - Discrimination, bullying and harassment breach the duty to treat colleagues and patients fairly.
 - Criminal cautions and convictions must be declared to the medical school.
+D: med-student-concerns
 X: A professionalism dilemma on placement.
 > A student is asked by a busy registrar to sign an attendance sheet for a friend who left early.
 > Signing would be dishonest and could be a fitness to practise matter.
@@ -53,12 +55,14 @@ O: Outline consequentialist, deontological and virtue-based approaches
 O: Apply a structured framework to an ethical problem
 H: The four principles
 P: Beauchamp and Childress describe four principles widely used in clinical ethics. **Respect for autonomy** means respecting the informed choices of people who have capacity. **Beneficence** is the duty to act in the patient's best interests. **Non-maleficence** is the duty to avoid causing harm, which in practice means weighing harms against benefits. **Justice** concerns fairness, including the fair distribution of limited resources and treating like cases alike. The principles are **prima facie**: each is binding unless it conflicts with another, and then judgement is needed to decide which carries more weight in that case. In the UK, ethical reasoning sits alongside the law and GMC guidance, which set the limits of what is acceptable.
+D: nurs-four-principles
 H: Ethical theories
 - **Consequentialism** (such as utilitarianism) judges actions by their outcomes, aiming for the greatest overall benefit.
 - **Deontology** judges actions by duties and rules, for example never lying, whatever the outcome.
 - **Virtue ethics** asks what a good doctor, with qualities such as honesty and compassion, would do.
 - **Casuistry** reasons from agreed paradigm cases to new ones.
 - Each theory has strengths, and most clinicians draw on several.
+D: med-ethical-theories
 H: Working through a case
 - Clarify the **facts**: clinical situation, prognosis and options.
 - Establish the patient's **wishes** and whether they have **capacity**.
@@ -66,6 +70,8 @@ H: Working through a case
 - Identify **contextual factors**: law, GMC guidance, resources and team views.
 - The four-quadrant approach of Jonsen, Siegler and Winslade groups these as medical indications, patient preferences, quality of life and contextual features.
 - Seek advice from seniors or a **clinical ethics committee** when a decision remains difficult.
+D: nurs-four-quadrants
+D: med-ethics-steps
 X: Conflicting principles.
 > A man with capacity and advanced COPD declines admission for pneumonia and wishes to stay at home.
 > Beneficence suggests admission, but respect for autonomy supports his choice.
@@ -101,6 +107,8 @@ O: Explain consent and refusal in children and young people
 PRE: Mental health law in the UK
 H: Valid consent
 P: For consent to be valid it must be **voluntary**, **informed** and given by a person with **capacity**. GMC guidance, **Decision making and consent** (2020), describes a dialogue in which doctors find out what matters to the patient and share information about options, including doing nothing. In **Montgomery v Lanarkshire Health Board** (2015), the UK Supreme Court held that doctors must take reasonable care to make patients aware of any **material risks** and of reasonable alternatives. A risk is material if a reasonable person in the patient's position would attach significance to it, or if the doctor knows or should know that this patient would. Consent may be **verbal**, **written** or **implied**, and can be withdrawn at any time. This content is for study only; follow local policy and seek senior advice.
+D: med-montgomery
+D: nurs-valid-consent
 H: Capacity under the Mental Capacity Act 2005
 - The Act applies in England and Wales to people aged **16 and over**; Scotland has the Adults with Incapacity (Scotland) Act 2000.
 - **Five principles**: presume capacity; take all practicable steps to help the person decide; an **unwise decision** does not by itself mean incapacity; act in **best interests**; choose the **less restrictive** option.
@@ -108,12 +116,15 @@ H: Capacity under the Mental Capacity Act 2005
 - Capacity is **decision-specific and time-specific**.
 - Best interests decisions consider the person's past and present wishes and values and consult those close to them; an **IMCA** is involved if there is no one appropriate.
 - A valid **advance decision to refuse treatment** or a **lasting power of attorney** for health and welfare must be respected.
+D: med-capacity-tree
+D: nurs-mca-principles
 H: Children and young people
 - Young people aged 16 and 17 are presumed to have capacity to consent to treatment.
 - Under 16s can consent if they are **Gillick competent**, meaning they have enough understanding and maturity to understand fully what is proposed.
 - The **Fraser guidelines** apply to contraceptive advice and treatment for under 16s.
 - Where a young person refuses treatment, the law in England can allow those with parental responsibility or the court to authorise treatment in their best interests; seek senior and legal advice.
 - Always consider **safeguarding** concerns.
+D: med-young-consent
 X: Assessing capacity before a procedure.
 > An 82-year-old woman with mild dementia needs a hip fracture repair.
 > The doctor explains the operation simply, uses a diagram and returns when she is most alert.
@@ -147,6 +158,7 @@ O: Identify situations in which disclosure is required or permitted
 O: Apply the Caldicott principles and data protection rules in practice
 H: The duty of confidentiality
 P: Confidentiality is central to trust between patients and doctors. GMC guidance, **Confidentiality: good practice in handling patient information** (2017), says doctors may disclose personal information only if the patient **consents**, if disclosure is **required by law**, or if it is **justified in the public interest**. Most sharing within the direct care team relies on **implied consent**, as long as patients have been told how their information is used and have not objected. Information is also protected by the common law duty of confidence, the **UK GDPR** and the **Data Protection Act 2018**, and the Human Rights Act 1998. The duty continues after a patient has died. This content is for study only; ask a senior or your Caldicott guardian when unsure.
+D: med-disclosure-routes
 H: When disclosure may be appropriate
 - **Required by law**: notifiable diseases to the UK Health Security Agency, court orders, and certain statutory reporting duties.
 - **Mandatory reporting** of female genital mutilation in under 18s to the police in England and Wales.
@@ -160,6 +172,8 @@ H: Information governance in practice
 - Do not discuss patients in lifts, corridors or on social media.
 - Lock screens, use secure NHS email and never take identifiable notes home.
 - Anonymise case presentations and audits where possible.
+D: med-ig-habits
+D: nurs-caldicott
 X: A request from the police.
 > A police officer phones the ward asking whether a named patient was admitted last night.
 > The doctor does not confirm or deny, asks for the request in writing and seeks senior advice.
@@ -199,12 +213,15 @@ H: Routes for raising a concern
 - Contact the **Freedom to Speak Up Guardian** or your medical school's concerns process.
 - Escalate to the medical director or to a regulator such as the **GMC** or **CQC** if local routes fail.
 - Keep a factual, dated record of what you saw and what you did.
+D: med-concern-ladder
 H: The duty of candour
 - The **professional duty of candour** (GMC and NMC, 2015) requires doctors to be open and honest with patients when something goes wrong with their care.
 - Tell the patient, or those close to them, that something has gone wrong, **apologise**, offer an appropriate remedy and explain the likely effects.
 - An apology is not an admission of legal liability.
 - The **statutory duty of candour** (regulation 20 of the Health and Social Care Act 2008 Regulations 2014) applies to organisations for notifiable safety incidents.
 - Be honest with colleagues and the organisation, and report incidents and near misses.
+D: med-candour-two
+D: nurs-candour-steps
 X: An error with an antibiotic.
 > A patient with a documented penicillin allergy is given a penicillin and develops a rash.
 > The team treats the reaction, escalates to a senior and checks the patient is stable.
@@ -239,6 +256,7 @@ O: Describe additional requirements for controlled drugs
 PRE: Pharmacokinetics: absorption, distribution, metabolism and excretion
 H: The elements of a prescription
 P: A safe prescription starts with the right patient: **full name, date of birth** and **hospital or NHS number**, plus weight where relevant. The **allergy status** must be recorded, with the nature of each reaction. Each medicine should be written with its **approved (generic) name**, in clear capitals, with the **dose, route, frequency, start date** and, ideally, the **indication** and a **review or stop date**. The prescriber must sign, date and print their name and contact details. Doctors should follow GMC guidance on **Good practice in prescribing and managing medicines and devices** and check the **British National Formulary (BNF)**. This content is for study only and never a substitute for the current BNF, local policy and pharmacist advice.
+D: med-rx-anatomy
 H: Common errors and how to avoid them
 - **Abbreviations**: write "units" and "micrograms" in full; "U" and "µg" are misread.
 - Avoid **trailing zeros** (1.0 can be read as 10) and use a **leading zero** before a decimal point (0.5).
@@ -246,12 +264,15 @@ H: Common errors and how to avoid them
 - Check **renal function**, **liver function**, **weight** and **pregnancy status** where relevant.
 - Review the indication and duration of antibiotics in line with antimicrobial stewardship.
 - Ask a pharmacist or senior when unsure; never guess.
+D: nurs-insulin-units-error
+D: med-rx-write-not
 H: Controlled drugs
 - Prescriptions for Schedule 2 and 3 controlled drugs have extra legal requirements under the **Misuse of Drugs Regulations 2001**.
 - They must state the **form**, **strength**, **dose** and the **total quantity in both words and figures**.
 - The patient's name and address and the prescriber's signature and date are required.
 - In the community, these prescriptions are valid for **28 days**.
 - Opioids are high-risk medicines: check for existing prescriptions and for signs of toxicity.
+D: med-cd-rx
 X: Spotting errors on a drug chart.
 > A new chart says "Morphine 10mg" with no route, frequency or allergy status.
 > An insulin prescription is written as "10U".
@@ -286,18 +307,23 @@ O: Describe how to recognise and report a suspected adverse drug reaction
 PRE: Pharmacodynamics: receptors and dose–response
 H: Adverse drug reactions
 P: An **adverse drug reaction (ADR)** is an unintended, harmful response to a medicine. The Rawlins and Thompson classification divides reactions into **type A (augmented)**, which are predictable from the drug's pharmacology and dose-related, such as bleeding with anticoagulants, and **type B (bizarre)**, which are unpredictable and not dose-related, such as anaphylaxis. Later extensions add **type C (chronic)**, **type D (delayed)**, **type E (end of use)** and **type F (failure of therapy)**. A large prospective study by Pirmohamed and colleagues found that ADRs caused about **6.5%** of hospital admissions, most of them type A and many avoidable. Commonly implicated drugs include NSAIDs, diuretics, anticoagulants and antiplatelets. A suspected severe reaction such as anaphylaxis is an emergency: call for help and follow Resuscitation Council UK guidance.
+D: med-adr-abcdef
 H: Drug interactions
 - **Pharmacokinetic** interactions change the amount of drug reaching its site of action.
 - **Enzyme inducers** such as rifampicin, carbamazepine, phenytoin and St John's wort reduce levels of drugs metabolised by cytochrome P450 enzymes.
 - **Enzyme inhibitors** such as clarithromycin, fluconazole and grapefruit juice increase levels of some drugs.
 - **Pharmacodynamic** interactions occur when drugs have additive or opposing effects, such as two drugs that both increase bleeding risk or both cause sedation.
 - Drugs with a **narrow therapeutic index**, such as warfarin, are especially vulnerable.
+D: med-p450
+D: nurs-interaction-types
 H: Recognising and reporting
 - Consider an ADR whenever a new symptom follows a new medicine or a dose change.
 - Record the reaction clearly in the notes and allergy section, with its nature and severity.
 - Report suspected ADRs to the MHRA through the **Yellow Card** scheme; anyone can report, including patients.
 - Report all suspected reactions to **black triangle** medicines, and serious reactions to established medicines.
 - Distinguish a true **allergy** from an intolerance, such as nausea, so that useful drugs are not avoided unnecessarily.
+D: med-yellow-card
+D: nurs-prescribing-cascade
 X: An interaction on the ward.
 > A patient stable on warfarin is started on clarithromycin for a chest infection.
 > Three days later the INR has risen sharply and she has bruising.
@@ -332,12 +358,15 @@ O: Describe the principles of prescribing in hepatic impairment
 PRE: Chronic kidney disease
 H: Kidney function and prescribing
 P: Drugs and metabolites cleared by the kidney can accumulate when **glomerular filtration** falls, causing toxicity, while some drugs, such as NSAIDs and ACE inhibitors, can themselves worsen kidney function. Kidney function is usually reported as **eGFR**, but the BNF notes that for some drugs, particularly those with a narrow therapeutic index and in people at extremes of body weight or in older people, **creatinine clearance** estimated with the **Cockcroft–Gault** equation should be used. For a man, creatinine clearance in mL/min is (140 minus age) multiplied by weight in kg and by 1.23, divided by serum creatinine in micromol/L; for a woman the factor is 1.04. **Acute kidney injury** makes any estimate unreliable, so review every medicine and seek pharmacist advice. This content is for study only; always use the current BNF and local guidance, and never estimate doses from these notes.
+D: med-cockcroft-gault
 H: Drugs that need review
 - **Nephrotoxic** drugs: NSAIDs, aminoglycosides such as gentamicin, and iodinated contrast.
 - Drugs that reduce renal perfusion: ACE inhibitors, angiotensin receptor blockers and diuretics.
 - Drugs that **accumulate**: metformin, some direct oral anticoagulants, low molecular weight heparins, opioids such as morphine, and lithium.
 - **Sick day guidance** advises patients to pause some medicines, such as ACE inhibitors, ARBs, diuretics, metformin, NSAIDs and SGLT2 inhibitors, during dehydrating illness, as advised by their clinician.
 - NICE guideline NG148 on acute kidney injury advises reviewing and stopping nephrotoxic drugs where appropriate.
+D: med-sick-day
+D: med-renal-drug-groups
 H: Hepatic impairment
 - Unlike kidney function, there is no single test that predicts how well the liver clears drugs.
 - Severity can be judged clinically using markers such as the **Child–Pugh score**, including bilirubin, albumin, INR, ascites and encephalopathy.
@@ -345,6 +374,7 @@ H: Hepatic impairment
 - **NSAIDs** increase the risk of bleeding and of kidney injury in cirrhosis.
 - Low albumin increases the free fraction of highly protein-bound drugs, and a raised INR increases bleeding risk.
 - Check the BNF for each drug and seek specialist pharmacist advice.
+D: med-liver-prescribing
 X: Estimating creatinine clearance.
 > An 80-year-old man weighing 60 kg has a serum creatinine of 100 micromol/L.
 > Creatinine clearance is (140 minus 80) times 60 times 1.23, divided by 100.
@@ -379,6 +409,7 @@ O: Apply medication review tools such as STOPP/START in older people
 PRE: Frailty and comprehensive geriatric assessment
 H: Pregnancy and breastfeeding
 P: Most medicines cross the placenta. The fetus is most vulnerable to structural malformations during **organogenesis**, roughly weeks 3 to 8 after conception, while later exposure can affect growth and function. Important **teratogens** include **sodium valproate** (neural tube and other malformations and neurodevelopmental disorders), **isotretinoin**, **warfarin**, **methotrexate** and **lithium**, while ACE inhibitors can harm fetal kidneys in later pregnancy. The MHRA requires a **pregnancy prevention programme** for valproate in women and girls who could become pregnant. Prescribers should weigh the risks of the medicine against the risks of the untreated condition, use the **UK Teratology Information Service (UKTIS)** and the BNF, and involve specialists. Many medicines are compatible with breastfeeding, but advice should be checked for each drug. This content is for study only; patients should never stop prescribed medicines without advice.
+D: med-teratogens
 H: Prescribing for children
 - Children are not small adults: absorption, distribution, metabolism and excretion change with age.
 - Doses are usually based on **weight** or **body surface area** and must be checked in the **BNF for Children**.
@@ -386,6 +417,7 @@ H: Prescribing for children
 - Many paediatric uses are **off-label** or **unlicensed**, which is acceptable with good evidence but should be explained to families.
 - Choose suitable **formulations**, such as liquids, and avoid unnecessary ingredients.
 - Tenfold errors are a recognised risk; double-check calculations and decimal points.
+D: med-paeds-rx-checks
 H: Older people and polypharmacy
 - Ageing reduces kidney function and alters body composition, and frailty increases sensitivity to adverse effects.
 - **Polypharmacy** raises the risk of interactions, falls, confusion and admission.
@@ -393,6 +425,8 @@ H: Older people and polypharmacy
 - The **Beers criteria** list medicines to avoid or use cautiously in older adults.
 - High **anticholinergic burden** is linked to confusion, falls and constipation.
 - NICE guideline NG5 on medicines optimisation supports **structured medication reviews** with shared decisions about stopping (deprescribing).
+D: nurs-deprescribing
+D: med-older-rx
 X: A medication review after a fall.
 > An 84-year-old woman falls at home and takes 12 regular medicines.
 > Her list includes a sedating antihistamine, a benzodiazepine and two antihypertensives, with low standing blood pressure.
@@ -428,18 +462,23 @@ O: Interpret the timing of samples and act safely on results
 PRE: Pharmacokinetics: absorption, distribution, metabolism and excretion
 H: Why monitor drug levels?
 P: **Therapeutic drug monitoring (TDM)** is the measurement of drug concentrations in blood to guide treatment. It is useful when a drug has a **narrow therapeutic index**, so the levels that work are close to the levels that harm; when there is wide variation between patients in how the drug is handled; when the effect is hard to measure clinically; and when there is a clear relationship between concentration and effect. Levels are only meaningful when interpreted with the **time of the last dose**, the **sampling time** and the clinical picture. After a change, a drug takes about **five half-lives** to reach **steady state**, so levels are usually checked once steady state is reached unless toxicity is suspected. This content is for study only; target ranges and dosing decisions must come from the BNF, local protocols and pharmacists.
+D: nurs-steady-state
 H: Commonly monitored drugs
 - **Aminoglycosides** such as gentamicin and **vancomycin**: monitored to reduce kidney and ear toxicity, following local protocols.
 - **Lithium**: levels usually taken 12 hours after the last dose; toxicity causes tremor, vomiting, diarrhoea, ataxia and confusion. NICE guidance on bipolar disorder includes regular monitoring of lithium levels, kidney and thyroid function.
 - **Digoxin**: sampled at least 6 hours after a dose; toxicity causes nausea, visual disturbance, confusion and arrhythmias, made worse by hypokalaemia.
 - **Phenytoin**: shows saturable (zero-order) kinetics, so small changes can cause large rises in level; toxicity causes nystagmus and ataxia.
 - **Ciclosporin and tacrolimus**: monitored after transplantation.
+D: med-phenytoin-curve
+D: nurs-lithium-safety
+D: med-tdm-drugs
 H: Acting on results
 - Check that the sample timing was correct before acting on a level.
 - Consider factors that change levels: kidney function, interacting drugs, adherence and dehydration.
 - Treat the patient, not the number: assess for clinical signs of toxicity.
 - Withhold the drug and seek urgent senior help if toxicity is suspected.
 - Document the result, the decision and the plan for the next level.
+D: med-level-action
 X: Suspected lithium toxicity.
 > A woman on long-term lithium develops vomiting, diarrhoea and a coarse tremor after a gastroenteritis.
 > She has also recently started an NSAID for back pain.
@@ -473,18 +512,22 @@ O: Explain the Swiss cheese model and the role of human factors
 O: Identify safety tools such as checklists and incident reporting
 H: How errors happen
 P: The landmark report **To Err Is Human** (Institute of Medicine, 1999) estimated that tens of thousands of hospital deaths in the United States each year were caused by preventable errors. James Reason distinguished the **person approach**, which blames individuals, from the **system approach**, which accepts that humans make errors and designs defences to catch them. In his **Swiss cheese model**, each layer of defence has holes. **Active failures** are unsafe acts by people at the sharp end, while **latent conditions**, such as understaffing, poor design or confusing equipment, are built into the system. Harm occurs when holes in several layers line up. **Human factors** is the science of designing systems, equipment and tasks around human strengths and limits. The NHS Patient Safety Strategy (2019) promotes a **just culture** that supports learning rather than blame.
+D: med-person-system
+D: med-swiss-cheese
 H: Types of error and contributors
 - **Slips and lapses**: the right plan done wrongly, such as picking up the wrong ampoule or forgetting a step.
 - **Mistakes**: the wrong plan, from lack of knowledge or misjudgement.
 - **Violations**: deliberate departures from rules, often to save time.
 - Contributors include **fatigue**, hunger, stress, interruptions, distraction and poor communication.
 - The HALT check (Hungry, Angry, Late, Tired) reminds staff to notice their own state.
+D: med-slip-mistake
 H: Tools for safer care
 - The **WHO Surgical Safety Checklist** reduced deaths and complications in a multinational study.
 - **Incident reporting** systems help organisations learn; in England, the Patient Safety Incident Response Framework guides responses.
 - **Never Events** are serious, largely preventable incidents, such as wrong-site surgery, that should not occur if strong barriers are in place.
 - **Standardisation**, such as identical charts, labels and equipment, reduces confusion.
 - **Forcing functions**, such as connectors that only fit the right device, design out errors.
+D: med-who-checklist
 X: A wrong-site near miss.
 > A patient is listed for a left knee arthroscopy, but the list says "right".
 > During the WHO checklist "sign in", the patient points to the left knee and the marking matches.
@@ -518,6 +561,8 @@ O: Outline the steps of the clinical audit cycle
 O: Distinguish audit, research and quality improvement
 H: Clinical governance
 P: Scally and Donaldson defined **clinical governance** in 1998 as a framework through which NHS organisations are accountable for continuously improving the quality of their services and safeguarding high standards of care. Its components are often summarised as **clinical effectiveness** (including evidence-based practice and audit), **risk management**, **patient and public involvement**, **education and training**, **staffing and staff management**, and **use of information**. In England, the **Care Quality Commission (CQC)** inspects whether services are safe, effective, caring, responsive and well-led, and NICE produces evidence-based guidance and quality standards. Clinical governance makes quality the responsibility of everyone, from the board to the ward.
+D: med-cqc-five
+D: nurs-governance-pillars
 H: The audit cycle
 - **Choose a topic** that matters: high-risk, high-volume or high-cost care.
 - **Set standards** from guidance, such as a NICE quality standard.
@@ -525,12 +570,16 @@ H: The audit cycle
 - **Compare** practice with the standard and identify gaps.
 - **Implement change**, then **re-audit** to see whether practice has improved, closing the loop.
 - Register audits with the local audit department and follow information governance rules.
+D: nurs-audit-cycle
 H: Audit, research and quality improvement
 - **Audit** measures current practice against an agreed standard.
 - **Research** generates new knowledge, often by testing interventions, and needs ethical approval.
 - **Service evaluation** describes what a service achieves without a set standard.
 - **Quality improvement** uses methods such as the Model for Improvement and **Plan-Do-Study-Act (PDSA)** cycles to test small changes rapidly.
 - Run charts show change over time and help distinguish real improvement from chance.
+D: med-run-chart
+D: nurs-pdsa
+D: nurs-research-or-audit
 X: Auditing VTE risk assessment.
 > A team audits whether patients have a venous thromboembolism risk assessment within 24 hours of admission, as NICE recommends.
 > Of 48 patients sampled, 36 had a documented assessment, so compliance is 75%.
@@ -565,6 +614,7 @@ O: Use structured tools such as SBAR for communication and handover
 O: Explain the role of leadership and followership in clinical teams
 H: Teamwork
 P: Healthcare is delivered by **multidisciplinary teams** of doctors, nurses, pharmacists, therapists and others. Effective teams share a clear goal, understand each other's roles, communicate openly and support one another. **Crew resource management**, adapted from aviation, emphasises **situational awareness**, closed-loop communication and the confidence to speak up regardless of seniority. **Psychological safety**, a shared belief that it is safe to raise concerns or admit mistakes, allows junior staff to challenge decisions. Steep **hierarchies** that discourage questioning have contributed to serious incidents. GMC guidance, Good medical practice, expects doctors to work collaboratively and to respect the skills of colleagues.
+D: med-crm
 H: Structured communication and handover
 - **SBAR**: Situation, Background, Assessment, Recommendation, used to escalate concerns clearly.
 - **Closed-loop communication**: the receiver repeats the message back to confirm it.
@@ -572,6 +622,9 @@ H: Structured communication and handover
 - The Royal College of Physicians advises including patient identity, location, diagnosis, current status, outstanding tasks and escalation plans.
 - Structured handover programmes such as I-PASS were associated with fewer medical errors.
 - Clearly flag sick or deteriorating patients, and patients with DNACPR decisions or ceilings of care.
+D: med-handover-content
+D: med-closed-loop
+D: nurs-sbar
 H: Leadership and followership
 - Leadership is expected of all doctors, not only consultants: managing your own work, prioritising and leading a team at an arrest.
 - The NHS Healthcare Leadership Model describes behaviours such as inspiring shared purpose and engaging the team.
@@ -611,17 +664,22 @@ O: Calculate relative risk, absolute risk difference and odds ratios
 O: Interpret measures of association and their limitations
 H: Disease frequency
 P: **Prevalence** is the proportion of a population with a condition at a point in time (point prevalence) or over a period (period prevalence). **Incidence** is the number of new cases arising in a population at risk over a defined time, expressed as a **risk** (cumulative incidence, the proportion who develop the disease) or as an **incidence rate** per person-time. Prevalence depends on both incidence and **duration**: roughly, prevalence equals incidence multiplied by average duration in a stable population. A chronic disease that people live with for many years can therefore have high prevalence even when incidence is modest. These measures underpin needs assessment and planning, and the early work of Doll and Hill on smoking and lung cancer showed how they can reveal causes of disease.
+D: med-prevalence-duration
+D: nurs-incidence-prevalence
 H: Measures of association
 - **Relative risk (RR)**: risk in the exposed divided by risk in the unexposed; used in cohort studies and trials.
 - **Odds ratio (OR)**: odds of exposure in cases divided by odds in controls; used in case–control studies, and close to the RR when the disease is rare.
 - An RR or OR of **1** means no association; above 1 an increased risk, below 1 a reduced risk.
 - **Attributable (absolute) risk**: risk in the exposed minus risk in the unexposed.
 - **Population attributable fraction**: the proportion of cases in a population that could be prevented by removing the exposure.
+D: med-two-by-two
 H: Interpreting associations
 - Always look at **absolute** as well as relative measures: a doubled risk of a rare event may be small in absolute terms.
 - Check the **confidence interval**: if it includes 1, the association may be due to chance.
 - Consider **bias** and **confounding** before inferring a cause.
 - Association does not prove causation; the Bradford Hill viewpoints help judge causality.
+D: med-ci-reading
+D: nurs-relative-absolute
 X: Calculating relative and absolute risk.
 > In a cohort study, 30 of 1,000 smokers and 10 of 1,000 non-smokers develop a disease over 10 years.
 > Risk in smokers is 3% and in non-smokers 1%.
@@ -656,6 +714,7 @@ O: Apply a structured approach to critically appraising a paper
 PRE: Epidemiology: measures of disease frequency and association
 H: Study designs
 P: **Observational** studies observe exposures and outcomes without intervening. **Cross-sectional** studies measure exposure and outcome at one time and estimate prevalence. **Case–control** studies compare past exposures in people with and without a disease and suit rare diseases. **Cohort** studies follow exposed and unexposed groups forward in time and measure incidence, suiting rare exposures and multiple outcomes. In **randomised controlled trials (RCTs)**, participants are randomly allocated to interventions, which balances known and unknown confounders and gives the strongest test of a treatment's effect. **Systematic reviews** gather all relevant studies using explicit methods, and **meta-analyses** combine their results statistically. Reporting guidelines such as **CONSORT** for trials help readers judge quality.
+D: med-study-designs
 H: Bias and confounding
 - **Selection bias**: the people studied differ systematically from the population of interest.
 - **Information bias**, including **recall bias** in case–control studies, where cases remember exposures differently.
@@ -663,6 +722,8 @@ H: Bias and confounding
 - Randomisation, **allocation concealment** and **blinding** reduce bias in trials.
 - **Intention-to-treat** analysis keeps participants in the groups to which they were randomised, preserving the benefits of randomisation.
 - **Loss to follow-up** can bias cohort studies and trials.
+D: med-trial-protections
+D: nurs-confounding
 H: Appraising a paper
 - Is the **question** clear and relevant, for example framed as PICO?
 - Was the **design** appropriate for the question?
@@ -670,6 +731,7 @@ H: Appraising a paper
 - What are the results, how large is the effect and how precise is it (confidence intervals)?
 - Do the results **apply** to your patients and setting?
 - Checklists from the Critical Appraisal Skills Programme (CASP) guide this process.
+D: med-appraise-steps
 X: Appraising a trial.
 > A trial reports that a new drug reduces strokes compared with placebo.
 > Allocation was concealed, participants and assessors were blinded and analysis was by intention to treat.
@@ -704,6 +766,9 @@ O: Evaluate the strength of evidence and the role of guidelines
 PRE: Study design and critical appraisal
 H: What is evidence-based medicine?
 P: Sackett and colleagues described **evidence-based medicine** in 1996 as the conscientious, explicit and judicious use of current best evidence in making decisions about the care of individual patients, integrating **research evidence** with **clinical expertise** and **patient values and preferences**. It follows five steps: **ask** a focused question, often in **PICO** form (Population, Intervention, Comparison, Outcome); **acquire** the evidence; **appraise** it; **apply** it with the patient; and **assess** the outcome. Evidence is often ranked in a **hierarchy**, with systematic reviews of RCTs at the top and expert opinion at the bottom, although the best design depends on the question. In the UK, **NICE** and **SIGN** produce guidelines from systematic reviews of evidence.
+D: nurs-evidence-hierarchy
+D: med-five-as
+D: med-ebm-triad
 H: Measuring treatment effects
 - **Control event rate (CER)** and **experimental event rate (EER)** are the proportions with the outcome in each group.
 - **Absolute risk reduction (ARR)** = CER minus EER.
@@ -711,12 +776,14 @@ H: Measuring treatment effects
 - **Number needed to treat (NNT)** = 1 divided by ARR: how many people must be treated for one to benefit.
 - **Number needed to harm (NNH)** applies the same idea to adverse effects.
 - Always consider the time period and the outcome to which an NNT applies.
+D: med-nnt-worked
 H: Grading evidence and guidelines
 - The **GRADE** approach rates the certainty of evidence as high, moderate, low or very low, and recommendations as strong or conditional.
 - Certainty is lowered by risk of bias, inconsistency, indirectness, imprecision and publication bias.
 - Guidelines support, but do not replace, clinical judgement and shared decisions.
 - Evidence from trials may not apply to people excluded from them, such as older people with multimorbidity.
 - **Publication bias** means positive studies are more likely to be published, overstating benefits.
+D: med-grade
 X: Calculating a number needed to treat.
 > In a trial, 20% of patients on placebo and 15% on a new treatment have a heart attack over five years.
 > ARR is 20% minus 15%, which is 5% or 0.05.
@@ -752,18 +819,23 @@ O: Evaluate the benefits and harms of a screening programme
 PRE: Interpreting tests: sensitivity, specificity and predictive values
 H: Principles of screening
 P: **Screening** is the systematic offer of a test to people who do not have symptoms, to identify those at higher risk of a condition who may benefit from further tests or treatment. In 1968, **Wilson and Jungner** set out principles for the World Health Organization: the condition should be an **important health problem** with a recognisable **latent or early stage**; its natural history should be understood; there should be a suitable, acceptable **test** and an effective, agreed **treatment**; facilities for diagnosis and treatment should be available; and the cost should be balanced against overall spending. The **UK National Screening Committee (UK NSC)** applies updated criteria, including evidence from high-quality RCTs that screening reduces mortality or morbidity, and that the benefit outweighs the harms. Screening is always a choice, and people should be helped to make an **informed choice**.
+D: med-wilson-jungner
 H: Biases in screening
 - **Lead-time bias**: earlier diagnosis makes survival from diagnosis look longer even if death is not delayed.
 - **Length-time bias**: screening picks up more slowly progressing disease, which has a better prognosis anyway.
 - **Overdiagnosis**: detecting disease that would never have caused symptoms or death in a person's lifetime.
 - **Selection (volunteer) bias**: people who attend screening tend to be healthier than those who do not.
 - These biases mean survival figures alone cannot show that screening works; RCTs measuring mortality are needed.
+D: med-lead-time
+D: med-screen-biases
 H: Benefits and harms
 - Benefits: earlier treatment, fewer deaths and reassurance for those with a true negative result.
 - Harms: **false positives** causing anxiety and further tests, **false negatives** giving false reassurance, overdiagnosis and overtreatment.
 - Positive predictive value falls when the condition is rare in the population screened.
 - Programmes need quality assurance, call and recall systems and equal access.
 - Screening is different from case finding or diagnostic testing of people with symptoms, who should be referred, not screened.
+D: nurs-screening-ppv
+D: med-screen-ledger
 X: An apparent survival benefit.
 > Two groups of patients with the same cancer die at the same age.
 > In one group the cancer was found by screening three years before symptoms would have appeared.
@@ -798,18 +870,22 @@ O: Explain the social gradient and key evidence on UK health inequalities
 O: Identify actions doctors and health services can take to reduce inequalities
 H: Social determinants and the gradient
 P: **Health inequalities** are unfair and avoidable differences in health between groups of people. Dahlgren and Whitehead's **rainbow model** places individual factors such as age, sex and genes at the centre, surrounded by **individual lifestyle factors**, **social and community networks**, **living and working conditions** (such as housing, education, employment and healthcare) and broad **socioeconomic, cultural and environmental conditions**. The **Marmot Review**, Fair Society, Healthy Lives (2010), showed a **social gradient**: the lower a person's social position, the worse their health, at every step and not only for the poorest. Its 2020 follow-up found that life expectancy improvements in England had stalled and that the gap between the most and least deprived areas had widened.
+D: med-social-gradient
+D: nurs-dahlgren-whitehead
 H: Patterns of inequality
 - Life expectancy and **healthy life expectancy** are much shorter in the most deprived areas of England.
 - Inequalities also affect ethnic minority groups, disabled people, people with learning disabilities and people with severe mental illness.
 - **Inclusion health** groups, such as people experiencing homelessness, Gypsy, Roma and Traveller communities and sex workers, have very poor outcomes.
 - Tudor Hart described the **inverse care law**: the availability of good care tends to vary inversely with the need for it.
 - Deprivation is often measured by area using the **Index of Multiple Deprivation**.
+D: med-inclusion-health
 H: What can be done?
 - Marmot's recommendations include giving every child the best start, fair employment and a healthy standard of living.
 - NHS England's **Core20PLUS5** approach targets the most deprived 20% of the population and other groups, across five clinical areas.
 - **Proportionate universalism**: universal actions scaled to the level of disadvantage.
 - Doctors can ask about social circumstances, use **social prescribing**, provide accessible information and interpreters, and make reasonable adjustments.
 - Advocate for patients and collect data that reveal inequalities.
+D: med-inequality-actions
 X: Social circumstances in a consultation.
 > A man with poorly controlled asthma misses clinic appointments and has damp, mouldy housing.
 > He works shifts on a zero-hours contract and cannot afford time off.
@@ -844,18 +920,23 @@ O: Apply brief interventions such as very brief advice on smoking
 PRE: Communicating risk and shared decision-making
 H: Prevention and health promotion
 P: The **Ottawa Charter** (WHO, 1986) defined **health promotion** as the process of enabling people to increase control over, and to improve, their health, through healthy public policy, supportive environments, community action, personal skills and reoriented health services. Prevention is described at three levels: **primary prevention** stops disease from starting, such as vaccination or smoking cessation; **secondary prevention** detects disease early, such as screening; and **tertiary prevention** reduces the impact of established disease, such as cardiac rehabilitation. Geoffrey Rose argued that a **population strategy**, shifting the whole distribution of a risk factor such as salt intake, can prevent more disease than a **high-risk strategy** aimed only at those at greatest risk, a paradox known as the **prevention paradox**.
+D: med-prevention-paradox
+D: nurs-prevention-levels
 H: Models of behaviour change
 - **COM-B**: behaviour depends on **capability**, **opportunity** and **motivation**, and sits at the centre of the Behaviour Change Wheel.
 - **Transtheoretical model (stages of change)**: precontemplation, contemplation, preparation, action and maintenance, with relapse common.
 - The **health belief model** emphasises perceived susceptibility, severity, benefits and barriers.
 - **Motivational interviewing** is a collaborative style that explores ambivalence and strengthens the person's own reasons for change.
 - NICE guideline PH49 recommends tailored, evidence-based behaviour change interventions.
+D: med-stages-change
+D: med-comb
 H: Brief interventions
 - **Very brief advice (VBA)** on smoking: **Ask** about smoking, **Advise** that the best way to stop is with support, and **Act** by referring to stop smoking services.
 - Alcohol: use the **AUDIT-C** questionnaire and offer brief advice to people drinking above low-risk levels.
 - Physical activity: the UK Chief Medical Officers' guidelines recommend at least 150 minutes of moderate activity a week for adults.
 - Make Every Contact Count encourages staff to use routine contacts to support healthier choices.
 - Avoid lecturing; use open questions, empathy and the person's own goals.
+D: med-vba
 X: Very brief advice on a ward.
 > A man admitted with a chest infection smokes 15 cigarettes a day.
 > The doctor asks about smoking and advises that stopping with support is the most effective way to quit.
@@ -890,6 +971,8 @@ O: Outline how health services are organised and funded in England
 O: Identify the roles of key national bodies and differences between the UK nations
 H: Principles and structure
 P: The **National Health Service** was founded on 5 July 1948, following the **Beveridge Report** (1942), with the principle that care should be **comprehensive**, **universal** and **free at the point of use**, funded mainly from general taxation. The **NHS Constitution for England** sets out the rights and responsibilities of patients and staff. Since the **Health and Care Act 2022**, England has been divided into 42 **integrated care systems (ICSs)**, each with an **integrated care board (ICB)** that plans and funds most local NHS services, working with local authorities and other partners. Care is delivered through **primary care** (general practice, community pharmacy, dentistry and optometry), **secondary care** in hospitals, **tertiary** specialist centres, and community and mental health services. **Public health** responsibilities sit largely with local authorities.
+D: med-care-levels
+D: med-nhs-founding
 H: Key national bodies
 - **Department of Health and Social Care (DHSC)**: sets policy and the overall budget.
 - **NHS England**: leads the NHS in England.
@@ -897,12 +980,14 @@ H: Key national bodies
 - **Care Quality Commission (CQC)**: regulates and inspects health and social care providers in England.
 - **UK Health Security Agency (UKHSA)**: protects the public from infectious diseases and environmental hazards.
 - **GMC**: regulates doctors across the UK.
+D: med-nhs-bodies
 H: Across the UK and beyond
 - Health is **devolved**: Scotland, Wales and Northern Ireland run their own health services.
 - Scotland and Wales have health boards that plan and deliver care, and SIGN produces guidelines in Scotland.
 - Northern Ireland has integrated health and social care trusts.
 - Social care is commissioned by local authorities and is usually means-tested, unlike most NHS care.
 - Other systems include social insurance models, such as in Germany, and mixed private and insurance models, such as in the United States.
+D: nurs-uk-nhs-structures
 X: A patient's journey through the system.
 > A woman sees her GP with breast symptoms and is referred on an urgent suspected cancer pathway.
 > She is assessed in a hospital breast clinic, which is secondary care commissioned by the ICB.

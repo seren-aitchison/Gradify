@@ -1,0 +1,66 @@
+{
+ "id": "med-person-system",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Patient safety and human factors",
+ "title": "Person approach or system approach",
+ "caption": "A just culture supports learning rather than blame (NHS Patient Safety Strategy, 2019).",
+ "alt": "Two columns. Person approach: blames individuals, asks who; leads to hiding errors. System approach: accepts humans err, asks why and designs defences; human factors, standardisation, forcing functions, checklists and incident reporting.",
+ "description": [
+  "Person: who is to blame?",
+  "System: why did the defences fail?"
+ ],
+ "terms": [
+  "person approach",
+  "system approach",
+  "Human factors",
+  "just culture",
+  "Forcing functions",
+  "Standardisation"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 64,
+ "narrowGrid": true,
+ "narrowRowH": 74,
+ "blocks": [
+  {
+   "label": "Person approach",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "System approach",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Who did it?",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Why did defences fail?",
+   "col": 1,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Blame; errors hidden",
+   "col": 0,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "Forcing functions, standardisation, checklists",
+   "col": 1,
+   "row": 2,
+   "colour": "good"
+  }
+ ]
+}

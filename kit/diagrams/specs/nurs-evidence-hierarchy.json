@@ -58,5 +58,12 @@
    "label": "Expert opinion",
    "colour": "a3"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Evidence-based medicine",
+   "unit": "u12"
+  }
  ]
 }

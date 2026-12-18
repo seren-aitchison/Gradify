@@ -1,0 +1,101 @@
+{
+ "id": "med-phenytoin-curve",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Therapeutic drug monitoring",
+ "title": "Why phenytoin levels jump",
+ "caption": "Illustrative Michaelis–Menten curve: once metabolism saturates, small dose rises give large level rises.",
+ "alt": "A curve of steady-state phenytoin level against daily dose that bends sharply upwards. At 300 mg a day the level is about 6 mg/L; at 400 mg, about 16 mg/L; at 450 mg, about 36 mg/L. A third more dose nearly triples the level.",
+ "description": [
+  "Low doses: roughly linear.",
+  "Near saturation: steep.",
+  "Small change, large rise."
+ ],
+ "terms": [
+  "Phenytoin",
+  "saturable (zero-order) kinetics",
+  "small changes can cause large rises"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   480
+  ],
+  "y": [
+   0,
+   40
+  ]
+ },
+ "ticks": [
+  [
+   100,
+   200,
+   300,
+   400
+  ],
+  [
+   10,
+   20,
+   30,
+   40
+  ]
+ ],
+ "grid": [
+  100,
+  10
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "daily dose (mg)",
+  "level (mg/L)"
+ ],
+ "curves": [
+  {
+   "expr": "4*x/(500-x)",
+   "domain": [
+    0,
+    460
+   ],
+   "colour": "a1",
+   "width": 3
+  }
+ ],
+ "points": [
+  {
+   "x": 300,
+   "y": 6,
+   "label": "300 mg → 6",
+   "anchor": "end",
+   "dx": -8,
+   "dy": -10,
+   "colour": "a1"
+  },
+  {
+   "x": 400,
+   "y": 16,
+   "label": "400 mg → 16",
+   "anchor": "end",
+   "dx": -10,
+   "dy": -4,
+   "colour": "bad"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "4*x/(500-x)",
+   "x": 400,
+   "between": [
+    15.9,
+    16.1
+   ],
+   "name": "16 at 400"
+  }
+ ]
+}

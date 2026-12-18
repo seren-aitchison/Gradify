@@ -1,0 +1,56 @@
+{
+ "id": "med-wilson-jungner",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Screening: principles and criteria",
+ "title": "Wilson and Jungner (1968)",
+ "caption": "The UK NSC now also asks for RCT evidence that screening reduces mortality or morbidity.",
+ "alt": "Screenable condition in the centre with six arms: important health problem; recognisable latent or early stage; natural history understood; suitable, acceptable test; effective, agreed treatment; facilities available and cost balanced.",
+ "description": [
+  "Important problem.",
+  "Latent stage.",
+  "Natural history.",
+  "Good test.",
+  "Effective treatment.",
+  "Facilities and cost."
+ ],
+ "terms": [
+  "Wilson and Jungner",
+  "important health problem",
+  "latent or early stage",
+  "natural history",
+  "test",
+  "treatment"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Worth screening?"
+ },
+ "arms": [
+  {
+   "label": "Important problem",
+   "dir": 0
+  },
+  {
+   "label": "Latent stage",
+   "dir": 60
+  },
+  {
+   "label": "Natural history known",
+   "dir": 120
+  },
+  {
+   "label": "Acceptable test",
+   "dir": 180
+  },
+  {
+   "label": "Effective treatment",
+   "dir": 240
+  },
+  {
+   "label": "Facilities, cost",
+   "dir": 300
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": "med-student-concerns",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Good medical practice and professionalism",
+ "title": "What raises fitness to practise concerns in students",
+ "caption": "Health problems are not misconduct, but not seeking help can become one.",
+ "alt": "Concerns in the centre with six arms: dishonesty (plagiarism, falsifying records or signatures); persistent lateness or absence and not engaging with feedback; social media posts about patients; discrimination, bullying or harassment; undeclared cautions or convictions; health problems without seeking help.",
+ "description": [
+  "Dishonesty.",
+  "Lateness, absence.",
+  "Social media.",
+  "Bullying.",
+  "Undeclared convictions.",
+  "Unmanaged health."
+ ],
+ "terms": [
+  "Dishonesty",
+  "plagiarism",
+  "Persistent lateness",
+  "social media",
+  "Criminal cautions and convictions",
+  "bullying"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Fitness to practise",
+  "note": "student"
+ },
+ "arms": [
+  {
+   "label": "Dishonesty",
+   "note": "plagiarism, signatures",
+   "dir": 0
+  },
+  {
+   "label": "Lateness, absence",
+   "dir": 60
+  },
+  {
+   "label": "Social media",
+   "dir": 120
+  },
+  {
+   "label": "Bullying, discrimination",
+   "dir": 180
+  },
+  {
+   "label": "Convictions",
+   "note": "must declare",
+   "dir": 240
+  },
+  {
+   "label": "Health",
+   "note": "seek help",
+   "dir": 300
+  }
+ ]
+}

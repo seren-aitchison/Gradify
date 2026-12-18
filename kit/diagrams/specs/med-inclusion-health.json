@@ -1,0 +1,56 @@
+{
+ "id": "med-inclusion-health",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Health inequalities and the social determinants of health",
+ "title": "Who bears the worst inequalities",
+ "caption": "Inclusion health groups have very poor outcomes.",
+ "alt": "Health inequality in the centre with six arms: most deprived areas; ethnic minority groups; disabled people and people with learning disabilities; severe mental illness; people experiencing homelessness; Gypsy, Roma and Traveller communities and sex workers.",
+ "description": [
+  "Deprived areas.",
+  "Ethnic minorities.",
+  "Learning disability.",
+  "Severe mental illness.",
+  "Homelessness.",
+  "GRT communities."
+ ],
+ "terms": [
+  "Inclusion health",
+  "homelessness",
+  "Gypsy, Roma and Traveller",
+  "learning disabilities",
+  "severe mental illness"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "Worse outcomes"
+ },
+ "arms": [
+  {
+   "label": "Deprived areas",
+   "dir": 0
+  },
+  {
+   "label": "Ethnic minorities",
+   "dir": 60
+  },
+  {
+   "label": "Disability, LD",
+   "dir": 120
+  },
+  {
+   "label": "Severe mental illness",
+   "dir": 180
+  },
+  {
+   "label": "Homelessness",
+   "dir": 240
+  },
+  {
+   "label": "GRT, sex workers",
+   "dir": 300
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": "med-older-rx",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Prescribing in pregnancy, children and older people",
+ "title": "Prescribing for older people",
+ "caption": "Structured medication reviews with shared decisions about stopping (NICE NG5).",
+ "alt": "Older patient in the centre with five arms: polypharmacy (interactions, falls, confusion, admission); STOPP/START; Beers criteria; anticholinergic burden; structured medication review and deprescribing.",
+ "description": [
+  "Polypharmacy.",
+  "STOPP/START.",
+  "Beers.",
+  "Anticholinergic burden.",
+  "Deprescribing."
+ ],
+ "terms": [
+  "Polypharmacy",
+  "STOPP/START",
+  "Beers criteria",
+  "anticholinergic burden",
+  "structured medication reviews"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "Older person",
+  "note": "less reserve"
+ },
+ "arms": [
+  {
+   "label": "Polypharmacy",
+   "dir": 0
+  },
+  {
+   "label": "STOPP/START",
+   "dir": 72
+  },
+  {
+   "label": "Beers criteria",
+   "dir": 144
+  },
+  {
+   "label": "Anticholinergic load",
+   "dir": 216
+  },
+  {
+   "label": "Medication review",
+   "note": "deprescribe",
+   "dir": 288
+  }
+ ]
+}

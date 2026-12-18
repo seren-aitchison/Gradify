@@ -1,0 +1,49 @@
+{
+ "id": "med-montgomery",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Consent and capacity",
+ "title": "Montgomery: what makes a risk material",
+ "caption": "UK Supreme Court, 2015: the test is what the patient would want to know, not what doctors usually say.",
+ "alt": "Two tests, either enough. Objective: a reasonable person in the patient's position would attach significance to it. Subjective: the doctor knows, or should know, that this patient would. Doctors must also discuss reasonable alternatives, including doing nothing.",
+ "description": [
+  "Reasonable person test.",
+  "This patient test.",
+  "Plus reasonable alternatives."
+ ],
+ "terms": [
+  "Montgomery v Lanarkshire Health Board",
+  "material risks",
+  "reasonable person",
+  "reasonable alternatives",
+  "doing nothing"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "A reasonable person",
+   "note": "in the patient's position would care",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "This patient",
+   "note": "doctor knows or should know they would",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Plus: reasonable alternatives, including doing nothing",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "med-ethics-steps",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Medical ethics: principles and frameworks",
+ "title": "Working through an ethical case",
+ "caption": "When it remains hard, ask a senior or a clinical ethics committee.",
+ "alt": "A chain: clarify the facts (situation, prognosis, options); establish the patient's wishes and capacity; consider quality of life and the views of those close; identify context (law, GMC guidance, resources, team); seek advice if still difficult.",
+ "description": [
+  "Facts.",
+  "Wishes and capacity.",
+  "Quality of life.",
+  "Context.",
+  "Seek advice."
+ ],
+ "terms": [
+  "facts",
+  "wishes",
+  "capacity",
+  "quality of life",
+  "contextual factors",
+  "clinical ethics committee"
+ ],
+ "kind": "chain",
+ "end": "clinical ethics committee if still difficult",
+ "steps": [
+  {
+   "label": "Facts",
+   "note": "prognosis, options"
+  },
+  {
+   "label": "Wishes",
+   "note": "capacity?"
+  },
+  {
+   "label": "Quality of life"
+  },
+  {
+   "label": "Context",
+   "note": "law, GMC, resources"
+  }
+ ]
+}

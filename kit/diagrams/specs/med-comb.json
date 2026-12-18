@@ -1,0 +1,43 @@
+{
+ "id": "med-comb",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Health promotion and behaviour change",
+ "title": "COM-B",
+ "caption": "Ask which component is missing before choosing an intervention.",
+ "alt": "Behaviour in the centre with three arms: capability; opportunity; motivation. COM-B sits at the centre of the Behaviour Change Wheel.",
+ "description": [
+  "Capability.",
+  "Opportunity.",
+  "Motivation."
+ ],
+ "terms": [
+  "COM-B",
+  "capability",
+  "opportunity",
+  "motivation",
+  "Behaviour Change Wheel"
+ ],
+ "count": 4,
+ "centre": {
+  "label": "Behaviour"
+ },
+ "arms": [
+  {
+   "label": "Capability",
+   "note": "can they?",
+   "dir": 0
+  },
+  {
+   "label": "Opportunity",
+   "note": "does the setting allow?",
+   "dir": 120
+  },
+  {
+   "label": "Motivation",
+   "note": "do they want to?",
+   "dir": 240
+  }
+ ]
+}

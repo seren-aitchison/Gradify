@@ -1,0 +1,55 @@
+{
+ "id": "med-ig-habits",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Confidentiality and information governance",
+ "title": "Everyday information governance",
+ "caption": "Most breaches are small and avoidable.",
+ "alt": "Safe handling in the centre with five arms: only open records of patients you are caring for; no discussion in lifts, corridors or social media; lock screens; secure NHS email, no identifiable notes home; anonymise presentations and audits.",
+ "description": [
+  "Only your patients' records.",
+  "Not in lifts or online.",
+  "Lock screens.",
+  "Secure email.",
+  "Anonymise."
+ ],
+ "terms": [
+  "records of patients you are not caring for",
+  "lifts",
+  "Lock screens",
+  "secure NHS email",
+  "Anonymise"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Information",
+  "note": "handle safely"
+ },
+ "arms": [
+  {
+   "label": "Only your patients",
+   "note": "not friends, family, self",
+   "dir": 0
+  },
+  {
+   "label": "Not in lifts",
+   "note": "or online",
+   "dir": 72
+  },
+  {
+   "label": "Lock screens",
+   "dir": 144
+  },
+  {
+   "label": "Secure email",
+   "note": "no notes home",
+   "dir": 216
+  },
+  {
+   "label": "Anonymise",
+   "dir": 288
+  }
+ ]
+}

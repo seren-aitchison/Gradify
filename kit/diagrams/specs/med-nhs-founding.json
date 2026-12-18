@@ -1,0 +1,47 @@
+{
+ "id": "med-nhs-founding",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "The NHS and the organisation of healthcare",
+ "title": "The NHS founding principles",
+ "caption": "Founded 5 July 1948, after the Beveridge Report (1942); funded mainly from general taxation.",
+ "alt": "Three principles: comprehensive; universal; free at the point of use.",
+ "description": [
+  "Comprehensive.",
+  "Universal.",
+  "Free at the point of use."
+ ],
+ "terms": [
+  "5 July 1948",
+  "Beveridge Report",
+  "comprehensive",
+  "universal",
+  "free at the point of use",
+  "general taxation"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Comprehensive",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Universal",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Free at point of use",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

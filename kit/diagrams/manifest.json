@@ -153142,17 +153142,17 @@
   ]
  },
  "med-two-by-two": {
-  "title": "The 2×2 table",
-  "caption": "Sensitivity and specificity are read down the columns; predictive values are read across the rows.",
-  "alt": "A 2×2 table: columns disease present and absent; rows test positive and negative. Cells: true positive, false positive, false negative, true negative. Sensitivity = TP ÷ (TP + FN); specificity = TN ÷ (TN + FP); PPV = TP ÷ (TP + FP); NPV = TN ÷ (TN + FN).",
+  "title": "A two-by-two table, worked",
+  "caption": "Illustrative cohort: 100 exposed, 100 unexposed.",
+  "alt": "Exposed: 30 with disease, 70 without, risk 0.30. Unexposed: 10 with, 90 without, risk 0.10. Relative risk 0.30 ÷ 0.10 = 3. Attributable risk 0.30 − 0.10 = 0.20. Odds ratio (30 × 90) ÷ (70 × 10) = 3.9: larger than the RR because the disease is not rare.",
   "description": [
-   "Sensitivity = TP ÷ (TP + FN).",
-   "Specificity = TN ÷ (TN + FP).",
-   "PPV = TP ÷ (TP + FP).",
-   "NPV = TN ÷ (TN + FN)."
+   "Risk exposed 0.30, unexposed 0.10.",
+   "RR = 3.",
+   "AR = 0.20.",
+   "OR ≈ 3.9."
   ],
   "course": "medicine",
-  "lesson": "Interpreting tests: sensitivity, specificity and predictive values",
+  "lesson": "Epidemiology: measures of disease frequency and association",
   "also": [],
   "renderer": "blocks",
   "status": "validated",
@@ -153161,7 +153161,7 @@
    {
     "name": "the lesson exists",
     "ok": true,
-    "detail": "kit/courses/medicine/notes/u02.js: Interpreting tests: sensitivity, specificity and predictive values"
+    "detail": "kit/courses/medicine/notes/u12.js: Epidemiology: measures of disease frequency and association"
    },
    {
     "name": "the lesson places this diagram (D: line)",
@@ -153184,7 +153184,7 @@
    {
     "name": "every term on the diagram is in the lesson",
     "ok": true,
-    "detail": "8 terms found in the lesson text"
+    "detail": "4 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
@@ -160613,17 +160613,19 @@
   ]
  },
  "med-sick-day": {
-  "title": "Sick-day rules for insulin users",
-  "caption": "The single most important rule: never stop insulin when unwell.",
-  "alt": "Sick-day rules in the centre with four arms: never stop insulin; check glucose and ketones more often; keep hydrated; seek urgent help if ketones are high or vomiting persists.",
+  "title": "Sick day rules",
+  "caption": "Pause during dehydrating illness, as advised, and restart when eating and drinking.",
+  "alt": "Sick day guidance in the centre with six arms: ACE inhibitors; ARBs; diuretics; metformin; NSAIDs; SGLT2 inhibitors.",
   "description": [
-   "Never stop insulin.",
-   "Test more often.",
-   "Keep hydrated.",
-   "Get help early."
+   "ACE inhibitors.",
+   "ARBs.",
+   "Diuretics.",
+   "Metformin.",
+   "NSAIDs.",
+   "SGLT2 inhibitors."
   ],
   "course": "medicine",
-  "lesson": "Diabetic ketoacidosis and hyperosmolar hyperglycaemic state",
+  "lesson": "Prescribing in renal and hepatic impairment",
   "also": [],
   "renderer": "radial",
   "status": "validated",
@@ -160632,7 +160634,7 @@
    {
     "name": "the lesson exists",
     "ok": true,
-    "detail": "kit/courses/medicine/notes/u06.js: Diabetic ketoacidosis and hyperosmolar hyperglycaemic state"
+    "detail": "kit/courses/medicine/notes/u12.js: Prescribing in renal and hepatic impairment"
    },
    {
     "name": "the lesson places this diagram (D: line)",
@@ -160643,14 +160645,14 @@
     "ok": true
    },
    {
-    "name": "5 elements including the hub",
+    "name": "7 elements including the hub",
     "ok": true,
-    "detail": "4 arms plus the hub"
+    "detail": "6 arms plus the hub"
    },
    {
     "name": "arms are distinct and none repeats the hub",
     "ok": true,
-    "detail": "Never stop insulin, Test glucose, ketones, Keep hydrated, Seek help"
+    "detail": "ACE inhibitor, ARB, Diuretic, Metformin, NSAID, SGLT2 inhibitor"
    },
    {
     "name": "no two arms share a side",
@@ -160660,7 +160662,7 @@
    {
     "name": "every term on the diagram is in the lesson",
     "ok": true,
-    "detail": "5 terms found in the lesson text"
+    "detail": "6 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
@@ -163680,15 +163682,17 @@
   ]
  },
  "med-young-consent": {
-  "title": "Consent by age (England and Wales)",
-  "caption": "Confidentiality is respected, but must be broken where there is serious risk.",
-  "alt": "Two boxes. Ages 16 and 17: presumed to have capacity to consent. Under 16: may consent if Gillick competent, understanding fully what is proposed (Gillick v West Norfolk and Wisbech AHA, 1985).",
+  "title": "Consent by children and young people (England)",
+  "caption": "Refusal by a young person is different from consent: seek senior and legal advice.",
+  "alt": "Four boxes. 16 and 17: presumed to have capacity to consent. Under 16: can consent if Gillick competent. Contraception under 16: the Fraser guidelines. Refusal: those with parental responsibility or the court may authorise treatment in best interests; always consider safeguarding.",
   "description": [
-   "16–17: capacity presumed.",
-   "Under 16: Gillick competence."
+   "16–17: presumed capacity.",
+   "Under 16: Gillick.",
+   "Contraception: Fraser.",
+   "Refusal: legal advice."
   ],
   "course": "medicine",
-  "lesson": "Psychiatry of childhood and adolescence",
+  "lesson": "Consent and capacity",
   "also": [],
   "renderer": "blocks",
   "status": "validated",
@@ -163697,7 +163701,7 @@
    {
     "name": "the lesson exists",
     "ok": true,
-    "detail": "kit/courses/medicine/notes/u07.js: Psychiatry of childhood and adolescence"
+    "detail": "kit/courses/medicine/notes/u12.js: Consent and capacity"
    },
    {
     "name": "the lesson places this diagram (D: line)",
@@ -163715,12 +163719,12 @@
    {
     "name": "the blocks cover the whole grid",
     "ok": true,
-    "detail": "2 of 2 cells"
+    "detail": "4 of 4 cells"
    },
    {
     "name": "every term on the diagram is in the lesson",
     "ok": true,
-    "detail": "4 terms found in the lesson text"
+    "detail": "5 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
@@ -164568,7 +164572,13 @@
   ],
   "course": "medicine",
   "lesson": "Cancer screening programmes",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Screening: principles and criteria",
+    "unit": "u12"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -164581,6 +164591,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Screening: principles and criteria",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -170644,7 +170659,13 @@
   ],
   "course": "medicine",
   "lesson": "Anaesthesia and airway management",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Patient safety and human factors",
+    "unit": "u12"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -170657,6 +170678,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Patient safety and human factors",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -174144,6 +174170,2844 @@
     "name": "the blocks cover the whole grid",
     "ok": true,
     "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-adr-abcdef": {
+  "title": "ADR types A to F",
+  "caption": "Type A causes most ADR admissions, and many are avoidable (about 6.5% of admissions).",
+  "alt": "Six types: A augmented (predictable, dose-related, e.g. bleeding on anticoagulants); B bizarre (unpredictable, e.g. anaphylaxis); C chronic; D delayed; E end of use; F failure of therapy.",
+  "description": [
+   "A: augmented.",
+   "B: bizarre.",
+   "C: chronic.",
+   "D: delayed.",
+   "E: end of use.",
+   "F: failure."
+  ],
+  "course": "medicine",
+  "lesson": "Adverse drug reactions and interactions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Adverse drug reactions and interactions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-appraise-steps": {
+  "title": "Appraising a paper",
+  "caption": "CASP checklists walk through the same questions.",
+  "alt": "A chain: is the question clear (PICO)? Is the design right for it? Are the results valid (bias and confounding)? How large and precise is the effect? Do the results apply to my patients?",
+  "description": [
+   "Question.",
+   "Design.",
+   "Validity.",
+   "Size and precision.",
+   "Applicability."
+  ],
+  "course": "medicine",
+  "lesson": "Study design and critical appraisal",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Study design and critical appraisal"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-candour-two": {
+  "title": "Two duties of candour",
+  "caption": "An apology is not an admission of legal liability.",
+  "alt": "Two columns. Professional duty of candour (GMC and NMC, 2015): applies to individual doctors; tell, apologise, offer a remedy, explain effects. Statutory duty of candour (regulation 20, 2014 Regulations): applies to organisations, for notifiable safety incidents.",
+  "description": [
+   "Professional: individuals.",
+   "Statutory: organisations.",
+   "Apology is not liability."
+  ],
+  "course": "medicine",
+  "lesson": "Raising concerns and the duty of candour",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Raising concerns and the duty of candour"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-capacity-tree": {
+  "title": "The two-stage capacity test",
+  "caption": "Capacity is decision-specific and time-specific; an unwise decision is not proof of incapacity.",
+  "alt": "A decision tree. Is there an impairment or disturbance in the functioning of the mind or brain? If not, the person has capacity. If so: can they understand, retain, use or weigh the information, and communicate a decision? If they can, they have capacity for this decision. If not, they lack capacity: act in their best interests, choosing the less restrictive option.",
+  "description": [
+   "Impairment of mind or brain?",
+   "Understand, retain, weigh, communicate?",
+   "Unable: best interests."
+  ],
+  "course": "medicine",
+  "lesson": "Consent and capacity",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Consent and capacity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "med-care-levels": {
+  "title": "Levels of care",
+  "caption": "Public health sits largely with local authorities; social care is usually means-tested.",
+  "alt": "A chain: primary care (general practice, community pharmacy, dentistry, optometry); secondary care in hospitals; tertiary specialist centres.",
+  "description": [
+   "Primary.",
+   "Secondary.",
+   "Tertiary."
+  ],
+  "course": "medicine",
+  "lesson": "The NHS and the organisation of healthcare",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: The NHS and the organisation of healthcare"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cd-rx": {
+  "title": "A Schedule 2 or 3 controlled drug prescription",
+  "caption": "Misuse of Drugs Regulations 2001. Valid for 28 days in the community.",
+  "alt": "Controlled drug prescription in the centre with six arms: form; strength; dose; total quantity in words and figures; patient's name and address; prescriber's signature and date.",
+  "description": [
+   "Form.",
+   "Strength.",
+   "Dose.",
+   "Total in words and figures.",
+   "Name and address.",
+   "Signature and date."
+  ],
+  "course": "medicine",
+  "lesson": "Writing a safe prescription",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Writing a safe prescription"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Form, Strength, Dose, Total, Name, address, Signature, date"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ci-reading": {
+  "title": "Reading confidence intervals for a relative risk",
+  "caption": "Illustrative. If the interval crosses 1, chance can't be excluded.",
+  "alt": "Three studies plotted as points with 95% confidence intervals on a relative-risk scale. Study A: RR 1.8 (1.3 to 2.5), clearly above 1. Study B: RR 1.4 (0.9 to 2.2), crosses 1: may be chance. Study C: RR 0.6 (0.4 to 0.9), clearly below 1: reduced risk.",
+  "description": [
+   "Above 1: increased risk.",
+   "Crosses 1: may be chance.",
+   "Below 1: reduced risk."
+  ],
+  "course": "medicine",
+  "lesson": "Epidemiology: measures of disease frequency and association",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Epidemiology: measures of disease frequency and association"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "B spans RR 1",
+    "ok": true,
+    "detail": "2 at 1 = 2; expected 1.99–2.01"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-closed-loop": {
+  "title": "Closed-loop communication",
+  "caption": "The loop closes only when the sender confirms and the task is reported done.",
+  "alt": "A cycle: the sender gives a clear instruction to a named person; the receiver repeats it back; the sender confirms; the receiver reports when it is done.",
+  "description": [
+   "Instruction to a named person.",
+   "Read back.",
+   "Confirm.",
+   "Report done."
+  ],
+  "course": "medicine",
+  "lesson": "Teamwork, handover and leadership",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Teamwork, handover and leadership"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Report done → Instruct"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cockcroft-gault": {
+  "title": "Cockcroft–Gault, worked",
+  "caption": "For study only: always dose from the BNF. Unreliable in acute kidney injury.",
+  "alt": "A worked example. Man, 70 years, 70 kg, creatinine 100 micromol/L. Creatinine clearance = (140 − 70) × 70 × 1.23 ÷ 100 = 60 mL/min. For a woman the factor is 1.04, giving 51 mL/min.",
+  "description": [
+   "(140 − age) × weight × 1.23 ÷ creatinine.",
+   "70 × 70 × 1.23 ÷ 100 = 60.",
+   "Woman: × 1.04 → 51."
+  ],
+  "course": "medicine",
+  "lesson": "Prescribing in renal and hepatic impairment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Prescribing in renal and hepatic impairment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-comb": {
+  "title": "COM-B",
+  "caption": "Ask which component is missing before choosing an intervention.",
+  "alt": "Behaviour in the centre with three arms: capability; opportunity; motivation. COM-B sits at the centre of the Behaviour Change Wheel.",
+  "description": [
+   "Capability.",
+   "Opportunity.",
+   "Motivation."
+  ],
+  "course": "medicine",
+  "lesson": "Health promotion and behaviour change",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Health promotion and behaviour change"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Capability, Opportunity, Motivation"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-concern-ladder": {
+  "title": "Raising a concern: where to go",
+  "caption": "If a patient is at immediate risk, make them safe first, then escalate.",
+  "alt": "A chain of escalation: supervisor (consultant, ward manager, clinical tutor); local incident reporting; Freedom to Speak Up Guardian or medical school process; medical director; regulator such as the GMC or CQC.",
+  "description": [
+   "Supervisor.",
+   "Incident report.",
+   "Speak Up Guardian.",
+   "Medical director.",
+   "GMC or CQC."
+  ],
+  "course": "medicine",
+  "lesson": "Raising concerns and the duty of candour",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Raising concerns and the duty of candour"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cqc-five": {
+  "title": "The CQC's five questions",
+  "caption": "Every inspected service is rated on each.",
+  "alt": "Five questions: is the service safe, effective, caring, responsive and well-led?",
+  "description": [
+   "Safe.",
+   "Effective.",
+   "Caring.",
+   "Responsive.",
+   "Well-led."
+  ],
+  "course": "medicine",
+  "lesson": "Clinical governance and audit",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Clinical governance and audit"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-crm": {
+  "title": "Crew resource management",
+  "caption": "Steep hierarchies that silence juniors have contributed to serious incidents.",
+  "alt": "Four elements adapted from aviation: situational awareness; closed-loop communication; speaking up regardless of seniority; psychological safety, the shared belief that it is safe to raise concerns or admit mistakes.",
+  "description": [
+   "Situational awareness.",
+   "Closed loop.",
+   "Speak up.",
+   "Psychological safety."
+  ],
+  "course": "medicine",
+  "lesson": "Teamwork, handover and leadership",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Teamwork, handover and leadership"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-disclosure-routes": {
+  "title": "Three grounds for disclosure",
+  "caption": "Whatever the route, share the minimum necessary and document why.",
+  "alt": "Three columns. Consent: implied for the direct care team, or explicit. Required by law: notifiable diseases to UKHSA, court orders, mandatory FGM reporting in under 18s. Public interest: to prevent serious harm, such as serious violence, or the DVLA when a patient keeps driving unsafely, after telling them.",
+  "description": [
+   "Consent.",
+   "Required by law.",
+   "Public interest."
+  ],
+  "course": "medicine",
+  "lesson": "Confidentiality and information governance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Confidentiality and information governance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ebm-triad": {
+  "title": "Evidence-based medicine is three things",
+  "caption": "Sackett, 1996: evidence alone is not enough.",
+  "alt": "The decision in the centre with three arms: best research evidence; clinical expertise; patient values and preferences.",
+  "description": [
+   "Research evidence.",
+   "Clinical expertise.",
+   "Patient values."
+  ],
+  "course": "medicine",
+  "lesson": "Evidence-based medicine",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Evidence-based medicine"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Research evidence, Clinical expertise, Patient values"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ethical-theories": {
+  "title": "Four ways to reason about right and wrong",
+  "caption": "Most clinicians draw on several.",
+  "alt": "Four theories. Consequentialism: judge by outcomes, the greatest overall benefit. Deontology: judge by duties and rules, such as never lying. Virtue ethics: what would a good, honest, compassionate doctor do? Casuistry: reason from agreed paradigm cases.",
+  "description": [
+   "Consequentialism: outcomes.",
+   "Deontology: duties.",
+   "Virtue: character.",
+   "Casuistry: cases."
+  ],
+  "course": "medicine",
+  "lesson": "Medical ethics: principles and frameworks",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Medical ethics: principles and frameworks"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ethics-steps": {
+  "title": "Working through an ethical case",
+  "caption": "When it remains hard, ask a senior or a clinical ethics committee.",
+  "alt": "A chain: clarify the facts (situation, prognosis, options); establish the patient's wishes and capacity; consider quality of life and the views of those close; identify context (law, GMC guidance, resources, team); seek advice if still difficult.",
+  "description": [
+   "Facts.",
+   "Wishes and capacity.",
+   "Quality of life.",
+   "Context.",
+   "Seek advice."
+  ],
+  "course": "medicine",
+  "lesson": "Medical ethics: principles and frameworks",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Medical ethics: principles and frameworks"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-five-as": {
+  "title": "The five steps of EBM",
+  "caption": "PICO: Population, Intervention, Comparison, Outcome.",
+  "alt": "A cycle: ask a focused question (PICO); acquire the evidence; appraise it; apply it with the patient; assess the outcome.",
+  "description": [
+   "Ask.",
+   "Acquire.",
+   "Appraise.",
+   "Apply.",
+   "Assess."
+  ],
+  "course": "medicine",
+  "lesson": "Evidence-based medicine",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Evidence-based medicine"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Assess → Ask"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-gmp-domains": {
+  "title": "Good medical practice: four domains",
+  "caption": "\"You must\" marks an overriding duty; \"you should\" a duty that may not apply in every situation.",
+  "alt": "Four domains of the GMC's Good medical practice (2024): knowledge, skills and development; patients, partnership and communication; colleagues, culture and safety; trust and professionalism.",
+  "description": [
+   "Knowledge, skills, development.",
+   "Patients, partnership, communication.",
+   "Colleagues, culture, safety.",
+   "Trust and professionalism."
+  ],
+  "course": "medicine",
+  "lesson": "Good medical practice and professionalism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Good medical practice and professionalism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-grade": {
+  "title": "GRADE: certainty of evidence",
+  "caption": "Recommendations are then graded strong or conditional.",
+  "alt": "Four levels of certainty: high, moderate, low, very low. Five reasons to downgrade: risk of bias; inconsistency; indirectness; imprecision; publication bias.",
+  "description": [
+   "High, moderate, low, very low.",
+   "Downgrade for bias, inconsistency, indirectness, imprecision, publication bias."
+  ],
+  "course": "medicine",
+  "lesson": "Evidence-based medicine",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Evidence-based medicine"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-handover-content": {
+  "title": "What a handover must carry",
+  "caption": "Royal College of Physicians: structured, face to face where possible, protected from interruption.",
+  "alt": "Handover in the centre with six arms: patient identity; location; diagnosis; current status; outstanding tasks; escalation plan, including DNACPR decisions and ceilings of care.",
+  "description": [
+   "Identity.",
+   "Location.",
+   "Diagnosis.",
+   "Status.",
+   "Tasks.",
+   "Escalation, DNACPR."
+  ],
+  "course": "medicine",
+  "lesson": "Teamwork, handover and leadership",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Teamwork, handover and leadership"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Identity, Location, Diagnosis, Status, Tasks, Escalation"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ig-habits": {
+  "title": "Everyday information governance",
+  "caption": "Most breaches are small and avoidable.",
+  "alt": "Safe handling in the centre with five arms: only open records of patients you are caring for; no discussion in lifts, corridors or social media; lock screens; secure NHS email, no identifiable notes home; anonymise presentations and audits.",
+  "description": [
+   "Only your patients' records.",
+   "Not in lifts or online.",
+   "Lock screens.",
+   "Secure email.",
+   "Anonymise."
+  ],
+  "course": "medicine",
+  "lesson": "Confidentiality and information governance",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Confidentiality and information governance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Only your patients, Not in lifts, Lock screens, Secure email, Anonymise"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-inclusion-health": {
+  "title": "Who bears the worst inequalities",
+  "caption": "Inclusion health groups have very poor outcomes.",
+  "alt": "Health inequality in the centre with six arms: most deprived areas; ethnic minority groups; disabled people and people with learning disabilities; severe mental illness; people experiencing homelessness; Gypsy, Roma and Traveller communities and sex workers.",
+  "description": [
+   "Deprived areas.",
+   "Ethnic minorities.",
+   "Learning disability.",
+   "Severe mental illness.",
+   "Homelessness.",
+   "GRT communities."
+  ],
+  "course": "medicine",
+  "lesson": "Health inequalities and the social determinants of health",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Health inequalities and the social determinants of health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Deprived areas, Ethnic minorities, Disability, LD, Severe mental illness, Homelessness, GRT, sex workers"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-inequality-actions": {
+  "title": "What can be done",
+  "caption": "The inverse care law: good care is least available where it is most needed.",
+  "alt": "Five actions: proportionate universalism (universal, scaled to disadvantage); Core20PLUS5 (most deprived 20% and other groups, five clinical areas); social prescribing; interpreters, accessible information and reasonable adjustments; advocacy and data that reveal inequalities.",
+  "description": [
+   "Proportionate universalism.",
+   "Core20PLUS5.",
+   "Social prescribing.",
+   "Adjustments.",
+   "Advocacy."
+  ],
+  "course": "medicine",
+  "lesson": "Health inequalities and the social determinants of health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Health inequalities and the social determinants of health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-level-action": {
+  "title": "Acting on a drug level",
+  "caption": "Treat the patient, not the number.",
+  "alt": "A chain: check the sample timing against the last dose; consider kidney function, interacting drugs, adherence and dehydration; assess the patient for toxicity; if toxic, withhold and seek urgent senior help; document the result, decision and next level.",
+  "description": [
+   "Timing right?",
+   "What changed?",
+   "Assess the patient.",
+   "Toxic: withhold.",
+   "Document."
+  ],
+  "course": "medicine",
+  "lesson": "Therapeutic drug monitoring",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Therapeutic drug monitoring"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-liver-prescribing": {
+  "title": "Prescribing in liver disease",
+  "caption": "No single liver test predicts drug clearance: judge severity clinically and check the BNF.",
+  "alt": "Severity: Child–Pugh markers (bilirubin, albumin, INR, ascites, encephalopathy). Hazards: sedatives and opioids (and constipation) precipitate encephalopathy; NSAIDs cause bleeding and kidney injury; low albumin raises free drug; raised INR raises bleeding risk.",
+  "description": [
+   "Child–Pugh for severity.",
+   "Sedatives: encephalopathy.",
+   "NSAIDs: bleeding, AKI.",
+   "Low albumin: more free drug."
+  ],
+  "course": "medicine",
+  "lesson": "Prescribing in renal and hepatic impairment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Prescribing in renal and hepatic impairment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-montgomery": {
+  "title": "Montgomery: what makes a risk material",
+  "caption": "UK Supreme Court, 2015: the test is what the patient would want to know, not what doctors usually say.",
+  "alt": "Two tests, either enough. Objective: a reasonable person in the patient's position would attach significance to it. Subjective: the doctor knows, or should know, that this patient would. Doctors must also discuss reasonable alternatives, including doing nothing.",
+  "description": [
+   "Reasonable person test.",
+   "This patient test.",
+   "Plus reasonable alternatives."
+  ],
+  "course": "medicine",
+  "lesson": "Consent and capacity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Consent and capacity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-nhs-bodies": {
+  "title": "Who does what (England)",
+  "caption": "Since the Health and Care Act 2022: 42 integrated care systems, each with an integrated care board.",
+  "alt": "Six bodies: DHSC sets policy and budget; NHS England leads the NHS; 42 ICBs plan and fund local services; NICE produces guidance and appraises cost-effectiveness (QALYs); CQC regulates and inspects providers; UKHSA protects against infectious and environmental hazards.",
+  "description": [
+   "DHSC: policy.",
+   "NHS England: leads.",
+   "ICBs: plan and fund.",
+   "NICE: guidance.",
+   "CQC: inspects.",
+   "UKHSA: protects."
+  ],
+  "course": "medicine",
+  "lesson": "The NHS and the organisation of healthcare",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: The NHS and the organisation of healthcare"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-nhs-founding": {
+  "title": "The NHS founding principles",
+  "caption": "Founded 5 July 1948, after the Beveridge Report (1942); funded mainly from general taxation.",
+  "alt": "Three principles: comprehensive; universal; free at the point of use.",
+  "description": [
+   "Comprehensive.",
+   "Universal.",
+   "Free at the point of use."
+  ],
+  "course": "medicine",
+  "lesson": "The NHS and the organisation of healthcare",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: The NHS and the organisation of healthcare"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-nnt-worked": {
+  "title": "ARR, RRR and NNT, worked",
+  "caption": "Always state the outcome and time period an NNT applies to.",
+  "alt": "Control event rate 10%; experimental event rate 6%. ARR = 10 − 6 = 4% (0.04). RRR = 0.04 ÷ 0.10 = 40%. NNT = 1 ÷ 0.04 = 25: treat 25 people for one to benefit over the trial period.",
+  "description": [
+   "CER 10%, EER 6%.",
+   "ARR 4%.",
+   "RRR 40%.",
+   "NNT 25."
+  ],
+  "course": "medicine",
+  "lesson": "Evidence-based medicine",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Evidence-based medicine"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-older-rx": {
+  "title": "Prescribing for older people",
+  "caption": "Structured medication reviews with shared decisions about stopping (NICE NG5).",
+  "alt": "Older patient in the centre with five arms: polypharmacy (interactions, falls, confusion, admission); STOPP/START; Beers criteria; anticholinergic burden; structured medication review and deprescribing.",
+  "description": [
+   "Polypharmacy.",
+   "STOPP/START.",
+   "Beers.",
+   "Anticholinergic burden.",
+   "Deprescribing."
+  ],
+  "course": "medicine",
+  "lesson": "Prescribing in pregnancy, children and older people",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Prescribing in pregnancy, children and older people"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Polypharmacy, STOPP/START, Beers criteria, Anticholinergic load, Medication review"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-p450": {
+  "title": "CYP450 inducers and inhibitors",
+  "caption": "Matters most for narrow-therapeutic-index drugs such as warfarin.",
+  "alt": "Two columns. Inducers lower levels of drugs metabolised by cytochrome P450: rifampicin, carbamazepine, phenytoin, St John's wort. Inhibitors raise levels: clarithromycin, fluconazole, grapefruit juice.",
+  "description": [
+   "Inducers: levels fall.",
+   "Inhibitors: levels rise."
+  ],
+  "course": "medicine",
+  "lesson": "Adverse drug reactions and interactions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Adverse drug reactions and interactions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-paeds-rx-checks": {
+  "title": "Prescribing for a child",
+  "caption": "Tenfold errors are a recognised risk.",
+  "alt": "A chain: measure and record the weight; calculate by weight or body surface area; check the BNF for Children; choose a suitable formulation; double-check the calculation and decimal point; explain off-label use to the family.",
+  "description": [
+   "Weigh.",
+   "Calculate per kg.",
+   "BNF for Children.",
+   "Formulation.",
+   "Double-check."
+  ],
+  "course": "medicine",
+  "lesson": "Prescribing in pregnancy, children and older people",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Prescribing in pregnancy, children and older people"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-person-system": {
+  "title": "Person approach or system approach",
+  "caption": "A just culture supports learning rather than blame (NHS Patient Safety Strategy, 2019).",
+  "alt": "Two columns. Person approach: blames individuals, asks who; leads to hiding errors. System approach: accepts humans err, asks why and designs defences; human factors, standardisation, forcing functions, checklists and incident reporting.",
+  "description": [
+   "Person: who is to blame?",
+   "System: why did the defences fail?"
+  ],
+  "course": "medicine",
+  "lesson": "Patient safety and human factors",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Patient safety and human factors"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-phenytoin-curve": {
+  "title": "Why phenytoin levels jump",
+  "caption": "Illustrative Michaelis–Menten curve: once metabolism saturates, small dose rises give large level rises.",
+  "alt": "A curve of steady-state phenytoin level against daily dose that bends sharply upwards. At 300 mg a day the level is about 6 mg/L; at 400 mg, about 16 mg/L; at 450 mg, about 36 mg/L. A third more dose nearly triples the level.",
+  "description": [
+   "Low doses: roughly linear.",
+   "Near saturation: steep.",
+   "Small change, large rise."
+  ],
+  "course": "medicine",
+  "lesson": "Therapeutic drug monitoring",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Therapeutic drug monitoring"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "16 at 400",
+    "ok": true,
+    "detail": "4*x/(500-x) at 400 = 16; expected 15.9–16.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-prevalence-duration": {
+  "title": "Prevalence ≈ incidence × duration, worked",
+  "caption": "A long-lasting disease builds up a high prevalence from a modest incidence.",
+  "alt": "Two diseases with the same incidence of 2 new cases per 1,000 people per year. Disease A lasts 1 year on average: prevalence about 2 per 1,000. Disease B lasts 20 years: prevalence about 40 per 1,000.",
+  "description": [
+   "Same incidence.",
+   "Short duration: low prevalence.",
+   "Long duration: high prevalence."
+  ],
+  "course": "medicine",
+  "lesson": "Epidemiology: measures of disease frequency and association",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Epidemiology: measures of disease frequency and association"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-prevention-paradox": {
+  "title": "Rose's prevention paradox",
+  "caption": "A small shift for everyone can prevent more disease than a big change for a few.",
+  "alt": "Two columns. High-risk strategy: targets those at greatest risk; large benefit to each, but few people. Population strategy: shifts the whole distribution, such as salt intake; small benefit to each, but prevents more disease overall.",
+  "description": [
+   "High-risk: big benefit, few people.",
+   "Population: small benefit, many people, more prevented."
+  ],
+  "course": "medicine",
+  "lesson": "Health promotion and behaviour change",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Health promotion and behaviour change"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-renal-drug-groups": {
+  "title": "Three ways drugs and kidneys collide",
+  "caption": "NICE NG148: review and stop nephrotoxic drugs in AKI where appropriate.",
+  "alt": "Three columns. Nephrotoxic: NSAIDs, gentamicin, iodinated contrast. Reduce renal perfusion: ACE inhibitors, ARBs, diuretics. Accumulate: metformin, some DOACs, LMWH, morphine, lithium.",
+  "description": [
+   "Nephrotoxic.",
+   "Reduce perfusion.",
+   "Accumulate."
+  ],
+  "course": "medicine",
+  "lesson": "Prescribing in renal and hepatic impairment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Prescribing in renal and hepatic impairment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-run-chart": {
+  "title": "Reading a run chart",
+  "caption": "Illustrative data. A sustained shift after a change is more convincing than one good week.",
+  "alt": "Weekly percentage of patients with a completed VTE assessment. Weeks 1 to 10 scatter around a median of 60%. A change is made at week 10. Weeks 11 to 20 scatter around 82%: a sustained shift, consistent with real improvement.",
+  "description": [
+   "Plot over time.",
+   "Mark the change.",
+   "Look for a sustained shift."
+  ],
+  "course": "medicine",
+  "lesson": "Clinical governance and audit",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Clinical governance and audit"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "post-change median",
+    "ok": true,
+    "detail": "82 at 15 = 82; expected 81.9–82.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-rx-anatomy": {
+  "title": "Anatomy of a safe prescription",
+  "caption": "Check the BNF; ask a pharmacist when unsure.",
+  "alt": "Six parts: patient (full name, date of birth, hospital or NHS number, weight); allergy status with reaction; approved (generic) name in capitals; dose, route, frequency; start date, indication and review or stop date; signature, date, printed name and contact.",
+  "description": [
+   "Patient identity.",
+   "Allergies.",
+   "Generic name.",
+   "Dose, route, frequency.",
+   "Indication, review date.",
+   "Signature."
+  ],
+  "course": "medicine",
+  "lesson": "Writing a safe prescription",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Writing a safe prescription"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-rx-write-not": {
+  "title": "Write this, not that",
+  "caption": "Each unsafe form has caused tenfold or thousandfold errors.",
+  "alt": "Four pairs. Write 0.5 mg, not .5 mg (missing leading zero). Write 5 mg, not 5.0 mg (trailing zero read as 50). Write units, not U (read as 0). Write micrograms, not µg (read as mg).",
+  "description": [
+   "0.5 not .5.",
+   "5 not 5.0.",
+   "units not U.",
+   "micrograms not µg."
+  ],
+  "course": "medicine",
+  "lesson": "Writing a safe prescription",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Writing a safe prescription"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-screen-biases": {
+  "title": "Four biases that flatter screening",
+  "caption": "Survival figures alone can't prove screening works: RCTs measuring mortality can.",
+  "alt": "Four biases. Lead-time: earlier diagnosis lengthens survival-from-diagnosis without delaying death. Length-time: screening finds slow-growing disease. Overdiagnosis: finds disease that would never have caused harm. Volunteer: attenders are healthier.",
+  "description": [
+   "Lead-time.",
+   "Length-time.",
+   "Overdiagnosis.",
+   "Volunteer bias."
+  ],
+  "course": "medicine",
+  "lesson": "Screening: principles and criteria",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Screening: principles and criteria"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-screen-ledger": {
+  "title": "Benefits and harms of screening",
+  "caption": "Screening is a choice: people need both columns to choose.",
+  "alt": "Two columns. Benefits: earlier treatment, fewer deaths, reassurance from a true negative. Harms: false positives (anxiety, more tests), false negatives (false reassurance), overdiagnosis and overtreatment.",
+  "description": [
+   "Benefits: earlier treatment, fewer deaths.",
+   "Harms: false results, overdiagnosis."
+  ],
+  "course": "medicine",
+  "lesson": "Screening: principles and criteria",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Screening: principles and criteria"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-slip-mistake": {
+  "title": "Slips, lapses, mistakes, violations",
+  "caption": "Each needs a different fix: design for slips, training for mistakes, culture for violations.",
+  "alt": "Three types. Slips and lapses: the right plan done wrongly (wrong ampoule, a forgotten step). Mistakes: the wrong plan (knowledge or judgement). Violations: deliberate departures from rules. Contributors: fatigue, hunger, stress, interruptions; HALT (Hungry, Angry, Late, Tired).",
+  "description": [
+   "Slips: right plan, wrong action.",
+   "Mistakes: wrong plan.",
+   "Violations: deliberate.",
+   "HALT."
+  ],
+  "course": "medicine",
+  "lesson": "Patient safety and human factors",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Patient safety and human factors"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-social-gradient": {
+  "title": "A gradient, not a gap",
+  "caption": "Marmot (2010): health worsens at every step down the social ladder, not only for the poorest.",
+  "alt": "A chain of social position from least to most deprived, with health worse at every step: least deprived; second; middle; fourth; most deprived. The 2020 follow-up found the gap had widened.",
+  "description": [
+   "Every step down: worse health.",
+   "Not only the poorest."
+  ],
+  "course": "medicine",
+  "lesson": "Health inequalities and the social determinants of health",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Health inequalities and the social determinants of health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-stages-change": {
+  "title": "Stages of change",
+  "caption": "Relapse is common and part of the cycle, not failure.",
+  "alt": "A cycle: precontemplation; contemplation; preparation; action; maintenance; relapse returns to an earlier stage.",
+  "description": [
+   "Precontemplation.",
+   "Contemplation.",
+   "Preparation.",
+   "Action.",
+   "Maintenance."
+  ],
+  "course": "medicine",
+  "lesson": "Health promotion and behaviour change",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Health promotion and behaviour change"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Maintenance → Precontemplation"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-student-concerns": {
+  "title": "What raises fitness to practise concerns in students",
+  "caption": "Health problems are not misconduct, but not seeking help can become one.",
+  "alt": "Concerns in the centre with six arms: dishonesty (plagiarism, falsifying records or signatures); persistent lateness or absence and not engaging with feedback; social media posts about patients; discrimination, bullying or harassment; undeclared cautions or convictions; health problems without seeking help.",
+  "description": [
+   "Dishonesty.",
+   "Lateness, absence.",
+   "Social media.",
+   "Bullying.",
+   "Undeclared convictions.",
+   "Unmanaged health."
+  ],
+  "course": "medicine",
+  "lesson": "Good medical practice and professionalism",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Good medical practice and professionalism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Dishonesty, Lateness, absence, Social media, Bullying, discrimination, Convictions, Health"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-study-designs": {
+  "title": "Four study designs",
+  "caption": "Match the design to the question: rare disease, case–control; rare exposure, cohort.",
+  "alt": "Four rows. Cross-sectional: one point in time; prevalence. Case–control: start with disease, look back; suits rare diseases; odds ratio; recall bias. Cohort: start with exposure, follow forward; suits rare exposures; incidence and relative risk; loss to follow-up. RCT: random allocation balances known and unknown confounders.",
+  "description": [
+   "Cross-sectional: prevalence.",
+   "Case–control: rare disease, OR.",
+   "Cohort: rare exposure, RR.",
+   "RCT: randomised."
+  ],
+  "course": "medicine",
+  "lesson": "Study design and critical appraisal",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Study design and critical appraisal"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-swiss-cheese": {
+  "title": "Reason's Swiss cheese model",
+  "caption": "Harm happens when holes in several layers line up.",
+  "alt": "A chain of defences, each with holes: a latent condition such as understaffing or confusing equipment; a checklist; a second check; an active failure at the sharp end, such as picking up the wrong ampoule; harm reaches the patient only when the holes line up.",
+  "description": [
+   "Latent conditions.",
+   "Layers of defence.",
+   "Active failure.",
+   "Holes line up: harm."
+  ],
+  "course": "medicine",
+  "lesson": "Patient safety and human factors",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Patient safety and human factors"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-tdm-drugs": {
+  "title": "Drugs we measure, and why",
+  "caption": "Target ranges come from the BNF and local protocols, not these notes.",
+  "alt": "Five rows. Gentamicin and vancomycin: kidney and ear toxicity. Lithium: level 12 hours post dose; tremor, vomiting, ataxia, confusion. Digoxin: at least 6 hours post dose; visual disturbance, arrhythmias, worse with low potassium. Phenytoin: zero-order kinetics; nystagmus, ataxia. Ciclosporin and tacrolimus: after transplant.",
+  "description": [
+   "Gentamicin, vancomycin.",
+   "Lithium: 12 h.",
+   "Digoxin: 6 h.",
+   "Phenytoin: zero-order.",
+   "Ciclosporin, tacrolimus."
+  ],
+  "course": "medicine",
+  "lesson": "Therapeutic drug monitoring",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Therapeutic drug monitoring"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-teratogens": {
+  "title": "Teratogens to know",
+  "caption": "Valproate needs a pregnancy prevention programme in anyone who could become pregnant.",
+  "alt": "Six medicines: sodium valproate (neural tube defects, neurodevelopmental disorders); isotretinoin; warfarin; methotrexate; lithium; ACE inhibitors (fetal kidneys, later pregnancy). Organogenesis, weeks 3 to 8 after conception, is the most vulnerable period for malformations.",
+  "description": [
+   "Valproate.",
+   "Isotretinoin.",
+   "Warfarin.",
+   "Methotrexate.",
+   "Lithium.",
+   "ACE inhibitors (late)."
+  ],
+  "course": "medicine",
+  "lesson": "Prescribing in pregnancy, children and older people",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Prescribing in pregnancy, children and older people"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-trial-protections": {
+  "title": "How trials protect against bias",
+  "caption": "Intention-to-treat keeps the benefit of randomisation.",
+  "alt": "Four protections: randomisation (balances confounders); allocation concealment (no one can predict the next allocation); blinding (participants and assessors); intention-to-treat analysis (analyse as randomised).",
+  "description": [
+   "Randomisation.",
+   "Allocation concealment.",
+   "Blinding.",
+   "Intention-to-treat."
+  ],
+  "course": "medicine",
+  "lesson": "Study design and critical appraisal",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Study design and critical appraisal"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-vba": {
+  "title": "Very brief advice on smoking",
+  "caption": "Takes 30 seconds; referral to stop smoking services gives the best chance.",
+  "alt": "A chain: Ask about smoking; Advise that the best way to stop is with support; Act by referring to stop smoking services.",
+  "description": [
+   "Ask.",
+   "Advise.",
+   "Act."
+  ],
+  "course": "medicine",
+  "lesson": "Health promotion and behaviour change",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Health promotion and behaviour change"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-wilson-jungner": {
+  "title": "Wilson and Jungner (1968)",
+  "caption": "The UK NSC now also asks for RCT evidence that screening reduces mortality or morbidity.",
+  "alt": "Screenable condition in the centre with six arms: important health problem; recognisable latent or early stage; natural history understood; suitable, acceptable test; effective, agreed treatment; facilities available and cost balanced.",
+  "description": [
+   "Important problem.",
+   "Latent stage.",
+   "Natural history.",
+   "Good test.",
+   "Effective treatment.",
+   "Facilities and cost."
+  ],
+  "course": "medicine",
+  "lesson": "Screening: principles and criteria",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Screening: principles and criteria"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Important problem, Latent stage, Natural history known, Acceptable test, Effective treatment, Facilities, cost"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-yellow-card": {
+  "title": "Suspect, record, report",
+  "caption": "Anyone can submit a Yellow Card, including patients.",
+  "alt": "A chain: a new symptom after a new medicine or dose change; record the reaction and its severity in notes and allergy section; report to the MHRA by Yellow Card: all suspected reactions to black triangle medicines, serious reactions to established ones; distinguish allergy from intolerance.",
+  "description": [
+   "New symptom after new drug.",
+   "Record nature and severity.",
+   "Yellow Card.",
+   "Allergy or intolerance?"
+  ],
+  "course": "medicine",
+  "lesson": "Adverse drug reactions and interactions",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u12.js: Adverse drug reactions and interactions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
    },
    {
     "name": "every term on the diagram is in the lesson",

@@ -52,6 +52,11 @@
    "course": "nursing",
    "lesson": "Polypharmacy",
    "unit": "u04"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Adverse drug reactions and interactions",
+   "unit": "u12"
   }
  ]
 }

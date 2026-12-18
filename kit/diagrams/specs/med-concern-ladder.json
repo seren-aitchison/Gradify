@@ -1,0 +1,43 @@
+{
+ "id": "med-concern-ladder",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Raising concerns and the duty of candour",
+ "title": "Raising a concern: where to go",
+ "caption": "If a patient is at immediate risk, make them safe first, then escalate.",
+ "alt": "A chain of escalation: supervisor (consultant, ward manager, clinical tutor); local incident reporting; Freedom to Speak Up Guardian or medical school process; medical director; regulator such as the GMC or CQC.",
+ "description": [
+  "Supervisor.",
+  "Incident report.",
+  "Speak Up Guardian.",
+  "Medical director.",
+  "GMC or CQC."
+ ],
+ "terms": [
+  "supervisor",
+  "incident reporting",
+  "Freedom to Speak Up Guardian",
+  "medical director",
+  "CQC"
+ ],
+ "kind": "chain",
+ "end": "keep a factual, dated record throughout",
+ "steps": [
+  {
+   "label": "Supervisor"
+  },
+  {
+   "label": "Incident report"
+  },
+  {
+   "label": "Speak Up Guardian"
+  },
+  {
+   "label": "Medical director"
+  },
+  {
+   "label": "GMC / CQC"
+  }
+ ]
+}

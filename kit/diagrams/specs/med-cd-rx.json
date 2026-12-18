@@ -1,0 +1,57 @@
+{
+ "id": "med-cd-rx",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Writing a safe prescription",
+ "title": "A Schedule 2 or 3 controlled drug prescription",
+ "caption": "Misuse of Drugs Regulations 2001. Valid for 28 days in the community.",
+ "alt": "Controlled drug prescription in the centre with six arms: form; strength; dose; total quantity in words and figures; patient's name and address; prescriber's signature and date.",
+ "description": [
+  "Form.",
+  "Strength.",
+  "Dose.",
+  "Total in words and figures.",
+  "Name and address.",
+  "Signature and date."
+ ],
+ "terms": [
+  "Misuse of Drugs Regulations 2001",
+  "form",
+  "strength",
+  "total quantity in both words and figures",
+  "28 days"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "CD prescription",
+  "note": "valid 28 days"
+ },
+ "arms": [
+  {
+   "label": "Form",
+   "dir": 0
+  },
+  {
+   "label": "Strength",
+   "dir": 60
+  },
+  {
+   "label": "Dose",
+   "dir": 120
+  },
+  {
+   "label": "Total",
+   "note": "words + figures",
+   "dir": 180
+  },
+  {
+   "label": "Name, address",
+   "dir": 240
+  },
+  {
+   "label": "Signature, date",
+   "dir": 300
+  }
+ ]
+}

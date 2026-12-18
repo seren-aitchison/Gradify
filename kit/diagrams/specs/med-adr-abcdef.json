@@ -1,0 +1,72 @@
+{
+ "id": "med-adr-abcdef",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Adverse drug reactions and interactions",
+ "title": "ADR types A to F",
+ "caption": "Type A causes most ADR admissions, and many are avoidable (about 6.5% of admissions).",
+ "alt": "Six types: A augmented (predictable, dose-related, e.g. bleeding on anticoagulants); B bizarre (unpredictable, e.g. anaphylaxis); C chronic; D delayed; E end of use; F failure of therapy.",
+ "description": [
+  "A: augmented.",
+  "B: bizarre.",
+  "C: chronic.",
+  "D: delayed.",
+  "E: end of use.",
+  "F: failure."
+ ],
+ "terms": [
+  "type A (augmented)",
+  "type B (bizarre)",
+  "type C (chronic)",
+  "type D (delayed)",
+  "type E (end of use)",
+  "type F (failure of therapy)",
+  "6.5%"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "A: augmented",
+   "note": "dose-related; bleeding on anticoagulant",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "B: bizarre",
+   "note": "unpredictable; anaphylaxis",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "C: chronic",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "D: delayed",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "E: end of use",
+   "note": "withdrawal",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "F: failure of therapy",
+   "col": 2,
+   "row": 1,
+   "colour": "a2"
+  }
+ ]
+}

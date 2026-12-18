@@ -1,0 +1,49 @@
+{
+ "id": "med-appraise-steps",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Study design and critical appraisal",
+ "title": "Appraising a paper",
+ "caption": "CASP checklists walk through the same questions.",
+ "alt": "A chain: is the question clear (PICO)? Is the design right for it? Are the results valid (bias and confounding)? How large and precise is the effect? Do the results apply to my patients?",
+ "description": [
+  "Question.",
+  "Design.",
+  "Validity.",
+  "Size and precision.",
+  "Applicability."
+ ],
+ "terms": [
+  "PICO",
+  "design",
+  "valid",
+  "confidence intervals",
+  "apply",
+  "CASP"
+ ],
+ "kind": "chain",
+ "end": "CASP checklists",
+ "steps": [
+  {
+   "label": "Question",
+   "note": "PICO"
+  },
+  {
+   "label": "Design",
+   "note": "fits?"
+  },
+  {
+   "label": "Valid?",
+   "note": "bias, confounding"
+  },
+  {
+   "label": "Effect",
+   "note": "size, CI"
+  },
+  {
+   "label": "Applies?",
+   "note": "my patients"
+  }
+ ]
+}

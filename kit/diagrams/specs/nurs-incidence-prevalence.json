@@ -34,5 +34,12 @@
    "label": "Leaving",
    "note": "recovery or death"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Epidemiology: measures of disease frequency and association",
+   "unit": "u12"
+  }
  ]
 }

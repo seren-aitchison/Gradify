@@ -1,0 +1,39 @@
+{
+ "id": "med-ebm-triad",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Evidence-based medicine",
+ "title": "Evidence-based medicine is three things",
+ "caption": "Sackett, 1996: evidence alone is not enough.",
+ "alt": "The decision in the centre with three arms: best research evidence; clinical expertise; patient values and preferences.",
+ "description": [
+  "Research evidence.",
+  "Clinical expertise.",
+  "Patient values."
+ ],
+ "terms": [
+  "research evidence",
+  "clinical expertise",
+  "patient values and preferences"
+ ],
+ "count": 4,
+ "centre": {
+  "label": "Decision",
+  "note": "for this patient"
+ },
+ "arms": [
+  {
+   "label": "Research evidence",
+   "dir": 0
+  },
+  {
+   "label": "Clinical expertise",
+   "dir": 120
+  },
+  {
+   "label": "Patient values",
+   "dir": 240
+  }
+ ]
+}

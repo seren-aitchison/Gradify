@@ -1,0 +1,56 @@
+{
+ "id": "med-cockcroft-gault",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Prescribing in renal and hepatic impairment",
+ "title": "Cockcroft–Gault, worked",
+ "caption": "For study only: always dose from the BNF. Unreliable in acute kidney injury.",
+ "alt": "A worked example. Man, 70 years, 70 kg, creatinine 100 micromol/L. Creatinine clearance = (140 − 70) × 70 × 1.23 ÷ 100 = 60 mL/min. For a woman the factor is 1.04, giving 51 mL/min.",
+ "description": [
+  "(140 − age) × weight × 1.23 ÷ creatinine.",
+  "70 × 70 × 1.23 ÷ 100 = 60.",
+  "Woman: × 1.04 → 51."
+ ],
+ "terms": [
+  "Cockcroft–Gault",
+  "creatinine clearance",
+  "1.23",
+  "1.04",
+  "Acute kidney injury"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "(140 − age) × kg × 1.23 ÷ creatinine",
+   "note": "woman: × 1.04",
+   "col": 0,
+   "row": 0,
+   "cs": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "Man, 70 y, 70 kg",
+   "note": "creatinine 100",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "70 × 70 × 1.23 ÷ 100",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "≈60 mL/min",
+   "note": "woman ≈51",
+   "col": 2,
+   "row": 1,
+   "colour": "good"
+  }
+ ]
+}

@@ -73,6 +73,11 @@
    "course": "nursing",
    "lesson": "Research ethics",
    "unit": "u16"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Medical ethics: principles and frameworks",
+   "unit": "u12"
   }
  ]
 }

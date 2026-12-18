@@ -1,0 +1,42 @@
+{
+ "id": "med-level-action",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Therapeutic drug monitoring",
+ "title": "Acting on a drug level",
+ "caption": "Treat the patient, not the number.",
+ "alt": "A chain: check the sample timing against the last dose; consider kidney function, interacting drugs, adherence and dehydration; assess the patient for toxicity; if toxic, withhold and seek urgent senior help; document the result, decision and next level.",
+ "description": [
+  "Timing right?",
+  "What changed?",
+  "Assess the patient.",
+  "Toxic: withhold.",
+  "Document."
+ ],
+ "terms": [
+  "sample timing",
+  "adherence",
+  "Treat the patient, not the number",
+  "Withhold the drug",
+  "next level"
+ ],
+ "kind": "chain",
+ "end": "document result, decision and next level",
+ "steps": [
+  {
+   "label": "Timing right?"
+  },
+  {
+   "label": "What changed?",
+   "note": "kidney, drugs, adherence"
+  },
+  {
+   "label": "Assess patient"
+  },
+  {
+   "label": "Toxic: withhold",
+   "note": "senior help"
+  }
+ ]
+}

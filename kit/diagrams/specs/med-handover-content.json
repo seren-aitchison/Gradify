@@ -1,0 +1,57 @@
+{
+ "id": "med-handover-content",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Teamwork, handover and leadership",
+ "title": "What a handover must carry",
+ "caption": "Royal College of Physicians: structured, face to face where possible, protected from interruption.",
+ "alt": "Handover in the centre with six arms: patient identity; location; diagnosis; current status; outstanding tasks; escalation plan, including DNACPR decisions and ceilings of care.",
+ "description": [
+  "Identity.",
+  "Location.",
+  "Diagnosis.",
+  "Status.",
+  "Tasks.",
+  "Escalation, DNACPR."
+ ],
+ "terms": [
+  "patient identity, location, diagnosis, current status, outstanding tasks and escalation plans",
+  "DNACPR",
+  "ceilings of care",
+  "face to face"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Handover"
+ },
+ "arms": [
+  {
+   "label": "Identity",
+   "dir": 0
+  },
+  {
+   "label": "Location",
+   "dir": 60
+  },
+  {
+   "label": "Diagnosis",
+   "dir": 120
+  },
+  {
+   "label": "Status",
+   "note": "flag the sick",
+   "dir": 180
+  },
+  {
+   "label": "Tasks",
+   "note": "outstanding",
+   "dir": 240
+  },
+  {
+   "label": "Escalation",
+   "note": "DNACPR, ceilings",
+   "dir": 300
+  }
+ ]
+}

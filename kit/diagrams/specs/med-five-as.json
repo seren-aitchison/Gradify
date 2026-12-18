@@ -1,0 +1,45 @@
+{
+ "id": "med-five-as",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Evidence-based medicine",
+ "title": "The five steps of EBM",
+ "caption": "PICO: Population, Intervention, Comparison, Outcome.",
+ "alt": "A cycle: ask a focused question (PICO); acquire the evidence; appraise it; apply it with the patient; assess the outcome.",
+ "description": [
+  "Ask.",
+  "Acquire.",
+  "Appraise.",
+  "Apply.",
+  "Assess."
+ ],
+ "terms": [
+  "ask",
+  "acquire",
+  "appraise",
+  "apply",
+  "assess",
+  "PICO"
+ ],
+ "kind": "cycle",
+ "steps": [
+  {
+   "label": "Ask",
+   "note": "PICO"
+  },
+  {
+   "label": "Acquire"
+  },
+  {
+   "label": "Appraise"
+  },
+  {
+   "label": "Apply",
+   "note": "with the patient"
+  },
+  {
+   "label": "Assess"
+  }
+ ]
+}

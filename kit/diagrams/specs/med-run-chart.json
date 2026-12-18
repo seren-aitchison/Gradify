@@ -1,0 +1,197 @@
+{
+ "id": "med-run-chart",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Clinical governance and audit",
+ "title": "Reading a run chart",
+ "caption": "Illustrative data. A sustained shift after a change is more convincing than one good week.",
+ "alt": "Weekly percentage of patients with a completed VTE assessment. Weeks 1 to 10 scatter around a median of 60%. A change is made at week 10. Weeks 11 to 20 scatter around 82%: a sustained shift, consistent with real improvement.",
+ "description": [
+  "Plot over time.",
+  "Mark the change.",
+  "Look for a sustained shift."
+ ],
+ "terms": [
+  "Run charts",
+  "real improvement from chance",
+  "Plan-Do-Study-Act"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   21
+  ],
+  "y": [
+   40,
+   100
+  ]
+ },
+ "ticks": [
+  [
+   5,
+   10,
+   15,
+   20
+  ],
+  [
+   40,
+   60,
+   80,
+   100
+  ]
+ ],
+ "grid": [
+  5,
+  10
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "week",
+  "% assessed"
+ ],
+ "curves": [
+  {
+   "expr": "60",
+   "domain": [
+    1,
+    10
+   ],
+   "colour": "a3",
+   "width": 2,
+   "label": "median 60%",
+   "labelAt": [
+    4,
+    52
+   ]
+  },
+  {
+   "expr": "82",
+   "domain": [
+    11,
+    20
+   ],
+   "colour": "a1",
+   "width": 2,
+   "label": "median 82%",
+   "labelAt": [
+    17,
+    92
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 1,
+   "y": 58
+  },
+  {
+   "x": 2,
+   "y": 63
+  },
+  {
+   "x": 3,
+   "y": 57
+  },
+  {
+   "x": 4,
+   "y": 61
+  },
+  {
+   "x": 5,
+   "y": 66
+  },
+  {
+   "x": 6,
+   "y": 55
+  },
+  {
+   "x": 7,
+   "y": 60
+  },
+  {
+   "x": 8,
+   "y": 64
+  },
+  {
+   "x": 9,
+   "y": 59
+  },
+  {
+   "x": 10,
+   "y": 62,
+   "label": "change made",
+   "anchor": "start",
+   "dx": 8,
+   "dy": -16,
+   "colour": "bad"
+  },
+  {
+   "x": 11,
+   "y": 74,
+   "colour": "a1"
+  },
+  {
+   "x": 12,
+   "y": 80,
+   "colour": "a1"
+  },
+  {
+   "x": 13,
+   "y": 83,
+   "colour": "a1"
+  },
+  {
+   "x": 14,
+   "y": 79,
+   "colour": "a1"
+  },
+  {
+   "x": 15,
+   "y": 85,
+   "colour": "a1"
+  },
+  {
+   "x": 16,
+   "y": 82,
+   "colour": "a1"
+  },
+  {
+   "x": 17,
+   "y": 86,
+   "colour": "a1"
+  },
+  {
+   "x": 18,
+   "y": 81,
+   "colour": "a1"
+  },
+  {
+   "x": 19,
+   "y": 84,
+   "colour": "a1"
+  },
+  {
+   "x": 20,
+   "y": 83,
+   "colour": "a1"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "82",
+   "x": 15,
+   "between": [
+    81.9,
+    82.1
+   ],
+   "name": "post-change median"
+  }
+ ]
+}

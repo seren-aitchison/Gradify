@@ -1,0 +1,44 @@
+{
+ "id": "med-stages-change",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Health promotion and behaviour change",
+ "title": "Stages of change",
+ "caption": "Relapse is common and part of the cycle, not failure.",
+ "alt": "A cycle: precontemplation; contemplation; preparation; action; maintenance; relapse returns to an earlier stage.",
+ "description": [
+  "Precontemplation.",
+  "Contemplation.",
+  "Preparation.",
+  "Action.",
+  "Maintenance."
+ ],
+ "terms": [
+  "precontemplation",
+  "contemplation",
+  "preparation",
+  "action",
+  "maintenance",
+  "relapse"
+ ],
+ "kind": "cycle",
+ "steps": [
+  {
+   "label": "Precontemplation"
+  },
+  {
+   "label": "Contemplation"
+  },
+  {
+   "label": "Preparation"
+  },
+  {
+   "label": "Action"
+  },
+  {
+   "label": "Maintenance",
+   "note": "relapse common"
+  }
+ ]
+}

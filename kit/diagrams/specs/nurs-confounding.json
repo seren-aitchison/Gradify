@@ -54,5 +54,12 @@
    "cs": 2,
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Study design and critical appraisal",
+   "unit": "u12"
+  }
  ]
 }

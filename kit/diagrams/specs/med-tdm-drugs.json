@@ -1,0 +1,96 @@
+{
+ "id": "med-tdm-drugs",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Therapeutic drug monitoring",
+ "title": "Drugs we measure, and why",
+ "caption": "Target ranges come from the BNF and local protocols, not these notes.",
+ "alt": "Five rows. Gentamicin and vancomycin: kidney and ear toxicity. Lithium: level 12 hours post dose; tremor, vomiting, ataxia, confusion. Digoxin: at least 6 hours post dose; visual disturbance, arrhythmias, worse with low potassium. Phenytoin: zero-order kinetics; nystagmus, ataxia. Ciclosporin and tacrolimus: after transplant.",
+ "description": [
+  "Gentamicin, vancomycin.",
+  "Lithium: 12 h.",
+  "Digoxin: 6 h.",
+  "Phenytoin: zero-order.",
+  "Ciclosporin, tacrolimus."
+ ],
+ "terms": [
+  "gentamicin",
+  "vancomycin",
+  "12 hours after the last dose",
+  "at least 6 hours after a dose",
+  "zero-order",
+  "tacrolimus"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 56,
+ "narrowGrid": true,
+ "narrowRowH": 70,
+ "blocks": [
+  {
+   "label": "Gentamicin, vancomycin",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Kidney, ear toxicity",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lithium",
+   "note": "12 h post dose",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Tremor, vomiting, ataxia, confusion",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Digoxin",
+   "note": "≥6 h post dose",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Visual change, arrhythmia; low K⁺ worsens",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Phenytoin",
+   "note": "zero-order",
+   "col": 0,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Nystagmus, ataxia",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Ciclosporin, tacrolimus",
+   "col": 0,
+   "row": 4,
+   "colour": "muted"
+  },
+  {
+   "label": "After transplant",
+   "col": 1,
+   "row": 4,
+   "colour": "muted"
+  }
+ ]
+}

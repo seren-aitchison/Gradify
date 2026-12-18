@@ -1,0 +1,36 @@
+{
+ "id": "med-closed-loop",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Teamwork, handover and leadership",
+ "title": "Closed-loop communication",
+ "caption": "The loop closes only when the sender confirms and the task is reported done.",
+ "alt": "A cycle: the sender gives a clear instruction to a named person; the receiver repeats it back; the sender confirms; the receiver reports when it is done.",
+ "description": [
+  "Instruction to a named person.",
+  "Read back.",
+  "Confirm.",
+  "Report done."
+ ],
+ "terms": [
+  "Closed-loop communication",
+  "repeats the message back"
+ ],
+ "kind": "cycle",
+ "steps": [
+  {
+   "label": "Instruct",
+   "note": "named person"
+  },
+  {
+   "label": "Read back"
+  },
+  {
+   "label": "Confirm"
+  },
+  {
+   "label": "Report done"
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "id": "med-study-designs",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Study design and critical appraisal",
+ "title": "Four study designs",
+ "caption": "Match the design to the question: rare disease, case–control; rare exposure, cohort.",
+ "alt": "Four rows. Cross-sectional: one point in time; prevalence. Case–control: start with disease, look back; suits rare diseases; odds ratio; recall bias. Cohort: start with exposure, follow forward; suits rare exposures; incidence and relative risk; loss to follow-up. RCT: random allocation balances known and unknown confounders.",
+ "description": [
+  "Cross-sectional: prevalence.",
+  "Case–control: rare disease, OR.",
+  "Cohort: rare exposure, RR.",
+  "RCT: randomised."
+ ],
+ "terms": [
+  "Cross-sectional",
+  "Case–control",
+  "Cohort",
+  "randomised controlled trials",
+  "rare diseases",
+  "recall bias",
+  "Loss to follow-up"
+ ],
+ "cols": 3,
+ "rows": 4,
+ "cover": true,
+ "rowH": 56,
+ "narrowGrid": true,
+ "narrowRowH": 70,
+ "blocks": [
+  {
+   "label": "Cross-sectional",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "One moment",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Prevalence",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Case–control",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Disease → look back",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "OR; recall bias",
+   "col": 2,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Cohort",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Exposure → follow",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "RR; loss to follow-up",
+   "col": 2,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "RCT",
+   "col": 0,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Random allocation",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Balances confounders",
+   "col": 2,
+   "row": 3,
+   "colour": "a4"
+  }
+ ]
+}

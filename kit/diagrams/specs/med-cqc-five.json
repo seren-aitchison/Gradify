@@ -1,0 +1,57 @@
+{
+ "id": "med-cqc-five",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Clinical governance and audit",
+ "title": "The CQC's five questions",
+ "caption": "Every inspected service is rated on each.",
+ "alt": "Five questions: is the service safe, effective, caring, responsive and well-led?",
+ "description": [
+  "Safe.",
+  "Effective.",
+  "Caring.",
+  "Responsive.",
+  "Well-led."
+ ],
+ "terms": [
+  "Care Quality Commission",
+  "safe, effective, caring, responsive and well-led"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Safe",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Effective",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Caring",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Responsive",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Well-led",
+   "col": 4,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

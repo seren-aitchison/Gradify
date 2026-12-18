@@ -1,0 +1,57 @@
+{
+ "id": "med-slip-mistake",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Patient safety and human factors",
+ "title": "Slips, lapses, mistakes, violations",
+ "caption": "Each needs a different fix: design for slips, training for mistakes, culture for violations.",
+ "alt": "Three types. Slips and lapses: the right plan done wrongly (wrong ampoule, a forgotten step). Mistakes: the wrong plan (knowledge or judgement). Violations: deliberate departures from rules. Contributors: fatigue, hunger, stress, interruptions; HALT (Hungry, Angry, Late, Tired).",
+ "description": [
+  "Slips: right plan, wrong action.",
+  "Mistakes: wrong plan.",
+  "Violations: deliberate.",
+  "HALT."
+ ],
+ "terms": [
+  "Slips and lapses",
+  "Mistakes",
+  "Violations",
+  "HALT",
+  "Hungry, Angry, Late, Tired"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Slips, lapses",
+   "note": "right plan, done wrong",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Mistakes",
+   "note": "wrong plan",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Violations",
+   "note": "deliberate shortcut",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "HALT: Hungry, Angry, Late, Tired",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "muted"
+  }
+ ]
+}

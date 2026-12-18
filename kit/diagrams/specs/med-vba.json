@@ -1,0 +1,37 @@
+{
+ "id": "med-vba",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Health promotion and behaviour change",
+ "title": "Very brief advice on smoking",
+ "caption": "Takes 30 seconds; referral to stop smoking services gives the best chance.",
+ "alt": "A chain: Ask about smoking; Advise that the best way to stop is with support; Act by referring to stop smoking services.",
+ "description": [
+  "Ask.",
+  "Advise.",
+  "Act."
+ ],
+ "terms": [
+  "Very brief advice",
+  "Ask",
+  "Advise",
+  "Act",
+  "stop smoking services"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Ask",
+   "note": "do you smoke?"
+  },
+  {
+   "label": "Advise",
+   "note": "support works best"
+  },
+  {
+   "label": "Act",
+   "note": "refer"
+  }
+ ]
+}

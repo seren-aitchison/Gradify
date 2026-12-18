@@ -1,0 +1,70 @@
+{
+ "id": "med-rx-anatomy",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Writing a safe prescription",
+ "title": "Anatomy of a safe prescription",
+ "caption": "Check the BNF; ask a pharmacist when unsure.",
+ "alt": "Six parts: patient (full name, date of birth, hospital or NHS number, weight); allergy status with reaction; approved (generic) name in capitals; dose, route, frequency; start date, indication and review or stop date; signature, date, printed name and contact.",
+ "description": [
+  "Patient identity.",
+  "Allergies.",
+  "Generic name.",
+  "Dose, route, frequency.",
+  "Indication, review date.",
+  "Signature."
+ ],
+ "terms": [
+  "full name, date of birth",
+  "allergy status",
+  "approved (generic) name",
+  "dose, route, frequency, start date",
+  "review or stop date"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Patient",
+   "note": "name, DOB, NHS no., weight",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Allergies",
+   "note": "with the reaction",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Generic name",
+   "note": "clear capitals",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Dose, route, frequency",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Indication, review date",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Sign, date, contact",
+   "col": 2,
+   "row": 1,
+   "colour": "a1"
+  }
+ ]
+}

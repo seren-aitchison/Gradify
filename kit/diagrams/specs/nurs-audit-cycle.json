@@ -60,5 +60,12 @@
    "label": "Re-audit",
    "note": "close the loop"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Clinical governance and audit",
+   "unit": "u12"
+  }
  ]
 }

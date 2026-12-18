@@ -1,0 +1,40 @@
+{
+ "id": "med-yellow-card",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Adverse drug reactions and interactions",
+ "title": "Suspect, record, report",
+ "caption": "Anyone can submit a Yellow Card, including patients.",
+ "alt": "A chain: a new symptom after a new medicine or dose change; record the reaction and its severity in notes and allergy section; report to the MHRA by Yellow Card: all suspected reactions to black triangle medicines, serious reactions to established ones; distinguish allergy from intolerance.",
+ "description": [
+  "New symptom after new drug.",
+  "Record nature and severity.",
+  "Yellow Card.",
+  "Allergy or intolerance?"
+ ],
+ "terms": [
+  "Yellow Card",
+  "black triangle",
+  "MHRA",
+  "intolerance"
+ ],
+ "kind": "chain",
+ "end": "black triangle: report all; established: serious only",
+ "steps": [
+  {
+   "label": "New drug, new symptom"
+  },
+  {
+   "label": "Record",
+   "note": "nature, severity"
+  },
+  {
+   "label": "Yellow Card",
+   "note": "MHRA"
+  },
+  {
+   "label": "Allergy or intolerance?"
+  }
+ ]
+}

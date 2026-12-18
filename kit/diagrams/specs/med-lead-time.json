@@ -73,5 +73,12 @@
    "row": 1,
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Screening: principles and criteria",
+   "unit": "u12"
+  }
  ]
 }

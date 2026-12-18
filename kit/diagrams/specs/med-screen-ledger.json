@@ -1,0 +1,76 @@
+{
+ "id": "med-screen-ledger",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Screening: principles and criteria",
+ "title": "Benefits and harms of screening",
+ "caption": "Screening is a choice: people need both columns to choose.",
+ "alt": "Two columns. Benefits: earlier treatment, fewer deaths, reassurance from a true negative. Harms: false positives (anxiety, more tests), false negatives (false reassurance), overdiagnosis and overtreatment.",
+ "description": [
+  "Benefits: earlier treatment, fewer deaths.",
+  "Harms: false results, overdiagnosis."
+ ],
+ "terms": [
+  "false positives",
+  "false negatives",
+  "overtreatment",
+  "informed choice"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 64,
+ "blocks": [
+  {
+   "label": "Benefits",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Harms",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Earlier treatment",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "False positives: anxiety",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Fewer deaths",
+   "col": 0,
+   "row": 2,
+   "colour": "good"
+  },
+  {
+   "label": "False negatives",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "True-negative reassurance",
+   "col": 0,
+   "row": 3,
+   "colour": "good"
+  },
+  {
+   "label": "Overdiagnosis, overtreatment",
+   "col": 1,
+   "row": 3,
+   "colour": "bad"
+  }
+ ]
+}

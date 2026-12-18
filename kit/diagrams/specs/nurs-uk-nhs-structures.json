@@ -53,5 +53,12 @@
    "note": "health and social care trusts",
    "colour": "a5"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "The NHS and the organisation of healthcare",
+   "unit": "u12"
+  }
  ]
 }

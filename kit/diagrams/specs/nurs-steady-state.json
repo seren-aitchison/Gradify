@@ -125,6 +125,11 @@
    "course": "medicine",
    "lesson": "Pharmacokinetics: absorption, distribution, metabolism and excretion",
    "unit": "u01"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Therapeutic drug monitoring",
+   "unit": "u12"
   }
  ]
 }

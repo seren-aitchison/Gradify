@@ -1,0 +1,56 @@
+{
+ "id": "med-trial-protections",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Study design and critical appraisal",
+ "title": "How trials protect against bias",
+ "caption": "Intention-to-treat keeps the benefit of randomisation.",
+ "alt": "Four protections: randomisation (balances confounders); allocation concealment (no one can predict the next allocation); blinding (participants and assessors); intention-to-treat analysis (analyse as randomised).",
+ "description": [
+  "Randomisation.",
+  "Allocation concealment.",
+  "Blinding.",
+  "Intention-to-treat."
+ ],
+ "terms": [
+  "Randomisation",
+  "allocation concealment",
+  "blinding",
+  "Intention-to-treat"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Randomise",
+   "note": "balances confounders",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Conceal allocation",
+   "note": "no one can predict",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Blind",
+   "note": "patients, assessors",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Intention-to-treat",
+   "note": "analyse as randomised",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

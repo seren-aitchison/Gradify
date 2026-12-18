@@ -1,0 +1,57 @@
+{
+ "id": "med-ethical-theories",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Medical ethics: principles and frameworks",
+ "title": "Four ways to reason about right and wrong",
+ "caption": "Most clinicians draw on several.",
+ "alt": "Four theories. Consequentialism: judge by outcomes, the greatest overall benefit. Deontology: judge by duties and rules, such as never lying. Virtue ethics: what would a good, honest, compassionate doctor do? Casuistry: reason from agreed paradigm cases.",
+ "description": [
+  "Consequentialism: outcomes.",
+  "Deontology: duties.",
+  "Virtue: character.",
+  "Casuistry: cases."
+ ],
+ "terms": [
+  "Consequentialism",
+  "Deontology",
+  "Virtue ethics",
+  "Casuistry",
+  "paradigm cases"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Consequentialism",
+   "note": "judge by outcomes",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Deontology",
+   "note": "duties and rules",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Virtue ethics",
+   "note": "what would a good doctor do?",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Casuistry",
+   "note": "from paradigm cases",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

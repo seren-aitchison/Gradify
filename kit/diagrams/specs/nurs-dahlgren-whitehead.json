@@ -58,5 +58,12 @@
    "detail": "the general conditions of society",
    "colour": "a3"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Health inequalities and the social determinants of health",
+   "unit": "u12"
+  }
  ]
 }

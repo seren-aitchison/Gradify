@@ -1,0 +1,53 @@
+{
+ "id": "med-gmp-domains",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Good medical practice and professionalism",
+ "title": "Good medical practice: four domains",
+ "caption": "\"You must\" marks an overriding duty; \"you should\" a duty that may not apply in every situation.",
+ "alt": "Four domains of the GMC's Good medical practice (2024): knowledge, skills and development; patients, partnership and communication; colleagues, culture and safety; trust and professionalism.",
+ "description": [
+  "Knowledge, skills, development.",
+  "Patients, partnership, communication.",
+  "Colleagues, culture, safety.",
+  "Trust and professionalism."
+ ],
+ "terms": [
+  "Good medical practice",
+  "knowledge, skills and development",
+  "patients, partnership and communication",
+  "colleagues, culture and safety",
+  "trust and professionalism"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Knowledge, skills and development",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Patients, partnership and communication",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Colleagues, culture and safety",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Trust and professionalism",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

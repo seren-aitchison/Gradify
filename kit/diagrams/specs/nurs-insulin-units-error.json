@@ -76,5 +76,12 @@
   }
  ],
  "narrowGrid": true,
- "narrowRowH": 70
+ "narrowRowH": 70,
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Writing a safe prescription",
+   "unit": "u12"
+  }
+ ]
 }

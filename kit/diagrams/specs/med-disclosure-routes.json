@@ -1,0 +1,67 @@
+{
+ "id": "med-disclosure-routes",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Confidentiality and information governance",
+ "title": "Three grounds for disclosure",
+ "caption": "Whatever the route, share the minimum necessary and document why.",
+ "alt": "Three columns. Consent: implied for the direct care team, or explicit. Required by law: notifiable diseases to UKHSA, court orders, mandatory FGM reporting in under 18s. Public interest: to prevent serious harm, such as serious violence, or the DVLA when a patient keeps driving unsafely, after telling them.",
+ "description": [
+  "Consent.",
+  "Required by law.",
+  "Public interest."
+ ],
+ "terms": [
+  "consents",
+  "required by law",
+  "justified in the public interest",
+  "notifiable diseases",
+  "DVLA",
+  "minimum necessary"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "narrowGrid": true,
+ "narrowRowH": 100,
+ "blocks": [
+  {
+   "label": "Consent",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Required by law",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Public interest",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Implied for direct care",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Notifiable disease, court, FGM <18",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Serious harm; DVLA",
+   "col": 2,
+   "row": 1,
+   "colour": "a2"
+  }
+ ]
+}

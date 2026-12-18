@@ -44,5 +44,12 @@
    "outcome": "Service evaluation: usually no REC review",
    "tone": "good"
   }
- }
+ },
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Clinical governance and audit",
+   "unit": "u12"
+  }
+ ]
 }

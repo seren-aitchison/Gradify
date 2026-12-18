@@ -1,0 +1,57 @@
+{
+ "id": "med-liver-prescribing",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Prescribing in renal and hepatic impairment",
+ "title": "Prescribing in liver disease",
+ "caption": "No single liver test predicts drug clearance: judge severity clinically and check the BNF.",
+ "alt": "Severity: Child–Pugh markers (bilirubin, albumin, INR, ascites, encephalopathy). Hazards: sedatives and opioids (and constipation) precipitate encephalopathy; NSAIDs cause bleeding and kidney injury; low albumin raises free drug; raised INR raises bleeding risk.",
+ "description": [
+  "Child–Pugh for severity.",
+  "Sedatives: encephalopathy.",
+  "NSAIDs: bleeding, AKI.",
+  "Low albumin: more free drug."
+ ],
+ "terms": [
+  "Child–Pugh score",
+  "hepatic encephalopathy",
+  "Sedatives and opioids",
+  "free fraction",
+  "raised INR"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Severity: Child–Pugh",
+   "note": "bilirubin, albumin, INR, ascites, encephalopathy",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sedatives, opioids",
+   "note": "precipitate encephalopathy",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "NSAIDs",
+   "note": "bleeding, kidney injury",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Low albumin, high INR",
+   "note": "more free drug; bleeding",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

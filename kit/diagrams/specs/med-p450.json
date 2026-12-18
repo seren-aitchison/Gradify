@@ -1,0 +1,55 @@
+{
+ "id": "med-p450",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Adverse drug reactions and interactions",
+ "title": "CYP450 inducers and inhibitors",
+ "caption": "Matters most for narrow-therapeutic-index drugs such as warfarin.",
+ "alt": "Two columns. Inducers lower levels of drugs metabolised by cytochrome P450: rifampicin, carbamazepine, phenytoin, St John's wort. Inhibitors raise levels: clarithromycin, fluconazole, grapefruit juice.",
+ "description": [
+  "Inducers: levels fall.",
+  "Inhibitors: levels rise."
+ ],
+ "terms": [
+  "Enzyme inducers",
+  "Enzyme inhibitors",
+  "rifampicin",
+  "St John's wort",
+  "clarithromycin",
+  "grapefruit juice",
+  "narrow therapeutic index"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Inducers: levels ↓",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Inhibitors: levels ↑",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Rifampicin, carbamazepine, phenytoin, St John's wort",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Clarithromycin, fluconazole, grapefruit",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  }
+ ]
+}

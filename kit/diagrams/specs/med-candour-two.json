@@ -1,0 +1,67 @@
+{
+ "id": "med-candour-two",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Raising concerns and the duty of candour",
+ "title": "Two duties of candour",
+ "caption": "An apology is not an admission of legal liability.",
+ "alt": "Two columns. Professional duty of candour (GMC and NMC, 2015): applies to individual doctors; tell, apologise, offer a remedy, explain effects. Statutory duty of candour (regulation 20, 2014 Regulations): applies to organisations, for notifiable safety incidents.",
+ "description": [
+  "Professional: individuals.",
+  "Statutory: organisations.",
+  "Apology is not liability."
+ ],
+ "terms": [
+  "professional duty of candour",
+  "statutory duty of candour",
+  "regulation 20",
+  "apologise",
+  "admission of legal liability"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 60,
+ "narrowGrid": true,
+ "narrowRowH": 74,
+ "blocks": [
+  {
+   "label": "Professional",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Statutory",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "GMC and NMC, 2015",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Regulation 20 (2014)",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Each clinician",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Organisations",
+   "note": "notifiable incidents",
+   "col": 1,
+   "row": 2,
+   "colour": "a2"
+  }
+ ]
+}

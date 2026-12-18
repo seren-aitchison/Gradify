@@ -1,0 +1,48 @@
+{
+ "id": "med-capacity-tree",
+ "renderer": "decision-tree",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Consent and capacity",
+ "title": "The two-stage capacity test",
+ "caption": "Capacity is decision-specific and time-specific; an unwise decision is not proof of incapacity.",
+ "alt": "A decision tree. Is there an impairment or disturbance in the functioning of the mind or brain? If not, the person has capacity. If so: can they understand, retain, use or weigh the information, and communicate a decision? If they can, they have capacity for this decision. If not, they lack capacity: act in their best interests, choosing the less restrictive option.",
+ "description": [
+  "Impairment of mind or brain?",
+  "Understand, retain, weigh, communicate?",
+  "Unable: best interests."
+ ],
+ "terms": [
+  "impairment or disturbance in the functioning of the mind or brain",
+  "understand",
+  "retain",
+  "use or weigh",
+  "communicate",
+  "best interests"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Impairment or disturbance of mind or brain?",
+   "yes": "b",
+   "no": "o1"
+  },
+  "b": {
+   "q": "Can understand, retain, weigh and communicate?",
+   "yes": "o2",
+   "no": "o3"
+  },
+  "o1": {
+   "outcome": "Has capacity",
+   "tone": "good"
+  },
+  "o2": {
+   "outcome": "Has capacity for this decision",
+   "tone": "good"
+  },
+  "o3": {
+   "outcome": "Lacks capacity: best interests",
+   "tone": "warn"
+  }
+ }
+}

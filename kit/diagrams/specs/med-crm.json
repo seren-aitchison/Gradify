@@ -1,0 +1,53 @@
+{
+ "id": "med-crm",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Teamwork, handover and leadership",
+ "title": "Crew resource management",
+ "caption": "Steep hierarchies that silence juniors have contributed to serious incidents.",
+ "alt": "Four elements adapted from aviation: situational awareness; closed-loop communication; speaking up regardless of seniority; psychological safety, the shared belief that it is safe to raise concerns or admit mistakes.",
+ "description": [
+  "Situational awareness.",
+  "Closed loop.",
+  "Speak up.",
+  "Psychological safety."
+ ],
+ "terms": [
+  "Crew resource management",
+  "situational awareness",
+  "Psychological safety",
+  "hierarchies"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Situational awareness",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Closed-loop talk",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Speak up",
+   "note": "whatever the grade",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Psychological safety",
+   "col": 3,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

@@ -76,6 +76,11 @@
    "course": "nursing",
    "lesson": "Metabolism",
    "unit": "u04"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Adverse drug reactions and interactions",
+   "unit": "u12"
   }
  ]
 }

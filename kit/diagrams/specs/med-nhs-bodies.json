@@ -1,0 +1,74 @@
+{
+ "id": "med-nhs-bodies",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "The NHS and the organisation of healthcare",
+ "title": "Who does what (England)",
+ "caption": "Since the Health and Care Act 2022: 42 integrated care systems, each with an integrated care board.",
+ "alt": "Six bodies: DHSC sets policy and budget; NHS England leads the NHS; 42 ICBs plan and fund local services; NICE produces guidance and appraises cost-effectiveness (QALYs); CQC regulates and inspects providers; UKHSA protects against infectious and environmental hazards.",
+ "description": [
+  "DHSC: policy.",
+  "NHS England: leads.",
+  "ICBs: plan and fund.",
+  "NICE: guidance.",
+  "CQC: inspects.",
+  "UKHSA: protects."
+ ],
+ "terms": [
+  "Department of Health and Social Care",
+  "NHS England",
+  "integrated care board",
+  "NICE",
+  "Care Quality Commission",
+  "UK Health Security Agency"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "DHSC",
+   "note": "policy, budget",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "NHS England",
+   "note": "leads the NHS",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "42 ICBs",
+   "note": "plan and fund locally",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "NICE",
+   "note": "guidance; QALYs",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "CQC",
+   "note": "inspects providers",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "UKHSA",
+   "note": "health protection",
+   "col": 2,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

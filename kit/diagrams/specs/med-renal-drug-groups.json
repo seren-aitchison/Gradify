@@ -1,0 +1,67 @@
+{
+ "id": "med-renal-drug-groups",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Prescribing in renal and hepatic impairment",
+ "title": "Three ways drugs and kidneys collide",
+ "caption": "NICE NG148: review and stop nephrotoxic drugs in AKI where appropriate.",
+ "alt": "Three columns. Nephrotoxic: NSAIDs, gentamicin, iodinated contrast. Reduce renal perfusion: ACE inhibitors, ARBs, diuretics. Accumulate: metformin, some DOACs, LMWH, morphine, lithium.",
+ "description": [
+  "Nephrotoxic.",
+  "Reduce perfusion.",
+  "Accumulate."
+ ],
+ "terms": [
+  "Nephrotoxic",
+  "gentamicin",
+  "iodinated contrast",
+  "renal perfusion",
+  "accumulate",
+  "lithium"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "narrowGrid": true,
+ "narrowRowH": 100,
+ "blocks": [
+  {
+   "label": "Nephrotoxic",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Cut perfusion",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Accumulate",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "NSAIDs, gentamicin, contrast",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "ACEi, ARB, diuretics",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Metformin, DOACs, LMWH, morphine, lithium",
+   "col": 2,
+   "row": 1,
+   "colour": "a1"
+  }
+ ]
+}

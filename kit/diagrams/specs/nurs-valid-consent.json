@@ -57,5 +57,12 @@
    "outcome": "Valid consent: verbal, written or implied, and it can be withdrawn at any time",
    "tone": "good"
   }
- }
+ },
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Consent and capacity",
+   "unit": "u12"
+  }
+ ]
 }

@@ -32,5 +32,12 @@
    "label": "Sign out",
    "note": "before leaving theatre"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Patient safety and human factors",
+   "unit": "u12"
+  }
  ]
 }

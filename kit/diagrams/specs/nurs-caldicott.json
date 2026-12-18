@@ -88,6 +88,11 @@
    "course": "nursing",
    "lesson": "Information governance",
    "unit": "u17"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Confidentiality and information governance",
+   "unit": "u12"
   }
  ]
 }

@@ -1,0 +1,65 @@
+{
+ "id": "med-nnt-worked",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Evidence-based medicine",
+ "title": "ARR, RRR and NNT, worked",
+ "caption": "Always state the outcome and time period an NNT applies to.",
+ "alt": "Control event rate 10%; experimental event rate 6%. ARR = 10 − 6 = 4% (0.04). RRR = 0.04 ÷ 0.10 = 40%. NNT = 1 ÷ 0.04 = 25: treat 25 people for one to benefit over the trial period.",
+ "description": [
+  "CER 10%, EER 6%.",
+  "ARR 4%.",
+  "RRR 40%.",
+  "NNT 25."
+ ],
+ "terms": [
+  "Control event rate (CER)",
+  "experimental event rate (EER)",
+  "Absolute risk reduction (ARR)",
+  "Relative risk reduction (RRR)",
+  "Number needed to treat (NNT)"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "CER 10%",
+   "note": "control",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "EER 6%",
+   "note": "treated",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "ARR 4%",
+   "note": "CER − EER",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "RRR 40%",
+   "note": "ARR ÷ CER",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "NNT 25",
+   "note": "1 ÷ 0.04",
+   "col": 1,
+   "row": 1,
+   "cs": 2,
+   "colour": "good"
+  }
+ ]
+}

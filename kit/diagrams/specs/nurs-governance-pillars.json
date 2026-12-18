@@ -53,5 +53,12 @@
    "label": "Patient and public involvement",
    "dir": 288
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Clinical governance and audit",
+   "unit": "u12"
+  }
  ]
 }

@@ -1,0 +1,47 @@
+{
+ "id": "med-paeds-rx-checks",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Prescribing in pregnancy, children and older people",
+ "title": "Prescribing for a child",
+ "caption": "Tenfold errors are a recognised risk.",
+ "alt": "A chain: measure and record the weight; calculate by weight or body surface area; check the BNF for Children; choose a suitable formulation; double-check the calculation and decimal point; explain off-label use to the family.",
+ "description": [
+  "Weigh.",
+  "Calculate per kg.",
+  "BNF for Children.",
+  "Formulation.",
+  "Double-check."
+ ],
+ "terms": [
+  "weight",
+  "body surface area",
+  "BNF for Children",
+  "formulations",
+  "Tenfold errors",
+  "off-label"
+ ],
+ "kind": "chain",
+ "end": "explain off-label use to the family",
+ "steps": [
+  {
+   "label": "Weigh",
+   "note": "never guess"
+  },
+  {
+   "label": "Dose per kg",
+   "note": "or BSA"
+  },
+  {
+   "label": "BNF for Children"
+  },
+  {
+   "label": "Formulation"
+  },
+  {
+   "label": "Double-check",
+   "note": "tenfold risk"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "med-teratogens",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Prescribing in pregnancy, children and older people",
+ "title": "Teratogens to know",
+ "caption": "Valproate needs a pregnancy prevention programme in anyone who could become pregnant.",
+ "alt": "Six medicines: sodium valproate (neural tube defects, neurodevelopmental disorders); isotretinoin; warfarin; methotrexate; lithium; ACE inhibitors (fetal kidneys, later pregnancy). Organogenesis, weeks 3 to 8 after conception, is the most vulnerable period for malformations.",
+ "description": [
+  "Valproate.",
+  "Isotretinoin.",
+  "Warfarin.",
+  "Methotrexate.",
+  "Lithium.",
+  "ACE inhibitors (late)."
+ ],
+ "terms": [
+  "sodium valproate",
+  "isotretinoin",
+  "warfarin",
+  "methotrexate",
+  "lithium",
+  "pregnancy prevention programme",
+  "organogenesis"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Valproate",
+   "note": "neural tube, neurodevelopment",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Isotretinoin",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Warfarin",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Methotrexate",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Lithium",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "ACE inhibitors",
+   "note": "fetal kidneys, later",
+   "col": 2,
+   "row": 1,
+   "colour": "a1"
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "med-rx-write-not",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Writing a safe prescription",
+ "title": "Write this, not that",
+ "caption": "Each unsafe form has caused tenfold or thousandfold errors.",
+ "alt": "Four pairs. Write 0.5 mg, not .5 mg (missing leading zero). Write 5 mg, not 5.0 mg (trailing zero read as 50). Write units, not U (read as 0). Write micrograms, not µg (read as mg).",
+ "description": [
+  "0.5 not .5.",
+  "5 not 5.0.",
+  "units not U.",
+  "micrograms not µg."
+ ],
+ "terms": [
+  "trailing zeros",
+  "leading zero",
+  "units",
+  "micrograms"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 52,
+ "narrowGrid": true,
+ "narrowRowH": 60,
+ "blocks": [
+  {
+   "label": "Write",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Not",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "0.5 mg",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": ".5 mg",
+   "note": "missed point → 5",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "5 mg",
+   "col": 0,
+   "row": 2,
+   "colour": "good"
+  },
+  {
+   "label": "5.0 mg",
+   "note": "read as 50",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "10 units",
+   "col": 0,
+   "row": 3,
+   "colour": "good"
+  },
+  {
+   "label": "10 U",
+   "note": "read as 100",
+   "col": 1,
+   "row": 3,
+   "colour": "bad"
+  },
+  {
+   "label": "100 micrograms",
+   "col": 0,
+   "row": 4,
+   "colour": "good"
+  },
+  {
+   "label": "100 µg",
+   "note": "read as mg",
+   "col": 1,
+   "row": 4,
+   "colour": "bad"
+  }
+ ]
+}

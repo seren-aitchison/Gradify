@@ -1,0 +1,42 @@
+{
+ "id": "med-swiss-cheese",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Patient safety and human factors",
+ "title": "Reason's Swiss cheese model",
+ "caption": "Harm happens when holes in several layers line up.",
+ "alt": "A chain of defences, each with holes: a latent condition such as understaffing or confusing equipment; a checklist; a second check; an active failure at the sharp end, such as picking up the wrong ampoule; harm reaches the patient only when the holes line up.",
+ "description": [
+  "Latent conditions.",
+  "Layers of defence.",
+  "Active failure.",
+  "Holes line up: harm."
+ ],
+ "terms": [
+  "Swiss cheese model",
+  "Active failures",
+  "latent conditions",
+  "line up"
+ ],
+ "kind": "chain",
+ "end": "harm when the holes line up",
+ "steps": [
+  {
+   "label": "Latent condition",
+   "note": "understaffing, design"
+  },
+  {
+   "label": "Defence: checklist",
+   "note": "hole"
+  },
+  {
+   "label": "Defence: second check",
+   "note": "hole"
+  },
+  {
+   "label": "Active failure",
+   "note": "wrong ampoule"
+  }
+ ]
+}

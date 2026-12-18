@@ -1,0 +1,57 @@
+{
+ "id": "med-screen-biases",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Screening: principles and criteria",
+ "title": "Four biases that flatter screening",
+ "caption": "Survival figures alone can't prove screening works: RCTs measuring mortality can.",
+ "alt": "Four biases. Lead-time: earlier diagnosis lengthens survival-from-diagnosis without delaying death. Length-time: screening finds slow-growing disease. Overdiagnosis: finds disease that would never have caused harm. Volunteer: attenders are healthier.",
+ "description": [
+  "Lead-time.",
+  "Length-time.",
+  "Overdiagnosis.",
+  "Volunteer bias."
+ ],
+ "terms": [
+  "Lead-time bias",
+  "Length-time bias",
+  "Overdiagnosis",
+  "Selection (volunteer) bias",
+  "RCTs measuring mortality"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Lead-time",
+   "note": "earlier label, same death",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Length-time",
+   "note": "catches slow disease",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Overdiagnosis",
+   "note": "never would have harmed",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Volunteer",
+   "note": "attenders are healthier",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

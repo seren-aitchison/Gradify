@@ -1,0 +1,62 @@
+{
+ "id": "med-inequality-actions",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Health inequalities and the social determinants of health",
+ "title": "What can be done",
+ "caption": "The inverse care law: good care is least available where it is most needed.",
+ "alt": "Five actions: proportionate universalism (universal, scaled to disadvantage); Core20PLUS5 (most deprived 20% and other groups, five clinical areas); social prescribing; interpreters, accessible information and reasonable adjustments; advocacy and data that reveal inequalities.",
+ "description": [
+  "Proportionate universalism.",
+  "Core20PLUS5.",
+  "Social prescribing.",
+  "Adjustments.",
+  "Advocacy."
+ ],
+ "terms": [
+  "Proportionate universalism",
+  "Core20PLUS5",
+  "social prescribing",
+  "interpreters",
+  "inverse care law"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Proportionate universalism",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Core20PLUS5",
+   "note": "most deprived 20% +",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Social prescribing",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Interpreters, adjustments",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Advocate; collect data",
+   "col": 1,
+   "row": 1,
+   "cs": 2,
+   "colour": "muted"
+  }
+ ]
+}

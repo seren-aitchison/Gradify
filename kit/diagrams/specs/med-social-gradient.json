@@ -1,0 +1,39 @@
+{
+ "id": "med-social-gradient",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "Health inequalities and the social determinants of health",
+ "title": "A gradient, not a gap",
+ "caption": "Marmot (2010): health worsens at every step down the social ladder, not only for the poorest.",
+ "alt": "A chain of social position from least to most deprived, with health worse at every step: least deprived; second; middle; fourth; most deprived. The 2020 follow-up found the gap had widened.",
+ "description": [
+  "Every step down: worse health.",
+  "Not only the poorest."
+ ],
+ "terms": [
+  "social gradient",
+  "Marmot Review",
+  "at every step",
+  "most and least deprived"
+ ],
+ "kind": "chain",
+ "end": "health worse at every step",
+ "steps": [
+  {
+   "label": "Least deprived"
+  },
+  {
+   "label": "2nd"
+  },
+  {
+   "label": "Middle"
+  },
+  {
+   "label": "4th"
+  },
+  {
+   "label": "Most deprived"
+  }
+ ]
+}

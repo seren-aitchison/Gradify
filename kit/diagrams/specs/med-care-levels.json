@@ -1,0 +1,38 @@
+{
+ "id": "med-care-levels",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u12",
+ "lesson": "The NHS and the organisation of healthcare",
+ "title": "Levels of care",
+ "caption": "Public health sits largely with local authorities; social care is usually means-tested.",
+ "alt": "A chain: primary care (general practice, community pharmacy, dentistry, optometry); secondary care in hospitals; tertiary specialist centres.",
+ "description": [
+  "Primary.",
+  "Secondary.",
+  "Tertiary."
+ ],
+ "terms": [
+  "primary care",
+  "secondary care",
+  "tertiary",
+  "local authorities",
+  "means-tested"
+ ],
+ "kind": "chain",
+ "end": "plus community and mental health services",
+ "steps": [
+  {
+   "label": "Primary",
+   "note": "GP, pharmacy, dentist, optometrist"
+  },
+  {
+   "label": "Secondary",
+   "note": "hospitals"
+  },
+  {
+   "label": "Tertiary",
+   "note": "specialist centres"
+  }
+ ]
+}
