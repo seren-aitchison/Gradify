@@ -37,9 +37,9 @@
 | Set a link (lesson, past paper, video) as a task | ✅ (file upload not yet) | P1 |
 | Tags (topic / spec point) on tasks, with average by tag | ✅ (a reusable question bank: see DECISIONS.md) | P0 |
 | AI: make a task from a topic, a spec point or an uploaded page; AI-generated variants for differentiation | 🟡 (AI study tools exist, not wired to tasks) | P1 |
-| Templates and a shared library of teacher-made sets (school-wide) | ❌ | P1 |
+| Templates and a shared library of teacher-made sets (school-wide) | 🟡 (private templates: save any task, set it in any of your classes; school-wide sharing needs school accounts) | P1 |
 | Exam-board alignment: AQA, Edexcel, OCR, WJEC/Eduqas, CCEA, SQA tags on every task | ❌ | P0 UK |
-| Retrieval-practice scheduler (spaced, interleaved homework set automatically) | ❌ | P1 (our edge: FSRS) |
+| Retrieval-practice scheduler (spaced, interleaved homework set automatically) | 🟡 ("Revise what we missed": one click makes a mixed task from the class's most-missed cards; nothing is set automatically on a timer) | P1 (our edge: FSRS) |
 
 ## 3. Marking, feedback and results
 | Feature | Status | Tier |

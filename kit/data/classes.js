@@ -42,6 +42,11 @@ export const teacher = (store) => ({
   writtenList: (task) => rpc(store, "class_written_list", { p_task: task }),
   writtenSuggest: (task, suggestions) => rpc(store, "class_written_suggest", { p_task: task, p_suggestions: suggestions }),
   writtenMark: (task, student, mark, feedback) => rpc(store, "class_written_mark", { p_task: task, p_student: student, p_mark: Number(mark), p_feedback: feedback || "" }),
+  saveTemplate: (task) => rpc(store, "class_template_save", { p_task: task }),
+  templates: async () => list(await rpc(store, "class_templates_list")),
+  useTemplate: (tpl, id, due) => rpc(store, "class_template_use", { p_template: tpl, p_class: id, p_due: due || null }),
+  removeTemplate: (tpl) => rpc(store, "class_template_remove", { p_template: tpl }),
+  revision: (id, title, mode, due) => rpc(store, "class_revision", { p_class: id, p_title: title || "", p_mode: mode, p_due: due || null }),
   editTask: (id, title, note, due) => rpc(store, "class_task_edit", { p_task: id, p_title: title, p_note: note || "", p_due: due || null }),
 });
 /** a student's calls; `client` is a Supabase client with no sign-in */
