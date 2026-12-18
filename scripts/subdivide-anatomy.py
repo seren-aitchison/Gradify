@@ -2,7 +2,9 @@
 """Smooth the coarse muscle and skin meshes of an anatomy GLB with one level of Loop subdivision (4x the triangles,
 rounder silhouettes, no faceting), keeping every node, name and transform. Input is an uncompressed GLB made with
   npx gltfpack@1.3.0 -i anatomy-<sex>.glb -o plain.glb -noq -kn
-Usage: subdivide-anatomy.py plain.glb catalog.json out.glb [max_tris]
+Usage: subdivide-anatomy.py plain.glb catalog.json out.glb [max_tris] [zmuscles.glb]
+With zmuscles.glb (scripts/blender/build-muscles.py: the Z-Anatomy muscles, CC BY-SA 4.0) every muscle key it holds replaces the
+standard mesh and is left as it is (already dense), instead of being subdivided.
 Then compress: npx gltfpack@1.3.0 -i out.glb -o anatomy-<sex>-smooth.glb -cc -kn -vpf -vn 10 (float positions: quantised ones make gltfpack wrap meshes in unnamed nodes)   (scripts/build-anatomy-smooth.sh)"""
 import json, struct, sys, re
 import numpy as np
@@ -94,8 +96,20 @@ def occlusion(items, radius=0.022):
         out.append(np.clip(shade_v, 0.28, 1.0).astype(np.float32))
     return out
 
-def main(src, cat, dst, limit=24000):
-    j, b = read_glb(src)
+def zmuscles(path):
+    """key -> (positions, normals, indices) in world metres, from the Blender export."""
+    j, b = read_glb(path); out = {}
+    for nd in j["nodes"]:
+        if "mesh" not in nd: continue
+        p = j["meshes"][nd["mesh"]]["primitives"][0]; P = arr(j, b, p["attributes"]["POSITION"]).astype(np.float64)
+        if "scale" in nd: P *= np.array(nd["scale"])
+        if "translation" in nd: P += np.array(nd["translation"])
+        N = arr(j, b, p["attributes"]["NORMAL"]); I = arr(j, b, p["indices"]).reshape(-1).astype(np.uint32)
+        out[nd["name"]] = (P.astype(np.float32), N.astype(np.float32), I)
+    return out
+
+def main(src, cat, dst, limit=24000, zm=None):
+    j, b = read_glb(src); Z = zmuscles(zm) if zm else {}
     system = {c["key"]: c["system"] for c in json.load(open(cat))}
     meshes = []; names = {}
     trs = {}
@@ -106,7 +120,9 @@ def main(src, cat, dst, limit=24000):
         p = m["primitives"][0]; P = arr(j, b, p["attributes"]["POSITION"]); N = arr(j, b, p["attributes"]["NORMAL"]); I = arr(j, b, p["indices"]).reshape(-1)
         nm = names.get(mi, ""); k = nm if nm in system else re.sub(r"_\d+$", "", nm)
         tris = len(I) // 3; tot0 += tris
-        if system.get(k) in ("muscles", "skin") and tris < limit:
+        if nm in Z and system.get(k) == "muscles":
+            P, N, I = Z[nm]; trs[mi] = (np.zeros(3), np.ones(3)); nd = next(n for n in j["nodes"] if n.get("mesh") == mi); nd["translation"] = [0, 0, 0]; nd["scale"] = [1, 1, 1]
+        elif system.get(k) in ("muscles", "skin") and tris < limit:
             P, N, I = loop(P, I.reshape(-1, 3)); I = I.reshape(-1)
         tot1 += len(I) // 3
         meshes.append((P.astype(np.float32), N.astype(np.float32), I.astype(np.uint32)))
@@ -131,4 +147,4 @@ def main(src, cat, dst, limit=24000):
     out = struct.pack("<III", 0x46546C67, 2, 12 + 8 + len(js) + 8 + len(blob)) + struct.pack("<II", len(js), 0x4E4F534A) + js + struct.pack("<II", len(blob), 0x004E4942) + blob
     open(dst, "wb").write(out); print(f"{tot0:,} -> {tot1:,} triangles")
 
-if __name__ == "__main__": main(sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]) if len(sys.argv) > 4 else 24000)
+if __name__ == "__main__": main(sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4]) if len(sys.argv) > 4 else 24000, sys.argv[5] if len(sys.argv) > 5 else None)

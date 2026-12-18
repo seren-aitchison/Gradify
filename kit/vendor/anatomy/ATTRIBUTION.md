@@ -75,3 +75,22 @@ the 28 teeth were taken from Z-Anatomy's Blender atlas with modifiers applied,
 fitted onto `anatomy-male.glb` with one similarity transform (scale 1.022),
 welded, subdivided once (Catmull-Clark), given weighted normals, merged into
 one mesh per structure, and compressed with gltfpack (`EXT_meshopt_compression`).
+
+## Muscle layer — `anatomy-male-smooth.glb` (CC BY-SA 4.0)
+
+The male model Gradify loads on capable devices (`kit/models/anatomy-glb.js`, `wantsHD()`) replaces all 41 muscle
+meshes of `anatomy-male.glb` with the individual muscles of Z-Anatomy. That file therefore combines CC BY material
+(BodyParts3D, open-anatomy-3d) with CC BY-SA material and is **shared under CC BY-SA 4.0**.
+
+> Muscles: Z-Anatomy (Gauthier Kervyn, Marcin Zielinski),
+> https://github.com/Z-Anatomy/Models-of-human-anatomy, CC BY-SA 4.0, derived
+> from BodyParts3D © DBCLS. Modified by Gradify; this file is shared under
+> CC BY-SA 4.0.
+
+What was changed (`scripts/build-anatomy-zmuscles.sh`, `scripts/blender/build-muscles.py`, then
+`scripts/build-anatomy-smooth.sh`): about 330 of Z-Anatomy's named muscles (facial, eye, tongue, throat and fascia,
+bursa, ligament and tendon-sheath objects left out) were grouped into the catalog's 41 muscle keys, fitted onto the
+standard model with one similarity transform (scale 1.007), welded, decimated to a budget of 900,000 triangles,
+shaded smooth, given baked cavity and occlusion shading, and compressed with gltfpack. The other structures in the
+file (bones, organs, vessels, skin) are the standard model's, smoothed by one level of Loop subdivision where coarse.
+The female file (`anatomy-female-smooth.glb`) contains no Z-Anatomy material and stays CC BY 4.0.

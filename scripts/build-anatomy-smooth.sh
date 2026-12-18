@@ -6,7 +6,8 @@ set -euo pipefail
 here=$(cd "$(dirname "$0")/.." && pwd); work=${1:-$(mktemp -d)}; a="$here/kit/vendor/anatomy"
 for s in male female; do
   npx --yes gltfpack@1.3.0 -i "$a/anatomy-$s.glb" -o "$work/plain-$s.glb" -noq -kn 2>/dev/null
-  python3 "$here/scripts/subdivide-anatomy.py" "$work/plain-$s.glb" "$a/catalog.json" "$work/sub-$s.glb"
+  z=(); [ "$s" = male ] && [ -f "$work/zmuscles-male.glb" ] && z=(24000 "$work/zmuscles-male.glb")
+  python3 "$here/scripts/subdivide-anatomy.py" "$work/plain-$s.glb" "$a/catalog.json" "$work/sub-$s.glb" "${z[@]}"
   npx --yes gltfpack@1.3.0 -i "$work/sub-$s.glb" -o "$a/anatomy-$s-smooth.glb" -cc -kn -vpf -vn 10 -vc 8 2>/dev/null
   ls -la "$a/anatomy-$s-smooth.glb"
 done

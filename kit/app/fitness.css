@@ -143,3 +143,6 @@ html.fp-logging .fp-ask, html.fp-logging .fp-tabs { display: none; }
 .fp-lib { display: grid; gap: 2px; margin-top: 8px; } .fp-lib button { display: flex; flex-direction: column; align-items: flex-start; width: 100%; padding: 11px 6px; border: 0; border-bottom: 1px solid var(--line, rgba(128,128,128,.25)); background: none; color: inherit; font: 600 15px var(--sans, inherit); text-align: left; cursor: pointer; } .fp-lib small { color: var(--mute, #8a8a8a); font-weight: 500; font-size: 12px; }
 .fp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; } .fp-grid figure { margin: 0; } .fp-grid img { width: 100%; aspect-ratio: 3/4; object-fit: cover; border-radius: 10px; } .fp-grid figcaption { font-size: 11.5px; color: var(--mute, #8a8a8a); }
 .fp-cmp { display: grid; gap: 12px; } .fp-cmp-stage { position: relative; aspect-ratio: 3/4; max-height: 60vh; margin: 0 auto; border-radius: 12px; overflow: hidden; background: #000; } .fp-cmp-stage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; } .fp-cmp-before { position: absolute; inset: 0; } .fp-cmp input[type="range"] { width: 100%; }
+
+.fp-credit { margin: 18px 0 8px; color: #6f6f76; font-size: 11px; line-height: 1.5; }
+.fp-credit a { color: inherit; text-decoration: underline; }
