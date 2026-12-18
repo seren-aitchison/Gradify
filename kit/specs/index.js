@@ -20,8 +20,9 @@
 // lesson in another course ("chemistry:u05-03"), so one specification (Combined Science, say) can span several courses.
 import { SYSTEMS, QUALIFICATIONS } from "../curriculum/coverage.js";
 import aqaGcseBiology from "./aqa-gcse-biology-8461.js";
+import aqaGcseChemistry from "./aqa-gcse-chemistry-8462.js";
 
-export const SPECS = [aqaGcseBiology];
+export const SPECS = [aqaGcseBiology, aqaGcseChemistry];
 
 export const specsFor = (slug) => SPECS.filter((s) => s.course === slug);
 export const specById = (id) => SPECS.find((s) => s.id === id) || null;
