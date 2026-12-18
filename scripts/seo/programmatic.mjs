@@ -502,10 +502,18 @@ function termCta(lower, x) {
 // together). Ties go to terms fewer pages would list. Then any term still linked from fewer than NEAR_MIN term pages is
 // added to the lists of the terms it shares most lessons with, so no key term is left with only the A to Z linking in.
 const NEAR = 12, NEAR_MIN = 6, NEAR_MAX = 18;
-const lessonKeys = (e) => e.uses.flatMap((x) => x.u.lessons.map((l) => [`${x.c.slug}/${l.id}`, l.terms.map(([t]) => termKey(t))]));
+// A term shared with a lesson that uses this one counts three times a term elsewhere in the same unit. In a catch-all
+// unit (biology's 566 "Biology lessons" from the other boards, chemistry's 220) only the two lessons either side count:
+// across the whole unit every term looked related to every other, and saltatory conduction listed plasmid and anaemia.
+const BIG_UNIT = 40, SAME_LESSON = 3;
+const lessonKeys = (e) => e.uses.flatMap((x) => {
+  const ls = x.u.lessons, i = ls.indexOf(x.l), near = ls.length > BIG_UNIT ? ls.slice(Math.max(0, i - 2), i + 3) : ls;
+  return near.map((l) => [`${x.c.slug}/${l.id}`, { ks: l.terms.map(([t]) => termKey(t)), w: l === x.l ? SAME_LESSON : 1 }]);
+});
 function nearCandidates(e, terms) {
+  const byLesson = new Map(); for (const [id, v] of lessonKeys(e)) if (!byLesson.has(id) || v.w > byLesson.get(id).w) byLesson.set(id, v);
   const shared = new Map();
-  for (const [, ks] of new Map(lessonKeys(e))) for (const k of new Set(ks)) if (k !== e.key && terms.get(k)?.indexed) shared.set(k, (shared.get(k) || 0) + 1);
+  for (const { ks, w } of byLesson.values()) for (const k of new Set(ks)) if (k !== e.key && terms.get(k)?.indexed) shared.set(k, (shared.get(k) || 0) + w);
   return shared;
 }
 let NEAR_LISTS = null;
