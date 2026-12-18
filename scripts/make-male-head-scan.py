@@ -53,7 +53,9 @@ def main(pm, scan, out, cut_below_jaw=0.09, radius=0.095, levels=2):
     d -= 0.0050 * g(fy, 0.30, 0.07) * g(fax, 0.062, 0.032) * front                                         # hollow cheeks
     d += 0.0050 * g(fy, 0.10, 0.07) * g(fax, 0.058, 0.04)                                                  # jawline
     d += 0.0030 * g(fy, 0.03, 0.04) * g(fax, 0.0, 0.025) * front                                           # chin
-    d -= 0.0055 * g(fy, 0.045, 0.035) * g(fax, 0.055, 0.03)                                                 # carve under the jaw: a crisp jaw edge, no jowl
+    d += 0.0045 * g(fy, 0.085, 0.022) * g(fax, 0.058, 0.026)                                                # a crisp jaw ridge
+    d += 0.0030 * g(fy, 0.15, 0.04) * g(fax, 0.074, 0.02)                                                   # sharp jaw angle
+    d -= 0.0085 * g(fy, 0.040, 0.030) * g(fax, 0.055, 0.03)                                                 # carve under the jaw: a crisp jaw edge, no jowl
     W[:, 0] *= 1 + 0.04 * g(fy, 0.12, 0.08) * (W[:, 2] > -0.03)                                           # wider, squarer jaw
     W = W + Nn * d[:, None]
     axis = np.array([0.0, (M["mandible"][0][:, 2].min() + M["mandible"][0][:, 2].max()) / 2 - 0.035])
@@ -68,11 +70,18 @@ def main(pm, scan, out, cut_below_jaw=0.09, radius=0.095, levels=2):
     W[:, 2] += np.where(W[:, 1] < jaw_y + 0.02, dz, 0.0)
     # a thick neck, as on the male body: scaled out from the neck axis below the jaw, tapering to nothing at the jaw
     below = ss((jaw_y - 0.03 - W[:, 1]) / 0.08); kx = 1 + 0.40 * below
-    kz = 1 + 0.40 * below * (1 - ss((W[:, 2] - axis[1]) / 0.04))   # not at the front of the throat
+    kz = 1 + 0.0 * below   # depth unchanged: the back of the neck stays a straight line, nothing juts out behind
     W[:, 0] = axis[0] + (W[:, 0] - axis[0]) * kx; W[:, 2] = axis[1] + (W[:, 2] - axis[1]) * kz
     # no double chin: tuck the throat in under the jaw, so the jaw line and chin stand clear of the neck
     tuck = g(W[:, 1], jaw_y - 0.02, 0.034) * ss((W[:, 2] - axis[1]) / 0.03) * g(W[:, 0], 0, 0.08)
     W[:, 2] -= 0.034 * tuck; W[:, 1] += 0.012 * g(W[:, 1], jaw_y - 0.005, 0.02) * ss((W[:, 2] - axis[1]) / 0.03) * g(W[:, 0], 0, 0.06)   # and lift the fold under the chin
+    # a straight neck: the back of the neck runs vertically down from the nape instead of bowing in and out
+    yy2 = np.linspace(jaw_y - 0.09, jaw_y + 0.03, 25); zb2 = []
+    for y0 in yy2:
+        sl = (np.abs(W[:, 1] - y0) < 0.005) & (np.abs(W[:, 0]) < 0.05); zb2.append(W[sl, 2].min() if sl.any() else np.nan)
+    zb2 = np.array(zb2); okb = ~np.isnan(zb2); zb2 = np.interp(yy2, yy2[okb], zb2[okb]); zb2 = np.convolve(np.pad(zb2, 2, mode="edge"), np.ones(5) / 5, mode="valid")
+    z_nape = zb2[-1]
+    W[:, 2] += (z_nape - np.interp(W[:, 1], yy2, zb2)) * ss((jaw_y + 0.03 - W[:, 1]) / 0.03) * (W[:, 1] < jaw_y + 0.03)
     rad = np.hypot(W[:, 0] - axis[0], W[:, 2] - axis[1])
     ym = M["mandible"][0][:, 1].min() - cut_below_jaw
     rmax = radius - 0.0 * np.clip(M["mandible"][0][:, 1].min() - W[:, 1], 0, 0.09)   # the neck skin narrows towards its lower edge, so no shoulder-slope flange is left
