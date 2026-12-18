@@ -37,7 +37,7 @@
 | Set a link (lesson, past paper, video) as a task | ✅ (file upload not yet) | P1 |
 | Tags (topic / spec point) on tasks, with average by tag | ✅ (a reusable question bank: see DECISIONS.md) | P0 |
 | AI: make a task from a topic, a spec point or an uploaded page; AI-generated variants for differentiation | 🟡 (AI study tools exist, not wired to tasks) | P1 |
-| Templates and a shared library of teacher-made sets (school-wide) | ✅ for all teachers (save any task as a template; add subject, year, topic, exam board and a description; offer it to every teacher after a moderator approves it; search and filter; set it in a class and edit there, or save a copy; report; three reports hide it for re-review). 🟡 school-only collections wait for school accounts | P1 |
+| Templates and a shared library of teacher-made sets (school-wide) | ✅ for all teachers (save any task as a template; add subject, year, topic, exam board and a description; offer it to every teacher after a moderator approves it; search and filter; set it in a class and edit there, or save a copy; report; three reports hide it for re-review). school-only collections are in the school page | P1 |
 | Exam-board alignment: AQA, Edexcel, OCR, WJEC/Eduqas, CCEA, SQA tags on every task | ❌ | P0 UK |
 | Retrieval-practice scheduler (spaced, interleaved homework set automatically) | ✅ (switch on per class: frequency, size, style and days to do it; cards return after 2, 5, 10, 21 then 42 days; cards most of the class missed start again; most-missed come first; made the first time the teacher or a student opens the class once due, so no timer is needed; "Make one now" button) | P1 (our edge: FSRS) |
 
@@ -80,7 +80,7 @@
 | Feature | Status | Tier |
 |---|---|---|
 | Single sign-on: Google Workspace, Microsoft Entra, Clever/ClassLink-style, Apple School Manager | ❌ | P0 |
-| School accounts, admin console, bulk invite, licences by seat | ❌ | P0 |
+| School accounts, admin console, bulk invite, licences by seat | 🟡 (school accounts with admin and teacher roles; one-time invite codes; admin overview of every linked class with counts and averages, never individual students; move a class to another teacher; school-only shared templates. Not built: bulk invite by email list, licences by seat (needs billing, phase 9), school-wide policies) | P0 |
 | Data protection: DPA, data map, retention, delete on request, UK-GDPR / Age-Appropriate Design Code statement | 🟡 (nothing stored beyond nickname) | P0 |
 | DfE filtering and monitoring compatibility; no third-party trackers on student pages | 🟡 | P0 |
 | Safeguarding: report a concern from a student name/message; profanity filter on all free text | 🟡 (names only) | P0 |
