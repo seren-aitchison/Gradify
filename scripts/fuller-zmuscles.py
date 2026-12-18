@@ -24,12 +24,13 @@ MALE_LIMBS = {
     "upper_arm": (["upper_arm_muscles"], {"upper_arm_muscles": (0.5, 0.35, 0.30)}, (0.35, 1.0)),
     "forearm": (["forearm_muscles"], {"forearm_muscles": (0.28, 0.32, 0.16)}, (0.4, 1.0)),
     "neck": (["neck_muscles"], {"neck_muscles": (0.2, 0.35, 0.22)}),   # both sides scale about one centre line
-    "thigh": (["quadriceps", "hamstrings"], {"quadriceps": (0.55, 0.30, -0.04), "hamstrings": (0.66, 0.28, 0.05)}),
+    "thigh": (["quadriceps", "hamstrings"], {"quadriceps": (0.55, 0.30, -0.075), "hamstrings": (0.66, 0.28, 0.05)}),
     "calf": (["calf"], {"calf": (0.70, 0.20, 0.12)}),
+    "hamwide": (["hamstrings"], {"hamstrings": (0.55, 0.40, 0.10)}, (1.6, 0.7)),   # a touch larger and wider on the back view
     "hamup": (["hamstrings"], {"hamstrings": (0.95, 0.14, 0.22)}),   # the upper hamstrings fill out where they meet the glutes
 }
-MALE_NORMAL_MM = {"deltoid": 6, "trapezius": 5, "chest_muscles": 3, "back_muscles": 2, "shoulder_muscles": 3, "rotator_cuff": 2, "upper_arm_muscles": 3}
-MALE_SHIFT = {"deltoid": 0.003, "upper_arm_muscles": 0.003, "forearm_muscles": 0.003, "hand_muscles": 0.003}
+MALE_NORMAL_MM = {"deltoid": 6, "trapezius": 5, "chest_muscles": 3, "back_muscles": 2, "shoulder_muscles": 3, "rotator_cuff": 2, "upper_arm_muscles": 3, "hand_muscles": 3.5}
+MALE_SHIFT = {"deltoid": -0.003, "upper_arm_muscles": -0.003, "forearm_muscles": -0.003, "hand_muscles": -0.003}
 
 def read(path):
     f = open(path, "rb").read(); l = struct.unpack("<I", f[12:16])[0]; return json.loads(f[20:20 + l]), bytearray(f[20 + l + 8:])
@@ -90,9 +91,13 @@ def main(src, dst, k=1.0, male=False):
             if base_key(name) == "abdominal_muscles":
                 y = m["P"][:, 1]; w = np.clip((0.99 - y) / 0.14, 0, 1); w = w * w * (3 - 2 * w)
                 m["P"][:, 0] *= 1 + 0.42 * w; m["P"][:, 2] += 0.016 * w; m["P"][:, 1] -= 0.050 * w
+    if male:   # a touch narrower through the torso above the hips
+        for name, m in mesh.items():
+            if base_key(name) in ("abdominal_muscles", "back_muscles", "intercostals", "chest_muscles", "trapezius"):
+                y = m["P"][:, 1]; t = np.clip((y - 0.95) / 0.15, 0, 1); m["P"][:, 0] *= 1 - 0.045 * k * t * t * (3 - 2 * t)
     if male:   # the gluteals stuck out at the sides like wings: draw them in towards the midline and keep them smooth
         for name, m in mesh.items():
-            if base_key(name) == "gluteal": m["P"][:, 0] *= 0.91
+            if base_key(name) == "gluteal": m["P"][:, 0] *= 0.975
             if base_key(name) == "hamstrings":   # reach up under the glutes so no bare strip is left above them
                 y = m["P"][:, 1]; t = np.clip((y - y.min()) / (y.max() - y.min()), 0, 1); m["P"][:, 1] += 0.06 * t ** 3
     if male: limbs(MALE_LIMBS); push(MALE_NORMAL_MM)

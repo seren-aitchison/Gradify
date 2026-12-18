@@ -46,7 +46,7 @@ export function loadAnatomy(sex = "male") {
       const g = new THREE.BufferGeometry(); g.setIndex(m.geometry.index);
       const at = m.geometry.attributes, c = new THREE.Vector3();
       if (at.position && at.normal) {
-        const { pos, nor } = toWorld(at.position, at.normal, m.matrixWorld, c);
+        const { pos, nor } = toWorld(at.position, at.normal, m.matrixWorld, c, sex === "male");
         g.setAttribute("position", new THREE.BufferAttribute(pos, 3)); g.setAttribute("normal", new THREE.BufferAttribute(nor, 3));
         g.setAttribute("uv", new THREE.BufferAttribute(boxUVArrays(pos, nor), 2));
         g.setAttribute("color", shadeOf(at.color, at.position.count));
@@ -54,7 +54,7 @@ export function loadAnatomy(sex = "male") {
       } else {
         // (no normals in the file: the general route)
         for (const name of ["position", "normal"]) { const a = at[name]; if (a) g.setAttribute(name, new THREE.BufferAttribute(floats(a), 3)); }
-        g.applyMatrix4(m.matrixWorld); if (!g.attributes.normal) g.computeVertexNormals();
+        g.applyMatrix4(m.matrixWorld); if (sex === "male") { const q = g.attributes.position.array; for (let i = 1; i < q.length; i += 3) q[i] = FIT(q[i]); } if (!g.attributes.normal) g.computeVertexNormals();
         g.computeBoundingBox(); g.boundingBox.getCenter(c); g.translate(-c.x, -c.y, -c.z);
         g.setAttribute("uv", new THREE.BufferAttribute(boxUVArrays(g.attributes.position.array, g.attributes.normal.array), 2));
         g.setAttribute("color", shadeOf(at.color, at.position.count));
@@ -63,7 +63,7 @@ export function loadAnatomy(sex = "male") {
       (byKey[key] ||= []).push(mesh); if (sex === "male") centres[key] ||= c;   // the HD layer (upgradeHD) uses the same frame
       if (performance.now() - slice > 8) { await new Promise((r) => setTimeout(r, 0)); slice = performance.now(); }
     }
-    const anchors = Object.fromEntries(catalog.filter((c) => c.anchor).map((c) => [c.key, new THREE.Vector3(...c.anchor)]));
+    const anchors = Object.fromEntries(catalog.filter((c) => c.anchor).map((c) => [c.key, new THREE.Vector3(c.anchor[0], fitY(c.anchor[1], sex), c.anchor[2])]));
     if (sex === "male" && wantsHD()) (window.requestIdleCallback || setTimeout)(() => upgradeHD(), { timeout: 1500 });
     return { byKey, anchors, catalog };
   })();
@@ -71,6 +71,19 @@ export function loadAnatomy(sex = "male") {
 }
 
 // an attribute as plain floats (the file stores positions and normals as quantised integers, often interleaved)
+// Proportions of the male model: slightly longer legs and a slightly shorter torso, standing height unchanged. It is a
+// smooth vertical warp, applied to every mesh the same way (bones, muscles, skin, organs, head), so everything stays in
+// register: the vertical stretch is 4% below the hips and eases to a compression of the torso above them, back to 1 at the
+// neck. The torso compression is solved so that the neck (y = 1.5) does not move.
+const FIT = (() => {
+  const H0 = 0.86, H1 = 0.98, N0 = 1.40, N1 = 1.50, LEG = 1.04, ss = (a, b, y) => { const t = Math.min(1, Math.max(0, (y - a) / (b - a))); return t * t * (3 - 2 * t); };
+  const slope = (y, tor) => y < H1 ? LEG + (tor - LEG) * ss(H0, H1, y) : y < N0 ? tor : tor + (1 - tor) * ss(N0, N1, y);
+  const table = (tor) => { const t = [0]; for (let i = 1; i <= 2000; i++) t.push(t[i - 1] + slope((i - 0.5) * 1e-3, tor) * 1e-3); return t; };
+  let lo = 0.80, hi = 1.0; for (let k = 0; k < 30; k++) { const m = (lo + hi) / 2; if (table(m)[1500] > 1.5) hi = m; else lo = m; }
+  const T = table((lo + hi) / 2);
+  return (y) => { if (y <= 0) return y * LEG; if (y >= 2) return y; const f = y * 1e3, i = Math.min(1999, Math.floor(f)); return T[i] + (T[i + 1] - T[i]) * (f - i); };
+})();
+export const fitY = (y, sex = "male") => (sex === "male" ? FIT(y) : y);
 const SCALE = { Int8Array: 127, Uint8Array: 255, Int16Array: 32767, Uint16Array: 65535 };
 function floats(a) {
   const arr = a.isInterleavedBufferAttribute ? a.data.array : a.array, stride = a.isInterleavedBufferAttribute ? a.data.stride : a.itemSize, off = a.offset || 0;
@@ -79,14 +92,15 @@ function floats(a) {
   return out;
 }
 // positions and normals into world space, the positions centred on their box (centre written to c)
-function toWorld(pa, na, matrix, c) {
+function toWorld(pa, na, matrix, c, fit = false) {
   const pos = floats(pa), nor = floats(na), e = matrix.elements, n = new THREE.Matrix3().getNormalMatrix(matrix).elements;
   let x0 = Infinity, y0 = Infinity, z0 = Infinity, x1 = -Infinity, y1 = -Infinity, z1 = -Infinity;
   for (let i = 0; i < pos.length; i += 3) {
     const x = pos[i], y = pos[i + 1], z = pos[i + 2], w = 1 / (e[3] * x + e[7] * y + e[11] * z + e[15]);
     const X = (e[0] * x + e[4] * y + e[8] * z + e[12]) * w, Y = (e[1] * x + e[5] * y + e[9] * z + e[13]) * w, Z = (e[2] * x + e[6] * y + e[10] * z + e[14]) * w;
-    pos[i] = X; pos[i + 1] = Y; pos[i + 2] = Z;
-    if (X < x0) x0 = X; if (X > x1) x1 = X; if (Y < y0) y0 = Y; if (Y > y1) y1 = Y; if (Z < z0) z0 = Z; if (Z > z1) z1 = Z;
+    const Yf = fit ? FIT(Y) : Y;
+    pos[i] = X; pos[i + 1] = Yf; pos[i + 2] = Z;
+    if (X < x0) x0 = X; if (X > x1) x1 = X; if (Yf < y0) y0 = Yf; if (Yf > y1) y1 = Yf; if (Z < z0) z0 = Z; if (Z > z1) z1 = Z;
     const a = nor[i], b = nor[i + 1], d = nor[i + 2];
     let p = n[0] * a + n[3] * b + n[6] * d, q = n[1] * a + n[4] * b + n[7] * d, r = n[2] * a + n[5] * b + n[8] * d;
     const l = Math.hypot(p, q, r) || 1; nor[i] = p / l; nor[i + 1] = q / l; nor[i + 2] = r / l;
@@ -105,7 +119,7 @@ export function upgradeHD() {
     gltf.scene.traverse((m) => {
       const key = centres[m.name] ? m.name : m.parent?.name, c = centres[key];   // gltfpack puts the name on a parent node
       if (!m.isMesh || !c) return;
-      const g = toFloat(m.geometry); g.applyMatrix4(m.matrixWorld); g.translate(-c.x, -c.y, -c.z);   // same local frame as the standard mesh: a drop-in swap
+      const g = toFloat(m.geometry); g.applyMatrix4(m.matrixWorld); { const q = g.attributes.position.array; for (let i = 1; i < q.length; i += 3) q[i] = FIT(q[i]); } g.translate(-c.x, -c.y, -c.z);   // same local frame as the standard mesh: a drop-in swap
       boxUV(g); g.computeBoundingBox(); g.computeBoundingSphere();
       for (const { mesh, from } of live[key] || []) if (mesh.geometry === from) mesh.geometry = g;
       done.push(key);

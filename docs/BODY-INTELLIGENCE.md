@@ -184,6 +184,8 @@ narrow rather than bulbous: a raised nose bridge, light brow ridges, thinner lip
 drops a little. The head surface runs about 9 cm below the jaw and fades out by alpha (`transparent` head material), so
 the neck blends into the trapezius.
 
+The male proportions are tuned at load time by `fitY()` in `kit/models/anatomy-glb.js`: one smooth vertical warp applied to every mesh (bones, muscles, skin, organs, head) that lengthens the legs by about 4% and compresses the torso to match, leaving the neck and standing height unchanged. Hands get 3.5 mm of extra muscle so the fingers read as solid rather than stringy.
+
 **Muscles grow as you train.** `growth(workouts)` in `kit/sport/ranks.js` totals the effective sets per muscle over all
 logged workouts (cumulative, never decays; 1 - exp(-sets/120)). `mountBody(...).grow(map)` eases each muscle mesh from a
 lean size (0.92x) to up to 1.07x about its own centre, with less change in height than in girth. The Progress screen
