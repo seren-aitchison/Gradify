@@ -168,4 +168,9 @@ test("marking helper: the prompt carries the scheme and the cap, treats answers 
   assert.match(invalid("markwork", { ...body, answers: [] }), /1 and 15/); assert.match(invalid("markwork", { ...body, maxMarks: 0 }), /marks/); assert.match(invalid("markwork", { ...body, scheme: "" }), /mark scheme/);
   assert.match(invalid("markwork", { ...body, answers: Array.from({ length: 16 }, (_, i) => ({ id: `x${i}`, text: "a" })) }), /1 and 15/);
   assert.equal(SCHEMAS.markwork.properties.marks.items.properties.mark.type, "integer");
+  // criterion by criterion, with an explanation, an improvement tip and one model answer
+  const pc = userPrompt("markwork", { ...body, criteria: ["Water moves from high to low (1)", "Partially permeable membrane (1)", "Uses water potential (1)"] });
+  assert.match(pc, /1\. Water moves from high to low/); assert.match(pc, /3\. Uses water potential/); assert.match(pc, /model answer/i);
+  const cc = clean("markwork", { model_answer: " Osmosis is… ", marks: [{ id: "a1", mark: 2, criteria: [{ criterion: "Membrane", marks_earned: 5, marks_available: 1, comment: "Named it." }, { criterion: "", marks_earned: 1, marks_available: 1, comment: "" }], points_met: [], feedback: "ok", improve: " Add the gradient. " }] }, body);
+  assert.equal(cc.model_answer, "Osmosis is…"); assert.deepEqual(cc.marks[0].criteria.map((c) => [c.criterion, c.marks_earned, c.marks_available]), [["Membrane", 1, 1]], "earned never exceeds available; blank criteria dropped"); assert.equal(cc.marks[0].improve, "Add the gradient.");
 });

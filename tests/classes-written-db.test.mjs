@@ -69,3 +69,41 @@ test("written tasks: set, answered, suggested, marked", async () => {
   const copy = await one(as(TEA, `select public.class_duplicate('${made.id}', 'Y10 next')`)); assert.equal(copy.ok, true); assert.equal(copy.tasks, 1);
   await d.close();
 });
+
+test("marking, second batch: criteria and a model answer are stored, paper answers can be added, every mark is in the history", async () => {
+  assert.deepEqual(destructive(await readFile(new URL("../supabase/migrations/20261231300000_marking_criteria.sql", import.meta.url), "utf8")), []);
+  const d = await tempDb();
+  await d.sql(`grant usage on schema public to anon, authenticated, service_role;
+    alter default privileges in schema public grant all on tables to anon, authenticated, service_role;
+    alter default privileges in schema public grant execute on functions to anon, authenticated, service_role;`);
+  const dir = new URL("../supabase/migrations/", import.meta.url);
+  for (const f of (await readdir(dir)).filter((f) => f.endsWith(".sql")).sort()) await d.sql(await readFile(new URL(f, dir), "utf8"));
+  await d.sql(`insert into auth.users (id, email) values ('${TEA}', 't@x'), ('${OTH}', 'o@x')`);
+  const as = (uid, q) => d.sql(`set role authenticated; set request.jwt.claim.sub = '${uid}'; ${q};`).finally(() => d.sql("reset role; reset request.jwt.claim.sub;"));
+  const anon = (q) => d.sql(`set role anon; ${q};`).finally(() => d.sql("reset role;"));
+  const made = await one(as(TEA, `select public.class_create('Y11')`));
+  const cyJoin = await one(anon(`select public.class_join('${made.code}', 'Cy')`)); await anon(`select public.class_join('${made.code}', 'Di')`);
+  const ids = Object.fromEntries((await one(as(TEA, `select public.class_dashboard('${made.id}')`))).students.map((s) => [s.nick, s.id]));
+  const t = (await one(as(TEA, `select public.class_assign_written('${made.id}', 'Osmosis', 'Explain osmosis.', 'water moves (1)\nmembrane (1)', 2, null)`))).id;
+
+  // paper answers: staff only, any student of this class, not once marked
+  assert.equal((await one(as(OTH, `select public.class_written_add('${t}', '${ids.Cy}', 'x')`))).ok, false);
+  assert.equal((await one(as(TEA, `select public.class_written_add('${t}', '${ids.Cy}', '   ')`))).reason, "empty");
+  assert.equal((await one(as(TEA, `select public.class_written_add('${t}', '${ids.Cy}', 'Water moves across a membrane.')`))).ok, true);
+  await as(TEA, `select public.class_written_add('${t}', '${ids.Di}', 'Not sure.')`);
+
+  // criterion-by-criterion suggestions, improvement tip and model answer are stored with the answers
+  const crit = JSON.stringify([{ criterion: "water moves", marks_earned: 1, marks_available: 1, comment: "Said so." }, { criterion: "membrane", marks_earned: 0, marks_available: 1, comment: "Not named." }]);
+  assert.equal((await one(as(TEA, `select public.class_written_suggest('${t}', '[{"student":"${ids.Cy}","mark":1,"feedback":"Good.","improve":"Name the membrane.","criteria":${crit}}]'::jsonb, 'Water moves through a partially permeable membrane.')`))).ok, true);
+  const l1 = await one(as(TEA, `select public.class_written_list('${t}')`)), cy = l1.answers.find((a) => a.nick === "Cy");
+  assert.equal(l1.model_answer, "Water moves through a partially permeable membrane."); assert.equal(cy.ai_improve, "Name the membrane."); assert.equal(cy.ai_criteria.length, 2); assert.equal(cy.ai_criteria[1].marks_earned, 0);
+  const seen = JSON.stringify(await one(anon(`select public.class_mine('${cyJoin.token}')`)));
+  assert.ok(!seen.includes("partially permeable membrane."), "the model answer isn't sent to students");
+
+  // the history keeps every mark change, with who made it
+  await as(TEA, `select public.class_written_mark('${t}', '${ids.Cy}', 1, 'Good.')`); await as(TEA, `select public.class_written_mark('${t}', '${ids.Cy}', 2, 'On reflection, full marks.')`);
+  const h = (await one(as(TEA, `select public.class_written_list('${t}')`))).answers.find((a) => a.nick === "Cy").history;
+  assert.deepEqual(h.map((x) => [x.mark, x.by]), [[2, "teacher"], [1, "teacher"]]);
+  assert.equal((await one(as(TEA, `select public.class_written_add('${t}', '${ids.Cy}', 'edit after marking')`))).reason, "marked");
+  await d.close();
+});

@@ -9,7 +9,7 @@ import { cloudConfigured, loadSupabase } from "../data/store.js";
 import { nameProblem } from "../core/names.js";
 import { makeExam, markWork } from "../ai/tools.js";
 import { buildQuestions, isRight, points } from "../live/game.js";
-import { teacher, student, savedToken, saveToken, dashboardCsv, taskStats, shuffle, taskState, needsAttention, sees, tagStats, trend, parseRoster, summaryHtml, fastFinish, activeDays } from "../data/classes.js";
+import { teacher, student, savedToken, saveToken, dashboardCsv, taskStats, shuffle, taskState, needsAttention, sees, tagStats, trend, parseRoster, summaryHtml, fastFinish, activeDays, parseAnswers, markingSummary } from "../data/classes.js";
 import { qrSvg } from "../wallet/qr.js";
 import { confetti } from "../live/confetti.js";
 import { cue } from "../live/sounds.js";
@@ -382,29 +382,50 @@ export function seatEditor(host, d, api, id) {
   draw();
 }
 
-// marking a written task: every answer with a mark box and feedback; "Suggest" asks Gradify AI to fill them in (the teacher still saves each one)
-export async function renderMarking(view, c, api, classId, taskId) {
+// marking a written task: every answer with criterion-by-criterion AI suggestions, a mark box and feedback; the teacher approves each mark (or all the suggestions at once)
+export async function renderMarking(view, c, api, classId, taskId, note = "") {
   const w = await api.writtenList(taskId);
   if (!w?.ok) { view.innerHTML = `${CSS}<section class="sup classes">${head("Mark answers", `#/classes/${classId}`)}<p>${esc(say(w, "Couldn't open that task."))}</p></section>`; return; }
-  const open = w.answers.filter((a) => a.mark == null);
+  const open = w.answers.filter((a) => a.mark == null), sum = markingSummary(w), sugg = open.filter((a) => a.ai_mark != null), fresh = open.filter((a) => a.ai_mark == null);
+  const roster = (await api.dashboard(classId))?.students || [];
   view.innerHTML = `${CSS}<section class="sup classes">${head("Mark answers", `#/classes/${classId}`)}
     <div class="panel glass"><p><b>${esc(w.question)}</b></p><details><summary>Mark scheme (${w.marks} marks)</summary><p style="white-space:pre-wrap">${esc(w.scheme)}</p></details>
+      ${w.model_answer ? `<details><summary>Model answer (made by Gradify AI, check it)</summary><p style="white-space:pre-wrap">${esc(w.model_answer)}</p></details>` : ""}
       <p class="sub">${w.answers.length} answer${w.answers.length === 1 ? "" : "s"} in${w.waiting ? `, ${w.waiting} still to come` : ""}. ${open.length} to mark.</p>
-      <p>${btn(`Suggest marks for ${Math.min(open.length, 15)} answer${open.length === 1 ? "" : "s"}`, `data-suggest${open.length ? "" : " disabled"}`, true)}</p><p id="cl-mkmsg" class="sub" aria-live="polite">Gradify AI only suggests: nothing reaches a student until you save a mark. Uses one of your AI study-tool uses (up to 15 answers at a time).</p></div>
+      <p>${btn(`Suggest marks for ${fresh.length} unmarked answer${fresh.length === 1 ? "" : "s"}`, `data-suggest${fresh.length ? "" : " disabled"}`, true)} ${btn(`Approve ${sugg.length} suggested mark${sugg.length === 1 ? "" : "s"}`, `data-approve${sugg.length ? "" : " disabled"}`)} ${btn("Download marks (CSV)", "data-csv")}</p>
+      <p id="cl-mkmsg" class="sub" aria-live="polite">${esc(note) || "Gradify AI only suggests: nothing reaches a student until you approve a mark. It works through the whole class in batches of 15, and each batch uses one of your AI study-tool uses."}</p></div>
+    ${sum.marked || sum.criteria.length ? `<div class="panel glass"><h3>Class summary</h3>${sum.marked ? `<p>${sum.marked} of ${sum.answered} marked · average <b>${sum.avg}%</b></p><div class="lg-count" aria-label="Marks in quarters">${sum.bands.map((n, i) => `<span><i style="height:${Math.round((n / Math.max(1, ...sum.bands)) * 60)}px;background:#4641ff"></i>${n}<br><small>${["0–25%", "26–50%", "51–75%", "76–100%"][i]}</small></span>`).join("")}</div>` : ""}
+      ${sum.criteria.length ? `<h4>Criteria, weakest first <small class="sub">(from the AI's suggestions)</small></h4><ul class="cl-tags">${sum.criteria.map((x) => `<li><b>${esc(x.criterion)}</b> <span class="cl-meter" role="img" aria-label="${x.pct} percent"><i style="width:${x.pct ?? 0}%"></i></span> <span class="sub">${x.pct}% earned</span></li>`).join("")}</ul>` : ""}</div>` : ""}
+    <details class="panel glass cl-set"><summary><b>Add answers from paper</b> <span class="sub">paste "Name: answer", a blank line between students</span></summary><form id="cl-paste"><label class="field"><span>Answers</span><textarea name="t" rows="6" placeholder="Ada: Water moves from high to low…&#10;&#10;Bo: It goes through the membrane…"></textarea></label><p>${btn("Add them", 'type="submit"')}</p></form></details>
     <ul class="cl-list">${w.answers.map((a) => `<li class="panel glass"><b>${esc(a.nick)}</b> ${a.mark != null ? `<span class="cl-chip ok">Marked ${a.mark}/${w.marks}</span>` : a.ai_mark != null ? `<span class="cl-chip">AI suggests ${a.ai_mark}/${w.marks}</span>` : ""}
       <p style="white-space:pre-wrap">${esc(a.text)}</p>
-      <form data-mk="${esc(a.student)}" class="cl-inline"><label class="field" style="flex:0 1 90px"><span>Mark /${w.marks}</span><input name="m" type="number" min="0" max="${w.marks}" value="${esc(a.mark ?? a.ai_mark ?? "")}" required></label><label class="field"><span>Feedback for ${esc(a.nick)}</span><input name="f" maxlength="500" value="${esc(a.feedback ?? a.ai_feedback ?? "")}"></label>${btn(a.mark != null ? "Update" : "Save mark", 'type="submit"', a.mark == null)}</form></li>`).join("") || `<li class="sub">No answers yet.</li>`}</ul></section>`;
+      ${(a.ai_criteria || []).length ? `<details${a.mark == null ? " open" : ""}><summary>Criterion by criterion (AI suggestion)</summary><table><thead><tr><th>Criterion</th><th>Marks</th><th>Why</th></tr></thead><tbody>${a.ai_criteria.map((x) => `<tr><td>${esc(x.criterion)}</td><td>${x.marks_earned}/${x.marks_available}</td><td>${esc(x.comment)}</td></tr>`).join("")}</tbody></table>${a.ai_improve ? `<p><b>To improve:</b> ${esc(a.ai_improve)}</p>` : ""}</details>` : ""}
+      <form data-mk="${esc(a.student)}" class="cl-inline"><label class="field" style="flex:0 1 90px"><span>Mark /${w.marks}</span><input name="m" type="number" min="0" max="${w.marks}" value="${esc(a.mark ?? a.ai_mark ?? "")}" required></label><label class="field"><span>Feedback for ${esc(a.nick)}</span><input name="f" maxlength="500" value="${esc(a.feedback ?? a.ai_feedback ?? "")}"></label>${btn(a.mark != null ? "Update" : "Approve mark", 'type="submit"', a.mark == null)}</form>
+      ${(a.history || []).length > 1 || (a.history || []).some((h) => h.by === "assistant") ? `<p class="sub">History: ${a.history.map((h) => `${h.mark}/${w.marks} by ${esc(h.by)} on ${esc(String(h.at).slice(0, 10))}`).join(" · ")}</p>` : ""}</li>`).join("") || `<li class="sub">No answers yet.</li>`}</ul></section>`;
+  const msg = (t) => { const m = view.querySelector("#cl-mkmsg"); if (m) m.textContent = t; };
   view.onclick = async (e) => {
-    if (!e.target.closest("[data-suggest]")) return; const msg = view.querySelector("#cl-mkmsg"); msg.textContent = "Asking Gradify AI…";
+    if (e.target.closest("[data-csv]")) { const q = (v) => { v = String(v ?? ""); if (/^[=+\-@\t\r]/.test(v)) v = `'${v}`; return /[",\n\r]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v; };
+      import("../ui/quick-actions.js").then(({ download }) => download("gradify-marks.csv", `\ufeff${[["Student", "Mark", "Out of", "Feedback"], ...w.answers.map((a) => [a.nick, a.mark ?? "", w.marks, a.feedback ?? ""])].map((r) => r.map(q).join(",")).join("\r\n")}`, "text/csv")); return; }
+    if (e.target.closest("[data-approve]")) { if (!(await ok(`Approve ${sugg.length} suggested marks?`, "Each student gets the suggested mark and feedback. You can still change any mark afterwards.", "Approve all"))) return;
+      let done = 0; for (const a of sugg) { const r = await api.writtenMark(taskId, a.student, a.ai_mark, a.ai_feedback || ""); if (r?.ok) done++; msg(`Approved ${done} of ${sugg.length}…`); } return renderMarking(view, c, api, classId, taskId, `Approved ${done} mark${done === 1 ? "" : "s"}.`); }
+    if (!e.target.closest("[data-suggest]")) return;
+    const lines = w.scheme.split(/\n+/).map((x) => x.trim()).filter(Boolean).slice(0, 12); let done = 0, model = w.model_answer || "";
     try {
-      const out = await markWork(c.store, { question: w.question, scheme: w.scheme, maxMarks: w.marks, answers: open.slice(0, 15).map((a) => ({ id: a.student, text: a.text })) });
-      const r = await api.writtenSuggest(taskId, (out.result?.marks || []).map((m) => ({ student: m.id, mark: m.mark, feedback: m.feedback })));
-      if (r?.ok) renderMarking(view, c, api, classId, taskId); else msg.textContent = say(r);
-    } catch (err) { msg.textContent = err.message || "Gradify AI isn't available right now. You can still mark by hand."; }
+      for (let i = 0; i < fresh.length; i += 15) {
+        msg(`Asking Gradify AI… ${done} of ${fresh.length} done`);
+        const out = await markWork(c.store, { question: w.question, scheme: w.scheme, criteria: lines.length > 1 ? lines : undefined, maxMarks: w.marks, answers: fresh.slice(i, i + 15).map((a) => ({ id: a.student, text: a.text })) });
+        const r = await api.writtenSuggest(taskId, (out.result?.marks || []).map((m) => ({ student: m.id, mark: m.mark, feedback: m.feedback, improve: m.improve, criteria: m.criteria })), i === 0 && !model ? out.result?.model_answer : null);
+        if (!r?.ok) { msg(say(r)); return; } done += Math.min(15, fresh.length - i);
+      }
+      renderMarking(view, c, api, classId, taskId, `Suggestions ready for ${done} answer${done === 1 ? "" : "s"}. Read them, then approve.`);
+    } catch (err) { msg(`${err.message || "Gradify AI isn't available right now."} ${done ? `${done} were done before that.` : "You can still mark by hand."}`); }
   };
   view.onsubmit = async (e) => {
+    const p = e.target.closest("#cl-paste");
+    if (p) { e.preventDefault(); const { matched, unmatched } = parseAnswers(p.t.value, roster); let n = 0; for (const x of matched) if ((await api.writtenAdd(taskId, x.student, x.text))?.ok) n++;
+      return renderMarking(view, c, api, classId, taskId, `Added ${n} answer${n === 1 ? "" : "s"}.${unmatched.length ? ` No student called ${unmatched.slice(0, 4).join(", ")}.` : ""}`); }
     const f = e.target.closest("[data-mk]"); if (!f) return; e.preventDefault();
     const r = await api.writtenMark(taskId, f.dataset.mk, f.m.value, f.f.value.trim());
-    if (r?.ok) renderMarking(view, c, api, classId, taskId); else view.querySelector("#cl-mkmsg").textContent = r?.reason === "mark" ? `Marks go from 0 to ${w.marks}.` : say(r);
+    if (r?.ok) renderMarking(view, c, api, classId, taskId); else msg(r?.reason === "mark" ? `Marks go from 0 to ${w.marks}.` : say(r));
   };
 }

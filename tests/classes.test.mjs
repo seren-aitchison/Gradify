@@ -104,3 +104,14 @@ test("days of work: a plain count of the last seven days, with no chain to break
   assert.equal(activeDays(["2027-01-03", "2026-12-01"], "2027-01-10"), 0, "older than a week doesn't count");
   assert.equal(activeDays(["2027-01-04", "2027-01-04"], "2027-01-10"), 1);
 });
+
+test("pasted paper answers are matched to nicknames; the marking summary counts marks, bands and weakest criteria", async () => {
+  const { parseAnswers, markingSummary } = await import("../kit/data/classes.js");
+  const roster = [{ id: "a", nick: "Ada" }, { id: "b", nick: "Bo Z" }];
+  const r = parseAnswers("Ada: Water moves\nacross.\n\nbo z: Through a membrane\n\nZed: who?\n\nno colon here", roster);
+  assert.deepEqual(r.matched, [{ student: "a", text: "Water moves\nacross." }, { student: "b", text: "Through a membrane" }]); assert.deepEqual(r.unmatched, ["Zed"]);
+  const w = { marks: 4, answers: [{ mark: 4, ai_criteria: [{ criterion: "A", marks_earned: 2, marks_available: 2 }, { criterion: "B", marks_earned: 0, marks_available: 2 }] }, { mark: 1, ai_criteria: [{ criterion: "A", marks_earned: 1, marks_available: 2 }, { criterion: "B", marks_earned: 0, marks_available: 2 }] }, { mark: null }, { mark: 0 }] };
+  const s = markingSummary(w);
+  assert.equal(s.answered, 4); assert.equal(s.marked, 3); assert.equal(s.avg, 42); assert.deepEqual(s.bands, [2, 0, 0, 1]);
+  assert.deepEqual(s.criteria.map((c) => [c.criterion, c.pct]), [["B", 0], ["A", 75]], "weakest first");
+});

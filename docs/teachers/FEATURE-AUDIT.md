@@ -49,7 +49,7 @@
 | Per-student page: every task, score, cards missed, group, trend, attempts, time spent | ✅ | P0 |
 | Per-question analysis: hardest cards and exam questions per task | 🟡 (no wrong-answer breakdown) | P0 |
 | Teacher comment and mark per student per task, shown to the student | ✅ | P0 |
-| Extended-answer marking with AI assist and teacher override (mark scheme aware) | ✅ (written-question tasks; up to 15 answers marked per AI use; the AI call is untested against real Claude: see DECISIONS.md) | P1 |
+| Extended-answer marking with AI assist and teacher override (mark scheme aware) | ✅ (written-question tasks: criterion-by-criterion suggestions with reasons, improvement tips, model answer, whole-class batches, answers pasted from paper, approval and mark history, class summary; the AI call is untested against real Claude: see DECISIONS.md) | P1 |
 | Predicted-grade view from mock exams and boundaries | 🟡 (student-side grades exist) | P1 |
 | Gradebook export to Google Sheets / Excel / MIS | 🟡 (CSV only) | P0 |
 | Late work flagged; extensions per student; excused | ✅ | P1 |

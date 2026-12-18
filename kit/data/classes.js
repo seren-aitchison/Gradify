@@ -41,7 +41,8 @@ export const teacher = (store) => ({
   exportAll: () => rpc(store, "class_export"),
   assignWritten: (id, title, question, scheme, marks, due) => rpc(store, "class_assign_written", { p_class: id, p_title: title, p_question: question, p_scheme: scheme, p_marks: Number(marks), p_due: due || null }),
   writtenList: (task) => rpc(store, "class_written_list", { p_task: task }),
-  writtenSuggest: (task, suggestions) => rpc(store, "class_written_suggest", { p_task: task, p_suggestions: suggestions }),
+  writtenSuggest: (task, suggestions, model) => rpc(store, "class_written_suggest", { p_task: task, p_suggestions: suggestions, p_model: model || null }),
+  writtenAdd: (task, student, text) => rpc(store, "class_written_add", { p_task: task, p_student: student, p_text: text }),
   writtenMark: (task, student, mark, feedback) => rpc(store, "class_written_mark", { p_task: task, p_student: student, p_mark: Number(mark), p_feedback: feedback || "" }),
   saveTemplate: (task) => rpc(store, "class_template_save", { p_task: task }),
   templates: async () => list(await rpc(store, "class_templates_list")),
@@ -158,4 +159,22 @@ export function activeDays(days = [], today = new Date().toISOString().slice(0, 
   const have = new Set(days); let n = 0;
   for (let k = 0; k < span; k++) if (have.has(new Date(Date.parse(today) - k * 86400000).toISOString().slice(0, 10))) n++;
   return n;
+}
+
+/** Pasted answers ("Name: their answer", blocks separated by a blank line) matched to the class's nicknames: { matched: [{ student, text }], unmatched: [name] } */
+export function parseAnswers(text, students = []) {
+  const byNick = new Map(students.map((s) => [String(s.nick).trim().toLowerCase(), s.id])), matched = [], unmatched = [];
+  for (const block of String(text || "").split(/\n\s*\n/)) {
+    const m = block.trim().match(/^([^:\n]{1,40}):\s*([\s\S]+)$/); if (!m) continue;
+    const id = byNick.get(m[1].trim().toLowerCase()); if (id) matched.push({ student: id, text: m[2].trim() }); else unmatched.push(m[1].trim());
+  }
+  return { matched, unmatched };
+}
+/** The class's results on a written task: how many are marked, the average, the spread, and how often each criterion was earned (from the AI's criterion-by-criterion suggestions, so it says "suggested"). */
+export function markingSummary(w) {
+  const marked = w.answers.filter((a) => a.mark != null), n = marked.length, max = w.marks;
+  const avg = n ? Math.round((marked.reduce((t, a) => t + a.mark, 0) / n / max) * 100) : null;
+  const bands = [0, 0, 0, 0]; for (const a of marked) bands[Math.max(0, Math.min(3, Math.ceil((a.mark / max) * 4) - 1))]++;
+  const crit = new Map(); for (const a of w.answers) for (const c of a.ai_criteria || []) { const k = c.criterion; const r = crit.get(k) || { criterion: k, earned: 0, available: 0 }; r.earned += c.marks_earned; r.available += c.marks_available; crit.set(k, r); }
+  return { answered: w.answers.length, marked: n, avg, bands, criteria: [...crit.values()].map((c) => ({ ...c, pct: c.available ? Math.round((c.earned / c.available) * 100) : null })).sort((a, b) => (a.pct ?? 101) - (b.pct ?? 101)) };
 }
