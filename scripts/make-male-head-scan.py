@@ -39,7 +39,7 @@ def main(pm, scan, out, cut_below_jaw=0.09, radius=0.095, levels=2):
     W[:, 1] -= 0.010                      # the head sits a little lower and well forward on the neck
     # depth: the back of the scan's head on the back of the skull (plus skin)
     back = (P[:, 1] > 0.5) & (P[:, 1] < 3.0); dz = (sk[:, 2].min() - 0.006) - W[back, 2].min(); W[:, 2] += dz
-    zb = sk[:, 2].min() - 0.006; W[:, 2] = zb + (W[:, 2] - zb) * 1.11 + 0.004   # the face stands further forward of the neck; the back of the head stays on the skull
+    zb = sk[:, 2].min() - 0.006; W[:, 2] = zb + (W[:, 2] - zb) * 1.21 + 0.004   # the face stands further forward of the neck; the back of the head stays on the skull
     # a little sculpting towards a rugged male face (millimetres, broad smooth patches along the surface normal): heavier brow,
     # deeper-set eyes, hollow cheeks under the cheekbones, a stronger jawline
     g = lambda x, mu, sd: np.exp(-0.5 * ((x - mu) / sd) ** 2)
@@ -71,8 +71,8 @@ def main(pm, scan, out, cut_below_jaw=0.09, radius=0.095, levels=2):
     kz = 1 + 0.40 * below * (1 - ss((W[:, 2] - axis[1]) / 0.04))   # not at the front of the throat
     W[:, 0] = axis[0] + (W[:, 0] - axis[0]) * kx; W[:, 2] = axis[1] + (W[:, 2] - axis[1]) * kz
     # no double chin: tuck the throat in under the jaw, so the jaw line and chin stand clear of the neck
-    tuck = g(W[:, 1], jaw_y - 0.025, 0.028) * ss((W[:, 2] - axis[1]) / 0.03) * g(W[:, 0], 0, 0.07)
-    W[:, 2] -= 0.016 * tuck
+    tuck = g(W[:, 1], jaw_y - 0.02, 0.034) * ss((W[:, 2] - axis[1]) / 0.03) * g(W[:, 0], 0, 0.08)
+    W[:, 2] -= 0.034 * tuck; W[:, 1] += 0.012 * g(W[:, 1], jaw_y - 0.005, 0.02) * ss((W[:, 2] - axis[1]) / 0.03) * g(W[:, 0], 0, 0.06)   # and lift the fold under the chin
     rad = np.hypot(W[:, 0] - axis[0], W[:, 2] - axis[1])
     ym = M["mandible"][0][:, 1].min() - cut_below_jaw
     rmax = radius - 0.0 * np.clip(M["mandible"][0][:, 1].min() - W[:, 1], 0, 0.09)   # the neck skin narrows towards its lower edge, so no shoulder-slope flange is left
