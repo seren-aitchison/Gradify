@@ -1,0 +1,49 @@
+{
+ "id": "med-leucocyte-recruitment",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Acute inflammation",
+ "title": "How neutrophils reach the tissue",
+ "caption": "Each step has its own molecules, and inherited defects of adhesion or killing cause recurrent severe bacterial infection.",
+ "alt": "A chain of five steps: margination and rolling (selectins); adhesion (integrins bind ICAM-1); transmigration between endothelial cells in venules; chemotaxis towards C5a, leukotriene B4 and IL-8; phagocytosis and killing of opsonised microbes.",
+ "description": [
+  "Margination and rolling: selectins.",
+  "Adhesion: integrins bind ICAM-1.",
+  "Transmigration (diapedesis).",
+  "Chemotaxis: C5a, leukotriene B4, IL-8.",
+  "Phagocytosis and killing."
+ ],
+ "terms": [
+  "Margination and rolling",
+  "selectins",
+  "Adhesion",
+  "ICAM-1",
+  "Transmigration",
+  "Chemotaxis",
+  "Phagocytosis and killing"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Rolling",
+   "note": "selectins"
+  },
+  {
+   "label": "Adhesion",
+   "note": "integrins + ICAM-1"
+  },
+  {
+   "label": "Transmigration",
+   "note": "through venule wall"
+  },
+  {
+   "label": "Chemotaxis",
+   "note": "C5a, LTB4, IL-8"
+  },
+  {
+   "label": "Phagocytosis",
+   "note": "opsonised microbes killed"
+  }
+ ]
+}

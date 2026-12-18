@@ -1,0 +1,67 @@
+{
+ "id": "med-antibody-classes",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Adaptive immunity",
+ "title": "The five antibody classes",
+ "caption": "IgM comes first, IgG lasts and crosses the placenta. A positive IgM suggests a recent primary infection.",
+ "alt": "Five boxes: IgM, the first antibody, a pentamer good at activating complement; IgG, the main secondary antibody, crosses the placenta; IgA, in secretions; IgE, on mast cells, allergy and parasites; IgD, a receptor on naive B cells.",
+ "description": [
+  "IgM: first, pentamer.",
+  "IgG: secondary response; crosses the placenta.",
+  "IgA: secretions.",
+  "IgE: mast cells.",
+  "IgD: naive B cell receptor."
+ ],
+ "terms": [
+  "IgM",
+  "IgG",
+  "IgA",
+  "IgE",
+  "IgD",
+  "crosses the placenta",
+  "pentamer"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "IgM",
+   "col": 0,
+   "row": 0,
+   "note": "first; pentamer; complement",
+   "colour": "a1"
+  },
+  {
+   "label": "IgG",
+   "col": 1,
+   "row": 0,
+   "note": "secondary; crosses placenta",
+   "colour": "a5"
+  },
+  {
+   "label": "IgA",
+   "col": 2,
+   "row": 0,
+   "note": "gut, airway, breast milk",
+   "colour": "a3"
+  },
+  {
+   "label": "IgE",
+   "col": 3,
+   "row": 0,
+   "note": "mast cells: allergy, parasites",
+   "colour": "a4"
+  },
+  {
+   "label": "IgD",
+   "col": 4,
+   "row": 0,
+   "note": "naive B cell receptor",
+   "colour": "muted"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "med-missing-defence",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Innate immunity",
+ "title": "The infection points to the missing defence",
+ "caption": "A pattern of infections is a clue to which arm of innate immunity has failed.",
+ "alt": "Four pairings: no spleen, encapsulated bacteria; terminal complement defect (or eculizumab), Neisseria; chronic granulomatous disease, catalase-positive bacteria and Aspergillus; neutropenia below 0.5 × 10⁹/L, bacterial and fungal sepsis.",
+ "description": [
+  "Splenectomy: encapsulated bacteria.",
+  "Terminal complement defects: Neisseria.",
+  "Chronic granulomatous disease: catalase-positive bacteria and Aspergillus.",
+  "Neutropenia: bacterial and fungal sepsis."
+ ],
+ "terms": [
+  "splenectomy",
+  "encapsulated bacteria",
+  "terminal complement",
+  "Neisseria",
+  "chronic granulomatous disease",
+  "Aspergillus",
+  "neutropenia"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "No spleen",
+   "col": 0,
+   "row": 0,
+   "note": "encapsulated bacteria",
+   "colour": "a1"
+  },
+  {
+   "label": "C5–C9 defect, eculizumab",
+   "col": 1,
+   "row": 0,
+   "note": "Neisseria (meningococcus)",
+   "colour": "a4"
+  },
+  {
+   "label": "Chronic granulomatous disease",
+   "col": 0,
+   "row": 1,
+   "note": "catalase-positive bacteria, Aspergillus",
+   "colour": "a5"
+  },
+  {
+   "label": "Neutropenia < 0.5 × 10⁹/L",
+   "col": 1,
+   "row": 1,
+   "note": "bacterial and fungal sepsis",
+   "colour": "bad"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "med-autoantibodies",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Hypersensitivity and autoimmunity",
+ "title": "Autoantibodies and their diseases",
+ "caption": "ANA is sensitive but not specific; check total IgA alongside coeliac serology.",
+ "alt": "Six pairings: anti-dsDNA and anti-Smith with SLE; anti-CCP with rheumatoid arthritis; anti-TPO with Hashimoto's and TSH-receptor antibodies with Graves'; anti-tTG IgA with coeliac disease; anti-acetylcholine receptor with myasthenia gravis; ANCA with small-vessel vasculitis.",
+ "description": [
+  "Anti-dsDNA: SLE.",
+  "Anti-CCP: rheumatoid arthritis.",
+  "Anti-TPO: Hashimoto's.",
+  "Anti-tissue transglutaminase IgA: coeliac.",
+  "Anti-acetylcholine receptor: myasthenia gravis.",
+  "ANCA: small-vessel vasculitis."
+ ],
+ "terms": [
+  "Anti-dsDNA",
+  "SLE",
+  "Anti-CCP",
+  "Anti-TPO",
+  "Anti-tissue transglutaminase",
+  "Anti-acetylcholine receptor",
+  "ANCA"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Anti-dsDNA, anti-Smith",
+   "col": 0,
+   "row": 0,
+   "note": "SLE",
+   "colour": "a5"
+  },
+  {
+   "label": "Anti-CCP",
+   "col": 1,
+   "row": 0,
+   "note": "rheumatoid arthritis",
+   "colour": "a1"
+  },
+  {
+   "label": "Anti-TPO · TSH-R Ab",
+   "col": 2,
+   "row": 0,
+   "note": "Hashimoto's · Graves'",
+   "colour": "a3"
+  },
+  {
+   "label": "Anti-tTG IgA",
+   "col": 0,
+   "row": 1,
+   "note": "coeliac (check total IgA)",
+   "colour": "a4"
+  },
+  {
+   "label": "Anti-AChR",
+   "col": 1,
+   "row": 1,
+   "note": "myasthenia gravis",
+   "colour": "a2"
+  },
+  {
+   "label": "ANCA",
+   "col": 2,
+   "row": 1,
+   "note": "small-vessel vasculitis",
+   "colour": "bad"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "med-necrosis-patterns",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Cell injury, adaptation and death",
+ "title": "Patterns of necrosis",
+ "caption": "The pattern tells you the likely cause: a solid-organ infarct, a brain infarct, tuberculosis or pancreatitis look different under the microscope.",
+ "alt": "Six boxes. Coagulative: infarcts of heart and kidney, architecture preserved. Liquefactive: brain infarcts and abscesses. Caseous: tuberculosis with granulomas. Fat necrosis: acute pancreatitis, breast trauma. Fibrinoid: vasculitis, malignant hypertension. Gangrene: dry or wet necrosis of a limb or bowel.",
+ "description": [
+  "Coagulative: solid-organ infarcts.",
+  "Liquefactive: brain infarcts, abscesses.",
+  "Caseous: tuberculosis.",
+  "Fat necrosis: acute pancreatitis.",
+  "Fibrinoid: vasculitis, malignant hypertension.",
+  "Gangrene: dry or wet."
+ ],
+ "terms": [
+  "Coagulative",
+  "Liquefactive",
+  "Caseous",
+  "Fat necrosis",
+  "Fibrinoid",
+  "Gangrene",
+  "tuberculosis",
+  "acute pancreatitis"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Coagulative",
+   "col": 0,
+   "row": 0,
+   "note": "heart, kidney infarcts",
+   "colour": "bad"
+  },
+  {
+   "label": "Liquefactive",
+   "col": 1,
+   "row": 0,
+   "note": "brain infarct, abscess",
+   "colour": "a1"
+  },
+  {
+   "label": "Caseous",
+   "col": 2,
+   "row": 0,
+   "note": "tuberculosis, granulomas",
+   "colour": "a3"
+  },
+  {
+   "label": "Fat necrosis",
+   "col": 0,
+   "row": 1,
+   "note": "pancreatitis, breast trauma",
+   "colour": "a4"
+  },
+  {
+   "label": "Fibrinoid",
+   "col": 1,
+   "row": 1,
+   "note": "vasculitis, malignant hypertension",
+   "colour": "a5"
+  },
+  {
+   "label": "Gangrene",
+   "col": 2,
+   "row": 1,
+   "note": "limb or bowel; dry or wet",
+   "colour": "muted"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "med-gas-reading",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Acid–base physiology",
+ "title": "Reading a blood gas in order",
+ "caption": "Work through the same four steps every time; a normal pH with abnormal CO₂ and bicarbonate suggests a mixed disorder.",
+ "alt": "A chain of four steps: pH (acidaemia or alkalaemia); the primary process (is CO₂ or bicarbonate responsible?); compensation (has the other moved to correct it?); the anion gap, in any metabolic acidosis, to separate acid gain from bicarbonate loss.",
+ "description": [
+  "pH: acidaemia or alkalaemia.",
+  "Primary process: CO₂ or HCO₃⁻.",
+  "Compensation.",
+  "Anion gap in metabolic acidosis: raised (lactate, ketones, uraemia, toxins) or normal (diarrhoea, renal tubular acidosis)."
+ ],
+ "terms": [
+  "pH",
+  "primary process",
+  "compensate",
+  "anion gap",
+  "lactate, ketones, uraemia",
+  "diarrhoea"
+ ],
+ "kind": "chain",
+ "end": "raised gap: lactate, ketones, uraemia, toxins · normal gap: diarrhoea, renal tubular acidosis",
+ "steps": [
+  {
+   "label": "pH",
+   "note": "acidaemia or alkalaemia?"
+  },
+  {
+   "label": "Primary process",
+   "note": "CO₂ or HCO₃⁻?"
+  },
+  {
+   "label": "Compensation",
+   "note": "has the other moved?"
+  },
+  {
+   "label": "Anion gap",
+   "note": "Na⁺ − (Cl⁻ + HCO₃⁻)"
+  }
+ ]
+}

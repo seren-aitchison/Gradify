@@ -149804,5 +149804,1661 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "med-acid-base-disorders": {
+  "title": "The four primary acid–base disorders",
+  "caption": "The primary change and the compensation always move in the same direction: both CO₂ and bicarbonate fall in a compensated metabolic acidosis.",
+  "alt": "A two-by-two grid. Respiratory acidosis: CO₂ retained (COPD, opioids); kidneys retain bicarbonate over days. Respiratory alkalosis: CO₂ blown off (anxiety, PE, early salicylate); kidneys excrete bicarbonate. Metabolic acidosis: bicarbonate consumed or lost; lungs hyperventilate within minutes. Metabolic alkalosis: bicarbonate gained or acid lost (vomiting, diuretics); hypoventilation compensates only partly.",
+  "description": [
+   "Respiratory acidosis: CO₂ retained; kidneys retain bicarbonate.",
+   "Respiratory alkalosis: CO₂ blown off; kidneys excrete bicarbonate.",
+   "Metabolic acidosis: bicarbonate lost or consumed; the lungs hyperventilate.",
+   "Metabolic alkalosis: vomiting or diuretics; partial hypoventilation."
+  ],
+  "course": "medicine",
+  "lesson": "Acid–base physiology",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Acid–base physiology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-antibody-classes": {
+  "title": "The five antibody classes",
+  "caption": "IgM comes first, IgG lasts and crosses the placenta. A positive IgM suggests a recent primary infection.",
+  "alt": "Five boxes: IgM, the first antibody, a pentamer good at activating complement; IgG, the main secondary antibody, crosses the placenta; IgA, in secretions; IgE, on mast cells, allergy and parasites; IgD, a receptor on naive B cells.",
+  "description": [
+   "IgM: first, pentamer.",
+   "IgG: secondary response; crosses the placenta.",
+   "IgA: secretions.",
+   "IgE: mast cells.",
+   "IgD: naive B cell receptor."
+  ],
+  "course": "medicine",
+  "lesson": "Adaptive immunity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Adaptive immunity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-arterial-venous": {
+  "title": "Arterial and venous thrombi",
+  "caption": "Match the drug to the clot: antiplatelets for platelet-rich arterial thrombi, anticoagulants for fibrin-rich venous and atrial ones.",
+  "alt": "Two columns. Arterial: high flow on damaged endothelium, platelet-rich white thrombus, causes MI, stroke and limb ischaemia, prevented by antiplatelets. Venous: slow flow, fibrin- and red-cell-rich thrombus, causes DVT and PE, prevented by anticoagulants.",
+  "description": [
+   "Arterial thrombi: platelet-rich; antiplatelets.",
+   "Venous thrombi: fibrin-rich; anticoagulants."
+  ],
+  "course": "medicine",
+  "lesson": "Thrombosis, embolism and infarction",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Thrombosis, embolism and infarction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-autoantibodies": {
+  "title": "Autoantibodies and their diseases",
+  "caption": "ANA is sensitive but not specific; check total IgA alongside coeliac serology.",
+  "alt": "Six pairings: anti-dsDNA and anti-Smith with SLE; anti-CCP with rheumatoid arthritis; anti-TPO with Hashimoto's and TSH-receptor antibodies with Graves'; anti-tTG IgA with coeliac disease; anti-acetylcholine receptor with myasthenia gravis; ANCA with small-vessel vasculitis.",
+  "description": [
+   "Anti-dsDNA: SLE.",
+   "Anti-CCP: rheumatoid arthritis.",
+   "Anti-TPO: Hashimoto's.",
+   "Anti-tissue transglutaminase IgA: coeliac.",
+   "Anti-acetylcholine receptor: myasthenia gravis.",
+   "ANCA: small-vessel vasculitis."
+  ],
+  "course": "medicine",
+  "lesson": "Hypersensitivity and autoimmunity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Hypersensitivity and autoimmunity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-benign-malignant": {
+  "title": "Benign or malignant?",
+  "caption": "Invasion and metastasis define malignancy. Benign tumours harm by position, hormones or, rarely, malignant change.",
+  "alt": "Two columns comparing benign and malignant tumours: differentiation (well differentiated or variable up to anaplasia), growth (slow or rapid), edge (encapsulated and expansile or invasive) and spread (none or metastasis).",
+  "description": [
+   "Benign: well differentiated, slow, encapsulated, no invasion.",
+   "Malignant: anaplasia, rapid, invasive, metastasis."
+  ],
+  "course": "medicine",
+  "lesson": "Neoplasia: benign and malignant tumours",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Neoplasia: benign and malignant tumours"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-bioavailability": {
+  "title": "Bioavailability and first-pass metabolism",
+  "caption": "Glyceryl trinitrate is given under the tongue because swallowing it would send it through the liver first.",
+  "alt": "A chain of boxes: an oral dose; incomplete absorption from the gut; first-pass metabolism in the gut wall and liver via the portal vein; the fraction reaching the systemic circulation, F. Beside it: intravenous gives F of 100%; sublingual and rectal routes partly bypass the portal circulation.",
+  "description": [
+   "Bioavailability (F): the fraction reaching the systemic circulation unchanged.",
+   "Intravenous: 100%.",
+   "First-pass metabolism in gut wall and liver.",
+   "Sublingual GTN bypasses the portal circulation."
+  ],
+  "course": "medicine",
+  "lesson": "Pharmacokinetics: absorption, distribution, metabolism and excretion",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Pharmacokinetics: absorption, distribution, metabolism and excretion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cancer-hallmarks": {
+  "title": "The hallmarks of cancer",
+  "caption": "A cancer cell needs all of these capabilities; many targeted drugs block one of them.",
+  "alt": "Cancer cell in the centre with six capabilities: sustaining proliferative signalling; evading growth suppressors; resisting cell death; enabling replicative immortality (telomerase); inducing angiogenesis; activating invasion and metastasis.",
+  "description": [
+   "Sustaining proliferative signalling.",
+   "Evading growth suppressors.",
+   "Resisting cell death.",
+   "Enabling replicative immortality.",
+   "Inducing angiogenesis.",
+   "Activating invasion and metastasis."
+  ],
+  "course": "medicine",
+  "lesson": "The hallmarks and genetics of cancer",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: The hallmarks and genetics of cancer"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Proliferative signalling, Evading suppressors, Resisting death, Immortality, Angiogenesis, Invasion, metastasis"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cell-adaptations": {
+  "title": "How cells adapt to stress",
+  "caption": "Adaptation is reversible while the stress lasts; metaplasia can progress to dysplasia and cancer.",
+  "alt": "Four boxes. Hypertrophy: larger cells (left ventricle in hypertension). Hyperplasia: more cells (endometrium, benign prostatic hyperplasia). Atrophy: smaller cells (disuse, denervation, ischaemia). Metaplasia: one cell type replaced by another (Barrett's oesophagus; bronchi of smokers).",
+  "description": [
+   "Hypertrophy: larger cells.",
+   "Hyperplasia: more cells.",
+   "Atrophy: smaller cells and organs.",
+   "Metaplasia: one differentiated cell type replaced by another; can progress to dysplasia."
+  ],
+  "course": "medicine",
+  "lesson": "Cell injury, adaptation and death",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Cell injury, adaptation and death"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cell-regeneration": {
+  "title": "Can the tissue regenerate?",
+  "caption": "Whether lost cells are replaced or become scar depends on whether the cells can divide.",
+  "alt": "Three boxes. Labile cells divide continually (skin and gut epithelium, bone marrow): replaced. Stable cells are quiescent but can divide (hepatocytes, renal tubular cells): regenerate if the framework survives. Permanent cells can't divide (neurones, cardiac myocytes): loss heals by scar.",
+  "description": [
+   "Labile: skin, gut, marrow.",
+   "Stable: hepatocytes, renal tubular cells.",
+   "Permanent: neurones, cardiac myocytes; heal by scar."
+  ],
+  "course": "medicine",
+  "lesson": "Chronic inflammation and repair",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Chronic inflammation and repair"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-complement": {
+  "title": "Complement: three routes in, three jobs",
+  "caption": "All three pathways converge on C3 convertase. A missing terminal component leaves the person open to Neisseria.",
+  "alt": "Top row: three activation routes, classical (antibody bound to antigen, C1q), lectin (mannose-binding lectin) and alternative (spontaneous on microbes). Middle: C3 convertase. Bottom row: C3b as opsonin; C3a and C5a as anaphylatoxins and chemoattractant; C5b–C9, the membrane attack complex.",
+  "description": [
+   "Classical pathway: antibody, C1q.",
+   "Lectin pathway: mannose-binding lectin.",
+   "Alternative pathway.",
+   "All converge on C3 convertase.",
+   "C3b: opsonin.",
+   "C3a and C5a: anaphylatoxins.",
+   "C5b–C9: membrane attack complex."
+  ],
+  "course": "medicine",
+  "lesson": "Innate immunity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Innate immunity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-dose-response": {
+  "title": "Agonists, partial agonists and antagonists",
+  "caption": "A competitive antagonist shifts the curve right but enough agonist still reaches the maximum. A partial agonist can't reach the maximum at any dose.",
+  "alt": "Log dose–response curves. A full agonist rises to 100% with its EC₅₀ at log dose 0. With a competitive antagonist present the same curve is shifted right by one log unit, reaching the same maximum. A partial agonist with the same EC₅₀ levels off at 50%.",
+  "description": [
+   "Potency: the EC₅₀, further left is more potent.",
+   "Efficacy: the maximum, Emax.",
+   "A competitive antagonist shifts the curve right without lowering the maximum.",
+   "A partial agonist has a lower maximum, whatever the dose."
+  ],
+  "course": "medicine",
+  "lesson": "Pharmacodynamics: receptors and dose–response",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Pharmacodynamics: receptors and dose–response"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "full agonist EC₅₀ at log dose 0",
+    "ok": true,
+    "detail": "100/(1+10^(-x)) at 0 = 50; expected 49.9–50.1"
+   },
+   {
+    "name": "antagonist shifts EC₅₀ one log unit right",
+    "ok": true,
+    "detail": "100/(1+10^(-(x-1))) at 1 = 50; expected 49.9–50.1"
+   },
+   {
+    "name": "enough agonist still reaches the maximum",
+    "ok": true,
+    "detail": "100/(1+10^(-(x-1))) at 3.5 = 99.68; expected 99–100"
+   },
+   {
+    "name": "partial agonist plateaus at 50%",
+    "ok": true,
+    "detail": "50/(1+10^(-x)) at 3.5 = 49.98; expected 49.9–50.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-fluid-compartments": {
+  "title": "Where the body's water is",
+  "caption": "In a 70 kg man about 42 L of water: two-thirds inside cells, one-third outside. Only about 3.5 L of it is plasma.",
+  "alt": "A block for total body water, about 42 L or 60% of body weight. Beneath it intracellular fluid, about 28 L and rich in K⁺, takes two-thirds of the width; extracellular fluid, about 14 L and rich in Na⁺, takes one-third. The extracellular block divides into interstitial fluid, about three-quarters, and plasma, about one-quarter.",
+  "description": [
+   "Total body water: about 60% of body weight, 42 L at 70 kg.",
+   "Intracellular fluid: two-thirds, about 28 L, rich in K⁺.",
+   "Extracellular fluid: one-third, about 14 L, rich in Na⁺.",
+   "Extracellular fluid is about three-quarters interstitial and one-quarter plasma."
+  ],
+  "course": "medicine",
+  "lesson": "Body fluids, osmolality and electrolytes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Body fluids, osmolality and electrolytes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "18 of 18 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-gas-reading": {
+  "title": "Reading a blood gas in order",
+  "caption": "Work through the same four steps every time; a normal pH with abnormal CO₂ and bicarbonate suggests a mixed disorder.",
+  "alt": "A chain of four steps: pH (acidaemia or alkalaemia); the primary process (is CO₂ or bicarbonate responsible?); compensation (has the other moved to correct it?); the anion gap, in any metabolic acidosis, to separate acid gain from bicarbonate loss.",
+  "description": [
+   "pH: acidaemia or alkalaemia.",
+   "Primary process: CO₂ or HCO₃⁻.",
+   "Compensation.",
+   "Anion gap in metabolic acidosis: raised (lactate, ketones, uraemia, toxins) or normal (diarrhoea, renal tubular acidosis)."
+  ],
+  "course": "medicine",
+  "lesson": "Acid–base physiology",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Acid–base physiology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-half-life": {
+  "title": "Elimination after a single dose",
+  "caption": "With first-order kinetics a constant fraction is removed per unit time: half each half-life, so after 4 half-lives about 6% remains.",
+  "alt": "A curve of plasma concentration after a single dose, starting at 100% and halving every half-life: 50% at 1, 25% at 2, 12.5% at 3 and about 6% at 4 half-lives.",
+  "description": [
+   "First-order kinetics: half is removed each half-life.",
+   "After 4 half-lives, (1/2)⁴ = 1/16, about 6%, remains.",
+   "t½ = 0.693 × Vd / CL."
+  ],
+  "course": "medicine",
+  "lesson": "Pharmacokinetics: absorption, distribution, metabolism and excretion",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Pharmacokinetics: absorption, distribution, metabolism and excretion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "half remains after one half-life",
+    "ok": true,
+    "detail": "100*0.5^x at 1 = 50; expected 49.9–50.1"
+   },
+   {
+    "name": "1/16 remains after four half-lives",
+    "ok": true,
+    "detail": "100*0.5^x at 4 = 6.25; expected 6.2–6.3"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-hypersensitivity": {
+  "title": "The four types of hypersensitivity",
+  "caption": "Timing is the clue: minutes suggests IgE; 48–72 hours with lymphocytes suggests a T-cell reaction.",
+  "alt": "A grid of four types. Type I, immediate, IgE on mast cells: anaphylaxis, asthma, hay fever. Type II, antibody against cells or matrix: haemolytic anaemia, Goodpasture's, Graves', myasthenia. Type III, immune complexes: SLE, post-streptococcal glomerulonephritis, serum sickness. Type IV, delayed T-cell: contact dermatitis, tuberculin test, transplant rejection.",
+  "description": [
+   "Type I: IgE, minutes.",
+   "Type II: antibody against cells.",
+   "Type III: immune complexes.",
+   "Type IV: T cells, 48–72 hours."
+  ],
+  "course": "medicine",
+  "lesson": "Hypersensitivity and autoimmunity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Hypersensitivity and autoimmunity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-inflammation-outcomes": {
+  "title": "What happens after acute inflammation",
+  "caption": "Which outcome follows depends on the stimulus and whether the tissue can regenerate.",
+  "alt": "Acute inflammation at the top leads to four outcomes: resolution; abscess, needing drainage; healing by fibrosis where tissue can't regenerate; chronic inflammation if the stimulus persists.",
+  "description": [
+   "Resolution.",
+   "Abscess: needs drainage.",
+   "Fibrosis.",
+   "Chronic inflammation if the stimulus persists."
+  ],
+  "course": "medicine",
+  "lesson": "Acute inflammation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Acute inflammation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-inheritance-patterns": {
+  "title": "Recognising the inheritance pattern",
+  "caption": "Look at who is affected, in which generations, and whether a man ever passes it to his son.",
+  "alt": "Five boxes. Autosomal dominant: vertical, both sexes, 50% risk (Huntington's, familial hypercholesterolaemia). Autosomal recessive: horizontal, carrier parents, 1 in 4 (cystic fibrosis, sickle cell). X-linked recessive: mainly males, no male-to-male transmission (Duchenne, haemophilia). X-linked dominant: affected father passes to all daughters. Mitochondrial: mother to all children, variable severity.",
+  "description": [
+   "Autosomal dominant: every generation, 50%.",
+   "Autosomal recessive: siblings, 1 in 4.",
+   "X-linked recessive: males, no male-to-male transmission.",
+   "X-linked dominant: all daughters of an affected father.",
+   "Mitochondrial: from the mother to all children."
+  ],
+  "course": "medicine",
+  "lesson": "Patterns of inheritance in clinical genetics",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Patterns of inheritance in clinical genetics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-leucocyte-recruitment": {
+  "title": "How neutrophils reach the tissue",
+  "caption": "Each step has its own molecules, and inherited defects of adhesion or killing cause recurrent severe bacterial infection.",
+  "alt": "A chain of five steps: margination and rolling (selectins); adhesion (integrins bind ICAM-1); transmigration between endothelial cells in venules; chemotaxis towards C5a, leukotriene B4 and IL-8; phagocytosis and killing of opsonised microbes.",
+  "description": [
+   "Margination and rolling: selectins.",
+   "Adhesion: integrins bind ICAM-1.",
+   "Transmigration (diapedesis).",
+   "Chemotaxis: C5a, leukotriene B4, IL-8.",
+   "Phagocytosis and killing."
+  ],
+  "course": "medicine",
+  "lesson": "Acute inflammation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Acute inflammation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-litre-distribution": {
+  "title": "Where a litre of fluid ends up",
+  "caption": "Sodium-containing crystalloids expand the circulation; glucose solutions are really a source of free water.",
+  "alt": "Two columns. One litre of 0.9% sodium chloride stays in the extracellular fluid, leaving about 250 mL in plasma. One litre of 5% glucose becomes free water once the glucose is metabolised, spreads through total body water and leaves only about 80 mL in plasma.",
+  "description": [
+   "0.9% sodium chloride stays in the ECF: about 250 mL remains in plasma.",
+   "5% glucose spreads across total body water: about 80 mL remains in plasma."
+  ],
+  "course": "medicine",
+  "lesson": "Body fluids, osmolality and electrolytes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Body fluids, osmolality and electrolytes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-membrane-routes": {
+  "title": "Five ways across the membrane, with the drugs that use them",
+  "caption": "Each route is a drug target: digoxin blocks the sodium pump, the gliflozins block SGLT2 and local anaesthetics block voltage-gated sodium channels.",
+  "alt": "Five boxes. Simple diffusion: oxygen, carbon dioxide, steroids, many drugs. Channels: voltage-gated sodium channels (blocked by lidocaine). Facilitated diffusion: glucose via GLUT4. Primary active transport: the Na⁺/K⁺-ATPase, 3 Na⁺ out and 2 K⁺ in per ATP (inhibited by digoxin). Secondary active transport: SGLT2 in the proximal tubule (gliflozins).",
+  "description": [
+   "Simple diffusion: small or lipid-soluble molecules.",
+   "Channels: voltage-gated or ligand-gated.",
+   "Facilitated diffusion: GLUT transporters.",
+   "Primary active transport: the Na⁺/K⁺-ATPase, inhibited by digoxin.",
+   "Secondary active transport: SGLT2, the target of the gliflozins."
+  ],
+  "course": "medicine",
+  "lesson": "Membranes, transport and the resting potential",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Membranes, transport and the resting potential"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-mhc-classes": {
+  "title": "MHC class I and class II",
+  "caption": "Class I shows what is inside a cell, so CD8 cells can kill infected cells; class II shows what was eaten, so CD4 cells can direct the response.",
+  "alt": "Two columns. MHC class I: on almost all nucleated cells, presents peptides from inside the cell, to CD8 cytotoxic T cells, which kill. MHC class II: on antigen-presenting cells, presents peptides from engulfed material, to CD4 helper T cells (Th1, Th2, Th17, Tregs).",
+  "description": [
+   "MHC class I: nearly all nucleated cells; intracellular peptides; CD8 cytotoxic T cells.",
+   "MHC class II: antigen-presenting cells; engulfed material; CD4 helper T cells."
+  ],
+  "course": "medicine",
+  "lesson": "Adaptive immunity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Adaptive immunity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-missing-defence": {
+  "title": "The infection points to the missing defence",
+  "caption": "A pattern of infections is a clue to which arm of innate immunity has failed.",
+  "alt": "Four pairings: no spleen, encapsulated bacteria; terminal complement defect (or eculizumab), Neisseria; chronic granulomatous disease, catalase-positive bacteria and Aspergillus; neutropenia below 0.5 × 10⁹/L, bacterial and fungal sepsis.",
+  "description": [
+   "Splenectomy: encapsulated bacteria.",
+   "Terminal complement defects: Neisseria.",
+   "Chronic granulomatous disease: catalase-positive bacteria and Aspergillus.",
+   "Neutropenia: bacterial and fungal sepsis."
+  ],
+  "course": "medicine",
+  "lesson": "Innate immunity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Innate immunity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-necrosis-patterns": {
+  "title": "Patterns of necrosis",
+  "caption": "The pattern tells you the likely cause: a solid-organ infarct, a brain infarct, tuberculosis or pancreatitis look different under the microscope.",
+  "alt": "Six boxes. Coagulative: infarcts of heart and kidney, architecture preserved. Liquefactive: brain infarcts and abscesses. Caseous: tuberculosis with granulomas. Fat necrosis: acute pancreatitis, breast trauma. Fibrinoid: vasculitis, malignant hypertension. Gangrene: dry or wet necrosis of a limb or bowel.",
+  "description": [
+   "Coagulative: solid-organ infarcts.",
+   "Liquefactive: brain infarcts, abscesses.",
+   "Caseous: tuberculosis.",
+   "Fat necrosis: acute pancreatitis.",
+   "Fibrinoid: vasculitis, malignant hypertension.",
+   "Gangrene: dry or wet."
+  ],
+  "course": "medicine",
+  "lesson": "Cell injury, adaptation and death",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Cell injury, adaptation and death"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-organelle-disease": {
+  "title": "Organelles, diseases and drugs",
+  "caption": "Many drugs and inherited diseases make sense once you know which organelle or cell process they hit.",
+  "alt": "Six boxes, each pairing an organelle with a disease or drug: lysosome with storage disorders such as Gaucher and Tay–Sachs; mitochondria with maternally inherited disorders; peroxisomes with Zellweger spectrum disorders; microtubules with colchicine, vincristine and taxanes; smooth ER with cytochrome P450 drug metabolism; Golgi with mannose-6-phosphate tagging of lysosomal enzymes.",
+  "description": [
+   "Lysosomes: lysosomal storage disorders such as Gaucher disease.",
+   "Mitochondria: a small, maternally inherited genome.",
+   "Peroxisomes: absence causes Zellweger spectrum disorders.",
+   "Microtubules: colchicine, vincristine and the taxanes.",
+   "Smooth ER: lipids, steroids and cytochrome P450 enzymes.",
+   "Golgi apparatus: mannose-6-phosphate tags send enzymes to lysosomes."
+  ],
+  "course": "medicine",
+  "lesson": "Cell structure and function in health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Cell structure and function in health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "11 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-positive-feedback": {
+  "title": "Negative and positive feedback",
+  "caption": "Negative feedback keeps a variable near its set point. Positive feedback drives a process to completion, and something outside the loop must end it.",
+  "alt": "Two columns. Negative feedback opposes change: temperature, glucose, the baroreflex, hormone axes. Positive feedback amplifies change: oxytocin in labour (the Ferguson reflex), the LH surge before ovulation, thrombin in the coagulation cascade.",
+  "description": [
+   "Negative feedback: temperature, glucose, blood pressure, hormone axes.",
+   "Positive feedback: oxytocin in labour, the LH surge, the coagulation cascade."
+  ],
+  "course": "medicine",
+  "lesson": "Homeostasis and negative feedback",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Homeostasis and negative feedback"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-potassium-ek": {
+  "title": "Plasma potassium sets the resting potential",
+  "caption": "Because the resting membrane is mostly permeable to K⁺, the resting potential tracks E_K. A rise in plasma K⁺ makes it less negative, which is why hyperkalaemia threatens the heart.",
+  "alt": "A graph of the potassium equilibrium potential, E_K, against plasma potassium from 2 to 8 mmol/L, with intracellular potassium fixed at 140 mmol/L. The curve rises from about −113 mV at 2 mmol/L through −95 mV at 4 to about −80 mV at 7.",
+  "description": [
+   "E_K = 61.5 × log₁₀(plasma K⁺ / 140) mV at 37 °C.",
+   "At plasma K⁺ 4 mmol/L, E_K is about −95 mV.",
+   "At 7 mmol/L it is about −80 mV: the membrane depolarises.",
+   "Depolarisation inactivates sodium channels, so the heart becomes less excitable: peaked T waves, wide QRS, arrhythmia."
+  ],
+  "course": "medicine",
+  "lesson": "Membranes, transport and the resting potential",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Membranes, transport and the resting potential"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "E_K at plasma K⁺ 4 is about −95 mV",
+    "ok": true,
+    "detail": "61.5*log(x/140)/log(10) at 4 = -94.96; expected -96–-94"
+   },
+   {
+    "name": "E_K at plasma K⁺ 7 is about −80 mV",
+    "ok": true,
+    "detail": "61.5*log(x/140)/log(10) at 7 = -80.01; expected -81–-79"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-receptor-families": {
+  "title": "Four receptor families, from milliseconds to hours",
+  "caption": "The receptor type explains how fast a drug acts: a benzodiazepine within seconds, a steroid over hours.",
+  "alt": "Four boxes in order of speed: ligand-gated ion channels, milliseconds (nicotinic, GABA-A); G protein-coupled receptors, seconds (β-adrenoceptors, opioid, muscarinic), the largest family of drug targets; kinase-linked receptors, minutes to hours (insulin); nuclear receptors, hours (steroid, thyroid). Beneath: enzymes, transporters and ion channels are also targets.",
+  "description": [
+   "Ligand-gated ion channels: milliseconds.",
+   "G protein-coupled receptors: seconds; largest family of targets.",
+   "Kinase-linked receptors: minutes to hours.",
+   "Nuclear receptors: hours.",
+   "Also enzymes, transporters and ion channels."
+  ],
+  "course": "medicine",
+  "lesson": "Pharmacodynamics: receptors and dose–response",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Pharmacodynamics: receptors and dose–response"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-thyroid-patterns": {
+  "title": "Reading an endocrine axis: thyroid results",
+  "caption": "Compare the hormone with the hormone that stimulates it. A failing gland makes the pituitary shout; a failing pituitary leaves both low.",
+  "alt": "A grid of three patterns. TSH high with free T4 low: primary hypothyroidism, the gland is failing. TSH low with free T4 low: secondary or tertiary hypothyroidism, the pituitary or hypothalamus is failing. TSH low with free T4 high: primary hyperthyroidism such as Graves' disease, feedback has suppressed TSH.",
+  "description": [
+   "TSH high, free T4 low: primary hypothyroidism.",
+   "TSH low, free T4 low: secondary (pituitary) or tertiary (hypothalamic) hypothyroidism.",
+   "TSH low, free T4 high: primary hyperthyroidism, such as Graves' disease."
+  ],
+  "course": "medicine",
+  "lesson": "Homeostasis and negative feedback",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Homeostasis and negative feedback"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-tumour-spread": {
+  "title": "How malignant tumours spread",
+  "caption": "Grade is how the cells look; stage (TNM) is where the cancer has gone, and stage usually matters more.",
+  "alt": "Four routes: local invasion along tissue planes and nerves; lymphatic, typical of carcinomas; haematogenous, typical of sarcomas, gut cancers to the liver via the portal vein; transcoelomic, such as ovarian cancer seeding the peritoneum. Below: TNM staging.",
+  "description": [
+   "Local invasion.",
+   "Lymphatic spread: carcinomas.",
+   "Haematogenous spread: sarcomas; gut to liver.",
+   "Transcoelomic spread: ovarian cancer.",
+   "TNM stage."
+  ],
+  "course": "medicine",
+  "lesson": "Neoplasia: benign and malignant tumours",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Neoplasia: benign and malignant tumours"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-two-hit": {
+  "title": "Oncogenes, tumour suppressors and the two-hit hypothesis",
+  "caption": "Inherited cancer syndromes usually involve a tumour suppressor: you inherit the first hit.",
+  "alt": "Two columns. Oncogenes are accelerators stuck on: one mutant allele is enough (KRAS, HER2, BCR-ABL). Tumour suppressors are brakes: both alleles must be lost (RB1, TP53, APC, BRCA1/2). Beneath, Knudson's two hits: hereditary retinoblastoma starts with one hit in every cell, so cancers are early and bilateral; sporadic cases need two hits in one cell, so they are later and single.",
+  "description": [
+   "Oncogenes: one allele is enough.",
+   "Tumour suppressor genes: both alleles must be lost.",
+   "Knudson: hereditary retinoblastoma is early and bilateral; sporadic is later and single."
+  ],
+  "course": "medicine",
+  "lesson": "The hallmarks and genetics of cancer",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: The hallmarks and genetics of cancer"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-virchow": {
+  "title": "Virchow's triad",
+  "caption": "Most thromboses have more than one arm of the triad, as after a hip replacement.",
+  "alt": "Thrombosis in the centre with three contributing factors: endothelial injury (plaque rupture, catheters, smoking); abnormal blood flow (stasis in immobility or AF, turbulence); hypercoagulability (inherited such as factor V Leiden, or acquired such as cancer, pregnancy and surgery).",
+  "description": [
+   "Endothelial injury.",
+   "Abnormal blood flow: stasis or turbulence.",
+   "Hypercoagulability: inherited or acquired."
+  ],
+  "course": "medicine",
+  "lesson": "Thrombosis, embolism and infarction",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Thrombosis, embolism and infarction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Endothelial injury, Abnormal flow, Hypercoagulability"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-wound-healing": {
+  "title": "The four stages of wound healing",
+  "caption": "A mature scar reaches only about 70–80% of the strength of unwounded skin.",
+  "alt": "A chain: haemostasis in minutes; inflammation, days 1–4; proliferation with granulation tissue, day 3 to about 3 weeks; remodelling, weeks to over a year, as type III collagen is replaced by type I.",
+  "description": [
+   "Haemostasis: minutes.",
+   "Inflammation: days 1–4.",
+   "Proliferation: granulation tissue, days 3 to 3 weeks.",
+   "Remodelling: type III to type I collagen over weeks to a year."
+  ],
+  "course": "medicine",
+  "lesson": "Chronic inflammation and repair",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u01.js: Chronic inflammation and repair"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

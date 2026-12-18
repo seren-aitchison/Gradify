@@ -1,0 +1,74 @@
+{
+ "id": "med-inheritance-patterns",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Patterns of inheritance in clinical genetics",
+ "title": "Recognising the inheritance pattern",
+ "caption": "Look at who is affected, in which generations, and whether a man ever passes it to his son.",
+ "alt": "Five boxes. Autosomal dominant: vertical, both sexes, 50% risk (Huntington's, familial hypercholesterolaemia). Autosomal recessive: horizontal, carrier parents, 1 in 4 (cystic fibrosis, sickle cell). X-linked recessive: mainly males, no male-to-male transmission (Duchenne, haemophilia). X-linked dominant: affected father passes to all daughters. Mitochondrial: mother to all children, variable severity.",
+ "description": [
+  "Autosomal dominant: every generation, 50%.",
+  "Autosomal recessive: siblings, 1 in 4.",
+  "X-linked recessive: males, no male-to-male transmission.",
+  "X-linked dominant: all daughters of an affected father.",
+  "Mitochondrial: from the mother to all children."
+ ],
+ "terms": [
+  "Autosomal dominant",
+  "Autosomal recessive",
+  "X-linked recessive",
+  "X-linked dominant",
+  "Mitochondrial",
+  "no male-to-male transmission",
+  "1 in 4"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 104,
+ "blocks": [
+  {
+   "label": "Autosomal dominant",
+   "col": 0,
+   "row": 0,
+   "note": "vertical; 50% per child; Huntington's",
+   "colour": "a1"
+  },
+  {
+   "label": "Autosomal recessive",
+   "col": 1,
+   "row": 0,
+   "note": "horizontal; carriers; 1 in 4; CF",
+   "colour": "a3"
+  },
+  {
+   "label": "X-linked recessive",
+   "col": 2,
+   "row": 0,
+   "note": "males; no male-to-male; haemophilia",
+   "colour": "a5"
+  },
+  {
+   "label": "X-linked dominant",
+   "col": 0,
+   "row": 1,
+   "note": "father → all daughters, no sons",
+   "colour": "a4"
+  },
+  {
+   "label": "Mitochondrial",
+   "col": 1,
+   "row": 1,
+   "note": "mother → all children; heteroplasmy",
+   "colour": "a2"
+  },
+  {
+   "label": "Multifactorial",
+   "col": 2,
+   "row": 1,
+   "note": "many variants + environment",
+   "colour": "muted"
+  }
+ ]
+}

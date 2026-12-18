@@ -39,5 +39,12 @@
    "label": "Excretion",
    "note": "urine or bile"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Pharmacokinetics: absorption, distribution, metabolism and excretion",
+   "unit": "u01"
+  }
  ]
 }

@@ -1,0 +1,68 @@
+{
+ "id": "med-tumour-spread",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Neoplasia: benign and malignant tumours",
+ "title": "How malignant tumours spread",
+ "caption": "Grade is how the cells look; stage (TNM) is where the cancer has gone, and stage usually matters more.",
+ "alt": "Four routes: local invasion along tissue planes and nerves; lymphatic, typical of carcinomas; haematogenous, typical of sarcomas, gut cancers to the liver via the portal vein; transcoelomic, such as ovarian cancer seeding the peritoneum. Below: TNM staging.",
+ "description": [
+  "Local invasion.",
+  "Lymphatic spread: carcinomas.",
+  "Haematogenous spread: sarcomas; gut to liver.",
+  "Transcoelomic spread: ovarian cancer.",
+  "TNM stage."
+ ],
+ "terms": [
+  "Local invasion",
+  "Lymphatic spread",
+  "Haematogenous spread",
+  "portal vein",
+  "Transcoelomic spread",
+  "TNM",
+  "Grade",
+  "Stage"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Local invasion",
+   "col": 0,
+   "row": 0,
+   "note": "tissue planes, nerves",
+   "colour": "a1"
+  },
+  {
+   "label": "Lymphatic",
+   "col": 1,
+   "row": 0,
+   "note": "carcinomas → nodes",
+   "colour": "a3"
+  },
+  {
+   "label": "Haematogenous",
+   "col": 2,
+   "row": 0,
+   "note": "sarcomas; gut → liver",
+   "colour": "bad"
+  },
+  {
+   "label": "Transcoelomic",
+   "col": 3,
+   "row": 0,
+   "note": "ovary → peritoneum",
+   "colour": "a5"
+  },
+  {
+   "label": "Stage by TNM: T (primary) · N (nodes) · M (metastasis)",
+   "col": 0,
+   "row": 1,
+   "cs": 4,
+   "colour": "muted"
+  }
+ ]
+}

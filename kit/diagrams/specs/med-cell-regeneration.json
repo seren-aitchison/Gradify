@@ -1,0 +1,49 @@
+{
+ "id": "med-cell-regeneration",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Chronic inflammation and repair",
+ "title": "Can the tissue regenerate?",
+ "caption": "Whether lost cells are replaced or become scar depends on whether the cells can divide.",
+ "alt": "Three boxes. Labile cells divide continually (skin and gut epithelium, bone marrow): replaced. Stable cells are quiescent but can divide (hepatocytes, renal tubular cells): regenerate if the framework survives. Permanent cells can't divide (neurones, cardiac myocytes): loss heals by scar.",
+ "description": [
+  "Labile: skin, gut, marrow.",
+  "Stable: hepatocytes, renal tubular cells.",
+  "Permanent: neurones, cardiac myocytes; heal by scar."
+ ],
+ "terms": [
+  "Labile",
+  "Stable",
+  "Permanent",
+  "hepatocytes",
+  "neurones, cardiac myocytes"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Labile",
+   "col": 0,
+   "row": 0,
+   "note": "skin, gut epithelium, marrow: replaced",
+   "colour": "good"
+  },
+  {
+   "label": "Stable",
+   "col": 1,
+   "row": 0,
+   "note": "liver, renal tubule: regenerate if framework survives",
+   "colour": "a3"
+  },
+  {
+   "label": "Permanent",
+   "col": 2,
+   "row": 0,
+   "note": "neurones, cardiac myocytes: scar",
+   "colour": "bad"
+  }
+ ]
+}

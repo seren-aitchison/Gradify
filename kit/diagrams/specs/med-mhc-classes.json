@@ -1,0 +1,68 @@
+{
+ "id": "med-mhc-classes",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Adaptive immunity",
+ "title": "MHC class I and class II",
+ "caption": "Class I shows what is inside a cell, so CD8 cells can kill infected cells; class II shows what was eaten, so CD4 cells can direct the response.",
+ "alt": "Two columns. MHC class I: on almost all nucleated cells, presents peptides from inside the cell, to CD8 cytotoxic T cells, which kill. MHC class II: on antigen-presenting cells, presents peptides from engulfed material, to CD4 helper T cells (Th1, Th2, Th17, Tregs).",
+ "description": [
+  "MHC class I: nearly all nucleated cells; intracellular peptides; CD8 cytotoxic T cells.",
+  "MHC class II: antigen-presenting cells; engulfed material; CD4 helper T cells."
+ ],
+ "terms": [
+  "MHC class I",
+  "CD8 cytotoxic T cells",
+  "MHC class II",
+  "antigen-presenting cells",
+  "CD4 helper T cells",
+  "HLA"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 76,
+ "narrowGrid": true,
+ "narrowRowH": 96,
+ "blocks": [
+  {
+   "label": "MHC class I",
+   "col": 0,
+   "row": 0,
+   "note": "almost all nucleated cells",
+   "colour": "a1"
+  },
+  {
+   "label": "MHC class II",
+   "col": 1,
+   "row": 0,
+   "note": "dendritic cells, macrophages, B cells",
+   "colour": "a5"
+  },
+  {
+   "label": "peptides from inside the cell",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "peptides from engulfed material",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "→ CD8 cytotoxic T cell: kills",
+   "col": 0,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "→ CD4 helper T cell: directs",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  }
+ ]
+}

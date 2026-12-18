@@ -1,0 +1,84 @@
+{
+ "id": "med-complement",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Innate immunity",
+ "title": "Complement: three routes in, three jobs",
+ "caption": "All three pathways converge on C3 convertase. A missing terminal component leaves the person open to Neisseria.",
+ "alt": "Top row: three activation routes, classical (antibody bound to antigen, C1q), lectin (mannose-binding lectin) and alternative (spontaneous on microbes). Middle: C3 convertase. Bottom row: C3b as opsonin; C3a and C5a as anaphylatoxins and chemoattractant; C5b–C9, the membrane attack complex.",
+ "description": [
+  "Classical pathway: antibody, C1q.",
+  "Lectin pathway: mannose-binding lectin.",
+  "Alternative pathway.",
+  "All converge on C3 convertase.",
+  "C3b: opsonin.",
+  "C3a and C5a: anaphylatoxins.",
+  "C5b–C9: membrane attack complex."
+ ],
+ "terms": [
+  "classical pathway",
+  "lectin pathway",
+  "alternative pathway",
+  "C3 convertase",
+  "C3b",
+  "C3a and C5a",
+  "C5b–C9",
+  "membrane attack complex"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Classical",
+   "col": 0,
+   "row": 0,
+   "note": "antibody on antigen (C1q)",
+   "colour": "a1"
+  },
+  {
+   "label": "Lectin",
+   "col": 1,
+   "row": 0,
+   "note": "mannose-binding lectin",
+   "colour": "a1"
+  },
+  {
+   "label": "Alternative",
+   "col": 2,
+   "row": 0,
+   "note": "spontaneous on microbes",
+   "colour": "a1"
+  },
+  {
+   "label": "C3 convertase",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "C3b",
+   "col": 0,
+   "row": 2,
+   "note": "opsonin; clears complexes",
+   "colour": "a3"
+  },
+  {
+   "label": "C3a, C5a",
+   "col": 1,
+   "row": 2,
+   "note": "anaphylatoxins; C5a draws neutrophils",
+   "colour": "a5"
+  },
+  {
+   "label": "C5b–C9",
+   "col": 2,
+   "row": 2,
+   "note": "membrane attack complex: Neisseria",
+   "colour": "bad"
+  }
+ ]
+}

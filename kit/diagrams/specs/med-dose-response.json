@@ -1,0 +1,146 @@
+{
+ "id": "med-dose-response",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Pharmacodynamics: receptors and dose–response",
+ "title": "Agonists, partial agonists and antagonists",
+ "caption": "A competitive antagonist shifts the curve right but enough agonist still reaches the maximum. A partial agonist can't reach the maximum at any dose.",
+ "alt": "Log dose–response curves. A full agonist rises to 100% with its EC₅₀ at log dose 0. With a competitive antagonist present the same curve is shifted right by one log unit, reaching the same maximum. A partial agonist with the same EC₅₀ levels off at 50%.",
+ "description": [
+  "Potency: the EC₅₀, further left is more potent.",
+  "Efficacy: the maximum, Emax.",
+  "A competitive antagonist shifts the curve right without lowering the maximum.",
+  "A partial agonist has a lower maximum, whatever the dose."
+ ],
+ "terms": [
+  "EC₅₀",
+  "Emax",
+  "full agonist",
+  "partial agonist",
+  "competitive reversible antagonist",
+  "to the right",
+  "potency"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   -3,
+   3.5
+  ],
+  "y": [
+   0,
+   110
+  ]
+ },
+ "ticks": [
+  [
+   -2,
+   -1,
+   0,
+   1,
+   2,
+   3
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "grid": [
+  1,
+  25
+ ],
+ "height": [
+  330,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "log dose",
+  "response (% of maximum)"
+ ],
+ "curves": [
+  {
+   "expr": "100/(1+10^(-x))",
+   "colour": "a1",
+   "width": 3.2,
+   "label": "full agonist",
+   "labelAt": [
+    -2.9,
+    30
+   ]
+  },
+  {
+   "expr": "100/(1+10^(-(x-1)))",
+   "colour": "a4",
+   "width": 3.2,
+   "dash": "8 5",
+   "label": "+ competitive antagonist",
+   "labelAt": [
+    1.3,
+    20
+   ]
+  },
+  {
+   "expr": "50/(1+10^(-x))",
+   "colour": "a5",
+   "width": 3.2,
+   "label": "partial agonist",
+   "labelAt": [
+    1.9,
+    58
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "y": 50,
+   "label": "50%: EC₅₀"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "100/(1+10^(-x))",
+   "x": 0,
+   "between": [
+    49.9,
+    50.1
+   ],
+   "name": "full agonist EC₅₀ at log dose 0"
+  },
+  {
+   "type": "value",
+   "expr": "100/(1+10^(-(x-1)))",
+   "x": 1,
+   "between": [
+    49.9,
+    50.1
+   ],
+   "name": "antagonist shifts EC₅₀ one log unit right"
+  },
+  {
+   "type": "value",
+   "expr": "100/(1+10^(-(x-1)))",
+   "x": 3.5,
+   "between": [
+    99,
+    100
+   ],
+   "name": "enough agonist still reaches the maximum"
+  },
+  {
+   "type": "value",
+   "expr": "50/(1+10^(-x))",
+   "x": 3.5,
+   "between": [
+    49.9,
+    50.1
+   ],
+   "name": "partial agonist plateaus at 50%"
+  }
+ ]
+}

@@ -16,6 +16,11 @@
    "course": "biology",
    "unit": "u05",
    "lesson": "Necrosis"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Cell injury, adaptation and death",
+   "unit": "u01"
   }
  ],
  "start": "q1",

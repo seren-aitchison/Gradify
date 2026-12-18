@@ -1,0 +1,79 @@
+{
+ "id": "med-organelle-disease",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Cell structure and function in health",
+ "title": "Organelles, diseases and drugs",
+ "caption": "Many drugs and inherited diseases make sense once you know which organelle or cell process they hit.",
+ "alt": "Six boxes, each pairing an organelle with a disease or drug: lysosome with storage disorders such as Gaucher and Tay–Sachs; mitochondria with maternally inherited disorders; peroxisomes with Zellweger spectrum disorders; microtubules with colchicine, vincristine and taxanes; smooth ER with cytochrome P450 drug metabolism; Golgi with mannose-6-phosphate tagging of lysosomal enzymes.",
+ "description": [
+  "Lysosomes: lysosomal storage disorders such as Gaucher disease.",
+  "Mitochondria: a small, maternally inherited genome.",
+  "Peroxisomes: absence causes Zellweger spectrum disorders.",
+  "Microtubules: colchicine, vincristine and the taxanes.",
+  "Smooth ER: lipids, steroids and cytochrome P450 enzymes.",
+  "Golgi apparatus: mannose-6-phosphate tags send enzymes to lysosomes."
+ ],
+ "terms": [
+  "Lysosomes",
+  "lysosomal storage disorder",
+  "Gaucher",
+  "Mitochondria",
+  "maternally inherited",
+  "Peroxisomes",
+  "Zellweger",
+  "Colchicine",
+  "Vincristine",
+  "Golgi apparatus",
+  "mannose-6-phosphate"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Lysosome",
+   "col": 0,
+   "row": 0,
+   "note": "one enzyme missing: storage disorders (Gaucher, Tay–Sachs)",
+   "colour": "a1"
+  },
+  {
+   "label": "Mitochondria",
+   "col": 1,
+   "row": 0,
+   "note": "own genome, maternally inherited disorders",
+   "colour": "a3"
+  },
+  {
+   "label": "Peroxisomes",
+   "col": 2,
+   "row": 0,
+   "note": "absent: Zellweger spectrum disorders",
+   "colour": "a5"
+  },
+  {
+   "label": "Microtubules",
+   "col": 0,
+   "row": 1,
+   "note": "colchicine (gout); vincristine, taxanes (neuropathy)",
+   "colour": "a4"
+  },
+  {
+   "label": "Smooth ER",
+   "col": 1,
+   "row": 1,
+   "note": "lipids, steroids; cytochrome P450 in liver",
+   "colour": "a2"
+  },
+  {
+   "label": "Golgi apparatus",
+   "col": 2,
+   "row": 1,
+   "note": "mannose-6-phosphate sends enzymes to lysosomes",
+   "colour": "muted"
+  }
+ ]
+}

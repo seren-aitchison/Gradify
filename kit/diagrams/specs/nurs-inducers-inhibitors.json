@@ -55,5 +55,12 @@
    "row": 1,
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Pharmacokinetics: absorption, distribution, metabolism and excretion",
+   "unit": "u01"
+  }
  ]
 }

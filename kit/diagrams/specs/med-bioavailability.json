@@ -1,0 +1,70 @@
+{
+ "id": "med-bioavailability",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Pharmacokinetics: absorption, distribution, metabolism and excretion",
+ "title": "Bioavailability and first-pass metabolism",
+ "caption": "Glyceryl trinitrate is given under the tongue because swallowing it would send it through the liver first.",
+ "alt": "A chain of boxes: an oral dose; incomplete absorption from the gut; first-pass metabolism in the gut wall and liver via the portal vein; the fraction reaching the systemic circulation, F. Beside it: intravenous gives F of 100%; sublingual and rectal routes partly bypass the portal circulation.",
+ "description": [
+  "Bioavailability (F): the fraction reaching the systemic circulation unchanged.",
+  "Intravenous: 100%.",
+  "First-pass metabolism in gut wall and liver.",
+  "Sublingual GTN bypasses the portal circulation."
+ ],
+ "terms": [
+  "Bioavailability",
+  "first-pass metabolism",
+  "Glyceryl trinitrate",
+  "sublingually",
+  "portal"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Oral dose",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Gut absorption",
+   "col": 1,
+   "row": 0,
+   "note": "often incomplete",
+   "colour": "a3"
+  },
+  {
+   "label": "First pass",
+   "col": 2,
+   "row": 0,
+   "note": "gut wall, liver (portal vein)",
+   "colour": "bad"
+  },
+  {
+   "label": "Systemic: F",
+   "col": 3,
+   "row": 0,
+   "note": "fraction unchanged",
+   "colour": "good"
+  },
+  {
+   "label": "IV: F = 100%",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Sublingual GTN skips the portal circulation",
+   "col": 2,
+   "row": 1,
+   "cs": 2,
+   "colour": "a4"
+  }
+ ]
+}

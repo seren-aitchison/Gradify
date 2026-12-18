@@ -85,7 +85,7 @@
    "x": 0.001,
    "between": [
     0.99,
-    1.0
+    1
    ],
    "name": "the first dose gives a peak of 1"
   },
@@ -118,6 +118,13 @@
     1.94
    ],
    "name": "after the fifth dose (4 half-lives) the peak is about 97% of the steady-state peak of 2"
+  }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Pharmacokinetics: absorption, distribution, metabolism and excretion",
+   "unit": "u01"
   }
  ]
 }

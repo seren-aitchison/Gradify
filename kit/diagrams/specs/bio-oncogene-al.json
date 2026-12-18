@@ -24,5 +24,12 @@
    "id": "both",
    "text": "both kinds of mutation lead to tumours"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "The hallmarks and genetics of cancer",
+   "unit": "u01"
+  }
  ]
 }

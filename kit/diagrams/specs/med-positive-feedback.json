@@ -1,0 +1,57 @@
+{
+ "id": "med-positive-feedback",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Homeostasis and negative feedback",
+ "title": "Negative and positive feedback",
+ "caption": "Negative feedback keeps a variable near its set point. Positive feedback drives a process to completion, and something outside the loop must end it.",
+ "alt": "Two columns. Negative feedback opposes change: temperature, glucose, the baroreflex, hormone axes. Positive feedback amplifies change: oxytocin in labour (the Ferguson reflex), the LH surge before ovulation, thrombin in the coagulation cascade.",
+ "description": [
+  "Negative feedback: temperature, glucose, blood pressure, hormone axes.",
+  "Positive feedback: oxytocin in labour, the LH surge, the coagulation cascade."
+ ],
+ "terms": [
+  "negative feedback",
+  "positive feedback",
+  "baroreflex",
+  "oxytocin",
+  "Ferguson reflex",
+  "LH surge",
+  "coagulation cascade"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "narrowGrid": true,
+ "narrowRowH": 120,
+ "blocks": [
+  {
+   "label": "Negative feedback",
+   "col": 0,
+   "row": 0,
+   "note": "opposes the change: back to the set point",
+   "colour": "a1"
+  },
+  {
+   "label": "Positive feedback",
+   "col": 1,
+   "row": 0,
+   "note": "amplifies the change until an outside event ends it",
+   "colour": "a4"
+  },
+  {
+   "label": "Temperature, glucose, baroreflex, hormone axes",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Oxytocin in labour, LH surge, coagulation cascade",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

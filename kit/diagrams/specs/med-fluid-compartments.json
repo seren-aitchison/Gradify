@@ -1,0 +1,76 @@
+{
+ "id": "med-fluid-compartments",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Body fluids, osmolality and electrolytes",
+ "title": "Where the body's water is",
+ "caption": "In a 70 kg man about 42 L of water: two-thirds inside cells, one-third outside. Only about 3.5 L of it is plasma.",
+ "alt": "A block for total body water, about 42 L or 60% of body weight. Beneath it intracellular fluid, about 28 L and rich in K⁺, takes two-thirds of the width; extracellular fluid, about 14 L and rich in Na⁺, takes one-third. The extracellular block divides into interstitial fluid, about three-quarters, and plasma, about one-quarter.",
+ "description": [
+  "Total body water: about 60% of body weight, 42 L at 70 kg.",
+  "Intracellular fluid: two-thirds, about 28 L, rich in K⁺.",
+  "Extracellular fluid: one-third, about 14 L, rich in Na⁺.",
+  "Extracellular fluid is about three-quarters interstitial and one-quarter plasma."
+ ],
+ "terms": [
+  "Total body water",
+  "42 L",
+  "intracellular fluid",
+  "28 L",
+  "extracellular fluid",
+  "14 L",
+  "interstitial"
+ ],
+ "cols": 6,
+ "rows": 3,
+ "cover": true,
+ "rowH": 76,
+ "narrowGrid": true,
+ "narrowRowH": 96,
+ "blocks": [
+  {
+   "label": "Total body water ≈ 42 L (60% of 70 kg)",
+   "col": 0,
+   "row": 0,
+   "cs": 6,
+   "colour": "a1"
+  },
+  {
+   "label": "Intracellular fluid ≈ 28 L",
+   "col": 0,
+   "row": 1,
+   "cs": 4,
+   "note": "two-thirds",
+   "colour": "a5"
+  },
+  {
+   "label": "Extracellular ≈ 14 L",
+   "col": 4,
+   "row": 1,
+   "cs": 2,
+   "note": "one-third",
+   "colour": "a3"
+  },
+  {
+   "label": "K⁺-rich; held by the Na⁺/K⁺-ATPase",
+   "col": 0,
+   "row": 2,
+   "cs": 4,
+   "colour": "a5"
+  },
+  {
+   "label": "ISF ¾",
+   "note": "interstitial",
+   "col": 4,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Plasma ¼",
+   "col": 5,
+   "row": 2,
+   "colour": "bad"
+  }
+ ]
+}

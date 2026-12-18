@@ -1,0 +1,65 @@
+{
+ "id": "med-litre-distribution",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Body fluids, osmolality and electrolytes",
+ "title": "Where a litre of fluid ends up",
+ "caption": "Sodium-containing crystalloids expand the circulation; glucose solutions are really a source of free water.",
+ "alt": "Two columns. One litre of 0.9% sodium chloride stays in the extracellular fluid, leaving about 250 mL in plasma. One litre of 5% glucose becomes free water once the glucose is metabolised, spreads through total body water and leaves only about 80 mL in plasma.",
+ "description": [
+  "0.9% sodium chloride stays in the ECF: about 250 mL remains in plasma.",
+  "5% glucose spreads across total body water: about 80 mL remains in plasma."
+ ],
+ "terms": [
+  "0.9% sodium chloride",
+  "250 mL",
+  "5% glucose",
+  "80 mL",
+  "free water"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 76,
+ "narrowGrid": true,
+ "narrowRowH": 96,
+ "blocks": [
+  {
+   "label": "1 L 0.9% sodium chloride",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "1 L 5% glucose",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "spreads through the ECF (14 L)",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "glucose used; free water spreads through all 42 L",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "≈ 250 mL stays in plasma",
+   "col": 0,
+   "row": 2,
+   "colour": "good"
+  },
+  {
+   "label": "≈ 80 mL stays in plasma",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  }
+ ]
+}

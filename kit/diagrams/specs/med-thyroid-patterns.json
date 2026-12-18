@@ -1,0 +1,70 @@
+{
+ "id": "med-thyroid-patterns",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Homeostasis and negative feedback",
+ "title": "Reading an endocrine axis: thyroid results",
+ "caption": "Compare the hormone with the hormone that stimulates it. A failing gland makes the pituitary shout; a failing pituitary leaves both low.",
+ "alt": "A grid of three patterns. TSH high with free T4 low: primary hypothyroidism, the gland is failing. TSH low with free T4 low: secondary or tertiary hypothyroidism, the pituitary or hypothalamus is failing. TSH low with free T4 high: primary hyperthyroidism such as Graves' disease, feedback has suppressed TSH.",
+ "description": [
+  "TSH high, free T4 low: primary hypothyroidism.",
+  "TSH low, free T4 low: secondary (pituitary) or tertiary (hypothalamic) hypothyroidism.",
+  "TSH low, free T4 high: primary hyperthyroidism, such as Graves' disease."
+ ],
+ "terms": [
+  "TSH high, free T4 low",
+  "TSH low, free T4 low",
+  "TSH low, free T4 high",
+  "primary hypothyroidism",
+  "secondary (pituitary)",
+  "Graves' disease"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "narrowGrid": true,
+ "narrowRowH": 120,
+ "blocks": [
+  {
+   "label": "TSH ↑  T4 ↓",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "TSH ↓  T4 ↓",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "TSH ↓  T4 ↑",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Primary hypothyroidism",
+   "col": 0,
+   "row": 1,
+   "note": "gland failing (Hashimoto's)",
+   "colour": "a1"
+  },
+  {
+   "label": "Secondary or tertiary",
+   "col": 1,
+   "row": 1,
+   "note": "pituitary or hypothalamus failing",
+   "colour": "a3"
+  },
+  {
+   "label": "Primary hyperthyroidism",
+   "col": 2,
+   "row": 1,
+   "note": "Graves': TSH suppressed",
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "med-benign-malignant",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Neoplasia: benign and malignant tumours",
+ "title": "Benign or malignant?",
+ "caption": "Invasion and metastasis define malignancy. Benign tumours harm by position, hormones or, rarely, malignant change.",
+ "alt": "Two columns comparing benign and malignant tumours: differentiation (well differentiated or variable up to anaplasia), growth (slow or rapid), edge (encapsulated and expansile or invasive) and spread (none or metastasis).",
+ "description": [
+  "Benign: well differentiated, slow, encapsulated, no invasion.",
+  "Malignant: anaplasia, rapid, invasive, metastasis."
+ ],
+ "terms": [
+  "Benign",
+  "Malignant",
+  "well differentiated",
+  "anaplasia",
+  "encapsulated",
+  "invasion",
+  "metastasis"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 64,
+ "narrowGrid": true,
+ "narrowRowH": 80,
+ "blocks": [
+  {
+   "label": "Benign",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Malignant",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Well differentiated, slow",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Up to anaplasia, rapid",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Encapsulated, expansile",
+   "col": 0,
+   "row": 2,
+   "colour": "good"
+  },
+  {
+   "label": "Invades tissue, vessels",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "No metastasis",
+   "col": 0,
+   "row": 3,
+   "colour": "good"
+  },
+  {
+   "label": "Metastasis",
+   "col": 1,
+   "row": 3,
+   "colour": "bad"
+  }
+ ]
+}

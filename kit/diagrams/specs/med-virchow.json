@@ -1,0 +1,43 @@
+{
+ "id": "med-virchow",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Thrombosis, embolism and infarction",
+ "title": "Virchow's triad",
+ "caption": "Most thromboses have more than one arm of the triad, as after a hip replacement.",
+ "alt": "Thrombosis in the centre with three contributing factors: endothelial injury (plaque rupture, catheters, smoking); abnormal blood flow (stasis in immobility or AF, turbulence); hypercoagulability (inherited such as factor V Leiden, or acquired such as cancer, pregnancy and surgery).",
+ "description": [
+  "Endothelial injury.",
+  "Abnormal blood flow: stasis or turbulence.",
+  "Hypercoagulability: inherited or acquired."
+ ],
+ "terms": [
+  "Virchow's triad",
+  "Endothelial injury",
+  "Abnormal blood flow",
+  "Hypercoagulability",
+  "factor V Leiden"
+ ],
+ "count": 4,
+ "centre": {
+  "label": "Thrombosis"
+ },
+ "arms": [
+  {
+   "label": "Endothelial injury",
+   "note": "plaque rupture, catheters, smoking",
+   "dir": 0
+  },
+  {
+   "label": "Abnormal flow",
+   "note": "stasis (immobility, AF); turbulence",
+   "dir": 120
+  },
+  {
+   "label": "Hypercoagulability",
+   "note": "factor V Leiden; cancer, pregnancy, surgery",
+   "dir": 240
+  }
+ ]
+}

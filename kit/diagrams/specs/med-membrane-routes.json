@@ -1,0 +1,71 @@
+{
+ "id": "med-membrane-routes",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Membranes, transport and the resting potential",
+ "title": "Five ways across the membrane, with the drugs that use them",
+ "caption": "Each route is a drug target: digoxin blocks the sodium pump, the gliflozins block SGLT2 and local anaesthetics block voltage-gated sodium channels.",
+ "alt": "Five boxes. Simple diffusion: oxygen, carbon dioxide, steroids, many drugs. Channels: voltage-gated sodium channels (blocked by lidocaine). Facilitated diffusion: glucose via GLUT4. Primary active transport: the Na⁺/K⁺-ATPase, 3 Na⁺ out and 2 K⁺ in per ATP (inhibited by digoxin). Secondary active transport: SGLT2 in the proximal tubule (gliflozins).",
+ "description": [
+  "Simple diffusion: small or lipid-soluble molecules.",
+  "Channels: voltage-gated or ligand-gated.",
+  "Facilitated diffusion: GLUT transporters.",
+  "Primary active transport: the Na⁺/K⁺-ATPase, inhibited by digoxin.",
+  "Secondary active transport: SGLT2, the target of the gliflozins."
+ ],
+ "terms": [
+  "Simple diffusion",
+  "Channels",
+  "Facilitated diffusion",
+  "GLUT4",
+  "Primary active transport",
+  "Na⁺/K⁺-ATPase",
+  "Digoxin",
+  "Secondary active transport",
+  "SGLT2",
+  "gliflozins"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 104,
+ "blocks": [
+  {
+   "label": "Simple diffusion",
+   "col": 0,
+   "row": 0,
+   "note": "O₂, CO₂, steroids, many drugs: down the gradient",
+   "colour": "muted"
+  },
+  {
+   "label": "Channels",
+   "col": 1,
+   "row": 0,
+   "note": "voltage-gated Na⁺ (lidocaine blocks); ligand-gated",
+   "colour": "a1"
+  },
+  {
+   "label": "Facilitated diffusion",
+   "col": 2,
+   "row": 0,
+   "note": "glucose via GLUT4 (insulin-responsive)",
+   "colour": "a3"
+  },
+  {
+   "label": "Primary active transport",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "note": "Na⁺/K⁺-ATPase: 3 Na⁺ out, 2 K⁺ in per ATP; digoxin inhibits it",
+   "colour": "a4"
+  },
+  {
+   "label": "Secondary active",
+   "col": 2,
+   "row": 1,
+   "note": "SGLT2 uses the Na⁺ gradient; gliflozins",
+   "colour": "a5"
+  }
+ ]
+}

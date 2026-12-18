@@ -47,5 +47,12 @@
    "id": "singleLysosome",
    "text": "a lysosome has one membrane"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Cell structure and function in health",
+   "unit": "u01"
+  }
  ]
 }

@@ -1,0 +1,61 @@
+{
+ "id": "med-two-hit",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "The hallmarks and genetics of cancer",
+ "title": "Oncogenes, tumour suppressors and the two-hit hypothesis",
+ "caption": "Inherited cancer syndromes usually involve a tumour suppressor: you inherit the first hit.",
+ "alt": "Two columns. Oncogenes are accelerators stuck on: one mutant allele is enough (KRAS, HER2, BCR-ABL). Tumour suppressors are brakes: both alleles must be lost (RB1, TP53, APC, BRCA1/2). Beneath, Knudson's two hits: hereditary retinoblastoma starts with one hit in every cell, so cancers are early and bilateral; sporadic cases need two hits in one cell, so they are later and single.",
+ "description": [
+  "Oncogenes: one allele is enough.",
+  "Tumour suppressor genes: both alleles must be lost.",
+  "Knudson: hereditary retinoblastoma is early and bilateral; sporadic is later and single."
+ ],
+ "terms": [
+  "Proto-oncogenes",
+  "one allele",
+  "Tumour suppressor genes",
+  "Both alleles",
+  "Knudson",
+  "bilateral",
+  "KRAS",
+  "BRCA1"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "narrowGrid": true,
+ "narrowRowH": 130,
+ "blocks": [
+  {
+   "label": "Oncogene: accelerator stuck on",
+   "col": 0,
+   "row": 0,
+   "note": "one allele: KRAS, HER2, BCR-ABL, MYC",
+   "colour": "bad"
+  },
+  {
+   "label": "Tumour suppressor: brake",
+   "col": 1,
+   "row": 0,
+   "note": "both alleles lost: RB1, TP53, APC, BRCA1/2",
+   "colour": "a1"
+  },
+  {
+   "label": "Hereditary: first hit inherited",
+   "col": 0,
+   "row": 1,
+   "note": "one more hit: early, bilateral",
+   "colour": "a4"
+  },
+  {
+   "label": "Sporadic: two hits needed",
+   "col": 1,
+   "row": 1,
+   "note": "in one cell: later, single",
+   "colour": "a3"
+  }
+ ]
+}

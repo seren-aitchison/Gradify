@@ -1,0 +1,60 @@
+{
+ "id": "med-acid-base-disorders",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Acid–base physiology",
+ "title": "The four primary acid–base disorders",
+ "caption": "The primary change and the compensation always move in the same direction: both CO₂ and bicarbonate fall in a compensated metabolic acidosis.",
+ "alt": "A two-by-two grid. Respiratory acidosis: CO₂ retained (COPD, opioids); kidneys retain bicarbonate over days. Respiratory alkalosis: CO₂ blown off (anxiety, PE, early salicylate); kidneys excrete bicarbonate. Metabolic acidosis: bicarbonate consumed or lost; lungs hyperventilate within minutes. Metabolic alkalosis: bicarbonate gained or acid lost (vomiting, diuretics); hypoventilation compensates only partly.",
+ "description": [
+  "Respiratory acidosis: CO₂ retained; kidneys retain bicarbonate.",
+  "Respiratory alkalosis: CO₂ blown off; kidneys excrete bicarbonate.",
+  "Metabolic acidosis: bicarbonate lost or consumed; the lungs hyperventilate.",
+  "Metabolic alkalosis: vomiting or diuretics; partial hypoventilation."
+ ],
+ "terms": [
+  "Respiratory acidosis",
+  "Respiratory alkalosis",
+  "Metabolic acidosis",
+  "Metabolic alkalosis",
+  "Kussmaul breathing",
+  "vomiting, diuretics"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "narrowGrid": true,
+ "narrowRowH": 130,
+ "blocks": [
+  {
+   "label": "Respiratory acidosis",
+   "col": 0,
+   "row": 0,
+   "note": "CO₂ ↑ (COPD, opioids) → kidneys keep HCO₃⁻ (days)",
+   "colour": "a1"
+  },
+  {
+   "label": "Respiratory alkalosis",
+   "col": 1,
+   "row": 0,
+   "note": "CO₂ ↓ (anxiety, PE, salicylate) → kidneys lose HCO₃⁻",
+   "colour": "a3"
+  },
+  {
+   "label": "Metabolic acidosis",
+   "col": 0,
+   "row": 1,
+   "note": "HCO₃⁻ ↓ → hyperventilate in minutes (Kussmaul)",
+   "colour": "bad"
+  },
+  {
+   "label": "Metabolic alkalosis",
+   "col": 1,
+   "row": 1,
+   "note": "HCO₃⁻ ↑ (vomiting, diuretics) → partial hypoventilation",
+   "colour": "a5"
+  }
+ ]
+}

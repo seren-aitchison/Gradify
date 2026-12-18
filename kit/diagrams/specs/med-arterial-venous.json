@@ -1,0 +1,72 @@
+{
+ "id": "med-arterial-venous",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Thrombosis, embolism and infarction",
+ "title": "Arterial and venous thrombi",
+ "caption": "Match the drug to the clot: antiplatelets for platelet-rich arterial thrombi, anticoagulants for fibrin-rich venous and atrial ones.",
+ "alt": "Two columns. Arterial: high flow on damaged endothelium, platelet-rich white thrombus, causes MI, stroke and limb ischaemia, prevented by antiplatelets. Venous: slow flow, fibrin- and red-cell-rich thrombus, causes DVT and PE, prevented by anticoagulants.",
+ "description": [
+  "Arterial thrombi: platelet-rich; antiplatelets.",
+  "Venous thrombi: fibrin-rich; anticoagulants."
+ ],
+ "terms": [
+  "Arterial thrombi",
+  "platelet-rich",
+  "antiplatelet",
+  "Venous thrombi",
+  "anticoagulants",
+  "DVT"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 80,
+ "narrowGrid": true,
+ "narrowRowH": 100,
+ "blocks": [
+  {
+   "label": "Arterial",
+   "col": 0,
+   "row": 0,
+   "note": "high flow, ruptured plaque",
+   "colour": "bad"
+  },
+  {
+   "label": "Venous",
+   "col": 1,
+   "row": 0,
+   "note": "slow flow, deep leg veins",
+   "colour": "a1"
+  },
+  {
+   "label": "Platelet-rich (white)",
+   "col": 0,
+   "row": 1,
+   "note": "MI, stroke, limb ischaemia",
+   "colour": "bad"
+  },
+  {
+   "label": "Fibrin-rich (red)",
+   "col": 1,
+   "row": 1,
+   "note": "DVT, PE; AF clots too",
+   "colour": "a1"
+  },
+  {
+   "label": "Antiplatelets",
+   "col": 0,
+   "row": 2,
+   "note": "aspirin, P2Y₁₂ inhibitors",
+   "colour": "a4"
+  },
+  {
+   "label": "Anticoagulants",
+   "col": 1,
+   "row": 2,
+   "note": "heparins, DOACs, warfarin",
+   "colour": "a5"
+  }
+ ]
+}

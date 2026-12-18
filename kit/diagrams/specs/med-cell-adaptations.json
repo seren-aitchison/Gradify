@@ -1,0 +1,58 @@
+{
+ "id": "med-cell-adaptations",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Cell injury, adaptation and death",
+ "title": "How cells adapt to stress",
+ "caption": "Adaptation is reversible while the stress lasts; metaplasia can progress to dysplasia and cancer.",
+ "alt": "Four boxes. Hypertrophy: larger cells (left ventricle in hypertension). Hyperplasia: more cells (endometrium, benign prostatic hyperplasia). Atrophy: smaller cells (disuse, denervation, ischaemia). Metaplasia: one cell type replaced by another (Barrett's oesophagus; bronchi of smokers).",
+ "description": [
+  "Hypertrophy: larger cells.",
+  "Hyperplasia: more cells.",
+  "Atrophy: smaller cells and organs.",
+  "Metaplasia: one differentiated cell type replaced by another; can progress to dysplasia."
+ ],
+ "terms": [
+  "Hypertrophy",
+  "Hyperplasia",
+  "Atrophy",
+  "Metaplasia",
+  "Barrett's oesophagus",
+  "dysplasia"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Hypertrophy",
+   "col": 0,
+   "row": 0,
+   "note": "bigger cells: LV in hypertension",
+   "colour": "a1"
+  },
+  {
+   "label": "Hyperplasia",
+   "col": 1,
+   "row": 0,
+   "note": "more cells: endometrium, prostate",
+   "colour": "a3"
+  },
+  {
+   "label": "Atrophy",
+   "col": 2,
+   "row": 0,
+   "note": "smaller: disuse, denervation, ischaemia",
+   "colour": "muted"
+  },
+  {
+   "label": "Metaplasia",
+   "col": 3,
+   "row": 0,
+   "note": "cell type swapped: Barrett's; risk of dysplasia",
+   "colour": "a4"
+  }
+ ]
+}

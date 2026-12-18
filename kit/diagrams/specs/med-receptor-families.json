@@ -1,0 +1,68 @@
+{
+ "id": "med-receptor-families",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Pharmacodynamics: receptors and dose–response",
+ "title": "Four receptor families, from milliseconds to hours",
+ "caption": "The receptor type explains how fast a drug acts: a benzodiazepine within seconds, a steroid over hours.",
+ "alt": "Four boxes in order of speed: ligand-gated ion channels, milliseconds (nicotinic, GABA-A); G protein-coupled receptors, seconds (β-adrenoceptors, opioid, muscarinic), the largest family of drug targets; kinase-linked receptors, minutes to hours (insulin); nuclear receptors, hours (steroid, thyroid). Beneath: enzymes, transporters and ion channels are also targets.",
+ "description": [
+  "Ligand-gated ion channels: milliseconds.",
+  "G protein-coupled receptors: seconds; largest family of targets.",
+  "Kinase-linked receptors: minutes to hours.",
+  "Nuclear receptors: hours.",
+  "Also enzymes, transporters and ion channels."
+ ],
+ "terms": [
+  "Ligand-gated ion channels",
+  "G protein-coupled receptors",
+  "Kinase-linked receptors",
+  "Nuclear receptors",
+  "milliseconds",
+  "largest family of drug targets",
+  "enzymes",
+  "transporters"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Ligand-gated channels",
+   "col": 0,
+   "row": 0,
+   "note": "ms: nicotinic, GABA-A",
+   "colour": "a1"
+  },
+  {
+   "label": "GPCRs",
+   "col": 1,
+   "row": 0,
+   "note": "seconds: β, opioid, muscarinic",
+   "colour": "a3"
+  },
+  {
+   "label": "Kinase-linked",
+   "col": 2,
+   "row": 0,
+   "note": "minutes–hours: insulin",
+   "colour": "a4"
+  },
+  {
+   "label": "Nuclear receptors",
+   "col": 3,
+   "row": 0,
+   "note": "hours: steroid, thyroid",
+   "colour": "a5"
+  },
+  {
+   "label": "Also: enzymes (ACE inhibitors, statins) · transporters (SSRIs, digoxin) · ion channels (CCBs)",
+   "col": 0,
+   "row": 1,
+   "cs": 4,
+   "colour": "muted"
+  }
+ ]
+}

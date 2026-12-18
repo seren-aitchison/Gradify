@@ -1,0 +1,63 @@
+{
+ "id": "med-inflammation-outcomes",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Acute inflammation",
+ "title": "What happens after acute inflammation",
+ "caption": "Which outcome follows depends on the stimulus and whether the tissue can regenerate.",
+ "alt": "Acute inflammation at the top leads to four outcomes: resolution; abscess, needing drainage; healing by fibrosis where tissue can't regenerate; chronic inflammation if the stimulus persists.",
+ "description": [
+  "Resolution.",
+  "Abscess: needs drainage.",
+  "Fibrosis.",
+  "Chronic inflammation if the stimulus persists."
+ ],
+ "terms": [
+  "resolve",
+  "abscess",
+  "fibrosis",
+  "chronic inflammation"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 86,
+ "blocks": [
+  {
+   "label": "Acute inflammation",
+   "col": 0,
+   "row": 0,
+   "cs": 4,
+   "colour": "a4"
+  },
+  {
+   "label": "Resolution",
+   "col": 0,
+   "row": 1,
+   "note": "complete",
+   "colour": "good"
+  },
+  {
+   "label": "Abscess",
+   "col": 1,
+   "row": 1,
+   "note": "walled-off pus: drain",
+   "colour": "bad"
+  },
+  {
+   "label": "Fibrosis",
+   "col": 2,
+   "row": 1,
+   "note": "can't regenerate",
+   "colour": "muted"
+  },
+  {
+   "label": "Chronic inflammation",
+   "col": 3,
+   "row": 1,
+   "note": "stimulus persists",
+   "colour": "a5"
+  }
+ ]
+}

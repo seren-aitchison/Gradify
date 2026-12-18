@@ -1,0 +1,115 @@
+{
+ "id": "med-potassium-ek",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Membranes, transport and the resting potential",
+ "title": "Plasma potassium sets the resting potential",
+ "caption": "Because the resting membrane is mostly permeable to K⁺, the resting potential tracks E_K. A rise in plasma K⁺ makes it less negative, which is why hyperkalaemia threatens the heart.",
+ "alt": "A graph of the potassium equilibrium potential, E_K, against plasma potassium from 2 to 8 mmol/L, with intracellular potassium fixed at 140 mmol/L. The curve rises from about −113 mV at 2 mmol/L through −95 mV at 4 to about −80 mV at 7.",
+ "description": [
+  "E_K = 61.5 × log₁₀(plasma K⁺ / 140) mV at 37 °C.",
+  "At plasma K⁺ 4 mmol/L, E_K is about −95 mV.",
+  "At 7 mmol/L it is about −80 mV: the membrane depolarises.",
+  "Depolarisation inactivates sodium channels, so the heart becomes less excitable: peaked T waves, wide QRS, arrhythmia."
+ ],
+ "terms": [
+  "E_K",
+  "Nernst equation",
+  "plasma K⁺",
+  "−95 mV",
+  "−80 mV",
+  "hyperkalaemia"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   8.5
+  ],
+  "y": [
+   -125,
+   0
+  ]
+ },
+ "ticks": [
+  [
+   2,
+   4,
+   6,
+   8
+  ],
+  [
+   -120,
+   -100,
+   -80,
+   -60,
+   -40,
+   -20
+  ]
+ ],
+ "grid": [
+  1,
+  20
+ ],
+ "height": [
+  330,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "plasma K⁺ (mmol/L), intracellular K⁺ 140",
+  "E_K (mV)"
+ ],
+ "curves": [
+  {
+   "expr": "61.5*log(x/140)/log(10)",
+   "domain": [
+    2,
+    8.5
+   ],
+   "colour": "a1",
+   "width": 3.2
+  }
+ ],
+ "points": [
+  {
+   "x": 4,
+   "y": -94.96,
+   "label": "normal: −95 mV",
+   "dx": 10,
+   "dy": 16
+  },
+  {
+   "x": 7,
+   "y": -80.0,
+   "label": "7 mmol/L: −80 mV",
+   "dx": -10,
+   "dy": -16,
+   "anchor": "end",
+   "colour": "bad"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "61.5*log(x/140)/log(10)",
+   "x": 4,
+   "between": [
+    -96,
+    -94
+   ],
+   "name": "E_K at plasma K⁺ 4 is about −95 mV"
+  },
+  {
+   "type": "value",
+   "expr": "61.5*log(x/140)/log(10)",
+   "x": 7,
+   "between": [
+    -81,
+    -79
+   ],
+   "name": "E_K at plasma K⁺ 7 is about −80 mV"
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "id": "med-half-life",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Pharmacokinetics: absorption, distribution, metabolism and excretion",
+ "title": "Elimination after a single dose",
+ "caption": "With first-order kinetics a constant fraction is removed per unit time: half each half-life, so after 4 half-lives about 6% remains.",
+ "alt": "A curve of plasma concentration after a single dose, starting at 100% and halving every half-life: 50% at 1, 25% at 2, 12.5% at 3 and about 6% at 4 half-lives.",
+ "description": [
+  "First-order kinetics: half is removed each half-life.",
+  "After 4 half-lives, (1/2)⁴ = 1/16, about 6%, remains.",
+  "t½ = 0.693 × Vd / CL."
+ ],
+ "terms": [
+  "half-life",
+  "first-order kinetics",
+  "1/16",
+  "t½ = 0.693 × Vd / CL"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   5.5
+  ],
+  "y": [
+   0,
+   110
+  ]
+ },
+ "ticks": [
+  [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "grid": [
+  1,
+  25
+ ],
+ "height": [
+  320,
+  300
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "time (half-lives)",
+  "plasma concentration (% of peak)"
+ ],
+ "curves": [
+  {
+   "expr": "100*0.5^x",
+   "colour": "a1",
+   "width": 3.2
+  }
+ ],
+ "points": [
+  {
+   "x": 1,
+   "y": 50,
+   "label": "50%"
+  },
+  {
+   "x": 2,
+   "y": 25,
+   "label": "25%"
+  },
+  {
+   "x": 3,
+   "y": 12.5,
+   "label": "12.5%"
+  },
+  {
+   "x": 4,
+   "y": 6.25,
+   "label": "≈ 6%",
+   "dy": -16
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "100*0.5^x",
+   "x": 1,
+   "between": [
+    49.9,
+    50.1
+   ],
+   "name": "half remains after one half-life"
+  },
+  {
+   "type": "value",
+   "expr": "100*0.5^x",
+   "x": 4,
+   "between": [
+    6.2,
+    6.3
+   ],
+   "name": "1/16 remains after four half-lives"
+  }
+ ]
+}

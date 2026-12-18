@@ -76,5 +76,12 @@
    "from": "t3",
    "to": "t4"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Neoplasia: benign and malignant tumours",
+   "unit": "u01"
+  }
  ]
 }

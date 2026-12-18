@@ -1,0 +1,59 @@
+{
+ "id": "med-cancer-hallmarks",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "The hallmarks and genetics of cancer",
+ "title": "The hallmarks of cancer",
+ "caption": "A cancer cell needs all of these capabilities; many targeted drugs block one of them.",
+ "alt": "Cancer cell in the centre with six capabilities: sustaining proliferative signalling; evading growth suppressors; resisting cell death; enabling replicative immortality (telomerase); inducing angiogenesis; activating invasion and metastasis.",
+ "description": [
+  "Sustaining proliferative signalling.",
+  "Evading growth suppressors.",
+  "Resisting cell death.",
+  "Enabling replicative immortality.",
+  "Inducing angiogenesis.",
+  "Activating invasion and metastasis."
+ ],
+ "terms": [
+  "sustaining proliferative signalling",
+  "evading growth suppressors",
+  "resisting cell death",
+  "enabling replicative immortality",
+  "inducing angiogenesis",
+  "activating invasion and metastasis"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "Cancer cell",
+  "note": "Hanahan and Weinberg"
+ },
+ "arms": [
+  {
+   "label": "Proliferative signalling",
+   "dir": 0
+  },
+  {
+   "label": "Evading suppressors",
+   "dir": 60
+  },
+  {
+   "label": "Resisting death",
+   "dir": 120
+  },
+  {
+   "label": "Immortality",
+   "note": "telomerase",
+   "dir": 180
+  },
+  {
+   "label": "Angiogenesis",
+   "dir": 240
+  },
+  {
+   "label": "Invasion, metastasis",
+   "dir": 300
+  }
+ ]
+}

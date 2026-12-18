@@ -67,5 +67,12 @@
    "note": "SSRIs block serotonin reuptake; loop diuretics in the kidney",
    "colour": "a3"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Pharmacodynamics: receptors and dose–response",
+   "unit": "u01"
+  }
  ]
 }

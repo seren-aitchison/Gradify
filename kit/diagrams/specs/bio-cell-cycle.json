@@ -19,6 +19,11 @@
    "course": "biology",
    "unit": "u05",
    "lesson": "Checkpoints"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Cell structure and function in health",
+   "unit": "u01"
   }
  ],
  "layout": "line",

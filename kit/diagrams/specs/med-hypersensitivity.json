@@ -1,0 +1,63 @@
+{
+ "id": "med-hypersensitivity",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u01",
+ "lesson": "Hypersensitivity and autoimmunity",
+ "title": "The four types of hypersensitivity",
+ "caption": "Timing is the clue: minutes suggests IgE; 48–72 hours with lymphocytes suggests a T-cell reaction.",
+ "alt": "A grid of four types. Type I, immediate, IgE on mast cells: anaphylaxis, asthma, hay fever. Type II, antibody against cells or matrix: haemolytic anaemia, Goodpasture's, Graves', myasthenia. Type III, immune complexes: SLE, post-streptococcal glomerulonephritis, serum sickness. Type IV, delayed T-cell: contact dermatitis, tuberculin test, transplant rejection.",
+ "description": [
+  "Type I: IgE, minutes.",
+  "Type II: antibody against cells.",
+  "Type III: immune complexes.",
+  "Type IV: T cells, 48–72 hours."
+ ],
+ "terms": [
+  "Type I",
+  "Type II",
+  "Type III",
+  "Type IV",
+  "IgE",
+  "immune complex",
+  "48–72 hours",
+  "Contact dermatitis",
+  "Goodpasture's"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "narrowGrid": true,
+ "narrowRowH": 130,
+ "blocks": [
+  {
+   "label": "Type I · minutes",
+   "col": 0,
+   "row": 0,
+   "note": "IgE on mast cells: anaphylaxis, asthma, hay fever",
+   "colour": "bad"
+  },
+  {
+   "label": "Type II · antibody to cells",
+   "col": 1,
+   "row": 0,
+   "note": "haemolysis, Goodpasture's, Graves', myasthenia",
+   "colour": "a4"
+  },
+  {
+   "label": "Type III · immune complex",
+   "col": 0,
+   "row": 1,
+   "note": "SLE, post-strep GN, serum sickness",
+   "colour": "a5"
+  },
+  {
+   "label": "Type IV · 48–72 h, T cells",
+   "col": 1,
+   "row": 1,
+   "note": "contact dermatitis, tuberculin test, rejection",
+   "colour": "a1"
+  }
+ ]
+}
