@@ -284,7 +284,7 @@ function subjectsIndex(all) {
   const rank = ["verified", "mapped", "aligned", "gradify"];
   const label = (c) => { const sv = coverageOf(c.slug).serves, best = [...sv].sort((a, b) => rank.indexOf(a.status) - rank.indexOf(b.status))[0];
     return best.status === "gradify" ? "Gradify curriculum" : `${STATUS[best.status].name}: ${sv.filter((x) => x.status === best.status).map((x) => QUALIFICATIONS[x.q]?.name.replace(/ \(.*\)$/, "") || x.q).join(", ")}`; };
-  const row = (c) => `<li><a href="/topics/${c.slug}/">${esc(c.name)}</a><span>${plural(c.units.reduce((n, u) => n + u.lessons.length, 0), "lesson")} · <a href="${c.page}">course</a>${c.hasQ ? ` · <a href="/questions/${c.slug}/">questions</a>` : ""}${c.hasTraps ? ` · <a href="/exam-traps/${c.slug}/">exam traps</a>` : ""}${c.paths.length ? ` · ${plural(c.paths.length, "study plan")}` : ""} · ${esc(label(c))}</span></li>`;
+  const row = (c) => `<li><a href="/topics/${c.slug}/">${esc(c.name)}</a><span>${plural(c.units.reduce((n, u) => n + u.lessons.length, 0), "lesson")}${c.paths.length ? ` · ${plural(c.paths.length, "study plan")}` : ""}</span><p class="sj-links"><a href="${c.page}">course</a>${c.hasQ ? `<a href="/questions/${c.slug}/">questions</a>` : ""}${c.hasTraps ? `<a href="/exam-traps/${c.slug}/">exam traps</a>` : ""}</p><small class="sj-fit">${esc(label(c))}</small></li>`;
   const placed = new Set(SUBJECT_GROUPS().flatMap(([, l]) => l));
   const groups = [...SUBJECT_GROUPS().map(([h, l]) => [h, all.filter((c) => l.includes(c.slug))]), ["Study skills, school and careers", all.filter((c) => !placed.has(c.slug))]].filter(([, l]) => l.length);
   const lessons = all.reduce((n, c) => n + c.units.reduce((m, u) => m + u.lessons.length, 0), 0);
@@ -294,7 +294,7 @@ function subjectsIndex(all) {
     crumbs: [["Subjects", "subjects/"]],
     // Google's course list: an ItemList on a summary page, each item the URL of a course page that has its own Course data
     schema: [{ "@type": "ItemList", name: "Free Gradify courses", itemListElement: all.filter((c) => c.page).map((c, i) => ({ "@type": "ListItem", position: i + 1, url: `https://getgradify.com${c.page}` })) }],
-    body: `<h1>All subjects</h1><p class="answer">${all.length} free courses with ${lessons.toLocaleString("en-GB")} lessons. Each subject has revision notes by topic, flashcards, practice questions with answers, its common exam mistakes and week-by-week study plans. Each also says honestly how closely it matches a qualification.</p>
+    body: `<h1>All subjects</h1><p class="answer">${all.length} free courses with ${lessons.toLocaleString("en-GB")} lessons. Each subject has revision notes by topic, review cards, practice questions with answers, its common exam mistakes and week-by-week study plans. Each also says honestly how closely it matches a qualification.</p>
     <div data-study-picker><p><a href="/explore.html#/pathways">Find your exact specification by level, subject and exam board</a> · <a href="/exam-boards/">Browse by exam board</a></p></div>
     ${groups.map(([h, list]) => `<h2>${esc(h)}</h2><ul class="cards">${list.map(row).join("")}</ul>`).join("\n    ")}
     <p class="small">What the labels mean: <a href="/exam-boards/">exam boards and qualifications</a>. Verified means checked outcome by outcome against the official specification; no course is verified yet.</p>`,

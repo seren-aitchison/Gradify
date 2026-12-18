@@ -1148,3 +1148,16 @@ html.has-wf .cx-player { bottom: calc(84px + env(safe-area-inset-bottom)); }
   :root:not(#gl) .gx-ex-site li b { font-size: 13.5px; line-height: 1.25; }
   :root:not(#gl) .gx-ex-site li small { font-size: 11.5px; }
 }
+
+/* Explore finish: white site cards, each course row a tinted panel with a gradient arrow tile, and room between the search field and the picker */
+:root:not(#gl) .gx-ex-search { margin-bottom: 20px; background: rgba(var(--surface-rgb, 255, 255, 255), 1); }
+:root:not(#gl) .gx-ex-search:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent); }
+:root:not(#gl) .gx-ex-site { --gt: #4641ff; --gt2: #8a5cff; background: rgba(var(--surface-rgb, 255, 255, 255), 1); box-shadow: 0 1px 2px rgba(22, 22, 48, .04), 0 6px 18px rgba(22, 22, 48, .05); transition: box-shadow .15s, border-color .15s; }
+:root:not(#gl) .gx-ex-site:hover { border-color: var(--line-strong); }
+:root:not(#gl) .gx-ex-site ul { gap: 6px; }
+:root:not(#gl) .gx-ex-site li a { padding: 10px 10px 10px 12px; border: 1px solid var(--line); background: rgba(var(--ink-rgb, 22, 22, 48), .025); }
+:root:not(#gl) .gx-ex-site li a:hover, :root:not(#gl) .gx-ex-site li a:focus-visible { background: rgba(var(--ink-rgb, 22, 22, 48), .05); border-color: var(--line-strong); }
+:root:not(#gl) .gx-ex-site li .gx-ic { flex: none; box-sizing: border-box; width: 26px; height: 26px; padding: 5px; border-radius: 8px; color: var(--si, #fff); background: var(--st, linear-gradient(135deg, var(--gt), var(--gt2))); box-shadow: inset 0 1px 0 rgba(255, 250, 246, .3); transition: transform .15s; }
+:root:not(#gl) .gx-ex-site li a:hover .gx-ic { transform: translateX(2px); }
+:root[data-theme="dark"]:not(#gl) .gx-ex-site { box-shadow: none; }
+@media (prefers-reduced-motion: reduce) { :root:not(#gl) .gx-ex-site li a:hover .gx-ic { transform: none; } }

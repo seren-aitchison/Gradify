@@ -2965,3 +2965,38 @@ html.onb .app-body main#view, html.onb body.app-body main#view { background: non
 :root[data-theme="dark"]:not(#gl) .pc-day.today .pc-dname b { color: color-mix(in srgb, var(--g-accent, #8b87ff) 55%, #fff); }
 /* the primary start card's description stays readable on its indigo in both themes */
 :root:not(#gl) .start-card.primary > span:nth-child(3) { color: rgba(255, 250, 246, .96); }
+
+/* ---------- Smart Plan, tidied: the composer's labels in one column (On, At, For), the time's presets beside it
+   rather than under it, the add button at the bottom right; the quick add one white field with its + inside; today's
+   label beside the day name so every column's rows line up; the Pro cards at the column's own gap ---------- */
+:root:not(#gl) .composer-when { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 12px 16px; margin-top: 14px; }
+:root:not(#gl) .composer-part { grid-column: 1; display: grid; grid-template-columns: 34px auto; align-items: center; justify-content: start; gap: 6px 10px; }
+:root:not(#gl) .composer-part > :not(.composer-k):not(input[type=hidden]) { grid-column: 2; }
+:root:not(#gl) .composer-part:has(input[type=time]) { grid-template-columns: 34px auto 1fr; }
+:root:not(#gl) .composer-part:has(input[type=time]) > input[type=time] { grid-column: 2; }
+:root:not(#gl) .composer-part .gx-sugg { grid-column: 3 !important; flex-basis: auto; margin: 0; }
+:root:not(#gl) .composer-k { min-width: 0; }
+:root:not(#gl) .composer-go { grid-column: 2; grid-row: 1 / span 3; align-self: end; }
+@media (max-width: 760px) {
+  :root:not(#gl) .composer-when { grid-template-columns: 1fr; }
+  :root:not(#gl) .composer-part:has(input[type=time]) { grid-template-columns: 34px auto; }
+  :root:not(#gl) .composer-part .gx-sugg { grid-column: 2 !important; }
+  :root:not(#gl) .composer-go { grid-column: 1; grid-row: auto; width: 100%; justify-content: center; }
+}
+:root:not(#gl) .pc-quick { position: relative; display: flex; align-items: center; gap: 8px; padding: 0 !important; border: 0 !important; background: none !important; box-shadow: none !important; }
+:root:not(#gl) .pc-quick .pc-qi { position: absolute; left: 13px; top: 50%; translate: 0 -50%; display: grid; color: var(--g-accent, #4641ff); pointer-events: none; }
+:root:not(#gl) .pc-quick input { flex: 1; min-height: 46px; padding: 0 14px 0 40px !important; border-radius: 12px !important; border: 1px solid color-mix(in srgb, var(--fg) 14%, transparent) !important; background: var(--gl-sheet, #fff) !important; box-shadow: inset 0 1px 2px rgba(20, 20, 43, .05) !important; }
+:root:not(#gl) .pc-quick input:focus { outline: none; border-color: var(--g-accent, #4641ff) !important; box-shadow: 0 0 0 4px color-mix(in srgb, var(--g-accent, #4641ff) 15%, transparent) !important; }
+:root:not(#gl) .pc-quick button { min-height: 46px; padding: 0 18px; border-radius: 12px; }
+:root:not(#gl) .pc-day.today .pc-dname b::after { display: inline-block; margin: 0 0 0 6px; vertical-align: 1px; }
+:root:not(#gl) .pc-day .pc-empty { padding: 8px; font-size: 12.5px; line-height: 1.35; }
+:root:not(#gl) section.planner > .plus-lock { margin: 0; }
+:root:not(#gl) section.planner > .plus-lock + .plus-lock { margin-top: -6px; }
+:root:not(#gl) .pc-day.today .pc-dname b { white-space: nowrap; }
+:root:not(#gl) .pc-day.today .pc-dname b::after { margin-left: 5px; padding: 1px 5px; font-size: 10px; letter-spacing: .01em; }
+:root:not(#gl) .pc-day header { gap: 2px; }
+/* Account: the password toggle on one line; the switch to sign-in a centred accent link under the full-width button */
+:root:not(#gl) .pw-form .pw-show { white-space: nowrap; min-height: 46px; padding-inline: 14px; }
+:root:not(#gl) .pw-form .pw-links { display: flex; justify-content: center; margin: 4px 0 0; }
+:root:not(#gl) .pw-form .pw-switch { border: 0 !important; background: none !important; box-shadow: none !important; color: var(--g-accent, #4641ff) !important; font-weight: 650; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, var(--g-accent, #4641ff) 40%, transparent); }
+:root[data-theme="dark"]:not(#gl) .pw-form .pw-switch { color: color-mix(in srgb, var(--g-accent, #8b87ff) 55%, #fff) !important; }

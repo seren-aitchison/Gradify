@@ -55,7 +55,7 @@
     #plus-list h3 { margin: 22px 0 10px; font-size: 11.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: color-mix(in srgb, var(--g-accent, #4641ff) 75%, #111); }
     #plus-list h3:first-child { margin-top: 4px; }
     :root[data-theme="dark"] #plus-list h3 { color: #b9b6ff; }
-    .plan .soon { font: 600 11px var(--sans); letter-spacing: .04em; padding: 2px 8px; border-radius: 99px; border: 1px solid var(--line-strong); color: var(--mute); }
+    .plan .soon { font: 600 11px var(--sans); letter-spacing: .04em; padding: 2px 8px; border-radius: 8px; border: 1px solid var(--line-strong); color: var(--mute); }
     .plan { position: relative; padding: 28px; border-radius: 12px; display: flex; flex-direction: column; gap: 18px; }
     .plan h2 { margin: 0; font-size: 22px; letter-spacing: -.01em; display: flex; align-items: center; gap: 10px; }
     .plan .for { margin: 4px 0 0; color: var(--mute); line-height: 1.5; }
@@ -81,7 +81,7 @@
     .share-parent svg { width: 16px; height: 16px; }
     .notify label { display: block; font-size: 14px; color: var(--mute); margin-bottom: 8px; text-align: center; }
     .notify-row { display: flex; gap: 8px; }
-    .notify-row input { flex: 1; min-width: 0; padding: 12px 16px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--inset); color: var(--fg); font: 15px var(--sans); }
+    .notify-row input { flex: 1; min-width: 0; padding: 12px 16px; border-radius: 12px; border: 1px solid var(--line-strong); background: var(--inset); color: var(--fg); font: 15px var(--sans); }
     .notify-row .btn { width: auto !important; }
     .notify p { margin: 8px 0 0; color: var(--mute); font-size: 13px; text-align: center; }
     .notify p a { color: inherit; }
@@ -94,8 +94,8 @@
     .table-wrap { overflow-x: auto; border-radius: var(--radius); border: 1px solid var(--line); background: var(--panel); }
     table { width: 100%; border-collapse: collapse; font-size: 15px; }
     th, td { text-align: left; padding: 13px 16px; border-bottom: 1px solid var(--line); }
-    tr:last-child td { border-bottom: 0; }
-    thead th { font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--mute); }
+    tr:last-child :is(td, th) { border-bottom: 0; }
+    thead th { font: 700 11.5px var(--sans); text-transform: uppercase; letter-spacing: .06em; color: var(--mute); background: color-mix(in srgb, var(--fg) 3%, transparent); }
     td.n { font-variant-numeric: tabular-nums; white-space: nowrap; }
     tbody th { font-weight: 500; }
     .faq { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
@@ -115,6 +115,16 @@
     .foot a { color: inherit; }
     @media (max-width: 1020px) { .plans, .plans.three { grid-template-columns: 1fr; max-width: 560px; } .plan.later { grid-template-columns: 1fr; } .plan.later > *, .plan.later > ul, .plan.later > .cta { grid-column: 1; grid-row: auto; } }
     @media (max-width: 760px) { .faq { grid-template-columns: 1fr; } .plan { padding: 22px; } main { padding-top: 32px; } }
+    /* the finer finish: Free and Ultra on white sheets with a fine edge (Pro keeps its spectrum border), the ticks in
+       gradient tiles (Free teal, Pro indigo), the email field a white 12px sheet */
+    .plan.glass { background: var(--gl-sheet, #fff) !important; border: 1px solid color-mix(in srgb, var(--fg) 10%, transparent) !important; box-shadow: 0 1px 2px rgba(20, 20, 43, .04), 0 18px 40px -30px rgba(20, 20, 43, .35) !important; }
+    .plan li > svg:first-child:not([stroke="#f055dd"]) { box-sizing: border-box; width: 20px; height: 20px; margin-top: 1px; padding: 3px; border-radius: 6px; stroke: #fff; background: #0f9a76; background: linear-gradient(150deg, #3ed6a6, #0f9a76); box-shadow: inset 0 1px 0 rgba(255, 250, 246, .4); }
+    #plus-list li > svg:first-child:not([stroke="#f055dd"]) { background: #4641ff; background: linear-gradient(150deg, #6e6bff, #4641ff); }
+    .notify-row input { background: var(--gl-sheet, #fff); border-color: color-mix(in srgb, var(--fg) 16%, transparent); box-shadow: inset 0 1px 2px rgba(20, 20, 43, .05); }
+    .notify-row input:focus { outline: none; border-color: var(--g-accent, #4641ff); box-shadow: 0 0 0 4px color-mix(in srgb, var(--g-accent, #4641ff) 15%, transparent); }
+    .table-wrap { background: var(--gl-sheet, #fff); border-color: color-mix(in srgb, var(--fg) 10%, transparent); }
+    /* Ultra's left column stays together at the top while its list runs down the right */
+    @media (min-width: 1021px) { .plan.later { grid-template-rows: auto auto auto 1fr auto; align-items: start; } .plan.later > ul { grid-row: 1 / span 4; } .plan.later > .cta { grid-row: 5; } }
   </style>
 
   <!-- module-preload: written by scripts/preload-modules.mjs; run it after changing imports -->
