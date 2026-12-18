@@ -61,6 +61,11 @@
    "course": "nursing",
    "lesson": "Oxygenation and ventilation",
    "unit": "u09"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Respiratory failure: type 1 and type 2",
+   "unit": "u04"
   }
  ]
 }

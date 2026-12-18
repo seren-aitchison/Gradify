@@ -1,0 +1,48 @@
+{
+ "id": "med-pneumothorax-tree",
+ "renderer": "decision-tree",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Pneumothorax",
+ "title": "Managing a pneumothorax (BTS 2023)",
+ "caption": "Tension is a clinical diagnosis: decompress without waiting for an X-ray. Otherwise symptoms and risk guide management, not size alone.",
+ "alt": "A decision tree. Free of signs of tension? No: emergency decompression, then a chest drain. Yes: primary with minimal symptoms? Yes: conservative management with follow-up. No: needle aspiration, ambulatory device or chest drain; secondary pneumothorax usually needs admission.",
+ "description": [
+  "Tension: emergency decompression, then chest drain.",
+  "Primary, minimal symptoms: conservative.",
+  "Significant symptoms or secondary: aspiration, ambulatory device or drain."
+ ],
+ "terms": [
+  "emergency decompression",
+  "conservative management",
+  "needle aspiration",
+  "ambulatory device",
+  "chest drain",
+  "Secondary"
+ ],
+ "start": "t",
+ "nodes": {
+  "t": {
+   "q": "Free of signs of tension?",
+   "yes": "p",
+   "no": "dec"
+  },
+  "dec": {
+   "outcome": "Emergency decompression, then chest drain",
+   "tone": "warn"
+  },
+  "p": {
+   "q": "Primary, with minimal symptoms?",
+   "yes": "con",
+   "no": "int"
+  },
+  "con": {
+   "outcome": "Conservative management, follow-up",
+   "tone": "good"
+  },
+  "int": {
+   "outcome": "Aspiration, ambulatory device or drain; admit if secondary",
+   "tone": "neutral"
+  }
+ }
+}

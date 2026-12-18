@@ -63,5 +63,12 @@
    "cs": 4,
    "colour": "muted"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Asthma",
+   "unit": "u04"
+  }
  ]
 }

@@ -1,0 +1,45 @@
+{
+ "id": "med-tb-course",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Tuberculosis",
+ "title": "From exposure to active TB",
+ "caption": "Most infected people control TB as latent infection: no symptoms and not infectious.",
+ "alt": "A chain: airborne droplets from active pulmonary TB; infection; latent TB infection (no symptoms, not infectious); reactivation, more likely with HIV, diabetes, immunosuppression and biologics; active TB.",
+ "description": [
+  "Airborne droplets.",
+  "Latent TB infection: not infectious.",
+  "Reactivation with HIV, diabetes, immunosuppression.",
+  "Active TB."
+ ],
+ "terms": [
+  "airborne droplets",
+  "latent TB infection",
+  "HIV",
+  "immunosuppression",
+  "biologics"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Droplets",
+   "note": "from active pulmonary TB"
+  },
+  {
+   "label": "Infection"
+  },
+  {
+   "label": "Latent TB",
+   "note": "no symptoms, not infectious"
+  },
+  {
+   "label": "Reactivation",
+   "note": "HIV, diabetes, biologics"
+  },
+  {
+   "label": "Active TB",
+   "note": "cough > 3 weeks, sweats, weight loss"
+  }
+ ]
+}

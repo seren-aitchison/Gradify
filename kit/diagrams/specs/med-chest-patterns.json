@@ -150,5 +150,12 @@
    "row": 4,
    "colour": "a5"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Pleural effusion",
+   "unit": "u04"
+  }
  ]
 }

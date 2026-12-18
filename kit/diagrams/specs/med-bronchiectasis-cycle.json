@@ -1,0 +1,40 @@
+{
+ "id": "med-bronchiectasis-cycle",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Bronchiectasis and cystic fibrosis",
+ "title": "The vicious cycle of bronchiectasis",
+ "caption": "Airway clearance and targeted antibiotics try to break the cycle.",
+ "alt": "A cycle: damaged, widened bronchi; poor mucus clearance; chronic infection; inflammation; further airway damage.",
+ "description": [
+  "Permanently widened bronchi.",
+  "Poor mucus clearance.",
+  "Infection.",
+  "Inflammation and more damage."
+ ],
+ "terms": [
+  "permanently widened bronchi",
+  "clear mucus poorly",
+  "infection and inflammation",
+  "airway clearance"
+ ],
+ "kind": "cycle",
+ "steps": [
+  {
+   "label": "Widened bronchi"
+  },
+  {
+   "label": "Poor clearance",
+   "note": "mucus pools"
+  },
+  {
+   "label": "Infection",
+   "note": "e.g. Pseudomonas"
+  },
+  {
+   "label": "Inflammation",
+   "note": "more damage"
+  }
+ ]
+}

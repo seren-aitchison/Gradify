@@ -1,0 +1,49 @@
+{
+ "id": "med-oxygen-targets",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Respiratory failure: type 1 and type 2",
+ "title": "Prescribing oxygen to a target",
+ "caption": "Oxygen is a drug: prescribe it with a target range and adjust to blood gases.",
+ "alt": "Three boxes. Most acutely ill patients: 94–98%. At risk of hypercapnic failure (COPD, obesity hypoventilation, neuromuscular disease): 88–92%, guided by blood gases. Critical illness (cardiac arrest, shock): high-concentration oxygen at once and senior help.",
+ "description": [
+  "Most acutely ill: 94–98%.",
+  "At risk of hypercapnia: 88–92%.",
+  "Critical illness: high-concentration oxygen immediately."
+ ],
+ "terms": [
+  "target saturation range",
+  "94–98%",
+  "88–92%",
+  "hypercapnic",
+  "high-concentration oxygen"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "94–98%",
+   "col": 0,
+   "row": 0,
+   "note": "most acutely ill patients",
+   "colour": "a1"
+  },
+  {
+   "label": "88–92%",
+   "col": 1,
+   "row": 0,
+   "note": "at risk of hypercapnia: COPD, obesity, neuromuscular",
+   "colour": "a4"
+  },
+  {
+   "label": "High concentration now",
+   "col": 2,
+   "row": 0,
+   "note": "arrest, shock: then senior help",
+   "colour": "bad"
+  }
+ ]
+}

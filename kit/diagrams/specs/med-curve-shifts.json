@@ -1,0 +1,56 @@
+{
+ "id": "med-curve-shifts",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Ventilation, gas exchange and oxygen transport",
+ "title": "What shifts the oxygen dissociation curve",
+ "caption": "A right shift unloads oxygen in active tissues: the Bohr effect.",
+ "alt": "Two columns. Right shift, oxygen released more easily: raised CO₂, acidosis, raised temperature, raised 2,3-DPG. Left shift, oxygen held more tightly: the opposite, fetal haemoglobin, carbon monoxide.",
+ "description": [
+  "Right shift: CO₂, H⁺, temperature, 2,3-DPG.",
+  "Left shift: fetal haemoglobin, carbon monoxide."
+ ],
+ "terms": [
+  "Right shift",
+  "Left shift",
+  "2,3-DPG",
+  "Bohr effect",
+  "fetal haemoglobin",
+  "carbon monoxide"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "narrowGrid": true,
+ "narrowRowH": 120,
+ "blocks": [
+  {
+   "label": "Right shift",
+   "col": 0,
+   "row": 0,
+   "note": "unloads O₂ (Bohr effect)",
+   "colour": "a4"
+  },
+  {
+   "label": "Left shift",
+   "col": 1,
+   "row": 0,
+   "note": "holds O₂",
+   "colour": "a1"
+  },
+  {
+   "label": "↑ CO₂ · ↑ H⁺ · ↑ temperature · ↑ 2,3-DPG",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "the opposite · fetal Hb · carbon monoxide",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  }
+ ]
+}

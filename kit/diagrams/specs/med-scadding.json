@@ -1,0 +1,64 @@
+{
+ "id": "med-scadding",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Sarcoidosis",
+ "title": "Scadding chest X-ray stages of sarcoidosis",
+ "caption": "Many people with stage I disease or Löfgren syndrome improve without treatment.",
+ "alt": "Five boxes: stage 0 normal; I bilateral hilar lymphadenopathy; II lymphadenopathy with lung infiltrates; III infiltrates without lymphadenopathy; IV fibrosis.",
+ "description": [
+  "0: normal.",
+  "I: bilateral hilar lymphadenopathy.",
+  "II: plus infiltrates.",
+  "III: infiltrates only.",
+  "IV: fibrosis."
+ ],
+ "terms": [
+  "Scadding",
+  "bilateral hilar lymphadenopathy",
+  "infiltrates",
+  "fibrosis"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "0",
+   "col": 0,
+   "row": 0,
+   "note": "normal",
+   "colour": "good"
+  },
+  {
+   "label": "I",
+   "col": 1,
+   "row": 0,
+   "note": "BHL only",
+   "colour": "a1"
+  },
+  {
+   "label": "II",
+   "col": 2,
+   "row": 0,
+   "note": "BHL + infiltrates",
+   "colour": "a3"
+  },
+  {
+   "label": "III",
+   "col": 3,
+   "row": 0,
+   "note": "infiltrates only",
+   "colour": "a4"
+  },
+  {
+   "label": "IV",
+   "col": 4,
+   "row": 0,
+   "note": "fibrosis",
+   "colour": "bad"
+  }
+ ]
+}

@@ -12,10 +12,13 @@ H: Ventilation and perfusion
 - Gas exchange works best when V and Q are matched. **Dead space** is ventilated but not perfused (as in pulmonary embolism); **shunt** is perfused but not ventilated (as in pneumonia or collapse).
 - **Hypoxic pulmonary vasoconstriction** diverts blood away from poorly ventilated areas, improving matching.
 P: Carbon dioxide diffuses about 20 times more readily than oxygen, so V/Q mismatch usually lowers PaO_{2} before PaCO_{2} rises; increased breathing can blow off CO_{2} but can't fully correct hypoxaemia from shunt.
+D: bio-alveolus-al
+D: med-vq-spectrum
 H: Oxygen transport
 P: About 98% of oxygen in blood is bound to **haemoglobin**. The **oxygen–haemoglobin dissociation curve** is sigmoid: on the flat upper part, saturations stay high despite falls in PaO_{2}; on the steep part, small falls in PaO_{2} cause large falls in saturation.
 - **Right shift** (oxygen released more easily): raised CO_{2}, raised H^{+} (acidosis), raised temperature, raised 2,3-DPG. This is the **Bohr effect** and helps unload oxygen in active tissues.
 - **Left shift**: the opposite, and with fetal haemoglobin and carbon monoxide.
+D: med-curve-shifts
 D: bio-oxygen-dissociation
 H: Normal blood gases (on air)
 - pH 7.35–7.45; PaO_{2} about 10–13 kPa; PaCO_{2} about 4.7–6.0 kPa; bicarbonate about 22–26 mmol/L. Reference ranges vary between laboratories.
@@ -66,11 +69,13 @@ H: Spirometry
 - **FVC**: the total volume forcibly exhaled.
 - **FEV_{1}/FVC ratio**: normally above about 0.7 (lower limits fall with age).
 P: **Obstructive** pattern: FEV_{1}/FVC below 0.7 (or below the lower limit of normal), as in asthma and COPD. **Restrictive** pattern: reduced FVC with a normal or high ratio, as in interstitial lung disease, chest wall disease or obesity.
+D: med-spirometry-curves
 H: Other tests
 - **Peak expiratory flow (PEF)**: a quick measure of airflow; serial readings show variability in asthma.
 - **Bronchodilator reversibility**: a significant rise in FEV_{1} after a bronchodilator supports asthma.
 - **FeNO** (fractional exhaled nitric oxide): a marker of type 2 airway inflammation, used in the 2024 BTS/NICE/SIGN asthma guideline as part of diagnosis.
 - **Gas transfer (TLCO or DLCO)**: how well gas crosses from alveoli to blood. Reduced in emphysema, interstitial lung disease, pulmonary vascular disease and anaemia.
+D: med-lft-tests
 X: Interpreting two results.
 > Patient A: FEV_{1} 1.6 L (55% predicted), FVC 3.4 L (90%), ratio 0.47: obstructive.
 > Patient B: FEV_{1} 1.9 L (65%), FVC 2.2 L (60%), ratio 0.86: restrictive pattern.
@@ -117,13 +122,17 @@ H: Definitions
 - **Type 1** (hypoxaemic): PaO_{2} below 8 kPa with normal or low PaCO_{2}. Caused by V/Q mismatch or shunt: pneumonia, pulmonary oedema, pulmonary embolism, asthma, ARDS, fibrosis.
 - **Type 2** (hypercapnic): PaO_{2} below 8 kPa with PaCO_{2} above about 6.0 kPa. Caused by alveolar **hypoventilation**: COPD, severe asthma (late, exhaustion), neuromuscular disease, chest wall deformity, obesity hypoventilation, opioid or sedative overdose.
 P: In type 2 failure, a low pH shows **acute** (or acute-on-chronic) failure; a normal pH with raised bicarbonate suggests chronic, compensated failure.
+D: med-resp-failure
 H: Oxygen therapy (BTS guideline)
 - Oxygen is a **drug**: it should be prescribed with a **target saturation range**.
 - Most acutely ill patients: **94–98%**.
 - Patients at risk of hypercapnic respiratory failure (such as COPD, obesity hypoventilation, neuromuscular disease): **88–92%**, adjusted by blood gas results.
 - In critical illness (such as cardiac arrest, shock), give high-concentration oxygen immediately and seek senior help.
+D: nurs-oxygen-devices
+D: med-oxygen-targets
 H: Non-invasive ventilation
 P: **NIV** (BiPAP) is recommended for acute hypercapnic respiratory failure in COPD when respiratory acidosis (pH below 7.35 and PaCO_{2} above 6.5 kPa) persists despite optimal initial treatment (BTS/ICS, 2016). A ceiling of treatment and escalation plan should be agreed.
+D: med-niv
 X: A woman with COPD is drowsy after high-flow oxygen in the ambulance.
 > Blood gas: pH 7.26, PaCO_{2} 9.4 kPa, PaO_{2} 11.5 kPa, bicarbonate 31 mmol/L.
 > Acute-on-chronic type 2 respiratory failure, worsened by uncontrolled oxygen.
@@ -176,12 +185,15 @@ H: Management
 - Further steps include higher-dose MART, adding other agents, and specialist referral for biologics in severe asthma.
 - **SABA alone isn't recommended**: overuse of SABA without ICS is linked to asthma deaths.
 - Check **inhaler technique**, adherence and triggers; give a **personalised action plan**.
+D: nurs-inhaler-devices
+D: med-asthma-steps
 H: Acute asthma (BTS/SIGN)
 - **Moderate**: PEF 50–75% of best or predicted.
 - **Acute severe**: PEF 33–50%, respiratory rate 25 or more, heart rate 110 or more, can't complete sentences.
 - **Life-threatening**: PEF below 33%, SpO_{2} below 92%, silent chest, cyanosis, poor respiratory effort, arrhythmia, exhaustion, altered consciousness, hypotension.
 - **Near-fatal**: raised PaCO_{2} or need for ventilation.
 P: Initial treatment: oxygen to 94–98%, nebulised short-acting bronchodilators, systemic corticosteroids, nebulised ipratropium in severe attacks, and IV magnesium for acute severe or life-threatening asthma, following local protocols. **Life-threatening features need immediate senior and critical care involvement.**
+D: med-acute-asthma
 X: A 24-year-old with asthma attends with breathlessness.
 > She can't complete sentences; respiratory rate 28; heart rate 118; PEF 40% of best.
 > SpO_{2} 94% on air; chest isn't silent.
@@ -229,12 +241,16 @@ H: Causes and diagnosis
 - **Causes**: smoking (the main cause in the UK), occupational dusts and fumes, biomass smoke, and rarely alpha-1 antitrypsin deficiency.
 - **Features**: progressive exertional breathlessness, chronic cough, sputum, frequent winter "bronchitis".
 - **Diagnosis**: post-bronchodilator spirometry showing FEV_{1}/FVC below 0.7 in someone with symptoms and risk factors. The **MRC dyspnoea scale** grades breathlessness.
+D: nurs-copd-pathophysiology
 H: Management (NICE NG115)
 - **Fundamentals for all**: stopping smoking (the only intervention shown to slow decline in lung function), influenza and pneumococcal vaccination, **pulmonary rehabilitation** for those functionally limited (MRC grade 3 or above), self-management plans and treatment of comorbidities.
 - **Inhaled therapy**: short-acting bronchodilator as needed; then, if no asthmatic or steroid-responsive features, **LAMA + LABA**; if asthmatic features (such as raised eosinophils, previous asthma diagnosis, marked variability), **LABA + ICS**; triple therapy (LAMA + LABA + ICS) for ongoing symptoms or exacerbations.
 - **Long-term oxygen therapy**: assessed for people with a stable PaO_{2} below 7.3 kPa, or below 8 kPa with polycythaemia, peripheral oedema or pulmonary hypertension, who don't smoke.
+D: med-copd-inhaler-tree
+D: med-copd-fundamentals
 H: Exacerbations
 P: An **exacerbation** is a sustained worsening of breathlessness, cough or sputum. Common triggers are viral and bacterial infections. Treatment includes increased bronchodilators, oral corticosteroids, antibiotics if sputum is purulent or there are signs of pneumonia, controlled oxygen to 88–92%, and NIV for persisting hypercapnic acidosis.
+D: nurs-copd-rising-co2
 X: A 68-year-old ex-smoker with COPD.
 > MRC grade 3 (stops for breath after 100 m); FEV_{1} 48% predicted; no asthmatic features.
 > Offer pulmonary rehabilitation and check vaccinations.
@@ -284,11 +300,13 @@ H: Bronchiectasis
 - **Diagnosis**: **high-resolution CT** (airways wider than accompanying arteries, lack of tapering).
 - **Management** (BTS 2019): airway clearance physiotherapy, treating exacerbations with antibiotics guided by sputum cultures (watch for *Pseudomonas aeruginosa*), vaccination, and long-term macrolides for frequent exacerbations in selected patients.
 P: Bronchiectasis is often under-recognised. Many people are first diagnosed with "recurrent chest infections" or COPD, so a history of daily sputum and frequent infections should prompt imaging.
+D: med-bronchiectasis-cycle
 H: Cystic fibrosis
 - **Genetics**: autosomal recessive mutations in the **CFTR** gene, which codes for a chloride channel. The most common mutation is **F508del**. About 1 in 25 people of white European ancestry carry a mutation.
 - **Effects**: thick secretions in lungs, pancreas (malabsorption, diabetes), liver, gut and reproductive tract.
 - **Diagnosis**: newborn **heel-prick screening** (immunoreactive trypsinogen) followed by **sweat chloride test** and genetic testing.
 - **Treatment**: specialist CF centres; airway clearance, antibiotics, pancreatic enzyme replacement, nutrition; **CFTR modulators** such as elexacaftor–tezacaftor–ivacaftor have transformed lung function and survival for most people with CF.
+D: med-cystic-fibrosis
 X: A 45-year-old woman with daily cough and recurrent infections.
 > She produces a cupful of green sputum daily and had whooping cough as a child.
 > HRCT shows dilated bronchi in both lower lobes.
@@ -335,7 +353,9 @@ H: Causes and features
 - **Organisms**: *Streptococcus pneumoniae* (most common), *Haemophilus influenzae*, *Mycoplasma pneumoniae*, *Staphylococcus aureus* (after influenza), *Legionella*, viruses including influenza and SARS-CoV-2.
 - **Features**: cough, fever, breathlessness, pleuritic chest pain, purulent sputum; in older people, confusion or falls may be the main sign.
 - **Signs**: raised respiratory rate, crackles, bronchial breathing, dullness to percussion over consolidation.
+D: med-cap-organisms
 H: Severity assessment
+D: nurs-curb65
 E: CURB-65: Confusion; Urea over 7 mmol/L; Respiratory rate 30 or more; Blood pressure systolic below 90 or diastolic 60 or less; age 65 or over :: one point each
 - **0–1**: low severity; consider home treatment.
 - **2**: moderate; consider hospital-based care.
@@ -346,6 +366,7 @@ H: Investigations and management (NICE CG191, NG138)
 - **Antibiotics** within **4 hours** of presentation to hospital, chosen by severity and local guidance.
 - **Oxygen** to target saturations; fluids; analgesia; sepsis pathway if indicated.
 - Explain expected recovery (cough may last 6 weeks) and safety-net.
+D: med-cap-plan
 X: A 72-year-old man with pneumonia.
 > Confused (new), urea 9 mmol/L, respiratory rate 24, BP 128/76, age 72.
 > CURB-65: confusion 1 + urea 1 + age 1 = 3: high severity.
@@ -392,6 +413,7 @@ PRE: Community-acquired pneumonia
 H: Infection and risk
 P: *Mycobacterium tuberculosis* spreads by airborne droplets from people with active pulmonary TB. Most infected people control it as **latent TB infection** (no symptoms, not infectious); about 5–10% develop **active TB** in their lifetime, most often in the first two years.
 - **Risk factors**: birth in or travel to countries with high TB incidence, close contact with a case, HIV, diabetes, immunosuppression (including biologics), homelessness, prison, alcohol or drug dependence.
+D: med-tb-course
 H: Features and diagnosis
 - **Pulmonary TB**: persistent cough over 3 weeks, haemoptysis, fever, night sweats, weight loss.
 - **Extrapulmonary TB**: lymph nodes, spine (Pott's disease), meninges, abdomen and others.
@@ -402,6 +424,7 @@ H: Treatment and public health
 - **Adverse effects**: rifampicin (orange body fluids, liver enzyme induction reducing the effect of other drugs, including contraceptives), isoniazid (peripheral neuropathy, prevented with pyridoxine; hepatitis), pyrazinamide (hepatitis, gout), ethambutol (optic neuritis: check vision).
 - **Adherence** is essential; directly observed therapy is used for people at risk of not completing.
 - TB is a **notifiable disease** in the UK; UKHSA organises **contact tracing**.
+D: med-tb-ripe
 X: A 32-year-old with cough for 6 weeks and night sweats.
 > He moved from a high-incidence country 18 months ago.
 > Chest X-ray shows right upper lobe cavitation.
@@ -450,6 +473,7 @@ H: Recognition
 - **Signs**: reduced chest expansion, **stony dull** percussion, reduced breath sounds and vocal resonance over the fluid.
 - **Chest X-ray**: blunting of the costophrenic angle, a meniscus; large effusions may push the mediastinum away.
 - **Thoracic ultrasound**: more sensitive and used to guide aspiration.
+D: med-chest-patterns
 H: Transudate or exudate
 P: Pleural fluid is sampled by ultrasound-guided aspiration. **Light's criteria**: the fluid is an **exudate** if at least one of the following applies:
 - Pleural fluid protein ÷ serum protein above 0.5.
@@ -457,10 +481,12 @@ P: Pleural fluid is sampled by ultrasound-guided aspiration. **Light's criteria*
 - Pleural fluid LDH above two-thirds of the upper limit of normal for serum LDH.
 - **Transudates** (from altered pressure): heart failure (most common), cirrhosis, nephrotic syndrome, hypoalbuminaemia.
 - **Exudates** (from inflammation or leaky capillaries): pneumonia (parapneumonic), malignancy, TB, pulmonary embolism, rheumatoid arthritis.
+D: med-lights
 H: Further tests and treatment
 - Fluid sent for cytology, microbiology, pH, glucose and protein.
 - **Parapneumonic effusion with pH below 7.2**, frank pus (empyema) or positive Gram stain: chest drain needed (BTS 2023).
 - Treat the cause; recurrent malignant effusions may need an indwelling pleural catheter or pleurodesis.
+D: med-effusion-drain
 X: A 70-year-old ex-smoker with a new unilateral effusion.
 > Weight loss and a large right effusion; no heart failure.
 > Aspirate: protein ratio 0.7, so exudate.
@@ -508,6 +534,7 @@ H: Types
 - **Secondary spontaneous**: underlying lung disease such as COPD, cystic fibrosis or interstitial lung disease; more dangerous, as reserve is lower.
 - **Traumatic** and **iatrogenic** (after procedures such as central line insertion).
 - **Tension pneumothorax**: air enters but can't leave, raising pressure, pushing the mediastinum across and impairing venous return. A life-threatening emergency.
+D: med-pneumothorax-types
 H: Recognition
 - Sudden pleuritic chest pain and breathlessness.
 - Reduced breath sounds and hyper-resonance on the affected side.
@@ -518,6 +545,7 @@ H: Management (BTS 2023)
 - **Significant symptoms**: needle aspiration, an ambulatory device or a chest drain, depending on the case and local practice.
 - **Secondary** pneumothorax usually needs admission and intervention.
 - **Tension pneumothorax**: call for help immediately and perform emergency decompression without waiting for an X-ray, following trauma and resuscitation guidance, then insert a chest drain.
+D: med-pneumothorax-tree
 H: After recovery
 - **Stop smoking**, which greatly increases recurrence risk.
 - **Flying**: avoid until resolution is confirmed (check current airline and BTS advice).
@@ -569,12 +597,14 @@ H: Idiopathic pulmonary fibrosis
 - **Features**: progressive exertional breathlessness, dry cough, **fine end-inspiratory ("velcro") crackles** at the bases, finger clubbing.
 - **HRCT**: a **usual interstitial pneumonia (UIP)** pattern, with basal, subpleural reticulation and honeycombing.
 - **Prognosis**: poor, with a median survival of about 3–5 years from diagnosis, though variable.
+D: med-ipf
 H: Other ILDs
 - **Hypersensitivity pneumonitis**: an immune reaction to inhaled antigens such as bird proteins or mould.
 - **Connective tissue disease–associated ILD**: rheumatoid arthritis, systemic sclerosis, myositis.
 - **Drug-induced**: amiodarone, methotrexate, nitrofurantoin, some chemotherapy.
 - **Occupational**: asbestosis, silicosis.
 - **Sarcoidosis** (see next lesson).
+D: med-ild-types
 H: Investigation and management
 - **Spirometry**: restrictive pattern; **TLCO** reduced; desaturation on walking tests.
 - **HRCT** and specialist **multidisciplinary team** discussion are central to diagnosis.
@@ -629,9 +659,11 @@ P: Sarcoidosis forms **non-caseating granulomas** in affected organs. It most of
 - **Eyes**: uveitis.
 - **Others**: heart (arrhythmias, heart block), nervous system, liver, kidneys; **hypercalcaemia**.
 - **Löfgren syndrome**: erythema nodosum, bilateral hilar lymphadenopathy, arthralgia (often ankles) and fever; usually resolves spontaneously with a good prognosis.
+D: med-sarcoid-organs
 H: Staging and investigation
 - **Scadding chest X-ray stages**: 0 normal; I bilateral hilar lymphadenopathy; II lymphadenopathy with lung infiltrates; III infiltrates without lymphadenopathy; IV fibrosis.
 - **Tests**: calcium, serum ACE (raised in many but not specific), HRCT, lung function, ECG, eye examination; **tissue biopsy** (often by endobronchial ultrasound) showing non-caseating granulomas, with exclusion of TB and lymphoma.
+D: med-scadding
 H: Treatment
 - Many people, especially with stage I disease or Löfgren syndrome, **don't need treatment** and improve spontaneously.
 - **Corticosteroids** are used for organ-threatening disease (cardiac, neurological, ocular, severe or progressive lung disease) or hypercalcaemia; steroid-sparing drugs such as methotrexate may follow.
@@ -681,14 +713,17 @@ H: Pathophysiology
 - Thrombus, usually from the deep veins of the legs, lodges in the pulmonary arteries.
 - **Dead space** and V/Q mismatch cause hypoxaemia, often with low PaCO_{2} from hyperventilation.
 - A large clot raises pulmonary vascular resistance, straining and dilating the **right ventricle**; in massive PE, right ventricular failure reduces left ventricular filling, causing **shock**.
+D: med-pe-mechanism
 H: Findings
 - **ECG**: sinus tachycardia is the most common finding; signs of right heart strain (right bundle branch block, right axis deviation, T-wave inversion in V1–V4); the classic "S1Q3T3" pattern is uncommon.
 - **CTPA** confirms PE and can show right ventricular dilatation.
 - **Echocardiography** shows right ventricular strain; **troponin** and **BNP** may be raised.
+D: med-vte-pathways
 H: Risk stratification
 - **High risk (massive)**: hypotension or shock. Call for senior help immediately; systemic **thrombolysis** is indicated unless contraindicated.
 - **Intermediate risk**: normal blood pressure but right ventricular dysfunction and/or raised troponin; admit and monitor closely for deterioration.
 - **Low risk**: a validated tool such as the **PESI** or simplified PESI shows low risk; NICE NG158 recommends considering **outpatient treatment** for suitable patients, with follow-up.
+D: med-pe-risk
 X: A 45-year-old with a confirmed PE.
 > Blood pressure 128/80, heart rate 96, saturations 96% on air.
 > Simplified PESI 0; CT shows no right ventricular dilatation.
@@ -739,12 +774,14 @@ P: The 2022 ESC/ERS guidelines define pulmonary hypertension as a **mean pulmona
 - **Group 3: lung disease or hypoxia**: COPD, ILD, sleep-disordered breathing.
 - **Group 4: chronic thromboembolic pulmonary hypertension (CTEPH)** after PE.
 - **Group 5: unclear or multifactorial mechanisms**.
+D: med-ph-groups
 H: Features and investigation
 - **Symptoms**: progressive exertional breathlessness, fatigue, chest pain, syncope on exertion, leg swelling.
 - **Signs**: loud pulmonary component of S2, right ventricular heave, raised JVP, peripheral oedema.
 - **Echocardiography** estimates pulmonary pressure and shows right ventricular function; it is the key screening test.
 - **Right heart catheterisation** confirms the diagnosis.
 - Further tests look for the cause: lung function, CT, V/Q scan (for CTEPH), sleep studies, autoimmune tests.
+D: med-ph-workup
 H: Management
 - Treat the underlying cause in groups 2 and 3 (heart failure, oxygen for hypoxic lung disease).
 - **Group 1 PAH**: specific drugs (such as endothelin receptor antagonists and PDE5 inhibitors) prescribed in designated **specialist centres**.
@@ -795,6 +832,8 @@ H: Types and risks
 - **Non-small cell lung cancer (NSCLC)**, about 85%: **adenocarcinoma** (most common, including in never-smokers), **squamous cell carcinoma**, large cell.
 - **Small cell lung cancer (SCLC)**, about 15%: strongly linked to smoking, fast-growing, often spread at diagnosis.
 - **Risk factors**: smoking (the cause of most cases), second-hand smoke, radon, asbestos, air pollution, family history.
+D: bio-gcse-smoking-scatter
+D: med-lung-cancer-types
 H: Presentation and referral (NICE NG12)
 - **Symptoms**: persistent cough, haemoptysis, breathlessness, chest pain, weight loss, appetite loss, hoarseness, recurrent chest infections, finger clubbing.
 - **Urgent chest X-ray** (within 2 weeks) for people aged 40 and over with two or more unexplained symptoms (cough, fatigue, breathlessness, chest pain, weight loss, appetite loss), or one if they have ever smoked.
@@ -805,6 +844,7 @@ H: Paraneoplastic syndromes and emergencies
 - **Lambert–Eaton myasthenic syndrome**: SCLC.
 - **Superior vena cava obstruction**: facial swelling, distended neck veins, breathlessness; urgent oncology referral.
 - **Metastatic spinal cord compression**: back pain with neurological signs; emergency assessment.
+D: med-paraneoplastic
 H: Diagnosis, treatment and screening
 - CT chest, abdomen and pelvis; PET-CT; tissue biopsy (bronchoscopy, EBUS or CT-guided); **molecular testing** (for example EGFR, ALK, PD-L1) to guide targeted therapy and immunotherapy.
 - Treatment depends on type, stage and fitness: surgery, radiotherapy, chemotherapy, targeted therapy and immunotherapy, discussed at a lung cancer MDT.
@@ -857,10 +897,12 @@ H: Features and risks
 - **Symptoms**: loud snoring, witnessed pauses in breathing, choking at night, unrefreshing sleep, **excessive daytime sleepiness**, morning headaches, poor concentration.
 - **Risk factors**: obesity (especially neck circumference), male sex, older age, alcohol and sedatives, nasal obstruction, enlarged tonsils, retrognathia.
 - **Associations**: hypertension, atrial fibrillation, type 2 diabetes, road traffic collisions.
+D: med-osa-cycle
 H: Assessment (NICE NG202)
 - **Epworth Sleepiness Scale**: a questionnaire scoring the likelihood of dozing in eight situations; scores above 10 suggest excessive sleepiness.
 - **STOP-Bang** questionnaire to estimate risk.
 - **Sleep studies** (home respiratory polygraphy or polysomnography) measure the **apnoea–hypopnoea index (AHI)**: 5–14 events an hour mild, 15–29 moderate, 30 or more severe.
+D: med-ahi
 H: Treatment and driving
 - **Lifestyle**: weight loss, reducing alcohol, avoiding sedatives, sleeping position.
 - **CPAP** (continuous positive airway pressure) for moderate or severe OSA, and for mild OSA with symptoms affecting quality of life; it splints the airway open.

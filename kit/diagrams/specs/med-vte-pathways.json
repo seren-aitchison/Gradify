@@ -65,5 +65,12 @@
    "row": 2,
    "colour": "a3"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Pulmonary embolism",
+   "unit": "u04"
+  }
  ]
 }

@@ -1,0 +1,59 @@
+{
+ "id": "med-ahi",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Obstructive sleep apnoea",
+ "title": "Grading sleep apnoea by the AHI",
+ "caption": "CPAP treats moderate or severe OSA, and mild OSA that affects quality of life. Sleepy drivers must tell the DVLA.",
+ "alt": "Three bands of the apnoea–hypopnoea index: 5–14 events an hour, mild; 15–29, moderate; 30 or more, severe. Beneath: Epworth score above 10 suggests excessive sleepiness; CPAP for moderate to severe.",
+ "description": [
+  "AHI 5–14: mild.",
+  "15–29: moderate.",
+  "30 or more: severe.",
+  "Epworth above 10.",
+  "CPAP."
+ ],
+ "terms": [
+  "apnoea–hypopnoea index",
+  "5–14",
+  "15–29",
+  "30 or more",
+  "Epworth",
+  "CPAP"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Mild",
+   "col": 0,
+   "row": 0,
+   "note": "AHI 5–14/h",
+   "colour": "a3"
+  },
+  {
+   "label": "Moderate",
+   "col": 1,
+   "row": 0,
+   "note": "15–29/h",
+   "colour": "a4"
+  },
+  {
+   "label": "Severe",
+   "col": 2,
+   "row": 0,
+   "note": "≥ 30/h",
+   "colour": "bad"
+  },
+  {
+   "label": "Epworth > 10: sleepy · CPAP for moderate–severe · DVLA if sleepy",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "muted"
+  }
+ ]
+}

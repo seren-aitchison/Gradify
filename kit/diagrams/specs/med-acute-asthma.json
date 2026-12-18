@@ -1,0 +1,60 @@
+{
+ "id": "med-acute-asthma",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Asthma",
+ "title": "Grading acute asthma",
+ "caption": "Any life-threatening feature demands immediate senior help. A silent chest is a late, ominous sign.",
+ "alt": "Four boxes. Moderate: PEF 50–75%. Acute severe: PEF 33–50%, RR 25 or more, HR 110 or more, can't complete sentences. Life-threatening: PEF below 33%, SpO₂ below 92%, silent chest, cyanosis, poor effort, arrhythmia, exhaustion, altered consciousness, hypotension. Near-fatal: raised PaCO₂ or need for ventilation.",
+ "description": [
+  "Moderate: PEF 50–75%.",
+  "Acute severe: PEF 33–50%, RR ≥ 25, HR ≥ 110.",
+  "Life-threatening: PEF < 33%, SpO₂ < 92%, silent chest.",
+  "Near-fatal: raised PaCO₂."
+ ],
+ "terms": [
+  "Moderate",
+  "Acute severe",
+  "Life-threatening",
+  "Near-fatal",
+  "PEF 50–75%",
+  "PEF 33–50%",
+  "silent chest",
+  "raised PaCO_{2}"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 160,
+ "blocks": [
+  {
+   "label": "Moderate",
+   "col": 0,
+   "row": 0,
+   "note": "PEF 50–75%",
+   "colour": "a3"
+  },
+  {
+   "label": "Acute severe",
+   "col": 1,
+   "row": 0,
+   "note": "PEF 33–50%; RR ≥ 25; HR ≥ 110; can't finish sentences",
+   "colour": "a4"
+  },
+  {
+   "label": "Life-threatening",
+   "col": 2,
+   "row": 0,
+   "note": "PEF < 33%; SpO₂ < 92%; silent chest; cyanosis; exhaustion",
+   "colour": "bad"
+  },
+  {
+   "label": "Near-fatal",
+   "col": 3,
+   "row": 0,
+   "note": "raised PaCO₂ or needs ventilation",
+   "colour": "bad"
+  }
+ ]
+}

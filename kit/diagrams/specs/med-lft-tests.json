@@ -1,0 +1,58 @@
+{
+ "id": "med-lft-tests",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Lung function tests",
+ "title": "Beyond spirometry",
+ "caption": "Peak flow variability, reversibility and FeNO support asthma; TLCO shows how well gas crosses into the blood.",
+ "alt": "Four boxes: peak expiratory flow, serial variability in asthma; bronchodilator reversibility, a significant FEV₁ rise supports asthma; FeNO, a marker of type 2 airway inflammation; gas transfer (TLCO), reduced in emphysema, ILD, pulmonary vascular disease and anaemia.",
+ "description": [
+  "PEF variability.",
+  "Bronchodilator reversibility.",
+  "FeNO: type 2 inflammation.",
+  "TLCO: reduced in emphysema, ILD, pulmonary vascular disease, anaemia."
+ ],
+ "terms": [
+  "Peak expiratory flow",
+  "Bronchodilator reversibility",
+  "FeNO",
+  "Gas transfer",
+  "emphysema",
+  "anaemia"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Peak flow",
+   "col": 0,
+   "row": 0,
+   "note": "serial variability: asthma",
+   "colour": "a1"
+  },
+  {
+   "label": "Reversibility",
+   "col": 1,
+   "row": 0,
+   "note": "FEV₁ rise after bronchodilator",
+   "colour": "a3"
+  },
+  {
+   "label": "FeNO",
+   "col": 2,
+   "row": 0,
+   "note": "type 2 airway inflammation",
+   "colour": "a5"
+  },
+  {
+   "label": "TLCO",
+   "col": 3,
+   "row": 0,
+   "note": "low: emphysema, ILD, vascular, anaemia",
+   "colour": "a4"
+  }
+ ]
+}

@@ -72,5 +72,12 @@
    "note": "the higher the score, the more severe; it supports clinical judgement in hospital",
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Community-acquired pneumonia",
+   "unit": "u04"
+  }
  ]
 }

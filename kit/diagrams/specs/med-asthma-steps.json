@@ -1,0 +1,47 @@
+{
+ "id": "med-asthma-steps",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Asthma",
+ "title": "Asthma treatment in adults (2024 guideline)",
+ "caption": "SABA alone isn't recommended: overuse without inhaled steroid is linked to asthma deaths.",
+ "alt": "A chain: as-needed low-dose ICS–formoterol (anti-inflammatory reliever); MART with ICS–formoterol; higher-dose MART; add other agents; specialist referral for biologics. Beneath: check technique, adherence and triggers, and give a personalised action plan.",
+ "description": [
+  "As-needed low-dose ICS–formoterol (AIR).",
+  "MART.",
+  "Higher-dose MART, add-ons.",
+  "Specialist: biologics.",
+  "SABA alone isn't recommended."
+ ],
+ "terms": [
+  "Anti-inflammatory reliever",
+  "ICS–formoterol",
+  "MART",
+  "biologics",
+  "SABA alone",
+  "personalised action plan"
+ ],
+ "kind": "chain",
+ "end": "every step: technique, adherence, triggers, action plan · never SABA alone",
+ "steps": [
+  {
+   "label": "AIR",
+   "note": "as-needed low-dose ICS–formoterol"
+  },
+  {
+   "label": "MART",
+   "note": "ICS–formoterol"
+  },
+  {
+   "label": "Higher-dose MART"
+  },
+  {
+   "label": "Add-ons"
+  },
+  {
+   "label": "Specialist",
+   "note": "biologics"
+  }
+ ]
+}

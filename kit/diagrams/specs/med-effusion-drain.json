@@ -1,0 +1,55 @@
+{
+ "id": "med-effusion-drain",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Pleural effusion",
+ "title": "When an effusion needs a drain",
+ "caption": "Infected effusions with a low pH, pus or organisms on Gram stain need drainage.",
+ "alt": "Three boxes, any of which means a chest drain for a parapneumonic effusion: pleural fluid pH below 7.2; frank pus (empyema); positive Gram stain. Beneath: recurrent malignant effusions may need an indwelling pleural catheter or pleurodesis.",
+ "description": [
+  "pH below 7.2.",
+  "Frank pus: empyema.",
+  "Positive Gram stain.",
+  "Malignant effusions: indwelling catheter or pleurodesis."
+ ],
+ "terms": [
+  "pH below 7.2",
+  "empyema",
+  "Gram stain",
+  "chest drain",
+  "indwelling pleural catheter",
+  "pleurodesis"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "pH < 7.2",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Pus (empyema)",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Gram stain +",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Recurrent malignant effusion: indwelling pleural catheter or pleurodesis",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "muted"
+  }
+ ]
+}

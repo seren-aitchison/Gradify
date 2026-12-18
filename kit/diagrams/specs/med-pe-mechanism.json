@@ -1,0 +1,47 @@
+{
+ "id": "med-pe-mechanism",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Pulmonary embolism",
+ "title": "How a pulmonary embolism kills",
+ "caption": "In massive PE the right ventricle fails and the left ventricle can't fill, causing shock.",
+ "alt": "A chain: thrombus from the leg veins lodges in the pulmonary arteries; dead space and V/Q mismatch cause hypoxaemia, often with low PaCO₂; pulmonary vascular resistance rises; the right ventricle strains and dilates; left ventricular filling falls; shock.",
+ "description": [
+  "Dead space and V/Q mismatch: hypoxaemia.",
+  "Raised pulmonary vascular resistance.",
+  "Right ventricular strain.",
+  "Reduced LV filling: shock."
+ ],
+ "terms": [
+  "Dead space",
+  "pulmonary vascular resistance",
+  "right ventricle",
+  "shock",
+  "deep veins"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Clot lodges",
+   "note": "from deep leg veins"
+  },
+  {
+   "label": "Dead space",
+   "note": "hypoxaemia, low CO₂"
+  },
+  {
+   "label": "PVR rises"
+  },
+  {
+   "label": "RV strain",
+   "note": "dilates, fails"
+  },
+  {
+   "label": "LV underfilled"
+  },
+  {
+   "label": "Shock"
+  }
+ ]
+}

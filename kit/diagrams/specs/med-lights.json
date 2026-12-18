@@ -1,0 +1,70 @@
+{
+ "id": "med-lights",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Pleural effusion",
+ "title": "Light's criteria: exudate or transudate?",
+ "caption": "Any one criterion makes the fluid an exudate.",
+ "alt": "Three criteria, any one of which means exudate: fluid protein ÷ serum protein above 0.5; fluid LDH ÷ serum LDH above 0.6; fluid LDH above two-thirds of the upper limit of normal serum LDH. Beneath, two columns: transudates (heart failure, cirrhosis, nephrotic syndrome, hypoalbuminaemia) and exudates (pneumonia, malignancy, TB, PE, rheumatoid arthritis).",
+ "description": [
+  "Protein ratio > 0.5.",
+  "LDH ratio > 0.6.",
+  "Fluid LDH > two-thirds upper limit of normal.",
+  "Transudates: heart failure, cirrhosis, nephrotic.",
+  "Exudates: pneumonia, malignancy, TB, PE."
+ ],
+ "terms": [
+  "Light's criteria",
+  "above 0.5",
+  "above 0.6",
+  "two-thirds",
+  "Transudates",
+  "Exudates",
+  "heart failure",
+  "malignancy"
+ ],
+ "cols": 6,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Protein ratio > 0.5",
+   "col": 0,
+   "row": 0,
+   "cs": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "LDH ratio > 0.6",
+   "col": 2,
+   "row": 0,
+   "cs": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "LDH > ⅔ ULN",
+   "col": 4,
+   "row": 0,
+   "cs": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "None: transudate",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "note": "heart failure, cirrhosis, nephrotic, low albumin",
+   "colour": "a1"
+  },
+  {
+   "label": "Any one: exudate",
+   "col": 3,
+   "row": 1,
+   "cs": 3,
+   "note": "pneumonia, cancer, TB, PE, RA",
+   "colour": "bad"
+  }
+ ]
+}

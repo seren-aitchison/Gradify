@@ -151851,7 +151851,13 @@
   ],
   "course": "medicine",
   "lesson": "The respiratory examination",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Pleural effusion",
+    "unit": "u04"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -151864,6 +151870,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Pleural effusion",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -152726,7 +152737,13 @@
   ],
   "course": "medicine",
   "lesson": "Arterial blood gas interpretation",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Respiratory failure: type 1 and type 2",
+    "unit": "u04"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -152739,6 +152756,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Respiratory failure: type 1 and type 2",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -154839,7 +154861,13 @@
   ],
   "course": "medicine",
   "lesson": "Venous thromboembolism",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Pulmonary embolism",
+    "unit": "u04"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -154852,6 +154880,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Pulmonary embolism",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -154918,6 +154951,1676 @@
     "name": "the blocks cover the whole grid",
     "ok": true,
     "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-acute-asthma": {
+  "title": "Grading acute asthma",
+  "caption": "Any life-threatening feature demands immediate senior help. A silent chest is a late, ominous sign.",
+  "alt": "Four boxes. Moderate: PEF 50–75%. Acute severe: PEF 33–50%, RR 25 or more, HR 110 or more, can't complete sentences. Life-threatening: PEF below 33%, SpO₂ below 92%, silent chest, cyanosis, poor effort, arrhythmia, exhaustion, altered consciousness, hypotension. Near-fatal: raised PaCO₂ or need for ventilation.",
+  "description": [
+   "Moderate: PEF 50–75%.",
+   "Acute severe: PEF 33–50%, RR ≥ 25, HR ≥ 110.",
+   "Life-threatening: PEF < 33%, SpO₂ < 92%, silent chest.",
+   "Near-fatal: raised PaCO₂."
+  ],
+  "course": "medicine",
+  "lesson": "Asthma",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Asthma"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ahi": {
+  "title": "Grading sleep apnoea by the AHI",
+  "caption": "CPAP treats moderate or severe OSA, and mild OSA that affects quality of life. Sleepy drivers must tell the DVLA.",
+  "alt": "Three bands of the apnoea–hypopnoea index: 5–14 events an hour, mild; 15–29, moderate; 30 or more, severe. Beneath: Epworth score above 10 suggests excessive sleepiness; CPAP for moderate to severe.",
+  "description": [
+   "AHI 5–14: mild.",
+   "15–29: moderate.",
+   "30 or more: severe.",
+   "Epworth above 10.",
+   "CPAP."
+  ],
+  "course": "medicine",
+  "lesson": "Obstructive sleep apnoea",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Obstructive sleep apnoea"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-asthma-steps": {
+  "title": "Asthma treatment in adults (2024 guideline)",
+  "caption": "SABA alone isn't recommended: overuse without inhaled steroid is linked to asthma deaths.",
+  "alt": "A chain: as-needed low-dose ICS–formoterol (anti-inflammatory reliever); MART with ICS–formoterol; higher-dose MART; add other agents; specialist referral for biologics. Beneath: check technique, adherence and triggers, and give a personalised action plan.",
+  "description": [
+   "As-needed low-dose ICS–formoterol (AIR).",
+   "MART.",
+   "Higher-dose MART, add-ons.",
+   "Specialist: biologics.",
+   "SABA alone isn't recommended."
+  ],
+  "course": "medicine",
+  "lesson": "Asthma",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Asthma"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-bronchiectasis-cycle": {
+  "title": "The vicious cycle of bronchiectasis",
+  "caption": "Airway clearance and targeted antibiotics try to break the cycle.",
+  "alt": "A cycle: damaged, widened bronchi; poor mucus clearance; chronic infection; inflammation; further airway damage.",
+  "description": [
+   "Permanently widened bronchi.",
+   "Poor mucus clearance.",
+   "Infection.",
+   "Inflammation and more damage."
+  ],
+  "course": "medicine",
+  "lesson": "Bronchiectasis and cystic fibrosis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Bronchiectasis and cystic fibrosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Inflammation → Widened bronchi"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cap-organisms": {
+  "title": "Organisms in community-acquired pneumonia",
+  "caption": "Streptococcus pneumoniae is the commonest. In older people, confusion or falls may be the main sign.",
+  "alt": "Six boxes: Streptococcus pneumoniae (most common); Haemophilus influenzae; Mycoplasma pneumoniae; Staphylococcus aureus after influenza; Legionella; viruses including influenza.",
+  "description": [
+   "Streptococcus pneumoniae: most common.",
+   "Haemophilus influenzae.",
+   "Mycoplasma pneumoniae.",
+   "Staphylococcus aureus after influenza.",
+   "Legionella.",
+   "Viruses."
+  ],
+  "course": "medicine",
+  "lesson": "Community-acquired pneumonia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Community-acquired pneumonia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cap-plan": {
+  "title": "Managing pneumonia in hospital",
+  "caption": "Antibiotics within 4 hours of presentation; explain that the cough may last 6 weeks.",
+  "alt": "A chain: score severity (CURB-65, with NEWS2 and saturations); chest X-ray, bloods, cultures and urinary antigens for moderate or high severity; antibiotics within 4 hours, chosen by severity and local guidance; oxygen to target, fluids, analgesia, sepsis pathway if needed; explain recovery and safety-net.",
+  "description": [
+   "CURB-65.",
+   "Chest X-ray, bloods, cultures.",
+   "Antibiotics within 4 hours.",
+   "Oxygen, fluids, analgesia.",
+   "Safety-net: cough may last 6 weeks."
+  ],
+  "course": "medicine",
+  "lesson": "Community-acquired pneumonia",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Community-acquired pneumonia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-copd-fundamentals": {
+  "title": "COPD management: fundamentals first",
+  "caption": "Stopping smoking is the only intervention shown to slow the decline in lung function.",
+  "alt": "Top row, fundamentals for everyone: stop smoking; influenza and pneumococcal vaccination; pulmonary rehabilitation. Bottom row: inhaled therapy; long-term oxygen if stable PaO₂ below 7.3 kPa, or below 8 with polycythaemia, oedema or pulmonary hypertension, in non-smokers.",
+  "description": [
+   "Stop smoking.",
+   "Vaccination.",
+   "Pulmonary rehabilitation.",
+   "Inhaled therapy.",
+   "Long-term oxygen: PaO₂ < 7.3 kPa, or < 8 with complications."
+  ],
+  "course": "medicine",
+  "lesson": "Chronic obstructive pulmonary disease (COPD)",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Chronic obstructive pulmonary disease (COPD)"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-copd-inhaler-tree": {
+  "title": "Choosing long-acting inhalers in COPD",
+  "caption": "Asthmatic or steroid-responsive features point towards an inhaled corticosteroid.",
+  "alt": "A decision tree after a short-acting bronchodilator. Are there asthmatic or steroid-responsive features (such as raised eosinophils, previous asthma, variability)? No: LAMA + LABA. Yes: LABA + ICS.",
+  "description": [
+   "No asthmatic features: LAMA + LABA.",
+   "Asthmatic or steroid-responsive features: LABA + ICS."
+  ],
+  "course": "medicine",
+  "lesson": "Chronic obstructive pulmonary disease (COPD)",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Chronic obstructive pulmonary disease (COPD)"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "med-curve-shifts": {
+  "title": "What shifts the oxygen dissociation curve",
+  "caption": "A right shift unloads oxygen in active tissues: the Bohr effect.",
+  "alt": "Two columns. Right shift, oxygen released more easily: raised CO₂, acidosis, raised temperature, raised 2,3-DPG. Left shift, oxygen held more tightly: the opposite, fetal haemoglobin, carbon monoxide.",
+  "description": [
+   "Right shift: CO₂, H⁺, temperature, 2,3-DPG.",
+   "Left shift: fetal haemoglobin, carbon monoxide."
+  ],
+  "course": "medicine",
+  "lesson": "Ventilation, gas exchange and oxygen transport",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Ventilation, gas exchange and oxygen transport"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cystic-fibrosis": {
+  "title": "Cystic fibrosis",
+  "caption": "CFTR modulators have transformed lung function and survival for many people.",
+  "alt": "Four boxes: genetics (autosomal recessive CFTR chloride channel, F508del, about 1 in 25 white Europeans carry one); effects (thick secretions in lungs, pancreas, liver, gut, reproductive tract); diagnosis (heel-prick immunoreactive trypsinogen, sweat chloride, genetics); treatment (airway clearance, antibiotics, pancreatic enzymes, CFTR modulators).",
+  "description": [
+   "Autosomal recessive CFTR mutation; F508del.",
+   "Thick secretions in many organs.",
+   "Heel-prick screening, then sweat chloride.",
+   "CFTR modulators such as elexacaftor–tezacaftor–ivacaftor."
+  ],
+  "course": "medicine",
+  "lesson": "Bronchiectasis and cystic fibrosis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Bronchiectasis and cystic fibrosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-effusion-drain": {
+  "title": "When an effusion needs a drain",
+  "caption": "Infected effusions with a low pH, pus or organisms on Gram stain need drainage.",
+  "alt": "Three boxes, any of which means a chest drain for a parapneumonic effusion: pleural fluid pH below 7.2; frank pus (empyema); positive Gram stain. Beneath: recurrent malignant effusions may need an indwelling pleural catheter or pleurodesis.",
+  "description": [
+   "pH below 7.2.",
+   "Frank pus: empyema.",
+   "Positive Gram stain.",
+   "Malignant effusions: indwelling catheter or pleurodesis."
+  ],
+  "course": "medicine",
+  "lesson": "Pleural effusion",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Pleural effusion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ild-types": {
+  "title": "Kinds of interstitial lung disease",
+  "caption": "Remove exposures and culprit drugs; antifibrotics slow progressive fibrosis.",
+  "alt": "Interstitial lung disease in the centre with six types: idiopathic pulmonary fibrosis; hypersensitivity pneumonitis (birds, mould); connective tissue disease (RA, systemic sclerosis, myositis); drug-induced (amiodarone, methotrexate, nitrofurantoin); occupational (asbestosis, silicosis); sarcoidosis.",
+  "description": [
+   "IPF.",
+   "Hypersensitivity pneumonitis.",
+   "Connective tissue disease.",
+   "Drug-induced: amiodarone, methotrexate, nitrofurantoin.",
+   "Occupational: asbestosis, silicosis.",
+   "Sarcoidosis."
+  ],
+  "course": "medicine",
+  "lesson": "Interstitial lung disease",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Interstitial lung disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "IPF, Hypersensitivity, Connective tissue, Drugs, Occupational, Sarcoidosis"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ipf": {
+  "title": "Idiopathic pulmonary fibrosis",
+  "caption": "Median survival is about 3–5 years from diagnosis, though variable.",
+  "alt": "Four boxes: who (over 60, more often men, ex-smokers); features (progressive breathlessness, dry cough, velcro crackles, clubbing); tests (restrictive spirometry, low TLCO, HRCT usual interstitial pneumonia pattern with honeycombing); treatment (pirfenidone or nintedanib, rehab, oxygen, palliative care, transplant for some).",
+  "description": [
+   "Over 60, men, ex-smokers.",
+   "Velcro crackles and clubbing.",
+   "Restrictive spirometry, low TLCO, UIP on HRCT.",
+   "Pirfenidone or nintedanib."
+  ],
+  "course": "medicine",
+  "lesson": "Interstitial lung disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Interstitial lung disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-lft-tests": {
+  "title": "Beyond spirometry",
+  "caption": "Peak flow variability, reversibility and FeNO support asthma; TLCO shows how well gas crosses into the blood.",
+  "alt": "Four boxes: peak expiratory flow, serial variability in asthma; bronchodilator reversibility, a significant FEV₁ rise supports asthma; FeNO, a marker of type 2 airway inflammation; gas transfer (TLCO), reduced in emphysema, ILD, pulmonary vascular disease and anaemia.",
+  "description": [
+   "PEF variability.",
+   "Bronchodilator reversibility.",
+   "FeNO: type 2 inflammation.",
+   "TLCO: reduced in emphysema, ILD, pulmonary vascular disease, anaemia."
+  ],
+  "course": "medicine",
+  "lesson": "Lung function tests",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Lung function tests"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-lights": {
+  "title": "Light's criteria: exudate or transudate?",
+  "caption": "Any one criterion makes the fluid an exudate.",
+  "alt": "Three criteria, any one of which means exudate: fluid protein ÷ serum protein above 0.5; fluid LDH ÷ serum LDH above 0.6; fluid LDH above two-thirds of the upper limit of normal serum LDH. Beneath, two columns: transudates (heart failure, cirrhosis, nephrotic syndrome, hypoalbuminaemia) and exudates (pneumonia, malignancy, TB, PE, rheumatoid arthritis).",
+  "description": [
+   "Protein ratio > 0.5.",
+   "LDH ratio > 0.6.",
+   "Fluid LDH > two-thirds upper limit of normal.",
+   "Transudates: heart failure, cirrhosis, nephrotic.",
+   "Exudates: pneumonia, malignancy, TB, PE."
+  ],
+  "course": "medicine",
+  "lesson": "Pleural effusion",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Pleural effusion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-lung-cancer-types": {
+  "title": "Types of lung cancer",
+  "caption": "Adenocarcinoma is the commonest type, including in people who have never smoked.",
+  "alt": "Two columns. Non-small cell lung cancer, about 85%: adenocarcinoma, squamous cell carcinoma, large cell. Small cell lung cancer, about 15%: strongly linked to smoking, fast-growing, often spread at diagnosis.",
+  "description": [
+   "NSCLC about 85%: adenocarcinoma, squamous, large cell.",
+   "SCLC about 15%: smoking, fast, often spread."
+  ],
+  "course": "medicine",
+  "lesson": "Lung cancer",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Lung cancer"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-niv": {
+  "title": "When to use NIV in COPD",
+  "caption": "NIV is for respiratory acidosis that persists despite optimal initial treatment.",
+  "alt": "A chain of boxes: acute hypercapnic respiratory failure in COPD; optimal initial treatment (controlled oxygen, nebulisers, steroids, antibiotics); still acidotic with pH below 7.35 and PaCO₂ above 6.5 kPa; start NIV (BiPAP).",
+  "description": [
+   "Optimal initial treatment first.",
+   "pH < 7.35 and PaCO₂ > 6.5 kPa despite it: NIV."
+  ],
+  "course": "medicine",
+  "lesson": "Respiratory failure: type 1 and type 2",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Respiratory failure: type 1 and type 2"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-osa-cycle": {
+  "title": "The cycle of obstructive sleep apnoea",
+  "caption": "Repeated arousals all night cause unrefreshing sleep and daytime sleepiness.",
+  "alt": "A cycle: falling asleep; the upper airway narrows or closes; apnoea or hypopnoea with oxygen falling; arousal; the airway reopens, then sleep again.",
+  "description": [
+   "Upper airway closes in sleep.",
+   "Apnoea or hypopnoea, oxygen falls.",
+   "Arousal reopens the airway.",
+   "Repeated all night."
+  ],
+  "course": "medicine",
+  "lesson": "Obstructive sleep apnoea",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Obstructive sleep apnoea"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Arousal → Sleep"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-oxygen-targets": {
+  "title": "Prescribing oxygen to a target",
+  "caption": "Oxygen is a drug: prescribe it with a target range and adjust to blood gases.",
+  "alt": "Three boxes. Most acutely ill patients: 94–98%. At risk of hypercapnic failure (COPD, obesity hypoventilation, neuromuscular disease): 88–92%, guided by blood gases. Critical illness (cardiac arrest, shock): high-concentration oxygen at once and senior help.",
+  "description": [
+   "Most acutely ill: 94–98%.",
+   "At risk of hypercapnia: 88–92%.",
+   "Critical illness: high-concentration oxygen immediately."
+  ],
+  "course": "medicine",
+  "lesson": "Respiratory failure: type 1 and type 2",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Respiratory failure: type 1 and type 2"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-paraneoplastic": {
+  "title": "Paraneoplastic syndromes and emergencies in lung cancer",
+  "caption": "SVCO and spinal cord compression need urgent action.",
+  "alt": "Six boxes: SIADH and Cushing's (ectopic ACTH), mainly small cell; hypercalcaemia (PTHrP), mainly squamous; Lambert–Eaton, small cell; superior vena cava obstruction, facial swelling and distended neck veins; metastatic spinal cord compression, back pain with neurological signs.",
+  "description": [
+   "SIADH, Cushing's: SCLC.",
+   "Hypercalcaemia: squamous.",
+   "Lambert–Eaton: SCLC.",
+   "SVC obstruction.",
+   "Metastatic spinal cord compression."
+  ],
+  "course": "medicine",
+  "lesson": "Lung cancer",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Lung cancer"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-pe-mechanism": {
+  "title": "How a pulmonary embolism kills",
+  "caption": "In massive PE the right ventricle fails and the left ventricle can't fill, causing shock.",
+  "alt": "A chain: thrombus from the leg veins lodges in the pulmonary arteries; dead space and V/Q mismatch cause hypoxaemia, often with low PaCO₂; pulmonary vascular resistance rises; the right ventricle strains and dilates; left ventricular filling falls; shock.",
+  "description": [
+   "Dead space and V/Q mismatch: hypoxaemia.",
+   "Raised pulmonary vascular resistance.",
+   "Right ventricular strain.",
+   "Reduced LV filling: shock."
+  ],
+  "course": "medicine",
+  "lesson": "Pulmonary embolism",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Pulmonary embolism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-pe-risk": {
+  "title": "Risk-stratifying a pulmonary embolism",
+  "caption": "High-risk PE needs thrombolysis unless contraindicated; suitable low-risk patients can be treated as outpatients.",
+  "alt": "Three boxes. High risk (massive): hypotension or shock, senior help and systemic thrombolysis. Intermediate: normal blood pressure but RV dysfunction or raised troponin, admit and monitor. Low risk: low PESI or simplified PESI, consider outpatient treatment.",
+  "description": [
+   "High risk: shock, thrombolysis.",
+   "Intermediate: RV dysfunction or raised troponin.",
+   "Low: PESI, consider outpatient treatment."
+  ],
+  "course": "medicine",
+  "lesson": "Pulmonary embolism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Pulmonary embolism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ph-groups": {
+  "title": "The five groups of pulmonary hypertension",
+  "caption": "Defined as mean pulmonary arterial pressure above 20 mmHg at rest on right heart catheterisation. Left heart disease is the commonest cause.",
+  "alt": "Five boxes: group 1, pulmonary arterial hypertension; group 2, left heart disease (most common); group 3, lung disease or hypoxia; group 4, chronic thromboembolic (CTEPH); group 5, unclear or multifactorial.",
+  "description": [
+   "Group 1: PAH.",
+   "Group 2: left heart disease.",
+   "Group 3: lung disease or hypoxia.",
+   "Group 4: CTEPH.",
+   "Group 5: unclear."
+  ],
+  "course": "medicine",
+  "lesson": "Pulmonary hypertension",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Pulmonary hypertension"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ph-workup": {
+  "title": "Investigating pulmonary hypertension",
+  "caption": "Echocardiography screens; right heart catheterisation confirms.",
+  "alt": "A chain: suspicion (exertional breathlessness, syncope on exertion, loud P2, RV heave, raised JVP); echocardiography estimates pressure and RV function; right heart catheterisation confirms mean pressure above 20 mmHg; tests for the cause (lung function, CT, V/Q scan for CTEPH, sleep studies, autoimmune tests).",
+  "description": [
+   "Echocardiography screens.",
+   "Right heart catheterisation confirms.",
+   "V/Q scan for CTEPH."
+  ],
+  "course": "medicine",
+  "lesson": "Pulmonary hypertension",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Pulmonary hypertension"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-pneumothorax-tree": {
+  "title": "Managing a pneumothorax (BTS 2023)",
+  "caption": "Tension is a clinical diagnosis: decompress without waiting for an X-ray. Otherwise symptoms and risk guide management, not size alone.",
+  "alt": "A decision tree. Free of signs of tension? No: emergency decompression, then a chest drain. Yes: primary with minimal symptoms? Yes: conservative management with follow-up. No: needle aspiration, ambulatory device or chest drain; secondary pneumothorax usually needs admission.",
+  "description": [
+   "Tension: emergency decompression, then chest drain.",
+   "Primary, minimal symptoms: conservative.",
+   "Significant symptoms or secondary: aspiration, ambulatory device or drain."
+  ],
+  "course": "medicine",
+  "lesson": "Pneumothorax",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Pneumothorax"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "med-pneumothorax-types": {
+  "title": "Types of pneumothorax",
+  "caption": "Secondary pneumothorax is more dangerous because the lungs have less reserve.",
+  "alt": "Four boxes: primary spontaneous (healthy lungs, tall young smokers); secondary spontaneous (COPD, CF, ILD); traumatic or iatrogenic; tension (air enters but can't leave, mediastinum pushed across, venous return impaired).",
+  "description": [
+   "Primary spontaneous.",
+   "Secondary spontaneous.",
+   "Traumatic and iatrogenic.",
+   "Tension: life-threatening."
+  ],
+  "course": "medicine",
+  "lesson": "Pneumothorax",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Pneumothorax"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-sarcoid-organs": {
+  "title": "Where sarcoidosis appears",
+  "caption": "Non-caseating granulomas can form in almost any organ; treat organ-threatening disease with corticosteroids.",
+  "alt": "Sarcoidosis in the centre with six organ systems: lungs (over 90%, hilar nodes); skin (erythema nodosum, lupus pernio); eyes (uveitis); heart (arrhythmia, heart block); nervous system; calcium (hypercalcaemia).",
+  "description": [
+   "Lungs: over 90%.",
+   "Skin: erythema nodosum, lupus pernio.",
+   "Eyes: uveitis.",
+   "Heart: arrhythmias, heart block.",
+   "Nervous system.",
+   "Hypercalcaemia."
+  ],
+  "course": "medicine",
+  "lesson": "Sarcoidosis",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Sarcoidosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Lungs, Skin, Eyes, Heart, Nervous system, Calcium"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-scadding": {
+  "title": "Scadding chest X-ray stages of sarcoidosis",
+  "caption": "Many people with stage I disease or Löfgren syndrome improve without treatment.",
+  "alt": "Five boxes: stage 0 normal; I bilateral hilar lymphadenopathy; II lymphadenopathy with lung infiltrates; III infiltrates without lymphadenopathy; IV fibrosis.",
+  "description": [
+   "0: normal.",
+   "I: bilateral hilar lymphadenopathy.",
+   "II: plus infiltrates.",
+   "III: infiltrates only.",
+   "IV: fibrosis."
+  ],
+  "course": "medicine",
+  "lesson": "Sarcoidosis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Sarcoidosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-spirometry-curves": {
+  "title": "Volume–time spirometry: three patterns",
+  "caption": "Obstruction shows as a low FEV₁/FVC ratio. Restriction shows as a small FVC with a normal or high ratio.",
+  "alt": "Three volume–time curves over 6 seconds. Normal: FEV₁ 4.0 L, FVC 5.0 L, ratio 0.8. Obstructive: FEV₁ 1.8 L, FVC about 4 L, ratio about 0.45, a slow rise. Restrictive: FEV₁ 2.4 L, FVC 2.8 L, ratio about 0.86, small but fast.",
+  "description": [
+   "FEV₁: volume in the first second.",
+   "FVC: total volume.",
+   "Obstructive: ratio below 0.7.",
+   "Restrictive: low FVC, normal or high ratio."
+  ],
+  "course": "medicine",
+  "lesson": "Lung function tests",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Lung function tests"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "normal FEV1 4.0 L",
+    "ok": true,
+    "detail": "5*(1-exp(-1.609*x)) at 1 = 4; expected 3.98–4.02"
+   },
+   {
+    "name": "obstructive FEV1 1.8 L",
+    "ok": true,
+    "detail": "4*(1-exp(-0.598*x)) at 1 = 1.8; expected 1.78–1.82"
+   },
+   {
+    "name": "restrictive FEV1 2.4 L",
+    "ok": true,
+    "detail": "2.8*(1-exp(-1.946*x)) at 1 = 2.4; expected 2.38–2.42"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-tb-course": {
+  "title": "From exposure to active TB",
+  "caption": "Most infected people control TB as latent infection: no symptoms and not infectious.",
+  "alt": "A chain: airborne droplets from active pulmonary TB; infection; latent TB infection (no symptoms, not infectious); reactivation, more likely with HIV, diabetes, immunosuppression and biologics; active TB.",
+  "description": [
+   "Airborne droplets.",
+   "Latent TB infection: not infectious.",
+   "Reactivation with HIV, diabetes, immunosuppression.",
+   "Active TB."
+  ],
+  "course": "medicine",
+  "lesson": "Tuberculosis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Tuberculosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-tb-ripe": {
+  "title": "Treating drug-sensitive TB",
+  "caption": "Six months in total. Adherence is essential; directly observed therapy helps those at risk of not completing.",
+  "alt": "A timeline: months 1–2, rifampicin, isoniazid, pyrazinamide and ethambutol; months 3–6, rifampicin and isoniazid. Beneath, key adverse effects: rifampicin, orange body fluids and enzyme induction (contraceptives fail); isoniazid, peripheral neuropathy (pyridoxine); pyrazinamide, liver toxicity; ethambutol, visual problems.",
+  "description": [
+   "2 months RIPE.",
+   "4 months RI.",
+   "Rifampicin: orange fluids, enzyme induction.",
+   "Isoniazid: neuropathy; pyridoxine."
+  ],
+  "course": "medicine",
+  "lesson": "Tuberculosis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Tuberculosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-vq-spectrum": {
+  "title": "Ventilation–perfusion matching",
+  "caption": "Gas exchange works best when ventilation and perfusion are matched. Hypoxic pulmonary vasoconstriction diverts blood away from poorly ventilated lung.",
+  "alt": "Three boxes. Dead space: ventilated but not perfused, as in pulmonary embolism. Matched: ventilation and perfusion balanced. Shunt: perfused but not ventilated, as in pneumonia or collapse. Beneath: CO₂ diffuses about 20 times more readily than oxygen, so mismatch lowers PaO₂ before PaCO₂ rises.",
+  "description": [
+   "Dead space: ventilated, not perfused (PE).",
+   "Shunt: perfused, not ventilated (pneumonia, collapse).",
+   "CO₂ diffuses about 20 times more readily than O₂."
+  ],
+  "course": "medicine",
+  "lesson": "Ventilation, gas exchange and oxygen transport",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u04.js: Ventilation, gas exchange and oxygen transport"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
    },
    {
     "name": "every term on the diagram is in the lesson",

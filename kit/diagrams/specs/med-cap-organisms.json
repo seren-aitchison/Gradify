@@ -1,0 +1,70 @@
+{
+ "id": "med-cap-organisms",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Community-acquired pneumonia",
+ "title": "Organisms in community-acquired pneumonia",
+ "caption": "Streptococcus pneumoniae is the commonest. In older people, confusion or falls may be the main sign.",
+ "alt": "Six boxes: Streptococcus pneumoniae (most common); Haemophilus influenzae; Mycoplasma pneumoniae; Staphylococcus aureus after influenza; Legionella; viruses including influenza.",
+ "description": [
+  "Streptococcus pneumoniae: most common.",
+  "Haemophilus influenzae.",
+  "Mycoplasma pneumoniae.",
+  "Staphylococcus aureus after influenza.",
+  "Legionella.",
+  "Viruses."
+ ],
+ "terms": [
+  "Streptococcus pneumoniae",
+  "Haemophilus influenzae",
+  "Mycoplasma pneumoniae",
+  "Staphylococcus aureus",
+  "Legionella"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "S. pneumoniae",
+   "col": 0,
+   "row": 0,
+   "note": "most common",
+   "colour": "bad"
+  },
+  {
+   "label": "H. influenzae",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Mycoplasma",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "S. aureus",
+   "col": 0,
+   "row": 1,
+   "note": "after influenza",
+   "colour": "a4"
+  },
+  {
+   "label": "Legionella",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "Viruses",
+   "col": 2,
+   "row": 1,
+   "note": "influenza, SARS-CoV-2",
+   "colour": "muted"
+  }
+ ]
+}

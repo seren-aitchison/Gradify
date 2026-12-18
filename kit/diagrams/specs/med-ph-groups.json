@@ -1,0 +1,67 @@
+{
+ "id": "med-ph-groups",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Pulmonary hypertension",
+ "title": "The five groups of pulmonary hypertension",
+ "caption": "Defined as mean pulmonary arterial pressure above 20 mmHg at rest on right heart catheterisation. Left heart disease is the commonest cause.",
+ "alt": "Five boxes: group 1, pulmonary arterial hypertension; group 2, left heart disease (most common); group 3, lung disease or hypoxia; group 4, chronic thromboembolic (CTEPH); group 5, unclear or multifactorial.",
+ "description": [
+  "Group 1: PAH.",
+  "Group 2: left heart disease.",
+  "Group 3: lung disease or hypoxia.",
+  "Group 4: CTEPH.",
+  "Group 5: unclear."
+ ],
+ "terms": [
+  "Group 1",
+  "Group 2",
+  "Group 3",
+  "Group 4",
+  "Group 5",
+  "20 mmHg",
+  "CTEPH"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "1 · PAH",
+   "col": 0,
+   "row": 0,
+   "note": "idiopathic, heritable, drugs, CTD",
+   "colour": "a5"
+  },
+  {
+   "label": "2 · Left heart",
+   "col": 1,
+   "row": 0,
+   "note": "most common",
+   "colour": "bad"
+  },
+  {
+   "label": "3 · Lung, hypoxia",
+   "col": 2,
+   "row": 0,
+   "note": "COPD, ILD, sleep",
+   "colour": "a1"
+  },
+  {
+   "label": "4 · CTEPH",
+   "col": 3,
+   "row": 0,
+   "note": "after PE",
+   "colour": "a4"
+  },
+  {
+   "label": "5 · Unclear",
+   "col": 4,
+   "row": 0,
+   "note": "multifactorial",
+   "colour": "muted"
+  }
+ ]
+}

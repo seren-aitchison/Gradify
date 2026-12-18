@@ -1,0 +1,59 @@
+{
+ "id": "med-cystic-fibrosis",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Bronchiectasis and cystic fibrosis",
+ "title": "Cystic fibrosis",
+ "caption": "CFTR modulators have transformed lung function and survival for many people.",
+ "alt": "Four boxes: genetics (autosomal recessive CFTR chloride channel, F508del, about 1 in 25 white Europeans carry one); effects (thick secretions in lungs, pancreas, liver, gut, reproductive tract); diagnosis (heel-prick immunoreactive trypsinogen, sweat chloride, genetics); treatment (airway clearance, antibiotics, pancreatic enzymes, CFTR modulators).",
+ "description": [
+  "Autosomal recessive CFTR mutation; F508del.",
+  "Thick secretions in many organs.",
+  "Heel-prick screening, then sweat chloride.",
+  "CFTR modulators such as elexacaftor–tezacaftor–ivacaftor."
+ ],
+ "terms": [
+  "CFTR",
+  "F508del",
+  "1 in 25",
+  "heel-prick screening",
+  "sweat chloride test",
+  "CFTR modulators",
+  "pancreatic enzyme replacement"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 104,
+ "blocks": [
+  {
+   "label": "Genetics",
+   "col": 0,
+   "row": 0,
+   "note": "autosomal recessive CFTR; F508del; carriers ~1 in 25",
+   "colour": "a1"
+  },
+  {
+   "label": "Effects",
+   "col": 1,
+   "row": 0,
+   "note": "thick secretions: lungs, pancreas, liver, gut, fertility",
+   "colour": "a4"
+  },
+  {
+   "label": "Diagnosis",
+   "col": 0,
+   "row": 1,
+   "note": "heel prick (IRT) → sweat chloride → genetics",
+   "colour": "a3"
+  },
+  {
+   "label": "Treatment",
+   "col": 1,
+   "row": 1,
+   "note": "clearance, antibiotics, enzymes, CFTR modulators",
+   "colour": "good"
+  }
+ ]
+}

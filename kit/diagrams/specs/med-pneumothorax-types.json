@@ -1,0 +1,57 @@
+{
+ "id": "med-pneumothorax-types",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Pneumothorax",
+ "title": "Types of pneumothorax",
+ "caption": "Secondary pneumothorax is more dangerous because the lungs have less reserve.",
+ "alt": "Four boxes: primary spontaneous (healthy lungs, tall young smokers); secondary spontaneous (COPD, CF, ILD); traumatic or iatrogenic; tension (air enters but can't leave, mediastinum pushed across, venous return impaired).",
+ "description": [
+  "Primary spontaneous.",
+  "Secondary spontaneous.",
+  "Traumatic and iatrogenic.",
+  "Tension: life-threatening."
+ ],
+ "terms": [
+  "Primary spontaneous",
+  "Secondary spontaneous",
+  "Traumatic",
+  "iatrogenic",
+  "Tension pneumothorax"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Primary",
+   "col": 0,
+   "row": 0,
+   "note": "healthy lungs; tall, young, smokers",
+   "colour": "a1"
+  },
+  {
+   "label": "Secondary",
+   "col": 1,
+   "row": 0,
+   "note": "COPD, CF, ILD: less reserve",
+   "colour": "a4"
+  },
+  {
+   "label": "Traumatic, iatrogenic",
+   "col": 2,
+   "row": 0,
+   "note": "e.g. central line",
+   "colour": "a3"
+  },
+  {
+   "label": "Tension",
+   "col": 3,
+   "row": 0,
+   "note": "one-way valve: shift, shock",
+   "colour": "bad"
+  }
+ ]
+}

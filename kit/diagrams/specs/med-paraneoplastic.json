@@ -1,0 +1,68 @@
+{
+ "id": "med-paraneoplastic",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Lung cancer",
+ "title": "Paraneoplastic syndromes and emergencies in lung cancer",
+ "caption": "SVCO and spinal cord compression need urgent action.",
+ "alt": "Six boxes: SIADH and Cushing's (ectopic ACTH), mainly small cell; hypercalcaemia (PTHrP), mainly squamous; Lambert–Eaton, small cell; superior vena cava obstruction, facial swelling and distended neck veins; metastatic spinal cord compression, back pain with neurological signs.",
+ "description": [
+  "SIADH, Cushing's: SCLC.",
+  "Hypercalcaemia: squamous.",
+  "Lambert–Eaton: SCLC.",
+  "SVC obstruction.",
+  "Metastatic spinal cord compression."
+ ],
+ "terms": [
+  "SIADH",
+  "Cushing's syndrome",
+  "Hypercalcaemia",
+  "squamous cell carcinoma",
+  "Lambert–Eaton",
+  "Superior vena cava obstruction",
+  "Metastatic spinal cord compression"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "SIADH, ectopic ACTH",
+   "col": 0,
+   "row": 0,
+   "note": "small cell",
+   "colour": "a1"
+  },
+  {
+   "label": "Hypercalcaemia",
+   "col": 1,
+   "row": 0,
+   "note": "PTHrP: squamous",
+   "colour": "a3"
+  },
+  {
+   "label": "Lambert–Eaton",
+   "col": 2,
+   "row": 0,
+   "note": "small cell",
+   "colour": "a5"
+  },
+  {
+   "label": "SVC obstruction",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "note": "facial swelling, distended neck veins: urgent",
+   "colour": "bad"
+  },
+  {
+   "label": "Spinal cord compression",
+   "col": 2,
+   "row": 1,
+   "note": "emergency",
+   "colour": "bad"
+  }
+ ]
+}

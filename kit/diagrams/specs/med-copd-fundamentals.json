@@ -1,0 +1,67 @@
+{
+ "id": "med-copd-fundamentals",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Chronic obstructive pulmonary disease (COPD)",
+ "title": "COPD management: fundamentals first",
+ "caption": "Stopping smoking is the only intervention shown to slow the decline in lung function.",
+ "alt": "Top row, fundamentals for everyone: stop smoking; influenza and pneumococcal vaccination; pulmonary rehabilitation. Bottom row: inhaled therapy; long-term oxygen if stable PaO₂ below 7.3 kPa, or below 8 with polycythaemia, oedema or pulmonary hypertension, in non-smokers.",
+ "description": [
+  "Stop smoking.",
+  "Vaccination.",
+  "Pulmonary rehabilitation.",
+  "Inhaled therapy.",
+  "Long-term oxygen: PaO₂ < 7.3 kPa, or < 8 with complications."
+ ],
+ "terms": [
+  "stopping smoking",
+  "pneumococcal vaccination",
+  "pulmonary rehabilitation",
+  "Long-term oxygen therapy",
+  "7.3 kPa",
+  "polycythaemia"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Stop smoking",
+   "col": 0,
+   "row": 0,
+   "note": "slows lung decline",
+   "colour": "good"
+  },
+  {
+   "label": "Vaccinate",
+   "col": 1,
+   "row": 0,
+   "note": "influenza, pneumococcal",
+   "colour": "a1"
+  },
+  {
+   "label": "Pulmonary rehab",
+   "col": 2,
+   "row": 0,
+   "note": "if functionally limited",
+   "colour": "a3"
+  },
+  {
+   "label": "Inhaled therapy",
+   "col": 0,
+   "row": 1,
+   "note": "SABA/SAMA, then LAMA + LABA or LABA + ICS",
+   "colour": "a5"
+  },
+  {
+   "label": "Long-term oxygen",
+   "col": 1,
+   "row": 1,
+   "cs": 2,
+   "note": "stable PaO₂ < 7.3 kPa, or < 8 with polycythaemia, oedema, pulmonary hypertension; non-smokers",
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "med-vq-spectrum",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Ventilation, gas exchange and oxygen transport",
+ "title": "Ventilation–perfusion matching",
+ "caption": "Gas exchange works best when ventilation and perfusion are matched. Hypoxic pulmonary vasoconstriction diverts blood away from poorly ventilated lung.",
+ "alt": "Three boxes. Dead space: ventilated but not perfused, as in pulmonary embolism. Matched: ventilation and perfusion balanced. Shunt: perfused but not ventilated, as in pneumonia or collapse. Beneath: CO₂ diffuses about 20 times more readily than oxygen, so mismatch lowers PaO₂ before PaCO₂ rises.",
+ "description": [
+  "Dead space: ventilated, not perfused (PE).",
+  "Shunt: perfused, not ventilated (pneumonia, collapse).",
+  "CO₂ diffuses about 20 times more readily than O₂."
+ ],
+ "terms": [
+  "Dead space",
+  "shunt",
+  "pulmonary embolism",
+  "pneumonia",
+  "Hypoxic pulmonary vasoconstriction",
+  "20 times"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Dead space",
+   "col": 0,
+   "row": 0,
+   "note": "air, no blood: PE",
+   "colour": "a1"
+  },
+  {
+   "label": "Matched V/Q",
+   "col": 1,
+   "row": 0,
+   "note": "efficient exchange",
+   "colour": "good"
+  },
+  {
+   "label": "Shunt",
+   "col": 2,
+   "row": 0,
+   "note": "blood, no air: pneumonia, collapse",
+   "colour": "bad"
+  },
+  {
+   "label": "CO₂ diffuses ~20× faster than O₂: mismatch lowers PaO₂ first",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "muted"
+  }
+ ]
+}

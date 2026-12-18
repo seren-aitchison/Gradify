@@ -32,6 +32,11 @@
    "course": "biology",
    "unit": "u15",
    "lesson": "Lung disease and risk factors"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Ventilation, gas exchange and oxygen transport",
+   "unit": "u04"
   }
  ]
 }

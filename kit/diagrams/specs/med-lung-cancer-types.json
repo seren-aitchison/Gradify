@@ -1,0 +1,62 @@
+{
+ "id": "med-lung-cancer-types",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Lung cancer",
+ "title": "Types of lung cancer",
+ "caption": "Adenocarcinoma is the commonest type, including in people who have never smoked.",
+ "alt": "Two columns. Non-small cell lung cancer, about 85%: adenocarcinoma, squamous cell carcinoma, large cell. Small cell lung cancer, about 15%: strongly linked to smoking, fast-growing, often spread at diagnosis.",
+ "description": [
+  "NSCLC about 85%: adenocarcinoma, squamous, large cell.",
+  "SCLC about 15%: smoking, fast, often spread."
+ ],
+ "terms": [
+  "Non-small cell lung cancer",
+  "about 85%",
+  "adenocarcinoma",
+  "squamous cell carcinoma",
+  "Small cell lung cancer",
+  "about 15%"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "NSCLC ~85%",
+   "col": 0,
+   "row": 0,
+   "cs": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "SCLC ~15%",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Adenocarcinoma",
+   "col": 0,
+   "row": 1,
+   "note": "commonest; never-smokers too",
+   "colour": "a1"
+  },
+  {
+   "label": "Squamous, large cell",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Smoking; fast; spread early",
+   "col": 2,
+   "row": 1,
+   "colour": "bad"
+  }
+ ]
+}

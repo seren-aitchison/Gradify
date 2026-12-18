@@ -1,0 +1,35 @@
+{
+ "id": "med-copd-inhaler-tree",
+ "renderer": "decision-tree",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Chronic obstructive pulmonary disease (COPD)",
+ "title": "Choosing long-acting inhalers in COPD",
+ "caption": "Asthmatic or steroid-responsive features point towards an inhaled corticosteroid.",
+ "alt": "A decision tree after a short-acting bronchodilator. Are there asthmatic or steroid-responsive features (such as raised eosinophils, previous asthma, variability)? No: LAMA + LABA. Yes: LABA + ICS.",
+ "description": [
+  "No asthmatic features: LAMA + LABA.",
+  "Asthmatic or steroid-responsive features: LABA + ICS."
+ ],
+ "terms": [
+  "asthmatic or steroid-responsive features",
+  "LAMA + LABA",
+  "raised eosinophils"
+ ],
+ "start": "q",
+ "nodes": {
+  "q": {
+   "q": "Asthmatic or steroid-responsive features?",
+   "yes": "ics",
+   "no": "lama"
+  },
+  "ics": {
+   "outcome": "LABA + ICS",
+   "tone": "neutral"
+  },
+  "lama": {
+   "outcome": "LAMA + LABA",
+   "tone": "good"
+  }
+ }
+}

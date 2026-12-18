@@ -1,0 +1,71 @@
+{
+ "id": "med-tb-ripe",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Tuberculosis",
+ "title": "Treating drug-sensitive TB",
+ "caption": "Six months in total. Adherence is essential; directly observed therapy helps those at risk of not completing.",
+ "alt": "A timeline: months 1–2, rifampicin, isoniazid, pyrazinamide and ethambutol; months 3–6, rifampicin and isoniazid. Beneath, key adverse effects: rifampicin, orange body fluids and enzyme induction (contraceptives fail); isoniazid, peripheral neuropathy (pyridoxine); pyrazinamide, liver toxicity; ethambutol, visual problems.",
+ "description": [
+  "2 months RIPE.",
+  "4 months RI.",
+  "Rifampicin: orange fluids, enzyme induction.",
+  "Isoniazid: neuropathy; pyridoxine."
+ ],
+ "terms": [
+  "rifampicin, isoniazid, pyrazinamide and ethambutol",
+  "2 months",
+  "4 more months",
+  "orange body fluids",
+  "peripheral neuropathy",
+  "pyridoxine",
+  "notifiable disease"
+ ],
+ "cols": 6,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "RIPE · 2 months",
+   "col": 0,
+   "row": 0,
+   "cs": 2,
+   "note": "rifampicin, isoniazid, pyrazinamide, ethambutol",
+   "colour": "a4"
+  },
+  {
+   "label": "RI · 4 months",
+   "col": 2,
+   "row": 0,
+   "cs": 4,
+   "note": "rifampicin, isoniazid",
+   "colour": "a1"
+  },
+  {
+   "label": "Rifampicin",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "note": "orange fluids; enzyme inducer (pill fails)",
+   "colour": "a3"
+  },
+  {
+   "label": "Isoniazid",
+   "col": 2,
+   "row": 1,
+   "cs": 2,
+   "note": "neuropathy: give pyridoxine",
+   "colour": "a5"
+  },
+  {
+   "label": "Notifiable",
+   "col": 4,
+   "row": 1,
+   "cs": 2,
+   "note": "UKHSA contact tracing",
+   "colour": "muted"
+  }
+ ]
+}

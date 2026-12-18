@@ -1,0 +1,51 @@
+{
+ "id": "med-pe-risk",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Pulmonary embolism",
+ "title": "Risk-stratifying a pulmonary embolism",
+ "caption": "High-risk PE needs thrombolysis unless contraindicated; suitable low-risk patients can be treated as outpatients.",
+ "alt": "Three boxes. High risk (massive): hypotension or shock, senior help and systemic thrombolysis. Intermediate: normal blood pressure but RV dysfunction or raised troponin, admit and monitor. Low risk: low PESI or simplified PESI, consider outpatient treatment.",
+ "description": [
+  "High risk: shock, thrombolysis.",
+  "Intermediate: RV dysfunction or raised troponin.",
+  "Low: PESI, consider outpatient treatment."
+ ],
+ "terms": [
+  "High risk",
+  "thrombolysis",
+  "Intermediate risk",
+  "troponin",
+  "Low risk",
+  "PESI",
+  "outpatient treatment"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "High (massive)",
+   "col": 0,
+   "row": 0,
+   "note": "shock: senior help, thrombolysis",
+   "colour": "bad"
+  },
+  {
+   "label": "Intermediate",
+   "col": 1,
+   "row": 0,
+   "note": "BP normal; RV strain or troponin ↑: admit, monitor",
+   "colour": "a4"
+  },
+  {
+   "label": "Low",
+   "col": 2,
+   "row": 0,
+   "note": "low PESI: consider outpatient care",
+   "colour": "good"
+  }
+ ]
+}

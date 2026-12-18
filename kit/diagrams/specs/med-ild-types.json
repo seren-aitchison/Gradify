@@ -1,0 +1,62 @@
+{
+ "id": "med-ild-types",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Interstitial lung disease",
+ "title": "Kinds of interstitial lung disease",
+ "caption": "Remove exposures and culprit drugs; antifibrotics slow progressive fibrosis.",
+ "alt": "Interstitial lung disease in the centre with six types: idiopathic pulmonary fibrosis; hypersensitivity pneumonitis (birds, mould); connective tissue disease (RA, systemic sclerosis, myositis); drug-induced (amiodarone, methotrexate, nitrofurantoin); occupational (asbestosis, silicosis); sarcoidosis.",
+ "description": [
+  "IPF.",
+  "Hypersensitivity pneumonitis.",
+  "Connective tissue disease.",
+  "Drug-induced: amiodarone, methotrexate, nitrofurantoin.",
+  "Occupational: asbestosis, silicosis.",
+  "Sarcoidosis."
+ ],
+ "terms": [
+  "Idiopathic pulmonary fibrosis",
+  "Hypersensitivity pneumonitis",
+  "Connective tissue disease",
+  "amiodarone, methotrexate, nitrofurantoin",
+  "asbestosis",
+  "Sarcoidosis"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "ILD"
+ },
+ "arms": [
+  {
+   "label": "IPF",
+   "note": "unknown cause, > 60",
+   "dir": 0
+  },
+  {
+   "label": "Hypersensitivity",
+   "note": "birds, mould",
+   "dir": 60
+  },
+  {
+   "label": "Connective tissue",
+   "note": "RA, SSc, myositis",
+   "dir": 120
+  },
+  {
+   "label": "Drugs",
+   "note": "amiodarone, MTX, nitrofurantoin",
+   "dir": 180
+  },
+  {
+   "label": "Occupational",
+   "note": "asbestos, silica",
+   "dir": 240
+  },
+  {
+   "label": "Sarcoidosis",
+   "dir": 300
+  }
+ ]
+}

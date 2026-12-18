@@ -1,0 +1,48 @@
+{
+ "id": "med-cap-plan",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Community-acquired pneumonia",
+ "title": "Managing pneumonia in hospital",
+ "caption": "Antibiotics within 4 hours of presentation; explain that the cough may last 6 weeks.",
+ "alt": "A chain: score severity (CURB-65, with NEWS2 and saturations); chest X-ray, bloods, cultures and urinary antigens for moderate or high severity; antibiotics within 4 hours, chosen by severity and local guidance; oxygen to target, fluids, analgesia, sepsis pathway if needed; explain recovery and safety-net.",
+ "description": [
+  "CURB-65.",
+  "Chest X-ray, bloods, cultures.",
+  "Antibiotics within 4 hours.",
+  "Oxygen, fluids, analgesia.",
+  "Safety-net: cough may last 6 weeks."
+ ],
+ "terms": [
+  "CURB-65",
+  "Chest X-ray",
+  "Antibiotics",
+  "4 hours",
+  "Oxygen",
+  "6 weeks"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Severity",
+   "note": "CURB-65, NEWS2"
+  },
+  {
+   "label": "Investigate",
+   "note": "CXR, bloods, cultures"
+  },
+  {
+   "label": "Antibiotics",
+   "note": "within 4 h"
+  },
+  {
+   "label": "Support",
+   "note": "O₂, fluids, analgesia"
+  },
+  {
+   "label": "Explain",
+   "note": "cough ~6 weeks; safety-net"
+  }
+ ]
+}

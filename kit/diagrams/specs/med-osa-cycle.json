@@ -1,0 +1,41 @@
+{
+ "id": "med-osa-cycle",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Obstructive sleep apnoea",
+ "title": "The cycle of obstructive sleep apnoea",
+ "caption": "Repeated arousals all night cause unrefreshing sleep and daytime sleepiness.",
+ "alt": "A cycle: falling asleep; the upper airway narrows or closes; apnoea or hypopnoea with oxygen falling; arousal; the airway reopens, then sleep again.",
+ "description": [
+  "Upper airway closes in sleep.",
+  "Apnoea or hypopnoea, oxygen falls.",
+  "Arousal reopens the airway.",
+  "Repeated all night."
+ ],
+ "terms": [
+  "upper airway",
+  "apnoeas",
+  "hypopnoeas",
+  "arousals",
+  "excessive daytime sleepiness"
+ ],
+ "kind": "cycle",
+ "steps": [
+  {
+   "label": "Sleep"
+  },
+  {
+   "label": "Airway closes",
+   "note": "or narrows"
+  },
+  {
+   "label": "Apnoea",
+   "note": "O₂ falls"
+  },
+  {
+   "label": "Arousal",
+   "note": "airway reopens"
+  }
+ ]
+}

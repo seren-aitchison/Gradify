@@ -1,0 +1,40 @@
+{
+ "id": "med-ph-workup",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Pulmonary hypertension",
+ "title": "Investigating pulmonary hypertension",
+ "caption": "Echocardiography screens; right heart catheterisation confirms.",
+ "alt": "A chain: suspicion (exertional breathlessness, syncope on exertion, loud P2, RV heave, raised JVP); echocardiography estimates pressure and RV function; right heart catheterisation confirms mean pressure above 20 mmHg; tests for the cause (lung function, CT, V/Q scan for CTEPH, sleep studies, autoimmune tests).",
+ "description": [
+  "Echocardiography screens.",
+  "Right heart catheterisation confirms.",
+  "V/Q scan for CTEPH."
+ ],
+ "terms": [
+  "Echocardiography",
+  "Right heart catheterisation",
+  "V/Q scan",
+  "sleep studies"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Suspect",
+   "note": "breathless, loud P2, RV heave"
+  },
+  {
+   "label": "Echo",
+   "note": "screens"
+  },
+  {
+   "label": "Right heart cath",
+   "note": "confirms > 20 mmHg"
+  },
+  {
+   "label": "Find the cause",
+   "note": "PFTs, CT, V/Q, sleep, autoimmune"
+  }
+ ]
+}

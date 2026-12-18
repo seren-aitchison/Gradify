@@ -1,0 +1,47 @@
+{
+ "id": "med-niv",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Respiratory failure: type 1 and type 2",
+ "title": "When to use NIV in COPD",
+ "caption": "NIV is for respiratory acidosis that persists despite optimal initial treatment.",
+ "alt": "A chain of boxes: acute hypercapnic respiratory failure in COPD; optimal initial treatment (controlled oxygen, nebulisers, steroids, antibiotics); still acidotic with pH below 7.35 and PaCO₂ above 6.5 kPa; start NIV (BiPAP).",
+ "description": [
+  "Optimal initial treatment first.",
+  "pH < 7.35 and PaCO₂ > 6.5 kPa despite it: NIV."
+ ],
+ "terms": [
+  "NIV",
+  "BiPAP",
+  "pH below 7.35",
+  "6.5 kPa",
+  "optimal initial treatment"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Optimal initial treatment",
+   "col": 0,
+   "row": 0,
+   "note": "controlled O₂, nebulisers, steroids",
+   "colour": "a1"
+  },
+  {
+   "label": "Still pH < 7.35, PaCO₂ > 6.5",
+   "col": 1,
+   "row": 0,
+   "note": "persisting respiratory acidosis",
+   "colour": "bad"
+  },
+  {
+   "label": "Start NIV (BiPAP)",
+   "col": 2,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

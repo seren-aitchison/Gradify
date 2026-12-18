@@ -1,0 +1,134 @@
+{
+ "id": "med-spirometry-curves",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Lung function tests",
+ "title": "Volume–time spirometry: three patterns",
+ "caption": "Obstruction shows as a low FEV₁/FVC ratio. Restriction shows as a small FVC with a normal or high ratio.",
+ "alt": "Three volume–time curves over 6 seconds. Normal: FEV₁ 4.0 L, FVC 5.0 L, ratio 0.8. Obstructive: FEV₁ 1.8 L, FVC about 4 L, ratio about 0.45, a slow rise. Restrictive: FEV₁ 2.4 L, FVC 2.8 L, ratio about 0.86, small but fast.",
+ "description": [
+  "FEV₁: volume in the first second.",
+  "FVC: total volume.",
+  "Obstructive: ratio below 0.7.",
+  "Restrictive: low FVC, normal or high ratio."
+ ],
+ "terms": [
+  "FEV_{1}",
+  "FVC",
+  "Obstructive",
+  "Restrictive",
+  "0.7"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   6.2
+  ],
+  "y": [
+   0,
+   5.6
+  ]
+ },
+ "ticks": [
+  [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ ],
+ "grid": [
+  1,
+  1
+ ],
+ "height": [
+  340,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "time (s)",
+  "volume exhaled (L)"
+ ],
+ "curves": [
+  {
+   "expr": "5*(1-exp(-1.609*x))",
+   "colour": "good",
+   "width": 3.2,
+   "label": "normal 4.0/5.0 = 0.8",
+   "labelAt": [
+    2.4,
+    5.25
+   ]
+  },
+  {
+   "expr": "4*(1-exp(-0.598*x))",
+   "colour": "a4",
+   "width": 3.2,
+   "label": "obstructive 1.8/4.0 = 0.45",
+   "labelAt": [
+    2.6,
+    3.0
+   ]
+  },
+  {
+   "expr": "2.8*(1-exp(-1.946*x))",
+   "colour": "a1",
+   "width": 3.2,
+   "label": "restrictive 2.4/2.8 = 0.86",
+   "labelAt": [
+    2.6,
+    2.1
+   ]
+  }
+ ],
+ "marks": [
+  {
+   "x": 1,
+   "to": 4.6
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "5*(1-exp(-1.609*x))",
+   "x": 1,
+   "between": [
+    3.98,
+    4.02
+   ],
+   "name": "normal FEV1 4.0 L"
+  },
+  {
+   "type": "value",
+   "expr": "4*(1-exp(-0.598*x))",
+   "x": 1,
+   "between": [
+    1.78,
+    1.82
+   ],
+   "name": "obstructive FEV1 1.8 L"
+  },
+  {
+   "type": "value",
+   "expr": "2.8*(1-exp(-1.946*x))",
+   "x": 1,
+   "between": [
+    2.38,
+    2.42
+   ],
+   "name": "restrictive FEV1 2.4 L"
+  }
+ ]
+}

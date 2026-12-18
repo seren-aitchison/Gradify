@@ -1,0 +1,63 @@
+{
+ "id": "med-sarcoid-organs",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u04",
+ "lesson": "Sarcoidosis",
+ "title": "Where sarcoidosis appears",
+ "caption": "Non-caseating granulomas can form in almost any organ; treat organ-threatening disease with corticosteroids.",
+ "alt": "Sarcoidosis in the centre with six organ systems: lungs (over 90%, hilar nodes); skin (erythema nodosum, lupus pernio); eyes (uveitis); heart (arrhythmia, heart block); nervous system; calcium (hypercalcaemia).",
+ "description": [
+  "Lungs: over 90%.",
+  "Skin: erythema nodosum, lupus pernio.",
+  "Eyes: uveitis.",
+  "Heart: arrhythmias, heart block.",
+  "Nervous system.",
+  "Hypercalcaemia."
+ ],
+ "terms": [
+  "non-caseating granulomas",
+  "erythema nodosum",
+  "lupus pernio",
+  "uveitis",
+  "heart block",
+  "hypercalcaemia"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "Sarcoidosis",
+  "note": "non-caseating granulomas"
+ },
+ "arms": [
+  {
+   "label": "Lungs",
+   "note": "> 90%: hilar nodes",
+   "dir": 0
+  },
+  {
+   "label": "Skin",
+   "note": "erythema nodosum, lupus pernio",
+   "dir": 60
+  },
+  {
+   "label": "Eyes",
+   "note": "uveitis",
+   "dir": 120
+  },
+  {
+   "label": "Heart",
+   "note": "arrhythmia, heart block",
+   "dir": 180
+  },
+  {
+   "label": "Nervous system",
+   "dir": 240
+  },
+  {
+   "label": "Calcium",
+   "note": "hypercalcaemia",
+   "dir": 300
+  }
+ ]
+}

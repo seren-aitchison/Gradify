@@ -54,5 +54,12 @@
    "note": "persistent obstruction: FEV1/FVC below 0.7 after bronchodilator; smoking is the main cause",
    "colour": "a1"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Chronic obstructive pulmonary disease (COPD)",
+   "unit": "u04"
+  }
  ]
 }
