@@ -39,7 +39,7 @@ def main(pm, scan, out, cut_below_jaw=0.09, radius=0.095, levels=2):
     W[:, 1] -= 0.010                      # the head sits a little lower and well forward on the neck
     # depth: the back of the scan's head on the back of the skull (plus skin)
     back = (P[:, 1] > 0.5) & (P[:, 1] < 3.0); dz = (sk[:, 2].min() - 0.006) - W[back, 2].min(); W[:, 2] += dz
-    zb = sk[:, 2].min() - 0.006; W[:, 2] = zb + (W[:, 2] - zb) * 1.21 + 0.004   # the face stands further forward of the neck; the back of the head stays on the skull
+    zb = sk[:, 2].min() - 0.006; W[:, 2] = zb + (W[:, 2] - zb) * 1.13 + 0.004   # the face stands further forward of the neck; the back of the head stays on the skull
     # a little sculpting towards a rugged male face (millimetres, broad smooth patches along the surface normal): heavier brow,
     # deeper-set eyes, hollow cheeks under the cheekbones, a stronger jawline
     g = lambda x, mu, sd: np.exp(-0.5 * ((x - mu) / sd) ** 2)
