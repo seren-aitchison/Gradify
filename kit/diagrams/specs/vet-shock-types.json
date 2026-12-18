@@ -1,0 +1,44 @@
+{
+ "id": "vet-shock-types",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Disturbances of circulation",
+ "title": "Three kinds of shock",
+ "caption": "Pale membranes, slow capillary refill, tachycardia, weak pulse: an emergency.",
+ "alt": "Shock (circulation fails to deliver oxygen) in the centre with three types: hypovolaemic (blood or fluid loss); cardiogenic (heart failure); distributive (vasodilation: septic or anaphylactic).",
+ "description": [
+  "Hypovolaemic.",
+  "Cardiogenic.",
+  "Distributive."
+ ],
+ "terms": [
+  "Hypovolaemic",
+  "Cardiogenic",
+  "Distributive",
+  "septic",
+  "anaphylactic"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Shock"
+ },
+ "arms": [
+  {
+   "label": "Hypovolaemic",
+   "note": "blood, fluid loss",
+   "dir": 90
+  },
+  {
+   "label": "Cardiogenic",
+   "note": "heart failure",
+   "dir": 210
+  },
+  {
+   "label": "Distributive",
+   "note": "septic, anaphylactic",
+   "dir": 330
+  }
+ ]
+}

@@ -21,6 +21,11 @@
    "course": "medicine",
    "lesson": "Cell injury, adaptation and death",
    "unit": "u01"
+  },
+  {
+   "course": "veterinary",
+   "lesson": "Cell injury and cell death",
+   "unit": "u05"
   }
  ],
  "start": "q1",

@@ -1,0 +1,65 @@
+{
+ "id": "vet-urolith-types",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Pathology of the urinary system",
+ "title": "Uroliths",
+ "caption": "Stones cause cystitis, haematuria and obstruction.",
+ "alt": "Three types. Struvite (magnesium ammonium phosphate): dogs with urinary infection, and cats. Calcium oxalate: older cats, certain dog breeds. Urate: Dalmatians and dogs with portosystemic shunts.",
+ "description": [
+  "Struvite.",
+  "Calcium oxalate.",
+  "Urate."
+ ],
+ "terms": [
+  "Struvite",
+  "magnesium ammonium phosphate",
+  "Calcium oxalate",
+  "Urate"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Struvite",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Infected dogs; cats",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Calcium oxalate",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Older cats; some breeds",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Urate",
+   "col": 0,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Dalmatians; shunts",
+   "col": 1,
+   "row": 2,
+   "colour": "a5"
+  }
+ ]
+}

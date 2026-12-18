@@ -1,0 +1,92 @@
+{
+ "id": "vet-seizure-causes",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Pathology of the nervous system",
+ "title": "Seizures and metabolic brain disease",
+ "caption": "A seizure lasting over five minutes (status epilepticus) is an emergency.",
+ "alt": "Five. Idiopathic epilepsy: commonest recurrent cause in dogs, onset 6 months to 6 years. Structural: tumours, inflammation. Toxic and metabolic: hypoglycaemia, hepatic encephalopathy. Ruminant polioencephalomalacia: thiamine or sulphur. Listeriosis: circling.",
+ "description": [
+  "Idiopathic epilepsy.",
+  "Structural.",
+  "Metabolic.",
+  "PEM.",
+  "Listeriosis."
+ ],
+ "terms": [
+  "Idiopathic epilepsy",
+  "6 months and 6 years",
+  "status epilepticus",
+  "polioencephalomalacia",
+  "listeriosis"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Idiopathic epilepsy",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dogs; onset 6 months–6 years",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Structural",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Tumour, inflammation",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Metabolic, toxic",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hypoglycaemia, HE",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Polioencephalomalacia",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Ruminant: thiamine, sulphur",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Listeriosis",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Circling",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

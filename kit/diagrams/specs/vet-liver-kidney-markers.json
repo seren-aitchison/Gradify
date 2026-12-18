@@ -1,0 +1,93 @@
+{
+ "id": "vet-liver-kidney-markers",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Clinical pathology: biochemistry",
+ "title": "Kidney and liver markers",
+ "caption": "SDMA detects reduced kidney function earlier than creatinine.",
+ "alt": "Five markers. Urea, creatinine: rise as GFR falls (azotaemia). SDMA: earlier. ALT: hepatocellular damage (dogs, cats). ALP, GGT: cholestasis; ALP also rises with corticosteroids in dogs. Bilirubin, bile acids: liver function.",
+ "description": [
+  "Urea, creatinine.",
+  "SDMA.",
+  "ALT.",
+  "ALP, GGT.",
+  "Bile acids."
+ ],
+ "terms": [
+  "Urea",
+  "creatinine",
+  "SDMA",
+  "ALT",
+  "cholestasis",
+  "bile acids"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Urea, creatinine",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "GFR ↓: azotaemia",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "SDMA",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Earlier kidney marker",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "ALT",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hepatocyte damage",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "ALP, GGT",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Cholestasis; ALP + steroids",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Bilirubin, bile acids",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Liver function",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

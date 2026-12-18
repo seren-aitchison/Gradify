@@ -1,0 +1,48 @@
+{
+ "id": "vet-anaemia-tree",
+ "renderer": "decision-tree",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Clinical pathology: haematology",
+ "title": "Regenerative or not?",
+ "caption": "Horses do not release reticulocytes into the blood, so this test fails in them.",
+ "alt": "Is the PCV or haemoglobin low? If no, not anaemic. Are reticulocytes increased? If yes, regenerative: blood loss or haemolysis (e.g. IMHA). If no, non-regenerative: CKD (low erythropoietin) or marrow disease.",
+ "description": [
+  "Low PCV.",
+  "Reticulocytes up: regenerative.",
+  "Not up: non-regenerative."
+ ],
+ "terms": [
+  "Anaemia",
+  "regenerative",
+  "reticulocytes",
+  "haemolysis",
+  "non-regenerative",
+  "Immune-mediated haemolytic anaemia"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "PCV low?",
+   "yes": "b",
+   "no": "x"
+  },
+  "x": {
+   "outcome": "Not anaemic",
+   "tone": "neutral"
+  },
+  "b": {
+   "q": "Reticulocytes increased?",
+   "yes": "r",
+   "no": "nr"
+  },
+  "r": {
+   "outcome": "Regenerative: blood loss, haemolysis (IMHA)",
+   "tone": "good"
+  },
+  "nr": {
+   "outcome": "Non-regenerative: CKD, marrow",
+   "tone": "bad"
+  }
+ }
+}

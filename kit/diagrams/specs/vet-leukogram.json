@@ -1,0 +1,92 @@
+{
+ "id": "vet-leukogram",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Clinical pathology: haematology",
+ "title": "Reading the white cells",
+ "caption": "Cattle normally have more lymphocytes than neutrophils.",
+ "alt": "Five patterns. Neutrophilia: inflammation, infection, stress. Stress leukogram: neutrophilia, lymphopenia, eosinopenia, sometimes monocytosis. Left shift: band neutrophils, strong demand. Eosinophilia: parasites, allergy. Lymphocytosis: excitement in cats; persistent may be leukaemia.",
+ "description": [
+  "Neutrophilia.",
+  "Stress leukogram.",
+  "Left shift.",
+  "Eosinophilia.",
+  "Lymphocytosis."
+ ],
+ "terms": [
+  "Neutrophilia",
+  "stress leukogram",
+  "left shift",
+  "Eosinophilia",
+  "Lymphocytosis"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Neutrophilia",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Inflammation, infection, stress",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Stress leukogram",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "↑ neutrophils, ↓ lymphs, ↓ eos",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Left shift",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Band neutrophils: high demand",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Eosinophilia",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Parasites, allergy",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Lymphocytosis",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Excited cat; persistent: leukaemia",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

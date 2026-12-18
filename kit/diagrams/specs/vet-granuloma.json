@@ -1,0 +1,53 @@
+{
+ "id": "vet-granuloma",
+ "renderer": "layers",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Chronic inflammation and repair",
+ "title": "Structure of a granuloma",
+ "caption": "Granulomas wall off agents that are hard to destroy.",
+ "alt": "From centre outwards: the agent (mycobacteria, fungi, a grass seed); epithelioid macrophages with multinucleated giant cells; a rim of lymphocytes; fibrosis.",
+ "description": [
+  "Agent.",
+  "Epithelioid macrophages, giant cells.",
+  "Lymphocytes.",
+  "Fibrosis."
+ ],
+ "terms": [
+  "granuloma",
+  "epithelioid macrophages",
+  "multinucleated giant cells",
+  "foreign bodies"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "centre → outside",
+ "expect": [
+  "Agent",
+  "Epithelioid macrophages",
+  "Lymphocytes",
+  "Fibrosis"
+ ],
+ "items": [
+  {
+   "label": "Agent",
+   "detail": "mycobacteria, fungi, grass seed",
+   "colour": "a2"
+  },
+  {
+   "label": "Epithelioid macrophages",
+   "detail": "+ multinucleated giant cells",
+   "colour": "a3"
+  },
+  {
+   "label": "Lymphocytes",
+   "detail": "surrounding rim",
+   "colour": "a1"
+  },
+  {
+   "label": "Fibrosis",
+   "detail": "walls it off",
+   "colour": "muted"
+  }
+ ]
+}

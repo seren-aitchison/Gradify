@@ -1,0 +1,53 @@
+{
+ "id": "vet-heart-failure-sides",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Pathology of the cardiovascular system",
+ "title": "Left- and right-sided heart failure",
+ "caption": "Rapid breathing at rest, coughing or collapse needs prompt assessment.",
+ "alt": "Left-sided failure: pulmonary oedema. Right-sided failure: ascites, pleural effusion and hepatic congestion (nutmeg liver). Heartworm (Dirofilaria immitis) causes pulmonary arterial disease; not endemic in the UK, so ask about travel.",
+ "description": [
+  "Left: pulmonary oedema.",
+  "Right: ascites, nutmeg liver.",
+  "Heartworm: travel."
+ ],
+ "terms": [
+  "Left-sided failure",
+  "pulmonary oedema",
+  "Right-sided failure",
+  "ascites",
+  "nutmeg liver",
+  "Heartworm"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "narrowGrid": true,
+ "narrowRowH": 90,
+ "blocks": [
+  {
+   "label": "Left-sided failure",
+   "note": "pulmonary oedema",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Right-sided failure",
+   "note": "ascites, effusion, nutmeg liver",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Heartworm (Dirofilaria)",
+   "note": "not endemic in UK: travel history",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "muted"
+  }
+ ]
+}

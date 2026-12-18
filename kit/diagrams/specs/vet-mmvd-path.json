@@ -1,0 +1,39 @@
+{
+ "id": "vet-mmvd-path",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Pathology of the cardiovascular system",
+ "title": "Myxomatous mitral valve disease",
+ "caption": "ACVIM stages run from A (at risk) to D (refractory failure).",
+ "alt": "A chain: myxomatous degeneration thickens and distorts the mitral leaflets (Cavalier King Charles Spaniels); they fail to close; mitral regurgitation and a murmur; the left atrium enlarges; left-sided failure, pulmonary oedema.",
+ "description": [
+  "Leaflets degenerate.",
+  "Fail to close.",
+  "Regurgitation.",
+  "Left atrium enlarges.",
+  "Pulmonary oedema."
+ ],
+ "terms": [
+  "Myxomatous mitral valve disease",
+  "mitral regurgitation",
+  "left atrium",
+  "ACVIM",
+  "Cavalier King Charles Spaniel"
+ ],
+ "kind": "chain",
+ "end": "left-sided failure: pulmonary oedema",
+ "steps": [
+  {
+   "label": "Myxomatous leaflets",
+   "note": "Cavaliers"
+  },
+  {
+   "label": "Valve leaks",
+   "note": "murmur"
+  },
+  {
+   "label": "Left atrium enlarges"
+  }
+ ]
+}

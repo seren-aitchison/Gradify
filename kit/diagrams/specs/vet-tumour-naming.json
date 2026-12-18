@@ -1,0 +1,86 @@
+{
+ "id": "vet-tumour-naming",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Tumour classification and grading",
+ "title": "Naming tumours",
+ "caption": "Lymphoma and melanoma break the rule: they are often malignant.",
+ "alt": "Two by two. Epithelial benign: adenoma, papilloma. Epithelial malignant: carcinoma, adenocarcinoma. Mesenchymal benign: lipoma. Mesenchymal malignant: sarcoma (osteosarcoma, haemangiosarcoma).",
+ "description": [
+  "Adenoma.",
+  "Carcinoma.",
+  "Lipoma.",
+  "Sarcoma."
+ ],
+ "terms": [
+  "-oma",
+  "lipoma",
+  "adenoma",
+  "carcinomas",
+  "sarcomas",
+  "osteosarcoma"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 64,
+ "narrowGrid": true,
+ "narrowRowH": 74,
+ "blocks": [
+  {
+   "label": "Tissue",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Benign",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Malignant",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Epithelial",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Adenoma, papilloma",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Carcinoma, adenocarcinoma",
+   "col": 2,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Mesenchymal",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Lipoma",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Sarcoma: osteo-, haemangio-",
+   "col": 2,
+   "row": 2,
+   "colour": "a3"
+  }
+ ]
+}

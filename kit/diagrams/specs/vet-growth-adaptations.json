@@ -1,0 +1,93 @@
+{
+ "id": "vet-growth-adaptations",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Disorders of growth",
+ "title": "Adaptations of growth",
+ "caption": "\"Hip dysplasia\" is a joint malformation, not cellular dysplasia.",
+ "alt": "Five terms. Hypertrophy: bigger cells (HCM in cats; trained horses' muscles). Hyperplasia: more cells (benign prostatic hyperplasia in entire dogs). Atrophy: smaller tissue (disuse after immobilisation). Metaplasia: one mature type replaced by another (squamous metaplasia in vitamin A deficiency). Dysplasia: disordered growth, possible precursor of neoplasia.",
+ "description": [
+  "Hypertrophy.",
+  "Hyperplasia.",
+  "Atrophy.",
+  "Metaplasia.",
+  "Dysplasia."
+ ],
+ "terms": [
+  "Hypertrophy",
+  "Hyperplasia",
+  "benign prostatic hyperplasia",
+  "Atrophy",
+  "squamous metaplasia",
+  "Dysplasia"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Hypertrophy",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "↑ cell size: feline HCM",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hyperplasia",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "↑ cell number: BPH in entire dogs",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Atrophy",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "↓ size: disuse",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Metaplasia",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Squamous: vitamin A deficiency",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Dysplasia",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Disordered; may precede neoplasia",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

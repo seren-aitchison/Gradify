@@ -1,0 +1,40 @@
+{
+ "id": "vet-injury-spectrum",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Cell injury and cell death",
+ "title": "From injury to death",
+ "caption": "Hypoxia is the commonest cause of cell injury.",
+ "alt": "A chain: a cause (hypoxia, toxins, infection, physical agents, immune reactions, nutrition, genetics); reversible injury (hydropic swelling, fatty change); if the cause persists, irreversible injury (membrane damage, mitochondrial failure); necrosis with inflammation.",
+ "description": [
+  "Cause.",
+  "Reversible: swelling, fatty change.",
+  "Irreversible.",
+  "Necrosis."
+ ],
+ "terms": [
+  "hypoxia",
+  "reversible injury",
+  "hydropic",
+  "fatty change",
+  "Irreversible injury",
+  "Necrosis"
+ ],
+ "kind": "chain",
+ "end": "necrosis + inflammation",
+ "steps": [
+  {
+   "label": "Cause",
+   "note": "hypoxia most common"
+  },
+  {
+   "label": "Reversible",
+   "note": "swelling, fatty change"
+  },
+  {
+   "label": "Irreversible",
+   "note": "membranes, mitochondria fail"
+  }
+ ]
+}

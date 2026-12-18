@@ -1,0 +1,93 @@
+{
+ "id": "vet-pneumonia-patterns",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Pathology of the respiratory system",
+ "title": "Patterns of pneumonia",
+ "caption": "Bronchopneumonia is the commonest pattern.",
+ "alt": "Five patterns. Bronchopneumonia: cranioventral, inhaled bacteria. Interstitial: diffuse alveolar walls, viruses or toxins. Embolic: scattered foci, blood-borne. Granulomatous: nodules, TB or fungi. Aspiration: food, vomit or medicines.",
+ "description": [
+  "Broncho: cranioventral.",
+  "Interstitial: diffuse.",
+  "Embolic: scattered.",
+  "Granulomatous: nodules.",
+  "Aspiration."
+ ],
+ "terms": [
+  "Bronchopneumonia",
+  "cranioventral",
+  "Interstitial pneumonia",
+  "Embolic pneumonia",
+  "Granulomatous pneumonia",
+  "Aspiration pneumonia"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Bronchopneumonia",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cranioventral; inhaled bacteria",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Interstitial",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Diffuse; viruses, toxins",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Embolic",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Scattered; blood-borne",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Granulomatous",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Nodules; TB, fungi",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Aspiration",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Food, vomit, medicines",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

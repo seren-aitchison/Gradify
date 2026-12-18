@@ -1,0 +1,37 @@
+{
+ "id": "vet-blocked-cat",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Pathology of the urinary system",
+ "title": "A blocked male cat",
+ "caption": "A cat straining without passing urine needs immediate help.",
+ "alt": "A chain: urethral obstruction in a male cat; no urine passed; potassium and acid retained; hyperkalaemia slows the heart; fatal within days without treatment. The commonest cause of FLUTD signs overall is feline idiopathic cystitis, linked to stress.",
+ "description": [
+  "Obstruction.",
+  "No urine.",
+  "Hyperkalaemia.",
+  "Fatal."
+ ],
+ "terms": [
+  "Urethral obstruction",
+  "hyperkalaemia",
+  "feline idiopathic cystitis",
+  "FLUTD"
+ ],
+ "kind": "chain",
+ "end": "fatal within days: emergency",
+ "steps": [
+  {
+   "label": "Urethral obstruction",
+   "note": "male cat"
+  },
+  {
+   "label": "No urine out"
+  },
+  {
+   "label": "Hyperkalaemia",
+   "note": "heart slows"
+  }
+ ]
+}

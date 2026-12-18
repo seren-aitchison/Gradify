@@ -1,0 +1,56 @@
+{
+ "id": "vet-tumour-causes",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Neoplasia: principles",
+ "title": "Causes of neoplasia in animals",
+ "caption": "Neutering reduces the risk of mammary tumours in bitches.",
+ "alt": "Neoplasia in the centre with five causes: mutations in oncogenes and tumour suppressor genes (p53); viruses (FeLV lymphoma, bovine leukaemia virus); chemicals; radiation (UV: squamous cell carcinoma on white cats' ears); hormones (mammary tumours in entire bitches).",
+ "description": [
+  "Mutations.",
+  "Viruses.",
+  "Chemicals.",
+  "UV.",
+  "Hormones."
+ ],
+ "terms": [
+  "oncogenes",
+  "tumour suppressor genes",
+  "FeLV",
+  "enzootic bovine leukosis",
+  "squamous cell carcinoma",
+  "mammary tumours"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Neoplasia"
+ },
+ "arms": [
+  {
+   "label": "Mutations",
+   "note": "oncogenes, p53",
+   "dir": 0
+  },
+  {
+   "label": "Viruses",
+   "note": "FeLV, BLV",
+   "dir": 72
+  },
+  {
+   "label": "Chemicals",
+   "dir": 144
+  },
+  {
+   "label": "UV",
+   "note": "SCC on white cats' ears",
+   "dir": 216
+  },
+  {
+   "label": "Hormones",
+   "note": "mammary, entire bitch",
+   "dir": 288
+  }
+ ]
+}

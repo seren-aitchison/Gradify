@@ -1,0 +1,53 @@
+{
+ "id": "vet-preanalytical",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Clinical pathology: biochemistry",
+ "title": "Pre-analytical errors",
+ "caption": "Interpret single results with history, examination and trends.",
+ "alt": "Four things that alter results before analysis: haemolysis; lipaemia; delayed separation; fasting status (glucose, lipids).",
+ "description": [
+  "Haemolysis.",
+  "Lipaemia.",
+  "Delayed separation.",
+  "Fasting."
+ ],
+ "terms": [
+  "Haemolysis",
+  "lipaemia",
+  "delayed separation",
+  "Fasting"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Haemolysis",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Lipaemia",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Delayed separation",
+   "col": 2,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Fasting status",
+   "note": "glucose, lipids",
+   "col": 3,
+   "row": 0,
+   "colour": "a1"
+  }
+ ]
+}

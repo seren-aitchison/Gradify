@@ -1,0 +1,56 @@
+{
+ "id": "vet-cardinal-signs",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Acute inflammation",
+ "title": "The cardinal signs of inflammation",
+ "caption": "In animals the signs may be lameness, reluctance to move or reduced feeding.",
+ "alt": "Acute inflammation in the centre with five signs: rubor (redness) and calor (heat) from increased blood flow; tumor (swelling) from exudate; dolor (pain); functio laesa (loss of function), added by Virchow.",
+ "description": [
+  "Rubor.",
+  "Calor.",
+  "Tumor.",
+  "Dolor.",
+  "Functio laesa."
+ ],
+ "terms": [
+  "Rubor",
+  "calor",
+  "Tumor",
+  "Dolor",
+  "Functio laesa"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Acute inflammation"
+ },
+ "arms": [
+  {
+   "label": "Rubor",
+   "note": "redness",
+   "dir": 0
+  },
+  {
+   "label": "Calor",
+   "note": "heat",
+   "dir": 72
+  },
+  {
+   "label": "Tumor",
+   "note": "swelling",
+   "dir": 144
+  },
+  {
+   "label": "Dolor",
+   "note": "pain",
+   "dir": 216
+  },
+  {
+   "label": "Functio laesa",
+   "note": "lameness",
+   "dir": 288
+  }
+ ]
+}

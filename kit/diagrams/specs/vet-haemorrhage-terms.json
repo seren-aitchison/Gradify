@@ -1,0 +1,90 @@
+{
+ "id": "vet-haemorrhage-terms",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Disturbances of circulation",
+ "title": "Congestion, hyperaemia and haemorrhage",
+ "caption": "Right-sided heart failure congests the liver.",
+ "alt": "Hyperaemia: active increase in flow. Congestion: passive pooling, e.g. liver in right-sided heart failure. Haemorrhage by size: petechiae (pinpoint), ecchymoses (larger), haematomas (a mass of blood).",
+ "description": [
+  "Hyperaemia: active.",
+  "Congestion: passive.",
+  "Petechiae, ecchymoses, haematomas."
+ ],
+ "terms": [
+  "Hyperaemia",
+  "congestion",
+  "petechiae",
+  "ecchymoses",
+  "haematomas"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Hyperaemia",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Active ↑ flow",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Congestion",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Passive pooling: liver in RHF",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Petechiae",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Pinpoint bleeds",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Ecchymoses",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Larger bruises",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Haematoma",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Mass of blood",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

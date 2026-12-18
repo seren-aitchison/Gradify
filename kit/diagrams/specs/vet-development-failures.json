@@ -1,0 +1,48 @@
+{
+ "id": "vet-development-failures",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Disorders of growth",
+ "title": "When an organ never forms properly",
+ "caption": "These differ from acquired atrophy.",
+ "alt": "Two developmental failures: hypoplasia (incomplete development, e.g. cerebellar hypoplasia in kittens after in-utero panleukopenia virus); aplasia or agenesis (failure to develop). Atrophy is shrinkage of a normally developed organ.",
+ "description": [
+  "Hypoplasia.",
+  "Aplasia.",
+  "Atrophy: acquired."
+ ],
+ "terms": [
+  "Hypoplasia",
+  "cerebellar hypoplasia",
+  "Aplasia",
+  "agenesis"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Hypoplasia",
+   "note": "incomplete: cerebellar (panleukopenia)",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Aplasia, agenesis",
+   "note": "never formed",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Atrophy",
+   "note": "formed, then shrank",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  }
+ ]
+}

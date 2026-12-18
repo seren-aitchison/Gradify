@@ -1,0 +1,93 @@
+{
+ "id": "vet-healing-types",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Chronic inflammation and repair",
+ "title": "Repair and healing",
+ "caption": "Proud flesh is common on the horse's distal limb.",
+ "alt": "Five terms. Regeneration: same cell type, labile tissues (epithelium, liver). Fibrosis: collagen scar. Granulation tissue: new capillaries and fibroblasts. First intention: apposed clean edges. Second intention: open wound fills with granulation tissue and contracts; in horses excessive granulation is proud flesh.",
+ "description": [
+  "Regeneration.",
+  "Fibrosis.",
+  "Granulation.",
+  "First intention.",
+  "Second intention."
+ ],
+ "terms": [
+  "Regeneration",
+  "Fibrosis",
+  "Granulation tissue",
+  "First intention",
+  "Second intention",
+  "proud flesh"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Regeneration",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Same cells: epithelium, liver",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fibrosis",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Collagen scar",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Granulation tissue",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Capillaries + fibroblasts",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "First intention",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Clean, apposed edges",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Second intention",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Fills, contracts; horse: proud flesh",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

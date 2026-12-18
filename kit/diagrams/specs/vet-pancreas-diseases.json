@@ -1,0 +1,66 @@
+{
+ "id": "vet-pancreas-diseases",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Pathology of the liver and pancreas",
+ "title": "Pancreatic disease",
+ "caption": "Untreated diabetes can lead to ketoacidosis, an emergency.",
+ "alt": "Three. Acute pancreatitis: enzymes activate early, autodigestion and fat necrosis; high-fat meals in dogs. EPI: acinar loss in German Shepherds; weight loss, fatty faeces. Diabetes mellitus: dogs type 1-like, cats type 2-like.",
+ "description": [
+  "Pancreatitis.",
+  "EPI.",
+  "Diabetes."
+ ],
+ "terms": [
+  "Acute pancreatitis",
+  "autodigestion",
+  "Exocrine pancreatic insufficiency",
+  "Diabetes mellitus",
+  "diabetic ketoacidosis"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Acute pancreatitis",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Autodigestion; high-fat meal (dog)",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "EPI",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "GSD: weight loss, fatty faeces",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Diabetes",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Dog type 1-like; cat type 2-like",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  }
+ ]
+}

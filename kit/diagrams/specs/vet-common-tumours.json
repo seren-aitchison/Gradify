@@ -1,0 +1,93 @@
+{
+ "id": "vet-common-tumours",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Tumour classification and grading",
+ "title": "Common tumours in practice",
+ "caption": "See something, do something: assess new or changing lumps, often by FNA.",
+ "alt": "Five tumours. Mast cell tumour: commonest canine skin tumour. Lymphoma: dogs and cats. Osteosarcoma: long bones of large dogs, highly metastatic. Haemangiosarcoma: spleen, can rupture and bleed. Injection-site sarcoma in cats: guides vaccination sites.",
+ "description": [
+  "MCT.",
+  "Lymphoma.",
+  "Osteosarcoma.",
+  "Haemangiosarcoma.",
+  "Injection-site sarcoma."
+ ],
+ "terms": [
+  "Mast cell tumours",
+  "Lymphoma",
+  "Osteosarcoma",
+  "Haemangiosarcoma",
+  "Injection-site sarcomas",
+  "fine-needle aspiration"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Mast cell tumour",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Commonest dog skin tumour",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lymphoma",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Dogs and cats",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Osteosarcoma",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Large dogs' long bones; metastasises",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Haemangiosarcoma",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Spleen; ruptures, bleeds",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Injection-site sarcoma",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Cats: vaccine site choice",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

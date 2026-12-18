@@ -1,0 +1,79 @@
+{
+ "id": "vet-necrosis-types",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Cell injury and cell death",
+ "title": "Patterns of necrosis in animals",
+ "caption": "Caseous necrosis is typical of bovine TB.",
+ "alt": "Four patterns. Coagulative: architecture preserved; infarcts in heart and kidney. Liquefactive: tissue liquefies; brain and abscesses. Caseous: cheese-like; tuberculosis (Mycobacterium bovis). Fat necrosis: pancreatitis, common in dogs.",
+ "description": [
+  "Coagulative: infarct.",
+  "Liquefactive: brain, abscess.",
+  "Caseous: TB.",
+  "Fat: pancreatitis."
+ ],
+ "terms": [
+  "Coagulative necrosis",
+  "Liquefactive necrosis",
+  "Caseous necrosis",
+  "Mycobacterium bovis",
+  "Fat necrosis"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Coagulative",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Infarcts: heart, kidney",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Liquefactive",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Brain; abscesses",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Caseous",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Bovine TB",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fat necrosis",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Pancreatitis in dogs",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

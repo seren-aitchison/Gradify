@@ -1,0 +1,78 @@
+{
+ "id": "vet-cyto-histo",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Cytology and histopathology",
+ "title": "Cytology against histopathology",
+ "caption": "Many sarcomas exfoliate poorly, so cytology may be non-diagnostic.",
+ "alt": "Cytology: individual cells from FNA, impression smears or fluids; Diff-Quik or Romanowsky stains; quick, cheap, minimally invasive; inflammation, hyperplasia, neoplasia, organisms. Histopathology: biopsy tissue in formalin, H&E; architecture, invasion, grade, margins; immunohistochemistry; more definitive, slower, more invasive.",
+ "description": [
+  "Cytology: cells, fast.",
+  "Histopathology: architecture, definitive."
+ ],
+ "terms": [
+  "Cytology",
+  "fine-needle aspiration",
+  "Histopathology",
+  "haematoxylin and eosin",
+  "margins",
+  "Immunohistochemistry"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 56,
+ "narrowGrid": true,
+ "narrowRowH": 70,
+ "blocks": [
+  {
+   "label": "Cytology",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Histopathology",
+   "col": 1,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "FNA, impression smear",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Biopsy in formalin; H&E",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "Cells only; fast, cheap",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Architecture, grade, margins",
+   "col": 1,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "May be non-diagnostic",
+   "col": 0,
+   "row": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "Definitive; slower, invasive",
+   "col": 1,
+   "row": 3,
+   "colour": "muted"
+  }
+ ]
+}

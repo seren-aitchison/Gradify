@@ -1,0 +1,41 @@
+{
+ "id": "vet-gdv",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Pathology of the alimentary system",
+ "title": "Gastric dilatation and volvulus",
+ "caption": "A surgical emergency in large, deep-chested dogs.",
+ "alt": "A chain: the stomach distends with gas; it twists; blood supply and venous return are cut off; shock; gastric wall necrosis.",
+ "description": [
+  "Distends.",
+  "Twists.",
+  "Blood flow cut.",
+  "Shock.",
+  "Necrosis."
+ ],
+ "terms": [
+  "Gastric dilatation and volvulus",
+  "deep-chested",
+  "venous return",
+  "shock",
+  "gastric wall necrosis"
+ ],
+ "kind": "chain",
+ "end": "gastric wall necrosis",
+ "steps": [
+  {
+   "label": "Gas distension"
+  },
+  {
+   "label": "Volvulus",
+   "note": "twist"
+  },
+  {
+   "label": "Venous return cut"
+  },
+  {
+   "label": "Shock"
+  }
+ ]
+}

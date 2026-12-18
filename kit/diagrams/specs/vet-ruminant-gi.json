@@ -1,0 +1,92 @@
+{
+ "id": "vet-ruminant-gi",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Pathology of the alimentary system",
+ "title": "Ruminant alimentary disease",
+ "caption": "Johne's disease thickens and corrugates the ileum.",
+ "alt": "Five. Ruminal acidosis. Bloat (frothy or free-gas). Johne's disease (Mycobacterium avium subsp. paratuberculosis): granulomatous enteritis. Neonatal calf diarrhoea: rotavirus, coronavirus, Cryptosporidium parvum, E. coli. Left displaced abomasum after calving.",
+ "description": [
+  "Acidosis.",
+  "Bloat.",
+  "Johne's.",
+  "Calf diarrhoea.",
+  "LDA."
+ ],
+ "terms": [
+  "Ruminal acidosis",
+  "Bloat",
+  "Johne's disease",
+  "Cryptosporidium parvum",
+  "Left displaced abomasum"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Ruminal acidosis",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "pH falls; rumen wall damage",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Bloat",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Frothy or free-gas",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Johne's disease",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Granulomatous ileitis",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Calf diarrhoea",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Rota, corona, Crypto, E. coli",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "LDA",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "After calving",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

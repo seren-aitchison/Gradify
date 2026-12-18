@@ -1,0 +1,45 @@
+{
+ "id": "vet-pm-method",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "The post-mortem examination",
+ "title": "A systematic post-mortem",
+ "caption": "Distinguish true lesions from autolysis, livor mortis and rigor mortis.",
+ "alt": "A chain: record history and identification; external examination; open and examine organs in situ; examine each system; collect samples (10% neutral buffered formalin for histopathology; fresh for microbiology and toxicology); record lesions by location, size, colour, shape and consistency.",
+ "description": [
+  "History.",
+  "External.",
+  "In situ.",
+  "Systems.",
+  "Samples.",
+  "Record."
+ ],
+ "terms": [
+  "External examination",
+  "in situ",
+  "10% neutral buffered formalin",
+  "livor mortis",
+  "post-mortem changes"
+ ],
+ "kind": "chain",
+ "end": "record lesions; rule out post-mortem change",
+ "steps": [
+  {
+   "label": "History"
+  },
+  {
+   "label": "External exam"
+  },
+  {
+   "label": "Organs in situ"
+  },
+  {
+   "label": "Each system"
+  },
+  {
+   "label": "Samples",
+   "note": "formalin; fresh"
+  }
+ ]
+}

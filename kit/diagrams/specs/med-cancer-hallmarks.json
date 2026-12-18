@@ -55,5 +55,12 @@
    "label": "Invasion, metastasis",
    "dir": 300
   }
+ ],
+ "also": [
+  {
+   "course": "veterinary",
+   "lesson": "Neoplasia: principles",
+   "unit": "u05"
+  }
  ]
 }

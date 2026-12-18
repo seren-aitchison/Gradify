@@ -1,0 +1,67 @@
+{
+ "id": "vet-ckd-aki",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Pathology of the urinary system",
+ "title": "Chronic kidney disease against acute kidney injury",
+ "caption": "IRIS stages CKD 1–4 by creatinine or SDMA, substaged by proteinuria and blood pressure.",
+ "alt": "CKD: older cats and dogs; nephrons lost and replaced by fibrosis; small irregular kidneys; IRIS stages. AKI: sudden; ethylene glycol, lilies in cats, NSAIDs, leptospirosis, reduced blood flow.",
+ "description": [
+  "CKD: slow, small kidneys.",
+  "AKI: sudden, toxins."
+ ],
+ "terms": [
+  "Chronic kidney disease",
+  "IRIS",
+  "Acute kidney injury",
+  "ethylene glycol",
+  "lily"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 62,
+ "narrowGrid": true,
+ "narrowRowH": 74,
+ "blocks": [
+  {
+   "label": "CKD",
+   "note": "older cats and dogs",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "AKI",
+   "note": "sudden",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Fibrosis; small, irregular kidneys",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Antifreeze, lilies (cat), NSAIDs",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "IRIS stages 1–4",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Leptospirosis, low blood flow",
+   "col": 1,
+   "row": 2,
+   "colour": "a2"
+  }
+ ]
+}

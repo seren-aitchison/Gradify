@@ -1,0 +1,65 @@
+{
+ "id": "vet-colic-types",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Pathology of the alimentary system",
+ "title": "Equine colic: three mechanisms",
+ "caption": "Rolling, pawing, sweating and a high heart rate need urgent attention.",
+ "alt": "Three types. Strangulating: a pedunculated lipoma around the small intestine in older horses, ischaemic necrosis. Impaction: pelvic flexure of the large colon. Large colon volvulus: severe surgical emergency.",
+ "description": [
+  "Strangulating lipoma.",
+  "Pelvic flexure impaction.",
+  "Colon volvulus."
+ ],
+ "terms": [
+  "Strangulating lesions",
+  "pedunculated lipoma",
+  "pelvic flexure impaction",
+  "Large colon volvulus"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Strangulating",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Pedunculated lipoma; ischaemia",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Impaction",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pelvic flexure",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Large colon volvulus",
+   "col": 0,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "Surgical emergency",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  }
+ ]
+}

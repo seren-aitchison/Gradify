@@ -1,0 +1,78 @@
+{
+ "id": "vet-cbc-pitfalls",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Clinical pathology: haematology",
+ "title": "Species pitfalls in the CBC",
+ "caption": "Reference intervals differ between species and laboratories.",
+ "alt": "Four. Cat platelets clump: falsely low count, check a smear. Greyhounds have higher PCVs. Horses show no reticulocytes in peripheral blood. Cattle are lymphocyte-dominant.",
+ "description": [
+  "Cat: clumping.",
+  "Greyhound: high PCV.",
+  "Horse: no reticulocytes.",
+  "Cattle: lymphocytes."
+ ],
+ "terms": [
+  "clump",
+  "Greyhounds",
+  "Reticulocyte responses in horses",
+  "Reference intervals"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cat",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Platelets clump: check smear",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Greyhound",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Higher PCV",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Horse",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "No reticulocytes in blood",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cattle",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "More lymphocytes than neutrophils",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

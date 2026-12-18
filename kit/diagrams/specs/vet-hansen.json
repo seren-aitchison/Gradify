@@ -1,0 +1,66 @@
+{
+ "id": "vet-hansen",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Pathology of the nervous system",
+ "title": "Hansen type I and type II disc disease",
+ "caption": "Loss of deep pain perception is an emergency and a poor sign.",
+ "alt": "Type I: chondrodystrophic breeds (Dachshunds, French Bulldogs); early degeneration; sudden extrusion of the nucleus pulposus; acute pain or paralysis. Type II: older large breeds; gradual protrusion; slowly progressive signs.",
+ "description": [
+  "Type I: extrusion, sudden.",
+  "Type II: protrusion, slow."
+ ],
+ "terms": [
+  "Hansen type I",
+  "Hansen type II",
+  "chondrodystrophic",
+  "extrude",
+  "protrusion",
+  "deep pain perception"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 62,
+ "narrowGrid": true,
+ "narrowRowH": 74,
+ "blocks": [
+  {
+   "label": "Hansen type I",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Hansen type II",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dachshund, French Bulldog",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Older large breeds",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Sudden extrusion",
+   "col": 0,
+   "row": 2,
+   "colour": "a2"
+  },
+  {
+   "label": "Gradual protrusion",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  }
+ ]
+}

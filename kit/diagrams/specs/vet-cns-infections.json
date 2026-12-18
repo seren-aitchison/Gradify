@@ -1,0 +1,92 @@
+{
+ "id": "vet-cns-infections",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Pathology of the nervous system",
+ "title": "Infectious nervous disease",
+ "caption": "The UK is free of classical rabies in terrestrial animals.",
+ "alt": "Five. Rabies: fatal viral encephalitis, notifiable. BSE: prion, notifiable. Scrapie: prion in sheep, notifiable. Tetanus: Clostridium tetani toxin, rigidity in horses. Canine distemper: unvaccinated dogs.",
+ "description": [
+  "Rabies.",
+  "BSE.",
+  "Scrapie.",
+  "Tetanus.",
+  "Distemper."
+ ],
+ "terms": [
+  "Rabies",
+  "Bovine spongiform encephalopathy",
+  "Scrapie",
+  "Tetanus",
+  "Canine distemper"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Rabies",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Notifiable; UK free",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "BSE",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Prion; notifiable",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Scrapie",
+   "col": 0,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "Prion in sheep; notifiable",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "Tetanus",
+   "col": 0,
+   "row": 3,
+   "colour": "a3"
+  },
+  {
+   "label": "Rigidity; horses",
+   "col": 1,
+   "row": 3,
+   "colour": "a3"
+  },
+  {
+   "label": "Distemper",
+   "col": 0,
+   "row": 4,
+   "colour": "a1"
+  },
+  {
+   "label": "Unvaccinated dogs",
+   "col": 1,
+   "row": 4,
+   "colour": "a1"
+  }
+ ]
+}

@@ -45,5 +45,12 @@
    "label": "Phagocytosis",
    "note": "opsonised microbes killed"
   }
+ ],
+ "also": [
+  {
+   "course": "veterinary",
+   "lesson": "Acute inflammation",
+   "unit": "u05"
+  }
  ]
 }

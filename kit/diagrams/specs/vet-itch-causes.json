@@ -1,0 +1,92 @@
+{
+ "id": "vet-itch-causes",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Pathology of the skin",
+ "title": "Causes of itchy skin",
+ "caption": "Food reactions are diagnosed with an elimination diet.",
+ "alt": "Five causes. Atopic dermatitis: environmental allergens; paws, face, ears, belly. Flea allergy dermatitis: lower back and tail base. Food reaction: elimination diet. Sarcoptic mange: intense, zoonotic. Pyoderma: Staphylococcus pseudintermedius, secondary.",
+ "description": [
+  "Atopy.",
+  "Flea allergy.",
+  "Food.",
+  "Sarcoptes.",
+  "Pyoderma."
+ ],
+ "terms": [
+  "Atopic dermatitis",
+  "Flea allergy dermatitis",
+  "elimination diet",
+  "Sarcoptic mange",
+  "Pyoderma"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Atopic dermatitis",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Paws, face, ears, belly",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Flea allergy",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lower back, tail base",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Food reaction",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Elimination diet",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sarcoptic mange",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Intense itch; zoonotic",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Pyoderma",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "S. pseudintermedius; secondary",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

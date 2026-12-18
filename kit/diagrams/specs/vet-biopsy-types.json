@@ -1,0 +1,55 @@
+{
+ "id": "vet-biopsy-types",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Cytology and histopathology",
+ "title": "Biopsy techniques",
+ "caption": "Always send a good clinical history to the pathologist.",
+ "alt": "Four techniques: incisional (part of the lesion); excisional (all of it); punch; core (Tru-Cut).",
+ "description": [
+  "Incisional.",
+  "Excisional.",
+  "Punch.",
+  "Core."
+ ],
+ "terms": [
+  "incisional",
+  "excisional",
+  "punch",
+  "Tru-Cut"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Incisional",
+   "note": "part",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Excisional",
+   "note": "whole lesion",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Punch",
+   "note": "skin",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Core (Tru-Cut)",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

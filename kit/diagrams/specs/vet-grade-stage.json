@@ -1,0 +1,49 @@
+{
+ "id": "vet-grade-stage",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Tumour classification and grading",
+ "title": "Grade and stage",
+ "caption": "Mast cell tumours: Patnaik grades I–III and Kiupel low or high.",
+ "alt": "Grade: how abnormal the cells look and how fast they divide, on histopathology (Patnaik, Kiupel). Stage: how far it has spread (TNM; WHO staging for canine lymphoma). Both guide prognosis and treatment.",
+ "description": [
+  "Grade: cells.",
+  "Stage: spread."
+ ],
+ "terms": [
+  "Grade",
+  "Patnaik",
+  "Kiupel",
+  "Stage",
+  "TNM",
+  "WHO staging"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Grade",
+   "note": "cells: Patnaik I–III, Kiupel",
+   "col": 0,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Stage",
+   "note": "spread: TNM, WHO lymphoma",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Both",
+   "note": "prognosis, treatment",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  }
+ ]
+}

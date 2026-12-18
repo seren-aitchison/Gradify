@@ -1,0 +1,46 @@
+{
+ "id": "vet-anthrax-check",
+ "renderer": "decision-tree",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "The post-mortem examination",
+ "title": "Before opening a carcass",
+ "caption": "Use PPE and follow COSHH; by-products rules govern disposal.",
+ "alt": "Did a bovine die suddenly with anthrax possible? If yes, do not open it: report to APHA. If no, is a notifiable disease or zoonosis otherwise suspected? If yes, report and take precautions. If no, proceed with PPE.",
+ "description": [
+  "Sudden bovine death: do not open.",
+  "Notifiable: report.",
+  "Else proceed with PPE."
+ ],
+ "terms": [
+  "anthrax",
+  "APHA",
+  "personal protective equipment",
+  "zoonoses"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Anthrax ruled out?",
+   "yes": "b",
+   "no": "x1"
+  },
+  "x1": {
+   "outcome": "Do not open: report to APHA",
+   "tone": "bad"
+  },
+  "b": {
+   "q": "No other notifiable disease suspected?",
+   "yes": "ok",
+   "no": "x2"
+  },
+  "x2": {
+   "outcome": "Report to APHA",
+   "tone": "bad"
+  },
+  "ok": {
+   "outcome": "Proceed with PPE",
+   "tone": "good"
+  }
+ }
+}

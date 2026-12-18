@@ -1,0 +1,38 @@
+{
+ "id": "vet-shunt-path",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Pathology of the liver and pancreas",
+ "title": "Portosystemic shunt to encephalopathy",
+ "caption": "Intrahepatic in large breeds, extrahepatic in small breeds such as Yorkies.",
+ "alt": "A chain: an abnormal vessel carries portal blood around the liver; ammonia and other toxins bypass the liver; hepatic encephalopathy (behaviour change, head pressing, seizures), often after meals; small stature and urate stones.",
+ "description": [
+  "Shunt.",
+  "Ammonia bypasses liver.",
+  "Encephalopathy.",
+  "Urate stones."
+ ],
+ "terms": [
+  "portosystemic shunt",
+  "ammonia",
+  "hepatic encephalopathy",
+  "head pressing",
+  "urate stones"
+ ],
+ "kind": "chain",
+ "end": "head pressing, seizures; urate stones",
+ "steps": [
+  {
+   "label": "Shunt vessel",
+   "note": "bypasses liver"
+  },
+  {
+   "label": "Ammonia not cleared"
+  },
+  {
+   "label": "Hepatic encephalopathy",
+   "note": "after meals"
+  }
+ ]
+}

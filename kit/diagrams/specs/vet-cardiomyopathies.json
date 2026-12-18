@@ -1,0 +1,53 @@
+{
+ "id": "vet-cardiomyopathies",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Pathology of the cardiovascular system",
+ "title": "DCM against HCM",
+ "caption": "HCM can cause left atrial enlargement and thromboembolism.",
+ "alt": "Two cardiomyopathies. DCM: thin, dilated ventricles, poor contraction; large dogs such as Dobermanns; some diet and taurine links. HCM: thickened left ventricle; the commonest heart disease in cats; genetic in Maine Coons and Ragdolls.",
+ "description": [
+  "DCM: thin, dilated, dogs.",
+  "HCM: thick, cats."
+ ],
+ "terms": [
+  "Dilated cardiomyopathy",
+  "Dobermanns",
+  "taurine",
+  "Hypertrophic cardiomyopathy",
+  "Maine Coons"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "DCM",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Thin, dilated, weak: Dobermann",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "HCM",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Thick LV: cats, Maine Coon, Ragdoll",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  }
+ ]
+}

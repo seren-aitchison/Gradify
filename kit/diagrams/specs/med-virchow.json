@@ -45,6 +45,11 @@
    "course": "medicine",
    "lesson": "Venous thromboembolism",
    "unit": "u03"
+  },
+  {
+   "course": "veterinary",
+   "lesson": "Disturbances of circulation",
+   "unit": "u05"
   }
  ]
 }

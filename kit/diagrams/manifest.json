@@ -220436,5 +220436,2402 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "vet-anaemia-tree": {
+  "title": "Regenerative or not?",
+  "caption": "Horses do not release reticulocytes into the blood, so this test fails in them.",
+  "alt": "Is the PCV or haemoglobin low? If no, not anaemic. Are reticulocytes increased? If yes, regenerative: blood loss or haemolysis (e.g. IMHA). If no, non-regenerative: CKD (low erythropoietin) or marrow disease.",
+  "description": [
+   "Low PCV.",
+   "Reticulocytes up: regenerative.",
+   "Not up: non-regenerative."
+  ],
+  "course": "veterinary",
+  "lesson": "Clinical pathology: haematology",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Clinical pathology: haematology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "vet-anthrax-check": {
+  "title": "Before opening a carcass",
+  "caption": "Use PPE and follow COSHH; by-products rules govern disposal.",
+  "alt": "Did a bovine die suddenly with anthrax possible? If yes, do not open it: report to APHA. If no, is a notifiable disease or zoonosis otherwise suspected? If yes, report and take precautions. If no, proceed with PPE.",
+  "description": [
+   "Sudden bovine death: do not open.",
+   "Notifiable: report.",
+   "Else proceed with PPE."
+  ],
+  "course": "veterinary",
+  "lesson": "The post-mortem examination",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: The post-mortem examination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "vet-biopsy-types": {
+  "title": "Biopsy techniques",
+  "caption": "Always send a good clinical history to the pathologist.",
+  "alt": "Four techniques: incisional (part of the lesion); excisional (all of it); punch; core (Tru-Cut).",
+  "description": [
+   "Incisional.",
+   "Excisional.",
+   "Punch.",
+   "Core."
+  ],
+  "course": "veterinary",
+  "lesson": "Cytology and histopathology",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Cytology and histopathology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-blocked-cat": {
+  "title": "A blocked male cat",
+  "caption": "A cat straining without passing urine needs immediate help.",
+  "alt": "A chain: urethral obstruction in a male cat; no urine passed; potassium and acid retained; hyperkalaemia slows the heart; fatal within days without treatment. The commonest cause of FLUTD signs overall is feline idiopathic cystitis, linked to stress.",
+  "description": [
+   "Obstruction.",
+   "No urine.",
+   "Hyperkalaemia.",
+   "Fatal."
+  ],
+  "course": "veterinary",
+  "lesson": "Pathology of the urinary system",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the urinary system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-boas": {
+  "title": "Brachycephalic obstructive airway syndrome",
+  "caption": "Snoring, exercise and heat intolerance, collapse; Cambridge has a functional grading scheme.",
+  "alt": "BOAS in Pugs, French Bulldogs and Bulldogs in the centre with four lesions: stenotic nares; elongated soft palate; everted laryngeal saccules; narrow trachea.",
+  "description": [
+   "Stenotic nares.",
+   "Long soft palate.",
+   "Everted saccules.",
+   "Narrow trachea."
+  ],
+  "course": "veterinary",
+  "lesson": "Pathology of the respiratory system",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the respiratory system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Stenotic nares, Elongated soft palate, Everted saccules, Narrow trachea"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cardinal-signs": {
+  "title": "The cardinal signs of inflammation",
+  "caption": "In animals the signs may be lameness, reluctance to move or reduced feeding.",
+  "alt": "Acute inflammation in the centre with five signs: rubor (redness) and calor (heat) from increased blood flow; tumor (swelling) from exudate; dolor (pain); functio laesa (loss of function), added by Virchow.",
+  "description": [
+   "Rubor.",
+   "Calor.",
+   "Tumor.",
+   "Dolor.",
+   "Functio laesa."
+  ],
+  "course": "veterinary",
+  "lesson": "Acute inflammation",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Acute inflammation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Rubor, Calor, Tumor, Dolor, Functio laesa"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cardiomyopathies": {
+  "title": "DCM against HCM",
+  "caption": "HCM can cause left atrial enlargement and thromboembolism.",
+  "alt": "Two cardiomyopathies. DCM: thin, dilated ventricles, poor contraction; large dogs such as Dobermanns; some diet and taurine links. HCM: thickened left ventricle; the commonest heart disease in cats; genetic in Maine Coons and Ragdolls.",
+  "description": [
+   "DCM: thin, dilated, dogs.",
+   "HCM: thick, cats."
+  ],
+  "course": "veterinary",
+  "lesson": "Pathology of the cardiovascular system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the cardiovascular system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cbc-pitfalls": {
+  "title": "Species pitfalls in the CBC",
+  "caption": "Reference intervals differ between species and laboratories.",
+  "alt": "Four. Cat platelets clump: falsely low count, check a smear. Greyhounds have higher PCVs. Horses show no reticulocytes in peripheral blood. Cattle are lymphocyte-dominant.",
+  "description": [
+   "Cat: clumping.",
+   "Greyhound: high PCV.",
+   "Horse: no reticulocytes.",
+   "Cattle: lymphocytes."
+  ],
+  "course": "veterinary",
+  "lesson": "Clinical pathology: haematology",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Clinical pathology: haematology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-chronic-cells": {
+  "title": "Cells of chronic inflammation",
+  "caption": "Macrophages are central: they phagocytose, release cytokines and stimulate fibroblasts.",
+  "alt": "Three cell types: macrophages, lymphocytes and plasma cells, with tissue destruction and repair by fibrosis.",
+  "description": [
+   "Macrophages.",
+   "Lymphocytes.",
+   "Plasma cells."
+  ],
+  "course": "veterinary",
+  "lesson": "Chronic inflammation and repair",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Chronic inflammation and repair"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ckd-aki": {
+  "title": "Chronic kidney disease against acute kidney injury",
+  "caption": "IRIS stages CKD 1–4 by creatinine or SDMA, substaged by proteinuria and blood pressure.",
+  "alt": "CKD: older cats and dogs; nephrons lost and replaced by fibrosis; small irregular kidneys; IRIS stages. AKI: sudden; ethylene glycol, lilies in cats, NSAIDs, leptospirosis, reduced blood flow.",
+  "description": [
+   "CKD: slow, small kidneys.",
+   "AKI: sudden, toxins."
+  ],
+  "course": "veterinary",
+  "lesson": "Pathology of the urinary system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the urinary system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cns-infections": {
+  "title": "Infectious nervous disease",
+  "caption": "The UK is free of classical rabies in terrestrial animals.",
+  "alt": "Five. Rabies: fatal viral encephalitis, notifiable. BSE: prion, notifiable. Scrapie: prion in sheep, notifiable. Tetanus: Clostridium tetani toxin, rigidity in horses. Canine distemper: unvaccinated dogs.",
+  "description": [
+   "Rabies.",
+   "BSE.",
+   "Scrapie.",
+   "Tetanus.",
+   "Distemper."
+  ],
+  "course": "veterinary",
+  "lesson": "Pathology of the nervous system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the nervous system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-colic-types": {
+  "title": "Equine colic: three mechanisms",
+  "caption": "Rolling, pawing, sweating and a high heart rate need urgent attention.",
+  "alt": "Three types. Strangulating: a pedunculated lipoma around the small intestine in older horses, ischaemic necrosis. Impaction: pelvic flexure of the large colon. Large colon volvulus: severe surgical emergency.",
+  "description": [
+   "Strangulating lipoma.",
+   "Pelvic flexure impaction.",
+   "Colon volvulus."
+  ],
+  "course": "veterinary",
+  "lesson": "Pathology of the alimentary system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the alimentary system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-common-tumours": {
+  "title": "Common tumours in practice",
+  "caption": "See something, do something: assess new or changing lumps, often by FNA.",
+  "alt": "Five tumours. Mast cell tumour: commonest canine skin tumour. Lymphoma: dogs and cats. Osteosarcoma: long bones of large dogs, highly metastatic. Haemangiosarcoma: spleen, can rupture and bleed. Injection-site sarcoma in cats: guides vaccination sites.",
+  "description": [
+   "MCT.",
+   "Lymphoma.",
+   "Osteosarcoma.",
+   "Haemangiosarcoma.",
+   "Injection-site sarcoma."
+  ],
+  "course": "veterinary",
+  "lesson": "Tumour classification and grading",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Tumour classification and grading"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cyto-histo": {
+  "title": "Cytology against histopathology",
+  "caption": "Many sarcomas exfoliate poorly, so cytology may be non-diagnostic.",
+  "alt": "Cytology: individual cells from FNA, impression smears or fluids; Diff-Quik or Romanowsky stains; quick, cheap, minimally invasive; inflammation, hyperplasia, neoplasia, organisms. Histopathology: biopsy tissue in formalin, H&E; architecture, invasion, grade, margins; immunohistochemistry; more definitive, slower, more invasive.",
+  "description": [
+   "Cytology: cells, fast.",
+   "Histopathology: architecture, definitive."
+  ],
+  "course": "veterinary",
+  "lesson": "Cytology and histopathology",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Cytology and histopathology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-development-failures": {
+  "title": "When an organ never forms properly",
+  "caption": "These differ from acquired atrophy.",
+  "alt": "Two developmental failures: hypoplasia (incomplete development, e.g. cerebellar hypoplasia in kittens after in-utero panleukopenia virus); aplasia or agenesis (failure to develop). Atrophy is shrinkage of a normally developed organ.",
+  "description": [
+   "Hypoplasia.",
+   "Aplasia.",
+   "Atrophy: acquired."
+  ],
+  "course": "veterinary",
+  "lesson": "Disorders of growth",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Disorders of growth"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-electrolyte-causes": {
+  "title": "Glucose and electrolyte abnormalities",
+  "caption": "Fructosamine reflects average glucose over 2–3 weeks.",
+  "alt": "Six. Hyperglycaemia: diabetes; stress in cats. Hypoglycaemia: insulin overdose, insulinoma, sepsis, toy breed puppies. Hyperkalaemia: urethral obstruction, Addison's, AKI. Hypokalaemia: CKD cats, vomiting. Hypoalbuminaemia: PLE, PLN, liver failure. Hypocalcaemia: milk fever.",
+  "description": [
+   "Hyperglycaemia.",
+   "Hypoglycaemia.",
+   "Hyperkalaemia.",
+   "Hypokalaemia.",
+   "Hypoalbuminaemia.",
+   "Hypocalcaemia."
+  ],
+  "course": "veterinary",
+  "lesson": "Clinical pathology: biochemistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Clinical pathology: biochemistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-exudate-types": {
+  "title": "Types of exudate",
+  "caption": "Outcomes: resolution, fibrosis, abscess or chronic inflammation.",
+  "alt": "Four types. Serous: thin, protein-poor (blisters). Fibrinous: fibrin on serosal surfaces (fibrinous pericarditis). Suppurative: pus with neutrophils (a cat bite abscess). Haemorrhagic: red cells, severe vascular damage.",
+  "description": [
+   "Serous.",
+   "Fibrinous.",
+   "Suppurative.",
+   "Haemorrhagic."
+  ],
+  "course": "veterinary",
+  "lesson": "Acute inflammation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Acute inflammation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-fate": {
+  "title": "Feline aortic thromboembolism",
+  "caption": "Sudden hindlimb paralysis in a cat: think heart disease.",
+  "alt": "A chain: cardiomyopathy enlarges the left atrium; blood stagnates and a thrombus forms; it embolises down the aorta; it lodges at the aortic bifurcation; sudden hindlimb paralysis.",
+  "description": [
+   "Cardiomyopathy.",
+   "Atrial thrombus.",
+   "Embolus.",
+   "Bifurcation.",
+   "Paralysis."
+  ],
+  "course": "veterinary",
+  "lesson": "Disturbances of circulation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Disturbances of circulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-gdv": {
+  "title": "Gastric dilatation and volvulus",
+  "caption": "A surgical emergency in large, deep-chested dogs.",
+  "alt": "A chain: the stomach distends with gas; it twists; blood supply and venous return are cut off; shock; gastric wall necrosis.",
+  "description": [
+   "Distends.",
+   "Twists.",
+   "Blood flow cut.",
+   "Shock.",
+   "Necrosis."
+  ],
+  "course": "veterinary",
+  "lesson": "Pathology of the alimentary system",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the alimentary system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-grade-stage": {
+  "title": "Grade and stage",
+  "caption": "Mast cell tumours: Patnaik grades I–III and Kiupel low or high.",
+  "alt": "Grade: how abnormal the cells look and how fast they divide, on histopathology (Patnaik, Kiupel). Stage: how far it has spread (TNM; WHO staging for canine lymphoma). Both guide prognosis and treatment.",
+  "description": [
+   "Grade: cells.",
+   "Stage: spread."
+  ],
+  "course": "veterinary",
+  "lesson": "Tumour classification and grading",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Tumour classification and grading"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-granuloma": {
+  "title": "Structure of a granuloma",
+  "caption": "Granulomas wall off agents that are hard to destroy.",
+  "alt": "From centre outwards: the agent (mycobacteria, fungi, a grass seed); epithelioid macrophages with multinucleated giant cells; a rim of lymphocytes; fibrosis.",
+  "description": [
+   "Agent.",
+   "Epithelioid macrophages, giant cells.",
+   "Lymphocytes.",
+   "Fibrosis."
+  ],
+  "course": "veterinary",
+  "lesson": "Chronic inflammation and repair",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Chronic inflammation and repair"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Agent > Epithelioid macrophages > Lymphocytes > Fibrosis"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-growth-adaptations": {
+  "title": "Adaptations of growth",
+  "caption": "\"Hip dysplasia\" is a joint malformation, not cellular dysplasia.",
+  "alt": "Five terms. Hypertrophy: bigger cells (HCM in cats; trained horses' muscles). Hyperplasia: more cells (benign prostatic hyperplasia in entire dogs). Atrophy: smaller tissue (disuse after immobilisation). Metaplasia: one mature type replaced by another (squamous metaplasia in vitamin A deficiency). Dysplasia: disordered growth, possible precursor of neoplasia.",
+  "description": [
+   "Hypertrophy.",
+   "Hyperplasia.",
+   "Atrophy.",
+   "Metaplasia.",
+   "Dysplasia."
+  ],
+  "course": "veterinary",
+  "lesson": "Disorders of growth",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Disorders of growth"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-haemorrhage-terms": {
+  "title": "Congestion, hyperaemia and haemorrhage",
+  "caption": "Right-sided heart failure congests the liver.",
+  "alt": "Hyperaemia: active increase in flow. Congestion: passive pooling, e.g. liver in right-sided heart failure. Haemorrhage by size: petechiae (pinpoint), ecchymoses (larger), haematomas (a mass of blood).",
+  "description": [
+   "Hyperaemia: active.",
+   "Congestion: passive.",
+   "Petechiae, ecchymoses, haematomas."
+  ],
+  "course": "veterinary",
+  "lesson": "Disturbances of circulation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Disturbances of circulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-hansen": {
+  "title": "Hansen type I and type II disc disease",
+  "caption": "Loss of deep pain perception is an emergency and a poor sign.",
+  "alt": "Type I: chondrodystrophic breeds (Dachshunds, French Bulldogs); early degeneration; sudden extrusion of the nucleus pulposus; acute pain or paralysis. Type II: older large breeds; gradual protrusion; slowly progressive signs.",
+  "description": [
+   "Type I: extrusion, sudden.",
+   "Type II: protrusion, slow."
+  ],
+  "course": "veterinary",
+  "lesson": "Pathology of the nervous system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the nervous system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-healing-types": {
+  "title": "Repair and healing",
+  "caption": "Proud flesh is common on the horse's distal limb.",
+  "alt": "Five terms. Regeneration: same cell type, labile tissues (epithelium, liver). Fibrosis: collagen scar. Granulation tissue: new capillaries and fibroblasts. First intention: apposed clean edges. Second intention: open wound fills with granulation tissue and contracts; in horses excessive granulation is proud flesh.",
+  "description": [
+   "Regeneration.",
+   "Fibrosis.",
+   "Granulation.",
+   "First intention.",
+   "Second intention."
+  ],
+  "course": "veterinary",
+  "lesson": "Chronic inflammation and repair",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Chronic inflammation and repair"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-heart-failure-sides": {
+  "title": "Left- and right-sided heart failure",
+  "caption": "Rapid breathing at rest, coughing or collapse needs prompt assessment.",
+  "alt": "Left-sided failure: pulmonary oedema. Right-sided failure: ascites, pleural effusion and hepatic congestion (nutmeg liver). Heartworm (Dirofilaria immitis) causes pulmonary arterial disease; not endemic in the UK, so ask about travel.",
+  "description": [
+   "Left: pulmonary oedema.",
+   "Right: ascites, nutmeg liver.",
+   "Heartworm: travel."
+  ],
+  "course": "veterinary",
+  "lesson": "Pathology of the cardiovascular system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the cardiovascular system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-injury-spectrum": {
+  "title": "From injury to death",
+  "caption": "Hypoxia is the commonest cause of cell injury.",
+  "alt": "A chain: a cause (hypoxia, toxins, infection, physical agents, immune reactions, nutrition, genetics); reversible injury (hydropic swelling, fatty change); if the cause persists, irreversible injury (membrane damage, mitochondrial failure); necrosis with inflammation.",
+  "description": [
+   "Cause.",
+   "Reversible: swelling, fatty change.",
+   "Irreversible.",
+   "Necrosis."
+  ],
+  "course": "veterinary",
+  "lesson": "Cell injury and cell death",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Cell injury and cell death"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-itch-causes": {
+  "title": "Causes of itchy skin",
+  "caption": "Food reactions are diagnosed with an elimination diet.",
+  "alt": "Five causes. Atopic dermatitis: environmental allergens; paws, face, ears, belly. Flea allergy dermatitis: lower back and tail base. Food reaction: elimination diet. Sarcoptic mange: intense, zoonotic. Pyoderma: Staphylococcus pseudintermedius, secondary.",
+  "description": [
+   "Atopy.",
+   "Flea allergy.",
+   "Food.",
+   "Sarcoptes.",
+   "Pyoderma."
+  ],
+  "course": "veterinary",
+  "lesson": "Pathology of the skin",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the skin"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-leukogram": {
+  "title": "Reading the white cells",
+  "caption": "Cattle normally have more lymphocytes than neutrophils.",
+  "alt": "Five patterns. Neutrophilia: inflammation, infection, stress. Stress leukogram: neutrophilia, lymphopenia, eosinopenia, sometimes monocytosis. Left shift: band neutrophils, strong demand. Eosinophilia: parasites, allergy. Lymphocytosis: excitement in cats; persistent may be leukaemia.",
+  "description": [
+   "Neutrophilia.",
+   "Stress leukogram.",
+   "Left shift.",
+   "Eosinophilia.",
+   "Lymphocytosis."
+  ],
+  "course": "veterinary",
+  "lesson": "Clinical pathology: haematology",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Clinical pathology: haematology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-liver-diseases": {
+  "title": "Liver diseases by species",
+  "caption": "The liver regenerates well, but chronic injury leads to fibrosis and cirrhosis.",
+  "alt": "Three. Feline hepatic lipidosis: overweight cat stops eating. Chronic hepatitis in dogs: copper accumulation (Bedlington Terriers, Labradors). Fascioliasis in ruminants: Fasciola hepatica, tracts and fibrosis.",
+  "description": [
+   "Cat: lipidosis.",
+   "Dog: copper hepatitis.",
+   "Ruminant: fluke."
+  ],
+  "course": "veterinary",
+  "lesson": "Pathology of the liver and pancreas",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the liver and pancreas"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-liver-kidney-markers": {
+  "title": "Kidney and liver markers",
+  "caption": "SDMA detects reduced kidney function earlier than creatinine.",
+  "alt": "Five markers. Urea, creatinine: rise as GFR falls (azotaemia). SDMA: earlier. ALT: hepatocellular damage (dogs, cats). ALP, GGT: cholestasis; ALP also rises with corticosteroids in dogs. Bilirubin, bile acids: liver function.",
+  "description": [
+   "Urea, creatinine.",
+   "SDMA.",
+   "ALT.",
+   "ALP, GGT.",
+   "Bile acids."
+  ],
+  "course": "veterinary",
+  "lesson": "Clinical pathology: biochemistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Clinical pathology: biochemistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-mmvd-path": {
+  "title": "Myxomatous mitral valve disease",
+  "caption": "ACVIM stages run from A (at risk) to D (refractory failure).",
+  "alt": "A chain: myxomatous degeneration thickens and distorts the mitral leaflets (Cavalier King Charles Spaniels); they fail to close; mitral regurgitation and a murmur; the left atrium enlarges; left-sided failure, pulmonary oedema.",
+  "description": [
+   "Leaflets degenerate.",
+   "Fail to close.",
+   "Regurgitation.",
+   "Left atrium enlarges.",
+   "Pulmonary oedema."
+  ],
+  "course": "veterinary",
+  "lesson": "Pathology of the cardiovascular system",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the cardiovascular system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-necrosis-types": {
+  "title": "Patterns of necrosis in animals",
+  "caption": "Caseous necrosis is typical of bovine TB.",
+  "alt": "Four patterns. Coagulative: architecture preserved; infarcts in heart and kidney. Liquefactive: tissue liquefies; brain and abscesses. Caseous: cheese-like; tuberculosis (Mycobacterium bovis). Fat necrosis: pancreatitis, common in dogs.",
+  "description": [
+   "Coagulative: infarct.",
+   "Liquefactive: brain, abscess.",
+   "Caseous: TB.",
+   "Fat: pancreatitis."
+  ],
+  "course": "veterinary",
+  "lesson": "Cell injury and cell death",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Cell injury and cell death"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-pancreas-diseases": {
+  "title": "Pancreatic disease",
+  "caption": "Untreated diabetes can lead to ketoacidosis, an emergency.",
+  "alt": "Three. Acute pancreatitis: enzymes activate early, autodigestion and fat necrosis; high-fat meals in dogs. EPI: acinar loss in German Shepherds; weight loss, fatty faeces. Diabetes mellitus: dogs type 1-like, cats type 2-like.",
+  "description": [
+   "Pancreatitis.",
+   "EPI.",
+   "Diabetes."
+  ],
+  "course": "veterinary",
+  "lesson": "Pathology of the liver and pancreas",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the liver and pancreas"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-pm-method": {
+  "title": "A systematic post-mortem",
+  "caption": "Distinguish true lesions from autolysis, livor mortis and rigor mortis.",
+  "alt": "A chain: record history and identification; external examination; open and examine organs in situ; examine each system; collect samples (10% neutral buffered formalin for histopathology; fresh for microbiology and toxicology); record lesions by location, size, colour, shape and consistency.",
+  "description": [
+   "History.",
+   "External.",
+   "In situ.",
+   "Systems.",
+   "Samples.",
+   "Record."
+  ],
+  "course": "veterinary",
+  "lesson": "The post-mortem examination",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: The post-mortem examination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-pneumonia-patterns": {
+  "title": "Patterns of pneumonia",
+  "caption": "Bronchopneumonia is the commonest pattern.",
+  "alt": "Five patterns. Bronchopneumonia: cranioventral, inhaled bacteria. Interstitial: diffuse alveolar walls, viruses or toxins. Embolic: scattered foci, blood-borne. Granulomatous: nodules, TB or fungi. Aspiration: food, vomit or medicines.",
+  "description": [
+   "Broncho: cranioventral.",
+   "Interstitial: diffuse.",
+   "Embolic: scattered.",
+   "Granulomatous: nodules.",
+   "Aspiration."
+  ],
+  "course": "veterinary",
+  "lesson": "Pathology of the respiratory system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the respiratory system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-preanalytical": {
+  "title": "Pre-analytical errors",
+  "caption": "Interpret single results with history, examination and trends.",
+  "alt": "Four things that alter results before analysis: haemolysis; lipaemia; delayed separation; fasting status (glucose, lipids).",
+  "description": [
+   "Haemolysis.",
+   "Lipaemia.",
+   "Delayed separation.",
+   "Fasting."
+  ],
+  "course": "veterinary",
+  "lesson": "Clinical pathology: biochemistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Clinical pathology: biochemistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-resp-large": {
+  "title": "Respiratory disease in large animals",
+  "caption": "Strangles demands strict biosecurity.",
+  "alt": "Three diseases. Bovine respiratory disease: viruses (BRSV) and bacteria (Mannheimia haemolytica) with stress and poor ventilation. Equine asthma: dust and mould in hay and bedding. Strangles: Streptococcus equi, abscessed lymph nodes.",
+  "description": [
+   "BRD.",
+   "Equine asthma.",
+   "Strangles."
+  ],
+  "course": "veterinary",
+  "lesson": "Pathology of the respiratory system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the respiratory system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ruminant-gi": {
+  "title": "Ruminant alimentary disease",
+  "caption": "Johne's disease thickens and corrugates the ileum.",
+  "alt": "Five. Ruminal acidosis. Bloat (frothy or free-gas). Johne's disease (Mycobacterium avium subsp. paratuberculosis): granulomatous enteritis. Neonatal calf diarrhoea: rotavirus, coronavirus, Cryptosporidium parvum, E. coli. Left displaced abomasum after calving.",
+  "description": [
+   "Acidosis.",
+   "Bloat.",
+   "Johne's.",
+   "Calf diarrhoea.",
+   "LDA."
+  ],
+  "course": "veterinary",
+  "lesson": "Pathology of the alimentary system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the alimentary system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-seizure-causes": {
+  "title": "Seizures and metabolic brain disease",
+  "caption": "A seizure lasting over five minutes (status epilepticus) is an emergency.",
+  "alt": "Five. Idiopathic epilepsy: commonest recurrent cause in dogs, onset 6 months to 6 years. Structural: tumours, inflammation. Toxic and metabolic: hypoglycaemia, hepatic encephalopathy. Ruminant polioencephalomalacia: thiamine or sulphur. Listeriosis: circling.",
+  "description": [
+   "Idiopathic epilepsy.",
+   "Structural.",
+   "Metabolic.",
+   "PEM.",
+   "Listeriosis."
+  ],
+  "course": "veterinary",
+  "lesson": "Pathology of the nervous system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the nervous system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-shock-types": {
+  "title": "Three kinds of shock",
+  "caption": "Pale membranes, slow capillary refill, tachycardia, weak pulse: an emergency.",
+  "alt": "Shock (circulation fails to deliver oxygen) in the centre with three types: hypovolaemic (blood or fluid loss); cardiogenic (heart failure); distributive (vasodilation: septic or anaphylactic).",
+  "description": [
+   "Hypovolaemic.",
+   "Cardiogenic.",
+   "Distributive."
+  ],
+  "course": "veterinary",
+  "lesson": "Disturbances of circulation",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Disturbances of circulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Hypovolaemic, Cardiogenic, Distributive"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-shunt-path": {
+  "title": "Portosystemic shunt to encephalopathy",
+  "caption": "Intrahepatic in large breeds, extrahepatic in small breeds such as Yorkies.",
+  "alt": "A chain: an abnormal vessel carries portal blood around the liver; ammonia and other toxins bypass the liver; hepatic encephalopathy (behaviour change, head pressing, seizures), often after meals; small stature and urate stones.",
+  "description": [
+   "Shunt.",
+   "Ammonia bypasses liver.",
+   "Encephalopathy.",
+   "Urate stones."
+  ],
+  "course": "veterinary",
+  "lesson": "Pathology of the liver and pancreas",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the liver and pancreas"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-tumour-causes": {
+  "title": "Causes of neoplasia in animals",
+  "caption": "Neutering reduces the risk of mammary tumours in bitches.",
+  "alt": "Neoplasia in the centre with five causes: mutations in oncogenes and tumour suppressor genes (p53); viruses (FeLV lymphoma, bovine leukaemia virus); chemicals; radiation (UV: squamous cell carcinoma on white cats' ears); hormones (mammary tumours in entire bitches).",
+  "description": [
+   "Mutations.",
+   "Viruses.",
+   "Chemicals.",
+   "UV.",
+   "Hormones."
+  ],
+  "course": "veterinary",
+  "lesson": "Neoplasia: principles",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Neoplasia: principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Mutations, Viruses, Chemicals, UV, Hormones"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-tumour-naming": {
+  "title": "Naming tumours",
+  "caption": "Lymphoma and melanoma break the rule: they are often malignant.",
+  "alt": "Two by two. Epithelial benign: adenoma, papilloma. Epithelial malignant: carcinoma, adenocarcinoma. Mesenchymal benign: lipoma. Mesenchymal malignant: sarcoma (osteosarcoma, haemangiosarcoma).",
+  "description": [
+   "Adenoma.",
+   "Carcinoma.",
+   "Lipoma.",
+   "Sarcoma."
+  ],
+  "course": "veterinary",
+  "lesson": "Tumour classification and grading",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Tumour classification and grading"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-urolith-types": {
+  "title": "Uroliths",
+  "caption": "Stones cause cystitis, haematuria and obstruction.",
+  "alt": "Three types. Struvite (magnesium ammonium phosphate): dogs with urinary infection, and cats. Calcium oxalate: older cats, certain dog breeds. Urate: Dalmatians and dogs with portosystemic shunts.",
+  "description": [
+   "Struvite.",
+   "Calcium oxalate.",
+   "Urate."
+  ],
+  "course": "veterinary",
+  "lesson": "Pathology of the urinary system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the urinary system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-zoonotic-skin": {
+  "title": "Skin diseases people can catch",
+  "caption": "Suspected foot-and-mouth or sheep pox must be reported to APHA.",
+  "alt": "Two zoonotic skin diseases: sarcoptic mange (Sarcoptes scabiei) and dermatophytosis (ringworm, usually Microsporum canis, circular hair loss).",
+  "description": [
+   "Sarcoptes.",
+   "Ringworm."
+  ],
+  "course": "veterinary",
+  "lesson": "Pathology of the skin",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the skin"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

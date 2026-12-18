@@ -1,0 +1,66 @@
+{
+ "id": "vet-resp-large",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Pathology of the respiratory system",
+ "title": "Respiratory disease in large animals",
+ "caption": "Strangles demands strict biosecurity.",
+ "alt": "Three diseases. Bovine respiratory disease: viruses (BRSV) and bacteria (Mannheimia haemolytica) with stress and poor ventilation. Equine asthma: dust and mould in hay and bedding. Strangles: Streptococcus equi, abscessed lymph nodes.",
+ "description": [
+  "BRD.",
+  "Equine asthma.",
+  "Strangles."
+ ],
+ "terms": [
+  "Bovine respiratory disease",
+  "Mannheimia haemolytica",
+  "Equine asthma",
+  "Strangles",
+  "Streptococcus equi"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "BRD (calves)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "BRSV + Mannheimia; stress, ventilation",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Equine asthma",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Dust, mould in hay",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Strangles",
+   "col": 0,
+   "row": 2,
+   "colour": "a2"
+  },
+  {
+   "label": "S. equi: abscessed nodes",
+   "col": 1,
+   "row": 2,
+   "colour": "a2"
+  }
+ ]
+}

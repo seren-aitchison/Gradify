@@ -1,0 +1,38 @@
+{
+ "id": "vet-fate",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Disturbances of circulation",
+ "title": "Feline aortic thromboembolism",
+ "caption": "Sudden hindlimb paralysis in a cat: think heart disease.",
+ "alt": "A chain: cardiomyopathy enlarges the left atrium; blood stagnates and a thrombus forms; it embolises down the aorta; it lodges at the aortic bifurcation; sudden hindlimb paralysis.",
+ "description": [
+  "Cardiomyopathy.",
+  "Atrial thrombus.",
+  "Embolus.",
+  "Bifurcation.",
+  "Paralysis."
+ ],
+ "terms": [
+  "Feline aortic thromboembolism",
+  "left atrium",
+  "aortic bifurcation",
+  "hindlimb paralysis",
+  "embolus"
+ ],
+ "kind": "chain",
+ "end": "lodges at bifurcation: hindlimb paralysis",
+ "steps": [
+  {
+   "label": "Cardiomyopathy"
+  },
+  {
+   "label": "Left atrial thrombus"
+  },
+  {
+   "label": "Embolus",
+   "note": "down the aorta"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "vet-exudate-types",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Acute inflammation",
+ "title": "Types of exudate",
+ "caption": "Outcomes: resolution, fibrosis, abscess or chronic inflammation.",
+ "alt": "Four types. Serous: thin, protein-poor (blisters). Fibrinous: fibrin on serosal surfaces (fibrinous pericarditis). Suppurative: pus with neutrophils (a cat bite abscess). Haemorrhagic: red cells, severe vascular damage.",
+ "description": [
+  "Serous.",
+  "Fibrinous.",
+  "Suppurative.",
+  "Haemorrhagic."
+ ],
+ "terms": [
+  "Serous",
+  "Fibrinous",
+  "Suppurative",
+  "Haemorrhagic",
+  "abscess"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Serous",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Thin, watery: blisters",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fibrinous",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Serosae: fibrinous pericarditis",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Suppurative",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Pus: abscess",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Haemorrhagic",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Severe vascular damage",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

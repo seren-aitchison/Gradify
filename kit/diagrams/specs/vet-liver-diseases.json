@@ -1,0 +1,66 @@
+{
+ "id": "vet-liver-diseases",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Pathology of the liver and pancreas",
+ "title": "Liver diseases by species",
+ "caption": "The liver regenerates well, but chronic injury leads to fibrosis and cirrhosis.",
+ "alt": "Three. Feline hepatic lipidosis: overweight cat stops eating. Chronic hepatitis in dogs: copper accumulation (Bedlington Terriers, Labradors). Fascioliasis in ruminants: Fasciola hepatica, tracts and fibrosis.",
+ "description": [
+  "Cat: lipidosis.",
+  "Dog: copper hepatitis.",
+  "Ruminant: fluke."
+ ],
+ "terms": [
+  "Feline hepatic lipidosis",
+  "Chronic hepatitis",
+  "copper accumulation",
+  "fascioliasis",
+  "Fasciola hepatica"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cat",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Hepatic lipidosis",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Dog",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Copper-associated chronic hepatitis",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Ruminant",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Liver fluke: fibrosis",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

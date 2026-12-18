@@ -8,6 +8,7 @@ O: Distinguish reversible from irreversible cell injury
 O: Compare necrosis and apoptosis
 H: Causes and reversible injury
 P: Cells can be injured by **hypoxia** (lack of oxygen), **toxins**, **infectious agents**, **physical agents** such as heat and trauma, **immune reactions**, **nutritional imbalances** and **genetic defects**. Hypoxia is the most common cause. In **reversible injury**, cells swell as ion pumps fail (**hydropic** or **cellular swelling**), and fat may accumulate in cells such as hepatocytes (**fatty change** or **lipidosis**). If the cause is removed, cells can recover.
+D: vet-injury-spectrum
 H: Irreversible injury and necrosis
 - Irreversible injury involves severe membrane damage and mitochondrial failure.
 - **Necrosis** is cell death in living tissue, usually affecting groups of cells, with swelling, membrane rupture and **inflammation**.
@@ -15,12 +16,14 @@ H: Irreversible injury and necrosis
 - **Liquefactive necrosis**: tissue becomes liquid, typical of the brain and of **abscesses**.
 - **Caseous necrosis**: cheese-like, typical of **tuberculosis**, such as bovine TB caused by *Mycobacterium bovis*.
 - **Fat necrosis**: seen in pancreatitis, common in dogs.
+D: vet-necrosis-types
 H: Apoptosis
 - **Apoptosis** is programmed cell death of individual cells, often physiological.
 - The cell shrinks, chromatin condenses, and the cell fragments into **apoptotic bodies**, which are phagocytosed.
 - There is **no inflammation**.
 - It occurs in embryonic development, normal cell turnover and the removal of damaged or infected cells.
 - Failure of apoptosis contributes to cancer.
+D: bio-apoptosis-necrosis
 X: Coagulative necrosis in an infarct.
 > A cat with heart disease forms a thrombus that lodges in a renal artery.
 > Part of the kidney loses its blood supply.
@@ -53,18 +56,22 @@ O: Identify the cardinal signs of inflammation
 O: Recognise types of inflammatory exudate
 H: Vascular and cellular events
 P: **Acute inflammation** develops within minutes to hours. Mediators such as **histamine**, **prostaglandins** and **cytokines** cause **vasodilation**, increasing blood flow, and **increased vascular permeability**, allowing protein-rich fluid (**exudate**) to leak into tissues. **Neutrophils** are the main early cells. They **marginate** along vessel walls, **roll**, **adhere** and **migrate** out (**diapedesis**), then move towards the site by **chemotaxis** and engulf microbes by **phagocytosis**.
+D: med-leucocyte-recruitment
 H: Cardinal signs
 - **Rubor** (redness) and **calor** (heat) from increased blood flow.
 - **Tumor** (swelling) from exudate.
 - **Dolor** (pain) from mediators and pressure.
 - **Functio laesa** (loss of function), added by Virchow.
 - In animals, signs may include lameness, reluctance to move or reduced feeding.
+D: vet-cardinal-signs
 H: Types of exudate
 - **Serous**: thin, watery, protein-poor fluid, such as in blisters.
 - **Fibrinous**: rich in fibrin, seen on serosal surfaces, such as fibrinous pericarditis.
 - **Suppurative** (purulent): pus, with many neutrophils, such as an abscess.
 - **Haemorrhagic**: with many red blood cells, seen in severe vascular damage.
 - Outcomes: **resolution**, **healing by fibrosis**, **abscess formation** or progression to **chronic inflammation**.
+D: med-inflammation-outcomes
+D: vet-exudate-types
 X: A cat bite abscess.
 > A cat is bitten during a fight, inoculating bacteria such as *Pasteurella multocida*.
 > Within days, the area is hot, swollen and painful, and the cat is lame.
@@ -97,11 +104,13 @@ O: Explain granulomatous inflammation and its causes
 O: Describe tissue repair and wound healing
 H: Chronic inflammation
 P: **Chronic inflammation** lasts weeks to months and involves **macrophages**, **lymphocytes** and **plasma cells**, alongside **tissue destruction** and attempted **repair** by fibrosis. It may follow unresolved acute inflammation or arise from persistent infections, foreign material or immune-mediated disease. **Macrophages** are central: they phagocytose, release cytokines and stimulate fibroblasts.
+D: vet-chronic-cells
 H: Granulomatous inflammation
 - A **granuloma** is a focal collection of activated macrophages (**epithelioid macrophages**), often with **multinucleated giant cells**, surrounded by lymphocytes.
 - Causes include **mycobacteria** (such as bovine TB and Johne's disease), **fungi**, parasites and **foreign bodies** such as grass seeds or suture material.
 - **Feline infectious peritonitis (FIP)** causes pyogranulomatous inflammation around vessels.
 - Granulomas wall off agents that are difficult to destroy.
+D: vet-granuloma
 H: Repair and healing
 - **Regeneration** replaces lost cells with the same cell type, possible in labile tissues such as epithelium and liver.
 - **Fibrosis** replaces tissue with collagen scar where regeneration is not possible.
@@ -109,6 +118,7 @@ H: Repair and healing
 - **First intention** healing: clean, closely apposed wound edges.
 - **Second intention** healing: open wounds fill with granulation tissue, then contract.
 - In horses, excessive granulation tissue ("**proud flesh**") is common on the distal limb.
+D: vet-healing-types
 X: A grass seed granuloma.
 > A spaniel has a persistent swelling between the toes.
 > The swelling drains intermittently and does not heal.
@@ -141,18 +151,22 @@ O: Describe thrombosis, embolism and infarction
 O: Describe the main types of shock
 H: Oedema, hyperaemia and haemorrhage
 P: **Oedema** is excess fluid in tissues or body cavities. Causes include **increased hydrostatic pressure** (as in congestive heart failure), **reduced plasma oncotic pressure** (low albumin, as in liver disease or protein-losing enteropathy), **increased vascular permeability** (inflammation) and **lymphatic obstruction**. **Hyperaemia** is an active increase in blood flow, while **congestion** is passive accumulation of blood, for example in the liver in right-sided heart failure. **Haemorrhage** is bleeding, described by size: **petechiae**, **ecchymoses** and **haematomas**.
+D: vet-haemorrhage-terms
 H: Thrombosis, embolism and infarction
 - **Virchow's triad**: endothelial injury, abnormal blood flow and hypercoagulability promote **thrombosis**.
 - An **embolus** is material carried in the blood that lodges elsewhere.
 - **Feline aortic thromboembolism**: a thrombus from the left atrium in cardiomyopathy lodges at the aortic bifurcation, causing sudden hindlimb paralysis.
 - **Infarction** is necrosis from loss of blood supply.
 - In horses, migrating *Strongylus vulgaris* larvae historically caused thrombosis of the cranial mesenteric artery.
+D: vet-fate
+D: med-virchow
 H: Shock
 - **Shock** is failure of the circulation to deliver enough oxygen to tissues.
 - **Hypovolaemic**: from blood or fluid loss.
 - **Cardiogenic**: from heart failure.
 - **Distributive**: from vasodilation, as in **septic** or **anaphylactic** shock.
 - Signs include pale mucous membranes, prolonged capillary refill, tachycardia and weak pulses; shock is an emergency requiring immediate veterinary treatment.
+D: vet-shock-types
 X: Feline aortic thromboembolism.
 > A cat with hypertrophic cardiomyopathy suddenly cries out and cannot use its hind legs.
 > The hind paws are cold, with no femoral pulses.
@@ -185,6 +199,7 @@ O: Give veterinary examples of each
 O: Explain the relationship between dysplasia and neoplasia
 H: Adaptations
 P: Tissues adapt to changing demands. **Hypertrophy** is an increase in cell **size**, as in the thickened left ventricle of cats with hypertrophic cardiomyopathy or the muscles of trained horses. **Hyperplasia** is an increase in cell **number**, as in **benign prostatic hyperplasia** in entire male dogs. **Atrophy** is a decrease in size of a tissue or organ, from disuse, denervation, poor nutrition or loss of hormonal stimulation, such as muscle wasting after limb immobilisation.
+D: vet-growth-adaptations
 H: Metaplasia and dysplasia
 - **Metaplasia** is replacement of one mature cell type by another, often more resistant, type.
 - Example: **squamous metaplasia** of glandular epithelium in **vitamin A deficiency**, or of the respiratory epithelium with chronic irritation.
@@ -195,6 +210,7 @@ H: Other disorders
 - **Hypoplasia**: incomplete development of an organ, such as cerebellar hypoplasia in kittens after in-utero feline panleukopenia virus infection.
 - **Aplasia** or **agenesis**: failure of an organ to develop.
 - These differ from acquired atrophy.
+D: vet-development-failures
 X: Benign prostatic hyperplasia.
 > An entire 8-year-old male dog has difficulty defecating and some blood in his urine.
 > Rectal examination finds a symmetrically enlarged, non-painful prostate.
@@ -227,16 +243,20 @@ O: Describe causes and hallmarks of cancer
 O: Explain routes of metastasis
 H: Benign and malignant
 P: A **neoplasm** (tumour) is an abnormal mass of tissue whose growth is uncoordinated and continues after the stimulus is removed. **Benign** tumours grow slowly, are usually **well differentiated** and **encapsulated**, and do not invade or spread, such as a lipoma in a dog. **Malignant** tumours (cancers) may grow rapidly, are often poorly differentiated, **invade** surrounding tissue and can **metastasise** to distant sites, such as osteosarcoma in large-breed dogs.
+D: med-benign-malignant
 H: Causes and hallmarks
 - **Genetic mutations** in **oncogenes** (which promote growth) and **tumour suppressor genes**, such as *p53*.
 - **Viruses**: feline leukaemia virus (FeLV) causes lymphoma; bovine leukaemia virus causes enzootic bovine leukosis.
 - **Chemicals**, **radiation** such as UV light (squamous cell carcinoma on white cats' ears) and **hormones** (mammary tumours in entire bitches).
 - Hanahan and Weinberg's **hallmarks of cancer** include sustained growth signalling, evading growth suppressors, resisting cell death, replicative immortality, angiogenesis and invasion and metastasis.
+D: med-cancer-hallmarks
+D: vet-tumour-causes
 H: Metastasis
 - **Lymphatic** spread: common for carcinomas, to regional lymph nodes.
 - **Haematogenous** spread: common for sarcomas, often to the lungs.
 - **Transcoelomic** spread: across body cavities, such as seeding in the abdomen.
 - Staging assesses tumour size, nodes and metastases (**TNM**).
+D: med-tumour-spread
 X: Neutering and mammary tumours.
 > Studies suggest that spaying bitches before their first season greatly reduces their risk of mammary tumours.
 > The risk increases with each season before spaying.
@@ -270,11 +290,13 @@ O: Distinguish tumour grade from stage
 O: Describe common tumours of dogs and cats
 H: Naming tumours
 P: Tumours are named by **tissue of origin** and **behaviour**. Benign tumours usually end in **-oma**: a **lipoma** (fat), **adenoma** (glands), **papilloma** (squamous epithelium). Malignant epithelial tumours are **carcinomas**, such as **adenocarcinoma**; malignant mesenchymal tumours are **sarcomas**, such as **osteosarcoma** and **haemangiosarcoma**. Some names break the rules: **lymphoma** and **melanoma** are often malignant, and **mast cell tumours** vary in behaviour.
+D: vet-tumour-naming
 H: Grade and stage
 - **Grade** describes how abnormal the cells look and how fast they divide, assessed on histopathology.
 - Canine **mast cell tumours** are graded using the **Patnaik** (grades I–III) and **Kiupel** (low or high) systems.
 - **Stage** describes how far the tumour has spread, using the **TNM** system or species-specific schemes, such as the WHO staging for canine lymphoma.
 - Both grade and stage guide prognosis and treatment.
+D: vet-grade-stage
 H: Common tumours
 - **Mast cell tumours**: the most common skin tumour in dogs.
 - **Lymphoma**: common in dogs and cats.
@@ -282,6 +304,7 @@ H: Common tumours
 - **Haemangiosarcoma**: often in the spleen, can rupture and cause life-threatening bleeding.
 - **Injection-site sarcomas** in cats, linked to injections, guide recommendations on vaccination sites.
 - New or changing lumps should be assessed by a veterinary surgeon, often with fine-needle aspiration.
+D: vet-common-tumours
 X: The "see something, do something" approach.
 > An owner notices a 1.5 cm lump on her dog's side that was not there a month ago.
 > Following the "see something, do something" campaign, she books an appointment.
@@ -314,15 +337,18 @@ O: Compare dilated and hypertrophic cardiomyopathy
 O: Explain the pathological consequences of heart failure
 H: Valve disease
 P: **Myxomatous mitral valve disease (MMVD)**, also called endocardiosis, is the most common acquired heart disease in dogs, especially small breeds such as the **Cavalier King Charles Spaniel**. The valve leaflets become thickened, nodular and distorted by **myxomatous degeneration**, so they fail to close, causing **mitral regurgitation** and a heart murmur. The left atrium enlarges. The **ACVIM** consensus statement stages MMVD from A (at risk) to D (refractory heart failure).
+D: vet-mmvd-path
 H: Cardiomyopathies
 - **Dilated cardiomyopathy (DCM)**: thin-walled, dilated ventricles with poor contraction; common in large breeds such as Dobermanns. Some cases have been associated with certain diets and taurine deficiency.
 - **Hypertrophic cardiomyopathy (HCM)**: thickened left ventricular walls, the most common heart disease in cats, with a genetic basis in breeds such as Maine Coons and Ragdolls.
 - HCM can lead to left atrial enlargement and thromboembolism.
+D: vet-cardiomyopathies
 H: Heart failure and heartworm
 - **Left-sided failure** causes **pulmonary oedema**.
 - **Right-sided failure** causes **ascites**, pleural effusion and hepatic congestion ("nutmeg liver").
 - **Heartworm** (*Dirofilaria immitis*) causes pulmonary arterial disease in endemic regions; it is not endemic in the UK, so travel history matters.
 - Signs such as rapid breathing at rest, coughing or collapse need prompt veterinary assessment.
+D: vet-heart-failure-sides
 X: MMVD in a Cavalier.
 > A 9-year-old Cavalier King Charles Spaniel has a loud left apical systolic murmur.
 > Echocardiography shows thickened mitral leaflets and an enlarged left atrium.
@@ -356,15 +382,18 @@ O: Describe brachycephalic obstructive airway syndrome
 O: Describe important respiratory diseases in horses and cattle
 H: Patterns of pneumonia
 P: **Pneumonia** is inflammation of the lung. **Bronchopneumonia**, the most common pattern, starts in the airways and affects **cranioventral** lung regions, usually from inhaled bacteria. **Interstitial pneumonia** affects the alveolar walls diffusely, often from viruses or toxins. **Embolic pneumonia** produces scattered foci from blood-borne infection. **Granulomatous pneumonia** forms nodules, as in tuberculosis or fungal disease. **Aspiration pneumonia** follows inhalation of food, vomit or medicines.
+D: vet-pneumonia-patterns
 H: Small animal disease
 - **Brachycephalic obstructive airway syndrome (BOAS)**: in breeds such as Pugs, French Bulldogs and Bulldogs, with **stenotic nares**, an **elongated soft palate**, everted laryngeal saccules and a narrow trachea.
 - BOAS causes snoring, exercise intolerance, heat intolerance and collapse; the University of Cambridge has developed a respiratory functional grading scheme.
 - **Feline asthma** involves airway inflammation and bronchoconstriction.
 - **Canine infectious respiratory disease complex** ("kennel cough") involves agents such as *Bordetella bronchiseptica* and canine parainfluenza virus.
+D: vet-boas
 H: Large animal disease
 - **Bovine respiratory disease (BRD)** in calves involves viruses (such as BRSV) and bacteria (such as *Mannheimia haemolytica*), with stress and poor ventilation as risk factors.
 - **Equine asthma** (formerly recurrent airway obstruction or "heaves") is linked to dust and mould in hay and bedding.
 - **Strangles** (*Streptococcus equi*) causes abscessed lymph nodes and is notifiable in some contexts; biosecurity is essential.
+D: vet-resp-large
 X: BOAS in a French Bulldog.
 > A 2-year-old French Bulldog snores loudly and collapses after exercise in warm weather.
 > Examination shows stenotic nares and an elongated soft palate.
@@ -398,18 +427,21 @@ O: Explain gastric dilatation and volvulus and equine colic
 O: Describe important enteric diseases of farm animals
 H: Small animal disease
 P: **Periodontal disease** is the most common disease of adult dogs and cats. **Gastric dilatation and volvulus (GDV)** occurs mainly in large, deep-chested dogs: the stomach distends with gas and twists, cutting off blood supply and venous return, causing **shock** and **gastric wall necrosis**. It is a surgical emergency. **Foreign body obstruction** is common in young dogs, and linear foreign bodies, such as string in cats, can cause the intestine to **plicate** and perforate. **Chronic enteropathies**, including inflammatory bowel disease, involve inflammatory infiltrates in the intestinal wall.
+D: vet-gdv
 H: Equine colic
 - **Colic** means abdominal pain and has many causes.
 - **Strangulating lesions**, such as a pedunculated lipoma wrapping around the small intestine in older horses, cut off blood supply and cause ischaemic necrosis.
 - **Impactions**, such as pelvic flexure impaction of the large colon.
 - **Large colon volvulus** is a severe surgical emergency.
 - Signs such as rolling, pawing, sweating and a high heart rate need urgent veterinary attention.
+D: vet-colic-types
 H: Ruminant disease
 - **Ruminal acidosis**: excess fermentable carbohydrate lowers rumen pH, damaging the rumen wall.
 - **Bloat**: frothy or free-gas accumulation in the rumen.
 - **Johne's disease** (*Mycobacterium avium* subspecies *paratuberculosis*): granulomatous enteritis with thickened, corrugated ileum.
 - **Neonatal calf diarrhoea**: caused by rotavirus, coronavirus, *Cryptosporidium parvum* and *E. coli*.
 - **Left displaced abomasum** after calving.
+D: vet-ruminant-gi
 X: GDV in a Great Dane.
 > A Great Dane is restless, retching unproductively and has a distended abdomen after a large meal.
 > The stomach has rotated, trapping gas and compressing the caudal vena cava.
@@ -442,16 +474,19 @@ O: Explain portosystemic shunts and hepatic encephalopathy
 O: Describe pancreatitis and diabetes mellitus in dogs and cats
 H: Liver disease
 P: The liver has great **regenerative capacity**, but chronic injury can lead to **fibrosis** and **cirrhosis**. **Feline hepatic lipidosis** occurs when an overweight cat stops eating: fat is mobilised faster than the liver can process it, and hepatocytes fill with lipid, causing liver failure. **Chronic hepatitis** in dogs may be linked to **copper accumulation** in breeds such as Bedlington Terriers and Labradors. In ruminants, **fascioliasis** (liver fluke, *Fasciola hepatica*) causes tracts of damage and fibrosis.
+D: vet-liver-diseases
 H: Portosystemic shunts
 - A **portosystemic shunt** is an abnormal vessel carrying portal blood around the liver.
 - **Congenital** shunts are intrahepatic in large-breed dogs and extrahepatic in small breeds such as Yorkshire Terriers.
 - Toxins such as ammonia bypass the liver, causing **hepatic encephalopathy**: behavioural changes, head pressing and seizures, often after meals.
 - Affected animals are often small and grow poorly; urate stones may form.
+D: vet-shunt-path
 H: Pancreas
 - **Acute pancreatitis**: premature activation of digestive enzymes causes autodigestion, inflammation and **fat necrosis**; in dogs it is associated with high-fat meals.
 - **Exocrine pancreatic insufficiency (EPI)**: loss of acinar cells, common in German Shepherd Dogs, causing weight loss and fatty faeces.
 - **Diabetes mellitus**: in dogs, often from immune-mediated beta-cell loss, resembling human type 1; in cats, more like type 2, with insulin resistance linked to obesity.
 - Untreated diabetes can lead to **diabetic ketoacidosis**, an emergency.
+D: vet-pancreas-diseases
 X: Feline hepatic lipidosis.
 > An overweight cat stops eating for a week after a house move.
 > Fat is mobilised to the liver, which cannot export it fast enough.
@@ -485,17 +520,20 @@ O: Explain causes of acute kidney injury
 O: Describe urolithiasis and feline lower urinary tract disease
 H: Kidney disease
 P: **Chronic kidney disease (CKD)** is common in older cats and dogs. Nephrons are progressively lost and replaced by **fibrosis**, so kidneys become small and irregular. The **International Renal Interest Society (IRIS)** stages CKD from 1 to 4 using blood **creatinine** or **SDMA**, with substages for proteinuria and blood pressure. **Acute kidney injury (AKI)** is sudden loss of function, caused for example by **ethylene glycol** (antifreeze), **lily** ingestion in cats, NSAIDs, leptospirosis or reduced blood flow.
+D: vet-ckd-aki
 H: Urolithiasis
 - **Uroliths** (stones) form from minerals in urine.
 - **Struvite** (magnesium ammonium phosphate) stones are common in dogs with urinary infection and in cats.
 - **Calcium oxalate** stones are common in older cats and certain dog breeds.
 - **Urate** stones occur in Dalmatians and dogs with portosystemic shunts.
 - Stones can cause cystitis, haematuria and obstruction.
+D: vet-urolith-types
 H: Feline lower urinary tract disease
 - **FLUTD** describes signs such as straining, frequent urination, blood in urine and urinating outside the litter tray.
 - The most common cause is **feline idiopathic cystitis**, linked to stress.
 - **Urethral obstruction**, mainly in male cats, is an **emergency**: it causes hyperkalaemia and can be fatal within days.
 - Owners should seek immediate veterinary help if a cat strains without passing urine.
+D: vet-blocked-cat
 X: A blocked cat.
 > A young male cat repeatedly strains in the litter tray but passes no urine.
 > His bladder is large and painful.
@@ -528,12 +566,14 @@ O: Describe parasitic and infectious skin diseases
 O: Explain notifiable and zoonotic skin diseases
 H: Allergic skin disease
 P: **Atopic dermatitis** is a common, genetically predisposed inflammatory skin disease associated with allergies to environmental allergens such as house dust mites and pollens. It causes **pruritus** (itch), redness and secondary infections, often on the paws, face, ears and belly. **Flea allergy dermatitis** is a hypersensitivity to flea saliva, typically causing itching over the lower back and tail base. **Cutaneous adverse food reactions** can also cause itchy skin and are diagnosed with an elimination diet.
+D: vet-itch-causes
 H: Parasitic and infectious disease
 - **Sarcoptic mange** (*Sarcoptes scabiei*): intensely itchy and **zoonotic**.
 - **Demodicosis** (*Demodex*): often in young dogs, linked to immune status.
 - **Dermatophytosis** (ringworm), usually *Microsporum canis*: **zoonotic**, causing circular hair loss.
 - **Pyoderma**: bacterial skin infection, often *Staphylococcus pseudintermedius*, usually secondary to another disease.
 - **Sheep scab** (*Psoroptes ovis*) causes severe itch and wool loss in sheep.
+D: vet-zoonotic-skin
 H: Other skin pathology
 - **Pemphigus foliaceus**: an autoimmune disease causing crusting.
 - **Mast cell tumours** and other skin tumours.
@@ -572,18 +612,21 @@ O: Describe causes of seizures in animals
 O: Describe important infectious and notifiable neurological diseases
 H: Spinal disease
 P: **Intervertebral disc disease (IVDD)** is common in dogs. In **chondrodystrophic** breeds, such as Dachshunds and French Bulldogs, the nucleus pulposus degenerates early and can **extrude** suddenly (**Hansen type I**), compressing the spinal cord and causing pain, weakness or paralysis. In older large-breed dogs, gradual **protrusion** (**Hansen type II**) causes slowly progressive signs. Loss of **deep pain perception** is a poor prognostic sign and an emergency.
+D: vet-hansen
 H: Seizures and metabolic disease
 - **Idiopathic epilepsy** is the most common cause of recurrent seizures in dogs, typically starting between 6 months and 6 years of age.
 - Other causes include brain tumours, inflammation, toxins and metabolic disorders such as hypoglycaemia or hepatic encephalopathy.
 - The **International Veterinary Epilepsy Task Force (IVETF)** provides consensus guidance.
 - A seizure lasting more than five minutes (**status epilepticus**) is an emergency.
 - In ruminants, **polioencephalomalacia** (cerebrocortical necrosis) is linked to thiamine deficiency or sulphur, and **listeriosis** causes circling.
+D: vet-seizure-causes
 H: Infectious and notifiable disease
 - **Rabies**: a fatal viral encephalitis, notifiable; the UK is free of classical rabies in terrestrial animals.
 - **Bovine spongiform encephalopathy (BSE)**: a prion disease causing vacuolation of the brain, notifiable.
 - **Scrapie** in sheep: a notifiable prion disease.
 - **Tetanus** (*Clostridium tetani*): toxin causes muscle rigidity, especially in horses.
 - **Canine distemper** can cause neurological signs in unvaccinated dogs.
+D: vet-cns-infections
 X: IVDD in a Dachshund.
 > A 5-year-old Dachshund suddenly cries out and cannot walk on its hind legs.
 > Examination shows hindlimb paralysis but intact deep pain perception.
@@ -625,12 +668,14 @@ H: Systematic method
 - Collect **samples**: tissues in **10% neutral buffered formalin** for histopathology, and fresh tissues for microbiology and toxicology.
 - Record **gross lesions** by location, size, colour, shape and consistency.
 - Distinguish true lesions from **post-mortem changes**, such as autolysis, **livor mortis** (hypostasis) and **rigor mortis**.
+D: vet-pm-method
 H: Safety and law
 - Consider **zoonoses**, such as rabies, anthrax and bovine TB, before starting.
 - Do **not** open carcasses of cattle that died suddenly where **anthrax** is suspected; report it to APHA, as it is notifiable.
 - Use **personal protective equipment** and follow COSHH and laboratory safety rules.
 - Suspected notifiable diseases must be reported to APHA.
 - Animal by-products regulations govern carcass disposal.
+D: vet-anthrax-check
 X: Sudden death in a cow.
 > A cow is found dead with blood oozing from the nostrils and anus.
 > The veterinary surgeon suspects anthrax and does not open the carcass.
@@ -663,12 +708,14 @@ O: Describe biopsy techniques and histopathology
 O: Compare the strengths and limitations of cytology and histopathology
 H: Cytology
 P: **Cytology** examines individual cells. Samples are taken by **fine-needle aspiration (FNA)** of lumps or lymph nodes, **impression smears** from surfaces, or from fluids such as effusions. Cells are spread on slides, stained, for example with Diff-Quik or Romanowsky stains, and examined. Cytology can distinguish **inflammation** (many neutrophils or macrophages), **hyperplasia** and **neoplasia**, and identify organisms such as bacteria or fungi. It is quick, cheap and minimally invasive.
+D: vet-cyto-histo
 H: Histopathology
 - **Biopsy** removes tissue for **histopathology**: incisional, excisional, punch or core (Tru-Cut) biopsies.
 - Tissue is fixed in formalin, processed, sectioned and stained, usually with **haematoxylin and eosin (H&E)**.
 - Histopathology shows **tissue architecture**, invasion and margins.
 - It allows **tumour grading** and assessment of whether surgical **margins** are clear.
 - **Immunohistochemistry** uses antibodies to identify cell types, such as lymphocytes in lymphoma.
+D: vet-biopsy-types
 H: Choosing and interpreting
 - Cytology is a good first step for lumps but may be non-diagnostic, for example if cells do not exfoliate well (many sarcomas).
 - Histopathology is more definitive but more invasive and slower.
@@ -706,6 +753,7 @@ O: Interpret white blood cell changes
 O: Describe platelet disorders and species differences
 H: Red blood cells
 P: The **complete blood count (CBC)** measures red cells, white cells and platelets. **Packed cell volume (PCV)** or **haematocrit** is the percentage of blood occupied by red cells. **Anaemia** is a low PCV or haemoglobin. It is **regenerative** if the bone marrow responds with increased **reticulocytes** (immature red cells), as in blood loss or **haemolysis**, or **non-regenerative** if the marrow does not respond, as in **chronic kidney disease** (low erythropoietin) or marrow disease. **Immune-mediated haemolytic anaemia (IMHA)** is an important cause in dogs.
+D: vet-anaemia-tree
 H: White blood cells
 - **Neutrophilia**: inflammation, infection or **stress** (from cortisol).
 - A **stress leukogram**: neutrophilia, lymphopenia, eosinopenia and sometimes monocytosis.
@@ -713,12 +761,14 @@ H: White blood cells
 - **Eosinophilia**: parasites or allergy.
 - **Lymphocytosis**: in cats, excitement; persistent lymphocytosis may indicate leukaemia.
 - **Cattle** normally have more lymphocytes than neutrophils, unlike dogs.
+D: vet-leukogram
 H: Platelets and species differences
 - **Thrombocytopenia** (low platelets) may cause petechiae and bleeding; causes include immune-mediated destruction and consumption.
 - Cat platelets often **clump**, giving falsely low counts, so check a blood smear.
 - **Reference intervals** differ between species and laboratories.
 - Greyhounds have higher PCVs than other dog breeds.
 - Reticulocyte responses in horses are not seen in peripheral blood, unlike dogs and cats.
+D: vet-cbc-pitfalls
 X: Interpreting a CBC.
 > A dog has a PCV of 18% (reference about 37–55%) with many reticulocytes.
 > The anaemia is regenerative.
@@ -751,6 +801,7 @@ O: Interpret glucose, electrolyte and protein abnormalities
 O: Evaluate factors that affect biochemistry results
 H: Kidney and liver
 P: **Urea** and **creatinine** rise when glomerular filtration falls (**azotaemia**). Azotaemia can be **prerenal** (dehydration), **renal** (kidney disease) or **postrenal** (urinary obstruction); **urine specific gravity** helps distinguish them. **SDMA** detects reduced kidney function earlier than creatinine. For the liver, **ALT** (in dogs and cats) indicates hepatocellular damage, while **ALP** and **GGT** suggest **cholestasis**; in dogs, ALP also rises with **corticosteroids**. **Bilirubin** and **bile acids** assess liver function.
+D: vet-liver-kidney-markers
 H: Glucose, electrolytes and proteins
 - **Hyperglycaemia**: diabetes mellitus or, in cats, **stress**; **fructosamine** reflects average glucose over 2 to 3 weeks.
 - **Hypoglycaemia**: insulin overdose, insulinoma, sepsis or young toy breeds.
@@ -758,11 +809,13 @@ H: Glucose, electrolytes and proteins
 - **Hypokalaemia**: in cats with CKD or with vomiting.
 - **Hypoalbuminaemia**: protein-losing enteropathy or nephropathy, or liver failure.
 - **Hypocalcaemia**: in dairy cows around calving (**milk fever**).
+D: vet-electrolyte-causes
 H: Pre-analytical factors
 - **Haemolysis**, **lipaemia** and **delayed separation** can alter results.
 - Fasting status affects glucose and lipids.
 - Results should be compared with species-specific reference intervals.
 - Single results should be interpreted with history, examination and trends.
+D: vet-preanalytical
 X: Azotaemia in a dog.
 > A dog has raised urea and creatinine.
 > Urine specific gravity is 1.045, showing well-concentrated urine.

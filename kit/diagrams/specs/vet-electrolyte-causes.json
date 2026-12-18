@@ -1,0 +1,106 @@
+{
+ "id": "vet-electrolyte-causes",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u05",
+ "lesson": "Clinical pathology: biochemistry",
+ "title": "Glucose and electrolyte abnormalities",
+ "caption": "Fructosamine reflects average glucose over 2–3 weeks.",
+ "alt": "Six. Hyperglycaemia: diabetes; stress in cats. Hypoglycaemia: insulin overdose, insulinoma, sepsis, toy breed puppies. Hyperkalaemia: urethral obstruction, Addison's, AKI. Hypokalaemia: CKD cats, vomiting. Hypoalbuminaemia: PLE, PLN, liver failure. Hypocalcaemia: milk fever.",
+ "description": [
+  "Hyperglycaemia.",
+  "Hypoglycaemia.",
+  "Hyperkalaemia.",
+  "Hypokalaemia.",
+  "Hypoalbuminaemia.",
+  "Hypocalcaemia."
+ ],
+ "terms": [
+  "Hyperglycaemia",
+  "fructosamine",
+  "Hypoglycaemia",
+  "Hyperkalaemia",
+  "Hypokalaemia",
+  "Hypocalcaemia"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Hyperglycaemia",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Diabetes; stressed cat",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hypoglycaemia",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Insulin, insulinoma, sepsis",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Hyperkalaemia",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Blocked cat, Addison's, AKI",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hypokalaemia",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "CKD cat, vomiting",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Hypoalbuminaemia",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "PLE, PLN, liver failure",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Hypocalcaemia",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Milk fever",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}
