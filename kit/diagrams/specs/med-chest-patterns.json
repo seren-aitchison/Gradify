@@ -1,0 +1,154 @@
+{
+ "id": "med-chest-patterns",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "The respiratory examination",
+ "title": "The classic chest signs",
+ "caption": "Two signs separate most patterns: the percussion note and the trachea.",
+ "alt": "A table with four rows and three columns (percussion, breath sounds, trachea). Consolidation: dull, bronchial with crackles, central. Pleural effusion: stony dull, reduced, away if large. Pneumothorax: hyper-resonant, reduced, away if tension. Lobar collapse: dull, reduced, towards.",
+ "description": [
+  "Consolidation: dull, bronchial breathing, trachea central.",
+  "Pleural effusion: stony dull, reduced breath sounds, trachea away if large.",
+  "Pneumothorax: hyper-resonant, reduced, trachea away if tension.",
+  "Lobar collapse: dull, reduced, trachea pulled towards."
+ ],
+ "terms": [
+  "Consolidation",
+  "Pleural effusion",
+  "Pneumothorax",
+  "Lobar collapse",
+  "stony dull",
+  "hyper-resonant",
+  "bronchial",
+  "trachea"
+ ],
+ "cols": 4,
+ "rows": 5,
+ "cover": true,
+ "rowH": 56,
+ "narrowGrid": true,
+ "narrowRowH": 70,
+ "blocks": [
+  {
+   "label": "",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Percussion",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Breath sounds",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Trachea",
+   "col": 3,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Consolidation",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Dull",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Bronchial, crackles",
+   "col": 2,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Central",
+   "col": 3,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Effusion",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Stony dull",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Reduced",
+   "col": 2,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Away if large",
+   "col": 3,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Pneumothorax",
+   "col": 0,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Hyper-resonant",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Reduced",
+   "col": 2,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Away if tension",
+   "col": 3,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Collapse",
+   "col": 0,
+   "row": 4,
+   "colour": "a5"
+  },
+  {
+   "label": "Dull",
+   "col": 1,
+   "row": 4,
+   "colour": "a5"
+  },
+  {
+   "label": "Reduced",
+   "col": 2,
+   "row": 4,
+   "colour": "a5"
+  },
+  {
+   "label": "Towards",
+   "col": 3,
+   "row": 4,
+   "colour": "a5"
+  }
+ ]
+}

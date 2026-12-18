@@ -1,0 +1,40 @@
+{
+ "id": "med-sdm-talk",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "Communicating risk and shared decision-making",
+ "title": "Three steps of shared decision-making",
+ "caption": "Under Montgomery, patients must be told of material risks and reasonable alternatives, judged by what matters to them.",
+ "alt": "A chain of three steps (Elwyn and colleagues): team talk, there is a choice and we'll make it together; option talk, the options including doing nothing, with pros and cons; decision talk, reaching a decision based on the patient's preferences.",
+ "description": [
+  "Team talk.",
+  "Option talk, including doing nothing.",
+  "Decision talk.",
+  "Montgomery: material risks and reasonable alternatives."
+ ],
+ "terms": [
+  "team talk",
+  "option talk",
+  "decision talk",
+  "Montgomery",
+  "material risks",
+  "reasonable alternatives"
+ ],
+ "kind": "chain",
+ "end": "Montgomery: material risks and reasonable alternatives",
+ "steps": [
+  {
+   "label": "Team talk",
+   "note": "there is a choice"
+  },
+  {
+   "label": "Option talk",
+   "note": "options incl. doing nothing"
+  },
+  {
+   "label": "Decision talk",
+   "note": "by the patient's values"
+  }
+ ]
+}

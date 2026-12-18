@@ -1,0 +1,49 @@
+{
+ "id": "med-tempo",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "The neurological examination",
+ "title": "The tempo suggests the pathology",
+ "caption": "Once the site is known, the speed of onset narrows the cause.",
+ "alt": "Three boxes along a timeline: minutes suggests a vascular cause such as stroke; hours to days suggests inflammation, infection or compression; weeks to months suggests tumour or degeneration.",
+ "description": [
+  "Sudden, minutes: vascular.",
+  "Hours to days: inflammation, infection, compression.",
+  "Weeks to months: tumour or degeneration."
+ ],
+ "terms": [
+  "tempo",
+  "vascular",
+  "inflammation, infection or compression",
+  "weeks to months",
+  "tumour"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Minutes",
+   "col": 0,
+   "row": 0,
+   "note": "vascular: stroke",
+   "colour": "bad"
+  },
+  {
+   "label": "Hours to days",
+   "col": 1,
+   "row": 0,
+   "note": "inflammation, infection, compression",
+   "colour": "a4"
+  },
+  {
+   "label": "Weeks to months",
+   "col": 2,
+   "row": 0,
+   "note": "tumour, degeneration",
+   "colour": "a5"
+  }
+ ]
+}

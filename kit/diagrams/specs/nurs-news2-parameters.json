@@ -64,5 +64,12 @@
    "label": "Temperature",
    "dir": 309
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Vital signs and the early warning score (NEWS2)",
+   "unit": "u02"
+  }
  ]
 }

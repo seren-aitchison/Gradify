@@ -1,0 +1,48 @@
+{
+ "id": "med-collusion",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "Breaking bad news",
+ "title": "When relatives ask you not to tell",
+ "caption": "Relatives' requests are usually protective. Explore them, but the patient's right to information comes first.",
+ "alt": "A chain: explore the relatives' fears; explain the patient's right to information and decisions; ask the patient how much they want to know; respect a patient's own choice not to know details; use clear words, not euphemisms.",
+ "description": [
+  "Explore the relatives' fears.",
+  "Explain the patient's right to information.",
+  "Most people want to know.",
+  "A patient may choose not to know details.",
+  "Use clear words such as cancer and died."
+ ],
+ "terms": [
+  "collusion",
+  "Explore their fears",
+  "right to information",
+  "most people want to know",
+  "choose not to know",
+  "euphemisms"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Explore fears",
+   "note": "usually protective"
+  },
+  {
+   "label": "Explain rights",
+   "note": "information, decisions"
+  },
+  {
+   "label": "Ask the patient",
+   "note": "how much to know?"
+  },
+  {
+   "label": "Respect their wish",
+   "note": "including not to know"
+  },
+  {
+   "label": "Clear words",
+   "note": "'cancer', 'died'"
+  }
+ ]
+}

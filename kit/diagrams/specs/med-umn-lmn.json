@@ -1,0 +1,140 @@
+{
+ "id": "med-umn-lmn",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "The neurological examination",
+ "title": "Upper or lower motor neurone?",
+ "caption": "Localise first, then think of causes. The pattern tells you where; the tempo tells you what.",
+ "alt": "A table comparing upper and lower motor neurone lesions: tone (spastic or reduced); reflexes (brisk with clonus or reduced or absent); plantars (upgoing or downgoing); wasting and fasciculation (little, or present); weakness (pyramidal pattern, or in a root or nerve distribution).",
+ "description": [
+  "UMN: spasticity, hyperreflexia, clonus, upgoing plantars, pyramidal weakness.",
+  "LMN: wasting, fasciculation, reduced tone and reflexes, downgoing plantars."
+ ],
+ "terms": [
+  "Upper motor neurone",
+  "Lower motor neurone",
+  "spasticity",
+  "hyperreflexia",
+  "clonus",
+  "upgoing plantars",
+  "fasciculation",
+  "pyramidal pattern"
+ ],
+ "cols": 3,
+ "rows": 6,
+ "cover": true,
+ "rowH": 50,
+ "narrowGrid": true,
+ "narrowRowH": 64,
+ "blocks": [
+  {
+   "label": "",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Upper MN",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lower MN",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Tone",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "Spastic",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Reduced",
+   "col": 2,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Reflexes",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "Brisk, clonus",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Reduced, absent",
+   "col": 2,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Plantars",
+   "col": 0,
+   "row": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "Upgoing",
+   "col": 1,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "Downgoing",
+   "col": 2,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Wasting",
+   "col": 0,
+   "row": 4,
+   "colour": "muted"
+  },
+  {
+   "label": "Little",
+   "col": 1,
+   "row": 4,
+   "colour": "a1"
+  },
+  {
+   "label": "Wasting, fasciculation",
+   "col": 2,
+   "row": 4,
+   "colour": "a4"
+  },
+  {
+   "label": "Weakness",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Pyramidal",
+   "col": 1,
+   "row": 5,
+   "colour": "a1"
+  },
+  {
+   "label": "Root or nerve",
+   "col": 2,
+   "row": 5,
+   "colour": "a4"
+  }
+ ]
+}

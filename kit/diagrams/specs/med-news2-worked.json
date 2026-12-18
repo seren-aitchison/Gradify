@@ -1,0 +1,91 @@
+{
+ "id": "med-news2-worked",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "Vital signs and the early warning score (NEWS2)",
+ "title": "Scoring NEWS2: a worked example",
+ "caption": "Each parameter is scored separately and added. Here a total of 7 calls for an emergency response.",
+ "alt": "A 70-year-old: respiratory rate 24 scores 2; SpO₂ 95% on air scores 1; air scores 0; systolic 105 scores 1; pulse 112 scores 2; alert scores 0; temperature 38.4 °C scores 1. Total 7: emergency response.",
+ "description": [
+  "RR 24: 2.",
+  "SpO₂ 95% (scale 1): 1.",
+  "Air: 0.",
+  "Systolic 105: 1.",
+  "Pulse 112: 2.",
+  "Alert: 0.",
+  "Temperature 38.4 °C: 1.",
+  "Total 7: emergency response."
+ ],
+ "terms": [
+  "NEWS2",
+  "RR 24",
+  "SpO₂ 95%",
+  "BP 105/60",
+  "pulse 112",
+  "alert",
+  "38.4 °C",
+  "7 or more"
+ ],
+ "cols": 4,
+ "rows": 3,
+ "cover": true,
+ "rowH": 76,
+ "blocks": [
+  {
+   "label": "RR 24 → 2",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "SpO₂ 95% → 1",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Air → 0",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Systolic 105 → 1",
+   "col": 3,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Pulse 112 → 2",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Alert → 0",
+   "col": 1,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Temp 38.4 °C → 1",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Total 7",
+   "col": 3,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "7 or more: emergency response, critical care team, continuous monitoring",
+   "col": 0,
+   "row": 2,
+   "cs": 4,
+   "colour": "bad"
+  }
+ ]
+}

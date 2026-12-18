@@ -1,0 +1,46 @@
+{
+ "id": "med-exam-sequence",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "Principles of physical examination",
+ "title": "The order of a system examination",
+ "caption": "Examination is targeted by the history: look for the signs that would confirm, refute or change management.",
+ "alt": "A chain: from the end of the bed (general appearance); hands; face and neck; then the region itself by inspection, palpation, percussion and auscultation, comparing sides.",
+ "description": [
+  "General appearance first.",
+  "Hands, then face and neck.",
+  "Inspection, palpation, percussion, auscultation."
+ ],
+ "terms": [
+  "inspection, palpation, percussion and auscultation",
+  "hands",
+  "Compare sides"
+ ],
+ "kind": "chain",
+ "end": "compare sides throughout",
+ "steps": [
+  {
+   "label": "End of the bed",
+   "note": "general appearance"
+  },
+  {
+   "label": "Hands"
+  },
+  {
+   "label": "Face, neck"
+  },
+  {
+   "label": "Inspect"
+  },
+  {
+   "label": "Palpate"
+  },
+  {
+   "label": "Percuss"
+  },
+  {
+   "label": "Auscultate"
+  }
+ ]
+}

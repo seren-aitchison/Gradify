@@ -1,0 +1,121 @@
+{
+ "id": "med-spleen-kidney",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "The abdominal examination",
+ "title": "Spleen or left kidney?",
+ "caption": "Four signs separate them: the notch, getting above it, ballotability and the percussion note.",
+ "alt": "A table comparing spleen and kidney: medial notch (spleen yes, kidney no); can you get above it (spleen no, kidney yes); movement and ballotability (spleen moves towards the right iliac fossa and isn't ballotable, kidney is ballotable); percussion (spleen dull, kidney often resonant from bowel gas).",
+ "description": [
+  "The spleen has a notch.",
+  "You can't get above the spleen.",
+  "The kidney is ballotable.",
+  "Percussion over the spleen is dull; over a kidney often resonant."
+ ],
+ "terms": [
+  "notch",
+  "get above",
+  "ballotable",
+  "resonant",
+  "right iliac fossa"
+ ],
+ "cols": 3,
+ "rows": 5,
+ "cover": true,
+ "rowH": 56,
+ "narrowGrid": true,
+ "narrowRowH": 70,
+ "blocks": [
+  {
+   "label": "",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Spleen",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Left kidney",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Notch",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "Yes",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "No",
+   "col": 2,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Get above it?",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "No",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Yes",
+   "col": 2,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Ballotable?",
+   "col": 0,
+   "row": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "No; moves to RIF",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Yes",
+   "col": 2,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "Percussion",
+   "col": 0,
+   "row": 4,
+   "colour": "muted"
+  },
+  {
+   "label": "Dull",
+   "col": 1,
+   "row": 4,
+   "colour": "a4"
+  },
+  {
+   "label": "Often resonant",
+   "col": 2,
+   "row": 4,
+   "colour": "a1"
+  }
+ ]
+}

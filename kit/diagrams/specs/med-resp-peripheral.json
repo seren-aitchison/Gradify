@@ -1,0 +1,58 @@
+{
+ "id": "med-resp-peripheral",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "The respiratory examination",
+ "title": "Respiratory clues away from the chest",
+ "caption": "Many respiratory diagnoses are suggested before you reach the chest.",
+ "alt": "Four boxes: general (respiratory rate, accessory muscles, pursed lips, oxygen and inhalers); hands (clubbing, tar staining, CO₂ retention flap, β-agonist tremor); face and neck (central cyanosis, Horner's syndrome, raised JVP in cor pulmonale, lymph nodes); chest shape (barrel chest, scars, asymmetry).",
+ "description": [
+  "General: rate, accessory muscles.",
+  "Hands: clubbing, flap, tremor.",
+  "Face and neck: cyanosis, Horner's syndrome, JVP.",
+  "Chest: barrel chest, scars."
+ ],
+ "terms": [
+  "accessory muscles",
+  "clubbing",
+  "flapping tremor",
+  "Horner's syndrome",
+  "cor pulmonale",
+  "barrel chest"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "General",
+   "col": 0,
+   "row": 0,
+   "note": "rate, accessory muscles, pursed lips, inhalers",
+   "colour": "a1"
+  },
+  {
+   "label": "Hands",
+   "col": 1,
+   "row": 0,
+   "note": "clubbing, tar, CO₂ flap, β-agonist tremor",
+   "colour": "a3"
+  },
+  {
+   "label": "Face and neck",
+   "col": 2,
+   "row": 0,
+   "note": "cyanosis, Horner's, JVP, nodes",
+   "colour": "a5"
+  },
+  {
+   "label": "Chest",
+   "col": 3,
+   "row": 0,
+   "note": "barrel chest, scars, asymmetry",
+   "colour": "a4"
+  }
+ ]
+}

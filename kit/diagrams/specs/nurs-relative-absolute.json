@@ -51,5 +51,12 @@
    "note": "1 extra case per 10,000 people",
    "colour": "good"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Communicating risk and shared decision-making",
+   "unit": "u02"
+  }
  ]
 }

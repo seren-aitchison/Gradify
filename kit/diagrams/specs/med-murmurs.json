@@ -1,0 +1,74 @@
+{
+ "id": "med-murmurs",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "The cardiovascular examination",
+ "title": "Four common murmurs",
+ "caption": "Describe a murmur by timing, site, radiation, character, loudness and manoeuvres; the peripheral signs show severity.",
+ "alt": "A grid with systolic murmurs on the left and diastolic on the right. Aortic stenosis: ejection systolic, aortic area, radiates to carotids, slow-rising pulse. Mitral regurgitation: pansystolic at the apex, radiates to the axilla. Aortic regurgitation: early diastolic, lower left sternal edge, sitting forward in expiration, collapsing pulse. Mitral stenosis: mid-diastolic rumble at the apex, bell, left lateral, with AF and malar flush.",
+ "description": [
+  "Aortic stenosis: ejection systolic to the carotids.",
+  "Mitral regurgitation: pansystolic to the axilla.",
+  "Aortic regurgitation: early diastolic, sitting forward.",
+  "Mitral stenosis: mid-diastolic rumble, left lateral."
+ ],
+ "terms": [
+  "Aortic stenosis",
+  "ejection systolic",
+  "Mitral regurgitation",
+  "pansystolic",
+  "Aortic regurgitation",
+  "early diastolic",
+  "Mitral stenosis",
+  "mid-diastolic"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 120,
+ "blocks": [
+  {
+   "label": "Systolic",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Diastolic",
+   "col": 1,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Aortic stenosis",
+   "col": 0,
+   "row": 1,
+   "note": "ejection systolic → carotids; slow-rising pulse",
+   "colour": "a1"
+  },
+  {
+   "label": "Aortic regurgitation",
+   "col": 1,
+   "row": 1,
+   "note": "early diastolic, LLSE, sit forward; collapsing pulse",
+   "colour": "a5"
+  },
+  {
+   "label": "Mitral regurgitation",
+   "col": 0,
+   "row": 2,
+   "note": "pansystolic at apex → axilla",
+   "colour": "a1"
+  },
+  {
+   "label": "Mitral stenosis",
+   "col": 1,
+   "row": 2,
+   "note": "mid-diastolic rumble, apex, left lateral",
+   "colour": "a5"
+  }
+ ]
+}

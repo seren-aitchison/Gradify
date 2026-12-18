@@ -1,0 +1,111 @@
+{
+ "id": "med-ppv-prevalence",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "Interpreting tests: sensitivity, specificity and predictive values",
+ "title": "The same test, different populations",
+ "caption": "With sensitivity 90% and specificity 95%, a positive result means a 15% chance of disease at 1% prevalence but 89% at 30%.",
+ "alt": "A curve of positive predictive value against prevalence for a test with sensitivity 90% and specificity 95%. It rises steeply at low prevalence: about 15% at 1%, about 50% at 5%, about 89% at 30%.",
+ "description": [
+  "PPV depends on prevalence.",
+  "At 1% prevalence, PPV ≈ 15%.",
+  "At 30% prevalence, PPV ≈ 89%."
+ ],
+ "terms": [
+  "sensitivity 90%",
+  "specificity 95%",
+  "1%",
+  "15%",
+  "89%",
+  "pre-test probability"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   50
+  ],
+  "y": [
+   0,
+   105
+  ]
+ },
+ "ticks": [
+  [
+   10,
+   20,
+   30,
+   40,
+   50
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "grid": [
+  10,
+  25
+ ],
+ "height": [
+  330,
+  320
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "prevalence (%)",
+  "PPV (%)"
+ ],
+ "curves": [
+  {
+   "expr": "100*0.9*x/(0.9*x+0.05*(100-x))",
+   "domain": [
+    0.2,
+    50
+   ],
+   "colour": "a1",
+   "width": 3.2
+  }
+ ],
+ "points": [
+  {
+   "x": 1,
+   "y": 15.38,
+   "label": "1%: PPV ≈ 15%",
+   "dx": 12,
+   "dy": 6
+  },
+  {
+   "x": 30,
+   "y": 88.52,
+   "label": "30%: ≈ 89%",
+   "dx": 6,
+   "dy": 20
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "100*0.9*x/(0.9*x+0.05*(100-x))",
+   "x": 1,
+   "between": [
+    15.3,
+    15.5
+   ],
+   "name": "PPV about 15% at 1% prevalence"
+  },
+  {
+   "type": "value",
+   "expr": "100*0.9*x/(0.9*x+0.05*(100-x))",
+   "x": 30,
+   "between": [
+    88.4,
+    88.6
+   ],
+   "name": "PPV about 89% at 30% prevalence"
+  }
+ ]
+}

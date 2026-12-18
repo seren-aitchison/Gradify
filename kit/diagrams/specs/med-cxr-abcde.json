@@ -1,0 +1,48 @@
+{
+ "id": "med-cxr-abcde",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "Chest X-ray interpretation",
+ "title": "Reading a chest X-ray: ABCDE",
+ "caption": "A routine prevents 'satisfaction of search', stopping after the first abnormality.",
+ "alt": "A chain: airway (trachea, carina, bronchi); breathing (lung zones, pleura, costophrenic angles); circulation (cardiothoracic ratio under 0.5 on PA, mediastinum, hila); diaphragm (free gas beneath); everything else (bones, soft tissues, lines and tubes).",
+ "description": [
+  "A: airway.",
+  "B: breathing.",
+  "C: circulation, CTR < 0.5.",
+  "D: diaphragm, free gas.",
+  "E: everything else, including lines and tubes."
+ ],
+ "terms": [
+  "Airway",
+  "Breathing",
+  "Circulation",
+  "cardiothoracic ratio",
+  "Diaphragm",
+  "Everything else"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Airway",
+   "note": "trachea, carina"
+  },
+  {
+   "label": "Breathing",
+   "note": "zones, pleura"
+  },
+  {
+   "label": "Circulation",
+   "note": "CTR < 0.5 (PA)"
+  },
+  {
+   "label": "Diaphragm",
+   "note": "free gas?"
+  },
+  {
+   "label": "Everything else",
+   "note": "bones, lines, tubes"
+  }
+ ]
+}

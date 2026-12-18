@@ -1,0 +1,130 @@
+{
+ "id": "med-two-by-two",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "Interpreting tests: sensitivity, specificity and predictive values",
+ "title": "The 2×2 table",
+ "caption": "Sensitivity and specificity are read down the columns; predictive values are read across the rows.",
+ "alt": "A 2×2 table: columns disease present and absent; rows test positive and negative. Cells: true positive, false positive, false negative, true negative. Sensitivity = TP ÷ (TP + FN); specificity = TN ÷ (TN + FP); PPV = TP ÷ (TP + FP); NPV = TN ÷ (TN + FN).",
+ "description": [
+  "Sensitivity = TP ÷ (TP + FN).",
+  "Specificity = TN ÷ (TN + FP).",
+  "PPV = TP ÷ (TP + FP).",
+  "NPV = TN ÷ (TN + FN)."
+ ],
+ "terms": [
+  "Sensitivity",
+  "Specificity",
+  "PPV",
+  "NPV",
+  "TP",
+  "FN",
+  "FP",
+  "TN"
+ ],
+ "cols": 4,
+ "rows": 4,
+ "cover": true,
+ "rowH": 64,
+ "narrowGrid": true,
+ "narrowRowH": 76,
+ "blocks": [
+  {
+   "label": "",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Disease",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "No disease",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "",
+   "col": 3,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Test +",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "TP",
+   "col": 1,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "FP",
+   "col": 2,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "PPV = TP ÷ (TP+FP)",
+   "col": 3,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "Test −",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "FN",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "TN",
+   "col": 2,
+   "row": 2,
+   "colour": "good"
+  },
+  {
+   "label": "NPV = TN ÷ (TN+FN)",
+   "col": 3,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "",
+   "col": 0,
+   "row": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "Sens = TP ÷ (TP+FN)",
+   "col": 1,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "Spec = TN ÷ (TN+FP)",
+   "col": 2,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "",
+   "col": 3,
+   "row": 3,
+   "colour": "muted"
+  }
+ ]
+}

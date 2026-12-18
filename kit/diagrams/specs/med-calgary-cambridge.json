@@ -1,0 +1,81 @@
+{
+ "id": "med-calgary-cambridge",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "Consultation models and patient-centred care",
+ "title": "The Calgary–Cambridge guide",
+ "caption": "Five tasks in sequence, held together by two threads that run through the whole consultation.",
+ "alt": "Five tasks in a row: initiating the session; gathering information; physical examination; explanation and planning; closing the session. Beneath, spanning all five: providing structure (summarising, signposting) and building the relationship (non-verbal behaviour, empathy, involving the patient).",
+ "description": [
+  "Initiating the session.",
+  "Gathering information.",
+  "Physical examination.",
+  "Explanation and planning.",
+  "Closing the session.",
+  "Throughout: providing structure and building the relationship."
+ ],
+ "terms": [
+  "Initiating the session",
+  "Gathering information",
+  "Physical examination",
+  "Explanation and planning",
+  "Closing the session",
+  "providing structure",
+  "building the relationship"
+ ],
+ "cols": 5,
+ "rows": 3,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Initiating",
+   "col": 0,
+   "row": 0,
+   "note": "rapport; all the reasons",
+   "colour": "a1"
+  },
+  {
+   "label": "Gathering information",
+   "col": 1,
+   "row": 0,
+   "note": "story, then questions",
+   "colour": "a1"
+  },
+  {
+   "label": "Physical examination",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Explanation, planning",
+   "col": 3,
+   "row": 0,
+   "note": "chunk and check; shared",
+   "colour": "a1"
+  },
+  {
+   "label": "Closing",
+   "col": 4,
+   "row": 0,
+   "note": "summary, safety-netting",
+   "colour": "a1"
+  },
+  {
+   "label": "Throughout: providing structure (summarising, signposting)",
+   "col": 0,
+   "row": 1,
+   "cs": 5,
+   "colour": "a3"
+  },
+  {
+   "label": "Throughout: building the relationship (empathy, non-verbal, involving)",
+   "col": 0,
+   "row": 2,
+   "cs": 5,
+   "colour": "a5"
+  }
+ ]
+}

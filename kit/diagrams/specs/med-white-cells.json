@@ -1,0 +1,58 @@
+{
+ "id": "med-white-cells",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "Interpreting a full blood count and electrolytes",
+ "title": "Reading the white cell count",
+ "caption": "Interpret each cell line against the patient and their previous values; a trend can matter more than one result.",
+ "alt": "Four boxes: neutrophilia (bacterial infection, steroids, inflammation, necrosis); lymphocytosis (viral infection, chronic lymphocytic leukaemia); eosinophilia (allergy, asthma, parasites, drug reactions); neutropenia (chemotherapy and other drugs, viral infection, marrow failure).",
+ "description": [
+  "Neutrophilia: bacterial infection, steroids.",
+  "Lymphocytosis: viral infection, CLL.",
+  "Eosinophilia: allergy, parasites, drug reactions.",
+  "Neutropenia: chemotherapy."
+ ],
+ "terms": [
+  "neutrophilia",
+  "lymphocytosis",
+  "eosinophilia",
+  "neutropenia",
+  "chronic lymphocytic leukaemia",
+  "parasites"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Neutrophilia",
+   "col": 0,
+   "row": 0,
+   "note": "bacterial infection, steroids, necrosis",
+   "colour": "a4"
+  },
+  {
+   "label": "Lymphocytosis",
+   "col": 1,
+   "row": 0,
+   "note": "viral infection, CLL",
+   "colour": "a1"
+  },
+  {
+   "label": "Eosinophilia",
+   "col": 2,
+   "row": 0,
+   "note": "allergy, asthma, parasites, drugs",
+   "colour": "a3"
+  },
+  {
+   "label": "Neutropenia",
+   "col": 3,
+   "row": 0,
+   "note": "chemotherapy, drugs, marrow failure",
+   "colour": "bad"
+  }
+ ]
+}

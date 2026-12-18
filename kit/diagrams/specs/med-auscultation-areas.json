@@ -1,0 +1,61 @@
+{
+ "id": "med-auscultation-areas",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "The cardiovascular examination",
+ "title": "Where to listen to the heart",
+ "caption": "Laid out as you face the patient: their right is on your left. Time each sound against the carotid pulse.",
+ "alt": "Four boxes arranged like the chest as you face the patient. Top left, aortic area: 2nd right intercostal space at the sternal edge. Top right, pulmonary area: 2nd left intercostal space. Bottom left, tricuspid area: 4th left intercostal space, lower left sternal edge. Bottom right, mitral area: the apex, normally 5th intercostal space, mid-clavicular line.",
+ "description": [
+  "Aortic: 2nd right intercostal space.",
+  "Pulmonary: 2nd left intercostal space.",
+  "Tricuspid: 4th left intercostal space.",
+  "Mitral: the apex, 5th intercostal space mid-clavicular line."
+ ],
+ "terms": [
+  "Aortic area",
+  "Pulmonary area",
+  "Tricuspid area",
+  "Mitral area",
+  "2nd right intercostal space",
+  "apex beat",
+  "5th intercostal space"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Aortic",
+   "col": 0,
+   "row": 0,
+   "note": "2nd right ICS, sternal edge",
+   "colour": "a1"
+  },
+  {
+   "label": "Pulmonary",
+   "col": 1,
+   "row": 0,
+   "note": "2nd left ICS",
+   "colour": "a3"
+  },
+  {
+   "label": "Tricuspid",
+   "col": 0,
+   "row": 1,
+   "note": "4th left ICS, lower left sternal edge",
+   "colour": "a5"
+  },
+  {
+   "label": "Mitral",
+   "col": 1,
+   "row": 1,
+   "note": "apex: 5th ICS, mid-clavicular",
+   "colour": "a4"
+  }
+ ]
+}

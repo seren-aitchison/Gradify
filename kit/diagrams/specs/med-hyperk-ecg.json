@@ -1,0 +1,46 @@
+{
+ "id": "med-hyperk-ecg",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "The 12-lead ECG: a systematic approach",
+ "title": "ECG changes as potassium rises",
+ "caption": "Any ECG change in hyperkalaemia mandates urgent treatment.",
+ "alt": "A chain of worsening changes: peaked T waves; flattened P waves; long PR; broad QRS; sine-wave pattern; ventricular fibrillation or asystole.",
+ "description": [
+  "Peaked T waves.",
+  "Flattened P waves and long PR.",
+  "Broad QRS.",
+  "Sine-wave pattern.",
+  "VF or asystole."
+ ],
+ "terms": [
+  "Hyperkalaemia",
+  "peaked T waves",
+  "flattened P waves",
+  "broad QRS",
+  "sine-wave",
+  "asystole"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Peaked T"
+  },
+  {
+   "label": "Flat P"
+  },
+  {
+   "label": "Long PR"
+  },
+  {
+   "label": "Broad QRS"
+  },
+  {
+   "label": "Sine wave"
+  },
+  {
+   "label": "VF, asystole"
+  }
+ ]
+}

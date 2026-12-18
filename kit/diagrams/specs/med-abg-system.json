@@ -1,0 +1,51 @@
+{
+ "id": "med-abg-system",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "Arterial blood gas interpretation",
+ "title": "A systematic blood gas",
+ "caption": "Never interpret a PaO₂ without the FiO₂: a 'normal' PaO₂ on high-flow oxygen can hide severe lung disease.",
+ "alt": "A chain of six steps: the patient and the inspired oxygen; oxygenation (PaO₂ against FiO₂: expected about 10 kPa less than the inspired percentage); pH; PaCO₂; bicarbonate and base excess; anion gap, lactate, glucose and electrolytes.",
+ "description": [
+  "The patient and FiO₂.",
+  "Oxygenation: expected PaO₂ about 10 kPa less than the inspired oxygen percentage.",
+  "pH.",
+  "PaCO₂.",
+  "Bicarbonate and base excess.",
+  "Anion gap, lactate, glucose, electrolytes."
+ ],
+ "terms": [
+  "FiO₂",
+  "Oxygenation",
+  "pH",
+  "PaCO₂",
+  "base excess",
+  "Anion gap, lactate"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Patient, FiO₂"
+  },
+  {
+   "label": "Oxygenation",
+   "note": "PaO₂ ≈ FiO₂% − 10"
+  },
+  {
+   "label": "pH"
+  },
+  {
+   "label": "PaCO₂",
+   "note": "ventilation"
+  },
+  {
+   "label": "HCO₃⁻, BE",
+   "note": "metabolic"
+  },
+  {
+   "label": "Gap, lactate",
+   "note": "glucose, electrolytes"
+  }
+ ]
+}

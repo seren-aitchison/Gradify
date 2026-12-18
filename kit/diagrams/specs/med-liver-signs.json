@@ -1,0 +1,52 @@
+{
+ "id": "med-liver-signs",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "The abdominal examination",
+ "title": "Peripheral signs of liver disease",
+ "caption": "Look at the hands, face and chest before you palpate the abdomen.",
+ "alt": "Three columns. Hands: leukonychia, clubbing, palmar erythema, Dupuytren's contracture, asterixis. Face and eyes: jaundice, pallor, Kayser–Fleischer rings, xanthelasma. Chest and body: spider naevi (more than about five), gynaecomastia, loss of body hair, bruising, Virchow's node.",
+ "description": [
+  "Hands: leukonychia, palmar erythema, asterixis.",
+  "Face: jaundice, Kayser–Fleischer rings.",
+  "Chest: spider naevi, gynaecomastia; Virchow's node."
+ ],
+ "terms": [
+  "leukonychia",
+  "palmar erythema",
+  "asterixis",
+  "jaundice",
+  "Kayser–Fleischer",
+  "spider naevi",
+  "gynaecomastia",
+  "Virchow's node"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Hands",
+   "col": 0,
+   "row": 0,
+   "note": "leukonychia, clubbing, palmar erythema, Dupuytren's, asterixis",
+   "colour": "a1"
+  },
+  {
+   "label": "Face, eyes",
+   "col": 1,
+   "row": 0,
+   "note": "jaundice, pallor, Kayser–Fleischer rings, xanthelasma",
+   "colour": "a3"
+  },
+  {
+   "label": "Chest, body",
+   "col": 2,
+   "row": 0,
+   "note": "spider naevi > 5, gynaecomastia, hair loss, Virchow's node",
+   "colour": "a4"
+  }
+ ]
+}

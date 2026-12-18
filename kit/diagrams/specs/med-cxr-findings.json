@@ -1,0 +1,77 @@
+{
+ "id": "med-cxr-findings",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "Chest X-ray interpretation",
+ "title": "Common chest X-ray appearances",
+ "caption": "Describe before you name: location, size, density, borders, then compare with old films.",
+ "alt": "Six boxes: consolidation (airspace opacity, air bronchograms, silhouette sign); effusion (blunted angle, meniscus); pneumothorax (lung edge, no markings beyond); collapse (volume loss, shift towards, sail sign); pulmonary oedema (cardiomegaly, upper lobe diversion, Kerley B lines, bat's wing); free gas under the diaphragm (perforation).",
+ "description": [
+  "Consolidation: air bronchograms, silhouette sign.",
+  "Effusion: meniscus.",
+  "Pneumothorax: lung edge.",
+  "Collapse: sail sign.",
+  "Pulmonary oedema: Kerley B lines.",
+  "Free gas: perforated viscus."
+ ],
+ "terms": [
+  "Consolidation",
+  "air bronchograms",
+  "silhouette sign",
+  "Pleural effusion",
+  "meniscus",
+  "Pneumothorax",
+  "sail sign",
+  "Kerley B",
+  "Free gas under the diaphragm"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Consolidation",
+   "col": 0,
+   "row": 0,
+   "note": "air bronchograms; silhouette sign",
+   "colour": "a1"
+  },
+  {
+   "label": "Effusion",
+   "col": 1,
+   "row": 0,
+   "note": "blunted angle, meniscus",
+   "colour": "a3"
+  },
+  {
+   "label": "Pneumothorax",
+   "col": 2,
+   "row": 0,
+   "note": "lung edge, no markings beyond",
+   "colour": "a4"
+  },
+  {
+   "label": "Collapse",
+   "col": 0,
+   "row": 1,
+   "note": "shift towards; sail sign",
+   "colour": "a5"
+  },
+  {
+   "label": "Pulmonary oedema",
+   "col": 1,
+   "row": 1,
+   "note": "upper lobe diversion, Kerley B, bat's wing",
+   "colour": "a2"
+  },
+  {
+   "label": "Free gas",
+   "col": 2,
+   "row": 1,
+   "note": "under diaphragm: perforation",
+   "colour": "bad"
+  }
+ ]
+}

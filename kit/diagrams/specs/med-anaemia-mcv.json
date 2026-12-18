@@ -1,0 +1,72 @@
+{
+ "id": "med-anaemia-mcv",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "Interpreting a full blood count and electrolytes",
+ "title": "Anaemia sorted by MCV",
+ "caption": "In an adult man or post-menopausal woman, iron deficiency means looking for gastrointestinal blood loss.",
+ "alt": "Three columns. Microcytic, MCV under 80: iron deficiency, thalassaemia trait. Normocytic: acute blood loss, chronic disease, CKD, haemolysis, marrow infiltration. Macrocytic, MCV over 100: B12 or folate deficiency, alcohol, liver disease, hypothyroidism, reticulocytosis, drugs such as methotrexate, myelodysplasia.",
+ "description": [
+  "Microcytic (MCV < 80): iron deficiency, thalassaemia trait.",
+  "Normocytic: blood loss, chronic disease, CKD, haemolysis.",
+  "Macrocytic (MCV > 100): B12 or folate, alcohol, liver, hypothyroidism, drugs."
+ ],
+ "terms": [
+  "Microcytic anaemia",
+  "MCV under 80",
+  "iron deficiency",
+  "thalassaemia trait",
+  "Normocytic anaemia",
+  "Macrocytic anaemia",
+  "folate",
+  "methotrexate"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 140,
+ "blocks": [
+  {
+   "label": "Microcytic",
+   "col": 0,
+   "row": 0,
+   "note": "MCV < 80 fL",
+   "colour": "a1"
+  },
+  {
+   "label": "Normocytic",
+   "col": 1,
+   "row": 0,
+   "note": "80–100 fL",
+   "colour": "a3"
+  },
+  {
+   "label": "Macrocytic",
+   "col": 2,
+   "row": 0,
+   "note": "MCV > 100 fL",
+   "colour": "a5"
+  },
+  {
+   "label": "Iron deficiency (GI loss?) · thalassaemia trait",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Blood loss · chronic disease · CKD · haemolysis",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "B12, folate · alcohol, liver · thyroid · drugs",
+   "col": 2,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

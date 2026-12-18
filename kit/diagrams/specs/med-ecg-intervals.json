@@ -1,0 +1,51 @@
+{
+ "id": "med-ecg-intervals",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "The 12-lead ECG: a systematic approach",
+ "title": "The ECG intervals",
+ "caption": "At 25 mm/s a small square is 0.04 s and a large square 0.2 s.",
+ "alt": "Three boxes. PR 0.12–0.20 s (3–5 small squares): long in first-degree block, short in pre-excitation (WPW). QRS under 0.12 s: broad in bundle branch block, ventricular rhythm, hyperkalaemia, pacing. QTc: prolonged by drugs, low potassium, magnesium or calcium; risk of torsades de pointes.",
+ "description": [
+  "PR 0.12–0.20 s.",
+  "QRS under 0.12 s.",
+  "QTc prolonged by drugs, hypokalaemia, hypomagnesaemia, hypocalcaemia."
+ ],
+ "terms": [
+  "PR interval",
+  "0.12–0.20 s",
+  "QRS duration",
+  "under 0.12 s",
+  "QTc",
+  "torsades de pointes",
+  "Wolff–Parkinson–White"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "PR 0.12–0.20 s",
+   "col": 0,
+   "row": 0,
+   "note": "long: 1st-degree block · short: WPW",
+   "colour": "a1"
+  },
+  {
+   "label": "QRS < 0.12 s",
+   "col": 1,
+   "row": 0,
+   "note": "broad: BBB, ventricular, hyperkalaemia, paced",
+   "colour": "a3"
+  },
+  {
+   "label": "QTc",
+   "col": 2,
+   "row": 0,
+   "note": "long: drugs, low K⁺/Mg²⁺/Ca²⁺ → torsades",
+   "colour": "bad"
+  }
+ ]
+}

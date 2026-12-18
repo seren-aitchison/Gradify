@@ -1,0 +1,72 @@
+{
+ "id": "med-resp-failure",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "Arterial blood gas interpretation",
+ "title": "Type 1 and type 2 respiratory failure",
+ "caption": "In type 2 failure, the pH and bicarbonate tell you whether the hypercapnia is acute, chronic or acute-on-chronic.",
+ "alt": "Top: two types. Type 1, PaO₂ under 8 kPa with normal or low PaCO₂: gas exchange (pneumonia, PE, oedema, ARDS). Type 2, PaO₂ under 8 with PaCO₂ over 6.0: ventilation (COPD, neuromuscular, opioids). Bottom row, for type 2: acute (low pH, normal bicarbonate); chronic (near-normal pH, raised bicarbonate); acute-on-chronic (low pH, raised bicarbonate).",
+ "description": [
+  "Type 1: PaO₂ < 8 kPa, PaCO₂ normal or low.",
+  "Type 2: PaO₂ < 8 kPa, PaCO₂ > 6.0 kPa.",
+  "Acute: low pH, normal bicarbonate.",
+  "Chronic: near-normal pH, raised bicarbonate.",
+  "Acute-on-chronic: low pH, raised bicarbonate."
+ ],
+ "terms": [
+  "Type 1",
+  "Type 2",
+  "under 8 kPa",
+  "over 6.0 kPa",
+  "Acute",
+  "chronic",
+  "acute-on-chronic"
+ ],
+ "cols": 6,
+ "rows": 2,
+ "cover": true,
+ "rowH": 104,
+ "blocks": [
+  {
+   "label": "Type 1",
+   "col": 0,
+   "row": 0,
+   "cs": 3,
+   "note": "PaO₂ < 8, CO₂ normal/low: gas exchange (pneumonia, PE, ARDS)",
+   "colour": "a1"
+  },
+  {
+   "label": "Type 2",
+   "col": 3,
+   "row": 0,
+   "cs": 3,
+   "note": "PaO₂ < 8, CO₂ > 6.0: ventilation (COPD, neuromuscular, opioids)",
+   "colour": "a4"
+  },
+  {
+   "label": "Acute",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "note": "pH ↓, HCO₃⁻ normal",
+   "colour": "bad"
+  },
+  {
+   "label": "Chronic",
+   "col": 2,
+   "row": 1,
+   "cs": 2,
+   "note": "pH near normal, HCO₃⁻ ↑",
+   "colour": "a3"
+  },
+  {
+   "label": "Acute-on-chronic",
+   "col": 4,
+   "row": 1,
+   "cs": 2,
+   "note": "pH ↓, HCO₃⁻ ↑",
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "med-case-presentation",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "Presenting a patient and documenting care",
+ "title": "Presenting a patient",
+ "caption": "A good presentation tells a story that leads to your assessment.",
+ "alt": "A chain: opening summary sentence (age, background, problem, duration); relevant history with pertinent positives and negatives; examination findings; investigations; your assessment and differential; the plan.",
+ "description": [
+  "Opening summary sentence.",
+  "History with pertinent positives and negatives.",
+  "Examination.",
+  "Investigations.",
+  "Assessment.",
+  "Plan."
+ ],
+ "terms": [
+  "summary sentence",
+  "pertinent positives and negatives",
+  "examination",
+  "assessment"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Summary sentence",
+   "note": "age, background, problem"
+  },
+  {
+   "label": "History",
+   "note": "pertinent ± findings"
+  },
+  {
+   "label": "Examination"
+  },
+  {
+   "label": "Investigations"
+  },
+  {
+   "label": "Assessment",
+   "note": "differential"
+  },
+  {
+   "label": "Plan"
+  }
+ ]
+}

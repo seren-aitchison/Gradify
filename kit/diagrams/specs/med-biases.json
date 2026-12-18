@@ -1,0 +1,63 @@
+{
+ "id": "med-biases",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "Clinical reasoning and diagnostic error",
+ "title": "Cognitive biases in diagnosis",
+ "caption": "Premature closure is the commonest bias in error studies. The defence is to ask 'what else?' and include the can't-miss diagnoses.",
+ "alt": "Diagnostic error in the centre with six biases: anchoring; premature closure; availability; confirmation bias; diagnostic momentum and framing; overconfidence and base-rate neglect.",
+ "description": [
+  "Anchoring.",
+  "Premature closure.",
+  "Availability.",
+  "Confirmation bias.",
+  "Diagnostic momentum and framing.",
+  "Overconfidence and base-rate neglect."
+ ],
+ "terms": [
+  "Anchoring",
+  "Premature closure",
+  "Availability",
+  "Confirmation bias",
+  "Diagnostic momentum",
+  "base-rate neglect"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Diagnostic error",
+  "note": "ask 'what else?'"
+ },
+ "arms": [
+  {
+   "label": "Anchoring",
+   "note": "first impression sticks",
+   "dir": 0
+  },
+  {
+   "label": "Premature closure",
+   "note": "the commonest",
+   "dir": 60
+  },
+  {
+   "label": "Availability",
+   "note": "the memorable case",
+   "dir": 120
+  },
+  {
+   "label": "Confirmation",
+   "note": "seek support, not tests",
+   "dir": 180
+  },
+  {
+   "label": "Momentum, framing",
+   "note": "labels passed on",
+   "dir": 240
+  },
+  {
+   "label": "Overconfidence",
+   "note": "base-rate neglect",
+   "dir": 300
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "med-neighbour",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "Consultation models and patient-centred care",
+ "title": "Neighbour's five checkpoints",
+ "caption": "Safety-netting closes every consultation: what to expect, what should prompt help, how urgently and where.",
+ "alt": "A chain of five checkpoints from The Inner Consultation: connecting; summarising; handing over; safety-netting; housekeeping, looking after your own state before the next patient.",
+ "description": [
+  "Connecting.",
+  "Summarising.",
+  "Handing over.",
+  "Safety-netting.",
+  "Housekeeping."
+ ],
+ "terms": [
+  "connecting",
+  "summarising",
+  "handing over",
+  "safety-netting",
+  "housekeeping"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Connecting",
+   "note": "rapport"
+  },
+  {
+   "label": "Summarising",
+   "note": "the patient's story"
+  },
+  {
+   "label": "Handing over",
+   "note": "the plan, agreed"
+  },
+  {
+   "label": "Safety-netting",
+   "note": "if this, then that"
+  },
+  {
+   "label": "Housekeeping",
+   "note": "your own state"
+  }
+ ]
+}

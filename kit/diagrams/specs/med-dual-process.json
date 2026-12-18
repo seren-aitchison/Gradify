@@ -1,0 +1,49 @@
+{
+ "id": "med-dual-process",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "Clinical reasoning and diagnostic error",
+ "title": "Two modes of clinical reasoning",
+ "caption": "Experts use both: fast pattern recognition, checked by slow analysis when the stakes or the uncertainty are high.",
+ "alt": "Two columns. System 1: fast, intuitive pattern recognition matched to illness scripts; efficient but prone to bias. System 2: slow, deliberate, analytical; used to check, and when the pattern doesn't fit. Beneath: a problem representation, one sentence with abstract qualifiers, helps retrieve the right scripts.",
+ "description": [
+  "System 1: fast, intuitive, illness scripts.",
+  "System 2: slow, analytical.",
+  "Problem representation: a one-sentence summary."
+ ],
+ "terms": [
+  "Dual-process theory",
+  "System 1",
+  "illness scripts",
+  "System 2",
+  "problem representation"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "System 1",
+   "col": 0,
+   "row": 0,
+   "note": "fast pattern recognition: illness scripts",
+   "colour": "a4"
+  },
+  {
+   "label": "System 2",
+   "col": 1,
+   "row": 0,
+   "note": "slow, deliberate, analytical",
+   "colour": "a1"
+  },
+  {
+   "label": "Problem representation: '67-year-old smoker, acute pleuritic pain, hypoxia, after a flight'",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "muted"
+  }
+ ]
+}

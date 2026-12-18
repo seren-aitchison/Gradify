@@ -1,0 +1,74 @@
+{
+ "id": "med-mrc-power",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "The neurological examination",
+ "title": "The MRC power scale",
+ "caption": "Grade 3 is the pivot: the limb moves against gravity but not against any resistance.",
+ "alt": "Six boxes from 0 to 5: 0 no contraction; 1 a flicker; 2 movement with gravity eliminated; 3 against gravity; 4 against some resistance; 5 normal power.",
+ "description": [
+  "0: no contraction.",
+  "1: flicker.",
+  "2: movement with gravity eliminated.",
+  "3: against gravity.",
+  "4: against some resistance.",
+  "5: normal."
+ ],
+ "terms": [
+  "MRC scale",
+  "flicker",
+  "gravity eliminated",
+  "against gravity",
+  "against some resistance",
+  "normal"
+ ],
+ "cols": 6,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "0",
+   "col": 0,
+   "row": 0,
+   "note": "no contraction",
+   "colour": "bad"
+  },
+  {
+   "label": "1",
+   "col": 1,
+   "row": 0,
+   "note": "flicker",
+   "colour": "bad"
+  },
+  {
+   "label": "2",
+   "col": 2,
+   "row": 0,
+   "note": "gravity eliminated",
+   "colour": "a4"
+  },
+  {
+   "label": "3",
+   "col": 3,
+   "row": 0,
+   "note": "against gravity",
+   "colour": "a3"
+  },
+  {
+   "label": "4",
+   "col": 4,
+   "row": 0,
+   "note": "some resistance",
+   "colour": "a1"
+  },
+  {
+   "label": "5",
+   "col": 5,
+   "row": 0,
+   "note": "normal",
+   "colour": "good"
+  }
+ ]
+}

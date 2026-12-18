@@ -1,0 +1,56 @@
+{
+ "id": "med-risk-three-ways",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "Communicating risk and shared decision-making",
+ "title": "One benefit, three ways of saying it",
+ "caption": "Relative risk reductions sound large whatever the baseline. Always give the absolute figures as well.",
+ "alt": "A medicine lowers the 5-year risk of stroke from 4% to 3%. Three boxes: absolute risk reduction 1 percentage point; relative risk reduction 25%; number needed to treat 100, so 99 of every 100 people get no stroke benefit but all are exposed to side effects.",
+ "description": [
+  "Control 4%, treated 3%.",
+  "ARR = 1 percentage point.",
+  "RRR = 1 ÷ 4 = 25%.",
+  "NNT = 1 ÷ 0.01 = 100."
+ ],
+ "terms": [
+  "ARR",
+  "RRR",
+  "NNT",
+  "4% to 3%"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "5-year stroke risk: 4% untreated → 3% treated",
+   "col": 0,
+   "row": 0,
+   "cs": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "ARR = 1%",
+   "col": 0,
+   "row": 1,
+   "note": "4% − 3%",
+   "colour": "a1"
+  },
+  {
+   "label": "RRR = 25%",
+   "col": 1,
+   "row": 1,
+   "note": "1 ÷ 4: sounds bigger",
+   "colour": "a4"
+  },
+  {
+   "label": "NNT = 100",
+   "col": 2,
+   "row": 1,
+   "note": "1 ÷ 0.01, for 5 years",
+   "colour": "a5"
+  }
+ ]
+}

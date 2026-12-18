@@ -1,0 +1,67 @@
+{
+ "id": "med-before-exam",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "Principles of physical examination",
+ "title": "Before you touch the patient",
+ "caption": "Offer a chaperone for every intimate examination and record the offer and the outcome.",
+ "alt": "Five boxes: introduce yourself, confirm identity and gain consent; hand hygiene; offer a chaperone; position and exposure (45° for cardiovascular and respiratory, flat for the abdomen) with dignity; ask about pain first.",
+ "description": [
+  "Introduce, identify, consent.",
+  "Hand hygiene: five moments.",
+  "Chaperone.",
+  "Position and exposure.",
+  "Pain."
+ ],
+ "terms": [
+  "Introduce",
+  "consent",
+  "Hand hygiene",
+  "Chaperone",
+  "Position and exposure",
+  "45°",
+  "Pain"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Introduce",
+   "col": 0,
+   "row": 0,
+   "note": "name, role, identity, consent",
+   "colour": "a1"
+  },
+  {
+   "label": "Hand hygiene",
+   "col": 1,
+   "row": 0,
+   "note": "the five moments",
+   "colour": "good"
+  },
+  {
+   "label": "Chaperone",
+   "col": 2,
+   "row": 0,
+   "note": "offer; record it",
+   "colour": "a5"
+  },
+  {
+   "label": "Position, exposure",
+   "col": 3,
+   "row": 0,
+   "note": "45° chest; flat abdomen; dignity",
+   "colour": "a3"
+  },
+  {
+   "label": "Pain",
+   "col": 4,
+   "row": 0,
+   "note": "ask first; watch the face",
+   "colour": "bad"
+  }
+ ]
+}

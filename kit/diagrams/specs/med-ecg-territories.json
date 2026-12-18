@@ -1,0 +1,64 @@
+{
+ "id": "med-ecg-territories",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "The 12-lead ECG: a systematic approach",
+ "title": "ECG leads and coronary territories",
+ "caption": "ST elevation in II, III and aVF with reciprocal depression in I and aVL is an inferior STEMI, usually the right coronary artery.",
+ "alt": "Four boxes: inferior, II, III, aVF, right coronary artery; anterior, V1–V4, left anterior descending (septal V1–V2); lateral, I, aVL, V5–V6, circumflex; posterior, ST depression with tall R in V1–V3, confirm with V7–V9.",
+ "description": [
+  "Inferior: II, III, aVF; right coronary artery.",
+  "Anterior: V1–V4; LAD.",
+  "Lateral: I, aVL, V5–V6; circumflex.",
+  "Posterior: ST depression and tall R in V1–V3; V7–V9."
+ ],
+ "terms": [
+  "Inferior",
+  "II, III, aVF",
+  "right coronary artery",
+  "Anterior",
+  "V1–V4",
+  "left anterior descending",
+  "Lateral",
+  "circumflex",
+  "Posterior",
+  "V7–V9"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Inferior: II, III, aVF",
+   "col": 0,
+   "row": 0,
+   "note": "right coronary artery",
+   "colour": "a1"
+  },
+  {
+   "label": "Anterior: V1–V4",
+   "col": 1,
+   "row": 0,
+   "note": "LAD (septal V1–V2)",
+   "colour": "bad"
+  },
+  {
+   "label": "Lateral: I, aVL, V5–V6",
+   "col": 0,
+   "row": 1,
+   "note": "circumflex, diagonals",
+   "colour": "a3"
+  },
+  {
+   "label": "Posterior",
+   "col": 1,
+   "row": 1,
+   "note": "ST ↓, tall R in V1–V3; check V7–V9",
+   "colour": "a5"
+  }
+ ]
+}

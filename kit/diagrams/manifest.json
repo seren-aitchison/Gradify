@@ -151460,5 +151460,1696 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "med-abg-system": {
+  "title": "A systematic blood gas",
+  "caption": "Never interpret a PaO₂ without the FiO₂: a 'normal' PaO₂ on high-flow oxygen can hide severe lung disease.",
+  "alt": "A chain of six steps: the patient and the inspired oxygen; oxygenation (PaO₂ against FiO₂: expected about 10 kPa less than the inspired percentage); pH; PaCO₂; bicarbonate and base excess; anion gap, lactate, glucose and electrolytes.",
+  "description": [
+   "The patient and FiO₂.",
+   "Oxygenation: expected PaO₂ about 10 kPa less than the inspired oxygen percentage.",
+   "pH.",
+   "PaCO₂.",
+   "Bicarbonate and base excess.",
+   "Anion gap, lactate, glucose, electrolytes."
+  ],
+  "course": "medicine",
+  "lesson": "Arterial blood gas interpretation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: Arterial blood gas interpretation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-anaemia-mcv": {
+  "title": "Anaemia sorted by MCV",
+  "caption": "In an adult man or post-menopausal woman, iron deficiency means looking for gastrointestinal blood loss.",
+  "alt": "Three columns. Microcytic, MCV under 80: iron deficiency, thalassaemia trait. Normocytic: acute blood loss, chronic disease, CKD, haemolysis, marrow infiltration. Macrocytic, MCV over 100: B12 or folate deficiency, alcohol, liver disease, hypothyroidism, reticulocytosis, drugs such as methotrexate, myelodysplasia.",
+  "description": [
+   "Microcytic (MCV < 80): iron deficiency, thalassaemia trait.",
+   "Normocytic: blood loss, chronic disease, CKD, haemolysis.",
+   "Macrocytic (MCV > 100): B12 or folate, alcohol, liver, hypothyroidism, drugs."
+  ],
+  "course": "medicine",
+  "lesson": "Interpreting a full blood count and electrolytes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: Interpreting a full blood count and electrolytes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-auscultation-areas": {
+  "title": "Where to listen to the heart",
+  "caption": "Laid out as you face the patient: their right is on your left. Time each sound against the carotid pulse.",
+  "alt": "Four boxes arranged like the chest as you face the patient. Top left, aortic area: 2nd right intercostal space at the sternal edge. Top right, pulmonary area: 2nd left intercostal space. Bottom left, tricuspid area: 4th left intercostal space, lower left sternal edge. Bottom right, mitral area: the apex, normally 5th intercostal space, mid-clavicular line.",
+  "description": [
+   "Aortic: 2nd right intercostal space.",
+   "Pulmonary: 2nd left intercostal space.",
+   "Tricuspid: 4th left intercostal space.",
+   "Mitral: the apex, 5th intercostal space mid-clavicular line."
+  ],
+  "course": "medicine",
+  "lesson": "The cardiovascular examination",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: The cardiovascular examination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-before-exam": {
+  "title": "Before you touch the patient",
+  "caption": "Offer a chaperone for every intimate examination and record the offer and the outcome.",
+  "alt": "Five boxes: introduce yourself, confirm identity and gain consent; hand hygiene; offer a chaperone; position and exposure (45° for cardiovascular and respiratory, flat for the abdomen) with dignity; ask about pain first.",
+  "description": [
+   "Introduce, identify, consent.",
+   "Hand hygiene: five moments.",
+   "Chaperone.",
+   "Position and exposure.",
+   "Pain."
+  ],
+  "course": "medicine",
+  "lesson": "Principles of physical examination",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: Principles of physical examination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-biases": {
+  "title": "Cognitive biases in diagnosis",
+  "caption": "Premature closure is the commonest bias in error studies. The defence is to ask 'what else?' and include the can't-miss diagnoses.",
+  "alt": "Diagnostic error in the centre with six biases: anchoring; premature closure; availability; confirmation bias; diagnostic momentum and framing; overconfidence and base-rate neglect.",
+  "description": [
+   "Anchoring.",
+   "Premature closure.",
+   "Availability.",
+   "Confirmation bias.",
+   "Diagnostic momentum and framing.",
+   "Overconfidence and base-rate neglect."
+  ],
+  "course": "medicine",
+  "lesson": "Clinical reasoning and diagnostic error",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: Clinical reasoning and diagnostic error"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Anchoring, Premature closure, Availability, Confirmation, Momentum, framing, Overconfidence"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-calgary-cambridge": {
+  "title": "The Calgary–Cambridge guide",
+  "caption": "Five tasks in sequence, held together by two threads that run through the whole consultation.",
+  "alt": "Five tasks in a row: initiating the session; gathering information; physical examination; explanation and planning; closing the session. Beneath, spanning all five: providing structure (summarising, signposting) and building the relationship (non-verbal behaviour, empathy, involving the patient).",
+  "description": [
+   "Initiating the session.",
+   "Gathering information.",
+   "Physical examination.",
+   "Explanation and planning.",
+   "Closing the session.",
+   "Throughout: providing structure and building the relationship."
+  ],
+  "course": "medicine",
+  "lesson": "Consultation models and patient-centred care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: Consultation models and patient-centred care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "15 of 15 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-case-presentation": {
+  "title": "Presenting a patient",
+  "caption": "A good presentation tells a story that leads to your assessment.",
+  "alt": "A chain: opening summary sentence (age, background, problem, duration); relevant history with pertinent positives and negatives; examination findings; investigations; your assessment and differential; the plan.",
+  "description": [
+   "Opening summary sentence.",
+   "History with pertinent positives and negatives.",
+   "Examination.",
+   "Investigations.",
+   "Assessment.",
+   "Plan."
+  ],
+  "course": "medicine",
+  "lesson": "Presenting a patient and documenting care",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: Presenting a patient and documenting care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-chest-patterns": {
+  "title": "The classic chest signs",
+  "caption": "Two signs separate most patterns: the percussion note and the trachea.",
+  "alt": "A table with four rows and three columns (percussion, breath sounds, trachea). Consolidation: dull, bronchial with crackles, central. Pleural effusion: stony dull, reduced, away if large. Pneumothorax: hyper-resonant, reduced, away if tension. Lobar collapse: dull, reduced, towards.",
+  "description": [
+   "Consolidation: dull, bronchial breathing, trachea central.",
+   "Pleural effusion: stony dull, reduced breath sounds, trachea away if large.",
+   "Pneumothorax: hyper-resonant, reduced, trachea away if tension.",
+   "Lobar collapse: dull, reduced, trachea pulled towards."
+  ],
+  "course": "medicine",
+  "lesson": "The respiratory examination",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: The respiratory examination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "20 of 20 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-collusion": {
+  "title": "When relatives ask you not to tell",
+  "caption": "Relatives' requests are usually protective. Explore them, but the patient's right to information comes first.",
+  "alt": "A chain: explore the relatives' fears; explain the patient's right to information and decisions; ask the patient how much they want to know; respect a patient's own choice not to know details; use clear words, not euphemisms.",
+  "description": [
+   "Explore the relatives' fears.",
+   "Explain the patient's right to information.",
+   "Most people want to know.",
+   "A patient may choose not to know details.",
+   "Use clear words such as cancer and died."
+  ],
+  "course": "medicine",
+  "lesson": "Breaking bad news",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: Breaking bad news"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cxr-abcde": {
+  "title": "Reading a chest X-ray: ABCDE",
+  "caption": "A routine prevents 'satisfaction of search', stopping after the first abnormality.",
+  "alt": "A chain: airway (trachea, carina, bronchi); breathing (lung zones, pleura, costophrenic angles); circulation (cardiothoracic ratio under 0.5 on PA, mediastinum, hila); diaphragm (free gas beneath); everything else (bones, soft tissues, lines and tubes).",
+  "description": [
+   "A: airway.",
+   "B: breathing.",
+   "C: circulation, CTR < 0.5.",
+   "D: diaphragm, free gas.",
+   "E: everything else, including lines and tubes."
+  ],
+  "course": "medicine",
+  "lesson": "Chest X-ray interpretation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: Chest X-ray interpretation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cxr-findings": {
+  "title": "Common chest X-ray appearances",
+  "caption": "Describe before you name: location, size, density, borders, then compare with old films.",
+  "alt": "Six boxes: consolidation (airspace opacity, air bronchograms, silhouette sign); effusion (blunted angle, meniscus); pneumothorax (lung edge, no markings beyond); collapse (volume loss, shift towards, sail sign); pulmonary oedema (cardiomegaly, upper lobe diversion, Kerley B lines, bat's wing); free gas under the diaphragm (perforation).",
+  "description": [
+   "Consolidation: air bronchograms, silhouette sign.",
+   "Effusion: meniscus.",
+   "Pneumothorax: lung edge.",
+   "Collapse: sail sign.",
+   "Pulmonary oedema: Kerley B lines.",
+   "Free gas: perforated viscus."
+  ],
+  "course": "medicine",
+  "lesson": "Chest X-ray interpretation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: Chest X-ray interpretation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cxr-quality": {
+  "title": "Is the film adequate?",
+  "caption": "Check the film before the lungs. On an AP film the heart looks larger, so size can't be judged.",
+  "alt": "Five boxes: details (patient, date, previous films); projection (PA standing or AP portable); rotation (clavicle ends equidistant from the spinous processes); inspiration (5–6 anterior or 9–10 posterior ribs); penetration (vertebrae just visible behind the heart).",
+  "description": [
+   "Details.",
+   "Projection: PA or AP.",
+   "Rotation.",
+   "Inspiration: 5–6 anterior ribs.",
+   "Penetration."
+  ],
+  "course": "medicine",
+  "lesson": "Chest X-ray interpretation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: Chest X-ray interpretation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-dual-process": {
+  "title": "Two modes of clinical reasoning",
+  "caption": "Experts use both: fast pattern recognition, checked by slow analysis when the stakes or the uncertainty are high.",
+  "alt": "Two columns. System 1: fast, intuitive pattern recognition matched to illness scripts; efficient but prone to bias. System 2: slow, deliberate, analytical; used to check, and when the pattern doesn't fit. Beneath: a problem representation, one sentence with abstract qualifiers, helps retrieve the right scripts.",
+  "description": [
+   "System 1: fast, intuitive, illness scripts.",
+   "System 2: slow, analytical.",
+   "Problem representation: a one-sentence summary."
+  ],
+  "course": "medicine",
+  "lesson": "Clinical reasoning and diagnostic error",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: Clinical reasoning and diagnostic error"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ecg-intervals": {
+  "title": "The ECG intervals",
+  "caption": "At 25 mm/s a small square is 0.04 s and a large square 0.2 s.",
+  "alt": "Three boxes. PR 0.12–0.20 s (3–5 small squares): long in first-degree block, short in pre-excitation (WPW). QRS under 0.12 s: broad in bundle branch block, ventricular rhythm, hyperkalaemia, pacing. QTc: prolonged by drugs, low potassium, magnesium or calcium; risk of torsades de pointes.",
+  "description": [
+   "PR 0.12–0.20 s.",
+   "QRS under 0.12 s.",
+   "QTc prolonged by drugs, hypokalaemia, hypomagnesaemia, hypocalcaemia."
+  ],
+  "course": "medicine",
+  "lesson": "The 12-lead ECG: a systematic approach",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: The 12-lead ECG: a systematic approach"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ecg-territories": {
+  "title": "ECG leads and coronary territories",
+  "caption": "ST elevation in II, III and aVF with reciprocal depression in I and aVL is an inferior STEMI, usually the right coronary artery.",
+  "alt": "Four boxes: inferior, II, III, aVF, right coronary artery; anterior, V1–V4, left anterior descending (septal V1–V2); lateral, I, aVL, V5–V6, circumflex; posterior, ST depression with tall R in V1–V3, confirm with V7–V9.",
+  "description": [
+   "Inferior: II, III, aVF; right coronary artery.",
+   "Anterior: V1–V4; LAD.",
+   "Lateral: I, aVL, V5–V6; circumflex.",
+   "Posterior: ST depression and tall R in V1–V3; V7–V9."
+  ],
+  "course": "medicine",
+  "lesson": "The 12-lead ECG: a systematic approach",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: The 12-lead ECG: a systematic approach"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "10 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-exam-sequence": {
+  "title": "The order of a system examination",
+  "caption": "Examination is targeted by the history: look for the signs that would confirm, refute or change management.",
+  "alt": "A chain: from the end of the bed (general appearance); hands; face and neck; then the region itself by inspection, palpation, percussion and auscultation, comparing sides.",
+  "description": [
+   "General appearance first.",
+   "Hands, then face and neck.",
+   "Inspection, palpation, percussion, auscultation."
+  ],
+  "course": "medicine",
+  "lesson": "Principles of physical examination",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: Principles of physical examination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "7 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-exposure-calcs": {
+  "title": "Quantifying smoking and alcohol",
+  "caption": "Record exposures as numbers, not adjectives: 'a heavy smoker' tells the next doctor nothing.",
+  "alt": "Two columns. Pack-years = cigarettes per day ÷ 20 × years smoked: 30 a day for 40 years is 60 pack-years. Units = volume in mL × ABV % ÷ 1000: a 750 mL bottle of 13.5% wine is about 10 units. Beneath: low-risk guidance is no more than 14 units a week, spread over three or more days; screen with AUDIT-C.",
+  "description": [
+   "Pack-years = (cigarettes per day ÷ 20) × years.",
+   "30 a day for 40 years = 60 pack-years.",
+   "Units = mL × ABV ÷ 1000.",
+   "750 mL of 13.5% wine ≈ 10 units.",
+   "No more than 14 units a week, over three or more days."
+  ],
+  "course": "medicine",
+  "lesson": "The medical history",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: The medical history"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-hyperk-ecg": {
+  "title": "ECG changes as potassium rises",
+  "caption": "Any ECG change in hyperkalaemia mandates urgent treatment.",
+  "alt": "A chain of worsening changes: peaked T waves; flattened P waves; long PR; broad QRS; sine-wave pattern; ventricular fibrillation or asystole.",
+  "description": [
+   "Peaked T waves.",
+   "Flattened P waves and long PR.",
+   "Broad QRS.",
+   "Sine-wave pattern.",
+   "VF or asystole."
+  ],
+  "course": "medicine",
+  "lesson": "The 12-lead ECG: a systematic approach",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: The 12-lead ECG: a systematic approach"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-liver-signs": {
+  "title": "Peripheral signs of liver disease",
+  "caption": "Look at the hands, face and chest before you palpate the abdomen.",
+  "alt": "Three columns. Hands: leukonychia, clubbing, palmar erythema, Dupuytren's contracture, asterixis. Face and eyes: jaundice, pallor, Kayser–Fleischer rings, xanthelasma. Chest and body: spider naevi (more than about five), gynaecomastia, loss of body hair, bruising, Virchow's node.",
+  "description": [
+   "Hands: leukonychia, palmar erythema, asterixis.",
+   "Face: jaundice, Kayser–Fleischer rings.",
+   "Chest: spider naevi, gynaecomastia; Virchow's node."
+  ],
+  "course": "medicine",
+  "lesson": "The abdominal examination",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: The abdominal examination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-mrc-power": {
+  "title": "The MRC power scale",
+  "caption": "Grade 3 is the pivot: the limb moves against gravity but not against any resistance.",
+  "alt": "Six boxes from 0 to 5: 0 no contraction; 1 a flicker; 2 movement with gravity eliminated; 3 against gravity; 4 against some resistance; 5 normal power.",
+  "description": [
+   "0: no contraction.",
+   "1: flicker.",
+   "2: movement with gravity eliminated.",
+   "3: against gravity.",
+   "4: against some resistance.",
+   "5: normal."
+  ],
+  "course": "medicine",
+  "lesson": "The neurological examination",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: The neurological examination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-murmurs": {
+  "title": "Four common murmurs",
+  "caption": "Describe a murmur by timing, site, radiation, character, loudness and manoeuvres; the peripheral signs show severity.",
+  "alt": "A grid with systolic murmurs on the left and diastolic on the right. Aortic stenosis: ejection systolic, aortic area, radiates to carotids, slow-rising pulse. Mitral regurgitation: pansystolic at the apex, radiates to the axilla. Aortic regurgitation: early diastolic, lower left sternal edge, sitting forward in expiration, collapsing pulse. Mitral stenosis: mid-diastolic rumble at the apex, bell, left lateral, with AF and malar flush.",
+  "description": [
+   "Aortic stenosis: ejection systolic to the carotids.",
+   "Mitral regurgitation: pansystolic to the axilla.",
+   "Aortic regurgitation: early diastolic, sitting forward.",
+   "Mitral stenosis: mid-diastolic rumble, left lateral."
+  ],
+  "course": "medicine",
+  "lesson": "The cardiovascular examination",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: The cardiovascular examination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-neighbour": {
+  "title": "Neighbour's five checkpoints",
+  "caption": "Safety-netting closes every consultation: what to expect, what should prompt help, how urgently and where.",
+  "alt": "A chain of five checkpoints from The Inner Consultation: connecting; summarising; handing over; safety-netting; housekeeping, looking after your own state before the next patient.",
+  "description": [
+   "Connecting.",
+   "Summarising.",
+   "Handing over.",
+   "Safety-netting.",
+   "Housekeeping."
+  ],
+  "course": "medicine",
+  "lesson": "Consultation models and patient-centred care",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: Consultation models and patient-centred care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-news2-worked": {
+  "title": "Scoring NEWS2: a worked example",
+  "caption": "Each parameter is scored separately and added. Here a total of 7 calls for an emergency response.",
+  "alt": "A 70-year-old: respiratory rate 24 scores 2; SpO₂ 95% on air scores 1; air scores 0; systolic 105 scores 1; pulse 112 scores 2; alert scores 0; temperature 38.4 °C scores 1. Total 7: emergency response.",
+  "description": [
+   "RR 24: 2.",
+   "SpO₂ 95% (scale 1): 1.",
+   "Air: 0.",
+   "Systolic 105: 1.",
+   "Pulse 112: 2.",
+   "Alert: 0.",
+   "Temperature 38.4 °C: 1.",
+   "Total 7: emergency response."
+  ],
+  "course": "medicine",
+  "lesson": "Vital signs and the early warning score (NEWS2)",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: Vital signs and the early warning score (NEWS2)"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ppv-prevalence": {
+  "title": "The same test, different populations",
+  "caption": "With sensitivity 90% and specificity 95%, a positive result means a 15% chance of disease at 1% prevalence but 89% at 30%.",
+  "alt": "A curve of positive predictive value against prevalence for a test with sensitivity 90% and specificity 95%. It rises steeply at low prevalence: about 15% at 1%, about 50% at 5%, about 89% at 30%.",
+  "description": [
+   "PPV depends on prevalence.",
+   "At 1% prevalence, PPV ≈ 15%.",
+   "At 30% prevalence, PPV ≈ 89%."
+  ],
+  "course": "medicine",
+  "lesson": "Interpreting tests: sensitivity, specificity and predictive values",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: Interpreting tests: sensitivity, specificity and predictive values"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "PPV about 15% at 1% prevalence",
+    "ok": true,
+    "detail": "100*0.9*x/(0.9*x+0.05*(100-x)) at 1 = 15.38; expected 15.3–15.5"
+   },
+   {
+    "name": "PPV about 89% at 30% prevalence",
+    "ok": true,
+    "detail": "100*0.9*x/(0.9*x+0.05*(100-x)) at 30 = 88.52; expected 88.4–88.6"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-resp-failure": {
+  "title": "Type 1 and type 2 respiratory failure",
+  "caption": "In type 2 failure, the pH and bicarbonate tell you whether the hypercapnia is acute, chronic or acute-on-chronic.",
+  "alt": "Top: two types. Type 1, PaO₂ under 8 kPa with normal or low PaCO₂: gas exchange (pneumonia, PE, oedema, ARDS). Type 2, PaO₂ under 8 with PaCO₂ over 6.0: ventilation (COPD, neuromuscular, opioids). Bottom row, for type 2: acute (low pH, normal bicarbonate); chronic (near-normal pH, raised bicarbonate); acute-on-chronic (low pH, raised bicarbonate).",
+  "description": [
+   "Type 1: PaO₂ < 8 kPa, PaCO₂ normal or low.",
+   "Type 2: PaO₂ < 8 kPa, PaCO₂ > 6.0 kPa.",
+   "Acute: low pH, normal bicarbonate.",
+   "Chronic: near-normal pH, raised bicarbonate.",
+   "Acute-on-chronic: low pH, raised bicarbonate."
+  ],
+  "course": "medicine",
+  "lesson": "Arterial blood gas interpretation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: Arterial blood gas interpretation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-resp-peripheral": {
+  "title": "Respiratory clues away from the chest",
+  "caption": "Many respiratory diagnoses are suggested before you reach the chest.",
+  "alt": "Four boxes: general (respiratory rate, accessory muscles, pursed lips, oxygen and inhalers); hands (clubbing, tar staining, CO₂ retention flap, β-agonist tremor); face and neck (central cyanosis, Horner's syndrome, raised JVP in cor pulmonale, lymph nodes); chest shape (barrel chest, scars, asymmetry).",
+  "description": [
+   "General: rate, accessory muscles.",
+   "Hands: clubbing, flap, tremor.",
+   "Face and neck: cyanosis, Horner's syndrome, JVP.",
+   "Chest: barrel chest, scars."
+  ],
+  "course": "medicine",
+  "lesson": "The respiratory examination",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: The respiratory examination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-risk-three-ways": {
+  "title": "One benefit, three ways of saying it",
+  "caption": "Relative risk reductions sound large whatever the baseline. Always give the absolute figures as well.",
+  "alt": "A medicine lowers the 5-year risk of stroke from 4% to 3%. Three boxes: absolute risk reduction 1 percentage point; relative risk reduction 25%; number needed to treat 100, so 99 of every 100 people get no stroke benefit but all are exposed to side effects.",
+  "description": [
+   "Control 4%, treated 3%.",
+   "ARR = 1 percentage point.",
+   "RRR = 1 ÷ 4 = 25%.",
+   "NNT = 1 ÷ 0.01 = 100."
+  ],
+  "course": "medicine",
+  "lesson": "Communicating risk and shared decision-making",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: Communicating risk and shared decision-making"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-sdm-talk": {
+  "title": "Three steps of shared decision-making",
+  "caption": "Under Montgomery, patients must be told of material risks and reasonable alternatives, judged by what matters to them.",
+  "alt": "A chain of three steps (Elwyn and colleagues): team talk, there is a choice and we'll make it together; option talk, the options including doing nothing, with pros and cons; decision talk, reaching a decision based on the patient's preferences.",
+  "description": [
+   "Team talk.",
+   "Option talk, including doing nothing.",
+   "Decision talk.",
+   "Montgomery: material risks and reasonable alternatives."
+  ],
+  "course": "medicine",
+  "lesson": "Communicating risk and shared decision-making",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: Communicating risk and shared decision-making"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-spleen-kidney": {
+  "title": "Spleen or left kidney?",
+  "caption": "Four signs separate them: the notch, getting above it, ballotability and the percussion note.",
+  "alt": "A table comparing spleen and kidney: medial notch (spleen yes, kidney no); can you get above it (spleen no, kidney yes); movement and ballotability (spleen moves towards the right iliac fossa and isn't ballotable, kidney is ballotable); percussion (spleen dull, kidney often resonant from bowel gas).",
+  "description": [
+   "The spleen has a notch.",
+   "You can't get above the spleen.",
+   "The kidney is ballotable.",
+   "Percussion over the spleen is dull; over a kidney often resonant."
+  ],
+  "course": "medicine",
+  "lesson": "The abdominal examination",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: The abdominal examination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "15 of 15 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-tempo": {
+  "title": "The tempo suggests the pathology",
+  "caption": "Once the site is known, the speed of onset narrows the cause.",
+  "alt": "Three boxes along a timeline: minutes suggests a vascular cause such as stroke; hours to days suggests inflammation, infection or compression; weeks to months suggests tumour or degeneration.",
+  "description": [
+   "Sudden, minutes: vascular.",
+   "Hours to days: inflammation, infection, compression.",
+   "Weeks to months: tumour or degeneration."
+  ],
+  "course": "medicine",
+  "lesson": "The neurological examination",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: The neurological examination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-two-by-two": {
+  "title": "The 2×2 table",
+  "caption": "Sensitivity and specificity are read down the columns; predictive values are read across the rows.",
+  "alt": "A 2×2 table: columns disease present and absent; rows test positive and negative. Cells: true positive, false positive, false negative, true negative. Sensitivity = TP ÷ (TP + FN); specificity = TN ÷ (TN + FP); PPV = TP ÷ (TP + FP); NPV = TN ÷ (TN + FN).",
+  "description": [
+   "Sensitivity = TP ÷ (TP + FN).",
+   "Specificity = TN ÷ (TN + FP).",
+   "PPV = TP ÷ (TP + FP).",
+   "NPV = TN ÷ (TN + FN)."
+  ],
+  "course": "medicine",
+  "lesson": "Interpreting tests: sensitivity, specificity and predictive values",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: Interpreting tests: sensitivity, specificity and predictive values"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "16 of 16 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-umn-lmn": {
+  "title": "Upper or lower motor neurone?",
+  "caption": "Localise first, then think of causes. The pattern tells you where; the tempo tells you what.",
+  "alt": "A table comparing upper and lower motor neurone lesions: tone (spastic or reduced); reflexes (brisk with clonus or reduced or absent); plantars (upgoing or downgoing); wasting and fasciculation (little, or present); weakness (pyramidal pattern, or in a root or nerve distribution).",
+  "description": [
+   "UMN: spasticity, hyperreflexia, clonus, upgoing plantars, pyramidal weakness.",
+   "LMN: wasting, fasciculation, reduced tone and reflexes, downgoing plantars."
+  ],
+  "course": "medicine",
+  "lesson": "The neurological examination",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: The neurological examination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "18 of 18 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-white-cells": {
+  "title": "Reading the white cell count",
+  "caption": "Interpret each cell line against the patient and their previous values; a trend can matter more than one result.",
+  "alt": "Four boxes: neutrophilia (bacterial infection, steroids, inflammation, necrosis); lymphocytosis (viral infection, chronic lymphocytic leukaemia); eosinophilia (allergy, asthma, parasites, drug reactions); neutropenia (chemotherapy and other drugs, viral infection, marrow failure).",
+  "description": [
+   "Neutrophilia: bacterial infection, steroids.",
+   "Lymphocytosis: viral infection, CLL.",
+   "Eosinophilia: allergy, parasites, drug reactions.",
+   "Neutropenia: chemotherapy."
+  ],
+  "course": "medicine",
+  "lesson": "Interpreting a full blood count and electrolytes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u02.js: Interpreting a full blood count and electrolytes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

@@ -176,5 +176,12 @@
    "y": -5,
    "name": "V6 is level with V4 and V5 (5th space)"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "The 12-lead ECG: a systematic approach",
+   "unit": "u02"
+  }
  ]
 }

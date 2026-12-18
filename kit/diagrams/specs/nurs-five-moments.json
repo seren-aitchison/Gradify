@@ -48,5 +48,12 @@
    "label": "5 After touching a patient's surroundings",
    "dir": 288
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Principles of physical examination",
+   "unit": "u02"
+  }
  ]
 }

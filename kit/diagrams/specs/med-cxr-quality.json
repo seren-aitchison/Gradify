@@ -1,0 +1,66 @@
+{
+ "id": "med-cxr-quality",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u02",
+ "lesson": "Chest X-ray interpretation",
+ "title": "Is the film adequate?",
+ "caption": "Check the film before the lungs. On an AP film the heart looks larger, so size can't be judged.",
+ "alt": "Five boxes: details (patient, date, previous films); projection (PA standing or AP portable); rotation (clavicle ends equidistant from the spinous processes); inspiration (5–6 anterior or 9–10 posterior ribs); penetration (vertebrae just visible behind the heart).",
+ "description": [
+  "Details.",
+  "Projection: PA or AP.",
+  "Rotation.",
+  "Inspiration: 5–6 anterior ribs.",
+  "Penetration."
+ ],
+ "terms": [
+  "Details",
+  "Projection",
+  "Rotation",
+  "Inspiration",
+  "Penetration",
+  "5–6 anterior ribs"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Details",
+   "col": 0,
+   "row": 0,
+   "note": "patient, date, old films",
+   "colour": "muted"
+  },
+  {
+   "label": "Projection",
+   "col": 1,
+   "row": 0,
+   "note": "PA, or AP: heart looks big",
+   "colour": "a1"
+  },
+  {
+   "label": "Rotation",
+   "col": 2,
+   "row": 0,
+   "note": "clavicles equidistant",
+   "colour": "a3"
+  },
+  {
+   "label": "Inspiration",
+   "col": 3,
+   "row": 0,
+   "note": "5–6 anterior ribs",
+   "colour": "a5"
+  },
+  {
+   "label": "Penetration",
+   "col": 4,
+   "row": 0,
+   "note": "vertebrae behind heart",
+   "colour": "a4"
+  }
+ ]
+}

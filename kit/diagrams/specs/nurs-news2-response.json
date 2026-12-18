@@ -85,6 +85,11 @@
    "course": "nursing",
    "lesson": "Observations and escalation",
    "unit": "u06"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Vital signs and the early warning score (NEWS2)",
+   "unit": "u02"
   }
  ]
 }
