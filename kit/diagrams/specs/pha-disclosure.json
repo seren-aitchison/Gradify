@@ -1,0 +1,56 @@
+{
+ "id": "pha-disclosure",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Confidentiality and information governance",
+ "title": "When information may be shared",
+ "caption": "Disclose only what's necessary, and record why.",
+ "alt": "Four routes: consent (implied for direct care, explicit for most other purposes); required by law (court order, statutory reporting); public interest (to protect someone from serious harm); safeguarding concerns, shared appropriately.",
+ "description": [
+  "Consent.",
+  "Law.",
+  "Public interest.",
+  "Safeguarding."
+ ],
+ "terms": [
+  "implied for direct care",
+  "required by law",
+  "public interest",
+  "Safeguarding concerns"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Consent",
+   "note": "implied for direct care",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Required by law",
+   "note": "court order, statute",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Public interest",
+   "note": "prevent serious harm",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Safeguarding",
+   "note": "share appropriately",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

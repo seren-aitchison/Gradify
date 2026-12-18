@@ -1,0 +1,42 @@
+{
+ "id": "pha-candour",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Raising concerns and speaking up",
+ "title": "When something goes wrong",
+ "caption": "Regulators' joint statement on the professional duty of candour.",
+ "alt": "A chain: tell the person or carer; apologise; explain what happened and what will be done; support them; report the incident and learn.",
+ "description": [
+  "Tell.",
+  "Apologise.",
+  "Explain.",
+  "Support.",
+  "Report and learn."
+ ],
+ "terms": [
+  "apologise",
+  "explain what happened",
+  "Report the incident",
+  "duty of candour"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Tell"
+  },
+  {
+   "label": "Apologise"
+  },
+  {
+   "label": "Explain",
+   "note": "and what next"
+  },
+  {
+   "label": "Support"
+  },
+  {
+   "label": "Report, learn"
+  }
+ ]
+}

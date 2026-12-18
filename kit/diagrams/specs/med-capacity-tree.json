@@ -44,5 +44,12 @@
    "outcome": "Lacks capacity: best interests",
    "tone": "warn"
   }
- }
+ },
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Consent in pharmacy practice",
+   "unit": "u01"
+  }
+ ]
 }

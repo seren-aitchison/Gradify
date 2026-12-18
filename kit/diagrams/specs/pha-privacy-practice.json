@@ -1,0 +1,45 @@
+{
+ "id": "pha-privacy-practice",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Confidentiality and information governance",
+ "title": "Protecting privacy in the pharmacy",
+ "caption": "Health data is special category data under UK GDPR.",
+ "alt": "Privacy in the centre with four arms: use the consultation room; don't discuss people where you can be overheard; keep records and devices secure; access on a need-to-know basis.",
+ "description": [
+  "Consultation room.",
+  "Not overheard.",
+  "Secure records.",
+  "Need to know."
+ ],
+ "terms": [
+  "private consultation rooms",
+  "overheard",
+  "special category data",
+  "need-to-know"
+ ],
+ "count": 5,
+ "inward": false,
+ "centre": {
+  "label": "Privacy"
+ },
+ "arms": [
+  {
+   "label": "Consultation room",
+   "dir": 45
+  },
+  {
+   "label": "Not overheard",
+   "dir": 135
+  },
+  {
+   "label": "Secure records, devices",
+   "dir": 225
+  },
+  {
+   "label": "Need to know",
+   "dir": 315
+  }
+ ]
+}

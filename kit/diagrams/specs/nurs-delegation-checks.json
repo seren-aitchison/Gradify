@@ -89,6 +89,11 @@
    "course": "nursing",
    "lesson": "Management",
    "unit": "u16"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "The pharmacy team",
+   "unit": "u01"
   }
  ]
 }

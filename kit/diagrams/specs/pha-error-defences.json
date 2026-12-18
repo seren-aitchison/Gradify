@@ -1,0 +1,92 @@
+{
+ "id": "pha-error-defences",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Patient safety and learning from errors",
+ "title": "Latent weaknesses and their defences",
+ "caption": "Change the system, not just the person.",
+ "alt": "Pairs. Look-alike, sound-alike names: separate them on the shelf and use tall man lettering. Similar packaging: check the medicine against the prescription at several points. Interruptions while checking: protected checking time. Human error: barcode scanning. Repeated near misses: report and review for patterns.",
+ "description": [
+  "LASA: separate, tall man.",
+  "Packaging: multiple checks.",
+  "Interruptions: protected time.",
+  "Barcode scanning.",
+  "Report near misses."
+ ],
+ "terms": [
+  "look-alike, sound-alike",
+  "tall man",
+  "barcode scanning",
+  "near misses",
+  "interruptions"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Weakness",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Defence",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Look-alike, sound-alike",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Separate; tall man lettering",
+   "col": 1,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Similar packaging",
+   "col": 0,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "Check at several points; barcode",
+   "col": 1,
+   "row": 2,
+   "colour": "good"
+  },
+  {
+   "label": "Interruptions",
+   "col": 0,
+   "row": 3,
+   "colour": "bad"
+  },
+  {
+   "label": "Protected checking",
+   "col": 1,
+   "row": 3,
+   "colour": "good"
+  },
+  {
+   "label": "Hidden patterns",
+   "col": 0,
+   "row": 4,
+   "colour": "bad"
+  },
+  {
+   "label": "Report near misses",
+   "col": 1,
+   "row": 4,
+   "colour": "good"
+  }
+ ]
+}

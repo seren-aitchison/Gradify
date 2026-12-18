@@ -1,0 +1,54 @@
+{
+ "id": "pha-pharmacist-roles",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Introduction to pharmacy",
+ "title": "What pharmacists do",
+ "caption": "The clinical and legal check before supply is only one part of the job.",
+ "alt": "The pharmacist in the centre with five arms: the clinical and legal check before supply; advice on medicines, minor illness and self-care; medication review and stopping medicines that aren't helping; independent prescribing; leading medicines safety, manufacture, supply, research and education.",
+ "description": [
+  "Clinical and legal check.",
+  "Advice and self-care.",
+  "Medication review.",
+  "Prescribing.",
+  "Safety, supply, research."
+ ],
+ "terms": [
+  "clinical and legal check",
+  "self-care",
+  "Review medicines",
+  "independent prescribers",
+  "medicines safety"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Pharmacist"
+ },
+ "arms": [
+  {
+   "label": "Clinical + legal check",
+   "dir": 0
+  },
+  {
+   "label": "Advice",
+   "note": "minor illness, self-care",
+   "dir": 72
+  },
+  {
+   "label": "Medication review",
+   "note": "stop what isn't helping",
+   "dir": 144
+  },
+  {
+   "label": "Prescribing",
+   "dir": 216
+  },
+  {
+   "label": "Safety, supply",
+   "note": "research, education",
+   "dir": 288
+  }
+ ]
+}

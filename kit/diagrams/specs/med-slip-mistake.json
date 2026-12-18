@@ -53,5 +53,12 @@
    "cs": 3,
    "colour": "muted"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Patient safety and learning from errors",
+   "unit": "u01"
+  }
  ]
 }

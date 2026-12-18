@@ -48,5 +48,12 @@
    "label": "Check again",
    "note": "then the next chunk"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Communication and consultation skills",
+   "unit": "u01"
+  }
  ]
 }

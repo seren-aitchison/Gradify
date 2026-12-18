@@ -177020,5 +177020,2055 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "pha-accessible-formats": {
+  "title": "Adapting the format",
+  "caption": "The Accessible Information Standard: ask about, record and meet communication needs (NHS England).",
+  "alt": "Information in the centre with five arms: pictures and dosing charts; large print; Braille labels; audio; easy-read leaflets for people with learning disabilities.",
+  "description": [
+   "Pictures, charts.",
+   "Large print.",
+   "Braille.",
+   "Audio.",
+   "Easy-read."
+  ],
+  "course": "pharmacy",
+  "lesson": "Health literacy and adapting information",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Health literacy and adapting information"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Pictures, charts, Large print, Braille labels, Audio, Easy-read"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-adjustments": {
+  "title": "Reasonable adjustments in pharmacy",
+  "caption": "The Equality Act 2010 requires them for disabled people.",
+  "alt": "Reasonable adjustments in the centre with five arms: large-print labels; easy-read information; longer appointments; accessible premises; compliance aids where appropriate.",
+  "description": [
+   "Large print.",
+   "Easy-read.",
+   "Longer appointments.",
+   "Accessible premises.",
+   "Compliance aids."
+  ],
+  "course": "pharmacy",
+  "lesson": "Equality, diversity and inclusion",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Equality, diversity and inclusion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Large-print labels, Easy-read, Longer appointments, Accessible premises, Compliance aids"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-candour": {
+  "title": "When something goes wrong",
+  "caption": "Regulators' joint statement on the professional duty of candour.",
+  "alt": "A chain: tell the person or carer; apologise; explain what happened and what will be done; support them; report the incident and learn.",
+  "description": [
+   "Tell.",
+   "Apologise.",
+   "Explain.",
+   "Support.",
+   "Report and learn."
+  ],
+  "course": "pharmacy",
+  "lesson": "Raising concerns and speaking up",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Raising concerns and speaking up"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-capacity-laws": {
+  "title": "Capacity law across the UK",
+  "caption": "Adults are presumed to have capacity; assess for the specific decision if in doubt.",
+  "alt": "Three jurisdictions: England and Wales, Mental Capacity Act 2005; Scotland, Adults with Incapacity (Scotland) Act 2000; Northern Ireland, Mental Capacity Act (Northern Ireland) 2016.",
+  "description": [
+   "England and Wales: MCA 2005.",
+   "Scotland: AWI 2000.",
+   "Northern Ireland: MCA 2016."
+  ],
+  "course": "pharmacy",
+  "lesson": "Consent in pharmacy practice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Consent in pharmacy practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-consent-three": {
+  "title": "Three tests of valid consent",
+  "caption": "Material risks are those a reasonable person, or this person, would want to know (Montgomery, 2015).",
+  "alt": "Voluntary: free from pressure. Informed: purpose, benefits, material risks, alternatives including doing nothing. Capacity: can understand, retain, weigh and communicate. Consent can be verbal or written, and withdrawn.",
+  "description": [
+   "Voluntary.",
+   "Informed.",
+   "Capacity."
+  ],
+  "course": "pharmacy",
+  "lesson": "Consent in pharmacy practice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Consent in pharmacy practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-consult-flow": {
+  "title": "A consultation, start to finish",
+  "caption": "Open first, then narrow.",
+  "alt": "A chain: open questions (tell me about…); closed questions to clarify; explore ideas, concerns and expectations; explain in small chunks; check with teach-back; safety-net.",
+  "description": [
+   "Open.",
+   "Clarify.",
+   "ICE.",
+   "Chunk.",
+   "Teach-back.",
+   "Safety-net."
+  ],
+  "course": "pharmacy",
+  "lesson": "Communication and consultation skills",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Communication and consultation skills"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-delegation-split": {
+  "title": "Who is accountable when a task is delegated",
+  "caption": "Delegation shares the work, not the decision.",
+  "alt": "Two columns. The person delegating is accountable for the decision to delegate: is this person trained and competent, and is there an SOP? The person accepting is accountable for doing the task properly and saying if they can't.",
+  "description": [
+   "Delegator: the decision.",
+   "Accepter: the task."
+  ],
+  "course": "pharmacy",
+  "lesson": "The pharmacy team",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: The pharmacy team"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-digital": {
+  "title": "Digital pharmacy",
+  "caption": "Online services must meet the GPhC's guidance for pharmacies at a distance.",
+  "alt": "Four kinds: electronic prescribing (EPS, hospital ePMA) cuts transcription errors; shared records (Summary Care Record) show medicines and allergies; automation (robots, barcode scanning, hub-and-spoke); online pharmacy.",
+  "description": [
+   "EPS, ePMA.",
+   "Shared records.",
+   "Automation.",
+   "Online pharmacy."
+  ],
+  "course": "pharmacy",
+  "lesson": "Digital pharmacy and technology",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Digital pharmacy and technology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-disclosure": {
+  "title": "When information may be shared",
+  "caption": "Disclose only what's necessary, and record why.",
+  "alt": "Four routes: consent (implied for direct care, explicit for most other purposes); required by law (court order, statutory reporting); public interest (to protect someone from serious harm); safeguarding concerns, shared appropriately.",
+  "description": [
+   "Consent.",
+   "Law.",
+   "Public interest.",
+   "Safeguarding."
+  ],
+  "course": "pharmacy",
+  "lesson": "Confidentiality and information governance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Confidentiality and information governance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-england-tiers": {
+  "title": "Community pharmacy services in England",
+  "caption": "Specifications change: check the current versions.",
+  "alt": "Three tiers. Essential: dispensing, repeat dispensing, signposting, healthy living. Advanced: Pharmacy First, New Medicine Service, Discharge Medicines Service, contraception, blood pressure checks. Locally commissioned services. Scotland has Pharmacy First Scotland and MCR; Wales the Clinical Community Pharmacy Service.",
+  "description": [
+   "Essential.",
+   "Advanced.",
+   "Locally commissioned."
+  ],
+  "course": "pharmacy",
+  "lesson": "The NHS and pharmacy services across the UK",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: The NHS and pharmacy services across the UK"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-error-defences": {
+  "title": "Latent weaknesses and their defences",
+  "caption": "Change the system, not just the person.",
+  "alt": "Pairs. Look-alike, sound-alike names: separate them on the shelf and use tall man lettering. Similar packaging: check the medicine against the prescription at several points. Interruptions while checking: protected checking time. Human error: barcode scanning. Repeated near misses: report and review for patterns.",
+  "description": [
+   "LASA: separate, tall man.",
+   "Packaging: multiple checks.",
+   "Interruptions: protected time.",
+   "Barcode scanning.",
+   "Report near misses."
+  ],
+  "course": "pharmacy",
+  "lesson": "Patient safety and learning from errors",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Patient safety and learning from errors"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-evidence-sources": {
+  "title": "Where to find evidence",
+  "caption": "Guidelines synthesise evidence with cost-effectiveness for the NHS.",
+  "alt": "Five sources: NICE guidance (SIGN in Scotland); Cochrane reviews; the BNF; the SPC; databases such as PubMed.",
+  "description": [
+   "NICE, SIGN.",
+   "Cochrane.",
+   "BNF.",
+   "SPC.",
+   "PubMed."
+  ],
+  "course": "pharmacy",
+  "lesson": "Evidence-based practice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Evidence-based practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-four-nations": {
+  "title": "Who commissions services",
+  "caption": "Health is devolved: services and names differ across the UK.",
+  "alt": "Four nations. England: NHS England and integrated care boards. Scotland: territorial NHS boards. Wales: local health boards. Northern Ireland: health and social care trusts with the Department of Health.",
+  "description": [
+   "England: ICBs.",
+   "Scotland: NHS boards.",
+   "Wales: health boards.",
+   "NI: HSC trusts."
+  ],
+  "course": "pharmacy",
+  "lesson": "The NHS and pharmacy services across the UK",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: The NHS and pharmacy services across the UK"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-gphc-functions": {
+  "title": "What the GPhC does",
+  "caption": "Established under the Pharmacy Order 2010, it regulates in the public interest.",
+  "alt": "The GPhC in the centre with five arms: sets standards; keeps the register (registration assessment, annual renewal and revalidation); inspects registered pharmacies; investigates concerns and fitness to practise; approves education and training courses.",
+  "description": [
+   "Standards.",
+   "Register.",
+   "Inspection.",
+   "Fitness to practise.",
+   "Education."
+  ],
+  "course": "pharmacy",
+  "lesson": "The GPhC and professional regulation",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: The GPhC and professional regulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Standards, Register, Inspects pharmacies, Fitness to practise, Approves courses"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ice": {
+  "title": "Ideas, concerns, expectations",
+  "caption": "Unspoken concerns are a common reason advice isn't followed.",
+  "alt": "Three questions. Ideas: what do you think is causing this? Concerns: what worries you about it? Expectations: what were you hoping we could do?",
+  "description": [
+   "Ideas.",
+   "Concerns.",
+   "Expectations."
+  ],
+  "course": "pharmacy",
+  "lesson": "Communication and consultation skills",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Communication and consultation skills"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-judgement": {
+  "title": "Making a professional judgement",
+  "caption": "Weigh the risk of not acting too.",
+  "alt": "A chain: gather the facts, including what the person wants; consider the law, GPhC standards, guidance and evidence; weigh benefits and risks, including the risk of not acting; decide and act; record the decision and reasoning.",
+  "description": [
+   "Facts.",
+   "Law, standards, evidence.",
+   "Weigh.",
+   "Act.",
+   "Record."
+  ],
+  "course": "pharmacy",
+  "lesson": "Professional judgement and accountability",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Professional judgement and accountability"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-justify-test": {
+  "title": "Could you justify it?",
+  "caption": "\"Following instructions\" isn't a defence if the action was unsafe.",
+  "alt": "Your decision in the centre with three audiences: the person; a colleague; the regulator. Ask what a reasonable, competent pharmacist would do.",
+  "description": [
+   "The person.",
+   "A colleague.",
+   "The regulator."
+  ],
+  "course": "pharmacy",
+  "lesson": "Professional judgement and accountability",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Professional judgement and accountability"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "The person, A colleague, The regulator"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-mdt-contribution": {
+  "title": "What the pharmacist brings to the team",
+  "caption": "Ward rounds and case conferences are the time to raise medicines issues.",
+  "alt": "The pharmacist in the centre with five arms: medicines history and reconciliation; spotting interactions, duplications and wrong doses; advice on choosing, dosing, monitoring and stopping; deprescribing and medication review; education.",
+  "description": [
+   "Reconciliation.",
+   "Interactions, duplications.",
+   "Choosing, dosing, monitoring.",
+   "Deprescribing.",
+   "Education."
+  ],
+  "course": "pharmacy",
+  "lesson": "Working in multidisciplinary teams",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Working in multidisciplinary teams"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Reconciliation, Interactions, Dose, monitor, stop, Deprescribing, Education"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-nine-standards": {
+  "title": "The nine standards for pharmacy professionals",
+  "caption": "They apply at all times, including outside work.",
+  "alt": "Nine standards: person-centred care; partnership; communication; knowledge and skills; professional judgement; professional behaviour; confidentiality and privacy; speaking up; leadership.",
+  "description": [
+   "Person-centred.",
+   "Partnership.",
+   "Communication.",
+   "Knowledge.",
+   "Judgement.",
+   "Behaviour.",
+   "Confidentiality.",
+   "Speak up.",
+   "Leadership."
+  ],
+  "course": "pharmacy",
+  "lesson": "The standards for pharmacy professionals",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: The standards for pharmacy professionals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-not-taken": {
+  "title": "Why ask about adherence",
+  "caption": "Around a third to a half of medicines for long-term conditions aren't taken as intended.",
+  "alt": "One third to one half of long-term medicines aren't taken as intended. A person-centred conversation uncovers the reasons: side effects; beliefs about the medicine; practical problems.",
+  "description": [
+   "1/3 to 1/2 not taken as intended.",
+   "Side effects.",
+   "Beliefs.",
+   "Practical problems."
+  ],
+  "course": "pharmacy",
+  "lesson": "Person-centred care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Person-centred care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-person-centred": {
+  "title": "Person-centred care in practice",
+  "caption": "Supporting an informed decision includes supporting a decision not to take a medicine.",
+  "alt": "The person in the centre with five arms: what matters to them and what they want from treatment; what they understand; dignity, privacy, culture and religion (gelatin, alcohol, Ramadan fasting); adapting communication and formulation (swallowing, sight loss); informed decisions, including declining.",
+  "description": [
+   "What matters.",
+   "What they understand.",
+   "Culture and religion.",
+   "Adapt formulation.",
+   "Informed choice."
+  ],
+  "course": "pharmacy",
+  "lesson": "Person-centred care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Person-centred care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "What matters, Understanding, Culture, faith, Adapt, Informed choice"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-pharmacist-roles": {
+  "title": "What pharmacists do",
+  "caption": "The clinical and legal check before supply is only one part of the job.",
+  "alt": "The pharmacist in the centre with five arms: the clinical and legal check before supply; advice on medicines, minor illness and self-care; medication review and stopping medicines that aren't helping; independent prescribing; leading medicines safety, manufacture, supply, research and education.",
+  "description": [
+   "Clinical and legal check.",
+   "Advice and self-care.",
+   "Medication review.",
+   "Prescribing.",
+   "Safety, supply, research."
+  ],
+  "course": "pharmacy",
+  "lesson": "Introduction to pharmacy",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Introduction to pharmacy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Clinical + legal check, Advice, Medication review, Prescribing, Safety, supply"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-plain-words": {
+  "title": "Say this, not that",
+  "caption": "Numbers are hardest: check them with the person.",
+  "alt": "Pairs. Say 'twice a day', not 'bd'. Say 'only when you need it', not 'PRN'. Say 'take two 5 mL spoonfuls', not '10 mL'. Say 'every 4 to 6 hours, no more than 4 times in 24 hours', then check it back.",
+  "description": [
+   "Twice a day, not bd.",
+   "When needed, not PRN.",
+   "Two 5 mL spoons, not 10 mL.",
+   "Check dosing intervals back."
+  ],
+  "course": "pharmacy",
+  "lesson": "Health literacy and adapting information",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Health literacy and adapting information"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-planned-unplanned": {
+  "title": "Planned or unplanned CPD",
+  "caption": "Both should show the impact on your practice.",
+  "alt": "Two columns. Planned: starts from a learning need you identified. Unplanned: starts from something that happened in practice. Both end with impact on practice.",
+  "description": [
+   "Planned: from a learning need.",
+   "Unplanned: from an event.",
+   "Both: show impact."
+  ],
+  "course": "pharmacy",
+  "lesson": "Reflective practice and CPD",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Reflective practice and CPD"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-privacy-practice": {
+  "title": "Protecting privacy in the pharmacy",
+  "caption": "Health data is special category data under UK GDPR.",
+  "alt": "Privacy in the centre with four arms: use the consultation room; don't discuss people where you can be overheard; keep records and devices secure; access on a need-to-know basis.",
+  "description": [
+   "Consultation room.",
+   "Not overheard.",
+   "Secure records.",
+   "Need to know."
+  ],
+  "course": "pharmacy",
+  "lesson": "Confidentiality and information governance",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Confidentiality and information governance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Consultation room, Not overheard, Secure records, devices, Need to know"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-public-health": {
+  "title": "Public health in the pharmacy",
+  "caption": "Healthy Living Pharmacies have trained health champions.",
+  "alt": "Pharmacy public health in the centre with six arms: vaccinations; stop smoking; sexual health and emergency contraception; needle and syringe programmes; blood pressure checks and case finding; weight and alcohol advice.",
+  "description": [
+   "Vaccination.",
+   "Stop smoking.",
+   "Sexual health.",
+   "Needle exchange.",
+   "BP case finding.",
+   "Weight, alcohol."
+  ],
+  "course": "pharmacy",
+  "lesson": "Public health and health promotion",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Public health and health promotion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Vaccination, Stop smoking, Sexual health, Needle, syringe, BP checks, Weight, alcohol"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-regulator-or-body": {
+  "title": "Regulator or professional body?",
+  "caption": "The GPhC protects the public; it doesn't represent pharmacists.",
+  "alt": "Three bodies. GPhC: regulator in Great Britain, in the public interest. RPS: professional leadership, guidance such as Medicines, Ethics and Practice, and support. PSNI: regulates pharmacy in Northern Ireland.",
+  "description": [
+   "GPhC: regulator.",
+   "RPS: professional body.",
+   "PSNI: Northern Ireland."
+  ],
+  "course": "pharmacy",
+  "lesson": "The GPhC and professional regulation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: The GPhC and professional regulation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-revalidation": {
+  "title": "GPhC revalidation, every year",
+  "caption": "Submitted with annual renewal; keep records anonymised.",
+  "alt": "Three record types: four CPD records, at least two of them planned learning; one peer discussion with someone who understands your practice; one reflective account on how you meet the standards.",
+  "description": [
+   "4 CPD (≥2 planned).",
+   "1 peer discussion.",
+   "1 reflective account."
+  ],
+  "course": "pharmacy",
+  "lesson": "Reflective practice and CPD",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Reflective practice and CPD"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-rolfe": {
+  "title": "Rolfe: What? So what? Now what?",
+  "caption": "End every reflection with a specific change.",
+  "alt": "A chain of three questions: What happened? So what does it mean, and what did I learn? Now what will I do differently?",
+  "description": [
+   "What?",
+   "So what?",
+   "Now what?"
+  ],
+  "course": "pharmacy",
+  "lesson": "Reflective practice and CPD",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Reflective practice and CPD"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-sbar-example": {
+  "title": "SBAR to a prescriber, worked",
+  "caption": "Say what you found, why it matters and what you recommend; then record it.",
+  "alt": "An example call. Situation: Mr A, ward 7, has clarithromycin newly prescribed. Background: he takes simvastatin 40 mg daily. Assessment: clarithromycin strongly inhibits simvastatin's metabolism, risking myopathy. Recommendation: withhold simvastatin until 7 days after the course ends, or choose another antibiotic.",
+  "description": [
+   "S: new clarithromycin.",
+   "B: on simvastatin.",
+   "A: myopathy risk.",
+   "R: withhold statin or switch."
+  ],
+  "course": "pharmacy",
+  "lesson": "Working in multidisciplinary teams",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Working in multidisciplinary teams"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-sectors": {
+  "title": "The sectors and what each does",
+  "caption": "Community pharmacy is often the most accessible health professional.",
+  "alt": "Five sectors. Community: dispensing, advice, minor illness, NHS services. Hospital: ward clinical pharmacy, reconciliation on admission and discharge, specialist and aseptic services. GP and primary care networks: structured medication reviews, long-term conditions. Care homes and mental health: complex needs. Industry, regulation, academia, armed forces.",
+  "description": [
+   "Community.",
+   "Hospital.",
+   "GP and PCNs.",
+   "Care homes, mental health.",
+   "Industry, regulation, academia."
+  ],
+  "course": "pharmacy",
+  "lesson": "Pharmacy across sectors",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Pharmacy across sectors"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-speak-up-routes": {
+  "title": "Speaking up: the routes",
+  "caption": "The Public Interest Disclosure Act 1998 protects workers who make protected disclosures.",
+  "alt": "A chain: line manager or superintendent pharmacist; the Freedom to Speak Up Guardian (NHS England); commissioners; the GPhC.",
+  "description": [
+   "Line manager or superintendent.",
+   "Speak Up Guardian.",
+   "Commissioners.",
+   "GPhC."
+  ],
+  "course": "pharmacy",
+  "lesson": "Raising concerns and speaking up",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Raising concerns and speaking up"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-standards-uses": {
+  "title": "Where the standards are used",
+  "caption": "If law and standards seem to diverge: act in the person's best interests within the law.",
+  "alt": "Three uses: revalidation (reflecting on how you meet them); employers' policies; GPhC decisions when concerns arise.",
+  "description": [
+   "Revalidation.",
+   "Employers' policies.",
+   "Concerns."
+  ],
+  "course": "pharmacy",
+  "lesson": "The standards for pharmacy professionals",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: The standards for pharmacy professionals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-tall-man": {
+  "title": "Tall man lettering",
+  "caption": "Capitals highlight the letters that differ, so the eye stops on them.",
+  "alt": "Three classic pairs written in tall man lettering: predniSOLONE and predniSONE; hydrALAZINE and hydrOXYzine; chlorproMAZINE and chlorproPAMIDE.",
+  "description": [
+   "predniSOLONE / predniSONE.",
+   "hydrALAZINE / hydrOXYzine.",
+   "chlorproMAZINE / chlorproPAMIDE."
+  ],
+  "course": "pharmacy",
+  "lesson": "Patient safety and learning from errors",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Patient safety and learning from errors"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-team": {
+  "title": "The pharmacy team",
+  "caption": "Pharmacy technicians have been registered professionals since 2011.",
+  "alt": "Four roles. Pharmacists: overall clinical and professional responsibility. Pharmacy technicians: dispensing, accuracy checking, reconciliation, managing teams. Dispensing and medicines counter assistants: trained support staff. Students and foundation trainees: learning under supervision.",
+  "description": [
+   "Pharmacist: overall responsibility.",
+   "Technician: registered since 2011.",
+   "Assistants: approved training.",
+   "Trainees: supervised."
+  ],
+  "course": "pharmacy",
+  "lesson": "The pharmacy team",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: The pharmacy team"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-tech-rules": {
+  "title": "Technology: keep the checks",
+  "caption": "Technology can fail or be configured wrongly.",
+  "alt": "Safe use in the centre with four arms: keep professional checks in place; never share smartcards and use strong passwords; check AI outputs against authoritative sources; never put identifiable patient information into unapproved tools.",
+  "description": [
+   "Keep checks.",
+   "Don't share smartcards.",
+   "Check AI output.",
+   "No patient data in unapproved tools."
+  ],
+  "course": "pharmacy",
+  "lesson": "Digital pharmacy and technology",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Digital pharmacy and technology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Keep checks, Own smartcard, Verify AI, No ID'd data"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-transitions": {
+  "title": "Where medicines errors cluster",
+  "caption": "Discharge referral to community pharmacy closes the most dangerous gap.",
+  "alt": "A chain of transitions: home; admission (medicines reconciliation); hospital stay; discharge (changes explained); referral to the community pharmacy for follow-up. Errors cluster at each move between settings.",
+  "description": [
+   "Admission: reconcile.",
+   "Discharge: explain changes.",
+   "Refer to community pharmacy."
+  ],
+  "course": "pharmacy",
+  "lesson": "Pharmacy across sectors",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Pharmacy across sectors"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-vba": {
+  "title": "Very brief advice on smoking",
+  "caption": "Under a minute; explore the person's own reasons rather than lecturing.",
+  "alt": "A chain: ask about smoking; advise that stopping with support works best; act by referring or offering support.",
+  "description": [
+   "Ask.",
+   "Advise.",
+   "Act."
+  ],
+  "course": "pharmacy",
+  "lesson": "Public health and health promotion",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Public health and health promotion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-where-pharmacists-work": {
+  "title": "Where pharmacists work",
+  "caption": "Since the GPhC's 2021 education standards, pharmacists register ready to prescribe.",
+  "alt": "Six settings: community pharmacy; GP practices; hospitals; care homes; mental health services; industry, academia and regulation.",
+  "description": [
+   "Community.",
+   "GP practice.",
+   "Hospital.",
+   "Care homes.",
+   "Mental health.",
+   "Industry, academia, regulation."
+  ],
+  "course": "pharmacy",
+  "lesson": "Introduction to pharmacy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u01.js: Introduction to pharmacy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

@@ -1,0 +1,55 @@
+{
+ "id": "pha-sbar-example",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Working in multidisciplinary teams",
+ "title": "SBAR to a prescriber, worked",
+ "caption": "Say what you found, why it matters and what you recommend; then record it.",
+ "alt": "An example call. Situation: Mr A, ward 7, has clarithromycin newly prescribed. Background: he takes simvastatin 40 mg daily. Assessment: clarithromycin strongly inhibits simvastatin's metabolism, risking myopathy. Recommendation: withhold simvastatin until 7 days after the course ends, or choose another antibiotic.",
+ "description": [
+  "S: new clarithromycin.",
+  "B: on simvastatin.",
+  "A: myopathy risk.",
+  "R: withhold statin or switch."
+ ],
+ "terms": [
+  "SBAR",
+  "what you recommend",
+  "Record the conversation"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "S",
+   "note": "clarithromycin started",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "B",
+   "note": "on simvastatin 40 mg",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "A",
+   "note": "CYP3A4 inhibition: myopathy risk",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "R",
+   "note": "withhold statin during course, or switch",
+   "col": 3,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

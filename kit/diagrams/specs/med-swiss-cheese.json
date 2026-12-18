@@ -38,5 +38,12 @@
    "label": "Active failure",
    "note": "wrong ampoule"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Patient safety and learning from errors",
+   "unit": "u01"
+  }
  ]
 }

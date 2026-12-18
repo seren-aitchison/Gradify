@@ -1,0 +1,59 @@
+{
+ "id": "pha-public-health",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Public health and health promotion",
+ "title": "Public health in the pharmacy",
+ "caption": "Healthy Living Pharmacies have trained health champions.",
+ "alt": "Pharmacy public health in the centre with six arms: vaccinations; stop smoking; sexual health and emergency contraception; needle and syringe programmes; blood pressure checks and case finding; weight and alcohol advice.",
+ "description": [
+  "Vaccination.",
+  "Stop smoking.",
+  "Sexual health.",
+  "Needle exchange.",
+  "BP case finding.",
+  "Weight, alcohol."
+ ],
+ "terms": [
+  "Vaccinations",
+  "Stop smoking",
+  "emergency contraception",
+  "needle and syringe programmes",
+  "Blood pressure checks",
+  "Healthy Living Pharmacy"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "Public health"
+ },
+ "arms": [
+  {
+   "label": "Vaccination",
+   "dir": 0
+  },
+  {
+   "label": "Stop smoking",
+   "dir": 60
+  },
+  {
+   "label": "Sexual health",
+   "note": "EC",
+   "dir": 120
+  },
+  {
+   "label": "Needle, syringe",
+   "dir": 180
+  },
+  {
+   "label": "BP checks",
+   "note": "case finding",
+   "dir": 240
+  },
+  {
+   "label": "Weight, alcohol",
+   "dir": 300
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "pha-vba",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Public health and health promotion",
+ "title": "Very brief advice on smoking",
+ "caption": "Under a minute; explore the person's own reasons rather than lecturing.",
+ "alt": "A chain: ask about smoking; advise that stopping with support works best; act by referring or offering support.",
+ "description": [
+  "Ask.",
+  "Advise.",
+  "Act."
+ ],
+ "terms": [
+  "ask, advise, act",
+  "under a minute",
+  "Making Every Contact Count"
+ ],
+ "kind": "chain",
+ "end": "Making Every Contact Count",
+ "steps": [
+  {
+   "label": "Ask"
+  },
+  {
+   "label": "Advise",
+   "note": "support works best"
+  },
+  {
+   "label": "Act",
+   "note": "refer"
+  }
+ ]
+}

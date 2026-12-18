@@ -61,5 +61,12 @@
    "cs": 2,
    "colour": "good"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Evidence-based practice",
+   "unit": "u01"
+  }
  ]
 }

@@ -1,0 +1,48 @@
+{
+ "id": "pha-standards-uses",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "The standards for pharmacy professionals",
+ "title": "Where the standards are used",
+ "caption": "If law and standards seem to diverge: act in the person's best interests within the law.",
+ "alt": "Three uses: revalidation (reflecting on how you meet them); employers' policies; GPhC decisions when concerns arise.",
+ "description": [
+  "Revalidation.",
+  "Employers' policies.",
+  "Concerns."
+ ],
+ "terms": [
+  "revalidation",
+  "employers' policies",
+  "concerns arise",
+  "best interests within the law"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Revalidation",
+   "note": "reflect against them",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Employers",
+   "note": "policies built on them",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "GPhC",
+   "note": "judging concerns",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

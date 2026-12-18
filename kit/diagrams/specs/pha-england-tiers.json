@@ -1,0 +1,49 @@
+{
+ "id": "pha-england-tiers",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "The NHS and pharmacy services across the UK",
+ "title": "Community pharmacy services in England",
+ "caption": "Specifications change: check the current versions.",
+ "alt": "Three tiers. Essential: dispensing, repeat dispensing, signposting, healthy living. Advanced: Pharmacy First, New Medicine Service, Discharge Medicines Service, contraception, blood pressure checks. Locally commissioned services. Scotland has Pharmacy First Scotland and MCR; Wales the Clinical Community Pharmacy Service.",
+ "description": [
+  "Essential.",
+  "Advanced.",
+  "Locally commissioned."
+ ],
+ "terms": [
+  "essential services",
+  "advanced services",
+  "Pharmacy First",
+  "New Medicine Service",
+  "Discharge Medicines Service"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Essential",
+   "note": "dispensing, repeat, signposting, healthy living",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Advanced",
+   "note": "Pharmacy First, NMS, DMS, contraception, BP",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Local",
+   "note": "commissioned locally",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

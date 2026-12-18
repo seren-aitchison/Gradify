@@ -1,0 +1,53 @@
+{
+ "id": "pha-person-centred",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Person-centred care",
+ "title": "Person-centred care in practice",
+ "caption": "Supporting an informed decision includes supporting a decision not to take a medicine.",
+ "alt": "The person in the centre with five arms: what matters to them and what they want from treatment; what they understand; dignity, privacy, culture and religion (gelatin, alcohol, Ramadan fasting); adapting communication and formulation (swallowing, sight loss); informed decisions, including declining.",
+ "description": [
+  "What matters.",
+  "What they understand.",
+  "Culture and religion.",
+  "Adapt formulation.",
+  "Informed choice."
+ ],
+ "terms": [
+  "what matters to the person",
+  "gelatin",
+  "Ramadan",
+  "swallowing difficulties",
+  "informed decisions"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "The person"
+ },
+ "arms": [
+  {
+   "label": "What matters",
+   "dir": 0
+  },
+  {
+   "label": "Understanding",
+   "dir": 72
+  },
+  {
+   "label": "Culture, faith",
+   "note": "gelatin, Ramadan",
+   "dir": 144
+  },
+  {
+   "label": "Adapt",
+   "note": "swallowing, sight",
+   "dir": 216
+  },
+  {
+   "label": "Informed choice",
+   "note": "incl. declining",
+   "dir": 288
+  }
+ ]
+}

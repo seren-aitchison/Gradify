@@ -1,0 +1,49 @@
+{
+ "id": "pha-consent-three",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Consent in pharmacy practice",
+ "title": "Three tests of valid consent",
+ "caption": "Material risks are those a reasonable person, or this person, would want to know (Montgomery, 2015).",
+ "alt": "Voluntary: free from pressure. Informed: purpose, benefits, material risks, alternatives including doing nothing. Capacity: can understand, retain, weigh and communicate. Consent can be verbal or written, and withdrawn.",
+ "description": [
+  "Voluntary.",
+  "Informed.",
+  "Capacity."
+ ],
+ "terms": [
+  "Voluntary",
+  "Informed",
+  "Capacity",
+  "material risks",
+  "withdrawn"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Voluntary",
+   "note": "no pressure",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Informed",
+   "note": "benefits, material risks, alternatives",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Capacity",
+   "note": "understand, retain, weigh, communicate",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "pha-mdt-contribution",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Working in multidisciplinary teams",
+ "title": "What the pharmacist brings to the team",
+ "caption": "Ward rounds and case conferences are the time to raise medicines issues.",
+ "alt": "The pharmacist in the centre with five arms: medicines history and reconciliation; spotting interactions, duplications and wrong doses; advice on choosing, dosing, monitoring and stopping; deprescribing and medication review; education.",
+ "description": [
+  "Reconciliation.",
+  "Interactions, duplications.",
+  "Choosing, dosing, monitoring.",
+  "Deprescribing.",
+  "Education."
+ ],
+ "terms": [
+  "reconciliation",
+  "duplications",
+  "Deprescribing",
+  "monitoring",
+  "Education for colleagues"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Pharmacist",
+  "note": "in the MDT"
+ },
+ "arms": [
+  {
+   "label": "Reconciliation",
+   "dir": 0
+  },
+  {
+   "label": "Interactions",
+   "note": "duplications, doses",
+   "dir": 72
+  },
+  {
+   "label": "Dose, monitor, stop",
+   "dir": 144
+  },
+  {
+   "label": "Deprescribing",
+   "dir": 216
+  },
+  {
+   "label": "Education",
+   "dir": 288
+  }
+ ]
+}

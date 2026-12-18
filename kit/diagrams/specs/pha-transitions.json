@@ -1,0 +1,41 @@
+{
+ "id": "pha-transitions",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Pharmacy across sectors",
+ "title": "Where medicines errors cluster",
+ "caption": "Discharge referral to community pharmacy closes the most dangerous gap.",
+ "alt": "A chain of transitions: home; admission (medicines reconciliation); hospital stay; discharge (changes explained); referral to the community pharmacy for follow-up. Errors cluster at each move between settings.",
+ "description": [
+  "Admission: reconcile.",
+  "Discharge: explain changes.",
+  "Refer to community pharmacy."
+ ],
+ "terms": [
+  "admission, discharge, transfer to a care home",
+  "Discharge services refer people"
+ ],
+ "kind": "chain",
+ "end": "errors cluster at every handover",
+ "steps": [
+  {
+   "label": "Home"
+  },
+  {
+   "label": "Admission",
+   "note": "reconcile"
+  },
+  {
+   "label": "Ward"
+  },
+  {
+   "label": "Discharge",
+   "note": "explain changes"
+  },
+  {
+   "label": "Community pharmacy",
+   "note": "follow up"
+  }
+ ]
+}

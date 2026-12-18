@@ -1,0 +1,38 @@
+{
+ "id": "pha-justify-test",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Professional judgement and accountability",
+ "title": "Could you justify it?",
+ "caption": "\"Following instructions\" isn't a defence if the action was unsafe.",
+ "alt": "Your decision in the centre with three audiences: the person; a colleague; the regulator. Ask what a reasonable, competent pharmacist would do.",
+ "description": [
+  "The person.",
+  "A colleague.",
+  "The regulator."
+ ],
+ "terms": [
+  "reasonable, competent pharmacist",
+  "the person, a colleague and the regulator",
+  "Following instructions"
+ ],
+ "count": 4,
+ "centre": {
+  "label": "My decision"
+ },
+ "arms": [
+  {
+   "label": "The person",
+   "dir": 0
+  },
+  {
+   "label": "A colleague",
+   "dir": 120
+  },
+  {
+   "label": "The regulator",
+   "dir": 240
+  }
+ ]
+}

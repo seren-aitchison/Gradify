@@ -58,5 +58,12 @@
    "cs": 2,
    "colour": "muted"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Equality, diversity and inclusion",
+   "unit": "u01"
+  }
  ]
 }

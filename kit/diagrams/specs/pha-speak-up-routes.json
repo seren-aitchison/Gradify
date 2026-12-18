@@ -1,0 +1,40 @@
+{
+ "id": "pha-speak-up-routes",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Raising concerns and speaking up",
+ "title": "Speaking up: the routes",
+ "caption": "The Public Interest Disclosure Act 1998 protects workers who make protected disclosures.",
+ "alt": "A chain: line manager or superintendent pharmacist; the Freedom to Speak Up Guardian (NHS England); commissioners; the GPhC.",
+ "description": [
+  "Line manager or superintendent.",
+  "Speak Up Guardian.",
+  "Commissioners.",
+  "GPhC."
+ ],
+ "terms": [
+  "line manager",
+  "superintendent pharmacist",
+  "Freedom to Speak Up Guardian",
+  "commissioners",
+  "Public Interest Disclosure Act 1998"
+ ],
+ "kind": "chain",
+ "end": "keep a factual record of who you told and when",
+ "steps": [
+  {
+   "label": "Line manager",
+   "note": "or superintendent"
+  },
+  {
+   "label": "Speak Up Guardian"
+  },
+  {
+   "label": "Commissioners"
+  },
+  {
+   "label": "GPhC"
+  }
+ ]
+}

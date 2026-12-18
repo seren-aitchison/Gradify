@@ -1,0 +1,48 @@
+{
+ "id": "pha-planned-unplanned",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Reflective practice and CPD",
+ "title": "Planned or unplanned CPD",
+ "caption": "Both should show the impact on your practice.",
+ "alt": "Two columns. Planned: starts from a learning need you identified. Unplanned: starts from something that happened in practice. Both end with impact on practice.",
+ "description": [
+  "Planned: from a learning need.",
+  "Unplanned: from an event.",
+  "Both: show impact."
+ ],
+ "terms": [
+  "planned CPD record",
+  "learning need",
+  "unplanned one",
+  "impact on your practice"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Planned",
+   "note": "starts from a learning need",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Unplanned",
+   "note": "starts from something that happened",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Both: show the impact on practice",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "good"
+  }
+ ]
+}

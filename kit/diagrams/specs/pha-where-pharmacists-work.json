@@ -1,0 +1,69 @@
+{
+ "id": "pha-where-pharmacists-work",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Introduction to pharmacy",
+ "title": "Where pharmacists work",
+ "caption": "Since the GPhC's 2021 education standards, pharmacists register ready to prescribe.",
+ "alt": "Six settings: community pharmacy; GP practices; hospitals; care homes; mental health services; industry, academia and regulation.",
+ "description": [
+  "Community.",
+  "GP practice.",
+  "Hospital.",
+  "Care homes.",
+  "Mental health.",
+  "Industry, academia, regulation."
+ ],
+ "terms": [
+  "Community pharmacies",
+  "GP practices",
+  "hospitals",
+  "care homes",
+  "mental health services",
+  "academia"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Community pharmacy",
+   "note": "PGDs, new medicines",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "GP practice",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Hospital",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Care homes",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Mental health",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "Industry, academia, regulation",
+   "col": 2,
+   "row": 1,
+   "colour": "muted"
+  }
+ ]
+}

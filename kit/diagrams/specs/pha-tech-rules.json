@@ -1,0 +1,46 @@
+{
+ "id": "pha-tech-rules",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Digital pharmacy and technology",
+ "title": "Technology: keep the checks",
+ "caption": "Technology can fail or be configured wrongly.",
+ "alt": "Safe use in the centre with four arms: keep professional checks in place; never share smartcards and use strong passwords; check AI outputs against authoritative sources; never put identifiable patient information into unapproved tools.",
+ "description": [
+  "Keep checks.",
+  "Don't share smartcards.",
+  "Check AI output.",
+  "No patient data in unapproved tools."
+ ],
+ "terms": [
+  "keep professional checks",
+  "smartcards",
+  "AI tools can be wrong",
+  "identifiable patient information"
+ ],
+ "count": 5,
+ "centre": {
+  "label": "Safe tech"
+ },
+ "arms": [
+  {
+   "label": "Keep checks",
+   "dir": 45
+  },
+  {
+   "label": "Own smartcard",
+   "note": "strong passwords",
+   "dir": 135
+  },
+  {
+   "label": "Verify AI",
+   "dir": 225
+  },
+  {
+   "label": "No ID'd data",
+   "note": "in unapproved tools",
+   "dir": 315
+  }
+ ]
+}

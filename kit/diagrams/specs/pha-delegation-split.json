@@ -1,0 +1,64 @@
+{
+ "id": "pha-delegation-split",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "The pharmacy team",
+ "title": "Who is accountable when a task is delegated",
+ "caption": "Delegation shares the work, not the decision.",
+ "alt": "Two columns. The person delegating is accountable for the decision to delegate: is this person trained and competent, and is there an SOP? The person accepting is accountable for doing the task properly and saying if they can't.",
+ "description": [
+  "Delegator: the decision.",
+  "Accepter: the task."
+ ],
+ "terms": [
+  "Delegate only to someone with the training and competence",
+  "accountable for the decision to delegate",
+  "accountable for doing the task properly",
+  "SOPs"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 60,
+ "narrowGrid": true,
+ "narrowRowH": 74,
+ "blocks": [
+  {
+   "label": "Person delegating",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Person accepting",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Accountable for the decision",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Accountable for the task",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Trained? competent? SOP?",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Do it properly; say if you can't",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  }
+ ]
+}

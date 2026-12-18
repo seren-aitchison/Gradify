@@ -1,0 +1,57 @@
+{
+ "id": "pha-team",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "The pharmacy team",
+ "title": "The pharmacy team",
+ "caption": "Pharmacy technicians have been registered professionals since 2011.",
+ "alt": "Four roles. Pharmacists: overall clinical and professional responsibility. Pharmacy technicians: dispensing, accuracy checking, reconciliation, managing teams. Dispensing and medicines counter assistants: trained support staff. Students and foundation trainees: learning under supervision.",
+ "description": [
+  "Pharmacist: overall responsibility.",
+  "Technician: registered since 2011.",
+  "Assistants: approved training.",
+  "Trainees: supervised."
+ ],
+ "terms": [
+  "Pharmacists",
+  "Pharmacy technicians",
+  "since 2011",
+  "Dispensing assistants",
+  "foundation trainees"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Pharmacist",
+   "note": "clinical, professional responsibility",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Technician",
+   "note": "registered; accuracy checking",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Assistants",
+   "note": "dispensing, counter; approved training",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Trainees",
+   "note": "supervised",
+   "col": 3,
+   "row": 0,
+   "colour": "muted"
+  }
+ ]
+}

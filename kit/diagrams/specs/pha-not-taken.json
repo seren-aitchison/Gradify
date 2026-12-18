@@ -1,0 +1,51 @@
+{
+ "id": "pha-not-taken",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Person-centred care",
+ "title": "Why ask about adherence",
+ "caption": "Around a third to a half of medicines for long-term conditions aren't taken as intended.",
+ "alt": "One third to one half of long-term medicines aren't taken as intended. A person-centred conversation uncovers the reasons: side effects; beliefs about the medicine; practical problems.",
+ "description": [
+  "1/3 to 1/2 not taken as intended.",
+  "Side effects.",
+  "Beliefs.",
+  "Practical problems."
+ ],
+ "terms": [
+  "a third to a half",
+  "side effects, beliefs and practical problems"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "⅓ to ½ of long-term medicines not taken as intended",
+   "col": 0,
+   "row": 0,
+   "cs": 3,
+   "colour": "a2"
+  },
+  {
+   "label": "Side effects",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Beliefs",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Practical problems",
+   "col": 2,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

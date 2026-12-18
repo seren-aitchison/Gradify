@@ -1,0 +1,63 @@
+{
+ "id": "pha-tall-man",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Patient safety and learning from errors",
+ "title": "Tall man lettering",
+ "caption": "Capitals highlight the letters that differ, so the eye stops on them.",
+ "alt": "Three classic pairs written in tall man lettering: predniSOLONE and predniSONE; hydrALAZINE and hydrOXYzine; chlorproMAZINE and chlorproPAMIDE.",
+ "description": [
+  "predniSOLONE / predniSONE.",
+  "hydrALAZINE / hydrOXYzine.",
+  "chlorproMAZINE / chlorproPAMIDE."
+ ],
+ "terms": [
+  "tall man",
+  "look-alike, sound-alike"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 60,
+ "narrowGrid": true,
+ "narrowRowH": 70,
+ "blocks": [
+  {
+   "label": "predniSOLONE",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "predniSONE",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "hydrALAZINE",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "hydrOXYzine",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "chlorproMAZINE",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "chlorproPAMIDE",
+   "col": 1,
+   "row": 2,
+   "colour": "a2"
+  }
+ ]
+}

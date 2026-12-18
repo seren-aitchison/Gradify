@@ -1,0 +1,41 @@
+{
+ "id": "pha-judgement",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Professional judgement and accountability",
+ "title": "Making a professional judgement",
+ "caption": "Weigh the risk of not acting too.",
+ "alt": "A chain: gather the facts, including what the person wants; consider the law, GPhC standards, guidance and evidence; weigh benefits and risks, including the risk of not acting; decide and act; record the decision and reasoning.",
+ "description": [
+  "Facts.",
+  "Law, standards, evidence.",
+  "Weigh.",
+  "Act.",
+  "Record."
+ ],
+ "terms": [
+  "Gather the facts",
+  "GPhC standards",
+  "risk of not acting",
+  "record the decision"
+ ],
+ "kind": "chain",
+ "end": "record the decision and your reasoning",
+ "steps": [
+  {
+   "label": "Facts",
+   "note": "and their wishes"
+  },
+  {
+   "label": "Law, standards"
+  },
+  {
+   "label": "Weigh",
+   "note": "incl. not acting"
+  },
+  {
+   "label": "Decide, act"
+  }
+ ]
+}

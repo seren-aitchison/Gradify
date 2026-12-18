@@ -1,0 +1,52 @@
+{
+ "id": "pha-adjustments",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Equality, diversity and inclusion",
+ "title": "Reasonable adjustments in pharmacy",
+ "caption": "The Equality Act 2010 requires them for disabled people.",
+ "alt": "Reasonable adjustments in the centre with five arms: large-print labels; easy-read information; longer appointments; accessible premises; compliance aids where appropriate.",
+ "description": [
+  "Large print.",
+  "Easy-read.",
+  "Longer appointments.",
+  "Accessible premises.",
+  "Compliance aids."
+ ],
+ "terms": [
+  "Reasonable adjustments",
+  "large-print labels",
+  "easy-read information",
+  "longer appointments",
+  "compliance aids"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Adjustments"
+ },
+ "arms": [
+  {
+   "label": "Large-print labels",
+   "dir": 0
+  },
+  {
+   "label": "Easy-read",
+   "dir": 72
+  },
+  {
+   "label": "Longer appointments",
+   "dir": 144
+  },
+  {
+   "label": "Accessible premises",
+   "dir": 216
+  },
+  {
+   "label": "Compliance aids",
+   "note": "where appropriate",
+   "dir": 288
+  }
+ ]
+}

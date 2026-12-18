@@ -1,0 +1,78 @@
+{
+ "id": "pha-plain-words",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Health literacy and adapting information",
+ "title": "Say this, not that",
+ "caption": "Numbers are hardest: check them with the person.",
+ "alt": "Pairs. Say 'twice a day', not 'bd'. Say 'only when you need it', not 'PRN'. Say 'take two 5 mL spoonfuls', not '10 mL'. Say 'every 4 to 6 hours, no more than 4 times in 24 hours', then check it back.",
+ "description": [
+  "Twice a day, not bd.",
+  "When needed, not PRN.",
+  "Two 5 mL spoons, not 10 mL.",
+  "Check dosing intervals back."
+ ],
+ "terms": [
+  "PRN",
+  "bd",
+  "two 5 mL spoonfuls",
+  "no more than 4 times in 24 hours"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 56,
+ "narrowGrid": true,
+ "narrowRowH": 68,
+ "blocks": [
+  {
+   "label": "Say",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Not",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Twice a day",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "bd",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Only when you need it",
+   "col": 0,
+   "row": 2,
+   "colour": "good"
+  },
+  {
+   "label": "PRN",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "Two 5 mL spoonfuls",
+   "col": 0,
+   "row": 3,
+   "colour": "good"
+  },
+  {
+   "label": "10 mL",
+   "col": 1,
+   "row": 3,
+   "colour": "bad"
+  }
+ ]
+}

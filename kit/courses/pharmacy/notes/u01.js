@@ -15,10 +15,12 @@ H: What pharmacists do
 - Review medicines to stop those that aren't helping and reduce harm, particularly in older people taking many medicines.
 - Prescribe as independent prescribers, increasingly from the point of registration.
 - Lead medicines safety, manufacture and supply chains, and contribute to research and education.
+D: pha-pharmacist-roles
 H: A changing profession
 - Community pharmacies deliver clinical services, such as treating common conditions under patient group directions and supporting people starting new medicines.
 - Pharmacists work in GP practices, hospitals, care homes, mental health services, the pharmaceutical industry, academia and regulation.
 - The GPhC's 2021 standards for initial education reshaped training so that pharmacists register ready to prescribe.
+D: pha-where-pharmacists-work
 K: Pharmacists are the medicines experts: making supply safe, advising people, optimising treatment and, increasingly, prescribing.
 !: Thinking of pharmacy as only dispensing: most of the profession's value is in clinical judgement and advice.
 Q: What is medicines optimisation? | A person-centred approach to safe and effective medicines use, to get the best outcomes.
@@ -53,9 +55,11 @@ H: The sectors
 - **General practice and primary care networks**: structured medication reviews, long-term conditions, prescribing.
 - **Care homes and mental health services**: reviewing medicines for people with complex needs.
 - **Industry, regulation, academia and the armed forces**: medicines development, quality, regulation, teaching and research.
+D: pha-sectors
 H: Working across transitions
 - Errors cluster when people move between settings (admission, discharge, transfer to a care home).
 - Discharge services refer people from hospital to community pharmacy so that changes to medicines are explained and followed up.
+D: pha-transitions
 K: Pharmacists work in many sectors under the same standards; transitions between them are where medicines errors most often happen.
 !: Assuming another sector "knows" about a change in medicines: communicate changes at every transition.
 Q: Where do medicines errors cluster? | At transitions of care, such as admission and discharge.
@@ -89,10 +93,13 @@ H: The team
 - **Pharmacy technicians**: registered professionals since 2011; dispensing, accuracy checking, medicines reconciliation, managing teams and some clinical services.
 - **Dispensing assistants** and **medicines counter assistants**: trained support staff who must complete approved training within set timescales.
 - **Pharmacy students and foundation trainees**: learning under supervision.
+D: pha-team
 H: Delegation and supervision
 - Delegate only to someone with the training and competence for the task, with clear procedures (SOPs).
 - The person delegating remains accountable for the decision to delegate; the person accepting is accountable for doing the task properly.
 - The GPhC's guidance on the education and training of support staff sets the training requirements.
+D: nurs-delegation-checks
+D: pha-delegation-split
 K: Delegate to trained, competent people under clear procedures; you remain accountable for the decision to delegate.
 !: Delegating a task to someone who hasn't been trained for it because the pharmacy is busy.
 Q: When did pharmacy technicians become registered professionals in Great Britain? | 2011.
@@ -127,10 +134,12 @@ H: What the GPhC does
 - Inspects registered pharmacies.
 - Investigates concerns and takes fitness to practise action.
 - Approves education and training courses.
+D: pha-gphc-functions
 H: Regulator and professional body
 - The GPhC (established under the Pharmacy Order 2010) regulates in the public interest; it doesn't represent pharmacists.
 - The RPS provides professional leadership, guidance (such as the *Medicines, Ethics and Practice* guide), standards for services and support.
 - In Northern Ireland, the Pharmaceutical Society of Northern Ireland (PSNI) regulates pharmacy.
+D: pha-regulator-or-body
 K: The GPhC protects the public by setting standards, registering, inspecting and acting on concerns; the RPS leads and supports the profession.
 !: Thinking the GPhC represents pharmacists' interests: it regulates in the public interest.
 Q: Which law established the GPhC? | The Pharmacy Order 2010.
@@ -170,9 +179,11 @@ H: The nine standards
 8. Speak up when they have concerns or when things go wrong.
 9. Demonstrate leadership.
 - The standards apply at all times, including outside work where behaviour may affect trust in the profession.
+D: pha-nine-standards
 H: Using them
 - They're used in revalidation (reflecting on how you meet them), in employers' policies, and by the GPhC when concerns arise.
 - When the law and the standards seem to point in different directions, the standards require you to act in the person's best interests within the law.
+D: pha-standards-uses
 K: Nine standards, from person-centred care to leadership, apply to every pharmacy professional, everywhere and at all times.
 !: Treating the standards as applying only during working hours: behaviour outside work can affect trust in the profession.
 Q: How many Standards for pharmacy professionals are there? | Nine.
@@ -205,9 +216,11 @@ H: In practice
 - Respect dignity, privacy and cultural and religious needs (for example medicines containing gelatin or alcohol, or fasting during Ramadan).
 - Adapt communication and formulation to the person's needs, such as swallowing difficulties or sight loss.
 - Support people to make informed decisions, including decisions not to take a medicine.
+D: pha-person-centred
 H: Why it matters
 - Around a third to a half of medicines for long-term conditions aren't taken as intended; understanding the person's reasons is the starting point for helping.
 - Person-centred conversations uncover side effects, beliefs and practical problems that a prescription alone won't reveal.
+D: pha-not-taken
 K: Find out what matters to the person and involve them in decisions; respect their choices, including a decision not to take a medicine.
 !: Assuming non-adherence is carelessness without asking about side effects, beliefs or practical problems.
 Q: What is shared decision-making? | Choosing treatment together, combining evidence with the person's preferences.
@@ -240,10 +253,14 @@ H: Structuring a consultation
 - The **Calgary-Cambridge** model: initiate the session, gather information, physical examination where relevant, explain and plan, close the session, with relationship-building and structure throughout.
 - Start with open questions ("Tell me about…"), then use closed questions to clarify.
 - Explore **ideas, concerns and expectations**: what the person thinks is wrong, what worries them, what they hope will happen.
+D: pha-ice
+D: med-calgary-cambridge
 H: Explaining and checking
 - Give information in small chunks, in plain language, and check understanding with **teach-back**.
 - Use interpreters (not family members, where possible) when needed; adapt for hearing or sight loss, learning disability and low literacy.
 - Safety-net: explain what to watch for and when to seek help.
+D: nurs-teach-back
+D: pha-consult-flow
 K: Structure consultations, explore ideas, concerns and expectations, chunk information, check with teach-back, and safety-net.
 !: Asking "Do you understand?", which usually gets a yes, instead of using teach-back.
 Q: What does ICE stand for? | Ideas, concerns and expectations.
@@ -282,6 +299,8 @@ H: Adapting information
 - Ask about and record communication needs, as the Accessible Information Standard requires in NHS services in England.
 - Check understanding with teach-back.
 - Numbers are especially hard: "take two 5 mL spoonfuls" is clearer than "10 mL", and "every 4 to 6 hours, no more than 4 times in 24 hours" needs checking with the person.
+D: pha-accessible-formats
+D: pha-plain-words
 K: Assume everyone benefits from plain language; adapt format and check understanding.
 !: Writing "1 bd" or "PRN" on labels or instructions without explaining them in plain words.
 Q: What is health literacy? | The ability to find, understand and use health information.
@@ -315,10 +334,14 @@ H: Valid consent
 - **Informed**: the person understands the purpose, benefits, risks (material risks, following Montgomery v Lanarkshire Health Board [2015]) and alternatives, including doing nothing.
 - **Capacity**: the person can understand, retain, weigh and communicate a decision.
 - Consent can be verbal or written and can be withdrawn.
+D: pha-consent-three
 H: Capacity and children
 - Adults are presumed to have capacity. Where capacity is in doubt, assess it for the specific decision under the Mental Capacity Act 2005 (England and Wales), the Adults with Incapacity (Scotland) Act 2000 or the Mental Capacity Act (Northern Ireland) 2016; decisions for someone lacking capacity are made in their best interests.
 - Young people aged 16 and 17 are presumed to have capacity (in England, Wales and Northern Ireland).
 - Under-16s can consent if Gillick competent. For contraception and sexual health, the Fraser guidelines apply; safeguarding considerations remain.
+D: med-young-consent
+D: pha-capacity-laws
+D: med-capacity-tree
 K: Consent must be voluntary, informed and given with capacity; capacity is decision-specific and presumed in adults.
 !: Assuming someone lacks capacity because of a diagnosis such as dementia, without assessing the specific decision.
 Q: What are the three elements of valid consent? | Voluntary, informed, and given by someone with capacity.
@@ -352,10 +375,13 @@ H: When information may be disclosed
 - When required by law (for example a court order, or certain statutory reporting).
 - In the public interest, for example to protect someone from serious harm; disclose only what's necessary and record the reasons.
 - Safeguarding concerns can and should be shared appropriately.
+D: pha-disclosure
 H: Information governance
 - UK GDPR and the Data Protection Act 2018 set rules for processing personal data; health data is special category data.
 - The Caldicott principles include justifying the purpose, using the minimum necessary, access on a need-to-know basis, and recognising that the duty to share can be as important as the duty to protect.
 - Use private consultation rooms, avoid discussing people where you can be overheard, and keep records and devices secure.
+D: pha-privacy-practice
+D: nurs-caldicott
 K: Keep information confidential unless there's consent, a legal requirement or a justified public interest; share the minimum necessary.
 !: Discussing a person's medicines at the counter where others can overhear.
 Q: Name a situation where confidential information may be disclosed without consent. | For example to protect someone from serious harm, or when required by law.
@@ -388,10 +414,14 @@ H: The Equality Act 2010
 - Nine protected characteristics: age, disability, gender reassignment, marriage and civil partnership, pregnancy and maternity, race, religion or belief, sex, and sexual orientation.
 - It prohibits direct and indirect discrimination, harassment and victimisation, and requires reasonable adjustments for disabled people.
 - Public bodies have the Public Sector Equality Duty. (Northern Ireland has its own equality legislation.)
+D: nurs-discrimination-types
+D: nurs-protected-characteristics
 H: Inclusive practice
 - Reasonable adjustments: large-print labels, easy-read information, longer appointments, accessible premises, compliance aids where appropriate.
 - Health inequalities: people in deprived areas, some ethnic minority groups and people with learning disabilities or serious mental illness have worse outcomes; pharmacies can target support.
 - Consider how medicines and evidence apply across groups (for example skin conditions on different skin tones, or under-representation in trials).
+D: med-inequality-actions
+D: pha-adjustments
 K: Treat everyone fairly, make reasonable adjustments, and use pharmacy's accessibility to reduce health inequalities.
 !: Offering the same format of information to everyone when some people need adjustments to use it.
 Q: How many protected characteristics are there under the Equality Act 2010? | Nine.
@@ -425,11 +455,13 @@ H: Making a judgement
 - Consider the law, the GPhC standards, guidance and the evidence.
 - Weigh benefits and risks, including the risk of not acting.
 - Decide, act, and record the decision and your reasoning.
+D: pha-judgement
 H: Accountability and scope
 - You're accountable for your own decisions, whoever asks you to act; "following instructions" isn't a defence if the action was unsafe.
 - Work within your competence and scope; recognise when to refer or seek advice.
 - Employers' targets and policies don't override professional judgement about patient safety (the GPhC has made this explicit).
 - When guidance conflicts or is silent, ask: what would a reasonable, competent pharmacist do, and could I justify this to the person, a colleague and the regulator?
+D: pha-justify-test
 K: Gather facts, weigh the law, standards, evidence and risks, decide in the person's interests, and record your reasoning: you're accountable.
 !: Supplying something you have concerns about because a prescriber or manager insists, without resolving the concern.
 Q: Can an employer's target override professional judgement about safety? | No.
@@ -461,11 +493,13 @@ H: Speaking up
 - Raise concerns about safety, behaviour, systems or staffing early, usually with your line manager or superintendent pharmacist first.
 - If that doesn't work or isn't appropriate, use other routes: the organisation's Freedom to Speak Up Guardian (in NHS England), commissioners, or the GPhC.
 - The Public Interest Disclosure Act 1998 protects workers who make protected disclosures from detriment.
+D: pha-speak-up-routes
 H: When things go wrong: candour
 - Tell the person (or their carer) when something has gone wrong, apologise, explain what happened and what will be done, and support them.
 - Report the incident and learn from it.
 - The GPhC and other regulators published a joint statement on the professional duty of candour.
 - Keep a factual record of the concern, who you told and when; focus on the risk to patients rather than on individuals.
+D: pha-candour
 K: Speak up early about safety concerns, use escalation routes if needed, and be open and honest with people when things go wrong.
 !: Not telling a patient about a dispensing error that reached them, hoping it caused no harm.
 Q: What is the duty of candour? | Being open and honest with people when things go wrong.
@@ -498,11 +532,15 @@ H: Why errors happen
 - People make slips and mistakes, especially when tired, interrupted or under pressure.
 - Systems contain latent weaknesses: look-alike, sound-alike names; similar packaging; unclear prescriptions; poor layout; staffing pressures.
 - Harm occurs when gaps in several defences line up (the Swiss cheese model).
+D: med-slip-mistake
+D: med-swiss-cheese
 H: Reducing errors
 - Separate look-alike and sound-alike medicines, use "tall man" lettering, and check the medicine against the prescription at several points.
 - Reduce interruptions during checking; use barcode scanning where available.
 - Report near misses and incidents; review them for patterns and change the system.
 - Nationally, NHS England's Patient Safety Incident Response Framework (PSIRF) and the Learn from Patient Safety Events service support learning.
+D: pha-tall-man
+D: pha-error-defences
 K: Errors come from systems as well as individuals: design out risks, check carefully, report and learn.
 !: Storing look-alike, sound-alike medicines (such as amlodipine and amiloride) side by side on the shelf.
 Q: What does the Swiss cheese model describe? | Harm occurring when gaps in several layers of defence line up.
@@ -537,10 +575,14 @@ H: The steps
 - **Appraise** it for validity, results and relevance.
 - **Apply** it with the person, considering their values and circumstances.
 - **Assess** the outcome.
+D: pha-evidence-sources
+D: med-five-as
 H: Types of evidence
 - Systematic reviews and meta-analyses of randomised controlled trials give the strongest evidence for treatment effects; then individual RCTs; then cohort and case-control studies; then case series and expert opinion.
 - Relative risk reductions sound larger than absolute risk reductions: report both, and the number needed to treat (NNT).
 - Guidelines (NICE, SIGN in Scotland) synthesise evidence with cost-effectiveness for the NHS.
+D: med-nnt-worked
+D: nurs-evidence-hierarchy
 K: Ask, acquire, appraise, apply, assess. Prefer systematic reviews and RCTs for treatment questions; report absolute as well as relative effects.
 !: Quoting a relative risk reduction ("halves the risk") without the absolute change, which may be small.
 Q: What does PICO stand for? | Population, Intervention, Comparison, Outcome.
@@ -572,6 +614,8 @@ T: Revalidation | The GPhC's annual process showing that a registrant keeps up t
 H: Reflecting
 - Models such as Gibbs' cycle (description, feelings, evaluation, analysis, conclusion, action plan) or Rolfe's "What? So what? Now what?" structure reflection.
 - Reflect on both difficult and successful experiences, link learning to the standards, and plan specific changes.
+D: pha-rolfe
+D: nurs-gibbs-cycle
 H: GPhC revalidation (each year)
 - Four CPD records, at least two of them planned learning.
 - One peer discussion record, with someone who understands your practice.
@@ -579,6 +623,8 @@ H: GPhC revalidation (each year)
 - Submitted with annual renewal; records should be anonymised.
 - A planned CPD record starts from a learning need you identified; an unplanned one starts from something that happened in practice. Both should show the impact on your practice.
 - Keep reflections anonymous and focus on what you'll do differently.
+D: pha-planned-unplanned
+D: pha-revalidation
 K: Reflect to learn; each year the GPhC requires four CPD records (two planned), a peer discussion and a reflective account.
 !: Writing CPD records that describe what you did without what you learnt or how it changed your practice.
 Q: How many CPD records does GPhC revalidation require each year? | Four, at least two planned.
@@ -612,11 +658,13 @@ H: Organisation
 - **Scotland**: territorial NHS boards.
 - **Wales**: local health boards.
 - **Northern Ireland**: health and social care trusts, with the Department of Health.
+D: pha-four-nations
 H: Community pharmacy services
 - **England**: essential services (dispensing, repeat dispensing, signposting, healthy living), advanced services (such as Pharmacy First, the New Medicine Service, the Discharge Medicines Service, contraception and blood pressure checks) and locally commissioned services.
 - **Scotland**: NHS Pharmacy First Scotland and the Medicines: Care and Review service.
 - **Wales**: the Clinical Community Pharmacy Service, which includes the Common Ailments Service, and independent prescribing services.
 - Service specifications and names change: check the current specifications.
+D: pha-england-tiers
 K: Each nation organises and funds pharmacy services differently; know the services available where you work.
 !: Offering a service from one nation's contract to a patient in another nation where it doesn't exist.
 Q: What replaced clinical commissioning groups in England in 2022? | Integrated care boards.
@@ -650,12 +698,14 @@ H: Pharmacy public health services
 - Stop smoking support, sexual health services including emergency contraception, and needle and syringe programmes.
 - Blood pressure checks and case finding; weight management and alcohol advice.
 - Supporting health campaigns and signposting.
+D: pha-public-health
 H: Brief interventions
 - **Making Every Contact Count**: brief, opportunistic conversations about smoking, alcohol, weight or activity.
 - Very brief advice on smoking (ask, advise, act) can be done in under a minute.
 - Use motivational approaches: explore the person's own reasons for change rather than lecturing.
 - Healthy Living Pharmacy is a framework in which pharmacies have trained health champions and a proactive health-promoting environment.
 - Pharmacies can also find undiagnosed conditions, such as high blood pressure, and refer people for treatment.
+D: pha-vba
 K: Every contact is a chance to support health: vaccination, smoking cessation, blood pressure checks and brief advice.
 !: Lecturing someone about their smoking instead of briefly advising and offering support.
 Q: What does MECC stand for? | Making Every Contact Count.
@@ -689,6 +739,7 @@ H: The pharmacist's contribution
 - Advice on choosing, dosing, monitoring and stopping medicines.
 - Deprescribing and medication reviews, particularly in care homes and frailty services.
 - Education for colleagues and patients.
+D: pha-mdt-contribution
 H: Communicating well
 - Use structured communication such as **SBAR** when raising a concern with a prescriber.
 - Be specific: say what you've found, why it matters and what you recommend.
@@ -696,6 +747,8 @@ H: Communicating well
 - Respect other professionals' expertise and accept challenge in return.
 - In care homes, pharmacists work with GPs, nurses and care staff on structured medication reviews, swallowing difficulties and covert administration decisions.
 - Ward rounds and case conferences are good chances to raise medicines issues early.
+D: pha-sbar-example
+D: nurs-sbar
 K: Bring medicines expertise to the team and communicate concerns clearly with SBAR, recording the outcome.
 !: Raising a vague concern ("the dose looks odd") without the specifics or a recommendation.
 Q: What does SBAR stand for? | Situation, Background, Assessment, Recommendation.
@@ -729,10 +782,12 @@ H: Digital systems
 - **Shared records** (such as the Summary Care Record in England and equivalents elsewhere) let pharmacists see medicines and allergies, with the person's consent where required.
 - **Automation**: dispensing robots, barcode scanning and hub-and-spoke dispensing.
 - **Online pharmacy**: must meet the GPhC's guidance for registered pharmacies providing services at a distance, including on the internet.
+D: pha-digital
 H: Risks and responsibilities
 - Technology can fail or be configured wrongly: keep professional checks in place.
 - Cybersecurity and data protection: use strong passwords, don't share smartcards, and meet the Data Security and Protection Toolkit requirements (in England).
 - AI tools can be wrong: check outputs against authoritative sources, and never enter identifiable patient information into tools that aren't approved for it.
+D: pha-tech-rules
 K: Digital tools improve safety and access but don't replace professional checks; protect data and verify anything an AI tool produces.
 !: Sharing your NHS smartcard or password with a colleague to save time.
 Q: What is EPS? | The Electronic Prescription Service, sending prescriptions electronically to pharmacies.

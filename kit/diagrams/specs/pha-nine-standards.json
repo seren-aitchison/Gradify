@@ -1,0 +1,90 @@
+{
+ "id": "pha-nine-standards",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "The standards for pharmacy professionals",
+ "title": "The nine standards for pharmacy professionals",
+ "caption": "They apply at all times, including outside work.",
+ "alt": "Nine standards: person-centred care; partnership; communication; knowledge and skills; professional judgement; professional behaviour; confidentiality and privacy; speaking up; leadership.",
+ "description": [
+  "Person-centred.",
+  "Partnership.",
+  "Communication.",
+  "Knowledge.",
+  "Judgement.",
+  "Behaviour.",
+  "Confidentiality.",
+  "Speak up.",
+  "Leadership."
+ ],
+ "terms": [
+  "person-centred care",
+  "partnership",
+  "Communicate effectively",
+  "professional judgement",
+  "confidentiality and privacy",
+  "Speak up",
+  "leadership"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 64,
+ "blocks": [
+  {
+   "label": "1 Person-centred care",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "2 Partnership",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "3 Communication",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "4 Knowledge, skills",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "5 Professional judgement",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "6 Professional behaviour",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "7 Confidentiality, privacy",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "8 Speak up",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "9 Leadership",
+   "col": 2,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "pha-consult-flow",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Communication and consultation skills",
+ "title": "A consultation, start to finish",
+ "caption": "Open first, then narrow.",
+ "alt": "A chain: open questions (tell me about…); closed questions to clarify; explore ideas, concerns and expectations; explain in small chunks; check with teach-back; safety-net.",
+ "description": [
+  "Open.",
+  "Clarify.",
+  "ICE.",
+  "Chunk.",
+  "Teach-back.",
+  "Safety-net."
+ ],
+ "terms": [
+  "open questions",
+  "closed questions",
+  "small chunks",
+  "teach-back",
+  "Safety-net"
+ ],
+ "kind": "chain",
+ "end": "safety-net: what to watch for, when to seek help",
+ "steps": [
+  {
+   "label": "Open questions"
+  },
+  {
+   "label": "Closed to clarify"
+  },
+  {
+   "label": "ICE"
+  },
+  {
+   "label": "Explain in chunks"
+  },
+  {
+   "label": "Teach-back"
+  }
+ ]
+}

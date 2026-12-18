@@ -41,5 +41,12 @@
   {
    "label": "Assess"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Evidence-based practice",
+   "unit": "u01"
+  }
  ]
 }

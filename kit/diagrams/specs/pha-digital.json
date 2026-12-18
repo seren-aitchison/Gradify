@@ -1,0 +1,57 @@
+{
+ "id": "pha-digital",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Digital pharmacy and technology",
+ "title": "Digital pharmacy",
+ "caption": "Online services must meet the GPhC's guidance for pharmacies at a distance.",
+ "alt": "Four kinds: electronic prescribing (EPS, hospital ePMA) cuts transcription errors; shared records (Summary Care Record) show medicines and allergies; automation (robots, barcode scanning, hub-and-spoke); online pharmacy.",
+ "description": [
+  "EPS, ePMA.",
+  "Shared records.",
+  "Automation.",
+  "Online pharmacy."
+ ],
+ "terms": [
+  "EPS",
+  "ePMA",
+  "Summary Care Record",
+  "hub-and-spoke",
+  "Online pharmacy"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "EPS, ePMA",
+   "note": "fewer transcription errors",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Shared records",
+   "note": "Summary Care Record",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Automation",
+   "note": "robots, barcodes, hub-and-spoke",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Online pharmacy",
+   "note": "GPhC distance guidance",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  }
+ ]
+}

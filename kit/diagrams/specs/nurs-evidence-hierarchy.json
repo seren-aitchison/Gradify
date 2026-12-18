@@ -64,6 +64,11 @@
    "course": "medicine",
    "lesson": "Evidence-based medicine",
    "unit": "u12"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Evidence-based practice",
+   "unit": "u01"
   }
  ]
 }

@@ -1,0 +1,53 @@
+{
+ "id": "pha-gphc-functions",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "The GPhC and professional regulation",
+ "title": "What the GPhC does",
+ "caption": "Established under the Pharmacy Order 2010, it regulates in the public interest.",
+ "alt": "The GPhC in the centre with five arms: sets standards; keeps the register (registration assessment, annual renewal and revalidation); inspects registered pharmacies; investigates concerns and fitness to practise; approves education and training courses.",
+ "description": [
+  "Standards.",
+  "Register.",
+  "Inspection.",
+  "Fitness to practise.",
+  "Education."
+ ],
+ "terms": [
+  "Sets standards",
+  "Maintains the register",
+  "Inspects registered pharmacies",
+  "fitness to practise",
+  "Approves education and training courses"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "GPhC",
+  "note": "public interest"
+ },
+ "arms": [
+  {
+   "label": "Standards",
+   "dir": 0
+  },
+  {
+   "label": "Register",
+   "note": "renewal, revalidation",
+   "dir": 72
+  },
+  {
+   "label": "Inspects pharmacies",
+   "dir": 144
+  },
+  {
+   "label": "Fitness to practise",
+   "dir": 216
+  },
+  {
+   "label": "Approves courses",
+   "dir": 288
+  }
+ ]
+}

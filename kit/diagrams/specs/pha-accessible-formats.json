@@ -1,0 +1,53 @@
+{
+ "id": "pha-accessible-formats",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Health literacy and adapting information",
+ "title": "Adapting the format",
+ "caption": "The Accessible Information Standard: ask about, record and meet communication needs (NHS England).",
+ "alt": "Information in the centre with five arms: pictures and dosing charts; large print; Braille labels; audio; easy-read leaflets for people with learning disabilities.",
+ "description": [
+  "Pictures, charts.",
+  "Large print.",
+  "Braille.",
+  "Audio.",
+  "Easy-read."
+ ],
+ "terms": [
+  "dosing charts",
+  "large print",
+  "Braille",
+  "audio",
+  "easy-read",
+  "Accessible Information Standard"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Information",
+  "note": "fit the person"
+ },
+ "arms": [
+  {
+   "label": "Pictures, charts",
+   "dir": 0
+  },
+  {
+   "label": "Large print",
+   "dir": 72
+  },
+  {
+   "label": "Braille labels",
+   "dir": 144
+  },
+  {
+   "label": "Audio",
+   "dir": 216
+  },
+  {
+   "label": "Easy-read",
+   "dir": 288
+  }
+ ]
+}

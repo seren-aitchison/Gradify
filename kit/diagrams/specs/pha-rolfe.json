@@ -1,0 +1,34 @@
+{
+ "id": "pha-rolfe",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Reflective practice and CPD",
+ "title": "Rolfe: What? So what? Now what?",
+ "caption": "End every reflection with a specific change.",
+ "alt": "A chain of three questions: What happened? So what does it mean, and what did I learn? Now what will I do differently?",
+ "description": [
+  "What?",
+  "So what?",
+  "Now what?"
+ ],
+ "terms": [
+  "Rolfe",
+  "What? So what? Now what?"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "What?",
+   "note": "what happened"
+  },
+  {
+   "label": "So what?",
+   "note": "what it means"
+  },
+  {
+   "label": "Now what?",
+   "note": "what I'll change"
+  }
+ ]
+}

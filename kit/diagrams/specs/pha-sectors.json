@@ -1,0 +1,65 @@
+{
+ "id": "pha-sectors",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Pharmacy across sectors",
+ "title": "The sectors and what each does",
+ "caption": "Community pharmacy is often the most accessible health professional.",
+ "alt": "Five sectors. Community: dispensing, advice, minor illness, NHS services. Hospital: ward clinical pharmacy, reconciliation on admission and discharge, specialist and aseptic services. GP and primary care networks: structured medication reviews, long-term conditions. Care homes and mental health: complex needs. Industry, regulation, academia, armed forces.",
+ "description": [
+  "Community.",
+  "Hospital.",
+  "GP and PCNs.",
+  "Care homes, mental health.",
+  "Industry, regulation, academia."
+ ],
+ "terms": [
+  "Community pharmacy",
+  "Hospital pharmacy",
+  "medicines reconciliation",
+  "structured medication reviews",
+  "aseptic"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Community",
+   "note": "dispensing, minor illness, services",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hospital",
+   "note": "wards, reconciliation, aseptic",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "GP, PCN",
+   "note": "SMRs, long-term conditions",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Care homes, MH",
+   "note": "complex needs",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Industry, academia",
+   "note": "quality, regulation, research",
+   "col": 4,
+   "row": 0,
+   "colour": "muted"
+  }
+ ]
+}

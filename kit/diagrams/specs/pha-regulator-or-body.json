@@ -1,0 +1,49 @@
+{
+ "id": "pha-regulator-or-body",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "The GPhC and professional regulation",
+ "title": "Regulator or professional body?",
+ "caption": "The GPhC protects the public; it doesn't represent pharmacists.",
+ "alt": "Three bodies. GPhC: regulator in Great Britain, in the public interest. RPS: professional leadership, guidance such as Medicines, Ethics and Practice, and support. PSNI: regulates pharmacy in Northern Ireland.",
+ "description": [
+  "GPhC: regulator.",
+  "RPS: professional body.",
+  "PSNI: Northern Ireland."
+ ],
+ "terms": [
+  "GPhC",
+  "Pharmacy Order 2010",
+  "RPS",
+  "Medicines, Ethics and Practice",
+  "PSNI"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "GPhC",
+   "note": "regulator (GB); public interest",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "RPS",
+   "note": "professional body; MEP guide",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "PSNI",
+   "note": "regulator in Northern Ireland",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "pha-evidence-sources",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Evidence-based practice",
+ "title": "Where to find evidence",
+ "caption": "Guidelines synthesise evidence with cost-effectiveness for the NHS.",
+ "alt": "Five sources: NICE guidance (SIGN in Scotland); Cochrane reviews; the BNF; the SPC; databases such as PubMed.",
+ "description": [
+  "NICE, SIGN.",
+  "Cochrane.",
+  "BNF.",
+  "SPC.",
+  "PubMed."
+ ],
+ "terms": [
+  "NICE guidance",
+  "Cochrane reviews",
+  "the BNF",
+  "the SPC",
+  "PubMed"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "NICE / SIGN",
+   "note": "guidelines",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cochrane",
+   "note": "systematic reviews",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "BNF",
+   "note": "doses, cautions",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "SPC",
+   "note": "licensed product",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "PubMed",
+   "note": "primary studies",
+   "col": 4,
+   "row": 0,
+   "colour": "muted"
+  }
+ ]
+}

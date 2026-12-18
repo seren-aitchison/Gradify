@@ -1,0 +1,48 @@
+{
+ "id": "pha-capacity-laws",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u01",
+ "lesson": "Consent in pharmacy practice",
+ "title": "Capacity law across the UK",
+ "caption": "Adults are presumed to have capacity; assess for the specific decision if in doubt.",
+ "alt": "Three jurisdictions: England and Wales, Mental Capacity Act 2005; Scotland, Adults with Incapacity (Scotland) Act 2000; Northern Ireland, Mental Capacity Act (Northern Ireland) 2016.",
+ "description": [
+  "England and Wales: MCA 2005.",
+  "Scotland: AWI 2000.",
+  "Northern Ireland: MCA 2016."
+ ],
+ "terms": [
+  "Mental Capacity Act 2005",
+  "Adults with Incapacity (Scotland) Act 2000",
+  "Mental Capacity Act (Northern Ireland) 2016",
+  "presumed to have capacity"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "England, Wales",
+   "note": "Mental Capacity Act 2005",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Scotland",
+   "note": "Adults with Incapacity Act 2000",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Northern Ireland",
+   "note": "Mental Capacity Act (NI) 2016",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}
