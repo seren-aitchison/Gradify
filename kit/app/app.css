@@ -3034,3 +3034,25 @@ html.onb .app-body main#view, html.onb body.app-body main#view { background: non
 :root:not(#gl) .tl-tile .tl-left { font: 600 12px/1.4 var(--sans, inherit); letter-spacing: 0; text-transform: none; color: var(--mute); }
 :root:not(#gl) .sup > .sup-note + a.btn, :root:not(#gl) .panel.glass > a.btn.lg:last-child { display: inline-flex !important; width: auto !important; max-width: max-content; align-items: center; justify-content: center; }
 :root:not(#gl) .sup > .sup-note:has(+ a.btn) { margin-top: 18px; }
+
+/* App screens, third pass: Life stats, settings checkboxes, Vision board name */
+:root:not(#gl) .lw .l-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+:root:not(#gl) .l-stats span { display: block; text-transform: none; letter-spacing: 0; font-size: 12.5px; line-height: 1.35; overflow-wrap: anywhere; }
+:root:not(#gl) .l-stats .l-tag { display: inline-block; margin-left: 4px; }
+:root:not(#gl) .l-form label:has(> input[type="checkbox"]) { flex-direction: row; align-items: center; gap: 10px; color: var(--fg); font-size: 14px; }
+:root:not(#gl) .l-form label > input[type="checkbox"] { width: 18px; height: 18px; flex: none; padding: 0; margin: 0; accent-color: #4641ff; }
+:root:not(#gl) form.sup-row { display: flex !important; flex-direction: row !important; flex-wrap: wrap; align-items: center; justify-content: flex-start; text-align: left; }
+:root:not(#gl) form.sup-row > .input { flex: 1 1 240px; width: auto; height: 46px; min-height: 0; max-height: none; align-self: center; }
+:root:not(#gl) form.sup-card.sup-row { padding: 14px 16px; }
+/* Set-up picker: white tiles with the coloured edge, icon tile tinted per card */
+:root:not(#gl) .onb-cards > .onb-card { --k: #4641ff; background: var(--tile, #fff); border: 1px solid color-mix(in srgb, var(--k) 30%, var(--line)); box-shadow: 0 2px 0 color-mix(in srgb, var(--k) 22%, rgba(22,22,48,.1)); }
+:root:not(#gl) .onb-cards > .onb-card:nth-child(6n+2) { --k: #ff4d6d; }
+:root:not(#gl) .onb-cards > .onb-card:nth-child(6n+3) { --k: #0fa889; }
+:root:not(#gl) .onb-cards > .onb-card:nth-child(6n+4) { --k: #ff6a1a; }
+:root:not(#gl) .onb-cards > .onb-card:nth-child(6n+5) { --k: #8a5cff; }
+:root:not(#gl) .onb-cards > .onb-card:nth-child(6n) { --k: #f055dd; }
+:root:not(#gl) .onb-cards > .onb-card:hover { background: color-mix(in srgb, var(--k) 5%, var(--tile, #fff)); }
+:root:not(#gl) .onb-cards > .onb-card > .onb-ic { background: color-mix(in srgb, var(--k) 12%, var(--tile, #fff)); color: color-mix(in srgb, var(--k) 80%, #161630); }
+:root:not(#gl) .onb-cards > .onb-card[aria-pressed="true"] { border: 2px solid var(--k); background: color-mix(in srgb, var(--k) 9%, var(--tile, #fff)); }
+:root[data-theme="dark"]:not(#gl) .onb-cards > .onb-card { background: var(--panel-strong, #1c1c2a); box-shadow: 0 2px 0 color-mix(in srgb, var(--k) 35%, transparent); }
+:root[data-theme="dark"]:not(#gl) .onb-cards > .onb-card > .onb-ic { background: color-mix(in srgb, var(--k) 22%, transparent); color: color-mix(in srgb, var(--k) 55%, #fff); }
