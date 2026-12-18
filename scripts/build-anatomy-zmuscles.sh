@@ -9,10 +9,11 @@ here=$(cd "$(dirname "$0")/.." && pwd); work=${1:?work dir}; py=${BLENDER_PY:-py
 [ -d "$work/za-repo" ] || git clone --depth 1 https://github.com/Z-Anatomy/Models-of-human-anatomy "$work/za-repo"
 [ -f "$work/za/Z-Anatomy/Startup.blend" ] || unzip -q -o "$work/za-repo/Z-Anatomy.zip" -d "$work/za"
 "$py" -I "$here/scripts/blender/build-muscles.py" "$work/za/Z-Anatomy/Startup.blend" "$here/kit/vendor/anatomy/anatomy-male.glb" "$work/zmuscles-raw.glb" "$work/zmuscles-report.json"
-python3 -I "$here/scripts/fuller-zmuscles.py" "$work/zmuscles-raw.glb" "$work/zmuscles-male.glb"
+python3 -I "$here/scripts/fuller-zmuscles.py" "$work/zmuscles-raw.glb" "$work/zmuscles-base.glb"
+python3 -I "$here/scripts/fuller-zmuscles.py" "$work/zmuscles-raw.glb" "$work/zmuscles-male.glb" 1.0 --male
 # the female: the same muscles, warped onto the female model (Z-Anatomy has no female muscle set)
 npx --yes gltfpack@1.3.0 -i "$here/kit/vendor/anatomy/anatomy-male.glb" -o "$work/plain-male.glb" -noq -kn 2>/dev/null
 npx --yes gltfpack@1.3.0 -i "$here/kit/vendor/anatomy/anatomy-female.glb" -o "$work/plain-female.glb" -noq -kn 2>/dev/null
-python3 -I "$here/scripts/warp-zmuscles-female.py" "$work/plain-male.glb" "$work/plain-female.glb" "$work/zmuscles-male.glb" "$work/zmuscles-female.glb"
+python3 -I "$here/scripts/warp-zmuscles-female.py" "$work/plain-male.glb" "$work/plain-female.glb" "$work/zmuscles-base.glb" "$work/zmuscles-female.glb"
 # the male head: the female head warped onto the male skull
 python3 -I "$here/scripts/make-male-head.py" "$work/plain-male.glb" "$work/plain-female.glb" "$work/head-male.glb"

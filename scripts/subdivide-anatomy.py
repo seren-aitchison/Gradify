@@ -84,12 +84,12 @@ def occlusion(items, radius=0.022):
             s2 = np.zeros(m); np.add.at(s2, Fi[:, 0], cav[Fi[:, 1]] + cav[Fi[:, 2]]); np.add.at(s2, Fi[:, 1], cav[Fi[:, 0]] + cav[Fi[:, 2]]); np.add.at(s2, Fi[:, 2], cav[Fi[:, 0]] + cav[Fi[:, 1]])
             cav = 0.5 * cav + 0.5 * s2 / np.maximum(val, 1) * 0.5
         cavity = np.clip(cav / 0.0035, -1, 1)           # metres: a 3.5 mm dip is full strength
-        shade = 1.0 - 0.5 * np.clip(cavity, 0, 1) + 0.08 * np.clip(-cavity, 0, 1)
+        shade = 1.0 - 0.65 * np.clip(cavity, 0, 1) + 0.08 * np.clip(-cavity, 0, 1)
         if k in ("muscles", "skeleton"):
             d, j = tree.query(P, k=24, distance_upper_bound=radius)
             ok = np.isfinite(d) & (sid[np.minimum(j, len(sid) - 1)] != i)
             dd = np.where(ok, d, radius).min(axis=1)
-            prox = 1.0 - 0.62 * (1 - dd / radius) ** 2
+            prox = 1.0 - 0.72 * (1 - dd / radius) ** 2
             shade_v = shade[inv] * prox
         else:
             shade_v = shade[inv]

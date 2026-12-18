@@ -172,3 +172,13 @@ thin-plate spline (`scripts/make-male-head.py`, run by `build-anatomy-zmuscles.s
 skull's brow, jaw and proportions but keeps MakeHuman's features, so it read soft; `masculinise()` in the same script then gives it a heavy brow ridge, a wide square jaw with angles and a strong chin, cheekbones, eyes and nose set wider, a narrower and flatter cranium, and a thick neck (the neck muscles are thickened in `fuller-zmuscles.py`); the optional 4th argument scales it, default 1.0. The body
 view uses `head_surface` when the model has one. Both heads are matte (no clearcoat) and, below the jaw, only a neck-sized
 cylinder is kept, so the shoulder-slope skin does not show as thin flaps; the rest fades out.
+
+### Male sculpt (V-taper, shoulders, face)
+
+The male layer is built in two passes so the female stays proportionate: `fuller-zmuscles.py` (shared, written to
+`zmuscles-base.glb`, which the female is warped from) and the same script with `--male` (V-taper: wider across the lats and
+upper back and narrower at the waist; arms and shoulders carried 16 mm outward and enlarged; boulder deltoids; a heavy
+trapezius yoke; fuller pecs and lats; a thick neck). The face (`masculinise()` in `make-male-head.py`) has a raised nose bridge,
+lateral brow ridges instead of one bar, filled eye sockets and wider-set eyes, thinner lips, and a strong, broad but tapering
+jaw. The head surface runs about 9 cm below the jaw and fades out by alpha (`transparent` head material), so the neck
+blends into the trapezius.
