@@ -24,10 +24,9 @@ MALE_LIMBS = {
     "upper_arm": (["upper_arm_muscles"], {"upper_arm_muscles": (0.5, 0.35, 0.30)}, (0.35, 1.0)),
     "forearm": (["forearm_muscles"], {"forearm_muscles": (0.28, 0.32, 0.16)}, (0.4, 1.0)),
     "neck": (["neck_muscles"], {"neck_muscles": (0.2, 0.35, 0.22)}),   # both sides scale about one centre line
-    "thigh": (["quadriceps", "hamstrings"], {"quadriceps": (0.55, 0.30, 0.10), "hamstrings": (0.66, 0.28, 0.05)}),
+    "thigh": (["quadriceps", "hamstrings"], {"quadriceps": (0.55, 0.30, -0.04), "hamstrings": (0.66, 0.28, 0.05)}),
     "calf": (["calf"], {"calf": (0.70, 0.20, 0.12)}),
-    "hamlean": (["hamstrings"], {"hamstrings": (0.60, 0.40, -0.10)}),   # toned and lean, not bulbous: take back most of the shared fullness
-    "hamup": (["hamstrings"], {"hamstrings": (0.95, 0.12, 0.08)}),   # the upper hamstrings still meet the glutes
+    "hamup": (["hamstrings"], {"hamstrings": (0.95, 0.14, 0.22)}),   # the upper hamstrings fill out where they meet the glutes
 }
 MALE_NORMAL_MM = {"deltoid": 6, "trapezius": 5, "chest_muscles": 3, "back_muscles": 2, "shoulder_muscles": 3, "rotator_cuff": 2, "upper_arm_muscles": 3}
 MALE_SHIFT = {"deltoid": 0.003, "upper_arm_muscles": 0.003, "forearm_muscles": 0.003, "hand_muscles": 0.003}
