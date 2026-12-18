@@ -35,21 +35,23 @@ def masculinise(V, N, chin_y, top_y, axis_z, strength=1.0):
     y = (V[:, 1] - chin_y) / H; ax = np.abs(V[:, 0]); front = np.clip(V[:, 2] / 0.05, 0, 1)
     # 1. cranium: narrower above the temples and flatter at the back, so the head is less of a balloon
     V = V.copy(); up = st(y, 0.50, 0.85); back = np.clip(-(V[:, 2] - axis_z) / 0.06, 0, 1)
-    V[:, 0] *= 1 - 0.075 * strength * up
-    V[:, 2] = axis_z + (V[:, 2] - axis_z) * (1 - 0.07 * strength * up * back)
-    V[:, 1] -= 0.004 * strength * st(y, 0.8, 1.0)
+    V[:, 0] *= 1 - 0.115 * strength * up
+    V[:, 2] = axis_z + (V[:, 2] - axis_z) * (1 - 0.10 * strength * up * back)
+    V[:, 1] -= 0.012 * strength * st(y, 0.7, 1.0)
     # 2. wider-set features: eyes (much wider), nose, cheekbones (x stretched, on the front of the face only)
-    V[:, 0] *= 1 + strength * (0.27 * g(y, 0.575, 0.055) * front + 0.05 * g(y, 0.44, 0.04) * g(ax, 0.0, 0.03) * front)
+    V[:, 0] *= 1 + strength * (0.27 * g(y, 0.575, 0.055) * front + 0.13 * g(y, 0.45, 0.04) * g(ax, 0.0, 0.03) * front)
     V[:, 1] -= 0.0008 * strength * g(y, 0.585, 0.040) * st(ax, 0.018, 0.048) * front   # outer eye corners down: less upturned
     wy = g(y, 0.575, 0.032) * g(ax, 0.034, 0.022) * front   # open the eyes: stretch the lids apart about the eye centre, so they are rounder
     V[:, 1] += (y - 0.575) * H * 0.40 * strength * wy
+    V[:, 1] -= 0.009 * strength * g(y, 0.14, 0.07) * st(ax, 0.04, 0.07)   # lower jaw angles: a longer ramus
     # 3. bumps along the normal (negative = pressed in)
     y = (V[:, 1] - chin_y) / H; ax = np.abs(V[:, 0]); d = np.zeros(len(V))
-    d += 0.0030 * g(y, 0.640, 0.038) * g(ax, 0.034, 0.020) * front          # brow: two lateral ridges, not one bar
-    d += 0.0012 * g(y, 0.640, 0.038) * g(ax, 0.0, 0.018) * front            #   ... with a lighter glabella between
+    d += 0.0010 * g(y, 0.640, 0.038) * g(ax, 0.034, 0.020) * front          # brow: two lateral ridges, not one bar
+    d += 0.0004 * g(y, 0.640, 0.038) * g(ax, 0.0, 0.018) * front            #   ... with a lighter glabella between
     d += 0.0024 * g(y, 0.575, 0.050) * g(ax, 0.034, 0.024) * front          # fill the eye sockets: eyes less deep set
-    d += 0.0058 * g(y, 0.610, 0.035) * g(ax, 0.0, 0.013) * front            # nose bridge, higher and stronger (root of the nose)
-    d += 0.0040 * g(y, 0.520, 0.060) * g(ax, 0.0, 0.010) * front            # straight, raised dorsum
+    d += 0.0050 * g(y, 0.600, 0.045) * g(ax, 0.0, 0.013) * front            # nose bridge, higher and stronger (root of the nose)
+    d += 0.0060 * g(y, 0.500, 0.080) * g(ax, 0.0, 0.012) * front
+    d += 0.0075 * g(y, 0.450, 0.030) * g(ax, 0.0, 0.013) * front            # bigger nose tip and base, in proportion to the face            # straight, raised dorsum
     d -= 0.0045 * g(y, 0.300, 0.020) * g(ax, 0.0, 0.020) * front            # thinner upper lip
     d -= 0.0052 * g(y, 0.232, 0.022) * g(ax, 0.0, 0.020) * front            # thinner lower lip
     d += 0.0085 * g(y, 0.040, 0.038) * g(ax, 0.0, 0.024) * front            # chin, more defined
