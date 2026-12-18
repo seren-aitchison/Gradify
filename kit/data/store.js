@@ -230,6 +230,15 @@ export class CloudStore {
     const { error } = await this.db.auth.signInWithOAuth({ provider: "azure", options: { scopes: "email", redirectTo: location.origin + location.pathname } });
     if (error) throw error;
   }
+  // School single sign-on: the school's own login page, found from the domain of their email address (docs/SSO.md).
+  async signInWithSSO(email) {
+    const domain = String(email || "").trim().toLowerCase().split("@")[1] || "";
+    if (!/^[a-z0-9.-]+\.[a-z]{2,}$/.test(domain)) throw new Error("Type your school email address, like name@yourschool.sch.uk.");
+    globalThis.gradifyConsent?.event("signup_started", { method: "sso" });
+    const { data, error } = await this.db.auth.signInWithSSO({ domain, options: { redirectTo: location.origin + location.pathname } });
+    if (error || !data?.url) throw new Error("Your school hasn't set up school sign-in with Gradify yet. Ask your school admin, or use the email link: it takes a few seconds.");
+    location.assign(data.url);
+  }
   // Sign in with Apple (iPhone app only). The phone gives an identity token; Supabase checks it against the Apple provider
   // (a Services ID in Supabase's Apple settings) and returns a normal session. Resolves false if the person cancelled.
   async signInWithApple() {

@@ -14,7 +14,7 @@ These are the audit items I did not build, because each one commits you legally,
 
 ## To do on the real Supabase project (reminder)
 Nothing below has been applied yet; this session couldn't reach the project. Run in this order:
-1. `supabase db push`: applies every pending migration, up to `20261231420000_library_programme.sql` (the full checklist is in `docs/SUPABASE-TODO.md`) (includes `20261231230000_delete_my_account.sql`).
+1. `supabase db push`: applies every pending migration, up to `20261231430000_school_sso.sql` (the full checklist is in `docs/SUPABASE-TODO.md`) (includes `20261231230000_delete_my_account.sql`).
 2. `supabase functions deploy delete-account`.
 Until step 1 is done, the newest class screens (copy a class, opens-on date, student questions, game tasks) and "Delete my account" will show errors.
 
@@ -181,3 +181,10 @@ The activity log records task, student, feedback, setting and assistant changes 
 - Built: tooling for growing a *checked* library, not the library itself (see `LIBRARY-PROGRAMME.md`). Moderators can import packs of up to 25 sets with a recorded licence and credit; mark sets "Checked" after reading them; search puts checked sets first; copies teachers edit are counted; the review queue lists problems.
 - Not done on purpose: no sets were invented or loaded from Gradify's AI-checked lessons, and nothing from exam boards or other quiz sites. The honest volume target is a few hundred checked sets, not a million.
 - New migration `20261231420000_library_programme.sql` (additive). **It is not applied to your Supabase yet.** The newest migration is now `20261231420000_library_programme.sql`.
+
+## School single sign-on
+
+- Built: "Sign in with your school" on the welcome screen (Supabase SAML, found from the email's domain), automatic joining of the school when a teacher opens Classes, a status note for school admins, and a domain form on the Billing desk. Setup per school is in `docs/SSO.md`.
+- Safeguards chosen: Gradify staff set the domain (not school admins), only while the licence runs, never a public domain, one school per domain; only a real school sign-in (`sso:` in the token) with a matching email joins, as a teacher, within seats.
+- Not built or tested: the Supabase and identity-provider setup (needs a Supabase plan with SAML, and a real school to try it with), SCIM removal, group-to-role mapping, students.
+- New migration `20261231430000_school_sso.sql` (additive; not applied to your Supabase yet). The newest migration is now `20261231430000_school_sso.sql`.

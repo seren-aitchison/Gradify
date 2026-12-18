@@ -68,7 +68,11 @@ export const teacher = (store, teacherOff = offlineStore()) => ({
   libVerify: (tpl, on) => rpc(store, "library_verify", { p_template: tpl, p_on: !!on }),
   libSeed: (items) => rpc(store, "library_seed", { p_items: items }),
   libReview: (tpl, approve, note) => rpc(store, "library_teacher_review", { p_template: tpl, p_approve: !!approve, p_note: note || "" }),
-  schools: async () => list(await rpc(store, "my_schools")),
+  // a school sign-in adds the teacher to their school the first time they open Classes (nothing happens for any other sign-in)
+  schools: async () => { await rpc(store, "school_sso_join").catch(() => null); return list(await rpc(store, "my_schools")); },
+  ssoStatus: (sid) => rpc(store, "school_sso_status", { p_school: sid }),
+  billingSchools: () => rpc(store, "billing_schools"),
+  setSso: (sid, domain) => rpc(store, "school_set_sso", { p_school: sid, p_domain: domain || "" }),
   schoolCreate: (name) => rpc(store, "school_create", { p_name: name }),
   schoolInvite: (sid, role) => rpc(store, "school_invite", { p_school: sid, p_role: role }),
   schoolJoin: (code) => rpc(store, "school_join", { p_code: code }),

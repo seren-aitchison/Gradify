@@ -79,7 +79,7 @@
 ## 6. School and trust (what a head of IT / DPO asks)
 | Feature | Status | Tier |
 |---|---|---|
-| Single sign-on: Google Workspace, Microsoft Entra, Clever/ClassLink-style, Apple School Manager | ❌ | P0 |
+| Single sign-on: Google Workspace, Microsoft Entra, Clever/ClassLink-style, Apple School Manager | 🟡 (school login by SAML through Supabase for Microsoft Entra, Google Workspace or any SAML provider, with automatic joining; set up by hand per school, see docs/SSO.md. Not built: Clever/ClassLink, Apple School Manager, SCIM, role mapping. Untested against a real school) | P0 |
 | School accounts, admin console, bulk invite, licences by seat | 🟡 (school accounts with admin and teacher roles; one-time invite codes; admin overview of every linked class with counts and averages, never individual students; move a class to another teacher; school-only shared templates. Not built: bulk invite by email list, licences by seat are in (see invoice billing), school-wide policies) | P0 |
 | Data protection: DPA, data map, retention, delete on request, UK-GDPR / Age-Appropriate Design Code statement | 🟡 (nothing stored beyond nickname) | P0 |
 | DfE filtering and monitoring compatibility; no third-party trackers on student pages | 🟡 | P0 |

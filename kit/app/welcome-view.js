@@ -82,6 +82,7 @@ export async function renderWelcome(stepArg, d) {
         <form id="wel-signin" class="signin"><label class="sr-only" for="wel-email">Email</label><input id="wel-email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg" type="submit"><span>Create my free account</span></button></form>
         <button type="button" class="btn btn-light lg" id="wel-google"><span>Continue with Google</span></button>
         <button type="button" class="btn btn-light lg" id="wel-microsoft" hidden><span>Continue with Microsoft</span></button>
+        <details class="wel-sso"><summary>Sign in with your school</summary><form id="wel-sso" class="signin"><label class="sr-only" for="wel-ssoemail">School email</label><input id="wel-ssoemail" type="email" required placeholder="name@yourschool.sch.uk" autocomplete="email"><button class="btn btn-light lg" type="submit"><span>Continue</span></button></form><p class="sub">For schools that have set up school sign-in with Gradify.</p></details>
         ${passwordFormHtml("wel", { esc })}
         <ul class="wel-fine">
           <li>${icon("check")}This creates a free Gradify account. Use the email link, Google, or an email and password: that's all we ask.</li>
@@ -177,6 +178,7 @@ export async function renderWelcome(stepArg, d) {
   const wm = view.querySelector("#wel-microsoft");
   if (wm) import("../data/store.js").then(({ authProviders }) => authProviders()).then((p) => { wm.hidden = !p.microsoft; }).catch(() => {});   // shown only when the project has it on
   wm?.addEventListener("click", () => { ga("welcome_account", { method: "microsoft" }); store.signInWithMicrosoft().catch((err) => d.toast(esc(err.message))); });
+  view.querySelector("#wel-sso")?.addEventListener("submit", (e) => { e.preventDefault(); ga("welcome_account", { method: "sso" }); store.signInWithSSO(view.querySelector("#wel-ssoemail").value).catch((err) => d.toast(esc(err.message))); });
   view.querySelector("#wel-google")?.addEventListener("click", () => {
     ga("welcome_account", { method: "google" });
     store.signInWithGoogle().catch((err) => d.toast(esc(err.message)));
