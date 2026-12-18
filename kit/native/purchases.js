@@ -2,12 +2,12 @@
 // (@revenuecat/purchases-capacitor), so there is no Swift or Java of ours. RevenueCat's app user id is the Gradify (Supabase) user id;
 // the server learns of a purchase from RevenueCat's webhook (supabase/functions/billing-webhook?source=store) and writes the same
 // subscriptions row Stripe does. Nothing here runs on the website. docs/BILLING.md, "In-app purchase".
-import { REVENUECAT_IOS_KEY, REVENUECAT_ANDROID_KEY } from "../../gradify.config.js";
+import * as config from "../../gradify.config.js";   // a namespace, so a config without the keys (the test stand-ins) still loads
 
 const cap = () => globalThis.Capacitor ?? null;
 const plugin = () => cap()?.Plugins?.Purchases ?? null;
 const platform = () => String(cap()?.getPlatform?.() || "");
-export const _keys = { ios: REVENUECAT_IOS_KEY, android: REVENUECAT_ANDROID_KEY };   // exported so tests can set them
+export const _keys = { ios: config.REVENUECAT_IOS_KEY || "", android: config.REVENUECAT_ANDROID_KEY || "" };   // exported so tests can set them
 const apiKey = () => (platform() === "ios" ? _keys.ios : platform() === "android" ? _keys.android : "");
 
 /** purchases are on: in the app, with this store's RevenueCat key set and the plugin installed */
