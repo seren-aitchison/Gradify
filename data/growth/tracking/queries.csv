@@ -146,7 +146,7 @@ q144,news2 score,UK,3,mid,/tools/news2-score-calculator/,existing
 q145,abcde assessment,UK,3,mid,/nursegradify/,existing
 q146,nursing drug calculations,UK,3,mid,/tools/drug-calculation-practice/,existing
 q147,drug calculations for nurses,UK,3,long,/tools/drug-calculation-practice/,existing
-q148,nursing care plan,UK,3,head,/nursegradify/,existing
+q148,nursing care plan,UK,3,head,/nursegradify/care-plan/,existing
 q149,degree classification calculator,UK,3,mid,/tools/degree-classification-calculator/,existing
 q150,uk degree classification,UK,3,mid,/tools/degree-classification-calculator/,existing
 q151,quadratic equation solver,both,4,mid,/tools/quadratic-equation-solver/,existing

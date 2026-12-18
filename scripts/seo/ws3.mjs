@@ -281,9 +281,65 @@ function nmcCode() {
     </tbody></table></div>
     ${f.html}
     ${sources(NMC_SOURCES)}
-    ${related("Nursing revision", [["nursegradify/", "NurseGradify", "free nursing notes and practice"], ["tools/drug-calculation-practice/", "Drug calculation practice", "tablets, liquids, IV and drip rates"], ["harvard-referencing/", "Harvard referencing", "including the NMC Code"], ["postgradify/literature-review/", "Literature reviews", "for dissertations"]])}`,
+    ${related("Nursing revision", [["nursegradify/", "NurseGradify", "free nursing notes and practice"], ["tools/drug-calculation-practice/", "Drug calculation practice", "tablets, liquids, IV and drip rates"], ["harvard-referencing/", "Harvard referencing", "including the NMC Code"], ["nursegradify/care-plan/", "Nursing care plans", "with a template and an example"]])}`,
     schema: [article("The NMC Code explained", "The four themes of the NMC Code and the requirements for NMC revalidation."), f.schema],
   };
 }
 
-export function ws3Pages() { return [harvard(), dissertation(), litReview(), sqe(), nmcCode()]; }
+const CARE_PLAN_SOURCES = [
+  ["https://www.nmc.org.uk/standards/standards-for-nurses/standards-of-proficiency-for-registered-nurses/", "NMC: Future nurse: standards of proficiency for registered nurses (platforms 3 and 4: assessing needs and planning care; providing and evaluating care)"],
+  ["https://www.nmc.org.uk/standards/code/", "NMC: The Code, standard 10 on keeping clear and accurate records"],
+];
+function nursingCarePlan() {
+  const qs = [
+    ["What are the five parts of a nursing care plan?", "Assessment (the information you gather), the nursing diagnosis or problem, the goal, the nursing interventions with a rationale for each, and the evaluation. In the UK the process is often taught as APIE (assess, plan, implement, evaluate); ADPIE adds diagnosis as its own step."],
+    ["How do you write a nursing care plan goal?", "Make it SMART and about the patient: specific, measurable, achievable, realistic and timed. 'Mr Khan will maintain SpO₂ of 94% or above on air within 48 hours' is a goal; 'improve breathing' isn't, because nobody can tell when it's met."],
+    ["What is the difference between a nursing diagnosis and a medical diagnosis?", "A medical diagnosis names the disease, such as pneumonia. A nursing diagnosis names the person's response to it that nursing can act on, such as impaired gas exchange or risk of falls. One medical diagnosis usually produces several nursing problems."],
+    ["What is the Roper-Logan-Tierney model?", "A UK nursing model that assesses a person across 12 activities of living, from breathing and eating and drinking to sleeping and dying, and how dependent or independent they are in each. Care is planned for the activities where they need help."],
+    ["Do nursing students write care plans on placement?", "Yes, under supervision: the NMC's proficiency standards expect nurses to assess needs, plan, deliver and evaluate person-centred care, and placements assess it. Follow the care plan format your trust uses, and involve the patient in setting the goals."],
+  ];
+  const f = faq(qs);
+  const AL = ["Maintaining a safe environment", "Communicating", "Breathing", "Eating and drinking", "Eliminating", "Personal cleansing and dressing", "Controlling body temperature", "Mobilising", "Working and playing", "Expressing sexuality", "Sleeping", "Dying"];
+  return {
+    path: "nursegradify/care-plan/index.html", title: "Nursing Care Plan: Template, Example and How to Write One", updated: "2026-12-18",
+    description: "How to write a nursing care plan: the five parts, SMART goals, interventions with rationales and evaluation, with a template and a worked example.",
+    crumbs: [["NurseGradify", "nursegradify/"], ["Nursing care plans", "nursegradify/care-plan/"]],
+    body: `<h1>How to write a nursing care plan</h1>
+    <p class="answer">A nursing care plan records what a person needs and how nursing will meet it. It has five parts: the assessment, the nursing problem (or nursing diagnosis), a goal, the interventions with a rationale for each, and the evaluation. Write the goal so it can be measured, give every intervention a reason, and plan it with the patient, not for them.</p>
+    <h2>The five parts of a care plan</h2>
+    <div class="scroll"><table><thead><tr><th scope="col">Part</th><th scope="col">What goes in it</th><th scope="col">Common mistake</th></tr></thead><tbody>
+      <tr><td>Assessment</td><td>What the patient tells you and what you observe or measure: history, observations, NEWS2, pain score, a nursing model such as the activities of living.</td><td>Copying the medical notes instead of assessing the person.</td></tr>
+      <tr><td>Nursing problem or diagnosis</td><td>The need nursing can act on, with its cause and the evidence: "Impaired gas exchange related to pneumonia, shown by SpO₂ 91% and breathlessness."</td><td>Writing the medical diagnosis ("pneumonia") as the problem.</td></tr>
+      <tr><td>Goal</td><td>A SMART outcome in the patient's terms, agreed with them where possible, with a date to review it.</td><td>Vague goals ("improve mobility") that can't be evaluated.</td></tr>
+      <tr><td>Interventions and rationale</td><td>What will be done, how often and by whom, each with a reason from evidence or guidance.</td><td>Interventions with no rationale, or ones that don't address the problem.</td></tr>
+      <tr><td>Evaluation</td><td>Whether the goal was met by the review date, the evidence, and what changes next.</td><td>Writing "ongoing" without saying what was measured.</td></tr>
+    </tbody></table></div>
+    <h2>A worked example</h2>
+    <p>Mr Khan, 72, is admitted with community-acquired pneumonia. He is breathless when he walks to the bathroom.</p>
+    <div class="scroll"><table><tbody>
+      <tr><th scope="row">Assessment</th><td>Respiration rate 22, SpO₂ 91% on air, temperature 38.4 °C, pulse 104, blood pressure 128/76, alert: a NEWS2 score of 7. Productive cough. He says he's frightened of getting out of breath.</td></tr>
+      <tr><th scope="row">Problem</th><td>Impaired gas exchange related to pneumonia, shown by low oxygen saturation and breathlessness on exertion.</td></tr>
+      <tr><th scope="row">Goal</th><td>Mr Khan will keep SpO₂ within his prescribed target range and be able to walk to the bathroom without stopping to rest, within 72 hours.</td></tr>
+      <tr><th scope="row">Interventions</th><td>Give oxygen as prescribed to the target saturation, because both too little and too much oxygen can harm. Record observations and NEWS2 at the frequency the score requires and escalate a rising score, because deterioration shows in the observations first. Sit him upright, because it helps the lungs expand. Encourage fluids and record a fluid balance chart, because fever and fast breathing increase fluid loss. Give antibiotics as prescribed and on time.</td></tr>
+      <tr><th scope="row">Evaluation (72 hours)</th><td>SpO₂ 95% on air, NEWS2 1, walks to the bathroom without resting. Goal met: oxygen stopped as prescribed; continue observations at the frequency NEWS2 sets.</td></tr>
+    </tbody></table></div>
+    <p class="small">A teaching example, not clinical guidance: follow the patient's prescription and your trust's policies.</p>
+    <h2>A care plan template</h2>
+    <p>Copy this layout for a placement or assignment care plan; your trust's own documentation comes first in practice.</p>
+    <div class="scroll"><table><thead><tr><th scope="col">Date</th><th scope="col">Problem (and evidence)</th><th scope="col">Goal (SMART, with a review date)</th><th scope="col">Interventions</th><th scope="col">Rationale</th><th scope="col">Evaluation</th><th scope="col">Signature</th></tr></thead><tbody>
+      <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    </tbody></table></div>
+    <h2>The nursing process: APIE and ADPIE</h2>
+    <p>Care plans follow the nursing process, a cycle rather than a list. UK courses often teach <b>APIE</b>: assess, plan, implement, evaluate. US courses usually teach <b>ADPIE</b>, which adds diagnosis as a separate step and uses standard nursing diagnosis labels. The evaluation feeds straight back into a new assessment.</p>
+    <h2>Assessing with the activities of living</h2>
+    <p>The Roper–Logan–Tierney model, widely taught in the UK, assesses a person across 12 activities of living and how independent they are in each:</p>
+    <ol>${AL.map((x) => `<li>${x}</li>`).join("")}</ol>
+    <p>Each activity where the person needs help can become a problem in the care plan. The ABCDE approach and NEWS2 suit acutely unwell patients, where breathing and circulation come first.</p>
+    ${f.html}
+    ${sources(CARE_PLAN_SOURCES)}
+    ${related("Nursing revision", [["tools/news2-score-calculator/", "NEWS2 score calculator", "score observations, with the escalation response"], ["terms/sbar/", "SBAR", "handing over and escalating"], ["terms/abcde/", "The ABCDE approach", "assessing an acutely unwell patient"], ["terms/person-centred-care/", "Person-centred care", "planning care with the patient"], ["nursegradify/nmc-code/", "The NMC Code", "the four themes"], ["nursegradify/", "NurseGradify", "free nursing notes and practice"]])}`,
+    schema: [article("How to write a nursing care plan", "The five parts of a nursing care plan, with a worked example, a template, the nursing process and the activities of living.", { dateModified: "2026-12-18" }), f.schema],
+  };
+}
+
+export function ws3Pages() { return [harvard(), dissertation(), litReview(), sqe(), nmcCode(), nursingCarePlan()]; }

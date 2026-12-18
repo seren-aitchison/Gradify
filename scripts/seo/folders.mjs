@@ -5,5 +5,5 @@ export const SEO_FOLDERS = ["tools", "guides", "compare", "glossary", "templates
 export const SEO_FILES = ["about.html", "ambassadors.html", "site-map.html", "llms.txt", "llms-full.txt", "feed.xml", "send.html"];
 // pages it writes inside sub-site folders (published with the sub-site; listed in the sitemap here)
 export const SEO_SUBSITE_FILES = ["investorgradify/tools/index.html", "creategradify/briefs/index.html",
-  "postgradify/dissertation/index.html", "postgradify/literature-review/index.html", "lawgradify/sqe/index.html", "nursegradify/nmc-code/index.html"];
+  "postgradify/dissertation/index.html", "postgradify/literature-review/index.html", "lawgradify/sqe/index.html", "nursegradify/nmc-code/index.html", "nursegradify/care-plan/index.html"];
 export const INDEXNOW_KEY = "e0ae881afb2339548688d1f7ff91a66c";
