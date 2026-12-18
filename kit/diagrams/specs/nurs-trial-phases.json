@@ -48,5 +48,12 @@
    "label": "Phase IV",
    "note": "after licensing: long-term and rare effects"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Drug development and clinical trials",
+   "unit": "u02"
+  }
  ]
 }

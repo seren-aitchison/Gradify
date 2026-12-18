@@ -1,0 +1,49 @@
+{
+ "id": "pha-after-licence",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Drug development and clinical trials",
+ "title": "After licensing",
+ "caption": "Rare and long-term effects appear only in large populations.",
+ "alt": "Three post-licence steps. Black triangle (▼): additional monitoring; report all suspected reactions by Yellow Card. Phase IV studies and pharmacovigilance. Health technology appraisal: NICE (England), SMC (Scotland), AWTTC (Wales).",
+ "description": [
+  "Black triangle.",
+  "Pharmacovigilance.",
+  "NICE, SMC, AWTTC."
+ ],
+ "terms": [
+  "black triangle",
+  "Yellow Card",
+  "pharmacovigilance",
+  "SMC",
+  "AWTTC"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "▼ Black triangle",
+   "note": "report all suspected reactions",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Pharmacovigilance",
+   "note": "phase IV",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Appraisal",
+   "note": "NICE, SMC, AWTTC",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "id": "pha-g-proteins",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "G protein-coupled receptors and second messengers",
+ "title": "Gs, Gi and Gq",
+ "caption": "Around a third of medicines act on GPCRs.",
+ "alt": "Three pathways. Gs: adenylyl cyclase up, cAMP up; β-adrenoceptors; airway relaxation. Gi: adenylyl cyclase down, cAMP down; opioid and α2 receptors. Gq: phospholipase C, IP3 and DAG, calcium released; α1 and M3; contraction and secretion.",
+ "description": [
+  "Gs: cAMP ↑ (β).",
+  "Gi: cAMP ↓ (opioid, α2).",
+  "Gq: IP3, Ca²⁺ (α1, M3)."
+ ],
+ "terms": [
+  "Gs",
+  "Gi",
+  "Gq",
+  "adenylyl cyclase",
+  "phospholipase C",
+  "IP3"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 64,
+ "narrowGrid": true,
+ "narrowRowH": 80,
+ "blocks": [
+  {
+   "label": "Gs",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Gi",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Gq",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "cAMP ↑",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "cAMP ↓",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "IP3 → Ca²⁺; DAG",
+   "col": 2,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "β: bronchodilation",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Opioid, α2",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "α1, M3: contract, secrete",
+   "col": 2,
+   "row": 2,
+   "colour": "a2"
+  }
+ ]
+}

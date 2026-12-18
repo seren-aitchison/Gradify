@@ -1,0 +1,80 @@
+{
+ "id": "pha-channel-drugs",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Ion channels as drug targets",
+ "title": "Ion channel drugs",
+ "caption": "Sodium channel block is use-dependent: rapidly firing neurons are affected most.",
+ "alt": "Four rows. Sodium channels: lidocaine, carbamazepine. Calcium channels (L-type): amlodipine (vessels); verapamil and diltiazem (heart too). ATP-sensitive potassium channels: sulfonylureas close them, releasing insulin. GABA-A chloride channel: benzodiazepines enhance it.",
+ "description": [
+  "Na⁺: lidocaine, carbamazepine.",
+  "Ca²⁺: amlodipine, verapamil.",
+  "K-ATP: sulfonylureas.",
+  "GABA-A: benzodiazepines."
+ ],
+ "terms": [
+  "Sodium channels",
+  "Calcium channels",
+  "Potassium channels",
+  "sulfonylureas",
+  "use-dependent",
+  "GABA-A"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 60,
+ "narrowGrid": true,
+ "narrowRowH": 70,
+ "blocks": [
+  {
+   "label": "Na⁺ channel",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lidocaine, carbamazepine",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "L-type Ca²⁺",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Amlodipine; verapamil, diltiazem",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "K-ATP (β cell)",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sulfonylureas close → insulin",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "GABA-A (Cl⁻)",
+   "col": 0,
+   "row": 3,
+   "colour": "a2"
+  },
+  {
+   "label": "Benzodiazepines enhance",
+   "col": 1,
+   "row": 3,
+   "colour": "a2"
+  }
+ ]
+}

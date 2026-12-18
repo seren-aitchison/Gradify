@@ -179070,5 +179070,2329 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "pha-adr-risk": {
+  "title": "Who gets adverse drug reactions",
+  "caption": "Prevent: dose for kidney function, check interactions and allergies, monitor, counsel.",
+  "alt": "ADR risk in the centre with six arms: older age; polypharmacy; renal or hepatic impairment; narrow therapeutic index drugs; previous ADRs; pregnancy.",
+  "description": [
+   "Older age.",
+   "Polypharmacy.",
+   "Kidney or liver.",
+   "Narrow TI.",
+   "Previous ADR.",
+   "Pregnancy."
+  ],
+  "course": "pharmacy",
+  "lesson": "Adverse drug reactions",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Adverse drug reactions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Older age, Polypharmacy, Kidney, liver, Narrow TI drug, Previous ADR, Pregnancy"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-adrenoceptors": {
+  "title": "Adrenoceptors and their drugs",
+  "caption": "Adrenaline acts on α and β: first-line for anaphylaxis, intramuscularly.",
+  "alt": "Four rows. α1: vasoconstriction; blockers doxazosin and tamsulosin (postural hypotension). α2: presynaptic inhibition; agonist clonidine. β1: heart; blocker bisoprolol. β2: bronchodilation; agonists salbutamol, formoterol.",
+  "description": [
+   "α1: doxazosin, tamsulosin.",
+   "α2: clonidine.",
+   "β1: bisoprolol.",
+   "β2: salbutamol."
+  ],
+  "course": "pharmacy",
+  "lesson": "Adrenergic pharmacology",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Adrenergic pharmacology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-afp": {
+  "title": "Affinity, efficacy, potency",
+  "caption": "Antagonists have affinity but no efficacy.",
+  "alt": "Three properties. Affinity: how strongly a drug binds. Efficacy: how much response it produces once bound (Emax). Potency: how much drug is needed for a given effect (EC50), depending on both.",
+  "description": [
+   "Affinity: binding.",
+   "Efficacy: maximum effect.",
+   "Potency: dose needed."
+  ],
+  "course": "pharmacy",
+  "lesson": "Affinity, efficacy and potency",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Affinity, efficacy and potency"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-after-licence": {
+  "title": "After licensing",
+  "caption": "Rare and long-term effects appear only in large populations.",
+  "alt": "Three post-licence steps. Black triangle (▼): additional monitoring; report all suspected reactions by Yellow Card. Phase IV studies and pharmacovigilance. Health technology appraisal: NICE (England), SMC (Scotland), AWTTC (Wales).",
+  "description": [
+   "Black triangle.",
+   "Pharmacovigilance.",
+   "NICE, SMC, AWTTC."
+  ],
+  "course": "pharmacy",
+  "lesson": "Drug development and clinical trials",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Drug development and clinical trials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-agonist-types": {
+  "title": "Full, partial, inverse, antagonist",
+  "caption": "A partial agonist can reduce the effect of a full agonist (buprenorphine with other opioids).",
+  "alt": "Four kinds of ligand: full agonist, maximum response (morphine at μ); partial agonist, less than maximum even at full occupancy (buprenorphine); inverse agonist, reduces constitutive activity; antagonist, binds without effect and blocks agonists (naloxone).",
+  "description": [
+   "Full: morphine.",
+   "Partial: buprenorphine.",
+   "Inverse: below baseline.",
+   "Antagonist: naloxone."
+  ],
+  "course": "pharmacy",
+  "lesson": "Agonists and antagonists",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Agonists and antagonists"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-amplification": {
+  "title": "Amplification",
+  "caption": "A small signal has a large effect; phosphodiesterase inhibitors act downstream.",
+  "alt": "A chain: one activated receptor; activates many G proteins; each enzyme makes many second messenger molecules; a large cellular response.",
+  "description": [
+   "One receptor.",
+   "Many G proteins.",
+   "Many second messengers.",
+   "Big response."
+  ],
+  "course": "pharmacy",
+  "lesson": "G protein-coupled receptors and second messengers",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: G protein-coupled receptors and second messengers"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ans-organs": {
+  "title": "Sympathetic and parasympathetic effects",
+  "caption": "Knowing the receptor predicts both the drug and its side effects.",
+  "alt": "A table. Heart: sympathetic faster and stronger (β1); parasympathetic slower (M2). Airways: dilate (β2); constrict and secrete (M3). Bladder: detrusor relaxes (β3), sphincter contracts (α1); detrusor contracts (M3). Eye: pupil dilates (α1); constricts (M3). Gut: motility falls; motility and secretion rise.",
+  "description": [
+   "Heart: β1 vs M2.",
+   "Airways: β2 vs M3.",
+   "Bladder: β3/α1 vs M3.",
+   "Eye: α1 vs M3."
+  ],
+  "course": "pharmacy",
+  "lesson": "The autonomic nervous system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: The autonomic nervous system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "18 of 18 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ans-wiring": {
+  "title": "Autonomic wiring",
+  "caption": "Exception: sympathetic nerves to sweat glands use acetylcholine.",
+  "alt": "Two chains share a first step. Both branches: preganglionic nerve releases acetylcholine onto nicotinic receptors at the ganglion. Parasympathetic: postganglionic acetylcholine onto muscarinic receptors. Sympathetic: postganglionic noradrenaline onto α and β adrenoceptors; the adrenal medulla releases adrenaline into the blood.",
+  "description": [
+   "Ganglion: ACh → nicotinic.",
+   "Parasympathetic: ACh → muscarinic.",
+   "Sympathetic: NA → α, β."
+  ],
+  "course": "pharmacy",
+  "lesson": "The autonomic nervous system",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: The autonomic nervous system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-antagonist-curves": {
+  "title": "Competitive and irreversible antagonists",
+  "caption": "Illustrative log dose–response curves. More agonist overcomes a competitive antagonist, but not an irreversible one.",
+  "alt": "Response (% of maximum) against log agonist concentration. Agonist alone: a sigmoid curve reaching 100%. With a competitive antagonist: the same curve shifted to the right, still reaching 100%. With an irreversible (non-competitive) antagonist: a lower maximum, about 60%.",
+  "description": [
+   "Competitive: shift right, same max.",
+   "Irreversible: lower max.",
+   "Naloxone is competitive."
+  ],
+  "course": "pharmacy",
+  "lesson": "Agonists and antagonists",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Agonists and antagonists"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "EC50",
+    "ok": true,
+    "detail": "100/(1+10^(1*(1-x))) at 1 = 50; expected 49.9–50.1"
+   },
+   {
+    "name": "competitive reaches max",
+    "ok": true,
+    "detail": "100/(1+10^(1*(2.2-x))) at 4 = 98.44; expected 97–100"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "pha-antihistamine-gens": {
+  "title": "First- and second-generation H1 antihistamines",
+  "caption": "Second generation is first choice for allergic rhinitis and urticaria.",
+  "alt": "Two columns. First generation (chlorphenamine, promethazine): sedating and antimuscarinic; useful at night; risky for driving and older people. Second generation (cetirizine, loratadine, fexofenadine): less sedating, once daily.",
+  "description": [
+   "First: sedating, antimuscarinic.",
+   "Second: less sedating, once daily."
+  ],
+  "course": "pharmacy",
+  "lesson": "Histamine and its antagonists",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Histamine and its antagonists"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-antimuscarinic-effects": {
+  "title": "Antimuscarinic effects",
+  "caption": "\"Dry as a bone, red as a beet, blind as a bat, mad as a hatter.\"",
+  "alt": "Antimuscarinic effects in the centre with seven arms: dry mouth; flushing; blurred vision; confusion; constipation; urinary retention; tachycardia. Burden from many drugs adds up and is linked to cognitive decline and falls.",
+  "description": [
+   "Dry.",
+   "Red.",
+   "Blind.",
+   "Mad.",
+   "Constipation.",
+   "Retention.",
+   "Tachycardia."
+  ],
+  "course": "pharmacy",
+  "lesson": "Cholinergic pharmacology",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Cholinergic pharmacology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "8 elements including the hub",
+    "ok": true,
+    "detail": "7 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Dry mouth, Flushing, Blurred vision, Confusion, Constipation, Urinary retention, Tachycardia"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-bb-cautions": {
+  "title": "β-blocker cautions",
+  "caption": "Don't stop abruptly in angina: rebound can worsen symptoms.",
+  "alt": "β-blockers in the centre with five arms: bronchospasm (avoid non-selective in asthma); masked hypoglycaemia warnings; bradycardia; fatigue and cold extremities; rebound if stopped abruptly.",
+  "description": [
+   "Bronchospasm.",
+   "Masks hypoglycaemia.",
+   "Bradycardia.",
+   "Fatigue, cold hands.",
+   "Rebound."
+  ],
+  "course": "pharmacy",
+  "lesson": "Adrenergic pharmacology",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Adrenergic pharmacology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Bronchospasm, Masks hypos, Bradycardia, Fatigue, cold, Rebound"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-biologic-risks": {
+  "title": "Biologic risks",
+  "caption": "Screen for tuberculosis before anti-TNF treatment.",
+  "alt": "Biologics in the centre with four arms: anti-drug antibodies reduce effect; serious infections, including tuberculosis reactivation with anti-TNF; injection site reactions; batch variability, so record the brand.",
+  "description": [
+   "Anti-drug antibodies.",
+   "Infection, TB.",
+   "Injection site reactions.",
+   "Record the brand."
+  ],
+  "course": "pharmacy",
+  "lesson": "Biological medicines and biosimilars",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Biological medicines and biosimilars"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Anti-drug antibodies, Infection, Injection site, Record brand"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-channel-drugs": {
+  "title": "Ion channel drugs",
+  "caption": "Sodium channel block is use-dependent: rapidly firing neurons are affected most.",
+  "alt": "Four rows. Sodium channels: lidocaine, carbamazepine. Calcium channels (L-type): amlodipine (vessels); verapamil and diltiazem (heart too). ATP-sensitive potassium channels: sulfonylureas close them, releasing insulin. GABA-A chloride channel: benzodiazepines enhance it.",
+  "description": [
+   "Na⁺: lidocaine, carbamazepine.",
+   "Ca²⁺: amlodipine, verapamil.",
+   "K-ATP: sulfonylureas.",
+   "GABA-A: benzodiazepines."
+  ],
+  "course": "pharmacy",
+  "lesson": "Ion channels as drug targets",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Ion channels as drug targets"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-cholinergic-groups": {
+  "title": "Three cholinergic drug groups",
+  "caption": "Tricyclics, some antihistamines and antipsychotics add hidden antimuscarinic burden.",
+  "alt": "Three columns. Antimuscarinics: atropine, hyoscine, oxybutynin, solifenacin, ipratropium, tiotropium. Anticholinesterases: donepezil, rivastigmine, galantamine, pyridostigmine, neostigmine. Neuromuscular blockers: nicotinic receptors at the neuromuscular junction in anaesthesia.",
+  "description": [
+   "Antimuscarinics.",
+   "Anticholinesterases.",
+   "Neuromuscular blockers."
+  ],
+  "course": "pharmacy",
+  "lesson": "Cholinergic pharmacology",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Cholinergic pharmacology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-cns-transmitters": {
+  "title": "Brain transmitters and drugs",
+  "caption": "Most CNS drugs nudge one of five systems.",
+  "alt": "Five systems. Dopamine: antipsychotics block D2; levodopa replaces it. Serotonin: SSRIs raise it; ondansetron blocks 5-HT3. Noradrenaline: SNRIs raise it. GABA (inhibitory): benzodiazepines enhance it. Glutamate (excitatory): memantine blocks NMDA.",
+  "description": [
+   "Dopamine.",
+   "Serotonin.",
+   "Noradrenaline.",
+   "GABA.",
+   "Glutamate."
+  ],
+  "course": "pharmacy",
+  "lesson": "Neurotransmitters in the brain",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Neurotransmitters in the brain"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-codeine-2d6": {
+  "title": "Codeine and CYP2D6",
+  "caption": "Contraindicated under 12 years and in breastfeeding.",
+  "alt": "Three metaboliser types. Poor: little morphine made, little pain relief. Normal: expected effect. Ultra-rapid: too much morphine, risk of toxicity.",
+  "description": [
+   "Poor: no relief.",
+   "Normal: expected.",
+   "Ultra-rapid: toxicity."
+  ],
+  "course": "pharmacy",
+  "lesson": "Pharmacogenomics",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Pharmacogenomics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-dependence-addiction": {
+  "title": "Dependence is not addiction",
+  "caption": "Stopping dependence-producing drugs needs a gradual, agreed reduction plan.",
+  "alt": "Two columns. Physical dependence: an expected adaptation; stopping causes withdrawal (opioids, benzodiazepines, alcohol, some antidepressants, corticosteroids). Addiction: compulsive use despite harm, a behavioural pattern. Dependence can exist without addiction.",
+  "description": [
+   "Dependence: withdrawal on stopping.",
+   "Addiction: compulsive use despite harm."
+  ],
+  "course": "pharmacy",
+  "lesson": "Tolerance, desensitisation and dependence",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Tolerance, desensitisation and dependence"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-dev-pipeline": {
+  "title": "From molecule to medicine",
+  "caption": "The MHRA grants a marketing authorisation with the SPC.",
+  "alt": "A chain: discovery and preclinical (lab and animal studies); phase I (healthy volunteers: safety, PK); phase II (patients: dose finding, early efficacy); phase III (large RCTs against comparators); MHRA licence; phase IV pharmacovigilance.",
+  "description": [
+   "Preclinical.",
+   "Phase I.",
+   "Phase II.",
+   "Phase III.",
+   "Licence.",
+   "Phase IV."
+  ],
+  "course": "pharmacy",
+  "lesson": "Drug development and clinical trials",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Drug development and clinical trials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-digoxin-risk": {
+  "title": "What raises digoxin toxicity",
+  "caption": "Narrow therapeutic index: nausea, visual disturbance, confusion and arrhythmias.",
+  "alt": "Digoxin toxicity in the centre with four arms: low potassium (increases binding; potassium-losing diuretics); P-glycoprotein inhibitors raise levels; reduced kidney function; narrow therapeutic index.",
+  "description": [
+   "Low potassium.",
+   "P-gp inhibitors.",
+   "Poor kidney function.",
+   "Narrow TI."
+  ],
+  "course": "pharmacy",
+  "lesson": "Transporters as drug targets",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Transporters as drug targets"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Low K⁺, P-gp inhibitors, Kidney function ↓, Narrow TI"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-dopamine-pathways": {
+  "title": "Three dopamine pathways",
+  "caption": "One drug, D2 blockade, gives the benefit and two side effects.",
+  "alt": "Three rows. Mesolimbic: reward and motivation; D2 blockade treats psychosis; levodopa can cause hallucinations or impulse control problems. Nigrostriatal: movement; D2 blockade causes parkinsonism. Tuberoinfundibular: prolactin; D2 blockade raises prolactin.",
+  "description": [
+   "Mesolimbic: antipsychotic effect.",
+   "Nigrostriatal: parkinsonism.",
+   "Tuberoinfundibular: prolactin."
+  ],
+  "course": "pharmacy",
+  "lesson": "Neurotransmitters in the brain",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Neurotransmitters in the brain"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-eicosanoids": {
+  "title": "From arachidonic acid",
+  "caption": "Montelukast blocks leukotriene receptors in asthma.",
+  "alt": "Arachidonic acid is released from membranes. COX makes prostaglandins (pain, fever, inflammation, gastric protection, renal blood flow) and thromboxane (platelet aggregation). Lipoxygenase makes leukotrienes (bronchoconstriction).",
+  "description": [
+   "Arachidonic acid.",
+   "COX → prostaglandins, thromboxane.",
+   "LOX → leukotrienes."
+  ],
+  "course": "pharmacy",
+  "lesson": "Eicosanoids and inflammation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Eicosanoids and inflammation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-enzyme-drugs": {
+  "title": "Enzyme targets and their drugs",
+  "caption": "Irreversible inhibitors last until new enzyme is made.",
+  "alt": "Six enzymes. COX: NSAIDs (reversible), aspirin (irreversible). ACE: ramipril, lisinopril. HMG-CoA reductase: statins. Proton pump: PPIs (irreversible). Acetylcholinesterase: donepezil, pyridostigmine. Xanthine oxidase: allopurinol.",
+  "description": [
+   "COX: NSAIDs, aspirin.",
+   "ACE: ramipril.",
+   "HMG-CoA: statins.",
+   "Proton pump: PPIs.",
+   "AChE: donepezil.",
+   "Xanthine oxidase: allopurinol."
+  ],
+  "course": "pharmacy",
+  "lesson": "Enzymes as drug targets",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Enzymes as drug targets"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-g-proteins": {
+  "title": "Gs, Gi and Gq",
+  "caption": "Around a third of medicines act on GPCRs.",
+  "alt": "Three pathways. Gs: adenylyl cyclase up, cAMP up; β-adrenoceptors; airway relaxation. Gi: adenylyl cyclase down, cAMP down; opioid and α2 receptors. Gq: phospholipase C, IP3 and DAG, calcium released; α1 and M3; contraction and secretion.",
+  "description": [
+   "Gs: cAMP ↑ (β).",
+   "Gi: cAMP ↓ (opioid, α2).",
+   "Gq: IP3, Ca²⁺ (α1, M3)."
+  ],
+  "course": "pharmacy",
+  "lesson": "G protein-coupled receptors and second messengers",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: G protein-coupled receptors and second messengers"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-histamine-receptors": {
+  "title": "Histamine receptors",
+  "caption": "Antihistamines aren't the treatment for anaphylaxis: adrenaline is.",
+  "alt": "Two main receptors. H1: itch, sneezing, vasodilation, wheals and swelling, bronchoconstriction. H2: gastric acid secretion (famotidine blocks it). H3 and H4: brain and immune cells.",
+  "description": [
+   "H1: itch, wheal, bronchospasm.",
+   "H2: acid.",
+   "H3, H4: brain, immune."
+  ],
+  "course": "pharmacy",
+  "lesson": "Histamine and its antagonists",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Histamine and its antagonists"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-interaction-examples": {
+  "title": "Interactions by mechanism",
+  "caption": "Judge severity, evidence and the person's circumstances using the BNF.",
+  "alt": "Six rows. Absorption: antacids or calcium with tetracyclines, quinolones, levothyroxine. Metabolism: CYP inhibitors raise, inducers lower. Excretion: NSAIDs, ACE inhibitors and thiazides raise lithium. Transport: P-glycoprotein inhibitors raise digoxin. Additive: two sedatives; NSAID with anticoagulant. Antagonistic: NSAID against antihypertensives; β-blocker against salbutamol.",
+  "description": [
+   "Absorption.",
+   "Metabolism.",
+   "Excretion.",
+   "Transport.",
+   "Additive.",
+   "Antagonistic."
+  ],
+  "course": "pharmacy",
+  "lesson": "Mechanisms of drug interactions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Mechanisms of drug interactions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-mechanism-predicts": {
+  "title": "Mechanisms predict",
+  "caption": "Most drugs act on proteins; a few act physically or chemically, like antacids and osmotic laxatives.",
+  "alt": "Three predictions. Effects: blocking β2 receptors can cause bronchospasm, so non-selective β-blockers are avoided in asthma. Interactions: two QT-prolonging drugs add their risks. Adverse reactions: knowing the mechanism lets you counsel people on what to expect.",
+  "description": [
+   "Effects: β2 block → bronchospasm.",
+   "Interactions: QT + QT.",
+   "ADRs: counsel."
+  ],
+  "course": "pharmacy",
+  "lesson": "What pharmacology is",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: What pharmacology is"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-napqi": {
+  "title": "How paracetamol overdose damages the liver",
+  "caption": "Treatment decisions use time and plasma level, following national guidance.",
+  "alt": "A chain: overdose; more drug goes to the toxic metabolite NAPQI; glutathione is used up; NAPQI damages liver cells. Acetylcysteine replenishes glutathione.",
+  "description": [
+   "Overdose.",
+   "NAPQI builds up.",
+   "Glutathione depleted.",
+   "Liver damage.",
+   "Acetylcysteine restores glutathione."
+  ],
+  "course": "pharmacy",
+  "lesson": "Drug toxicity and overdose",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Drug toxicity and overdose"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-nephron-transporters": {
+  "title": "Diuretic transporters along the nephron",
+  "caption": "Each class blocks a different transporter, so effects and side effects differ.",
+  "alt": "A chain along the nephron: proximal tubule, SGLT2 (dapagliflozin blocks glucose reabsorption); thick ascending limb of the loop, Na⁺/K⁺/2Cl⁻ cotransporter (loop diuretics); distal convoluted tubule, Na⁺/Cl⁻ cotransporter (thiazides).",
+  "description": [
+   "Proximal: SGLT2.",
+   "Loop: NKCC2.",
+   "Distal: NCC."
+  ],
+  "course": "pharmacy",
+  "lesson": "Transporters as drug targets",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Transporters as drug targets"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-nsaid-harms": {
+  "title": "Why NSAIDs harm",
+  "caption": "Each harm is a lost prostaglandin job.",
+  "alt": "NSAIDs in the centre with five arms: stomach (less mucosal protection: ulcers, bleeding); kidney (less blood flow: AKI, worse with ACE inhibitors and diuretics); cardiovascular risk; fluid retention; asthma worsening in NSAID-sensitive people.",
+  "description": [
+   "Stomach: ulcers.",
+   "Kidney: AKI.",
+   "Cardiovascular risk.",
+   "Fluid retention.",
+   "Asthma in sensitive people."
+  ],
+  "course": "pharmacy",
+  "lesson": "Eicosanoids and inflammation",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Eicosanoids and inflammation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Stomach, Kidney, CV risk, Fluid retention, Asthma"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-nti-drugs": {
+  "title": "Narrow therapeutic index drugs",
+  "caption": "Small changes in absorption, interactions or kidney function cause toxicity or loss of effect.",
+  "alt": "Narrow therapeutic index in the centre with seven arms: digoxin; lithium; warfarin; phenytoin; theophylline; aminoglycosides; ciclosporin.",
+  "description": [
+   "Digoxin.",
+   "Lithium.",
+   "Warfarin.",
+   "Phenytoin.",
+   "Theophylline.",
+   "Aminoglycosides.",
+   "Ciclosporin."
+  ],
+  "course": "pharmacy",
+  "lesson": "Dose-response relationships",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Dose-response relationships"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "8 elements including the hub",
+    "ok": true,
+    "detail": "7 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Digoxin, Lithium, Warfarin, Phenytoin, Theophylline, Aminoglycosides, Ciclosporin"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-nuclear-steps": {
+  "title": "How nuclear receptors work",
+  "caption": "Effects take hours and can outlast the drug.",
+  "alt": "A chain: a lipid-soluble ligand crosses the membrane; binds its receptor in cytoplasm or nucleus; the complex binds DNA; gene transcription switches on or off; effects develop over hours.",
+  "description": [
+   "Crosses membrane.",
+   "Binds receptor.",
+   "Binds DNA.",
+   "Changes transcription.",
+   "Hours."
+  ],
+  "course": "pharmacy",
+  "lesson": "Nuclear receptors",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Nuclear receptors"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-pd-pk": {
+  "title": "Pharmacodynamics and pharmacokinetics",
+  "caption": "Together they explain dose, timing, effects and side effects.",
+  "alt": "Two columns. Pharmacodynamics: what the drug does to the body; where it acts and what follows (receptor activated or blocked, enzyme inhibited, channel opened). Pharmacokinetics: what the body does to the drug; how much reaches the target, for how long, and how it is removed.",
+  "description": [
+   "PD: drug → body.",
+   "PK: body → drug."
+  ],
+  "course": "pharmacy",
+  "lesson": "What pharmacology is",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: What pharmacology is"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-pgx": {
+  "title": "Pharmacogenomic tests to know",
+  "caption": "DPYD testing before fluoropyrimidines is standard in the UK.",
+  "alt": "Six genes. CYP2D6: codeine to morphine. CYP2C19: activates clopidogrel. TPMT: azathioprine and mercaptopurine. DPYD: fluorouracil and capecitabine. HLA-B*57:01: abacavir hypersensitivity. HLA-B*15:02: carbamazepine skin reactions in some South-East Asian ancestry.",
+  "description": [
+   "CYP2D6: codeine.",
+   "CYP2C19: clopidogrel.",
+   "TPMT: azathioprine.",
+   "DPYD: fluorouracil.",
+   "HLA-B*57:01: abacavir.",
+   "HLA-B*15:02: carbamazepine."
+  ],
+  "course": "pharmacy",
+  "lesson": "Pharmacogenomics",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Pharmacogenomics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-poisonings": {
+  "title": "Four poisonings to know",
+  "caption": "TOXBASE and the National Poisons Information Service give current advice.",
+  "alt": "Four rows. Paracetamol: NAPQI liver damage; acetylcysteine. Opioids: respiratory depression; naloxone. Benzodiazepines: sedation, worse with alcohol or opioids; flumazenil rarely (seizures). Tricyclics: arrhythmias and seizures.",
+  "description": [
+   "Paracetamol: acetylcysteine.",
+   "Opioids: naloxone.",
+   "Benzodiazepines: supportive.",
+   "Tricyclics: arrhythmias."
+  ],
+  "course": "pharmacy",
+  "lesson": "Drug toxicity and overdose",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Drug toxicity and overdose"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-potency-efficacy": {
+  "title": "Potency is not efficacy",
+  "caption": "Illustrative. A loop diuretic reaches a higher maximum than a thiazide at any dose.",
+  "alt": "Response against log dose for three drugs. Drug A: potent, half-maximal at a low dose, maximum 100%. Drug B: less potent (curve to the right) but the same 100% maximum: equally effective at the right dose. Drug C: lower efficacy, maximum about 40%, like a thiazide compared with a loop diuretic.",
+  "description": [
+   "A vs B: same Emax, different potency.",
+   "C: lower efficacy.",
+   "Potency ≠ effectiveness."
+  ],
+  "course": "pharmacy",
+  "lesson": "Affinity, efficacy and potency",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Affinity, efficacy and potency"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "B reaches max",
+    "ok": true,
+    "detail": "100/(1+10^(1*(2-x))) at 4 = 99.01; expected 98–100"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "pha-qt-risk": {
+  "title": "Adding up QT risk",
+  "caption": "Blocking the cardiac hERG potassium channel prolongs QT and can cause torsades de pointes.",
+  "alt": "QT prolongation in the centre with five arms: some antipsychotics; macrolides; methadone; citalopram; low potassium or magnesium. Combining them adds risk.",
+  "description": [
+   "Antipsychotics.",
+   "Macrolides.",
+   "Methadone.",
+   "Citalopram.",
+   "Low K⁺ or Mg²⁺."
+  ],
+  "course": "pharmacy",
+  "lesson": "Ion channels as drug targets",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Ion channels as drug targets"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Antipsychotics, Macrolides, Methadone, Citalopram, Low K⁺ / Mg²⁺"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-reversible-irreversible": {
+  "title": "Reversible or irreversible inhibition",
+  "caption": "Duration of effect can far outlast the drug's half-life.",
+  "alt": "Two columns. Reversible: works only while the drug is present (ibuprofen on COX). Irreversible: works until the body makes new enzyme, however short the half-life: aspirin on platelet COX for the platelet's lifetime; PPIs on the proton pump, so once daily works for about a day.",
+  "description": [
+   "Reversible: while present.",
+   "Irreversible: until new enzyme."
+  ],
+  "course": "pharmacy",
+  "lesson": "Enzymes as drug targets",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Enzymes as drug targets"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-same-target": {
+  "title": "One target, two tissues",
+  "caption": "Many side effects are the right target in the wrong place.",
+  "alt": "A β2 agonist acts on β2 receptors in two tissues. Airway smooth muscle: bronchodilation, the wanted effect. Skeletal muscle: tremor, a side effect.",
+  "description": [
+   "β2 agonist.",
+   "Airways: bronchodilation.",
+   "Skeletal muscle: tremor."
+  ],
+  "course": "pharmacy",
+  "lesson": "Drug targets",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Drug targets"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-small-bio-biosimilar": {
+  "title": "Generic, biologic, biosimilar",
+  "caption": "In the UK, biologicals are prescribed by brand name for traceability.",
+  "alt": "Three columns. Small molecule generic: identical active substance; usually oral. Biologic: made by living cells; large, variable between batches; usually injected. Biosimilar: highly similar to the reference biologic in structure, function, safety and efficacy, not identical.",
+  "description": [
+   "Generic: identical.",
+   "Biologic: made by cells.",
+   "Biosimilar: highly similar."
+  ],
+  "course": "pharmacy",
+  "lesson": "Biological medicines and biosimilars",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Biological medicines and biosimilars"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-steroid-safety": {
+  "title": "Corticosteroid safety",
+  "caption": "Long-term use suppresses the body's own cortisol.",
+  "alt": "Four rules. Don't stop suddenly after more than about three weeks (or repeated courses): risk of adrenal crisis. Carry a steroid card. Follow sick-day guidance. Take prednisolone in the morning with food.",
+  "description": [
+   "Don't stop suddenly after 3 weeks.",
+   "Steroid card.",
+   "Sick-day rules.",
+   "Morning, with food."
+  ],
+  "course": "pharmacy",
+  "lesson": "Nuclear receptors",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Nuclear receptors"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-subtypes": {
+  "title": "Receptor subtypes are the basis of selectivity",
+  "caption": "Bisoprolol prefers β1 (heart); salbutamol prefers β2 (airways).",
+  "alt": "Adrenoceptor β subtypes: β1, heart rate and force; β2, airway relaxation; β3, bladder detrusor relaxation. Muscarinic subtypes M1 to M5, including M2 in the heart (slowing) and M3 in airways, gut and bladder (contraction and secretion).",
+  "description": [
+   "β1: heart.",
+   "β2: airways.",
+   "β3: bladder.",
+   "M2: heart.",
+   "M3: smooth muscle, glands."
+  ],
+  "course": "pharmacy",
+  "lesson": "Receptors and receptor families",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Receptors and receptor families"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-target-families": {
+  "title": "The four drug target families",
+  "caption": "No drug is perfectly selective; at higher doses it hits other targets.",
+  "alt": "Four families with examples. Receptors: salbutamol activates β2. Enzymes: omeprazole inhibits the proton pump; ibuprofen inhibits COX. Ion channels: amlodipine blocks L-type calcium channels; local anaesthetics block sodium channels. Transporters: sertraline blocks the serotonin transporter; digoxin inhibits Na⁺/K⁺-ATPase.",
+  "description": [
+   "Receptors: salbutamol.",
+   "Enzymes: omeprazole, ibuprofen.",
+   "Ion channels: amlodipine, lidocaine.",
+   "Transporters: sertraline, digoxin."
+  ],
+  "course": "pharmacy",
+  "lesson": "Drug targets",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Drug targets"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-therapeutic-index": {
+  "title": "Therapeutic index from quantal curves",
+  "caption": "Illustrative. The further apart the curves, the wider the margin of safety.",
+  "alt": "Two quantal curves of the percentage of people responding against log dose. Therapeutic effect: half respond at 10 mg (ED50). Toxicity: half show toxicity at 100 mg (TD50). Therapeutic index TD50 ÷ ED50 = 10. For a narrow therapeutic index drug the curves nearly overlap.",
+  "description": [
+   "ED50 = 10 mg.",
+   "TD50 = 100 mg.",
+   "TI = 10.",
+   "Narrow TI: curves close."
+  ],
+  "course": "pharmacy",
+  "lesson": "Dose-response relationships",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Dose-response relationships"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "TD50",
+    "ok": true,
+    "detail": "100/(1+10^(3*(2-x))) at 2 = 50; expected 49.9–50.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "pha-tolerance-types": {
+  "title": "Three routes to tolerance",
+  "caption": "Nitrates need a nitrate-free period each day to prevent tolerance.",
+  "alt": "Three mechanisms. Receptor desensitisation and downregulation (β-receptors with long-term agonists). Pharmacokinetic tolerance: faster clearance, as with enzyme induction. Physiological adaptation: opposing mechanisms switch on.",
+  "description": [
+   "Receptor desensitisation.",
+   "Faster clearance.",
+   "Physiological adaptation."
+  ],
+  "course": "pharmacy",
+  "lesson": "Tolerance, desensitisation and dependence",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u02.js: Tolerance, desensitisation and dependence"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

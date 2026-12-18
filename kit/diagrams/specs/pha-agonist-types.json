@@ -1,0 +1,57 @@
+{
+ "id": "pha-agonist-types",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Agonists and antagonists",
+ "title": "Full, partial, inverse, antagonist",
+ "caption": "A partial agonist can reduce the effect of a full agonist (buprenorphine with other opioids).",
+ "alt": "Four kinds of ligand: full agonist, maximum response (morphine at μ); partial agonist, less than maximum even at full occupancy (buprenorphine); inverse agonist, reduces constitutive activity; antagonist, binds without effect and blocks agonists (naloxone).",
+ "description": [
+  "Full: morphine.",
+  "Partial: buprenorphine.",
+  "Inverse: below baseline.",
+  "Antagonist: naloxone."
+ ],
+ "terms": [
+  "Full agonist",
+  "Partial agonist",
+  "Inverse agonist",
+  "buprenorphine",
+  "Naloxone"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Full agonist",
+   "note": "max response; morphine",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Partial agonist",
+   "note": "sub-maximal; buprenorphine",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Inverse agonist",
+   "note": "below background activity",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Antagonist",
+   "note": "blocks; naloxone",
+   "col": 3,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "pha-small-bio-biosimilar",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Biological medicines and biosimilars",
+ "title": "Generic, biologic, biosimilar",
+ "caption": "In the UK, biologicals are prescribed by brand name for traceability.",
+ "alt": "Three columns. Small molecule generic: identical active substance; usually oral. Biologic: made by living cells; large, variable between batches; usually injected. Biosimilar: highly similar to the reference biologic in structure, function, safety and efficacy, not identical.",
+ "description": [
+  "Generic: identical.",
+  "Biologic: made by cells.",
+  "Biosimilar: highly similar."
+ ],
+ "terms": [
+  "biosimilar",
+  "highly similar",
+  "isn't identical",
+  "prescribed by brand name",
+  "living cells"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "narrowGrid": true,
+ "narrowRowH": 90,
+ "blocks": [
+  {
+   "label": "Generic",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Biologic",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Biosimilar",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Identical small molecule",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Made by cells; injected",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Highly similar, not identical",
+   "col": 2,
+   "row": 1,
+   "colour": "a2"
+  }
+ ]
+}

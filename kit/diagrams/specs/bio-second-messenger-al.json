@@ -26,5 +26,12 @@
    "id": "cascade",
    "text": "cAMP acts before protein kinase"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "G protein-coupled receptors and second messengers",
+   "unit": "u02"
+  }
  ]
 }

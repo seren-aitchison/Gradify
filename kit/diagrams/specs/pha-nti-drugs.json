@@ -1,0 +1,63 @@
+{
+ "id": "pha-nti-drugs",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Dose-response relationships",
+ "title": "Narrow therapeutic index drugs",
+ "caption": "Small changes in absorption, interactions or kidney function cause toxicity or loss of effect.",
+ "alt": "Narrow therapeutic index in the centre with seven arms: digoxin; lithium; warfarin; phenytoin; theophylline; aminoglycosides; ciclosporin.",
+ "description": [
+  "Digoxin.",
+  "Lithium.",
+  "Warfarin.",
+  "Phenytoin.",
+  "Theophylline.",
+  "Aminoglycosides.",
+  "Ciclosporin."
+ ],
+ "terms": [
+  "digoxin",
+  "lithium",
+  "warfarin",
+  "phenytoin",
+  "theophylline",
+  "aminoglycosides",
+  "ciclosporin"
+ ],
+ "count": 8,
+ "centre": {
+  "label": "Narrow TI",
+  "note": "dose carefully; monitor"
+ },
+ "arms": [
+  {
+   "label": "Digoxin",
+   "dir": 0
+  },
+  {
+   "label": "Lithium",
+   "dir": 51
+  },
+  {
+   "label": "Warfarin",
+   "dir": 103
+  },
+  {
+   "label": "Phenytoin",
+   "dir": 154
+  },
+  {
+   "label": "Theophylline",
+   "dir": 206
+  },
+  {
+   "label": "Aminoglycosides",
+   "dir": 257
+  },
+  {
+   "label": "Ciclosporin",
+   "dir": 309
+  }
+ ]
+}

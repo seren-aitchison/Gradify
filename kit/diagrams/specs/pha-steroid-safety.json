@@ -1,0 +1,53 @@
+{
+ "id": "pha-steroid-safety",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Nuclear receptors",
+ "title": "Corticosteroid safety",
+ "caption": "Long-term use suppresses the body's own cortisol.",
+ "alt": "Four rules. Don't stop suddenly after more than about three weeks (or repeated courses): risk of adrenal crisis. Carry a steroid card. Follow sick-day guidance. Take prednisolone in the morning with food.",
+ "description": [
+  "Don't stop suddenly after 3 weeks.",
+  "Steroid card.",
+  "Sick-day rules.",
+  "Morning, with food."
+ ],
+ "terms": [
+  "three weeks",
+  "adrenal crisis",
+  "steroid card",
+  "sick-day guidance"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "> 3 weeks: taper",
+   "note": "adrenal crisis risk",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Steroid card",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sick-day guidance",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Morning, with food",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "pha-same-target",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Drug targets",
+ "title": "One target, two tissues",
+ "caption": "Many side effects are the right target in the wrong place.",
+ "alt": "A β2 agonist acts on β2 receptors in two tissues. Airway smooth muscle: bronchodilation, the wanted effect. Skeletal muscle: tremor, a side effect.",
+ "description": [
+  "β2 agonist.",
+  "Airways: bronchodilation.",
+  "Skeletal muscle: tremor."
+ ],
+ "terms": [
+  "β2 agonists cause tremor",
+  "skeletal muscle has β2 receptors"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "β2 agonist (salbutamol)",
+   "col": 0,
+   "row": 0,
+   "cs": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Airway muscle",
+   "note": "bronchodilation: wanted",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Skeletal muscle",
+   "note": "tremor: side effect",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  }
+ ]
+}

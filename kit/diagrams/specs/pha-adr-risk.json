@@ -1,0 +1,57 @@
+{
+ "id": "pha-adr-risk",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Adverse drug reactions",
+ "title": "Who gets adverse drug reactions",
+ "caption": "Prevent: dose for kidney function, check interactions and allergies, monitor, counsel.",
+ "alt": "ADR risk in the centre with six arms: older age; polypharmacy; renal or hepatic impairment; narrow therapeutic index drugs; previous ADRs; pregnancy.",
+ "description": [
+  "Older age.",
+  "Polypharmacy.",
+  "Kidney or liver.",
+  "Narrow TI.",
+  "Previous ADR.",
+  "Pregnancy."
+ ],
+ "terms": [
+  "Older age",
+  "polypharmacy",
+  "renal or hepatic impairment",
+  "narrow therapeutic index",
+  "previous ADRs",
+  "pregnancy"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "ADR risk"
+ },
+ "arms": [
+  {
+   "label": "Older age",
+   "dir": 0
+  },
+  {
+   "label": "Polypharmacy",
+   "dir": 60
+  },
+  {
+   "label": "Kidney, liver",
+   "dir": 120
+  },
+  {
+   "label": "Narrow TI drug",
+   "dir": 180
+  },
+  {
+   "label": "Previous ADR",
+   "dir": 240
+  },
+  {
+   "label": "Pregnancy",
+   "dir": 300
+  }
+ ]
+}

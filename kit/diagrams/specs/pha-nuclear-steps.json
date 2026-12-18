@@ -1,0 +1,40 @@
+{
+ "id": "pha-nuclear-steps",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Nuclear receptors",
+ "title": "How nuclear receptors work",
+ "caption": "Effects take hours and can outlast the drug.",
+ "alt": "A chain: a lipid-soluble ligand crosses the membrane; binds its receptor in cytoplasm or nucleus; the complex binds DNA; gene transcription switches on or off; effects develop over hours.",
+ "description": [
+  "Crosses membrane.",
+  "Binds receptor.",
+  "Binds DNA.",
+  "Changes transcription.",
+  "Hours."
+ ],
+ "terms": [
+  "Lipid-soluble ligands",
+  "binds DNA",
+  "effects take hours"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Crosses membrane"
+  },
+  {
+   "label": "Binds receptor"
+  },
+  {
+   "label": "Binds DNA"
+  },
+  {
+   "label": "Genes on/off"
+  },
+  {
+   "label": "Effect in hours"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "pha-pd-pk",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "What pharmacology is",
+ "title": "Pharmacodynamics and pharmacokinetics",
+ "caption": "Together they explain dose, timing, effects and side effects.",
+ "alt": "Two columns. Pharmacodynamics: what the drug does to the body; where it acts and what follows (receptor activated or blocked, enzyme inhibited, channel opened). Pharmacokinetics: what the body does to the drug; how much reaches the target, for how long, and how it is removed.",
+ "description": [
+  "PD: drug → body.",
+  "PK: body → drug."
+ ],
+ "terms": [
+  "Pharmacodynamics",
+  "Pharmacokinetics",
+  "how it's removed",
+  "enzyme inhibited"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Pharmacodynamics",
+   "note": "what the drug does to the body",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pharmacokinetics",
+   "note": "what the body does to the drug",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Target, mechanism, effect",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "How much, how long, how removed",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

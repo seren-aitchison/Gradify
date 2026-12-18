@@ -12,11 +12,13 @@ H: Two halves of the subject
 - **Pharmacodynamics** asks where a drug acts and what follows: a receptor is activated or blocked, an enzyme inhibited, a channel opened.
 - **Pharmacokinetics** (School 3) asks how much drug reaches its target, for how long, and how it's removed.
 - Together they explain the dose, the timing, the effects and the side effects of every medicine.
+D: pha-pd-pk
 H: Why it matters in practice
 - Mechanisms predict effects: blocking β2 receptors can cause bronchospasm, so non-selective β-blockers are avoided in asthma.
 - Mechanisms predict interactions: two drugs that both prolong the QT interval add their risks.
 - Mechanisms explain adverse reactions and help you counsel people about what to expect.
 - Most drugs act on proteins: receptors, enzymes, ion channels and transporters. A few act by physical or chemical means (antacids, osmotic laxatives, chelating agents).
+D: pha-mechanism-predicts
 K: Pharmacodynamics is what the drug does to the body; pharmacokinetics is what the body does to the drug. Both decide what a dose achieves.
 !: Learning drugs as lists of names and doses without their mechanisms: mechanisms are what let you predict effects, interactions and harms.
 Q: Define pharmacodynamics. | The study of what a drug does to the body: its targets, mechanisms and effects.
@@ -50,10 +52,12 @@ H: The four families
 - **Enzymes**: proteins that catalyse reactions. Omeprazole inhibits the proton pump; ibuprofen inhibits cyclo-oxygenase.
 - **Ion channels**: pores that let ions cross membranes. Amlodipine blocks L-type calcium channels; local anaesthetics block sodium channels.
 - **Transporters**: carriers that move molecules across membranes. Sertraline blocks the serotonin transporter; digoxin inhibits the Na⁺/K⁺-ATPase pump.
+D: pha-target-families
 H: Selectivity and side effects
 - No drug is perfectly selective. At higher doses it binds other targets, which explains many side effects.
 - Side effects can come from the same target in another tissue: β2 agonists cause tremor because skeletal muscle has β2 receptors too.
 - The 3D drug-target model shows these families in a cell membrane.
+D: pha-same-target
 K: Group drugs by target: receptor, enzyme, ion channel or transporter. Side effects often come from the same target elsewhere, or other targets at higher doses.
 !: Assuming a "selective" drug has no effect on other targets: selectivity is a matter of degree.
 Q: Which family of target does amlodipine act on? | Ion channels (L-type calcium channels).
@@ -86,10 +90,12 @@ H: The four families
 - **G protein-coupled receptors** (seconds): binding activates G proteins and second messengers. β-adrenoceptors, muscarinic and opioid receptors.
 - **Kinase-linked receptors** (minutes to hours): binding activates enzyme activity, often tyrosine kinase. Insulin receptors; growth factor receptors.
 - **Nuclear receptors** (hours): inside the cell, they change gene transcription. Steroid and thyroid hormone receptors.
+D: med-receptor-families
 H: Why the family matters
 - The family predicts the speed of the response: a neuromuscular blocker acts in seconds; a corticosteroid's anti-inflammatory effect takes hours.
 - It predicts how drugs can be designed: kinase inhibitors block the enzyme part of kinase-linked receptors (for example in some cancers).
 - Receptors have subtypes (β1, β2, β3; M1 to M5), which are the basis of selectivity.
+D: pha-subtypes
 K: Ion channel receptors act in milliseconds, GPCRs in seconds, kinase-linked receptors in minutes to hours, and nuclear receptors in hours.
 !: Expecting an oral corticosteroid to work as quickly as an inhaled bronchodilator: nuclear receptor effects take hours.
 Q: Where do benzodiazepines act? | The GABA-A receptor, a ligand-gated ion channel.
@@ -122,10 +128,13 @@ H: Agonists
 - **Full agonist**: produces the maximum response (morphine at μ-opioid receptors).
 - **Partial agonist**: produces less than the maximum even at full occupancy, and can reduce the effect of a full agonist (buprenorphine at μ receptors).
 - **Inverse agonist**: reduces a receptor's background (constitutive) activity.
+D: med-dose-response
+D: pha-agonist-types
 H: Antagonists
 - **Competitive (reversible)**: competes with the agonist for the same site; enough agonist overcomes it, shifting the dose-response curve to the right. Naloxone at opioid receptors.
 - **Irreversible or non-competitive**: can't be overcome by more agonist, reducing the maximum response. Aspirin irreversibly acetylates cyclo-oxygenase (an enzyme), so its antiplatelet effect lasts the platelet's lifetime.
 - Naloxone's action is shorter than many opioids', so repeated doses or an infusion may be needed after overdose.
+D: pha-antagonist-curves
 DRUG: Naloxone | Competitive opioid receptor antagonist, mainly at μ receptors | Reversal of opioid overdose and opioid-induced respiratory depression | Precipitates acute withdrawal in dependent people; short duration, so opioid effects can return | Monitor breathing and consciousness after the dose wears off; take-home naloxone supplied with training; repeat doses may be needed (check the BNF)
 K: Agonists activate; antagonists block. Competitive antagonism can be overcome by more agonist; irreversible antagonism can't.
 !: Assuming one dose of naloxone is enough after a long-acting opioid overdose: its effect can wear off first.
@@ -163,6 +172,8 @@ H: Therapeutic index
 - The therapeutic index compares the toxic dose with the effective dose. A narrow therapeutic index means the two are close.
 - Narrow therapeutic index drugs include digoxin, lithium, warfarin, phenytoin, theophylline, aminoglycosides and ciclosporin: they need careful dosing and often monitoring of levels.
 - For these drugs, small changes in absorption, interactions or kidney function can cause toxicity or loss of effect.
+D: pha-nti-drugs
+D: pha-therapeutic-index
 K: The dose-response curve flattens near the maximum, so higher doses add more harm than benefit. Narrow therapeutic index drugs need monitoring.
 !: Increasing a dose that's already near the top of its dose-response curve and expecting more benefit.
 Q: What does EC50 mean? | The concentration producing half the maximum response.
@@ -194,10 +205,12 @@ H: Three different properties
 - **Affinity** is binding strength. Antagonists have affinity but no efficacy.
 - **Efficacy** is how much response a drug can produce once bound. Full agonists have high efficacy; partial agonists lower.
 - **Potency** is the amount needed for a given effect (often measured as EC50). It depends on both affinity and efficacy.
+D: pha-afp
 H: Potency in practice
 - A more potent drug needs a smaller dose, but that doesn't make it more effective: if both reach the same maximum, they're equally effective at appropriate doses.
 - The maximum achievable effect (Emax) reflects efficacy. Loop diuretics produce a greater maximum diuresis than thiazides, whatever the dose of thiazide.
 - High potency can increase risk when doses are small and easily confused (for example fentanyl compared with morphine).
+D: pha-potency-efficacy
 K: Potency is about dose size; efficacy is about the maximum effect. A more potent drug isn't automatically more effective.
 !: Assuming "stronger" (more potent) means "works better": a less potent drug at an adequate dose can work just as well.
 Q: Which property do antagonists have: affinity or efficacy? | Affinity (they bind) but no efficacy.
@@ -230,10 +243,12 @@ H: Mechanisms
 - **Pharmacokinetic tolerance**: the body clears the drug faster, for example through enzyme induction.
 - **Physiological adaptation**: opposing mechanisms come into play.
 - Nitrate tolerance develops within a day of continuous exposure, so a nitrate-free period is built into dosing schedules.
+D: pha-tolerance-types
 H: Dependence and withdrawal
 - **Physical dependence** is an expected adaptation: stopping causes withdrawal (opioids, benzodiazepines, alcohol, some antidepressants, corticosteroids).
 - **Addiction** is a behavioural pattern of compulsive use despite harm. Dependence can exist without addiction.
 - Stopping dependence-producing drugs needs a gradual, agreed reduction plan.
+D: pha-dependence-addiction
 K: Tolerance needs more drug for the same effect; dependence means stopping causes withdrawal. Neither is the same as addiction.
 !: Stopping a benzodiazepine, opioid or long-term corticosteroid abruptly, which can cause dangerous withdrawal.
 Q: Why do nitrate regimens include a nitrate-free period? | To prevent nitrate tolerance.
@@ -266,10 +281,13 @@ H: Three main G protein pathways
 - **Gs** stimulates adenylyl cyclase, raising cAMP. β-adrenoceptors use Gs: in airway smooth muscle, more cAMP causes relaxation (bronchodilation).
 - **Gi** inhibits adenylyl cyclase, lowering cAMP. Opioid and α2 receptors use Gi.
 - **Gq** activates phospholipase C, producing IP3 (which releases calcium) and DAG. α1-adrenoceptors and M3 muscarinic receptors use Gq, causing smooth muscle contraction and gland secretion.
+D: bio-second-messenger-al
+D: pha-g-proteins
 H: Amplification and drug design
 - One activated receptor activates many G proteins, and each enzyme makes many second messenger molecules, so a small signal has a large effect.
 - Drugs can also act downstream: phosphodiesterase inhibitors (such as sildenafil) slow the breakdown of cyclic nucleotides.
 - Around a third of medicines act on GPCRs, including β-blockers, antihistamines, opioids and many antipsychotics.
+D: pha-amplification
 K: Gs raises cAMP, Gi lowers it, Gq raises calcium via IP3. The pathway explains the tissue response.
 !: Assuming every GPCR increases cAMP: Gi-coupled receptors lower it and Gq-coupled ones act through calcium.
 Q: Which G protein do β-adrenoceptors use? | Gs, which raises cAMP.
@@ -303,9 +321,11 @@ H: Channels and drugs
 - **Calcium channels**: amlodipine (vascular) and verapamil and diltiazem (heart as well) block L-type channels, lowering blood pressure or heart rate.
 - **Potassium channels**: sulfonylureas close ATP-sensitive potassium channels in pancreatic β cells, releasing insulin; some antiarrhythmics block cardiac potassium channels.
 - **Ligand-gated channels**: benzodiazepines enhance GABA-A receptor chloride currents.
+D: pha-channel-drugs
 H: Risks
 - Blocking the cardiac hERG potassium channel prolongs the QT interval and can cause torsades de pointes. Many drugs do this (some antipsychotics, macrolides, methadone, citalopram).
 - Combining QT-prolonging drugs, or giving them with low potassium or magnesium, adds risk.
+D: pha-qt-risk
 K: Ion channel drugs alter electrical activity; hERG potassium channel block prolongs the QT interval, a key interaction to check.
 !: Missing an additive QT-prolonging combination, for example a macrolide with citalopram, in someone with low potassium.
 Q: Why do local anaesthetics affect rapidly firing nerves most? | Their sodium channel block is use-dependent.
@@ -341,8 +361,10 @@ H: Examples
 - **Proton pump (H⁺/K⁺-ATPase)**: PPIs irreversibly inhibit it in the parietal cell, so a single daily dose works for about a day.
 - **Acetylcholinesterase**: donepezil (in dementia) and pyridostigmine (in myasthenia gravis) increase acetylcholine.
 - **Xanthine oxidase**: allopurinol lowers uric acid.
+D: pha-enzyme-drugs
 H: Reversibility and duration
 - Reversible inhibitors work while the drug is present; irreversible ones last until the body makes new enzyme, however short the drug's half-life.
+D: pha-reversible-irreversible
 DRUG: Omeprazole | Proton pump inhibitor: irreversibly inhibits the gastric H⁺/K⁺-ATPase | Gastro-oesophageal reflux, peptic ulcer, Helicobacter pylori eradication, protection against NSAID ulcers | Headache, diarrhoea; with long-term use, Clostridioides difficile infection risk, low magnesium and fracture risk | Review long-term need and step down where possible; taken before food; interacts with clopidogrel through CYP2C19 (check the BNF)
 K: Irreversible inhibitors (aspirin, PPIs) act long after the drug has gone; reversible ones act while the drug is present.
 !: Continuing a PPI indefinitely without review: long-term use has risks, so the need should be reviewed regularly.
@@ -376,9 +398,11 @@ H: Examples
 - **Monoamine reuptake**: SSRIs (sertraline, fluoxetine) block the serotonin transporter; some antidepressants also block noradrenaline reuptake.
 - **Na⁺/K⁺-ATPase**: digoxin inhibits it in heart muscle, increasing intracellular calcium and contractility and slowing AV conduction.
 - **Kidney transporters**: loop diuretics block the Na⁺/K⁺/2Cl⁻ cotransporter; thiazides block the Na⁺/Cl⁻ cotransporter; SGLT2 inhibitors (dapagliflozin) block glucose reabsorption.
+D: pha-nephron-transporters
 H: Transporters and drug handling
 - Transporters such as P-glycoprotein pump drugs out of cells, affecting absorption and excretion; inhibiting them causes interactions (for example raising digoxin levels).
 - Low potassium increases digoxin binding and toxicity, so diuretics that lower potassium raise the risk.
+D: pha-digoxin-risk
 DRUG: Digoxin | Cardiac glycoside: inhibits the Na⁺/K⁺-ATPase, increasing contractility and slowing AV conduction | Rate control in atrial fibrillation; heart failure | Narrow therapeutic index; toxicity causes nausea, visual disturbance, confusion and arrhythmias; risk rises with low potassium and renal impairment | Monitor pulse, renal function, potassium and levels where toxicity is suspected; check interactions (for example amiodarone and P-glycoprotein inhibitors) in the BNF
 DRUG: Sertraline | Selective serotonin reuptake inhibitor (blocks the serotonin transporter) | Depression and anxiety disorders, including panic disorder, OCD and PTSD | Nausea and GI upset; low sodium in older people; increased bleeding risk with NSAIDs or anticoagulants; serotonin syndrome with other serotonergic drugs | Effect takes weeks; don't stop abruptly; monitor mood and suicidal thoughts early on, especially in young people; check sodium if symptoms suggest it
 K: Many important drugs block transporters: SSRIs, digoxin, loop and thiazide diuretics, SGLT2 inhibitors.
@@ -412,6 +436,7 @@ T: Glucocorticoid | A steroid (such as prednisolone) acting on glucocorticoid re
 H: How they work
 - Lipid-soluble ligands cross the cell membrane and bind the receptor in the cytoplasm or nucleus.
 - The complex binds DNA and switches genes on or off, so effects take hours to develop and can last beyond the drug's presence.
+D: pha-nuclear-steps
 H: Medicines
 - **Glucocorticoids** (prednisolone, hydrocortisone, dexamethasone): anti-inflammatory and immunosuppressive.
 - **Thyroid hormone** (levothyroxine) acts on thyroid receptors.
@@ -420,6 +445,7 @@ H: Medicines
 H: Corticosteroid safety
 - Long-term use suppresses the body's own cortisol production, so stopping suddenly after more than about three weeks (or repeated courses) risks adrenal crisis.
 - People on long-term steroids need a steroid card and sick-day guidance.
+D: pha-steroid-safety
 DRUG: Prednisolone | Glucocorticoid: agonist at glucocorticoid (nuclear) receptors | Inflammatory and autoimmune conditions, asthma and COPD exacerbations | High glucose, mood change, infection risk, osteoporosis and adrenal suppression with prolonged use | Take in the morning with food; carry a steroid card if on long-term or repeated courses; don't stop abruptly after prolonged use; consider bone protection (check the BNF)
 K: Nuclear receptor drugs change gene expression: effects take hours and long-term corticosteroids suppress the adrenal axis.
 !: Stopping long-term prednisolone abruptly, risking adrenal crisis.
@@ -454,6 +480,8 @@ H: Organisation
 - Parasympathetic nerves release acetylcholine onto **muscarinic** receptors on organs.
 - Sympathetic nerves release noradrenaline onto **adrenoceptors** (α and β); the adrenal medulla releases adrenaline into the blood.
 - Exception: sympathetic nerves to sweat glands use acetylcholine.
+D: nurs-ans-compare
+D: pha-ans-wiring
 H: Effects on organs
 - Heart: faster and stronger (β1); slower (M2).
 - Airways: dilate (β2); constrict and secrete (M3).
@@ -461,6 +489,7 @@ H: Effects on organs
 - Gut: reduced motility; increased motility and secretion.
 - Bladder: relaxes the detrusor (β3) and contracts the sphincter (α1); contracts the detrusor (M3).
 - Eye: pupil dilates (α1); pupil constricts (M3).
+D: pha-ans-organs
 K: Parasympathetic: acetylcholine on muscarinic receptors. Sympathetic: noradrenaline on α and β receptors. Predict effects from the receptor.
 !: Forgetting that blocking one branch unmasks the other: an antimuscarinic causes tachycardia because sympathetic tone is unopposed.
 Q: What transmitter acts on organs in the parasympathetic system? | Acetylcholine, on muscarinic receptors.
@@ -492,9 +521,11 @@ H: Drug groups
 - **Antimuscarinics**: atropine (bradycardia), hyoscine (secretions, motion sickness), oxybutynin and solifenacin (overactive bladder), ipratropium and tiotropium (airways).
 - **Anticholinesterases**: donepezil, rivastigmine and galantamine (dementia); pyridostigmine (myasthenia gravis); neostigmine (reversal of neuromuscular block).
 - **Neuromuscular blockers** act on nicotinic receptors at the neuromuscular junction during anaesthesia.
+D: pha-cholinergic-groups
 H: Antimuscarinic effects
 - "Dry as a bone, red as a beet, blind as a bat, mad as a hatter": dry mouth, flushing, blurred vision, confusion, plus constipation, urinary retention and tachycardia.
 - Many drugs have antimuscarinic activity (tricyclic antidepressants, some antihistamines, antipsychotics). Their burden adds up and is linked to cognitive decline and falls in older people.
+D: pha-antimuscarinic-effects
 DRUG: Atropine | Muscarinic receptor antagonist | Symptomatic bradycardia; organophosphate poisoning; reducing secretions | Dry mouth, tachycardia, blurred vision, urinary retention, constipation, confusion (especially in older people) | Monitor heart rate and rhythm; care in glaucoma, prostatic enlargement and older people; doses vary by indication (check the BNF)
 K: Antimuscarinics cause dry mouth, blurred vision, constipation, retention, tachycardia and confusion. Add up the burden in older people.
 !: Starting an antimuscarinic for overactive bladder in someone with dementia already on a cholinesterase inhibitor: the two work against each other and burden rises.
@@ -530,10 +561,13 @@ H: Receptors and drugs
 - **β1**: heart rate and force; cardioselective blockers (bisoprolol) treat angina, heart failure and AF.
 - **β2**: bronchodilation; agonists (salbutamol, formoterol) treat asthma and COPD.
 - **Adrenaline** acts on α and β receptors: the first-line treatment of anaphylaxis, given intramuscularly.
+D: nurs-ans-receptors
+D: pha-adrenoceptors
 H: β-blocker cautions
 - Non-selective β-blockers (propranolol) can cause bronchospasm and are avoided in asthma; even cardioselective ones need care.
 - β-blockers can mask the warning signs of hypoglycaemia (tremor, palpitations) and cause bradycardia, fatigue and cold extremities.
 - Don't stop them abruptly in angina: rebound can worsen symptoms.
+D: pha-bb-cautions
 DRUG: Salbutamol | Short-acting β2-adrenoceptor agonist | Relief of bronchospasm in asthma and COPD | Tremor, palpitations, tachycardia; low potassium at high doses | Check inhaler technique; frequent use signals poor control needing review; use with a spacer where appropriate
 DRUG: Propranolol | Non-selective β-blocker | Angina, arrhythmias, migraine prophylaxis, physical symptoms of anxiety, thyrotoxicosis | Bronchospasm (avoid in asthma), bradycardia, fatigue, cold extremities; masks hypoglycaemia; toxic in overdose | Monitor pulse and blood pressure; don't stop abruptly; take care with verapamil and diltiazem (check the BNF)
 K: β1 is the heart, β2 the airways, α1 vessels and prostate. Non-selective β-blockers risk bronchospasm; all can mask hypoglycaemia.
@@ -568,6 +602,7 @@ H: Histamine's actions
 - **H1 receptors**: itch, sneezing, vasodilation, increased capillary permeability (swelling, wheals) and bronchoconstriction.
 - **H2 receptors**: gastric acid secretion.
 - H3 and H4 receptors have roles in the brain and immune cells.
+D: pha-histamine-receptors
 H: Antihistamines
 - **First-generation H1** (chlorphenamine, promethazine): sedating and antimuscarinic; useful at night, risky for driving and in older people.
 - **Second-generation H1** (cetirizine, loratadine, fexofenadine): less sedating, once daily; first choice for allergic rhinitis and urticaria.
@@ -575,6 +610,7 @@ H: Antihistamines
 - Antihistamines aren't the treatment for anaphylaxis: adrenaline is.
 - Some sedating antihistamines (such as promethazine) are also sold for short-term sleeplessness; they're unsuitable for regular use and for older people because of next-day drowsiness and antimuscarinic effects.
 - Antihistamines can be used in pregnancy only after checking the BNF and specialist sources; loratadine and cetirizine are commonly chosen when needed.
+D: pha-antihistamine-gens
 DRUG: Cetirizine | Second-generation H1-receptor antagonist | Allergic rhinitis, urticaria and itch | Less sedating than older antihistamines but can cause drowsiness; headache, dry mouth | Counsel about drowsiness, driving and alcohol; dose adjustment in renal impairment (check the BNF)
 K: H1 blockers treat allergy (second-generation first line); H2 blockers reduce acid. Adrenaline, not an antihistamine, treats anaphylaxis.
 !: Treating suspected anaphylaxis with an oral antihistamine instead of giving adrenaline and calling for help.
@@ -608,12 +644,14 @@ H: The pathways
 - Arachidonic acid is released from cell membranes.
 - **COX** makes prostaglandins (pain, fever, inflammation, gastric protection, renal blood flow) and thromboxane (platelet aggregation).
 - **Lipoxygenase** makes leukotrienes (bronchoconstriction): montelukast blocks their receptors in asthma.
+D: pha-eicosanoids
 H: COX inhibitors
 - NSAIDs (ibuprofen, naproxen) inhibit COX-1 and COX-2: they relieve pain, inflammation and fever.
 - Blocking COX-1 in the stomach reduces mucosal protection (ulcers and bleeding); in the kidney it reduces blood flow (acute kidney injury, especially with ACE inhibitors and diuretics).
 - COX-2 selective inhibitors (celecoxib) cause fewer GI problems but carry cardiovascular risk, as do many NSAIDs.
 - Low-dose aspirin irreversibly blocks platelet thromboxane: an antiplatelet effect.
 - NSAIDs can worsen asthma in a minority of people with NSAID sensitivity.
+D: pha-nsaid-harms
 DRUG: Ibuprofen | Non-steroidal anti-inflammatory drug: reversible non-selective COX inhibitor | Pain, inflammation and fever | GI irritation, ulcers and bleeding; renal impairment; fluid retention; cardiovascular risk; may worsen asthma in sensitive people | Take with or after food; avoid or use with caution in renal impairment, heart failure, peptic ulcer and with anticoagulants; consider gastroprotection in at-risk people (check the BNF)
 K: COX inhibition relieves pain and inflammation but harms the stomach, kidneys and heart. Leukotrienes are blocked separately by montelukast.
 !: Recommending ibuprofen to someone taking an ACE inhibitor and a diuretic, raising the risk of acute kidney injury.
@@ -649,9 +687,11 @@ H: The main systems
 - **Noradrenaline**: arousal and attention; SNRIs raise it.
 - **GABA**: the main inhibitory transmitter; benzodiazepines and some antiepileptics enhance it.
 - **Glutamate**: the main excitatory transmitter; memantine blocks NMDA receptors in dementia.
+D: pha-cns-transmitters
 H: Side effects from pathways
 - D2 blockade in the nigrostriatal pathway causes parkinsonism and other movement disorders; in the tuberoinfundibular pathway, raised prolactin.
 - Levodopa can cause nausea and, through mesolimbic effects, hallucinations or impulse control problems.
+D: pha-dopamine-pathways
 K: Know the six main transmitters and which drugs act on each; pathway effects explain side effects.
 !: Giving metoclopramide or an antipsychotic to someone with Parkinson's disease: D2 blockade worsens it.
 Q: Why do antipsychotics cause parkinsonism? | They block D2 receptors in the nigrostriatal pathway.
@@ -686,10 +726,12 @@ H: Classification
 - **C (chronic)**: from long-term use, for example adrenal suppression with steroids.
 - **D (delayed)**: appear later, for example teratogenicity or some cancers.
 - **E (end of use)**: withdrawal effects, for example rebound after stopping a β-blocker.
+D: med-adr-abcdef
 H: Risk factors and prevention
 - Older age, polypharmacy, renal or hepatic impairment, narrow therapeutic index drugs, previous ADRs and pregnancy.
 - Prevention: right dose for kidney function, checking interactions and allergies, monitoring, and clear counselling.
 - Report suspected ADRs through the Yellow Card scheme (School 17).
+D: pha-adr-risk
 K: Type A reactions are common, dose-related and often preventable; type B are unpredictable and must be recorded to avoid re-exposure.
 !: Recording a type A side effect (such as nausea) as an "allergy", which can stop someone getting a useful medicine later.
 Q: Give an example of a type B reaction. | Anaphylaxis to penicillin (or Stevens-Johnson syndrome).
@@ -723,10 +765,13 @@ H: Pharmacokinetic interactions
 - **Metabolism**: CYP inhibitors (clarithromycin, fluconazole, grapefruit juice for some drugs) raise levels; inducers (rifampicin, carbamazepine, phenytoin, St John's wort) lower them.
 - **Excretion**: some drugs reduce renal clearance of lithium (NSAIDs, ACE inhibitors, thiazides), raising lithium levels.
 - **Transport**: P-glycoprotein inhibitors raise digoxin levels.
+D: med-p450
+D: nurs-interaction-types
 H: Pharmacodynamic interactions
 - **Additive or synergistic**: two sedatives together; two QT-prolonging drugs; an NSAID with an anticoagulant (bleeding).
 - **Antagonistic**: an NSAID reducing the effect of antihypertensives; a β-blocker opposing salbutamol.
 - Use the BNF interactions appendix and judge severity, evidence and the patient's circumstances.
+D: pha-interaction-examples
 K: Pharmacokinetic interactions change levels (absorption, metabolism, excretion, transport); pharmacodynamic ones add or oppose effects.
 !: Forgetting that enzyme induction takes one to two weeks to develop and to wear off, so effects lag behind starting or stopping the inducer.
 Q: Name three enzyme inducers. | For example rifampicin, carbamazepine and St John's wort (also phenytoin).
@@ -761,9 +806,12 @@ H: Important poisonings
 - **Benzodiazepines**: sedation, worse with alcohol or opioids; flumazenil is rarely used because it can trigger seizures.
 - **Tricyclic antidepressants**: cardiac arrhythmias and seizures; dangerous in overdose.
 - **Iron, digoxin, lithium and anticoagulants** each have specific management.
+D: med-paracetamol-line
+D: pha-napqi
 H: Getting help
 - TOXBASE and the National Poisons Information Service give up-to-date management advice to healthcare professionals.
 - Members of the public with a suspected overdose need urgent medical help (999 or the emergency department; NHS 111 for advice).
+D: pha-poisonings
 K: Know the mechanism and antidote for paracetamol and opioid poisoning, and use TOXBASE for management.
 !: Being reassured that someone who took a paracetamol overdose "feels fine": liver damage may not show for a day or more.
 Q: What is the antidote for paracetamol poisoning? | Acetylcysteine.
@@ -797,6 +845,8 @@ H: Metabolism
 - **CYP2C19**: activates clopidogrel; poor metabolisers get less antiplatelet effect.
 - **TPMT**: metabolises azathioprine and mercaptopurine. Testing before starting reduces the risk of severe bone marrow toxicity.
 - **DPD** (DPYD gene): breaks down fluorouracil and capecitabine. Testing before treatment is standard in the UK to prevent severe toxicity.
+D: pha-codeine-2d6
+D: pha-pgx
 H: Hypersensitivity
 - **HLA-B*57:01** testing before abacavir prevents hypersensitivity reactions.
 - **HLA-B*15:02** (in people of some South-East Asian ancestry) predicts severe skin reactions to carbamazepine.
@@ -835,9 +885,12 @@ H: From discovery to licence
 - **Phase II**: patients with the condition: dose finding and early efficacy.
 - **Phase III**: large randomised controlled trials: efficacy and safety against comparators.
 - **Licensing**: the MHRA reviews quality, safety and efficacy and grants a marketing authorisation with the SPC.
+D: nurs-trial-phases
+D: pha-dev-pipeline
 H: After licensing
 - **Phase IV and pharmacovigilance**: rare and long-term effects appear only in large populations. New medicines carry the black triangle (▼) for additional monitoring and Yellow Card reporting of all suspected reactions.
 - NICE appraises cost-effectiveness for NHS use in England (with the SMC in Scotland and AWTTC in Wales).
+D: pha-after-licence
 K: Phases I to III establish safety and efficacy before licensing; pharmacovigilance continues after, especially for black triangle medicines.
 !: Treating a licence as proof that a medicine has no unknown risks: rare effects often emerge after marketing.
 Q: What is the main purpose of a phase I trial? | Safety, tolerability and pharmacokinetics, usually in small numbers of healthy volunteers.
@@ -870,10 +923,12 @@ H: Biologics
 - Made by living cells, so they are large, complex and inherently variable between batches; most are given by injection because they would be digested orally.
 - Examples: anti-TNF antibodies (adalimumab, infliximab) for rheumatoid arthritis and inflammatory bowel disease; insulins; erythropoietin; vaccines.
 - They can provoke immune responses (anti-drug antibodies) that reduce effect, and many increase infection risk.
+D: pha-biologic-risks
 H: Biosimilars
 - A biosimilar is shown to be highly similar in structure, function, safety and efficacy to its reference product. It isn't identical, like a generic small molecule.
 - In the UK, biologicals are prescribed by brand name so that the product given is clear and traceable for pharmacovigilance.
 - Switching to biosimilars, with clinical agreement and patient information, has produced large NHS savings.
+D: pha-small-bio-biosimilar
 DRUG: Adalimumab | Monoclonal antibody against tumour necrosis factor (TNF) | Rheumatoid arthritis, psoriatic arthritis, ankylosing spondylitis, Crohn's disease, ulcerative colitis, psoriasis | Serious infections including tuberculosis reactivation; injection site reactions; rarely demyelination or heart failure worsening | Screen for TB and hepatitis B before starting; avoid live vaccines; prescribe and record by brand; report infections promptly (check the BNF and SPC)
 K: Biologics are large proteins made in living cells; biosimilars are highly similar, not identical, and are prescribed by brand.
 !: Treating a biosimilar switch as automatic substitution without the clinical team and patient being involved, or recording it without the brand.

@@ -1,6 +1,8 @@
 // The pharmacy diagram plan: one file per unit in kit/diagrams/plans/pharmacy/, written by
-// scripts/diagrams/pharmacy/uNN.py (scripts/diagrams/specwriter.py); this index by scripts/diagrams/plan-index.py.
-// Run: node scripts/diagrams/coverage.mjs pharmacy
+// scripts/diagrams/pharmacy/uNN.py (scripts/diagrams/specwriter.py). Rows: [lessonId, renderer, diagramId, what it shows],
+// [lessonId, "reuse", diagramId, what it shows] for a diagram placed from another course (spec.also), or
+// [lessonId, null, reason] for a lesson assessed without one. Run: node scripts/diagrams/coverage.mjs pharmacy
 import { PLAN as U01 } from "./pharmacy/u01.mjs";
+import { PLAN as U02 } from "./pharmacy/u02.mjs";
 export const NAME = "Pharmacy";
-export const PLAN = [...U01];
+export const PLAN = [...U01, ...U02];

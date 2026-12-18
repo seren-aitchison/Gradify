@@ -1,0 +1,38 @@
+{
+ "id": "pha-nephron-transporters",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Transporters as drug targets",
+ "title": "Diuretic transporters along the nephron",
+ "caption": "Each class blocks a different transporter, so effects and side effects differ.",
+ "alt": "A chain along the nephron: proximal tubule, SGLT2 (dapagliflozin blocks glucose reabsorption); thick ascending limb of the loop, Na⁺/K⁺/2Cl⁻ cotransporter (loop diuretics); distal convoluted tubule, Na⁺/Cl⁻ cotransporter (thiazides).",
+ "description": [
+  "Proximal: SGLT2.",
+  "Loop: NKCC2.",
+  "Distal: NCC."
+ ],
+ "terms": [
+  "SGLT2 inhibitors",
+  "Na⁺/K⁺/2Cl⁻ cotransporter",
+  "Na⁺/Cl⁻ cotransporter",
+  "loop diuretics",
+  "thiazides"
+ ],
+ "kind": "chain",
+ "end": "collecting duct and urine",
+ "steps": [
+  {
+   "label": "Proximal tubule",
+   "note": "SGLT2: dapagliflozin"
+  },
+  {
+   "label": "Loop of Henle",
+   "note": "Na⁺/K⁺/2Cl⁻: loop diuretics"
+  },
+  {
+   "label": "Distal tubule",
+   "note": "Na⁺/Cl⁻: thiazides"
+  }
+ ]
+}

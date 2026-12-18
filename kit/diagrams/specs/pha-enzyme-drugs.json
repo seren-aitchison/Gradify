@@ -1,0 +1,74 @@
+{
+ "id": "pha-enzyme-drugs",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Enzymes as drug targets",
+ "title": "Enzyme targets and their drugs",
+ "caption": "Irreversible inhibitors last until new enzyme is made.",
+ "alt": "Six enzymes. COX: NSAIDs (reversible), aspirin (irreversible). ACE: ramipril, lisinopril. HMG-CoA reductase: statins. Proton pump: PPIs (irreversible). Acetylcholinesterase: donepezil, pyridostigmine. Xanthine oxidase: allopurinol.",
+ "description": [
+  "COX: NSAIDs, aspirin.",
+  "ACE: ramipril.",
+  "HMG-CoA: statins.",
+  "Proton pump: PPIs.",
+  "AChE: donepezil.",
+  "Xanthine oxidase: allopurinol."
+ ],
+ "terms": [
+  "Cyclo-oxygenase (COX)",
+  "HMG-CoA reductase",
+  "Proton pump",
+  "Acetylcholinesterase",
+  "Xanthine oxidase",
+  "allopurinol"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "COX",
+   "note": "NSAIDs; aspirin",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "ACE",
+   "note": "ramipril, lisinopril",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "HMG-CoA reductase",
+   "note": "statins",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "H⁺/K⁺-ATPase",
+   "note": "PPIs",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Acetylcholinesterase",
+   "note": "donepezil, pyridostigmine",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "Xanthine oxidase",
+   "note": "allopurinol",
+   "col": 2,
+   "row": 1,
+   "colour": "muted"
+  }
+ ]
+}

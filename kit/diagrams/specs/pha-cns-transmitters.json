@@ -1,0 +1,67 @@
+{
+ "id": "pha-cns-transmitters",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Neurotransmitters in the brain",
+ "title": "Brain transmitters and drugs",
+ "caption": "Most CNS drugs nudge one of five systems.",
+ "alt": "Five systems. Dopamine: antipsychotics block D2; levodopa replaces it. Serotonin: SSRIs raise it; ondansetron blocks 5-HT3. Noradrenaline: SNRIs raise it. GABA (inhibitory): benzodiazepines enhance it. Glutamate (excitatory): memantine blocks NMDA.",
+ "description": [
+  "Dopamine.",
+  "Serotonin.",
+  "Noradrenaline.",
+  "GABA.",
+  "Glutamate."
+ ],
+ "terms": [
+  "Dopamine",
+  "Serotonin (5-HT)",
+  "Noradrenaline",
+  "GABA",
+  "Glutamate",
+  "memantine",
+  "ondansetron"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Dopamine",
+   "note": "antipsychotics; levodopa",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Serotonin",
+   "note": "SSRIs; ondansetron",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Noradrenaline",
+   "note": "SNRIs",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "GABA",
+   "note": "benzodiazepines",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Glutamate",
+   "note": "memantine (NMDA)",
+   "col": 4,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "pha-digoxin-risk",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Transporters as drug targets",
+ "title": "What raises digoxin toxicity",
+ "caption": "Narrow therapeutic index: nausea, visual disturbance, confusion and arrhythmias.",
+ "alt": "Digoxin toxicity in the centre with four arms: low potassium (increases binding; potassium-losing diuretics); P-glycoprotein inhibitors raise levels; reduced kidney function; narrow therapeutic index.",
+ "description": [
+  "Low potassium.",
+  "P-gp inhibitors.",
+  "Poor kidney function.",
+  "Narrow TI."
+ ],
+ "terms": [
+  "P-glycoprotein",
+  "Low potassium increases digoxin binding",
+  "diuretics that lower potassium"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Digoxin toxicity"
+ },
+ "arms": [
+  {
+   "label": "Low K⁺",
+   "note": "diuretics",
+   "dir": 45
+  },
+  {
+   "label": "P-gp inhibitors",
+   "dir": 135
+  },
+  {
+   "label": "Kidney function ↓",
+   "dir": 225
+  },
+  {
+   "label": "Narrow TI",
+   "dir": 315
+  }
+ ]
+}

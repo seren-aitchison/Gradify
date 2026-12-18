@@ -1,0 +1,36 @@
+{
+ "id": "pha-amplification",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "G protein-coupled receptors and second messengers",
+ "title": "Amplification",
+ "caption": "A small signal has a large effect; phosphodiesterase inhibitors act downstream.",
+ "alt": "A chain: one activated receptor; activates many G proteins; each enzyme makes many second messenger molecules; a large cellular response.",
+ "description": [
+  "One receptor.",
+  "Many G proteins.",
+  "Many second messengers.",
+  "Big response."
+ ],
+ "terms": [
+  "One activated receptor activates many G proteins",
+  "second messenger",
+  "phosphodiesterase inhibitors"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "1 receptor"
+  },
+  {
+   "label": "Many G proteins"
+  },
+  {
+   "label": "Many cAMP / IP3"
+  },
+  {
+   "label": "Large response"
+  }
+ ]
+}

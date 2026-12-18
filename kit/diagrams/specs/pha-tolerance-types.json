@@ -1,0 +1,49 @@
+{
+ "id": "pha-tolerance-types",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Tolerance, desensitisation and dependence",
+ "title": "Three routes to tolerance",
+ "caption": "Nitrates need a nitrate-free period each day to prevent tolerance.",
+ "alt": "Three mechanisms. Receptor desensitisation and downregulation (β-receptors with long-term agonists). Pharmacokinetic tolerance: faster clearance, as with enzyme induction. Physiological adaptation: opposing mechanisms switch on.",
+ "description": [
+  "Receptor desensitisation.",
+  "Faster clearance.",
+  "Physiological adaptation."
+ ],
+ "terms": [
+  "Receptor desensitisation",
+  "downregulation",
+  "Pharmacokinetic tolerance",
+  "Physiological adaptation",
+  "nitrate-free period"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Desensitisation",
+   "note": "fewer or less responsive receptors",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "PK tolerance",
+   "note": "cleared faster (induction)",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Adaptation",
+   "note": "opposing mechanisms",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

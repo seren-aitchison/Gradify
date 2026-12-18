@@ -1,0 +1,53 @@
+{
+ "id": "pha-bb-cautions",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Adrenergic pharmacology",
+ "title": "β-blocker cautions",
+ "caption": "Don't stop abruptly in angina: rebound can worsen symptoms.",
+ "alt": "β-blockers in the centre with five arms: bronchospasm (avoid non-selective in asthma); masked hypoglycaemia warnings; bradycardia; fatigue and cold extremities; rebound if stopped abruptly.",
+ "description": [
+  "Bronchospasm.",
+  "Masks hypoglycaemia.",
+  "Bradycardia.",
+  "Fatigue, cold hands.",
+  "Rebound."
+ ],
+ "terms": [
+  "bronchospasm",
+  "mask the warning signs of hypoglycaemia",
+  "bradycardia",
+  "cold extremities",
+  "rebound"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "β-blockers"
+ },
+ "arms": [
+  {
+   "label": "Bronchospasm",
+   "note": "asthma",
+   "dir": 0
+  },
+  {
+   "label": "Masks hypos",
+   "dir": 72
+  },
+  {
+   "label": "Bradycardia",
+   "dir": 144
+  },
+  {
+   "label": "Fatigue, cold",
+   "dir": 216
+  },
+  {
+   "label": "Rebound",
+   "note": "don't stop abruptly",
+   "dir": 288
+  }
+ ]
+}

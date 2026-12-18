@@ -1,0 +1,59 @@
+{
+ "id": "pha-target-families",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Drug targets",
+ "title": "The four drug target families",
+ "caption": "No drug is perfectly selective; at higher doses it hits other targets.",
+ "alt": "Four families with examples. Receptors: salbutamol activates β2. Enzymes: omeprazole inhibits the proton pump; ibuprofen inhibits COX. Ion channels: amlodipine blocks L-type calcium channels; local anaesthetics block sodium channels. Transporters: sertraline blocks the serotonin transporter; digoxin inhibits Na⁺/K⁺-ATPase.",
+ "description": [
+  "Receptors: salbutamol.",
+  "Enzymes: omeprazole, ibuprofen.",
+  "Ion channels: amlodipine, lidocaine.",
+  "Transporters: sertraline, digoxin."
+ ],
+ "terms": [
+  "Receptors",
+  "Enzymes",
+  "Ion channels",
+  "Transporters",
+  "Salbutamol",
+  "Amlodipine",
+  "Sertraline"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Receptors",
+   "note": "salbutamol → β2",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Enzymes",
+   "note": "omeprazole → proton pump; ibuprofen → COX",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Ion channels",
+   "note": "amlodipine → Ca²⁺; lidocaine → Na⁺",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Transporters",
+   "note": "sertraline → SERT; digoxin → Na⁺/K⁺-ATPase",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

@@ -81,6 +81,11 @@
    "course": "medicine",
    "lesson": "Adverse drug reactions and interactions",
    "unit": "u12"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Mechanisms of drug interactions",
+   "unit": "u02"
   }
  ]
 }

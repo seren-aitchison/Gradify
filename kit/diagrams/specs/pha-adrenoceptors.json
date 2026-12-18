@@ -1,0 +1,105 @@
+{
+ "id": "pha-adrenoceptors",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Adrenergic pharmacology",
+ "title": "Adrenoceptors and their drugs",
+ "caption": "Adrenaline acts on α and β: first-line for anaphylaxis, intramuscularly.",
+ "alt": "Four rows. α1: vasoconstriction; blockers doxazosin and tamsulosin (postural hypotension). α2: presynaptic inhibition; agonist clonidine. β1: heart; blocker bisoprolol. β2: bronchodilation; agonists salbutamol, formoterol.",
+ "description": [
+  "α1: doxazosin, tamsulosin.",
+  "α2: clonidine.",
+  "β1: bisoprolol.",
+  "β2: salbutamol."
+ ],
+ "terms": [
+  "α1",
+  "α2",
+  "β1",
+  "β2",
+  "doxazosin",
+  "clonidine",
+  "bisoprolol"
+ ],
+ "cols": 3,
+ "rows": 4,
+ "cover": true,
+ "rowH": 56,
+ "narrowGrid": true,
+ "narrowRowH": 70,
+ "blocks": [
+  {
+   "label": "α1",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Vasoconstriction",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Block: doxazosin, tamsulosin",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "α2",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Less NA release",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Agonist: clonidine",
+   "col": 2,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "β1",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Heart rate, force",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Block: bisoprolol",
+   "col": 2,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "β2",
+   "col": 0,
+   "row": 3,
+   "colour": "a3"
+  },
+  {
+   "label": "Bronchodilation",
+   "col": 1,
+   "row": 3,
+   "colour": "a3"
+  },
+  {
+   "label": "Agonist: salbutamol",
+   "col": 2,
+   "row": 3,
+   "colour": "a3"
+  }
+ ]
+}

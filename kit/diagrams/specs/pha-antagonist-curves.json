@@ -1,0 +1,126 @@
+{
+ "id": "pha-antagonist-curves",
+ "renderer": "graph",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Agonists and antagonists",
+ "title": "Competitive and irreversible antagonists",
+ "caption": "Illustrative log dose–response curves. More agonist overcomes a competitive antagonist, but not an irreversible one.",
+ "alt": "Response (% of maximum) against log agonist concentration. Agonist alone: a sigmoid curve reaching 100%. With a competitive antagonist: the same curve shifted to the right, still reaching 100%. With an irreversible (non-competitive) antagonist: a lower maximum, about 60%.",
+ "description": [
+  "Competitive: shift right, same max.",
+  "Irreversible: lower max.",
+  "Naloxone is competitive."
+ ],
+ "terms": [
+  "Competitive (reversible)",
+  "shifting the dose-response curve to the right",
+  "Irreversible or non-competitive",
+  "reducing the maximum response"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   -1,
+   4
+  ],
+  "y": [
+   0,
+   110
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "grid": [
+  1,
+  25
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "log agonist concentration",
+  "response (%)"
+ ],
+ "curves": [
+  {
+   "expr": "100/(1+10^(1*(1-x)))",
+   "domain": [
+    -1,
+    4
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "agonist",
+   "labelAt": [
+    0.75,
+    86
+   ]
+  },
+  {
+   "expr": "100/(1+10^(1*(2.2-x)))",
+   "domain": [
+    -1,
+    4
+   ],
+   "colour": "a3",
+   "width": 3,
+   "label": "+ competitive",
+   "labelAt": [
+    3.0,
+    70
+   ]
+  },
+  {
+   "expr": "60/(1+10^(1*(1-x)))",
+   "domain": [
+    -1,
+    4
+   ],
+   "colour": "bad",
+   "width": 3,
+   "label": "+ irreversible",
+   "labelAt": [
+    3.0,
+    52
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "100/(1+10^(1*(1-x)))",
+   "x": 1,
+   "between": [
+    49.9,
+    50.1
+   ],
+   "name": "EC50"
+  },
+  {
+   "type": "value",
+   "expr": "100/(1+10^(1*(2.2-x)))",
+   "x": 4,
+   "between": [
+    97,
+    100
+   ],
+   "name": "competitive reaches max"
+  }
+ ]
+}

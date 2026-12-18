@@ -1,0 +1,48 @@
+{
+ "id": "pha-histamine-receptors",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Histamine and its antagonists",
+ "title": "Histamine receptors",
+ "caption": "Antihistamines aren't the treatment for anaphylaxis: adrenaline is.",
+ "alt": "Two main receptors. H1: itch, sneezing, vasodilation, wheals and swelling, bronchoconstriction. H2: gastric acid secretion (famotidine blocks it). H3 and H4: brain and immune cells.",
+ "description": [
+  "H1: itch, wheal, bronchospasm.",
+  "H2: acid.",
+  "H3, H4: brain, immune."
+ ],
+ "terms": [
+  "H1 receptors",
+  "H2 receptors",
+  "gastric acid secretion",
+  "famotidine"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "H1",
+   "note": "itch, sneeze, wheal, bronchoconstriction",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "H2",
+   "note": "gastric acid",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "H3, H4",
+   "note": "brain, immune cells",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "pha-antihistamine-gens",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Histamine and its antagonists",
+ "title": "First- and second-generation H1 antihistamines",
+ "caption": "Second generation is first choice for allergic rhinitis and urticaria.",
+ "alt": "Two columns. First generation (chlorphenamine, promethazine): sedating and antimuscarinic; useful at night; risky for driving and older people. Second generation (cetirizine, loratadine, fexofenadine): less sedating, once daily.",
+ "description": [
+  "First: sedating, antimuscarinic.",
+  "Second: less sedating, once daily."
+ ],
+ "terms": [
+  "First-generation H1",
+  "Second-generation H1",
+  "chlorphenamine",
+  "cetirizine",
+  "fexofenadine"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 60,
+ "narrowGrid": true,
+ "narrowRowH": 74,
+ "blocks": [
+  {
+   "label": "First generation",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Second generation",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Chlorphenamine, promethazine",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Cetirizine, loratadine, fexofenadine",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sedating; antimuscarinic",
+   "col": 0,
+   "row": 2,
+   "colour": "a2"
+  },
+  {
+   "label": "Less sedating; once daily",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  }
+ ]
+}

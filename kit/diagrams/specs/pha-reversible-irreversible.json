@@ -1,0 +1,53 @@
+{
+ "id": "pha-reversible-irreversible",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Enzymes as drug targets",
+ "title": "Reversible or irreversible inhibition",
+ "caption": "Duration of effect can far outlast the drug's half-life.",
+ "alt": "Two columns. Reversible: works only while the drug is present (ibuprofen on COX). Irreversible: works until the body makes new enzyme, however short the half-life: aspirin on platelet COX for the platelet's lifetime; PPIs on the proton pump, so once daily works for about a day.",
+ "description": [
+  "Reversible: while present.",
+  "Irreversible: until new enzyme."
+ ],
+ "terms": [
+  "Reversible inhibitors",
+  "irreversible ones last until the body makes new enzyme",
+  "half-life"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Reversible",
+   "note": "effect while drug present",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Irreversible",
+   "note": "effect until new enzyme",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Ibuprofen on COX",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Aspirin on platelets; PPIs",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  }
+ ]
+}

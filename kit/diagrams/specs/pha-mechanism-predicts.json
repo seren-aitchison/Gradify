@@ -1,0 +1,48 @@
+{
+ "id": "pha-mechanism-predicts",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "What pharmacology is",
+ "title": "Mechanisms predict",
+ "caption": "Most drugs act on proteins; a few act physically or chemically, like antacids and osmotic laxatives.",
+ "alt": "Three predictions. Effects: blocking β2 receptors can cause bronchospasm, so non-selective β-blockers are avoided in asthma. Interactions: two QT-prolonging drugs add their risks. Adverse reactions: knowing the mechanism lets you counsel people on what to expect.",
+ "description": [
+  "Effects: β2 block → bronchospasm.",
+  "Interactions: QT + QT.",
+  "ADRs: counsel."
+ ],
+ "terms": [
+  "Mechanisms predict effects",
+  "Mechanisms predict interactions",
+  "QT interval",
+  "bronchospasm"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Effects",
+   "note": "β2 block → bronchospasm: avoid in asthma",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Interactions",
+   "note": "two QT-prolonging drugs add risk",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Adverse reactions",
+   "note": "explain what to expect",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

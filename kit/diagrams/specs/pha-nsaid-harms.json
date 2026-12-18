@@ -1,0 +1,55 @@
+{
+ "id": "pha-nsaid-harms",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Eicosanoids and inflammation",
+ "title": "Why NSAIDs harm",
+ "caption": "Each harm is a lost prostaglandin job.",
+ "alt": "NSAIDs in the centre with five arms: stomach (less mucosal protection: ulcers, bleeding); kidney (less blood flow: AKI, worse with ACE inhibitors and diuretics); cardiovascular risk; fluid retention; asthma worsening in NSAID-sensitive people.",
+ "description": [
+  "Stomach: ulcers.",
+  "Kidney: AKI.",
+  "Cardiovascular risk.",
+  "Fluid retention.",
+  "Asthma in sensitive people."
+ ],
+ "terms": [
+  "mucosal protection",
+  "acute kidney injury",
+  "cardiovascular risk",
+  "NSAID sensitivity",
+  "ACE inhibitors and diuretics"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "NSAID",
+  "note": "COX block"
+ },
+ "arms": [
+  {
+   "label": "Stomach",
+   "note": "ulcers, bleeding",
+   "dir": 0
+  },
+  {
+   "label": "Kidney",
+   "note": "AKI (+ACEi, diuretic)",
+   "dir": 72
+  },
+  {
+   "label": "CV risk",
+   "dir": 144
+  },
+  {
+   "label": "Fluid retention",
+   "dir": 216
+  },
+  {
+   "label": "Asthma",
+   "note": "if sensitive",
+   "dir": 288
+  }
+ ]
+}

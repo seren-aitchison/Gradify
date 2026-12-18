@@ -1,0 +1,117 @@
+{
+ "id": "pha-potency-efficacy",
+ "renderer": "graph",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Affinity, efficacy and potency",
+ "title": "Potency is not efficacy",
+ "caption": "Illustrative. A loop diuretic reaches a higher maximum than a thiazide at any dose.",
+ "alt": "Response against log dose for three drugs. Drug A: potent, half-maximal at a low dose, maximum 100%. Drug B: less potent (curve to the right) but the same 100% maximum: equally effective at the right dose. Drug C: lower efficacy, maximum about 40%, like a thiazide compared with a loop diuretic.",
+ "description": [
+  "A vs B: same Emax, different potency.",
+  "C: lower efficacy.",
+  "Potency ≠ effectiveness."
+ ],
+ "terms": [
+  "Potency",
+  "Efficacy",
+  "EC50",
+  "Emax",
+  "Loop diuretics"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   -1,
+   4
+  ],
+  "y": [
+   0,
+   110
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "grid": [
+  1,
+  25
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "log dose",
+  "response (%)"
+ ],
+ "curves": [
+  {
+   "expr": "100/(1+10^(1*(0.5-x)))",
+   "domain": [
+    -1,
+    4
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "A potent",
+   "labelAt": [
+    0.3,
+    92
+   ]
+  },
+  {
+   "expr": "100/(1+10^(1*(2-x)))",
+   "domain": [
+    -1,
+    4
+   ],
+   "colour": "a3",
+   "width": 3,
+   "label": "B less potent",
+   "labelAt": [
+    3.0,
+    78
+   ]
+  },
+  {
+   "expr": "40/(1+10^(1*(1-x)))",
+   "domain": [
+    -1,
+    4
+   ],
+   "colour": "bad",
+   "width": 3,
+   "label": "C low efficacy",
+   "labelAt": [
+    3.0,
+    32
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "100/(1+10^(1*(2-x)))",
+   "x": 4,
+   "between": [
+    98,
+    100
+   ],
+   "name": "B reaches max"
+  }
+ ]
+}

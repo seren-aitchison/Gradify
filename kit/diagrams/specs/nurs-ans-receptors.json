@@ -63,5 +63,12 @@
    "note": "atropine, hyoscine block: dry mouth, retention, confusion",
    "colour": "a3"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Adrenergic pharmacology",
+   "unit": "u02"
+  }
  ]
 }

@@ -1,0 +1,49 @@
+{
+ "id": "pha-cholinergic-groups",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Cholinergic pharmacology",
+ "title": "Three cholinergic drug groups",
+ "caption": "Tricyclics, some antihistamines and antipsychotics add hidden antimuscarinic burden.",
+ "alt": "Three columns. Antimuscarinics: atropine, hyoscine, oxybutynin, solifenacin, ipratropium, tiotropium. Anticholinesterases: donepezil, rivastigmine, galantamine, pyridostigmine, neostigmine. Neuromuscular blockers: nicotinic receptors at the neuromuscular junction in anaesthesia.",
+ "description": [
+  "Antimuscarinics.",
+  "Anticholinesterases.",
+  "Neuromuscular blockers."
+ ],
+ "terms": [
+  "Antimuscarinics",
+  "Anticholinesterases",
+  "Neuromuscular blockers",
+  "oxybutynin",
+  "pyridostigmine"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Antimuscarinics",
+   "note": "atropine, oxybutynin, tiotropium",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Anticholinesterases",
+   "note": "donepezil, pyridostigmine, neostigmine",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Neuromuscular blockers",
+   "note": "nicotinic, in anaesthesia",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  }
+ ]
+}

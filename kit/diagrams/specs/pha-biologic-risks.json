@@ -1,0 +1,46 @@
+{
+ "id": "pha-biologic-risks",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Biological medicines and biosimilars",
+ "title": "Biologic risks",
+ "caption": "Screen for tuberculosis before anti-TNF treatment.",
+ "alt": "Biologics in the centre with four arms: anti-drug antibodies reduce effect; serious infections, including tuberculosis reactivation with anti-TNF; injection site reactions; batch variability, so record the brand.",
+ "description": [
+  "Anti-drug antibodies.",
+  "Infection, TB.",
+  "Injection site reactions.",
+  "Record the brand."
+ ],
+ "terms": [
+  "anti-drug antibodies",
+  "infection risk",
+  "tuberculosis",
+  "injection site"
+ ],
+ "count": 5,
+ "inward": false,
+ "centre": {
+  "label": "Biologic"
+ },
+ "arms": [
+  {
+   "label": "Anti-drug antibodies",
+   "dir": 45
+  },
+  {
+   "label": "Infection",
+   "note": "TB with anti-TNF",
+   "dir": 135
+  },
+  {
+   "label": "Injection site",
+   "dir": 225
+  },
+  {
+   "label": "Record brand",
+   "dir": 315
+  }
+ ]
+}

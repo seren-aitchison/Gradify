@@ -68,5 +68,12 @@
    "row": 1,
    "colour": "a2"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Adverse drug reactions",
+   "unit": "u02"
+  }
  ]
 }

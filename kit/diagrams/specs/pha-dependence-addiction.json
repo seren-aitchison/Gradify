@@ -1,0 +1,54 @@
+{
+ "id": "pha-dependence-addiction",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Tolerance, desensitisation and dependence",
+ "title": "Dependence is not addiction",
+ "caption": "Stopping dependence-producing drugs needs a gradual, agreed reduction plan.",
+ "alt": "Two columns. Physical dependence: an expected adaptation; stopping causes withdrawal (opioids, benzodiazepines, alcohol, some antidepressants, corticosteroids). Addiction: compulsive use despite harm, a behavioural pattern. Dependence can exist without addiction.",
+ "description": [
+  "Dependence: withdrawal on stopping.",
+  "Addiction: compulsive use despite harm."
+ ],
+ "terms": [
+  "Physical dependence",
+  "Addiction",
+  "withdrawal",
+  "compulsive use despite harm"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Physical dependence",
+   "note": "expected adaptation",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Addiction",
+   "note": "behavioural pattern",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Withdrawal if stopped suddenly",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Compulsive use despite harm",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  }
+ ]
+}

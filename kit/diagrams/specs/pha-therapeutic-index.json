@@ -1,0 +1,121 @@
+{
+ "id": "pha-therapeutic-index",
+ "renderer": "graph",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Dose-response relationships",
+ "title": "Therapeutic index from quantal curves",
+ "caption": "Illustrative. The further apart the curves, the wider the margin of safety.",
+ "alt": "Two quantal curves of the percentage of people responding against log dose. Therapeutic effect: half respond at 10 mg (ED50). Toxicity: half show toxicity at 100 mg (TD50). Therapeutic index TD50 ÷ ED50 = 10. For a narrow therapeutic index drug the curves nearly overlap.",
+ "description": [
+  "ED50 = 10 mg.",
+  "TD50 = 100 mg.",
+  "TI = 10.",
+  "Narrow TI: curves close."
+ ],
+ "terms": [
+  "Quantal",
+  "therapeutic index",
+  "narrow therapeutic index"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   3
+  ],
+  "y": [
+   0,
+   110
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   1,
+   2,
+   3
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "grid": [
+  0.5,
+  25
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "log dose (0 = 1 mg, 1 = 10 mg, 2 = 100 mg)",
+  "% of people"
+ ],
+ "curves": [
+  {
+   "expr": "100/(1+10^(3*(1-x)))",
+   "domain": [
+    0,
+    3
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "effective",
+   "labelAt": [
+    0.55,
+    80
+   ]
+  },
+  {
+   "expr": "100/(1+10^(3*(2-x)))",
+   "domain": [
+    0,
+    3
+   ],
+   "colour": "bad",
+   "width": 3,
+   "label": "toxic",
+   "labelAt": [
+    2.5,
+    60
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 1,
+   "y": 50,
+   "label": "ED50",
+   "anchor": "start",
+   "dx": 8,
+   "dy": 4,
+   "colour": "a1"
+  },
+  {
+   "x": 2,
+   "y": 50,
+   "label": "TD50",
+   "anchor": "start",
+   "dx": 8,
+   "dy": 4,
+   "colour": "bad"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "100/(1+10^(3*(2-x)))",
+   "x": 2,
+   "between": [
+    49.9,
+    50.1
+   ],
+   "name": "TD50"
+  }
+ ]
+}

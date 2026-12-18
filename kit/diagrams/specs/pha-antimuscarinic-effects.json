@@ -1,0 +1,62 @@
+{
+ "id": "pha-antimuscarinic-effects",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Cholinergic pharmacology",
+ "title": "Antimuscarinic effects",
+ "caption": "\"Dry as a bone, red as a beet, blind as a bat, mad as a hatter.\"",
+ "alt": "Antimuscarinic effects in the centre with seven arms: dry mouth; flushing; blurred vision; confusion; constipation; urinary retention; tachycardia. Burden from many drugs adds up and is linked to cognitive decline and falls.",
+ "description": [
+  "Dry.",
+  "Red.",
+  "Blind.",
+  "Mad.",
+  "Constipation.",
+  "Retention.",
+  "Tachycardia."
+ ],
+ "terms": [
+  "Dry as a bone",
+  "dry mouth",
+  "blurred vision",
+  "urinary retention",
+  "tachycardia",
+  "burden"
+ ],
+ "count": 8,
+ "inward": false,
+ "centre": {
+  "label": "Antimuscarinic"
+ },
+ "arms": [
+  {
+   "label": "Dry mouth",
+   "dir": 0
+  },
+  {
+   "label": "Flushing",
+   "dir": 51
+  },
+  {
+   "label": "Blurred vision",
+   "dir": 103
+  },
+  {
+   "label": "Confusion",
+   "dir": 154
+  },
+  {
+   "label": "Constipation",
+   "dir": 206
+  },
+  {
+   "label": "Urinary retention",
+   "dir": 257
+  },
+  {
+   "label": "Tachycardia",
+   "dir": 309
+  }
+ ]
+}

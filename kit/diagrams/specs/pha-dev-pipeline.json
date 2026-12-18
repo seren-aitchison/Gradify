@@ -1,0 +1,48 @@
+{
+ "id": "pha-dev-pipeline",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Drug development and clinical trials",
+ "title": "From molecule to medicine",
+ "caption": "The MHRA grants a marketing authorisation with the SPC.",
+ "alt": "A chain: discovery and preclinical (lab and animal studies); phase I (healthy volunteers: safety, PK); phase II (patients: dose finding, early efficacy); phase III (large RCTs against comparators); MHRA licence; phase IV pharmacovigilance.",
+ "description": [
+  "Preclinical.",
+  "Phase I.",
+  "Phase II.",
+  "Phase III.",
+  "Licence.",
+  "Phase IV."
+ ],
+ "terms": [
+  "preclinical",
+  "Phase I",
+  "Phase II",
+  "Phase III",
+  "MHRA",
+  "Phase IV"
+ ],
+ "kind": "chain",
+ "end": "phase IV: pharmacovigilance",
+ "steps": [
+  {
+   "label": "Preclinical"
+  },
+  {
+   "label": "Phase I",
+   "note": "volunteers, safety"
+  },
+  {
+   "label": "Phase II",
+   "note": "dose finding"
+  },
+  {
+   "label": "Phase III",
+   "note": "large RCTs"
+  },
+  {
+   "label": "MHRA licence"
+  }
+ ]
+}

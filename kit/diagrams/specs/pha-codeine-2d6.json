@@ -1,0 +1,47 @@
+{
+ "id": "pha-codeine-2d6",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Pharmacogenomics",
+ "title": "Codeine and CYP2D6",
+ "caption": "Contraindicated under 12 years and in breastfeeding.",
+ "alt": "Three metaboliser types. Poor: little morphine made, little pain relief. Normal: expected effect. Ultra-rapid: too much morphine, risk of toxicity.",
+ "description": [
+  "Poor: no relief.",
+  "Normal: expected.",
+  "Ultra-rapid: toxicity."
+ ],
+ "terms": [
+  "Ultra-rapid metabolisers",
+  "poor metabolisers",
+  "contraindicated in children under 12"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Poor metaboliser",
+   "note": "little morphine: no relief",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Normal",
+   "note": "expected effect",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Ultra-rapid",
+   "note": "toxic morphine levels",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "pha-napqi",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Drug toxicity and overdose",
+ "title": "How paracetamol overdose damages the liver",
+ "caption": "Treatment decisions use time and plasma level, following national guidance.",
+ "alt": "A chain: overdose; more drug goes to the toxic metabolite NAPQI; glutathione is used up; NAPQI damages liver cells. Acetylcysteine replenishes glutathione.",
+ "description": [
+  "Overdose.",
+  "NAPQI builds up.",
+  "Glutathione depleted.",
+  "Liver damage.",
+  "Acetylcysteine restores glutathione."
+ ],
+ "terms": [
+  "NAPQI",
+  "glutathione is depleted",
+  "Acetylcysteine replenishes glutathione"
+ ],
+ "kind": "chain",
+ "end": "acetylcysteine replenishes glutathione",
+ "steps": [
+  {
+   "label": "Overdose"
+  },
+  {
+   "label": "NAPQI ↑"
+  },
+  {
+   "label": "Glutathione used up"
+  },
+  {
+   "label": "Liver cell damage"
+  }
+ ]
+}

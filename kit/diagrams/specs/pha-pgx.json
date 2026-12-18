@@ -1,0 +1,106 @@
+{
+ "id": "pha-pgx",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Pharmacogenomics",
+ "title": "Pharmacogenomic tests to know",
+ "caption": "DPYD testing before fluoropyrimidines is standard in the UK.",
+ "alt": "Six genes. CYP2D6: codeine to morphine. CYP2C19: activates clopidogrel. TPMT: azathioprine and mercaptopurine. DPYD: fluorouracil and capecitabine. HLA-B*57:01: abacavir hypersensitivity. HLA-B*15:02: carbamazepine skin reactions in some South-East Asian ancestry.",
+ "description": [
+  "CYP2D6: codeine.",
+  "CYP2C19: clopidogrel.",
+  "TPMT: azathioprine.",
+  "DPYD: fluorouracil.",
+  "HLA-B*57:01: abacavir.",
+  "HLA-B*15:02: carbamazepine."
+ ],
+ "terms": [
+  "CYP2D6",
+  "CYP2C19",
+  "TPMT",
+  "DPYD",
+  "HLA-B*57:01",
+  "HLA-B*15:02"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 50,
+ "narrowGrid": true,
+ "narrowRowH": 60,
+ "blocks": [
+  {
+   "label": "CYP2D6",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Codeine → morphine",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "CYP2C19",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Activates clopidogrel",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "TPMT",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Azathioprine: marrow toxicity",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "DPYD",
+   "col": 0,
+   "row": 3,
+   "colour": "a3"
+  },
+  {
+   "label": "Fluorouracil, capecitabine",
+   "col": 1,
+   "row": 3,
+   "colour": "a3"
+  },
+  {
+   "label": "HLA-B*57:01",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Abacavir hypersensitivity",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "HLA-B*15:02",
+   "col": 0,
+   "row": 5,
+   "colour": "a2"
+  },
+  {
+   "label": "Carbamazepine skin reactions",
+   "col": 1,
+   "row": 5,
+   "colour": "a2"
+  }
+ ]
+}

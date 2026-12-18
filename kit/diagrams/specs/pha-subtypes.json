@@ -1,0 +1,65 @@
+{
+ "id": "pha-subtypes",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Receptors and receptor families",
+ "title": "Receptor subtypes are the basis of selectivity",
+ "caption": "Bisoprolol prefers β1 (heart); salbutamol prefers β2 (airways).",
+ "alt": "Adrenoceptor β subtypes: β1, heart rate and force; β2, airway relaxation; β3, bladder detrusor relaxation. Muscarinic subtypes M1 to M5, including M2 in the heart (slowing) and M3 in airways, gut and bladder (contraction and secretion).",
+ "description": [
+  "β1: heart.",
+  "β2: airways.",
+  "β3: bladder.",
+  "M2: heart.",
+  "M3: smooth muscle, glands."
+ ],
+ "terms": [
+  "subtypes",
+  "β1, β2, β3",
+  "M1 to M5",
+  "selectivity"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "β1",
+   "note": "heart rate, force",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "β2",
+   "note": "airways relax",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "β3",
+   "note": "detrusor relaxes",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "M2",
+   "note": "heart slows",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "M3",
+   "note": "airways, gut, bladder contract; glands",
+   "col": 1,
+   "row": 1,
+   "cs": 2,
+   "colour": "a3"
+  }
+ ]
+}

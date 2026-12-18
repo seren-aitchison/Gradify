@@ -100,5 +100,12 @@
    ],
    "name": "50 at 8 h"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Drug toxicity and overdose",
+   "unit": "u02"
+  }
  ]
 }

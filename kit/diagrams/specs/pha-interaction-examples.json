@@ -1,0 +1,106 @@
+{
+ "id": "pha-interaction-examples",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Mechanisms of drug interactions",
+ "title": "Interactions by mechanism",
+ "caption": "Judge severity, evidence and the person's circumstances using the BNF.",
+ "alt": "Six rows. Absorption: antacids or calcium with tetracyclines, quinolones, levothyroxine. Metabolism: CYP inhibitors raise, inducers lower. Excretion: NSAIDs, ACE inhibitors and thiazides raise lithium. Transport: P-glycoprotein inhibitors raise digoxin. Additive: two sedatives; NSAID with anticoagulant. Antagonistic: NSAID against antihypertensives; β-blocker against salbutamol.",
+ "description": [
+  "Absorption.",
+  "Metabolism.",
+  "Excretion.",
+  "Transport.",
+  "Additive.",
+  "Antagonistic."
+ ],
+ "terms": [
+  "Absorption",
+  "Metabolism",
+  "Excretion",
+  "Transport",
+  "Additive or synergistic",
+  "Antagonistic"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 50,
+ "narrowGrid": true,
+ "narrowRowH": 64,
+ "blocks": [
+  {
+   "label": "Absorption",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Antacid + levothyroxine",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Metabolism",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Clarithromycin ↑; rifampicin ↓",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Excretion",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "NSAID, ACEi, thiazide → lithium ↑",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Transport",
+   "col": 0,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "P-gp inhibitor → digoxin ↑",
+   "col": 1,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "PD: additive",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "NSAID + anticoagulant: bleeding",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "PD: antagonistic",
+   "col": 0,
+   "row": 5,
+   "colour": "a2"
+  },
+  {
+   "label": "β-blocker vs salbutamol",
+   "col": 1,
+   "row": 5,
+   "colour": "a2"
+  }
+ ]
+}

@@ -51,5 +51,12 @@
    "row": 1,
    "colour": "a2"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Mechanisms of drug interactions",
+   "unit": "u02"
+  }
  ]
 }

@@ -64,5 +64,12 @@
    "cs": 4,
    "colour": "muted"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Receptors and receptor families",
+   "unit": "u02"
+  }
  ]
 }

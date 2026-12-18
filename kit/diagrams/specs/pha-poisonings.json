@@ -1,0 +1,83 @@
+{
+ "id": "pha-poisonings",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Drug toxicity and overdose",
+ "title": "Four poisonings to know",
+ "caption": "TOXBASE and the National Poisons Information Service give current advice.",
+ "alt": "Four rows. Paracetamol: NAPQI liver damage; acetylcysteine. Opioids: respiratory depression; naloxone. Benzodiazepines: sedation, worse with alcohol or opioids; flumazenil rarely (seizures). Tricyclics: arrhythmias and seizures.",
+ "description": [
+  "Paracetamol: acetylcysteine.",
+  "Opioids: naloxone.",
+  "Benzodiazepines: supportive.",
+  "Tricyclics: arrhythmias."
+ ],
+ "terms": [
+  "Paracetamol",
+  "naloxone",
+  "flumazenil",
+  "Tricyclic antidepressants",
+  "TOXBASE"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 60,
+ "narrowGrid": true,
+ "narrowRowH": 70,
+ "blocks": [
+  {
+   "label": "Paracetamol",
+   "note": "liver",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Acetylcysteine",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Opioids",
+   "note": "breathing",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Naloxone",
+   "col": 1,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Benzodiazepines",
+   "note": "sedation",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Supportive; flumazenil rarely",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Tricyclics",
+   "note": "arrhythmia, seizures",
+   "col": 0,
+   "row": 3,
+   "colour": "bad"
+  },
+  {
+   "label": "Specialist advice",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  }
+ ]
+}

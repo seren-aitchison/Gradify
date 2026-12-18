@@ -1,0 +1,53 @@
+{
+ "id": "pha-qt-risk",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Ion channels as drug targets",
+ "title": "Adding up QT risk",
+ "caption": "Blocking the cardiac hERG potassium channel prolongs QT and can cause torsades de pointes.",
+ "alt": "QT prolongation in the centre with five arms: some antipsychotics; macrolides; methadone; citalopram; low potassium or magnesium. Combining them adds risk.",
+ "description": [
+  "Antipsychotics.",
+  "Macrolides.",
+  "Methadone.",
+  "Citalopram.",
+  "Low K⁺ or Mg²⁺."
+ ],
+ "terms": [
+  "hERG",
+  "torsades de pointes",
+  "macrolides",
+  "methadone",
+  "citalopram",
+  "low potassium or magnesium"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "QT ↑",
+  "note": "torsades risk"
+ },
+ "arms": [
+  {
+   "label": "Antipsychotics",
+   "dir": 0
+  },
+  {
+   "label": "Macrolides",
+   "dir": 72
+  },
+  {
+   "label": "Methadone",
+   "dir": 144
+  },
+  {
+   "label": "Citalopram",
+   "dir": 216
+  },
+  {
+   "label": "Low K⁺ / Mg²⁺",
+   "dir": 288
+  }
+ ]
+}

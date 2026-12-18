@@ -1,0 +1,84 @@
+{
+ "id": "pha-dopamine-pathways",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Neurotransmitters in the brain",
+ "title": "Three dopamine pathways",
+ "caption": "One drug, D2 blockade, gives the benefit and two side effects.",
+ "alt": "Three rows. Mesolimbic: reward and motivation; D2 blockade treats psychosis; levodopa can cause hallucinations or impulse control problems. Nigrostriatal: movement; D2 blockade causes parkinsonism. Tuberoinfundibular: prolactin; D2 blockade raises prolactin.",
+ "description": [
+  "Mesolimbic: antipsychotic effect.",
+  "Nigrostriatal: parkinsonism.",
+  "Tuberoinfundibular: prolactin."
+ ],
+ "terms": [
+  "mesolimbic",
+  "nigrostriatal",
+  "tuberoinfundibular",
+  "parkinsonism",
+  "raised prolactin"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 60,
+ "narrowGrid": true,
+ "narrowRowH": 74,
+ "blocks": [
+  {
+   "label": "Mesolimbic",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Reward",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "D2 block: antipsychotic",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Nigrostriatal",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Movement",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "D2 block: parkinsonism",
+   "col": 2,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Tuberoinfundibular",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Prolactin",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "D2 block: prolactin ↑",
+   "col": 2,
+   "row": 2,
+   "colour": "bad"
+  }
+ ]
+}

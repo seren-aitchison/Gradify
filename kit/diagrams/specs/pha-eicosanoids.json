@@ -1,0 +1,70 @@
+{
+ "id": "pha-eicosanoids",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Eicosanoids and inflammation",
+ "title": "From arachidonic acid",
+ "caption": "Montelukast blocks leukotriene receptors in asthma.",
+ "alt": "Arachidonic acid is released from membranes. COX makes prostaglandins (pain, fever, inflammation, gastric protection, renal blood flow) and thromboxane (platelet aggregation). Lipoxygenase makes leukotrienes (bronchoconstriction).",
+ "description": [
+  "Arachidonic acid.",
+  "COX → prostaglandins, thromboxane.",
+  "LOX → leukotrienes."
+ ],
+ "terms": [
+  "Arachidonic acid",
+  "COX",
+  "prostaglandins",
+  "thromboxane",
+  "Lipoxygenase",
+  "leukotrienes"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 60,
+ "blocks": [
+  {
+   "label": "Arachidonic acid (membranes)",
+   "col": 0,
+   "row": 0,
+   "cs": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "COX (NSAIDs block)",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Lipoxygenase",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Prostaglandins",
+   "note": "pain, fever, gut, kidney",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Thromboxane",
+   "note": "platelets",
+   "col": 1,
+   "row": 2,
+   "colour": "a2"
+  },
+  {
+   "label": "Leukotrienes",
+   "note": "bronchoconstriction",
+   "col": 2,
+   "row": 2,
+   "colour": "a3"
+  }
+ ]
+}

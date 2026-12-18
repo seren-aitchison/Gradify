@@ -1,0 +1,49 @@
+{
+ "id": "pha-afp",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "Affinity, efficacy and potency",
+ "title": "Affinity, efficacy, potency",
+ "caption": "Antagonists have affinity but no efficacy.",
+ "alt": "Three properties. Affinity: how strongly a drug binds. Efficacy: how much response it produces once bound (Emax). Potency: how much drug is needed for a given effect (EC50), depending on both.",
+ "description": [
+  "Affinity: binding.",
+  "Efficacy: maximum effect.",
+  "Potency: dose needed."
+ ],
+ "terms": [
+  "Affinity",
+  "Efficacy",
+  "Potency",
+  "EC50",
+  "Emax"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Affinity",
+   "note": "how tightly it binds",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Efficacy",
+   "note": "how big the response can be (Emax)",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Potency",
+   "note": "how much is needed (EC50)",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

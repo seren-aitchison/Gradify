@@ -1,0 +1,39 @@
+{
+ "id": "pha-ans-wiring",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u02",
+ "lesson": "The autonomic nervous system",
+ "title": "Autonomic wiring",
+ "caption": "Exception: sympathetic nerves to sweat glands use acetylcholine.",
+ "alt": "Two chains share a first step. Both branches: preganglionic nerve releases acetylcholine onto nicotinic receptors at the ganglion. Parasympathetic: postganglionic acetylcholine onto muscarinic receptors. Sympathetic: postganglionic noradrenaline onto α and β adrenoceptors; the adrenal medulla releases adrenaline into the blood.",
+ "description": [
+  "Ganglion: ACh → nicotinic.",
+  "Parasympathetic: ACh → muscarinic.",
+  "Sympathetic: NA → α, β."
+ ],
+ "terms": [
+  "nicotinic receptors",
+  "muscarinic",
+  "adrenoceptors",
+  "adrenal medulla",
+  "sweat glands"
+ ],
+ "kind": "chain",
+ "end": "parasympathetic: ACh → muscarinic · sympathetic: noradrenaline → α/β",
+ "steps": [
+  {
+   "label": "CNS"
+  },
+  {
+   "label": "Ganglion",
+   "note": "ACh → nicotinic"
+  },
+  {
+   "label": "Postganglionic nerve"
+  },
+  {
+   "label": "Organ"
+  }
+ ]
+}
