@@ -1,0 +1,118 @@
+{
+ "id": "pha-pf-ages",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Pharmacy First and common clinical conditions",
+ "title": "Pharmacy First (England): seven conditions and ages",
+ "caption": "Use the gateway criteria and scoring tools such as FeverPAIN.",
+ "alt": "Seven conditions: UTI women 16 to 64; sore throat 5 and over; sinusitis 12 and over; otitis media 1 to 17; infected insect bites 1 and over; impetigo 1 and over; shingles 18 and over.",
+ "description": [
+  "UTI 16–64.",
+  "Sore throat 5+.",
+  "Sinusitis 12+.",
+  "Otitis media 1–17.",
+  "Bites 1+.",
+  "Impetigo 1+.",
+  "Shingles 18+."
+ ],
+ "terms": [
+  "women aged 16 to 64",
+  "aged 5 and over",
+  "12 and over",
+  "1 to 17",
+  "shingles (18 and over)"
+ ],
+ "cols": 2,
+ "rows": 7,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Uncomplicated UTI",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Women 16–64",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sore throat",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "5 and over",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sinusitis",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "12 and over",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Otitis media",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "1 to 17",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Infected insect bite",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "1 and over",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Impetigo",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "1 and over",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Shingles",
+   "col": 0,
+   "row": 6,
+   "colour": "a1"
+  },
+  {
+   "label": "18 and over",
+   "col": 1,
+   "row": 6,
+   "colour": "a1"
+  }
+ ]
+}

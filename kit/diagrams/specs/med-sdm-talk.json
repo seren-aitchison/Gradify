@@ -36,5 +36,12 @@
    "label": "Decision talk",
    "note": "by the patient's values"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Shared decision-making",
+   "unit": "u17"
+  }
  ]
 }

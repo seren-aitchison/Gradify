@@ -1,0 +1,40 @@
+{
+ "id": "pha-risk-framing",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Shared decision-making",
+ "title": "Saying risk clearly",
+ "caption": "Illustrative numbers. Use the same denominator for comparisons; icon arrays help.",
+ "alt": "One effect framed two ways. Relative: \"halves your risk\". Absolute, natural frequency: \"of 100 people like you, about 4 will have a stroke without it and about 2 with it\". The absolute version lets the person weigh it.",
+ "description": [
+  "Relative: halves.",
+  "Absolute: 4 → 2 in 100."
+ ],
+ "terms": [
+  "absolute risks and natural frequencies",
+  "of 100 people like you, about 4",
+  "relative risks alone",
+  "icon arrays"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Relative only",
+   "note": "\"halves your risk\": sounds huge",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Natural frequency",
+   "note": "\"of 100 like you: 4 without, 2 with\"",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

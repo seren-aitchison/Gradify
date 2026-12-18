@@ -1,0 +1,48 @@
+{
+ "id": "pha-referral-urgency",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Minor illness and referral",
+ "title": "Three levels of referral",
+ "caption": "Tell the person where to go and why; share details with consent.",
+ "alt": "Three levels. Emergency (999 or A&E): chest pain, stroke, anaphylaxis, severe breathing difficulty, sepsis. Urgent (same day: GP, NHS 111, urgent care): suspected infection, worsening. Routine: persistent symptoms without red flags.",
+ "description": [
+  "Emergency.",
+  "Urgent.",
+  "Routine."
+ ],
+ "terms": [
+  "Emergency",
+  "Urgent",
+  "Routine",
+  "NHS 111"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Emergency",
+   "note": "999 / A&E: chest pain, stroke, sepsis",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Urgent",
+   "note": "same day: GP, NHS 111",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Routine",
+   "note": "persistent, no red flags",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

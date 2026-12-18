@@ -43,5 +43,12 @@
    "label": "Handover",
    "note": "GP, community pharmacy"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Transfers of care",
+   "unit": "u17"
+  }
  ]
 }

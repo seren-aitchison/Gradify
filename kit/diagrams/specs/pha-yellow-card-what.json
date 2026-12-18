@@ -1,0 +1,90 @@
+{
+ "id": "pha-yellow-card-what",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Reporting adverse reactions: the Yellow Card scheme",
+ "title": "What to report on a Yellow Card",
+ "caption": "A suspicion is enough: you don't need to be certain.",
+ "alt": "Four rules. Black triangle medicines: all suspected reactions, however minor. Established medicines: serious reactions, even if known. Children: all suspected reactions. Herbal and unlicensed products: all suspected reactions. Also defective or falsified medicines and device problems.",
+ "description": [
+  "Black triangle: all.",
+  "Established: serious.",
+  "Children: all.",
+  "Herbal: all."
+ ],
+ "terms": [
+  "black triangle",
+  "established medicines",
+  "All suspected reactions in children",
+  "herbal and unlicensed products"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Black triangle ▼",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "All suspected reactions",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Established medicines",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Serious reactions, even if known",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Children",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "All suspected reactions",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Herbal, unlicensed",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "All suspected reactions",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Also",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Defective, falsified, devices",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

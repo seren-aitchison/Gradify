@@ -1,0 +1,52 @@
+{
+ "id": "pha-ward-roles",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Hospital clinical pharmacy",
+ "title": "The ward pharmacist's day",
+ "caption": "Specialist roles span critical care, oncology, paediatrics, renal and more.",
+ "alt": "Ward pharmacist in the centre with five roles: medicines reconciliation; daily chart review (dose, interactions, renal, monitoring); TDM (gentamicin, vancomycin); antimicrobial stewardship (IV to oral, durations); discharge planning and counselling.",
+ "description": [
+  "Reconciliation.",
+  "Chart review.",
+  "TDM.",
+  "Stewardship.",
+  "Discharge."
+ ],
+ "terms": [
+  "Medicines reconciliation on admission",
+  "daily review of charts",
+  "Therapeutic drug monitoring",
+  "Antimicrobial stewardship",
+  "Discharge planning"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "Ward pharmacist"
+ },
+ "arms": [
+  {
+   "label": "Reconciliation",
+   "dir": 0
+  },
+  {
+   "label": "Chart review",
+   "dir": 72
+  },
+  {
+   "label": "TDM",
+   "note": "gentamicin",
+   "dir": 144
+  },
+  {
+   "label": "Stewardship",
+   "note": "IV → oral",
+   "dir": 216
+  },
+  {
+   "label": "Discharge",
+   "dir": 288
+  }
+ ]
+}

@@ -49,6 +49,11 @@
    "course": "nursing",
    "lesson": "Medicines optimisation",
    "unit": "u04"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Medicines reconciliation",
+   "unit": "u17"
   }
  ]
 }

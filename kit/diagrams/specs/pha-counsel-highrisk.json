@@ -1,0 +1,93 @@
+{
+ "id": "pha-counsel-highrisk",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Counselling on medicines",
+ "title": "Counselling high-risk medicines",
+ "caption": "Use teach-back and give written information.",
+ "alt": "Five medicines. Anticoagulants: bleeding signs, interactions, alert card. Methotrexate: weekly, bloods, infection signs. Insulin: hypos, sick-day rules, technique. Opioids: constipation, drowsiness and driving, dependence, storage. Lithium: levels, toxicity, fluid and salt, NSAID/ACEi/diuretic interactions.",
+ "description": [
+  "Anticoagulants.",
+  "Methotrexate.",
+  "Insulin.",
+  "Opioids.",
+  "Lithium."
+ ],
+ "terms": [
+  "Anticoagulants",
+  "Methotrexate",
+  "Insulin",
+  "Opioids",
+  "Lithium",
+  "teach-back"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Anticoagulants",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Bleeding, interactions, alert card",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Methotrexate",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Weekly; bloods; infection signs",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Insulin",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hypos, sick days, technique",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Opioids",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Constipation, driving, dependence",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Lithium",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Levels, toxicity, fluids, NSAIDs",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

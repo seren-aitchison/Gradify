@@ -1,0 +1,45 @@
+{
+ "id": "pha-transfer-risks",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Transfers of care",
+ "title": "Where transfers of care go wrong",
+ "caption": "Critical medicines are most harmed by delays.",
+ "alt": "Transfer in the centre with four risks: changes not communicated or explained; old supplies at home that conflict; delayed prescriptions or supplies; compliance aids needing re-filling.",
+ "description": [
+  "Uncommunicated changes.",
+  "Old supplies.",
+  "Delays.",
+  "Compliance aids."
+ ],
+ "terms": [
+  "Changes not communicated",
+  "Old supplies at home",
+  "Delays in prescriptions",
+  "Compliance aids"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Transfer risk"
+ },
+ "arms": [
+  {
+   "label": "Changes unexplained",
+   "dir": 45
+  },
+  {
+   "label": "Old supplies at home",
+   "dir": 135
+  },
+  {
+   "label": "Delays",
+   "dir": 225
+  },
+  {
+   "label": "Compliance aids",
+   "dir": 315
+  }
+ ]
+}

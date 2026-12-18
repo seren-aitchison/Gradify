@@ -1,0 +1,44 @@
+{
+ "id": "pha-medrec-sources",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Medicines reconciliation",
+ "title": "Medicines reconciliation: at least two sources",
+ "caption": "NICE: within 24 hours of admission.",
+ "alt": "Reconciliation in the centre with four sources: the person or carer; GP record or Summary Care Record; the person's own medicines; the previous discharge letter.",
+ "description": [
+  "Person.",
+  "GP record.",
+  "Own medicines.",
+  "Discharge letter."
+ ],
+ "terms": [
+  "at least two sources",
+  "previous discharge letter",
+  "within 24 hours of admission"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "≥ 2 sources"
+ },
+ "arms": [
+  {
+   "label": "Person, carer",
+   "dir": 45
+  },
+  {
+   "label": "GP record, SCR",
+   "dir": 135
+  },
+  {
+   "label": "Own medicines",
+   "dir": 225
+  },
+  {
+   "label": "Discharge letter",
+   "dir": 315
+  }
+ ]
+}

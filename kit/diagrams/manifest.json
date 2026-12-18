@@ -181751,7 +181751,13 @@
   ],
   "course": "pharmacy",
   "lesson": "Cytochrome P450 enzymes",
-  "also": [],
+  "also": [
+   {
+    "course": "pharmacy",
+    "lesson": "Drug interactions in practice",
+    "unit": "u17"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -181764,6 +181770,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in pharmacy: Drug interactions in practice",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -205505,6 +205516,1786 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-adr-causality": {
+  "title": "Is it an adverse drug reaction?",
+  "caption": "The Naranjo scale gives a structured score.",
+  "alt": "A chain of four questions: timing (after starting or a dose rise?); plausibility (known effect in the SPC or BNF?); other causes (illness or another drug?); dechallenge (better when stopped or reduced?).",
+  "description": [
+   "Timing.",
+   "Plausibility.",
+   "Other causes.",
+   "Dechallenge."
+  ],
+  "course": "pharmacy",
+  "lesson": "Identifying and managing adverse drug reactions",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Identifying and managing adverse drug reactions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-bran": {
+  "title": "BRAN: four questions for a decision",
+  "caption": "Explain there's a choice, including doing nothing.",
+  "alt": "Four questions: Benefits; Risks; Alternatives; what if I do Nothing?",
+  "description": [
+   "B.",
+   "R.",
+   "A.",
+   "N."
+  ],
+  "course": "pharmacy",
+  "lesson": "Shared decision-making",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Shared decision-making"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-check-sources": {
+  "title": "Where clinical check information comes from",
+  "caption": "Some things only the person can tell you.",
+  "alt": "Two sources. Records: patient medication record, Summary Care Record, GP record. The person: medicines bought or prescribed elsewhere, pregnancy, how they actually take it.",
+  "description": [
+   "Records.",
+   "The person."
+  ],
+  "course": "pharmacy",
+  "lesson": "The clinical check",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: The clinical check"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-clinical-check": {
+  "title": "The clinical check",
+  "caption": "If something isn't right, don't supply until it's resolved; record the intervention.",
+  "alt": "A prescription item in the centre with six checks: indication; dose, frequency, route, duration; interactions; contraindications and cautions; monitoring up to date; changes (new, changed or stopped).",
+  "description": [
+   "Indication.",
+   "Dose.",
+   "Interactions.",
+   "Contraindications.",
+   "Monitoring.",
+   "Changes."
+  ],
+  "course": "pharmacy",
+  "lesson": "The clinical check",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: The clinical check"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Indication, Dose, route, duration, Interactions, Contraindications, Monitoring, Changes"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-counsel-cover": {
+  "title": "What every counselling covers",
+  "caption": "End with: what to do if a dose is missed.",
+  "alt": "A chain: what it's for; how and when to take it, and for how long; common and serious side effects; interactions (OTC, herbal, alcohol); monitoring and storage; missed doses.",
+  "description": [
+   "Purpose.",
+   "How, when.",
+   "Side effects.",
+   "Interactions.",
+   "Monitoring."
+  ],
+  "course": "pharmacy",
+  "lesson": "Counselling on medicines",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Counselling on medicines"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-counsel-highrisk": {
+  "title": "Counselling high-risk medicines",
+  "caption": "Use teach-back and give written information.",
+  "alt": "Five medicines. Anticoagulants: bleeding signs, interactions, alert card. Methotrexate: weekly, bloods, infection signs. Insulin: hypos, sick-day rules, technique. Opioids: constipation, drowsiness and driving, dependence, storage. Lithium: levels, toxicity, fluid and salt, NSAID/ACEi/diuretic interactions.",
+  "description": [
+   "Anticoagulants.",
+   "Methotrexate.",
+   "Insulin.",
+   "Opioids.",
+   "Lithium."
+  ],
+  "course": "pharmacy",
+  "lesson": "Counselling on medicines",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Counselling on medicines"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-dms-flow": {
+  "title": "The Discharge Medicines Service",
+  "caption": "Similar arrangements exist under other names in Scotland, Wales and Northern Ireland.",
+  "alt": "A chain: hospital refers the person on discharge; community pharmacy checks discharge information against community prescriptions; resolves discrepancies with the GP; talks to the person.",
+  "description": [
+   "Hospital refers.",
+   "Pharmacy checks.",
+   "Resolve with GP.",
+   "Talk to person."
+  ],
+  "course": "pharmacy",
+  "lesson": "New Medicine Service and discharge services",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: New Medicine Service and discharge services"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-high-risk-combos": {
+  "title": "High-risk combinations to know",
+  "caption": "Check severity, evidence and mechanism in the BNF and Stockley's.",
+  "alt": "Six combinations: warfarin with many drugs (bleeding or clots); serotonergic combinations (serotonin syndrome); QT-prolonging combinations (arrhythmia); NSAIDs with anticoagulants, ACE inhibitors or diuretics (bleeding, AKI); strong CYP3A4 inhibitors with simvastatin (myopathy); methotrexate with trimethoprim (marrow toxicity).",
+  "description": [
+   "Warfarin.",
+   "Serotonergic.",
+   "QT.",
+   "NSAID combos.",
+   "CYP3A4 + simvastatin.",
+   "Methotrexate + trimethoprim."
+  ],
+  "course": "pharmacy",
+  "lesson": "Drug interactions in practice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Drug interactions in practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-hospital-services": {
+  "title": "Hospital pharmacy services",
+  "caption": "Pharmacist prescribers increasingly manage medicines directly.",
+  "alt": "Four services: aseptic services; clinical trials; medicines information; formulary management.",
+  "description": [
+   "Aseptic.",
+   "Trials.",
+   "Medicines information.",
+   "Formulary."
+  ],
+  "course": "pharmacy",
+  "lesson": "Hospital clinical pharmacy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Hospital clinical pharmacy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-interaction-manage": {
+  "title": "Four ways to manage an interaction",
+  "caption": "Has the person taken the combination safely for years, or is it new?",
+  "alt": "Four options with examples. Avoid: a different antibiotic with simvastatin. Adjust: separate levothyroxine and calcium. Monitor: INR when an antibiotic is added to warfarin. Advise: what to look for and when to seek help.",
+  "description": [
+   "Avoid.",
+   "Adjust.",
+   "Monitor.",
+   "Advise."
+  ],
+  "course": "pharmacy",
+  "lesson": "Drug interactions in practice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Drug interactions in practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-intervention-steps": {
+  "title": "Making an intervention",
+  "caption": "Contact the prescriber with a specific recommendation, using SBAR.",
+  "alt": "A chain: identify the problem; gather facts (kidney function, other medicines, the person's account); contact the prescriber with a recommendation (SBAR); agree the outcome and explain it to the person; record it.",
+  "description": [
+   "Identify.",
+   "Gather facts.",
+   "SBAR.",
+   "Agree.",
+   "Record."
+  ],
+  "course": "pharmacy",
+  "lesson": "Interventions and documentation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Interventions and documentation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-mca-caution": {
+  "title": "Should this person get a compliance aid?",
+  "caption": "Dosette boxes help some but have drawbacks.",
+  "alt": "Has the reason for non-adherence been assessed? If no, assess first. If yes, would a multi-compartment aid fix that reason? If yes, consider one; if no, address the actual reason (simplify, explain, practical help).",
+  "description": [
+   "Assess first.",
+   "Aid fits reason?",
+   "Otherwise fix the reason."
+  ],
+  "course": "pharmacy",
+  "lesson": "Adherence and concordance",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Adherence and concordance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "pha-medrec-omissions": {
+  "title": "High-risk omissions on admission",
+  "caption": "Confirm intended changes; don't reverse them.",
+  "alt": "Four high-risk omissions: anticoagulants; insulin; antiepileptics; Parkinson's medicines (timing critical).",
+  "description": [
+   "Anticoagulants.",
+   "Insulin.",
+   "Antiepileptics.",
+   "Parkinson's."
+  ],
+  "course": "pharmacy",
+  "lesson": "Medicines reconciliation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Medicines reconciliation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-medrec-sources": {
+  "title": "Medicines reconciliation: at least two sources",
+  "caption": "NICE: within 24 hours of admission.",
+  "alt": "Reconciliation in the centre with four sources: the person or carer; GP record or Summary Care Record; the person's own medicines; the previous discharge letter.",
+  "description": [
+   "Person.",
+   "GP record.",
+   "Own medicines.",
+   "Discharge letter."
+  ],
+  "course": "pharmacy",
+  "lesson": "Medicines reconciliation",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Medicines reconciliation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Person, carer, GP record, SCR, Own medicines, Discharge letter"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-minor-otc-check": {
+  "title": "Checking an OTC product is suitable",
+  "caption": "A cough can last about three weeks: explain the expected course.",
+  "alt": "OTC choice in the centre with four checks: age; pregnancy; other conditions (for example decongestants in hypertension); other medicines.",
+  "description": [
+   "Age.",
+   "Pregnancy.",
+   "Conditions.",
+   "Medicines."
+  ],
+  "course": "pharmacy",
+  "lesson": "Minor illness and referral",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Minor illness and referral"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Age, Pregnancy, Conditions, Other medicines"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-nms-stages": {
+  "title": "The New Medicine Service",
+  "caption": "Evaluations showed better adherence and good value.",
+  "alt": "A chain of three stages: engagement when the medicine is first supplied; intervention consultation after about 1 to 2 weeks; follow-up a few weeks later.",
+  "description": [
+   "Engagement.",
+   "1–2 weeks.",
+   "Follow-up."
+  ],
+  "course": "pharmacy",
+  "lesson": "New Medicine Service and discharge services",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: New Medicine Service and discharge services"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-nonadherence": {
+  "title": "Two kinds of non-adherence",
+  "caption": "A third to a half of long-term medicines aren't taken as recommended.",
+  "alt": "Two kinds with fixes. Unintentional (forgetting, opening packs, swallowing, inhalers, complex regimens, cost): simplify, reminders, fix the practical problem. Intentional (side effect worries, doubt about need, feeling well): explain, discuss concerns, respect informed choices.",
+  "description": [
+   "Unintentional: fix practicalities.",
+   "Intentional: discuss beliefs."
+  ],
+  "course": "pharmacy",
+  "lesson": "Adherence and concordance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Adherence and concordance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-optimise-questions": {
+  "title": "Four questions for every medicine",
+  "caption": "Tools: STOPP/START, anticholinergic burden scales, deprescribing guides.",
+  "alt": "Four questions against the person's goals: still needed? effective? safe? acceptable to the person?",
+  "description": [
+   "Needed?",
+   "Effective?",
+   "Safe?",
+   "Acceptable?"
+  ],
+  "course": "pharmacy",
+  "lesson": "Medicines optimisation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Medicines optimisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-pf-ages": {
+  "title": "Pharmacy First (England): seven conditions and ages",
+  "caption": "Use the gateway criteria and scoring tools such as FeverPAIN.",
+  "alt": "Seven conditions: UTI women 16 to 64; sore throat 5 and over; sinusitis 12 and over; otitis media 1 to 17; infected insect bites 1 and over; impetigo 1 and over; shingles 18 and over.",
+  "description": [
+   "UTI 16–64.",
+   "Sore throat 5+.",
+   "Sinusitis 12+.",
+   "Otitis media 1–17.",
+   "Bites 1+.",
+   "Impetigo 1+.",
+   "Shingles 18+."
+  ],
+  "course": "pharmacy",
+  "lesson": "Pharmacy First and common clinical conditions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Pharmacy First and common clinical conditions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "14 of 14 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-pf-pathway": {
+  "title": "Following a Pharmacy First pathway",
+  "caption": "Scotland, Wales and Northern Ireland run their own services.",
+  "alt": "A chain: check gateway criteria and exclusions; use the scoring tool; supply under the PGD if criteria are met, or refer; record and notify the GP.",
+  "description": [
+   "Gateway.",
+   "Score.",
+   "Supply or refer.",
+   "Record, notify."
+  ],
+  "course": "pharmacy",
+  "lesson": "Pharmacy First and common clinical conditions",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Pharmacy First and common clinical conditions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-prescribing-cascade": {
+  "title": "A prescribing cascade",
+  "caption": "Treating a side effect with another drug adds harm without fixing the cause.",
+  "alt": "A chain: amlodipine started; ankle swelling (a side effect); misread as a new problem; a diuretic is added, bringing its own side effects. The fix: recognise the ADR and review amlodipine.",
+  "description": [
+   "Amlodipine.",
+   "Ankle swelling.",
+   "Diuretic added."
+  ],
+  "course": "pharmacy",
+  "lesson": "Identifying and managing adverse drug reactions",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Identifying and managing adverse drug reactions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-referral-urgency": {
+  "title": "Three levels of referral",
+  "caption": "Tell the person where to go and why; share details with consent.",
+  "alt": "Three levels. Emergency (999 or A&E): chest pain, stroke, anaphylaxis, severe breathing difficulty, sepsis. Urgent (same day: GP, NHS 111, urgent care): suspected infection, worsening. Routine: persistent symptoms without red flags.",
+  "description": [
+   "Emergency.",
+   "Urgent.",
+   "Routine."
+  ],
+  "course": "pharmacy",
+  "lesson": "Minor illness and referral",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Minor illness and referral"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-risk-framing": {
+  "title": "Saying risk clearly",
+  "caption": "Illustrative numbers. Use the same denominator for comparisons; icon arrays help.",
+  "alt": "One effect framed two ways. Relative: \"halves your risk\". Absolute, natural frequency: \"of 100 people like you, about 4 will have a stroke without it and about 2 with it\". The absolute version lets the person weigh it.",
+  "description": [
+   "Relative: halves.",
+   "Absolute: 4 → 2 in 100."
+  ],
+  "course": "pharmacy",
+  "lesson": "Shared decision-making",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Shared decision-making"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-rps-principles": {
+  "title": "Four principles of medicines optimisation (RPS)",
+  "caption": "Polypharmacy is a problem only when it adds harm or burden without benefit.",
+  "alt": "Four principles: understand the person's experience; evidence-based choice; as safe as possible; part of routine practice.",
+  "description": [
+   "Experience.",
+   "Evidence.",
+   "Safety.",
+   "Routine."
+  ],
+  "course": "pharmacy",
+  "lesson": "Medicines optimisation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Medicines optimisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-safer-transfer": {
+  "title": "Making a transfer safer",
+  "caption": "Moving into a care home: agree one up-to-date list.",
+  "alt": "A chain: complete discharge summary with changes and reasons, sent promptly; referral to community pharmacy; reconcile the first community prescription; counsel the person and return stopped medicines.",
+  "description": [
+   "Summary.",
+   "Referral.",
+   "Reconcile.",
+   "Counsel."
+  ],
+  "course": "pharmacy",
+  "lesson": "Transfers of care",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Transfers of care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-serious-adr": {
+  "title": "What counts as serious",
+  "caption": "Anyone can report: professionals, patients, carers.",
+  "alt": "Serious reaction in the centre with five criteria: fatal; life-threatening; disabling; causing hospital admission; congenital abnormality.",
+  "description": [
+   "Fatal.",
+   "Life-threatening.",
+   "Disabling.",
+   "Admission.",
+   "Congenital."
+  ],
+  "course": "pharmacy",
+  "lesson": "Reporting adverse reactions: the Yellow Card scheme",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Reporting adverse reactions: the Yellow Card scheme"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Fatal, Life-threatening, Disabling, Hospital admission, Congenital abnormality"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "1 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-smr-steps": {
+  "title": "Running a structured medication review",
+  "caption": "NICE NG56 and local deprescribing guides support decisions.",
+  "alt": "A chain: prepare (records, results); talk with the person (what matters, how they take medicines); review each medicine; agree changes by shared decision-making; record, communicate and follow up.",
+  "description": [
+   "Prepare.",
+   "Talk.",
+   "Review each.",
+   "Agree.",
+   "Follow up."
+  ],
+  "course": "pharmacy",
+  "lesson": "Structured medication reviews",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Structured medication reviews"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-smr-who": {
+  "title": "Who to prioritise for a structured medication review",
+  "caption": "Agree how and when each change will be monitored.",
+  "alt": "SMR in the centre with five groups: care home residents; complex polypharmacy (ten or more medicines); medicines linked to harm (opioids, anticholinergics, sedatives); frailty; others at risk of medicines-related problems.",
+  "description": [
+   "Care homes.",
+   "10+ medicines.",
+   "Harmful medicines.",
+   "Frailty.",
+   "At risk."
+  ],
+  "course": "pharmacy",
+  "lesson": "Structured medication reviews",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Structured medication reviews"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Care home, 10+ medicines, Opioids, sedatives, Frailty, Other risk"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-soap": {
+  "title": "SOAP notes",
+  "caption": "Record it where it will be seen next time.",
+  "alt": "Four parts: Subjective (what the person reports); Objective (findings); Assessment (your judgement); Plan.",
+  "description": [
+   "S.",
+   "O.",
+   "A.",
+   "P."
+  ],
+  "course": "pharmacy",
+  "lesson": "Interventions and documentation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Interventions and documentation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-symptom-flags": {
+  "title": "Red flags when responding to symptoms",
+  "caption": "Decide: treat, refer, or both, and safety-net.",
+  "alt": "Red flags in the centre with six examples: unexplained weight loss; blood in vomit, stools, urine or sputum; difficulty swallowing; severe pain or chest pain; breathlessness; symptoms persisting or not responding.",
+  "description": [
+   "Weight loss.",
+   "Blood.",
+   "Swallowing.",
+   "Severe pain.",
+   "Breathless.",
+   "Persisting."
+  ],
+  "course": "pharmacy",
+  "lesson": "Responding to symptoms",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Responding to symptoms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Weight loss, Blood, Swallowing, Severe, chest pain, Breathless, Persisting"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-transfer-risks": {
+  "title": "Where transfers of care go wrong",
+  "caption": "Critical medicines are most harmed by delays.",
+  "alt": "Transfer in the centre with four risks: changes not communicated or explained; old supplies at home that conflict; delayed prescriptions or supplies; compliance aids needing re-filling.",
+  "description": [
+   "Uncommunicated changes.",
+   "Old supplies.",
+   "Delays.",
+   "Compliance aids."
+  ],
+  "course": "pharmacy",
+  "lesson": "Transfers of care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Transfers of care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Changes unexplained, Old supplies at home, Delays, Compliance aids"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ward-roles": {
+  "title": "The ward pharmacist's day",
+  "caption": "Specialist roles span critical care, oncology, paediatrics, renal and more.",
+  "alt": "Ward pharmacist in the centre with five roles: medicines reconciliation; daily chart review (dose, interactions, renal, monitoring); TDM (gentamicin, vancomycin); antimicrobial stewardship (IV to oral, durations); discharge planning and counselling.",
+  "description": [
+   "Reconciliation.",
+   "Chart review.",
+   "TDM.",
+   "Stewardship.",
+   "Discharge."
+  ],
+  "course": "pharmacy",
+  "lesson": "Hospital clinical pharmacy",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Hospital clinical pharmacy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Reconciliation, Chart review, TDM, Stewardship, Discharge"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-wwham": {
+  "title": "WWHAM questions",
+  "caption": "ASMETHOD adds age, appearance, history and danger symptoms.",
+  "alt": "Five questions: Who is it for? What are the symptoms? How long? Action taken? Medicines taken?",
+  "description": [
+   "Who.",
+   "What.",
+   "How long.",
+   "Action.",
+   "Medicines."
+  ],
+  "course": "pharmacy",
+  "lesson": "Responding to symptoms",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Responding to symptoms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-yellow-card-what": {
+  "title": "What to report on a Yellow Card",
+  "caption": "A suspicion is enough: you don't need to be certain.",
+  "alt": "Four rules. Black triangle medicines: all suspected reactions, however minor. Established medicines: serious reactions, even if known. Children: all suspected reactions. Herbal and unlicensed products: all suspected reactions. Also defective or falsified medicines and device problems.",
+  "description": [
+   "Black triangle: all.",
+   "Established: serious.",
+   "Children: all.",
+   "Herbal: all."
+  ],
+  "course": "pharmacy",
+  "lesson": "Reporting adverse reactions: the Yellow Card scheme",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u17.js: Reporting adverse reactions: the Yellow Card scheme"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

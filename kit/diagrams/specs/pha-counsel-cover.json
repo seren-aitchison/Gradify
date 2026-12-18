@@ -1,0 +1,42 @@
+{
+ "id": "pha-counsel-cover",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Counselling on medicines",
+ "title": "What every counselling covers",
+ "caption": "End with: what to do if a dose is missed.",
+ "alt": "A chain: what it's for; how and when to take it, and for how long; common and serious side effects; interactions (OTC, herbal, alcohol); monitoring and storage; missed doses.",
+ "description": [
+  "Purpose.",
+  "How, when.",
+  "Side effects.",
+  "Interactions.",
+  "Monitoring."
+ ],
+ "terms": [
+  "What the medicine is for",
+  "Common side effects",
+  "Monitoring needed, and storage",
+  "a dose is missed"
+ ],
+ "kind": "chain",
+ "end": "missed dose plan",
+ "steps": [
+  {
+   "label": "Purpose"
+  },
+  {
+   "label": "How, when, how long"
+  },
+  {
+   "label": "Side effects"
+  },
+  {
+   "label": "Interactions"
+  },
+  {
+   "label": "Monitoring, storage"
+  }
+ ]
+}

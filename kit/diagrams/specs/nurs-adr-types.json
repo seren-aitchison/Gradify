@@ -75,5 +75,12 @@
    "note": "the medicine doesn't work",
    "colour": "a2"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Identifying and managing adverse drug reactions",
+   "unit": "u17"
+  }
  ]
 }

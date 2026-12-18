@@ -86,6 +86,11 @@
    "course": "pharmacy",
    "lesson": "Mechanisms of drug interactions",
    "unit": "u02"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Drug interactions in practice",
+   "unit": "u17"
   }
  ]
 }

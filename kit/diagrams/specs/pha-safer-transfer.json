@@ -1,0 +1,39 @@
+{
+ "id": "pha-safer-transfer",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Transfers of care",
+ "title": "Making a transfer safer",
+ "caption": "Moving into a care home: agree one up-to-date list.",
+ "alt": "A chain: complete discharge summary with changes and reasons, sent promptly; referral to community pharmacy; reconcile the first community prescription; counsel the person and return stopped medicines.",
+ "description": [
+  "Summary.",
+  "Referral.",
+  "Reconcile.",
+  "Counsel."
+ ],
+ "terms": [
+  "complete discharge summary",
+  "Discharge Medicines Service",
+  "Reconciling the first community prescription",
+  "return medicines that have been stopped"
+ ],
+ "kind": "chain",
+ "end": "return stopped medicines",
+ "steps": [
+  {
+   "label": "Discharge summary",
+   "note": "changes + reasons"
+  },
+  {
+   "label": "Pharmacy referral"
+  },
+  {
+   "label": "Reconcile first Rx"
+  },
+  {
+   "label": "Counsel"
+  }
+ ]
+}

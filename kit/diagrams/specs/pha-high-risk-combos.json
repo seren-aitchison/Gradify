@@ -1,0 +1,105 @@
+{
+ "id": "pha-high-risk-combos",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Drug interactions in practice",
+ "title": "High-risk combinations to know",
+ "caption": "Check severity, evidence and mechanism in the BNF and Stockley's.",
+ "alt": "Six combinations: warfarin with many drugs (bleeding or clots); serotonergic combinations (serotonin syndrome); QT-prolonging combinations (arrhythmia); NSAIDs with anticoagulants, ACE inhibitors or diuretics (bleeding, AKI); strong CYP3A4 inhibitors with simvastatin (myopathy); methotrexate with trimethoprim (marrow toxicity).",
+ "description": [
+  "Warfarin.",
+  "Serotonergic.",
+  "QT.",
+  "NSAID combos.",
+  "CYP3A4 + simvastatin.",
+  "Methotrexate + trimethoprim."
+ ],
+ "terms": [
+  "warfarin with many drugs",
+  "serotonergic combinations",
+  "QT-prolonging combinations",
+  "methotrexate with trimethoprim",
+  "Stockley's"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Warfarin + many",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Bleeding or clots",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Serotonergic pairs",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Serotonin syndrome",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "QT-prolonging pairs",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Arrhythmia",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "NSAID + anticoagulant / ACEi / diuretic",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Bleeding, AKI",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "CYP3A4 inhibitor + simvastatin",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Myopathy",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Methotrexate + trimethoprim",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Marrow toxicity",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

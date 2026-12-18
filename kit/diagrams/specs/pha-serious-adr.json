@@ -1,0 +1,47 @@
+{
+ "id": "pha-serious-adr",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Reporting adverse reactions: the Yellow Card scheme",
+ "title": "What counts as serious",
+ "caption": "Anyone can report: professionals, patients, carers.",
+ "alt": "Serious reaction in the centre with five criteria: fatal; life-threatening; disabling; causing hospital admission; congenital abnormality.",
+ "description": [
+  "Fatal.",
+  "Life-threatening.",
+  "Disabling.",
+  "Admission.",
+  "Congenital."
+ ],
+ "terms": [
+  "fatal, life-threatening, disabling, causing hospital admission or congenital abnormality"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Serious ADR"
+ },
+ "arms": [
+  {
+   "label": "Fatal",
+   "dir": 0
+  },
+  {
+   "label": "Life-threatening",
+   "dir": 72
+  },
+  {
+   "label": "Disabling",
+   "dir": 144
+  },
+  {
+   "label": "Hospital admission",
+   "dir": 216
+  },
+  {
+   "label": "Congenital abnormality",
+   "dir": 288
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "pha-mca-caution",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Adherence and concordance",
+ "title": "Should this person get a compliance aid?",
+ "caption": "Dosette boxes help some but have drawbacks.",
+ "alt": "Has the reason for non-adherence been assessed? If no, assess first. If yes, would a multi-compartment aid fix that reason? If yes, consider one; if no, address the actual reason (simplify, explain, practical help).",
+ "description": [
+  "Assess first.",
+  "Aid fits reason?",
+  "Otherwise fix the reason."
+ ],
+ "terms": [
+  "Multi-compartment compliance aids",
+  "only after assessment",
+  "non-judgemental"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Reason assessed?",
+   "yes": "b",
+   "no": "assess"
+  },
+  "assess": {
+   "outcome": "Assess first",
+   "tone": "warn"
+  },
+  "b": {
+   "q": "Would an aid fix that reason?",
+   "yes": "aid",
+   "no": "fix"
+  },
+  "aid": {
+   "outcome": "Consider an aid",
+   "tone": "good"
+  },
+  "fix": {
+   "outcome": "Address the real reason",
+   "tone": "neutral"
+  }
+ }
+}

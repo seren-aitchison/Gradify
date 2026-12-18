@@ -1,0 +1,39 @@
+{
+ "id": "pha-intervention-steps",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Interventions and documentation",
+ "title": "Making an intervention",
+ "caption": "Contact the prescriber with a specific recommendation, using SBAR.",
+ "alt": "A chain: identify the problem; gather facts (kidney function, other medicines, the person's account); contact the prescriber with a recommendation (SBAR); agree the outcome and explain it to the person; record it.",
+ "description": [
+  "Identify.",
+  "Gather facts.",
+  "SBAR.",
+  "Agree.",
+  "Record."
+ ],
+ "terms": [
+  "Identify the problem",
+  "Gather the relevant facts",
+  "SBAR",
+  "Agree the outcome"
+ ],
+ "kind": "chain",
+ "end": "record and categorise for audit",
+ "steps": [
+  {
+   "label": "Identify problem"
+  },
+  {
+   "label": "Gather facts"
+  },
+  {
+   "label": "SBAR to prescriber"
+  },
+  {
+   "label": "Agree, explain"
+  }
+ ]
+}

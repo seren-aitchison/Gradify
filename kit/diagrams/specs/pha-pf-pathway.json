@@ -1,0 +1,35 @@
+{
+ "id": "pha-pf-pathway",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Pharmacy First and common clinical conditions",
+ "title": "Following a Pharmacy First pathway",
+ "caption": "Scotland, Wales and Northern Ireland run their own services.",
+ "alt": "A chain: check gateway criteria and exclusions; use the scoring tool; supply under the PGD if criteria are met, or refer; record and notify the GP.",
+ "description": [
+  "Gateway.",
+  "Score.",
+  "Supply or refer.",
+  "Record, notify."
+ ],
+ "terms": [
+  "gateway criteria",
+  "scoring tools",
+  "under the service's PGDs",
+  "notify the GP"
+ ],
+ "kind": "chain",
+ "end": "record and notify the GP",
+ "steps": [
+  {
+   "label": "Gateway criteria"
+  },
+  {
+   "label": "Scoring tool"
+  },
+  {
+   "label": "Supply (PGD) or refer"
+  }
+ ]
+}

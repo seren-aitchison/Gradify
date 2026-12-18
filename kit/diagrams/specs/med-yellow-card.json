@@ -36,5 +36,12 @@
   {
    "label": "Allergy or intolerance?"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Reporting adverse reactions: the Yellow Card scheme",
+   "unit": "u17"
+  }
  ]
 }

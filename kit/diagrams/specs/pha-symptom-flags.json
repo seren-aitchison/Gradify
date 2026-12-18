@@ -1,0 +1,56 @@
+{
+ "id": "pha-symptom-flags",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Responding to symptoms",
+ "title": "Red flags when responding to symptoms",
+ "caption": "Decide: treat, refer, or both, and safety-net.",
+ "alt": "Red flags in the centre with six examples: unexplained weight loss; blood in vomit, stools, urine or sputum; difficulty swallowing; severe pain or chest pain; breathlessness; symptoms persisting or not responding.",
+ "description": [
+  "Weight loss.",
+  "Blood.",
+  "Swallowing.",
+  "Severe pain.",
+  "Breathless.",
+  "Persisting."
+ ],
+ "terms": [
+  "Unexplained weight loss",
+  "difficulty swallowing",
+  "breathlessness",
+  "failing to respond",
+  "safety-net"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Red flag"
+ },
+ "arms": [
+  {
+   "label": "Weight loss",
+   "dir": 0
+  },
+  {
+   "label": "Blood",
+   "dir": 60
+  },
+  {
+   "label": "Swallowing",
+   "dir": 120
+  },
+  {
+   "label": "Severe, chest pain",
+   "dir": 180
+  },
+  {
+   "label": "Breathless",
+   "dir": 240
+  },
+  {
+   "label": "Persisting",
+   "dir": 300
+  }
+ ]
+}

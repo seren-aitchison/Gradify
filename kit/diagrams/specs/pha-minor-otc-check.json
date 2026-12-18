@@ -1,0 +1,45 @@
+{
+ "id": "pha-minor-otc-check",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Minor illness and referral",
+ "title": "Checking an OTC product is suitable",
+ "caption": "A cough can last about three weeks: explain the expected course.",
+ "alt": "OTC choice in the centre with four checks: age; pregnancy; other conditions (for example decongestants in hypertension); other medicines.",
+ "description": [
+  "Age.",
+  "Pregnancy.",
+  "Conditions.",
+  "Medicines."
+ ],
+ "terms": [
+  "decongestants in hypertension",
+  "about three weeks",
+  "self-limiting"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "OTC OK?"
+ },
+ "arms": [
+  {
+   "label": "Age",
+   "dir": 45
+  },
+  {
+   "label": "Pregnancy",
+   "dir": 135
+  },
+  {
+   "label": "Conditions",
+   "note": "decongestant + BP",
+   "dir": 225
+  },
+  {
+   "label": "Other medicines",
+   "dir": 315
+  }
+ ]
+}

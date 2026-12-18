@@ -1,0 +1,34 @@
+{
+ "id": "pha-prescribing-cascade",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Identifying and managing adverse drug reactions",
+ "title": "A prescribing cascade",
+ "caption": "Treating a side effect with another drug adds harm without fixing the cause.",
+ "alt": "A chain: amlodipine started; ankle swelling (a side effect); misread as a new problem; a diuretic is added, bringing its own side effects. The fix: recognise the ADR and review amlodipine.",
+ "description": [
+  "Amlodipine.",
+  "Ankle swelling.",
+  "Diuretic added."
+ ],
+ "terms": [
+  "prescribing cascades",
+  "ankle swelling from amlodipine treated with a diuretic"
+ ],
+ "kind": "chain",
+ "end": "fix: review the first drug",
+ "steps": [
+  {
+   "label": "Amlodipine"
+  },
+  {
+   "label": "Ankle swelling",
+   "note": "side effect"
+  },
+  {
+   "label": "Diuretic added",
+   "note": "new harms"
+  }
+ ]
+}

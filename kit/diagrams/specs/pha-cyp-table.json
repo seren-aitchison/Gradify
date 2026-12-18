@@ -137,5 +137,12 @@
    "row": 5,
    "colour": "a2"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Drug interactions in practice",
+   "unit": "u17"
+  }
  ]
 }

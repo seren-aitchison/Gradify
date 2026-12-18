@@ -1,0 +1,58 @@
+{
+ "id": "pha-clinical-check",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "The clinical check",
+ "title": "The clinical check",
+ "caption": "If something isn't right, don't supply until it's resolved; record the intervention.",
+ "alt": "A prescription item in the centre with six checks: indication; dose, frequency, route, duration; interactions; contraindications and cautions; monitoring up to date; changes (new, changed or stopped).",
+ "description": [
+  "Indication.",
+  "Dose.",
+  "Interactions.",
+  "Contraindications.",
+  "Monitoring.",
+  "Changes."
+ ],
+ "terms": [
+  "Indication",
+  "Dose, frequency, route and duration",
+  "Interactions",
+  "Contraindications and cautions",
+  "Monitoring",
+  "Changes"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Clinical check"
+ },
+ "arms": [
+  {
+   "label": "Indication",
+   "dir": 0
+  },
+  {
+   "label": "Dose, route, duration",
+   "dir": 60
+  },
+  {
+   "label": "Interactions",
+   "dir": 120
+  },
+  {
+   "label": "Contraindications",
+   "dir": 180
+  },
+  {
+   "label": "Monitoring",
+   "note": "INR, lithium",
+   "dir": 240
+  },
+  {
+   "label": "Changes",
+   "dir": 300
+  }
+ ]
+}

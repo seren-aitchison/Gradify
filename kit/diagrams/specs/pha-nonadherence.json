@@ -1,0 +1,75 @@
+{
+ "id": "pha-nonadherence",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Adherence and concordance",
+ "title": "Two kinds of non-adherence",
+ "caption": "A third to a half of long-term medicines aren't taken as recommended.",
+ "alt": "Two kinds with fixes. Unintentional (forgetting, opening packs, swallowing, inhalers, complex regimens, cost): simplify, reminders, fix the practical problem. Intentional (side effect worries, doubt about need, feeling well): explain, discuss concerns, respect informed choices.",
+ "description": [
+  "Unintentional: fix practicalities.",
+  "Intentional: discuss beliefs."
+ ],
+ "terms": [
+  "Unintentional",
+  "Intentional",
+  "between a third and a half"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Unintentional",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Forgetting, packs, complex regimen",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fix",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Simplify, reminders, practical help",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Intentional",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Worries, doubts, feeling well",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Fix",
+   "col": 0,
+   "row": 3,
+   "colour": "a3"
+  },
+  {
+   "label": "Explain, discuss, respect choice",
+   "col": 1,
+   "row": 3,
+   "colour": "a3"
+  }
+ ]
+}

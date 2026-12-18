@@ -98,6 +98,11 @@
    "course": "pharmacy",
    "lesson": "Therapeutic drug monitoring",
    "unit": "u03"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Hospital clinical pharmacy",
+   "unit": "u17"
   }
  ]
 }

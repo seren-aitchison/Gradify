@@ -1,0 +1,40 @@
+{
+ "id": "pha-adr-causality",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Identifying and managing adverse drug reactions",
+ "title": "Is it an adverse drug reaction?",
+ "caption": "The Naranjo scale gives a structured score.",
+ "alt": "A chain of four questions: timing (after starting or a dose rise?); plausibility (known effect in the SPC or BNF?); other causes (illness or another drug?); dechallenge (better when stopped or reduced?).",
+ "description": [
+  "Timing.",
+  "Plausibility.",
+  "Other causes.",
+  "Dechallenge."
+ ],
+ "terms": [
+  "Timing",
+  "Plausibility",
+  "Other causes",
+  "Dechallenge",
+  "Naranjo"
+ ],
+ "kind": "chain",
+ "end": "score it (Naranjo); report if appropriate",
+ "steps": [
+  {
+   "label": "Timing"
+  },
+  {
+   "label": "Plausible?",
+   "note": "SPC, BNF"
+  },
+  {
+   "label": "Other causes?"
+  },
+  {
+   "label": "Dechallenge"
+  }
+ ]
+}

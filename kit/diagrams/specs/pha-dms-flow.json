@@ -1,0 +1,34 @@
+{
+ "id": "pha-dms-flow",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "New Medicine Service and discharge services",
+ "title": "The Discharge Medicines Service",
+ "caption": "Similar arrangements exist under other names in Scotland, Wales and Northern Ireland.",
+ "alt": "A chain: hospital refers the person on discharge; community pharmacy checks discharge information against community prescriptions; resolves discrepancies with the GP; talks to the person.",
+ "description": [
+  "Hospital refers.",
+  "Pharmacy checks.",
+  "Resolve with GP.",
+  "Talk to person."
+ ],
+ "terms": [
+  "Hospitals refer",
+  "checks the discharge information",
+  "resolves discrepancies with the GP"
+ ],
+ "kind": "chain",
+ "end": "talk to the person",
+ "steps": [
+  {
+   "label": "Hospital refers"
+  },
+  {
+   "label": "Check vs community Rx"
+  },
+  {
+   "label": "Resolve with GP"
+  }
+ ]
+}

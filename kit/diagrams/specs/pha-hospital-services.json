@@ -1,0 +1,52 @@
+{
+ "id": "pha-hospital-services",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Hospital clinical pharmacy",
+ "title": "Hospital pharmacy services",
+ "caption": "Pharmacist prescribers increasingly manage medicines directly.",
+ "alt": "Four services: aseptic services; clinical trials; medicines information; formulary management.",
+ "description": [
+  "Aseptic.",
+  "Trials.",
+  "Medicines information.",
+  "Formulary."
+ ],
+ "terms": [
+  "Aseptic services",
+  "clinical trials",
+  "medicines information",
+  "formulary management"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Aseptic",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Clinical trials",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Medicines information",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Formulary",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

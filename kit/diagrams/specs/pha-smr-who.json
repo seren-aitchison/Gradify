@@ -1,0 +1,50 @@
+{
+ "id": "pha-smr-who",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Structured medication reviews",
+ "title": "Who to prioritise for a structured medication review",
+ "caption": "Agree how and when each change will be monitored.",
+ "alt": "SMR in the centre with five groups: care home residents; complex polypharmacy (ten or more medicines); medicines linked to harm (opioids, anticholinergics, sedatives); frailty; others at risk of medicines-related problems.",
+ "description": [
+  "Care homes.",
+  "10+ medicines.",
+  "Harmful medicines.",
+  "Frailty.",
+  "At risk."
+ ],
+ "terms": [
+  "care homes",
+  "ten or more medicines",
+  "opioids, anticholinergics or sedatives",
+  "frailty"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "SMR"
+ },
+ "arms": [
+  {
+   "label": "Care home",
+   "dir": 0
+  },
+  {
+   "label": "10+ medicines",
+   "dir": 72
+  },
+  {
+   "label": "Opioids, sedatives",
+   "dir": 144
+  },
+  {
+   "label": "Frailty",
+   "dir": 216
+  },
+  {
+   "label": "Other risk",
+   "dir": 288
+  }
+ ]
+}

@@ -16,10 +16,12 @@ H: What to check
 - **Contraindications and cautions**: pregnancy, breastfeeding, allergies, conditions.
 - **Monitoring**: blood tests or observations needed and up to date (for example INR, lithium levels, renal function).
 - **Changes**: a new medicine, a dose change, or a stopped medicine that's still being supplied.
+D: pha-clinical-check
 H: Making it work
 - Use the patient medication record, the Summary Care Record or GP record where available, and ask the person.
 - Some checks need information only the person can give: other medicines bought or prescribed elsewhere, pregnancy, how they actually take it.
 - If something isn't right, don't supply until it's resolved with the prescriber, and record the intervention.
+D: pha-check-sources
 K: Check indication, dose, interactions, contraindications and monitoring for this person, using their records and conversation; intervene before supply if needed.
 !: Checking only that the dose is within BNF limits, without asking whether the medicine is right for this person.
 Q: Name five elements of a clinical check. | For example indication, dose, interactions, contraindications and monitoring.
@@ -43,10 +45,13 @@ H: The process
 - **Check** for discrepancies: omissions, extra medicines, wrong doses or formulations, stopped medicines still prescribed.
 - **Communicate** and document: resolve discrepancies with the prescriber and record the outcome.
 - NICE recommends reconciliation within 24 hours of admission to hospital (sooner where needed).
+D: pha-medrec-sources
+D: nurs-med-reconciliation
 H: Common problems
 - High-risk omissions: anticoagulants, insulin, antiepileptics, Parkinson's medicines (timing critical), and medicines for long-term conditions.
 - Over-the-counter and herbal products, and medicines from specialist clinics, are often missing from GP records.
 - Intended changes without explanation (for example a medicine stopped for low blood pressure) need confirming, not reversing.
+D: pha-medrec-omissions
 K: Use at least two sources, find discrepancies, resolve them with the prescriber and document; omissions of critical medicines are the biggest risk.
 !: Restarting a medicine that was deliberately stopped before admission, because it's still on an old list.
 Q: How many sources should be used for reconciliation? | At least two.
@@ -69,12 +74,16 @@ H: Assessing significance
 - Check the interaction in the BNF (and Stockley's for detail): severity, evidence and mechanism.
 - Consider the person: dose, duration, kidney and liver function, age, other risk factors (such as low potassium with QT-prolonging drugs).
 - Consider timing: has the person taken the combination safely for years, or is it new?
+D: pha-cyp-table
+D: nurs-interaction-types
 H: Managing interactions
 - **Avoid**: choose an alternative (for example a different antibiotic with simvastatin).
 - **Adjust**: change the dose or timing (for example separating doses of levothyroxine and calcium).
 - **Monitor**: blood tests or symptoms (for example INR when an antibiotic is added to warfarin).
 - **Advise**: tell the person what to look for and when to seek help.
 - High-risk combinations to know well: warfarin with many drugs; serotonergic combinations; QT-prolonging combinations; NSAIDs with anticoagulants, ACE inhibitors or diuretics; strong CYP3A4 inhibitors with simvastatin; methotrexate with trimethoprim.
+D: pha-high-risk-combos
+D: pha-interaction-manage
 K: Judge each interaction for this person; then avoid, adjust, monitor or advise, and record what you did.
 !: Contacting the prescriber about every flagged interaction, including trivial ones, so that the important ones lose impact.
 Q: Name four ways to manage an interaction. | Avoid, adjust (dose or timing), monitor, and advise.
@@ -99,11 +108,14 @@ H: Assessing an ADR
 - **Other causes**: could the illness or another drug explain it?
 - **Dechallenge**: did it improve when the drug was stopped or reduced?
 - Tools such as the Naranjo scale give a structured score.
+D: nurs-adr-types
+D: pha-adr-causality
 H: Managing
 - Decide with the prescriber whether to stop, reduce, switch, or continue with monitoring or symptom treatment.
 - Record allergies and intolerances accurately and distinctly: a true allergy (such as anaphylaxis to penicillin) differs from a side effect (such as nausea).
 - Report suspected ADRs to the MHRA through the Yellow Card scheme where appropriate.
 - Watch for prescribing cascades: a side effect treated with another drug (for example ankle swelling from amlodipine treated with a diuretic).
+D: pha-prescribing-cascade
 K: Ask about timing, known effects, other causes and dechallenge; record allergies accurately, avoid prescribing cascades, and report through Yellow Card.
 !: Missing a prescribing cascade, where a new drug is added to treat an unrecognised side effect of another.
 Q: What is a prescribing cascade? | When a side effect of one drug is treated as a new condition with another drug.
@@ -128,11 +140,14 @@ H: What to report
 - All suspected reactions in children, and to herbal and unlicensed products.
 - Also: defective or falsified medicines, and problems with medical devices, e-cigarettes and some other products.
 - Anyone can report: health professionals, patients and carers, online or through the app.
+D: pha-serious-adr
+D: pha-yellow-card-what
 H: Why it matters
 - Rare and long-term reactions often appear only after a medicine is widely used.
 - Reports are analysed for signals, leading to warnings in the MHRA's Drug Safety Update, changes to SPCs or withdrawal.
 - You don't need to be certain the drug caused the reaction: a suspicion is enough.
 - When you report, also make sure the reaction is managed: tell the prescriber where the person needs review, and record it in the person's record so the drug isn't restarted by mistake.
+D: med-yellow-card
 K: Report all suspected reactions to black triangle drugs and in children, and serious reactions to any drug, through Yellow Card; suspicion is enough.
 !: Not reporting because you aren't sure the drug was responsible.
 Q: For which medicines should all suspected reactions be reported? | Black triangle (▼) medicines (and all medicines in children).
@@ -156,11 +171,13 @@ H: Making an intervention
 - Gather the relevant facts: kidney function, other medicines, what the person says.
 - Contact the prescriber with a specific recommendation, using a structure such as SBAR.
 - Agree the outcome, explain it to the person, and make sure the supply reflects it.
+D: pha-intervention-steps
 H: Documentation
 - Record: date and time, the person, the problem, the evidence, who was contacted, the recommendation, the outcome and who made the record.
 - In clinical notes, a SOAP structure helps: what the person reports, objective findings, your assessment and the plan.
 - Record in the patient medication record or clinical system so the information is available next time.
 - Categorise interventions (for example by type and potential severity) so the pharmacy can audit them and share learning.
+D: pha-soap
 K: Identify the problem, recommend a specific solution to the prescriber, agree the outcome and record it fully.
 !: Recording "spoke to GP, all fine" without the problem, the recommendation or the outcome.
 Q: What does SOAP stand for? | Subjective, Objective, Assessment, Plan.
@@ -184,12 +201,14 @@ H: Principles (Royal Pharmaceutical Society)
 - Evidence-based choice of medicines.
 - Ensure medicines use is as safe as possible.
 - Make medicines optimisation part of routine practice.
+D: pha-rps-principles
 H: In practice
 - Review the whole list against the person's goals: are the medicines still needed, effective, safe and acceptable?
 - Polypharmacy can be appropriate; it becomes problematic when it adds harm, burden or interactions without benefit.
 - Tools: NICE guidance on multimorbidity, the STOPP/START criteria for older people, anticholinergic burden scales, and local deprescribing guides.
 - Monitor outcomes: blood pressure, HbA1c, symptoms, side effects and the person's own priorities.
 - Refer to the prescriber when changes are needed, and agree how outcomes will be monitored and by whom.
+D: pha-optimise-questions
 K: Look at the whole list and the person's goals: keep what helps, stop what harms or burdens, and monitor outcomes.
 !: Adding medicines to meet each condition's guideline without considering the total burden and interactions.
 Q: Name the four principles of medicines optimisation. | Understand the person's experience; evidence-based choice; safety; part of routine practice.
@@ -212,11 +231,14 @@ H: Why people don't take medicines
 - **Unintentional**: forgetting, practical problems (opening packs, swallowing, using inhalers), complex regimens, cost, or not understanding instructions.
 - **Intentional**: concerns about side effects or dependence, doubts about need, preferring not to take medicines, or feeling well.
 - Estimates suggest that between a third and a half of medicines for long-term conditions aren't taken as recommended.
+D: nurs-adherence-reasons
+D: pha-nonadherence
 H: Supporting adherence
 - Ask in a non-judgemental way ("Many people miss doses: how often does that happen for you?").
 - Address the reason: simplify regimens, use reminders or apps, fix practical problems, explain the purpose, discuss concerns and side effects.
 - Multi-compartment compliance aids (dosette boxes) help some people but not all, and have drawbacks; consider them only after assessment.
 - Respect informed decisions not to take a medicine; record the discussion and inform the prescriber.
+D: pha-mca-caution
 K: Find out whether non-adherence is intentional or unintentional, then address the actual reason; respect informed choices.
 !: Offering a compliance aid by default, when the real problem is a concern about side effects.
 Q: Give an example of unintentional non-adherence. | Forgetting doses, or being unable to use an inhaler properly.
@@ -237,6 +259,7 @@ T: Structured medication review (SMR) | A comprehensive, shared decision-making 
 T: Deprescribing | Planned stopping or reducing of medicines where harms or burden outweigh benefits
 H: Who to prioritise
 - People in care homes; people with complex polypharmacy (for example ten or more medicines); people on medicines linked to harm (such as opioids, anticholinergics or sedatives); people with frailty; and those at risk of medicines-related problems.
+D: pha-smr-who
 H: The process
 - Prepare: gather records, test results and previous decisions.
 - Talk with the person (and carer): what matters to them, how they take their medicines, any problems.
@@ -245,6 +268,7 @@ H: The process
 - Record the plan, communicate it, and follow up.
 - Use local and national guidance (for example NICE NG56 and local deprescribing guides), and refer to specialists for medicines outside your competence.
 - Agree how and when the effect of each change will be monitored.
+D: pha-smr-steps
 K: An SMR reviews every medicine with the person, focused on their goals, and leads to agreed, recorded changes with follow-up.
 !: Stopping several medicines at once without a plan, making it impossible to tell which change caused a problem.
 Q: Name two groups prioritised for SMRs. | For example care home residents and people with complex polypharmacy.
@@ -269,10 +293,14 @@ H: The steps
 - Explore what matters to the person: their values, preferences and concerns.
 - Decide together, or agree to take time, and record the decision.
 - NICE recommends approaches such as BRAN: Benefits, Risks, Alternatives, and what if I do Nothing?
+D: med-sdm-talk
+D: pha-bran
 H: Communicating risk
 - Use absolute risks and natural frequencies ("of 100 people like you, about 4 will…") rather than relative risks alone.
 - Use the same denominator for comparisons, and pictures (icon arrays) where helpful.
 - NICE patient decision aids exist for several medicines decisions (for example statins for primary prevention).
+D: med-risk-three-ways
+D: pha-risk-framing
 K: Offer real choices, explain benefits and harms in absolute terms, explore what matters to the person, and decide together.
 !: Saying a medicine "halves your risk" without giving the absolute numbers the person needs to decide.
 Q: What does BRAN stand for? | Benefits, Risks, Alternatives, and what if I do Nothing?
@@ -297,6 +325,7 @@ H: What to cover
 - Interactions, including over-the-counter and herbal products and alcohol.
 - Monitoring needed, and storage.
 - What to do if a dose is missed.
+D: pha-counsel-cover
 H: High-risk medicines
 - **Anticoagulants**: bleeding signs, interactions, anticoagulant alert card.
 - **Methotrexate**: once weekly, blood monitoring, symptoms of infection or bone marrow suppression.
@@ -304,6 +333,7 @@ H: High-risk medicines
 - **Opioids**: constipation, drowsiness and driving, dependence, safe storage.
 - **Lithium**: levels, toxicity signs, fluid and salt intake, interactions (NSAIDs, ACE inhibitors, diuretics).
 - Use teach-back and give written information to support what you say.
+D: pha-counsel-highrisk
 K: Cover purpose, use, side effects, red flags, interactions, monitoring and missed doses; check understanding with teach-back.
 !: Overloading the person with every possible side effect, so they miss the few that need urgent action.
 Q: Name three high-risk medicines that need specific counselling. | For example warfarin, methotrexate and insulin (also opioids and lithium).
@@ -326,6 +356,7 @@ H: Structured questioning
 - **WWHAM**: who, what, how long, action, medicines.
 - **ASMETHOD**: age and appearance, self or someone else, medicines, extra medicines, time persisting, history, other symptoms, danger symptoms.
 - Ask about other conditions, pregnancy and allergies, and look at the person where possible.
+D: pha-wwham
 H: Red flags (examples)
 - Unexplained weight loss; blood in vomit, stools, urine or sputum; difficulty swallowing.
 - Severe or worsening pain; chest pain; breathlessness.
@@ -333,6 +364,7 @@ H: Red flags (examples)
 - Symptoms in very young children, frail older people, pregnancy, or people with serious conditions.
 - Decide: treat and advise, refer (routine, urgent or emergency), or both; safety-net with clear advice on when to return or seek help.
 - Record what you advised and supplied, or the referral made, in the person's record.
+D: pha-symptom-flags
 K: Use WWHAM or ASMETHOD, look for red flags, and decide to treat, refer or both, always with safety-netting.
 !: Supplying a product for indigestion to someone over 55 with weight loss without asking about red flags.
 Q: What does WWHAM stand for? | Who, What symptoms, How long, Action taken, Medicines.
@@ -355,11 +387,13 @@ H: Managing minor illness
 - Common conditions: colds and flu-like illness, coughs, sore throat, hay fever, indigestion, constipation and diarrhoea, headaches, skin conditions, minor injuries.
 - Many are self-limiting: explain the expected course (for example a cough can last about three weeks) and how to relieve symptoms.
 - Check suitability of OTC products: age, pregnancy, other conditions and medicines (for example decongestants in hypertension).
+D: pha-minor-otc-check
 H: Referral
 - **Emergency** (call 999 or go to A&E): for example chest pain, signs of stroke, anaphylaxis, severe breathing difficulty, sepsis signs.
 - **Urgent** (same day: GP, NHS 111 or urgent care): for example suspected infection needing assessment, worsening symptoms.
 - **Routine**: persistent symptoms without red flags.
 - Give the person clear information about where to go and why, and with consent share details with the service.
+D: pha-referral-urgency
 K: Manage self-limiting illness with self-care and suitable OTC products; refer at the right urgency, clearly explained.
 !: Recommending a decongestant to someone with uncontrolled hypertension without checking their medical history.
 Q: Give two examples of conditions needing an emergency response. | For example chest pain and signs of stroke (also anaphylaxis, severe breathlessness).
@@ -382,11 +416,13 @@ H: Pharmacy First in England (since 2024)
 - Seven conditions, each with age limits: uncomplicated urinary tract infection (women aged 16 to 64), acute sore throat (aged 5 and over), acute sinusitis (12 and over), acute otitis media (1 to 17), infected insect bites (1 and over), impetigo (1 and over) and shingles (18 and over).
 - Pharmacists follow the national clinical pathways and supply medicines (including some POMs) under the service's PGDs where criteria are met.
 - The service also includes minor illness consultations and urgent repeat medicine supplies referred from NHS 111, GP practices and urgent care.
+D: pha-pf-ages
 H: Using pathways safely
 - Check the gateway criteria and exclusions; use scoring tools where specified (for example FeverPAIN for sore throat).
 - Refer when the pathway says so: red flags, exclusions, or failure to improve.
 - Record the consultation and notify the GP as the service requires.
 - Scotland (NHS Pharmacy First Scotland), Wales (the Clinical Community Pharmacy Service) and Northern Ireland run their own services with different scopes.
+D: pha-pf-pathway
 K: Pharmacy First covers seven conditions with age limits, national pathways and PGDs; follow gateway criteria, refer when indicated, and record.
 !: Supplying under a Pharmacy First PGD to someone outside the age range or with an exclusion, because the condition seems straightforward.
 Q: Name four of the seven Pharmacy First conditions in England. | For example UTI, sore throat, sinusitis and impetigo (also otitis media, insect bites, shingles).
@@ -410,10 +446,12 @@ H: The New Medicine Service
 - Three stages: engagement when the medicine is first supplied; an intervention consultation after about one to two weeks; a follow-up a few weeks later.
 - Focuses on problems, side effects, understanding and adherence, with referral to the prescriber where needed.
 - Evaluations showed improved adherence and good value for the NHS.
+D: pha-nms-stages
 H: The Discharge Medicines Service
 - Hospitals refer people likely to benefit (for example those with changed medicines) to their community pharmacy on discharge.
 - The pharmacy checks the discharge information against what's prescribed in the community, resolves discrepancies with the GP, and talks to the person about their medicines.
 - In Scotland, Wales and Northern Ireland, similar transfer-of-care arrangements exist under different names.
+D: pha-dms-flow
 K: NMS supports people starting new long-term medicines in three stages; DMS checks and explains medicines after hospital discharge.
 !: Dispensing the next community prescription after discharge without checking it against the hospital's changes.
 Q: What are the three stages of the NMS? | Engagement, intervention and follow-up.
@@ -438,10 +476,13 @@ H: Ward-based roles
 - Antimicrobial stewardship: reviewing indications, route switches from IV to oral, and durations.
 - Advice on administration (for example via feeding tubes) and injectable medicines.
 - Discharge planning, counselling and communication with community services.
+D: med-tdm-drugs
+D: pha-ward-roles
 H: Specialist and system roles
 - Specialist pharmacists in critical care, oncology, paediatrics, mental health, renal and others.
 - Aseptic services, clinical trials, medicines information and formulary management.
 - Pharmacist prescribers increasingly manage medicines directly within their scope.
+D: pha-hospital-services
 K: Hospital pharmacists reconcile, review, monitor and advise on inpatients' medicines, lead stewardship, and prepare people for discharge.
 !: Overlooking an IV antibiotic that could be switched to oral, prolonging line use and stay.
 Q: What is antimicrobial stewardship? | Coordinated action to use antimicrobials appropriately, improving outcomes and reducing resistance.
@@ -465,6 +506,7 @@ H: Risks
 - Old supplies at home that conflict with new instructions.
 - Delays in prescriptions or supplies after discharge, especially for critical medicines.
 - Compliance aids that need re-filling with new regimens.
+D: pha-transfer-risks
 H: Making transfers safer
 - A complete discharge summary listing all changes with reasons, sent promptly.
 - Discharge referrals to community pharmacy (for example the Discharge Medicines Service in England).
@@ -472,6 +514,8 @@ H: Making transfers safer
 - Counselling the person and carers, and asking them to return medicines that have been stopped.
 - In care homes: clear communication of changes to the home and the GP practice.
 - When someone moves into a care home, the home, GP and pharmacy should agree one up-to-date list and how changes will be communicated.
+D: nurs-discharge-meds
+D: pha-safer-transfer
 K: Communicate every change with its reason, reconcile at each step, and help the person understand and remove old supplies.
 !: Leaving a stopped medicine in the person's home, where they may continue taking it alongside its replacement.
 Q: What should a discharge summary include about medicines? | All changes (started, stopped, changed) with reasons.

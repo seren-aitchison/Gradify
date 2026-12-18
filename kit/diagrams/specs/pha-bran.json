@@ -1,0 +1,55 @@
+{
+ "id": "pha-bran",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Shared decision-making",
+ "title": "BRAN: four questions for a decision",
+ "caption": "Explain there's a choice, including doing nothing.",
+ "alt": "Four questions: Benefits; Risks; Alternatives; what if I do Nothing?",
+ "description": [
+  "B.",
+  "R.",
+  "A.",
+  "N."
+ ],
+ "terms": [
+  "BRAN",
+  "Benefits, Risks, Alternatives",
+  "do Nothing"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "B",
+   "note": "benefits",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "R",
+   "note": "risks",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "A",
+   "note": "alternatives",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "N",
+   "note": "do nothing?",
+   "col": 3,
+   "row": 0,
+   "colour": "muted"
+  }
+ ]
+}

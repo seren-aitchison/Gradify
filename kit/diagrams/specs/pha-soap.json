@@ -1,0 +1,55 @@
+{
+ "id": "pha-soap",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Interventions and documentation",
+ "title": "SOAP notes",
+ "caption": "Record it where it will be seen next time.",
+ "alt": "Four parts: Subjective (what the person reports); Objective (findings); Assessment (your judgement); Plan.",
+ "description": [
+  "S.",
+  "O.",
+  "A.",
+  "P."
+ ],
+ "terms": [
+  "SOAP structure",
+  "objective findings",
+  "your assessment and the plan"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "S",
+   "note": "what they report",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "O",
+   "note": "objective findings",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "A",
+   "note": "your assessment",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "P",
+   "note": "the plan",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

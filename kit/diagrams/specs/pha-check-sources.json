@@ -1,0 +1,39 @@
+{
+ "id": "pha-check-sources",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "The clinical check",
+ "title": "Where clinical check information comes from",
+ "caption": "Some things only the person can tell you.",
+ "alt": "Two sources. Records: patient medication record, Summary Care Record, GP record. The person: medicines bought or prescribed elsewhere, pregnancy, how they actually take it.",
+ "description": [
+  "Records.",
+  "The person."
+ ],
+ "terms": [
+  "patient medication record",
+  "Summary Care Record",
+  "only the person can give"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Records",
+   "note": "PMR · Summary Care Record · GP record",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Only the person knows",
+   "note": "other medicines · pregnancy · how they take it",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

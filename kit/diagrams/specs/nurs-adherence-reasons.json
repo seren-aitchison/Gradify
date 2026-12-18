@@ -55,5 +55,12 @@
    "label": "Health literacy",
    "dir": 300
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Adherence and concordance",
+   "unit": "u17"
+  }
  ]
 }

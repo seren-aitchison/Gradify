@@ -1,0 +1,37 @@
+{
+ "id": "pha-nms-stages",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "New Medicine Service and discharge services",
+ "title": "The New Medicine Service",
+ "caption": "Evaluations showed better adherence and good value.",
+ "alt": "A chain of three stages: engagement when the medicine is first supplied; intervention consultation after about 1 to 2 weeks; follow-up a few weeks later.",
+ "description": [
+  "Engagement.",
+  "1–2 weeks.",
+  "Follow-up."
+ ],
+ "terms": [
+  "engagement",
+  "intervention consultation",
+  "one to two weeks",
+  "follow-up"
+ ],
+ "kind": "chain",
+ "end": "refer problems to the prescriber",
+ "steps": [
+  {
+   "label": "Engagement",
+   "note": "first supply"
+  },
+  {
+   "label": "Intervention",
+   "note": "~1–2 weeks"
+  },
+  {
+   "label": "Follow-up",
+   "note": "few weeks later"
+  }
+ ]
+}

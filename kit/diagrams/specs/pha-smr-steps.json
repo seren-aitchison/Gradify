@@ -1,0 +1,41 @@
+{
+ "id": "pha-smr-steps",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u17",
+ "lesson": "Structured medication reviews",
+ "title": "Running a structured medication review",
+ "caption": "NICE NG56 and local deprescribing guides support decisions.",
+ "alt": "A chain: prepare (records, results); talk with the person (what matters, how they take medicines); review each medicine; agree changes by shared decision-making; record, communicate and follow up.",
+ "description": [
+  "Prepare.",
+  "Talk.",
+  "Review each.",
+  "Agree.",
+  "Follow up."
+ ],
+ "terms": [
+  "Prepare",
+  "what matters to them",
+  "Review each medicine",
+  "shared decision-making",
+  "follow up"
+ ],
+ "kind": "chain",
+ "end": "record, communicate, follow up",
+ "steps": [
+  {
+   "label": "Prepare"
+  },
+  {
+   "label": "Talk",
+   "note": "what matters"
+  },
+  {
+   "label": "Review each"
+  },
+  {
+   "label": "Agree changes"
+  }
+ ]
+}
