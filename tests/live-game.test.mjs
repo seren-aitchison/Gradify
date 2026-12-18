@@ -343,3 +343,11 @@ test("type-in, ordering and poll rounds: scored, validated, and nothing secret s
   assert.ok(!game.hardest(5).some((h) => /sure/.test(h.prompt)), "polls are never 'hardest'"); assert.equal(game.hardest(5).length, 2);
   const csv = game.resultsCsv(); assert.match(csv, /•/, "a poll shows as a dot in the CSV"); assert.equal(pollQuestion("Only one option", ["a"]), null);
 });
+
+test("isRight judges every kind the same way the live game does (the self-paced game uses it too)", async () => {
+  const { isRight } = await import("../kit/live/game.js");
+  assert.equal(isRight({ answer: 2, options: ["a", "b", "c"] }, 2), true); assert.equal(isRight({ answer: 2, options: ["a", "b", "c"] }, 1), false);
+  assert.equal(isRight({ kind: "type", accept: ["Nucleus"] }, "nucleus!"), true); assert.equal(isRight({ kind: "type", accept: ["Nucleus"] }, 3), false);
+  assert.equal(isRight({ kind: "order", order: [1, 0] }, [1, 0]), true); assert.equal(isRight({ kind: "order", order: [1, 0] }, [0, 1]), false); assert.equal(isRight({ kind: "order", order: [1, 0] }, [1]), false);
+  assert.equal(isRight({ kind: "poll", options: ["a"], answer: null }, null), false);
+});

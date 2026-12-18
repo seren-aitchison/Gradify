@@ -53,3 +53,6 @@ Chosen with "Question style" when starting a game (plus an optional poll):
 - **Variety**: choice, true or false, type-in, and **put in order** wherever a card's answer is a list of 3 to 8 items (lines, "a; b; c", "a → b → c" or "1. … 2. …"). Ordering is all-or-nothing; players tap the items first to last.
 - **Poll** (optional, asked first): a question and 2 to 6 options, no right answer, no points, no effect on streaks; the room sees the votes. Shown as a dot in the results CSV.
 The accepted answers and the right order stay on the host's device until the question closes.
+
+## As homework
+In a class, set a task with the **Game** style: students play the same question types (choice, true or false, type-in, put in order) on their own, with points and streaks. The teacher gets how many were right, like a quiz. Needs migration `20261231250000_class_games.sql`.

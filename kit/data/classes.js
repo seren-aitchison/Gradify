@@ -14,7 +14,7 @@ export const teacher = (store) => ({
   archive: (id) => rpc(store, "class_archive", { p_class: id }),
   update: (id, name, announcement, locked) => rpc(store, "class_update", { p_class: id, p_name: name, p_announcement: announcement || "", p_locked: !!locked }),
   setGroup: (student, group) => rpc(store, "class_set_group", { p_student: student, p_group: group || "" }),
-  taskOptions: (task, group, mode) => rpc(store, "class_task_options", { p_task: task, p_group: group || "", p_mode: mode === "quiz" ? "quiz" : "cards" }),
+  taskOptions: (task, group, mode) => rpc(store, "class_task_options", { p_task: task, p_group: group || "", p_mode: mode === "quiz" || mode === "game" ? mode : "cards" }),
   feedback: (task, student, text, mark) => rpc(store, "class_feedback_v2", { p_task: task, p_student: student, p_comment: text || "", p_mark: mark || "" }),
   assignLink: (id, title, url, due, note) => rpc(store, "class_assign_link", { p_class: id, p_title: title, p_url: url, p_due: due || null, p_note: note || "" }),
   assignExam: (id, title, exam, due) => rpc(store, "class_assign_exam", { p_class: id, p_title: title, p_exam: exam, p_due: due || null }),

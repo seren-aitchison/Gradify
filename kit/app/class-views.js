@@ -8,7 +8,7 @@ import { SUPABASE_URL, SUPABASE_ANON_KEY } from "../../gradify.config.js";
 import { cloudConfigured, loadSupabase } from "../data/store.js";
 import { nameProblem } from "../core/names.js";
 import { makeExam } from "../ai/tools.js";
-import { buildQuestions } from "../live/game.js";
+import { buildQuestions, isRight, points } from "../live/game.js";
 import { teacher, student, savedToken, saveToken, dashboardCsv, taskStats, shuffle, taskState, needsAttention, sees, tagStats, trend, parseRoster, summaryHtml, fastFinish } from "../data/classes.js";
 import { qrSvg } from "../wallet/qr.js";
 import { confetti } from "../live/confetti.js";
@@ -73,7 +73,7 @@ async function renderClass(view, c, api, id) {
     ${asked.length ? `<div class="panel glass"><h3>Questions from students <span class="cl-chip">${asked.filter((q) => !q.reply).length} waiting</span></h3><ul class="cl-list">${asked.map((q) => `<li><b>${esc(q.nick)}</b> on <i>${esc(q.task)}</i>: ${esc(q.body)}${q.reply ? `<span class="cl-comment"><b>You:</b> ${esc(q.reply)}</span>` : `<form data-reply="${esc(q.id)}" class="cl-inline"><label class="field"><span>Your answer</span><input name="r" maxlength="500" required></label>${btn("Reply", 'type="submit"')}</form>`}</li>`).join("")}</ul></div>` : ""}
     ${(() => { const ts = tagStats(d); return ts.length ? `<div class="panel glass"><h3>By topic</h3><p class="sub">Average score across the tasks with each tag. Weakest first.</p><ul class="cl-tags">${ts.map((x) => `<li><b>${esc(x.tag)}</b> <span class="cl-meter" role="img" aria-label="${x.avg ?? 0} percent"><i style="width:${x.avg ?? 0}%"></i></span> <span class="sub">${x.avg != null ? `${x.avg}%` : "no results yet"} · ${x.tasks} task${x.tasks === 1 ? "" : "s"}</span></li>`).join("")}</ul></div>` : ""; })()}
     <form id="cl-task" class="panel glass"><h3>Set a task</h3><label class="field"><span>Flashcard set</span><select id="cl-set">${docs.length ? docs.map((x) => `<option value="${esc(x.id)}">${esc(x.title)}</option>`).join("") : `<option value="">You have no sets yet</option>`}</select></label>
-      <label class="field"><span>Style</span><select id="cl-mode"><option value="cards">Flip the cards (students mark themselves)</option><option value="quiz">Quiz (multiple choice, marked for them)</option></select></label>
+      <label class="field"><span>Style</span><select id="cl-mode"><option value="cards">Flip the cards (students mark themselves)</option><option value="quiz">Quiz (multiple choice, marked for them)</option><option value="game">Game (points and streaks: choice, true or false, type-in, put in order)</option></select></label>
       <label class="field"><span>For</span><input id="cl-grp" list="cl-grps" maxlength="20" placeholder="Everyone (or type a group, e.g. Set 2)"><datalist id="cl-grps">${[...new Set(d.students.map((s) => s.group).filter(Boolean))].map((g) => `<option value="${esc(g)}">`).join("")}</datalist></label>
       <label class="field"><span>Tags (topic or spec point, comma separated)</span><input id="cl-tags" maxlength="120" placeholder="e.g. 8461 4.1.1.1, Cells"></label>
       <label class="field"><span>Add a specification point (AQA GCSE Biology 8461)</span><select id="cl-specpick"><option value="">Loading…</option></select></label>
@@ -178,7 +178,7 @@ function joinForm(view, api, code) {
 
 export function drawTasks(view, api, token, m) {
   view.innerHTML = `${CSS}<section class="sup classes">${head(m.class)}${m.announcement ? `<div class="panel glass cl-ann" role="note"><b>From your teacher</b><p>${esc(m.announcement)}</p></div>` : ""}<p class="sub">Hi ${esc(m.nick)}. ${m.tasks.length ? `${m.tasks.filter((t) => t.result).length} of ${m.tasks.length} done.` : "Nothing set yet. Check back soon."}</p>
-    <ul class="cl-list">${m.tasks.map((t) => `<li class="panel glass cl-task" data-state="${taskState(t)}"><b>${esc(t.title)}</b> ${chip(taskState(t))}${t.note ? `<span class="cl-note">${esc(t.note)}</span>` : ""}${t.comment || t.mark ? `<span class="cl-comment"><b>Teacher:</b> ${t.mark ? `<b class="cl-mark">${esc(t.mark)}</b> ` : ""}${esc(t.comment || "")}</span>` : ""}${t.mode === "quiz" ? `<span class="cl-chip">Quiz</span> ` : ""}<span class="sub">${t.cards.length} cards${t.due ? ` · due ${esc(t.due)}` : ""}${t.result ? ` · best ${t.result.score}/${t.result.total}` : ""}</span>${t.result ? `<span class="cl-meter" role="img" aria-label="Best score ${t.result.score} of ${t.result.total}"><i style="width:${Math.round((t.result.score / t.result.total) * 100)}%"></i></span>` : ""}${(t.asks || []).map((a) => `<span class="cl-comment"><b>You asked:</b> ${esc(a.body)}${a.reply ? ` <b>Teacher:</b> ${esc(a.reply)}` : ` <i>(waiting for an answer)</i>`}</span>`).join("")}<details class="cl-ask"><summary>Ask your teacher</summary><form data-ask="${esc(t.id)}" class="cl-inline"><label class="field"><span>Your question</span><input name="q" maxlength="300" required></label>${btn("Send", 'type="submit"')}</form></details><p>${t.excused ? `<span class="cl-chip">Excused</span>` : t.mode === "link" ? `<a class="btn btn-ghost pp-btn" href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">Open the link</a> ${btn(t.result ? "Done" : "I've done it", `data-done="${esc(t.id)}"`, !t.result)}` : btn(t.result ? "Do it again" : "Start", `data-task="${esc(t.id)}"`, !t.result)}</p></li>`).join("")}</ul>
+    <ul class="cl-list">${m.tasks.map((t) => `<li class="panel glass cl-task" data-state="${taskState(t)}"><b>${esc(t.title)}</b> ${chip(taskState(t))}${t.note ? `<span class="cl-note">${esc(t.note)}</span>` : ""}${t.comment || t.mark ? `<span class="cl-comment"><b>Teacher:</b> ${t.mark ? `<b class="cl-mark">${esc(t.mark)}</b> ` : ""}${esc(t.comment || "")}</span>` : ""}${t.mode === "quiz" ? `<span class="cl-chip">Quiz</span> ` : t.mode === "game" ? `<span class="cl-chip">Game</span> ` : ""}<span class="sub">${t.cards.length} cards${t.due ? ` · due ${esc(t.due)}` : ""}${t.result ? ` · best ${t.result.score}/${t.result.total}` : ""}</span>${t.result ? `<span class="cl-meter" role="img" aria-label="Best score ${t.result.score} of ${t.result.total}"><i style="width:${Math.round((t.result.score / t.result.total) * 100)}%"></i></span>` : ""}${(t.asks || []).map((a) => `<span class="cl-comment"><b>You asked:</b> ${esc(a.body)}${a.reply ? ` <b>Teacher:</b> ${esc(a.reply)}` : ` <i>(waiting for an answer)</i>`}</span>`).join("")}<details class="cl-ask"><summary>Ask your teacher</summary><form data-ask="${esc(t.id)}" class="cl-inline"><label class="field"><span>Your question</span><input name="q" maxlength="300" required></label>${btn("Send", 'type="submit"')}</form></details><p>${t.excused ? `<span class="cl-chip">Excused</span>` : t.mode === "link" ? `<a class="btn btn-ghost pp-btn" href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">Open the link</a> ${btn(t.result ? "Done" : "I've done it", `data-done="${esc(t.id)}"`, !t.result)}` : btn(t.result ? "Do it again" : "Start", `data-task="${esc(t.id)}"`, !t.result)}</p></li>`).join("")}</ul>
     <p>${btn("Leave this class", 'data-leave')}</p></section>`;
   view.onsubmit = async (e) => {
     const f = e.target.closest("[data-ask]"); if (!f) return; e.preventDefault();
@@ -259,8 +259,46 @@ function runQuiz(view, api, token, m, task) {
   draw();
 }
 
+// a self-paced game: the live quiz's question types (choice, true or false, type-in, put in order), points and streaks,
+// on the student's own time. What goes to the teacher is how many were right, like a quiz.
+function runGame(view, api, token, m, task) {
+  const cards = task.cards.map((c, n) => ({ ...c, id: n })), built = buildQuestions(cards, { count: 10, style: "variety" });
+  if (!built.questions.length) return runQuiz(view, api, token, m, { ...task, mode: "quiz" });
+  const qs = built.questions, LIMIT = 20000; let i = 0, score = 0, pts = 0, streak = 0, shown = null, ord = []; const missed = [], t0 = Date.now(); let qStart = Date.now();
+  const answerText = (q) => (q.kind === "type" ? q.right : q.kind === "order" ? q.right : q.options[q.answer]);
+  const draw = () => {
+    if (i >= qs.length) return finish();
+    const q = qs[i], done = shown != null;
+    const body = done ? `<p class="lg-answer" role="status">${shown.right ? `Correct! +${shown.gain}` : `Not quite. ${esc(answerText(q))}`}</p>${streak > 1 && shown.right ? `<p class="sub">${streak} in a row</p>` : ""}<p>${btn(i + 1 === qs.length ? "Finish" : "Next", "data-next", true)}</p>`
+      : q.kind === "type" ? `<form data-type><label class="field"><span>Type your answer</span><input name="a" maxlength="80" autocomplete="off" autocapitalize="off" spellcheck="false" required></label><p>${btn("Check", 'type="submit"', true)}</p></form>`
+      : q.kind === "order" ? `<p class="sub">Tap them in the right order, first to last.</p><ol class="lg-board">${ord.map((k) => `<li><span>${esc(q.options[k])}</span></li>`).join("")}</ol><div class="cl-opts">${q.options.map((o, k) => ord.includes(k) ? "" : `<button type="button" class="btn btn-ghost pp-btn cl-opt" data-ord="${k}">${esc(o)}</button>`).join("")}</div>${ord.length ? `<p>${btn("Start again", "data-ordclear")}</p>` : ""}`
+      : `<div class="cl-opts">${q.options.map((o, k) => `<button type="button" class="btn btn-ghost pp-btn cl-opt" data-o="${k}">${esc(o)}</button>`).join("")}</div>`;
+    view.innerHTML = `${CSS}<section class="sup classes">${head(task.title)}<div class="panel glass" style="text-align:center"><p class="sub">Question ${i + 1} of ${qs.length} · ${pts} points</p><p class="lg-big">${esc(q.prompt)}</p>${body}</div></section>`;
+  };
+  const judge = (choice) => {
+    if (shown != null) return; const q = qs[i], right = isRight(q, choice), gain = right ? points(Date.now() - qStart, LIMIT, streak) : 0;
+    streak = right ? streak + 1 : 0; pts += gain; if (right) score++; else missed.push(q.cardId); shown = { right, gain }; haptic(right ? "good" : "tap"); draw();
+  };
+  const finish = async () => {
+    const r = await api.submit(token, task.id, score, qs.length, missed, Math.round((Date.now() - t0) / 1000)), good = score / qs.length >= 0.6;
+    view.innerHTML = `${CSS}<section class="sup classes">${head(task.title)}<div class="panel glass" style="text-align:center"><div class="lg-spec"></div><p class="lg-big">${pts} points</p><p>${score} of ${qs.length} right. ${r?.ok ? "Sent to your teacher." : "Couldn't send that. Try again later."}</p><p>${btn("Back to my tasks", "data-back", true)}</p></div></section>`;
+    if (good) { cue("correct"); haptic("win"); confetti({ count: 100, y: 0.4 }); }
+  };
+  view.onsubmit = (e) => { const f = e.target.closest("[data-type]"); if (!f) return; e.preventDefault(); if (f.a.value.trim()) judge(f.a.value); };
+  view.onclick = async (e) => {
+    const o = e.target.closest("[data-o]"), od = e.target.closest("[data-ord]");
+    if (o) judge(Number(o.dataset.o));
+    else if (od) { ord = [...ord, Number(od.dataset.ord)]; if (ord.length === qs[i].options.length) { const picked = ord; ord = []; judge(picked); } else draw(); }
+    else if (e.target.closest("[data-ordclear]")) { ord = []; draw(); }
+    else if (e.target.closest("[data-next]")) { i++; shown = null; ord = []; qStart = Date.now(); draw(); }
+    else if (e.target.closest("[data-back]")) { view.onsubmit = null; const m2 = await api.mine(token); drawTasks(view, api, token, m2?.ok ? m2 : m); }
+  };
+  draw();
+}
+
 export function runTask(view, api, token, m, task) {
   if (task.mode === "quiz") return runQuiz(view, api, token, m, task);
+  if (task.mode === "game") return runGame(view, api, token, m, task);
   if (task.mode === "exam") return runExam(view, api, token, m, task);
   const t0 = Date.now();
   const deck = shuffle(task.cards.map((c, n) => ({ ...c, n }))); let i = 0, knew = 0, shown = false; const missed = [];

@@ -56,6 +56,13 @@ export function listItems(text) {
   parts = parts.map((x) => norm(x.replace(/^\s*(?:\d{1,2}[.)]|[-•*])\s*/, ""))).filter(Boolean);
   return parts.length >= 3 && parts.length <= 8 && new Set(parts.map(key)).size === parts.length && parts.every((x) => x.length <= 60) ? parts : null;
 }
+/** Is `choice` (an option number, typed text, or the options in the player's order) right for this question? Used by the live game and the self-paced one. */
+export function isRight(q, choice) {
+  const kind = q.kind || "choice";
+  if (kind === "type") return typeof choice === "string" && typedMatch(choice, q.accept);
+  if (kind === "order") return Array.isArray(choice) && choice.length === q.order.length && choice.every((v, i) => v === q.order[i]);
+  return kind !== "poll" && choice === q.answer;
+}
 /** A poll question: no right answer, no points; the room sees how everyone voted. */
 export function pollQuestion(prompt, options, id = "poll") {
   const opts = [...new Set((options || []).map(norm).filter(Boolean))].slice(0, 6), pr = norm(prompt).slice(0, 240);
@@ -159,7 +166,7 @@ export class Game {
     const counts = wide ? [0, 0] : qn.options.map(() => 0), per = {}, wrongTyped = new Map(); let fastest = null;
     for (const p of this.players.values()) {
       const a = p.answer;
-      const right = poll ? null : !a ? false : kind === "type" ? typedMatch(a.choice, qn.accept) : kind === "order" ? a.choice.every((v, i) => v === qn.order[i]) : a.choice === qn.answer;
+      const right = poll ? null : !a ? false : isRight(qn, a.choice);
       if (a) { if (wide) counts[right ? 0 : 1]++; else counts[a.choice]++; }
       if (a && kind === "type" && !right) wrongTyped.set(typedKey(a.choice), { text: a.choice, n: (wrongTyped.get(typedKey(a.choice))?.n || 0) + 1 });
       const gain = right ? points(a.ms, this.limitMs, p.streak) : 0;

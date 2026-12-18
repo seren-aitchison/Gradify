@@ -62,3 +62,30 @@ test("duplicate a class, schedule a task, ask and answer a question", async () =
   assert.deepEqual(dash.tasks.map((t) => t.due), [null, null], "dates are cleared for the new term");
   await d.close();
 });
+
+test("a self-paced game task: set as a game, played, scored like a quiz, copied with the class", async () => {
+  assert.deepEqual(destructive(await readFile(new URL("../supabase/migrations/20261231250000_class_games.sql", import.meta.url), "utf8")), []);
+  const d = await tempDb();
+  await d.sql(`grant usage on schema public to anon, authenticated, service_role;
+    alter default privileges in schema public grant all on tables to anon, authenticated, service_role;
+    alter default privileges in schema public grant execute on functions to anon, authenticated, service_role;`);
+  const dir = new URL("../supabase/migrations/", import.meta.url);
+  for (const f of (await readdir(dir)).filter((f) => f.endsWith(".sql")).sort()) await d.sql(await readFile(new URL(f, dir), "utf8"));
+  await d.sql(`insert into auth.users (id, email) values ('${TEA}', 't@x'), ('${OTH}', 'o@x')`);
+  const as = (uid, q) => d.sql(`set role authenticated; set request.jwt.claim.sub = '${uid}'; ${q};`).finally(() => d.sql("reset role; reset request.jwt.claim.sub;"));
+  const anon = (q) => d.sql(`set role anon; ${q};`).finally(() => d.sql("reset role;"));
+  const made = await one(as(TEA, `select public.class_create('Y9')`));
+  const stu = await one(anon(`select public.class_join('${made.code}', 'Bo')`));
+  const t = (await one(as(TEA, `select public.class_assign('${made.id}', 'Cells game', '${cards}'::jsonb, null)`))).id;
+  assert.equal((await one(as(TEA, `select public.class_task_options('${t}', null, 'game')`))).ok, true);
+  assert.equal((await one(as(OTH, `select public.class_task_options('${t}', null, 'game')`))).ok, false);
+  assert.equal((await one(as(TEA, `select public.class_task_options('${t}', null, 'nonsense')`))).reason, "mode");
+  assert.equal((await one(anon(`select public.class_mine('${stu.token}')`))).tasks[0].mode, "game");
+  assert.equal((await one(anon(`select public.class_submit_v3('${stu.token}', '${t}', 3, 4, '{2}', 40)`))).ok, true);
+  assert.equal((await one(anon(`select public.class_submit_v3('${stu.token}', '${t}', 5, 4, '{}', 40)`))).reason, "score", "more right than asked is refused");
+  const dash = await one(as(TEA, `select public.class_dashboard('${made.id}')`));
+  assert.equal(dash.tasks[0].mode, "game"); assert.deepEqual([dash.results[0].score, dash.results[0].total], [3, 4]);
+  const copy = await one(as(TEA, `select public.class_duplicate('${made.id}', 'Y9 next year')`));
+  assert.equal((await one(as(TEA, `select public.class_dashboard('${copy.id}')`))).tasks[0].mode, "game", "the copy keeps the style");
+  await d.close();
+});

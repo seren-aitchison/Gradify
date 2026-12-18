@@ -31,7 +31,7 @@
 | Set a flashcard set as a task with a due date | ✅ | P0 |
 | Note/instructions on a task, editable after setting | ✅ | P0 |
 | Set a quiz (multiple choice from a set) or an AI-made practice exam as a task | ✅ (past paper as a link task; course lesson/unit not yet) | P0 |
-| Set a live game as homework (self-paced mode of the live quiz) | ❌ | P1 |
+| Set a live game as homework (self-paced mode of the live quiz) | ✅ ("Game" style: choice, true or false, type-in, put in order, with points) | P1 |
 | Assign to the whole class, a group or one student | ✅ | P0 |
 | Schedule a task to open later; repeat weekly | 🟡 (opens on a date; weekly repeat not built) | P1 |
 | Set a link (lesson, past paper, video) as a task | ✅ (file upload not yet) | P1 |
@@ -63,7 +63,7 @@
 | Quiz from any set; true/false and mixed | ✅ | P1 |
 | Pause, skip, show-the-answer-explanation, re-ask missed questions at the end | ❌ | P1 |
 | Question types: type-in answer, order, match, image-based | 🟡 (type-in and ordering built; match and image questions not) | P1 |
-| Self-paced "game" mode and assign it as homework | ❌ | P1 |
+| Self-paced "game" mode and assign it as homework | ✅ | P1 |
 | Exit tickets / polls / word cloud / "show me you get it" with no scores | 🟡 (a poll question with no points; word cloud not built) | P1 |
 | Present mode for a whiteboard, large type, colour-blind safe, screen-reader friendly | 🟡 | P0 |
 | Accounts-free for students under 13, COPPA/UK-GDPR safe | ✅ (nickname only) | P0 |
