@@ -240,3 +240,37 @@ mocks and a readiness forecast…", with the same offer and the same 7-day rest.
 
 GA4 events (with consent): `upgrade_prompt_view`, `upgrade_prompt_click` (`where`: `deck` or `today`, `offer`:
 `trial` or `buy`), `upgrade_prompt_later`, and `pro_trial_started` (`trial: reverse`).
+
+## In-app purchase (the iPhone and Android apps)
+
+Built 18 December 2026; **nothing here is live until you do the steps below**, and the apps keep subscriptions switched off until
+both RevenueCat keys are in `gradify.config.js`. The website is unchanged: Stripe stays the only way to pay there.
+
+**How it works.** Apple's rule 3.1.1 and Google Play's billing policy require digital subscriptions bought *inside* the app to use
+their own payment systems, so the app never opens Stripe. The apps use [RevenueCat](https://www.revenuecat.com) (a third-party
+service; free to start, then a share of tracked revenue above a threshold: check their current pricing) through its Capacitor plugin,
+so there is no Swift or Java of ours. RevenueCat's user id is the Gradify user id. When a purchase, renewal, cancellation or expiry
+happens, RevenueCat calls `billing-webhook?source=store`, and `_shared/store-billing.js` writes **the same `subscriptions` row Stripe
+does** (`plan`, `status`, `current_period_end`, `cancel_at_period_end`), so `plan_of()` and everything that asks it treat a learner the
+same however they pay. New columns on that row: `store` (`apple` | `google`), `store_product_id`, `store_transaction_id`, `store_event_ms`.
+A row with a `stripe_subscription_id` is Stripe's whatever `store` says.
+
+Rules the code follows (tests: `tests/store-billing.test.mjs`, `tests/purchases.test.mjs`):
+- Prices in the app are the store's own localised price strings, never the website's £ amounts.
+- A live Stripe subscription is never overwritten by a store event, and an older event never replaces a newer one.
+- "Restore purchases" is on Account and on the pricing page (required by the App Store).
+- "Manage billing" opens the store's own subscriptions page. On the website, a learner billed by a store is told to change or cancel there.
+- Deleting an account cannot cancel a store subscription, so the delete dialog warns first.
+- A learner who subscribes in the app on one platform and also pays by Stripe is not double-handled: the Stripe row wins and the store event is kept out. They would need to cancel one themselves.
+
+### What you need to do (in this order)
+1. **RevenueCat:** create a project; add an iOS app (`com.getgradify.app`) and an Android app (same id); copy the two *public SDK keys* (`appl_…`, `goog_…`) into `REVENUECAT_IOS_KEY` and `REVENUECAT_ANDROID_KEY` in `gradify.config.js` (they are meant to ship in the app).
+2. **App Store Connect:** accept the Paid Apps Agreement and add banking and tax details; create a subscription group "Gradify" with two auto-renewing monthly products, `com.getgradify.app.plus.monthly` (Gradify Pro) and `com.getgradify.app.pro.monthly` (Gradify Ultra: leave it unsubmitted until Ultra is on sale); set price points (they need not equal the website's; Apple and Google take their cut, so consider whether the price should be higher in the apps); add the App Store Connect API key to RevenueCat.
+3. **Google Play Console:** create the same two subscriptions (same product ids) with a monthly base plan; link the Play service-account credentials in RevenueCat.
+4. **RevenueCat:** add both products, create one offering named `default` with two packages whose identifiers are `plus` and `pro` (the app reads the plan from the package identifier or product id: a whole word `plus` or `pro`).
+5. **RevenueCat webhook:** URL `https://<project>.supabase.co/functions/v1/billing-webhook?source=store`, Authorization header `Bearer <a long random string>`.
+6. **Supabase:** apply migration `20261231230000_store_subscriptions.sql`; set secret `REVENUECAT_WEBHOOK_SECRET` to that same string; `STORE_PRODUCTS_PLUS` / `STORE_PRODUCTS_PRO` only if your product ids differ from the two above; deploy `billing-webhook` and `billing-portal`.
+7. **Test in the sandbox** (TestFlight and Google Play internal testing use sandbox purchases, which the webhook accepts): buy Pro, see Plus features switch on, cancel, let it expire, restore on a second device. Sandbox events are accepted on purpose so beta testers can buy; there is no production exposure because real money is not involved.
+8. **App Review notes:** say where subscriptions are, give a demo account, and make sure the paywall states price, period, renewal and cancellation (done on the pricing page), and links to the terms and privacy policy.
+
+Apple's rules about linking to a website for payment differ by country and have changed recently. Nothing in the app links out to Stripe; check the current rules before adding that.

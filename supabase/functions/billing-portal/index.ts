@@ -24,7 +24,8 @@ Deno.serve(async (req) => {
   try { body = await req.json(); } catch { /* no body is fine */ }
   const back = safeBack(body.from);
   // the learner's own row, read with their token (row-level security)
-  const { data: sub } = await asUser.from("subscriptions").select("stripe_customer_id").maybeSingle();
+  const { data: sub } = await asUser.from("subscriptions").select("stripe_customer_id, stripe_subscription_id, store, status").maybeSingle();
+  if (!sub?.stripe_subscription_id && (sub?.store === "apple" || sub?.store === "google") && sub.status !== "canceled") return json(req, { error: `Your subscription is billed through ${sub.store === "apple" ? "the App Store" : "Google Play"}. Change or cancel it in your ${sub.store === "apple" ? "Apple ID subscription settings" : "Google Play subscriptions"}.` }, 409);
   if (!sub?.stripe_customer_id) return json(req, { error: "You don't have a Gradify subscription yet." }, 404);
   try {
     const portal = await stripe(secret, "POST", "/billing_portal/sessions", { customer: sub.stripe_customer_id, return_url: returnUrl(SITE, back) });
