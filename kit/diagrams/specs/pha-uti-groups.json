@@ -1,0 +1,65 @@
+{
+ "id": "pha-uti-groups",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Urinary tract infections",
+ "title": "Lower UTI treatment by group (NICE NG109)",
+ "caption": "Pharmacy First in England treats uncomplicated UTI in women aged 16 to 64.",
+ "alt": "Three groups. Non-pregnant women: nitrofurantoin (if eGFR adequate) or trimethoprim (low resistance risk) for 3 days. Men: 7 days and send a urine sample. Pregnancy: 7 days with culture; avoid trimethoprim in the first trimester and nitrofurantoin at term.",
+ "description": [
+  "Women: 3 days.",
+  "Men: 7 days.",
+  "Pregnancy: 7 days, culture."
+ ],
+ "terms": [
+  "nitrofurantoin",
+  "Men",
+  "Pregnancy",
+  "avoid trimethoprim in the first trimester and nitrofurantoin at term"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Women, not pregnant",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Nitrofurantoin or trimethoprim, 3 days",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Men",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "7 days + urine sample",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pregnant",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "7 days + culture; avoid TMP 1st trimester, nitro at term",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

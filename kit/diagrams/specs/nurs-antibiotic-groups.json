@@ -99,6 +99,11 @@
    "course": "medicine",
    "lesson": "Antimicrobial therapy and stewardship",
    "unit": "u08"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Antibiotic classes and mechanisms",
+   "unit": "u11"
   }
  ]
 }

@@ -1,0 +1,57 @@
+{
+ "id": "pha-abx-choice-factors",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Choosing an antibiotic",
+ "title": "Four questions before choosing",
+ "caption": "Local guidance reflects local resistance.",
+ "alt": "Infection: site, severity, likely organisms, are antibiotics needed? Local guidance. Patient: allergies, kidney and liver, pregnancy, age, interactions, swallowing, previous cultures. Drug: spectrum, penetration, route, dose, duration, cost.",
+ "description": [
+  "Infection.",
+  "Local guidance.",
+  "Patient.",
+  "Drug."
+ ],
+ "terms": [
+  "Infection",
+  "Local guidance",
+  "Patient factors",
+  "Drug factors",
+  "penetration to the site"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Infection",
+   "note": "site, severity, organisms",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Local guidance",
+   "note": "resistance patterns",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Patient",
+   "note": "allergy, kidney, pregnancy",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Drug",
+   "note": "spectrum, penetration, route",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

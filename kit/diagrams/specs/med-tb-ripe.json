@@ -67,5 +67,12 @@
    "note": "UKHSA contact tracing",
    "colour": "muted"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Tuberculosis",
+   "unit": "u11"
+  }
  ]
 }

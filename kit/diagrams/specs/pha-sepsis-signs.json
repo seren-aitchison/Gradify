@@ -1,0 +1,67 @@
+{
+ "id": "pha-sepsis-signs",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Sepsis",
+ "title": "Recognising sepsis in the pharmacy",
+ "caption": "Infection plus these signs: 999 or emergency care.",
+ "alt": "Sepsis in the centre with eight adult signs: high or low temperature; fast breathing; fast heart rate; low blood pressure; new confusion; mottled or bluish skin; not passing urine; feeling very unwell.",
+ "description": [
+  "Temperature.",
+  "Fast breathing.",
+  "Fast heart.",
+  "Low BP.",
+  "Confusion.",
+  "Mottled skin.",
+  "No urine.",
+  "Very unwell."
+ ],
+ "terms": [
+  "fast breathing",
+  "new confusion",
+  "mottled or bluish skin",
+  "not passing urine",
+  "non-blanching rash"
+ ],
+ "count": 9,
+ "inward": true,
+ "centre": {
+  "label": "Sepsis?",
+  "note": "999"
+ },
+ "arms": [
+  {
+   "label": "Temp high or low",
+   "dir": 0
+  },
+  {
+   "label": "Fast breathing",
+   "dir": 45
+  },
+  {
+   "label": "Fast pulse",
+   "dir": 90
+  },
+  {
+   "label": "Low BP",
+   "dir": 135
+  },
+  {
+   "label": "New confusion",
+   "dir": 180
+  },
+  {
+   "label": "Mottled skin",
+   "dir": 225
+  },
+  {
+   "label": "No urine",
+   "dir": 270
+  },
+  {
+   "label": "Very unwell",
+   "dir": 315
+  }
+ ]
+}

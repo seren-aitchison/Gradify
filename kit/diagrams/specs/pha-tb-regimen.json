@@ -1,0 +1,49 @@
+{
+ "id": "pha-tb-regimen",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Tuberculosis",
+ "title": "Standard TB treatment: 2 + 4 months",
+ "caption": "Treatment is free in the UK; contact tracing protects others.",
+ "alt": "Two phases. Initial 2 months: rifampicin, isoniazid, pyrazinamide, ethambutol. Continuation 4 months: rifampicin and isoniazid. Total 6 months for drug-sensitive pulmonary TB.",
+ "description": [
+  "2 months: RIPE.",
+  "4 months: RI.",
+  "6 months total."
+ ],
+ "terms": [
+  "rifampicin, isoniazid, pyrazinamide and ethambutol for 2 months",
+  "4 more months",
+  "6 months in total"
+ ],
+ "cols": 6,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Months 1–2",
+   "note": "R + I + P + E",
+   "col": 0,
+   "row": 0,
+   "cs": 2,
+   "colour": "a2"
+  },
+  {
+   "label": "Months 3–6",
+   "note": "R + I",
+   "col": 2,
+   "row": 0,
+   "cs": 4,
+   "colour": "a1"
+  },
+  {
+   "label": "6 months in total for drug-sensitive pulmonary TB; longer for TB meningitis",
+   "col": 0,
+   "row": 1,
+   "cs": 6,
+   "colour": "muted"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "pha-reduce-amr",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Antimicrobial resistance",
+ "title": "Reducing antimicrobial resistance",
+ "caption": "Antibiotics don't work for colds and most sore throats.",
+ "alt": "Five actions: prescribe only when needed, narrowest spectrum, shortest effective duration; infection prevention (hand hygiene, vaccination, sanitation); surveillance and new drugs; the UK national action plan; public education.",
+ "description": [
+  "Prescribe well.",
+  "Prevent infection.",
+  "Surveillance.",
+  "Action plan.",
+  "Educate."
+ ],
+ "terms": [
+  "narrowest effective spectrum",
+  "shortest effective duration",
+  "Infection prevention",
+  "national action plan",
+  "One Health"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Prescribe well",
+   "note": "narrow, short",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Prevent",
+   "note": "hands, vaccines",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Surveillance",
+   "note": "new drugs",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Action plan",
+   "note": "UK targets",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Educate",
+   "note": "not for viruses",
+   "col": 4,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

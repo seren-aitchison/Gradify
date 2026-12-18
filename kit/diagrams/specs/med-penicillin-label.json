@@ -51,6 +51,11 @@
    "course": "pharmacy",
    "lesson": "Beta-lactam chemistry",
    "unit": "u04"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Choosing an antibiotic",
+   "unit": "u11"
   }
  ]
 }

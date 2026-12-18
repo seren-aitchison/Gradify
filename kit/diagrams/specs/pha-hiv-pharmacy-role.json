@@ -1,0 +1,46 @@
+{
+ "id": "pha-hiv-pharmacy-role",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "HIV",
+ "title": "Pharmacy and HIV",
+ "caption": "Missed doses risk resistance.",
+ "alt": "HIV care in the centre with four roles: interactions (boosted regimens; antacids and supplements with some integrase inhibitors); adherence; confidentiality and non-judgemental care; testing and referral.",
+ "description": [
+  "Interactions.",
+  "Adherence.",
+  "Confidentiality.",
+  "Testing."
+ ],
+ "terms": [
+  "Interactions",
+  "integrase inhibitors",
+  "Adherence",
+  "Confidentiality",
+  "HIV testing"
+ ],
+ "count": 5,
+ "centre": {
+  "label": "HIV care"
+ },
+ "arms": [
+  {
+   "label": "Interactions",
+   "note": "incl. antacids",
+   "dir": 45
+  },
+  {
+   "label": "Adherence",
+   "dir": 135
+  },
+  {
+   "label": "Confidentiality",
+   "dir": 225
+  },
+  {
+   "label": "Testing, referral",
+   "dir": 315
+  }
+ ]
+}

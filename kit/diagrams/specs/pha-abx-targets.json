@@ -1,0 +1,49 @@
+{
+ "id": "pha-abx-targets",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Antibiotic classes and mechanisms",
+ "title": "Where antibiotics act",
+ "caption": "Mechanism explains spectrum and resistance.",
+ "alt": "A bacterium in the centre with four targets: cell wall (beta-lactams, glycopeptides); protein synthesis (macrolides, tetracyclines, aminoglycosides, clindamycin); DNA (quinolones, metronidazole); folate (trimethoprim).",
+ "description": [
+  "Cell wall.",
+  "Protein synthesis.",
+  "DNA.",
+  "Folate."
+ ],
+ "terms": [
+  "Penicillins",
+  "Macrolides",
+  "Quinolones",
+  "folate antagonist"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Bacterium"
+ },
+ "arms": [
+  {
+   "label": "Cell wall",
+   "note": "β-lactams, vancomycin",
+   "dir": 45
+  },
+  {
+   "label": "Protein synthesis",
+   "note": "macrolides, tetracyclines",
+   "dir": 135
+  },
+  {
+   "label": "DNA",
+   "note": "quinolones, metronidazole",
+   "dir": 225
+  },
+  {
+   "label": "Folate",
+   "note": "trimethoprim",
+   "dir": 315
+  }
+ ]
+}

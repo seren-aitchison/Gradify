@@ -47,5 +47,12 @@
    "cs": 2,
    "colour": "muted"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Urinary tract infections",
+   "unit": "u11"
+  }
  ]
 }

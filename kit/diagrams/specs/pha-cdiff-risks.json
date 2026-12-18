@@ -1,0 +1,51 @@
+{
+ "id": "pha-cdiff-risks",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Clostridioides difficile infection",
+ "title": "Risk factors for C. difficile",
+ "caption": "Recurrence is common: seek advice quickly if diarrhoea returns.",
+ "alt": "C. difficile in the centre with five risk factors: antibiotics, especially broad-spectrum; older age; hospital stays; proton pump inhibitors; immunosuppression.",
+ "description": [
+  "Antibiotics.",
+  "Older age.",
+  "Hospital.",
+  "PPIs.",
+  "Immunosuppression."
+ ],
+ "terms": [
+  "broad-spectrum",
+  "older age",
+  "hospital stays",
+  "proton pump inhibitors",
+  "immunosuppression"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "C. difficile"
+ },
+ "arms": [
+  {
+   "label": "Antibiotics",
+   "dir": 0
+  },
+  {
+   "label": "Older age",
+   "dir": 72
+  },
+  {
+   "label": "Hospital stay",
+   "dir": 144
+  },
+  {
+   "label": "PPIs",
+   "dir": 216
+  },
+  {
+   "label": "Immunosuppression",
+   "dir": 288
+  }
+ ]
+}

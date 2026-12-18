@@ -1,0 +1,37 @@
+{
+ "id": "pha-start-smart-focus",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Antimicrobial stewardship",
+ "title": "Start smart, then focus",
+ "caption": "At 48 to 72 hours: stop, switch, change, continue, or outpatient therapy.",
+ "alt": "A chain: start smart (evidence of infection; cultures; local guidelines; document indication and duration); review at 48 to 72 hours; decide: stop, IV to oral, de-escalate, continue, or OPAT.",
+ "description": [
+  "Start smart.",
+  "Review 48–72 h.",
+  "Decide."
+ ],
+ "terms": [
+  "Start smart",
+  "Then focus",
+  "48 to 72 hours",
+  "de-escalate",
+  "outpatient parenteral therapy"
+ ],
+ "kind": "chain",
+ "end": "stop · switch · change · continue · OPAT",
+ "steps": [
+  {
+   "label": "Start smart",
+   "note": "cultures; document"
+  },
+  {
+   "label": "48–72 h review"
+  },
+  {
+   "label": "Decide",
+   "note": "5 options"
+  }
+ ]
+}

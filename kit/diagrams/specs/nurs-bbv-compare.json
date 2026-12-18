@@ -110,6 +110,11 @@
    "course": "medicine",
    "lesson": "HIV infection",
    "unit": "u08"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Viral hepatitis",
+   "unit": "u11"
   }
  ]
 }

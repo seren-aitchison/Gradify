@@ -50,5 +50,12 @@
    "label": "Pregnancy, interactions",
    "dir": 300
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Choosing an antibiotic",
+   "unit": "u11"
+  }
  ]
 }

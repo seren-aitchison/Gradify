@@ -196611,5 +196611,1835 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "pha-abx-choice-factors": {
+  "title": "Four questions before choosing",
+  "caption": "Local guidance reflects local resistance.",
+  "alt": "Infection: site, severity, likely organisms, are antibiotics needed? Local guidance. Patient: allergies, kidney and liver, pregnancy, age, interactions, swallowing, previous cultures. Drug: spectrum, penetration, route, dose, duration, cost.",
+  "description": [
+   "Infection.",
+   "Local guidance.",
+   "Patient.",
+   "Drug."
+  ],
+  "course": "pharmacy",
+  "lesson": "Choosing an antibiotic",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Choosing an antibiotic"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-abx-targets": {
+  "title": "Where antibiotics act",
+  "caption": "Mechanism explains spectrum and resistance.",
+  "alt": "A bacterium in the centre with four targets: cell wall (beta-lactams, glycopeptides); protein synthesis (macrolides, tetracyclines, aminoglycosides, clindamycin); DNA (quinolones, metronidazole); folate (trimethoprim).",
+  "description": [
+   "Cell wall.",
+   "Protein synthesis.",
+   "DNA.",
+   "Folate."
+  ],
+  "course": "pharmacy",
+  "lesson": "Antibiotic classes and mechanisms",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Antibiotic classes and mechanisms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Cell wall, Protein synthesis, DNA, Folate"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-abx-watchpoints": {
+  "title": "Antibiotic classes: the one thing to remember",
+  "caption": "Quinolones: only when other antibiotics are inappropriate (MHRA).",
+  "alt": "Eight classes. Penicillins: allergy. Cephalosporins and carbapenems: C. difficile; meropenem reserved. Macrolides: QT; clarithromycin inhibits CYP3A4. Tetracyclines: photosensitivity, chelation, not in pregnancy or under 12. Aminoglycosides: kidney and ear; levels. Vancomycin: IV levels; oral for C. difficile. Quinolones: tendon, nerve, psychiatric effects, aortic aneurysm. Trimethoprim: hyperkalaemia, not early pregnancy.",
+  "description": [
+   "Penicillins: allergy.",
+   "Macrolides: QT, CYP3A4.",
+   "Tetracyclines: chelation.",
+   "Aminoglycosides: levels.",
+   "Quinolones: tendons."
+  ],
+  "course": "pharmacy",
+  "lesson": "Antibiotic classes and mechanisms",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Antibiotic classes and mechanisms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "16 of 16 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-allergy-history": {
+  "title": "Taking a penicillin allergy history",
+  "caption": "Around 1 in 10 have a label; most aren't truly allergic.",
+  "alt": "Was the reaction anaphylaxis or severe? If yes, avoid all penicillins and take care with other beta-lactams. If no, have penicillins been tolerated since? If yes, the label is likely wrong; if no, consider specialist de-labelling.",
+  "description": [
+   "Severe: avoid all.",
+   "Tolerated since: likely wrong.",
+   "Else de-labelling."
+  ],
+  "course": "pharmacy",
+  "lesson": "Choosing an antibiotic",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Choosing an antibiotic"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "pha-antimalarial-timing": {
+  "title": "Antimalarial start and stop times",
+  "caption": "Fever up to a year after a malaria area needs urgent testing.",
+  "alt": "Three antimalarials. Atovaquone-proguanil: start 1 to 2 days before, continue 7 days after. Doxycycline: 1 to 2 days before, 4 weeks after; photosensitivity. Mefloquine: 2 to 3 weeks before, 4 weeks after.",
+  "description": [
+   "Atovaquone-proguanil: 1–2 d / 7 d.",
+   "Doxycycline: 1–2 d / 4 wk.",
+   "Mefloquine: 2–3 wk / 4 wk."
+  ],
+  "course": "pharmacy",
+  "lesson": "Travel health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Travel health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-antiviral-windows": {
+  "title": "Antivirals and their time windows",
+  "caption": "Doses depend on indication and renal function.",
+  "alt": "Three antivirals. Aciclovir or valaciclovir: herpes simplex and shingles; start within 72 hours of the rash; hydrate; renal dosing. Oseltamivir: influenza in at-risk groups, ideally within 48 hours. Nirmatrelvir with ritonavir: early COVID-19 in eligible high-risk people; check interactions.",
+  "description": [
+   "Aciclovir: 72 h.",
+   "Oseltamivir: 48 h.",
+   "Nirmatrelvir/ritonavir: early."
+  ],
+  "course": "pharmacy",
+  "lesson": "Antiviral drugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Antiviral drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-azole-interactions": {
+  "title": "Azole interactions",
+  "caption": "Miconazole oral gel and warfarin: contraindicated or close INR monitoring.",
+  "alt": "Three azoles. Miconazole oral gel: greatly increases warfarin's effect. Fluconazole: inhibits CYP2C9 and 3A4 (warfarin, some statins). Itraconazole: strong CYP3A4 inhibitor; can worsen heart failure.",
+  "description": [
+   "Miconazole gel: warfarin.",
+   "Fluconazole: 2C9, 3A4.",
+   "Itraconazole: 3A4, HF."
+  ],
+  "course": "pharmacy",
+  "lesson": "Fungal infections",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Fungal infections"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-bug-groups": {
+  "title": "Four groups of bacteria",
+  "caption": "Beta-lactams don't work on atypicals: they lack a typical cell wall.",
+  "alt": "Four groups. Gram-positive: staphylococci (MRSA), streptococci, enterococci, clostridia. Gram-negative: E. coli and coliforms, Pseudomonas, Haemophilus, Neisseria. Atypical: Mycoplasma, Chlamydia, Legionella. Anaerobes: Bacteroides, Clostridioides; metronidazole.",
+  "description": [
+   "Gram-positive.",
+   "Gram-negative.",
+   "Atypical.",
+   "Anaerobes."
+  ],
+  "course": "pharmacy",
+  "lesson": "Microbiology for pharmacists",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Microbiology for pharmacists"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-cdiff-risks": {
+  "title": "Risk factors for C. difficile",
+  "caption": "Recurrence is common: seek advice quickly if diarrhoea returns.",
+  "alt": "C. difficile in the centre with five risk factors: antibiotics, especially broad-spectrum; older age; hospital stays; proton pump inhibitors; immunosuppression.",
+  "description": [
+   "Antibiotics.",
+   "Older age.",
+   "Hospital.",
+   "PPIs.",
+   "Immunosuppression."
+  ],
+  "course": "pharmacy",
+  "lesson": "Clostridioides difficile infection",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Clostridioides difficile infection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Antibiotics, Older age, Hospital stay, PPIs, Immunosuppression"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-cdiff-treat": {
+  "title": "Managing C. difficile",
+  "caption": "Alcohol gel doesn't kill spores: soap and water.",
+  "alt": "A chain: stop the causing antibiotic if possible; review PPIs; avoid loperamide and opioids; oral vancomycin for 10 days (fidaxomicin if ineffective); isolate, gloves and aprons, soap and water.",
+  "description": [
+   "Stop antibiotic.",
+   "Review PPI.",
+   "No antimotility.",
+   "Vancomycin 10 days.",
+   "Isolate."
+  ],
+  "course": "pharmacy",
+  "lesson": "Clostridioides difficile infection",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Clostridioides difficile infection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-community-abx-check": {
+  "title": "Checking every antibiotic prescription",
+  "caption": "Use the TARGET toolkit; back-up prescriptions where appropriate.",
+  "alt": "An antibiotic prescription in the centre with four checks: dose; duration (query unusually long courses); allergy status; counselling (why antibiotics may not be needed, what to expect, when to seek help, return unused ones).",
+  "description": [
+   "Dose.",
+   "Duration.",
+   "Allergy.",
+   "Counselling."
+  ],
+  "course": "pharmacy",
+  "lesson": "Antimicrobial stewardship",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Antimicrobial stewardship"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Dose, Duration, Allergy, Counsel"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-feverpain-action": {
+  "title": "FeverPAIN score to action",
+  "caption": "Phenoxymethylpenicillin, or clarithromycin if allergic.",
+  "alt": "Three bands. 0 to 1: no antibiotic. 2 to 3: consider no or back-up antibiotic. 4 to 5: consider immediate antibiotic.",
+  "description": [
+   "0–1: none.",
+   "2–3: back-up.",
+   "4–5: immediate."
+  ],
+  "course": "pharmacy",
+  "lesson": "Respiratory tract infections",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Respiratory tract infections"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-fungal-treatments": {
+  "title": "Common fungal infections and treatments",
+  "caption": "Refer recurrent thrush, pregnancy (topical only), under 16s and over 60s.",
+  "alt": "Four infections. Skin (athlete's foot, ringworm): topical terbinafine or azole. Vaginal candidiasis: clotrimazole pessary or cream, or oral fluconazole. Oral candidiasis: miconazole gel or nystatin; check ICS rinsing and dentures. Nails: confirm first; oral terbinafine most effective.",
+  "description": [
+   "Skin.",
+   "Vaginal.",
+   "Oral.",
+   "Nails."
+  ],
+  "course": "pharmacy",
+  "lesson": "Fungal infections",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Fungal infections"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-hcv-test-who": {
+  "title": "Who should be offered hepatitis C testing",
+  "caption": "Hepatitis C is often silent for years.",
+  "alt": "Testing in the centre with three groups: anyone who has ever injected drugs; people who had transfusions before 1991 in the UK; people using needle exchange and OST services.",
+  "description": [
+   "Ever injected.",
+   "Transfusion before 1991.",
+   "Needle exchange, OST."
+  ],
+  "course": "pharmacy",
+  "lesson": "Viral hepatitis",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Viral hepatitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Ever injected, UK transfusion < 1991, Needle exchange, OST"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-hep-abc": {
+  "title": "Hepatitis A, B and C: what pharmacy does",
+  "caption": "Screen for hepatitis B before immunosuppressive and some biological treatments.",
+  "alt": "Three viruses. Hepatitis A: vaccine for travellers and at-risk groups. Hepatitis B: childhood vaccine; tenofovir or entecavir for chronic infection; reactivation risk with immunosuppression. Hepatitis C: DAAs cure most; check interactions; test people who have injected drugs or had UK transfusions before 1991.",
+  "description": [
+   "A: vaccine.",
+   "B: vaccine, antivirals, reactivation.",
+   "C: DAAs cure."
+  ],
+  "course": "pharmacy",
+  "lesson": "Viral hepatitis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Viral hepatitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-hiv-pharmacy-role": {
+  "title": "Pharmacy and HIV",
+  "caption": "Missed doses risk resistance.",
+  "alt": "HIV care in the centre with four roles: interactions (boosted regimens; antacids and supplements with some integrase inhibitors); adherence; confidentiality and non-judgemental care; testing and referral.",
+  "description": [
+   "Interactions.",
+   "Adherence.",
+   "Confidentiality.",
+   "Testing."
+  ],
+  "course": "pharmacy",
+  "lesson": "HIV",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: HIV"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Interactions, Adherence, Confidentiality, Testing, referral"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-live-vaccines": {
+  "title": "Live vaccines",
+  "caption": "Generally contraindicated in pregnancy and significant immunosuppression.",
+  "alt": "Six live vaccines: MMR; varicella; BCG; oral rotavirus; nasal influenza; yellow fever.",
+  "description": [
+   "MMR.",
+   "Varicella.",
+   "BCG.",
+   "Rotavirus.",
+   "Nasal flu.",
+   "Yellow fever."
+  ],
+  "course": "pharmacy",
+  "lesson": "Vaccines and immunisation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Vaccines and immunisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-prep-pep": {
+  "title": "PrEP, PEP and U=U",
+  "caption": "Refer possible exposure to sexual health services quickly.",
+  "alt": "Three ideas. PrEP: taken before exposure by people at risk. PEP: start as soon as possible, within 72 hours of exposure. U=U: undetectable viral load means HIV isn't transmitted sexually.",
+  "description": [
+   "PrEP: before.",
+   "PEP: within 72 h.",
+   "U=U."
+  ],
+  "course": "pharmacy",
+  "lesson": "HIV",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: HIV"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-reduce-amr": {
+  "title": "Reducing antimicrobial resistance",
+  "caption": "Antibiotics don't work for colds and most sore throats.",
+  "alt": "Five actions: prescribe only when needed, narrowest spectrum, shortest effective duration; infection prevention (hand hygiene, vaccination, sanitation); surveillance and new drugs; the UK national action plan; public education.",
+  "description": [
+   "Prescribe well.",
+   "Prevent infection.",
+   "Surveillance.",
+   "Action plan.",
+   "Educate."
+  ],
+  "course": "pharmacy",
+  "lesson": "Antimicrobial resistance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Antimicrobial resistance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-resistance-mechanisms": {
+  "title": "How bacteria resist",
+  "caption": "Mutation and plasmid transfer spread these mechanisms.",
+  "alt": "Resistance in the centre with four mechanisms: enzymes that destroy the drug (beta-lactamases); changed targets; efflux pumps; blocked entry.",
+  "description": [
+   "Enzymes.",
+   "Changed target.",
+   "Efflux.",
+   "Blocked entry."
+  ],
+  "course": "pharmacy",
+  "lesson": "Antimicrobial resistance",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Antimicrobial resistance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Enzymes, Changed target, Efflux pump, Blocked entry"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-resistant-orgs": {
+  "title": "Resistant organisms to know",
+  "caption": "Broad-spectrum antibiotics disrupt normal flora, allowing C. difficile and thrush.",
+  "alt": "Four organisms: MRSA (meticillin-resistant Staphylococcus aureus); ESBL-producing coliforms (resistant to many beta-lactams); carbapenemase-producing Enterobacterales (CPE); vancomycin-resistant enterococci.",
+  "description": [
+   "MRSA.",
+   "ESBL.",
+   "CPE.",
+   "VRE."
+  ],
+  "course": "pharmacy",
+  "lesson": "Microbiology for pharmacists",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Microbiology for pharmacists"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ritonavir-boost": {
+  "title": "Ritonavir raises many drug levels",
+  "caption": "Use an interaction checker (such as Liverpool's) and the SPC.",
+  "alt": "Ritonavir, a strong CYP3A4 inhibitor, in the centre with four affected groups: some statins; DOACs; antiarrhythmics; sedatives.",
+  "description": [
+   "Statins.",
+   "DOACs.",
+   "Antiarrhythmics.",
+   "Sedatives."
+  ],
+  "course": "pharmacy",
+  "lesson": "Antiviral drugs",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Antiviral drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Some statins, DOACs, Antiarrhythmics, Sedatives"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-rti-abx": {
+  "title": "Other respiratory infections",
+  "caption": "Self-care: paracetamol or ibuprofen, fluids, rest; refer breathing difficulty or confusion.",
+  "alt": "Three infections. Sinusitis: usually viral; antibiotic only if more than 10 days or worsening, back-up approach. Otitis media: most resolve in 3 days; antibiotics for some children (under 2 with both ears). Community-acquired pneumonia: CRB-65; amoxicillin for 5 days if low severity; macrolide or doxycycline if allergic.",
+  "description": [
+   "Sinusitis: > 10 days.",
+   "Otitis media: 3 days.",
+   "Pneumonia: amoxicillin 5 days."
+  ],
+  "course": "pharmacy",
+  "lesson": "Respiratory tract infections",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Respiratory tract infections"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-sepsis-pharmacist": {
+  "title": "The pharmacist's part in sepsis",
+  "caption": "High-risk adults: IV antibiotics within 1 hour.",
+  "alt": "Three contributions: prompt antibiotic availability; correct doses (renal function, allergies, gentamicin and vancomycin levels); supporting the 48 to 72 hour review.",
+  "description": [
+   "Availability.",
+   "Correct dose.",
+   "48–72 h review."
+  ],
+  "course": "pharmacy",
+  "lesson": "Sepsis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Sepsis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-sepsis-signs": {
+  "title": "Recognising sepsis in the pharmacy",
+  "caption": "Infection plus these signs: 999 or emergency care.",
+  "alt": "Sepsis in the centre with eight adult signs: high or low temperature; fast breathing; fast heart rate; low blood pressure; new confusion; mottled or bluish skin; not passing urine; feeling very unwell.",
+  "description": [
+   "Temperature.",
+   "Fast breathing.",
+   "Fast heart.",
+   "Low BP.",
+   "Confusion.",
+   "Mottled skin.",
+   "No urine.",
+   "Very unwell."
+  ],
+  "course": "pharmacy",
+  "lesson": "Sepsis",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Sepsis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "9 elements including the hub",
+    "ok": true,
+    "detail": "8 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Temp high or low, Fast breathing, Fast pulse, Low BP, New confusion, Mottled skin, No urine, Very unwell"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-skin-infections": {
+  "title": "Skin infection first lines",
+  "caption": "Mark the edge of cellulitis to monitor spread.",
+  "alt": "Three infections. Impetigo: hydrogen peroxide cream if localised; fusidic acid if unsuitable; oral flucloxacillin if widespread. Cellulitis: oral flucloxacillin (clarithromycin or doxycycline if allergic). Bites: co-amoxiclav; check tetanus and rabies risk.",
+  "description": [
+   "Impetigo.",
+   "Cellulitis.",
+   "Bites."
+  ],
+  "course": "pharmacy",
+  "lesson": "Skin and soft tissue infections",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Skin and soft tissue infections"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-skin-urgent": {
+  "title": "Skin infection: urgent referral",
+  "caption": "Pain out of proportion suggests necrotising fasciitis.",
+  "alt": "Urgent referral in the centre with five signs: spreading redness with fever; sepsis signs; pain out of proportion; infection near the eyes; immunocompromise.",
+  "description": [
+   "Spreading + fever.",
+   "Sepsis.",
+   "Pain out of proportion.",
+   "Near eyes.",
+   "Immunocompromised."
+  ],
+  "course": "pharmacy",
+  "lesson": "Skin and soft tissue infections",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Skin and soft tissue infections"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Spreading + fever, Sepsis signs, Pain out of proportion, Near the eyes, Immunocompromised"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-start-smart-focus": {
+  "title": "Start smart, then focus",
+  "caption": "At 48 to 72 hours: stop, switch, change, continue, or outpatient therapy.",
+  "alt": "A chain: start smart (evidence of infection; cultures; local guidelines; document indication and duration); review at 48 to 72 hours; decide: stop, IV to oral, de-escalate, continue, or OPAT.",
+  "description": [
+   "Start smart.",
+   "Review 48–72 h.",
+   "Decide."
+  ],
+  "course": "pharmacy",
+  "lesson": "Antimicrobial stewardship",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Antimicrobial stewardship"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-tb-adrs": {
+  "title": "TB drugs: adverse effects",
+  "caption": "Monitor liver function; report jaundice, nausea or vomiting.",
+  "alt": "Four drugs. Rifampicin: orange-red body fluids (stains lenses); powerful enzyme inducer (contraception, warfarin, HIV drugs). Isoniazid: peripheral neuropathy (pyridoxine), hepatotoxicity. Pyrazinamide: hepatotoxicity, raised uric acid. Ethambutol: visual disturbance.",
+  "description": [
+   "Rifampicin.",
+   "Isoniazid.",
+   "Pyrazinamide.",
+   "Ethambutol."
+  ],
+  "course": "pharmacy",
+  "lesson": "Tuberculosis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Tuberculosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-tb-regimen": {
+  "title": "Standard TB treatment: 2 + 4 months",
+  "caption": "Treatment is free in the UK; contact tracing protects others.",
+  "alt": "Two phases. Initial 2 months: rifampicin, isoniazid, pyrazinamide, ethambutol. Continuation 4 months: rifampicin and isoniazid. Total 6 months for drug-sensitive pulmonary TB.",
+  "description": [
+   "2 months: RIPE.",
+   "4 months: RI.",
+   "6 months total."
+  ],
+  "course": "pharmacy",
+  "lesson": "Tuberculosis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Tuberculosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-travel-checklist": {
+  "title": "Travel health checklist",
+  "caption": "Refer complex travellers (pregnancy, immunosuppression) to a travel clinic.",
+  "alt": "Travel advice in the centre with six items: malaria bite prevention (DEET, cover up, nets); chemoprophylaxis; vaccines (hepatitis A, typhoid; yellow fever at registered centres); food and water hygiene and oral rehydration; medicines in hand luggage with a prescription copy and CD rules; chronic conditions and time zones (insulin).",
+  "description": [
+   "Bite prevention.",
+   "Chemoprophylaxis.",
+   "Vaccines.",
+   "Diarrhoea.",
+   "Medicines.",
+   "Time zones."
+  ],
+  "course": "pharmacy",
+  "lesson": "Travel health",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Travel health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Bites, Antimalarial, Vaccines, Food, water, ORS, Medicines in hand luggage, Time zones"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-uti-groups": {
+  "title": "Lower UTI treatment by group (NICE NG109)",
+  "caption": "Pharmacy First in England treats uncomplicated UTI in women aged 16 to 64.",
+  "alt": "Three groups. Non-pregnant women: nitrofurantoin (if eGFR adequate) or trimethoprim (low resistance risk) for 3 days. Men: 7 days and send a urine sample. Pregnancy: 7 days with culture; avoid trimethoprim in the first trimester and nitrofurantoin at term.",
+  "description": [
+   "Women: 3 days.",
+   "Men: 7 days.",
+   "Pregnancy: 7 days, culture."
+  ],
+  "course": "pharmacy",
+  "lesson": "Urinary tract infections",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Urinary tract infections"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-uti-refer": {
+  "title": "UTI: when to refer",
+  "caption": "Pyelonephritis needs different antibiotics and longer courses.",
+  "alt": "Referral in the centre with six triggers: upper UTI signs (fever, loin pain, vomiting); sepsis; recurrent infections; men or children; haematuria without infection; failure to improve.",
+  "description": [
+   "Upper UTI.",
+   "Sepsis.",
+   "Recurrent.",
+   "Men, children.",
+   "Haematuria.",
+   "Not improving."
+  ],
+  "course": "pharmacy",
+  "lesson": "Urinary tract infections",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Urinary tract infections"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Loin pain, fever, Sepsis, Recurrent, Men, children, Haematuria, Not improving"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-vaccine-safety": {
+  "title": "Giving a vaccine safely",
+  "caption": "The Green Book is the national reference.",
+  "alt": "A vaccination in the centre with five requirements: valid consent; correct product and dose; record keeping; cold chain 2 to 8 °C with daily checks; anaphylaxis training and adrenaline available.",
+  "description": [
+   "Consent.",
+   "Right product.",
+   "Records.",
+   "Cold chain.",
+   "Anaphylaxis ready."
+  ],
+  "course": "pharmacy",
+  "lesson": "Vaccines and immunisation",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u11.js: Vaccines and immunisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Consent, Right product, dose, Record, Cold chain, Adrenaline ready"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

@@ -1,0 +1,56 @@
+{
+ "id": "pha-resistant-orgs",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Microbiology for pharmacists",
+ "title": "Resistant organisms to know",
+ "caption": "Broad-spectrum antibiotics disrupt normal flora, allowing C. difficile and thrush.",
+ "alt": "Four organisms: MRSA (meticillin-resistant Staphylococcus aureus); ESBL-producing coliforms (resistant to many beta-lactams); carbapenemase-producing Enterobacterales (CPE); vancomycin-resistant enterococci.",
+ "description": [
+  "MRSA.",
+  "ESBL.",
+  "CPE.",
+  "VRE."
+ ],
+ "terms": [
+  "MRSA",
+  "ESBL-producing coliforms",
+  "carbapenemase-producing Enterobacterales",
+  "normal flora"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "MRSA",
+   "note": "staph",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "ESBL",
+   "note": "coliforms: many β-lactams",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "CPE",
+   "note": "even carbapenems",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "VRE",
+   "note": "enterococci",
+   "col": 3,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

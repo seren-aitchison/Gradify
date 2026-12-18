@@ -40,5 +40,12 @@
    "label": "Early childhood",
    "note": "MMR 2nd dose"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Vaccines and immunisation",
+   "unit": "u11"
+  }
  ]
 }

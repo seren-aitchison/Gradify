@@ -1,0 +1,72 @@
+{
+ "id": "pha-live-vaccines",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Vaccines and immunisation",
+ "title": "Live vaccines",
+ "caption": "Generally contraindicated in pregnancy and significant immunosuppression.",
+ "alt": "Six live vaccines: MMR; varicella; BCG; oral rotavirus; nasal influenza; yellow fever.",
+ "description": [
+  "MMR.",
+  "Varicella.",
+  "BCG.",
+  "Rotavirus.",
+  "Nasal flu.",
+  "Yellow fever."
+ ],
+ "terms": [
+  "Live vaccines",
+  "MMR, varicella, BCG, oral rotavirus, nasal influenza and yellow fever",
+  "immunosuppression"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 64,
+ "blocks": [
+  {
+   "label": "MMR",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Varicella",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "BCG",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Oral rotavirus",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Nasal flu",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Yellow fever",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Avoid in pregnancy and significant immunosuppression",
+   "col": 0,
+   "row": 2,
+   "cs": 3,
+   "colour": "bad"
+  }
+ ]
+}

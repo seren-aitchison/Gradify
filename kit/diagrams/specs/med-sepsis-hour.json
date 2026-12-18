@@ -42,5 +42,12 @@
   {
    "label": "Source control"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Sepsis",
+   "unit": "u11"
+  }
  ]
 }

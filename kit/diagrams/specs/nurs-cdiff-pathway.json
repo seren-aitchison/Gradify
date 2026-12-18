@@ -58,6 +58,11 @@
    "course": "medicine",
    "lesson": "Healthcare-associated infection and infection control",
    "unit": "u08"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Clostridioides difficile infection",
+   "unit": "u11"
   }
  ]
 }

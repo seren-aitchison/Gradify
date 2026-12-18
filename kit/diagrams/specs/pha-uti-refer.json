@@ -1,0 +1,56 @@
+{
+ "id": "pha-uti-refer",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Urinary tract infections",
+ "title": "UTI: when to refer",
+ "caption": "Pyelonephritis needs different antibiotics and longer courses.",
+ "alt": "Referral in the centre with six triggers: upper UTI signs (fever, loin pain, vomiting); sepsis; recurrent infections; men or children; haematuria without infection; failure to improve.",
+ "description": [
+  "Upper UTI.",
+  "Sepsis.",
+  "Recurrent.",
+  "Men, children.",
+  "Haematuria.",
+  "Not improving."
+ ],
+ "terms": [
+  "fever, loin pain, vomiting",
+  "sepsis",
+  "recurrent infections",
+  "haematuria",
+  "Pyelonephritis"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Refer"
+ },
+ "arms": [
+  {
+   "label": "Loin pain, fever",
+   "dir": 0
+  },
+  {
+   "label": "Sepsis",
+   "dir": 60
+  },
+  {
+   "label": "Recurrent",
+   "dir": 120
+  },
+  {
+   "label": "Men, children",
+   "dir": 180
+  },
+  {
+   "label": "Haematuria",
+   "dir": 240
+  },
+  {
+   "label": "Not improving",
+   "dir": 300
+  }
+ ]
+}

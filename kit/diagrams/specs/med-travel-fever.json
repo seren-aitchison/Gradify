@@ -44,5 +44,12 @@
    "outcome": "Dengue, enteric fever, common infections",
    "tone": "neutral"
   }
- }
+ },
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Travel health",
+   "unit": "u11"
+  }
+ ]
 }

@@ -1,0 +1,79 @@
+{
+ "id": "pha-fungal-treatments",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Fungal infections",
+ "title": "Common fungal infections and treatments",
+ "caption": "Refer recurrent thrush, pregnancy (topical only), under 16s and over 60s.",
+ "alt": "Four infections. Skin (athlete's foot, ringworm): topical terbinafine or azole. Vaginal candidiasis: clotrimazole pessary or cream, or oral fluconazole. Oral candidiasis: miconazole gel or nystatin; check ICS rinsing and dentures. Nails: confirm first; oral terbinafine most effective.",
+ "description": [
+  "Skin.",
+  "Vaginal.",
+  "Oral.",
+  "Nails."
+ ],
+ "terms": [
+  "athlete's foot",
+  "Vaginal candidiasis",
+  "Oral candidiasis",
+  "Nail infections",
+  "terbinafine"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Athlete's foot, ringworm",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Topical terbinafine or azole",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Vaginal thrush",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Clotrimazole, or oral fluconazole",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Oral thrush",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Miconazole gel or nystatin",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Nails",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Confirm; oral terbinafine",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

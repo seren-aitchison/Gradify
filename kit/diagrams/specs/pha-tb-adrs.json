@@ -1,0 +1,79 @@
+{
+ "id": "pha-tb-adrs",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Tuberculosis",
+ "title": "TB drugs: adverse effects",
+ "caption": "Monitor liver function; report jaundice, nausea or vomiting.",
+ "alt": "Four drugs. Rifampicin: orange-red body fluids (stains lenses); powerful enzyme inducer (contraception, warfarin, HIV drugs). Isoniazid: peripheral neuropathy (pyridoxine), hepatotoxicity. Pyrazinamide: hepatotoxicity, raised uric acid. Ethambutol: visual disturbance.",
+ "description": [
+  "Rifampicin.",
+  "Isoniazid.",
+  "Pyrazinamide.",
+  "Ethambutol."
+ ],
+ "terms": [
+  "Rifampicin",
+  "Isoniazid",
+  "Pyrazinamide",
+  "Ethambutol",
+  "pyridoxine"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Rifampicin",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Orange fluids; strong inducer",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Isoniazid",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Neuropathy (pyridoxine); liver",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pyrazinamide",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Liver; uric acid ↑",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Ethambutol",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Vision: check, report",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

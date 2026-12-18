@@ -1,0 +1,46 @@
+{
+ "id": "pha-allergy-history",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Choosing an antibiotic",
+ "title": "Taking a penicillin allergy history",
+ "caption": "Around 1 in 10 have a label; most aren't truly allergic.",
+ "alt": "Was the reaction anaphylaxis or severe? If yes, avoid all penicillins and take care with other beta-lactams. If no, have penicillins been tolerated since? If yes, the label is likely wrong; if no, consider specialist de-labelling.",
+ "description": [
+  "Severe: avoid all.",
+  "Tolerated since: likely wrong.",
+  "Else de-labelling."
+ ],
+ "terms": [
+  "1 in 10",
+  "anaphylaxis or severe reactions",
+  "de-labelling",
+  "tolerated since"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Mild, non-severe reaction?",
+   "yes": "b",
+   "no": "sev"
+  },
+  "b": {
+   "q": "Penicillin tolerated since?",
+   "yes": "wrong",
+   "no": "del"
+  },
+  "sev": {
+   "outcome": "Avoid all penicillins",
+   "tone": "warn"
+  },
+  "wrong": {
+   "outcome": "Label likely wrong",
+   "tone": "good"
+  },
+  "del": {
+   "outcome": "Refer for de-labelling",
+   "tone": "neutral"
+  }
+ }
+}

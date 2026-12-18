@@ -1,0 +1,48 @@
+{
+ "id": "pha-prep-pep",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "HIV",
+ "title": "PrEP, PEP and U=U",
+ "caption": "Refer possible exposure to sexual health services quickly.",
+ "alt": "Three ideas. PrEP: taken before exposure by people at risk. PEP: start as soon as possible, within 72 hours of exposure. U=U: undetectable viral load means HIV isn't transmitted sexually.",
+ "description": [
+  "PrEP: before.",
+  "PEP: within 72 h.",
+  "U=U."
+ ],
+ "terms": [
+  "PrEP",
+  "PEP",
+  "within 72 hours of exposure",
+  "U=U"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "PrEP",
+   "note": "before exposure",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "PEP",
+   "note": "ASAP, ≤ 72 hours",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "U=U",
+   "note": "undetectable = untransmittable",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

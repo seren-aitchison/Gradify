@@ -14,12 +14,15 @@ H: Classifying bacteria
 - **Gram-negative**: E. coli and other coliforms, Pseudomonas, Haemophilus, Neisseria.
 - **Atypical** organisms (Mycoplasma, Chlamydia, Legionella) lack a typical cell wall, so beta-lactams don't work on them.
 - **Anaerobes** (such as Bacteroides and Clostridioides) live without oxygen and are treated with drugs like metronidazole.
+D: pha-bug-groups
 D: bio-gram-walls
 H: Identification and resistance
 - Take samples (blood, urine, sputum, swabs) before starting antibiotics where possible, then adjust treatment to culture results.
 - Resistant organisms: MRSA (meticillin-resistant Staphylococcus aureus), ESBL-producing coliforms (resistant to many beta-lactams), carbapenemase-producing Enterobacterales (CPE), and vancomycin-resistant enterococci.
 - Normal flora protect us; broad-spectrum antibiotics disrupt them, allowing infections such as C. difficile and thrush.
 - Check results with the microbiology team and follow local guidance when cultures show resistant organisms.
+D: pha-resistant-orgs
+D: med-bacteria-id
 K: Gram stain, culture and sensitivities guide treatment; take samples before antibiotics where possible and know the major resistant organisms.
 !: Starting antibiotics before sending a sample, when the result would have guided better treatment.
 Q: Why don't beta-lactams treat Mycoplasma? | It lacks a typical cell wall, which beta-lactams target.
@@ -51,6 +54,8 @@ T: Beta-lactamase inhibitor | A drug (such as clavulanic acid or tazobactam) pro
 H: The main classes
 - **Penicillins**: amoxicillin, flucloxacillin (staphylococci), phenoxymethylpenicillin; co-amoxiclav and piperacillin-tazobactam include beta-lactamase inhibitors. Allergy is the key caution.
 - **Cephalosporins** (cefalexin, ceftriaxone) and **carbapenems** (meropenem, reserved for resistant infections); a C. difficile risk.
+D: nurs-antibiotic-groups
+D: pha-abx-targets
 H: Other classes
 - **Macrolides** (clarithromycin, azithromycin): QT prolongation; clarithromycin strongly inhibits CYP3A4.
 - **Tetracyclines** (doxycycline): photosensitivity, oesophageal irritation, chelation with calcium and iron; avoid in pregnancy and under 12s.
@@ -58,6 +63,7 @@ H: Other classes
 - **Glycopeptides** (vancomycin): IV levels monitored; oral for C. difficile.
 - **Quinolones** (ciprofloxacin, levofloxacin): rare but disabling and long-lasting tendon, nerve and psychiatric effects, and aortic aneurysm risk; use only when other antibiotics are inappropriate (MHRA).
 - **Trimethoprim** (folate antagonist: hyperkalaemia, avoid in early pregnancy), **nitrofurantoin** (renal threshold; lung and liver reactions with long-term use), **metronidazole**, **clindamycin** (high C. difficile risk).
+D: pha-abx-watchpoints
 K: Match each class to its spectrum, toxicities and interactions; quinolones are restricted because of disabling adverse effects.
 !: Choosing a quinolone for an uncomplicated infection when another antibiotic would work.
 Q: Name two adverse effects of gentamicin. | Nephrotoxicity and ototoxicity.
@@ -90,6 +96,7 @@ H: How resistance arises
 - Mutation and gene transfer (plasmids) let bacteria produce enzymes (such as beta-lactamases), change targets, pump drugs out or block entry.
 - Antibiotic use, especially unnecessary or broad-spectrum use, selects resistant organisms.
 - Resistance spreads between people, animals and the environment ("One Health"), through poor infection control and global travel.
+D: pha-resistance-mechanisms
 D: bio-resistance-selection
 H: Reducing AMR
 - Prescribe antibiotics only when needed, with the narrowest effective spectrum and shortest effective duration.
@@ -98,6 +105,7 @@ H: Reducing AMR
 - The UK national action plan sets targets to reduce antimicrobial use and resistant infections.
 - Public education: antibiotics don't work for viral infections such as colds and most sore throats.
 - Follow NICE antimicrobial prescribing guidance and local formularies, which are updated as resistance changes.
+D: pha-reduce-amr
 K: AMR is driven by antibiotic use and spread; prescribe only when needed, narrow and short, and prevent infection.
 !: Supplying leftover antibiotics or encouraging people to keep antibiotics "just in case".
 Q: What is selection pressure? | The advantage antimicrobial use gives to resistant organisms.
@@ -130,11 +138,14 @@ H: Hospital stewardship
 - **Start smart**: don't start without evidence of infection; take cultures; prescribe in line with local guidelines; document indication, duration or review date.
 - **Then focus**: at 48 to 72 hours, review and decide: stop, switch IV to oral, change (de-escalate to narrower spectrum), continue, or outpatient parenteral therapy.
 - Antimicrobial pharmacists audit and feed back use.
+D: nurs-abx-review
+D: pha-start-smart-focus
 H: Primary care and pharmacy
 - Use the TARGET toolkit and NICE antimicrobial guidelines; back-up (delayed) prescriptions where appropriate.
 - Explain to people why antibiotics may not be needed, what to expect and when to seek help.
 - Check the dose, duration and allergy status on every antibiotic prescription; query unusually long courses.
 - Encourage returning unused antibiotics for safe disposal.
+D: pha-community-abx-check
 K: Start smart (indication, guidelines, cultures), then focus (review at 48 to 72 hours); in primary care, use guidelines, back-up prescriptions and clear advice.
 !: Continuing IV antibiotics past 72 hours without review, when the person could switch to oral treatment.
 Q: What decisions are made at the 48 to 72 hour review? | Stop, switch IV to oral, change, continue, or outpatient parenteral therapy.
@@ -168,10 +179,14 @@ H: A systematic approach
 - **Local guidance**: reflects local resistance patterns.
 - **Patient factors**: allergies, renal and hepatic function, pregnancy and breastfeeding, age, interactions, ability to swallow, previous cultures.
 - **Drug factors**: spectrum, penetration to the site, route, dose, duration, cost.
+D: med-abx-choice
+D: pha-abx-choice-factors
 H: Penicillin allergy
 - Around 1 in 10 people have a penicillin allergy label, but most aren't truly allergic; mislabelling leads to broader-spectrum, less effective antibiotics.
 - Take a careful history: what happened, when, how severe (rash, swelling, anaphylaxis) and whether penicillins have been tolerated since.
 - People with anaphylaxis or severe reactions avoid all penicillins and need care with other beta-lactams; specialist de-labelling services can test people with low-risk histories.
+D: med-penicillin-label
+D: pha-allergy-history
 K: Choose by infection, local guidelines, patient factors and drug factors; take a careful allergy history, because most penicillin allergy labels are wrong.
 !: Accepting "allergic to penicillin" without asking what happened, when it was nausea or diarrhoea.
 Q: What does empirical treatment mean? | Treatment based on the likely organism before culture results are available.
@@ -206,9 +221,13 @@ H: Treatment (NICE NG109)
 - **Pregnancy**: treat (including asymptomatic bacteriuria) with a suitable antibiotic for 7 days and send a culture; avoid trimethoprim in the first trimester and nitrofurantoin at term.
 - **Children and catheters**: follow specific guidance.
 - In England, Pharmacy First treats uncomplicated UTI in women aged 16 to 64.
+D: med-uti-tree
+D: pha-uti-groups
 H: Referral and red flags
 - Signs of upper UTI (fever, loin pain, vomiting), sepsis, recurrent infections, symptoms in men or children, haematuria without infection, or failure to improve: refer.
 - Pyelonephritis needs different antibiotics and longer courses (NICE NG111).
+D: med-uti-pyelo
+D: pha-uti-refer
 K: Uncomplicated UTI in women: 3 days of nitrofurantoin or trimethoprim; men and pregnancy need 7 days and cultures; refer upper UTI and red flags.
 !: Treating a man's UTI with a 3-day course without sending a sample.
 Q: How long is treatment for an uncomplicated lower UTI in a non-pregnant woman? | 3 days.
@@ -241,11 +260,14 @@ H: Upper respiratory infections
 - **Sore throat** (NICE NG84): FeverPAIN 0 to 1 no antibiotic; 2 to 3 consider no or back-up antibiotic; 4 to 5 consider immediate antibiotic (phenoxymethylpenicillin, or clarithromycin if allergic).
 - **Sinusitis** (NG79): usually viral; antibiotics only if symptoms last more than 10 days or are worsening, with a back-up approach.
 - **Otitis media** (NG91): most resolve in 3 days; antibiotics for some children (for example under 2 with infection in both ears).
+D: med-feverpain
+D: pha-feverpain-action
 H: Pneumonia
 - **Community-acquired pneumonia** (NG138): assess severity (CRB-65 in the community); amoxicillin first line for low severity, usually for 5 days; macrolide or doxycycline if allergic.
 - Higher scores need hospital assessment.
 - Self-care advice: paracetamol or ibuprofen, fluids and rest; refer anyone with breathing difficulty, confusion or symptoms that worsen.
 - Durations and doses follow NICE and the BNF; children's doses are by age or weight.
+D: pha-rti-abx
 K: Most respiratory infections need no antibiotic; use FeverPAIN and CRB-65 to identify those who do, and follow NICE durations.
 !: Supplying antibiotics for a 4-day cold with sinus symptoms.
 Q: What does the FeverPAIN score predict? | Streptococcal sore throat likely to benefit from antibiotics.
@@ -279,8 +301,10 @@ H: Treatment
 - **Cellulitis** (NG141): oral flucloxacillin first line (clarithromycin or doxycycline if allergic); mark the edge to monitor spread.
 - **Animal and human bites** (NG184): consider antibiotics (co-amoxiclav first line) depending on the bite, site and risk; check tetanus and, for some bites, rabies risk.
 - **Infected insect bites** are included in Pharmacy First in England.
+D: pha-skin-infections
 H: Referral
 - Spreading redness with fever, sepsis signs, rapidly worsening pain out of proportion (possible necrotising fasciitis), infection near the eyes, or in people who are immunocompromised: urgent referral.
+D: pha-skin-urgent
 K: Hydrogen peroxide cream for localised impetigo, flucloxacillin for cellulitis, co-amoxiclav for bites; refer rapidly spreading or severe infections.
 !: Treating rapidly spreading redness with severe pain and fever with a topical cream.
 Q: What is first-line treatment for localised non-bullous impetigo? | Hydrogen peroxide cream.
@@ -313,10 +337,13 @@ H: Recognition
 - Signs: high or low temperature, fast breathing, fast heart rate, low blood pressure, new confusion, mottled or bluish skin, not passing urine, feeling very unwell.
 - In children: fast breathing, fitting, a non-blanching rash, being very lethargic or difficult to wake.
 - In pharmacies: anyone with infection and these signs needs 999 or emergency care.
+D: pha-sepsis-signs
 H: Management (NICE)
 - Hospitals use NEWS2 and risk criteria; high-risk adults should get IV antibiotics within 1 hour, following local guidelines.
 - Take blood cultures before antibiotics if this doesn't delay them; give fluids; measure lactate and urine output.
 - Pharmacists: ensure prompt antibiotic availability and correct doses (renal function, allergies, levels for gentamicin and vancomycin), and support the 48 to 72 hour review.
+D: med-sepsis-hour
+D: pha-sepsis-pharmacist
 K: Infection with signs such as confusion, fast breathing, low blood pressure or mottled skin means possible sepsis: get emergency help; hospitals give antibiotics within 1 hour.
 !: Advising someone with an infection, new confusion and fast breathing to see their GP next week.
 Q: How soon should high-risk adults with sepsis receive antibiotics in hospital? | Within 1 hour.
@@ -347,12 +374,15 @@ T: Clostridioides difficile | A spore-forming anaerobic bacterium causing antibi
 T: High-risk antibiotics | Antibiotics most associated with C. difficile: clindamycin, cephalosporins, co-amoxiclav and quinolones
 H: Risk factors
 - Antibiotics, especially broad-spectrum ones; older age; hospital stays; proton pump inhibitors; immunosuppression.
+D: nurs-cdiff-pathway
+D: pha-cdiff-risks
 H: Treatment (NICE NG199)
 - Review and stop the causing antibiotic where possible; review PPIs; avoid antimotility drugs (such as loperamide) and opioids.
 - **First episode**: oral vancomycin for 10 days; fidaxomicin if vancomycin is ineffective; specialist advice for severe or recurrent infection.
 - Isolate, use gloves and aprons, and wash hands with soap and water: alcohol gel doesn't kill spores.
 - Monitor fluids, electrolytes and signs of severe disease.
 - Recurrence is common: people should seek advice quickly if diarrhoea returns, and future antibiotic choices should account for previous infection.
+D: pha-cdiff-treat
 K: Antibiotics (especially clindamycin, cephalosporins, co-amoxiclav and quinolones) cause C. difficile; treat with oral vancomycin, stop causes, avoid antimotility drugs, and wash with soap.
 !: Recommending loperamide for diarrhoea in someone who has recently finished antibiotics, without considering C. difficile.
 Q: What is first-line treatment for a first episode of C. difficile? | Oral vancomycin for 10 days.
@@ -386,12 +416,15 @@ H: Treatment (NICE NG33)
 - Longer for some forms (such as TB affecting the brain); drug-resistant TB needs specialist regimens.
 - Latent TB infection is treated to prevent active disease in some people.
 - Treatment is free in the UK, and contact tracing protects others.
+D: med-tb-ripe
+D: pha-tb-regimen
 H: Adverse effects and interactions
 - **Rifampicin**: orange-red urine, tears and sweat (stains contact lenses); a powerful enzyme inducer, reducing hormonal contraception, warfarin, many HIV drugs and others.
 - **Isoniazid**: peripheral neuropathy (pyridoxine is given to people at risk) and hepatotoxicity.
 - **Pyrazinamide**: hepatotoxicity and raised uric acid.
 - **Ethambutol**: visual disturbance (check vision and report changes).
 - Liver function monitoring; report jaundice, nausea or vomiting.
+D: pha-tb-adrs
 K: Drug-sensitive TB: 6 months (four drugs for 2 months, then two for 4); rifampicin is a major enzyme inducer; support adherence.
 !: Missing that rifampicin will make a combined contraceptive pill ineffective.
 Q: How long is standard treatment for drug-sensitive pulmonary TB? | 6 months.
@@ -425,10 +458,13 @@ H: Common infections
 - **Vaginal candidiasis**: clotrimazole pessary or cream, or oral fluconazole (OTC within its licence); refer recurrent infections, pregnancy (topical only), under 16s or over 60s, and abnormal symptoms.
 - **Oral candidiasis**: miconazole oral gel or nystatin; check inhaler technique (rinsing after ICS) and denture hygiene.
 - **Nail infections**: confirm before treatment; oral terbinafine is most effective; topical options are less effective.
+D: med-viral-fungal-skin
+D: pha-fungal-treatments
 H: Interactions and cautions
 - **Miconazole oral gel** greatly increases warfarin's effect (contraindicated or needing close INR monitoring).
 - **Fluconazole** inhibits CYP2C9 and 3A4 (warfarin, some statins, others); **itraconazole** is a strong CYP3A4 inhibitor and can worsen heart failure.
 - Systemic fungal infections in hospital are specialist areas.
+D: pha-azole-interactions
 K: Topical azoles or terbinafine for skin infections; check warfarin with miconazole gel and fluconazole; refer complex vaginal thrush.
 !: Selling miconazole oral gel to someone taking warfarin.
 Q: Which antifungal interacts dangerously with warfarin even as an oral gel? | Miconazole.
@@ -462,9 +498,11 @@ H: Antivirals
 - **Oseltamivir**: influenza treatment or prophylaxis for at-risk groups when flu is circulating, ideally within 48 hours, following UKHSA guidance.
 - **COVID-19 antivirals** (such as nirmatrelvir with ritonavir) for eligible high-risk people early in infection; check interactions carefully.
 - Shingles is included in Pharmacy First in England for adults.
+D: pha-antiviral-windows
 H: Interactions
 - Ritonavir is a strong CYP3A4 inhibitor: it raises levels of many drugs (some statins, DOACs, antiarrhythmics, sedatives); use an interaction checker (such as Liverpool's) and the SPC.
 - Doses of aciclovir, valaciclovir and oseltamivir depend on the indication and renal function: check the BNF and SPC.
+D: pha-ritonavir-boost
 K: Start antivirals early (aciclovir for shingles within 72 hours, oseltamivir within 48 hours); check ritonavir-boosted regimens for interactions.
 !: Missing a serious interaction between nirmatrelvir with ritonavir and a statin or DOAC.
 Q: When should antivirals for shingles ideally start? | Within 72 hours of the rash appearing.
@@ -498,11 +536,14 @@ H: Treatment and prevention
 - With effective treatment, viral load becomes undetectable and HIV isn't transmitted sexually (U=U).
 - **PrEP** (pre-exposure prophylaxis) prevents HIV in people at risk; **PEP** (post-exposure prophylaxis) should start as soon as possible, within 72 hours of exposure.
 - Testing: HIV testing in pharmacies and elsewhere; earlier diagnosis improves outcomes.
+D: med-hiv-prevention
+D: pha-prep-pep
 H: Pharmacy's role
 - **Interactions**: boosted regimens (ritonavir or cobicistat) and some others interact with many drugs, including OTC products (antacids and supplements with some integrase inhibitors); always check with an HIV interaction checker.
 - **Adherence**: missed doses risk resistance; support with routines and reminders.
 - Confidentiality and non-judgemental care.
 - Refer people with possible HIV exposure to sexual health services for PEP and testing, and follow BHIVA guidance.
+D: pha-hiv-pharmacy-role
 K: Lifelong ART suppresses HIV and prevents transmission (U=U); check every new medicine for interactions and support adherence.
 !: Recommending an antacid to someone on an integrase inhibitor without checking dose timing.
 Q: What does U=U mean? | People with an undetectable viral load on ART don't transmit HIV sexually.
@@ -535,6 +576,7 @@ H: Hepatitis C
 - DAA combinations cure most people; NHS England aims to eliminate hepatitis C as a public health threat.
 - Interactions are important (check with an interaction checker).
 - Pharmacies offer testing, particularly alongside needle exchange and OST services.
+D: pha-hcv-test-who
 H: Hepatitis A and B
 - **Hepatitis A**: vaccine for travellers and at-risk groups.
 - **Hepatitis B**: vaccine (part of the UK childhood schedule); antivirals (such as tenofovir or entecavir) for chronic infection under specialists.
@@ -542,6 +584,9 @@ H: Hepatitis A and B
 - DAA courses are prescribed by specialist services; check every co-prescribed and OTC medicine with an interaction checker and the SPC.
 - Hepatitis C is often silent for years: people who have ever injected drugs, or had transfusions before 1991 in the UK, should be offered testing.
 - Refer people with abnormal liver tests or symptoms of liver disease to their GP or specialist services.
+D: med-hbv-serology
+D: nurs-bbv-compare
+D: pha-hep-abc
 K: DAAs cure most hepatitis C; vaccinate against hepatitis A and B; screen for hepatitis B before immunosuppression.
 !: Starting a biologic without hepatitis B screening.
 Q: How effective are DAAs for hepatitis C? | They cure over 95% of people.
@@ -574,11 +619,15 @@ H: The programme
 - The UK schedule protects children (for example against diphtheria, tetanus, pertussis, polio, Hib, hepatitis B, pneumococcus, meningococcus, measles, mumps, rubella and rotavirus) and adults (seasonal influenza and COVID-19 for eligible groups, shingles, pneumococcal and RSV vaccines for specified groups).
 - The **Green Book** is the national reference for each vaccine, eligibility and contraindications.
 - Pharmacies deliver seasonal and other vaccines under national protocols or PGDs.
+D: pha-live-vaccines
+D: med-imms-timeline
 H: Safety
 - **Live vaccines** (such as MMR, varicella, BCG, oral rotavirus, nasal influenza and yellow fever) are generally contraindicated in pregnancy and significant immunosuppression.
 - Valid consent, correct product and dose, and record keeping.
 - **Cold chain**: store at 2 to 8°C, monitor fridge temperatures daily and act on breaks.
 - **Anaphylaxis**: staff trained and adrenaline available whenever vaccines are given.
+D: med-vaccine-contra
+D: pha-vaccine-safety
 K: Follow the Green Book; avoid live vaccines in pregnancy and immunosuppression; keep the cold chain and be ready for anaphylaxis.
 !: Giving a live vaccine to someone on high-dose immunosuppressive treatment.
 Q: What temperature range is the vaccine cold chain? | 2 to 8°C.
@@ -612,11 +661,14 @@ H: Malaria
 - **Bite prevention**: DEET-based repellents, covering up, nets.
 - **Chemoprophylaxis**: atovaquone-proguanil (start 1 to 2 days before, continue 7 days after), doxycycline (1 to 2 days before, 4 weeks after; photosensitivity), mefloquine (2 to 3 weeks before, 4 weeks after; neuropsychiatric effects); take with food as advised; check interactions and contraindications.
 - **Diagnosis**: fever during or up to a year after travel to a malaria area needs urgent testing.
+D: med-travel-fever
+D: pha-antimalarial-timing
 H: Other travel health
 - Vaccines: hepatitis A, typhoid, and others depending on destination; yellow fever only from registered centres, with a certificate.
 - Travellers' diarrhoea: food and water hygiene; oral rehydration; carry essential medicines in hand luggage with a copy of the prescription; check rules for controlled drugs abroad.
 - Plan for chronic conditions, time zones (insulin), and travel insurance.
 - Check the BNF and SPC for antimalarial doses, contraindications and interactions, and refer complex travellers (pregnancy, immunosuppression) to a travel clinic.
+D: pha-travel-checklist
 K: Use destination-specific advice; ABCD for malaria; start and continue antimalarials for the right times; fever after travel needs urgent testing.
 !: Telling a traveller they can stop doxycycline as soon as they leave the malaria area.
 Q: How long is atovaquone-proguanil continued after leaving a malaria area? | 7 days.

@@ -123,5 +123,12 @@
    "row": 3,
    "colour": "good"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Viral hepatitis",
+   "unit": "u11"
+  }
  ]
 }

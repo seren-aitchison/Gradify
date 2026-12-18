@@ -1,0 +1,57 @@
+{
+ "id": "pha-bug-groups",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Microbiology for pharmacists",
+ "title": "Four groups of bacteria",
+ "caption": "Beta-lactams don't work on atypicals: they lack a typical cell wall.",
+ "alt": "Four groups. Gram-positive: staphylococci (MRSA), streptococci, enterococci, clostridia. Gram-negative: E. coli and coliforms, Pseudomonas, Haemophilus, Neisseria. Atypical: Mycoplasma, Chlamydia, Legionella. Anaerobes: Bacteroides, Clostridioides; metronidazole.",
+ "description": [
+  "Gram-positive.",
+  "Gram-negative.",
+  "Atypical.",
+  "Anaerobes."
+ ],
+ "terms": [
+  "Gram-positive",
+  "Gram-negative",
+  "Atypical",
+  "Anaerobes",
+  "metronidazole"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Gram-positive",
+   "note": "staph (MRSA), strep, enterococci",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Gram-negative",
+   "note": "E. coli, Pseudomonas, Haemophilus",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Atypical",
+   "note": "Mycoplasma, Chlamydia, Legionella",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Anaerobes",
+   "note": "Bacteroides: metronidazole",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

@@ -74,5 +74,12 @@
    "cs": 2,
    "colour": "a4"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Respiratory tract infections",
+   "unit": "u11"
+  }
  ]
 }

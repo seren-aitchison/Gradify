@@ -1,0 +1,45 @@
+{
+ "id": "pha-ritonavir-boost",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Antiviral drugs",
+ "title": "Ritonavir raises many drug levels",
+ "caption": "Use an interaction checker (such as Liverpool's) and the SPC.",
+ "alt": "Ritonavir, a strong CYP3A4 inhibitor, in the centre with four affected groups: some statins; DOACs; antiarrhythmics; sedatives.",
+ "description": [
+  "Statins.",
+  "DOACs.",
+  "Antiarrhythmics.",
+  "Sedatives."
+ ],
+ "terms": [
+  "Ritonavir is a strong CYP3A4 inhibitor",
+  "some statins, DOACs, antiarrhythmics, sedatives",
+  "Liverpool"
+ ],
+ "count": 5,
+ "inward": false,
+ "centre": {
+  "label": "Ritonavir",
+  "note": "CYP3A4 ↓↓"
+ },
+ "arms": [
+  {
+   "label": "Some statins",
+   "dir": 45
+  },
+  {
+   "label": "DOACs",
+   "dir": 135
+  },
+  {
+   "label": "Antiarrhythmics",
+   "dir": 225
+  },
+  {
+   "label": "Sedatives",
+   "dir": 315
+  }
+ ]
+}

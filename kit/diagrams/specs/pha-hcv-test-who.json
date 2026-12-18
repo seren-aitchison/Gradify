@@ -1,0 +1,39 @@
+{
+ "id": "pha-hcv-test-who",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Viral hepatitis",
+ "title": "Who should be offered hepatitis C testing",
+ "caption": "Hepatitis C is often silent for years.",
+ "alt": "Testing in the centre with three groups: anyone who has ever injected drugs; people who had transfusions before 1991 in the UK; people using needle exchange and OST services.",
+ "description": [
+  "Ever injected.",
+  "Transfusion before 1991.",
+  "Needle exchange, OST."
+ ],
+ "terms": [
+  "ever injected drugs",
+  "transfusions before 1991",
+  "needle exchange and OST services"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Test for HCV"
+ },
+ "arms": [
+  {
+   "label": "Ever injected",
+   "dir": 90
+  },
+  {
+   "label": "UK transfusion < 1991",
+   "dir": 210
+  },
+  {
+   "label": "Needle exchange, OST",
+   "dir": 330
+  }
+ ]
+}

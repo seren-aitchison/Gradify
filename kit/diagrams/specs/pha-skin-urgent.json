@@ -1,0 +1,51 @@
+{
+ "id": "pha-skin-urgent",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Skin and soft tissue infections",
+ "title": "Skin infection: urgent referral",
+ "caption": "Pain out of proportion suggests necrotising fasciitis.",
+ "alt": "Urgent referral in the centre with five signs: spreading redness with fever; sepsis signs; pain out of proportion; infection near the eyes; immunocompromise.",
+ "description": [
+  "Spreading + fever.",
+  "Sepsis.",
+  "Pain out of proportion.",
+  "Near eyes.",
+  "Immunocompromised."
+ ],
+ "terms": [
+  "Spreading redness with fever",
+  "sepsis signs",
+  "necrotising fasciitis",
+  "near the eyes",
+  "immunocompromised"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Urgent"
+ },
+ "arms": [
+  {
+   "label": "Spreading + fever",
+   "dir": 0
+  },
+  {
+   "label": "Sepsis signs",
+   "dir": 72
+  },
+  {
+   "label": "Pain out of proportion",
+   "dir": 144
+  },
+  {
+   "label": "Near the eyes",
+   "dir": 216
+  },
+  {
+   "label": "Immunocompromised",
+   "dir": 288
+  }
+ ]
+}

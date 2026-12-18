@@ -1,0 +1,58 @@
+{
+ "id": "pha-travel-checklist",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Travel health",
+ "title": "Travel health checklist",
+ "caption": "Refer complex travellers (pregnancy, immunosuppression) to a travel clinic.",
+ "alt": "Travel advice in the centre with six items: malaria bite prevention (DEET, cover up, nets); chemoprophylaxis; vaccines (hepatitis A, typhoid; yellow fever at registered centres); food and water hygiene and oral rehydration; medicines in hand luggage with a prescription copy and CD rules; chronic conditions and time zones (insulin).",
+ "description": [
+  "Bite prevention.",
+  "Chemoprophylaxis.",
+  "Vaccines.",
+  "Diarrhoea.",
+  "Medicines.",
+  "Time zones."
+ ],
+ "terms": [
+  "DEET",
+  "Chemoprophylaxis",
+  "yellow fever",
+  "oral rehydration",
+  "hand luggage",
+  "time zones"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Before travel"
+ },
+ "arms": [
+  {
+   "label": "Bites",
+   "note": "DEET, nets",
+   "dir": 0
+  },
+  {
+   "label": "Antimalarial",
+   "dir": 60
+  },
+  {
+   "label": "Vaccines",
+   "dir": 120
+  },
+  {
+   "label": "Food, water, ORS",
+   "dir": 180
+  },
+  {
+   "label": "Medicines in hand luggage",
+   "dir": 240
+  },
+  {
+   "label": "Time zones",
+   "note": "insulin",
+   "dir": 300
+  }
+ ]
+}

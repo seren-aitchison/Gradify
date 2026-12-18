@@ -1,0 +1,52 @@
+{
+ "id": "pha-vaccine-safety",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Vaccines and immunisation",
+ "title": "Giving a vaccine safely",
+ "caption": "The Green Book is the national reference.",
+ "alt": "A vaccination in the centre with five requirements: valid consent; correct product and dose; record keeping; cold chain 2 to 8 °C with daily checks; anaphylaxis training and adrenaline available.",
+ "description": [
+  "Consent.",
+  "Right product.",
+  "Records.",
+  "Cold chain.",
+  "Anaphylaxis ready."
+ ],
+ "terms": [
+  "Valid consent",
+  "record keeping",
+  "2 to 8°C",
+  "adrenaline available",
+  "Green Book"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Vaccinate"
+ },
+ "arms": [
+  {
+   "label": "Consent",
+   "dir": 0
+  },
+  {
+   "label": "Right product, dose",
+   "dir": 72
+  },
+  {
+   "label": "Record",
+   "dir": 144
+  },
+  {
+   "label": "Cold chain",
+   "note": "2–8 °C",
+   "dir": 216
+  },
+  {
+   "label": "Adrenaline ready",
+   "dir": 288
+  }
+ ]
+}

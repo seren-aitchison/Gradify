@@ -1,0 +1,47 @@
+{
+ "id": "pha-community-abx-check",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Antimicrobial stewardship",
+ "title": "Checking every antibiotic prescription",
+ "caption": "Use the TARGET toolkit; back-up prescriptions where appropriate.",
+ "alt": "An antibiotic prescription in the centre with four checks: dose; duration (query unusually long courses); allergy status; counselling (why antibiotics may not be needed, what to expect, when to seek help, return unused ones).",
+ "description": [
+  "Dose.",
+  "Duration.",
+  "Allergy.",
+  "Counselling."
+ ],
+ "terms": [
+  "dose, duration and allergy status",
+  "unusually long courses",
+  "TARGET toolkit",
+  "back-up (delayed) prescriptions"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Antibiotic Rx"
+ },
+ "arms": [
+  {
+   "label": "Dose",
+   "dir": 45
+  },
+  {
+   "label": "Duration",
+   "note": "query long",
+   "dir": 135
+  },
+  {
+   "label": "Allergy",
+   "dir": 225
+  },
+  {
+   "label": "Counsel",
+   "note": "return unused",
+   "dir": 315
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "id": "pha-abx-watchpoints",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Antibiotic classes and mechanisms",
+ "title": "Antibiotic classes: the one thing to remember",
+ "caption": "Quinolones: only when other antibiotics are inappropriate (MHRA).",
+ "alt": "Eight classes. Penicillins: allergy. Cephalosporins and carbapenems: C. difficile; meropenem reserved. Macrolides: QT; clarithromycin inhibits CYP3A4. Tetracyclines: photosensitivity, chelation, not in pregnancy or under 12. Aminoglycosides: kidney and ear; levels. Vancomycin: IV levels; oral for C. difficile. Quinolones: tendon, nerve, psychiatric effects, aortic aneurysm. Trimethoprim: hyperkalaemia, not early pregnancy.",
+ "description": [
+  "Penicillins: allergy.",
+  "Macrolides: QT, CYP3A4.",
+  "Tetracyclines: chelation.",
+  "Aminoglycosides: levels.",
+  "Quinolones: tendons."
+ ],
+ "terms": [
+  "Penicillins",
+  "Macrolides",
+  "Tetracyclines",
+  "Aminoglycosides",
+  "Quinolones",
+  "Trimethoprim"
+ ],
+ "cols": 2,
+ "rows": 8,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Penicillins",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Allergy",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cephalosporins, carbapenems",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "C. difficile; meropenem reserved",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Macrolides",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "QT; clarithromycin ↓ CYP3A4",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Tetracyclines",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Sun, chelation; not < 12 or pregnant",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Aminoglycosides",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Kidney, ear: levels",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Vancomycin",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "IV levels; oral for C. diff",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Quinolones",
+   "col": 0,
+   "row": 6,
+   "colour": "a1"
+  },
+  {
+   "label": "Tendon, nerve, aorta: last resort",
+   "col": 1,
+   "row": 6,
+   "colour": "a1"
+  },
+  {
+   "label": "Trimethoprim",
+   "col": 0,
+   "row": 7,
+   "colour": "a3"
+  },
+  {
+   "label": "K⁺ ↑; not early pregnancy",
+   "col": 1,
+   "row": 7,
+   "colour": "a3"
+  }
+ ]
+}

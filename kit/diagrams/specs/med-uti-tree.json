@@ -43,5 +43,12 @@
    "outcome": "Dipstick may help; consider other causes",
    "tone": "neutral"
   }
- }
+ },
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Urinary tract infections",
+   "unit": "u11"
+  }
+ ]
 }

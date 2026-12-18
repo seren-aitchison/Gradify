@@ -1,0 +1,48 @@
+{
+ "id": "pha-azole-interactions",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Fungal infections",
+ "title": "Azole interactions",
+ "caption": "Miconazole oral gel and warfarin: contraindicated or close INR monitoring.",
+ "alt": "Three azoles. Miconazole oral gel: greatly increases warfarin's effect. Fluconazole: inhibits CYP2C9 and 3A4 (warfarin, some statins). Itraconazole: strong CYP3A4 inhibitor; can worsen heart failure.",
+ "description": [
+  "Miconazole gel: warfarin.",
+  "Fluconazole: 2C9, 3A4.",
+  "Itraconazole: 3A4, HF."
+ ],
+ "terms": [
+  "Miconazole oral gel",
+  "Fluconazole",
+  "itraconazole",
+  "CYP2C9 and 3A4"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Miconazole gel",
+   "note": "warfarin effect ↑↑",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Fluconazole",
+   "note": "CYP2C9 + 3A4",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Itraconazole",
+   "note": "CYP3A4; heart failure",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

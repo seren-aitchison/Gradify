@@ -1,0 +1,78 @@
+{
+ "id": "pha-skin-infections",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Skin and soft tissue infections",
+ "title": "Skin infection first lines",
+ "caption": "Mark the edge of cellulitis to monitor spread.",
+ "alt": "Three infections. Impetigo: hydrogen peroxide cream if localised; fusidic acid if unsuitable; oral flucloxacillin if widespread. Cellulitis: oral flucloxacillin (clarithromycin or doxycycline if allergic). Bites: co-amoxiclav; check tetanus and rabies risk.",
+ "description": [
+  "Impetigo.",
+  "Cellulitis.",
+  "Bites."
+ ],
+ "terms": [
+  "Impetigo",
+  "hydrogen peroxide cream",
+  "Cellulitis",
+  "co-amoxiclav",
+  "tetanus"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Impetigo, localised",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hydrogen peroxide cream",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Impetigo, widespread",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Oral flucloxacillin",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cellulitis",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Flucloxacillin; mark the edge",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Animal or human bite",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Co-amoxiclav; tetanus, rabies",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

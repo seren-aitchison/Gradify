@@ -1,0 +1,65 @@
+{
+ "id": "pha-antiviral-windows",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Antiviral drugs",
+ "title": "Antivirals and their time windows",
+ "caption": "Doses depend on indication and renal function.",
+ "alt": "Three antivirals. Aciclovir or valaciclovir: herpes simplex and shingles; start within 72 hours of the rash; hydrate; renal dosing. Oseltamivir: influenza in at-risk groups, ideally within 48 hours. Nirmatrelvir with ritonavir: early COVID-19 in eligible high-risk people; check interactions.",
+ "description": [
+  "Aciclovir: 72 h.",
+  "Oseltamivir: 48 h.",
+  "Nirmatrelvir/ritonavir: early."
+ ],
+ "terms": [
+  "within 72 hours of the rash",
+  "Oseltamivir",
+  "within 48 hours",
+  "nirmatrelvir with ritonavir"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Aciclovir, valaciclovir",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Shingles: within 72 h of rash",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Oseltamivir",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Flu: ideally within 48 h",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Nirmatrelvir + ritonavir",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "COVID: early; interactions",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

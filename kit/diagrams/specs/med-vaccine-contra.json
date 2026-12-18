@@ -50,5 +50,12 @@
    "row": 1,
    "colour": "good"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Vaccines and immunisation",
+   "unit": "u11"
+  }
  ]
 }

@@ -1,0 +1,65 @@
+{
+ "id": "pha-rti-abx",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Respiratory tract infections",
+ "title": "Other respiratory infections",
+ "caption": "Self-care: paracetamol or ibuprofen, fluids, rest; refer breathing difficulty or confusion.",
+ "alt": "Three infections. Sinusitis: usually viral; antibiotic only if more than 10 days or worsening, back-up approach. Otitis media: most resolve in 3 days; antibiotics for some children (under 2 with both ears). Community-acquired pneumonia: CRB-65; amoxicillin for 5 days if low severity; macrolide or doxycycline if allergic.",
+ "description": [
+  "Sinusitis: > 10 days.",
+  "Otitis media: 3 days.",
+  "Pneumonia: amoxicillin 5 days."
+ ],
+ "terms": [
+  "Sinusitis",
+  "Otitis media",
+  "CRB-65",
+  "amoxicillin first line"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Sinusitis",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Viral; antibiotic if > 10 days",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Otitis media",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Most settle in 3 days",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pneumonia (low severity)",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Amoxicillin 5 days; CRB-65",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

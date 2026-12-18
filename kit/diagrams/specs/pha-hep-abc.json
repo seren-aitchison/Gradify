@@ -1,0 +1,64 @@
+{
+ "id": "pha-hep-abc",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Viral hepatitis",
+ "title": "Hepatitis A, B and C: what pharmacy does",
+ "caption": "Screen for hepatitis B before immunosuppressive and some biological treatments.",
+ "alt": "Three viruses. Hepatitis A: vaccine for travellers and at-risk groups. Hepatitis B: childhood vaccine; tenofovir or entecavir for chronic infection; reactivation risk with immunosuppression. Hepatitis C: DAAs cure most; check interactions; test people who have injected drugs or had UK transfusions before 1991.",
+ "description": [
+  "A: vaccine.",
+  "B: vaccine, antivirals, reactivation.",
+  "C: DAAs cure."
+ ],
+ "terms": [
+  "Hepatitis A",
+  "Hepatitis B",
+  "tenofovir or entecavir",
+  "DAA combinations cure most people",
+  "before 1991"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Hepatitis A",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hepatitis B",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Hepatitis C",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Travel vaccine",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Vaccine; screen before immunosuppression",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "DAAs cure; test; check interactions",
+   "col": 2,
+   "row": 1,
+   "colour": "a2"
+  }
+ ]
+}

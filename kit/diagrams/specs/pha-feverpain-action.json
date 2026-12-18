@@ -1,0 +1,48 @@
+{
+ "id": "pha-feverpain-action",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Respiratory tract infections",
+ "title": "FeverPAIN score to action",
+ "caption": "Phenoxymethylpenicillin, or clarithromycin if allergic.",
+ "alt": "Three bands. 0 to 1: no antibiotic. 2 to 3: consider no or back-up antibiotic. 4 to 5: consider immediate antibiotic.",
+ "description": [
+  "0–1: none.",
+  "2–3: back-up.",
+  "4–5: immediate."
+ ],
+ "terms": [
+  "FeverPAIN 0 to 1 no antibiotic",
+  "2 to 3",
+  "4 to 5",
+  "phenoxymethylpenicillin"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "0–1",
+   "note": "no antibiotic",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "2–3",
+   "note": "none or back-up",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "4–5",
+   "note": "consider immediate",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

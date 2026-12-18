@@ -1,0 +1,47 @@
+{
+ "id": "pha-resistance-mechanisms",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Antimicrobial resistance",
+ "title": "How bacteria resist",
+ "caption": "Mutation and plasmid transfer spread these mechanisms.",
+ "alt": "Resistance in the centre with four mechanisms: enzymes that destroy the drug (beta-lactamases); changed targets; efflux pumps; blocked entry.",
+ "description": [
+  "Enzymes.",
+  "Changed target.",
+  "Efflux.",
+  "Blocked entry."
+ ],
+ "terms": [
+  "beta-lactamases",
+  "change targets",
+  "pump drugs out",
+  "block entry",
+  "plasmids"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Resistance"
+ },
+ "arms": [
+  {
+   "label": "Enzymes",
+   "note": "β-lactamase",
+   "dir": 45
+  },
+  {
+   "label": "Changed target",
+   "dir": 135
+  },
+  {
+   "label": "Efflux pump",
+   "dir": 225
+  },
+  {
+   "label": "Blocked entry",
+   "dir": 315
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "pha-cdiff-treat",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u11",
+ "lesson": "Clostridioides difficile infection",
+ "title": "Managing C. difficile",
+ "caption": "Alcohol gel doesn't kill spores: soap and water.",
+ "alt": "A chain: stop the causing antibiotic if possible; review PPIs; avoid loperamide and opioids; oral vancomycin for 10 days (fidaxomicin if ineffective); isolate, gloves and aprons, soap and water.",
+ "description": [
+  "Stop antibiotic.",
+  "Review PPI.",
+  "No antimotility.",
+  "Vancomycin 10 days.",
+  "Isolate."
+ ],
+ "terms": [
+  "oral vancomycin for 10 days",
+  "fidaxomicin",
+  "loperamide",
+  "alcohol gel doesn't kill spores"
+ ],
+ "kind": "chain",
+ "end": "soap and water: gel doesn't kill spores",
+ "steps": [
+  {
+   "label": "Stop culprit"
+  },
+  {
+   "label": "Review PPI"
+  },
+  {
+   "label": "No loperamide"
+  },
+  {
+   "label": "Oral vancomycin",
+   "note": "10 days"
+  }
+ ]
+}
