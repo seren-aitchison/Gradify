@@ -35,7 +35,7 @@
 | Assign to the whole class, a group or one student | ✅ | P0 |
 | Schedule a task to open later; repeat weekly | 🟡 (opens on a date; weekly repeat not built) | P1 |
 | Set a link (lesson, past paper, video) as a task | ✅ (file upload not yet) | P1 |
-| Tags (topic / spec point) on tasks, with average by tag | ✅ (a reusable question bank: see DECISIONS.md) | P0 |
+| Tags (topic / spec point) on tasks, with average by tag | ✅ (spec picker for every specification Gradify has a point list for, plus a per-class coverage panel; a reusable question bank: see DECISIONS.md) | P0 |
 | AI: make a task from a topic, a spec point or an uploaded page; AI-generated variants for differentiation | 🟡 (AI study tools exist, not wired to tasks) | P1 |
 | Templates and a shared library of teacher-made sets (school-wide) | ✅ for all teachers (save any task as a template; add subject, year, topic, exam board and a description; offer it to every teacher after a moderator approves it; search and filter; set it in a class and edit there, or save a copy; report; three reports hide it for re-review). school-only collections are in the school page | P1 |
 | Exam-board alignment: AQA, Edexcel, OCR, WJEC/Eduqas, CCEA, SQA tags on every task | ❌ | P0 UK |

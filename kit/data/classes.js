@@ -4,6 +4,7 @@
 import { rpc } from "./social.js";
 import { offlineStore } from "./classes-offline.js";
 import { esc } from "../core/text.js";
+import { boardName } from "./exam-boards.js";
 
 const list = (r) => (Array.isArray(r) ? r : []);
 export const teacher = (store, teacherOff = offlineStore()) => ({
@@ -57,9 +58,9 @@ export const teacher = (store, teacherOff = offlineStore()) => ({
   useTemplate: (tpl, id, due) => rpc(store, "class_template_use", { p_template: tpl, p_class: id, p_due: due || null }),
   removeTemplate: (tpl) => rpc(store, "class_template_remove", { p_template: tpl }),
   revision: (id, title, mode, due) => rpc(store, "class_revision", { p_class: id, p_title: title || "", p_mode: mode, p_due: due || null }),
-  templateMeta: (tpl, m) => rpc(store, "class_template_meta", { p_template: tpl, p_subject: m.subject || "", p_year: m.year || "", p_topic: m.topic || "", p_board: m.board || "", p_description: m.description || "", p_author: m.author || "" }),
+  templateMeta: (tpl, m) => rpc(store, "class_template_meta", { p_template: tpl, p_subject: m.subject || "", p_year: m.year || "", p_topic: m.topic || "", p_board: boardName(m.board), p_description: m.description || "", p_author: m.author || "" }),
   templateShare: (tpl, on) => rpc(store, "class_template_share", { p_template: tpl, p_share: !!on }),
-  libSearch: async (f, offset) => list(await rpc(store, "library_teacher_search", { p_q: f.q || "", p_subject: f.subject || "", p_year: f.year || "", p_board: f.board || "", p_mode: f.mode || "", p_offset: offset || 0 })),
+  libSearch: async (f, offset) => list(await rpc(store, "library_teacher_search", { p_q: f.q || "", p_subject: f.subject || "", p_year: f.year || "", p_board: boardName(f.board), p_mode: f.mode || "", p_offset: offset || 0 })),
   libUse: (tpl, id, due) => rpc(store, "library_teacher_use", { p_template: tpl, p_class: id, p_due: due || null }),
   libSave: (tpl) => rpc(store, "library_teacher_save", { p_template: tpl }),
   libReport: (tpl, reason) => rpc(store, "library_teacher_report", { p_template: tpl, p_reason: reason }),

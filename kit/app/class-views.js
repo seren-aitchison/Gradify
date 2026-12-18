@@ -10,6 +10,7 @@ import { nameProblem } from "../core/names.js";
 import { makeExam, markWork } from "../ai/tools.js";
 import { seatingEditor } from "./seating-view.js";
 import { buildQuestions, isRight, points } from "../live/game.js";
+import { BOARDS, boardName, specTag, specChoices } from "../data/exam-boards.js";
 import { teacher, student, savedToken, saveToken, dashboardCsv, taskStats, shuffle, taskState, needsAttention, sees, tagStats, trend, parseRoster, summaryHtml, fastFinish, activeDays, parseAnswers, markingSummary, tasksIcs, reminderLines, reminderHour } from "../data/classes.js";
 import { offlineNote } from "../data/classes-offline.js";
 import { qrSvg } from "../wallet/qr.js";
@@ -84,14 +85,14 @@ export async function libraryBox(api, id, tpls, again, root = document) {
   const mine = tpls.map((x) => `<li class="panel glass"><b>${esc(x.title)}</b> <span class="cl-chip">${esc(STATUS_TEXT[x.status] || x.status)}</span>${x.note ? ` <span class="sub">${esc(x.note)}</span>` : ""}${x.status === "public" ? ` <span class="sub">used ${x.uses} time${x.uses === 1 ? "" : "s"}</span>` : ""}
     <details><summary>Share details</summary><form data-meta="${esc(x.id)}"><label class="field"><span>Subject</span><input name="subject" maxlength="40" value="${esc(x.subject || "")}" placeholder="Biology"></label>
       <label class="field"><span>Year</span><select name="year">${opts(YEARS, x.year)}</select></label><label class="field"><span>Topic</span><input name="topic" maxlength="80" value="${esc(x.topic || "")}" placeholder="Cell transport"></label>
-      <label class="field"><span>Exam board (optional)</span><input name="board" maxlength="30" value="${esc(x.board || "")}" placeholder="AQA"></label>
+      <label class="field"><span>Exam board (optional)</span><input name="board" maxlength="30" list="cl-boards" value="${esc(x.board || "")}" placeholder="AQA"></label>
       <label class="field"><span>Description</span><textarea name="description" rows="2" maxlength="400">${esc(x.description || "")}</textarea></label>
       <label class="field"><span>Shown as</span><input name="author" maxlength="40" value="${esc(x.author || "")}" placeholder="A Gradify teacher"></label>
       <p>${btn("Save details", 'type="submit"')} ${x.status === "private" || x.status === "rejected" ? btn("Offer to all teachers", 'data-share="1"', true) : btn("Make private", 'data-share="0"')}</p>
       <p class="sub">Shared tasks are checked by a person before anyone else sees them. Don\'t include contact details or other people\'s copyrighted material.</p></form></details></li>`).join("");
-  box.innerHTML = `<form id="cl-libq"><label class="field"><span>Search</span><input name="q" maxlength="60" placeholder="osmosis"></label>
+  box.innerHTML = `<datalist id="cl-boards">${BOARDS.map((b) => `<option value="${esc(b.id)}">`).join("")}</datalist><form id="cl-libq"><label class="field"><span>Search</span><input name="q" maxlength="60" placeholder="osmosis"></label>
     <label class="field"><span>Subject</span><input name="subject" maxlength="40"></label><label class="field"><span>Year</span><select name="year">${opts(YEARS)}</select></label>
-    <label class="field"><span>Exam board</span><input name="board" maxlength="30"></label>
+    <label class="field"><span>Exam board</span><input name="board" maxlength="30" list="cl-boards"></label>
     <label class="field"><span>Kind</span><select name="mode"><option value="">Any</option><option value="cards">Cards</option><option value="quiz">Quiz</option><option value="game">Game</option><option value="exam">Exam</option><option value="written">Written</option></select></label>
     <p>${btn("Search", 'type="submit"', true)}</p></form><div id="cl-libres" aria-live="polite"></div>
     <h4>Your templates</h4>${mine ? `<ul class="cl-list">${mine}</ul>` : `<p class="sub">Save a task as a template (Edit tasks) to share it.</p>`}<p id="cl-libmsg" class="sub" role="status"></p><div id="cl-libmod"></div>`;
@@ -99,7 +100,7 @@ export async function libraryBox(api, id, tpls, again, root = document) {
   let found = [];
   const draw = () => { $("#cl-libres").innerHTML = found.length ? `<ul class="cl-list">${found.map((x, i) => `<li class="panel glass"><b>${esc(x.title)}</b> <span class="sub">${esc(x.subject || "")} · ${esc(x.year || "")}${x.topic ? ` · ${esc(x.topic)}` : ""}${x.board ? ` · ${esc(x.board)}` : ""} · ${x.cards} cards · by ${esc(x.author)} · used ${x.uses}</span>${x.description ? `<p class="sub">${esc(x.description)}</p>` : ""}
     <p>${btn("Set in this class", `data-use="${i}"`, true)} ${btn("Save a copy", `data-copy="${i}"`)} ${x.mine ? "" : btn("Report", `data-rep="${i}"`)}</p></li>`).join("")}</ul>` : `<p class="sub">Nothing found. Try fewer filters.</p>`; };
-  $("#cl-libq").onsubmit = async (e) => { e.preventDefault(); const f = e.target; found = await api.libSearch({ q: f.q.value, subject: f.subject.value, year: f.year.value, board: f.board.value, mode: f.mode.value }); draw(); };
+  $("#cl-libq").onsubmit = async (e) => { e.preventDefault(); const f = e.target; found = await api.libSearch({ q: f.q.value, subject: f.subject.value, year: f.year.value, board: boardName(f.board.value), mode: f.mode.value }); draw(); };
   box.onclick = async (e) => {
     const g = (a) => { const b = e.target.closest(`[${a}]`); return b ? found[+b.getAttribute(a)] : null; };
     const u = g("data-use"), cp = g("data-copy"), rp = g("data-rep");
@@ -193,11 +194,12 @@ export async function renderClass(view, c, api, id) {
       <div id="cl-auditres" aria-live="polite"></div><p class="sub">Entries are kept for 365 days, or for the time your school sets.</p></details>` : ""}`}
     ${asked.length ? `<div class="panel glass"><h3>Questions from students <span class="cl-chip">${asked.filter((q) => !q.reply).length} waiting</span></h3><ul class="cl-list">${asked.map((q) => `<li><b>${esc(q.nick)}</b> on <i>${esc(q.task)}</i>: ${esc(q.body)}${q.reply ? `<span class="cl-comment"><b>You:</b> ${esc(q.reply)}</span>` : `<form data-reply="${esc(q.id)}" class="cl-inline"><label class="field"><span>Your answer</span><input name="r" maxlength="500" required></label>${btn("Reply", 'type="submit"')}</form>`}</li>`).join("")}</ul></div>` : ""}
     ${(() => { const ts = tagStats(d); return ts.length ? `<div class="panel glass"><h3>By topic</h3><p class="sub">Average score across the tasks with each tag. Weakest first.</p><ul class="cl-tags">${ts.map((x) => `<li><b>${esc(x.tag)}</b> <span class="cl-meter" role="img" aria-label="${x.avg ?? 0} percent"><i style="width:${x.avg ?? 0}%"></i></span> <span class="sub">${x.avg != null ? `${x.avg}%` : "no results yet"} · ${x.tasks} task${x.tasks === 1 ? "" : "s"}</span></li>`).join("")}</ul></div>` : ""; })()}
+    <div id="cl-speccov"></div>
     <form id="cl-task" class="panel glass"><h3>Set a task</h3><label class="field"><span>Flashcard set</span><select id="cl-set">${docs.length ? docs.map((x) => `<option value="${esc(x.id)}">${esc(x.title)}</option>`).join("") : `<option value="">You have no sets yet</option>`}</select></label>
       <label class="field"><span>Style</span><select id="cl-mode"><option value="cards">Flip the cards (students mark themselves)</option><option value="quiz">Quiz (multiple choice, marked for them)</option><option value="game">Game (points and streaks: choice, true or false, type-in, put in order)</option></select></label>
       <label class="field"><span>For</span><input id="cl-grp" list="cl-grps" maxlength="20" placeholder="Everyone (or type a group, e.g. Set 2)"><datalist id="cl-grps">${[...new Set(d.students.map((s) => s.group).filter(Boolean))].map((g) => `<option value="${esc(g)}">`).join("")}</datalist></label>
       <label class="field"><span>Tags (topic or spec point, comma separated)</span><input id="cl-tags" maxlength="120" placeholder="e.g. 8461 4.1.1.1, Cells"></label>
-      <label class="field"><span>Add a specification point (AQA GCSE Biology 8461)</span><select id="cl-specpick"><option value="">Loading…</option></select></label>
+      <div id="cl-specbox" hidden><label class="field"><span>Specification (to tag the task with a point)</span><select id="cl-specsel"></select></label><label class="field"><span>Point</span><select id="cl-specpick"><option value="">Choose a specification first</option></select></label><p class="sub">Point names are Gradify's own short summaries, not the exam board's wording. Check the board's specification for the exact requirement.</p></div>
       <label class="field"><span>Or just one student</span><select id="cl-only"><option value="">No, everyone (or the group above)</option>${d.students.map((s) => `<option value="${esc(s.id)}">${esc(s.nick)}</option>`).join("")}</select></label>
       <label class="field"><span>Due (optional)</span><input id="cl-due" type="date"></label><p>${btn("Set the task", 'type="submit"', true)}</p><p id="cl-msg" class="sub" aria-live="polite"></p>${docs.length ? "" : `<p><a href="#/new">Make a set from your notes</a> first.</p>`}</form>
     <div class="panel glass"><h3>Results</h3>${!d.tasks.length ? `<p class="sub">No tasks yet.</p>` : `<div class="cl-grid" style="overflow:auto"><table><thead><tr><th>Student</th>${d.tasks.map((t, i) => `<th><span>${esc(t.title)}</span>${t.mode === "written" ? ` <button type="button" class="cl-link" data-mark="${esc(t.id)}">Mark answers</button>` : ""}<br><small>${st[i].done}/${st[i].of} done${st[i].avg != null ? ` · ${st[i].avg}% avg` : ""}</small> <button type="button" class="src-x" data-rmtask="${esc(t.id)}" aria-label="Remove task ${esc(t.title)}">${icon("x")}</button></th>`).join("")}</tr></thead>
@@ -218,10 +220,15 @@ export async function renderClass(view, c, api, id) {
     if (r?.ok) renderClass(view, c, api, id); else msg.textContent = say(r);
   });
   import("../specs/index.js").then(({ SPECS, pointsOf }) => {
-    const sp = SPECS.find((x) => x.code === "8461"), sel = $("#cl-specpick"); if (!sel) return;
-    sel.innerHTML = `<option value="">Choose a point to tag the task with…</option>${(sp ? pointsOf(sp) : []).map((p) => `<option value="${esc(`${sp.code} ${p.id}`)}">${esc(p.id)} ${esc(p.title)}</option>`).join("")}`;
+    const box = $("#cl-specbox"), ss = $("#cl-specsel"), sel = $("#cl-specpick"); if (!box || !SPECS.length) return;
+    box.hidden = false;
+    ss.innerHTML = `<option value="">Choose a specification…</option>${specChoices(SPECS).map((g) => `<optgroup label="${esc(g.board)}">${g.specs.map((x) => `<option value="${esc(x.id)}">${esc(x.label)}</option>`).join("")}</optgroup>`).join("")}`;
+    ss.onchange = () => { const sp = SPECS.find((x) => x.id === ss.value); sel.innerHTML = sp ? `<option value="">Choose a point to tag the task with…</option>${pointsOf(sp).map((p) => `<option value="${esc(specTag(sp, p.id))}">${esc(p.id)} ${esc(p.title)}</option>`).join("")}` : `<option value="">Choose a specification first</option>`; };
     sel.onchange = () => { if (!sel.value) return; const t = $("#cl-tags"), cur = t.value.split(",").map((x) => x.trim()).filter(Boolean); if (!cur.includes(sel.value) && cur.length < 5) t.value = [...cur, sel.value].join(", "); sel.value = ""; };
-  }).catch(() => { const sel = $("#cl-specpick"); if (sel) sel.closest("label").hidden = true; });
+  }).catch(() => {});
+  const cov = $("#cl-speccov");
+  if (cov) import("../specs/index.js").then(async ({ SPECS }) => { const { specsInUse, specCoverage } = await import("../data/exam-boards.js"); const used = specsInUse(d, SPECS); if (!used.length) return;
+    cov.innerHTML = used.map((sp) => `<div class="panel glass"><h3>${esc(sp.title)} coverage</h3><p class="sub">Which parts of the specification your tagged tasks reach, and how the class did. Based on Gradify's own summary of the points.</p><ul class="cl-tags">${specCoverage(d, sp).map((t) => `<li><b>${esc(t.id)} ${esc(t.title)}</b> <span class="cl-meter" role="img" aria-label="${t.avg ?? 0} percent"><i style="width:${t.avg ?? 0}%"></i></span> <span class="sub">${t.tagged} of ${t.points} points tagged${t.avg != null ? ` · ${t.avg}% average` : ""}</span>${t.untagged.length && t.tagged ? `<details><summary class="sub">${t.untagged.length} not tagged yet</summary><ul>${t.untagged.map((u) => `<li class="sub">${esc(u.id)} ${esc(u.title)}</li>`).join("")}</ul></details>` : ""}</li>`).join("")}</ul></div>`).join(""); }).catch(() => {});
   $("#cl-roster").addEventListener("submit", async (e) => {
     e.preventDefault(); const f = e.target, names = parseRoster(f.names.value), msg = $("#cl-rostmsg");
     if (!names.length) { msg.textContent = "Type or paste some names first."; return; }
