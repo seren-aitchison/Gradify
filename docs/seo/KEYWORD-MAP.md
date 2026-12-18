@@ -23,6 +23,7 @@ Score = demand × fit ÷ competition (high 3, medium 2, low 1; strong fit 2, par
 | 2 | 2 | active recall | what is active recall; how to use active recall | [/guides/active-recall/](https://getgradify.com/guides/active-recall/) | learn | high | high | strong |
 | 2 | 2 | good flashcards | how to make good flashcards; flashcard tips | [/guides/how-to-make-good-flashcards/](https://getgradify.com/guides/how-to-make-good-flashcards/) | learn | medium | medium | strong |
 | 2 | 2 | quizlet alternatives | quizlet alternative free; apps like quizlet | [/compare/quizlet-alternatives/](https://getgradify.com/compare/quizlet-alternatives/) | compare | high | high | strong |
+| 2 | 2 | gradify vs knowt | knowt vs; knowt alternative uk; knowt gcse | [/compare/gradify-vs-knowt/](https://getgradify.com/compare/gradify-vs-knowt/) | compare | medium | medium | strong |
 | 2 | 2 | gradify vs anki | anki vs; anki alternative easier | [/compare/gradify-vs-anki/](https://getgradify.com/compare/gradify-vs-anki/) | compare | medium | medium | strong |
 | 2 | 2 | sqe and law revision | sqe1 revision; law revision notes; law flashcards | [/lawgradify/](https://getgradify.com/lawgradify/) | learn | medium | medium | strong |
 | 2 | 2 | pharmacy revision | gphc registration assessment revision; mpharm revision | [/pharmagradify/](https://getgradify.com/pharmagradify/) | learn | low | low | strong |

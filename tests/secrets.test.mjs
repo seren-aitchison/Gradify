@@ -44,7 +44,7 @@ test("the site config holds only the public project URL and anon key", async () 
 // The AI functions use it only for the Gradify AI usage ledger (ai_claim_for / ai_settle_for / the response cache), which
 // learners must not be able to write: everything else they do (sign-in, saved packs) uses the learner's own token.
 const SERVICE_ROLE_ALLOWED = new Set(["supabase/functions/billing-webhook/index.ts", "supabase/functions/billing-checkout/index.ts",
-  "supabase/functions/course-tutor/index.ts", "supabase/functions/study-pack/index.ts", "supabase/functions/push-send/index.ts",
+  "supabase/functions/course-tutor/index.ts", "supabase/functions/study-pack/index.ts", "supabase/functions/study-tools/index.ts", "supabase/functions/push-send/index.ts",
   "supabase/functions/youtube-notes/index.ts", "supabase/functions/issue-credential/index.ts", "supabase/functions/skill-check/index.ts"]);
 // issue-credential and skill-check sign and store credentials, which learners must never be able to write themselves
 // (the credentials table has no learner write policy); skill-check also reads the evidence queue for reviewers.
@@ -89,7 +89,7 @@ test("server functions act as the signed-in learner, never with the service role
       assert.deepEqual([...src.matchAll(/\.rpc\("(\w+)"/g)].map((m) => m[1]), ["youtube_take"], `${f} may only call youtube_take`);
       assert.doesNotMatch(src, /\.from\(/, `${f} must not touch any table`);
     }
-    if (f.includes("tutor") || f.includes("study-pack")) {
+    if (f.includes("tutor") || f.includes("study-pack") || f.includes("study-tools")) {
       assert.match(src, /auth\.getUser\(\)/, `${f} must identify the learner from their token`);
       // the service-role client is handed to the ledger and used for nothing else
       const uses = [...src.matchAll(/\badmin\b/g)].length, allowed = [...src.matchAll(/const admin = createClient|ledger\(admin, user\.id\)/g)].length;

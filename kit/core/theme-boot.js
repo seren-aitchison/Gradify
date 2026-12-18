@@ -17,7 +17,7 @@
     var t = resolved(choice());
     root.dataset.theme = t;
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", t === "light" ? "#f6f6fb" : "#000000");
+    if (meta) meta.setAttribute("content", t === "light" ? "#ffffff" : "#000000");
     var btns = document.querySelectorAll(".theme-btn");
     for (var i = 0; i < btns.length; i++) { btns[i].setAttribute("aria-pressed", String(t === "light")); btns[i].setAttribute("aria-label", t === "light" ? "Switch to dark mode" : "Switch to light mode"); btns[i].title = btns[i].getAttribute("aria-label"); }
     try { document.dispatchEvent(new CustomEvent("gradify:theme", { detail: { theme: t, choice: choice() } })); } catch (e) { /* old browser */ }
@@ -155,6 +155,29 @@ document.addEventListener("click", function (e) {
   if (window.matchMedia && matchMedia("(max-width: 1099px)").matches) return;
   var go = function () { import(src.replace(/core\/theme-boot\.js(\?.*)?$/, "ui/motifs.js")).then(function (m) { m.mountMotifs(); }).catch(function () { /* the plain page is fine */ }); };
   var later = function () { "requestIdleCallback" in window ? requestIdleCallback(go, { timeout: 2000 }) : setTimeout(go, 400); };
+  if (document.readyState === "complete") later(); else addEventListener("load", later);
+})();
+
+// The trail (kit/ui/trail.js): where you are, pinned to the top once the page's own breadcrumb scrolls away, with the
+// pages beside this one and reading progress; and play (kit/ui/play.js): cards that glow under the pointer, press
+// down and rise into view. Once the page is quiet.
+(function () {
+  var src = (document.currentScript && document.currentScript.src) || "";
+  if (!src || !("noModule" in HTMLScriptElement.prototype) || window.top !== window) return;
+  var go = function () { import(src.replace(/core\/theme-boot\.js(\?.*)?$/, "ui/trail.js")).then(function (m) { m.mountTrail(); }).catch(function () { /* no trail */ });
+    import(src.replace(/core\/theme-boot\.js(\?.*)?$/, "ui/play.js")).then(function (m) { m.mountPlay(); }).catch(function () { /* still cards */ }); };
+  var later = function () { "requestIdleCallback" in window ? requestIdleCallback(go, { timeout: 2500 }) : setTimeout(go, 500); };
+  if (document.readyState === "complete") later(); else addEventListener("load", later);
+})();
+
+// "Make your free account" (kit/ui/join.js): the sign-up screen a signed-out visitor sees after 30 seconds on Gradify.
+// Its module (and everything it needs) loads only for someone signed out, once the page is quiet.
+(function () {
+  var src = (document.currentScript && document.currentScript.src) || "";
+  if (!src || !("noModule" in HTMLScriptElement.prototype) || window.top !== window) return;
+  try { if (Object.keys(localStorage).some(function (k) { return /^sb-[\w-]+-auth-token$/.test(k); })) return; } catch (e) { return; }
+  var go = function () { import(src.replace(/core\/theme-boot\.js(\?.*)?$/, "ui/join.js")).then(function (m) { m.mountJoin(); }).catch(function () { /* no sign-up screen */ }); };
+  var later = function () { "requestIdleCallback" in window ? requestIdleCallback(go, { timeout: 3000 }) : setTimeout(go, 600); };
   if (document.readyState === "complete") later(); else addEventListener("load", later);
 })();
 

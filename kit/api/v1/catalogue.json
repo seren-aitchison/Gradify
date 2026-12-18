@@ -59,8 +59,8 @@
    "accent": "#6aa84f",
    "page": "/scigradify/chemistry/",
    "units": 21,
-   "lessons": 600,
-   "lessonsWritten": 600,
+   "lessons": 680,
+   "lessonsWritten": 680,
    "syllabus": "/kit/api/v1/courses/chemistry.json"
   },
   {
@@ -224,7 +224,7 @@
    "name": "Mathematics",
    "site": "MathGradify",
    "status": "live",
-   "accent": "#70a7dc",
+   "accent": "#69bbff",
    "page": "/mathgradify/course/",
    "units": 29,
    "lessons": 1077,

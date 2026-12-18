@@ -160,8 +160,21 @@ export default {
     // lysosomes
     for (const [x, y, z] of [[0.35, -0.2, 0.0], [0.1, 0.4, 0.1], [-0.2, -0.35, -0.2], [0.42, 0.15, -0.15]]) { const l = new THREE.Mesh(new THREE.SphereGeometry(0.03, 24, 16), mat("#6bffb8", { detail: "tissue", repeat: 2, emissive: new THREE.Color("#0d4a33"), clearcoat: 1 })); l.position.set(x, y, z); add("lysosomes", l); }
     // cytoskeleton: microtubules radiating from the centrosome
-    const cent = V(0.12, 0.2, 0.0), cyMat = mat("#9fffd8", { detail: "none", emissive: new THREE.Color("#0a3a28"), transparent: true, opacity: 0.6 });
-    for (let i = 0; i < 26; i++) { const end = V(rnd() - 0.5, rnd() - 0.5, rnd() - 0.5).normalize().multiplyScalar(0.57); const mid = cent.clone().lerp(end, 0.5).add(V(rnd() - 0.5, rnd() - 0.5, rnd() - 0.5).multiplyScalar(0.08)); add("cytoskeleton", tube([cent, mid, end], 0.0025, cyMat, 24, false, 6)); }
+    const cent = V(0.12, 0.2, 0.0), cyMat = mat("#9fffd8", { detail: "none", emissive: new THREE.Color("#0a3a28"), transparent: true, opacity: 0.5 });
+    // each one curves gently on its way out (real microtubules bend round the organelles), and stops short of the membrane at its own length
+    for (let i = 0; i < 30; i++) {
+      const dir = V(rnd() - 0.5, rnd() - 0.5, rnd() - 0.5).normalize(), b = cent.dot(dir), reach = -b + Math.sqrt(b * b - (cent.lengthSq() - 0.53 * 0.53)), len = reach * (0.8 + rnd() * 0.17), bend = V(rnd() - 0.5, rnd() - 0.5, rnd() - 0.5).multiplyScalar(0.09);
+      const pts = [0, 0.25, 0.5, 0.75, 1].map((t) => cent.clone().add(dir.clone().multiplyScalar(len * t)).add(bend.clone().multiplyScalar(Math.sin(Math.PI * t))));
+      add("cytoskeleton", tube(pts, 0.0022, cyMat, 32, false, 6));
+    }
+    // the actin cortex: short, fine, wavy filaments in a mesh just under the membrane
+    const acMat = mat("#c9ffe9", { detail: "none", emissive: new THREE.Color("#0a3a28"), transparent: true, opacity: 0.4 });
+    for (let i = 0; i < 90; i++) {
+      const at = V(rnd() - 0.5, rnd() - 0.5, rnd() - 0.5).normalize(), side = new THREE.Vector3().crossVectors(at, V(rnd() - 0.5, rnd() - 0.5, rnd() - 0.5)).normalize();
+      const pts = [-1, -0.5, 0, 0.5, 1].map((t) => at.clone().add(side.clone().multiplyScalar(t * 0.22)).normalize().multiplyScalar(0.57 + Math.sin(t * 3 + i) * 0.008));
+      if (pts.some((q) => q.x > -0.02 && q.z > -0.02)) continue;   // not in the cut-away quarter (x > 0, z > 0), where there's no membrane to lie under
+      add("cytoskeleton", tube(pts, 0.0011, acMat, 24, false, 5));
+    }
     const cg = new THREE.Group(); cg.position.copy(cent);
     for (const rot of [0, Math.PI / 2]) { const c = new THREE.Group(); c.rotation.x = rot; for (let i = 0; i < 9; i++) { const a = (i / 9) * Math.PI * 2; c.add(limb(V(Math.cos(a) * 0.012, -0.02, Math.sin(a) * 0.012), V(Math.cos(a) * 0.012, 0.02, Math.sin(a) * 0.012), 0.003, mat("#c8fff0", { detail: "none" }), false)); } cg.add(c); }
     add("centrioles", cg);

@@ -1,0 +1,80 @@
+// Teacher classes on the client: the teacher's CSV, per-task stats, and the screens escaping everything a student can type.
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { dashboardCsv, taskStats, shuffle, teacher, student, taskState, needsAttention, sees, tagStats, trend, isExcused } from "../kit/data/classes.js";
+
+const d = { students: [{ id: "s1", nick: "Ada" }, { id: "s2", nick: "=HYPERLINK(\"x\")" }, { id: "s3", nick: "Bo, Jr" }], tasks: [{ id: "t1", title: "Cells" }, { id: "t2", title: "DNA" }],
+  results: [{ task: "t1", student: "s1", score: 4, total: 5 }, { task: "t1", student: "s3", score: 2, total: 5 }, { task: "t2", student: "s1", score: 5, total: 5 }] };
+
+test("the CSV: a row per student, a column per task, blanks when not done, nothing that runs as a formula", () => {
+  const lines = dashboardCsv(d).split("\r\n");
+  assert.equal(lines[0], "Student,Group,Cells,DNA"); assert.equal(lines[1], "Ada,,4/5,5/5");
+  assert.ok(lines[2].startsWith(`"'=HYPERLINK(""x"")"`) || lines[2].startsWith("'=HYPERLINK"), "a formula-looking nickname is defused"); assert.ok(lines[2].endsWith(",,,"));
+  assert.equal(lines[3], `"Bo, Jr",,2/5,`);
+});
+
+test("task stats: how many have done it and the average score of those who have", () => {
+  assert.deepEqual(taskStats(d), [{ id: "t1", done: 2, of: 3, avg: 60 }, { id: "t2", done: 1, of: 3, avg: 100 }]);
+  assert.deepEqual(taskStats({ tasks: [{ id: "x" }], students: [], results: [] }), [{ id: "x", done: 0, of: 0, avg: null }]);
+});
+
+test("shuffling keeps every card and doesn't change the original", () => {
+  const cards = [1, 2, 3, 4, 5, 6].map((n) => ({ front: `f${n}`, back: `b${n}` })), s = shuffle(cards);
+  assert.equal(s.length, 6); assert.deepEqual([...s].sort((a, b) => a.front.localeCompare(b.front)), cards); assert.equal(cards[0].front, "f1");
+});
+
+test("the calls go to the named functions, and say 'offline' without an online store", async () => {
+  const calls = []; const store = { mode: "cloud", db: { rpc: async (name, args) => { calls.push([name, args]); return { data: { ok: true }, error: null }; } } };
+  await teacher(store).assign("c1", "Cells", [{ front: "a", back: "b", id: "x" }], ""); await student(store.db).submit("tok", "t1", 3, 5, [1]);
+  assert.deepEqual(calls[0], ["class_assign", { p_class: "c1", p_title: "Cells", p_cards: [{ front: "a", back: "b" }], p_due: null }]);
+  assert.deepEqual(calls[1], ["class_submit_v3", { p_token: "tok", p_task: "t1", p_score: 3, p_total: 5, p_missed: [1], p_seconds: null }]);
+  assert.equal((await teacher({ mode: "local" }).create("x")).reason, "offline");
+});
+
+test("the student screens show typed text as text", async () => {
+  const { JSDOM } = await import("jsdom");
+  const dom = new JSDOM("<!doctype html><div id='v'></div>", { url: "https://getgradify.com/app.html" });
+  Object.assign(globalThis, { window: dom.window, document: dom.window.document, location: dom.window.location, localStorage: dom.window.localStorage });
+  const { drawTasks } = await import("../kit/app/class-views.js"), evil = `<img src=x onerror="alert(1)">`, v = document.getElementById("v");
+  drawTasks(v, {}, "tok", { ok: true, nick: evil, class: evil, tasks: [{ id: "t1", title: evil, due: "2027-01-01", cards: [{ front: evil, back: evil }, {}, {}], result: { score: 1, total: 3 } }] });
+  assert.equal(v.querySelectorAll("img, [onerror]").length, 0); assert.ok(v.textContent.includes(evil)); assert.equal(v.querySelectorAll("[data-task]").length, 1);
+});
+
+test("task states and who needs a word", () => {
+  const today = "2027-01-10";
+  assert.equal(taskState({ result: { score: 1, total: 2 } }, today), "done"); assert.equal(taskState({}, today), "open"); assert.equal(taskState({ due: "2027-01-09" }, today), "overdue");
+  assert.equal(taskState({ due: "2027-01-12" }, today), "soon"); assert.equal(taskState({ due: "2027-02-01" }, today), "open"); assert.equal(taskState({ due: "2027-01-10" }, today), "soon", "due today is due soon, not overdue");
+  const d = { students: [{ id: "a", nick: "Ada" }, { id: "b", nick: "Bo" }, { id: "c", nick: "Cy" }], tasks: [{ id: "t", due: "2027-01-05" }, { id: "u", due: null }],
+    results: [{ task: "t", student: "a", score: 5, total: 5 }, { task: "u", student: "a", score: 5, total: 5 }, { task: "t", student: "c", score: 1, total: 5 }, { task: "u", student: "c", score: 2, total: 5 }] };
+  assert.deepEqual(needsAttention(d, today), [{ id: "b", nick: "Bo", why: "1 task overdue" }, { id: "c", nick: "Cy", why: "averaging 30%" }]);
+});
+
+test("a task for one group is only counted for that group", () => {
+  const g = { students: [{ id: "a", nick: "A", group: "Set 2" }, { id: "b", nick: "B" }], tasks: [{ id: "t", group: "Set 2", due: "2020-01-01" }], results: [] };
+  assert.deepEqual(taskStats(g), [{ id: "t", done: 0, of: 1, avg: null }]);
+  assert.deepEqual(needsAttention(g, "2027-01-10").map((x) => x.nick), ["A"], "B was never set it, so is not overdue");
+});
+
+test("one-student tasks and extensions are respected when finding who needs a word", () => {
+  const g = { students: [{ id: "a", nick: "A" }, { id: "b", nick: "B" }], tasks: [{ id: "t", only: "a", due: "2020-01-01" }, { id: "u", due: "2020-01-01" }], results: [], extensions: [{ task: "u", student: "b", due: "2099-01-01" }] };
+  assert.equal(sees(g.students[0], g.tasks[0]), true); assert.equal(sees(g.students[1], g.tasks[0]), false);
+  assert.deepEqual(needsAttention(g, "2027-01-10"), [{ id: "a", nick: "A", why: "2 tasks overdue" }], "B has more time on u and was never set t");
+});
+
+test("tag averages, weakest first", () => {
+  const d = { tasks: [{ id: "a", tags: ["Cells", "AQA 4.1"] }, { id: "b", tags: ["Cells"] }, { id: "c", tags: ["Forces"] }], results: [{ task: "a", score: 1, total: 2 }, { task: "b", score: 2, total: 2 }] };
+  assert.deepEqual(tagStats(d), [{ tag: "AQA 4.1", tasks: 1, done: 1, avg: 50 }, { tag: "Cells", tasks: 2, done: 2, avg: 75 }, { tag: "Forces", tasks: 1, done: 0, avg: null }]);
+});
+test("trend: direction, and minutes only from attempts that were timed", () => {
+  const at = (n, score, seconds) => ({ score, total: 10, seconds, at: `2027-01-0${n}` });
+  const up = trend([{ attempts: [at(1, 3, 60), at(2, 4, 60), at(3, 7, 120), at(4, 9, null)] }]);
+  assert.deepEqual(up.pcts, [30, 40, 70, 90]); assert.equal(up.dir, "up"); assert.equal(up.minutes, 4); assert.equal(up.timed, 3);
+  assert.equal(trend([{ attempts: [at(1, 9, 1), at(2, 8, 1), at(3, 4, 1), at(4, 3, 1)] }]).dir, "down");
+  assert.equal(trend([{ attempts: [at(1, 5, 1), at(2, 6, 1)] }]).dir, "steady", "too few attempts to call it");
+  assert.equal(trend([]).attempts, 0);
+});
+test("excused students are left out of counts and of who needs a word", () => {
+  const d = { students: [{ id: "a", nick: "A" }, { id: "b", nick: "B" }], tasks: [{ id: "t", due: "2020-01-01" }], results: [], excused: [{ task: "t", student: "a" }] };
+  assert.equal(isExcused(d, d.tasks[0], d.students[0]), true); assert.deepEqual(taskStats(d), [{ id: "t", done: 0, of: 1, avg: null }]);
+  assert.deepEqual(needsAttention(d, "2027-01-10").map((x) => x.nick), ["B"]);
+});

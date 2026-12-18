@@ -465,4 +465,15 @@ export const IDS = {
   "u20-25": "Reproducible computational chemistry",
 };
 Object.assign(IDS, PUBLISHED.ids || {});
-export const RETIRED = {};
+export const RETIRED = {
+  "u21-151": {
+    "title": "Phenol as a weak acid",
+    "retired": "2026-12-17",
+    "reason": "merged into u21-150"
+  },
+  "u21-153": {
+    "title": "Hydrated salts and water of crystallisation",
+    "retired": "2026-12-17",
+    "reason": "merged into u21-142"
+  }
+};

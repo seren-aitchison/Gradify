@@ -15,7 +15,7 @@ import { normalise } from "../studio/studio.js";
 import { playCue } from "../studio/apply.js";
 
 const ev_ = (n, p) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
-const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
+const btn = (label, attrs = "", primary = false) => `<button ${/\btype=/.test(attrs ?? "") ? "" : 'type="button" '}class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
 const reduced = () => { try { return matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.getAttribute("data-a-motion") === "reduce" || document.documentElement.getAttribute("data-a-soft") === "on"; } catch { return true; } };
 const read = (k) => { try { return JSON.parse(localStorage.getItem(k) || "null"); } catch { return null; } };
 const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* this visit only */ } };

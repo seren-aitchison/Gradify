@@ -29,6 +29,28 @@ The app is intelligent but does not act intelligent. It says "I've got you", nev
 | The Chapter | Wrapped, "top 10%", rankings | 22 (R41) |
 | Rest day. Go outside. The exam will still be there tomorrow. | Guilt, pressure, red badges, "we miss you" | 17, 26 |
 
+## Taglines: one app for everything you're learning
+Gradify is the one app someone needs for everything they learn: school, university, work, languages and life. Lead
+with that, not with a single feature. Flashcards and exam boards are features; name them where someone is using
+them (the Flashcards tool, the course finder), not in headlines, page titles or closing lines. Say "one app" the
+approved way (one app that adapts to what you're working on), never "super-app" or "all the best apps combined".
+
+| Where | Line |
+|---|---|
+| Main (homepage headline, page title) | **One app for everything you're learning.** |
+| Short form, sign-up panel | Everything you learn. One app. |
+| With the promise | Everything you learn, in one place. Checked, not generated. |
+| Range | School, uni, work and life: one app that adapts to what you're learning. |
+| What's inside | Your courses, your notes, your week. One app. |
+| Rhythm (homepage lead) | Learn it here. Practise it here. Keep it here. |
+| Humour, aimed at the subject | From times tables to tax returns. |
+| Switching cost | Stop switching apps. Start the lesson. |
+| Bringing your own stuff | Bring your notes, your course and your week. We'll do the joining up. |
+| Coming back | Everything is where you left it. |
+
+Each passes the generic-company test because it is backed by something on the page: the course finder, notes,
+practice and the plan sit side by side in the app, and there are courses from age 5 to professional exams.
+
 ## Copy rules
 
 1. **No streak-loss framing (§17, §33, R20).** Never frame a missed day as a loss. No "don't break your streak", no countdowns to losing something, no streak shields. Restart after any gap; past effort does not depend on future consistency (R50). Existing streak copy is on the lint's allow-list until packet P18 retires it.

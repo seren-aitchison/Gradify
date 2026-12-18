@@ -260,6 +260,7 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 
 ## Comparisons
 - [Gradify vs Quizlet](https://getgradify.com/compare/gradify-vs-quizlet/)
+- [Gradify vs Knowt](https://getgradify.com/compare/gradify-vs-knowt/)
 - [Gradify vs Anki](https://getgradify.com/compare/gradify-vs-anki/)
 - [Best free Quizlet alternatives](https://getgradify.com/compare/quizlet-alternatives/)
 - [Free Quizlet Plus alternatives](https://getgradify.com/compare/quizlet-plus-alternatives/)

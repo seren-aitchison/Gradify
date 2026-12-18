@@ -66,7 +66,9 @@ export function termQuestions(terms, rand = Math.random) {
   return terms.map(([t, d], i) => {
     const others = terms.filter((_, j) => j !== i).map(([, x]) => x).filter((x) => x !== d);
     const wrong = shuffle(others, rand).slice(0, 3);
-    return { q: `Which of these describes "${t}"?`, right: d, wrong, why: `${t}: ${d}`, d: 1, term: t };
+    // a term that is itself a question ("What is a readymade?") is asked as it is, not wrapped in another question
+    const asked = /\?\s*$/.test(t);
+    return { q: asked ? t.trim() : `Which of these describes "${t}"?`, right: d, wrong, why: asked ? `${t.trim()} ${d}` : `${t}: ${d}`, d: 1, term: t };
   });
 }
 export function shuffle(a, rand = Math.random) { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; }
