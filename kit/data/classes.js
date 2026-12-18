@@ -49,6 +49,9 @@ export const teacher = (store) => ({
   useTemplate: (tpl, id, due) => rpc(store, "class_template_use", { p_template: tpl, p_class: id, p_due: due || null }),
   removeTemplate: (tpl) => rpc(store, "class_template_remove", { p_template: tpl }),
   revision: (id, title, mode, due) => rpc(store, "class_revision", { p_class: id, p_title: title || "", p_mode: mode, p_due: due || null }),
+  schedule: (id) => rpc(store, "class_schedule_get", { p_class: id }),
+  scheduleSet: (id, on, every, size, mode, dueDays) => rpc(store, "class_schedule_set", { p_class: id, p_enabled: !!on, p_every: every, p_size: size, p_mode: mode, p_due_days: dueDays }),
+  scheduleNow: (id) => rpc(store, "class_schedule_now", { p_class: id }),
   seatingList: (id) => rpc(store, "class_seating_list", { p_class: id }),
   seatingSave: (id, plan, name, cols, rows, layout, tableSize, blocked, seats) => rpc(store, "class_seating_save", { p_class: id, p_plan: plan, p_name: name, p_cols: cols, p_rows: rows, p_layout: layout, p_table_size: tableSize, p_blocked: blocked, p_seats: seats }),
   seatingDelete: (plan) => rpc(store, "class_seating_delete", { p_plan: plan }),
@@ -59,6 +62,7 @@ export const teacher = (store) => ({
 export const student = (client) => { const s = { mode: "cloud", db: client }; return {
   preview: (code) => rpc(s, "class_preview", { p_code: code }),
   join: (code, nick) => rpc(s, "class_join", { p_code: code, p_nick: nick }),
+  tick: (token) => rpc(s, "class_tick", { p_token: token }),
   mine: (token) => rpc(s, "class_mine", { p_token: token }),
   submit: (token, task, score, total, missed = [], seconds = null) => rpc(s, "class_submit_v3", { p_token: token, p_task: task, p_score: score, p_total: total, p_missed: missed, p_seconds: seconds }),
   submitWritten: (token, task, text) => rpc(s, "class_submit_written", { p_token: token, p_task: task, p_text: text }),

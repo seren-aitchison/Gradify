@@ -52,6 +52,25 @@ export async function renderClasses(view, c, arg) {
   });
 }
 
+const SCHED_MODES = [["cards", "Flip the cards"], ["quiz", "Quiz"], ["game", "Game"]];
+async function scheduleBox(c, api, id, again, canEdit) {
+  const f = $("#cl-schedf"), msg = $("#cl-schedmsg"); if (!f) return;
+  const g = await api.schedule(id);
+  if (!g?.ok) { msg.textContent = say(g); return; }
+  const num = (n, lo, hi, cur) => `<select name="${n}">${Array.from({ length: hi - lo + 1 }, (_, i) => lo + i).map((v) => `<option${v === cur ? " selected" : ""}>${v}</option>`).join("")}</select>`;
+  f.innerHTML = `<label class="field"><span><input type="checkbox" name="on"${g.enabled ? " checked" : ""}> Make practice tasks automatically</span></label>
+    <label class="field"><span>New task every (days)</span>${num("every", 2, 30, g.every)}</label>
+    <label class="field"><span>Cards in each task</span>${num("size", 5, 20, g.size)}</label>
+    <label class="field"><span>Style</span><select name="m">${SCHED_MODES.map(([v, t]) => `<option value="${v}"${v === g.mode ? " selected" : ""}>${t}</option>`).join("")}</select></label>
+    <label class="field"><span>Days to do it</span>${num("dd", 1, 14, g.dueDays)}</label>
+    <p class="sub">Cards come back after 2, 5, 10, 21 then 42 days. Ones most of the class missed start again, and the most-missed come first. A task appears the first time you or a student opens the class once it is due.</p>
+    <p class="sub">${g.enabled ? `Next task: ${g.next ? esc(g.next) : "soon"}. ` : ""}Cards so far: ${g.levels.new} starting again or new, ${g.levels.learning} being learned, ${g.levels.secure} secure.</p>
+    <p>${btn("Save", 'type="submit"', true)} ${g.enabled ? btn("Make one now", 'data-act="schednow"') : ""}</p>`;
+  msg.textContent = "";
+  f.onsubmit = async (e) => { e.preventDefault(); const r = await api.scheduleSet(id, f.on.checked, +f.every.value, +f.size.value, f.m.value, +f.dd.value); if (r?.ok) { again(); } else f.insertAdjacentHTML("beforeend", `<span class="sub" role="alert">${esc(say(r))}</span>`); };
+  f.onclick = async (e) => { if (!e.target.closest('[data-act="schednow"]')) return; e.preventDefault(); const r = await api.scheduleNow(id); if (r?.ran) again(); else f.insertAdjacentHTML("beforeend", `<span class="sub" role="alert">${r?.reason === "few" ? "Not enough cards are due yet: set a few tasks first." : esc(say(r))}</span>`); };
+}
+
 async function renderClass(view, c, api, id) {
   const d = await api.dashboard(id);
   if (!d?.ok) { view.innerHTML = `${CSS}<section class="sup classes">${head("Class", "#/classes")}<p>${esc(say(d, "Couldn't open that class."))}</p></section>`; return; }
@@ -76,6 +95,8 @@ async function renderClass(view, c, api, id) {
     <details class="panel glass cl-set"><summary><b>Revise what we missed</b> <span class="sub">a new task from the cards most of the class got wrong</span></summary>
       <form id="cl-rev"><label class="field"><span>Style</span><select name="m"><option value="game">Game (points: choice, true or false, type-in)</option><option value="quiz">Quiz</option><option value="cards">Flip the cards</option></select></label><label class="field"><span>Due (optional)</span><input name="due" type="date"></label>
       <p>${btn("Make the revision task", 'type="submit"', true)}</p><p id="cl-revmsg" class="sub" aria-live="polite">Mixes the most-missed cards from every task so far, up to 20.</p></form></details>
+    ${d.role === "assistant" ? "" : `<details class="panel glass cl-set" id="cl-sched"><summary><b>Practice that comes back</b> <span class="sub">old cards return automatically on a widening schedule</span></summary>
+      <form id="cl-schedf"><p class="sub" id="cl-schedmsg" aria-live="polite">Loading…</p></form></details>`}
     <details class="panel glass cl-set"><summary><b>Set a written question</b> <span class="sub">students type an answer; Gradify AI can suggest marks, you decide</span></summary>
       <form id="cl-written"><label class="field"><span>Title</span><input name="title" maxlength="80" required placeholder="Osmosis: 6 marker"></label><label class="field"><span>Question</span><textarea name="question" rows="3" maxlength="1500" required></textarea></label>
       <label class="field"><span>Mark scheme (students never see it)</span><textarea name="scheme" rows="4" maxlength="3000" required placeholder="1 mark: water moves from high to low water potential&#10;1 mark: through a partially permeable membrane"></textarea></label>
@@ -147,6 +168,7 @@ async function renderClass(view, c, api, id) {
     } catch (err) { msg.textContent = err.message || "Couldn't make the exam."; }
   });
   $("#cl-tpl").addEventListener("submit", async (e) => { e.preventDefault(); if (!e.target.t.value) return; const r = await api.useTemplate(e.target.t.value, id, e.target.due.value); if (r?.ok) renderClass(view, c, api, id); else $("#cl-tmsg").textContent = say(r); });
+  $("#cl-sched")?.addEventListener("toggle", (ev) => { if (ev.target.open && !ev.target.dataset.on) { ev.target.dataset.on = "1"; scheduleBox(c, api, id, () => renderClass(view, c, api, id), d.role !== "assistant"); } });
   $("#cl-rev").addEventListener("submit", async (e) => { e.preventDefault(); const r = await api.revision(id, "", e.target.m.value, e.target.due.value); if (r?.ok) renderClass(view, c, api, id); else $("#cl-revmsg").textContent = say(r); });
   $("#cl-written").addEventListener("submit", async (e) => {
     e.preventDefault(); const f = e.target, r = await api.assignWritten(id, f.title.value, f.question.value, f.scheme.value, f.marks.value, f.due.value);
@@ -193,9 +215,10 @@ export async function renderClassStudent(view, arg, more = []) {
   let api;
   try { api = student(await anonClient()); } catch (err) { view.innerHTML = `${CSS}<section class="sup classes">${head("Class")}<p>${esc(err.message)}</p></section>`; return; }
   if (arg === "join") return joinForm(view, api, String(more[0] || "").toUpperCase());
-  if (arg === "me" && /^[0-9a-f]{32}$/.test(String(more[0] || ""))) { const m0 = await api.mine(more[0]); if (m0?.ok) { saveToken(more[0]); return drawTasks(view, api, more[0], m0); } }
+  if (arg === "me" && /^[0-9a-f]{32}$/.test(String(more[0] || ""))) { await api.tick(more[0]); const m0 = await api.mine(more[0]); if (m0?.ok) { saveToken(more[0]); return drawTasks(view, api, more[0], m0); } }
   const token = savedToken();
   if (!token) return joinForm(view, api, "");
+  await api.tick(token);
   const m = await api.mine(token);
   if (!m?.ok) { saveToken(""); return joinForm(view, api, ""); }
   drawTasks(view, api, token, m);

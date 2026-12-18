@@ -39,7 +39,7 @@
 | AI: make a task from a topic, a spec point or an uploaded page; AI-generated variants for differentiation | 🟡 (AI study tools exist, not wired to tasks) | P1 |
 | Templates and a shared library of teacher-made sets (school-wide) | 🟡 (private templates: save any task, set it in any of your classes; school-wide sharing needs school accounts) | P1 |
 | Exam-board alignment: AQA, Edexcel, OCR, WJEC/Eduqas, CCEA, SQA tags on every task | ❌ | P0 UK |
-| Retrieval-practice scheduler (spaced, interleaved homework set automatically) | 🟡 ("Revise what we missed": one click makes a mixed task from the class's most-missed cards; nothing is set automatically on a timer) | P1 (our edge: FSRS) |
+| Retrieval-practice scheduler (spaced, interleaved homework set automatically) | ✅ (switch on per class: frequency, size, style and days to do it; cards return after 2, 5, 10, 21 then 42 days; cards most of the class missed start again; most-missed come first; made the first time the teacher or a student opens the class once due, so no timer is needed; "Make one now" button) | P1 (our edge: FSRS) |
 
 ## 3. Marking, feedback and results
 | Feature | Status | Tier |
