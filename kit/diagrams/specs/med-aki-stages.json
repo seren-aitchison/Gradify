@@ -1,0 +1,58 @@
+{
+ "id": "med-aki-stages",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Acute kidney injury",
+ "title": "KDIGO stages of acute kidney injury",
+ "caption": "Stage by the worst of creatinine or urine output; stage 3 includes anyone starting renal replacement therapy.",
+ "alt": "Three boxes rising in severity. Stage 1: creatinine 1.5–1.9 times baseline. Stage 2: 2.0–2.9 times baseline. Stage 3: 3 times baseline or more, creatinine 354 µmol/L or more, or starting renal replacement therapy. Above them, the definition: creatinine rise of 26 µmol/L or more in 48 hours, a 50% rise in 7 days, or urine output below 0.5 mL/kg/hour for more than 6 hours.",
+ "description": [
+  "Defined by a creatinine rise or low urine output.",
+  "Stage 1: 1.5–1.9 × baseline.",
+  "Stage 2: 2.0–2.9 ×.",
+  "Stage 3: 3 × or more, 354 µmol/L or more, or RRT."
+ ],
+ "terms": [
+  "26 µmol/L or more within 48 hours",
+  "Stage 1",
+  "Stage 2",
+  "Stage 3",
+  "renal replacement therapy",
+  "0.5 mL/kg/hour"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "AKI: creatinine ↑ ≥26 µmol/L in 48 h, ↑ ≥50% in 7 days, or urine <0.5 mL/kg/h for >6 h",
+   "col": 0,
+   "row": 0,
+   "cs": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "Stage 1",
+   "col": 0,
+   "row": 1,
+   "note": "1.5–1.9 × baseline",
+   "colour": "a3"
+  },
+  {
+   "label": "Stage 2",
+   "col": 1,
+   "row": 1,
+   "note": "2.0–2.9 × baseline",
+   "colour": "a4"
+  },
+  {
+   "label": "Stage 3",
+   "col": 2,
+   "row": 1,
+   "note": "≥3 ×, ≥354 µmol/L, or RRT",
+   "colour": "bad"
+  }
+ ]
+}

@@ -82,6 +82,11 @@
    "course": "nursing",
    "lesson": "Renal nursing",
    "unit": "u10"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Acute kidney injury",
+   "unit": "u06"
   }
  ]
 }

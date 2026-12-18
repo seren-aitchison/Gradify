@@ -38,5 +38,12 @@
    "note": "hyperthyroidism: report sore throat, fever, ulcers (agranulocytosis)",
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Hyperthyroidism",
+   "unit": "u06"
+  }
  ]
 }

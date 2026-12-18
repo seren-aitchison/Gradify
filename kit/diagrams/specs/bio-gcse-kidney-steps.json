@@ -30,6 +30,11 @@
    "course": "nursing",
    "lesson": "Renal system",
    "unit": "u02"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Renal physiology and glomerular filtration",
+   "unit": "u06"
   }
  ]
 }

@@ -1,0 +1,45 @@
+{
+ "id": "med-dka-plan",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Diabetic ketoacidosis and hyperosmolar hyperglycaemic state",
+ "title": "Managing DKA and HHS",
+ "caption": "Fluids come first in both; potassium falls fast once insulin starts.",
+ "alt": "A chain: ABCDE and early senior and diabetes team input; fluid replacement; fixed-rate intravenous insulin infusion in DKA; monitor potassium, glucose, ketones, pH and fluid balance; treat the precipitating cause.",
+ "description": [
+  "ABCDE, involve seniors.",
+  "Fluids first.",
+  "Fixed-rate insulin in DKA.",
+  "Monitor potassium closely.",
+  "Treat the trigger."
+ ],
+ "terms": [
+  "ABCDE",
+  "Fluid replacement",
+  "fixed-rate intravenous insulin infusion",
+  "potassium",
+  "precipitating cause"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "ABCDE",
+   "note": "senior help"
+  },
+  {
+   "label": "Fluids"
+  },
+  {
+   "label": "Fixed-rate insulin",
+   "note": "DKA"
+  },
+  {
+   "label": "Monitor",
+   "note": "K⁺, glucose, ketones, pH"
+  },
+  {
+   "label": "Treat cause"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "med-t2-steps",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Type 2 diabetes",
+ "title": "Building type 2 diabetes treatment",
+ "caption": "SGLT2 inhibitors come in early for anyone with, or at high risk of, cardiovascular disease, heart failure or CKD.",
+ "alt": "A chain: lifestyle (diet, activity, weight loss, stop smoking); metformin first line; add an SGLT2 inhibitor if cardiovascular disease, heart failure or CKD; add other classes then insulin as needed; throughout, manage blood pressure and statins.",
+ "description": [
+  "Lifestyle.",
+  "Metformin.",
+  "SGLT2 inhibitor for CVD, heart failure, CKD.",
+  "Other classes, then insulin."
+ ],
+ "terms": [
+  "Lifestyle",
+  "Metformin",
+  "SGLT2 inhibitors",
+  "insulin",
+  "Cardiovascular risk"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Lifestyle",
+   "note": "diet, activity, weight"
+  },
+  {
+   "label": "Metformin"
+  },
+  {
+   "label": "+ SGLT2 inhibitor",
+   "note": "CVD, heart failure, CKD"
+  },
+  {
+   "label": "Other classes"
+  },
+  {
+   "label": "Insulin"
+  }
+ ],
+ "end": "Blood pressure and statin throughout"
+}

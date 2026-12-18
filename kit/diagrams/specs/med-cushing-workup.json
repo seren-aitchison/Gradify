@@ -1,0 +1,41 @@
+{
+ "id": "med-cushing-workup",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Cushing's syndrome",
+ "title": "Investigating suspected Cushing's",
+ "caption": "Prove cortisol excess before looking for the source; imaging first finds incidental lumps.",
+ "alt": "A chain: exclude exogenous steroids including inhaled, topical and injected; screening test (overnight dexamethasone suppression, 24-hour urinary free cortisol or late-night salivary cortisol); measure ACTH; image the pituitary if ACTH-dependent or the adrenals if independent.",
+ "description": [
+  "Exclude exogenous steroids.",
+  "Screen: dexamethasone suppression or cortisol tests.",
+  "ACTH level.",
+  "Targeted imaging."
+ ],
+ "terms": [
+  "exclude exogenous steroids",
+  "overnight dexamethasone suppression test",
+  "urinary free cortisol",
+  "salivary cortisol",
+  "ACTH"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Exclude steroids",
+   "note": "inhaled, topical, injected"
+  },
+  {
+   "label": "Screen",
+   "note": "dexamethasone suppression"
+  },
+  {
+   "label": "Measure ACTH"
+  },
+  {
+   "label": "Image",
+   "note": "pituitary or adrenals"
+  }
+ ]
+}

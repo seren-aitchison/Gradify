@@ -1,0 +1,49 @@
+{
+ "id": "med-hypo-symptoms",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Hypoglycaemia",
+ "title": "Two kinds of hypo symptom",
+ "caption": "Autonomic warnings come first; repeated hypos blunt them, leaving only neuroglycopenia.",
+ "alt": "Two columns. Autonomic: sweating, shaking, palpitations, hunger, anxiety. Neuroglycopenic: confusion, poor concentration, slurred speech, drowsiness, seizures, coma. Below: repeated hypoglycaemia causes impaired awareness.",
+ "description": [
+  "Autonomic: adrenaline-driven warnings.",
+  "Neuroglycopenic: the brain lacks glucose.",
+  "Repeated hypos impair awareness."
+ ],
+ "terms": [
+  "Autonomic",
+  "Neuroglycopenic",
+  "sweating",
+  "confusion",
+  "impaired awareness of hypoglycaemia"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Autonomic",
+   "note": "sweating, shaking, palpitations, hunger, anxiety",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Neuroglycopenic",
+   "note": "confusion, slurred speech, drowsiness, seizures, coma",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Repeated hypos → impaired awareness",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "muted"
+  }
+ ]
+}

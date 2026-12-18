@@ -1,0 +1,47 @@
+{
+ "id": "med-tscore",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Osteoporosis and metabolic bone disease",
+ "title": "Reading a DXA T-score",
+ "caption": "The T-score compares bone density with a young adult; a fragility fracture matters whatever the score.",
+ "alt": "Three bands: T-score above −1, normal; between −1 and −2.5, low bone mass (osteopenia); −2.5 or lower, osteoporosis.",
+ "description": [
+  "Above −1: normal.",
+  "−1 to −2.5: low bone mass.",
+  "−2.5 or lower: osteoporosis."
+ ],
+ "terms": [
+  "DXA T-score of −2.5 or lower",
+  "Osteoporosis",
+  "fragility fracture"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Above −1",
+   "note": "normal",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "−1 to −2.5",
+   "note": "low bone mass",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "−2.5 or lower",
+   "note": "osteoporosis",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

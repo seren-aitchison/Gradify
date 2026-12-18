@@ -1,0 +1,67 @@
+{
+ "id": "med-adrenal-htn",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Primary hyperaldosteronism and phaeochromocytoma",
+ "title": "Two adrenal causes of hypertension",
+ "caption": "Cortex or medulla: aldosterone excess is steady; catecholamine excess comes in spells.",
+ "alt": "Two columns. Primary hyperaldosteronism: adrenal cortex; sodium retention, sometimes low potassium; screen with aldosterone-to-renin ratio; adenoma or bilateral hyperplasia; surgery or mineralocorticoid receptor antagonist. Phaeochromocytoma: adrenal medulla; catecholamines; paroxysmal headache, sweating and palpitations; plasma or urine metanephrines; genetic testing.",
+ "description": [
+  "Hyperaldosteronism: cortex, aldosterone-to-renin ratio.",
+  "Phaeochromocytoma: medulla, metanephrines."
+ ],
+ "terms": [
+  "Primary hyperaldosteronism",
+  "Phaeochromocytoma",
+  "adrenal medulla",
+  "catecholamines",
+  "metanephrines",
+  "aldosterone-to-renin ratio",
+  "adrenal vein sampling"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 86,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Hyperaldosteronism",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Phaeochromocytoma",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Cortex: Na⁺ retention ± low K⁺",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Medulla: headache, sweating, palpitations",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Aldosterone : renin ratio → adrenal vein sampling",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Metanephrines → imaging → genetics",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

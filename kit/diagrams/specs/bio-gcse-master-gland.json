@@ -25,5 +25,12 @@
    "id": "allLinked",
    "text": "every picture links back to the top one"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "The hypothalamus and pituitary",
+   "unit": "u06"
+  }
  ]
 }

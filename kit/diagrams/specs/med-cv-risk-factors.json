@@ -55,5 +55,12 @@
    "cs": 3,
    "colour": "a5"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Lipid disorders",
+   "unit": "u06"
+  }
  ]
 }

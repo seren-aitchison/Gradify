@@ -1,0 +1,48 @@
+{
+ "id": "med-hba1c-bands",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Type 2 diabetes",
+ "title": "Reading an HbA1c",
+ "caption": "Without symptoms, one result in the diabetes range needs a repeat test to confirm.",
+ "alt": "Three bands: below 42 mmol/mol, normal; 42–47, non-diabetic hyperglycaemia, refer to the NHS Diabetes Prevention Programme; 48 (6.5%) or above, diabetes.",
+ "description": [
+  "Under 42: normal.",
+  "42–47: non-diabetic hyperglycaemia.",
+  "48 or above: diabetes."
+ ],
+ "terms": [
+  "HbA1c 48 mmol/mol (6.5%) or above",
+  "Non-diabetic hyperglycaemia",
+  "42–47 mmol/mol",
+  "NHS Diabetes Prevention Programme"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "<42",
+   "note": "normal",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "42–47",
+   "note": "non-diabetic hyperglycaemia → prevention programme",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "≥48 (6.5%)",
+   "note": "diabetes (repeat if no symptoms)",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

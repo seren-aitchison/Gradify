@@ -1,0 +1,40 @@
+{
+ "id": "med-adrenal-crisis",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Adrenal insufficiency",
+ "title": "Adrenal crisis",
+ "caption": "Treatment must never be delayed for tests.",
+ "alt": "A chain: recognise hypotension, shock, vomiting, confusion and hypoglycaemia; give parenteral hydrocortisone immediately; give intravenous fluids; urgent hospital care; afterwards, investigate the cause.",
+ "description": [
+  "Recognise shock in a steroid-dependent patient.",
+  "Hydrocortisone now.",
+  "IV fluids.",
+  "Hospital care."
+ ],
+ "terms": [
+  "Adrenal crisis",
+  "hypotension",
+  "parenteral hydrocortisone",
+  "intravenous fluids"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Recognise",
+   "note": "shock, vomiting, confusion, low glucose"
+  },
+  {
+   "label": "Hydrocortisone",
+   "note": "IM or IV, now"
+  },
+  {
+   "label": "IV fluids"
+  },
+  {
+   "label": "Hospital care"
+  }
+ ],
+ "end": "Never wait for test results"
+}

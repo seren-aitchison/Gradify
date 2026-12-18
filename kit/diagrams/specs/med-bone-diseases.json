@@ -1,0 +1,50 @@
+{
+ "id": "med-bone-diseases",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Osteoporosis and metabolic bone disease",
+ "title": "Three metabolic bone diseases",
+ "caption": "Raised ALP points away from simple osteoporosis, where bloods are usually normal.",
+ "alt": "Three boxes. Osteoporosis: low bone mass and structure, fragility fractures, normal bloods. Osteomalacia: soft bones from vitamin D deficiency, bone pain and weakness, rickets in children. Paget's disease: disordered remodelling, pain, deformity, raised ALP.",
+ "description": [
+  "Osteoporosis: fractures, normal bloods.",
+  "Osteomalacia: vitamin D deficiency.",
+  "Paget's: raised ALP."
+ ],
+ "terms": [
+  "Osteoporosis",
+  "Osteomalacia",
+  "vitamin D deficiency",
+  "rickets",
+  "Paget's disease of bone",
+  "raised ALP"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Osteoporosis",
+   "note": "low mass; fragility fracture; normal bloods",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Osteomalacia",
+   "note": "vitamin D lack; pain, weakness; rickets in children",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Paget's disease",
+   "note": "disordered remodelling; deformity; raised ALP",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

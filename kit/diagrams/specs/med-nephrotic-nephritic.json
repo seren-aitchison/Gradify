@@ -1,0 +1,71 @@
+{
+ "id": "med-nephrotic-nephritic",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Glomerulonephritis and nephrotic syndrome",
+ "title": "Nephrotic or nephritic?",
+ "caption": "Leaky to protein, or inflamed and bleeding: the urine tells you which.",
+ "alt": "Two columns. Nephrotic syndrome: heavy proteinuria over 3 g a day, low albumin, oedema, high lipids, thrombosis and infection risk; causes minimal change disease, membranous nephropathy, FSGS, diabetic kidney disease. Nephritic syndrome: haematuria with red cell casts, hypertension, oliguria, rising creatinine, some proteinuria; causes IgA nephropathy, post-infectious GN, ANCA vasculitis, anti-GBM disease.",
+ "description": [
+  "Nephrotic: protein loss, low albumin, oedema.",
+  "Nephritic: blood, hypertension, falling kidney function."
+ ],
+ "terms": [
+  "Nephrotic syndrome",
+  "Nephritic syndrome",
+  "proteinuria",
+  "Hypoalbuminaemia",
+  "Oedema",
+  "Haematuria",
+  "red cell casts",
+  "minimal change disease",
+  "IgA nephropathy"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 90,
+ "narrowGrid": true,
+ "narrowRowH": 120,
+ "blocks": [
+  {
+   "label": "Nephrotic",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Nephritic",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Proteinuria >3 g/day, low albumin, oedema",
+   "note": "high lipids; thrombosis, infection",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Haematuria, red cell casts",
+   "note": "hypertension, oliguria, rising creatinine",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Minimal change, membranous, FSGS, diabetic",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "IgA, post-infectious, ANCA, anti-GBM",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

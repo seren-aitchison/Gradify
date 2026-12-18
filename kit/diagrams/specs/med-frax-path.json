@@ -1,0 +1,41 @@
+{
+ "id": "med-frax-path",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Osteoporosis and metabolic bone disease",
+ "title": "From risk to treatment",
+ "caption": "FRAX decides who needs a scan and who can be treated without one.",
+ "alt": "A chain: identify risk factors or a fragility fracture; calculate FRAX 10-year fracture probability; DXA where NOGG thresholds suggest it; treat: bisphosphonate first line for many, with calcium and vitamin D; falls prevention.",
+ "description": [
+  "Risk factors.",
+  "FRAX.",
+  "DXA if needed.",
+  "Bisphosphonate, calcium and vitamin D."
+ ],
+ "terms": [
+  "FRAX",
+  "NOGG",
+  "bisphosphonates",
+  "calcium and vitamin D"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Risk factors",
+   "note": "or fragility fracture"
+  },
+  {
+   "label": "FRAX",
+   "note": "10-year probability"
+  },
+  {
+   "label": "DXA",
+   "note": "if NOGG suggests"
+  },
+  {
+   "label": "Treat",
+   "note": "bisphosphonate, Ca + vitamin D"
+  }
+ ]
+}

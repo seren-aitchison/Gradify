@@ -12,8 +12,10 @@ H: The nephron
 - **Proximal tubule**: reabsorbs most sodium, water, glucose and amino acids.
 - **Loop of Henle**: creates the concentration gradient for concentrating urine.
 - **Distal tubule and collecting duct**: fine-tune sodium, potassium, acid and water, under aldosterone and antidiuretic hormone.
+D: med-nephron-segments
 H: Glomerular filtration rate
 P: The kidneys receive about 20–25% of cardiac output. In a healthy young adult, **GFR** is about 125 mL/min, around 180 litres of filtrate a day, of which over 99% is reabsorbed.
+D: bio-gcse-kidney-steps
 E: Clearance = U × V ÷ P :: U urine concentration, V urine flow rate, P plasma concentration
 X: Estimating GFR from creatinine clearance.
 > Urine creatinine is 8 mmol/L; urine flow is 1.25 mL/min; plasma creatinine is 0.08 mmol/L (80 µmol/L).
@@ -24,6 +26,7 @@ H: Endocrine roles
 - **Renin**: released when renal perfusion falls, activating the renin–angiotensin–aldosterone system.
 - **Erythropoietin**: stimulates red cell production; deficiency causes anaemia in chronic kidney disease.
 - **Activated vitamin D** (calcitriol): formed in the kidney, supporting calcium absorption.
+D: med-kidney-hormones
 K: Nephrons filter plasma at the glomerulus and adjust the filtrate along the tubule; GFR is about 125 mL/min and is estimated from creatinine; the kidneys also produce renin, erythropoietin and active vitamin D.
 !: Treating a normal serum creatinine as proof of normal kidney function. Creatinine depends on muscle mass and rises only after substantial loss of GFR.
 EV: established | The CKD-EPI equation is recommended in the UK for estimating GFR from creatinine.
@@ -56,10 +59,13 @@ P: The KDIGO criteria, used in NICE NG148, define AKI as a rise in serum creatin
 - **Stage 1**: creatinine 1.5–1.9 times baseline.
 - **Stage 2**: 2.0–2.9 times baseline.
 - **Stage 3**: 3 times baseline or more, or creatinine of 354 µmol/L or more, or starting renal replacement therapy.
+D: med-aki-stages
 H: Causes
 - **Pre-renal**: reduced perfusion, such as dehydration, sepsis, bleeding or heart failure.
 - **Intrinsic renal**: damage to the kidney itself, such as acute tubular necrosis, glomerulonephritis or nephrotoxic drugs.
 - **Post-renal**: obstruction to urine flow, such as an enlarged prostate or bilateral ureteric stones.
+D: nurs-triple-whammy
+D: nurs-aki-causes
 X: Recognising and managing AKI.
 > An 80-year-old with diarrhoea and vomiting has a creatinine of 210 µmol/L; her baseline was 90.
 > 210 ÷ 90 = 2.3 times baseline: AKI stage 2.
@@ -67,6 +73,7 @@ X: Recognising and managing AKI.
 > Give fluids according to her volume status, monitor urine output, and do a urinary tract ultrasound within 24 hours if obstruction is suspected, as NICE NG148 advises.
 H: Escalation
 P: Seek urgent senior and renal advice for complications such as **severe hyperkalaemia**, **pulmonary oedema**, **severe acidosis** or **uraemic** symptoms, which may need renal replacement therapy.
+D: med-aki-escalation
 K: AKI is a rapid fall in kidney function defined by creatinine rise or low urine output, staged 1–3; causes are pre-renal, intrinsic or post-renal; management treats the cause, optimises fluids, stops nephrotoxic drugs and escalates complications.
 !: Continuing nephrotoxic medicines during AKI. NSAIDs, ACE inhibitors, diuretics and some others should be reviewed and often paused.
 EV: established | KDIGO criteria are the international standard for defining and staging AKI.
@@ -99,15 +106,19 @@ P: CKD is abnormal kidney structure or function present for **more than 3 months
 - **G1** ≥90, **G2** 60–89, **G3a** 45–59, **G3b** 30–44, **G4** 15–29, **G5** <15 mL/min/1.73 m².
 - **A1** ACR <3, **A2** 3–30, **A3** >30 mg/mmol.
 P: Higher categories in either dimension mean greater risk of progression and cardiovascular disease.
+D: med-ckd-grid
 H: Causes and complications
 - **Causes**: diabetes, hypertension, glomerulonephritis, polycystic kidney disease, obstruction.
 - **Complications**: anaemia, bone mineral disorder, acidosis, hyperkalaemia, fluid overload and much higher cardiovascular risk.
+D: nurs-kidney-complications
 H: Management
 - Control **blood pressure**; use an **ACE inhibitor or ARB** for people with albuminuria.
 - **SGLT2 inhibitors** for many people with CKD, especially with type 2 diabetes or albuminuria, as NICE recommends.
 - **Statin** for cardiovascular protection.
 - Review medicines for dose adjustment and avoid nephrotoxins.
 - Refer to a nephrologist for eGFR below 30, ACR of 70 mg/mmol or more, rapid decline or a 5-year kidney failure risk above 5%.
+D: nurs-kidney-failure-options
+D: med-ckd-management
 X: Classifying a patient.
 > A 62-year-old with type 2 diabetes has eGFR 52 and ACR 40 mg/mmol on two occasions over 4 months.
 > This is CKD G3a A3.
@@ -146,11 +157,13 @@ H: Nephrotic syndrome
 - **Oedema**.
 - Often **hyperlipidaemia**; increased risk of **thrombosis** and **infection**.
 P: Causes: **minimal change disease** (the commonest cause in children), **membranous nephropathy**, **focal segmental glomerulosclerosis**, and **diabetic kidney disease** and amyloidosis in adults.
+D: med-nephrotic-nephritic
 H: Nephritic syndrome
 - **Haematuria** (often with red cell casts).
 - **Hypertension**, **oliguria** and rising creatinine.
 - Some proteinuria, usually less than nephrotic range.
 P: Causes: **IgA nephropathy** (the commonest glomerulonephritis worldwide, often with haematuria after a sore throat), **post-infectious** glomerulonephritis, **ANCA-associated vasculitis** and **anti-GBM disease**.
+D: nurs-renal-conditions
 X: Recognising an emergency.
 > A 60-year-old has two weeks of fatigue, haemoptysis, blood and protein on urine dipstick, and creatinine rising daily.
 > This suggests a rapidly progressive glomerulonephritis, possibly ANCA vasculitis or anti-GBM disease.
@@ -158,6 +171,7 @@ X: Recognising an emergency.
 > Early immunosuppression can save kidney function and life.
 H: Investigation
 P: Urine dipstick and microscopy, urine protein or albumin quantification, blood tests (creatinine, albumin, immunology) and kidney ultrasound; **kidney biopsy** usually confirms the diagnosis in adults.
+D: med-gn-workup
 K: Nephrotic syndrome is heavy proteinuria, low albumin and oedema; nephritic syndrome is haematuria, hypertension and declining function; rapidly progressive glomerulonephritis is an emergency needing same-day renal referral.
 !: Treating haematuria and proteinuria with a rising creatinine as a simple UTI. These features may signal glomerulonephritis needing urgent assessment.
 EV: established | Minimal change disease is the commonest cause of nephrotic syndrome in children.
@@ -189,12 +203,15 @@ H: Lower UTI and pyelonephritis
 - **Lower UTI (cystitis)**: dysuria, frequency, urgency, suprapubic pain, new nocturia, cloudy urine.
 - **Pyelonephritis**: fever, rigors, loin pain, nausea and vomiting, sometimes with lower urinary symptoms.
 P: *Escherichia coli* causes most community-acquired UTIs.
+D: med-uti-pyelo
 H: Diagnosis by group
 - **Women under 65**: UKHSA guidance uses symptoms; with two or more key symptoms (dysuria, new nocturia, cloudy urine) and no other cause, UTI is likely; dipsticks may help when symptoms are less clear.
 - **Over 65s**: do **not** use urine dipsticks, as asymptomatic bacteriuria is common; diagnose on clinical signs and symptoms.
 - **Men, pregnant women and catheterised patients**: send a urine culture.
+D: med-uti-tree
 H: Treatment and stewardship
 P: NICE NG109 recommends considering a back-up (delayed) antibiotic prescription or immediate antibiotics depending on severity, with self-care advice. **Asymptomatic bacteriuria** should not usually be treated except in pregnancy. Choose antibiotics according to local guidelines and culture results to limit resistance.
+D: nurs-cauti-pathway
 X: Recognising urosepsis.
 > A 78-year-old care home resident becomes confused with a temperature of 38.6 °C, heart rate 118 and low blood pressure.
 > She has new loin pain; a urine dipstick is not used to diagnose UTI in her age group.
@@ -232,8 +249,12 @@ H: Hyperkalaemia
 - **Causes**: AKI and CKD, drugs (ACE inhibitors, ARBs, potassium-sparing diuretics), adrenal insufficiency, tissue breakdown; and **spurious** results from haemolysed samples.
 - **ECG changes**: tall peaked T waves, flattened P waves, broad QRS complexes, and eventually a sine-wave pattern before cardiac arrest.
 P: Severe hyperkalaemia or ECG changes are an emergency. Treatment follows the UK Kidney Association guideline: **intravenous calcium** to stabilise the heart, **insulin with glucose** and nebulised **salbutamol** to shift potassium into cells, then measures to remove potassium and treat the cause, with cardiac monitoring.
+D: med-hyperk-treatment
+D: med-hyperk-ecg
 H: Hyponatraemia
 P: Sodium below 135 mmol/L; **severe** below 125, or with severe symptoms such as seizures or reduced consciousness. Assess **volume status** and serum and urine osmolality. Causes include diuretics, SIADH, heart failure, cirrhosis, hypothyroidism, adrenal insufficiency and excess water intake.
+D: med-hyponatraemia-volume
+D: nurs-sodium-potassium
 E: Calculated serum osmolality ≈ 2 × Na + glucose + urea :: all in mmol/L
 X: Assessing hyponatraemia.
 > Sodium 125 mmol/L, glucose 5 mmol/L, urea 5 mmol/L.
@@ -269,6 +290,7 @@ O: State NICE targets and the role of structured education
 PRE: Digestion and absorption
 H: Cause and presentation
 P: In **type 1 diabetes**, autoimmune destruction of pancreatic beta cells causes absolute insulin deficiency. It usually presents in children and young adults, though it can occur at any age. Classic symptoms are **thirst, polyuria, weight loss and fatigue**; some present in **diabetic ketoacidosis**. Suspected type 1 diabetes in a child should be referred to a specialist team the **same day**.
+D: nurs-four-ts
 H: Diagnosis
 P: Diagnosis is usually clinical, supported by high glucose and ketones. Autoantibodies (such as GAD and IA-2) and C-peptide can help distinguish type 1 from other types when unclear.
 H: Management
@@ -276,6 +298,9 @@ H: Management
 - **Glucose monitoring**: NICE recommends offering **continuous glucose monitoring** (real-time or intermittently scanned) to adults with type 1 diabetes; **hybrid closed-loop** systems, which adjust insulin automatically, are recommended for many people.
 - **Structured education**, such as DAFNE, teaches carbohydrate counting and insulin adjustment.
 - **Target HbA1c**: 48 mmol/mol (6.5%) or lower, balanced against hypoglycaemia risk.
+D: med-basal-bolus
+D: nurs-insulin-types
+D: med-t1-care
 X: Living with type 1 diabetes.
 > A 19-year-old student uses a sensor that shows glucose every few minutes on her phone.
 > She counts carbohydrates and adjusts mealtime insulin using what she learnt on a DAFNE course.
@@ -313,14 +338,18 @@ H: Diagnosis
 - **Fasting plasma glucose 7.0 mmol/L or above**, or random glucose 11.1 mmol/L or above with symptoms.
 - Without symptoms, confirm with a repeat test.
 - **Non-diabetic hyperglycaemia** (prediabetes): HbA1c 42–47 mmol/mol; refer to the **NHS Diabetes Prevention Programme**.
+D: bio-diabetes-types-al
+D: med-hba1c-bands
 H: Management
 - **Lifestyle**: diet, physical activity, weight loss, stopping smoking.
 - **Metformin** is usually first-line.
 - **SGLT2 inhibitors** are recommended for people with, or at high risk of, cardiovascular disease, heart failure or CKD.
 - Other drug classes, and eventually insulin, are added if needed, with individualised targets: often HbA1c 48 mmol/mol on lifestyle or one drug, or 53 mmol/mol if on a drug that can cause hypoglycaemia.
 - **Cardiovascular risk**: blood pressure, statins.
+D: med-t2-steps
 H: Remission
 P: The DiRECT trial (Lean et al., 2018) gave people with type 2 diabetes a low-calorie total diet replacement programme in primary care. At 12 months, 46% of the intervention group were in remission, and remission was strongly linked to the amount of weight lost. The NHS now offers a Type 2 Diabetes Path to Remission programme.
+D: med-direct
 X: Diagnosing and managing a new case.
 > A 54-year-old with a BMI of 33 has HbA1c results of 55 and 52 mmol/mol on two occasions.
 > This confirms type 2 diabetes.
@@ -359,14 +388,17 @@ P: DKA results from severe insulin deficiency, causing high glucose, ketone prod
 - Glucose above 11.0 mmol/L or known diabetes.
 - **Bicarbonate below 15 mmol/L and/or venous pH below 7.3**.
 P: Symptoms include vomiting, abdominal pain, rapid deep breathing (Kussmaul), dehydration and drowsiness.
+D: med-dka-criteria
 H: HHS
 P: HHS occurs mainly in older people with type 2 diabetes. It features marked **hyperglycaemia** (often 30 mmol/L or above), **high osmolality** (320 mOsm/kg or above) and severe dehydration, **without significant ketosis or acidosis**. It develops over days and carries high mortality.
+D: nurs-dka-hhs
 H: Management principles
 - Assess with **ABCDE** and involve the diabetes and senior teams early.
 - **Fluid replacement** is the priority.
 - In DKA, a **fixed-rate intravenous insulin infusion** following local protocol.
 - Close monitoring of **potassium**, glucose, ketones, pH and fluid balance.
 - Treat the **precipitating cause**, such as infection, missed insulin or new diagnosis.
+D: med-dka-plan
 X: Recognising DKA.
 > A 22-year-old with type 1 diabetes has vomited for a day and missed insulin doses.
 > Capillary ketones 5.2 mmol/L, glucose 24 mmol/L, venous pH 7.15, bicarbonate 10 mmol/L.
@@ -374,6 +406,7 @@ X: Recognising DKA.
 > She needs emergency hospital treatment with fluids, insulin infusion and potassium monitoring.
 H: Prevention
 P: **Sick-day rules**: never stop insulin when unwell, check glucose and ketones more often, keep hydrated and seek urgent help if ketones are high or vomiting persists.
+D: med-sick-day
 K: DKA is ketosis, high glucose and acidosis from insulin deficiency; HHS is severe hyperglycaemia and hyperosmolality without major ketosis; both need urgent fluids, monitoring and treatment of the cause, with insulin infusion in DKA.
 !: Stopping insulin when unwell and not eating. Illness raises insulin needs, and stopping insulin can trigger DKA.
 EV: established | JBDS guidelines set UK standards for managing DKA and HHS.
@@ -405,12 +438,15 @@ H: Definition
 - **Level 1**: glucose below 4.0 mmol/L ("four is the floor").
 - **Level 2**: below 3.0 mmol/L, clinically significant.
 - **Severe**: needs help from another person, regardless of glucose level.
+D: med-hypo-levels
 H: Symptoms
 - **Autonomic**: sweating, shaking, palpitations, hunger, anxiety.
 - **Neuroglycopenic**: confusion, difficulty concentrating, slurred speech, drowsiness, seizures and coma.
 P: Repeated hypoglycaemia can blunt warning symptoms: **impaired awareness of hypoglycaemia**.
+D: med-hypo-symptoms
 H: Treatment principles
 P: Following JBDS guidance: if conscious and able to swallow, give **fast-acting carbohydrate**, recheck glucose after 10–15 minutes and repeat if still low, then give longer-acting carbohydrate. If unable to swallow or unconscious, place in the recovery position, call **999**, and give **glucagon** if available and trained, or intravenous glucose in hospital.
+D: nurs-hypo-treatment
 H: Causes and prevention
 - Too much insulin or sulfonylurea; missed or delayed meals; exercise; alcohol; kidney impairment.
 - Review medicines, educate about recognition, use CGM alarms.
@@ -450,10 +486,12 @@ H: Microvascular complications
 - **Retinopathy**: damage to retinal vessels, a leading cause of sight loss in working-age adults; detected by the **NHS Diabetic Eye Screening Programme** from age 12.
 - **Nephropathy**: albuminuria and declining eGFR; monitored with annual **ACR** and eGFR.
 - **Neuropathy**: often a "glove and stocking" sensory loss, increasing the risk of foot ulcers; also autonomic neuropathy.
+D: med-diabetes-complications
 H: Macrovascular complications
 P: Diabetes roughly doubles the risk of **coronary heart disease** and **stroke**, and raises the risk of **peripheral arterial disease**. Blood pressure, lipid and smoking management are as important as glucose control.
 H: Annual care processes
 P: NHS diabetes care includes regular checks of HbA1c, blood pressure, cholesterol, kidney function (creatinine and urine ACR), weight, smoking status and **foot examination**, plus eye screening.
+D: med-annual-checks
 X: An urgent foot problem.
 > A 66-year-old with diabetes and neuropathy has a red, hot, swollen foot and a small ulcer.
 > NICE NG19 advises immediate referral to acute services if there is a limb-threatening problem, such as ulceration with fever, signs of sepsis or critical ischaemia.
@@ -490,11 +528,14 @@ H: Pituitary hormones
 - **Anterior pituitary**: growth hormone (GH), prolactin, ACTH, TSH, LH and FSH.
 - **Posterior pituitary**: antidiuretic hormone (vasopressin) and oxytocin.
 P: Hypothalamic hormones regulate anterior pituitary secretion, and target organ hormones feed back to switch it off.
+D: bio-gcse-master-gland
+D: med-pituitary-hormones
 H: Pituitary tumours
 P: Most are benign **adenomas**. They cause problems by:
 - **Hormone excess**: **prolactinoma** (the commonest functioning tumour) causes galactorrhoea, menstrual disturbance and low libido; **acromegaly** (GH excess) causes enlarged hands, feet and facial features; **Cushing's disease** (ACTH excess).
 - **Mass effect**: headache and **bitemporal hemianopia** from pressure on the optic chiasm.
 - **Hypopituitarism**: loss of other pituitary hormones.
+D: med-pituitary-tumour
 X: Diagnosing acromegaly.
 > A 48-year-old notices his rings and shoes no longer fit; he has headaches and sweating.
 > His IGF-1 is raised, and GH fails to suppress during an oral glucose tolerance test.
@@ -535,14 +576,18 @@ H: Causes
 - **Drugs**: amiodarone, lithium.
 - **Iodine deficiency**: the commonest cause worldwide.
 - **Secondary**: pituitary disease (rare).
+D: med-hypothyroid-causes
 H: Symptoms and signs
 P: Tiredness, weight gain, cold intolerance, constipation, dry skin, hair thinning, low mood, menstrual changes, slow pulse and slow-relaxing reflexes. Symptoms are often gradual and non-specific.
 H: Thyroid function tests
 - **Primary hypothyroidism**: **high TSH**, **low free T4**.
 - **Subclinical hypothyroidism**: high TSH with normal free T4; NICE advises repeating tests and considering treatment depending on TSH level, age and symptoms.
 - **Secondary hypothyroidism**: low or normal TSH with low free T4.
+D: med-thyroid-patterns
+D: nurs-thyroid-tests
 H: Treatment
 P: **Levothyroxine** replaces thyroid hormone. The dose is individualised and adjusted to keep TSH in the reference range, with checks every few months after starting or changing treatment, then annually. Older people and those with heart disease start more cautiously.
+D: med-levothyroxine
 X: Interpreting a result.
 > A 45-year-old woman has fatigue and weight gain.
 > TSH is 18 mU/L (high) and free T4 is 7 pmol/L (low), with positive TPO antibodies.
@@ -582,8 +627,10 @@ H: Causes
 - **Toxic multinodular goitre** and **toxic adenoma**.
 - **Thyroiditis**: such as after viral illness or pregnancy; often temporary.
 - **Drugs**: amiodarone, excess levothyroxine.
+D: med-hyperthyroid-causes
 H: Features
 P: Weight loss despite good appetite, heat intolerance, sweating, tremor, palpitations, atrial fibrillation, anxiety, diarrhoea and menstrual changes. **Graves' disease** may also cause **thyroid eye disease** (bulging eyes, double vision) and **pretibial myxoedema**.
+D: nurs-thyroid-compare
 H: Diagnosis
 P: **Low TSH** with **high free T4 and/or T3**. TSH receptor antibodies confirm Graves' disease; thyroid scintigraphy can distinguish nodular disease and thyroiditis.
 H: Treatment
@@ -591,6 +638,8 @@ H: Treatment
 - **Antithyroid drugs** (such as carbimazole) to reduce hormone production.
 - **Radioactive iodine**: avoided in pregnancy and active thyroid eye disease.
 - **Surgery**: thyroidectomy, such as for large goitres.
+D: nurs-thyroid-medicines
+D: med-hyperthyroid-treatment
 X: A safety warning.
 > A 30-year-old starts carbimazole for Graves' disease.
 > She is warned that a rare side effect is agranulocytosis, a dangerous fall in white blood cells.
@@ -629,6 +678,8 @@ H: Causes
 - **Primary (Addison's disease)**: adrenal destruction, usually **autoimmune** in the UK; both cortisol and aldosterone are deficient.
 - **Secondary**: pituitary failure reducing ACTH.
 - **Tertiary**: suppression by long-term **glucocorticoid** (steroid) treatment, the commonest cause overall.
+D: nurs-steroid-safety
+D: med-adrenal-levels
 H: Features
 P: Fatigue, weight loss, nausea, abdominal pain, dizziness on standing, low blood pressure, and salt craving. In Addison's disease, raised ACTH causes skin and mucosal **hyperpigmentation**, and aldosterone deficiency causes **hyponatraemia** and **hyperkalaemia**.
 H: Diagnosis
@@ -640,6 +691,7 @@ X: Preventing adrenal crisis.
 > If vomiting or collapsing, he or others must give the injection and call 999.
 H: Adrenal crisis
 P: Adrenal crisis is a life-threatening emergency with hypotension, shock, vomiting, confusion and hypoglycaemia. Immediate treatment is **parenteral hydrocortisone** and intravenous fluids, followed by urgent hospital care. Treatment must never be delayed for tests.
+D: med-adrenal-crisis
 K: Adrenal insufficiency may be primary (Addison's), secondary or from steroid suppression; it causes fatigue, hypotension and, in Addison's, pigmentation and electrolyte disturbance; it is confirmed by a short Synacthen test, and adrenal crisis needs immediate hydrocortisone.
 !: Stopping long-term steroid treatment suddenly. The adrenal glands may be suppressed, risking adrenal crisis.
 EV: established | Autoimmune adrenalitis is the commonest cause of Addison's disease in the UK.
@@ -671,12 +723,14 @@ H: Causes
 - **Exogenous**: long-term glucocorticoid treatment, by far the commonest cause.
 - **ACTH-dependent**: a pituitary adenoma (**Cushing's disease**, the commonest endogenous cause) or ectopic ACTH from tumours such as small cell lung cancer.
 - **ACTH-independent**: adrenal adenoma or carcinoma.
+D: med-cushing-causes
 H: Features
 P: Weight gain with central obesity, rounded face, a fat pad between the shoulders, thin skin, easy bruising, **purple striae**, proximal muscle weakness, hypertension, diabetes, osteoporosis, low mood and menstrual change. Proximal weakness, easy bruising and wide purple striae are the most discriminating features.
 H: Diagnosis
 - First, exclude exogenous steroids, including inhaled, topical and injected forms.
 - **Screening tests**: overnight dexamethasone suppression test, 24-hour urinary free cortisol, or late-night salivary cortisol.
 - If confirmed, measure **ACTH** to separate ACTH-dependent from independent causes, then image the pituitary or adrenals.
+D: med-cushing-workup
 X: Interpreting a dexamethasone suppression test.
 > A 40-year-old with weight gain, purple striae and hypertension takes dexamethasone late at night.
 > Normally, morning cortisol would be suppressed.
@@ -713,15 +767,18 @@ O: Recognise the features and diagnosis of phaeochromocytoma
 PRE: Adrenal insufficiency
 H: Primary hyperaldosteronism
 P: Excess aldosterone from the adrenal glands causes sodium retention and hypertension, sometimes with **hypokalaemia** (though potassium is often normal). It accounts for an estimated **5–10% of hypertension**, making it the commonest endocrine cause. Causes are **bilateral adrenal hyperplasia** or an **aldosterone-producing adenoma** (Conn's syndrome).
+D: med-raas
 H: When to screen
 - Hypertension with **hypokalaemia**.
 - **Resistant hypertension** despite three drugs.
 - Hypertension at a **young age**.
 - An **adrenal incidentaloma** found on imaging.
+D: med-conn-screen
 H: Diagnosis
 P: The **aldosterone-to-renin ratio** is the screening test: high aldosterone with suppressed renin suggests primary hyperaldosteronism. Confirmatory tests, CT and **adrenal vein sampling** distinguish a unilateral adenoma (which may be removed surgically) from bilateral disease (treated with mineralocorticoid receptor antagonists).
 H: Phaeochromocytoma
 P: A tumour of the adrenal medulla (or related tissue) secreting **catecholamines**. Classic features are **paroxysmal headaches, sweating and palpitations**, with episodic or sustained hypertension. Diagnosis is by **plasma or urine metanephrines**, then imaging. About a third or more have an inherited cause, so genetic testing is offered.
+D: med-adrenal-htn
 X: A hypertensive crisis.
 > A 35-year-old has episodes of pounding headache, sweating and palpitations, with blood pressure of 220/120 during one episode.
 > Plasma metanephrines are markedly raised; CT shows an adrenal mass.
@@ -756,13 +813,16 @@ O: Calculate corrected calcium and recognise emergencies
 PRE: Renal physiology and glomerular filtration
 H: Regulation
 P: **Parathyroid hormone (PTH)** raises calcium by releasing it from bone, increasing kidney reabsorption and activating vitamin D. **Activated vitamin D** increases gut absorption of calcium. Low calcium stimulates PTH; high calcium suppresses it.
+D: med-pth-actions
 H: Hypercalcaemia
 - **Causes**: **primary hyperparathyroidism** (the commonest cause in outpatients, with high or inappropriately normal PTH) and **malignancy** (the commonest in hospital inpatients, with suppressed PTH).
 - **Features**: "bones, stones, groans and moans": bone pain, kidney stones, abdominal pain and constipation, and low mood or confusion; also thirst and polyuria.
 - **Severe** hypercalcaemia (above 3.5 mmol/L, or with symptoms) is an emergency, treated with intravenous fluids and other measures in hospital.
+D: med-calcium-highlow
 H: Hypocalcaemia
 - **Causes**: vitamin D deficiency, CKD, after thyroid or parathyroid surgery, low magnesium.
 - **Features**: tingling around the mouth and fingers, muscle cramps, **tetany**, Chvostek's and Trousseau's signs, seizures, and prolonged QT on ECG. Severe or symptomatic hypocalcaemia needs urgent treatment.
+D: med-corrected-calcium
 E: Corrected calcium = measured calcium + 0.02 × (40 − albumin) :: calcium in mmol/L, albumin in g/L
 X: Correcting for low albumin.
 > Measured calcium is 2.40 mmol/L; albumin is 30 g/L.
@@ -798,12 +858,14 @@ O: Outline prevention and treatment, and describe osteomalacia and Paget's disea
 PRE: Calcium disorders and the parathyroid glands
 H: Definition
 P: **Osteoporosis** is low bone mass and deterioration of bone structure, increasing fracture risk. The WHO defines it by a **DXA T-score of −2.5 or lower** at the hip or spine. A **fragility fracture** is a break from a fall from standing height or less. The Royal Osteoporosis Society estimates that half of women and one in five men over 50 will break a bone, mainly due to poor bone health.
+D: med-tscore
 H: Risk factors
 - Age, female sex, early menopause, low body weight.
 - Previous fragility fracture, parental hip fracture.
 - **Long-term glucocorticoids**, smoking, alcohol, rheumatoid arthritis, low activity.
 H: Assessment and treatment
 P: **FRAX** estimates 10-year fracture probability from clinical risk factors, with or without bone density. The National Osteoporosis Guideline Group (NOGG, 2022) uses FRAX to guide DXA scanning and treatment. Treatment includes **bisphosphonates** first-line for many, other drugs for high risk, adequate **calcium and vitamin D**, exercise and **falls prevention**.
+D: med-frax-path
 X: Assessing a patient.
 > A 68-year-old woman fractures her wrist tripping on a kerb.
 > This is a fragility fracture, and she takes long-term steroids for asthma.
@@ -812,6 +874,7 @@ X: Assessing a patient.
 H: Other metabolic bone disease
 - **Osteomalacia**: soft bones from **vitamin D deficiency**, causing bone pain and muscle weakness (rickets in children).
 - **Paget's disease of bone**: disordered bone remodelling causing pain, deformity and a raised ALP.
+D: med-bone-diseases
 K: Osteoporosis is low bone mass defined by a T-score of −2.5 or lower, causing fragility fractures; FRAX and DXA guide treatment under NOGG, with bisphosphonates, calcium and vitamin D, exercise and falls prevention; osteomalacia and Paget's disease are other metabolic bone diseases.
 !: Treating a fragility fracture without assessing bone health. A first fragility fracture is a strong warning of future fractures.
 EV: established | A previous fragility fracture roughly doubles the risk of further fractures.
@@ -842,8 +905,12 @@ PRE: Type 2 diabetes
 H: The lipid profile
 - **Total cholesterol**, **HDL cholesterol** ("good"), **LDL cholesterol** ("bad"), **triglycerides**.
 - **Non-HDL cholesterol** = total cholesterol − HDL; NICE uses it to monitor treatment.
+D: bio-cholesterol
+D: med-lipid-profile
 H: Risk assessment and treatment
 P: NICE NG238 (2023) recommends **QRISK3** to estimate 10-year cardiovascular risk in people aged 25–84 without CVD. Offer lifestyle advice to all; offer a **statin** to people with a QRISK3 score of **10% or more**, after discussion and shared decision-making, and to people with established CVD, CKD or type 1 diabetes meeting criteria. The aim is a **reduction in non-HDL cholesterol of more than 40%** from baseline.
+D: med-cv-risk-factors
+D: med-statin-tree
 X: Monitoring statin response.
 > A 58-year-old has total cholesterol 6.0 mmol/L and HDL 1.2 mmol/L.
 > Non-HDL cholesterol = 6.0 − 1.2 = 4.8 mmol/L.
@@ -851,6 +918,7 @@ X: Monitoring statin response.
 > At three months, non-HDL is 2.6 mmol/L, a 46% reduction: the target is met.
 H: Familial hypercholesterolaemia
 P: **Familial hypercholesterolaemia (FH)** is an inherited condition affecting about **1 in 250** people, causing very high LDL cholesterol from birth and early heart disease. Suspect it with total cholesterol above 7.5 mmol/L in adults, a family history of premature heart disease, or tendon xanthomas. NICE recommends assessment with criteria such as Simon Broome, genetic testing and **cascade testing** of relatives.
+D: med-fh
 H: Other causes
 P: Secondary causes of raised lipids include hypothyroidism, diabetes, nephrotic syndrome, liver disease, alcohol and some medicines; check for these before treating.
 K: Non-HDL cholesterol guides treatment; NICE recommends QRISK3 and statins for those at 10% or more 10-year risk, aiming for a 40% fall in non-HDL; familial hypercholesterolaemia affects 1 in 250 and needs genetic and cascade testing.

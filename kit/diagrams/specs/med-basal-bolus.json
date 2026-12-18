@@ -1,0 +1,102 @@
+{
+ "id": "med-basal-bolus",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Type 1 diabetes",
+ "title": "How basal–bolus insulin mimics the pancreas",
+ "caption": "Illustrative shape only: a flat long-acting background with a rapid-acting peak after each meal.",
+ "alt": "A graph of insulin effect over 24 hours. A flat line shows long-acting background insulin. Three peaks at about 8, 13 and 19 hours show rapid-acting insulin given with breakfast, lunch and dinner.",
+ "description": [
+  "Flat basal insulin all day.",
+  "Rapid-acting peaks with meals."
+ ],
+ "terms": [
+  "basal–bolus",
+  "long-acting background insulin",
+  "rapid-acting insulin with meals"
+ ],
+ "range": {
+  "x": [
+   0,
+   24
+  ],
+  "y": [
+   0,
+   10
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   4,
+   8,
+   12,
+   16,
+   20,
+   24
+  ],
+  [
+   2,
+   4,
+   6,
+   8
+  ]
+ ],
+ "grid": [
+  4,
+  2
+ ],
+ "height": [
+  280,
+  260
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "time of day (hours)",
+  "insulin effect (illustrative)"
+ ],
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "2",
+   "domain": [
+    0,
+    24
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "basal",
+   "labelAt": [
+    2,
+    2.6
+   ]
+  },
+  {
+   "expr": "2+5*exp(-((x-9)^2)/1.2)+5*exp(-((x-14)^2)/1.2)+5*exp(-((x-20)^2)/1.2)",
+   "domain": [
+    0,
+    24
+   ],
+   "colour": "a4",
+   "width": 2,
+   "label": "basal + mealtime",
+   "labelAt": [
+    14,
+    8.2
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "2+5*exp(-((x-9)^2)/1.2)+5*exp(-((x-14)^2)/1.2)+5*exp(-((x-20)^2)/1.2)",
+   "x": 9,
+   "between": [
+    6.5,
+    7.5
+   ],
+   "name": "breakfast peak"
+  }
+ ]
+}

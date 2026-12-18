@@ -1,0 +1,66 @@
+{
+ "id": "med-hypothyroid-causes",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Hypothyroidism",
+ "title": "Why the thyroid fails",
+ "caption": "In the UK it is usually autoimmune; worldwide, iodine deficiency.",
+ "alt": "Five boxes: Hashimoto's thyroiditis with TPO antibodies, the commonest UK cause; after radioiodine or surgery; drugs such as amiodarone and lithium; iodine deficiency, commonest worldwide; secondary pituitary disease, rare.",
+ "description": [
+  "Hashimoto's: commonest in the UK.",
+  "After treatment.",
+  "Drugs.",
+  "Iodine deficiency: commonest worldwide.",
+  "Pituitary: rare."
+ ],
+ "terms": [
+  "Hashimoto's",
+  "thyroid peroxidase",
+  "radioiodine or surgery",
+  "amiodarone, lithium",
+  "Iodine deficiency",
+  "Secondary"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Hashimoto's",
+   "note": "TPO antibodies; UK commonest",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "After treatment",
+   "note": "radioiodine, surgery",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Drugs",
+   "note": "amiodarone, lithium",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Iodine deficiency",
+   "note": "commonest worldwide",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Pituitary",
+   "note": "secondary, rare",
+   "col": 4,
+   "row": 0,
+   "colour": "muted"
+  }
+ ]
+}

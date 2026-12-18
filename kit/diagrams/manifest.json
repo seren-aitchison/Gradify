@@ -151214,7 +151214,13 @@
   ],
   "course": "medicine",
   "lesson": "Homeostasis and negative feedback",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Hypothyroidism",
+    "unit": "u06"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -151227,6 +151233,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Hypothyroidism",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -152371,7 +152382,13 @@
   ],
   "course": "medicine",
   "lesson": "The 12-lead ECG: a systematic approach",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Hyperkalaemia and hyponatraemia",
+    "unit": "u06"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -152384,6 +152401,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Hyperkalaemia and hyponatraemia",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -153924,7 +153946,13 @@
   ],
   "course": "medicine",
   "lesson": "Atherosclerosis and cardiovascular risk",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Lipid disorders",
+    "unit": "u06"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -153937,6 +153965,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Lipid disorders",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -154537,7 +154570,13 @@
   ],
   "course": "medicine",
   "lesson": "Blood pressure regulation",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Primary hyperaldosteronism and phaeochromocytoma",
+    "unit": "u06"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -154550,6 +154589,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Primary hyperaldosteronism and phaeochromocytoma",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -158483,6 +158527,2320 @@
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-adrenal-crisis": {
+  "title": "Adrenal crisis",
+  "caption": "Treatment must never be delayed for tests.",
+  "alt": "A chain: recognise hypotension, shock, vomiting, confusion and hypoglycaemia; give parenteral hydrocortisone immediately; give intravenous fluids; urgent hospital care; afterwards, investigate the cause.",
+  "description": [
+   "Recognise shock in a steroid-dependent patient.",
+   "Hydrocortisone now.",
+   "IV fluids.",
+   "Hospital care."
+  ],
+  "course": "medicine",
+  "lesson": "Adrenal insufficiency",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Adrenal insufficiency"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-adrenal-htn": {
+  "title": "Two adrenal causes of hypertension",
+  "caption": "Cortex or medulla: aldosterone excess is steady; catecholamine excess comes in spells.",
+  "alt": "Two columns. Primary hyperaldosteronism: adrenal cortex; sodium retention, sometimes low potassium; screen with aldosterone-to-renin ratio; adenoma or bilateral hyperplasia; surgery or mineralocorticoid receptor antagonist. Phaeochromocytoma: adrenal medulla; catecholamines; paroxysmal headache, sweating and palpitations; plasma or urine metanephrines; genetic testing.",
+  "description": [
+   "Hyperaldosteronism: cortex, aldosterone-to-renin ratio.",
+   "Phaeochromocytoma: medulla, metanephrines."
+  ],
+  "course": "medicine",
+  "lesson": "Primary hyperaldosteronism and phaeochromocytoma",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Primary hyperaldosteronism and phaeochromocytoma"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-adrenal-levels": {
+  "title": "Primary, secondary and tertiary adrenal insufficiency",
+  "caption": "Only primary disease loses aldosterone too, giving hyperkalaemia; only primary raises ACTH, giving pigmentation.",
+  "alt": "Three columns. Primary (Addison's): adrenal destroyed, usually autoimmune; ACTH high; cortisol and aldosterone low; pigmentation. Secondary: pituitary failure; ACTH low or normal. Tertiary: suppression by long-term glucocorticoids, the commonest cause overall.",
+  "description": [
+   "Primary: adrenal fails, ACTH high.",
+   "Secondary: pituitary fails, ACTH low.",
+   "Tertiary: steroid suppression, commonest."
+  ],
+  "course": "medicine",
+  "lesson": "Adrenal insufficiency",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Adrenal insufficiency"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-aki-escalation": {
+  "title": "When AKI needs urgent renal help",
+  "caption": "These four are the classic indications for renal replacement therapy when medical treatment fails.",
+  "alt": "A centre labelled 'urgent senior and renal advice' with four arms: severe hyperkalaemia, pulmonary oedema, severe acidosis and uraemic symptoms such as encephalopathy or pericarditis.",
+  "description": [
+   "Severe hyperkalaemia.",
+   "Pulmonary oedema.",
+   "Severe acidosis.",
+   "Uraemic symptoms."
+  ],
+  "course": "medicine",
+  "lesson": "Acute kidney injury",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Acute kidney injury"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Severe hyperkalaemia, Pulmonary oedema, Severe acidosis, Uraemic symptoms"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-aki-stages": {
+  "title": "KDIGO stages of acute kidney injury",
+  "caption": "Stage by the worst of creatinine or urine output; stage 3 includes anyone starting renal replacement therapy.",
+  "alt": "Three boxes rising in severity. Stage 1: creatinine 1.5–1.9 times baseline. Stage 2: 2.0–2.9 times baseline. Stage 3: 3 times baseline or more, creatinine 354 µmol/L or more, or starting renal replacement therapy. Above them, the definition: creatinine rise of 26 µmol/L or more in 48 hours, a 50% rise in 7 days, or urine output below 0.5 mL/kg/hour for more than 6 hours.",
+  "description": [
+   "Defined by a creatinine rise or low urine output.",
+   "Stage 1: 1.5–1.9 × baseline.",
+   "Stage 2: 2.0–2.9 ×.",
+   "Stage 3: 3 × or more, 354 µmol/L or more, or RRT."
+  ],
+  "course": "medicine",
+  "lesson": "Acute kidney injury",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Acute kidney injury"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-annual-checks": {
+  "title": "Annual diabetes care checks",
+  "caption": "Each check targets a complication: ACR for kidneys, foot exam for neuropathy, screening for retinopathy.",
+  "alt": "Annual review in the centre with six arms: HbA1c; blood pressure; cholesterol; kidney function (creatinine and urine ACR); foot examination; eye screening; plus weight and smoking.",
+  "description": [
+   "HbA1c, blood pressure, cholesterol.",
+   "Creatinine and urine ACR.",
+   "Foot examination.",
+   "Eye screening."
+  ],
+  "course": "medicine",
+  "lesson": "Complications of diabetes",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Complications of diabetes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "HbA1c, Blood pressure, Cholesterol, Creatinine, ACR, Foot exam, Eye screening"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-basal-bolus": {
+  "title": "How basal–bolus insulin mimics the pancreas",
+  "caption": "Illustrative shape only: a flat long-acting background with a rapid-acting peak after each meal.",
+  "alt": "A graph of insulin effect over 24 hours. A flat line shows long-acting background insulin. Three peaks at about 8, 13 and 19 hours show rapid-acting insulin given with breakfast, lunch and dinner.",
+  "description": [
+   "Flat basal insulin all day.",
+   "Rapid-acting peaks with meals."
+  ],
+  "course": "medicine",
+  "lesson": "Type 1 diabetes",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Type 1 diabetes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "breakfast peak",
+    "ok": true,
+    "detail": "2+5*exp(-((x-9)^2)/1.2)+5*exp(-((x-14)^2)/1.2)+5*exp(-((x-20)^2)/1.2) at 9 = 7; expected 6.5–7.5"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-bone-diseases": {
+  "title": "Three metabolic bone diseases",
+  "caption": "Raised ALP points away from simple osteoporosis, where bloods are usually normal.",
+  "alt": "Three boxes. Osteoporosis: low bone mass and structure, fragility fractures, normal bloods. Osteomalacia: soft bones from vitamin D deficiency, bone pain and weakness, rickets in children. Paget's disease: disordered remodelling, pain, deformity, raised ALP.",
+  "description": [
+   "Osteoporosis: fractures, normal bloods.",
+   "Osteomalacia: vitamin D deficiency.",
+   "Paget's: raised ALP."
+  ],
+  "course": "medicine",
+  "lesson": "Osteoporosis and metabolic bone disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Osteoporosis and metabolic bone disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-calcium-highlow": {
+  "title": "High and low calcium",
+  "caption": "Hypercalcaemia: outpatients usually have parathyroid disease, inpatients usually cancer.",
+  "alt": "Two columns. Hypercalcaemia: primary hyperparathyroidism or malignancy; bones, stones, groans and moans; severe above 3.5 mmol/L. Hypocalcaemia: vitamin D deficiency, CKD, after neck surgery, low magnesium; tingling, tetany, Chvostek's and Trousseau's signs, prolonged QT.",
+  "description": [
+   "Hypercalcaemia: hyperparathyroidism, malignancy; bones, stones, groans, moans.",
+   "Hypocalcaemia: tingling, tetany, long QT."
+  ],
+  "course": "medicine",
+  "lesson": "Calcium disorders and the parathyroid glands",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Calcium disorders and the parathyroid glands"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ckd-grid": {
+  "title": "Classifying CKD by GFR and albuminuria",
+  "caption": "Risk rises down and to the right: a G2 A3 patient can be at higher risk than a G3a A1 patient. Shading here is simplified from the KDIGO heat map.",
+  "alt": "A grid with GFR categories G1 to G5 down the side (G1 90 or more, G2 60–89, G3a 45–59, G3b 30–44, G4 15–29, G5 under 15 mL/min/1.73 m²) and albuminuria categories across the top (A1 ACR under 3, A2 3–30, A3 over 30 mg/mmol). Cells shade from low risk at top left to high risk at bottom right.",
+  "description": [
+   "GFR category down the side, G1 to G5.",
+   "Albuminuria category across, A1 to A3.",
+   "Risk rises with either."
+  ],
+  "course": "medicine",
+  "lesson": "Chronic kidney disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Chronic kidney disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "28 of 28 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ckd-management": {
+  "title": "Slowing CKD and protecting the heart",
+  "caption": "Most people with CKD die of cardiovascular disease rather than reach kidney failure, so the statin matters as much as the ACE inhibitor.",
+  "alt": "CKD in the centre with five arms: control blood pressure; ACE inhibitor or ARB if albuminuria; SGLT2 inhibitor; statin; review medicines and avoid nephrotoxins.",
+  "description": [
+   "Blood pressure control.",
+   "ACE inhibitor or ARB with albuminuria.",
+   "SGLT2 inhibitor.",
+   "Statin.",
+   "Medicine review."
+  ],
+  "course": "medicine",
+  "lesson": "Chronic kidney disease",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Chronic kidney disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Blood pressure, ACE-i or ARB, SGLT2 inhibitor, Statin, Avoid nephrotoxins"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-conn-screen": {
+  "title": "Who to screen for primary hyperaldosteronism",
+  "caption": "It is the commonest endocrine cause of hypertension, and potassium is often normal.",
+  "alt": "Aldosterone-to-renin ratio in the centre with four arms: hypertension with hypokalaemia; resistant hypertension despite three drugs; hypertension at a young age; an adrenal incidentaloma.",
+  "description": [
+   "Hypertension with hypokalaemia.",
+   "Resistant hypertension.",
+   "Young age.",
+   "Adrenal incidentaloma."
+  ],
+  "course": "medicine",
+  "lesson": "Primary hyperaldosteronism and phaeochromocytoma",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Primary hyperaldosteronism and phaeochromocytoma"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Low K⁺ + hypertension, Resistant hypertension, Young onset, Adrenal incidentaloma"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-corrected-calcium": {
+  "title": "Correcting calcium for albumin",
+  "caption": "Measured calcium 2.20 mmol/L: with albumin 40 g/L that is the true value, but with albumin 25 g/L it corrects to 2.50.",
+  "alt": "A falling straight line of corrected calcium against albumin for a measured calcium of 2.20 mmol/L, using corrected = 2.20 + 0.02 × (40 − albumin). At albumin 40 it is 2.20; at 25 it is 2.50; at 20 it is 2.60.",
+  "description": [
+   "Corrected calcium rises as albumin falls.",
+   "At albumin 40 no correction is needed.",
+   "Albumin 25: 2.20 corrects to 2.50."
+  ],
+  "course": "medicine",
+  "lesson": "Calcium disorders and the parathyroid glands",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Calcium disorders and the parathyroid glands"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "albumin 25",
+    "ok": true,
+    "detail": "2.2+0.02*(40-x) at 25 = 2.5; expected 2.49–2.51"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-cushing-causes": {
+  "title": "Causes of Cushing's syndrome",
+  "caption": "Cushing's disease means the pituitary cause specifically; Cushing's syndrome is any cause.",
+  "alt": "Three groups: exogenous glucocorticoids, by far the commonest; ACTH-dependent, pituitary adenoma (Cushing's disease) or ectopic ACTH such as small cell lung cancer; ACTH-independent, adrenal adenoma or carcinoma.",
+  "description": [
+   "Exogenous steroids: commonest.",
+   "ACTH-dependent: pituitary or ectopic.",
+   "ACTH-independent: adrenal tumour."
+  ],
+  "course": "medicine",
+  "lesson": "Cushing's syndrome",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Cushing's syndrome"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cushing-workup": {
+  "title": "Investigating suspected Cushing's",
+  "caption": "Prove cortisol excess before looking for the source; imaging first finds incidental lumps.",
+  "alt": "A chain: exclude exogenous steroids including inhaled, topical and injected; screening test (overnight dexamethasone suppression, 24-hour urinary free cortisol or late-night salivary cortisol); measure ACTH; image the pituitary if ACTH-dependent or the adrenals if independent.",
+  "description": [
+   "Exclude exogenous steroids.",
+   "Screen: dexamethasone suppression or cortisol tests.",
+   "ACTH level.",
+   "Targeted imaging."
+  ],
+  "course": "medicine",
+  "lesson": "Cushing's syndrome",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Cushing's syndrome"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-diabetes-complications": {
+  "title": "Small-vessel and large-vessel damage",
+  "caption": "Microvascular damage tracks glucose; macrovascular risk also needs blood pressure, lipids and smoking addressed.",
+  "alt": "Two rows. Microvascular: retinopathy, nephropathy, neuropathy. Macrovascular: coronary heart disease, stroke, peripheral arterial disease.",
+  "description": [
+   "Micro: eyes, kidneys, nerves.",
+   "Macro: heart, brain, legs."
+  ],
+  "course": "medicine",
+  "lesson": "Complications of diabetes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Complications of diabetes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-direct": {
+  "title": "The DiRECT trial in numbers",
+  "caption": "Remission tracked weight loss: the more weight lost, the more likely remission.",
+  "alt": "Two boxes. Intervention: low-calorie total diet replacement in primary care, 46% in remission at 12 months. Control: usual care, about 4% in remission.",
+  "description": [
+   "Diet replacement: 46% remission at 12 months.",
+   "Remission linked to weight lost."
+  ],
+  "course": "medicine",
+  "lesson": "Type 2 diabetes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Type 2 diabetes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-dka-criteria": {
+  "title": "Diagnosing DKA (JBDS)",
+  "caption": "All three are needed: D for diabetes, K for ketones, A for acidosis.",
+  "alt": "Three boxes. D: glucose above 11.0 mmol/L or known diabetes. K: ketones 3.0 mmol/L or above. A: bicarbonate below 15 mmol/L and/or venous pH below 7.3.",
+  "description": [
+   "Glucose over 11 or known diabetes.",
+   "Ketones 3.0 or more.",
+   "Bicarbonate under 15 or pH under 7.3."
+  ],
+  "course": "medicine",
+  "lesson": "Diabetic ketoacidosis and hyperosmolar hyperglycaemic state",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Diabetic ketoacidosis and hyperosmolar hyperglycaemic state"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-dka-plan": {
+  "title": "Managing DKA and HHS",
+  "caption": "Fluids come first in both; potassium falls fast once insulin starts.",
+  "alt": "A chain: ABCDE and early senior and diabetes team input; fluid replacement; fixed-rate intravenous insulin infusion in DKA; monitor potassium, glucose, ketones, pH and fluid balance; treat the precipitating cause.",
+  "description": [
+   "ABCDE, involve seniors.",
+   "Fluids first.",
+   "Fixed-rate insulin in DKA.",
+   "Monitor potassium closely.",
+   "Treat the trigger."
+  ],
+  "course": "medicine",
+  "lesson": "Diabetic ketoacidosis and hyperosmolar hyperglycaemic state",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Diabetic ketoacidosis and hyperosmolar hyperglycaemic state"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-fh": {
+  "title": "When to suspect familial hypercholesterolaemia",
+  "caption": "About 1 in 250 people have FH; most are undiagnosed.",
+  "alt": "FH in the centre with three arms: total cholesterol above 7.5 mmol/L in an adult; family history of premature heart disease; tendon xanthomas.",
+  "description": [
+   "Total cholesterol above 7.5.",
+   "Premature heart disease in the family.",
+   "Tendon xanthomas."
+  ],
+  "course": "medicine",
+  "lesson": "Lipid disorders",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Lipid disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Cholesterol >7.5, Family history, Tendon xanthomas"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-frax-path": {
+  "title": "From risk to treatment",
+  "caption": "FRAX decides who needs a scan and who can be treated without one.",
+  "alt": "A chain: identify risk factors or a fragility fracture; calculate FRAX 10-year fracture probability; DXA where NOGG thresholds suggest it; treat: bisphosphonate first line for many, with calcium and vitamin D; falls prevention.",
+  "description": [
+   "Risk factors.",
+   "FRAX.",
+   "DXA if needed.",
+   "Bisphosphonate, calcium and vitamin D."
+  ],
+  "course": "medicine",
+  "lesson": "Osteoporosis and metabolic bone disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Osteoporosis and metabolic bone disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-gn-workup": {
+  "title": "Investigating suspected glomerular disease",
+  "caption": "Biopsy usually gives the answer, but the cheap tests decide how urgently it is needed.",
+  "alt": "A chain: urine dipstick and microscopy; quantify protein or albumin; blood tests (creatinine, albumin, immunology); kidney ultrasound; kidney biopsy.",
+  "description": [
+   "Dipstick and microscopy.",
+   "Quantify proteinuria.",
+   "Blood tests and immunology.",
+   "Ultrasound.",
+   "Biopsy."
+  ],
+  "course": "medicine",
+  "lesson": "Glomerulonephritis and nephrotic syndrome",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Glomerulonephritis and nephrotic syndrome"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-hba1c-bands": {
+  "title": "Reading an HbA1c",
+  "caption": "Without symptoms, one result in the diabetes range needs a repeat test to confirm.",
+  "alt": "Three bands: below 42 mmol/mol, normal; 42–47, non-diabetic hyperglycaemia, refer to the NHS Diabetes Prevention Programme; 48 (6.5%) or above, diabetes.",
+  "description": [
+   "Under 42: normal.",
+   "42–47: non-diabetic hyperglycaemia.",
+   "48 or above: diabetes."
+  ],
+  "course": "medicine",
+  "lesson": "Type 2 diabetes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Type 2 diabetes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-hyperk-treatment": {
+  "title": "Emergency treatment of hyperkalaemia",
+  "caption": "Calcium protects the heart but does not lower potassium; insulin and salbutamol only move it into cells, so it must still be removed.",
+  "alt": "A chain: intravenous calcium to stabilise the myocardium; insulin with glucose and nebulised salbutamol to shift potassium into cells; remove potassium from the body; treat the cause; cardiac monitoring throughout.",
+  "description": [
+   "Calcium: protect the heart.",
+   "Insulin–glucose and salbutamol: shift into cells.",
+   "Remove potassium.",
+   "Treat the cause."
+  ],
+  "course": "medicine",
+  "lesson": "Hyperkalaemia and hyponatraemia",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Hyperkalaemia and hyponatraemia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-hyperthyroid-causes": {
+  "title": "Causes of hyperthyroidism",
+  "caption": "Thyroiditis is often self-limiting, so antithyroid drugs are not the answer for it.",
+  "alt": "Four boxes: Graves' disease (TSH receptor antibodies, commonest in the UK, may cause eye disease); toxic multinodular goitre and toxic adenoma; thyroiditis after viral illness or pregnancy, often temporary; drugs such as amiodarone and excess levothyroxine.",
+  "description": [
+   "Graves' disease.",
+   "Toxic nodules.",
+   "Thyroiditis: temporary.",
+   "Drugs."
+  ],
+  "course": "medicine",
+  "lesson": "Hyperthyroidism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Hyperthyroidism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-hyperthyroid-treatment": {
+  "title": "Treating hyperthyroidism",
+  "caption": "Beta-blockers treat symptoms only; the other three reduce hormone production.",
+  "alt": "Four boxes: beta-blockers for symptom relief; antithyroid drugs such as carbimazole; radioactive iodine, avoided in pregnancy and active eye disease; surgery, such as for large goitres.",
+  "description": [
+   "Beta-blockers: symptoms.",
+   "Carbimazole.",
+   "Radioiodine (not in pregnancy or active eye disease).",
+   "Thyroidectomy."
+  ],
+  "course": "medicine",
+  "lesson": "Hyperthyroidism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Hyperthyroidism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-hypo-levels": {
+  "title": "Levels of hypoglycaemia",
+  "caption": "'Severe' is defined by needing help, not by the number.",
+  "alt": "Three boxes. Level 1: glucose below 4.0 mmol/L, 'four is the floor'. Level 2: below 3.0, clinically significant. Severe: needs another person's help, whatever the glucose.",
+  "description": [
+   "Level 1: under 4.0.",
+   "Level 2: under 3.0.",
+   "Severe: needs help from another person."
+  ],
+  "course": "medicine",
+  "lesson": "Hypoglycaemia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Hypoglycaemia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-hypo-symptoms": {
+  "title": "Two kinds of hypo symptom",
+  "caption": "Autonomic warnings come first; repeated hypos blunt them, leaving only neuroglycopenia.",
+  "alt": "Two columns. Autonomic: sweating, shaking, palpitations, hunger, anxiety. Neuroglycopenic: confusion, poor concentration, slurred speech, drowsiness, seizures, coma. Below: repeated hypoglycaemia causes impaired awareness.",
+  "description": [
+   "Autonomic: adrenaline-driven warnings.",
+   "Neuroglycopenic: the brain lacks glucose.",
+   "Repeated hypos impair awareness."
+  ],
+  "course": "medicine",
+  "lesson": "Hypoglycaemia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Hypoglycaemia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-hyponatraemia-volume": {
+  "title": "Hyponatraemia by volume status",
+  "caption": "Volume status points to the cause, so examine the patient before reaching for the fluids.",
+  "alt": "Three columns. Low volume: diuretics, losses, adrenal insufficiency. Normal volume: SIADH, hypothyroidism, excess water intake. High volume: heart failure, cirrhosis.",
+  "description": [
+   "Hypovolaemic: diuretics, adrenal insufficiency.",
+   "Euvolaemic: SIADH, hypothyroidism, water excess.",
+   "Hypervolaemic: heart failure, cirrhosis."
+  ],
+  "course": "medicine",
+  "lesson": "Hyperkalaemia and hyponatraemia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Hyperkalaemia and hyponatraemia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-hypothyroid-causes": {
+  "title": "Why the thyroid fails",
+  "caption": "In the UK it is usually autoimmune; worldwide, iodine deficiency.",
+  "alt": "Five boxes: Hashimoto's thyroiditis with TPO antibodies, the commonest UK cause; after radioiodine or surgery; drugs such as amiodarone and lithium; iodine deficiency, commonest worldwide; secondary pituitary disease, rare.",
+  "description": [
+   "Hashimoto's: commonest in the UK.",
+   "After treatment.",
+   "Drugs.",
+   "Iodine deficiency: commonest worldwide.",
+   "Pituitary: rare."
+  ],
+  "course": "medicine",
+  "lesson": "Hypothyroidism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Hypothyroidism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-kidney-hormones": {
+  "title": "The kidney as an endocrine organ",
+  "caption": "Each hormone explains a CKD complication: low erythropoietin gives anaemia, low calcitriol gives bone disease, renin drives hypertension.",
+  "alt": "The kidney in the centre with three outward arrows. Renin, released when renal perfusion falls, switches on the renin–angiotensin–aldosterone system. Erythropoietin stimulates red cell production; deficiency causes anaemia in CKD. Activated vitamin D (calcitriol) supports calcium absorption.",
+  "description": [
+   "Renin: activates RAAS when perfusion falls.",
+   "Erythropoietin: red cell production.",
+   "Calcitriol: calcium absorption."
+  ],
+  "course": "medicine",
+  "lesson": "Renal physiology and glomerular filtration",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Renal physiology and glomerular filtration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Renin, Erythropoietin, Calcitriol"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-levothyroxine": {
+  "title": "Starting and adjusting levothyroxine",
+  "caption": "TSH lags behind dose changes, so recheck after weeks, not days.",
+  "alt": "A cycle: start levothyroxine at an individualised dose; wait several weeks; check TSH; adjust dose to keep TSH in the reference range; repeat until stable, then check yearly.",
+  "description": [
+   "Start an individual dose.",
+   "Check TSH after weeks.",
+   "Adjust to keep TSH in range."
+  ],
+  "course": "medicine",
+  "lesson": "Hypothyroidism",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Hypothyroidism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Adjust dose → Start dose"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-lipid-profile": {
+  "title": "The lipid profile",
+  "caption": "Non-HDL is what you track on treatment, and needs no fasting sample.",
+  "alt": "Five boxes: total cholesterol; HDL ('good'); LDL ('bad'); triglycerides; non-HDL cholesterol = total − HDL, used by NICE to monitor treatment.",
+  "description": [
+   "Total, HDL, LDL, triglycerides.",
+   "Non-HDL = total − HDL."
+  ],
+  "course": "medicine",
+  "lesson": "Lipid disorders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Lipid disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-nephron-segments": {
+  "title": "What each part of the nephron does",
+  "caption": "Diuretics act on single segments: loop diuretics on the loop of Henle, thiazides on the distal tubule, spironolactone on the collecting duct.",
+  "alt": "Four boxes in order along the nephron. Glomerulus: filters plasma into Bowman's capsule, holding back cells and large proteins. Proximal tubule: reabsorbs most sodium, water, glucose and amino acids. Loop of Henle: builds the concentration gradient. Distal tubule and collecting duct: fine-tune sodium, potassium, acid and water under aldosterone and antidiuretic hormone.",
+  "description": [
+   "Glomerulus filters.",
+   "Proximal tubule reabsorbs the bulk.",
+   "Loop of Henle builds the gradient.",
+   "Distal tubule and collecting duct fine-tune under hormones."
+  ],
+  "course": "medicine",
+  "lesson": "Renal physiology and glomerular filtration",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Renal physiology and glomerular filtration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-nephrotic-nephritic": {
+  "title": "Nephrotic or nephritic?",
+  "caption": "Leaky to protein, or inflamed and bleeding: the urine tells you which.",
+  "alt": "Two columns. Nephrotic syndrome: heavy proteinuria over 3 g a day, low albumin, oedema, high lipids, thrombosis and infection risk; causes minimal change disease, membranous nephropathy, FSGS, diabetic kidney disease. Nephritic syndrome: haematuria with red cell casts, hypertension, oliguria, rising creatinine, some proteinuria; causes IgA nephropathy, post-infectious GN, ANCA vasculitis, anti-GBM disease.",
+  "description": [
+   "Nephrotic: protein loss, low albumin, oedema.",
+   "Nephritic: blood, hypertension, falling kidney function."
+  ],
+  "course": "medicine",
+  "lesson": "Glomerulonephritis and nephrotic syndrome",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Glomerulonephritis and nephrotic syndrome"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-pituitary-hormones": {
+  "title": "Anterior and posterior pituitary",
+  "caption": "The anterior lobe makes its hormones; the posterior lobe stores hormones made in the hypothalamus.",
+  "alt": "Two rows. Anterior pituitary: growth hormone, prolactin, ACTH, TSH, LH and FSH. Posterior pituitary: antidiuretic hormone (vasopressin) and oxytocin.",
+  "description": [
+   "Anterior: GH, prolactin, ACTH, TSH, LH, FSH.",
+   "Posterior: ADH and oxytocin."
+  ],
+  "course": "medicine",
+  "lesson": "The hypothalamus and pituitary",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: The hypothalamus and pituitary"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-pituitary-tumour": {
+  "title": "Three ways a pituitary adenoma causes trouble",
+  "caption": "Pressure on the optic chiasm takes the outer half of each visual field: bitemporal hemianopia.",
+  "alt": "A pituitary adenoma in the centre with three arms: hormone excess (prolactinoma, acromegaly, Cushing's disease); mass effect (headache, bitemporal hemianopia); hypopituitarism (loss of other hormones).",
+  "description": [
+   "Hormone excess.",
+   "Mass effect: headache, bitemporal hemianopia.",
+   "Hypopituitarism."
+  ],
+  "course": "medicine",
+  "lesson": "The hypothalamus and pituitary",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: The hypothalamus and pituitary"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Hormone excess, Mass effect, Hypopituitarism"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-pth-actions": {
+  "title": "How PTH raises calcium",
+  "caption": "Low calcium switches PTH on; high calcium switches it off.",
+  "alt": "PTH in the centre with three outward arms: releases calcium from bone; increases kidney reabsorption of calcium; activates vitamin D, which increases gut absorption.",
+  "description": [
+   "Bone releases calcium.",
+   "Kidney reabsorbs more.",
+   "Activated vitamin D increases gut absorption."
+  ],
+  "course": "medicine",
+  "lesson": "Calcium disorders and the parathyroid glands",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Calcium disorders and the parathyroid glands"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Bone, Kidney, Gut"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-sick-day": {
+  "title": "Sick-day rules for insulin users",
+  "caption": "The single most important rule: never stop insulin when unwell.",
+  "alt": "Sick-day rules in the centre with four arms: never stop insulin; check glucose and ketones more often; keep hydrated; seek urgent help if ketones are high or vomiting persists.",
+  "description": [
+   "Never stop insulin.",
+   "Test more often.",
+   "Keep hydrated.",
+   "Get help early."
+  ],
+  "course": "medicine",
+  "lesson": "Diabetic ketoacidosis and hyperosmolar hyperglycaemic state",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Diabetic ketoacidosis and hyperosmolar hyperglycaemic state"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Never stop insulin, Test glucose, ketones, Keep hydrated, Seek help"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-statin-tree": {
+  "title": "Who is offered a statin? (NICE NG238)",
+  "caption": "Simplified. Every route still involves shared decision-making.",
+  "alt": "Three rows. Established CVD, CKD, or type 1 diabetes meeting criteria: offer a statin. No CVD, QRISK3 10% or more: offer a statin after discussion. QRISK3 under 10%: lifestyle advice and reassess. Lifestyle advice is for everyone.",
+  "description": [
+   "Established CVD, CKD or eligible type 1: statin.",
+   "QRISK3 10% or more: offer statin.",
+   "Otherwise lifestyle advice."
+  ],
+  "course": "medicine",
+  "lesson": "Lipid disorders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Lipid disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-t1-care": {
+  "title": "Living with type 1 diabetes",
+  "caption": "Insulin keeps people alive; monitoring and education let them use it safely.",
+  "alt": "Type 1 diabetes in the centre with four arms: basal–bolus insulin or a pump; continuous glucose monitoring or hybrid closed-loop; structured education such as DAFNE with carbohydrate counting; target HbA1c of 48 mmol/mol or lower, balanced against hypoglycaemia.",
+  "description": [
+   "Basal–bolus insulin or pump.",
+   "Continuous glucose monitoring.",
+   "Structured education (DAFNE).",
+   "HbA1c target 48 or lower."
+  ],
+  "course": "medicine",
+  "lesson": "Type 1 diabetes",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Type 1 diabetes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Basal–bolus or pump, CGM, closed-loop, DAFNE education, HbA1c ≤48"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-t2-steps": {
+  "title": "Building type 2 diabetes treatment",
+  "caption": "SGLT2 inhibitors come in early for anyone with, or at high risk of, cardiovascular disease, heart failure or CKD.",
+  "alt": "A chain: lifestyle (diet, activity, weight loss, stop smoking); metformin first line; add an SGLT2 inhibitor if cardiovascular disease, heart failure or CKD; add other classes then insulin as needed; throughout, manage blood pressure and statins.",
+  "description": [
+   "Lifestyle.",
+   "Metformin.",
+   "SGLT2 inhibitor for CVD, heart failure, CKD.",
+   "Other classes, then insulin."
+  ],
+  "course": "medicine",
+  "lesson": "Type 2 diabetes",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Type 2 diabetes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-tscore": {
+  "title": "Reading a DXA T-score",
+  "caption": "The T-score compares bone density with a young adult; a fragility fracture matters whatever the score.",
+  "alt": "Three bands: T-score above −1, normal; between −1 and −2.5, low bone mass (osteopenia); −2.5 or lower, osteoporosis.",
+  "description": [
+   "Above −1: normal.",
+   "−1 to −2.5: low bone mass.",
+   "−2.5 or lower: osteoporosis."
+  ],
+  "course": "medicine",
+  "lesson": "Osteoporosis and metabolic bone disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Osteoporosis and metabolic bone disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-uti-pyelo": {
+  "title": "Cystitis or pyelonephritis?",
+  "caption": "Systemic features and loin pain mean the kidney is involved and change the antibiotic and its duration.",
+  "alt": "Two boxes. Lower UTI (cystitis): dysuria, frequency, urgency, suprapubic pain, new nocturia, cloudy urine. Pyelonephritis: fever, rigors, loin pain, nausea and vomiting, sometimes with lower urinary symptoms. Below: E. coli causes most community UTIs.",
+  "description": [
+   "Cystitis: bladder symptoms.",
+   "Pyelonephritis: fever, rigors, loin pain.",
+   "E. coli causes most."
+  ],
+  "course": "medicine",
+  "lesson": "Urinary tract infection",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Urinary tract infection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-uti-tree": {
+  "title": "Diagnosing UTI by group (UKHSA)",
+  "caption": "Dipsticks mislead in older people because asymptomatic bacteriuria is so common.",
+  "alt": "A decision tree. Is the patient a non-pregnant woman under 65? If not: men, pregnant women and catheterised patients need a urine culture, and in over 65s diagnose clinically without a dipstick. If yes: two or more of dysuria, new nocturia and cloudy urine? If yes, UTI is likely. If not, a dipstick may help and other causes should be considered.",
+  "description": [
+   "Women under 65: use symptoms.",
+   "Over 65s: no dipsticks.",
+   "Men, pregnant, catheterised: culture."
+  ],
+  "course": "medicine",
+  "lesson": "Urinary tract infection",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u06.js: Urinary tract infection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  }

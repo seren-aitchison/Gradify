@@ -1,0 +1,73 @@
+{
+ "id": "med-statin-tree",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Lipid disorders",
+ "title": "Who is offered a statin? (NICE NG238)",
+ "caption": "Simplified. Every route still involves shared decision-making.",
+ "alt": "Three rows. Established CVD, CKD, or type 1 diabetes meeting criteria: offer a statin. No CVD, QRISK3 10% or more: offer a statin after discussion. QRISK3 under 10%: lifestyle advice and reassess. Lifestyle advice is for everyone.",
+ "description": [
+  "Established CVD, CKD or eligible type 1: statin.",
+  "QRISK3 10% or more: offer statin.",
+  "Otherwise lifestyle advice."
+ ],
+ "terms": [
+  "QRISK3",
+  "10% or more",
+  "statin",
+  "established CVD",
+  "shared decision-making"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 70,
+ "narrowGrid": true,
+ "narrowRowH": 70,
+ "blocks": [
+  {
+   "label": "CVD, CKD or eligible type 1",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Offer a statin",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "QRISK3 ≥10%",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Offer after shared decision",
+   "col": 1,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "QRISK3 <10%",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Lifestyle advice; reassess",
+   "col": 1,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "Everyone: diet, activity, smoking, alcohol, weight",
+   "col": 0,
+   "row": 3,
+   "cs": 2,
+   "colour": "muted"
+  }
+ ]
+}

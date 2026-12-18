@@ -1,0 +1,42 @@
+{
+ "id": "med-fh",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Lipid disorders",
+ "title": "When to suspect familial hypercholesterolaemia",
+ "caption": "About 1 in 250 people have FH; most are undiagnosed.",
+ "alt": "FH in the centre with three arms: total cholesterol above 7.5 mmol/L in an adult; family history of premature heart disease; tendon xanthomas.",
+ "description": [
+  "Total cholesterol above 7.5.",
+  "Premature heart disease in the family.",
+  "Tendon xanthomas."
+ ],
+ "terms": [
+  "Familial hypercholesterolaemia",
+  "1 in 250",
+  "7.5 mmol/L",
+  "premature heart disease",
+  "tendon xanthomas"
+ ],
+ "count": 4,
+ "centre": {
+  "label": "Suspect FH"
+ },
+ "arms": [
+  {
+   "label": "Cholesterol >7.5",
+   "note": "adult",
+   "dir": 0
+  },
+  {
+   "label": "Family history",
+   "note": "premature heart disease",
+   "dir": 225
+  },
+  {
+   "label": "Tendon xanthomas",
+   "dir": 135
+  }
+ ]
+}

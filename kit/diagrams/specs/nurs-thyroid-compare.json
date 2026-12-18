@@ -71,6 +71,11 @@
    "course": "nursing",
    "lesson": "Thyroid disease",
    "unit": "u05"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Hyperthyroidism",
+   "unit": "u06"
   }
  ]
 }

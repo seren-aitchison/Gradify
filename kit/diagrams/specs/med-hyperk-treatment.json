@@ -1,0 +1,42 @@
+{
+ "id": "med-hyperk-treatment",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Hyperkalaemia and hyponatraemia",
+ "title": "Emergency treatment of hyperkalaemia",
+ "caption": "Calcium protects the heart but does not lower potassium; insulin and salbutamol only move it into cells, so it must still be removed.",
+ "alt": "A chain: intravenous calcium to stabilise the myocardium; insulin with glucose and nebulised salbutamol to shift potassium into cells; remove potassium from the body; treat the cause; cardiac monitoring throughout.",
+ "description": [
+  "Calcium: protect the heart.",
+  "Insulin–glucose and salbutamol: shift into cells.",
+  "Remove potassium.",
+  "Treat the cause."
+ ],
+ "terms": [
+  "intravenous calcium",
+  "insulin with glucose",
+  "salbutamol",
+  "cardiac monitoring"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "IV calcium",
+   "note": "stabilise the heart"
+  },
+  {
+   "label": "Insulin + glucose",
+   "note": "shift K⁺ into cells"
+  },
+  {
+   "label": "Nebulised salbutamol",
+   "note": "shift K⁺ into cells"
+  },
+  {
+   "label": "Remove K⁺",
+   "note": "treat the cause"
+  }
+ ],
+ "end": "Monitor ECG and potassium throughout"
+}

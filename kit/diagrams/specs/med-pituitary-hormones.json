@@ -1,0 +1,75 @@
+{
+ "id": "med-pituitary-hormones",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "The hypothalamus and pituitary",
+ "title": "Anterior and posterior pituitary",
+ "caption": "The anterior lobe makes its hormones; the posterior lobe stores hormones made in the hypothalamus.",
+ "alt": "Two rows. Anterior pituitary: growth hormone, prolactin, ACTH, TSH, LH and FSH. Posterior pituitary: antidiuretic hormone (vasopressin) and oxytocin.",
+ "description": [
+  "Anterior: GH, prolactin, ACTH, TSH, LH, FSH.",
+  "Posterior: ADH and oxytocin."
+ ],
+ "terms": [
+  "Anterior pituitary",
+  "growth hormone",
+  "prolactin",
+  "ACTH",
+  "TSH",
+  "Posterior pituitary",
+  "vasopressin",
+  "oxytocin"
+ ],
+ "cols": 6,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Anterior: GH",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Prolactin",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "ACTH",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "TSH",
+   "col": 3,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "LH, FSH",
+   "col": 4,
+   "row": 0,
+   "cs": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Posterior: ADH (vasopressin)",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Oxytocin",
+   "col": 3,
+   "row": 1,
+   "cs": 3,
+   "colour": "a4"
+  }
+ ]
+}

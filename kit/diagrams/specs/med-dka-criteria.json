@@ -1,0 +1,48 @@
+{
+ "id": "med-dka-criteria",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Diabetic ketoacidosis and hyperosmolar hyperglycaemic state",
+ "title": "Diagnosing DKA (JBDS)",
+ "caption": "All three are needed: D for diabetes, K for ketones, A for acidosis.",
+ "alt": "Three boxes. D: glucose above 11.0 mmol/L or known diabetes. K: ketones 3.0 mmol/L or above. A: bicarbonate below 15 mmol/L and/or venous pH below 7.3.",
+ "description": [
+  "Glucose over 11 or known diabetes.",
+  "Ketones 3.0 or more.",
+  "Bicarbonate under 15 or pH under 7.3."
+ ],
+ "terms": [
+  "JBDS criteria",
+  "3.0 mmol/L or above",
+  "Glucose above 11.0 mmol/L",
+  "Bicarbonate below 15 mmol/L"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "D",
+   "note": "glucose >11.0 or known diabetes",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "K",
+   "note": "ketones ≥3.0 mmol/L",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "A",
+   "note": "bicarbonate <15 or venous pH <7.3",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

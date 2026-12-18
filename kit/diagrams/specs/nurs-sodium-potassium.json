@@ -71,5 +71,12 @@
    "note": "arrhythmias, arrest; few symptoms",
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Hyperkalaemia and hyponatraemia",
+   "unit": "u06"
+  }
  ]
 }

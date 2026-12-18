@@ -1,0 +1,109 @@
+{
+ "id": "med-corrected-calcium",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Calcium disorders and the parathyroid glands",
+ "title": "Correcting calcium for albumin",
+ "caption": "Measured calcium 2.20 mmol/L: with albumin 40 g/L that is the true value, but with albumin 25 g/L it corrects to 2.50.",
+ "alt": "A falling straight line of corrected calcium against albumin for a measured calcium of 2.20 mmol/L, using corrected = 2.20 + 0.02 × (40 − albumin). At albumin 40 it is 2.20; at 25 it is 2.50; at 20 it is 2.60.",
+ "description": [
+  "Corrected calcium rises as albumin falls.",
+  "At albumin 40 no correction is needed.",
+  "Albumin 25: 2.20 corrects to 2.50."
+ ],
+ "terms": [
+  "Corrected calcium",
+  "albumin"
+ ],
+ "range": {
+  "x": [
+   15,
+   50
+  ],
+  "y": [
+   1.9,
+   2.8
+  ]
+ },
+ "ticks": [
+  [
+   20,
+   25,
+   30,
+   35,
+   40,
+   45,
+   50
+  ],
+  [
+   2.0,
+   2.2,
+   2.4,
+   2.6,
+   2.8
+  ]
+ ],
+ "grid": [
+  5,
+  0.1
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "axisLabels": [
+  "albumin (g/L)",
+  "corrected calcium (mmol/L)"
+ ],
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "2.2+0.02*(40-x)",
+   "domain": [
+    15,
+    50
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "measured 2.20",
+   "labelAt": [
+    31,
+    2.46
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 40,
+   "y": 2.2,
+   "label": "2.20",
+   "dy": -12
+  },
+  {
+   "x": 25,
+   "y": 2.5,
+   "label": "2.50",
+   "dy": -12,
+   "colour": "a4"
+  }
+ ],
+ "marks": [
+  {
+   "x": 25,
+   "to": 2.5
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "2.2+0.02*(40-x)",
+   "x": 25,
+   "between": [
+    2.49,
+    2.51
+   ],
+   "name": "albumin 25"
+  }
+ ]
+}

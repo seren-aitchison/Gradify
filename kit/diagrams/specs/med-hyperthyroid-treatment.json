@@ -1,0 +1,57 @@
+{
+ "id": "med-hyperthyroid-treatment",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Hyperthyroidism",
+ "title": "Treating hyperthyroidism",
+ "caption": "Beta-blockers treat symptoms only; the other three reduce hormone production.",
+ "alt": "Four boxes: beta-blockers for symptom relief; antithyroid drugs such as carbimazole; radioactive iodine, avoided in pregnancy and active eye disease; surgery, such as for large goitres.",
+ "description": [
+  "Beta-blockers: symptoms.",
+  "Carbimazole.",
+  "Radioiodine (not in pregnancy or active eye disease).",
+  "Thyroidectomy."
+ ],
+ "terms": [
+  "Beta-blockers",
+  "Antithyroid drugs",
+  "carbimazole",
+  "Radioactive iodine",
+  "Surgery"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Beta-blocker",
+   "note": "symptom relief",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Carbimazole",
+   "note": "cuts hormone production",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Radioiodine",
+   "note": "not in pregnancy or active eye disease",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Thyroidectomy",
+   "note": "e.g. large goitre",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

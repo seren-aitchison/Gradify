@@ -1,0 +1,70 @@
+{
+ "id": "med-adrenal-levels",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Adrenal insufficiency",
+ "title": "Primary, secondary and tertiary adrenal insufficiency",
+ "caption": "Only primary disease loses aldosterone too, giving hyperkalaemia; only primary raises ACTH, giving pigmentation.",
+ "alt": "Three columns. Primary (Addison's): adrenal destroyed, usually autoimmune; ACTH high; cortisol and aldosterone low; pigmentation. Secondary: pituitary failure; ACTH low or normal. Tertiary: suppression by long-term glucocorticoids, the commonest cause overall.",
+ "description": [
+  "Primary: adrenal fails, ACTH high.",
+  "Secondary: pituitary fails, ACTH low.",
+  "Tertiary: steroid suppression, commonest."
+ ],
+ "terms": [
+  "Primary (Addison's disease)",
+  "Secondary",
+  "Tertiary",
+  "glucocorticoid",
+  "hyperpigmentation",
+  "high ACTH"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Primary (Addison's)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Secondary",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Tertiary",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "ACTH high",
+   "note": "cortisol + aldosterone low; pigmented",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "ACTH low/normal",
+   "note": "pituitary failure",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Steroid suppression",
+   "note": "commonest overall",
+   "col": 2,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

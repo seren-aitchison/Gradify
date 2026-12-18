@@ -1,0 +1,54 @@
+{
+ "id": "med-annual-checks",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Complications of diabetes",
+ "title": "Annual diabetes care checks",
+ "caption": "Each check targets a complication: ACR for kidneys, foot exam for neuropathy, screening for retinopathy.",
+ "alt": "Annual review in the centre with six arms: HbA1c; blood pressure; cholesterol; kidney function (creatinine and urine ACR); foot examination; eye screening; plus weight and smoking.",
+ "description": [
+  "HbA1c, blood pressure, cholesterol.",
+  "Creatinine and urine ACR.",
+  "Foot examination.",
+  "Eye screening."
+ ],
+ "terms": [
+  "HbA1c",
+  "blood pressure",
+  "cholesterol",
+  "ACR",
+  "foot examination",
+  "Diabetic Eye Screening"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Annual review"
+ },
+ "arms": [
+  {
+   "label": "HbA1c",
+   "dir": 0
+  },
+  {
+   "label": "Blood pressure",
+   "dir": 45
+  },
+  {
+   "label": "Cholesterol",
+   "dir": 135
+  },
+  {
+   "label": "Creatinine, ACR",
+   "dir": 180
+  },
+  {
+   "label": "Foot exam",
+   "dir": 225
+  },
+  {
+   "label": "Eye screening",
+   "dir": 315
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "id": "med-ckd-grid",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Chronic kidney disease",
+ "title": "Classifying CKD by GFR and albuminuria",
+ "caption": "Risk rises down and to the right: a G2 A3 patient can be at higher risk than a G3a A1 patient. Shading here is simplified from the KDIGO heat map.",
+ "alt": "A grid with GFR categories G1 to G5 down the side (G1 90 or more, G2 60–89, G3a 45–59, G3b 30–44, G4 15–29, G5 under 15 mL/min/1.73 m²) and albuminuria categories across the top (A1 ACR under 3, A2 3–30, A3 over 30 mg/mmol). Cells shade from low risk at top left to high risk at bottom right.",
+ "description": [
+  "GFR category down the side, G1 to G5.",
+  "Albuminuria category across, A1 to A3.",
+  "Risk rises with either."
+ ],
+ "terms": [
+  "G1",
+  "G3a",
+  "G3b",
+  "G5",
+  "A1",
+  "A2",
+  "A3",
+  "albuminuria category"
+ ],
+ "cols": 4,
+ "rows": 7,
+ "cover": true,
+ "rowH": 44,
+ "narrowGrid": true,
+ "narrowRowH": 44,
+ "blocks": [
+  {
+   "label": "",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "A1 <3",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "A2 3–30",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "A3 >30",
+   "col": 3,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "G1",
+   "note": "≥90",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "low",
+   "col": 1,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "raised",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "high",
+   "col": 3,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "G2",
+   "note": "60–89",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "low",
+   "col": 1,
+   "row": 2,
+   "colour": "good"
+  },
+  {
+   "label": "raised",
+   "col": 2,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "high",
+   "col": 3,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "G3a",
+   "note": "45–59",
+   "col": 0,
+   "row": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "raised",
+   "col": 1,
+   "row": 3,
+   "colour": "a3"
+  },
+  {
+   "label": "high",
+   "col": 2,
+   "row": 3,
+   "colour": "bad"
+  },
+  {
+   "label": "high",
+   "col": 3,
+   "row": 3,
+   "colour": "bad"
+  },
+  {
+   "label": "G3b",
+   "note": "30–44",
+   "col": 0,
+   "row": 4,
+   "colour": "muted"
+  },
+  {
+   "label": "high",
+   "col": 1,
+   "row": 4,
+   "colour": "bad"
+  },
+  {
+   "label": "high",
+   "col": 2,
+   "row": 4,
+   "colour": "bad"
+  },
+  {
+   "label": "high",
+   "col": 3,
+   "row": 4,
+   "colour": "bad"
+  },
+  {
+   "label": "G4",
+   "note": "15–29",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "high",
+   "col": 1,
+   "row": 5,
+   "colour": "bad"
+  },
+  {
+   "label": "high",
+   "col": 2,
+   "row": 5,
+   "colour": "bad"
+  },
+  {
+   "label": "high",
+   "col": 3,
+   "row": 5,
+   "colour": "bad"
+  },
+  {
+   "label": "G5",
+   "note": "<15",
+   "col": 0,
+   "row": 6,
+   "colour": "muted"
+  },
+  {
+   "label": "high",
+   "col": 1,
+   "row": 6,
+   "colour": "bad"
+  },
+  {
+   "label": "high",
+   "col": 2,
+   "row": 6,
+   "colour": "bad"
+  },
+  {
+   "label": "high",
+   "col": 3,
+   "row": 6,
+   "colour": "bad"
+  }
+ ]
+}

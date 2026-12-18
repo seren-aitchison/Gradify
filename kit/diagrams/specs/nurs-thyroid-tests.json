@@ -90,5 +90,12 @@
   }
  ],
  "narrowGrid": true,
- "narrowRowH": 78
+ "narrowRowH": 78,
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Hypothyroidism",
+   "unit": "u06"
+  }
+ ]
 }

@@ -1,0 +1,60 @@
+{
+ "id": "med-nephron-segments",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Renal physiology and glomerular filtration",
+ "title": "What each part of the nephron does",
+ "caption": "Diuretics act on single segments: loop diuretics on the loop of Henle, thiazides on the distal tubule, spironolactone on the collecting duct.",
+ "alt": "Four boxes in order along the nephron. Glomerulus: filters plasma into Bowman's capsule, holding back cells and large proteins. Proximal tubule: reabsorbs most sodium, water, glucose and amino acids. Loop of Henle: builds the concentration gradient. Distal tubule and collecting duct: fine-tune sodium, potassium, acid and water under aldosterone and antidiuretic hormone.",
+ "description": [
+  "Glomerulus filters.",
+  "Proximal tubule reabsorbs the bulk.",
+  "Loop of Henle builds the gradient.",
+  "Distal tubule and collecting duct fine-tune under hormones."
+ ],
+ "terms": [
+  "Glomerulus",
+  "Bowman's capsule",
+  "Proximal tubule",
+  "Loop of Henle",
+  "concentration gradient",
+  "Distal tubule and collecting duct",
+  "aldosterone",
+  "antidiuretic hormone"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Glomerulus",
+   "col": 0,
+   "row": 0,
+   "note": "filters plasma; cells and big proteins stay",
+   "colour": "a1"
+  },
+  {
+   "label": "Proximal tubule",
+   "col": 1,
+   "row": 0,
+   "note": "reabsorbs most Na⁺, water, glucose, amino acids",
+   "colour": "a3"
+  },
+  {
+   "label": "Loop of Henle",
+   "col": 2,
+   "row": 0,
+   "note": "builds the concentration gradient",
+   "colour": "a4"
+  },
+  {
+   "label": "Distal tubule, collecting duct",
+   "col": 3,
+   "row": 0,
+   "note": "fine-tune Na⁺, K⁺, acid, water (aldosterone, ADH)",
+   "colour": "a5"
+  }
+ ]
+}

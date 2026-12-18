@@ -1,0 +1,49 @@
+{
+ "id": "med-hypo-levels",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Hypoglycaemia",
+ "title": "Levels of hypoglycaemia",
+ "caption": "'Severe' is defined by needing help, not by the number.",
+ "alt": "Three boxes. Level 1: glucose below 4.0 mmol/L, 'four is the floor'. Level 2: below 3.0, clinically significant. Severe: needs another person's help, whatever the glucose.",
+ "description": [
+  "Level 1: under 4.0.",
+  "Level 2: under 3.0.",
+  "Severe: needs help from another person."
+ ],
+ "terms": [
+  "Level 1",
+  "Level 2",
+  "four is the floor",
+  "Severe",
+  "help from another person"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Level 1",
+   "note": "<4.0 mmol/L",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Level 2",
+   "note": "<3.0 mmol/L",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Severe",
+   "note": "needs another person's help",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

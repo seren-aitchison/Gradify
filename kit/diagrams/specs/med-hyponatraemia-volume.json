@@ -1,0 +1,69 @@
+{
+ "id": "med-hyponatraemia-volume",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Hyperkalaemia and hyponatraemia",
+ "title": "Hyponatraemia by volume status",
+ "caption": "Volume status points to the cause, so examine the patient before reaching for the fluids.",
+ "alt": "Three columns. Low volume: diuretics, losses, adrenal insufficiency. Normal volume: SIADH, hypothyroidism, excess water intake. High volume: heart failure, cirrhosis.",
+ "description": [
+  "Hypovolaemic: diuretics, adrenal insufficiency.",
+  "Euvolaemic: SIADH, hypothyroidism, water excess.",
+  "Hypervolaemic: heart failure, cirrhosis."
+ ],
+ "terms": [
+  "volume status",
+  "diuretics",
+  "SIADH",
+  "heart failure",
+  "cirrhosis",
+  "hypothyroidism",
+  "adrenal insufficiency",
+  "excess water intake"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Low volume",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Normal volume",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "High volume",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "diuretics, adrenal insufficiency",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "SIADH, hypothyroidism, excess water",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "heart failure, cirrhosis",
+   "col": 2,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

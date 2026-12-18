@@ -29,5 +29,12 @@
     }
    ]
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Lipid disorders",
+   "unit": "u06"
+  }
  ]
 }

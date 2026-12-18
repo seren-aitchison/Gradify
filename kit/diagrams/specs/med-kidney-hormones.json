@@ -1,0 +1,46 @@
+{
+ "id": "med-kidney-hormones",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Renal physiology and glomerular filtration",
+ "title": "The kidney as an endocrine organ",
+ "caption": "Each hormone explains a CKD complication: low erythropoietin gives anaemia, low calcitriol gives bone disease, renin drives hypertension.",
+ "alt": "The kidney in the centre with three outward arrows. Renin, released when renal perfusion falls, switches on the renin–angiotensin–aldosterone system. Erythropoietin stimulates red cell production; deficiency causes anaemia in CKD. Activated vitamin D (calcitriol) supports calcium absorption.",
+ "description": [
+  "Renin: activates RAAS when perfusion falls.",
+  "Erythropoietin: red cell production.",
+  "Calcitriol: calcium absorption."
+ ],
+ "terms": [
+  "Renin",
+  "renin–angiotensin–aldosterone system",
+  "Erythropoietin",
+  "anaemia",
+  "calcitriol",
+  "calcium absorption"
+ ],
+ "count": 4,
+ "inward": false,
+ "centre": {
+  "label": "Kidney",
+  "note": "endocrine roles"
+ },
+ "arms": [
+  {
+   "label": "Renin",
+   "note": "perfusion falls → RAAS",
+   "dir": 0
+  },
+  {
+   "label": "Erythropoietin",
+   "note": "red cells; low in CKD → anaemia",
+   "dir": 225
+  },
+  {
+   "label": "Calcitriol",
+   "note": "active vitamin D → calcium absorption",
+   "dir": 135
+  }
+ ]
+}

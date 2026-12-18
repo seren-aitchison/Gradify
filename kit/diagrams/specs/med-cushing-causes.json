@@ -1,0 +1,51 @@
+{
+ "id": "med-cushing-causes",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Cushing's syndrome",
+ "title": "Causes of Cushing's syndrome",
+ "caption": "Cushing's disease means the pituitary cause specifically; Cushing's syndrome is any cause.",
+ "alt": "Three groups: exogenous glucocorticoids, by far the commonest; ACTH-dependent, pituitary adenoma (Cushing's disease) or ectopic ACTH such as small cell lung cancer; ACTH-independent, adrenal adenoma or carcinoma.",
+ "description": [
+  "Exogenous steroids: commonest.",
+  "ACTH-dependent: pituitary or ectopic.",
+  "ACTH-independent: adrenal tumour."
+ ],
+ "terms": [
+  "Exogenous",
+  "ACTH-dependent",
+  "Cushing's disease",
+  "ectopic ACTH",
+  "small cell lung cancer",
+  "ACTH-independent",
+  "adrenal adenoma"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Exogenous steroids",
+   "note": "by far the commonest",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "ACTH-dependent",
+   "note": "pituitary (Cushing's disease); ectopic, e.g. small cell lung",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "ACTH-independent",
+   "note": "adrenal adenoma or carcinoma",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "med-aki-escalation",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Acute kidney injury",
+ "title": "When AKI needs urgent renal help",
+ "caption": "These four are the classic indications for renal replacement therapy when medical treatment fails.",
+ "alt": "A centre labelled 'urgent senior and renal advice' with four arms: severe hyperkalaemia, pulmonary oedema, severe acidosis and uraemic symptoms such as encephalopathy or pericarditis.",
+ "description": [
+  "Severe hyperkalaemia.",
+  "Pulmonary oedema.",
+  "Severe acidosis.",
+  "Uraemic symptoms."
+ ],
+ "terms": [
+  "severe hyperkalaemia",
+  "pulmonary oedema",
+  "severe acidosis",
+  "uraemic"
+ ],
+ "count": 5,
+ "centre": {
+  "label": "Escalate",
+  "note": "may need renal replacement"
+ },
+ "arms": [
+  {
+   "label": "Severe hyperkalaemia",
+   "dir": 315
+  },
+  {
+   "label": "Pulmonary oedema",
+   "dir": 45
+  },
+  {
+   "label": "Severe acidosis",
+   "dir": 225
+  },
+  {
+   "label": "Uraemic symptoms",
+   "dir": 135
+  }
+ ]
+}

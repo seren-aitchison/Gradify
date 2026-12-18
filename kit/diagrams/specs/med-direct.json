@@ -1,0 +1,40 @@
+{
+ "id": "med-direct",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Type 2 diabetes",
+ "title": "The DiRECT trial in numbers",
+ "caption": "Remission tracked weight loss: the more weight lost, the more likely remission.",
+ "alt": "Two boxes. Intervention: low-calorie total diet replacement in primary care, 46% in remission at 12 months. Control: usual care, about 4% in remission.",
+ "description": [
+  "Diet replacement: 46% remission at 12 months.",
+  "Remission linked to weight lost."
+ ],
+ "terms": [
+  "DiRECT trial",
+  "total diet replacement",
+  "46% of the intervention group",
+  "remission"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Diet replacement",
+   "note": "46% in remission at 12 months",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Usual care",
+   "note": "about 4% in remission",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  }
+ ]
+}

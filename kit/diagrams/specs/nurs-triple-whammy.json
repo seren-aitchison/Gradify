@@ -58,5 +58,12 @@
    "cs": 3,
    "colour": "muted"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Acute kidney injury",
+   "unit": "u06"
+  }
  ]
 }

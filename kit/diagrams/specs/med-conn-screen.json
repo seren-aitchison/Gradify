@@ -1,0 +1,45 @@
+{
+ "id": "med-conn-screen",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Primary hyperaldosteronism and phaeochromocytoma",
+ "title": "Who to screen for primary hyperaldosteronism",
+ "caption": "It is the commonest endocrine cause of hypertension, and potassium is often normal.",
+ "alt": "Aldosterone-to-renin ratio in the centre with four arms: hypertension with hypokalaemia; resistant hypertension despite three drugs; hypertension at a young age; an adrenal incidentaloma.",
+ "description": [
+  "Hypertension with hypokalaemia.",
+  "Resistant hypertension.",
+  "Young age.",
+  "Adrenal incidentaloma."
+ ],
+ "terms": [
+  "hypokalaemia",
+  "Resistant hypertension",
+  "young age",
+  "adrenal incidentaloma",
+  "aldosterone-to-renin ratio"
+ ],
+ "count": 5,
+ "centre": {
+  "label": "Check aldosterone : renin"
+ },
+ "arms": [
+  {
+   "label": "Low K⁺ + hypertension",
+   "dir": 315
+  },
+  {
+   "label": "Resistant hypertension",
+   "dir": 45
+  },
+  {
+   "label": "Young onset",
+   "dir": 225
+  },
+  {
+   "label": "Adrenal incidentaloma",
+   "dir": 135
+  }
+ ]
+}

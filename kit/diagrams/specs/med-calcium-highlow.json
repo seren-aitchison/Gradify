@@ -1,0 +1,58 @@
+{
+ "id": "med-calcium-highlow",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Calcium disorders and the parathyroid glands",
+ "title": "High and low calcium",
+ "caption": "Hypercalcaemia: outpatients usually have parathyroid disease, inpatients usually cancer.",
+ "alt": "Two columns. Hypercalcaemia: primary hyperparathyroidism or malignancy; bones, stones, groans and moans; severe above 3.5 mmol/L. Hypocalcaemia: vitamin D deficiency, CKD, after neck surgery, low magnesium; tingling, tetany, Chvostek's and Trousseau's signs, prolonged QT.",
+ "description": [
+  "Hypercalcaemia: hyperparathyroidism, malignancy; bones, stones, groans, moans.",
+  "Hypocalcaemia: tingling, tetany, long QT."
+ ],
+ "terms": [
+  "Hypercalcaemia",
+  "primary hyperparathyroidism",
+  "malignancy",
+  "bones, stones, groans and moans",
+  "Hypocalcaemia",
+  "tetany",
+  "Chvostek's",
+  "prolonged QT"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "narrowGrid": true,
+ "narrowRowH": 130,
+ "blocks": [
+  {
+   "label": "High: hyperparathyroidism, malignancy",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Low: vitamin D lack, CKD, neck surgery, low Mg²⁺",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Bones, stones, groans, moans",
+   "note": "thirst, polyuria; >3.5 is severe",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Tingling, tetany",
+   "note": "Chvostek, Trousseau, long QT",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  }
+ ]
+}

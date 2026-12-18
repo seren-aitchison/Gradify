@@ -1,0 +1,45 @@
+{
+ "id": "med-pth-actions",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Calcium disorders and the parathyroid glands",
+ "title": "How PTH raises calcium",
+ "caption": "Low calcium switches PTH on; high calcium switches it off.",
+ "alt": "PTH in the centre with three outward arms: releases calcium from bone; increases kidney reabsorption of calcium; activates vitamin D, which increases gut absorption.",
+ "description": [
+  "Bone releases calcium.",
+  "Kidney reabsorbs more.",
+  "Activated vitamin D increases gut absorption."
+ ],
+ "terms": [
+  "Parathyroid hormone (PTH)",
+  "bone",
+  "kidney reabsorption",
+  "Activated vitamin D",
+  "gut absorption"
+ ],
+ "count": 4,
+ "inward": false,
+ "centre": {
+  "label": "PTH",
+  "note": "released when calcium is low"
+ },
+ "arms": [
+  {
+   "label": "Bone",
+   "note": "releases calcium",
+   "dir": 0
+  },
+  {
+   "label": "Kidney",
+   "note": "reabsorbs calcium; activates vitamin D",
+   "dir": 225
+  },
+  {
+   "label": "Gut",
+   "note": "vitamin D boosts absorption",
+   "dir": 135
+  }
+ ]
+}

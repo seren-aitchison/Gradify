@@ -1,0 +1,47 @@
+{
+ "id": "med-uti-tree",
+ "renderer": "decision-tree",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Urinary tract infection",
+ "title": "Diagnosing UTI by group (UKHSA)",
+ "caption": "Dipsticks mislead in older people because asymptomatic bacteriuria is so common.",
+ "alt": "A decision tree. Is the patient a non-pregnant woman under 65? If not: men, pregnant women and catheterised patients need a urine culture, and in over 65s diagnose clinically without a dipstick. If yes: two or more of dysuria, new nocturia and cloudy urine? If yes, UTI is likely. If not, a dipstick may help and other causes should be considered.",
+ "description": [
+  "Women under 65: use symptoms.",
+  "Over 65s: no dipsticks.",
+  "Men, pregnant, catheterised: culture."
+ ],
+ "terms": [
+  "Women under 65",
+  "dysuria, new nocturia, cloudy urine",
+  "Over 65s",
+  "urine culture",
+  "asymptomatic bacteriuria"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Non-pregnant woman under 65?",
+   "yes": "b",
+   "no": "o1"
+  },
+  "b": {
+   "q": "Two or more of dysuria, new nocturia, cloudy urine?",
+   "yes": "o2",
+   "no": "o3"
+  },
+  "o1": {
+   "outcome": "No dipstick over 65; culture if male, pregnant or catheter",
+   "tone": "warn"
+  },
+  "o2": {
+   "outcome": "UTI likely: treat or back-up script",
+   "tone": "good"
+  },
+  "o3": {
+   "outcome": "Dipstick may help; consider other causes",
+   "tone": "neutral"
+  }
+ }
+}

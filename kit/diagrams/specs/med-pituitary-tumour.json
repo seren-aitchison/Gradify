@@ -1,0 +1,45 @@
+{
+ "id": "med-pituitary-tumour",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "The hypothalamus and pituitary",
+ "title": "Three ways a pituitary adenoma causes trouble",
+ "caption": "Pressure on the optic chiasm takes the outer half of each visual field: bitemporal hemianopia.",
+ "alt": "A pituitary adenoma in the centre with three arms: hormone excess (prolactinoma, acromegaly, Cushing's disease); mass effect (headache, bitemporal hemianopia); hypopituitarism (loss of other hormones).",
+ "description": [
+  "Hormone excess.",
+  "Mass effect: headache, bitemporal hemianopia.",
+  "Hypopituitarism."
+ ],
+ "terms": [
+  "Hormone excess",
+  "prolactinoma",
+  "acromegaly",
+  "Mass effect",
+  "bitemporal hemianopia",
+  "Hypopituitarism"
+ ],
+ "count": 4,
+ "inward": false,
+ "centre": {
+  "label": "Pituitary adenoma"
+ },
+ "arms": [
+  {
+   "label": "Hormone excess",
+   "note": "prolactinoma, acromegaly",
+   "dir": 0
+  },
+  {
+   "label": "Mass effect",
+   "note": "headache, bitemporal hemianopia",
+   "dir": 225
+  },
+  {
+   "label": "Hypopituitarism",
+   "note": "other hormones lost",
+   "dir": 135
+  }
+ ]
+}

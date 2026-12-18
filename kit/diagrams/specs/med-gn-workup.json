@@ -1,0 +1,44 @@
+{
+ "id": "med-gn-workup",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Glomerulonephritis and nephrotic syndrome",
+ "title": "Investigating suspected glomerular disease",
+ "caption": "Biopsy usually gives the answer, but the cheap tests decide how urgently it is needed.",
+ "alt": "A chain: urine dipstick and microscopy; quantify protein or albumin; blood tests (creatinine, albumin, immunology); kidney ultrasound; kidney biopsy.",
+ "description": [
+  "Dipstick and microscopy.",
+  "Quantify proteinuria.",
+  "Blood tests and immunology.",
+  "Ultrasound.",
+  "Biopsy."
+ ],
+ "terms": [
+  "Urine dipstick",
+  "microscopy",
+  "immunology",
+  "kidney ultrasound",
+  "kidney biopsy"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Dipstick, microscopy"
+  },
+  {
+   "label": "Quantify protein"
+  },
+  {
+   "label": "Bloods",
+   "note": "creatinine, albumin, immunology"
+  },
+  {
+   "label": "Ultrasound"
+  },
+  {
+   "label": "Biopsy",
+   "note": "confirms the lesion"
+  }
+ ]
+}

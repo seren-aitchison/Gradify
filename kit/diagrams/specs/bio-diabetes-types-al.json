@@ -24,5 +24,12 @@
    "id": "differ",
    "text": "insulin is absent in type I but made in type II"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Type 2 diabetes",
+   "unit": "u06"
+  }
  ]
 }

@@ -1,0 +1,49 @@
+{
+ "id": "med-t1-care",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Type 1 diabetes",
+ "title": "Living with type 1 diabetes",
+ "caption": "Insulin keeps people alive; monitoring and education let them use it safely.",
+ "alt": "Type 1 diabetes in the centre with four arms: basal–bolus insulin or a pump; continuous glucose monitoring or hybrid closed-loop; structured education such as DAFNE with carbohydrate counting; target HbA1c of 48 mmol/mol or lower, balanced against hypoglycaemia.",
+ "description": [
+  "Basal–bolus insulin or pump.",
+  "Continuous glucose monitoring.",
+  "Structured education (DAFNE).",
+  "HbA1c target 48 or lower."
+ ],
+ "terms": [
+  "basal–bolus",
+  "continuous glucose monitoring",
+  "hybrid closed-loop",
+  "DAFNE",
+  "carbohydrate counting",
+  "Target HbA1c"
+ ],
+ "count": 5,
+ "centre": {
+  "label": "Type 1",
+  "note": "absolute insulin deficiency"
+ },
+ "arms": [
+  {
+   "label": "Basal–bolus or pump",
+   "dir": 315
+  },
+  {
+   "label": "CGM, closed-loop",
+   "dir": 45
+  },
+  {
+   "label": "DAFNE education",
+   "note": "carb counting",
+   "dir": 225
+  },
+  {
+   "label": "HbA1c ≤48",
+   "note": "avoid hypos",
+   "dir": 135
+  }
+ ]
+}

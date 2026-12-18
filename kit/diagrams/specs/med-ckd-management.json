@@ -1,0 +1,52 @@
+{
+ "id": "med-ckd-management",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Chronic kidney disease",
+ "title": "Slowing CKD and protecting the heart",
+ "caption": "Most people with CKD die of cardiovascular disease rather than reach kidney failure, so the statin matters as much as the ACE inhibitor.",
+ "alt": "CKD in the centre with five arms: control blood pressure; ACE inhibitor or ARB if albuminuria; SGLT2 inhibitor; statin; review medicines and avoid nephrotoxins.",
+ "description": [
+  "Blood pressure control.",
+  "ACE inhibitor or ARB with albuminuria.",
+  "SGLT2 inhibitor.",
+  "Statin.",
+  "Medicine review."
+ ],
+ "terms": [
+  "blood pressure",
+  "ACE inhibitor or ARB",
+  "SGLT2 inhibitors",
+  "Statin",
+  "nephrotoxins"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "CKD care"
+ },
+ "arms": [
+  {
+   "label": "Blood pressure",
+   "dir": 0
+  },
+  {
+   "label": "ACE-i or ARB",
+   "note": "if albuminuria",
+   "dir": 45
+  },
+  {
+   "label": "SGLT2 inhibitor",
+   "dir": 135
+  },
+  {
+   "label": "Statin",
+   "dir": 180
+  },
+  {
+   "label": "Avoid nephrotoxins",
+   "note": "adjust doses",
+   "dir": 270
+  }
+ ]
+}

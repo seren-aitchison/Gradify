@@ -69,5 +69,12 @@
    "note": "delay leads to DKA",
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Type 1 diabetes",
+   "unit": "u06"
+  }
  ]
 }

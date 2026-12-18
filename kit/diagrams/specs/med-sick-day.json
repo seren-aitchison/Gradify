@@ -1,0 +1,47 @@
+{
+ "id": "med-sick-day",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Diabetic ketoacidosis and hyperosmolar hyperglycaemic state",
+ "title": "Sick-day rules for insulin users",
+ "caption": "The single most important rule: never stop insulin when unwell.",
+ "alt": "Sick-day rules in the centre with four arms: never stop insulin; check glucose and ketones more often; keep hydrated; seek urgent help if ketones are high or vomiting persists.",
+ "description": [
+  "Never stop insulin.",
+  "Test more often.",
+  "Keep hydrated.",
+  "Get help early."
+ ],
+ "terms": [
+  "Sick-day rules",
+  "never stop insulin",
+  "glucose and ketones",
+  "keep hydrated",
+  "vomiting persists"
+ ],
+ "count": 5,
+ "centre": {
+  "label": "Sick-day rules"
+ },
+ "arms": [
+  {
+   "label": "Never stop insulin",
+   "dir": 315
+  },
+  {
+   "label": "Test glucose, ketones",
+   "note": "more often",
+   "dir": 45
+  },
+  {
+   "label": "Keep hydrated",
+   "dir": 225
+  },
+  {
+   "label": "Seek help",
+   "note": "high ketones, vomiting",
+   "dir": 135
+  }
+ ]
+}

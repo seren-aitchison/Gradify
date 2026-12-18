@@ -42,5 +42,12 @@
   {
    "label": "Angiotensin II"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Primary hyperaldosteronism and phaeochromocytoma",
+   "unit": "u06"
+  }
  ]
 }

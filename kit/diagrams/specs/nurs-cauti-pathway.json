@@ -48,5 +48,12 @@
    "label": "Risk rises daily",
    "note": "CAUTI: fever, confusion, pain"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Urinary tract infection",
+   "unit": "u06"
+  }
  ]
 }

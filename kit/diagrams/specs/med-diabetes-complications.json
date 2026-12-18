@@ -1,0 +1,80 @@
+{
+ "id": "med-diabetes-complications",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Complications of diabetes",
+ "title": "Small-vessel and large-vessel damage",
+ "caption": "Microvascular damage tracks glucose; macrovascular risk also needs blood pressure, lipids and smoking addressed.",
+ "alt": "Two rows. Microvascular: retinopathy, nephropathy, neuropathy. Macrovascular: coronary heart disease, stroke, peripheral arterial disease.",
+ "description": [
+  "Micro: eyes, kidneys, nerves.",
+  "Macro: heart, brain, legs."
+ ],
+ "terms": [
+  "Microvascular complications",
+  "Retinopathy",
+  "Nephropathy",
+  "Neuropathy",
+  "Macrovascular complications",
+  "coronary heart disease",
+  "stroke",
+  "peripheral arterial disease"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "narrowGrid": true,
+ "narrowRowH": 90,
+ "blocks": [
+  {
+   "label": "Micro",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Retinopathy",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Nephropathy",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Neuropathy",
+   "col": 3,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Macro",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Coronary disease",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Stroke",
+   "col": 2,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Peripheral arterial",
+   "col": 3,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

@@ -49,5 +49,12 @@
    "outcome": "Call for help: glucagon IM or IV glucose per protocol; nothing by mouth",
    "tone": "bad"
   }
- }
+ },
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Hypoglycaemia",
+   "unit": "u06"
+  }
+ ]
 }

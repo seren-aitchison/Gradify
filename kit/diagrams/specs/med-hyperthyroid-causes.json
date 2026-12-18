@@ -1,0 +1,58 @@
+{
+ "id": "med-hyperthyroid-causes",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Hyperthyroidism",
+ "title": "Causes of hyperthyroidism",
+ "caption": "Thyroiditis is often self-limiting, so antithyroid drugs are not the answer for it.",
+ "alt": "Four boxes: Graves' disease (TSH receptor antibodies, commonest in the UK, may cause eye disease); toxic multinodular goitre and toxic adenoma; thyroiditis after viral illness or pregnancy, often temporary; drugs such as amiodarone and excess levothyroxine.",
+ "description": [
+  "Graves' disease.",
+  "Toxic nodules.",
+  "Thyroiditis: temporary.",
+  "Drugs."
+ ],
+ "terms": [
+  "Graves' disease",
+  "TSH receptor antibodies",
+  "Toxic multinodular goitre",
+  "toxic adenoma",
+  "Thyroiditis",
+  "excess levothyroxine"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Graves'",
+   "note": "TSH receptor antibodies; UK commonest",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Toxic nodules",
+   "note": "multinodular goitre, adenoma",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Thyroiditis",
+   "note": "viral, postpartum; often temporary",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Drugs",
+   "note": "amiodarone, excess levothyroxine",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

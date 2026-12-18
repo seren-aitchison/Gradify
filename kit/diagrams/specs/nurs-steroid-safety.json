@@ -64,5 +64,12 @@
    "cs": 3,
    "colour": "muted"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Adrenal insufficiency",
+   "unit": "u06"
+  }
  ]
 }

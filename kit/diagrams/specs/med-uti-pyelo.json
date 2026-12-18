@@ -1,0 +1,51 @@
+{
+ "id": "med-uti-pyelo",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Urinary tract infection",
+ "title": "Cystitis or pyelonephritis?",
+ "caption": "Systemic features and loin pain mean the kidney is involved and change the antibiotic and its duration.",
+ "alt": "Two boxes. Lower UTI (cystitis): dysuria, frequency, urgency, suprapubic pain, new nocturia, cloudy urine. Pyelonephritis: fever, rigors, loin pain, nausea and vomiting, sometimes with lower urinary symptoms. Below: E. coli causes most community UTIs.",
+ "description": [
+  "Cystitis: bladder symptoms.",
+  "Pyelonephritis: fever, rigors, loin pain.",
+  "E. coli causes most."
+ ],
+ "terms": [
+  "Lower UTI (cystitis)",
+  "dysuria",
+  "suprapubic pain",
+  "Pyelonephritis",
+  "rigors",
+  "loin pain",
+  "Escherichia coli"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Cystitis",
+   "note": "dysuria, frequency, urgency, suprapubic pain, cloudy urine",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Pyelonephritis",
+   "note": "fever, rigors, loin pain, vomiting",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "E. coli causes most community-acquired UTIs",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "muted"
+  }
+ ]
+}

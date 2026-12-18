@@ -1,0 +1,61 @@
+{
+ "id": "med-lipid-profile",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Lipid disorders",
+ "title": "The lipid profile",
+ "caption": "Non-HDL is what you track on treatment, and needs no fasting sample.",
+ "alt": "Five boxes: total cholesterol; HDL ('good'); LDL ('bad'); triglycerides; non-HDL cholesterol = total − HDL, used by NICE to monitor treatment.",
+ "description": [
+  "Total, HDL, LDL, triglycerides.",
+  "Non-HDL = total − HDL."
+ ],
+ "terms": [
+  "Total cholesterol",
+  "HDL cholesterol",
+  "LDL cholesterol",
+  "triglycerides",
+  "Non-HDL cholesterol"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Total",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "HDL",
+   "note": "'good'",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "LDL",
+   "note": "'bad'",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Triglycerides",
+   "col": 3,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Non-HDL = total − HDL",
+   "note": "NICE monitoring target",
+   "col": 0,
+   "row": 1,
+   "cs": 4,
+   "colour": "a4"
+  }
+ ]
+}

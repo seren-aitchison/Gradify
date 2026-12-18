@@ -59,5 +59,12 @@
    "detail": "glargine, detemir, degludec: basal",
    "colour": "a1"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Type 1 diabetes",
+   "unit": "u06"
+  }
  ]
 }

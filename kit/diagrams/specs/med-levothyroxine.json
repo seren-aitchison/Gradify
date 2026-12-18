@@ -1,0 +1,35 @@
+{
+ "id": "med-levothyroxine",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u06",
+ "lesson": "Hypothyroidism",
+ "title": "Starting and adjusting levothyroxine",
+ "caption": "TSH lags behind dose changes, so recheck after weeks, not days.",
+ "alt": "A cycle: start levothyroxine at an individualised dose; wait several weeks; check TSH; adjust dose to keep TSH in the reference range; repeat until stable, then check yearly.",
+ "description": [
+  "Start an individual dose.",
+  "Check TSH after weeks.",
+  "Adjust to keep TSH in range."
+ ],
+ "terms": [
+  "Levothyroxine",
+  "TSH in the reference range"
+ ],
+ "kind": "cycle",
+ "steps": [
+  {
+   "label": "Start dose",
+   "note": "individualised"
+  },
+  {
+   "label": "Wait weeks"
+  },
+  {
+   "label": "Check TSH"
+  },
+  {
+   "label": "Adjust dose"
+  }
+ ]
+}
