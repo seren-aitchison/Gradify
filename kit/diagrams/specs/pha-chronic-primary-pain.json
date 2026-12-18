@@ -1,0 +1,51 @@
+{
+ "id": "pha-chronic-primary-pain",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Analgesic ladder and simple analgesics",
+ "title": "Chronic primary pain (NICE NG193)",
+ "caption": "The WHO ladder was designed for cancer pain, not chronic non-cancer pain.",
+ "alt": "Two columns. Offer: exercise, psychological therapies, acupuncture; consider amitriptyline or duloxetine. Don't start: paracetamol, NSAIDs, opioids, gabapentinoids, benzodiazepines; review and reduce existing ones.",
+ "description": [
+  "Offer: exercise, therapy.",
+  "Don't start: analgesics."
+ ],
+ "terms": [
+  "Chronic primary pain",
+  "exercise, psychological therapies and acupuncture",
+  "Don't start paracetamol, NSAIDs, opioids"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "narrowGrid": true,
+ "narrowRowH": 120,
+ "blocks": [
+  {
+   "label": "Offer",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Don't start",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Exercise, psychological therapy, acupuncture; amitriptyline or duloxetine",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Paracetamol, NSAIDs, opioids, gabapentinoids, benzodiazepines",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  }
+ ]
+}

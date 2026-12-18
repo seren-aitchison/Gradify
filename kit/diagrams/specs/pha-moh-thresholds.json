@@ -1,0 +1,39 @@
+{
+ "id": "pha-moh-thresholds",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Migraine",
+ "title": "Medication overuse headache thresholds",
+ "caption": "Managed by stopping the overused medicine, with support.",
+ "alt": "Two thresholds. Triptans or opioids on 10 or more days a month. Simple analgesics on 15 or more days a month.",
+ "description": [
+  "Triptans, opioids: ≥ 10 days.",
+  "Simple analgesics: ≥ 15 days."
+ ],
+ "terms": [
+  "Medication overuse headache",
+  "10 or more days a month",
+  "15 or more days a month"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Triptans, opioids",
+   "note": "≥ 10 days a month",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Simple analgesics",
+   "note": "≥ 15 days a month",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

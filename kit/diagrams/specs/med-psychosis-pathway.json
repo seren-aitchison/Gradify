@@ -38,5 +38,12 @@
    "note": "after 2 failed"
   }
  ],
- "end": "Monitor weight, glucose, lipids, movement"
+ "end": "Monitor weight, glucose, lipids, movement",
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Schizophrenia and psychosis",
+   "unit": "u10"
+  }
+ ]
 }

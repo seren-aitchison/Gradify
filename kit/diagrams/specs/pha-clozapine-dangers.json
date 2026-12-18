@@ -1,0 +1,59 @@
+{
+ "id": "pha-clozapine-dangers",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Schizophrenia and psychosis",
+ "title": "Clozapine's serious effects",
+ "caption": "Report sore throat, fever, constipation or chest pain promptly.",
+ "alt": "Clozapine in the centre with six serious effects: neutropenia and agranulocytosis; myocarditis (early); severe constipation and bowel obstruction (can be fatal); seizures; hypersalivation; weight gain and diabetes. Levels rise on stopping smoking.",
+ "description": [
+  "Neutropenia.",
+  "Myocarditis.",
+  "Constipation.",
+  "Seizures.",
+  "Hypersalivation.",
+  "Metabolic."
+ ],
+ "terms": [
+  "agranulocytosis",
+  "myocarditis",
+  "bowel obstruction",
+  "hypersalivation",
+  "stop smoking"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "Clozapine"
+ },
+ "arms": [
+  {
+   "label": "Neutropenia",
+   "note": "FBC",
+   "dir": 0
+  },
+  {
+   "label": "Myocarditis",
+   "note": "early",
+   "dir": 60
+  },
+  {
+   "label": "Constipation",
+   "note": "can kill",
+   "dir": 120
+  },
+  {
+   "label": "Seizures",
+   "dir": 180
+  },
+  {
+   "label": "Hypersalivation",
+   "dir": 240
+  },
+  {
+   "label": "Weight, diabetes",
+   "dir": 300
+  }
+ ]
+}

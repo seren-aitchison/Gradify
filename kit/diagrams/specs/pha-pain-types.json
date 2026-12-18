@@ -1,0 +1,48 @@
+{
+ "id": "pha-pain-types",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Pain physiology and assessment",
+ "title": "Three kinds of pain",
+ "caption": "Chronic pain lasts more than 3 months and needs a different approach.",
+ "alt": "Three types. Nociceptive: tissue damage (injury, arthritis). Neuropathic: nerve damage (diabetic neuropathy, shingles, sciatica). Nociplastic: altered processing (fibromyalgia, chronic primary pain).",
+ "description": [
+  "Nociceptive.",
+  "Neuropathic.",
+  "Nociplastic."
+ ],
+ "terms": [
+  "Nociceptive",
+  "Neuropathic",
+  "Nociplastic",
+  "more than 3 months"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Nociceptive",
+   "note": "injury, arthritis",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Neuropathic",
+   "note": "neuropathy, shingles, sciatica",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Nociplastic",
+   "note": "fibromyalgia",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

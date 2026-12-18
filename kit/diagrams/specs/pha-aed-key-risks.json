@@ -1,0 +1,93 @@
+{
+ "id": "pha-aed-key-risks",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Antiepileptic drugs",
+ "title": "Key antiseizure drugs and their risks",
+ "caption": "Don't stop suddenly; follow titration schedules exactly.",
+ "alt": "Five drugs. Carbamazepine: enzyme inducer, hyponatraemia, rash (HLA-B*15:02), blood disorders. Phenytoin: non-linear kinetics, gum hypertrophy, levels. Lamotrigine: rash including SJS (slow titration); CHC lowers levels. Levetiracetam: mood and behaviour. Valproate: teratogenic, liver, pancreatitis, weight, tremor.",
+ "description": [
+  "Carbamazepine.",
+  "Phenytoin.",
+  "Lamotrigine.",
+  "Levetiracetam.",
+  "Valproate."
+ ],
+ "terms": [
+  "Carbamazepine",
+  "Phenytoin",
+  "Lamotrigine",
+  "Levetiracetam",
+  "Sodium valproate",
+  "HLA-B*15:02"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Carbamazepine",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Inducer; Na⁺ ↓; HLA-B*15:02 rash",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Phenytoin",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Non-linear; gums; levels",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lamotrigine",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "SJS: titrate slowly; CHC ↓ levels",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Levetiracetam",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Mood, behaviour",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Valproate",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Teratogenic; liver; pancreas",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

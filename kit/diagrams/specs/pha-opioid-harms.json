@@ -1,0 +1,57 @@
+{
+ "id": "pha-opioid-harms",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Opioids",
+ "title": "Opioid harms to counsel on",
+ "caption": "It's an offence to drive impaired.",
+ "alt": "Regular opioid in the centre with six harms: constipation (always co-prescribe a laxative); nausea; drowsiness; respiratory depression (worse with gabapentinoids, benzodiazepines, alcohol); dependence and tolerance; driving impairment.",
+ "description": [
+  "Constipation.",
+  "Nausea.",
+  "Drowsiness.",
+  "Respiratory depression.",
+  "Dependence.",
+  "Driving."
+ ],
+ "terms": [
+  "co-prescribe a laxative",
+  "respiratory depression",
+  "dependence and tolerance",
+  "Drug driving"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "Regular opioid"
+ },
+ "arms": [
+  {
+   "label": "Constipation",
+   "note": "laxative",
+   "dir": 0
+  },
+  {
+   "label": "Nausea",
+   "dir": 60
+  },
+  {
+   "label": "Drowsiness",
+   "dir": 120
+  },
+  {
+   "label": "Breathing",
+   "note": "+ sedatives",
+   "dir": 180
+  },
+  {
+   "label": "Dependence",
+   "dir": 240
+  },
+  {
+   "label": "Driving",
+   "dir": 300
+  }
+ ]
+}

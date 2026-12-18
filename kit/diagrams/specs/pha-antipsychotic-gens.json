@@ -1,0 +1,61 @@
+{
+ "id": "pha-antipsychotic-gens",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Antipsychotics",
+ "title": "First- and second-generation antipsychotics",
+ "caption": "Olanzapine is especially metabolic; risperidone raises prolactin.",
+ "alt": "Two columns. First generation (haloperidol): more EPSEs and raised prolactin. Second generation (olanzapine, quetiapine, risperidone, aripiprazole): more metabolic effects (weight, diabetes, lipids). Both: sedation, postural hypotension, QT prolongation.",
+ "description": [
+  "First: EPSE, prolactin.",
+  "Second: metabolic.",
+  "Both: QT, sedation."
+ ],
+ "terms": [
+  "First-generation",
+  "Second-generation",
+  "EPSEs",
+  "metabolic effects",
+  "QT prolongation"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 60,
+ "narrowGrid": true,
+ "narrowRowH": 74,
+ "blocks": [
+  {
+   "label": "First generation",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Second generation",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "EPSEs, prolactin ↑",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Weight, glucose, lipids",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Both: sedation, postural hypotension, QT",
+   "col": 0,
+   "row": 2,
+   "cs": 2,
+   "colour": "muted"
+  }
+ ]
+}

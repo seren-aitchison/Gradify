@@ -53,5 +53,12 @@
    "row": 0,
    "colour": "a4"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Dementia",
+   "unit": "u10"
+  }
  ]
 }

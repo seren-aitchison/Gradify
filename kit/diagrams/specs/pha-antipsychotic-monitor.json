@@ -1,0 +1,67 @@
+{
+ "id": "pha-antipsychotic-monitor",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Antipsychotics",
+ "title": "Antipsychotic physical health monitoring",
+ "caption": "In older people with dementia, antipsychotics raise stroke and death risk.",
+ "alt": "Measured at baseline, at 3 months, then yearly: weight and waist; blood pressure; glucose or HbA1c; lipids; prolactin and ECG where indicated.",
+ "description": [
+  "Weight, waist.",
+  "BP.",
+  "Glucose.",
+  "Lipids.",
+  "Prolactin, ECG."
+ ],
+ "terms": [
+  "weight and waist",
+  "glucose or HbA1c",
+  "lipids",
+  "baseline and 3 months, then yearly"
+ ],
+ "cols": 5,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Weight, waist",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "BP",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Glucose",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Lipids",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Prolactin, ECG",
+   "note": "if indicated",
+   "col": 4,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "When: baseline → 3 months → yearly",
+   "col": 0,
+   "row": 1,
+   "cs": 5,
+   "colour": "muted"
+  }
+ ]
+}

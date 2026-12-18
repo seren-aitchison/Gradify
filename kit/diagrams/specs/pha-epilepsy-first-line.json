@@ -1,0 +1,77 @@
+{
+ "id": "pha-epilepsy-first-line",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Epilepsy",
+ "title": "First-line antiseizure medicines by seizure type",
+ "caption": "Valproate and topiramate carry MHRA pregnancy prevention requirements.",
+ "alt": "Three seizure types. Focal: lamotrigine or levetiracetam. Generalised tonic-clonic: valproate for males and women who can't become pregnant; lamotrigine or levetiracetam for those who could. Absence: ethosuximide.",
+ "description": [
+  "Focal.",
+  "Tonic-clonic.",
+  "Absence."
+ ],
+ "terms": [
+  "Focal seizures",
+  "Generalised tonic-clonic seizures",
+  "Absence seizures",
+  "ethosuximide"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Focal",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lamotrigine or levetiracetam",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Tonic-clonic: could be pregnant",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lamotrigine or levetiracetam",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Tonic-clonic: males, others",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sodium valproate",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Absence",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Ethosuximide",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

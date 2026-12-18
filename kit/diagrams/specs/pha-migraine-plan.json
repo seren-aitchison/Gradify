@@ -1,0 +1,52 @@
+{
+ "id": "pha-migraine-plan",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Migraine",
+ "title": "Migraine: acute and preventive",
+ "caption": "Avoid opioids for migraine.",
+ "alt": "Acute: a triptan with an NSAID or paracetamol, plus an antiemetic if needed; triptans contraindicated in coronary or cerebrovascular disease and uncontrolled hypertension. Prevention for frequent or disabling attacks: propranolol, amitriptyline, candesartan; topiramate only with pregnancy prevention; CGRP treatments via specialists.",
+ "description": [
+  "Acute: triptan + NSAID.",
+  "Prevent: propranolol, amitriptyline, candesartan."
+ ],
+ "terms": [
+  "A triptan with an NSAID or paracetamol",
+  "propranolol, amitriptyline, candesartan",
+  "topiramate",
+  "CGRP"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "narrowGrid": true,
+ "narrowRowH": 120,
+ "blocks": [
+  {
+   "label": "Acute",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Prevention",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Triptan + NSAID or paracetamol ± antiemetic",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Propranolol, amitriptyline, candesartan",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

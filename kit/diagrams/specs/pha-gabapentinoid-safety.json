@@ -1,0 +1,51 @@
+{
+ "id": "pha-gabapentinoid-safety",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Neuropathic pain",
+ "title": "Gabapentinoid safety",
+ "caption": "Benefit may take a few weeks of titration; sedation and dizziness are common early.",
+ "alt": "Gabapentin and pregabalin in the centre with five points: Schedule 3 CDs; misuse and dependence; respiratory depression with opioids; reduce in renal impairment; taper when stopping.",
+ "description": [
+  "Schedule 3.",
+  "Misuse.",
+  "With opioids.",
+  "Renal dose.",
+  "Taper."
+ ],
+ "terms": [
+  "Schedule 3 CDs",
+  "misuse and dependence",
+  "respiratory depression with opioids",
+  "renal impairment",
+  "taper when stopping"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "Gabapentinoids"
+ },
+ "arms": [
+  {
+   "label": "Schedule 3 CD",
+   "dir": 0
+  },
+  {
+   "label": "Misuse",
+   "dir": 72
+  },
+  {
+   "label": "+ opioid",
+   "note": "breathing",
+   "dir": 144
+  },
+  {
+   "label": "Renal dose",
+   "dir": 216
+  },
+  {
+   "label": "Taper to stop",
+   "dir": 288
+  }
+ ]
+}

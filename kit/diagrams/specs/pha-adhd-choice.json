@@ -1,0 +1,52 @@
+{
+ "id": "pha-adhd-choice",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Attention deficit hyperactivity disorder",
+ "title": "ADHD medicines by age",
+ "caption": "Methylphenidate and lisdexamfetamine are Schedule 2 CDs.",
+ "alt": "Two columns. Children: methylphenidate first; lisdexamfetamine if ineffective; atomoxetine or guanfacine as alternatives. Adults: lisdexamfetamine or methylphenidate first line.",
+ "description": [
+  "Children: methylphenidate.",
+  "Adults: either stimulant."
+ ],
+ "terms": [
+  "methylphenidate first line",
+  "lisdexamfetamine",
+  "atomoxetine or guanfacine",
+  "Schedule 2"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Children",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Adults",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Methylphenidate → lisdexamfetamine → atomoxetine, guanfacine",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Lisdexamfetamine or methylphenidate",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

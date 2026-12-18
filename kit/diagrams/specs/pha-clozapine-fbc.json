@@ -1,0 +1,36 @@
+{
+ "id": "pha-clozapine-fbc",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Schizophrenia and psychosis",
+ "title": "Clozapine blood monitoring",
+ "caption": "Registration with a monitoring service is required.",
+ "alt": "A chain of full blood count frequency: weekly for 18 weeks; fortnightly to one year; then monthly. Missed doses over 48 hours: re-titrate.",
+ "description": [
+  "Weekly 18 weeks.",
+  "Fortnightly to 1 year.",
+  "Monthly."
+ ],
+ "terms": [
+  "weekly for 18 weeks",
+  "fortnightly to a year",
+  "then monthly",
+  "more than 48 hours"
+ ],
+ "kind": "chain",
+ "end": "missed > 48 h: re-titrate",
+ "steps": [
+  {
+   "label": "Weekly",
+   "note": "18 weeks"
+  },
+  {
+   "label": "Fortnightly",
+   "note": "to 1 year"
+  },
+  {
+   "label": "Monthly"
+  }
+ ]
+}

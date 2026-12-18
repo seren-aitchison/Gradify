@@ -69,6 +69,11 @@
    "course": "medicine",
    "lesson": "Care in the last days of life",
    "unit": "u10"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Palliative care symptom control",
+   "unit": "u10"
   }
  ]
 }

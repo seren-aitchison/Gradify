@@ -1,0 +1,39 @@
+{
+ "id": "pha-opioids-aware",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Opioids",
+ "title": "Opioids in chronic non-cancer pain",
+ "caption": "Benefit is limited: agree goals and plan to taper.",
+ "alt": "A chain: agree goals; low dose; review regularly; goals not met, taper gradually. Safe storage and take-home naloxone where at risk.",
+ "description": [
+  "Goals.",
+  "Low dose.",
+  "Review.",
+  "Taper if no benefit."
+ ],
+ "terms": [
+  "Opioids Aware",
+  "agree goals",
+  "plan to taper",
+  "take-home naloxone"
+ ],
+ "kind": "chain",
+ "end": "safe storage; naloxone if at risk",
+ "steps": [
+  {
+   "label": "Agree goals"
+  },
+  {
+   "label": "Low dose"
+  },
+  {
+   "label": "Review"
+  },
+  {
+   "label": "Not meeting goals?",
+   "note": "taper"
+  }
+ ]
+}

@@ -34,5 +34,12 @@
   {
    "label": "Overdose risk"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Opioids",
+   "unit": "u10"
+  }
  ]
 }

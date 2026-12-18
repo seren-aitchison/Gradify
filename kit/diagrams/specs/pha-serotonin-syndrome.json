@@ -1,0 +1,51 @@
+{
+ "id": "pha-serotonin-syndrome",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Antidepressants",
+ "title": "Combinations that cause serotonin syndrome",
+ "caption": "Stop the cause; urgent care if severe.",
+ "alt": "Serotonin syndrome in the centre with five partners for a serotonergic antidepressant: tramadol; triptans; St John's wort; linezolid; MAOIs.",
+ "description": [
+  "Tramadol.",
+  "Triptans.",
+  "St John's wort.",
+  "Linezolid.",
+  "MAOIs."
+ ],
+ "terms": [
+  "Serotonin syndrome",
+  "tramadol",
+  "triptans",
+  "St John's wort",
+  "linezolid"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Serotonin syndrome"
+ },
+ "arms": [
+  {
+   "label": "Tramadol",
+   "dir": 0
+  },
+  {
+   "label": "Triptans",
+   "dir": 72
+  },
+  {
+   "label": "St John's wort",
+   "dir": 144
+  },
+  {
+   "label": "Linezolid",
+   "dir": 216
+  },
+  {
+   "label": "MAOIs",
+   "dir": 288
+  }
+ ]
+}

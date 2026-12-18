@@ -186272,7 +186272,13 @@
   ],
   "course": "pharmacy",
   "lesson": "Transdermal and topical delivery",
-  "also": [],
+  "also": [
+   {
+    "course": "pharmacy",
+    "lesson": "Opioids",
+    "unit": "u10"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -186285,6 +186291,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in pharmacy: Opioids",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -194465,6 +194476,2134 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-adhd-choice": {
+  "title": "ADHD medicines by age",
+  "caption": "Methylphenidate and lisdexamfetamine are Schedule 2 CDs.",
+  "alt": "Two columns. Children: methylphenidate first; lisdexamfetamine if ineffective; atomoxetine or guanfacine as alternatives. Adults: lisdexamfetamine or methylphenidate first line.",
+  "description": [
+   "Children: methylphenidate.",
+   "Adults: either stimulant."
+  ],
+  "course": "pharmacy",
+  "lesson": "Attention deficit hyperactivity disorder",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Attention deficit hyperactivity disorder"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-adhd-monitor": {
+  "title": "Monitoring ADHD medicines",
+  "caption": "MR methylphenidate brands differ: prescribe and supply by brand.",
+  "alt": "ADHD treatment in the centre with five checks: height and weight in children (appetite suppression); heart rate; blood pressure; sleep; mood.",
+  "description": [
+   "Height, weight.",
+   "Heart rate.",
+   "BP.",
+   "Sleep.",
+   "Mood."
+  ],
+  "course": "pharmacy",
+  "lesson": "Attention deficit hyperactivity disorder",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Attention deficit hyperactivity disorder"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Height, weight, Heart rate, Blood pressure, Sleep, Mood"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-aed-key-risks": {
+  "title": "Key antiseizure drugs and their risks",
+  "caption": "Don't stop suddenly; follow titration schedules exactly.",
+  "alt": "Five drugs. Carbamazepine: enzyme inducer, hyponatraemia, rash (HLA-B*15:02), blood disorders. Phenytoin: non-linear kinetics, gum hypertrophy, levels. Lamotrigine: rash including SJS (slow titration); CHC lowers levels. Levetiracetam: mood and behaviour. Valproate: teratogenic, liver, pancreatitis, weight, tremor.",
+  "description": [
+   "Carbamazepine.",
+   "Phenytoin.",
+   "Lamotrigine.",
+   "Levetiracetam.",
+   "Valproate."
+  ],
+  "course": "pharmacy",
+  "lesson": "Antiepileptic drugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Antiepileptic drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-anticholinergic-burden": {
+  "title": "Medicines that worsen confusion",
+  "caption": "Review anticholinergics and sedatives in anyone with dementia.",
+  "alt": "Confusion in the centre with four culprits: some bladder antimuscarinics; sedating antihistamines; tricyclics; sedatives.",
+  "description": [
+   "Bladder drugs.",
+   "Sedating antihistamines.",
+   "Tricyclics.",
+   "Sedatives."
+  ],
+  "course": "pharmacy",
+  "lesson": "Dementia",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Dementia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Bladder antimuscarinics, Sedating antihistamines, Tricyclics, Sedatives"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-antidep-classes": {
+  "title": "Antidepressant classes and their watch-points",
+  "caption": "Citalopram and escitalopram have QT-related dose limits.",
+  "alt": "Five classes. SSRIs (sertraline, citalopram, fluoxetine): GI upset, sexual dysfunction, bleeding, hyponatraemia. SNRIs (venlafaxine, duloxetine): blood pressure rises. Mirtazapine: sedation, weight gain. Tricyclics (amitriptyline): antimuscarinic, dangerous in overdose. MAOIs: tyramine, interactions; specialist.",
+  "description": [
+   "SSRI.",
+   "SNRI.",
+   "Mirtazapine.",
+   "Tricyclic.",
+   "MAOI."
+  ],
+  "course": "pharmacy",
+  "lesson": "Antidepressants",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Antidepressants"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-antidep-timeline": {
+  "title": "An antidepressant course",
+  "caption": "Review within about 1 week for people under 25 or at higher suicide risk.",
+  "alt": "A chain: start; review early (1 week if under 25 or higher risk, otherwise 2 to 4 weeks); effect begins at 2 to 4 weeks; remission; continue at least 6 months (about 2 years if high relapse risk); taper gradually.",
+  "description": [
+   "Start.",
+   "Early review.",
+   "2–4 weeks to work.",
+   "≥ 6 months after remission.",
+   "Taper."
+  ],
+  "course": "pharmacy",
+  "lesson": "Depression",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Depression"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-antipsychotic-gens": {
+  "title": "First- and second-generation antipsychotics",
+  "caption": "Olanzapine is especially metabolic; risperidone raises prolactin.",
+  "alt": "Two columns. First generation (haloperidol): more EPSEs and raised prolactin. Second generation (olanzapine, quetiapine, risperidone, aripiprazole): more metabolic effects (weight, diabetes, lipids). Both: sedation, postural hypotension, QT prolongation.",
+  "description": [
+   "First: EPSE, prolactin.",
+   "Second: metabolic.",
+   "Both: QT, sedation."
+  ],
+  "course": "pharmacy",
+  "lesson": "Antipsychotics",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Antipsychotics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-antipsychotic-monitor": {
+  "title": "Antipsychotic physical health monitoring",
+  "caption": "In older people with dementia, antipsychotics raise stroke and death risk.",
+  "alt": "Measured at baseline, at 3 months, then yearly: weight and waist; blood pressure; glucose or HbA1c; lipids; prolactin and ECG where indicated.",
+  "description": [
+   "Weight, waist.",
+   "BP.",
+   "Glucose.",
+   "Lipids.",
+   "Prolactin, ECG."
+  ],
+  "course": "pharmacy",
+  "lesson": "Antipsychotics",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Antipsychotics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-anxiety-cautions": {
+  "title": "Anxiety medicines: cautions",
+  "caption": "Review long-term benzodiazepine users and support gradual reduction (NG215).",
+  "alt": "Three cautions. SSRIs: can briefly worsen anxiety at the start; warn and start low. Pregabalin: Schedule 3 CD; misuse, dependence, respiratory depression with opioids. Benzodiazepines: tolerance and dependence; short term only.",
+  "description": [
+   "SSRI: early worsening.",
+   "Pregabalin: Schedule 3.",
+   "Benzos: short term."
+  ],
+  "course": "pharmacy",
+  "lesson": "Anxiety disorders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Anxiety disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-anxiety-steps": {
+  "title": "Stepped care for generalised anxiety",
+  "caption": "Benzodiazepines only short term in a crisis, never for panic disorder.",
+  "alt": "A chain: education and active monitoring; low-intensity psychological interventions; high-intensity CBT or applied relaxation, or a medicine (SSRI such as sertraline, or an SNRI); pregabalin if these aren't suitable.",
+  "description": [
+   "Education.",
+   "Low-intensity.",
+   "CBT or SSRI.",
+   "Pregabalin."
+  ],
+  "course": "pharmacy",
+  "lesson": "Anxiety disorders",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Anxiety disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-back-pain-flags": {
+  "title": "Back pain red flags",
+  "caption": "Saddle numbness with bladder or bowel change suggests cauda equina: emergency.",
+  "alt": "Referral in the centre with five red flags: saddle numbness; bladder or bowel changes; fever; weight loss; history of cancer.",
+  "description": [
+   "Saddle numbness.",
+   "Bladder, bowel.",
+   "Fever.",
+   "Weight loss.",
+   "Cancer."
+  ],
+  "course": "pharmacy",
+  "lesson": "Pain physiology and assessment",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Pain physiology and assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Saddle numbness, Bladder, bowel change, Fever, Weight loss, Cancer history"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-chronic-primary-pain": {
+  "title": "Chronic primary pain (NICE NG193)",
+  "caption": "The WHO ladder was designed for cancer pain, not chronic non-cancer pain.",
+  "alt": "Two columns. Offer: exercise, psychological therapies, acupuncture; consider amitriptyline or duloxetine. Don't start: paracetamol, NSAIDs, opioids, gabapentinoids, benzodiazepines; review and reduce existing ones.",
+  "description": [
+   "Offer: exercise, therapy.",
+   "Don't start: analgesics."
+  ],
+  "course": "pharmacy",
+  "lesson": "Analgesic ladder and simple analgesics",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Analgesic ladder and simple analgesics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-clozapine-dangers": {
+  "title": "Clozapine's serious effects",
+  "caption": "Report sore throat, fever, constipation or chest pain promptly.",
+  "alt": "Clozapine in the centre with six serious effects: neutropenia and agranulocytosis; myocarditis (early); severe constipation and bowel obstruction (can be fatal); seizures; hypersalivation; weight gain and diabetes. Levels rise on stopping smoking.",
+  "description": [
+   "Neutropenia.",
+   "Myocarditis.",
+   "Constipation.",
+   "Seizures.",
+   "Hypersalivation.",
+   "Metabolic."
+  ],
+  "course": "pharmacy",
+  "lesson": "Schizophrenia and psychosis",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Schizophrenia and psychosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Neutropenia, Myocarditis, Constipation, Seizures, Hypersalivation, Weight, diabetes"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-clozapine-fbc": {
+  "title": "Clozapine blood monitoring",
+  "caption": "Registration with a monitoring service is required.",
+  "alt": "A chain of full blood count frequency: weekly for 18 weeks; fortnightly to one year; then monthly. Missed doses over 48 hours: re-titrate.",
+  "description": [
+   "Weekly 18 weeks.",
+   "Fortnightly to 1 year.",
+   "Monthly."
+  ],
+  "course": "pharmacy",
+  "lesson": "Schizophrenia and psychosis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Schizophrenia and psychosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-dementia-drugs": {
+  "title": "Dementia medicines",
+  "caption": "Cholinesterase inhibitors: check pulse and ask about falls.",
+  "alt": "Two groups. Donepezil, galantamine or rivastigmine: mild to moderate Alzheimer's; nausea, vivid dreams, bradycardia, fainting. Memantine: moderate if AChEIs not tolerated; severe; or added in moderate to severe.",
+  "description": [
+   "AChEIs: mild–moderate.",
+   "Memantine: moderate–severe."
+  ],
+  "course": "pharmacy",
+  "lesson": "Dementia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Dementia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-depression-overdose": {
+  "title": "Safer prescribing when suicide risk is high",
+  "caption": "Refer urgently if there's immediate risk of harm.",
+  "alt": "Three actions: ask about suicidal thoughts (risk can rise early, especially in young people); limit quantities supplied; choose drugs safer in overdose and avoid tricyclics.",
+  "description": [
+   "Ask.",
+   "Limit quantity.",
+   "Avoid tricyclics."
+  ],
+  "course": "pharmacy",
+  "lesson": "Depression",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Depression"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-dmt-checks": {
+  "title": "People on disease-modifying therapy",
+  "caption": "Check new medicines with the specialist team.",
+  "alt": "A person on a DMT in the centre with four checks: infection screening; vaccination planning; blood monitoring; refer new infections promptly. Relapses: high-dose steroids after excluding infection.",
+  "description": [
+   "Infection screen.",
+   "Vaccines.",
+   "Bloods.",
+   "New infections."
+  ],
+  "course": "pharmacy",
+  "lesson": "Multiple sclerosis",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Multiple sclerosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Infection screen, Vaccine plan, Blood monitoring, New infection?"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-epilepsy-first-line": {
+  "title": "First-line antiseizure medicines by seizure type",
+  "caption": "Valproate and topiramate carry MHRA pregnancy prevention requirements.",
+  "alt": "Three seizure types. Focal: lamotrigine or levetiracetam. Generalised tonic-clonic: valproate for males and women who can't become pregnant; lamotrigine or levetiracetam for those who could. Absence: ethosuximide.",
+  "description": [
+   "Focal.",
+   "Tonic-clonic.",
+   "Absence."
+  ],
+  "course": "pharmacy",
+  "lesson": "Epilepsy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Epilepsy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-gabapentinoid-safety": {
+  "title": "Gabapentinoid safety",
+  "caption": "Benefit may take a few weeks of titration; sedation and dizziness are common early.",
+  "alt": "Gabapentin and pregabalin in the centre with five points: Schedule 3 CDs; misuse and dependence; respiratory depression with opioids; reduce in renal impairment; taper when stopping.",
+  "description": [
+   "Schedule 3.",
+   "Misuse.",
+   "With opioids.",
+   "Renal dose.",
+   "Taper."
+  ],
+  "course": "pharmacy",
+  "lesson": "Neuropathic pain",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Neuropathic pain"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Schedule 3 CD, Misuse, + opioid, Renal dose, Taper to stop"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-harm-reduction": {
+  "title": "Harm reduction services",
+  "caption": "Treat people with respect: stigma deters people from care.",
+  "alt": "Harm reduction in the centre with five services: needle and syringe programmes; blood-borne virus testing; take-home naloxone with training; supervised OST; alcohol brief advice (14 units a week) and thiamine.",
+  "description": [
+   "Needle exchange.",
+   "BBV testing.",
+   "Naloxone.",
+   "Supervised OST.",
+   "Alcohol advice."
+  ],
+  "course": "pharmacy",
+  "lesson": "Substance misuse and harm reduction",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Substance misuse and harm reduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Needle exchange, BBV testing, Naloxone, Supervised OST, Alcohol"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-insomnia-options": {
+  "title": "Insomnia treatments",
+  "caption": "Look for causes first: pain, mood, caffeine, alcohol, late-day medicines.",
+  "alt": "Four options. Sleep hygiene and CBT-I: chronic insomnia. Z-drugs: severe short-term insomnia, days to 2 weeks at most. Melatonin MR: licensed 55 and over, short term. Daridorexant: long-term insomnia when CBT-I hasn't worked (NICE TA922).",
+  "description": [
+   "CBT-I.",
+   "Z-drugs ≤ 2 weeks.",
+   "Melatonin 55+.",
+   "Daridorexant."
+  ],
+  "course": "pharmacy",
+  "lesson": "Insomnia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Insomnia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-lithium-monitoring": {
+  "title": "Lithium monitoring",
+  "caption": "Prescribe by brand; patient pack and record book.",
+  "alt": "A chain: levels 12 hours after the dose; frequent checks after starting or changing; every 3 months in the first year; then at least every 6 months; renal and thyroid function, calcium and weight every 6 months.",
+  "description": [
+   "12-hour level.",
+   "Frequent at first.",
+   "3-monthly, year 1.",
+   "6-monthly.",
+   "Kidney, thyroid, Ca."
+  ],
+  "course": "pharmacy",
+  "lesson": "Bipolar disorder and lithium",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Bipolar disorder and lithium"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-lithium-raisers": {
+  "title": "What raises lithium levels",
+  "caption": "Keep fluid and salt intake steady.",
+  "alt": "Lithium toxicity in the centre with five causes: NSAIDs; ACE inhibitors and ARBs; diuretics, especially thiazides; dehydration; low salt intake.",
+  "description": [
+   "NSAIDs.",
+   "ACEi, ARB.",
+   "Thiazides.",
+   "Dehydration.",
+   "Low salt."
+  ],
+  "course": "pharmacy",
+  "lesson": "Bipolar disorder and lithium",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Bipolar disorder and lithium"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "NSAIDs, ACEi, ARB, Thiazides, Dehydration, Low salt"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-mhra-aed-categories": {
+  "title": "MHRA antiseizure product categories",
+  "caption": "Check every new medicine for interactions, especially with enzyme inducers.",
+  "alt": "Category 1 (carbamazepine, phenytoin, phenobarbital, primidone): keep on the same manufacturer's product. Category 2: clinical judgement.",
+  "description": [
+   "Category 1: same product.",
+   "Category 2: judgement."
+  ],
+  "course": "pharmacy",
+  "lesson": "Antiepileptic drugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Antiepileptic drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-migraine-plan": {
+  "title": "Migraine: acute and preventive",
+  "caption": "Avoid opioids for migraine.",
+  "alt": "Acute: a triptan with an NSAID or paracetamol, plus an antiemetic if needed; triptans contraindicated in coronary or cerebrovascular disease and uncontrolled hypertension. Prevention for frequent or disabling attacks: propranolol, amitriptyline, candesartan; topiramate only with pregnancy prevention; CGRP treatments via specialists.",
+  "description": [
+   "Acute: triptan + NSAID.",
+   "Prevent: propranolol, amitriptyline, candesartan."
+  ],
+  "course": "pharmacy",
+  "lesson": "Migraine",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Migraine"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-moh-thresholds": {
+  "title": "Medication overuse headache thresholds",
+  "caption": "Managed by stopping the overused medicine, with support.",
+  "alt": "Two thresholds. Triptans or opioids on 10 or more days a month. Simple analgesics on 15 or more days a month.",
+  "description": [
+   "Triptans, opioids: ≥ 10 days.",
+   "Simple analgesics: ≥ 15 days."
+  ],
+  "course": "pharmacy",
+  "lesson": "Migraine",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Migraine"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ms-symptoms": {
+  "title": "MS symptom management",
+  "caption": "DMTs are started and monitored by specialist services.",
+  "alt": "Four symptoms. Spasticity: baclofen or gabapentin with physiotherapy. Fatigue: address sleep, mood and medicines. Bladder: antimuscarinics with care (cognition). Neuropathic pain: as for neuropathic pain.",
+  "description": [
+   "Spasticity.",
+   "Fatigue.",
+   "Bladder.",
+   "Pain."
+  ],
+  "course": "pharmacy",
+  "lesson": "Multiple sclerosis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Multiple sclerosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-neuropathic-options": {
+  "title": "Neuropathic pain treatments (NICE CG173)",
+  "caption": "If the first isn't effective or tolerated, switch to another.",
+  "alt": "Offer a choice of four: amitriptyline; duloxetine; gabapentin; pregabalin. Special cases: carbamazepine for trigeminal neuralgia; capsaicin cream for localised pain; tramadol only for short-term rescue.",
+  "description": [
+   "Amitriptyline.",
+   "Duloxetine.",
+   "Gabapentin.",
+   "Pregabalin.",
+   "Special cases."
+  ],
+  "course": "pharmacy",
+  "lesson": "Neuropathic pain",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Neuropathic pain"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-nsaid-avoid": {
+  "title": "When to avoid an NSAID",
+  "caption": "Lowest effective dose for the shortest time; topical NSAIDs carry less systemic risk.",
+  "alt": "NSAID in the centre with four situations to avoid: heart failure; renal impairment; peptic ulcer; anticoagulants.",
+  "description": [
+   "Heart failure.",
+   "Renal impairment.",
+   "Peptic ulcer.",
+   "Anticoagulants."
+  ],
+  "course": "pharmacy",
+  "lesson": "Analgesic ladder and simple analgesics",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Analgesic ladder and simple analgesics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Heart failure, Renal impairment, Peptic ulcer, Anticoagulant"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-opioid-harms": {
+  "title": "Opioid harms to counsel on",
+  "caption": "It's an offence to drive impaired.",
+  "alt": "Regular opioid in the centre with six harms: constipation (always co-prescribe a laxative); nausea; drowsiness; respiratory depression (worse with gabapentinoids, benzodiazepines, alcohol); dependence and tolerance; driving impairment.",
+  "description": [
+   "Constipation.",
+   "Nausea.",
+   "Drowsiness.",
+   "Respiratory depression.",
+   "Dependence.",
+   "Driving."
+  ],
+  "course": "pharmacy",
+  "lesson": "Opioids",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Opioids"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Constipation, Nausea, Drowsiness, Breathing, Dependence, Driving"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-opioids-aware": {
+  "title": "Opioids in chronic non-cancer pain",
+  "caption": "Benefit is limited: agree goals and plan to taper.",
+  "alt": "A chain: agree goals; low dose; review regularly; goals not met, taper gradually. Safe storage and take-home naloxone where at risk.",
+  "description": [
+   "Goals.",
+   "Low dose.",
+   "Review.",
+   "Taper if no benefit."
+  ],
+  "course": "pharmacy",
+  "lesson": "Opioids",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Opioids"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ost-missed": {
+  "title": "Missed OST doses",
+  "caption": "Tolerance falls quickly when doses are missed.",
+  "alt": "Has the person missed several consecutive doses (often 3)? If yes, contact the prescriber before supplying. If no, is the person intoxicated? If yes, don't give the dose now; if no, check identity and supervise.",
+  "description": [
+   "3 missed: call prescriber.",
+   "Intoxicated: withhold.",
+   "Else supervise."
+  ],
+  "course": "pharmacy",
+  "lesson": "Substance misuse and harm reduction",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Substance misuse and harm reduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "pha-otc-sleep": {
+  "title": "Selling an OTC sleep aid",
+  "caption": "Snoring and daytime sleepiness suggest sleep apnoea: refer.",
+  "alt": "Snoring or daytime sleepiness? If yes, refer. If no, older person or driving? If yes, avoid sedating antihistamines. If no, occasional short-term use only.",
+  "description": [
+   "Apnoea signs: refer.",
+   "Older or driving: avoid.",
+   "Else short term."
+  ],
+  "course": "pharmacy",
+  "lesson": "Insomnia",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Insomnia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "pha-pain-types": {
+  "title": "Three kinds of pain",
+  "caption": "Chronic pain lasts more than 3 months and needs a different approach.",
+  "alt": "Three types. Nociceptive: tissue damage (injury, arthritis). Neuropathic: nerve damage (diabetic neuropathy, shingles, sciatica). Nociplastic: altered processing (fibromyalgia, chronic primary pain).",
+  "description": [
+   "Nociceptive.",
+   "Neuropathic.",
+   "Nociplastic."
+  ],
+  "course": "pharmacy",
+  "lesson": "Pain physiology and assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Pain physiology and assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-palliative-pharmacist": {
+  "title": "The pharmacist in palliative care",
+  "caption": "Many pharmacies stock a palliative care list.",
+  "alt": "Palliative care pharmacy in the centre with four roles: anticipatory medicines available, including out of hours; syringe pump compatibility; renal dosing (opioid choice); family information and safe CD disposal after death.",
+  "description": [
+   "Availability.",
+   "Pump compatibility.",
+   "Renal dosing.",
+   "Family support."
+  ],
+  "course": "pharmacy",
+  "lesson": "Palliative care symptom control",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Palliative care symptom control"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Stock, out of hours, Pump compatibility, Renal dosing, Family, CD disposal"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-palliative-symptoms": {
+  "title": "End-of-life symptoms and their medicines",
+  "caption": "Anticipatory medicines are prescribed with clear doses, indications and maximum frequencies.",
+  "alt": "Five symptoms. Pain and breathlessness: an opioid such as morphine. Nausea and vomiting: levomepromazine, haloperidol or cyclizine depending on cause. Agitation: midazolam. Respiratory secretions: hyoscine butylbromide or glycopyrronium.",
+  "description": [
+   "Pain, breathlessness: morphine.",
+   "Nausea.",
+   "Agitation: midazolam.",
+   "Secretions."
+  ],
+  "course": "pharmacy",
+  "lesson": "Palliative care symptom control",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Palliative care symptom control"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-pd-avoid": {
+  "title": "Parkinson's: what to avoid, and what to warn about",
+  "caption": "Use domperidone for nausea where suitable, with its cardiac cautions.",
+  "alt": "Avoid dopamine antagonists: metoclopramide, prochlorperazine, most antipsychotics. Warn about dopamine agonists (ropinirole, pramipexole, rotigotine): impulse control disorders and sudden sleep onset (driving).",
+  "description": [
+   "Avoid metoclopramide, prochlorperazine.",
+   "Agonists: impulse control, sleep attacks."
+  ],
+  "course": "pharmacy",
+  "lesson": "Parkinson's disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Parkinson's disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-pd-time-critical": {
+  "title": "Parkinson's medicines are time-critical",
+  "caption": "Never stop abruptly: risk of a neuroleptic malignant-like syndrome.",
+  "alt": "A chain: a dose is due; give within 30 minutes of the scheduled time; if nil by mouth, use an alternative such as a rotigotine patch under specialist advice; never stop abruptly.",
+  "description": [
+   "Due.",
+   "Within 30 min.",
+   "NBM: rotigotine.",
+   "Never stop."
+  ],
+  "course": "pharmacy",
+  "lesson": "Parkinson's disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Parkinson's disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-seizure-999": {
+  "title": "When to call 999 for a seizure",
+  "caption": "Give buccal midazolam if prescribed and trained.",
+  "alt": "Call 999 in the centre with three triggers: seizure lasting 5 minutes or more; a first seizure; injury.",
+  "description": [
+   "≥ 5 minutes.",
+   "First seizure.",
+   "Injured."
+  ],
+  "course": "pharmacy",
+  "lesson": "Epilepsy",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Epilepsy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "≥ 5 minutes, First seizure, Injured"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-serotonin-syndrome": {
+  "title": "Combinations that cause serotonin syndrome",
+  "caption": "Stop the cause; urgent care if severe.",
+  "alt": "Serotonin syndrome in the centre with five partners for a serotonergic antidepressant: tramadol; triptans; St John's wort; linezolid; MAOIs.",
+  "description": [
+   "Tramadol.",
+   "Triptans.",
+   "St John's wort.",
+   "Linezolid.",
+   "MAOIs."
+  ],
+  "course": "pharmacy",
+  "lesson": "Antidepressants",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u10.js: Antidepressants"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Tramadol, Triptans, St John's wort, Linezolid, MAOIs"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

@@ -56,6 +56,11 @@
    "course": "medicine",
    "lesson": "Epilepsy and seizures",
    "unit": "u07"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Epilepsy",
+   "unit": "u10"
   }
  ]
 }

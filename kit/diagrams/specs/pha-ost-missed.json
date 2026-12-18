@@ -1,0 +1,46 @@
+{
+ "id": "pha-ost-missed",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Substance misuse and harm reduction",
+ "title": "Missed OST doses",
+ "caption": "Tolerance falls quickly when doses are missed.",
+ "alt": "Has the person missed several consecutive doses (often 3)? If yes, contact the prescriber before supplying. If no, is the person intoxicated? If yes, don't give the dose now; if no, check identity and supervise.",
+ "description": [
+  "3 missed: call prescriber.",
+  "Intoxicated: withhold.",
+  "Else supervise."
+ ],
+ "terms": [
+  "several consecutive days (often 3)",
+  "contact the prescriber",
+  "isn't intoxicated",
+  "supervised consumption"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Fewer than 3 doses missed in a row?",
+   "yes": "b",
+   "no": "p"
+  },
+  "b": {
+   "q": "Sober and identity checked?",
+   "yes": "g",
+   "no": "w"
+  },
+  "p": {
+   "outcome": "Contact prescriber first",
+   "tone": "warn"
+  },
+  "w": {
+   "outcome": "Withhold; seek advice",
+   "tone": "warn"
+  },
+  "g": {
+   "outcome": "Supervised dose",
+   "tone": "good"
+  }
+ }
+}

@@ -40,5 +40,12 @@
    "label": "BBV testing",
    "dir": 315
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Substance misuse and harm reduction",
+   "unit": "u10"
+  }
  ]
 }

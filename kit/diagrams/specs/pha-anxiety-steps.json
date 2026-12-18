@@ -1,0 +1,38 @@
+{
+ "id": "pha-anxiety-steps",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Anxiety disorders",
+ "title": "Stepped care for generalised anxiety",
+ "caption": "Benzodiazepines only short term in a crisis, never for panic disorder.",
+ "alt": "A chain: education and active monitoring; low-intensity psychological interventions; high-intensity CBT or applied relaxation, or a medicine (SSRI such as sertraline, or an SNRI); pregabalin if these aren't suitable.",
+ "description": [
+  "Education.",
+  "Low-intensity.",
+  "CBT or SSRI.",
+  "Pregabalin."
+ ],
+ "terms": [
+  "active monitoring",
+  "low-intensity psychological interventions",
+  "sertraline",
+  "pregabalin if these aren't suitable"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Education, monitor"
+  },
+  {
+   "label": "Low-intensity"
+  },
+  {
+   "label": "CBT or SSRI/SNRI"
+  },
+  {
+   "label": "Pregabalin",
+   "note": "if unsuitable"
+  }
+ ]
+}

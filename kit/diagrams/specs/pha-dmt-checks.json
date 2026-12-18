@@ -1,0 +1,46 @@
+{
+ "id": "pha-dmt-checks",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Multiple sclerosis",
+ "title": "People on disease-modifying therapy",
+ "caption": "Check new medicines with the specialist team.",
+ "alt": "A person on a DMT in the centre with four checks: infection screening; vaccination planning; blood monitoring; refer new infections promptly. Relapses: high-dose steroids after excluding infection.",
+ "description": [
+  "Infection screen.",
+  "Vaccines.",
+  "Bloods.",
+  "New infections."
+ ],
+ "terms": [
+  "infection screening",
+  "vaccination planning",
+  "blood monitoring",
+  "refer new infections promptly"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "On a DMT"
+ },
+ "arms": [
+  {
+   "label": "Infection screen",
+   "dir": 45
+  },
+  {
+   "label": "Vaccine plan",
+   "dir": 135
+  },
+  {
+   "label": "Blood monitoring",
+   "dir": 225
+  },
+  {
+   "label": "New infection?",
+   "note": "refer",
+   "dir": 315
+  }
+ ]
+}

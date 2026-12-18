@@ -1,0 +1,36 @@
+{
+ "id": "pha-pd-time-critical",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Parkinson's disease",
+ "title": "Parkinson's medicines are time-critical",
+ "caption": "Never stop abruptly: risk of a neuroleptic malignant-like syndrome.",
+ "alt": "A chain: a dose is due; give within 30 minutes of the scheduled time; if nil by mouth, use an alternative such as a rotigotine patch under specialist advice; never stop abruptly.",
+ "description": [
+  "Due.",
+  "Within 30 min.",
+  "NBM: rotigotine.",
+  "Never stop."
+ ],
+ "terms": [
+  "within 30 minutes",
+  "Time-critical",
+  "rotigotine patch",
+  "never stop them abruptly"
+ ],
+ "kind": "chain",
+ "end": "never stop abruptly",
+ "steps": [
+  {
+   "label": "Dose due"
+  },
+  {
+   "label": "Give within 30 min"
+  },
+  {
+   "label": "Nil by mouth?",
+   "note": "rotigotine, specialist"
+  }
+ ]
+}

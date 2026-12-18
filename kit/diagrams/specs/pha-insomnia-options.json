@@ -1,0 +1,57 @@
+{
+ "id": "pha-insomnia-options",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Insomnia",
+ "title": "Insomnia treatments",
+ "caption": "Look for causes first: pain, mood, caffeine, alcohol, late-day medicines.",
+ "alt": "Four options. Sleep hygiene and CBT-I: chronic insomnia. Z-drugs: severe short-term insomnia, days to 2 weeks at most. Melatonin MR: licensed 55 and over, short term. Daridorexant: long-term insomnia when CBT-I hasn't worked (NICE TA922).",
+ "description": [
+  "CBT-I.",
+  "Z-drugs ≤ 2 weeks.",
+  "Melatonin 55+.",
+  "Daridorexant."
+ ],
+ "terms": [
+  "CBT-I",
+  "z-drugs",
+  "2 weeks at most",
+  "55 and over",
+  "Daridorexant"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Sleep hygiene, CBT-I",
+   "note": "chronic",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Z-drug",
+   "note": "≤ 2 weeks: dependence, falls",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Melatonin MR",
+   "note": "55+, short term",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Daridorexant",
+   "note": "after CBT-I fails",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

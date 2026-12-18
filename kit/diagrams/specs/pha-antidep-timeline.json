@@ -1,0 +1,45 @@
+{
+ "id": "pha-antidep-timeline",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Depression",
+ "title": "An antidepressant course",
+ "caption": "Review within about 1 week for people under 25 or at higher suicide risk.",
+ "alt": "A chain: start; review early (1 week if under 25 or higher risk, otherwise 2 to 4 weeks); effect begins at 2 to 4 weeks; remission; continue at least 6 months (about 2 years if high relapse risk); taper gradually.",
+ "description": [
+  "Start.",
+  "Early review.",
+  "2–4 weeks to work.",
+  "≥ 6 months after remission.",
+  "Taper."
+ ],
+ "terms": [
+  "2 to 4 weeks",
+  "within about 1 week for people under 25",
+  "at least 6 months after remission",
+  "2 years"
+ ],
+ "kind": "chain",
+ "end": "taper gradually",
+ "steps": [
+  {
+   "label": "Start"
+  },
+  {
+   "label": "Review",
+   "note": "1 wk (<25) or 2–4 wk"
+  },
+  {
+   "label": "Works",
+   "note": "2–4 weeks"
+  },
+  {
+   "label": "Remission"
+  },
+  {
+   "label": "Continue",
+   "note": "≥ 6 months"
+  }
+ ]
+}

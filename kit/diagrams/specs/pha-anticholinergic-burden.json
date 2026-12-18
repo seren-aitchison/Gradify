@@ -1,0 +1,45 @@
+{
+ "id": "pha-anticholinergic-burden",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Dementia",
+ "title": "Medicines that worsen confusion",
+ "caption": "Review anticholinergics and sedatives in anyone with dementia.",
+ "alt": "Confusion in the centre with four culprits: some bladder antimuscarinics; sedating antihistamines; tricyclics; sedatives.",
+ "description": [
+  "Bladder drugs.",
+  "Sedating antihistamines.",
+  "Tricyclics.",
+  "Sedatives."
+ ],
+ "terms": [
+  "anticholinergic medicines",
+  "some bladder drugs",
+  "sedating antihistamines",
+  "tricyclics"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Confusion ↑"
+ },
+ "arms": [
+  {
+   "label": "Bladder antimuscarinics",
+   "dir": 45
+  },
+  {
+   "label": "Sedating antihistamines",
+   "dir": 135
+  },
+  {
+   "label": "Tricyclics",
+   "dir": 225
+  },
+  {
+   "label": "Sedatives",
+   "dir": 315
+  }
+ ]
+}

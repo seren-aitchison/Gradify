@@ -1,0 +1,47 @@
+{
+ "id": "pha-depression-overdose",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Depression",
+ "title": "Safer prescribing when suicide risk is high",
+ "caption": "Refer urgently if there's immediate risk of harm.",
+ "alt": "Three actions: ask about suicidal thoughts (risk can rise early, especially in young people); limit quantities supplied; choose drugs safer in overdose and avoid tricyclics.",
+ "description": [
+  "Ask.",
+  "Limit quantity.",
+  "Avoid tricyclics."
+ ],
+ "terms": [
+  "suicidal thoughts",
+  "Limit quantities",
+  "avoid tricyclics",
+  "immediate risk of harm"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Ask",
+   "note": "suicidal thoughts",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Limit quantity",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Safer drug",
+   "note": "avoid tricyclics",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

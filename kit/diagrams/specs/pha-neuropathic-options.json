@@ -1,0 +1,67 @@
+{
+ "id": "pha-neuropathic-options",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Neuropathic pain",
+ "title": "Neuropathic pain treatments (NICE CG173)",
+ "caption": "If the first isn't effective or tolerated, switch to another.",
+ "alt": "Offer a choice of four: amitriptyline; duloxetine; gabapentin; pregabalin. Special cases: carbamazepine for trigeminal neuralgia; capsaicin cream for localised pain; tramadol only for short-term rescue.",
+ "description": [
+  "Amitriptyline.",
+  "Duloxetine.",
+  "Gabapentin.",
+  "Pregabalin.",
+  "Special cases."
+ ],
+ "terms": [
+  "amitriptyline, duloxetine, gabapentin or pregabalin",
+  "trigeminal neuralgia",
+  "Capsaicin cream",
+  "Tramadol"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Amitriptyline",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Duloxetine",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Gabapentin",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Pregabalin",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Trigeminal neuralgia: carbamazepine",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "Localised: capsaicin · rescue: tramadol",
+   "col": 2,
+   "row": 1,
+   "cs": 2,
+   "colour": "muted"
+  }
+ ]
+}

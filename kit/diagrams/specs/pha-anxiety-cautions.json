@@ -1,0 +1,48 @@
+{
+ "id": "pha-anxiety-cautions",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Anxiety disorders",
+ "title": "Anxiety medicines: cautions",
+ "caption": "Review long-term benzodiazepine users and support gradual reduction (NG215).",
+ "alt": "Three cautions. SSRIs: can briefly worsen anxiety at the start; warn and start low. Pregabalin: Schedule 3 CD; misuse, dependence, respiratory depression with opioids. Benzodiazepines: tolerance and dependence; short term only.",
+ "description": [
+  "SSRI: early worsening.",
+  "Pregabalin: Schedule 3.",
+  "Benzos: short term."
+ ],
+ "terms": [
+  "briefly increase anxiety",
+  "Schedule 3 controlled drug",
+  "tolerance and dependence",
+  "NG215"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "SSRI",
+   "note": "anxiety ↑ at first: start low",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pregabalin",
+   "note": "Sch 3; + opioid: breathing",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Benzodiazepine",
+   "note": "weeks only; taper",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

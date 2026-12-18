@@ -1,0 +1,92 @@
+{
+ "id": "pha-antidep-classes",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Antidepressants",
+ "title": "Antidepressant classes and their watch-points",
+ "caption": "Citalopram and escitalopram have QT-related dose limits.",
+ "alt": "Five classes. SSRIs (sertraline, citalopram, fluoxetine): GI upset, sexual dysfunction, bleeding, hyponatraemia. SNRIs (venlafaxine, duloxetine): blood pressure rises. Mirtazapine: sedation, weight gain. Tricyclics (amitriptyline): antimuscarinic, dangerous in overdose. MAOIs: tyramine, interactions; specialist.",
+ "description": [
+  "SSRI.",
+  "SNRI.",
+  "Mirtazapine.",
+  "Tricyclic.",
+  "MAOI."
+ ],
+ "terms": [
+  "SSRIs",
+  "SNRIs",
+  "Mirtazapine",
+  "Tricyclics",
+  "MAOIs"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "SSRI: sertraline",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "GI, sexual, bleeding, Na⁺ ↓",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "SNRI: venlafaxine",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Blood pressure ↑",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Mirtazapine",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sedation, weight gain",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Tricyclic",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Antimuscarinic; overdose danger",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "MAOI",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Tyramine; interactions",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

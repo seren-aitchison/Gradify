@@ -1,0 +1,44 @@
+{
+ "id": "pha-palliative-pharmacist",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Palliative care symptom control",
+ "title": "The pharmacist in palliative care",
+ "caption": "Many pharmacies stock a palliative care list.",
+ "alt": "Palliative care pharmacy in the centre with four roles: anticipatory medicines available, including out of hours; syringe pump compatibility; renal dosing (opioid choice); family information and safe CD disposal after death.",
+ "description": [
+  "Availability.",
+  "Pump compatibility.",
+  "Renal dosing.",
+  "Family support."
+ ],
+ "terms": [
+  "out of hours",
+  "syringe pump combinations",
+  "opioid choice in renal impairment",
+  "safe disposal of controlled drugs"
+ ],
+ "count": 5,
+ "centre": {
+  "label": "Pharmacist"
+ },
+ "arms": [
+  {
+   "label": "Stock, out of hours",
+   "dir": 45
+  },
+  {
+   "label": "Pump compatibility",
+   "dir": 135
+  },
+  {
+   "label": "Renal dosing",
+   "dir": 225
+  },
+  {
+   "label": "Family, CD disposal",
+   "dir": 315
+  }
+ ]
+}

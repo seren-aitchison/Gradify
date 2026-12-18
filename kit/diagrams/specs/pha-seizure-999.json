@@ -1,0 +1,40 @@
+{
+ "id": "pha-seizure-999",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Epilepsy",
+ "title": "When to call 999 for a seizure",
+ "caption": "Give buccal midazolam if prescribed and trained.",
+ "alt": "Call 999 in the centre with three triggers: seizure lasting 5 minutes or more; a first seizure; injury.",
+ "description": [
+  "≥ 5 minutes.",
+  "First seizure.",
+  "Injured."
+ ],
+ "terms": [
+  "5 minutes or more",
+  "first seizure",
+  "injured",
+  "buccal midazolam"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Call 999"
+ },
+ "arms": [
+  {
+   "label": "≥ 5 minutes",
+   "dir": 90
+  },
+  {
+   "label": "First seizure",
+   "dir": 210
+  },
+  {
+   "label": "Injured",
+   "dir": 330
+  }
+ ]
+}

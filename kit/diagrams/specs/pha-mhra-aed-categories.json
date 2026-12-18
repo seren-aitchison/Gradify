@@ -1,0 +1,52 @@
+{
+ "id": "pha-mhra-aed-categories",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Antiepileptic drugs",
+ "title": "MHRA antiseizure product categories",
+ "caption": "Check every new medicine for interactions, especially with enzyme inducers.",
+ "alt": "Category 1 (carbamazepine, phenytoin, phenobarbital, primidone): keep on the same manufacturer's product. Category 2: clinical judgement.",
+ "description": [
+  "Category 1: same product.",
+  "Category 2: judgement."
+ ],
+ "terms": [
+  "category 1",
+  "carbamazepine, phenytoin, phenobarbital, primidone",
+  "category 2",
+  "clinical judgement"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Category 1",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Category 2",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Same product: carbamazepine, phenytoin, phenobarbital, primidone",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Clinical judgement",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

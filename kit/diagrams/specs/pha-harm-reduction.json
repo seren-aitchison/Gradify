@@ -1,0 +1,51 @@
+{
+ "id": "pha-harm-reduction",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Substance misuse and harm reduction",
+ "title": "Harm reduction services",
+ "caption": "Treat people with respect: stigma deters people from care.",
+ "alt": "Harm reduction in the centre with five services: needle and syringe programmes; blood-borne virus testing; take-home naloxone with training; supervised OST; alcohol brief advice (14 units a week) and thiamine.",
+ "description": [
+  "Needle exchange.",
+  "BBV testing.",
+  "Naloxone.",
+  "Supervised OST.",
+  "Alcohol advice."
+ ],
+ "terms": [
+  "Needle and syringe programmes",
+  "blood-borne virus testing",
+  "take-home naloxone",
+  "14 units a week",
+  "thiamine"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "Harm reduction"
+ },
+ "arms": [
+  {
+   "label": "Needle exchange",
+   "dir": 0
+  },
+  {
+   "label": "BBV testing",
+   "dir": 72
+  },
+  {
+   "label": "Naloxone",
+   "dir": 144
+  },
+  {
+   "label": "Supervised OST",
+   "dir": 216
+  },
+  {
+   "label": "Alcohol",
+   "note": "≤ 14 units; thiamine",
+   "dir": 288
+  }
+ ]
+}

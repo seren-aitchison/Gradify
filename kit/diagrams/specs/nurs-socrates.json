@@ -99,6 +99,11 @@
    "course": "medicine",
    "lesson": "The medical history",
    "unit": "u02"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Pain physiology and assessment",
+   "unit": "u10"
   }
  ]
 }

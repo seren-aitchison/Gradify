@@ -43,5 +43,12 @@
    "row": 0,
    "colour": "a3"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Opioids",
+   "unit": "u10"
+  }
  ]
 }

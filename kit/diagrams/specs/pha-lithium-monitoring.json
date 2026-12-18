@@ -1,0 +1,41 @@
+{
+ "id": "pha-lithium-monitoring",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Bipolar disorder and lithium",
+ "title": "Lithium monitoring",
+ "caption": "Prescribe by brand; patient pack and record book.",
+ "alt": "A chain: levels 12 hours after the dose; frequent checks after starting or changing; every 3 months in the first year; then at least every 6 months; renal and thyroid function, calcium and weight every 6 months.",
+ "description": [
+  "12-hour level.",
+  "Frequent at first.",
+  "3-monthly, year 1.",
+  "6-monthly.",
+  "Kidney, thyroid, Ca."
+ ],
+ "terms": [
+  "12 hours after the dose",
+  "every 3 months in the first year",
+  "every 6 months",
+  "Renal and thyroid function (and calcium)"
+ ],
+ "kind": "chain",
+ "end": "renal, thyroid, calcium every 6 months",
+ "steps": [
+  {
+   "label": "Level at 12 h"
+  },
+  {
+   "label": "Frequent",
+   "note": "after changes"
+  },
+  {
+   "label": "3-monthly",
+   "note": "first year"
+  },
+  {
+   "label": "≥ 6-monthly"
+  }
+ ]
+}

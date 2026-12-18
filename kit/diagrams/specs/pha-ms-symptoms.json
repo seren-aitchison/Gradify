@@ -1,0 +1,55 @@
+{
+ "id": "pha-ms-symptoms",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Multiple sclerosis",
+ "title": "MS symptom management",
+ "caption": "DMTs are started and monitored by specialist services.",
+ "alt": "Four symptoms. Spasticity: baclofen or gabapentin with physiotherapy. Fatigue: address sleep, mood and medicines. Bladder: antimuscarinics with care (cognition). Neuropathic pain: as for neuropathic pain.",
+ "description": [
+  "Spasticity.",
+  "Fatigue.",
+  "Bladder.",
+  "Pain."
+ ],
+ "terms": [
+  "Spasticity: baclofen or gabapentin",
+  "Fatigue",
+  "Bladder symptoms",
+  "Neuropathic pain"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Spasticity",
+   "note": "baclofen, gabapentin + physio",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fatigue",
+   "note": "sleep, mood, medicines",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Bladder",
+   "note": "antimuscarinic: cognition",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Neuropathic pain",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

@@ -14,10 +14,13 @@ H: Management (NICE NG222)
 - **More severe depression**: a combination of an antidepressant and CBT, or either alone, by the person's choice.
 - Antidepressants take 2 to 4 weeks to begin working; review early (within about 1 week for people under 25 or at higher risk of suicide, otherwise within 2 to 4 weeks).
 - Continue for at least 6 months after remission (longer, for example 2 years, if at high risk of relapse).
+D: med-depression-severity
+D: pha-antidep-timeline
 H: Safety
 - Ask about suicidal thoughts; risk can rise early in treatment, especially in young people.
 - Limit quantities and choose safer drugs in overdose where risk is high (avoid tricyclics).
 - Refer urgently if there's immediate risk of harm.
+D: pha-depression-overdose
 K: Step care by severity and choice; review antidepressants early, continue at least 6 months after remission, and ask about suicide risk.
 !: Stopping an antidepressant as soon as the person feels better, increasing the risk of relapse.
 Q: How long should an antidepressant usually continue after remission? | At least 6 months.
@@ -52,11 +55,15 @@ H: The classes
 - **Mirtazapine**: sedation and weight gain; useful when sleep and appetite are poor.
 - **Tricyclics** (amitriptyline): antimuscarinic effects and dangerous in overdose; low doses used for pain.
 - **MAOIs**: dietary tyramine and many interactions; specialist use.
+D: nurs-ssri-cautions
+D: pha-antidep-classes
 H: Safety
 - **Serotonin syndrome**: with combinations (for example tramadol, triptans, St John's wort, linezolid, MAOIs); stop the cause and seek urgent care if severe.
 - **Hyponatraemia**: confusion, drowsiness, falls in older people: check sodium.
 - **Stopping**: reduce gradually over weeks or longer (NICE recommends tapering), particularly with paroxetine and venlafaxine; explain discontinuation symptoms.
 - **Switching**: follow a structured switching guide to avoid interactions and gaps.
+D: med-antidepressant-safety
+D: pha-serotonin-syndrome
 DRUG: Mirtazapine | Noradrenergic and specific serotonergic antidepressant (alpha-2 antagonist) | Depression, especially with poor sleep or appetite | Sedation, increased appetite and weight gain; rarely blood disorders | Take at night; report sore throat or fever; review weight; taper when stopping (check the BNF)
 K: SSRIs first for most; know each class's harms; watch for serotonin syndrome and hyponatraemia; taper gradually when stopping.
 !: Supplying tramadol to someone on an SSRI without considering serotonin syndrome and seizure risk.
@@ -90,11 +97,14 @@ H: Management (NICE CG113)
 - Education and active monitoring; low-intensity psychological interventions; then high-intensity CBT or applied relaxation, or medicines.
 - **Medicines**: an SSRI (sertraline is often first choice) or an SNRI; pregabalin if these aren't suitable.
 - **Benzodiazepines** only short term (for example a few weeks) in a crisis, not for panic disorder, because of tolerance and dependence.
+D: med-anxiety-treatments
+D: pha-anxiety-steps
 H: Safety
 - SSRIs can briefly increase anxiety when started: warn the person and start low.
 - **Pregabalin** is a Schedule 3 controlled drug with misuse and dependence risk; respiratory depression with opioids.
 - Review long-term benzodiazepine users and support gradual reduction (NICE NG215).
 - Refer people with severe symptoms, risk to self, or significant functional impairment to mental health services.
+D: pha-anxiety-cautions
 K: Psychological therapy first; SSRIs as the main medicines; benzodiazepines only very short term, and pregabalin with care.
 !: Repeating benzodiazepine prescriptions for months for generalised anxiety without a plan to reduce.
 Q: What is a first-choice medicine for GAD? | An SSRI such as sertraline.
@@ -127,12 +137,16 @@ H: Treatment (NICE CG185)
 - **Acute mania**: an antipsychotic (such as olanzapine, quetiapine, risperidone or haloperidol); stop antidepressants.
 - **Long term**: lithium first line; alternatives include valproate (with strict MHRA restrictions) and some antipsychotics.
 - Valproate mustn't be used in women and girls who could become pregnant unless the Pregnancy Prevention Programme conditions are met, and isn't started in new patients under 55 unless two specialists agree (MHRA, 2024).
+D: med-bipolar-safety
 H: Lithium safety
 - Levels about 12 hours after the dose; frequent checks after starting or changing the dose, then every 3 months in the first year, then at least every 6 months (more often in some people).
 - Renal and thyroid function (and calcium) every 6 months; weight.
 - Interactions raising levels: NSAIDs, ACE inhibitors and ARBs, diuretics (especially thiazides).
 - Dehydration and low salt intake raise levels: keep fluid and salt intake steady.
 - Prescribe by brand (preparations differ); patient information pack and record book.
+D: pha-lithium-raisers
+D: pha-lithium-monitoring
+D: nurs-lithium-safety
 DRUG: Lithium carbonate | Mood stabiliser (mechanism not fully understood) | Prophylaxis and treatment of bipolar disorder; augmentation in depression | Narrow therapeutic index; tremor, thirst, polyuria, weight gain, hypothyroidism, renal impairment; toxicity with dehydration or interactions | Levels 12 hours post-dose; renal, thyroid and calcium monitoring; avoid NSAIDs and check ACE inhibitors and diuretics; keep fluid and salt steady; prescribe by brand; record book (check the BNF)
 K: Lithium: levels 12 hours post-dose, regular renal and thyroid tests, avoid interacting drugs and dehydration, and prescribe by brand.
 !: Recommending ibuprofen for back pain to someone on lithium.
@@ -166,11 +180,15 @@ H: Treatment (NICE CG178)
 - Early intervention services; an antipsychotic chosen with the person, considering side effects; family intervention and CBT.
 - **Clozapine** if at least two antipsychotics (including a second-generation one) haven't worked.
 - People with severe mental illness die years earlier, mainly from cardiovascular disease: monitor and treat physical health.
+D: med-psychosis-pathway
 H: Clozapine
 - Registration with a monitoring service; full blood counts weekly for 18 weeks, then fortnightly to a year, then monthly, because of neutropenia and agranulocytosis.
 - Serious effects: myocarditis (early in treatment), severe constipation and bowel obstruction (can be fatal: screen and treat), seizures, hypersalivation, weight gain and diabetes.
 - Levels rise when people stop smoking (CYP1A2); if doses are missed for more than 48 hours, re-titrate.
 - Report sore throat, fever, constipation or chest pain promptly.
+D: nurs-clozapine-safety
+D: pha-clozapine-dangers
+D: pha-clozapine-fbc
 K: Antipsychotics with psychological and physical health support; clozapine for treatment resistance with mandatory blood monitoring and vigilance for constipation and myocarditis.
 !: Ignoring constipation in someone on clozapine: it can progress to fatal bowel obstruction.
 Q: When is clozapine used? | After at least two antipsychotics haven't worked.
@@ -203,10 +221,13 @@ H: Adverse effects
 - **First-generation** (haloperidol): more EPSEs and raised prolactin.
 - **Second-generation** (olanzapine, quetiapine, risperidone, aripiprazole): more metabolic effects (weight gain, diabetes, raised lipids), especially olanzapine; risperidone raises prolactin; aripiprazole is more metabolically neutral.
 - Sedation, postural hypotension, QT prolongation (check the ECG where indicated), and antimuscarinic effects with some.
+D: nurs-antipsychotic-effects
+D: pha-antipsychotic-gens
 H: Monitoring and safety
 - Baseline and regular: weight and waist, blood pressure, glucose or HbA1c, lipids, and prolactin and ECG where indicated (for example at baseline and 3 months, then yearly).
 - **Older people with dementia**: antipsychotics increase the risk of stroke and death: use only for severe distress or risk, at the lowest dose for the shortest time, with review.
 - Depot (long-acting injectable) antipsychotics help adherence for some.
+D: pha-antipsychotic-monitor
 DRUG: Olanzapine | Second-generation antipsychotic (D2 and 5-HT2A antagonist, with other receptor actions) | Schizophrenia, mania, bipolar maintenance | Weight gain, diabetes, dyslipidaemia, sedation, antimuscarinic effects; levels fall with smoking | Monitor weight, glucose and lipids; counsel on diet and activity; review if smoking status changes (check the BNF)
 K: Antipsychotics differ in EPSEs and metabolic effects; monitor weight, glucose, lipids, BP and ECG, and avoid in dementia unless essential.
 !: Starting an antipsychotic for agitation in dementia without a review date and attempts at non-drug approaches.
@@ -241,10 +262,12 @@ H: Treatment (NICE NG87)
 - **Children**: methylphenidate first line; lisdexamfetamine if not effective; atomoxetine or guanfacine as alternatives.
 - **Adults**: lisdexamfetamine or methylphenidate first line.
 - Methylphenidate and lisdexamfetamine are Schedule 2 controlled drugs: CD prescription and storage requirements apply.
+D: pha-adhd-choice
 H: Monitoring
 - Height and weight in children (appetite suppression), heart rate and blood pressure, sleep and mood.
 - Modified-release methylphenidate brands differ: prescribe and supply by brand.
 - Supply problems have affected ADHD medicines in recent years: liaise with prescribers about alternatives rather than switching brands without review.
+D: pha-adhd-monitor
 K: Stimulants are effective; they're Schedule 2 CDs, need growth, heart rate and blood pressure monitoring, and MR methylphenidate is prescribed by brand.
 !: Substituting one modified-release methylphenidate brand for another without the prescriber agreeing.
 Q: Which schedule are methylphenidate and lisdexamfetamine? | Schedule 2.
@@ -277,11 +300,14 @@ H: Treatment (NICE NG97)
 - **Donepezil, galantamine or rivastigmine** for mild to moderate Alzheimer's disease.
 - **Memantine** for moderate disease where acetylcholinesterase inhibitors aren't tolerated, for severe disease, or added in moderate to severe disease.
 - Cholinesterase inhibitors can cause nausea, vivid dreams, bradycardia and fainting: check pulse and ask about falls.
+D: med-dementia-care
+D: pha-dementia-drugs
 H: Reducing harm
 - Review anticholinergic medicines (some bladder drugs, sedating antihistamines, tricyclics) and sedatives, which worsen confusion.
 - Antipsychotics only for severe distress or risk, with regular review (see the antipsychotics lesson).
 - Support adherence with carers, simplified regimens and compliance aids where appropriate; consider capacity and best interests.
 - Monitor for side effects of cholinesterase inhibitors (nausea, weight loss, sleep disturbance) and refer if they're not tolerated.
+D: pha-anticholinergic-burden
 K: Cholinesterase inhibitors or memantine can help Alzheimer's symptoms; reviewing anticholinergic and sedative burden protects cognition.
 !: Adding oxybutynin for urinary incontinence in someone with dementia on donepezil.
 Q: Which drugs are used in mild to moderate Alzheimer's disease? | Donepezil, galantamine or rivastigmine.
@@ -316,9 +342,11 @@ H: Management (NICE CKS)
 - **Short-term hypnotics** (z-drugs) only for severe short-term insomnia, for a few days to 2 weeks at most, because of tolerance, dependence and falls.
 - **Melatonin** (modified-release) is licensed for people aged 55 and over for short-term use.
 - **Daridorexant**, an orexin receptor antagonist, is an option for long-term insomnia when CBT-I hasn't worked (NICE TA922).
+D: pha-insomnia-options
 H: Over-the-counter sleep aids
 - Sedating antihistamines (such as promethazine or diphenhydramine) for occasional short-term use only; avoid in older people (confusion, falls, antimuscarinic effects) and when driving.
 - Refer people with suspected sleep apnoea (snoring, daytime sleepiness) or other sleep disorders.
+D: pha-otc-sleep
 K: CBT-I first; hypnotics only short term; avoid sedating antihistamines in older people.
 !: Selling diphenhydramine nightly to an 80-year-old with poor sleep.
 Q: What is first-line treatment for chronic insomnia? | CBT for insomnia (CBT-I).
@@ -352,11 +380,15 @@ H: Opioid substitution therapy
 - Instalment dispensing and supervised consumption reduce diversion and overdose; check identity and that the person isn't intoxicated before giving a dose.
 - If doses are missed for several consecutive days (often 3), contact the prescriber before supplying, because tolerance falls.
 - Methadone prolongs the QT interval and has many interactions.
+D: med-opioid-care
+D: pha-ost-missed
 H: Harm reduction and alcohol
 - Needle and syringe programmes, blood-borne virus testing, and take-home naloxone with training.
 - Alcohol: brief advice (UK guideline: no more than 14 units a week, spread over several days); thiamine for people at risk of Wernicke's encephalopathy; chlordiazepoxide reducing regimens for withdrawal under medical supervision; acamprosate, naltrexone or disulfiram to prevent relapse.
 - Treat people with respect: stigma deters people from care.
 - OST doses are individual and set by the prescriber: see the BNF and local OST guidance.
+D: med-withdrawal-timeline
+D: pha-harm-reduction
 DRUG: Methadone | Synthetic opioid (mu agonist) with a long half-life | Opioid dependence (oral liquid); severe pain | Respiratory depression, especially early in treatment or with other sedatives; QT prolongation; constipation; dependence | Supervised consumption as prescribed; contact the prescriber after missed doses; take-home naloxone; check interactions (CYP3A4 inducers and inhibitors, QT drugs) (check the BNF and local OST guidance)
 K: Support OST with supervised consumption, identity and intoxication checks, and contact the prescriber after missed doses; offer naloxone and needle exchange.
 !: Giving a methadone dose to someone who is clearly intoxicated, or who has missed several consecutive doses, without contacting the prescriber.
@@ -391,11 +423,14 @@ H: Treatment (NICE NG217)
 - **Generalised tonic-clonic seizures**: sodium valproate for males and women who can't become pregnant; lamotrigine or levetiracetam for women and girls who could become pregnant.
 - **Absence seizures**: ethosuximide.
 - Valproate and topiramate are subject to MHRA pregnancy prevention requirements because of birth defects and neurodevelopmental effects.
+D: pha-epilepsy-first-line
 H: Emergencies and safety
 - Call 999 if a seizure lasts 5 minutes or more, or if it's a first seizure or the person is injured; give buccal midazolam if prescribed and trained.
 - Driving: DVLA rules apply after seizures; advise the person to check them.
 - Pregnancy planning: higher-dose folic acid and specialist review; don't stop medicines suddenly.
 - Antiseizure medicine products: keep people on the same manufacturer's product for category 1 drugs (MHRA).
+D: nurs-status-epilepticus
+D: pha-seizure-999
 K: Lamotrigine or levetiracetam for focal seizures; avoid valproate in those who could become pregnant; call 999 for seizures of 5 minutes or more.
 !: Starting sodium valproate in a young woman without meeting the Pregnancy Prevention Programme requirements.
 Q: When should you call 999 for a seizure? | If it lasts 5 minutes or more (or is a first seizure, or there's injury).
@@ -430,10 +465,13 @@ H: Key drugs
 - **Lamotrigine**: rash including SJS, minimised by slow titration (slower still with valproate); combined hormonal contraception lowers lamotrigine levels.
 - **Levetiracetam**: mood and behaviour changes.
 - **Sodium valproate**: teratogenic, liver toxicity, pancreatitis, weight gain, tremor.
+D: med-phenytoin-curve
+D: pha-aed-key-risks
 H: Safe practice
 - MHRA categories: keep people on the same product for category 1 drugs (carbamazepine, phenytoin, phenobarbital, primidone); use clinical judgement for category 2.
 - Don't stop suddenly (risk of seizures); follow titration schedules exactly.
 - Check every new medicine for interactions, especially with enzyme inducers.
+D: pha-mhra-aed-categories
 DRUG: Lamotrigine | Antiseizure medicine (blocks voltage-gated sodium channels) | Focal and generalised epilepsy; bipolar depression prevention | Rash including Stevens-Johnson syndrome (especially early or with fast titration or valproate), dizziness, diplopia | Follow the titration schedule exactly; report any rash, fever or mouth ulcers; combined hormonal contraception lowers levels; don't stop suddenly (check the BNF)
 K: Know each drug's major risks; titrate lamotrigine slowly; keep category 1 drugs on one product; never stop suddenly.
 !: Restarting lamotrigine at the previous full dose after a long break, rather than re-titrating, risking severe rash.
@@ -472,6 +510,9 @@ H: Safety
 - **Time-critical**: missed or late doses cause rapid deterioration; in hospital give doses within 30 minutes of the scheduled time and never stop them abruptly (risk of a neuroleptic malignant-like syndrome).
 - Avoid dopamine antagonists: metoclopramide, prochlorperazine, most antipsychotics; use domperidone for nausea where suitable (with its cardiac cautions).
 - Nil by mouth: use alternatives such as a rotigotine patch under specialist advice.
+D: nurs-parkinsons-medicines
+D: pha-pd-time-critical
+D: pha-pd-avoid
 K: Levodopa and dopamine agonists treat Parkinson's; doses are time-critical; avoid metoclopramide and antipsychotics.
 !: Prescribing metoclopramide for nausea in someone with Parkinson's disease.
 Q: Why are Parkinson's medicines time-critical? | Late or missed doses cause rapid loss of mobility and other complications.
@@ -504,10 +545,13 @@ H: Acute treatment (NICE CG150)
 - A triptan with an NSAID or paracetamol; an antiemetic if needed.
 - Triptans are contraindicated in coronary or cerebrovascular disease and uncontrolled hypertension.
 - Avoid opioids for migraine.
+D: pha-migraine-plan
 H: Prophylaxis and overuse
 - Offer prophylaxis for frequent or disabling attacks: propranolol, amitriptyline, candesartan; topiramate only with strict pregnancy prevention requirements; CGRP-targeting treatments through specialists.
 - **Medication overuse headache**: triptans or opioids on 10 or more days a month, or simple analgesics on 15 or more days a month; managed by stopping the overused medicine with support.
 - **Red flags**: sudden severe ("thunderclap") headache, new headache with fever or neck stiffness, neurological deficits, headache after head injury, new headache in someone over 50, or with cancer or immunosuppression: refer urgently.
+D: med-headache-flags
+D: pha-moh-thresholds
 K: Triptan plus NSAID or paracetamol for attacks; prophylaxis for frequent attacks; watch for medication overuse and red flags.
 !: Supplying analgesics most days of the month for headaches without considering medication overuse headache.
 Q: What defines medication overuse from triptans? | Using them on 10 or more days a month.
@@ -539,6 +583,8 @@ T: Relapse | New or worsening symptoms lasting more than 24 hours, without infec
 H: Treatment (NICE NG220)
 - **DMTs** (injectable, oral and infusion therapies) are started and monitored by specialist services; many need infection screening, vaccination planning and blood monitoring.
 - **Relapses**: high-dose corticosteroids for some, after excluding infection.
+D: pha-dmt-checks
+D: med-ms-courses
 H: Symptom management
 - Spasticity: baclofen or gabapentin, with physiotherapy.
 - Fatigue: address sleep, mood and medicines; some specialist options.
@@ -546,6 +592,7 @@ H: Symptom management
 - Neuropathic pain: as in the neuropathic pain lesson.
 - Check new medicines with the specialist team, because of immunosuppression and interactions, and refer new infections promptly.
 - Counsel people on DMTs about infection risks and vaccines, following the specialist team's advice.
+D: pha-ms-symptoms
 K: DMTs are specialist medicines with significant monitoring; pharmacists support symptom treatment and safety.
 !: Treating a new infection in someone on an immunosuppressive DMT without considering their treatment and the need for prompt review.
 Q: Who starts disease-modifying therapies for MS? | Specialist MS services.
@@ -579,11 +626,14 @@ H: Types of pain
 - **Neuropathic**: from nerve damage (diabetic neuropathy, shingles, sciatica).
 - **Nociplastic**: altered processing (fibromyalgia, chronic primary pain).
 - **Acute** pain is usually short and linked to injury; **chronic** pain lasts more than 3 months and needs a different approach.
+D: pha-pain-types
 H: Assessment
 - Use a structured history (such as SOCRATES: site, onset, character, radiation, associations, time course, exacerbating and relieving factors, severity).
 - Use pain scales (numerical rating), and observational tools such as the Abbey Pain Scale for people who can't report pain.
 - Ask about function, sleep, mood and what matters to the person.
 - **Red flags** (refer): for back pain, saddle numbness, bladder or bowel changes (cauda equina), fever, weight loss or history of cancer; for chest or abdominal pain, emergency features.
+D: pha-back-pain-flags
+D: nurs-socrates
 K: Classify pain as nociceptive, neuropathic or nociplastic, assess it in a structured way, and refer red flags.
 !: Treating new back pain with saddle numbness and bladder changes with stronger analgesics instead of emergency referral.
 Q: What is neuropathic pain? | Pain from damage or disease of the nervous system.
@@ -617,9 +667,12 @@ H: Simple analgesics
 - **NSAIDs** (ibuprofen, naproxen): lowest effective dose for the shortest time; GI, renal and cardiovascular risks; avoid in heart failure, renal impairment, peptic ulcer, and with anticoagulants.
 - **Topical NSAIDs** for osteoarthritis of the knee or hand, with less systemic risk.
 - The WHO ladder (non-opioid, weak opioid, strong opioid) was designed for cancer pain and isn't a model for chronic non-cancer pain.
+D: pha-nsaid-avoid
+D: nurs-analgesic-ladder
 H: Chronic primary pain (NICE NG193)
 - Offer exercise, psychological therapies and acupuncture; consider an antidepressant (such as amitriptyline or duloxetine).
 - Don't start paracetamol, NSAIDs, opioids, gabapentinoids or benzodiazepines; review and reduce existing ones with the person.
+D: pha-chronic-primary-pain
 K: Paracetamol and NSAIDs for acute pain, used safely; for chronic primary pain, NICE favours exercise, psychological therapy and antidepressants over analgesics.
 !: Missing that someone is taking two paracetamol-containing products at once, exceeding the daily maximum.
 Q: What does NICE advise about starting analgesics for chronic primary pain? | Don't start paracetamol, NSAIDs, opioids, gabapentinoids or benzodiazepines.
@@ -654,10 +707,14 @@ H: Using opioids safely
 - Always co-prescribe a laxative (a stimulant with a softener) for regular opioids.
 - **Conversions** between opioids and routes use equianalgesic tables in the BNF; use caution and dose reductions when switching.
 - **Fentanyl patches**: not for opioid-naive people or acute pain; heat increases absorption; fold and dispose of used patches safely.
+D: pha-fentanyl-patch-heat
+D: med-opioid-start
+D: pha-opioids-aware
 H: Harms and counselling
 - Constipation, nausea, drowsiness, respiratory depression (especially with other sedatives such as gabapentinoids, benzodiazepines and alcohol), dependence and tolerance.
 - Drug driving: it's an offence to drive impaired; counsel about driving.
 - Safe storage, take-home naloxone where at risk, and gradual tapering when stopping long-term opioids.
+D: pha-opioid-harms
 DRUG: Morphine (oral) | Strong opioid: mu-receptor agonist | Severe acute pain, cancer pain, palliative breathlessness | Constipation, nausea, drowsiness, respiratory depression, dependence; accumulation of active metabolite in renal impairment | Regular laxative; counsel on driving and sedation; dose by the BNF and titrate; review regularly; Schedule 2 (or 5 for low-strength liquids) CD rules
 K: Opioids work for acute and cancer pain; in chronic non-cancer pain use cautiously with review. Always prescribe a laxative and use BNF conversion tables.
 !: Starting a fentanyl patch in someone who has never taken opioids.
@@ -692,12 +749,14 @@ H: Treatment (NICE CG173)
 - **Carbamazepine** for trigeminal neuralgia.
 - **Capsaicin cream** for localised pain in people who want to avoid oral treatment.
 - **Tramadol** only for short-term rescue.
+D: pha-neuropathic-options
 H: Safety
 - Titrate up gradually and review benefit; stop if not helping.
 - **Gabapentinoids**: Schedule 3 CDs; misuse and dependence; respiratory depression with opioids; dose reductions in renal impairment; taper when stopping.
 - **Amitriptyline**: sedation and antimuscarinic effects; caution in older people and overdose risk.
 - Use the BNF for titration schedules and renal dose adjustments, and agree a review date at the start.
 - Explain that benefit may take a few weeks of titration, and that sedation and dizziness are common early.
+D: pha-gabapentinoid-safety
 K: Amitriptyline, duloxetine, gabapentin or pregabalin for neuropathic pain, switching if ineffective; gabapentinoids are Schedule 3 with misuse and respiratory risks.
 !: Continuing pregabalin long term without reviewing whether it's helping.
 Q: Name NICE's four first-line options for neuropathic pain. | Amitriptyline, duloxetine, gabapentin and pregabalin.
@@ -732,10 +791,13 @@ H: Common symptoms and medicines (NICE NG31)
 - **Agitation**: midazolam.
 - **Respiratory secretions**: hyoscine butylbromide or glycopyrronium.
 - Anticipatory medicines are prescribed with clear doses, indications and maximum frequencies (see the BNF and local palliative care guidelines).
+D: nurs-anticipatory-medicines
+D: pha-palliative-symptoms
 H: The pharmacist's role
 - Make sure anticipatory medicines are available, including out of hours; many pharmacies stock a palliative care list.
 - Check syringe pump combinations for compatibility and doses for renal function (for example opioid choice in renal impairment).
 - Support families with information and safe disposal of controlled drugs after death.
+D: pha-palliative-pharmacist
 K: Anticipatory medicines cover pain, nausea, agitation and secretions; pharmacists ensure availability, safe doses and compatibility.
 !: Being unable to supply anticipatory medicines out of hours because stock wasn't planned for.
 Q: Name the four symptoms anticipatory medicines usually cover. | Pain, nausea and vomiting, agitation and respiratory secretions.

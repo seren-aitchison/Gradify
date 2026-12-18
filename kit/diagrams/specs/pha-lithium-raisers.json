@@ -1,0 +1,49 @@
+{
+ "id": "pha-lithium-raisers",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Bipolar disorder and lithium",
+ "title": "What raises lithium levels",
+ "caption": "Keep fluid and salt intake steady.",
+ "alt": "Lithium toxicity in the centre with five causes: NSAIDs; ACE inhibitors and ARBs; diuretics, especially thiazides; dehydration; low salt intake.",
+ "description": [
+  "NSAIDs.",
+  "ACEi, ARB.",
+  "Thiazides.",
+  "Dehydration.",
+  "Low salt."
+ ],
+ "terms": [
+  "NSAIDs, ACE inhibitors and ARBs, diuretics",
+  "thiazides",
+  "Dehydration and low salt intake"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Lithium ↑"
+ },
+ "arms": [
+  {
+   "label": "NSAIDs",
+   "dir": 0
+  },
+  {
+   "label": "ACEi, ARB",
+   "dir": 72
+  },
+  {
+   "label": "Thiazides",
+   "dir": 144
+  },
+  {
+   "label": "Dehydration",
+   "dir": 216
+  },
+  {
+   "label": "Low salt",
+   "dir": 288
+  }
+ ]
+}

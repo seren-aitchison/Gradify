@@ -1,0 +1,43 @@
+{
+ "id": "pha-nsaid-avoid",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Analgesic ladder and simple analgesics",
+ "title": "When to avoid an NSAID",
+ "caption": "Lowest effective dose for the shortest time; topical NSAIDs carry less systemic risk.",
+ "alt": "NSAID in the centre with four situations to avoid: heart failure; renal impairment; peptic ulcer; anticoagulants.",
+ "description": [
+  "Heart failure.",
+  "Renal impairment.",
+  "Peptic ulcer.",
+  "Anticoagulants."
+ ],
+ "terms": [
+  "avoid in heart failure, renal impairment, peptic ulcer, and with anticoagulants",
+  "Topical NSAIDs"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Avoid NSAID"
+ },
+ "arms": [
+  {
+   "label": "Heart failure",
+   "dir": 45
+  },
+  {
+   "label": "Renal impairment",
+   "dir": 135
+  },
+  {
+   "label": "Peptic ulcer",
+   "dir": 225
+  },
+  {
+   "label": "Anticoagulant",
+   "dir": 315
+  }
+ ]
+}

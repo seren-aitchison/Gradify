@@ -1,0 +1,50 @@
+{
+ "id": "pha-adhd-monitor",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Attention deficit hyperactivity disorder",
+ "title": "Monitoring ADHD medicines",
+ "caption": "MR methylphenidate brands differ: prescribe and supply by brand.",
+ "alt": "ADHD treatment in the centre with five checks: height and weight in children (appetite suppression); heart rate; blood pressure; sleep; mood.",
+ "description": [
+  "Height, weight.",
+  "Heart rate.",
+  "BP.",
+  "Sleep.",
+  "Mood."
+ ],
+ "terms": [
+  "Height and weight",
+  "heart rate and blood pressure",
+  "sleep and mood",
+  "by brand"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "ADHD review"
+ },
+ "arms": [
+  {
+   "label": "Height, weight",
+   "dir": 0
+  },
+  {
+   "label": "Heart rate",
+   "dir": 72
+  },
+  {
+   "label": "Blood pressure",
+   "dir": 144
+  },
+  {
+   "label": "Sleep",
+   "dir": 216
+  },
+  {
+   "label": "Mood",
+   "dir": 288
+  }
+ ]
+}

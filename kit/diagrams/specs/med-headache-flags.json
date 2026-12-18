@@ -83,6 +83,11 @@
    "course": "medicine",
    "lesson": "Vasculitis and polymyalgia rheumatica",
    "unit": "u09"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Migraine",
+   "unit": "u10"
   }
  ]
 }

@@ -1,0 +1,46 @@
+{
+ "id": "pha-otc-sleep",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Insomnia",
+ "title": "Selling an OTC sleep aid",
+ "caption": "Snoring and daytime sleepiness suggest sleep apnoea: refer.",
+ "alt": "Snoring or daytime sleepiness? If yes, refer. If no, older person or driving? If yes, avoid sedating antihistamines. If no, occasional short-term use only.",
+ "description": [
+  "Apnoea signs: refer.",
+  "Older or driving: avoid.",
+  "Else short term."
+ ],
+ "terms": [
+  "sleep apnoea",
+  "promethazine or diphenhydramine",
+  "avoid in older people",
+  "occasional short-term use"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "No snoring or daytime sleepiness?",
+   "yes": "b",
+   "no": "r"
+  },
+  "b": {
+   "q": "Younger adult, not driving?",
+   "yes": "ok",
+   "no": "av"
+  },
+  "r": {
+   "outcome": "Refer: sleep apnoea?",
+   "tone": "warn"
+  },
+  "av": {
+   "outcome": "Avoid sedating antihistamine",
+   "tone": "warn"
+  },
+  "ok": {
+   "outcome": "Occasional, short term",
+   "tone": "good"
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "id": "pha-palliative-symptoms",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Palliative care symptom control",
+ "title": "End-of-life symptoms and their medicines",
+ "caption": "Anticipatory medicines are prescribed with clear doses, indications and maximum frequencies.",
+ "alt": "Five symptoms. Pain and breathlessness: an opioid such as morphine. Nausea and vomiting: levomepromazine, haloperidol or cyclizine depending on cause. Agitation: midazolam. Respiratory secretions: hyoscine butylbromide or glycopyrronium.",
+ "description": [
+  "Pain, breathlessness: morphine.",
+  "Nausea.",
+  "Agitation: midazolam.",
+  "Secretions."
+ ],
+ "terms": [
+  "levomepromazine, haloperidol or cyclizine",
+  "Agitation",
+  "midazolam",
+  "hyoscine butylbromide or glycopyrronium"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Pain, breathlessness",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Opioid, e.g. morphine",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Nausea, vomiting",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Levomepromazine, haloperidol, cyclizine",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Agitation",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Midazolam",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Secretions",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Hyoscine butylbromide, glycopyrronium",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

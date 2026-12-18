@@ -47,5 +47,12 @@
    "row": 0,
    "colour": "muted"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Bipolar disorder and lithium",
+   "unit": "u10"
+  }
  ]
 }

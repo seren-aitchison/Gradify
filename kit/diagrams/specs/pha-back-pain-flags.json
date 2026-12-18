@@ -1,0 +1,50 @@
+{
+ "id": "pha-back-pain-flags",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u10",
+ "lesson": "Pain physiology and assessment",
+ "title": "Back pain red flags",
+ "caption": "Saddle numbness with bladder or bowel change suggests cauda equina: emergency.",
+ "alt": "Referral in the centre with five red flags: saddle numbness; bladder or bowel changes; fever; weight loss; history of cancer.",
+ "description": [
+  "Saddle numbness.",
+  "Bladder, bowel.",
+  "Fever.",
+  "Weight loss.",
+  "Cancer."
+ ],
+ "terms": [
+  "saddle numbness",
+  "bladder or bowel changes",
+  "cauda equina",
+  "history of cancer"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Refer"
+ },
+ "arms": [
+  {
+   "label": "Saddle numbness",
+   "dir": 0
+  },
+  {
+   "label": "Bladder, bowel change",
+   "dir": 72
+  },
+  {
+   "label": "Fever",
+   "dir": 144
+  },
+  {
+   "label": "Weight loss",
+   "dir": 216
+  },
+  {
+   "label": "Cancer history",
+   "dir": 288
+  }
+ ]
+}

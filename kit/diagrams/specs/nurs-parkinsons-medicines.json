@@ -63,6 +63,11 @@
    "course": "medicine",
    "lesson": "Parkinson's disease and movement disorders",
    "unit": "u07"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Parkinson's disease",
+   "unit": "u10"
   }
  ]
 }

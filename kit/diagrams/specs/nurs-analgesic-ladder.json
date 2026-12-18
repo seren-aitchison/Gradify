@@ -51,6 +51,11 @@
    "course": "nursing",
    "lesson": "Palliative care",
    "unit": "u10"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Analgesic ladder and simple analgesics",
+   "unit": "u10"
   }
  ]
 }
