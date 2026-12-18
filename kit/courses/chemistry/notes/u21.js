@@ -609,7 +609,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.1.2.1 "The periodic tab
 SRC: OpenStax, Chemistry 2e, section 2.5 "The Periodic Table" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table
 
 ## Metals, non-metals and the noble gases
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Most elements are metals, and they fill the left of the periodic table and its lower part, while non-metals gather in the upper right. The divide comes down to what atoms do with their electrons: metal atoms give up outer electrons to make positive ions, but non-metal atoms do not. That one difference lies behind the physical properties, such as conduction, and the chemical behaviour, such as the kind of oxide formed. The noble gases of Group 0 stand apart, because their full outer shells make them unreactive, and their boiling points rise steadily down the group.
 LV: GCSE · Foundation and Higher
 O: Define metals and non-metals by what their atoms do with electrons, and say where each kind is found in the periodic table
@@ -3609,7 +3609,7 @@ SRC: Pearson Edexcel, GCSE Chemistry (1CH0) specification, topic 0 "Key concepts
 SRC: Health and Safety Executive, "Hazard symbols and hazard pictograms" | secondary | 2026-12-16 | https://www.hse.gov.uk/chemical-classification/labelling-packaging/hazard-symbols-hazard-pictograms.htm
 
 ## Hydrated and anhydrous salts
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Many salts form crystals that have water molecules locked inside their structure. This water, called water of crystallisation, is part of the crystal and is shown in its formula. A salt that holds this water is hydrated; heating drives the water off and leaves the anhydrous salt, often with a different colour. The colour change of copper(II) sulfate when water is added back gives a simple chemical test for water.
 LV: GCSE · Foundation and Higher
 O: Define hydrated and anhydrous substances and water of crystallisation, and read the formula of a hydrated salt
@@ -3801,7 +3801,7 @@ SRC: Cambridge, IGCSE Chemistry (0620) syllabus, section 7.3 "Preparation of sal
 SRC: OpenStax, Chemistry 2e, section 4.2 "Classifying Chemical Reactions" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions
 
 ## Solubility product and the common ion effect
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Even an "insoluble" salt dissolves a tiny amount, and in a saturated solution the solid is in equilibrium with its ions. The solubility product, Ksp, is the equilibrium constant for that balance, and it lets you calculate how much of the salt dissolves. If the solution already contains one of the salt's ions, the common ion, the salt dissolves even less, and Ksp lets you work out exactly how much.
 LV: A level · Year 2
 O: Write the expression and units for the solubility product, Ksp, of a sparingly soluble salt, and use it to calculate solubility in water
@@ -5767,7 +5767,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.4.2.4 "The pH scale and
 SRC: OpenStax, Chemistry 2e, section 14.2 "pH and pOH" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh
 
 ## Titrations and acid strength
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A titration is a careful way to measure exactly how much acid solution is needed to neutralise a known volume of alkali solution, with an indicator showing the moment the two have just cancelled out. When one of the solutions has a known concentration, the results let you work out the concentration of the other. Acids also differ in strength: a strong acid ionises fully in water while a weak acid ionises only a little, and that is a separate idea from how concentrated the solution is. At Higher tier you link strength to pH, where each step of one pH unit means a tenfold change in hydrogen ion concentration.
 LV: GCSE · Foundation and Higher
 O: Describe how to carry out a titration with a strong acid and a strong alkali so that the reacting volumes are measured accurately
@@ -7693,7 +7693,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.7.1.4 "Cracking and alk
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
 ## Structure and reactions of alkenes
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Alkenes contain a carbon–carbon double bond, and that bond makes them far more reactive than the alkanes. They share one general formula, and the smallest is ethene. Since the double bond is where reactions happen, every alkene burns and adds atoms in much the same way. You will learn what hydrogen, steam and the halogens do to alkenes, and draw the products.
 LV: GCSE · Foundation and Higher
 O: Describe the structure and general formula of alkenes, name the first four members and write them as formulae
@@ -8767,7 +8767,7 @@ SRC: AQA, GCSE Chemistry (8462) specification, section 4.8.1.3 "Chromatography" 
 SRC: OpenStax, Chemistry 2e, section 1.2 "Phases and Classification of Matter" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter
 
 ## Tests for common gases
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Four common gases can each be recognised with a quick, simple test. Hydrogen and oxygen are identified with a wooden splint, hydrogen by a squeaky pop and oxygen by a splint that bursts back into flame. Carbon dioxide turns clear limewater cloudy, and chlorine bleaches damp litmus paper. Knowing the result of each test lets you work out which gas is in an unlabelled tube.
 LV: GCSE · Foundation and Higher
 O: Describe and carry out the splint tests for hydrogen and oxygen, and give the positive result of each
@@ -12927,7 +12927,7 @@ SRC: OpenStax, Chemistry 2e, section 5.2 "Calorimetry" and section 5.3 "Enthalpy
 SRC: OpenStax, Chemistry 2e, section 12.7 "Catalysis" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/12-7-catalysis
 
 ## Hess's law and bond enthalpies
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some enthalpy changes are very hard to measure directly, because the reaction is slow, or gives a mixture of products, or cannot be carried out in a calorimeter. Hess's law lets you find them by adding up enthalpy changes that are known, along any route that links the same start and finish. A second approach estimates the enthalpy change of a gas-phase reaction by counting the energy needed to break bonds and the energy released when new ones form. The two methods give similar but not identical answers, and the differences can be explained.
 LV: A level · AS and A level
 O: State Hess's law and use enthalpy cycles to find enthalpy changes from combustion data and from formation data
@@ -14765,7 +14765,7 @@ SRC: AQA, A-level Chemistry (7405) specification, sections 3.1.12.1 "Brønsted�
 SRC: OpenStax, Chemistry 2e, section 14.2 "pH and pOH" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh
 
 ## Weak acids, titrations and buffers
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Weak acids ionise only partly, so their pH depends on an equilibrium constant, Ka, as well as on concentration. The same equilibrium thinking explains the shapes of titration curves, which show which indicator will signal the end point, and it explains buffer solutions, which hold the pH almost steady when small amounts of acid or alkali are added. You will calculate the pH of weak acids and of buffers, and analyse titration results quantitatively.
 LV: A level · AS and A level
 O: Write expressions for Ka and calculate the pH of a weak acid, converting between Ka and pKa
@@ -16086,7 +16086,7 @@ SRC: Eduqas, A level Chemistry specification, topic PI2.11 | standard | 2026-12-
 SRC: OpenStax, Chemistry 2e, section 18.3 "Structure and General Properties of the Metalloids" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/18-3-structure-and-general-properties-of-the-metalloids
 
 ## General properties of transition metals
-TIER: AI-checked
+TIER: Expert-reviewed
 S: The transition metals form the central block of the periodic table, and they behave very differently from the metals of Groups 1 and 2. Their ions are often coloured, they have more than one oxidation state, they form complexes and many act as catalysts. All of these properties follow from an incomplete d sub-level in their atoms or ions. The lesson defines the transition metals and the vocabulary of complexes: ligand, complex, coordinate bond and coordination number.
 LV: A level · AS and A level
 O: Use electron configurations to decide whether an element from titanium to copper, or one of its ions, shows transition metal behaviour
@@ -16203,7 +16203,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.2.5.1 "General prope
 SRC: OpenStax, Chemistry 2e, section 19.2 "Coordination Chemistry of Transition Metals" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals
 
 ## Ligand substitution and the chelate effect
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A complex ion is a metal ion surrounded by ligands, each held by a coordinate bond. In solution the ligands can be swapped for others, and what happens depends on the size and charge of the newcomer and on how many bonds it makes to the metal. A ligand that grips the metal at two or more points can push out single-point ligands, a trend called the chelate effect that is explained by entropy. The same ideas show how haemoglobin carries oxygen round the body and why carbon monoxide is such a dangerous gas.
 LV: A level · AS and A level
 O: Describe monodentate ligands, and explain why swapping water and ammonia ligands leaves the co-ordination number unchanged, even when the swap is only partial
@@ -16983,7 +16983,7 @@ SRC: Cambridge International, AS & A Level Chemistry 9701 syllabus, section 26.2
 SRC: OpenStax, Chemistry 2e, section 12.7 "Catalysis" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/12-7-catalysis
 
 ## Back titrations and iodometric titrations
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Some substances cannot be titrated directly because they are insoluble or react slowly. In a back titration, a known excess of reagent is added and the leftover is titrated, so the amount that reacted is found by subtraction. This finds the purity of Group II oxides and carbonates and the active ingredient in indigestion remedies. Direct titration finds the concentration of aspirin, and iodine–thiosulfate titrations estimate copper in copper(II) salts.
 LV: A level · AS and A level
 O: Explain when a back titration is used, and use back-titration results to find the percentage purity of a Group II oxide or carbonate sample
@@ -17220,7 +17220,7 @@ SRC: CCEA, GCE Chemistry specification, section 5.11 | standard | 2026-12-16 | h
 SRC: OpenStax, Chemistry 2e, section 19.2 "Coordination Chemistry of Transition Metals" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals
 
 ## Back titrations and double titrations
-TIER: AI-checked
+TIER: Expert-reviewed
 S: A simple titration works when the substance being measured is soluble and reacts quickly and completely with the titrant. When it does not, chemists use a back titration: they add a measured excess of acid, let it react fully, then titrate what is left over. Mixtures can be analysed too: in a double titration, two indicators that change colour at different pH values show two end points in one titration, revealing how much of each base is present.
 LV: A level · AS and A level
 O: Explain when and how a back titration is used, and use it to calculate the purity of a Group 2 oxide or carbonate
@@ -17691,7 +17691,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.1.3 "Isomerism" | 
 SRC: OpenStax, Chemistry 2e, section 20.1 "Hydrocarbons" | secondary | 2026-12-07 | https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons
 
 ## Crude oil and cracking
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Crude oil is the starting point for most fuels and for much of the chemical industry. It is a mixture of hydrocarbons, mostly alkanes of many different chain lengths, and it has to be separated before it is useful. A refinery then changes some of the separated molecules by cracking, because the oil does not contain the amounts of each fraction that customers want. Understanding both processes shows how a refinery turns a mixture into fuels and raw materials for plastics.
 LV: A level · AS and A level
 O: Describe alkanes as saturated hydrocarbons and use the general formula
@@ -20172,7 +20172,7 @@ SRC: AQA, A-level Chemistry (7405) specification, section 3.3.11.3 "Nucleophilic
 SRC: OpenStax, Chemistry 2e, section 20.4 "Amines and Amides" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/20-4-amines-and-amides
 
 ## Phenol as an acid
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Phenol, C₆H₅OH, has an OH group joined directly to a benzene ring. It looks like an alcohol, but it is a weak acid: it reacts with sodium hydroxide, which ethanol does not. Both sodium hydroxide and sodium metal turn phenol into sodium phenoxide, and the reason lies in the benzene ring.
 LV: A level · Year 2
 O: Describe the reactions of phenol with sodium hydroxide and with sodium, and write equations for them
@@ -20362,7 +20362,7 @@ SRC: Eduqas, A level Chemistry specification, topic OA2 | standard | 2026-12-16 
 SRC: OpenStax, Chemistry 2e, section 20.3 "Aldehydes, Ketones, Carboxylic Acids, and Esters" | secondary | 2026-12-16 | https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters
 
 ## Halogenoalkanes from alcohols
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Alcohols are easy to make and store, and turning the OH group into a halogen opens the way to many other compounds, because halogenoalkanes react readily with nucleophiles. Different reagents are used for different halogens. Phosphorus(V) chloride gives chloroalkanes at room temperature, while a bromide salt with sulfuric acid gives bromoalkanes.
 LV: A level · AS and A level
 O: Describe how phosphorus(V) chloride converts an alcohol into a chloroalkane
@@ -20892,7 +20892,7 @@ SRC: Cambridge International, AS & A Level Chemistry (9701) syllabus, section 32
 SRC: OpenStax, Organic Chemistry, section 17.2 "Properties of Alcohols and Phenols" | secondary | 2026-12-16 | https://openstax.org/books/organic-chemistry/pages/17-2-properties-of-alcohols-and-phenols
 
 ## Condensation polymers and the disposal of polymers
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Condensation polymers form when monomers with two reactive groups join in repeated reactions, each of which gives off a small molecule such as water. Diacids join with diols to make polyesters and with diamines to make polyamides, while amino acids make polyamides on their own. Polyesters and polyamides are used for fibres, bottles and protective clothing, and, unlike polyalkenes, their links can be broken by hydrolysis, so they can break down in the environment. Disposing of all polymers involves a trade-off between landfill, burning and recycling.
 LV: A level · AS and A level
 O: Describe how polyesters and polyamides are formed from diacids, diols, diamines and amino acids, and state their typical uses
@@ -21018,7 +21018,7 @@ SRC: AQA, A-level Chemistry (7405) specification, sections 3.3.12.1 "Condensatio
 SRC: OpenStax, Chemistry 2e, section 20.4 "Amines and Amides" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/20-4-amines-and-amides
 
 ## Amino acids and proteins
-TIER: AI-checked
+TIER: Expert-reviewed
 S: Proteins do much of the work in living things, from carrying oxygen to speeding up reactions, and every one is built from amino acids. An amino acid has an amine group and a carboxylic acid group on the same carbon, so it can behave as both a base and an acid. Amino acids join end to end through peptide links, and the way the resulting chain folds decides what the protein can do. In the laboratory a protein can be broken back into its amino acids, which chromatography then separates and identifies.
 LV: A level · AS and A level
 O: Explain why amino acids are both acidic and basic, and draw them as zwitterions and as the ions formed in acid and in alkaline solution
