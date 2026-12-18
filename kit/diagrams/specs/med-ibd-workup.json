@@ -1,0 +1,46 @@
+{
+ "id": "med-ibd-workup",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Inflammatory bowel disease",
+ "title": "Investigating suspected IBD",
+ "caption": "Faecal calprotectin helps separate IBD from IBS in primary care; always exclude infection.",
+ "alt": "A chain: faecal calprotectin; bloods (anaemia, CRP, albumin); stool culture including C. difficile; colonoscopy with biopsies; MRI or capsule endoscopy for small-bowel Crohn's.",
+ "description": [
+  "Faecal calprotectin.",
+  "Bloods.",
+  "Stool culture including C. difficile.",
+  "Colonoscopy with biopsies.",
+  "MRI or capsule endoscopy."
+ ],
+ "terms": [
+  "Faecal calprotectin",
+  "Stool culture",
+  "Clostridioides difficile",
+  "Colonoscopy with biopsies",
+  "capsule endoscopy"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Calprotectin"
+  },
+  {
+   "label": "Bloods",
+   "note": "Hb, CRP, albumin"
+  },
+  {
+   "label": "Stool culture",
+   "note": "incl. C. difficile"
+  },
+  {
+   "label": "Colonoscopy",
+   "note": "biopsies"
+  },
+  {
+   "label": "Small bowel",
+   "note": "MRI, capsule"
+  }
+ ]
+}

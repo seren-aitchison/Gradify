@@ -59,6 +59,11 @@
    "course": "nursing",
    "lesson": "Nutrition and hydration",
    "unit": "u15"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Nutrition, malnutrition and refeeding",
+   "unit": "u05"
   }
  ]
 }

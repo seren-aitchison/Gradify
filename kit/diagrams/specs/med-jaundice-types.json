@@ -1,0 +1,86 @@
+{
+ "id": "med-jaundice-types",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Liver function tests and jaundice",
+ "title": "Three kinds of jaundice",
+ "caption": "Dark urine, pale stools and itch point to obstruction. Jaundice becomes visible above about 40–50 µmol/L.",
+ "alt": "A table. Pre-hepatic: haemolysis; unconjugated; urine normal colour. Hepatic: hepatitis, cirrhosis, Gilbert's syndrome; mixed. Post-hepatic: gallstones, pancreatic head cancer; conjugated; dark urine, pale stools, itch.",
+ "description": [
+  "Pre-hepatic: haemolysis, unconjugated, normal urine.",
+  "Hepatic: hepatitis, cirrhosis, Gilbert's.",
+  "Post-hepatic: conjugated; dark urine, pale stools, itch."
+ ],
+ "terms": [
+  "Pre-hepatic",
+  "haemolysis",
+  "unconjugated",
+  "Hepatic",
+  "Gilbert's syndrome",
+  "Post-hepatic",
+  "dark urine, pale stools and itch"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 76,
+ "narrowGrid": true,
+ "narrowRowH": 96,
+ "blocks": [
+  {
+   "label": "Pre-hepatic",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Hepatic",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Post-hepatic",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Haemolysis",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Hepatitis, cirrhosis, Gilbert's",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Gallstones, pancreatic head",
+   "col": 2,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Unconjugated; urine normal",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Mixed",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Conjugated; dark urine, pale stool, itch",
+   "col": 2,
+   "row": 2,
+   "colour": "a1"
+  }
+ ]
+}

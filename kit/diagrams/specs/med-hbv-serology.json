@@ -1,0 +1,127 @@
+{
+ "id": "med-hbv-serology",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Viral hepatitis",
+ "title": "Reading hepatitis B serology",
+ "caption": "Core antibody shows the person has met the virus; vaccination makes only surface antibody.",
+ "alt": "A table of three markers against three situations. Current or chronic infection: HBsAg positive, anti-HBc positive, anti-HBs negative. Cleared past infection: HBsAg negative, anti-HBc positive, anti-HBs positive. Vaccinated: HBsAg negative, anti-HBc negative, anti-HBs positive. HBsAg for more than 6 months means chronic.",
+ "description": [
+  "Infected: HBsAg +, anti-HBc +.",
+  "Cleared: anti-HBc + and anti-HBs +.",
+  "Vaccinated: anti-HBs + only.",
+  "HBsAg over 6 months: chronic."
+ ],
+ "terms": [
+  "HBsAg",
+  "Anti-HBc",
+  "Anti-HBs",
+  "chronic",
+  "6 months"
+ ],
+ "cols": 4,
+ "rows": 4,
+ "cover": true,
+ "rowH": 60,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "HBsAg",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Anti-HBc",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Anti-HBs",
+   "col": 3,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Infected",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "+",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "+",
+   "col": 2,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "−",
+   "col": 3,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Cleared",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "−",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "+",
+   "col": 2,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "+",
+   "col": 3,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Vaccinated",
+   "col": 0,
+   "row": 3,
+   "colour": "good"
+  },
+  {
+   "label": "−",
+   "col": 1,
+   "row": 3,
+   "colour": "good"
+  },
+  {
+   "label": "−",
+   "col": 2,
+   "row": 3,
+   "colour": "good"
+  },
+  {
+   "label": "+",
+   "col": 3,
+   "row": 3,
+   "colour": "good"
+  }
+ ]
+}

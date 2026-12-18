@@ -156633,5 +156633,1857 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "med-absorption-sites": {
+  "title": "Where nutrients are absorbed",
+  "caption": "Knowing the site explains the deficiency: terminal ileal Crohn's or resection causes B12 deficiency and bile acid diarrhoea.",
+  "alt": "Four boxes along the gut: duodenum and proximal jejunum, iron, calcium and folate; jejunum, most carbohydrates, proteins and fats; terminal ileum, vitamin B12 with intrinsic factor, and bile salts; colon, water, electrolytes and short-chain fatty acids.",
+  "description": [
+   "Duodenum and proximal jejunum: iron, calcium, folate.",
+   "Jejunum: most carbohydrate, protein and fat.",
+   "Terminal ileum: vitamin B12 and bile salts.",
+   "Colon: water and electrolytes."
+  ],
+  "course": "medicine",
+  "lesson": "Digestion and absorption",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Digestion and absorption"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-adenoma-carcinoma": {
+  "title": "The adenoma–carcinoma sequence",
+  "caption": "Removing polyps at colonoscopy interrupts the sequence: that's why screening prevents cancer as well as finding it.",
+  "alt": "A chain: normal mucosa; mutations accumulate (Fearon and Vogelstein); adenomatous polyp, growing and becoming more dysplastic; carcinoma. Beneath: polypectomy breaks the chain.",
+  "description": [
+   "Normal mucosa.",
+   "Adenomatous polyp.",
+   "Accumulating mutations.",
+   "Carcinoma.",
+   "Removing polyps prevents cancer."
+  ],
+  "course": "medicine",
+  "lesson": "Colorectal cancer and screening",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Colorectal cancer and screening"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ald-spectrum": {
+  "title": "Alcohol-related liver disease",
+  "caption": "Steatosis reverses with abstinence; cirrhosis doesn't.",
+  "alt": "A chain: steatosis (fatty liver, common, reversible); alcohol-related hepatitis (jaundice, fever, tender liver; severe cases have high mortality); cirrhosis (irreversible scarring).",
+  "description": [
+   "Steatosis: reversible.",
+   "Alcohol-related hepatitis.",
+   "Cirrhosis: irreversible."
+  ],
+  "course": "medicine",
+  "lesson": "Alcohol-related and metabolic liver disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Alcohol-related and metabolic liver disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-cirrhosis-two-ways": {
+  "title": "How cirrhosis harms: two routes",
+  "caption": "Any new decompensation needs urgent specialist assessment.",
+  "alt": "Two columns. Portal hypertension: varices, ascites, splenomegaly. Liver failure: reduced synthesis (low albumin, raised INR) and reduced clearance (jaundice, encephalopathy).",
+  "description": [
+   "Portal hypertension: varices, ascites, splenomegaly.",
+   "Liver failure: low albumin, raised INR, jaundice, encephalopathy."
+  ],
+  "course": "medicine",
+  "lesson": "Cirrhosis and its complications",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Cirrhosis and its complications"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-coeliac-path": {
+  "title": "Diagnosing coeliac disease",
+  "caption": "Testing on a gluten-free diet gives false negatives: patients must be eating gluten first.",
+  "alt": "A chain: eat gluten in more than one meal a day for at least 6 weeks; IgA tissue transglutaminase antibodies with total IgA; duodenal biopsy at endoscopy (villous atrophy, crypt hyperplasia); lifelong strict gluten-free diet with dietitian support and annual review.",
+  "description": [
+   "Gluten for at least 6 weeks.",
+   "IgA tTG with total IgA.",
+   "Duodenal biopsy.",
+   "Lifelong gluten-free diet."
+  ],
+  "course": "medicine",
+  "lesson": "Coeliac disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Coeliac disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-coeliac-presentations": {
+  "title": "How coeliac disease presents",
+  "caption": "Many presentations aren't gastrointestinal; test at-risk groups.",
+  "alt": "Four boxes: gastrointestinal (diarrhoea, bloating, pain, weight loss); non-gastrointestinal (iron-deficiency anaemia, fatigue, osteoporosis, mouth ulcers, raised liver enzymes); dermatitis herpetiformis; at-risk groups (type 1 diabetes, autoimmune thyroid disease, first-degree relatives).",
+  "description": [
+   "Gastrointestinal.",
+   "Iron-deficiency anaemia, osteoporosis.",
+   "Dermatitis herpetiformis.",
+   "At risk: type 1 diabetes, thyroid disease, relatives."
+  ],
+  "course": "medicine",
+  "lesson": "Coeliac disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Coeliac disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-decompensation": {
+  "title": "Decompensated cirrhosis",
+  "caption": "Ultrasound every 6 months for HCC surveillance.",
+  "alt": "Decompensation in the centre with six complications: ascites (SAAG 11 g/L or more); spontaneous bacterial peritonitis (neutrophils above 250 cells/mm³); variceal bleeding; hepatic encephalopathy (triggered by infection, bleeding, constipation, sedatives); hepatorenal syndrome; hepatocellular carcinoma.",
+  "description": [
+   "Ascites: SAAG ≥ 11 g/L.",
+   "SBP: neutrophils > 250/mm³.",
+   "Variceal bleeding.",
+   "Hepatic encephalopathy.",
+   "Hepatorenal syndrome.",
+   "HCC."
+  ],
+  "course": "medicine",
+  "lesson": "Cirrhosis and its complications",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Cirrhosis and its complications"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Ascites, SBP, Variceal bleed, Encephalopathy, Hepatorenal, HCC"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-diarrhoea-duration": {
+  "title": "Diarrhoea by duration",
+  "caption": "Chronic diarrhoea needs investigation: IBD, coeliac, bile acid diarrhoea, medicines and cancer.",
+  "alt": "Three boxes along a timeline: acute, under 14 days, usually infective and self-limiting; persistent, 14 to 30 days; chronic, more than about 4 weeks, investigate.",
+  "description": [
+   "Acute: under 14 days.",
+   "Persistent: 14–30 days.",
+   "Chronic: over 4 weeks."
+  ],
+  "course": "medicine",
+  "lesson": "Diarrhoea and gastroenteritis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Diarrhoea and gastroenteritis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-digestion-nutrients": {
+  "title": "Digesting the three main nutrients",
+  "caption": "Fat absorption needs bile and pancreatic lipase, so biliary obstruction and pancreatic failure both cause steatorrhoea.",
+  "alt": "Three columns. Carbohydrates: salivary and pancreatic amylase, then brush-border lactase and sucrase, to monosaccharides. Proteins: pepsin, trypsin and chymotrypsin, then brush-border peptidases, to amino acids. Fats: bile salts emulsify, lipase digests, micelles are absorbed and repackaged as chylomicrons into lymph.",
+  "description": [
+   "Carbohydrates: amylase, then brush-border enzymes.",
+   "Proteins: pepsin, trypsin, chymotrypsin, peptidases.",
+   "Fats: bile salts, lipase, micelles, chylomicrons."
+  ],
+  "course": "medicine",
+  "lesson": "Digestion and absorption",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Digestion and absorption"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-diverticular-complications": {
+  "title": "Complications of diverticular disease",
+  "caption": "Pneumaturia suggests a colovesical fistula.",
+  "alt": "Diverticular disease in the centre with five complications: abscess; perforation with peritonitis; fistula, such as colovesical with pneumaturia; stricture and obstruction; bleeding, usually painless.",
+  "description": [
+   "Abscess.",
+   "Perforation.",
+   "Fistula: colovesical, pneumaturia.",
+   "Stricture and obstruction.",
+   "Painless bleeding."
+  ],
+  "course": "medicine",
+  "lesson": "Diverticular disease",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Diverticular disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Abscess, Perforation, Fistula, Stricture, Bleeding"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-diverticular-spectrum": {
+  "title": "Diverticulosis, disease and diverticulitis",
+  "caption": "Systemically well people with suspected diverticulitis may be offered a no-antibiotic approach.",
+  "alt": "Three boxes: diverticulosis, diverticula without symptoms; diverticular disease, diverticula causing symptoms such as lower abdominal pain; diverticulitis, inflammation or infection, left lower quadrant pain, fever, raised markers.",
+  "description": [
+   "Diverticulosis: no symptoms.",
+   "Diverticular disease: symptoms.",
+   "Diverticulitis: inflammation, LLQ pain, fever."
+  ],
+  "course": "medicine",
+  "lesson": "Diverticular disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Diverticular disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-dysphagia-types": {
+  "title": "Sorting dysphagia",
+  "caption": "Progressive dysphagia to solids then liquids with weight loss suggests a malignant stricture.",
+  "alt": "Top: oropharyngeal (difficulty starting a swallow, coughing, nasal regurgitation; often neurological; speech and language assessment) and oesophageal (food sticking after swallowing). Beneath oesophageal: mechanical (cancer, peptic stricture, eosinophilic oesophagitis; solids then liquids) and motility (achalasia; solids and liquids from the start; manometry).",
+  "description": [
+   "Oropharyngeal: neurological causes.",
+   "Oesophageal: mechanical or motility.",
+   "Mechanical: solids then liquids.",
+   "Motility (achalasia): both from the start."
+  ],
+  "course": "medicine",
+  "lesson": "Dysphagia and oesophageal disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Dysphagia and oesophageal disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-fib4": {
+  "title": "Triage of fibrosis with FIB-4",
+  "caption": "FIB-4 = (age × AST) ÷ (platelets × √ALT). Use a second-line test for the indeterminate middle.",
+  "alt": "Three bands: FIB-4 below 1.3, low risk of advanced fibrosis; between 1.3 and 2.67, second-line test such as ELF or transient elastography; above 2.67, high risk, refer.",
+  "description": [
+   "Below 1.3: low risk.",
+   "1.3–2.67: ELF or elastography.",
+   "Above 2.67: refer."
+  ],
+  "course": "medicine",
+  "lesson": "Alcohol-related and metabolic liver disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Alcohol-related and metabolic liver disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-fit": {
+  "title": "FIT for symptoms and for screening",
+  "caption": "A rectal or abdominal mass warrants referral whatever the FIT result.",
+  "alt": "Two columns. Symptomatic: quantitative FIT in primary care; 10 micrograms of haemoglobin per gram of faeces or more, suspected cancer referral. Screening: home FIT kit every two years, ages 50 to 74; positive, colonoscopy.",
+  "description": [
+   "Symptomatic: FIT ≥ 10 µg Hb/g: refer.",
+   "Screening: every two years, 50 to 74.",
+   "Mass: refer regardless."
+  ],
+  "course": "medicine",
+  "lesson": "Colorectal cancer and screening",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Colorectal cancer and screening"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-gallstone-plan": {
+  "title": "Investigating and treating gallstones",
+  "caption": "Laparoscopic cholecystectomy within 1 week of diagnosis for acute cholecystitis.",
+  "alt": "A chain: abdominal ultrasound first-line; MRCP if duct stones are suspected and ultrasound is unclear; ERCP to remove duct stones; laparoscopic cholecystectomy, within 1 week for acute cholecystitis.",
+  "description": [
+   "Ultrasound first.",
+   "MRCP for suspected duct stones.",
+   "ERCP to remove them.",
+   "Laparoscopic cholecystectomy."
+  ],
+  "course": "medicine",
+  "lesson": "Gallstone disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Gallstone disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-gallstone-spectrum": {
+  "title": "What gallstones can do",
+  "caption": "Ascending cholangitis is an emergency with a high risk of sepsis.",
+  "alt": "Five boxes from least to most serious: biliary colic (RUQ pain after fatty meals, resolves, no fever); acute cholecystitis (persistent pain, fever, Murphy's sign); choledocholithiasis (duct stone, obstructive jaundice); ascending cholangitis (Charcot's triad: fever, RUQ pain, jaundice); gallstone pancreatitis.",
+  "description": [
+   "Biliary colic.",
+   "Acute cholecystitis: Murphy's sign.",
+   "Choledocholithiasis: jaundice.",
+   "Ascending cholangitis: Charcot's triad.",
+   "Gallstone pancreatitis."
+  ],
+  "course": "medicine",
+  "lesson": "Gallstone disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Gallstone disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-gastro-organisms": {
+  "title": "Infective causes of diarrhoea",
+  "caption": "Escalate for severe dehydration, bloody diarrhoea with systemic illness, sepsis, or frail or immunocompromised people.",
+  "alt": "Six boxes: norovirus (commonest, outbreaks); Campylobacter (commonest bacterial, poultry); Salmonella and Shigella; E. coli O157 (haemolytic uraemic syndrome); Clostridioides difficile (antibiotics, healthcare); Giardia (after travel, prolonged).",
+  "description": [
+   "Norovirus.",
+   "Campylobacter.",
+   "Salmonella, Shigella.",
+   "E. coli O157: HUS.",
+   "C. difficile.",
+   "Giardia."
+  ],
+  "course": "medicine",
+  "lesson": "Diarrhoea and gastroenteritis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Diarrhoea and gastroenteritis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-gbs-rockall": {
+  "title": "Two risk scores in upper GI bleeding",
+  "caption": "Glasgow-Blatchford before endoscopy decides who can go home; the full Rockall after endoscopy estimates rebleeding and death.",
+  "alt": "Two columns. Glasgow-Blatchford, before endoscopy: urea, haemoglobin, systolic BP, pulse, melaena, syncope, liver disease, heart failure. Rockall, full score after endoscopy: risk of rebleeding and death.",
+  "description": [
+   "Glasgow-Blatchford: pre-endoscopy.",
+   "Rockall: after endoscopy."
+  ],
+  "course": "medicine",
+  "lesson": "Upper gastrointestinal bleeding",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Upper gastrointestinal bleeding"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-gi-alarm": {
+  "title": "Alarm features in dyspepsia",
+  "caption": "Any of these warrants referral for endoscopy.",
+  "alt": "Endoscopy referral in the centre with six alarm features: dysphagia; unintentional weight loss; upper abdominal mass; gastrointestinal bleeding; persistent vomiting; iron-deficiency anaemia.",
+  "description": [
+   "Dysphagia.",
+   "Weight loss.",
+   "Upper abdominal mass.",
+   "GI bleeding.",
+   "Persistent vomiting.",
+   "Iron-deficiency anaemia."
+  ],
+  "course": "medicine",
+  "lesson": "Gastro-oesophageal reflux disease",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Gastro-oesophageal reflux disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Dysphagia, Weight loss, Abdominal mass, GI bleeding, Persistent vomiting, Iron-deficiency anaemia"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-gord-plan": {
+  "title": "Managing reflux",
+  "caption": "Step PPIs down to the lowest effective dose, or on demand.",
+  "alt": "A chain: lifestyle (weight, smoking, alcohol, late meals, head of bed); review medicines that worsen reflux (calcium-channel blockers, nitrates); test for H. pylori in uninvestigated dyspepsia; a limited PPI course; step down; fundoplication for selected patients.",
+  "description": [
+   "Lifestyle.",
+   "Review medicines.",
+   "Test for H. pylori.",
+   "PPI course, then step down.",
+   "Fundoplication for some."
+  ],
+  "course": "medicine",
+  "lesson": "Gastro-oesophageal reflux disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Gastro-oesophageal reflux disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-hbv-serology": {
+  "title": "Reading hepatitis B serology",
+  "caption": "Core antibody shows the person has met the virus; vaccination makes only surface antibody.",
+  "alt": "A table of three markers against three situations. Current or chronic infection: HBsAg positive, anti-HBc positive, anti-HBs negative. Cleared past infection: HBsAg negative, anti-HBc positive, anti-HBs positive. Vaccinated: HBsAg negative, anti-HBc negative, anti-HBs positive. HBsAg for more than 6 months means chronic.",
+  "description": [
+   "Infected: HBsAg +, anti-HBc +.",
+   "Cleared: anti-HBc + and anti-HBs +.",
+   "Vaccinated: anti-HBs + only.",
+   "HBsAg over 6 months: chronic."
+  ],
+  "course": "medicine",
+  "lesson": "Viral hepatitis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Viral hepatitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "16 of 16 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-hep-viruses": {
+  "title": "The hepatitis viruses",
+  "caption": "Hepatitis B has a vaccine; hepatitis C has no vaccine but is curable with direct-acting antivirals.",
+  "alt": "Five boxes: A, faeco-oral, acute only, vaccine; B, blood, sexual and mother-to-child, vaccine; C, mainly blood-borne (shared injecting equipment), no vaccine, often chronic; D, only with hepatitis B; E, undercooked pork in the UK, usually acute.",
+  "description": [
+   "A: faeco-oral.",
+   "B: blood, sex, mother-to-child.",
+   "C: blood-borne; no vaccine.",
+   "D: only with B.",
+   "E: undercooked pork."
+  ],
+  "course": "medicine",
+  "lesson": "Viral hepatitis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Viral hepatitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-hpylori-path": {
+  "title": "Testing and treating H. pylori",
+  "caption": "PPIs cause false negatives: stop them for two weeks before testing.",
+  "alt": "A chain: stop PPIs for two weeks; urea breath test or stool antigen test; eradication therapy (a PPI with two antibiotics for 7 days); stop NSAIDs or add gastroprotection; retest if symptoms persist.",
+  "description": [
+   "Stop PPIs two weeks before testing.",
+   "Urea breath or stool antigen test.",
+   "PPI plus two antibiotics for 7 days.",
+   "Stop NSAIDs.",
+   "Retest if symptoms persist."
+  ],
+  "course": "medicine",
+  "lesson": "Peptic ulcer disease and Helicobacter pylori",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Peptic ulcer disease and Helicobacter pylori"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ibd-drugs": {
+  "title": "Drug classes in IBD",
+  "caption": "Corticosteroids treat flares but aren't used for maintenance.",
+  "alt": "Four boxes: aminosalicylates, mainly UC; corticosteroids, for flares only; thiopurines and other immunomodulators, to maintain remission; biologics and small molecules, for moderate to severe disease. Beneath: extra-intestinal features, arthritis, uveitis, erythema nodosum, PSC in UC.",
+  "description": [
+   "Aminosalicylates: mainly UC.",
+   "Corticosteroids: flares, not maintenance.",
+   "Immunomodulators.",
+   "Biologics.",
+   "Extra-intestinal: arthritis, uveitis, erythema nodosum, PSC."
+  ],
+  "course": "medicine",
+  "lesson": "Inflammatory bowel disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Inflammatory bowel disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ibd-workup": {
+  "title": "Investigating suspected IBD",
+  "caption": "Faecal calprotectin helps separate IBD from IBS in primary care; always exclude infection.",
+  "alt": "A chain: faecal calprotectin; bloods (anaemia, CRP, albumin); stool culture including C. difficile; colonoscopy with biopsies; MRI or capsule endoscopy for small-bowel Crohn's.",
+  "description": [
+   "Faecal calprotectin.",
+   "Bloods.",
+   "Stool culture including C. difficile.",
+   "Colonoscopy with biopsies.",
+   "MRI or capsule endoscopy."
+  ],
+  "course": "medicine",
+  "lesson": "Inflammatory bowel disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Inflammatory bowel disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ibs-criteria": {
+  "title": "Making a positive diagnosis of IBS",
+  "caption": "IBS is a disorder of gut–brain interaction, diagnosed positively once red flags are excluded.",
+  "alt": "Top: at least 6 months of abdominal pain or discomfort, relieved by defecation or linked to altered stool frequency or form. Beneath, with at least two of: altered passage (straining, urgency, incomplete evacuation); bloating; worse with eating; mucus. Bottom: basic tests, FBC, inflammatory markers, coeliac serology, faecal calprotectin.",
+  "description": [
+   "Pain for at least 6 months, related to defecation or stool change.",
+   "Plus features such as bloating and mucus.",
+   "FBC, inflammatory markers, coeliac serology, calprotectin."
+  ],
+  "course": "medicine",
+  "lesson": "Irritable bowel syndrome",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Irritable bowel syndrome"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ibs-flags": {
+  "title": "Red flags that aren't IBS",
+  "caption": "In women, persistent bloating may need CA125 to look for ovarian cancer.",
+  "alt": "Investigate further in the centre with six red flags: weight loss; rectal bleeding; change in bowel habit over 60; family history of bowel or ovarian cancer; anaemia or a mass; raised inflammatory markers.",
+  "description": [
+   "Weight loss.",
+   "Rectal bleeding.",
+   "Change in bowel habit over 60.",
+   "Family history of bowel or ovarian cancer.",
+   "Anaemia or mass.",
+   "Raised inflammatory markers."
+  ],
+  "course": "medicine",
+  "lesson": "Irritable bowel syndrome",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Irritable bowel syndrome"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Weight loss, Rectal bleeding, Change over 60, Family history, Anaemia, mass, Raised CRP"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-jaundice-types": {
+  "title": "Three kinds of jaundice",
+  "caption": "Dark urine, pale stools and itch point to obstruction. Jaundice becomes visible above about 40–50 µmol/L.",
+  "alt": "A table. Pre-hepatic: haemolysis; unconjugated; urine normal colour. Hepatic: hepatitis, cirrhosis, Gilbert's syndrome; mixed. Post-hepatic: gallstones, pancreatic head cancer; conjugated; dark urine, pale stools, itch.",
+  "description": [
+   "Pre-hepatic: haemolysis, unconjugated, normal urine.",
+   "Hepatic: hepatitis, cirrhosis, Gilbert's.",
+   "Post-hepatic: conjugated; dark urine, pale stools, itch."
+  ],
+  "course": "medicine",
+  "lesson": "Liver function tests and jaundice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Liver function tests and jaundice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-lft-patterns": {
+  "title": "Reading liver function tests",
+  "caption": "Albumin and INR measure what the liver makes, so they show severity; the enzymes show the pattern of injury.",
+  "alt": "Three boxes. Hepatocellular: ALT or AST raised out of proportion to ALP (viral or drug-induced hepatitis). Cholestatic: ALP and GGT raised out of proportion (obstruction, cholestatic drugs). Synthetic function: low albumin and raised INR in severe or chronic disease.",
+  "description": [
+   "Hepatocellular: ALT/AST ≫ ALP.",
+   "Cholestatic: ALP and GGT ≫ ALT.",
+   "Synthetic: albumin, INR."
+  ],
+  "course": "medicine",
+  "lesson": "Liver function tests and jaundice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Liver function tests and jaundice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-nutrition-routes": {
+  "title": "Routes of nutrition support",
+  "caption": "If the gut works, use it.",
+  "alt": "Three boxes in order of preference: oral (fortification, supplements); enteral tube feeding (nasogastric, nasojejunal, gastrostomy) when the gut works but oral intake is inadequate or unsafe; parenteral (intravenous) when the gut can't be used, with higher risks of infection and metabolic complications.",
+  "description": [
+   "Oral: fortification, supplements.",
+   "Enteral: tube feeding when the gut works.",
+   "Parenteral: when the gut can't be used."
+  ],
+  "course": "medicine",
+  "lesson": "Nutrition, malnutrition and refeeding",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Nutrition, malnutrition and refeeding"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-oesophageal-cancer": {
+  "title": "Two oesophageal cancers",
+  "caption": "Adenocarcinoma is now the commoner type in the UK.",
+  "alt": "Two columns. Adenocarcinoma: lower oesophagus; reflux, Barrett's oesophagus, obesity; commoner in the UK. Squamous cell carcinoma: upper and middle oesophagus; smoking and alcohol.",
+  "description": [
+   "Adenocarcinoma: lower, reflux, Barrett's, obesity.",
+   "Squamous cell: upper and middle, smoking, alcohol."
+  ],
+  "course": "medicine",
+  "lesson": "Dysphagia and oesophageal disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Dysphagia and oesophageal disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-pancreatitis-causes": {
+  "title": "Causes of pancreatitis",
+  "caption": "Gallstones and alcohol cause most acute pancreatitis; alcohol and smoking drive chronic pancreatitis.",
+  "alt": "Top: gallstones and alcohol, most acute cases. Middle: others, hypertriglyceridaemia, hypercalcaemia, ERCP, medicines, trauma, infection. Bottom: chronic pancreatitis, fibrosis with chronic pain, exocrine insufficiency (steatorrhoea, weight loss) and diabetes.",
+  "description": [
+   "Gallstones and alcohol.",
+   "Hypertriglyceridaemia, hypercalcaemia, ERCP, medicines.",
+   "Chronic: pain, exocrine insufficiency, diabetes."
+  ],
+  "course": "medicine",
+  "lesson": "Acute and chronic pancreatitis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Acute and chronic pancreatitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-pancreatitis-dx": {
+  "title": "Diagnosing and grading acute pancreatitis",
+  "caption": "Treatment is supportive: fluids, analgesia, monitoring and early escalation. No prophylactic antibiotics.",
+  "alt": "Top row: diagnosis needs two of three, typical pain, lipase or amylase at least three times the upper limit of normal, characteristic imaging. Bottom row, severity (revised Atlanta): mild, no organ failure; moderately severe, transient organ failure under 48 hours or local complications; severe, persistent organ failure over 48 hours.",
+  "description": [
+   "Two of three: pain, enzymes ≥ 3 × ULN, imaging.",
+   "Mild: no organ failure.",
+   "Moderately severe: transient organ failure.",
+   "Severe: organ failure over 48 hours."
+  ],
+  "course": "medicine",
+  "lesson": "Acute and chronic pancreatitis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Acute and chronic pancreatitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-pud": {
+  "title": "Peptic ulcer: causes and complications",
+  "caption": "Bleeding or perforation needs urgent emergency assessment.",
+  "alt": "Top row, causes: Helicobacter pylori; NSAIDs and aspirin (less protective prostaglandin); rarer, Zollinger–Ellison syndrome and severe stress. Bottom row, complications: bleeding (haematemesis, melaena); perforation (peritonitis, surgical emergency); gastric outlet obstruction (vomiting).",
+  "description": [
+   "H. pylori.",
+   "NSAIDs and aspirin.",
+   "Zollinger–Ellison.",
+   "Bleeding.",
+   "Perforation.",
+   "Gastric outlet obstruction."
+  ],
+  "course": "medicine",
+  "lesson": "Peptic ulcer disease and Helicobacter pylori",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Peptic ulcer disease and Helicobacter pylori"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-refeeding": {
+  "title": "Refeeding syndrome",
+  "caption": "Start feeding slowly in people at risk and check phosphate, potassium and magnesium.",
+  "alt": "A chain: starvation depletes intracellular stores; feeding restarts; insulin is released; phosphate, potassium and magnesium move into cells; plasma levels fall sharply (hypophosphataemia, hypokalaemia, hypomagnesaemia), risking arrhythmia, heart failure, respiratory failure and confusion.",
+  "description": [
+   "Feeding after starvation.",
+   "Insulin drives phosphate, potassium and magnesium into cells.",
+   "Severe hypophosphataemia, hypokalaemia, hypomagnesaemia."
+  ],
+  "course": "medicine",
+  "lesson": "Nutrition, malnutrition and refeeding",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Nutrition, malnutrition and refeeding"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ugib-causes": {
+  "title": "Causes of upper GI bleeding",
+  "caption": "Ask about NSAIDs, anticoagulants, alcohol and liver disease. A raised urea relative to creatinine suggests blood digested in the gut.",
+  "alt": "Four boxes: peptic ulcer (most common); oesophageal and gastric varices in portal hypertension (can be torrential); Mallory–Weiss tear after forceful vomiting; oesophagitis, gastritis and malignancy.",
+  "description": [
+   "Peptic ulcer: most common.",
+   "Varices: portal hypertension.",
+   "Mallory–Weiss tear.",
+   "Oesophagitis, gastritis, malignancy."
+  ],
+  "course": "medicine",
+  "lesson": "Upper gastrointestinal bleeding",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u05.js: Upper gastrointestinal bleeding"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

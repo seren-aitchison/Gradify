@@ -1,0 +1,56 @@
+{
+ "id": "med-diverticular-complications",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Diverticular disease",
+ "title": "Complications of diverticular disease",
+ "caption": "Pneumaturia suggests a colovesical fistula.",
+ "alt": "Diverticular disease in the centre with five complications: abscess; perforation with peritonitis; fistula, such as colovesical with pneumaturia; stricture and obstruction; bleeding, usually painless.",
+ "description": [
+  "Abscess.",
+  "Perforation.",
+  "Fistula: colovesical, pneumaturia.",
+  "Stricture and obstruction.",
+  "Painless bleeding."
+ ],
+ "terms": [
+  "Abscess",
+  "perforation",
+  "Fistula",
+  "colovesical",
+  "pneumaturia",
+  "Stricture",
+  "Bleeding"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "Complications"
+ },
+ "arms": [
+  {
+   "label": "Abscess",
+   "dir": 0
+  },
+  {
+   "label": "Perforation",
+   "note": "peritonitis",
+   "dir": 72
+  },
+  {
+   "label": "Fistula",
+   "note": "colovesical: pneumaturia",
+   "dir": 144
+  },
+  {
+   "label": "Stricture",
+   "note": "obstruction",
+   "dir": 216
+  },
+  {
+   "label": "Bleeding",
+   "note": "painless",
+   "dir": 288
+  }
+ ]
+}

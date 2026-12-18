@@ -1,0 +1,50 @@
+{
+ "id": "med-fib4",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Alcohol-related and metabolic liver disease",
+ "title": "Triage of fibrosis with FIB-4",
+ "caption": "FIB-4 = (age × AST) ÷ (platelets × √ALT). Use a second-line test for the indeterminate middle.",
+ "alt": "Three bands: FIB-4 below 1.3, low risk of advanced fibrosis; between 1.3 and 2.67, second-line test such as ELF or transient elastography; above 2.67, high risk, refer.",
+ "description": [
+  "Below 1.3: low risk.",
+  "1.3–2.67: ELF or elastography.",
+  "Above 2.67: refer."
+ ],
+ "terms": [
+  "FIB-4",
+  "below 1.3",
+  "above 2.67",
+  "ELF",
+  "transient elastography",
+  "MASLD"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "< 1.3",
+   "col": 0,
+   "row": 0,
+   "note": "low risk",
+   "colour": "good"
+  },
+  {
+   "label": "1.3–2.67",
+   "col": 1,
+   "row": 0,
+   "note": "second-line: ELF or elastography",
+   "colour": "a3"
+  },
+  {
+   "label": "> 2.67",
+   "col": 2,
+   "row": 0,
+   "note": "high risk: refer",
+   "colour": "bad"
+  }
+ ]
+}

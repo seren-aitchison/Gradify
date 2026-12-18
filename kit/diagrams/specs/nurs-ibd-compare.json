@@ -76,6 +76,11 @@
    "course": "nursing",
    "lesson": "Gastrointestinal nursing",
    "unit": "u10"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Inflammatory bowel disease",
+   "unit": "u05"
   }
  ]
 }

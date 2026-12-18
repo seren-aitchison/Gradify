@@ -1,0 +1,43 @@
+{
+ "id": "med-coeliac-path",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Coeliac disease",
+ "title": "Diagnosing coeliac disease",
+ "caption": "Testing on a gluten-free diet gives false negatives: patients must be eating gluten first.",
+ "alt": "A chain: eat gluten in more than one meal a day for at least 6 weeks; IgA tissue transglutaminase antibodies with total IgA; duodenal biopsy at endoscopy (villous atrophy, crypt hyperplasia); lifelong strict gluten-free diet with dietitian support and annual review.",
+ "description": [
+  "Gluten for at least 6 weeks.",
+  "IgA tTG with total IgA.",
+  "Duodenal biopsy.",
+  "Lifelong gluten-free diet."
+ ],
+ "terms": [
+  "eating gluten",
+  "6 weeks",
+  "tissue transglutaminase",
+  "total IgA",
+  "Duodenal biopsy",
+  "gluten-free diet"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Eat gluten",
+   "note": "> 1 meal/day, ≥ 6 weeks"
+  },
+  {
+   "label": "Serology",
+   "note": "IgA tTG + total IgA"
+  },
+  {
+   "label": "Duodenal biopsy",
+   "note": "villous atrophy"
+  },
+  {
+   "label": "Gluten-free for life",
+   "note": "dietitian, annual review"
+  }
+ ]
+}

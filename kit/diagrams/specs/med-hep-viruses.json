@@ -1,0 +1,68 @@
+{
+ "id": "med-hep-viruses",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Viral hepatitis",
+ "title": "The hepatitis viruses",
+ "caption": "Hepatitis B has a vaccine; hepatitis C has no vaccine but is curable with direct-acting antivirals.",
+ "alt": "Five boxes: A, faeco-oral, acute only, vaccine; B, blood, sexual and mother-to-child, vaccine; C, mainly blood-borne (shared injecting equipment), no vaccine, often chronic; D, only with hepatitis B; E, undercooked pork in the UK, usually acute.",
+ "description": [
+  "A: faeco-oral.",
+  "B: blood, sex, mother-to-child.",
+  "C: blood-borne; no vaccine.",
+  "D: only with B.",
+  "E: undercooked pork."
+ ],
+ "terms": [
+  "Hepatitis A",
+  "Hepatitis B",
+  "Hepatitis C",
+  "Hepatitis D",
+  "Hepatitis E",
+  "faeco-oral",
+  "undercooked pork",
+  "Direct-acting antivirals"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "A",
+   "col": 0,
+   "row": 0,
+   "note": "faeco-oral; acute; vaccine",
+   "colour": "good"
+  },
+  {
+   "label": "B",
+   "col": 1,
+   "row": 0,
+   "note": "blood, sex, birth; vaccine",
+   "colour": "a1"
+  },
+  {
+   "label": "C",
+   "col": 2,
+   "row": 0,
+   "note": "blood; chronic; no vaccine; cured by DAAs",
+   "colour": "bad"
+  },
+  {
+   "label": "D",
+   "col": 3,
+   "row": 0,
+   "note": "only with B",
+   "colour": "a5"
+  },
+  {
+   "label": "E",
+   "col": 4,
+   "row": 0,
+   "note": "pork; usually acute",
+   "colour": "a3"
+  }
+ ]
+}

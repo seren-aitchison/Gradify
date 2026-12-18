@@ -1,0 +1,56 @@
+{
+ "id": "med-cirrhosis-two-ways",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Cirrhosis and its complications",
+ "title": "How cirrhosis harms: two routes",
+ "caption": "Any new decompensation needs urgent specialist assessment.",
+ "alt": "Two columns. Portal hypertension: varices, ascites, splenomegaly. Liver failure: reduced synthesis (low albumin, raised INR) and reduced clearance (jaundice, encephalopathy).",
+ "description": [
+  "Portal hypertension: varices, ascites, splenomegaly.",
+  "Liver failure: low albumin, raised INR, jaundice, encephalopathy."
+ ],
+ "terms": [
+  "Portal hypertension",
+  "varices",
+  "ascites",
+  "splenomegaly",
+  "Liver failure",
+  "encephalopathy"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 120,
+ "blocks": [
+  {
+   "label": "Portal hypertension",
+   "col": 0,
+   "row": 0,
+   "note": "scarring raises portal pressure",
+   "colour": "a1"
+  },
+  {
+   "label": "Liver failure",
+   "col": 1,
+   "row": 0,
+   "note": "less made, less cleared",
+   "colour": "a4"
+  },
+  {
+   "label": "Varices · ascites · splenomegaly",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Albumin ↓ · INR ↑ · jaundice · encephalopathy",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

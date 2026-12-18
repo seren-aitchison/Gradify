@@ -1,0 +1,65 @@
+{
+ "id": "med-ibd-drugs",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Inflammatory bowel disease",
+ "title": "Drug classes in IBD",
+ "caption": "Corticosteroids treat flares but aren't used for maintenance.",
+ "alt": "Four boxes: aminosalicylates, mainly UC; corticosteroids, for flares only; thiopurines and other immunomodulators, to maintain remission; biologics and small molecules, for moderate to severe disease. Beneath: extra-intestinal features, arthritis, uveitis, erythema nodosum, PSC in UC.",
+ "description": [
+  "Aminosalicylates: mainly UC.",
+  "Corticosteroids: flares, not maintenance.",
+  "Immunomodulators.",
+  "Biologics.",
+  "Extra-intestinal: arthritis, uveitis, erythema nodosum, PSC."
+ ],
+ "terms": [
+  "aminosalicylates",
+  "corticosteroids",
+  "not for maintenance",
+  "arthritis, uveitis, erythema nodosum",
+  "primary sclerosing cholangitis"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Aminosalicylates",
+   "col": 0,
+   "row": 0,
+   "note": "mainly UC",
+   "colour": "a1"
+  },
+  {
+   "label": "Corticosteroids",
+   "col": 1,
+   "row": 0,
+   "note": "flares only",
+   "colour": "a4"
+  },
+  {
+   "label": "Immunomodulators",
+   "col": 2,
+   "row": 0,
+   "note": "thiopurines: maintain",
+   "colour": "a3"
+  },
+  {
+   "label": "Biologics",
+   "col": 3,
+   "row": 0,
+   "note": "moderate–severe",
+   "colour": "a5"
+  },
+  {
+   "label": "Extra-intestinal: arthritis · uveitis · erythema nodosum · PSC (UC)",
+   "col": 0,
+   "row": 1,
+   "cs": 4,
+   "colour": "muted"
+  }
+ ]
+}

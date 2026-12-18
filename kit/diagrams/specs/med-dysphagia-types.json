@@ -1,0 +1,68 @@
+{
+ "id": "med-dysphagia-types",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Dysphagia and oesophageal disease",
+ "title": "Sorting dysphagia",
+ "caption": "Progressive dysphagia to solids then liquids with weight loss suggests a malignant stricture.",
+ "alt": "Top: oropharyngeal (difficulty starting a swallow, coughing, nasal regurgitation; often neurological; speech and language assessment) and oesophageal (food sticking after swallowing). Beneath oesophageal: mechanical (cancer, peptic stricture, eosinophilic oesophagitis; solids then liquids) and motility (achalasia; solids and liquids from the start; manometry).",
+ "description": [
+  "Oropharyngeal: neurological causes.",
+  "Oesophageal: mechanical or motility.",
+  "Mechanical: solids then liquids.",
+  "Motility (achalasia): both from the start."
+ ],
+ "terms": [
+  "Oropharyngeal",
+  "Oesophageal",
+  "Mechanical",
+  "Motility",
+  "achalasia",
+  "manometry",
+  "solids, then liquids"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Oropharyngeal",
+   "col": 0,
+   "row": 0,
+   "cs": 2,
+   "note": "can't start a swallow, coughing; stroke, PD, MND",
+   "colour": "a5"
+  },
+  {
+   "label": "Oesophageal",
+   "col": 2,
+   "row": 0,
+   "cs": 2,
+   "note": "food sticks after swallowing",
+   "colour": "a1"
+  },
+  {
+   "label": "Refer for swallow assessment",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Mechanical",
+   "col": 2,
+   "row": 1,
+   "note": "cancer, stricture: solids then liquids",
+   "colour": "bad"
+  },
+  {
+   "label": "Motility",
+   "col": 3,
+   "row": 1,
+   "note": "achalasia: both from the start",
+   "colour": "a3"
+  }
+ ]
+}

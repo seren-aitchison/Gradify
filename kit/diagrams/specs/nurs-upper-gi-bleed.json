@@ -53,5 +53,12 @@
    "label": "Endoscopy",
    "note": "review anticoagulants"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Upper gastrointestinal bleeding",
+   "unit": "u05"
+  }
  ]
 }

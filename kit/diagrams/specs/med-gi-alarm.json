@@ -1,0 +1,56 @@
+{
+ "id": "med-gi-alarm",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Gastro-oesophageal reflux disease",
+ "title": "Alarm features in dyspepsia",
+ "caption": "Any of these warrants referral for endoscopy.",
+ "alt": "Endoscopy referral in the centre with six alarm features: dysphagia; unintentional weight loss; upper abdominal mass; gastrointestinal bleeding; persistent vomiting; iron-deficiency anaemia.",
+ "description": [
+  "Dysphagia.",
+  "Weight loss.",
+  "Upper abdominal mass.",
+  "GI bleeding.",
+  "Persistent vomiting.",
+  "Iron-deficiency anaemia."
+ ],
+ "terms": [
+  "Dysphagia",
+  "unintentional weight loss",
+  "upper abdominal mass",
+  "gastrointestinal bleeding",
+  "persistent vomiting",
+  "iron-deficiency anaemia"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Refer for endoscopy"
+ },
+ "arms": [
+  {
+   "label": "Dysphagia",
+   "dir": 0
+  },
+  {
+   "label": "Weight loss",
+   "dir": 60
+  },
+  {
+   "label": "Abdominal mass",
+   "dir": 120
+  },
+  {
+   "label": "GI bleeding",
+   "dir": 180
+  },
+  {
+   "label": "Persistent vomiting",
+   "dir": 240
+  },
+  {
+   "label": "Iron-deficiency anaemia",
+   "dir": 300
+  }
+ ]
+}

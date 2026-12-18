@@ -1,0 +1,42 @@
+{
+ "id": "med-gallstone-plan",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Gallstone disease",
+ "title": "Investigating and treating gallstones",
+ "caption": "Laparoscopic cholecystectomy within 1 week of diagnosis for acute cholecystitis.",
+ "alt": "A chain: abdominal ultrasound first-line; MRCP if duct stones are suspected and ultrasound is unclear; ERCP to remove duct stones; laparoscopic cholecystectomy, within 1 week for acute cholecystitis.",
+ "description": [
+  "Ultrasound first.",
+  "MRCP for suspected duct stones.",
+  "ERCP to remove them.",
+  "Laparoscopic cholecystectomy."
+ ],
+ "terms": [
+  "Abdominal ultrasound",
+  "MRCP",
+  "ERCP",
+  "laparoscopic cholecystectomy",
+  "1 week"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Ultrasound",
+   "note": "first-line"
+  },
+  {
+   "label": "MRCP",
+   "note": "duct stones?"
+  },
+  {
+   "label": "ERCP",
+   "note": "remove duct stones"
+  },
+  {
+   "label": "Lap cholecystectomy",
+   "note": "≤ 1 week if cholecystitis"
+  }
+ ]
+}

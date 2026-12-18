@@ -1,0 +1,49 @@
+{
+ "id": "med-gord-plan",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Gastro-oesophageal reflux disease",
+ "title": "Managing reflux",
+ "caption": "Step PPIs down to the lowest effective dose, or on demand.",
+ "alt": "A chain: lifestyle (weight, smoking, alcohol, late meals, head of bed); review medicines that worsen reflux (calcium-channel blockers, nitrates); test for H. pylori in uninvestigated dyspepsia; a limited PPI course; step down; fundoplication for selected patients.",
+ "description": [
+  "Lifestyle.",
+  "Review medicines.",
+  "Test for H. pylori.",
+  "PPI course, then step down.",
+  "Fundoplication for some."
+ ],
+ "terms": [
+  "Lifestyle",
+  "calcium channel blockers",
+  "Helicobacter pylori",
+  "Proton pump inhibitor",
+  "step down",
+  "fundoplication"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Lifestyle"
+  },
+  {
+   "label": "Review medicines",
+   "note": "CCBs, nitrates"
+  },
+  {
+   "label": "Test H. pylori"
+  },
+  {
+   "label": "PPI course"
+  },
+  {
+   "label": "Step down",
+   "note": "lowest dose, on demand"
+  },
+  {
+   "label": "Fundoplication",
+   "note": "selected"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "med-pancreatitis-causes",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Acute and chronic pancreatitis",
+ "title": "Causes of pancreatitis",
+ "caption": "Gallstones and alcohol cause most acute pancreatitis; alcohol and smoking drive chronic pancreatitis.",
+ "alt": "Top: gallstones and alcohol, most acute cases. Middle: others, hypertriglyceridaemia, hypercalcaemia, ERCP, medicines, trauma, infection. Bottom: chronic pancreatitis, fibrosis with chronic pain, exocrine insufficiency (steatorrhoea, weight loss) and diabetes.",
+ "description": [
+  "Gallstones and alcohol.",
+  "Hypertriglyceridaemia, hypercalcaemia, ERCP, medicines.",
+  "Chronic: pain, exocrine insufficiency, diabetes."
+ ],
+ "terms": [
+  "gallstones",
+  "alcohol",
+  "hypertriglyceridaemia",
+  "hypercalcaemia",
+  "ERCP",
+  "exocrine insufficiency",
+  "steatorrhoea"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 76,
+ "blocks": [
+  {
+   "label": "Gallstones",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Alcohol",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Also: triglycerides, calcium, ERCP, drugs, trauma, infection",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Chronic: pain · exocrine insufficiency (steatorrhoea) · diabetes",
+   "col": 0,
+   "row": 2,
+   "cs": 2,
+   "colour": "a5"
+  }
+ ]
+}

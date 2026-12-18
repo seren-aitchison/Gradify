@@ -1,0 +1,64 @@
+{
+ "id": "med-decompensation",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Cirrhosis and its complications",
+ "title": "Decompensated cirrhosis",
+ "caption": "Ultrasound every 6 months for HCC surveillance.",
+ "alt": "Decompensation in the centre with six complications: ascites (SAAG 11 g/L or more); spontaneous bacterial peritonitis (neutrophils above 250 cells/mm³); variceal bleeding; hepatic encephalopathy (triggered by infection, bleeding, constipation, sedatives); hepatorenal syndrome; hepatocellular carcinoma.",
+ "description": [
+  "Ascites: SAAG ≥ 11 g/L.",
+  "SBP: neutrophils > 250/mm³.",
+  "Variceal bleeding.",
+  "Hepatic encephalopathy.",
+  "Hepatorenal syndrome.",
+  "HCC."
+ ],
+ "terms": [
+  "Ascites",
+  "SAAG",
+  "Spontaneous bacterial peritonitis",
+  "250 cells",
+  "Variceal bleeding",
+  "Hepatic encephalopathy",
+  "Hepatorenal syndrome",
+  "hepatocellular carcinoma"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "Decompensation",
+  "note": "urgent specialist review"
+ },
+ "arms": [
+  {
+   "label": "Ascites",
+   "note": "SAAG ≥ 11 g/L",
+   "dir": 0
+  },
+  {
+   "label": "SBP",
+   "note": "neutrophils > 250/mm³",
+   "dir": 60
+  },
+  {
+   "label": "Variceal bleed",
+   "dir": 120
+  },
+  {
+   "label": "Encephalopathy",
+   "note": "infection, bleed, constipation",
+   "dir": 180
+  },
+  {
+   "label": "Hepatorenal",
+   "dir": 240
+  },
+  {
+   "label": "HCC",
+   "note": "6-monthly ultrasound",
+   "dir": 300
+  }
+ ]
+}

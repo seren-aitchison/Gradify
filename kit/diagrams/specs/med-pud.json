@@ -1,0 +1,75 @@
+{
+ "id": "med-pud",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Peptic ulcer disease and Helicobacter pylori",
+ "title": "Peptic ulcer: causes and complications",
+ "caption": "Bleeding or perforation needs urgent emergency assessment.",
+ "alt": "Top row, causes: Helicobacter pylori; NSAIDs and aspirin (less protective prostaglandin); rarer, Zollinger–Ellison syndrome and severe stress. Bottom row, complications: bleeding (haematemesis, melaena); perforation (peritonitis, surgical emergency); gastric outlet obstruction (vomiting).",
+ "description": [
+  "H. pylori.",
+  "NSAIDs and aspirin.",
+  "Zollinger–Ellison.",
+  "Bleeding.",
+  "Perforation.",
+  "Gastric outlet obstruction."
+ ],
+ "terms": [
+  "Helicobacter pylori",
+  "NSAIDs and aspirin",
+  "prostaglandins",
+  "Zollinger–Ellison",
+  "Bleeding",
+  "Perforation",
+  "Gastric outlet obstruction"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "H. pylori",
+   "col": 0,
+   "row": 0,
+   "note": "Marshall and Warren",
+   "colour": "a1"
+  },
+  {
+   "label": "NSAIDs, aspirin",
+   "col": 1,
+   "row": 0,
+   "note": "less prostaglandin",
+   "colour": "a1"
+  },
+  {
+   "label": "Rarer",
+   "col": 2,
+   "row": 0,
+   "note": "Zollinger–Ellison, stress",
+   "colour": "muted"
+  },
+  {
+   "label": "Bleeding",
+   "col": 0,
+   "row": 1,
+   "note": "haematemesis, melaena",
+   "colour": "bad"
+  },
+  {
+   "label": "Perforation",
+   "col": 1,
+   "row": 1,
+   "note": "peritonitis: emergency",
+   "colour": "bad"
+  },
+  {
+   "label": "Outlet obstruction",
+   "col": 2,
+   "row": 1,
+   "note": "vomiting",
+   "colour": "a4"
+  }
+ ]
+}

@@ -35,6 +35,11 @@
    "course": "biology",
    "unit": "u15",
    "lesson": "Absorption in the ileum"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Digestion and absorption",
+   "unit": "u05"
   }
  ]
 }

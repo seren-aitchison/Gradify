@@ -1,0 +1,56 @@
+{
+ "id": "med-fit",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Colorectal cancer and screening",
+ "title": "FIT for symptoms and for screening",
+ "caption": "A rectal or abdominal mass warrants referral whatever the FIT result.",
+ "alt": "Two columns. Symptomatic: quantitative FIT in primary care; 10 micrograms of haemoglobin per gram of faeces or more, suspected cancer referral. Screening: home FIT kit every two years, ages 50 to 74; positive, colonoscopy.",
+ "description": [
+  "Symptomatic: FIT ≥ 10 µg Hb/g: refer.",
+  "Screening: every two years, 50 to 74.",
+  "Mass: refer regardless."
+ ],
+ "terms": [
+  "faecal immunochemical testing",
+  "10 micrograms",
+  "every two years",
+  "50 to 74",
+  "rectal or abdominal mass"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "narrowGrid": true,
+ "narrowRowH": 120,
+ "blocks": [
+  {
+   "label": "Symptoms",
+   "col": 0,
+   "row": 0,
+   "note": "FIT ≥ 10 µg Hb/g → suspected cancer pathway",
+   "colour": "a4"
+  },
+  {
+   "label": "Screening",
+   "col": 1,
+   "row": 0,
+   "note": "home FIT every 2 years, aged 50–74",
+   "colour": "a1"
+  },
+  {
+   "label": "Mass: refer whatever the FIT",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Positive → colonoscopy",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  }
+ ]
+}

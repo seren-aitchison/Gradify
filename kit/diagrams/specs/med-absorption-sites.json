@@ -1,0 +1,60 @@
+{
+ "id": "med-absorption-sites",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Digestion and absorption",
+ "title": "Where nutrients are absorbed",
+ "caption": "Knowing the site explains the deficiency: terminal ileal Crohn's or resection causes B12 deficiency and bile acid diarrhoea.",
+ "alt": "Four boxes along the gut: duodenum and proximal jejunum, iron, calcium and folate; jejunum, most carbohydrates, proteins and fats; terminal ileum, vitamin B12 with intrinsic factor, and bile salts; colon, water, electrolytes and short-chain fatty acids.",
+ "description": [
+  "Duodenum and proximal jejunum: iron, calcium, folate.",
+  "Jejunum: most carbohydrate, protein and fat.",
+  "Terminal ileum: vitamin B12 and bile salts.",
+  "Colon: water and electrolytes."
+ ],
+ "terms": [
+  "Duodenum and proximal jejunum",
+  "iron, calcium and folate",
+  "Jejunum",
+  "Terminal ileum",
+  "vitamin B12",
+  "intrinsic factor",
+  "bile salts",
+  "Colon"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Duodenum, proximal jejunum",
+   "col": 0,
+   "row": 0,
+   "note": "iron, calcium, folate",
+   "colour": "a1"
+  },
+  {
+   "label": "Jejunum",
+   "col": 1,
+   "row": 0,
+   "note": "most carbohydrate, protein, fat",
+   "colour": "a3"
+  },
+  {
+   "label": "Terminal ileum",
+   "col": 2,
+   "row": 0,
+   "note": "B12 (with intrinsic factor), bile salts",
+   "colour": "a4"
+  },
+  {
+   "label": "Colon",
+   "col": 3,
+   "row": 0,
+   "note": "water, electrolytes, short-chain fatty acids",
+   "colour": "a5"
+  }
+ ]
+}

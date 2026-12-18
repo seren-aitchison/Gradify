@@ -1,0 +1,58 @@
+{
+ "id": "med-ugib-causes",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Upper gastrointestinal bleeding",
+ "title": "Causes of upper GI bleeding",
+ "caption": "Ask about NSAIDs, anticoagulants, alcohol and liver disease. A raised urea relative to creatinine suggests blood digested in the gut.",
+ "alt": "Four boxes: peptic ulcer (most common); oesophageal and gastric varices in portal hypertension (can be torrential); Mallory–Weiss tear after forceful vomiting; oesophagitis, gastritis and malignancy.",
+ "description": [
+  "Peptic ulcer: most common.",
+  "Varices: portal hypertension.",
+  "Mallory–Weiss tear.",
+  "Oesophagitis, gastritis, malignancy."
+ ],
+ "terms": [
+  "Peptic ulcer",
+  "varices",
+  "Mallory–Weiss tear",
+  "Oesophagitis",
+  "malignancy",
+  "urea"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Peptic ulcer",
+   "col": 0,
+   "row": 0,
+   "note": "most common",
+   "colour": "a1"
+  },
+  {
+   "label": "Varices",
+   "col": 1,
+   "row": 0,
+   "note": "portal hypertension: torrential",
+   "colour": "bad"
+  },
+  {
+   "label": "Mallory–Weiss",
+   "col": 2,
+   "row": 0,
+   "note": "after forceful vomiting",
+   "colour": "a3"
+  },
+  {
+   "label": "Others",
+   "col": 3,
+   "row": 0,
+   "note": "oesophagitis, gastritis, cancer",
+   "colour": "muted"
+  }
+ ]
+}

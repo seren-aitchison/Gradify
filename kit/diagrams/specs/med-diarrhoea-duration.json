@@ -1,0 +1,49 @@
+{
+ "id": "med-diarrhoea-duration",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Diarrhoea and gastroenteritis",
+ "title": "Diarrhoea by duration",
+ "caption": "Chronic diarrhoea needs investigation: IBD, coeliac, bile acid diarrhoea, medicines and cancer.",
+ "alt": "Three boxes along a timeline: acute, under 14 days, usually infective and self-limiting; persistent, 14 to 30 days; chronic, more than about 4 weeks, investigate.",
+ "description": [
+  "Acute: under 14 days.",
+  "Persistent: 14–30 days.",
+  "Chronic: over 4 weeks."
+ ],
+ "terms": [
+  "Acute",
+  "14 days",
+  "Persistent",
+  "Chronic",
+  "4 weeks",
+  "bile acid diarrhoea"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Acute < 14 days",
+   "col": 0,
+   "row": 0,
+   "note": "infective, self-limiting",
+   "colour": "a1"
+  },
+  {
+   "label": "Persistent 14–30 days",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Chronic > 4 weeks",
+   "col": 2,
+   "row": 0,
+   "note": "IBD, coeliac, bile acid, drugs, cancer",
+   "colour": "a4"
+  }
+ ]
+}

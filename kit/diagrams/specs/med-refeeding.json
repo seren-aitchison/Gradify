@@ -1,0 +1,42 @@
+{
+ "id": "med-refeeding",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Nutrition, malnutrition and refeeding",
+ "title": "Refeeding syndrome",
+ "caption": "Start feeding slowly in people at risk and check phosphate, potassium and magnesium.",
+ "alt": "A chain: starvation depletes intracellular stores; feeding restarts; insulin is released; phosphate, potassium and magnesium move into cells; plasma levels fall sharply (hypophosphataemia, hypokalaemia, hypomagnesaemia), risking arrhythmia, heart failure, respiratory failure and confusion.",
+ "description": [
+  "Feeding after starvation.",
+  "Insulin drives phosphate, potassium and magnesium into cells.",
+  "Severe hypophosphataemia, hypokalaemia, hypomagnesaemia."
+ ],
+ "terms": [
+  "starvation",
+  "insulin",
+  "hypophosphataemia",
+  "hypokalaemia",
+  "hypomagnesaemia"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Starvation",
+   "note": "stores depleted"
+  },
+  {
+   "label": "Feeding starts"
+  },
+  {
+   "label": "Insulin rises"
+  },
+  {
+   "label": "PO₄, K⁺, Mg²⁺ into cells"
+  },
+  {
+   "label": "Plasma levels crash",
+   "note": "arrhythmia, heart failure"
+  }
+ ]
+}

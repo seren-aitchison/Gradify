@@ -1,0 +1,69 @@
+{
+ "id": "med-digestion-nutrients",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Digestion and absorption",
+ "title": "Digesting the three main nutrients",
+ "caption": "Fat absorption needs bile and pancreatic lipase, so biliary obstruction and pancreatic failure both cause steatorrhoea.",
+ "alt": "Three columns. Carbohydrates: salivary and pancreatic amylase, then brush-border lactase and sucrase, to monosaccharides. Proteins: pepsin, trypsin and chymotrypsin, then brush-border peptidases, to amino acids. Fats: bile salts emulsify, lipase digests, micelles are absorbed and repackaged as chylomicrons into lymph.",
+ "description": [
+  "Carbohydrates: amylase, then brush-border enzymes.",
+  "Proteins: pepsin, trypsin, chymotrypsin, peptidases.",
+  "Fats: bile salts, lipase, micelles, chylomicrons."
+ ],
+ "terms": [
+  "amylase",
+  "lactase",
+  "pepsin",
+  "trypsin",
+  "bile salts",
+  "lipase",
+  "micelles",
+  "chylomicrons"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 120,
+ "blocks": [
+  {
+   "label": "Carbohydrates",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Proteins",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Fats",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "amylase → lactase, sucrase → monosaccharides",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "pepsin, trypsin → peptidases → amino acids",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "bile salts, lipase → micelles → chylomicrons",
+   "col": 2,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

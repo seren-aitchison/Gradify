@@ -1,0 +1,58 @@
+{
+ "id": "med-coeliac-presentations",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Coeliac disease",
+ "title": "How coeliac disease presents",
+ "caption": "Many presentations aren't gastrointestinal; test at-risk groups.",
+ "alt": "Four boxes: gastrointestinal (diarrhoea, bloating, pain, weight loss); non-gastrointestinal (iron-deficiency anaemia, fatigue, osteoporosis, mouth ulcers, raised liver enzymes); dermatitis herpetiformis; at-risk groups (type 1 diabetes, autoimmune thyroid disease, first-degree relatives).",
+ "description": [
+  "Gastrointestinal.",
+  "Iron-deficiency anaemia, osteoporosis.",
+  "Dermatitis herpetiformis.",
+  "At risk: type 1 diabetes, thyroid disease, relatives."
+ ],
+ "terms": [
+  "Gastrointestinal",
+  "iron-deficiency anaemia",
+  "osteoporosis",
+  "Dermatitis herpetiformis",
+  "type 1 diabetes",
+  "first-degree relatives"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Gut",
+   "col": 0,
+   "row": 0,
+   "note": "diarrhoea, bloating, pain, weight loss",
+   "colour": "a1"
+  },
+  {
+   "label": "Beyond the gut",
+   "col": 1,
+   "row": 0,
+   "note": "iron deficiency, fatigue, osteoporosis, ulcers",
+   "colour": "a4"
+  },
+  {
+   "label": "Dermatitis herpetiformis",
+   "col": 2,
+   "row": 0,
+   "note": "elbows, knees, buttocks",
+   "colour": "a5"
+  },
+  {
+   "label": "Test at-risk groups",
+   "col": 3,
+   "row": 0,
+   "note": "type 1 diabetes, thyroid, relatives",
+   "colour": "muted"
+  }
+ ]
+}

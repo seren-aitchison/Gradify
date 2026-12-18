@@ -1,0 +1,50 @@
+{
+ "id": "med-nutrition-routes",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Nutrition, malnutrition and refeeding",
+ "title": "Routes of nutrition support",
+ "caption": "If the gut works, use it.",
+ "alt": "Three boxes in order of preference: oral (fortification, supplements); enteral tube feeding (nasogastric, nasojejunal, gastrostomy) when the gut works but oral intake is inadequate or unsafe; parenteral (intravenous) when the gut can't be used, with higher risks of infection and metabolic complications.",
+ "description": [
+  "Oral: fortification, supplements.",
+  "Enteral: tube feeding when the gut works.",
+  "Parenteral: when the gut can't be used."
+ ],
+ "terms": [
+  "Oral",
+  "Enteral",
+  "nasogastric",
+  "gastrostomy",
+  "Parenteral",
+  "if the gut works, use it"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Oral",
+   "col": 0,
+   "row": 0,
+   "note": "fortify; supplements",
+   "colour": "good"
+  },
+  {
+   "label": "Enteral",
+   "col": 1,
+   "row": 0,
+   "note": "NG, NJ, gastrostomy: gut works",
+   "colour": "a3"
+  },
+  {
+   "label": "Parenteral",
+   "col": 2,
+   "row": 0,
+   "note": "IV: gut unusable; infection, metabolic risk",
+   "colour": "a4"
+  }
+ ]
+}

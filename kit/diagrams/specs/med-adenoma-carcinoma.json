@@ -1,0 +1,40 @@
+{
+ "id": "med-adenoma-carcinoma",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Colorectal cancer and screening",
+ "title": "The adenoma–carcinoma sequence",
+ "caption": "Removing polyps at colonoscopy interrupts the sequence: that's why screening prevents cancer as well as finding it.",
+ "alt": "A chain: normal mucosa; mutations accumulate (Fearon and Vogelstein); adenomatous polyp, growing and becoming more dysplastic; carcinoma. Beneath: polypectomy breaks the chain.",
+ "description": [
+  "Normal mucosa.",
+  "Adenomatous polyp.",
+  "Accumulating mutations.",
+  "Carcinoma.",
+  "Removing polyps prevents cancer."
+ ],
+ "terms": [
+  "adenomatous polyps",
+  "adenoma–carcinoma sequence",
+  "Fearon and Vogelstein"
+ ],
+ "kind": "chain",
+ "end": "polypectomy at colonoscopy breaks the sequence",
+ "steps": [
+  {
+   "label": "Normal mucosa"
+  },
+  {
+   "label": "Small adenoma",
+   "note": "first mutation"
+  },
+  {
+   "label": "Larger adenoma",
+   "note": "more dysplasia"
+  },
+  {
+   "label": "Carcinoma"
+  }
+ ]
+}

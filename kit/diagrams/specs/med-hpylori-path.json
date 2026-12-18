@@ -1,0 +1,49 @@
+{
+ "id": "med-hpylori-path",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Peptic ulcer disease and Helicobacter pylori",
+ "title": "Testing and treating H. pylori",
+ "caption": "PPIs cause false negatives: stop them for two weeks before testing.",
+ "alt": "A chain: stop PPIs for two weeks; urea breath test or stool antigen test; eradication therapy (a PPI with two antibiotics for 7 days); stop NSAIDs or add gastroprotection; retest if symptoms persist.",
+ "description": [
+  "Stop PPIs two weeks before testing.",
+  "Urea breath or stool antigen test.",
+  "PPI plus two antibiotics for 7 days.",
+  "Stop NSAIDs.",
+  "Retest if symptoms persist."
+ ],
+ "terms": [
+  "two weeks",
+  "urea breath test",
+  "stool antigen test",
+  "Eradication therapy",
+  "7 days",
+  "Stop NSAIDs",
+  "Retest"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Stop PPI",
+   "note": "2 weeks"
+  },
+  {
+   "label": "Test",
+   "note": "breath or stool antigen"
+  },
+  {
+   "label": "Eradicate",
+   "note": "PPI + 2 antibiotics, 7 days"
+  },
+  {
+   "label": "Stop NSAIDs",
+   "note": "or protect"
+  },
+  {
+   "label": "Retest",
+   "note": "if symptoms persist"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "med-gbs-rockall",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Upper gastrointestinal bleeding",
+ "title": "Two risk scores in upper GI bleeding",
+ "caption": "Glasgow-Blatchford before endoscopy decides who can go home; the full Rockall after endoscopy estimates rebleeding and death.",
+ "alt": "Two columns. Glasgow-Blatchford, before endoscopy: urea, haemoglobin, systolic BP, pulse, melaena, syncope, liver disease, heart failure. Rockall, full score after endoscopy: risk of rebleeding and death.",
+ "description": [
+  "Glasgow-Blatchford: pre-endoscopy.",
+  "Rockall: after endoscopy."
+ ],
+ "terms": [
+  "Glasgow-Blatchford",
+  "pre-endoscopy",
+  "Rockall",
+  "after endoscopy",
+  "rebleeding"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 120,
+ "blocks": [
+  {
+   "label": "Glasgow-Blatchford",
+   "col": 0,
+   "row": 0,
+   "note": "before endoscopy",
+   "colour": "a1"
+  },
+  {
+   "label": "Rockall",
+   "col": 1,
+   "row": 0,
+   "note": "full score after endoscopy",
+   "colour": "a5"
+  },
+  {
+   "label": "urea, Hb, systolic BP, pulse, melaena, syncope, liver, heart failure",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "risk of rebleeding and death",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

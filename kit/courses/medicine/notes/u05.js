@@ -11,13 +11,17 @@ H: Digestion
 - **Carbohydrates**: salivary and pancreatic amylase break starch into disaccharides; brush-border enzymes (such as lactase and sucrase) produce monosaccharides.
 - **Proteins**: pepsin in the stomach and pancreatic proteases (trypsin, chymotrypsin) produce peptides; brush-border peptidases complete digestion to amino acids and small peptides.
 - **Fats**: bile salts emulsify fat; pancreatic lipase produces fatty acids and monoglycerides, which form **micelles**, are absorbed and repackaged into **chylomicrons** that enter the lymphatics.
+D: bio-lipid-absorption-al
+D: med-digestion-nutrients
 H: The absorptive surface
 P: Folds, villi and microvilli give the small intestine a large surface area, estimated at about 30 m² (Helander and Fändriks, 2014), about the size of half a badminton court. Loss of villi, as in coeliac disease, sharply reduces absorption.
+D: bio-gcse-exchange-surfaces
 H: Sites of absorption
 - **Duodenum and proximal jejunum**: iron, calcium and folate.
 - **Jejunum**: most carbohydrates, proteins and fats.
 - **Terminal ileum**: **vitamin B12** (bound to intrinsic factor from the stomach) and **bile salts**.
 - **Colon**: water and electrolytes; short-chain fatty acids from bacterial fermentation.
+D: med-absorption-sites
 X: Predicting deficiencies after terminal ileal resection.
 > A patient with Crohn's disease has 100 cm of terminal ileum removed.
 > B12 absorption is lost, so B12 deficiency is expected over months to years.
@@ -52,13 +56,16 @@ O: Identify patients at high risk of refeeding syndrome and describe its prevent
 PRE: Digestion and absorption
 H: Screening
 P: The **Malnutrition Universal Screening Tool (MUST)**, developed by BAPEN, scores **BMI**, **unplanned weight loss** in the past 3–6 months and the **effect of acute disease** (no intake for more than 5 days). NICE CG32 recommends screening all hospital inpatients on admission and outpatients at their first appointment.
+D: nurs-must-steps
 H: Nutrition support
 - **Oral**: food fortification and oral nutritional supplements.
 - **Enteral**: tube feeding (nasogastric, nasojejunal, or gastrostomy) when the gut works but oral intake is inadequate or unsafe.
 - **Parenteral**: intravenous nutrition when the gut cannot be used; higher risk of infection and metabolic complications.
 P: The principle is "if the gut works, use it".
+D: med-nutrition-routes
 H: Refeeding syndrome
 P: When feeding restarts after starvation, insulin release drives phosphate, potassium and magnesium into cells. Severe **hypophosphataemia**, **hypokalaemia** and **hypomagnesaemia** can cause arrhythmias, heart failure, respiratory failure and death. Thiamine deficiency may precipitate Wernicke's encephalopathy.
+D: med-refeeding
 X: Assessing refeeding risk.
 > A 34-year-old has lost weight from 60 kg to 51 kg over four months, height 1.70 m.
 > Weight loss = 9 ÷ 60 = 15%; BMI = 51 ÷ 1.70² = 17.6.
@@ -98,9 +105,11 @@ H: Causes of oesophageal dysphagia
 - **Mechanical**: oesophageal cancer, peptic stricture, eosinophilic oesophagitis, external compression.
 - **Motility**: **achalasia**, in which the lower oesophageal sphincter fails to relax and peristalsis is absent; diagnosed with high-resolution manometry.
 P: Progressive dysphagia to solids, then liquids, with weight loss suggests a malignant stricture. Dysphagia to both solids and liquids from the start suggests a motility disorder.
+D: med-dysphagia-types
 H: Oesophageal cancer
 - **Adenocarcinoma**: lower oesophagus, linked to reflux, Barrett's oesophagus and obesity; now the commoner type in the UK.
 - **Squamous cell carcinoma**: upper and middle oesophagus, linked to smoking and alcohol.
+D: med-oesophageal-cancer
 X: Applying NICE NG12 to a patient with dysphagia.
 > A 62-year-old has had food sticking for six weeks and has lost 4 kg.
 > NICE NG12 recommends an urgent direct access upper GI endoscopy for anyone with dysphagia, to assess for oesophageal or stomach cancer.
@@ -143,8 +152,10 @@ H: Management
 - **Proton pump inhibitor (PPI)** for a limited course, per NICE CG184, then step down to the lowest effective dose or use on demand.
 - **Test for Helicobacter pylori** in uninvestigated dyspepsia.
 - **Surgery** (fundoplication) for selected patients who do not respond or do not want long-term medication.
+D: med-gord-plan
 H: Alarm features
 P: Dysphagia, unintentional weight loss, upper abdominal mass, gastrointestinal bleeding, persistent vomiting, and iron-deficiency anaemia warrant referral for endoscopy according to NICE NG12. Older age with new symptoms lowers the threshold.
+D: med-gi-alarm
 X: Barrett's oesophagus.
 > Chronic reflux causes the squamous lining of the lower oesophagus to be replaced by columnar epithelium.
 > This metaplasia is Barrett's oesophagus, a precursor of adenocarcinoma.
@@ -186,11 +197,13 @@ H: Testing and treatment
 - **Eradication therapy**: a PPI with two antibiotics for 7 days, as set out in NICE and local guidance (no doses here).
 - **Stop NSAIDs** where possible; if they are essential, use gastroprotection.
 - Retest after eradication if symptoms persist.
+D: med-hpylori-path
 H: Complications
 - **Bleeding**: haematemesis or melaena.
 - **Perforation**: sudden severe abdominal pain, peritonitis; a surgical emergency.
 - **Gastric outlet obstruction**: vomiting from scarring near the pylorus.
 P: Anyone with signs of bleeding or perforation needs **urgent emergency assessment**.
+D: med-pud
 X: A patient with dyspepsia.
 > A 45-year-old has epigastric pain that improves after eating, with no alarm features.
 > A stool antigen test is positive for H. pylori.
@@ -228,14 +241,17 @@ H: Causes
 - **Oesophageal and gastric varices**: in portal hypertension, often with cirrhosis; bleeding can be torrential.
 - **Mallory–Weiss tear**: after forceful vomiting.
 - **Oesophagitis**, **gastritis** and **malignancy**.
+D: med-ugib-causes
 H: Presentation and assessment
 - **Haematemesis** (vomiting blood or "coffee grounds") and **melaena**.
 - Signs of shock: tachycardia, hypotension, pallor, reduced urine output.
 - Take a history of NSAIDs, anticoagulants, alcohol and liver disease.
 P: Resuscitate with an **ABCDE** approach: two large-bore cannulae, bloods including full blood count, urea, clotting and crossmatch, and transfusion according to need. A raised **urea** relative to creatinine suggests upper GI bleeding, because digested blood is absorbed as protein. Escalate early to senior and endoscopy teams.
+D: nurs-upper-gi-bleed
 H: Risk scores
 - **Glasgow-Blatchford score** (pre-endoscopy): based on urea, haemoglobin, systolic blood pressure, pulse, melaena, syncope, liver disease and heart failure. NICE CG141 advises considering early discharge for patients with a score of 0.
 - **Rockall score** (full score after endoscopy): estimates risk of rebleeding and death.
+D: med-gbs-rockall
 X: Timing of endoscopy.
 > NICE CG141 recommends endoscopy immediately after resuscitation for patients who are unstable with severe acute bleeding.
 > All other patients should have endoscopy within 24 hours of admission.
@@ -275,10 +291,12 @@ H: Presentations
 - **Non-gastrointestinal**: iron-deficiency anaemia, fatigue, osteoporosis, mouth ulcers, raised liver enzymes.
 - **Dermatitis herpetiformis**: an itchy blistering rash on elbows, knees and buttocks.
 - **At-risk groups**: type 1 diabetes, autoimmune thyroid disease, first-degree relatives.
+D: med-coeliac-presentations
 H: Diagnosis
 - **Serology first**: IgA tissue transglutaminase (tTG) antibodies, with total IgA (IgA deficiency gives false negatives).
 - Patients must be **eating gluten** before testing: NICE NG20 advises gluten in more than one meal a day for at least 6 weeks.
 - **Duodenal biopsy** via endoscopy usually confirms the diagnosis in adults.
+D: med-coeliac-path
 X: A patient with unexplained anaemia.
 > A 28-year-old woman has iron-deficiency anaemia with no obvious blood loss.
 > She already avoids bread "because it bloats me".
@@ -317,13 +335,16 @@ H: Crohn's disease and ulcerative colitis
 - **Crohn's disease**: can affect any part of the gut from mouth to anus, often the terminal ileum; **skip lesions**; **transmural** inflammation; granulomas; complications include strictures, fistulae and abscesses. Smoking worsens it.
 - **Ulcerative colitis**: affects the **rectum** and extends **continuously** proximally; **mucosal** inflammation; bloody diarrhoea and urgency. Smoking is associated with lower risk.
 P: Both can cause **extra-intestinal** features: arthritis, uveitis, erythema nodosum and, in UC, primary sclerosing cholangitis.
+D: nurs-ibd-compare
 H: Investigation
 - **Faecal calprotectin** helps distinguish IBD from irritable bowel syndrome in primary care (NICE DG11).
 - Bloods: anaemia, raised CRP, low albumin.
 - **Stool culture** to exclude infection, including Clostridioides difficile.
 - **Colonoscopy with biopsies** confirms diagnosis; MRI or capsule endoscopy assesses small-bowel Crohn's.
+D: med-ibd-workup
 H: Management
 P: Treatment follows NICE NG129 (Crohn's) and NG130 (UC) and BSG guidance. Drug classes include **aminosalicylates** (mainly UC), **corticosteroids** for flares (not for maintenance), **thiopurines** and **methotrexate**, and **biologics** such as anti-TNF agents. Surgery may be needed for complications or refractory disease. Patients should stop smoking.
+D: med-ibd-drugs
 X: Recognising acute severe ulcerative colitis.
 > A 24-year-old with UC has nine bloody stools a day, pulse 104, temperature 38.1 °C.
 > Truelove and Witts criteria: six or more bloody stools a day plus at least one sign of systemic toxicity (pulse over 90, temperature over 37.8 °C, haemoglobin under 105 g/L or raised ESR).
@@ -360,12 +381,14 @@ H: What it is
 P: IBS affects around 1 in 10 people, more often women. It involves altered gut sensitivity and motility and gut–brain interaction, and is now classed as a **disorder of gut–brain interaction**. Subtypes are IBS with constipation, IBS with diarrhoea and mixed.
 H: Positive diagnosis
 P: NICE CG61 advises considering IBS if a person has had, for at least 6 months, **abdominal pain or discomfort** relieved by defecation or associated with altered bowel frequency or stool form, plus at least two of: altered stool passage (straining, urgency, incomplete evacuation), **bloating**, symptoms made worse by eating, and passage of **mucus**. The **Rome IV** criteria are used in research and specialist practice.
+D: med-ibs-criteria
 H: Red flags
 - Unintentional weight loss, rectal bleeding, change in bowel habit in people over 60.
 - Family history of bowel or ovarian cancer.
 - Anaemia, abdominal or rectal mass, raised inflammatory markers.
 - In women, persistent bloating may need assessment for **ovarian cancer** (CA125).
 P: Basic tests include full blood count, inflammatory markers and coeliac serology; faecal calprotectin helps exclude IBD.
+D: med-ibs-flags
 X: Stepwise management.
 > First line: explain the diagnosis, regular meals, adequate fluids, review fibre, and physical activity.
 > Medicines according to the main symptom: antispasmodics for pain, laxatives (avoiding lactulose) for constipation, loperamide for diarrhoea.
@@ -402,12 +425,14 @@ H: Classification
 - **Acute**: less than 14 days; usually infective and self-limiting.
 - **Persistent**: 14 to 30 days.
 - **Chronic**: more than about 4 weeks; needs investigation for causes such as IBD, coeliac disease, bile acid diarrhoea, medicines and cancer.
+D: med-diarrhoea-duration
 H: Infective causes
 - **Norovirus**: the commonest cause of gastroenteritis in the UK, causing outbreaks in hospitals, care homes and ships.
 - **Campylobacter**: the commonest bacterial cause, often from poultry.
 - **Salmonella**, **E. coli O157** (risk of haemolytic uraemic syndrome), **Shigella**.
 - **Clostridioides difficile**: linked to antibiotics and healthcare settings.
 - **Giardia**: after travel, with prolonged symptoms.
+D: med-gastro-organisms
 H: Assessment
 P: Assess **dehydration**: thirst, dry mucous membranes, reduced urine output, tachycardia, hypotension and confusion. Older adults, young children and people with frailty are most at risk. Most people need **oral rehydration** only. Send stool samples if there is blood or pus, systemic illness, recent antibiotics or hospital stay, recent travel, immunosuppression or prolonged symptoms.
 X: Managing an outbreak in a care home.
@@ -447,6 +472,7 @@ PRE: Inflammatory bowel disease
 H: Risk and biology
 - **Risk factors**: age, family history, inherited syndromes (Lynch syndrome, familial adenomatous polyposis), long-standing IBD, obesity, physical inactivity, processed and red meat, smoking and alcohol.
 P: Most cancers arise from **adenomatous polyps** through a stepwise accumulation of mutations, the **adenoma–carcinoma sequence** described by Fearon and Vogelstein (1990). Removing polyps prevents cancer.
+D: med-adenoma-carcinoma
 H: Symptoms and referral
 - Change in bowel habit, rectal bleeding, iron-deficiency anaemia, abdominal or rectal mass, weight loss.
 - NICE DG56 recommends **quantitative faecal immunochemical testing (FIT)** to guide referral in primary care for people with signs or symptoms of colorectal cancer.
@@ -454,6 +480,7 @@ H: Symptoms and referral
 - A rectal or abdominal mass warrants referral regardless of FIT.
 H: Screening
 P: In England, the NHS Bowel Cancer Screening Programme sends a home FIT kit every two years to people aged **50 to 74**, having lowered the starting age from 60 in stages. A positive result leads to colonoscopy. Screening detects cancers earlier and removes polyps.
+D: med-fit
 X: Interpreting a FIT result.
 > A 58-year-old reports looser stools for six weeks; examination is normal.
 > A FIT result is 35 µg Hb/g.
@@ -490,6 +517,7 @@ H: Definitions
 - **Diverticulosis**: diverticula present without symptoms; common in older adults in Western countries.
 - **Diverticular disease**: diverticula causing symptoms such as lower abdominal pain.
 - **Diverticulitis**: inflammation or infection of diverticula, typically causing left lower quadrant pain, fever and raised inflammatory markers.
+D: med-diverticular-spectrum
 H: Acute diverticulitis
 P: NICE NG147 advises that people who are **systemically well** with suspected acute diverticulitis may be offered a **no-antibiotic** approach with simple analgesia (paracetamol, avoiding NSAIDs and opioids where possible), reassessing if symptoms persist or worsen. Antibiotics are given if systemically unwell, immunosuppressed, or with significant comorbidity.
 H: Complications
@@ -497,6 +525,7 @@ H: Complications
 - **Fistula**, such as colovesical (to the bladder), causing pneumaturia.
 - **Stricture** and bowel obstruction.
 - **Bleeding**, usually painless and sometimes heavy.
+D: med-diverticular-complications
 X: Escalating a patient with diverticulitis.
 > A 68-year-old has left iliac fossa pain, fever 38.5 °C and tachycardia.
 > CRP is markedly raised; she is systemically unwell.
@@ -536,11 +565,13 @@ H: What the tests measure
 - **Albumin** and **prothrombin time (INR)**: measures of synthetic function, which fall or rise in severe or chronic liver disease.
 H: Patterns
 P: A **hepatocellular** pattern has ALT or AST raised out of proportion to ALP, as in viral or drug-induced hepatitis. A **cholestatic** pattern has ALP and GGT raised out of proportion, as in bile duct obstruction or primary biliary cholangitis. An AST:ALT ratio above 2 suggests alcohol-related liver disease.
+D: med-lft-patterns
 H: Jaundice
 - **Pre-hepatic**: excess bilirubin production, as in haemolysis; unconjugated, so urine is normal colour.
 - **Hepatic**: liver disease, such as hepatitis or cirrhosis; also **Gilbert's syndrome**, a benign, common cause of mild unconjugated hyperbilirubinaemia.
 - **Post-hepatic (obstructive)**: blocked bile flow, from gallstones or cancer of the pancreatic head; conjugated bilirubin causes **dark urine, pale stools and itch**.
 P: Jaundice usually becomes visible when bilirubin exceeds about 40–50 µmol/L.
+D: med-jaundice-types
 X: Painless obstructive jaundice.
 > A 72-year-old has jaundice, dark urine, pale stools and weight loss, with no pain.
 > Bilirubin is 180 µmol/L; ALP 650 U/L; ALT 90 U/L: a cholestatic pattern.
@@ -579,11 +610,14 @@ H: The five viruses
 - **Hepatitis C**: mainly blood-borne, especially through shared injecting equipment; no vaccine.
 - **Hepatitis D**: only infects people with hepatitis B.
 - **Hepatitis E**: in the UK, mostly from undercooked pork; usually acute, but can become chronic in immunosuppressed people.
+D: nurs-bbv-compare
+D: med-hep-viruses
 H: Hepatitis B serology
 - **HBsAg** (surface antigen): current infection; present for more than 6 months means **chronic** infection.
 - **Anti-HBc** (core antibody): past or current infection.
 - **Anti-HBs** (surface antibody): immunity, from vaccination or cleared infection.
 P: Chronicity depends on age at infection: about 90% of infants infected at birth develop chronic infection, compared with fewer than 5% of adults.
+D: med-hbv-serology
 X: Interpreting serology.
 > Patient A: HBsAg negative, anti-HBc negative, anti-HBs positive: immune through vaccination.
 > Patient B: HBsAg negative, anti-HBc positive, anti-HBs positive: past infection, now cleared.
@@ -623,9 +657,12 @@ H: Alcohol-related liver disease
 - **Alcohol-related hepatitis**: jaundice, fever and tender liver after heavy drinking; severe cases carry high mortality.
 - **Cirrhosis**: irreversible scarring.
 P: The UK Chief Medical Officers advise not regularly drinking more than **14 units a week**. Screen with **AUDIT-C**. People with alcohol dependence need support, and those at risk of withdrawal need assessment for medically assisted withdrawal; give thiamine to prevent Wernicke's encephalopathy, according to guidance.
+D: med-ald-spectrum
 H: MASLD
 P: In 2023, international societies renamed non-alcoholic fatty liver disease as **metabolic dysfunction-associated steatotic liver disease (MASLD)**. It means fat in the liver with at least one cardiometabolic risk factor, such as obesity, type 2 diabetes, high blood pressure or abnormal lipids. It affects around a quarter or more of adults worldwide. A minority progress to inflammation (**MASH**), fibrosis and cirrhosis.
+D: nurs-liver-progression
 H: Assessing fibrosis
+D: med-fib4
 E: FIB-4 = (age × AST) ÷ (platelets × √ALT) :: age in years, AST and ALT in U/L, platelets in 10^{9}/L
 - **FIB-4 below 1.3**: low risk of advanced fibrosis.
 - **FIB-4 above 2.67**: high risk; refer.
@@ -666,6 +703,7 @@ H: Causes and consequences
 - **Causes**: alcohol, MASLD, viral hepatitis B and C, autoimmune and cholestatic diseases, haemochromatosis.
 - **Portal hypertension**: scarring raises pressure in the portal vein, causing varices, ascites and splenomegaly.
 - **Liver failure**: reduced synthesis (low albumin, raised INR) and reduced clearance (jaundice, encephalopathy).
+D: med-cirrhosis-two-ways
 H: Decompensation
 - **Ascites**: fluid in the abdomen; diagnostic paracentesis is needed. A serum–ascites albumin gradient (SAAG) of 11 g/L or more indicates portal hypertension.
 - **Spontaneous bacterial peritonitis (SBP)**: infection of ascites, diagnosed by an ascitic neutrophil count above 250 cells/mm³.
@@ -673,6 +711,7 @@ H: Decompensation
 - **Hepatic encephalopathy**: confusion, drowsiness and asterixis, often triggered by infection, bleeding, constipation or sedatives.
 - **Hepatorenal syndrome** and **hepatocellular carcinoma (HCC)**.
 P: Any new decompensation needs urgent specialist assessment.
+D: med-decompensation
 X: An ascitic tap.
 > A man with alcohol-related cirrhosis has new ascites and mild confusion.
 > Serum albumin 28 g/L; ascitic albumin 8 g/L: SAAG = 20 g/L, consistent with portal hypertension.
@@ -715,10 +754,12 @@ H: Presentations
 - **Choledocholithiasis**: stones in the common bile duct causing obstructive jaundice.
 - **Ascending cholangitis**: infection of an obstructed duct. **Charcot's triad**: fever, right upper quadrant pain and jaundice. A medical emergency with high risk of sepsis.
 - **Gallstone pancreatitis**.
+D: med-gallstone-spectrum
 H: Investigation and management
 - **Abdominal ultrasound** is first-line.
 - **MRCP** if duct stones are suspected and ultrasound is unclear; **ERCP** to remove duct stones.
 - NICE CG188 recommends **laparoscopic cholecystectomy** for symptomatic gallbladder stones, and within **1 week of diagnosis** for acute cholecystitis.
+D: med-gallstone-plan
 X: Escalating suspected cholangitis.
 > A 70-year-old has fever 39 °C, rigors, right upper quadrant pain and jaundice.
 > Charcot's triad is present; blood pressure is falling.
@@ -755,10 +796,12 @@ H: Acute pancreatitis
 - **Causes**: **gallstones** and **alcohol** account for most cases; others include hypertriglyceridaemia, hypercalcaemia, ERCP, some medicines, trauma and infection.
 - **Symptoms**: severe epigastric pain radiating to the back, vomiting.
 - **Diagnosis** (revised Atlanta, 2012): two of three: typical pain, serum lipase or amylase at least **three times the upper limit of normal**, and characteristic imaging.
+D: med-pancreatitis-causes
 H: Severity
 - **Mild**: no organ failure or local complications.
 - **Moderately severe**: transient organ failure (resolving within 48 hours) or local complications.
 - **Severe**: **persistent organ failure** lasting more than 48 hours; high mortality.
+D: med-pancreatitis-dx
 H: Management
 P: Treatment is supportive: fluid resuscitation, analgesia, monitoring for organ failure, and early escalation to critical care if needed. NICE NG104 advises **not offering prophylactic antibiotics**, preferring **enteral** over parenteral nutrition when nutrition support is needed, and, for mild gallstone pancreatitis, cholecystectomy during the same admission. Urgent ERCP is needed if there is cholangitis.
 X: Applying the diagnostic criteria.

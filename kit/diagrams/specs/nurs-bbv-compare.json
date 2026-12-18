@@ -99,5 +99,12 @@
   }
  ],
  "narrowGrid": true,
- "narrowRowH": 84
+ "narrowRowH": 84,
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Viral hepatitis",
+   "unit": "u05"
+  }
+ ]
 }

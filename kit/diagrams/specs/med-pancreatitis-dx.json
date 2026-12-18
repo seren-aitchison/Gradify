@@ -1,0 +1,74 @@
+{
+ "id": "med-pancreatitis-dx",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Acute and chronic pancreatitis",
+ "title": "Diagnosing and grading acute pancreatitis",
+ "caption": "Treatment is supportive: fluids, analgesia, monitoring and early escalation. No prophylactic antibiotics.",
+ "alt": "Top row: diagnosis needs two of three, typical pain, lipase or amylase at least three times the upper limit of normal, characteristic imaging. Bottom row, severity (revised Atlanta): mild, no organ failure; moderately severe, transient organ failure under 48 hours or local complications; severe, persistent organ failure over 48 hours.",
+ "description": [
+  "Two of three: pain, enzymes ≥ 3 × ULN, imaging.",
+  "Mild: no organ failure.",
+  "Moderately severe: transient organ failure.",
+  "Severe: organ failure over 48 hours."
+ ],
+ "terms": [
+  "revised Atlanta",
+  "three times the upper limit of normal",
+  "Mild",
+  "Moderately severe",
+  "Severe",
+  "persistent organ failure",
+  "48 hours"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Typical pain",
+   "col": 0,
+   "row": 0,
+   "note": "epigastric → back",
+   "colour": "a1"
+  },
+  {
+   "label": "Lipase/amylase ≥ 3 × ULN",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Imaging",
+   "col": 2,
+   "row": 0,
+   "note": "characteristic",
+   "colour": "a1"
+  },
+  {
+   "label": "Mild",
+   "col": 0,
+   "row": 1,
+   "note": "no organ failure",
+   "colour": "good"
+  },
+  {
+   "label": "Moderately severe",
+   "col": 1,
+   "row": 1,
+   "note": "organ failure < 48 h or local",
+   "colour": "a4"
+  },
+  {
+   "label": "Severe",
+   "col": 2,
+   "row": 1,
+   "note": "organ failure > 48 h",
+   "colour": "bad"
+  }
+ ]
+}

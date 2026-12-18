@@ -56,6 +56,11 @@
    "course": "nursing",
    "lesson": "Gastrointestinal nursing",
    "unit": "u10"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Alcohol-related and metabolic liver disease",
+   "unit": "u05"
   }
  ]
 }

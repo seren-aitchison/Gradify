@@ -1,0 +1,55 @@
+{
+ "id": "med-oesophageal-cancer",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Dysphagia and oesophageal disease",
+ "title": "Two oesophageal cancers",
+ "caption": "Adenocarcinoma is now the commoner type in the UK.",
+ "alt": "Two columns. Adenocarcinoma: lower oesophagus; reflux, Barrett's oesophagus, obesity; commoner in the UK. Squamous cell carcinoma: upper and middle oesophagus; smoking and alcohol.",
+ "description": [
+  "Adenocarcinoma: lower, reflux, Barrett's, obesity.",
+  "Squamous cell: upper and middle, smoking, alcohol."
+ ],
+ "terms": [
+  "Adenocarcinoma",
+  "lower oesophagus",
+  "Barrett's oesophagus",
+  "Squamous cell carcinoma",
+  "smoking and alcohol"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Adenocarcinoma",
+   "col": 0,
+   "row": 0,
+   "note": "lower third; commoner in the UK",
+   "colour": "a4"
+  },
+  {
+   "label": "Squamous cell",
+   "col": 1,
+   "row": 0,
+   "note": "upper and middle",
+   "colour": "a1"
+  },
+  {
+   "label": "Reflux → Barrett's; obesity",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Smoking, alcohol",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  }
+ ]
+}

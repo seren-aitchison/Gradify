@@ -1,0 +1,58 @@
+{
+ "id": "med-ibs-flags",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Irritable bowel syndrome",
+ "title": "Red flags that aren't IBS",
+ "caption": "In women, persistent bloating may need CA125 to look for ovarian cancer.",
+ "alt": "Investigate further in the centre with six red flags: weight loss; rectal bleeding; change in bowel habit over 60; family history of bowel or ovarian cancer; anaemia or a mass; raised inflammatory markers.",
+ "description": [
+  "Weight loss.",
+  "Rectal bleeding.",
+  "Change in bowel habit over 60.",
+  "Family history of bowel or ovarian cancer.",
+  "Anaemia or mass.",
+  "Raised inflammatory markers."
+ ],
+ "terms": [
+  "weight loss",
+  "rectal bleeding",
+  "over 60",
+  "Family history",
+  "Anaemia",
+  "raised inflammatory markers",
+  "CA125"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Not IBS until checked"
+ },
+ "arms": [
+  {
+   "label": "Weight loss",
+   "dir": 0
+  },
+  {
+   "label": "Rectal bleeding",
+   "dir": 60
+  },
+  {
+   "label": "Change over 60",
+   "dir": 120
+  },
+  {
+   "label": "Family history",
+   "note": "bowel, ovarian",
+   "dir": 180
+  },
+  {
+   "label": "Anaemia, mass",
+   "dir": 240
+  },
+  {
+   "label": "Raised CRP",
+   "dir": 300
+  }
+ ]
+}

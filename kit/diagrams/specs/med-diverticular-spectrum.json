@@ -1,0 +1,49 @@
+{
+ "id": "med-diverticular-spectrum",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Diverticular disease",
+ "title": "Diverticulosis, disease and diverticulitis",
+ "caption": "Systemically well people with suspected diverticulitis may be offered a no-antibiotic approach.",
+ "alt": "Three boxes: diverticulosis, diverticula without symptoms; diverticular disease, diverticula causing symptoms such as lower abdominal pain; diverticulitis, inflammation or infection, left lower quadrant pain, fever, raised markers.",
+ "description": [
+  "Diverticulosis: no symptoms.",
+  "Diverticular disease: symptoms.",
+  "Diverticulitis: inflammation, LLQ pain, fever."
+ ],
+ "terms": [
+  "Diverticulosis",
+  "Diverticular disease",
+  "Diverticulitis",
+  "left lower quadrant",
+  "no-antibiotic"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Diverticulosis",
+   "col": 0,
+   "row": 0,
+   "note": "present, no symptoms",
+   "colour": "good"
+  },
+  {
+   "label": "Diverticular disease",
+   "col": 1,
+   "row": 0,
+   "note": "symptoms, e.g. lower abdominal pain",
+   "colour": "a3"
+  },
+  {
+   "label": "Diverticulitis",
+   "col": 2,
+   "row": 0,
+   "note": "LLQ pain, fever, raised CRP",
+   "colour": "bad"
+  }
+ ]
+}

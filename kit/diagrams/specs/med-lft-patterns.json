@@ -1,0 +1,51 @@
+{
+ "id": "med-lft-patterns",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Liver function tests and jaundice",
+ "title": "Reading liver function tests",
+ "caption": "Albumin and INR measure what the liver makes, so they show severity; the enzymes show the pattern of injury.",
+ "alt": "Three boxes. Hepatocellular: ALT or AST raised out of proportion to ALP (viral or drug-induced hepatitis). Cholestatic: ALP and GGT raised out of proportion (obstruction, cholestatic drugs). Synthetic function: low albumin and raised INR in severe or chronic disease.",
+ "description": [
+  "Hepatocellular: ALT/AST ≫ ALP.",
+  "Cholestatic: ALP and GGT ≫ ALT.",
+  "Synthetic: albumin, INR."
+ ],
+ "terms": [
+  "hepatocellular",
+  "cholestatic",
+  "ALT",
+  "ALP",
+  "GGT",
+  "Albumin",
+  "INR"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Hepatocellular",
+   "col": 0,
+   "row": 0,
+   "note": "ALT/AST ≫ ALP: hepatitis",
+   "colour": "a4"
+  },
+  {
+   "label": "Cholestatic",
+   "col": 1,
+   "row": 0,
+   "note": "ALP + GGT ≫ ALT: obstruction",
+   "colour": "a1"
+  },
+  {
+   "label": "Synthetic",
+   "col": 2,
+   "row": 0,
+   "note": "albumin ↓, INR ↑: severity",
+   "colour": "bad"
+  }
+ ]
+}

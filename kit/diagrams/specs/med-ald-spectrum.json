@@ -1,0 +1,38 @@
+{
+ "id": "med-ald-spectrum",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Alcohol-related and metabolic liver disease",
+ "title": "Alcohol-related liver disease",
+ "caption": "Steatosis reverses with abstinence; cirrhosis doesn't.",
+ "alt": "A chain: steatosis (fatty liver, common, reversible); alcohol-related hepatitis (jaundice, fever, tender liver; severe cases have high mortality); cirrhosis (irreversible scarring).",
+ "description": [
+  "Steatosis: reversible.",
+  "Alcohol-related hepatitis.",
+  "Cirrhosis: irreversible."
+ ],
+ "terms": [
+  "Steatosis",
+  "reversible",
+  "Alcohol-related hepatitis",
+  "Cirrhosis",
+  "irreversible"
+ ],
+ "kind": "chain",
+ "end": "advice: ≤ 14 units a week · screen with AUDIT-C",
+ "steps": [
+  {
+   "label": "Steatosis",
+   "note": "reversible with abstinence"
+  },
+  {
+   "label": "Alcohol-related hepatitis",
+   "note": "jaundice, fever"
+  },
+  {
+   "label": "Cirrhosis",
+   "note": "irreversible"
+  }
+ ]
+}

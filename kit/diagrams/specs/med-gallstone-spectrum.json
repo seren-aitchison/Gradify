@@ -1,0 +1,67 @@
+{
+ "id": "med-gallstone-spectrum",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Gallstone disease",
+ "title": "What gallstones can do",
+ "caption": "Ascending cholangitis is an emergency with a high risk of sepsis.",
+ "alt": "Five boxes from least to most serious: biliary colic (RUQ pain after fatty meals, resolves, no fever); acute cholecystitis (persistent pain, fever, Murphy's sign); choledocholithiasis (duct stone, obstructive jaundice); ascending cholangitis (Charcot's triad: fever, RUQ pain, jaundice); gallstone pancreatitis.",
+ "description": [
+  "Biliary colic.",
+  "Acute cholecystitis: Murphy's sign.",
+  "Choledocholithiasis: jaundice.",
+  "Ascending cholangitis: Charcot's triad.",
+  "Gallstone pancreatitis."
+ ],
+ "terms": [
+  "Biliary colic",
+  "Acute cholecystitis",
+  "Murphy's sign",
+  "Choledocholithiasis",
+  "Ascending cholangitis",
+  "Charcot's triad",
+  "Gallstone pancreatitis"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Biliary colic",
+   "col": 0,
+   "row": 0,
+   "note": "pain after fatty food; resolves; no fever",
+   "colour": "a3"
+  },
+  {
+   "label": "Cholecystitis",
+   "col": 1,
+   "row": 0,
+   "note": "persistent pain, fever, Murphy's sign",
+   "colour": "a4"
+  },
+  {
+   "label": "Duct stone",
+   "col": 2,
+   "row": 0,
+   "note": "obstructive jaundice",
+   "colour": "a1"
+  },
+  {
+   "label": "Cholangitis",
+   "col": 3,
+   "row": 0,
+   "note": "Charcot: fever, RUQ pain, jaundice",
+   "colour": "bad"
+  },
+  {
+   "label": "Pancreatitis",
+   "col": 4,
+   "row": 0,
+   "note": "gallstone-induced",
+   "colour": "bad"
+  }
+ ]
+}

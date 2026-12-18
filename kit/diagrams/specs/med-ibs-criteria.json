@@ -1,0 +1,67 @@
+{
+ "id": "med-ibs-criteria",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u05",
+ "lesson": "Irritable bowel syndrome",
+ "title": "Making a positive diagnosis of IBS",
+ "caption": "IBS is a disorder of gut–brain interaction, diagnosed positively once red flags are excluded.",
+ "alt": "Top: at least 6 months of abdominal pain or discomfort, relieved by defecation or linked to altered stool frequency or form. Beneath, with at least two of: altered passage (straining, urgency, incomplete evacuation); bloating; worse with eating; mucus. Bottom: basic tests, FBC, inflammatory markers, coeliac serology, faecal calprotectin.",
+ "description": [
+  "Pain for at least 6 months, related to defecation or stool change.",
+  "Plus features such as bloating and mucus.",
+  "FBC, inflammatory markers, coeliac serology, calprotectin."
+ ],
+ "terms": [
+  "6 months",
+  "abdominal pain or discomfort",
+  "relieved by defecation",
+  "gut–brain",
+  "coeliac serology",
+  "faecal calprotectin"
+ ],
+ "cols": 4,
+ "rows": 3,
+ "cover": true,
+ "rowH": 76,
+ "blocks": [
+  {
+   "label": "≥ 6 months of pain, eased by defecation or linked to stool change",
+   "col": 0,
+   "row": 0,
+   "cs": 4,
+   "colour": "a5"
+  },
+  {
+   "label": "Altered passage",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Bloating",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Worse eating",
+   "col": 2,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Mucus",
+   "col": 3,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Tests: FBC · CRP · coeliac serology · calprotectin",
+   "col": 0,
+   "row": 2,
+   "cs": 4,
+   "colour": "muted"
+  }
+ ]
+}
