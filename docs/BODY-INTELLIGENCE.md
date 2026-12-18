@@ -159,7 +159,7 @@ detail the scan never had (no tendons, fascia or skin texture).
 Z-Anatomy objects are grouped into the same catalog keys (`back_muscles_l`, `quadriceps_r`…), so selection, ranks and
 the exercise → muscle map are unchanged. Result: separate pec, abs with the linea alba, individual quad heads, glutes,
 lats, calves. 900k triangles for the layer (Z-Anatomy has 1.57M; the build decimates to a budget). Left out: facial, eye,
-tongue and throat muscles, bursae, ligaments and the large fascial sheets (they would bury the muscles); the Achilles tendon, linea alba, palmar and plantar aponeuroses and the shin tendon are included. No free female muscle set exists (Z-Anatomy and
+tongue and throat muscles, bursae, ligaments and the large fascial sheets (they would bury the muscles); the Achilles tendon, linea alba, palmar and plantar aponeuroses and the shin tendon are included. Z-Anatomy is an écorché (every muscle at its leanest), so `scripts/fuller-zmuscles.py` scales thighs, upper arms, forearms and calves outward from the limb centre line with a belly-peaked profile and pushes glutes, deltoids and chest along their normals (strength argument, default 1.0). No free female muscle set exists (Z-Anatomy and
 BodyParts3D are male; female muscle models are paid marketplace assets), so the female is the same muscles warped
 onto the female body (`scripts/warp-zmuscles-female.py`): female proportions, male musculature. Licence: both
 smooth files are CC BY-SA 4.0 (see `kit/vendor/anatomy/LICENSE-MODELS.md`). Memory: the Blender step needs about 12 GB; run it alone.

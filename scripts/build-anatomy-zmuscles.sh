@@ -8,7 +8,8 @@ set -euo pipefail
 here=$(cd "$(dirname "$0")/.." && pwd); work=${1:?work dir}; py=${BLENDER_PY:-python3}; mkdir -p "$work"
 [ -d "$work/za-repo" ] || git clone --depth 1 https://github.com/Z-Anatomy/Models-of-human-anatomy "$work/za-repo"
 [ -f "$work/za/Z-Anatomy/Startup.blend" ] || unzip -q -o "$work/za-repo/Z-Anatomy.zip" -d "$work/za"
-"$py" -I "$here/scripts/blender/build-muscles.py" "$work/za/Z-Anatomy/Startup.blend" "$here/kit/vendor/anatomy/anatomy-male.glb" "$work/zmuscles-male.glb" "$work/zmuscles-report.json"
+"$py" -I "$here/scripts/blender/build-muscles.py" "$work/za/Z-Anatomy/Startup.blend" "$here/kit/vendor/anatomy/anatomy-male.glb" "$work/zmuscles-raw.glb" "$work/zmuscles-report.json"
+python3 -I "$here/scripts/fuller-zmuscles.py" "$work/zmuscles-raw.glb" "$work/zmuscles-male.glb"
 # the female: the same muscles, warped onto the female model (Z-Anatomy has no female muscle set)
 npx --yes gltfpack@1.3.0 -i "$here/kit/vendor/anatomy/anatomy-male.glb" -o "$work/plain-male.glb" -noq -kn 2>/dev/null
 npx --yes gltfpack@1.3.0 -i "$here/kit/vendor/anatomy/anatomy-female.glb" -o "$work/plain-female.glb" -noq -kn 2>/dev/null
