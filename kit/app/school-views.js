@@ -26,7 +26,7 @@ async function one(view, api, sid, head, btn, say, CSS) {
   const d = await api.schoolDash(sid);
   if (!d?.ok) { view.innerHTML = `${CSS}<section class="sup classes">${head("Your school", "#/classes/school")}<p class="sub">${esc(say(d, "That school isn't available."))}</p></section>`; return; }
   const admin = d.role === "admin", mineClasses = (await api.mine()).filter((k) => k.role === "owner"), tpls = await api.templates(), shared = await api.schoolTemplates(sid);
-  const an = admin ? await api.schoolAnalytics(sid) : null, att = await api.schoolAttention(sid);
+  const an = admin ? await api.schoolAnalytics(sid) : null, lg = admin ? await api.schoolLogins(sid) : null, au = admin ? await api.schoolAudit(sid, {}, 0) : null, att = await api.schoolAttention(sid);
   const names = new Map(d.members.map((m) => [m.user, m.who]));
   const opt = (arr, f) => arr.map((x) => `<option value="${esc(x.id)}">${esc(f(x))}</option>`).join("");
   view.innerHTML = `${CSS}<section class="sup classes">${head(d.name, "#/classes/school")}
@@ -41,6 +41,10 @@ async function one(view, api, sid, head, btn, say, CSS) {
     <div class="panel glass"><h3>Teachers</h3><ul class="cl-list">${d.members.map((m) => `<li>${esc(m.who)} <span class="cl-chip">${esc(ROLE[m.role])}</span> <span class="sub">${m.classes} class${m.classes === 1 ? "" : "es"}</span>${admin ? ` ${btn(m.role === "admin" ? "Make teacher" : "Make admin", `data-role="${esc(m.user)}" data-to="${m.role === "admin" ? "teacher" : "admin"}"`)} ${m.user === d.me ? "" : btn("Remove", `data-rm="${esc(m.user)}"`)}` : ""}</li>`).join("")}</ul>
       ${admin ? `<p>${btn("Invite a teacher", 'data-inv="teacher"')} ${btn("Invite an admin", 'data-inv="admin"')}</p><p id="sc-inv" class="sub" aria-live="polite">Codes work once, for a week. Before removing a teacher, move their classes: the ones you leave behind stay theirs and are unlinked.</p>` : ""}
       <p>${btn("Leave this school", 'data-leave="1"')}</p></div>
+    ${admin && lg?.ok ? `<div class="panel glass"><h3>Sign-ins</h3><div style="overflow:auto"><table><thead><tr><th>Teacher</th><th>Last sign-in</th><th>Device</th><th>Days in last 30</th></tr></thead><tbody>${lg.items.map((x) => `<tr><th scope="row">${esc(x.who)}</th><td>${x.last ? esc(String(x.last).slice(0, 16).replace("T", " ")) : "never"}</td><td>${esc(x.device || "")}</td><td>${x.days}</td></tr>`).join("")}</tbody></table></div><p class="sub">Recorded when a teacher opens Classes (at most every half hour). No IP addresses are kept.</p></div>
+    <div class="panel glass"><h3>Change log</h3><form id="sc-audq" class="cl-inline"><label class="field"><span>Search</span><input name="q" maxlength="60"></label><label class="field"><span>From</span><input name="from" type="date"></label><label class="field"><span>To</span><input name="to" type="date"></label>${btn("Search", 'type="submit"', true)}</form>
+      <ul class="cl-list" id="sc-audres">${auditRows(au)}</ul><p class="sub">Entries that mention a student are left out. They are kept for ${au?.days || 365} days.</p>
+      <form id="sc-ret" class="cl-inline"><label class="field"><span>Keep entries for</span><select name="d">${[30, 90, 180, 365, 730, 1095].map((n) => `<option value="${n}"${n === au?.days ? " selected" : ""}>${n} days</option>`).join("")}</select></label>${btn("Save", 'type="submit"')}</form></div>` : ""}
     <div class="panel glass"><h3>Shared with the school</h3><ul class="cl-list">${shared.map((t) => `<li><b>${esc(t.title)}</b> <span class="sub">${esc(t.mode)} · ${t.cards} cards${t.subject ? ` · ${esc(t.subject)}` : ""} · ${t.mine ? "yours" : esc(t.who)}</span> ${mineClasses.length ? btn("Set in a class", `data-use="${esc(t.id)}"`) : ""} ${t.mine ? btn("Stop sharing", `data-unshare="${esc(t.id)}"`) : ""}</li>`).join("") || `<li class="sub">Nothing shared yet.</li>`}</ul>
       ${mineClasses.length ? `<label class="field"><span>Set shared tasks in</span><select id="sc-target">${opt(mineClasses, (k) => k.name)}</select></label>` : ""}
       ${tpls.length ? `<form id="sc-share" class="cl-inline"><label class="field"><span>Share one of your templates</span><select name="t">${opt(tpls, (t) => t.title)}</select></label>${btn("Share", 'type="submit"', true)}</form>` : `<p class="sub">Save a task as a template (in a class, under Edit tasks) to share it.</p>`}</div>
@@ -50,6 +54,8 @@ async function one(view, api, sid, head, btn, say, CSS) {
     e.preventDefault(); const f = e.target;
     if (f.id === "sc-link") { const r = await api.schoolSetClass(f.cls.value, sid); return r?.ok ? again() : msg(say(r)); }
     if (f.id === "sc-meta") { const r = await api.classMeta(f.cls.value, { subject: f.subject.value, year: f.year.value, dept: f.dept.value, names: f.names.checked }); return msg(r?.ok ? "Saved." : say(r)); }
+    if (f.id === "sc-audq") { const r = await api.schoolAudit(sid, { q: f.q.value, from: f.from.value, to: f.to.value }, 0); view.querySelector("#sc-audres").innerHTML = auditRows(r); return; }
+    if (f.id === "sc-ret") { const r = await api.schoolRetention(sid, +f.d.value); return msg(r?.ok ? "Saved. Older entries were removed." : say(r)); }
     if (f.id === "sc-share") { const r = await api.templateSchool(f.t.value, sid); return r?.ok ? again() : msg(say(r)); }
     if (f.dataset.move) { const r = await api.schoolReassign(f.dataset.move, f.to.value); return r?.ok ? again() : msg(say(r)); }
   };
@@ -76,3 +82,5 @@ function analyticsPanel(an) {
     <ul class="cl-list">${an.classes.filter((c) => c.low || c.idle).map((c) => `<li><b>${esc(c.name)}</b> <span class="sub">${c.low} on low scores · ${c.idle} with no recent work${c.names ? "" : " (names not shared)"}</span></li>`).join("") || `<li class="sub">No class has anyone flagged.</li>`}
     ${an.attention.map((x) => `<li>${esc(x.nick)} <span class="sub">${esc(x.class)} · ${esc(x.reason)}</span></li>`).join("")}</ul></div>`;
 }
+
+const auditRows = (r) => (r?.items || []).map((x) => `<li><span class="sub">${esc(String(x.at).slice(0, 16).replace("T", " "))} · ${esc(x.class)}</span> ${esc(x.what)}</li>`).join("") || `<li class="sub">Nothing found.</li>`;
