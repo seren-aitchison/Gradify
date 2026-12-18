@@ -48,5 +48,12 @@
    "note": "GRACE score; angiography within 72 h if intermediate+ risk",
    "colour": "a4"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Acute coronary syndromes",
+   "unit": "u07"
+  }
  ]
 }

@@ -1,0 +1,99 @@
+{
+ "id": "pha-doac-missed",
+ "renderer": "graph",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Direct oral anticoagulants",
+ "title": "Why missed DOAC doses matter",
+ "caption": "Illustrative: a twice-daily DOAC with a half-life of about 12 hours, and one missed dose at 36 hours.",
+ "alt": "Drug level against hours. Doses every 12 hours keep the level cycling. When the 36-hour dose is missed, the level keeps falling until the 48-hour dose, dropping well below the usual trough: protection is lost quickly.",
+ "description": [
+  "Short half-life.",
+  "Missed dose: level falls.",
+  "Adherence crucial."
+ ],
+ "terms": [
+  "Short half-lives make adherence crucial",
+  "missed doses"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   72
+  ],
+  "y": [
+   0,
+   20
+  ]
+ },
+ "ticks": [
+  [
+   12,
+   24,
+   36,
+   48,
+   60,
+   72
+  ],
+  [
+   5,
+   10,
+   15,
+   20
+  ]
+ ],
+ "grid": [
+  12,
+  5
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "hours",
+  "DOAC level"
+ ],
+ "curves": [
+  {
+   "expr": "10*(exp(-0.058*(x-0+abs(x-0))/2)-exp(-1.2*(x-0+abs(x-0))/2))+10*(exp(-0.058*(x-12+abs(x-12))/2)-exp(-1.2*(x-12+abs(x-12))/2))+10*(exp(-0.058*(x-24+abs(x-24))/2)-exp(-1.2*(x-24+abs(x-24))/2))+10*(exp(-0.058*(x-48+abs(x-48))/2)-exp(-1.2*(x-48+abs(x-48))/2))+10*(exp(-0.058*(x-60+abs(x-60))/2)-exp(-1.2*(x-60+abs(x-60))/2))",
+   "domain": [
+    0,
+    72
+   ],
+   "colour": "a1",
+   "width": 3
+  }
+ ],
+ "points": [
+  {
+   "x": 47.9,
+   "y": 4.4,
+   "label": "missed 36 h dose",
+   "anchor": "end",
+   "dx": -8,
+   "dy": 16,
+   "colour": "bad"
+  }
+ ],
+ "marks": [
+  {
+   "x": 36,
+   "to": 20
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "10*(exp(-0.058*(x-0+abs(x-0))/2)-exp(-1.2*(x-0+abs(x-0))/2))+10*(exp(-0.058*(x-12+abs(x-12))/2)-exp(-1.2*(x-12+abs(x-12))/2))+10*(exp(-0.058*(x-24+abs(x-24))/2)-exp(-1.2*(x-24+abs(x-24))/2))+10*(exp(-0.058*(x-48+abs(x-48))/2)-exp(-1.2*(x-48+abs(x-48))/2))+10*(exp(-0.058*(x-60+abs(x-60))/2)-exp(-1.2*(x-60+abs(x-60))/2))",
+   "x": 47.9,
+   "between": [
+    3,
+    6
+   ],
+   "name": "trough after miss"
+  }
+ ]
+}

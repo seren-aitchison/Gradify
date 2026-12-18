@@ -1,0 +1,67 @@
+{
+ "id": "pha-pad-management",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Peripheral arterial disease",
+ "title": "Managing peripheral arterial disease",
+ "caption": "Beta-blockers aren't contraindicated in PAD.",
+ "alt": "Five parts: stop smoking (the most important step); clopidogrel; high-intensity statin; blood pressure and diabetes control; supervised exercise for claudication. Naftidrofuryl if exercise hasn't helped and revascularisation isn't wanted; review at 3 to 6 months.",
+ "description": [
+  "Stop smoking.",
+  "Clopidogrel.",
+  "Statin.",
+  "BP, diabetes.",
+  "Exercise."
+ ],
+ "terms": [
+  "stop smoking (the most important step)",
+  "clopidogrel (antiplatelet of choice)",
+  "Supervised exercise",
+  "Naftidrofuryl"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Stop smoking",
+   "note": "most important",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Clopidogrel",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "High-intensity statin",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "BP, diabetes",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Supervised exercise",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "Naftidrofuryl?",
+   "note": "review 3–6 months",
+   "col": 2,
+   "row": 1,
+   "colour": "muted"
+  }
+ ]
+}

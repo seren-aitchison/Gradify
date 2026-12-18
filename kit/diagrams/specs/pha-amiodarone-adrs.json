@@ -1,0 +1,65 @@
+{
+ "id": "pha-amiodarone-adrs",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Antiarrhythmic drugs",
+ "title": "Amiodarone: effects and monitoring",
+ "caption": "Thyroid and liver tests at baseline and every 6 months; chest X-ray at baseline.",
+ "alt": "Amiodarone in the centre with seven adverse effects: thyroid (hypo or hyper); lung fibrosis; liver injury; photosensitivity; corneal deposits; peripheral neuropathy; QT prolongation. Interactions: warfarin, digoxin, simvastatin; persist for months.",
+ "description": [
+  "Thyroid.",
+  "Lungs.",
+  "Liver.",
+  "Skin.",
+  "Eyes.",
+  "Nerves.",
+  "QT."
+ ],
+ "terms": [
+  "thyroid dysfunction",
+  "lung fibrosis",
+  "photosensitivity",
+  "corneal deposits",
+  "every 6 months"
+ ],
+ "count": 8,
+ "inward": false,
+ "centre": {
+  "label": "Amiodarone",
+  "note": "very long t½"
+ },
+ "arms": [
+  {
+   "label": "Thyroid",
+   "note": "TFT 6-monthly",
+   "dir": 0
+  },
+  {
+   "label": "Lung fibrosis",
+   "note": "CXR",
+   "dir": 51
+  },
+  {
+   "label": "Liver",
+   "note": "LFT 6-monthly",
+   "dir": 103
+  },
+  {
+   "label": "Photosensitivity",
+   "dir": 154
+  },
+  {
+   "label": "Corneal deposits",
+   "dir": 206
+  },
+  {
+   "label": "Neuropathy",
+   "dir": 257
+  },
+  {
+   "label": "QT ↑",
+   "dir": 309
+  }
+ ]
+}

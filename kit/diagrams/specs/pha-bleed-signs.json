@@ -1,0 +1,51 @@
+{
+ "id": "pha-bleed-signs",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Anticoagulants",
+ "title": "Bleeding signs to report",
+ "caption": "Anticoagulants are high-risk medicines.",
+ "alt": "Bleeding on an anticoagulant in the centre with five signs: blood in urine; black stools; vomiting blood; severe headache; prolonged bleeding.",
+ "description": [
+  "Blood in urine.",
+  "Black stools.",
+  "Vomiting blood.",
+  "Severe headache.",
+  "Prolonged bleeding."
+ ],
+ "terms": [
+  "blood in urine",
+  "black stools",
+  "vomiting blood",
+  "severe headache",
+  "prolonged bleeding"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Report now"
+ },
+ "arms": [
+  {
+   "label": "Blood in urine",
+   "dir": 0
+  },
+  {
+   "label": "Black stools",
+   "dir": 72
+  },
+  {
+   "label": "Vomiting blood",
+   "dir": 144
+  },
+  {
+   "label": "Severe headache",
+   "dir": 216
+  },
+  {
+   "label": "Won't stop bleeding",
+   "dir": 288
+  }
+ ]
+}

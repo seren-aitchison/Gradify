@@ -1,0 +1,92 @@
+{
+ "id": "pha-post-mi-why",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Secondary prevention after a heart attack",
+ "title": "Why each medicine after a heart attack",
+ "caption": "Several are for prevention, not symptoms: explain why each matters.",
+ "alt": "Five medicines and their purpose. Antiplatelets: prevent another clot. ACE inhibitor: protects the heart and remodelling. Beta-blocker: especially with reduced ejection fraction. High-intensity statin: slows atheroma. MRA or SGLT2 inhibitor: where heart failure or diabetes.",
+ "description": [
+  "Antiplatelets.",
+  "ACEi.",
+  "β-blocker.",
+  "Statin.",
+  "MRA, SGLT2i."
+ ],
+ "terms": [
+  "Antiplatelets",
+  "ACE inhibitor",
+  "Beta-blocker",
+  "High-intensity statin",
+  "eplerenone"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 50,
+ "narrowGrid": true,
+ "narrowRowH": 62,
+ "blocks": [
+  {
+   "label": "Antiplatelets",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Stop another clot",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "ACE inhibitor",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Protect the heart (titrate)",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Beta-blocker",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Especially low EF",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "High-intensity statin",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Slow atheroma",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "MRA, SGLT2 inhibitor",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "If HF or diabetes",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

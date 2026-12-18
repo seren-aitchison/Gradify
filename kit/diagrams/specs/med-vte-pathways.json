@@ -71,6 +71,11 @@
    "course": "medicine",
    "lesson": "Pulmonary embolism",
    "unit": "u04"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Venous thromboembolism",
+   "unit": "u07"
   }
  ]
 }

@@ -1,0 +1,41 @@
+{
+ "id": "pha-hf-titration",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Chronic heart failure",
+ "title": "Building HFrEF treatment",
+ "caption": "Loop diuretics relieve congestion but don't improve survival.",
+ "alt": "A chain: ACE inhibitor (or ARB) plus a heart-failure beta-blocker (bisoprolol, carvedilol, nebivolol), started low and titrated slowly; add an MRA; add an SGLT2 inhibitor (dapagliflozin, empagliflozin); sacubitril-valsartan may replace the ACE inhibitor under specialist advice.",
+ "description": [
+  "ACEi + β-blocker.",
+  "+ MRA.",
+  "+ SGLT2i.",
+  "Sacubitril-valsartan."
+ ],
+ "terms": [
+  "bisoprolol, carvedilol or nebivolol",
+  "MRA",
+  "SGLT2 inhibitor",
+  "Sacubitril-valsartan",
+  "Loop diuretics"
+ ],
+ "kind": "chain",
+ "end": "loop diuretic for congestion",
+ "steps": [
+  {
+   "label": "ACEi + β-blocker",
+   "note": "start low"
+  },
+  {
+   "label": "+ MRA"
+  },
+  {
+   "label": "+ SGLT2i"
+  },
+  {
+   "label": "Sacubitril-valsartan?",
+   "note": "specialist"
+  }
+ ]
+}

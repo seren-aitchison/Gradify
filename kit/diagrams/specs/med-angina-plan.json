@@ -45,5 +45,12 @@
    "label": "PCI or CABG",
    "note": "refractory, high-risk anatomy"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Stable angina",
+   "unit": "u07"
+  }
  ]
 }

@@ -1,0 +1,48 @@
+{
+ "id": "pha-af-rate-drugs",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Atrial fibrillation",
+ "title": "Rate control in AF",
+ "caption": "Never combine a beta-blocker with diltiazem or verapamil.",
+ "alt": "Three options. Beta-blocker: first choice for most. Rate-limiting CCB (diltiazem or verapamil): alternative, not with a beta-blocker. Digoxin: sedentary people or as an add-on.",
+ "description": [
+  "β-blocker.",
+  "Diltiazem, verapamil.",
+  "Digoxin."
+ ],
+ "terms": [
+  "Rate control",
+  "beta-blocker",
+  "rate-limiting CCB",
+  "digoxin for sedentary people"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Beta-blocker",
+   "note": "first for most",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Diltiazem, verapamil",
+   "note": "not with a β-blocker",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Digoxin",
+   "note": "sedentary; add-on",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

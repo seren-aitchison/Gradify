@@ -1,0 +1,72 @@
+{
+ "id": "pha-doac-unsuitable",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Direct oral anticoagulants",
+ "title": "When a DOAC isn't suitable",
+ "caption": "Check CrCl (Cockcroft–Gault) against each drug's SPC thresholds.",
+ "alt": "Five situations: mechanical heart valves or moderate to severe mitral stenosis; antiphospholipid syndrome, especially triple-positive; severe renal impairment below SPC thresholds; strong CYP3A4 and P-gp inhibitors or inducers (some antifungals, HIV drugs, rifampicin, carbamazepine); pregnancy and breastfeeding.",
+ "description": [
+  "Valves, mitral stenosis.",
+  "Antiphospholipid.",
+  "Severe renal.",
+  "Interactions.",
+  "Pregnancy."
+ ],
+ "terms": [
+  "Mechanical heart valves",
+  "Antiphospholipid syndrome",
+  "Severe renal impairment",
+  "P-glycoprotein",
+  "pregnancy and breastfeeding"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Mechanical valve",
+   "note": "or mitral stenosis",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Antiphospholipid",
+   "note": "triple-positive",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Severe renal",
+   "note": "below SPC CrCl",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Interactions",
+   "note": "CYP3A4 + P-gp",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pregnancy",
+   "note": "and breastfeeding",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Rivaroxaban",
+   "note": "treatment doses with food",
+   "col": 2,
+   "row": 1,
+   "colour": "muted"
+  }
+ ]
+}

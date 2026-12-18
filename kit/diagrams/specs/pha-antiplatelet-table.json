@@ -1,0 +1,57 @@
+{
+ "id": "pha-antiplatelet-table",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Antiplatelet drugs",
+ "title": "Antiplatelets compared",
+ "caption": "Aspirin isn't recommended for primary prevention in most people.",
+ "alt": "Four drugs. Aspirin: irreversible COX-1 inhibition, less thromboxane. Clopidogrel: prodrug (CYP2C19); first choice after stroke and in PAD. Ticagrelor: reversible P2Y12 inhibitor, twice daily, breathlessness; ACS. Prasugrel: ACS with PCI in selected people.",
+ "description": [
+  "Aspirin: COX-1.",
+  "Clopidogrel: prodrug.",
+  "Ticagrelor: reversible.",
+  "Prasugrel: PCI."
+ ],
+ "terms": [
+  "irreversibly inhibits platelet COX-1",
+  "CYP2C19",
+  "Ticagrelor",
+  "Prasugrel",
+  "breathlessness"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Aspirin",
+   "note": "COX-1, irreversible",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Clopidogrel",
+   "note": "prodrug (2C19): stroke, PAD",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Ticagrelor",
+   "note": "reversible P2Y12; dyspnoea",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Prasugrel",
+   "note": "ACS with PCI",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

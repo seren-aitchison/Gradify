@@ -1,0 +1,122 @@
+{
+ "id": "pha-anticoag-reversal",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Anticoagulants",
+ "title": "Anticoagulants: monitoring and reversal",
+ "caption": "Carry an alert card; avoid NSAIDs.",
+ "alt": "Four drugs. Warfarin: INR; vitamin K plus prothrombin complex concentrate for major bleeding. DOACs: no routine INR; renal function; idarucizumab for dabigatran, andexanet alfa in specific cases. LMWH: renally adjusted. Unfractionated heparin: APTT; protamine.",
+ "description": [
+  "Warfarin: INR; vitamin K.",
+  "Dabigatran: idarucizumab.",
+  "LMWH: renal.",
+  "UFH: APTT; protamine."
+ ],
+ "terms": [
+  "INR",
+  "vitamin K",
+  "idarucizumab",
+  "andexanet alfa",
+  "protamine",
+  "APTT"
+ ],
+ "cols": 3,
+ "rows": 5,
+ "cover": true,
+ "rowH": 50,
+ "narrowGrid": true,
+ "narrowRowH": 62,
+ "blocks": [
+  {
+   "label": "Drug",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Monitor",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Reverse",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Warfarin",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "INR",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Vitamin K ± PCC",
+   "col": 2,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "DOACs",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Renal function",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Idarucizumab; andexanet",
+   "col": 2,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "LMWH",
+   "col": 0,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Renal dose",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "(specialist)",
+   "col": 2,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Unfractionated heparin",
+   "col": 0,
+   "row": 4,
+   "colour": "a5"
+  },
+  {
+   "label": "APTT",
+   "col": 1,
+   "row": 4,
+   "colour": "a5"
+  },
+  {
+   "label": "Protamine",
+   "col": 2,
+   "row": 4,
+   "colour": "a5"
+  }
+ ]
+}

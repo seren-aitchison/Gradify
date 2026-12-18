@@ -1,0 +1,39 @@
+{
+ "id": "pha-vte-prophylaxis",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Venous thromboembolism",
+ "title": "VTE prevention in hospital",
+ "caption": "Counsel about leg swelling, chest pain or breathlessness: urgent assessment.",
+ "alt": "A chain: assess everyone admitted for VTE and bleeding risk; choose LMWH (renally adjusted) or mechanical methods; encourage mobility and hydration; continue after some surgery such as hip and knee replacement.",
+ "description": [
+  "Assess.",
+  "LMWH or mechanical.",
+  "Mobilise.",
+  "Extended after surgery."
+ ],
+ "terms": [
+  "Assess everyone admitted",
+  "LMWH (renally adjusted)",
+  "mechanical methods",
+  "hip and knee replacement"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Assess risk",
+   "note": "VTE and bleeding"
+  },
+  {
+   "label": "LMWH or mechanical"
+  },
+  {
+   "label": "Mobility, fluids"
+  },
+  {
+   "label": "Extend after",
+   "note": "hip, knee surgery"
+  }
+ ]
+}

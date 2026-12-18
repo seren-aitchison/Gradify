@@ -1,0 +1,82 @@
+{
+ "id": "pha-bp-targets",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Hypertension",
+ "title": "Blood pressure targets (NICE NG136)",
+ "caption": "Home or ambulatory targets are 5 mmHg lower than clinic targets.",
+ "alt": "A grid of targets. Under 80: clinic below 140/90; home or ambulatory below 135/85. 80 and over: clinic below 150/90; home below 145/85 (adjust for frailty).",
+ "description": [
+  "Under 80: 140/90 clinic.",
+  "80+: 150/90 clinic.",
+  "Home: 5 lower."
+ ],
+ "terms": [
+  "below 140/90 under 80 years",
+  "below 150/90 at 80 and over",
+  "5 mmHg lower"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 56,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Clinic",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Home / ABPM",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Under 80",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "< 140/90",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "< 135/85",
+   "col": 2,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "80 and over",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "< 150/90",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "< 145/85",
+   "col": 2,
+   "row": 2,
+   "colour": "a3"
+  }
+ ]
+}

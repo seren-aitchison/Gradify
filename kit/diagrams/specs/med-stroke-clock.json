@@ -43,5 +43,12 @@
    "label": "Stroke unit",
    "note": "swallow screen, rehab"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Stroke and transient ischaemic attack",
+   "unit": "u07"
+  }
  ]
 }

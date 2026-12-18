@@ -1,0 +1,57 @@
+{
+ "id": "pha-post-mi-support",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Secondary prevention after a heart attack",
+ "title": "Supporting someone after a heart attack",
+ "caption": "The New Medicine Service supports people starting new medicines.",
+ "alt": "Recovery in the centre with six areas: cardiac rehabilitation; stopping smoking; diet, exercise and weight; driving (DVLA rules); return to work; sexual activity (no PDE5 inhibitors with nitrates).",
+ "description": [
+  "Cardiac rehab.",
+  "Smoking.",
+  "Lifestyle.",
+  "Driving.",
+  "Work.",
+  "Sex."
+ ],
+ "terms": [
+  "Cardiac rehabilitation",
+  "stopping smoking",
+  "driving (DVLA rules)",
+  "return to work",
+  "New Medicine Service"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "After MI"
+ },
+ "arms": [
+  {
+   "label": "Cardiac rehab",
+   "dir": 0
+  },
+  {
+   "label": "Stop smoking",
+   "dir": 60
+  },
+  {
+   "label": "Diet, exercise",
+   "dir": 120
+  },
+  {
+   "label": "Driving",
+   "note": "DVLA",
+   "dir": 180
+  },
+  {
+   "label": "Return to work",
+   "dir": 240
+  },
+  {
+   "label": "Sex",
+   "note": "no PDE5i + nitrate",
+   "dir": 300
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "pha-af-anticoag-tree",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Atrial fibrillation",
+ "title": "Anticoagulation in AF",
+ "caption": "Bleeding risk (ORBIT) is addressed, not used to withhold. Aspirin isn't recommended.",
+ "alt": "CHA₂DS₂-VASc 2 or more? If yes, offer an anticoagulant. Mechanical valve or moderate to severe mitral stenosis? If yes, warfarin; if no, a DOAC. If the score is under 2: a man with a score of 1? Consider anticoagulation; otherwise none.",
+ "description": [
+  "Score ≥ 2: anticoagulate.",
+  "Valve or MS: warfarin.",
+  "Else DOAC."
+ ],
+ "terms": [
+  "CHA₂DS₂-VASc",
+  "score of 2 or more",
+  "mechanical heart valves",
+  "ORBIT",
+  "Aspirin isn't recommended"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "CHA₂DS₂-VASc ≥ 2?",
+   "yes": "b",
+   "no": "m"
+  },
+  "b": {
+   "q": "Mechanical valve or mitral stenosis?",
+   "yes": "w",
+   "no": "d"
+  },
+  "m": {
+   "outcome": "Men scoring 1: consider",
+   "tone": "neutral"
+  },
+  "w": {
+   "outcome": "Warfarin",
+   "tone": "warn"
+  },
+  "d": {
+   "outcome": "DOAC",
+   "tone": "good"
+  }
+ }
+}

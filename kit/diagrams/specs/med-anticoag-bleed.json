@@ -36,5 +36,12 @@
    "note": "agent per drug"
   }
  ],
- "end": "Head injury: prompt CT even if well"
+ "end": "Head injury: prompt CT even if well",
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Anticoagulants",
+   "unit": "u07"
+  }
+ ]
 }

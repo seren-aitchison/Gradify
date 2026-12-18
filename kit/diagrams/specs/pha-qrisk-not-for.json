@@ -1,0 +1,52 @@
+{
+ "id": "pha-qrisk-not-for",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Cardiovascular risk assessment",
+ "title": "Don't use QRISK3 for these",
+ "caption": "These people are managed directly; QRISK3 may also underestimate risk in HIV or on antipsychotics.",
+ "alt": "Four groups: established cardiovascular disease; type 1 diabetes; eGFR below 60 or albuminuria; familial hypercholesterolaemia.",
+ "description": [
+  "Established CVD.",
+  "Type 1 diabetes.",
+  "CKD.",
+  "Familial hypercholesterolaemia."
+ ],
+ "terms": [
+  "already have cardiovascular disease",
+  "type 1 diabetes",
+  "eGFR below 60",
+  "familial hypercholesterolaemia"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Established CVD",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Type 1 diabetes",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "eGFR < 60 or albuminuria",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Familial hypercholesterolaemia",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

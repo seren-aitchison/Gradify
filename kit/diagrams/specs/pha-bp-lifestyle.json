@@ -1,0 +1,56 @@
+{
+ "id": "pha-bp-lifestyle",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Hypertension",
+ "title": "Lifestyle for everyone with raised blood pressure",
+ "caption": "Community pharmacies in England offer BP case finding and ABPM.",
+ "alt": "Lower blood pressure in the centre with six changes: less salt; weight loss; regular exercise; less alcohol; stop smoking; healthy diet.",
+ "description": [
+  "Salt.",
+  "Weight.",
+  "Exercise.",
+  "Alcohol.",
+  "Smoking.",
+  "Diet."
+ ],
+ "terms": [
+  "less salt",
+  "weight loss",
+  "regular exercise",
+  "less alcohol",
+  "stopping smoking"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "BP ↓"
+ },
+ "arms": [
+  {
+   "label": "Less salt",
+   "dir": 0
+  },
+  {
+   "label": "Lose weight",
+   "dir": 60
+  },
+  {
+   "label": "Exercise",
+   "dir": 120
+  },
+  {
+   "label": "Less alcohol",
+   "dir": 180
+  },
+  {
+   "label": "Stop smoking",
+   "dir": 240
+  },
+  {
+   "label": "Healthy diet",
+   "dir": 300
+  }
+ ]
+}

@@ -54,5 +54,12 @@
    "note": "look for cancer",
    "colour": "a5"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Venous thromboembolism",
+   "unit": "u07"
+  }
  ]
 }

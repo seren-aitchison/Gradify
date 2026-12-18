@@ -1,0 +1,79 @@
+{
+ "id": "pha-antihtn-adrs",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Antihypertensive drugs",
+ "title": "Antihypertensive class effects",
+ "caption": "Check renal function and potassium before an ACE inhibitor and after dose changes.",
+ "alt": "Four classes. ACE inhibitor: dry cough, hyperkalaemia, AKI, angioedema; avoid in pregnancy. ARB: as ACE inhibitor but without the cough. CCB: ankle swelling, flushing, headache; verapamil and diltiazem slow the heart. Thiazide-like diuretic: low sodium and potassium, gout, raised glucose.",
+ "description": [
+  "ACEi: cough, K⁺.",
+  "ARB: no cough.",
+  "CCB: ankles.",
+  "Thiazide: Na⁺, K⁺, gout."
+ ],
+ "terms": [
+  "ACE inhibitors",
+  "ARBs",
+  "CCBs",
+  "Thiazide-like diuretics",
+  "angioedema"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "ACE inhibitor",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cough, K⁺ ↑, AKI, angioedema",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "ARB",
+   "col": 0,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "As ACEi, no cough",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "CCB",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Ankle swelling, flushing",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Thiazide-like",
+   "col": 0,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Na⁺ ↓, K⁺ ↓, gout, glucose ↑",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  }
+ ]
+}

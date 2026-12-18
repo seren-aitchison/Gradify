@@ -190107,5 +190107,1833 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "pha-af-anticoag-tree": {
+  "title": "Anticoagulation in AF",
+  "caption": "Bleeding risk (ORBIT) is addressed, not used to withhold. Aspirin isn't recommended.",
+  "alt": "CHA₂DS₂-VASc 2 or more? If yes, offer an anticoagulant. Mechanical valve or moderate to severe mitral stenosis? If yes, warfarin; if no, a DOAC. If the score is under 2: a man with a score of 1? Consider anticoagulation; otherwise none.",
+  "description": [
+   "Score ≥ 2: anticoagulate.",
+   "Valve or MS: warfarin.",
+   "Else DOAC."
+  ],
+  "course": "pharmacy",
+  "lesson": "Atrial fibrillation",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Atrial fibrillation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "pha-af-rate-drugs": {
+  "title": "Rate control in AF",
+  "caption": "Never combine a beta-blocker with diltiazem or verapamil.",
+  "alt": "Three options. Beta-blocker: first choice for most. Rate-limiting CCB (diltiazem or verapamil): alternative, not with a beta-blocker. Digoxin: sedentary people or as an add-on.",
+  "description": [
+   "β-blocker.",
+   "Diltiazem, verapamil.",
+   "Digoxin."
+  ],
+  "course": "pharmacy",
+  "lesson": "Atrial fibrillation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Atrial fibrillation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-amiodarone-adrs": {
+  "title": "Amiodarone: effects and monitoring",
+  "caption": "Thyroid and liver tests at baseline and every 6 months; chest X-ray at baseline.",
+  "alt": "Amiodarone in the centre with seven adverse effects: thyroid (hypo or hyper); lung fibrosis; liver injury; photosensitivity; corneal deposits; peripheral neuropathy; QT prolongation. Interactions: warfarin, digoxin, simvastatin; persist for months.",
+  "description": [
+   "Thyroid.",
+   "Lungs.",
+   "Liver.",
+   "Skin.",
+   "Eyes.",
+   "Nerves.",
+   "QT."
+  ],
+  "course": "pharmacy",
+  "lesson": "Antiarrhythmic drugs",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Antiarrhythmic drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "8 elements including the hub",
+    "ok": true,
+    "detail": "7 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Thyroid, Lung fibrosis, Liver, Photosensitivity, Corneal deposits, Neuropathy, QT ↑"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-angina-combos": {
+  "title": "Combining anti-anginals safely",
+  "caption": "Allow a nitrate-free period with long-acting nitrates.",
+  "alt": "Two combinations. Safe: a beta-blocker with a dihydropyridine CCB (amlodipine). Avoid: a beta-blocker with verapamil, because of heart block risk. Add-ons if needed: long-acting nitrate, ivabradine, nicorandil, ranolazine.",
+  "description": [
+   "β-blocker + amlodipine: OK.",
+   "β-blocker + verapamil: avoid.",
+   "Add-ons."
+  ],
+  "course": "pharmacy",
+  "lesson": "Stable angina",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Stable angina"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-anticoag-reversal": {
+  "title": "Anticoagulants: monitoring and reversal",
+  "caption": "Carry an alert card; avoid NSAIDs.",
+  "alt": "Four drugs. Warfarin: INR; vitamin K plus prothrombin complex concentrate for major bleeding. DOACs: no routine INR; renal function; idarucizumab for dabigatran, andexanet alfa in specific cases. LMWH: renally adjusted. Unfractionated heparin: APTT; protamine.",
+  "description": [
+   "Warfarin: INR; vitamin K.",
+   "Dabigatran: idarucizumab.",
+   "LMWH: renal.",
+   "UFH: APTT; protamine."
+  ],
+  "course": "pharmacy",
+  "lesson": "Anticoagulants",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Anticoagulants"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "15 of 15 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-antihtn-adrs": {
+  "title": "Antihypertensive class effects",
+  "caption": "Check renal function and potassium before an ACE inhibitor and after dose changes.",
+  "alt": "Four classes. ACE inhibitor: dry cough, hyperkalaemia, AKI, angioedema; avoid in pregnancy. ARB: as ACE inhibitor but without the cough. CCB: ankle swelling, flushing, headache; verapamil and diltiazem slow the heart. Thiazide-like diuretic: low sodium and potassium, gout, raised glucose.",
+  "description": [
+   "ACEi: cough, K⁺.",
+   "ARB: no cough.",
+   "CCB: ankles.",
+   "Thiazide: Na⁺, K⁺, gout."
+  ],
+  "course": "pharmacy",
+  "lesson": "Antihypertensive drugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Antihypertensive drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-antiplatelet-table": {
+  "title": "Antiplatelets compared",
+  "caption": "Aspirin isn't recommended for primary prevention in most people.",
+  "alt": "Four drugs. Aspirin: irreversible COX-1 inhibition, less thromboxane. Clopidogrel: prodrug (CYP2C19); first choice after stroke and in PAD. Ticagrelor: reversible P2Y12 inhibitor, twice daily, breathlessness; ACS. Prasugrel: ACS with PCI in selected people.",
+  "description": [
+   "Aspirin: COX-1.",
+   "Clopidogrel: prodrug.",
+   "Ticagrelor: reversible.",
+   "Prasugrel: PCI."
+  ],
+  "course": "pharmacy",
+  "lesson": "Antiplatelet drugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Antiplatelet drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-bleed-signs": {
+  "title": "Bleeding signs to report",
+  "caption": "Anticoagulants are high-risk medicines.",
+  "alt": "Bleeding on an anticoagulant in the centre with five signs: blood in urine; black stools; vomiting blood; severe headache; prolonged bleeding.",
+  "description": [
+   "Blood in urine.",
+   "Black stools.",
+   "Vomiting blood.",
+   "Severe headache.",
+   "Prolonged bleeding."
+  ],
+  "course": "pharmacy",
+  "lesson": "Anticoagulants",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Anticoagulants"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Blood in urine, Black stools, Vomiting blood, Severe headache, Won't stop bleeding"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-bp-lifestyle": {
+  "title": "Lifestyle for everyone with raised blood pressure",
+  "caption": "Community pharmacies in England offer BP case finding and ABPM.",
+  "alt": "Lower blood pressure in the centre with six changes: less salt; weight loss; regular exercise; less alcohol; stop smoking; healthy diet.",
+  "description": [
+   "Salt.",
+   "Weight.",
+   "Exercise.",
+   "Alcohol.",
+   "Smoking.",
+   "Diet."
+  ],
+  "course": "pharmacy",
+  "lesson": "Hypertension",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Hypertension"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Less salt, Lose weight, Exercise, Less alcohol, Stop smoking, Healthy diet"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-bp-targets": {
+  "title": "Blood pressure targets (NICE NG136)",
+  "caption": "Home or ambulatory targets are 5 mmHg lower than clinic targets.",
+  "alt": "A grid of targets. Under 80: clinic below 140/90; home or ambulatory below 135/85. 80 and over: clinic below 150/90; home below 145/85 (adjust for frailty).",
+  "description": [
+   "Under 80: 140/90 clinic.",
+   "80+: 150/90 clinic.",
+   "Home: 5 lower."
+  ],
+  "course": "pharmacy",
+  "lesson": "Hypertension",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Hypertension"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-cv-adr-table": {
+  "title": "Cardiovascular ADRs and their culprits",
+  "caption": "Report serious suspected reactions through the Yellow Card scheme.",
+  "alt": "Five reactions. Bradycardia and heart block: beta-blocker with verapamil or diltiazem, digoxin, donepezil. QT prolongation: some antipsychotics, macrolides, quinolones, citalopram, methadone, amiodarone. Hyperkalaemia: ACE inhibitors, ARBs, MRAs, trimethoprim. Fluid retention: NSAIDs, pioglitazone. Postural hypotension: alpha-blockers, nitrates, diuretics.",
+  "description": [
+   "Bradycardia.",
+   "QT.",
+   "Hyperkalaemia.",
+   "Fluid retention.",
+   "Postural hypotension."
+  ],
+  "course": "pharmacy",
+  "lesson": "Cardiovascular adverse drug reactions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Cardiovascular adverse drug reactions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-dapt-timeline": {
+  "title": "Antiplatelets after ACS",
+  "caption": "With clopidogrel, use lansoprazole or pantoprazole rather than omeprazole.",
+  "alt": "A chain: ACS; dual antiplatelet therapy (aspirin plus ticagrelor or prasugrel, or clopidogrel if bleeding risk is high) for up to 12 months; then aspirin alone lifelong. Consider a PPI throughout.",
+  "description": [
+   "ACS.",
+   "DAPT 12 months.",
+   "Aspirin lifelong."
+  ],
+  "course": "pharmacy",
+  "lesson": "Acute coronary syndromes",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Acute coronary syndromes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-doac-missed": {
+  "title": "Why missed DOAC doses matter",
+  "caption": "Illustrative: a twice-daily DOAC with a half-life of about 12 hours, and one missed dose at 36 hours.",
+  "alt": "Drug level against hours. Doses every 12 hours keep the level cycling. When the 36-hour dose is missed, the level keeps falling until the 48-hour dose, dropping well below the usual trough: protection is lost quickly.",
+  "description": [
+   "Short half-life.",
+   "Missed dose: level falls.",
+   "Adherence crucial."
+  ],
+  "course": "pharmacy",
+  "lesson": "Direct oral anticoagulants",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Direct oral anticoagulants"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "trough after miss",
+    "ok": true,
+    "detail": "10*(exp(-0.058*(x-0+abs(x-0))/2)-exp(-1.2*(x-0+abs(x-0))/2))+10*(exp(-0.058*(x-12+abs(x-12))/2)-exp(-1.2*(x-12+abs(x-12))/2))+10*(exp(-0.058*(x-24+abs(x-24))/2)-exp(-1.2*(x-24+abs(x-24))/2))+10*(exp(-0.058*(x-48+abs(x-48))/2)-exp(-1.2*(x-48+abs(x-48))/2))+10*(exp(-0.058*(x-60+abs(x-60))/2)-exp(-1.2*(x-60+abs(x-60))/2)) at 47.9 = 4.37; expected 3–6"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "pha-doac-unsuitable": {
+  "title": "When a DOAC isn't suitable",
+  "caption": "Check CrCl (Cockcroft–Gault) against each drug's SPC thresholds.",
+  "alt": "Five situations: mechanical heart valves or moderate to severe mitral stenosis; antiphospholipid syndrome, especially triple-positive; severe renal impairment below SPC thresholds; strong CYP3A4 and P-gp inhibitors or inducers (some antifungals, HIV drugs, rifampicin, carbamazepine); pregnancy and breastfeeding.",
+  "description": [
+   "Valves, mitral stenosis.",
+   "Antiphospholipid.",
+   "Severe renal.",
+   "Interactions.",
+   "Pregnancy."
+  ],
+  "course": "pharmacy",
+  "lesson": "Direct oral anticoagulants",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Direct oral anticoagulants"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-gi-protection": {
+  "title": "Gastroprotection with antiplatelets",
+  "caption": "Use lansoprazole or pantoprazole rather than omeprazole or esomeprazole with clopidogrel.",
+  "alt": "Higher GI bleeding risk (older age, previous ulcer, combined antithrombotics, steroids, NSAIDs)? If no, no PPI routinely. If yes, is the person on clopidogrel? If yes, lansoprazole or pantoprazole; if no, any suitable PPI.",
+  "description": [
+   "Risk factors?",
+   "Clopidogrel: lansoprazole or pantoprazole."
+  ],
+  "course": "pharmacy",
+  "lesson": "Antiplatelet drugs",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Antiplatelet drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "pha-gtn-counsel": {
+  "title": "Using a GTN spray",
+  "caption": "Never with PDE5 inhibitors such as sildenafil: severe hypotension.",
+  "alt": "A chain: sit down; spray under the tongue; wait 5 minutes; if pain persists, a second dose; if still not relieved 5 minutes later, call 999.",
+  "description": [
+   "Sit down.",
+   "Spray.",
+   "5 min.",
+   "Second dose.",
+   "5 min: 999."
+  ],
+  "course": "pharmacy",
+  "lesson": "Stable angina",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Stable angina"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-hf-avoid": {
+  "title": "Heart failure: drugs to avoid and self-care",
+  "caption": "Monitor potassium and renal function with ACEi, ARB and MRA together.",
+  "alt": "Avoid or use with caution: NSAIDs; verapamil and diltiazem; pioglitazone; some antiarrhythmics. Self-care: daily weights (about 2 kg in 3 days needs review); fluid advice; recognise worsening.",
+  "description": [
+   "NSAIDs.",
+   "Verapamil, diltiazem.",
+   "Pioglitazone.",
+   "Daily weights: 2 kg in 3 days."
+  ],
+  "course": "pharmacy",
+  "lesson": "Chronic heart failure",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Chronic heart failure"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-hf-titration": {
+  "title": "Building HFrEF treatment",
+  "caption": "Loop diuretics relieve congestion but don't improve survival.",
+  "alt": "A chain: ACE inhibitor (or ARB) plus a heart-failure beta-blocker (bisoprolol, carvedilol, nebivolol), started low and titrated slowly; add an MRA; add an SGLT2 inhibitor (dapagliflozin, empagliflozin); sacubitril-valsartan may replace the ACE inhibitor under specialist advice.",
+  "description": [
+   "ACEi + β-blocker.",
+   "+ MRA.",
+   "+ SGLT2i.",
+   "Sacubitril-valsartan."
+  ],
+  "course": "pharmacy",
+  "lesson": "Chronic heart failure",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Chronic heart failure"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-inr-up-down": {
+  "title": "What moves the INR",
+  "caption": "Keep vitamin K intake consistent: don't cut out green vegetables.",
+  "alt": "Raise the INR: many antibiotics, azole antifungals, amiodarone, some SSRIs, alcohol binges, illness, large amounts of cranberry or grapefruit juice. Lower the INR: enzyme inducers (rifampicin, carbamazepine, St John's wort), big increases in vitamin K.",
+  "description": [
+   "Up: antibiotics, azoles, amiodarone.",
+   "Down: inducers, vitamin K."
+  ],
+  "course": "pharmacy",
+  "lesson": "Warfarin management",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Warfarin management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-pad-management": {
+  "title": "Managing peripheral arterial disease",
+  "caption": "Beta-blockers aren't contraindicated in PAD.",
+  "alt": "Five parts: stop smoking (the most important step); clopidogrel; high-intensity statin; blood pressure and diabetes control; supervised exercise for claudication. Naftidrofuryl if exercise hasn't helped and revascularisation isn't wanted; review at 3 to 6 months.",
+  "description": [
+   "Stop smoking.",
+   "Clopidogrel.",
+   "Statin.",
+   "BP, diabetes.",
+   "Exercise."
+  ],
+  "course": "pharmacy",
+  "lesson": "Peripheral arterial disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Peripheral arterial disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-pad-red-flags": {
+  "title": "PAD red flags",
+  "caption": "An acutely ischaemic limb is an emergency.",
+  "alt": "Urgent vascular referral in the centre with four signs: rest pain; ulcers; gangrene; a cold, pale, painful leg.",
+  "description": [
+   "Rest pain.",
+   "Ulcers.",
+   "Gangrene.",
+   "Cold, pale leg."
+  ],
+  "course": "pharmacy",
+  "lesson": "Peripheral arterial disease",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Peripheral arterial disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Rest pain, Ulcers, Gangrene, Cold, pale, painful"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-post-mi-support": {
+  "title": "Supporting someone after a heart attack",
+  "caption": "The New Medicine Service supports people starting new medicines.",
+  "alt": "Recovery in the centre with six areas: cardiac rehabilitation; stopping smoking; diet, exercise and weight; driving (DVLA rules); return to work; sexual activity (no PDE5 inhibitors with nitrates).",
+  "description": [
+   "Cardiac rehab.",
+   "Smoking.",
+   "Lifestyle.",
+   "Driving.",
+   "Work.",
+   "Sex."
+  ],
+  "course": "pharmacy",
+  "lesson": "Secondary prevention after a heart attack",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Secondary prevention after a heart attack"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Cardiac rehab, Stop smoking, Diet, exercise, Driving, Return to work, Sex"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-post-mi-why": {
+  "title": "Why each medicine after a heart attack",
+  "caption": "Several are for prevention, not symptoms: explain why each matters.",
+  "alt": "Five medicines and their purpose. Antiplatelets: prevent another clot. ACE inhibitor: protects the heart and remodelling. Beta-blocker: especially with reduced ejection fraction. High-intensity statin: slows atheroma. MRA or SGLT2 inhibitor: where heart failure or diabetes.",
+  "description": [
+   "Antiplatelets.",
+   "ACEi.",
+   "β-blocker.",
+   "Statin.",
+   "MRA, SGLT2i."
+  ],
+  "course": "pharmacy",
+  "lesson": "Secondary prevention after a heart attack",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Secondary prevention after a heart attack"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-qrisk-icons": {
+  "title": "Explaining absolute benefit",
+  "caption": "Illustrative numbers from the lesson: 100 people like you over 10 years.",
+  "alt": "Of 100 people like you, about 12 will have a heart attack or stroke in 10 years without a statin; with a statin about 8 or 9. So about 3 or 4 in 100 are spared; the rest are unaffected either way.",
+  "description": [
+   "Without: 12 in 100.",
+   "With: 8–9 in 100.",
+   "3–4 spared."
+  ],
+  "course": "pharmacy",
+  "lesson": "Cardiovascular risk assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Cardiovascular risk assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-qrisk-not-for": {
+  "title": "Don't use QRISK3 for these",
+  "caption": "These people are managed directly; QRISK3 may also underestimate risk in HIV or on antipsychotics.",
+  "alt": "Four groups: established cardiovascular disease; type 1 diabetes; eGFR below 60 or albuminuria; familial hypercholesterolaemia.",
+  "description": [
+   "Established CVD.",
+   "Type 1 diabetes.",
+   "CKD.",
+   "Familial hypercholesterolaemia."
+  ],
+  "course": "pharmacy",
+  "lesson": "Cardiovascular risk assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Cardiovascular risk assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-qt-risk-stack": {
+  "title": "How QT risk stacks up",
+  "caption": "Check combinations in the BNF, and ECGs and electrolytes where advised.",
+  "alt": "A chain: one QT-prolonging drug; add a second (for example a macrolide with citalopram); low potassium or magnesium; risk of torsades de pointes.",
+  "description": [
+   "One drug.",
+   "Second drug.",
+   "Low K⁺ or Mg²⁺.",
+   "Torsades risk."
+  ],
+  "course": "pharmacy",
+  "lesson": "Cardiovascular adverse drug reactions",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Cardiovascular adverse drug reactions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-statin-escalate": {
+  "title": "When the lipid target isn't met",
+  "caption": "Simvastatin with strong CYP3A4 inhibitors is contraindicated.",
+  "alt": "A chain: check adherence; increase the statin dose if possible; add ezetimibe; then inclisiran or a PCSK9 inhibitor under NICE technology appraisals.",
+  "description": [
+   "Adherence.",
+   "Increase statin.",
+   "Add ezetimibe.",
+   "Inclisiran, PCSK9."
+  ],
+  "course": "pharmacy",
+  "lesson": "Lipid management",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Lipid management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-statin-monitoring": {
+  "title": "Statin monitoring",
+  "caption": "Check creatine kinase only if muscle symptoms are severe or unexplained.",
+  "alt": "A chain: before starting, liver function; at 3 months, lipids and liver function; at 12 months, liver function; then annual review of lipids and adherence. Secondary prevention target: LDL 2.0 mmol/L or less, or non-HDL 2.6 or less.",
+  "description": [
+   "Baseline LFTs.",
+   "3 months.",
+   "12 months.",
+   "Annual."
+  ],
+  "course": "pharmacy",
+  "lesson": "Lipid management",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Lipid management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-stemi-nstemi": {
+  "title": "STEMI or NSTEMI",
+  "caption": "Oxygen only if saturations are low.",
+  "alt": "Two columns. STEMI: primary PCI, or thrombolysis if PCI can't be done in time. NSTEMI and unstable angina: risk assessment (GRACE score), antithrombotics, and angiography depending on risk.",
+  "description": [
+   "STEMI: primary PCI.",
+   "NSTEMI: GRACE, then angiography."
+  ],
+  "course": "pharmacy",
+  "lesson": "Acute coronary syndromes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Acute coronary syndromes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-step4": {
+  "title": "Step 4: resistant hypertension",
+  "caption": "First confirm adherence and true resistant hypertension.",
+  "alt": "Is the person taking all three drugs as prescribed? If no, address adherence. If yes, is potassium 4.5 mmol/L or less? If yes, consider spironolactone. If no, consider an alpha- or beta-blocker, with specialist advice.",
+  "description": [
+   "Adherence?",
+   "K⁺ ≤ 4.5: spironolactone.",
+   "Else alpha- or beta-blocker."
+  ],
+  "course": "pharmacy",
+  "lesson": "Antihypertensive drugs",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Antihypertensive drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "pha-stroke-prevention": {
+  "title": "Secondary prevention after stroke",
+  "caption": "Pharmacists help with swallowing difficulties and new-medicine adherence.",
+  "alt": "Four parts. Antiplatelet: clopidogrel long term (aspirin plus MR dipyridamole if not tolerated). AF-related stroke: anticoagulation, timing set by the stroke team. High-intensity statin. Blood pressure and lifestyle; DVLA driving rules.",
+  "description": [
+   "Clopidogrel.",
+   "Anticoagulate if AF.",
+   "Statin.",
+   "BP, lifestyle."
+  ],
+  "course": "pharmacy",
+  "lesson": "Stroke and transient ischaemic attack",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Stroke and transient ischaemic attack"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-vaughan-williams": {
+  "title": "Antiarrhythmic classes",
+  "caption": "Flecainide increases mortality after a heart attack.",
+  "alt": "Four classes plus others. I (sodium channel): flecainide, no structural heart disease. II (beta-blockers). III (potassium channel): amiodarone, sotalol (QT). IV (rate-limiting CCBs): verapamil, diltiazem. Others: digoxin; adenosine for SVT.",
+  "description": [
+   "I: flecainide.",
+   "II: β-blockers.",
+   "III: amiodarone.",
+   "IV: verapamil.",
+   "Others."
+  ],
+  "course": "pharmacy",
+  "lesson": "Antiarrhythmic drugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Antiarrhythmic drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-vte-duration": {
+  "title": "How long to treat VTE",
+  "caption": "DOACs (apixaban, rivaroxaban) are first line for most, including many with cancer.",
+  "alt": "Two durations. Provoked VTE with the cause gone: at least 3 months. Unprovoked VTE or ongoing risk: longer, after assessing bleeding risk.",
+  "description": [
+   "Provoked: 3 months.",
+   "Unprovoked: longer."
+  ],
+  "course": "pharmacy",
+  "lesson": "Venous thromboembolism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Venous thromboembolism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-vte-prophylaxis": {
+  "title": "VTE prevention in hospital",
+  "caption": "Counsel about leg swelling, chest pain or breathlessness: urgent assessment.",
+  "alt": "A chain: assess everyone admitted for VTE and bleeding risk; choose LMWH (renally adjusted) or mechanical methods; encourage mobility and hydration; continue after some surgery such as hip and knee replacement.",
+  "description": [
+   "Assess.",
+   "LMWH or mechanical.",
+   "Mobilise.",
+   "Extended after surgery."
+  ],
+  "course": "pharmacy",
+  "lesson": "Venous thromboembolism",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Venous thromboembolism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-warfarin-colours": {
+  "title": "Warfarin tablet colours",
+  "caption": "Check the person understands their dose in milligrams, not tablet counts alone.",
+  "alt": "Four strengths and colours: 0.5 mg white; 1 mg brown; 3 mg blue; 5 mg pink.",
+  "description": [
+   "0.5 mg white.",
+   "1 mg brown.",
+   "3 mg blue.",
+   "5 mg pink."
+  ],
+  "course": "pharmacy",
+  "lesson": "Warfarin management",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u07.js: Warfarin management"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

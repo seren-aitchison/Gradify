@@ -45,5 +45,12 @@
    "row": 0,
    "colour": "a4"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Stroke and transient ischaemic attack",
+   "unit": "u07"
+  }
  ]
 }

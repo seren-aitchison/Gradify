@@ -13,11 +13,14 @@ H: Diagnosis (NICE NG136)
 - If clinic blood pressure is 140/90 mmHg or higher, confirm with ABPM or home blood pressure monitoring (HBPM), because clinic readings can be raised by anxiety ("white coat" effect).
 - **Stage 1**: ABPM or HBPM average 135/85 or higher. **Stage 2**: 150/95 or higher. **Severe**: clinic systolic 180 or diastolic 120 or higher; needs same-day assessment if there are signs of target organ damage.
 - Assess cardiovascular risk (QRISK3) and look for target organ damage (kidney function, urine albumin, ECG, eyes).
+D: med-htn-stages
 H: Targets and lifestyle
 - Clinic targets: below 140/90 under 80 years; below 150/90 at 80 and over (adjust for frailty); home or ambulatory targets are 5 mmHg lower.
 - Lifestyle: less salt, weight loss, regular exercise, less alcohol, stopping smoking, a healthy diet.
 - Offer drug treatment for stage 2, and for stage 1 in people under 80 with target organ damage, cardiovascular disease, diabetes, kidney disease or a 10-year risk of 10% or more (and consider it in other groups as NICE describes).
 - Community pharmacies in England offer blood pressure case finding and ABPM.
+D: pha-bp-lifestyle
+D: pha-bp-targets
 K: Confirm raised clinic readings with ABPM or HBPM; treat to targets under NICE NG136, alongside lifestyle change.
 !: Starting long-term treatment on a single raised clinic reading without confirming it with ambulatory or home readings.
 Q: Which readings confirm a diagnosis of hypertension? | ABPM or home blood pressure averages of 135/85 mmHg or higher.
@@ -51,10 +54,13 @@ H: The NICE steps (NG136)
 - **Step 2**: add a CCB or a thiazide-like diuretic (or an ACE inhibitor or ARB, depending on the first step).
 - **Step 3**: ACE inhibitor or ARB plus CCB plus thiazide-like diuretic.
 - **Step 4**: confirm adherence and resistant hypertension; consider spironolactone (if potassium 4.5 mmol/L or less) or an alpha- or beta-blocker, with specialist advice as needed.
+D: pha-step4
+D: med-htn-steps
 H: Class effects and monitoring
 - **ACE inhibitors**: dry cough, hyperkalaemia, acute kidney injury, angioedema; check renal function and potassium before starting and after dose changes; avoid in pregnancy. **ARBs** are similar without the cough.
 - **CCBs**: ankle swelling, flushing, headache; verapamil and diltiazem also slow the heart.
 - **Thiazide-like diuretics**: low sodium and potassium, raised uric acid (gout) and glucose.
+D: pha-antihtn-adrs
 DRUG: Ramipril | ACE inhibitor: blocks conversion of angiotensin I to angiotensin II | Hypertension, heart failure, after a heart attack, diabetic kidney disease | Dry cough, hyperkalaemia, acute kidney injury, first-dose hypotension, angioedema; contraindicated in pregnancy | Check U&Es before starting and after dose increases; sick day guidance during dehydrating illness; avoid NSAIDs and potassium supplements unless advised (check the BNF)
 DRUG: Amlodipine | Dihydropyridine calcium channel blocker (blocks L-type channels in vascular smooth muscle) | Hypertension and angina | Ankle swelling, flushing, headache, palpitations | Ankle swelling is common and not due to heart failure: review rather than add a diuretic; simvastatin dose limit with amlodipine (check the BNF)
 K: Choose step 1 by age, ethnicity and diabetes, then add classes in order; monitor ACE inhibitors and ARBs with U&Es.
@@ -89,11 +95,15 @@ H: Treatment (NICE NG238)
 - **Primary prevention**: offer a statin (atorvastatin is usual first choice) if the QRISK3 10-year risk is 10% or more, after discussing benefits and harms; lifestyle changes alongside.
 - **Secondary prevention** (established cardiovascular disease): a high-intensity statin (atorvastatin at a higher dose; see the BNF), aiming for an LDL cholesterol of 2.0 mmol/L or less, or non-HDL of 2.6 mmol/L or less.
 - If targets aren't met: check adherence, increase the statin if possible, then add ezetimibe; other options (such as inclisiran or PCSK9 inhibitors) under NICE technology appraisals.
+D: pha-statin-escalate
+D: med-lipid-profile
+D: med-statin-tree
 H: Safety and monitoring
 - Muscle symptoms are common but true statin myopathy is rare; check creatine kinase if symptoms are severe or unexplained. Rhabdomyolysis risk rises with interacting drugs.
 - Check liver function before starting, then at 3 and 12 months.
 - Interactions: simvastatin with strong CYP3A4 inhibitors (contraindicated), and dose limits with amlodipine, diltiazem and others (check the BNF).
 - Statins are stopped in pregnancy.
+D: pha-statin-monitoring
 DRUG: Atorvastatin | Statin: inhibits HMG-CoA reductase, lowering LDL cholesterol | Primary and secondary prevention of cardiovascular disease | Muscle aches; rarely myopathy and rhabdomyolysis; raised liver enzymes; GI effects | Lipids and liver function as NICE advises; report unexplained muscle pain, weakness or dark urine; check interactions (CYP3A4); avoid in pregnancy (check the BNF)
 K: Atorvastatin for primary prevention when QRISK3 is 10% or more; high-intensity statins and LDL or non-HDL targets for secondary prevention, then ezetimibe.
 !: Stopping a statin at the first mention of aches without assessing the symptoms or trying another statin or dose.
@@ -127,11 +137,14 @@ H: Using QRISK3
 - Includes age, sex, ethnicity, deprivation, smoking, blood pressure, cholesterol ratio, BMI, diabetes, family history, kidney disease, atrial fibrillation, migraine, rheumatoid arthritis, lupus, severe mental illness and some medicines.
 - Don't use it for people who already have cardiovascular disease, type 1 diabetes, eGFR below 60 or albuminuria, or familial hypercholesterolaemia: they're managed directly.
 - It may underestimate risk in some groups (for example people with HIV or on antipsychotics); use clinical judgement.
+D: pha-qrisk-not-for
+D: med-cv-risk-factors
 H: Communicating risk
 - "Of 100 people like you, about 12 will have a heart attack or stroke in the next 10 years; with a statin, about 8 or 9 would" makes absolute benefit clear (illustrative numbers).
 - Heart age tools can help people understand risk.
 - Lifestyle change benefits everyone, whatever their risk score.
 - Refer people with very high cholesterol or a family history of early heart disease for assessment for familial hypercholesterolaemia, as NICE advises.
+D: pha-qrisk-icons
 K: Use QRISK3 for primary prevention (not for people with existing disease, type 1 diabetes or CKD), and explain risk in absolute numbers.
 !: Calculating QRISK3 for someone who has already had a heart attack: they need secondary prevention regardless.
 Q: Who should not have a QRISK3 calculation? | People with existing cardiovascular disease, type 1 diabetes, CKD or familial hypercholesterolaemia.
@@ -165,11 +178,14 @@ H: Treatment (NICE CG126)
 - **First line** to prevent attacks: a beta-blocker or a calcium channel blocker (rate-limiting or dihydropyridine), chosen by comorbidities and preference.
 - If symptoms persist: combine a beta-blocker with a dihydropyridine CCB (not verapamil, because of heart block risk); or add a long-acting nitrate, ivabradine, nicorandil or ranolazine.
 - **Secondary prevention**: antiplatelet (usually aspirin), statin, blood pressure control, and an ACE inhibitor if diabetes is present; refer for revascularisation if symptoms aren't controlled.
+D: pha-angina-combos
+D: med-angina-plan
 H: GTN counselling
 - Sit down before using it (it can cause dizziness and faintness); spray under the tongue.
 - If pain isn't relieved after 5 minutes, take a second dose; if still not relieved 5 minutes after that, call 999.
 - Headache is common. Never take with PDE5 inhibitors (such as sildenafil): severe hypotension.
 - Allow a nitrate-free period with long-acting nitrates to avoid tolerance.
+D: pha-gtn-counsel
 K: GTN for attacks (sit down, repeat after 5 minutes, call 999 if pain persists 5 minutes later); beta-blocker or CCB to prevent; secondary prevention for all.
 !: Supplying sildenafil to someone using GTN or another nitrate.
 Q: When should someone with angina call 999? | If pain persists 5 minutes after the second dose of GTN.
@@ -202,10 +218,13 @@ H: Immediate management
 - Call 999 for chest pain suggestive of a heart attack. Paramedics or hospital teams give aspirin (a loading dose; see the BNF), pain relief and oxygen only if saturations are low.
 - **STEMI**: primary percutaneous coronary intervention (PCI), or thrombolysis if PCI can't be done in time.
 - **NSTEMI and unstable angina**: risk assessment (such as the GRACE score), antithrombotic treatment and angiography depending on risk.
+D: med-acs-management
+D: pha-stemi-nstemi
 H: After ACS (NICE NG185)
 - DAPT usually for up to 12 months (aspirin plus ticagrelor or prasugrel, or clopidogrel where bleeding risk is high), then aspirin alone lifelong.
 - Consider gastroprotection with a PPI (avoid omeprazole and esomeprazole with clopidogrel).
 - Plus secondary prevention: ACE inhibitor, beta-blocker, high-intensity statin, cardiac rehabilitation.
+D: pha-dapt-timeline
 K: Chest pain suggesting a heart attack is a 999 emergency; after ACS, DAPT for up to 12 months then lifelong aspirin, with secondary prevention.
 !: Advising someone with crushing chest pain to see their GP tomorrow instead of calling 999.
 Q: What is DAPT? | Aspirin plus a P2Y12 inhibitor (such as ticagrelor) after ACS.
@@ -240,10 +259,13 @@ H: The medicines (NICE NG185)
 - **Beta-blocker** (particularly with reduced ejection fraction).
 - **High-intensity statin**.
 - Others where indicated: an MRA (such as eplerenone) with heart failure and reduced ejection fraction, and SGLT2 inhibitors for heart failure or diabetes.
+D: med-post-mi
+D: pha-post-mi-why
 H: Supporting people
 - Explain why each medicine matters, as several are for prevention rather than symptoms.
 - Cardiac rehabilitation, stopping smoking, diet, exercise, weight, alcohol and blood pressure control.
 - Practical advice: driving (DVLA rules), return to work, sexual activity (and avoiding PDE5 inhibitors with nitrates), and the New Medicine Service for new medicines.
+D: pha-post-mi-support
 K: After a heart attack: antiplatelets, ACE inhibitor, beta-blocker and high-intensity statin, plus rehabilitation and lifestyle change.
 !: Not explaining that preventive medicines work even though the person feels well, so they stop them.
 Q: Name four secondary prevention medicines after a heart attack. | Antiplatelet(s), ACE inhibitor, beta-blocker and high-intensity statin.
@@ -278,10 +300,13 @@ H: Treatment of HFrEF (NICE NG106 and technology appraisals)
 - **Sacubitril-valsartan** can replace an ACE inhibitor or ARB under specialist advice.
 - **Loop diuretics** (furosemide, bumetanide) relieve congestion and breathlessness but don't improve survival.
 - For heart failure with preserved ejection fraction, SGLT2 inhibitors and diuretics for symptoms.
+D: med-four-pillars
+D: pha-hf-titration
 H: Safety
 - Monitor potassium and renal function, especially with ACE inhibitors, ARBs and MRAs together.
 - Avoid or use with caution: NSAIDs, verapamil and diltiazem, pioglitazone, and some antiarrhythmics.
 - Self-care: daily weights (a rise of about 2 kg in 3 days needs review), fluid advice, recognising worsening symptoms.
+D: pha-hf-avoid
 DRUG: Bisoprolol | Cardioselective beta-1 adrenoceptor blocker | Heart failure with reduced ejection fraction, angina, hypertension (not first line), atrial fibrillation rate control | Bradycardia, fatigue, cold extremities, dizziness; may worsen symptoms briefly when started in heart failure; caution in asthma | Start low and titrate slowly in heart failure; monitor pulse and blood pressure; don't stop abruptly (check the BNF)
 K: HFrEF: ACE inhibitor (or ARB or sacubitril-valsartan), beta-blocker, MRA and SGLT2 inhibitor, with loop diuretics for congestion; monitor potassium and renal function.
 !: Supplying ibuprofen to someone with heart failure: NSAIDs cause fluid retention and worsen heart failure and kidney function.
@@ -314,12 +339,16 @@ T: ORBIT score | A score estimating bleeding risk in people on anticoagulants, r
 H: Rate and rhythm (NICE NG196)
 - **Rate control** first for most: a beta-blocker or a rate-limiting CCB (diltiazem or verapamil, not with a beta-blocker); digoxin for sedentary people or as an add-on.
 - **Rhythm control** (cardioversion, antiarrhythmics, ablation) for some, such as people with new-onset AF, a reversible cause, or symptoms despite rate control.
+D: med-rate-rhythm
+D: pha-af-rate-drugs
 H: Stroke prevention
 - Calculate CHA₂DS₂-VASc: congestive heart failure, hypertension, age 75 or over (2 points), diabetes, stroke or TIA (2 points), vascular disease, age 65 to 74, sex category (female).
 - Offer anticoagulation with a score of 2 or more; consider it for men with a score of 1.
 - A DOAC is first choice for most; warfarin if DOACs are unsuitable (for example mechanical heart valves or moderate to severe mitral stenosis).
 - Assess bleeding risk (ORBIT), and address modifiable bleeding risks; bleeding risk alone shouldn't stop anticoagulation.
 - Aspirin isn't recommended for stroke prevention in AF.
+D: pha-af-anticoag-tree
+D: med-cha2ds2vasc
 K: Rate control first for most; anticoagulate (usually a DOAC) when CHA₂DS₂-VASc is 2 or more, after reviewing bleeding risk.
 !: Offering aspirin for stroke prevention in AF: it's not recommended.
 Q: What CHA₂DS₂-VASc score prompts an offer of anticoagulation? | 2 or more (consider at 1 in men).
@@ -354,11 +383,13 @@ H: Main drugs
 - **Class III (potassium channel blockers)**: amiodarone, sotalol (also prolongs QT).
 - **Class IV (rate-limiting CCBs)**: verapamil, diltiazem.
 - **Others**: digoxin (rate control), adenosine (terminating supraventricular tachycardia, given rapidly IV in hospital).
+D: pha-vaughan-williams
 H: Amiodarone
 - Adverse effects: thyroid dysfunction (hypo- and hyperthyroidism), lung fibrosis, liver injury, photosensitivity, corneal deposits, peripheral neuropathy, QT prolongation.
 - Monitoring: thyroid and liver function before starting and every 6 months; chest X-ray at baseline; ask about breathlessness and vision.
 - Interactions: raises warfarin's effect and digoxin levels (reduce doses), and increases myopathy risk with simvastatin.
 - Very long half-life, so effects and interactions persist for months after stopping.
+D: pha-amiodarone-adrs
 DRUG: Amiodarone | Class III antiarrhythmic (prolongs repolarisation by blocking potassium channels, with other actions) | Supraventricular and ventricular arrhythmias, usually under specialist advice | Thyroid dysfunction, lung fibrosis, liver toxicity, photosensitivity, corneal deposits, QT prolongation | Thyroid and liver function before and every 6 months; protect skin from the sun; check interactions with warfarin, digoxin and simvastatin (check the BNF)
 K: Antiarrhythmics can cause arrhythmias; amiodarone needs thyroid, liver and lung monitoring and has major interactions.
 !: Starting amiodarone in someone on warfarin and digoxin without adjusting doses or increasing monitoring.
@@ -392,11 +423,15 @@ H: Diagnosis and treatment (NICE NG158)
 - Suspected DVT or PE: assess with the Wells score, D-dimer and imaging; PE with severe breathlessness or collapse is an emergency.
 - **Treatment**: a DOAC (apixaban or rivaroxaban) first line for most, including many people with cancer; LMWH followed by warfarin or dabigatran or edoxaban are alternatives.
 - **Duration**: at least 3 months; longer for unprovoked VTE or ongoing risk, after assessing bleeding risk.
+D: pha-vte-duration
+D: med-vte-treatment
+D: med-vte-pathways
 H: Prevention (NICE NG89)
 - Assess everyone admitted to hospital for VTE and bleeding risk.
 - Prophylaxis with LMWH (renally adjusted) or mechanical methods where appropriate, and after some surgery (for example hip and knee replacement).
 - Encourage mobility and hydration.
 - Counsel about leg swelling, chest pain or breathlessness, which need urgent assessment.
+D: pha-vte-prophylaxis
 K: Treat VTE with a DOAC first line for at least 3 months; assess every hospital admission for VTE risk and give prophylaxis when indicated.
 !: Missing VTE risk assessment on admission, or stopping anticoagulation early without review.
 Q: What is the minimum usual treatment duration for VTE? | 3 months.
@@ -429,11 +464,14 @@ H: The classes
 - **Warfarin**: reduces clotting factors II, VII, IX and X; monitored by INR; many interactions; reversed with vitamin K (and prothrombin complex concentrate in major bleeding).
 - **DOACs**: fixed doses, no routine INR monitoring; depend on renal function; reversal with idarucizumab (dabigatran) or andexanet alfa in specific situations.
 - **Heparins**: low molecular weight heparins (enoxaparin, dalteparin) by injection, renally adjusted; unfractionated heparin in hospital (monitored by APTT; reversed by protamine).
+D: pha-anticoag-reversal
 H: Safety
 - Anticoagulants are high-risk medicines: bleeding, interactions and dosing errors cause serious harm.
 - Carry an anticoagulant alert card; tell all health professionals.
 - Avoid NSAIDs and use antiplatelets together only when indicated.
 - Watch for bleeding signs: blood in urine or stools, black stools, vomiting blood, severe headache, prolonged bleeding.
+D: med-anticoag-bleed
+D: pha-bleed-signs
 K: Warfarin needs INR monitoring and has many interactions; DOACs depend on renal function; heparins are injected and renally adjusted. All risk bleeding.
 !: Adding an NSAID to an anticoagulant for a sprain, raising the risk of GI bleeding.
 Q: How is warfarin reversed? | Vitamin K, with prothrombin complex concentrate for major bleeding.
@@ -466,10 +504,13 @@ H: Managing warfarin
 - Most indications (AF, VTE) target an INR of 2.5 (range 2.0 to 3.0); some (such as recurrent VTE on warfarin or some mechanical valves) target higher, as specialists advise.
 - Tablets come in different colours by strength (0.5 mg white, 1 mg brown, 3 mg blue, 5 mg pink; see the BNF): check the person understands their dose in milligrams, not tablet counts alone.
 - Check the INR is recent and in range before supplying, using the yellow book or record.
+D: med-inr-range
+D: pha-warfarin-colours
 H: Interactions and counselling
 - Raise the INR: many antibiotics, azole antifungals, amiodarone, some SSRIs, alcohol binges, illness.
 - Lower the INR: enzyme inducers (rifampicin, carbamazepine, St John's wort), large changes in vitamin K intake.
 - Counsel: take at the same time each day; keep vitamin K intake (green leafy vegetables) consistent, don't cut it out; avoid cranberry and grapefruit juice in large amounts; check before taking new medicines, including OTC and herbal ones; report bleeding or bruising; carry the alert card.
+D: pha-inr-up-down
 DRUG: Warfarin | Vitamin K antagonist (reduces synthesis of clotting factors II, VII, IX and X) | Atrial fibrillation, VTE treatment and prevention, mechanical heart valves | Bleeding; many interactions; teratogenic | INR monitoring to the target range; consistent vitamin K intake; check every new medicine for interactions; anticoagulant alert card; report bleeding (check the BNF)
 K: Keep INR in range (usually 2.0 to 3.0), check every new medicine for interactions, and counsel on consistent diet and bleeding signs.
 !: Supplying a course of clarithromycin to someone on warfarin without arranging an extra INR check.
@@ -504,10 +545,13 @@ H: Dosing and monitoring
 - Check renal function, full blood count and liver function at baseline and regularly (more often in older people and with renal impairment).
 - Rivaroxaban treatment doses are taken with food; others with or without food (check the SPC).
 - Short half-lives make adherence crucial: missed doses quickly remove protection.
+D: pha-doac-missed
 H: When DOACs aren't suitable
 - Mechanical heart valves and moderate to severe mitral stenosis.
 - Antiphospholipid syndrome, particularly triple-positive (MHRA advice).
 - Severe renal impairment below the SPC thresholds, significant interactions (strong CYP3A4 and P-glycoprotein inhibitors or inducers, such as some antifungals, HIV drugs, rifampicin and carbamazepine), pregnancy and breastfeeding.
+D: med-doac-warfarin
+D: pha-doac-unsuitable
 DRUG: Apixaban | Direct oral anticoagulant: factor Xa inhibitor | Stroke prevention in AF; treatment and prevention of VTE | Bleeding; anaemia; nausea | Dose by indication and SPC criteria (age, weight, creatinine); renal and liver function and full blood count; adherence to twice-daily dosing; check interactions with CYP3A4 and P-gp inhibitors or inducers; alert card (check the BNF and SPC)
 K: Dose DOACs by indication and SPC criteria using CrCl; stress adherence; avoid them with mechanical valves, antiphospholipid syndrome and major interactions.
 !: Switching someone with a mechanical heart valve from warfarin to a DOAC.
@@ -543,11 +587,13 @@ H: The drugs
 - **Ticagrelor**: reversible P2Y12 inhibitor used in ACS; can cause breathlessness; twice daily.
 - **Prasugrel**: used in ACS with PCI in selected people.
 - Aspirin isn't recommended for primary prevention in most people: bleeding risk outweighs benefit.
+D: pha-antiplatelet-table
 H: Managing bleeding risk
 - Consider gastroprotection with a PPI in people at higher risk (older age, previous ulcer, combined antithrombotics, steroids, NSAIDs). Use lansoprazole or pantoprazole rather than omeprazole or esomeprazole with clopidogrel.
 - Avoid NSAIDs where possible.
 - Before surgery or dental procedures, antiplatelets are usually continued: specialist or surgical advice decides any interruption.
 - Check interactions and doses in the BNF, and counsel people to report bleeding, black stools or unusual bruising.
+D: pha-gi-protection
 DRUG: Clopidogrel | P2Y12 inhibitor (irreversible; prodrug activated partly by CYP2C19) | Secondary prevention after stroke or TIA, peripheral arterial disease, with aspirin after ACS or stents | Bleeding, bruising, GI upset; rarely thrombotic thrombocytopenic purpura | Avoid omeprazole and esomeprazole; don't stop early after a stent without specialist advice; report bleeding (check the BNF)
 K: Aspirin and P2Y12 inhibitors prevent arterial clots; protect the stomach in at-risk people and avoid omeprazole with clopidogrel.
 !: Stopping clopidogrel early after a coronary stent because of minor bruising, which risks stent thrombosis.
@@ -581,12 +627,15 @@ H: Emergency care (NICE NG128)
 - Use FAST and call 999. Suspected stroke needs immediate brain imaging to separate ischaemic stroke from haemorrhage.
 - Ischaemic stroke: thrombolysis within 4.5 hours of onset and thrombectomy for selected people.
 - Suspected TIA: aspirin straight away (unless contraindicated) and specialist assessment within 24 hours.
+D: med-tia-plan
+D: med-stroke-clock
 H: Secondary prevention
 - Clopidogrel long term after ischaemic stroke (aspirin with modified-release dipyridamole if clopidogrel isn't tolerated); short-term dual antiplatelets after minor stroke or TIA in some people.
 - Anticoagulation for AF-related stroke, with timing decided by the stroke team.
 - High-intensity statin, blood pressure control, lifestyle change.
 - Driving restrictions apply (DVLA).
 - Pharmacists support stroke survivors with swallowing difficulties (alternative formulations) and with adherence to several new medicines.
+D: pha-stroke-prevention
 K: Recognise stroke with FAST and call 999; after ischaemic stroke, long-term clopidogrel (or anticoagulation for AF), a statin and blood pressure control.
 !: Advising someone with sudden facial droop and arm weakness to wait and see if it passes.
 Q: What does FAST stand for? | Face, Arms, Speech, Time to call 999.
@@ -620,11 +669,14 @@ H: Management (NICE CG147)
 - Supervised exercise programmes for claudication.
 - Naftidrofuryl may be considered if exercise hasn't helped and the person doesn't want revascularisation; review after 3 to 6 months.
 - Revascularisation for selected people.
+D: med-abpi
+D: pha-pad-management
 H: Red flags and foot care
 - Rest pain, ulcers, gangrene or a cold, pale, painful leg need urgent vascular referral (an acutely ischaemic limb is an emergency).
 - Foot care and checking for injuries, especially in people with diabetes.
 - Beta-blockers aren't contraindicated in PAD and can be used when another condition needs them.
 - Pharmacists can support stopping smoking and check that secondary prevention medicines are prescribed and taken.
+D: pha-pad-red-flags
 K: PAD signals high cardiovascular risk: stop smoking, clopidogrel, statin and exercise; refer urgently for rest pain, ulcers or gangrene.
 !: Treating new rest pain in a smoker with PAD as simple cramp.
 Q: What is the most important lifestyle change in PAD? | Stopping smoking.
@@ -659,10 +711,13 @@ H: Common reactions
 - **Hyperkalaemia**: ACE inhibitors, ARBs, MRAs, potassium supplements, trimethoprim, especially with renal impairment.
 - **Fluid retention and heart failure**: NSAIDs, pioglitazone, some CCBs.
 - **Postural hypotension and falls**: alpha-blockers, nitrates, diuretics, antihypertensive combinations in older people.
+D: pha-cv-adr-table
 H: Acting on risks
 - Check combinations with the BNF, and ECGs and electrolytes where the guidance advises.
 - Review older people on several blood pressure-lowering drugs for dizziness and falls.
 - Report serious suspected reactions through the Yellow Card scheme.
+D: nurs-orthostatic-bp
+D: pha-qt-risk-stack
 K: Watch for bradycardia, QT prolongation, hyperkalaemia, fluid retention and postural hypotension, especially with combinations and renal impairment.
 !: Missing hyperkalaemia risk when trimethoprim is added for someone on spironolactone and an ACE inhibitor.
 Q: Name three drugs that prolong the QT interval. | For example citalopram, clarithromycin and methadone.

@@ -39,6 +39,11 @@
    "course": "nursing",
    "lesson": "Blood pressure",
    "unit": "u03"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Cardiovascular adverse drug reactions",
+   "unit": "u07"
   }
  ]
 }

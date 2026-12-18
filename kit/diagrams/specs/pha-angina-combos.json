@@ -1,0 +1,48 @@
+{
+ "id": "pha-angina-combos",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Stable angina",
+ "title": "Combining anti-anginals safely",
+ "caption": "Allow a nitrate-free period with long-acting nitrates.",
+ "alt": "Two combinations. Safe: a beta-blocker with a dihydropyridine CCB (amlodipine). Avoid: a beta-blocker with verapamil, because of heart block risk. Add-ons if needed: long-acting nitrate, ivabradine, nicorandil, ranolazine.",
+ "description": [
+  "β-blocker + amlodipine: OK.",
+  "β-blocker + verapamil: avoid.",
+  "Add-ons."
+ ],
+ "terms": [
+  "dihydropyridine CCB",
+  "not verapamil, because of heart block risk",
+  "ivabradine",
+  "nicorandil"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "β-blocker + dihydropyridine",
+   "note": "e.g. amlodipine: OK",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "β-blocker + verapamil",
+   "note": "heart block: avoid",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Add-ons: long-acting nitrate, ivabradine, nicorandil, ranolazine",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "muted"
+  }
+ ]
+}

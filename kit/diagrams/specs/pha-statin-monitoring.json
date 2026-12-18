@@ -1,0 +1,40 @@
+{
+ "id": "pha-statin-monitoring",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Lipid management",
+ "title": "Statin monitoring",
+ "caption": "Check creatine kinase only if muscle symptoms are severe or unexplained.",
+ "alt": "A chain: before starting, liver function; at 3 months, lipids and liver function; at 12 months, liver function; then annual review of lipids and adherence. Secondary prevention target: LDL 2.0 mmol/L or less, or non-HDL 2.6 or less.",
+ "description": [
+  "Baseline LFTs.",
+  "3 months.",
+  "12 months.",
+  "Annual."
+ ],
+ "terms": [
+  "Check liver function before starting, then at 3 and 12 months",
+  "2.0 mmol/L",
+  "creatine kinase"
+ ],
+ "kind": "chain",
+ "end": "target LDL ≤ 2.0 or non-HDL ≤ 2.6",
+ "steps": [
+  {
+   "label": "Baseline",
+   "note": "LFTs, lipids"
+  },
+  {
+   "label": "3 months",
+   "note": "lipids, LFTs"
+  },
+  {
+   "label": "12 months",
+   "note": "LFTs"
+  },
+  {
+   "label": "Annually"
+  }
+ ]
+}

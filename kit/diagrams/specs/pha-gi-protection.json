@@ -1,0 +1,45 @@
+{
+ "id": "pha-gi-protection",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Antiplatelet drugs",
+ "title": "Gastroprotection with antiplatelets",
+ "caption": "Use lansoprazole or pantoprazole rather than omeprazole or esomeprazole with clopidogrel.",
+ "alt": "Higher GI bleeding risk (older age, previous ulcer, combined antithrombotics, steroids, NSAIDs)? If no, no PPI routinely. If yes, is the person on clopidogrel? If yes, lansoprazole or pantoprazole; if no, any suitable PPI.",
+ "description": [
+  "Risk factors?",
+  "Clopidogrel: lansoprazole or pantoprazole."
+ ],
+ "terms": [
+  "gastroprotection",
+  "lansoprazole or pantoprazole",
+  "previous ulcer",
+  "combined antithrombotics"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Higher GI bleeding risk?",
+   "yes": "b",
+   "no": "n"
+  },
+  "b": {
+   "q": "On clopidogrel?",
+   "yes": "l",
+   "no": "any"
+  },
+  "n": {
+   "outcome": "No routine PPI",
+   "tone": "neutral"
+  },
+  "l": {
+   "outcome": "Lansoprazole or pantoprazole",
+   "tone": "good"
+  },
+  "any": {
+   "outcome": "Any suitable PPI",
+   "tone": "good"
+  }
+ }
+}

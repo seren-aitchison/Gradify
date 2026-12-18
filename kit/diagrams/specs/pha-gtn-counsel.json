@@ -1,0 +1,42 @@
+{
+ "id": "pha-gtn-counsel",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Stable angina",
+ "title": "Using a GTN spray",
+ "caption": "Never with PDE5 inhibitors such as sildenafil: severe hypotension.",
+ "alt": "A chain: sit down; spray under the tongue; wait 5 minutes; if pain persists, a second dose; if still not relieved 5 minutes later, call 999.",
+ "description": [
+  "Sit down.",
+  "Spray.",
+  "5 min.",
+  "Second dose.",
+  "5 min: 999."
+ ],
+ "terms": [
+  "Sit down before using it",
+  "after 5 minutes",
+  "call 999",
+  "PDE5 inhibitors"
+ ],
+ "kind": "chain",
+ "end": "still pain after 2nd dose + 5 min: call 999",
+ "steps": [
+  {
+   "label": "Sit down"
+  },
+  {
+   "label": "Spray under tongue"
+  },
+  {
+   "label": "Wait 5 min"
+  },
+  {
+   "label": "Second dose"
+  },
+  {
+   "label": "Another 5 min"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "pha-step4",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Antihypertensive drugs",
+ "title": "Step 4: resistant hypertension",
+ "caption": "First confirm adherence and true resistant hypertension.",
+ "alt": "Is the person taking all three drugs as prescribed? If no, address adherence. If yes, is potassium 4.5 mmol/L or less? If yes, consider spironolactone. If no, consider an alpha- or beta-blocker, with specialist advice.",
+ "description": [
+  "Adherence?",
+  "K⁺ ≤ 4.5: spironolactone.",
+  "Else alpha- or beta-blocker."
+ ],
+ "terms": [
+  "Step 4",
+  "spironolactone",
+  "potassium 4.5 mmol/L or less",
+  "resistant hypertension"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Taking all three as prescribed?",
+   "yes": "b",
+   "no": "adh"
+  },
+  "b": {
+   "q": "Potassium ≤ 4.5 mmol/L?",
+   "yes": "sp",
+   "no": "ab"
+  },
+  "adh": {
+   "outcome": "Address adherence first",
+   "tone": "warn"
+  },
+  "sp": {
+   "outcome": "Consider spironolactone",
+   "tone": "good"
+  },
+  "ab": {
+   "outcome": "Alpha- or beta-blocker",
+   "tone": "neutral"
+  }
+ }
+}

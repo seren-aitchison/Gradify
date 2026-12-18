@@ -1,0 +1,52 @@
+{
+ "id": "pha-stemi-nstemi",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Acute coronary syndromes",
+ "title": "STEMI or NSTEMI",
+ "caption": "Oxygen only if saturations are low.",
+ "alt": "Two columns. STEMI: primary PCI, or thrombolysis if PCI can't be done in time. NSTEMI and unstable angina: risk assessment (GRACE score), antithrombotics, and angiography depending on risk.",
+ "description": [
+  "STEMI: primary PCI.",
+  "NSTEMI: GRACE, then angiography."
+ ],
+ "terms": [
+  "STEMI",
+  "primary percutaneous coronary intervention",
+  "thrombolysis",
+  "GRACE score"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "STEMI",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "NSTEMI / unstable angina",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Primary PCI (or thrombolysis)",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "GRACE risk → angiography",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  }
+ ]
+}

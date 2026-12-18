@@ -41,5 +41,12 @@
    "label": "Step 4",
    "note": "adherence; spironolactone if K⁺ ≤ 4.5"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Antihypertensive drugs",
+   "unit": "u07"
+  }
  ]
 }

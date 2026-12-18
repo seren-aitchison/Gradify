@@ -1,0 +1,39 @@
+{
+ "id": "pha-vte-duration",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Venous thromboembolism",
+ "title": "How long to treat VTE",
+ "caption": "DOACs (apixaban, rivaroxaban) are first line for most, including many with cancer.",
+ "alt": "Two durations. Provoked VTE with the cause gone: at least 3 months. Unprovoked VTE or ongoing risk: longer, after assessing bleeding risk.",
+ "description": [
+  "Provoked: 3 months.",
+  "Unprovoked: longer."
+ ],
+ "terms": [
+  "at least 3 months",
+  "unprovoked VTE",
+  "apixaban or rivaroxaban"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Provoked",
+   "note": "≥ 3 months",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Unprovoked / ongoing risk",
+   "note": "longer, weighing bleeding",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

@@ -61,6 +61,11 @@
    "course": "medicine",
    "lesson": "Lipid disorders",
    "unit": "u06"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Cardiovascular risk assessment",
+   "unit": "u07"
   }
  ]
 }

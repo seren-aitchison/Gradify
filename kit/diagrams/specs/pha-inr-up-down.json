@@ -1,0 +1,53 @@
+{
+ "id": "pha-inr-up-down",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Warfarin management",
+ "title": "What moves the INR",
+ "caption": "Keep vitamin K intake consistent: don't cut out green vegetables.",
+ "alt": "Raise the INR: many antibiotics, azole antifungals, amiodarone, some SSRIs, alcohol binges, illness, large amounts of cranberry or grapefruit juice. Lower the INR: enzyme inducers (rifampicin, carbamazepine, St John's wort), big increases in vitamin K.",
+ "description": [
+  "Up: antibiotics, azoles, amiodarone.",
+  "Down: inducers, vitamin K."
+ ],
+ "terms": [
+  "Raise the INR",
+  "Lower the INR",
+  "azole antifungals",
+  "St John's wort",
+  "vitamin K intake"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "narrowGrid": true,
+ "narrowRowH": 120,
+ "blocks": [
+  {
+   "label": "INR ↑ (bleeding)",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "INR ↓ (clotting)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Antibiotics, azoles, amiodarone, SSRIs, binge alcohol, illness",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Rifampicin, carbamazepine, St John's wort, more vitamin K",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  }
+ ]
+}

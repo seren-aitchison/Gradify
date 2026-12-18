@@ -1,0 +1,54 @@
+{
+ "id": "pha-stroke-prevention",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Stroke and transient ischaemic attack",
+ "title": "Secondary prevention after stroke",
+ "caption": "Pharmacists help with swallowing difficulties and new-medicine adherence.",
+ "alt": "Four parts. Antiplatelet: clopidogrel long term (aspirin plus MR dipyridamole if not tolerated). AF-related stroke: anticoagulation, timing set by the stroke team. High-intensity statin. Blood pressure and lifestyle; DVLA driving rules.",
+ "description": [
+  "Clopidogrel.",
+  "Anticoagulate if AF.",
+  "Statin.",
+  "BP, lifestyle."
+ ],
+ "terms": [
+  "Clopidogrel long term",
+  "modified-release dipyridamole",
+  "Anticoagulation for AF-related stroke",
+  "High-intensity statin"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Clopidogrel",
+   "note": "or aspirin + MR dipyridamole",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "AF: anticoagulant",
+   "note": "stroke team times it",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "High-intensity statin",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "BP, lifestyle, DVLA",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

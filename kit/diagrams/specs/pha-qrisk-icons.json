@@ -1,0 +1,47 @@
+{
+ "id": "pha-qrisk-icons",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Cardiovascular risk assessment",
+ "title": "Explaining absolute benefit",
+ "caption": "Illustrative numbers from the lesson: 100 people like you over 10 years.",
+ "alt": "Of 100 people like you, about 12 will have a heart attack or stroke in 10 years without a statin; with a statin about 8 or 9. So about 3 or 4 in 100 are spared; the rest are unaffected either way.",
+ "description": [
+  "Without: 12 in 100.",
+  "With: 8–9 in 100.",
+  "3–4 spared."
+ ],
+ "terms": [
+  "Of 100 people like you",
+  "about 12",
+  "about 8 or 9"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "No statin",
+   "note": "≈ 12 in 100 have an event",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "With statin",
+   "note": "≈ 8–9 in 100",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Spared",
+   "note": "≈ 3–4 in 100",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

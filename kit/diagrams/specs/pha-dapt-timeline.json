@@ -1,0 +1,36 @@
+{
+ "id": "pha-dapt-timeline",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Acute coronary syndromes",
+ "title": "Antiplatelets after ACS",
+ "caption": "With clopidogrel, use lansoprazole or pantoprazole rather than omeprazole.",
+ "alt": "A chain: ACS; dual antiplatelet therapy (aspirin plus ticagrelor or prasugrel, or clopidogrel if bleeding risk is high) for up to 12 months; then aspirin alone lifelong. Consider a PPI throughout.",
+ "description": [
+  "ACS.",
+  "DAPT 12 months.",
+  "Aspirin lifelong."
+ ],
+ "terms": [
+  "DAPT",
+  "12 months",
+  "aspirin alone lifelong",
+  "ticagrelor or prasugrel"
+ ],
+ "kind": "chain",
+ "end": "consider a PPI",
+ "steps": [
+  {
+   "label": "ACS"
+  },
+  {
+   "label": "DAPT",
+   "note": "≤ 12 months"
+  },
+  {
+   "label": "Aspirin",
+   "note": "lifelong"
+  }
+ ]
+}

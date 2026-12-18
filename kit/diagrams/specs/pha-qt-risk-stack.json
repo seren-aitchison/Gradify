@@ -1,0 +1,38 @@
+{
+ "id": "pha-qt-risk-stack",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Cardiovascular adverse drug reactions",
+ "title": "How QT risk stacks up",
+ "caption": "Check combinations in the BNF, and ECGs and electrolytes where advised.",
+ "alt": "A chain: one QT-prolonging drug; add a second (for example a macrolide with citalopram); low potassium or magnesium; risk of torsades de pointes.",
+ "description": [
+  "One drug.",
+  "Second drug.",
+  "Low K⁺ or Mg²⁺.",
+  "Torsades risk."
+ ],
+ "terms": [
+  "QT prolongation",
+  "low potassium or magnesium",
+  "macrolides",
+  "citalopram"
+ ],
+ "kind": "chain",
+ "end": "check ECG and electrolytes",
+ "steps": [
+  {
+   "label": "QT drug"
+  },
+  {
+   "label": "+ second QT drug"
+  },
+  {
+   "label": "+ low K⁺ or Mg²⁺"
+  },
+  {
+   "label": "Arrhythmia risk"
+  }
+ ]
+}

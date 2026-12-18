@@ -1,0 +1,38 @@
+{
+ "id": "pha-statin-escalate",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Lipid management",
+ "title": "When the lipid target isn't met",
+ "caption": "Simvastatin with strong CYP3A4 inhibitors is contraindicated.",
+ "alt": "A chain: check adherence; increase the statin dose if possible; add ezetimibe; then inclisiran or a PCSK9 inhibitor under NICE technology appraisals.",
+ "description": [
+  "Adherence.",
+  "Increase statin.",
+  "Add ezetimibe.",
+  "Inclisiran, PCSK9."
+ ],
+ "terms": [
+  "check adherence",
+  "ezetimibe",
+  "inclisiran",
+  "PCSK9 inhibitors"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Adherence?"
+  },
+  {
+   "label": "Up-titrate statin"
+  },
+  {
+   "label": "+ ezetimibe"
+  },
+  {
+   "label": "Inclisiran / PCSK9i",
+   "note": "NICE TA"
+  }
+ ]
+}

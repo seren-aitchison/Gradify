@@ -103,6 +103,11 @@
    "course": "medicine",
    "lesson": "Anticoagulation",
    "unit": "u08"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Atrial fibrillation",
+   "unit": "u07"
   }
  ]
 }

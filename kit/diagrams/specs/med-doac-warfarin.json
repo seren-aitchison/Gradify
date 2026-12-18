@@ -62,5 +62,12 @@
    "row": 2,
    "colour": "a4"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Direct oral anticoagulants",
+   "unit": "u07"
+  }
  ]
 }

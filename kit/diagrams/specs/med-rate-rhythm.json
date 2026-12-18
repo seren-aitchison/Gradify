@@ -49,5 +49,12 @@
    "cs": 2,
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Atrial fibrillation",
+   "unit": "u07"
+  }
  ]
 }

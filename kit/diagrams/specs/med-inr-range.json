@@ -43,5 +43,12 @@
    "row": 0,
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Warfarin management",
+   "unit": "u07"
+  }
  ]
 }

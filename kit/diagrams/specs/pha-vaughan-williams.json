@@ -1,0 +1,72 @@
+{
+ "id": "pha-vaughan-williams",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Antiarrhythmic drugs",
+ "title": "Antiarrhythmic classes",
+ "caption": "Flecainide increases mortality after a heart attack.",
+ "alt": "Four classes plus others. I (sodium channel): flecainide, no structural heart disease. II (beta-blockers). III (potassium channel): amiodarone, sotalol (QT). IV (rate-limiting CCBs): verapamil, diltiazem. Others: digoxin; adenosine for SVT.",
+ "description": [
+  "I: flecainide.",
+  "II: β-blockers.",
+  "III: amiodarone.",
+  "IV: verapamil.",
+  "Others."
+ ],
+ "terms": [
+  "Class I",
+  "Class II",
+  "Class III",
+  "Class IV",
+  "adenosine"
+ ],
+ "cols": 5,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "I",
+   "note": "Na⁺: flecainide",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "II",
+   "note": "β-blockers",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "III",
+   "note": "K⁺: amiodarone, sotalol",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "IV",
+   "note": "verapamil, diltiazem",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Others",
+   "note": "digoxin, adenosine",
+   "col": 4,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Flecainide: only without structural heart disease · sotalol prolongs QT",
+   "col": 0,
+   "row": 1,
+   "cs": 5,
+   "colour": "a2"
+  }
+ ]
+}

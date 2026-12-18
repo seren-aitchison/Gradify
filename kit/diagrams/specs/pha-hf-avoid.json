@@ -1,0 +1,56 @@
+{
+ "id": "pha-hf-avoid",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Chronic heart failure",
+ "title": "Heart failure: drugs to avoid and self-care",
+ "caption": "Monitor potassium and renal function with ACEi, ARB and MRA together.",
+ "alt": "Avoid or use with caution: NSAIDs; verapamil and diltiazem; pioglitazone; some antiarrhythmics. Self-care: daily weights (about 2 kg in 3 days needs review); fluid advice; recognise worsening.",
+ "description": [
+  "NSAIDs.",
+  "Verapamil, diltiazem.",
+  "Pioglitazone.",
+  "Daily weights: 2 kg in 3 days."
+ ],
+ "terms": [
+  "NSAIDs",
+  "verapamil and diltiazem",
+  "pioglitazone",
+  "about 2 kg in 3 days"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "NSAIDs",
+   "note": "fluid retention",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Verapamil, diltiazem",
+   "note": "negative inotropes",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Pioglitazone",
+   "note": "fluid retention",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Daily weights",
+   "note": "+2 kg in 3 days: review",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  }
+ ]
+}

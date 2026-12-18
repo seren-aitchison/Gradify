@@ -57,5 +57,12 @@
    "cs": 4,
    "colour": "a4"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Lipid management",
+   "unit": "u07"
+  }
  ]
 }

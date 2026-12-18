@@ -1,0 +1,45 @@
+{
+ "id": "pha-pad-red-flags",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u07",
+ "lesson": "Peripheral arterial disease",
+ "title": "PAD red flags",
+ "caption": "An acutely ischaemic limb is an emergency.",
+ "alt": "Urgent vascular referral in the centre with four signs: rest pain; ulcers; gangrene; a cold, pale, painful leg.",
+ "description": [
+  "Rest pain.",
+  "Ulcers.",
+  "Gangrene.",
+  "Cold, pale leg."
+ ],
+ "terms": [
+  "Rest pain",
+  "ulcers",
+  "gangrene",
+  "cold, pale, painful leg"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Urgent vascular"
+ },
+ "arms": [
+  {
+   "label": "Rest pain",
+   "dir": 45
+  },
+  {
+   "label": "Ulcers",
+   "dir": 135
+  },
+  {
+   "label": "Gangrene",
+   "dir": 225
+  },
+  {
+   "label": "Cold, pale, painful",
+   "dir": 315
+  }
+ ]
+}
