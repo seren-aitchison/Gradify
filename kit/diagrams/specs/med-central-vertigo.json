@@ -1,0 +1,46 @@
+{
+ "id": "med-central-vertigo",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Vertigo",
+ "title": "When vertigo might be a stroke",
+ "caption": "In acute continuous vertigo a normal head impulse test is worrying: it suggests a central cause.",
+ "alt": "Posterior circulation stroke in the centre with four arms: new headache; inability to stand or walk; other neurological signs such as diplopia or dysarthria; HINTS findings suggesting a central cause, including a normal head impulse.",
+ "description": [
+  "New headache.",
+  "Can't stand or walk.",
+  "Other neurological signs.",
+  "Central HINTS, such as a normal head impulse."
+ ],
+ "terms": [
+  "Posterior circulation stroke",
+  "new headache",
+  "inability to stand or walk",
+  "HINTS"
+ ],
+ "count": 5,
+ "centre": {
+  "label": "Central cause?",
+  "note": "posterior circulation"
+ },
+ "arms": [
+  {
+   "label": "New headache",
+   "dir": 45
+  },
+  {
+   "label": "Can't stand or walk",
+   "dir": 135
+  },
+  {
+   "label": "Diplopia, dysarthria",
+   "dir": 225
+  },
+  {
+   "label": "Central HINTS",
+   "note": "normal head impulse",
+   "dir": 315
+  }
+ ]
+}

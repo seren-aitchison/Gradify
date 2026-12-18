@@ -48,5 +48,12 @@
    "note": "cellulitis, fever, raised heart rate, confusion: escalate urgently, possible sepsis",
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Skin infections and infestations",
+   "unit": "u09"
+  }
  ]
 }

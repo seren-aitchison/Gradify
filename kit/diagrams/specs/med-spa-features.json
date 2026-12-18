@@ -1,0 +1,55 @@
+{
+ "id": "med-spa-features",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Seronegative spondyloarthropathies",
+ "title": "Shared features of the spondyloarthropathies",
+ "caption": "Seronegative: rheumatoid factor is negative; HLA-B27 is the shared link.",
+ "alt": "HLA-B27 in the centre with five arms: sacroiliitis and spinal inflammation; enthesitis (such as the Achilles); dactylitis; asymmetrical large-joint oligoarthritis; anterior uveitis, psoriasis and inflammatory bowel disease.",
+ "description": [
+  "Sacroiliitis.",
+  "Enthesitis.",
+  "Dactylitis.",
+  "Asymmetrical oligoarthritis.",
+  "Uveitis, psoriasis, IBD."
+ ],
+ "terms": [
+  "HLA-B27",
+  "Sacroiliitis",
+  "enthesitis",
+  "dactylitis",
+  "anterior uveitis"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "HLA-B27",
+  "note": "seronegative"
+ },
+ "arms": [
+  {
+   "label": "Sacroiliitis",
+   "note": "inflammatory back pain",
+   "dir": 0
+  },
+  {
+   "label": "Enthesitis",
+   "note": "Achilles",
+   "dir": 72
+  },
+  {
+   "label": "Dactylitis",
+   "note": "sausage digit",
+   "dir": 144
+  },
+  {
+   "label": "Oligoarthritis",
+   "note": "asymmetrical, large",
+   "dir": 216
+  },
+  {
+   "label": "Uveitis, psoriasis, IBD",
+   "dir": 288
+  }
+ ]
+}

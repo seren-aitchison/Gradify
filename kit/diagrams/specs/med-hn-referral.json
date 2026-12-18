@@ -1,0 +1,68 @@
+{
+ "id": "med-hn-referral",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Head and neck cancer",
+ "title": "Suspected head and neck cancer: when to refer",
+ "caption": "Dentists spot many oral cancers: an ulcer over 3 weeks needs referral.",
+ "alt": "Two rows. Refer on the suspected cancer pathway: oral ulcer over 3 weeks; persistent unexplained neck lump; persistent hoarseness in people 45 or over. Warning symptoms: painful swallowing, unilateral earache with a normal ear, red or white patch, unilateral nasal blockage or bleeding.",
+ "description": [
+  "Ulcer over 3 weeks.",
+  "Persistent neck lump.",
+  "Hoarseness over 45.",
+  "Referred otalgia, leukoplakia, erythroplakia."
+ ],
+ "terms": [
+  "suspected cancer pathway",
+  "oral ulceration lasting more than 3 weeks",
+  "neck lump",
+  "referred otalgia",
+  "leukoplakia",
+  "erythroplakia"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Oral ulcer >3 weeks",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Persistent neck lump",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Hoarseness, 45+",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Referred otalgia",
+   "note": "earache, normal ear",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Red or white patch",
+   "note": "erythroplakia, leukoplakia",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "One-sided nasal block or bleed",
+   "col": 2,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

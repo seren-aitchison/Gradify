@@ -1,0 +1,78 @@
+{
+ "id": "med-feverpain",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Ear, nose and throat infections",
+ "title": "FeverPAIN, worked",
+ "caption": "Example: fever (1), purulence (1), seen within 3 days (1), inflamed tonsils (1), with a cough (0) scores 4: consider immediate antibiotics or a back-up prescription.",
+ "alt": "Five criteria, 1 point each: fever; purulence; attend rapidly within 3 days; inflamed tonsils; no cough or coryza. Bands: 0–1, no antibiotic; 2–3, consider no or back-up antibiotic; 4–5, consider immediate or back-up antibiotic.",
+ "description": [
+  "One point for each criterion.",
+  "0–1: no antibiotic.",
+  "2–3: none or back-up.",
+  "4–5: immediate or back-up."
+ ],
+ "terms": [
+  "FeverPAIN",
+  "fever, purulence, attend rapidly within 3 days, inflamed tonsils, no cough or coryza"
+ ],
+ "cols": 5,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "narrowGrid": true,
+ "narrowRowH": 80,
+ "blocks": [
+  {
+   "label": "Fever",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Purulence",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Attend ≤3 days",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Inflamed tonsils",
+   "col": 3,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "No cough, coryza",
+   "col": 4,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "0–1: none",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "2–3: none or back-up",
+   "col": 1,
+   "row": 1,
+   "cs": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "4–5: immediate or back-up",
+   "col": 3,
+   "row": 1,
+   "cs": 2,
+   "colour": "a4"
+  }
+ ]
+}

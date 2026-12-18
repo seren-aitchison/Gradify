@@ -1,0 +1,67 @@
+{
+ "id": "med-vasculitis-size",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Vasculitis and polymyalgia rheumatica",
+ "title": "Vasculitis by vessel size",
+ "caption": "Small-vessel vasculitis can wreck kidneys silently: dip the urine.",
+ "alt": "Three rows. Large: giant cell arteritis, Takayasu. Medium: polyarteritis nodosa (hepatitis B), Kawasaki disease. Small: ANCA-associated (GPA with PR3, MPA with MPO, EGPA), with glomerulonephritis and lung haemorrhage.",
+ "description": [
+  "Large: GCA, Takayasu.",
+  "Medium: PAN, Kawasaki.",
+  "Small: ANCA vasculitis."
+ ],
+ "terms": [
+  "Large vessel",
+  "Medium vessel",
+  "Small vessel",
+  "polyarteritis nodosa",
+  "Kawasaki disease",
+  "ANCA-associated vasculitis"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "narrowGrid": true,
+ "narrowRowH": 84,
+ "blocks": [
+  {
+   "label": "Large",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "GCA, Takayasu",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Medium",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "PAN (hep B), Kawasaki",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Small",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "ANCA: GPA (PR3), MPA (MPO), EGPA",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

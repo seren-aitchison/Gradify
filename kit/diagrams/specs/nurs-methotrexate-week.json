@@ -81,5 +81,12 @@
   }
  ],
  "narrowGrid": true,
- "narrowRowH": 62
+ "narrowRowH": 62,
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Rheumatoid arthritis",
+   "unit": "u09"
+  }
+ ]
 }

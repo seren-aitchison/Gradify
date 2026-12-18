@@ -1,0 +1,40 @@
+{
+ "id": "med-ra-t2t",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Rheumatoid arthritis",
+ "title": "Treat to target in RA",
+ "caption": "Start methotrexate within three months and escalate monthly until remission or low activity.",
+ "alt": "A cycle: start conventional DMARD, usually methotrexate, with steroid bridging if needed; measure DAS28 monthly; at target? if not, escalate: combination DMARDs, then biological or targeted synthetic DMARD.",
+ "description": [
+  "Methotrexate early.",
+  "Measure DAS28.",
+  "Escalate until target."
+ ],
+ "terms": [
+  "methotrexate",
+  "Treat to target",
+  "DAS28",
+  "biological",
+  "targeted synthetic"
+ ],
+ "kind": "cycle",
+ "steps": [
+  {
+   "label": "DMARD",
+   "note": "methotrexate ± bridging"
+  },
+  {
+   "label": "Review monthly",
+   "note": "DAS28"
+  },
+  {
+   "label": "Not at target?"
+  },
+  {
+   "label": "Escalate",
+   "note": "combination → biologic, JAK"
+  }
+ ]
+}

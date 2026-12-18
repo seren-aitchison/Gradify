@@ -1,0 +1,49 @@
+{
+ "id": "med-urticaria-types",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Urticaria and drug reactions",
+ "title": "Urticaria and angioedema",
+ "caption": "Angioedema without wheals: think ACE inhibitor or hereditary; antihistamines won't work.",
+ "alt": "Three boxes. Acute urticaria, under 6 weeks: infection, drugs, food. Chronic spontaneous, over 6 weeks: usually no external cause; antihistamine, up-dosed, then omalizumab. Angioedema without wheals: ACE inhibitor or hereditary.",
+ "description": [
+  "Acute: under 6 weeks, triggers.",
+  "Chronic: over 6 weeks, spontaneous.",
+  "Angioedema alone: ACE-i or hereditary."
+ ],
+ "terms": [
+  "Acute urticaria",
+  "chronic spontaneous urticaria",
+  "omalizumab",
+  "Angioedema",
+  "ACE inhibitor"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Acute (<6 weeks)",
+   "note": "infection, drug, food",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Chronic (>6 weeks)",
+   "note": "spontaneous; H1 antihistamine → omalizumab",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Angioedema, no wheals",
+   "note": "ACE inhibitor or hereditary",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

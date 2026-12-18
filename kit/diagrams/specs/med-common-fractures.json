@@ -1,0 +1,50 @@
+{
+ "id": "med-common-fractures",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Fractures and orthopaedic trauma",
+ "title": "Three common fractures",
+ "caption": "Every fragility fracture should prompt a bone health assessment.",
+ "alt": "Three boxes. Hip: older person after a fall, shortened externally rotated leg, surgery day of or after admission. Distal radius (Colles'): dorsal displacement after fall on outstretched hand. Scaphoid: snuffbox tenderness, X-ray may be normal, risk of avascular necrosis.",
+ "description": [
+  "Hip: shortened, externally rotated.",
+  "Colles': dorsal displacement.",
+  "Scaphoid: snuffbox; avascular necrosis."
+ ],
+ "terms": [
+  "Hip fracture",
+  "externally rotated",
+  "Distal radius",
+  "Scaphoid",
+  "anatomical snuffbox",
+  "avascular necrosis"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Hip",
+   "note": "shortened, externally rotated; surgery within a day",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Distal radius",
+   "note": "Colles': dorsal displacement, FOOSH",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Scaphoid",
+   "note": "snuffbox tender; AVN risk; may not show on X-ray",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "id": "med-red-eye",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "The red eye",
+ "title": "Red eye: benign or sight-threatening?",
+ "caption": "Always measure visual acuity: reduced vision is a red flag.",
+ "alt": "Two columns. Benign, vision normal: conjunctivitis (gritty, discharge), subconjunctival haemorrhage (painless red patch), episcleritis (mild, sectoral). Sight-threatening: acute angle-closure glaucoma (fixed mid-dilated pupil, hazy cornea), anterior uveitis (photophobia, ciliary flush), keratitis (fluorescein staining, contact lenses), scleritis (severe boring pain), chemical injury (irrigate first).",
+ "description": [
+  "Benign: conjunctivitis, subconjunctival haemorrhage, episcleritis.",
+  "Sight-threatening: glaucoma, uveitis, keratitis, scleritis, chemicals."
+ ],
+ "terms": [
+  "Conjunctivitis",
+  "Subconjunctival haemorrhage",
+  "Episcleritis",
+  "Acute angle-closure glaucoma",
+  "Anterior uveitis",
+  "Keratitis",
+  "Scleritis",
+  "Chemical injury"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 52,
+ "narrowGrid": true,
+ "narrowRowH": 64,
+ "blocks": [
+  {
+   "label": "Benign: vision normal",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Sight-threatening: same day",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Conjunctivitis",
+   "note": "gritty, discharge",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Angle-closure glaucoma",
+   "note": "fixed mid-dilated pupil",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Subconjunctival bleed",
+   "note": "painless; check BP",
+   "col": 0,
+   "row": 2,
+   "colour": "good"
+  },
+  {
+   "label": "Anterior uveitis",
+   "note": "photophobia, ciliary flush",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "Episcleritis",
+   "note": "mild, sectoral",
+   "col": 0,
+   "row": 3,
+   "colour": "good"
+  },
+  {
+   "label": "Keratitis",
+   "note": "staining; contact lenses",
+   "col": 1,
+   "row": 3,
+   "colour": "bad"
+  },
+  {
+   "label": "",
+   "col": 0,
+   "row": 4,
+   "colour": "muted"
+  },
+  {
+   "label": "Scleritis; chemical injury",
+   "note": "boring pain; irrigate first",
+   "col": 1,
+   "row": 4,
+   "colour": "bad"
+  }
+ ]
+}

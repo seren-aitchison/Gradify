@@ -93,6 +93,11 @@
    "course": "nursing",
    "lesson": "Inflammation",
    "unit": "u05"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Septic arthritis and osteomyelitis",
+   "unit": "u09"
   }
  ]
 }

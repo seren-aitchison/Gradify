@@ -1,0 +1,61 @@
+{
+ "id": "med-fracture-describe",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Fractures and orthopaedic trauma",
+ "title": "Describing a fracture",
+ "caption": "Say it in this order so the listener can picture it.",
+ "alt": "Five boxes in order: bone and site; pattern (transverse, oblique, spiral, comminuted); displacement, angulation and rotation; open or closed; joint involvement.",
+ "description": [
+  "Bone and site.",
+  "Pattern.",
+  "Displacement.",
+  "Open or closed.",
+  "Joint involvement."
+ ],
+ "terms": [
+  "transverse, oblique, spiral, comminuted",
+  "displacement",
+  "open or closed",
+  "joint involvement"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Bone, site",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pattern",
+   "note": "transverse, oblique, spiral, comminuted",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Displacement",
+   "note": "angulation, rotation",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Open or closed",
+   "col": 3,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Joint involved?",
+   "col": 4,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

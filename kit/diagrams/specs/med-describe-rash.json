@@ -1,0 +1,44 @@
+{
+ "id": "med-describe-rash",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Describing skin lesions",
+ "title": "Describing a rash systematically",
+ "caption": "Distribution first, then the individual lesion, then secondary changes.",
+ "alt": "A chain: distribution (flexural, extensor, sun-exposed, dermatomal, symmetrical); site and size; shape and colour; surface and border; configuration; secondary changes such as scale, crust, erosion or ulcer.",
+ "description": [
+  "Distribution.",
+  "Site, size.",
+  "Shape, colour.",
+  "Surface, border.",
+  "Secondary changes."
+ ],
+ "terms": [
+  "distribution",
+  "site, size, shape, colour, surface, border",
+  "scale",
+  "crust",
+  "ulcer"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Distribution",
+   "note": "flexural, extensor, dermatomal"
+  },
+  {
+   "label": "Site, size"
+  },
+  {
+   "label": "Shape, colour"
+  },
+  {
+   "label": "Surface, border"
+  },
+  {
+   "label": "Secondary",
+   "note": "scale, crust, ulcer"
+  }
+ ]
+}

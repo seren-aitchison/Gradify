@@ -53,6 +53,11 @@
    "course": "nursing",
    "lesson": "Contraindications",
    "unit": "u04"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Urticaria and drug reactions",
+   "unit": "u09"
   }
  ]
 }

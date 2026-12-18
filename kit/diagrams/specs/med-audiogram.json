@@ -1,0 +1,117 @@
+{
+ "id": "med-audiogram",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Hearing loss and tinnitus",
+ "title": "Patterns of hearing loss",
+ "caption": "Illustrative audiogram shapes, drawn with more loss higher up (clinical audiograms are drawn the other way up).",
+ "alt": "A graph of hearing loss in decibels against frequency from 250 Hz to 8 kHz. Normal hearing stays near 5 dB. Conductive loss is a flat line around 35 dB. Presbycusis slopes up steeply at high frequencies, reaching about 70 dB at 8 kHz.",
+ "description": [
+  "Normal: near 0 dB.",
+  "Conductive: flat loss.",
+  "Presbycusis: high-frequency loss."
+ ],
+ "terms": [
+  "Conductive",
+  "presbycusis",
+  "high-frequency",
+  "Audiometry"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   1,
+   6
+  ],
+  "y": [
+   0,
+   80
+  ]
+ },
+ "ticks": [
+  [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  [
+   20,
+   40,
+   60,
+   80
+  ]
+ ],
+ "grid": [
+  1,
+  20
+ ],
+ "height": [
+  290,
+  270
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "frequency (1 = 250 Hz, 3 = 1 kHz, 6 = 8 kHz)",
+  "hearing loss (dB)"
+ ],
+ "curves": [
+  {
+   "expr": "5",
+   "domain": [
+    1,
+    6
+   ],
+   "colour": "muted",
+   "width": 2.4,
+   "label": "normal",
+   "labelAt": [
+    1.5,
+    10
+   ]
+  },
+  {
+   "expr": "35",
+   "domain": [
+    1,
+    6
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "conductive",
+   "labelAt": [
+    1.6,
+    40
+   ]
+  },
+  {
+   "expr": "8+2.2*(x-1)^2",
+   "domain": [
+    1,
+    6
+   ],
+   "colour": "a4",
+   "width": 3,
+   "label": "presbycusis",
+   "labelAt": [
+    4.6,
+    46
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "8+2.2*(x-1)^2",
+   "x": 6,
+   "between": [
+    60,
+    70
+   ],
+   "name": "8 kHz loss"
+  }
+ ]
+}

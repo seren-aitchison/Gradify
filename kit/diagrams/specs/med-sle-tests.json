@@ -1,0 +1,56 @@
+{
+ "id": "med-sle-tests",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Systemic lupus erythematosus and connective tissue disease",
+ "title": "Lupus blood tests",
+ "caption": "ANA is a screening test; anti-dsDNA and complement track activity.",
+ "alt": "Three boxes. ANA: sensitive but not specific. Anti-dsDNA: specific, rises with activity. Complement C3 and C4: low in active disease. Plus urinalysis for blood and protein to catch nephritis.",
+ "description": [
+  "ANA: sensitive.",
+  "Anti-dsDNA: specific, tracks activity.",
+  "Low C3, C4 in flares.",
+  "Urine for nephritis."
+ ],
+ "terms": [
+  "ANA",
+  "anti-dsDNA",
+  "C3 and C4",
+  "urinalysis"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "ANA",
+   "note": "sensitive, not specific",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Anti-dsDNA",
+   "note": "specific; tracks activity",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "C3, C4",
+   "note": "low when active",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Urine dip",
+   "note": "blood, protein: nephritis",
+   "col": 3,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

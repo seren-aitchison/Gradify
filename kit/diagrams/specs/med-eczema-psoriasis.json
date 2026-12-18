@@ -1,0 +1,66 @@
+{
+ "id": "med-eczema-psoriasis",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Eczema and psoriasis",
+ "title": "Eczema or psoriasis?",
+ "caption": "Look at where it is and at the edges: eczema is ill-defined and flexural; psoriasis well demarcated and extensor.",
+ "alt": "Two columns. Atopic eczema: itchy, ill-defined, flexures in older children and adults, dry skin, filaggrin and atopy; emollients and topical steroids. Psoriasis: well-demarcated plaques with silvery scale, extensor surfaces, scalp, sacrum, nail pitting; vitamin D analogue with potent steroid, phototherapy, systemic drugs.",
+ "description": [
+  "Eczema: flexural, itchy, ill-defined.",
+  "Psoriasis: extensor, silvery scale, well demarcated."
+ ],
+ "terms": [
+  "Atopic eczema",
+  "filaggrin",
+  "flexures",
+  "silvery scale",
+  "extensor surfaces",
+  "vitamin D analogue"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "narrowGrid": true,
+ "narrowRowH": 84,
+ "blocks": [
+  {
+   "label": "Atopic eczema",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Psoriasis",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Flexures; itchy, ill-defined",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Extensors, scalp; silvery scale",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Emollients + steroid by site",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Steroid + vitamin D analogue",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

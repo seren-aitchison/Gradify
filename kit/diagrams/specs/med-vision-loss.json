@@ -1,0 +1,85 @@
+{
+ "id": "med-vision-loss",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Sudden loss of vision",
+ "title": "Sudden loss of vision: painless or painful",
+ "caption": "Painless and sudden is usually vascular or retinal; painful points to GCA, optic neuritis or glaucoma.",
+ "alt": "Two columns. Painless: central retinal artery occlusion (cherry-red spot), amaurosis fugax (curtain, TIA), central retinal vein occlusion (stormy sunset), retinal detachment (flashes, floaters, curtain), vitreous haemorrhage, wet macular degeneration (distortion). Painful: giant cell arteritis, optic neuritis (pain on eye movement), acute angle-closure glaucoma.",
+ "description": [
+  "Painless: CRAO, amaurosis, CRVO, detachment, vitreous bleed, wet AMD.",
+  "Painful: GCA, optic neuritis, angle closure."
+ ],
+ "terms": [
+  "Central retinal artery occlusion",
+  "cherry-red spot",
+  "Amaurosis fugax",
+  "Retinal detachment",
+  "Wet age-related macular degeneration",
+  "Optic neuritis",
+  "pain on eye movement"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 56,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "Painless",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Painful",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "CRAO: cherry-red spot",
+   "note": "amaurosis fugax = TIA",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Giant cell arteritis",
+   "note": "over 50; steroids now",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Detachment: flashes, floaters",
+   "note": "CRVO: stormy sunset",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Optic neuritis",
+   "note": "pain on eye movement",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Wet AMD: distortion",
+   "note": "vitreous haemorrhage",
+   "col": 0,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "Angle-closure glaucoma",
+   "note": "haloes, fixed pupil",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "med-diabetic-retinopathy",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Glaucoma, cataract and diabetic eye disease",
+ "title": "Grading diabetic eye disease",
+ "caption": "Maculopathy causes most visual loss; screening starts at 12.",
+ "alt": "Four boxes rising in severity: background (microaneurysms, dot and blot haemorrhages, hard exudates); pre-proliferative (cotton wool spots, venous beading, IRMA); proliferative (new vessels; laser or anti-VEGF); maculopathy (exudates or oedema near the fovea; anti-VEGF).",
+ "description": [
+  "Background.",
+  "Pre-proliferative.",
+  "Proliferative: new vessels.",
+  "Maculopathy: main cause of sight loss."
+ ],
+ "terms": [
+  "Background retinopathy",
+  "microaneurysms",
+  "Pre-proliferative",
+  "cotton wool spots",
+  "Proliferative",
+  "Maculopathy",
+  "anti-VEGF"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Background",
+   "note": "microaneurysms, blots, hard exudates",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Pre-proliferative",
+   "note": "cotton wool spots, venous beading",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Proliferative",
+   "note": "new vessels: laser, anti-VEGF",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Maculopathy",
+   "note": "oedema near fovea: anti-VEGF",
+   "col": 3,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

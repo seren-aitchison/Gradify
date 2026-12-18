@@ -1,0 +1,81 @@
+{
+ "id": "med-ctd-antibodies",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Systemic lupus erythematosus and connective tissue disease",
+ "title": "Connective tissue diseases and their antibodies",
+ "caption": "Anti-Ro in pregnancy risks congenital heart block in the baby.",
+ "alt": "Four rows. Limited systemic sclerosis (CREST): anti-centromere. Diffuse systemic sclerosis: anti-Scl-70, lung fibrosis. Sjögren's: anti-Ro and anti-La, dry eyes and mouth. Dermatomyositis: proximal weakness, heliotrope rash, Gottron's papules, cancer link.",
+ "description": [
+  "Limited scleroderma: anti-centromere.",
+  "Diffuse: anti-Scl-70.",
+  "Sjögren's: anti-Ro, anti-La.",
+  "Dermatomyositis: rash, cancer link."
+ ],
+ "terms": [
+  "Systemic sclerosis",
+  "anti-centromere",
+  "anti-Scl-70",
+  "Sjögren's syndrome",
+  "anti-Ro",
+  "heliotrope rash",
+  "Gottron's papules"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 60,
+ "narrowGrid": true,
+ "narrowRowH": 76,
+ "blocks": [
+  {
+   "label": "Limited scleroderma (CREST)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "anti-centromere",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Diffuse scleroderma",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "anti-Scl-70; lung fibrosis",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sjögren's",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "anti-Ro, anti-La; dry eyes, mouth",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Dermatomyositis",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "heliotrope, Gottron's; cancer",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

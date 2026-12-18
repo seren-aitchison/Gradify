@@ -1,0 +1,83 @@
+{
+ "id": "med-rinne-weber",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Hearing loss and tinnitus",
+ "title": "Reading Rinne and Weber together",
+ "caption": "Example: left Rinne negative and Weber to the left means conductive loss in the left ear.",
+ "alt": "A table. Conductive loss in one ear: Rinne negative on that side (bone louder than air); Weber lateralises to the affected ear. Sensorineural loss in one ear: Rinne positive both sides (air louder than bone); Weber lateralises to the better ear.",
+ "description": [
+  "Conductive: Rinne negative, Weber to the bad ear.",
+  "Sensorineural: Rinne positive, Weber to the good ear."
+ ],
+ "terms": [
+  "Rinne test",
+  "Weber test",
+  "conductive loss",
+  "sensorineural loss",
+  "lateralises"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 64,
+ "narrowGrid": true,
+ "narrowRowH": 80,
+ "blocks": [
+  {
+   "label": "",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Rinne (affected ear)",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Weber",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Conductive",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Bone > air (negative)",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "To the affected ear",
+   "col": 2,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Sensorineural",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Air > bone (positive)",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "To the better ear",
+   "col": 2,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

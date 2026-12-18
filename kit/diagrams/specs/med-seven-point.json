@@ -1,0 +1,48 @@
+{
+ "id": "med-seven-point",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Skin cancer",
+ "title": "The weighted seven-point checklist, worked",
+ "caption": "A score of 3 or more prompts a suspected cancer referral. Worked example: a mole that has grown (2) and is itchy (1) scores 3: refer.",
+ "alt": "Two columns. Major features, 2 points each: change in size, irregular shape, irregular colour. Minor features, 1 point each: diameter 7 mm or more, inflammation, oozing, change in sensation. Example: grown plus itchy equals 3, refer.",
+ "description": [
+  "Major (2 each): size, shape, colour change.",
+  "Minor (1 each): ≥7 mm, inflamed, oozing, sensation.",
+  "3 or more: refer."
+ ],
+ "terms": [
+  "Weighted seven-point checklist",
+  "major features",
+  "minor features",
+  "irregular shape"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Major: 2 points each",
+   "note": "change in size, irregular shape, irregular colour",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Minor: 1 point each",
+   "note": "≥7 mm, inflamed, oozing, altered sensation",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Grown (2) + itchy (1) = 3 → suspected cancer referral",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "bad"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "med-gout-plan",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Gout and pseudogout",
+ "title": "Treating gout now and later",
+ "caption": "Start urate-lowering therapy with flare prophylaxis, because attacks can flare at first.",
+ "alt": "A chain: acute attack, NSAID, colchicine or short steroid, plus rest, ice and elevation; recheck urate two weeks after it settles; urate-lowering therapy (allopurinol or febuxostat) for recurrent attacks, tophi, CKD or erosions, titrated to target; colchicine or NSAID prophylaxis when starting.",
+ "description": [
+  "Acute: NSAID, colchicine or steroid.",
+  "Recheck urate after 2 weeks.",
+  "ULT titrated to target.",
+  "Prophylaxis when starting ULT."
+ ],
+ "terms": [
+  "colchicine",
+  "Urate-lowering therapy",
+  "allopurinol",
+  "febuxostat",
+  "prophylaxis"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Acute attack",
+   "note": "NSAID, colchicine, steroid"
+  },
+  {
+   "label": "Recheck urate",
+   "note": "2 weeks later"
+  },
+  {
+   "label": "Allopurinol",
+   "note": "titrate to target"
+  },
+  {
+   "label": "Cover with colchicine",
+   "note": "while starting"
+  }
+ ]
+}

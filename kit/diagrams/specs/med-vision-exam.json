@@ -1,0 +1,43 @@
+{
+ "id": "med-vision-exam",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Sudden loss of vision",
+ "title": "Examining sudden visual loss",
+ "caption": "A relative afferent pupillary defect points to the optic nerve or a large retinal problem.",
+ "alt": "A chain: visual acuity; pupils for a relative afferent pupillary defect; visual fields; fundus; blood pressure; ask about headache, jaw claudication and vascular risk.",
+ "description": [
+  "Acuity.",
+  "Pupils (RAPD).",
+  "Fields.",
+  "Fundus.",
+  "BP and GCA questions."
+ ],
+ "terms": [
+  "visual acuity",
+  "relative afferent pupillary defect",
+  "fields",
+  "fundus",
+  "jaw claudication"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Acuity"
+  },
+  {
+   "label": "Pupils",
+   "note": "RAPD?"
+  },
+  {
+   "label": "Fields"
+  },
+  {
+   "label": "Fundus"
+  },
+  {
+   "label": "BP, GCA symptoms"
+  }
+ ]
+}

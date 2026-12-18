@@ -1,0 +1,44 @@
+{
+ "id": "med-hot-joint",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Septic arthritis and osteomyelitis",
+ "title": "The acute hot swollen joint",
+ "caption": "Treat as septic until proven otherwise; never inject steroid into it.",
+ "alt": "A chain: assume septic; aspirate before antibiotics if no delay, for Gram stain, culture, crystals and cell count; blood cultures; empirical IV antibiotics (immediately if septic); orthopaedic washout.",
+ "description": [
+  "Assume septic.",
+  "Aspirate: Gram, culture, crystals.",
+  "Blood cultures.",
+  "IV antibiotics.",
+  "Washout."
+ ],
+ "terms": [
+  "acute hot swollen joint",
+  "Aspirate the joint",
+  "blood cultures",
+  "intravenous antibiotics",
+  "washout"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Assume septic"
+  },
+  {
+   "label": "Aspirate",
+   "note": "Gram, culture, crystals"
+  },
+  {
+   "label": "Blood cultures"
+  },
+  {
+   "label": "IV antibiotics"
+  },
+  {
+   "label": "Washout",
+   "note": "orthopaedics"
+  }
+ ]
+}

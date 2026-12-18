@@ -1,0 +1,48 @@
+{
+ "id": "med-hn-risk",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Head and neck cancer",
+ "title": "Risk factors for head and neck cancer",
+ "caption": "Tobacco and alcohol multiply each other's effect; HPV-positive oropharyngeal cancer has a better prognosis.",
+ "alt": "Squamous cell carcinoma in the centre with four arrows in: tobacco; alcohol; betel quid and areca nut; HPV type 16, especially oropharyngeal cancer in younger non-smokers.",
+ "description": [
+  "Tobacco.",
+  "Alcohol.",
+  "Betel quid, areca nut.",
+  "HPV 16."
+ ],
+ "terms": [
+  "tobacco",
+  "alcohol",
+  "betel quid",
+  "Human papillomavirus (HPV)",
+  "oropharyngeal"
+ ],
+ "count": 5,
+ "centre": {
+  "label": "Head and neck SCC",
+  "note": "≈90% of cases"
+ },
+ "arms": [
+  {
+   "label": "Tobacco",
+   "dir": 45
+  },
+  {
+   "label": "Alcohol",
+   "note": "multiplies tobacco",
+   "dir": 135
+  },
+  {
+   "label": "Betel, areca nut",
+   "dir": 225
+  },
+  {
+   "label": "HPV 16",
+   "note": "oropharynx",
+   "dir": 315
+  }
+ ]
+}

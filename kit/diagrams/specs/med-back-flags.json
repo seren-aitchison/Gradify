@@ -1,0 +1,93 @@
+{
+ "id": "med-back-flags",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Back pain",
+ "title": "Back pain red flags",
+ "caption": "Most back pain is non-specific and needs no imaging; these are the exceptions.",
+ "alt": "Five rows pairing a pattern with a cause: bilateral sciatica, saddle anaesthesia, bladder or bowel change, cauda equina syndrome; cancer history, weight loss, over 50, night pain, malignancy; fever, injecting drug use, immunosuppression, infection; osteoporosis, steroids, trauma, fracture; young adult with inflammatory features, axial spondyloarthritis.",
+ "description": [
+  "Saddle anaesthesia, bladder: cauda equina.",
+  "Cancer history, night pain: malignancy.",
+  "Fever, IVDU: infection.",
+  "Steroids, trauma: fracture.",
+  "Young, inflammatory: axial SpA."
+ ],
+ "terms": [
+  "Cauda equina syndrome",
+  "saddle anaesthesia",
+  "Malignancy",
+  "Infection",
+  "Fracture",
+  "Inflammatory"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 52,
+ "narrowGrid": true,
+ "narrowRowH": 70,
+ "blocks": [
+  {
+   "label": "Saddle numbness, bladder, bilateral sciatica",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Cauda equina: emergency MRI",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Cancer history, weight loss, night pain",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "Malignancy",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Fever, injecting drugs, immunosuppressed",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "Infection",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Osteoporosis, steroids, trauma",
+   "col": 0,
+   "row": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "Fracture",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Young, inflammatory pattern",
+   "col": 0,
+   "row": 4,
+   "colour": "muted"
+  },
+  {
+   "label": "Axial spondyloarthritis",
+   "col": 1,
+   "row": 4,
+   "colour": "a3"
+  }
+ ]
+}

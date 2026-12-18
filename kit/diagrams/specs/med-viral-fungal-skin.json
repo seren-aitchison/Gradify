@@ -1,0 +1,50 @@
+{
+ "id": "med-viral-fungal-skin",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Skin infections and infestations",
+ "title": "Shingles, tinea and scabies",
+ "caption": "A topical steroid on tinea can mask it: tinea incognito.",
+ "alt": "Three boxes. Shingles: painful vesicles in one dermatome, not crossing the midline; antivirals early. Tinea: annular scaly patch with an active raised edge. Scabies: intense night itch, burrows in finger webs, wrists and genitals; treat the patient and all contacts.",
+ "description": [
+  "Shingles: one dermatome.",
+  "Tinea: annular, active edge.",
+  "Scabies: burrows; treat contacts."
+ ],
+ "terms": [
+  "Herpes zoster",
+  "dermatome",
+  "Tinea",
+  "tinea incognito",
+  "Scabies",
+  "burrows"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Shingles",
+   "note": "one dermatome, not crossing midline",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Tinea",
+   "note": "annular, scaly, active edge",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Scabies",
+   "note": "night itch, burrows; treat contacts",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

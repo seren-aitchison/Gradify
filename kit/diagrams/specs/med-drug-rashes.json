@@ -1,0 +1,57 @@
+{
+ "id": "med-drug-rashes",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Urticaria and drug reactions",
+ "title": "Drug reactions by severity",
+ "caption": "Mucosal erosions or skin pain signal SJS or TEN: stop the drug and get specialist care urgently.",
+ "alt": "Four boxes from least to most serious: fixed drug eruption, recurring at the same site; morbilliform eruption, 4–14 days after starting; DRESS, fever, facial swelling, eosinophilia, organ involvement; SJS and TEN, painful dusky skin, blisters, mucosal erosions.",
+ "description": [
+  "Fixed drug eruption.",
+  "Morbilliform: commonest.",
+  "DRESS: eosinophilia, organs.",
+  "SJS/TEN: mucosal erosions."
+ ],
+ "terms": [
+  "Fixed drug eruption",
+  "Morbilliform",
+  "DRESS",
+  "Stevens-Johnson syndrome",
+  "mucosal erosions"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Fixed drug eruption",
+   "note": "same site each time",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Morbilliform",
+   "note": "4–14 days; commonest",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "DRESS",
+   "note": "fever, eosinophilia, liver",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "SJS / TEN",
+   "note": "blisters, mucosal erosions",
+   "col": 3,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

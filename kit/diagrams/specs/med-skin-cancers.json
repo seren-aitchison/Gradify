@@ -1,0 +1,50 @@
+{
+ "id": "med-skin-cancers",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Skin cancer",
+ "title": "Three skin cancers",
+ "caption": "Melanoma is the least common but causes most skin cancer deaths.",
+ "alt": "Three boxes. BCC: commonest, pearly nodule with rolled edge and telangiectasia, slow, very rarely spreads. SCC: keratinising crusted nodule on sun-damaged skin, can metastasise. Melanoma: changing pigmented lesion, prognosis by Breslow thickness.",
+ "description": [
+  "BCC: pearly, rolled edge.",
+  "SCC: crusted, can spread.",
+  "Melanoma: Breslow thickness."
+ ],
+ "terms": [
+  "Basal cell carcinoma",
+  "rolled edge",
+  "telangiectasia",
+  "Squamous cell carcinoma",
+  "Melanoma",
+  "Breslow thickness"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "BCC",
+   "note": "pearly, rolled edge, telangiectasia; slow",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "SCC",
+   "note": "crusted, keratinising; can metastasise",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Melanoma",
+   "note": "changing mole; Breslow thickness",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "med-hearing-referral",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Hearing loss and tinnitus",
+ "title": "Hearing loss that needs urgent action",
+ "caption": "Sudden sensorineural loss is an ENT emergency: seen within 24 hours.",
+ "alt": "Three boxes. Sudden sensorineural loss over 3 days or less within 30 days: immediate referral, seen within 24 hours. Unilateral or asymmetrical sensorineural loss: specialist assessment and MRI for vestibular schwannoma. With neurological signs or after head injury: urgent assessment.",
+ "description": [
+  "Sudden SNHL: within 24 hours.",
+  "Asymmetrical: MRI for schwannoma.",
+  "Neurological signs: urgent."
+ ],
+ "terms": [
+  "Sudden sensorineural hearing loss",
+  "within 24 hours",
+  "vestibular schwannoma",
+  "MRI"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Sudden SNHL",
+   "note": "≤3 days: seen within 24 h",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Asymmetrical SNHL",
+   "note": "MRI: vestibular schwannoma?",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Neuro signs, head injury",
+   "note": "urgent assessment",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

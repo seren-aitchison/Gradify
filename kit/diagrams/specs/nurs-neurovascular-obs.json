@@ -77,6 +77,11 @@
    "course": "nursing",
    "lesson": "Musculoskeletal disease",
    "unit": "u05"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Fractures and orthopaedic trauma",
+   "unit": "u09"
   }
  ]
 }

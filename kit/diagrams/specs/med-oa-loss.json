@@ -1,0 +1,57 @@
+{
+ "id": "med-oa-loss",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Osteoarthritis",
+ "title": "OA on X-ray: LOSS",
+ "caption": "X-ray severity correlates poorly with symptoms, and NICE diagnoses OA clinically in people over 45.",
+ "alt": "Four boxes spelling LOSS: loss of joint space; osteophytes; subchondral sclerosis; subchondral cysts.",
+ "description": [
+  "Loss of joint space.",
+  "Osteophytes.",
+  "Subchondral sclerosis.",
+  "Subchondral cysts."
+ ],
+ "terms": [
+  "LOSS",
+  "loss of joint space",
+  "osteophytes",
+  "subchondral sclerosis",
+  "subchondral cysts"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "L",
+   "note": "loss of joint space",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "O",
+   "note": "osteophytes",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "S",
+   "note": "subchondral sclerosis",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "S",
+   "note": "subchondral cysts",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

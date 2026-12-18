@@ -1,0 +1,42 @@
+{
+ "id": "med-back-dodont",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Back pain",
+ "title": "Back pain and sciatica: NICE do and don't",
+ "caption": "Many familiar drugs don't help sciatica and carry harms.",
+ "alt": "Two columns. Do: stay active, exercise programmes, manual or psychological therapy with exercise, NSAID at lowest dose, STarT Back stratification. Don't: routine imaging, paracetamol alone, opioids for chronic pain; for sciatica, gabapentinoids, other antiepileptics, oral steroids, benzodiazepines.",
+ "description": [
+  "Do: stay active, exercise, NSAID, STarT Back.",
+  "Don't: routine imaging, opioids, gabapentinoids for sciatica."
+ ],
+ "terms": [
+  "STarT Back",
+  "active",
+  "exercise",
+  "gabapentinoids",
+  "benzodiazepines",
+  "opioids"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 170,
+ "blocks": [
+  {
+   "label": "Do",
+   "note": "stay active; exercise; NSAID short-term; STarT Back",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Don't",
+   "note": "routine imaging; paracetamol alone; opioids; gabapentinoids, steroids, benzos for sciatica",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

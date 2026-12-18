@@ -65,5 +65,12 @@
    "note": "changing: escalate",
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Skin cancer",
+   "unit": "u09"
+  }
  ]
 }

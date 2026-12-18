@@ -1,0 +1,39 @@
+{
+ "id": "med-back-pain-type",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Seronegative spondyloarthropathies",
+ "title": "Inflammatory or mechanical back pain?",
+ "caption": "Inflammatory back pain in a young adult should prompt referral for axial spondyloarthritis.",
+ "alt": "Two columns. Inflammatory: onset under 40, gradual, morning stiffness, better with exercise, worse with rest, night pain. Mechanical: any age, often sudden, worse with activity, better with rest.",
+ "description": [
+  "Inflammatory: young, gradual, morning stiffness, better with exercise.",
+  "Mechanical: worse with use, better with rest."
+ ],
+ "terms": [
+  "inflammatory back pain",
+  "onset under 40",
+  "morning stiffness"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Inflammatory",
+   "note": "under 40, gradual, morning stiffness, eases with exercise",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Mechanical",
+   "note": "any age, worse with activity, eases with rest",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "med-glaucoma-cataract",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Glaucoma, cataract and diabetic eye disease",
+ "title": "Glaucoma or cataract?",
+ "caption": "Glaucoma steals the periphery silently; cataract blurs everything and is fixable.",
+ "alt": "Two columns. Chronic open-angle glaucoma: optic disc cupping, peripheral field loss, usually raised pressure, no symptoms until late; laser trabeculoplasty or prostaglandin drops. Cataract: lens opacity, gradual blur, glare at night, faded colours; phacoemulsification when quality of life is affected.",
+ "description": [
+  "Glaucoma: cupping, peripheral fields; lower pressure.",
+  "Cataract: blur, glare; phacoemulsification."
+ ],
+ "terms": [
+  "optic disc cupping",
+  "peripheral visual field loss",
+  "selective laser trabeculoplasty",
+  "prostaglandin analogues",
+  "Cataract",
+  "glare",
+  "Phacoemulsification"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "narrowGrid": true,
+ "narrowRowH": 84,
+ "blocks": [
+  {
+   "label": "Open-angle glaucoma",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cataract",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Disc cupping; peripheral loss; silent",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Blur, glare, faded colours",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Laser trabeculoplasty, prostaglandin drops",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Phacoemulsification + lens implant",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  }
+ ]
+}

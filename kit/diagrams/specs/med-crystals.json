@@ -1,0 +1,65 @@
+{
+ "id": "med-crystals",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Gout and pseudogout",
+ "title": "Gout or pseudogout: the crystals",
+ "caption": "Always send aspirate for Gram stain and culture too: crystals and infection can coexist.",
+ "alt": "Two columns. Gout: monosodium urate, needle-shaped, negatively birefringent; classic big toe. Pseudogout: calcium pyrophosphate, rhomboid, positively birefringent; knee or wrist in older people.",
+ "description": [
+  "Gout: needle-shaped, negative birefringence.",
+  "Pseudogout: rhomboid, positive birefringence."
+ ],
+ "terms": [
+  "monosodium urate",
+  "negatively birefringent",
+  "Calcium pyrophosphate",
+  "positively birefringent",
+  "rhomboid"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "narrowGrid": true,
+ "narrowRowH": 84,
+ "blocks": [
+  {
+   "label": "Gout",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Pseudogout (CPPD)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Urate: needles, negative",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "CPP: rhomboids, positive",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Big toe; high urate",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Knee, wrist; older",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  }
+ ]
+}

@@ -55,5 +55,12 @@
    "label": "Orthogeriatric care",
    "note": "falls and bone health"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Fractures and orthopaedic trauma",
+   "unit": "u09"
+  }
  ]
 }

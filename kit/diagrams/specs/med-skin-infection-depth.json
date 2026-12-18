@@ -1,0 +1,49 @@
+{
+ "id": "med-skin-infection-depth",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Skin infections and infestations",
+ "title": "Skin infections by depth",
+ "caption": "Pain out of proportion to the signs means necrotising fasciitis until proven otherwise.",
+ "alt": "Three layers from surface to deep. Impetigo: epidermis, honey-coloured crusts. Cellulitis: dermis and subcutis, spreading erythema, mark the edge. Necrotising fasciitis: fascia, pain out of proportion, rapid spread, toxicity; urgent surgical debridement.",
+ "description": [
+  "Impetigo: surface, honey crusts.",
+  "Cellulitis: dermis, spreading redness.",
+  "Necrotising fasciitis: fascia, surgical emergency."
+ ],
+ "terms": [
+  "Impetigo",
+  "honey-coloured crusts",
+  "Cellulitis",
+  "Necrotising fasciitis",
+  "pain out of proportion"
+ ],
+ "cols": 1,
+ "rows": 3,
+ "cover": true,
+ "rowH": 64,
+ "blocks": [
+  {
+   "label": "Impetigo: epidermis",
+   "note": "honey-coloured crusts",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Cellulitis: dermis, subcutis",
+   "note": "spreading erythema; mark the edge",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Necrotising fasciitis: fascia",
+   "note": "pain out of proportion; debride urgently",
+   "col": 0,
+   "row": 2,
+   "colour": "bad"
+  }
+ ]
+}

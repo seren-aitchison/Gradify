@@ -71,5 +71,12 @@
    "note": "small-vessel vasculitis",
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Systemic lupus erythematosus and connective tissue disease",
+   "unit": "u09"
+  }
  ]
 }

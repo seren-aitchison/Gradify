@@ -1,0 +1,49 @@
+{
+ "id": "med-vertigo-timing",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Vertigo",
+ "title": "Vertigo by how long it lasts",
+ "caption": "Duration is the best single clue to the cause.",
+ "alt": "Three boxes. Seconds to under a minute, with head movement: BPPV, Dix-Hallpike test. 20 minutes to 12 hours, recurrent, with low-frequency hearing loss, tinnitus, fullness: Ménière's disease. Days, continuous, after a virus: vestibular neuritis (labyrinthitis if hearing lost).",
+ "description": [
+  "Under a minute: BPPV.",
+  "20 min–12 h: Ménière's.",
+  "Days: vestibular neuritis."
+ ],
+ "terms": [
+  "Benign paroxysmal positional vertigo",
+  "Dix-Hallpi",
+  "Ménière's disease",
+  "Vestibular neuritis",
+  "labyrinthitis"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "<1 minute",
+   "note": "BPPV: head movement; Dix-Hallpike",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "20 min–12 h",
+   "note": "Ménière's: low-tone loss, tinnitus",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Days",
+   "note": "vestibular neuritis; ± hearing loss = labyrinthitis",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

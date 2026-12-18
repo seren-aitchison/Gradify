@@ -10,5 +10,6 @@ import { PLAN as U05 } from "./medicine/u05.mjs";
 import { PLAN as U06 } from "./medicine/u06.mjs";
 import { PLAN as U07 } from "./medicine/u07.mjs";
 import { PLAN as U08 } from "./medicine/u08.mjs";
+import { PLAN as U09 } from "./medicine/u09.mjs";
 export const NAME = "Medicine";
-export const PLAN = [...U01, ...U02, ...U03, ...U04, ...U05, ...U06, ...U07, ...U08];
+export const PLAN = [...U01, ...U02, ...U03, ...U04, ...U05, ...U06, ...U07, ...U08, ...U09];

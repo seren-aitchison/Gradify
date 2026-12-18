@@ -1,0 +1,115 @@
+{
+ "id": "med-lesion-terms",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Describing skin lesions",
+ "title": "Primary skin lesions",
+ "caption": "Give measurements: size cut-offs between small and large vary between textbooks.",
+ "alt": "A grid: flat lesions, macule (small) and patch (large); raised solid, papule (small), nodule (large), plaque (flat-topped, broad); fluid-filled, vesicle (small), bulla (large), pustule (pus); transient, wheal.",
+ "description": [
+  "Flat: macule, patch.",
+  "Raised: papule, nodule, plaque.",
+  "Fluid: vesicle, bulla, pustule.",
+  "Transient: wheal."
+ ],
+ "terms": [
+  "Macule",
+  "patch",
+  "Papule",
+  "nodule",
+  "plaque",
+  "Vesicle",
+  "bulla",
+  "pustule",
+  "wheal"
+ ],
+ "cols": 4,
+ "rows": 3,
+ "cover": true,
+ "rowH": 60,
+ "narrowGrid": true,
+ "narrowRowH": 70,
+ "blocks": [
+  {
+   "label": "Flat",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Macule",
+   "note": "small",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Patch",
+   "note": "large",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "",
+   "col": 3,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Raised",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "Papule",
+   "note": "small",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Nodule",
+   "note": "large",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Plaque",
+   "note": "flat-topped",
+   "col": 3,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Fluid",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "Vesicle",
+   "note": "small",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Bulla",
+   "note": "large",
+   "col": 2,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Pustule",
+   "note": "pus",
+   "col": 3,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

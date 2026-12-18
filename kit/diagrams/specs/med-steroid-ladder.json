@@ -1,0 +1,54 @@
+{
+ "id": "med-steroid-ladder",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Eczema and psoriasis",
+ "title": "Topical steroid potency",
+ "caption": "Match potency to severity and site: mild for the face, stronger for thick skin.",
+ "alt": "Four steps rising in potency: mild (such as hydrocortisone 1%), face and flexures; moderate; potent; very potent, thick skin of palms and soles under specialist guidance.",
+ "description": [
+  "Mild: face.",
+  "Moderate.",
+  "Potent: body flares.",
+  "Very potent: palms, soles."
+ ],
+ "terms": [
+  "topical corticosteroids",
+  "potency",
+  "mild for the face"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Mild",
+   "note": "hydrocortisone 1%; face",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Moderate",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Potent",
+   "note": "body flares",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Very potent",
+   "note": "palms, soles",
+   "col": 3,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

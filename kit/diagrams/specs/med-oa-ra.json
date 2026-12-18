@@ -1,0 +1,100 @@
+{
+ "id": "med-oa-ra",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Rheumatoid arthritis",
+ "title": "Osteoarthritis or rheumatoid arthritis?",
+ "caption": "Morning stiffness is the quickest discriminator: under 30 minutes in OA, over 30 in RA.",
+ "alt": "Two columns compared. OA: pain on use, stiffness under 30 minutes, bony swelling, DIP and PIP (Heberden's, Bouchard's nodes), X-ray LOSS. RA: symmetrical small-joint polyarthritis (MCP, PIP, MTP), stiffness over 30 minutes, soft swelling, rheumatoid factor and anti-CCP, erosions.",
+ "description": [
+  "OA: use-related, short stiffness, DIP.",
+  "RA: symmetrical small joints, long stiffness, MCP, antibodies."
+ ],
+ "terms": [
+  "symmetrical polyarthritis",
+  "morning stiffness over 30 minutes",
+  "anti-CCP",
+  "erosions"
+ ],
+ "cols": 3,
+ "rows": 4,
+ "cover": true,
+ "rowH": 56,
+ "narrowGrid": true,
+ "narrowRowH": 72,
+ "blocks": [
+  {
+   "label": "",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "OA",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "RA",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Stiffness",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "<30 min",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": ">30 min",
+   "col": 2,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Joints",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "DIP, PIP, knee, hip",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "MCP, PIP, MTP, symmetrical",
+   "col": 2,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Tests",
+   "col": 0,
+   "row": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "clinical; X-ray LOSS",
+   "col": 1,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "RF, anti-CCP; erosions",
+   "col": 2,
+   "row": 3,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "med-ent-emergencies",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Ear, nose and throat infections",
+ "title": "ENT infection emergencies",
+ "caption": "With suspected epiglottitis, do not examine the throat: secure the airway first.",
+ "alt": "Five boxes: quinsy (trismus, hot potato voice, displaced uvula; drainage); mastoiditis (swelling behind the ear, ear pushed forward); necrotising otitis externa (older, diabetic); orbital cellulitis (painful or reduced eye movements, reduced vision); epiglottitis (drooling, stridor, toxic).",
+ "description": [
+  "Quinsy.",
+  "Mastoiditis.",
+  "Necrotising otitis externa.",
+  "Orbital cellulitis.",
+  "Epiglottitis: don't examine."
+ ],
+ "terms": [
+  "Quinsy",
+  "trismus",
+  "Mastoiditis",
+  "Necrotising (malignant) otitis externa",
+  "Orbital cellulitis",
+  "Epiglottitis"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Quinsy",
+   "note": "trismus, hot potato voice",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Mastoiditis",
+   "note": "ear pushed forward",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Necrotising otitis externa",
+   "note": "older, diabetic",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Orbital cellulitis",
+   "note": "painful eye movements",
+   "col": 3,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Epiglottitis",
+   "note": "drooling, stridor: airway",
+   "col": 4,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

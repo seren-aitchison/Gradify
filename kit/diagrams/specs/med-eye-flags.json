@@ -1,0 +1,62 @@
+{
+ "id": "med-eye-flags",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "The red eye",
+ "title": "Red eye red flags",
+ "caption": "Any one of these needs same-day ophthalmology assessment.",
+ "alt": "Red flags in the centre with eight arms: reduced vision; moderate or severe pain; photophobia; ciliary flush; abnormal pupil; hazy cornea; contact lens wear; trauma or chemical injury.",
+ "description": [
+  "Reduced vision, pain, photophobia.",
+  "Ciliary flush, abnormal pupil, hazy cornea.",
+  "Contact lenses, trauma, chemicals."
+ ],
+ "terms": [
+  "Red flags",
+  "reduced vision",
+  "photophobia",
+  "ciliary flush",
+  "an abnormal pupil",
+  "a hazy cornea",
+  "contact lens"
+ ],
+ "count": 9,
+ "centre": {
+  "label": "Same-day eye review"
+ },
+ "arms": [
+  {
+   "label": "Reduced vision",
+   "dir": 0
+  },
+  {
+   "label": "Moderate–severe pain",
+   "dir": 45
+  },
+  {
+   "label": "Photophobia",
+   "dir": 90
+  },
+  {
+   "label": "Ciliary flush",
+   "dir": 135
+  },
+  {
+   "label": "Abnormal pupil",
+   "dir": 180
+  },
+  {
+   "label": "Hazy cornea",
+   "dir": 225
+  },
+  {
+   "label": "Contact lenses",
+   "dir": 270
+  },
+  {
+   "label": "Trauma, chemical",
+   "dir": 315
+  }
+ ]
+}

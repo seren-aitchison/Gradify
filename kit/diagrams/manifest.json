@@ -149974,7 +149974,13 @@
   ],
   "course": "medicine",
   "lesson": "Hypersensitivity and autoimmunity",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Systemic lupus erythematosus and connective tissue disease",
+    "unit": "u09"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -149987,6 +149993,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Systemic lupus erythematosus and connective tissue disease",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -150558,7 +150569,13 @@
   ],
   "course": "medicine",
   "lesson": "Hypersensitivity and autoimmunity",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Urticaria and drug reactions",
+    "unit": "u09"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -150571,6 +150588,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Urticaria and drug reactions",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -161178,6 +161200,11 @@
     "course": "medicine",
     "lesson": "Oncological emergencies",
     "unit": "u08"
+   },
+   {
+    "course": "medicine",
+    "lesson": "Back pain",
+    "unit": "u09"
    }
   ],
   "renderer": "blocks",
@@ -161197,6 +161224,11 @@
     "name": "also placed in medicine: Oncological emergencies",
     "ok": true,
     "detail": "kit/courses/medicine/notes/u08.js"
+   },
+   {
+    "name": "also placed in medicine: Back pain",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -161842,7 +161874,13 @@
   ],
   "course": "medicine",
   "lesson": "Headache",
-  "also": [],
+  "also": [
+   {
+    "course": "medicine",
+    "lesson": "Vasculitis and polymyalgia rheumatica",
+    "unit": "u09"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -161855,6 +161893,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in medicine: Vasculitis and polymyalgia rheumatica",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -166066,6 +166109,2252 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-audiogram": {
+  "title": "Patterns of hearing loss",
+  "caption": "Illustrative audiogram shapes, drawn with more loss higher up (clinical audiograms are drawn the other way up).",
+  "alt": "A graph of hearing loss in decibels against frequency from 250 Hz to 8 kHz. Normal hearing stays near 5 dB. Conductive loss is a flat line around 35 dB. Presbycusis slopes up steeply at high frequencies, reaching about 70 dB at 8 kHz.",
+  "description": [
+   "Normal: near 0 dB.",
+   "Conductive: flat loss.",
+   "Presbycusis: high-frequency loss."
+  ],
+  "course": "medicine",
+  "lesson": "Hearing loss and tinnitus",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Hearing loss and tinnitus"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "8 kHz loss",
+    "ok": true,
+    "detail": "8+2.2*(x-1)^2 at 6 = 63; expected 60–70"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-back-dodont": {
+  "title": "Back pain and sciatica: NICE do and don't",
+  "caption": "Many familiar drugs don't help sciatica and carry harms.",
+  "alt": "Two columns. Do: stay active, exercise programmes, manual or psychological therapy with exercise, NSAID at lowest dose, STarT Back stratification. Don't: routine imaging, paracetamol alone, opioids for chronic pain; for sciatica, gabapentinoids, other antiepileptics, oral steroids, benzodiazepines.",
+  "description": [
+   "Do: stay active, exercise, NSAID, STarT Back.",
+   "Don't: routine imaging, opioids, gabapentinoids for sciatica."
+  ],
+  "course": "medicine",
+  "lesson": "Back pain",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Back pain"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-back-flags": {
+  "title": "Back pain red flags",
+  "caption": "Most back pain is non-specific and needs no imaging; these are the exceptions.",
+  "alt": "Five rows pairing a pattern with a cause: bilateral sciatica, saddle anaesthesia, bladder or bowel change, cauda equina syndrome; cancer history, weight loss, over 50, night pain, malignancy; fever, injecting drug use, immunosuppression, infection; osteoporosis, steroids, trauma, fracture; young adult with inflammatory features, axial spondyloarthritis.",
+  "description": [
+   "Saddle anaesthesia, bladder: cauda equina.",
+   "Cancer history, night pain: malignancy.",
+   "Fever, IVDU: infection.",
+   "Steroids, trauma: fracture.",
+   "Young, inflammatory: axial SpA."
+  ],
+  "course": "medicine",
+  "lesson": "Back pain",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Back pain"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-back-pain-type": {
+  "title": "Inflammatory or mechanical back pain?",
+  "caption": "Inflammatory back pain in a young adult should prompt referral for axial spondyloarthritis.",
+  "alt": "Two columns. Inflammatory: onset under 40, gradual, morning stiffness, better with exercise, worse with rest, night pain. Mechanical: any age, often sudden, worse with activity, better with rest.",
+  "description": [
+   "Inflammatory: young, gradual, morning stiffness, better with exercise.",
+   "Mechanical: worse with use, better with rest."
+  ],
+  "course": "medicine",
+  "lesson": "Seronegative spondyloarthropathies",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Seronegative spondyloarthropathies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-central-vertigo": {
+  "title": "When vertigo might be a stroke",
+  "caption": "In acute continuous vertigo a normal head impulse test is worrying: it suggests a central cause.",
+  "alt": "Posterior circulation stroke in the centre with four arms: new headache; inability to stand or walk; other neurological signs such as diplopia or dysarthria; HINTS findings suggesting a central cause, including a normal head impulse.",
+  "description": [
+   "New headache.",
+   "Can't stand or walk.",
+   "Other neurological signs.",
+   "Central HINTS, such as a normal head impulse."
+  ],
+  "course": "medicine",
+  "lesson": "Vertigo",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Vertigo"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "New headache, Can't stand or walk, Diplopia, dysarthria, Central HINTS"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-common-fractures": {
+  "title": "Three common fractures",
+  "caption": "Every fragility fracture should prompt a bone health assessment.",
+  "alt": "Three boxes. Hip: older person after a fall, shortened externally rotated leg, surgery day of or after admission. Distal radius (Colles'): dorsal displacement after fall on outstretched hand. Scaphoid: snuffbox tenderness, X-ray may be normal, risk of avascular necrosis.",
+  "description": [
+   "Hip: shortened, externally rotated.",
+   "Colles': dorsal displacement.",
+   "Scaphoid: snuffbox; avascular necrosis."
+  ],
+  "course": "medicine",
+  "lesson": "Fractures and orthopaedic trauma",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Fractures and orthopaedic trauma"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-crystals": {
+  "title": "Gout or pseudogout: the crystals",
+  "caption": "Always send aspirate for Gram stain and culture too: crystals and infection can coexist.",
+  "alt": "Two columns. Gout: monosodium urate, needle-shaped, negatively birefringent; classic big toe. Pseudogout: calcium pyrophosphate, rhomboid, positively birefringent; knee or wrist in older people.",
+  "description": [
+   "Gout: needle-shaped, negative birefringence.",
+   "Pseudogout: rhomboid, positive birefringence."
+  ],
+  "course": "medicine",
+  "lesson": "Gout and pseudogout",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Gout and pseudogout"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ctd-antibodies": {
+  "title": "Connective tissue diseases and their antibodies",
+  "caption": "Anti-Ro in pregnancy risks congenital heart block in the baby.",
+  "alt": "Four rows. Limited systemic sclerosis (CREST): anti-centromere. Diffuse systemic sclerosis: anti-Scl-70, lung fibrosis. Sjögren's: anti-Ro and anti-La, dry eyes and mouth. Dermatomyositis: proximal weakness, heliotrope rash, Gottron's papules, cancer link.",
+  "description": [
+   "Limited scleroderma: anti-centromere.",
+   "Diffuse: anti-Scl-70.",
+   "Sjögren's: anti-Ro, anti-La.",
+   "Dermatomyositis: rash, cancer link."
+  ],
+  "course": "medicine",
+  "lesson": "Systemic lupus erythematosus and connective tissue disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Systemic lupus erythematosus and connective tissue disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-describe-rash": {
+  "title": "Describing a rash systematically",
+  "caption": "Distribution first, then the individual lesion, then secondary changes.",
+  "alt": "A chain: distribution (flexural, extensor, sun-exposed, dermatomal, symmetrical); site and size; shape and colour; surface and border; configuration; secondary changes such as scale, crust, erosion or ulcer.",
+  "description": [
+   "Distribution.",
+   "Site, size.",
+   "Shape, colour.",
+   "Surface, border.",
+   "Secondary changes."
+  ],
+  "course": "medicine",
+  "lesson": "Describing skin lesions",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Describing skin lesions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-diabetic-retinopathy": {
+  "title": "Grading diabetic eye disease",
+  "caption": "Maculopathy causes most visual loss; screening starts at 12.",
+  "alt": "Four boxes rising in severity: background (microaneurysms, dot and blot haemorrhages, hard exudates); pre-proliferative (cotton wool spots, venous beading, IRMA); proliferative (new vessels; laser or anti-VEGF); maculopathy (exudates or oedema near the fovea; anti-VEGF).",
+  "description": [
+   "Background.",
+   "Pre-proliferative.",
+   "Proliferative: new vessels.",
+   "Maculopathy: main cause of sight loss."
+  ],
+  "course": "medicine",
+  "lesson": "Glaucoma, cataract and diabetic eye disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Glaucoma, cataract and diabetic eye disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-drug-rashes": {
+  "title": "Drug reactions by severity",
+  "caption": "Mucosal erosions or skin pain signal SJS or TEN: stop the drug and get specialist care urgently.",
+  "alt": "Four boxes from least to most serious: fixed drug eruption, recurring at the same site; morbilliform eruption, 4–14 days after starting; DRESS, fever, facial swelling, eosinophilia, organ involvement; SJS and TEN, painful dusky skin, blisters, mucosal erosions.",
+  "description": [
+   "Fixed drug eruption.",
+   "Morbilliform: commonest.",
+   "DRESS: eosinophilia, organs.",
+   "SJS/TEN: mucosal erosions."
+  ],
+  "course": "medicine",
+  "lesson": "Urticaria and drug reactions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Urticaria and drug reactions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-eczema-psoriasis": {
+  "title": "Eczema or psoriasis?",
+  "caption": "Look at where it is and at the edges: eczema is ill-defined and flexural; psoriasis well demarcated and extensor.",
+  "alt": "Two columns. Atopic eczema: itchy, ill-defined, flexures in older children and adults, dry skin, filaggrin and atopy; emollients and topical steroids. Psoriasis: well-demarcated plaques with silvery scale, extensor surfaces, scalp, sacrum, nail pitting; vitamin D analogue with potent steroid, phototherapy, systemic drugs.",
+  "description": [
+   "Eczema: flexural, itchy, ill-defined.",
+   "Psoriasis: extensor, silvery scale, well demarcated."
+  ],
+  "course": "medicine",
+  "lesson": "Eczema and psoriasis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Eczema and psoriasis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ent-emergencies": {
+  "title": "ENT infection emergencies",
+  "caption": "With suspected epiglottitis, do not examine the throat: secure the airway first.",
+  "alt": "Five boxes: quinsy (trismus, hot potato voice, displaced uvula; drainage); mastoiditis (swelling behind the ear, ear pushed forward); necrotising otitis externa (older, diabetic); orbital cellulitis (painful or reduced eye movements, reduced vision); epiglottitis (drooling, stridor, toxic).",
+  "description": [
+   "Quinsy.",
+   "Mastoiditis.",
+   "Necrotising otitis externa.",
+   "Orbital cellulitis.",
+   "Epiglottitis: don't examine."
+  ],
+  "course": "medicine",
+  "lesson": "Ear, nose and throat infections",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Ear, nose and throat infections"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-eye-flags": {
+  "title": "Red eye red flags",
+  "caption": "Any one of these needs same-day ophthalmology assessment.",
+  "alt": "Red flags in the centre with eight arms: reduced vision; moderate or severe pain; photophobia; ciliary flush; abnormal pupil; hazy cornea; contact lens wear; trauma or chemical injury.",
+  "description": [
+   "Reduced vision, pain, photophobia.",
+   "Ciliary flush, abnormal pupil, hazy cornea.",
+   "Contact lenses, trauma, chemicals."
+  ],
+  "course": "medicine",
+  "lesson": "The red eye",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: The red eye"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "9 elements including the hub",
+    "ok": true,
+    "detail": "8 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Reduced vision, Moderate–severe pain, Photophobia, Ciliary flush, Abnormal pupil, Hazy cornea, Contact lenses, Trauma, chemical"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-feverpain": {
+  "title": "FeverPAIN, worked",
+  "caption": "Example: fever (1), purulence (1), seen within 3 days (1), inflamed tonsils (1), with a cough (0) scores 4: consider immediate antibiotics or a back-up prescription.",
+  "alt": "Five criteria, 1 point each: fever; purulence; attend rapidly within 3 days; inflamed tonsils; no cough or coryza. Bands: 0–1, no antibiotic; 2–3, consider no or back-up antibiotic; 4–5, consider immediate or back-up antibiotic.",
+  "description": [
+   "One point for each criterion.",
+   "0–1: no antibiotic.",
+   "2–3: none or back-up.",
+   "4–5: immediate or back-up."
+  ],
+  "course": "medicine",
+  "lesson": "Ear, nose and throat infections",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Ear, nose and throat infections"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-fracture-describe": {
+  "title": "Describing a fracture",
+  "caption": "Say it in this order so the listener can picture it.",
+  "alt": "Five boxes in order: bone and site; pattern (transverse, oblique, spiral, comminuted); displacement, angulation and rotation; open or closed; joint involvement.",
+  "description": [
+   "Bone and site.",
+   "Pattern.",
+   "Displacement.",
+   "Open or closed.",
+   "Joint involvement."
+  ],
+  "course": "medicine",
+  "lesson": "Fractures and orthopaedic trauma",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Fractures and orthopaedic trauma"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-fracture-emergencies": {
+  "title": "Two fracture emergencies",
+  "caption": "Compartment syndrome: pain out of proportion and pain on passive stretch come before pulses are lost.",
+  "alt": "Two columns. Open fracture: IV antibiotics ideally within an hour, photograph, saline-soaked dressing, splint, neurovascular check, tetanus. Compartment syndrome: after tibial or forearm fractures, pain out of proportion, pain on passive stretch; emergency fasciotomy.",
+  "description": [
+   "Open fracture: antibiotics within an hour, cover, splint.",
+   "Compartment syndrome: pain on passive stretch; fasciotomy."
+  ],
+  "course": "medicine",
+  "lesson": "Fractures and orthopaedic trauma",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Fractures and orthopaedic trauma"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-glaucoma-cataract": {
+  "title": "Glaucoma or cataract?",
+  "caption": "Glaucoma steals the periphery silently; cataract blurs everything and is fixable.",
+  "alt": "Two columns. Chronic open-angle glaucoma: optic disc cupping, peripheral field loss, usually raised pressure, no symptoms until late; laser trabeculoplasty or prostaglandin drops. Cataract: lens opacity, gradual blur, glare at night, faded colours; phacoemulsification when quality of life is affected.",
+  "description": [
+   "Glaucoma: cupping, peripheral fields; lower pressure.",
+   "Cataract: blur, glare; phacoemulsification."
+  ],
+  "course": "medicine",
+  "lesson": "Glaucoma, cataract and diabetic eye disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Glaucoma, cataract and diabetic eye disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-gout-plan": {
+  "title": "Treating gout now and later",
+  "caption": "Start urate-lowering therapy with flare prophylaxis, because attacks can flare at first.",
+  "alt": "A chain: acute attack, NSAID, colchicine or short steroid, plus rest, ice and elevation; recheck urate two weeks after it settles; urate-lowering therapy (allopurinol or febuxostat) for recurrent attacks, tophi, CKD or erosions, titrated to target; colchicine or NSAID prophylaxis when starting.",
+  "description": [
+   "Acute: NSAID, colchicine or steroid.",
+   "Recheck urate after 2 weeks.",
+   "ULT titrated to target.",
+   "Prophylaxis when starting ULT."
+  ],
+  "course": "medicine",
+  "lesson": "Gout and pseudogout",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Gout and pseudogout"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-hearing-referral": {
+  "title": "Hearing loss that needs urgent action",
+  "caption": "Sudden sensorineural loss is an ENT emergency: seen within 24 hours.",
+  "alt": "Three boxes. Sudden sensorineural loss over 3 days or less within 30 days: immediate referral, seen within 24 hours. Unilateral or asymmetrical sensorineural loss: specialist assessment and MRI for vestibular schwannoma. With neurological signs or after head injury: urgent assessment.",
+  "description": [
+   "Sudden SNHL: within 24 hours.",
+   "Asymmetrical: MRI for schwannoma.",
+   "Neurological signs: urgent."
+  ],
+  "course": "medicine",
+  "lesson": "Hearing loss and tinnitus",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Hearing loss and tinnitus"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-hn-referral": {
+  "title": "Suspected head and neck cancer: when to refer",
+  "caption": "Dentists spot many oral cancers: an ulcer over 3 weeks needs referral.",
+  "alt": "Two rows. Refer on the suspected cancer pathway: oral ulcer over 3 weeks; persistent unexplained neck lump; persistent hoarseness in people 45 or over. Warning symptoms: painful swallowing, unilateral earache with a normal ear, red or white patch, unilateral nasal blockage or bleeding.",
+  "description": [
+   "Ulcer over 3 weeks.",
+   "Persistent neck lump.",
+   "Hoarseness over 45.",
+   "Referred otalgia, leukoplakia, erythroplakia."
+  ],
+  "course": "medicine",
+  "lesson": "Head and neck cancer",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Head and neck cancer"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-hn-risk": {
+  "title": "Risk factors for head and neck cancer",
+  "caption": "Tobacco and alcohol multiply each other's effect; HPV-positive oropharyngeal cancer has a better prognosis.",
+  "alt": "Squamous cell carcinoma in the centre with four arrows in: tobacco; alcohol; betel quid and areca nut; HPV type 16, especially oropharyngeal cancer in younger non-smokers.",
+  "description": [
+   "Tobacco.",
+   "Alcohol.",
+   "Betel quid, areca nut.",
+   "HPV 16."
+  ],
+  "course": "medicine",
+  "lesson": "Head and neck cancer",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Head and neck cancer"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Tobacco, Alcohol, Betel, areca nut, HPV 16"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-hot-joint": {
+  "title": "The acute hot swollen joint",
+  "caption": "Treat as septic until proven otherwise; never inject steroid into it.",
+  "alt": "A chain: assume septic; aspirate before antibiotics if no delay, for Gram stain, culture, crystals and cell count; blood cultures; empirical IV antibiotics (immediately if septic); orthopaedic washout.",
+  "description": [
+   "Assume septic.",
+   "Aspirate: Gram, culture, crystals.",
+   "Blood cultures.",
+   "IV antibiotics.",
+   "Washout."
+  ],
+  "course": "medicine",
+  "lesson": "Septic arthritis and osteomyelitis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Septic arthritis and osteomyelitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-lesion-terms": {
+  "title": "Primary skin lesions",
+  "caption": "Give measurements: size cut-offs between small and large vary between textbooks.",
+  "alt": "A grid: flat lesions, macule (small) and patch (large); raised solid, papule (small), nodule (large), plaque (flat-topped, broad); fluid-filled, vesicle (small), bulla (large), pustule (pus); transient, wheal.",
+  "description": [
+   "Flat: macule, patch.",
+   "Raised: papule, nodule, plaque.",
+   "Fluid: vesicle, bulla, pustule.",
+   "Transient: wheal."
+  ],
+  "course": "medicine",
+  "lesson": "Describing skin lesions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Describing skin lesions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-oa-ladder": {
+  "title": "Managing osteoarthritis",
+  "caption": "Exercise and weight loss are the treatment, not optional extras; drugs are adjuncts.",
+  "alt": "A chain: core treatment for everyone, information, therapeutic exercise and weight loss; topical NSAID for the knee; oral NSAID at the lowest dose for the shortest time with gastroprotection; intra-articular steroid for flares; joint replacement if quality of life is still substantially affected.",
+  "description": [
+   "Information, exercise, weight loss.",
+   "Topical NSAID.",
+   "Oral NSAID with gastroprotection.",
+   "Steroid injection for flares.",
+   "Joint replacement."
+  ],
+  "course": "medicine",
+  "lesson": "Osteoarthritis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Osteoarthritis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-oa-loss": {
+  "title": "OA on X-ray: LOSS",
+  "caption": "X-ray severity correlates poorly with symptoms, and NICE diagnoses OA clinically in people over 45.",
+  "alt": "Four boxes spelling LOSS: loss of joint space; osteophytes; subchondral sclerosis; subchondral cysts.",
+  "description": [
+   "Loss of joint space.",
+   "Osteophytes.",
+   "Subchondral sclerosis.",
+   "Subchondral cysts."
+  ],
+  "course": "medicine",
+  "lesson": "Osteoarthritis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Osteoarthritis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-oa-ra": {
+  "title": "Osteoarthritis or rheumatoid arthritis?",
+  "caption": "Morning stiffness is the quickest discriminator: under 30 minutes in OA, over 30 in RA.",
+  "alt": "Two columns compared. OA: pain on use, stiffness under 30 minutes, bony swelling, DIP and PIP (Heberden's, Bouchard's nodes), X-ray LOSS. RA: symmetrical small-joint polyarthritis (MCP, PIP, MTP), stiffness over 30 minutes, soft swelling, rheumatoid factor and anti-CCP, erosions.",
+  "description": [
+   "OA: use-related, short stiffness, DIP.",
+   "RA: symmetrical small joints, long stiffness, MCP, antibodies."
+  ],
+  "course": "medicine",
+  "lesson": "Rheumatoid arthritis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Rheumatoid arthritis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-pmr-gca": {
+  "title": "Polymyalgia rheumatica and giant cell arteritis",
+  "caption": "Up to a fifth of people with PMR develop GCA, so warn them about headache and visual symptoms.",
+  "alt": "Two columns, both over 50 with raised ESR and CRP. PMR: bilateral shoulder and pelvic girdle pain and stiffness, morning stiffness over 45 minutes; rapid response to low-dose prednisolone, tapered over 1–2 years. GCA: new headache, scalp tenderness, jaw claudication, visual disturbance; high-dose steroids immediately to save sight.",
+  "description": [
+   "PMR: girdle stiffness; low-dose steroid.",
+   "GCA: headache, jaw claudication; high-dose steroid now."
+  ],
+  "course": "medicine",
+  "lesson": "Vasculitis and polymyalgia rheumatica",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Vasculitis and polymyalgia rheumatica"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ra-t2t": {
+  "title": "Treat to target in RA",
+  "caption": "Start methotrexate within three months and escalate monthly until remission or low activity.",
+  "alt": "A cycle: start conventional DMARD, usually methotrexate, with steroid bridging if needed; measure DAS28 monthly; at target? if not, escalate: combination DMARDs, then biological or targeted synthetic DMARD.",
+  "description": [
+   "Methotrexate early.",
+   "Measure DAS28.",
+   "Escalate until target."
+  ],
+  "course": "medicine",
+  "lesson": "Rheumatoid arthritis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Rheumatoid arthritis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Escalate → DMARD"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-red-eye": {
+  "title": "Red eye: benign or sight-threatening?",
+  "caption": "Always measure visual acuity: reduced vision is a red flag.",
+  "alt": "Two columns. Benign, vision normal: conjunctivitis (gritty, discharge), subconjunctival haemorrhage (painless red patch), episcleritis (mild, sectoral). Sight-threatening: acute angle-closure glaucoma (fixed mid-dilated pupil, hazy cornea), anterior uveitis (photophobia, ciliary flush), keratitis (fluorescein staining, contact lenses), scleritis (severe boring pain), chemical injury (irrigate first).",
+  "description": [
+   "Benign: conjunctivitis, subconjunctival haemorrhage, episcleritis.",
+   "Sight-threatening: glaucoma, uveitis, keratitis, scleritis, chemicals."
+  ],
+  "course": "medicine",
+  "lesson": "The red eye",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: The red eye"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-rinne-weber": {
+  "title": "Reading Rinne and Weber together",
+  "caption": "Example: left Rinne negative and Weber to the left means conductive loss in the left ear.",
+  "alt": "A table. Conductive loss in one ear: Rinne negative on that side (bone louder than air); Weber lateralises to the affected ear. Sensorineural loss in one ear: Rinne positive both sides (air louder than bone); Weber lateralises to the better ear.",
+  "description": [
+   "Conductive: Rinne negative, Weber to the bad ear.",
+   "Sensorineural: Rinne positive, Weber to the good ear."
+  ],
+  "course": "medicine",
+  "lesson": "Hearing loss and tinnitus",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Hearing loss and tinnitus"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-septic-organisms": {
+  "title": "Who gets which organism in septic arthritis",
+  "caption": "The patient may not be febrile, and early inflammatory markers can mislead.",
+  "alt": "Three boxes: Staphylococcus aureus, commonest overall; Neisseria gonorrhoeae, sexually active young adults; Gram-negative organisms, older or immunosuppressed people.",
+  "description": [
+   "Staph aureus: commonest.",
+   "Gonococcus: young, sexually active.",
+   "Gram-negatives: older, immunosuppressed."
+  ],
+  "course": "medicine",
+  "lesson": "Septic arthritis and osteomyelitis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Septic arthritis and osteomyelitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-seven-point": {
+  "title": "The weighted seven-point checklist, worked",
+  "caption": "A score of 3 or more prompts a suspected cancer referral. Worked example: a mole that has grown (2) and is itchy (1) scores 3: refer.",
+  "alt": "Two columns. Major features, 2 points each: change in size, irregular shape, irregular colour. Minor features, 1 point each: diameter 7 mm or more, inflammation, oozing, change in sensation. Example: grown plus itchy equals 3, refer.",
+  "description": [
+   "Major (2 each): size, shape, colour change.",
+   "Minor (1 each): ≥7 mm, inflamed, oozing, sensation.",
+   "3 or more: refer."
+  ],
+  "course": "medicine",
+  "lesson": "Skin cancer",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Skin cancer"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-skin-cancers": {
+  "title": "Three skin cancers",
+  "caption": "Melanoma is the least common but causes most skin cancer deaths.",
+  "alt": "Three boxes. BCC: commonest, pearly nodule with rolled edge and telangiectasia, slow, very rarely spreads. SCC: keratinising crusted nodule on sun-damaged skin, can metastasise. Melanoma: changing pigmented lesion, prognosis by Breslow thickness.",
+  "description": [
+   "BCC: pearly, rolled edge.",
+   "SCC: crusted, can spread.",
+   "Melanoma: Breslow thickness."
+  ],
+  "course": "medicine",
+  "lesson": "Skin cancer",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Skin cancer"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-skin-infection-depth": {
+  "title": "Skin infections by depth",
+  "caption": "Pain out of proportion to the signs means necrotising fasciitis until proven otherwise.",
+  "alt": "Three layers from surface to deep. Impetigo: epidermis, honey-coloured crusts. Cellulitis: dermis and subcutis, spreading erythema, mark the edge. Necrotising fasciitis: fascia, pain out of proportion, rapid spread, toxicity; urgent surgical debridement.",
+  "description": [
+   "Impetigo: surface, honey crusts.",
+   "Cellulitis: dermis, spreading redness.",
+   "Necrotising fasciitis: fascia, surgical emergency."
+  ],
+  "course": "medicine",
+  "lesson": "Skin infections and infestations",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Skin infections and infestations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-sle-tests": {
+  "title": "Lupus blood tests",
+  "caption": "ANA is a screening test; anti-dsDNA and complement track activity.",
+  "alt": "Three boxes. ANA: sensitive but not specific. Anti-dsDNA: specific, rises with activity. Complement C3 and C4: low in active disease. Plus urinalysis for blood and protein to catch nephritis.",
+  "description": [
+   "ANA: sensitive.",
+   "Anti-dsDNA: specific, tracks activity.",
+   "Low C3, C4 in flares.",
+   "Urine for nephritis."
+  ],
+  "course": "medicine",
+  "lesson": "Systemic lupus erythematosus and connective tissue disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Systemic lupus erythematosus and connective tissue disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-spa-features": {
+  "title": "Shared features of the spondyloarthropathies",
+  "caption": "Seronegative: rheumatoid factor is negative; HLA-B27 is the shared link.",
+  "alt": "HLA-B27 in the centre with five arms: sacroiliitis and spinal inflammation; enthesitis (such as the Achilles); dactylitis; asymmetrical large-joint oligoarthritis; anterior uveitis, psoriasis and inflammatory bowel disease.",
+  "description": [
+   "Sacroiliitis.",
+   "Enthesitis.",
+   "Dactylitis.",
+   "Asymmetrical oligoarthritis.",
+   "Uveitis, psoriasis, IBD."
+  ],
+  "course": "medicine",
+  "lesson": "Seronegative spondyloarthropathies",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Seronegative spondyloarthropathies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Sacroiliitis, Enthesitis, Dactylitis, Oligoarthritis, Uveitis, psoriasis, IBD"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-steroid-ladder": {
+  "title": "Topical steroid potency",
+  "caption": "Match potency to severity and site: mild for the face, stronger for thick skin.",
+  "alt": "Four steps rising in potency: mild (such as hydrocortisone 1%), face and flexures; moderate; potent; very potent, thick skin of palms and soles under specialist guidance.",
+  "description": [
+   "Mild: face.",
+   "Moderate.",
+   "Potent: body flares.",
+   "Very potent: palms, soles."
+  ],
+  "course": "medicine",
+  "lesson": "Eczema and psoriasis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Eczema and psoriasis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-urticaria-types": {
+  "title": "Urticaria and angioedema",
+  "caption": "Angioedema without wheals: think ACE inhibitor or hereditary; antihistamines won't work.",
+  "alt": "Three boxes. Acute urticaria, under 6 weeks: infection, drugs, food. Chronic spontaneous, over 6 weeks: usually no external cause; antihistamine, up-dosed, then omalizumab. Angioedema without wheals: ACE inhibitor or hereditary.",
+  "description": [
+   "Acute: under 6 weeks, triggers.",
+   "Chronic: over 6 weeks, spontaneous.",
+   "Angioedema alone: ACE-i or hereditary."
+  ],
+  "course": "medicine",
+  "lesson": "Urticaria and drug reactions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Urticaria and drug reactions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-vasculitis-size": {
+  "title": "Vasculitis by vessel size",
+  "caption": "Small-vessel vasculitis can wreck kidneys silently: dip the urine.",
+  "alt": "Three rows. Large: giant cell arteritis, Takayasu. Medium: polyarteritis nodosa (hepatitis B), Kawasaki disease. Small: ANCA-associated (GPA with PR3, MPA with MPO, EGPA), with glomerulonephritis and lung haemorrhage.",
+  "description": [
+   "Large: GCA, Takayasu.",
+   "Medium: PAN, Kawasaki.",
+   "Small: ANCA vasculitis."
+  ],
+  "course": "medicine",
+  "lesson": "Vasculitis and polymyalgia rheumatica",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Vasculitis and polymyalgia rheumatica"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-vertigo-timing": {
+  "title": "Vertigo by how long it lasts",
+  "caption": "Duration is the best single clue to the cause.",
+  "alt": "Three boxes. Seconds to under a minute, with head movement: BPPV, Dix-Hallpike test. 20 minutes to 12 hours, recurrent, with low-frequency hearing loss, tinnitus, fullness: Ménière's disease. Days, continuous, after a virus: vestibular neuritis (labyrinthitis if hearing lost).",
+  "description": [
+   "Under a minute: BPPV.",
+   "20 min–12 h: Ménière's.",
+   "Days: vestibular neuritis."
+  ],
+  "course": "medicine",
+  "lesson": "Vertigo",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Vertigo"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-viral-fungal-skin": {
+  "title": "Shingles, tinea and scabies",
+  "caption": "A topical steroid on tinea can mask it: tinea incognito.",
+  "alt": "Three boxes. Shingles: painful vesicles in one dermatome, not crossing the midline; antivirals early. Tinea: annular scaly patch with an active raised edge. Scabies: intense night itch, burrows in finger webs, wrists and genitals; treat the patient and all contacts.",
+  "description": [
+   "Shingles: one dermatome.",
+   "Tinea: annular, active edge.",
+   "Scabies: burrows; treat contacts."
+  ],
+  "course": "medicine",
+  "lesson": "Skin infections and infestations",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Skin infections and infestations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-vision-exam": {
+  "title": "Examining sudden visual loss",
+  "caption": "A relative afferent pupillary defect points to the optic nerve or a large retinal problem.",
+  "alt": "A chain: visual acuity; pupils for a relative afferent pupillary defect; visual fields; fundus; blood pressure; ask about headache, jaw claudication and vascular risk.",
+  "description": [
+   "Acuity.",
+   "Pupils (RAPD).",
+   "Fields.",
+   "Fundus.",
+   "BP and GCA questions."
+  ],
+  "course": "medicine",
+  "lesson": "Sudden loss of vision",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Sudden loss of vision"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-vision-loss": {
+  "title": "Sudden loss of vision: painless or painful",
+  "caption": "Painless and sudden is usually vascular or retinal; painful points to GCA, optic neuritis or glaucoma.",
+  "alt": "Two columns. Painless: central retinal artery occlusion (cherry-red spot), amaurosis fugax (curtain, TIA), central retinal vein occlusion (stormy sunset), retinal detachment (flashes, floaters, curtain), vitreous haemorrhage, wet macular degeneration (distortion). Painful: giant cell arteritis, optic neuritis (pain on eye movement), acute angle-closure glaucoma.",
+  "description": [
+   "Painless: CRAO, amaurosis, CRVO, detachment, vitreous bleed, wet AMD.",
+   "Painful: GCA, optic neuritis, angle closure."
+  ],
+  "course": "medicine",
+  "lesson": "Sudden loss of vision",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u09.js: Sudden loss of vision"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

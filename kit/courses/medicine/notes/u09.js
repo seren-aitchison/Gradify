@@ -9,17 +9,20 @@ O: Outline the core and stepped management of osteoarthritis
 PRE: Chronic inflammation and repair
 H: Pathology and risk factors
 P: Osteoarthritis (OA) involves the whole joint: focal loss of articular cartilage, subchondral bone sclerosis and cysts, **osteophyte** formation and mild synovitis. Risk factors are age, female sex, obesity, previous joint injury, joint malalignment and occupation. It most often affects the knees, hips, hands (distal and proximal interphalangeal joints and the base of the thumb) and spine.
+D: nurs-joint-types
 H: Clinical features and diagnosis
 - **Pain on use**, relieved by rest, with **short morning stiffness** (under 30 minutes).
 - Examination: bony swelling, crepitus, reduced range of movement; **Heberden's nodes** (distal interphalangeal) and **Bouchard's nodes** (proximal interphalangeal).
 - NICE advises a **clinical diagnosis without imaging** in people aged 45 or over with activity-related pain and morning stiffness of 30 minutes or less.
 - X-ray features, when taken, are **LOSS**: loss of joint space, osteophytes, subchondral sclerosis and subchondral cysts. X-ray severity correlates poorly with symptoms.
+D: med-oa-loss
 H: Management
 - **Core treatment** for everyone: information, therapeutic **exercise** (local strengthening and general fitness) and **weight loss** if overweight.
 - Analgesia as an adjunct: topical NSAIDs first for knee OA, then oral NSAIDs at the lowest effective dose for the shortest time with gastroprotection, considering risks.
 - NICE advises against routine paracetamol or weak opioids alone, glucosamine and arthroscopic lavage for OA.
 - **Intra-articular corticosteroid** injection gives short-term relief for flares.
 - Refer for **joint replacement** when symptoms substantially affect quality of life despite non-surgical treatment.
+D: med-oa-ladder
 X: A painful knee.
 > A 64-year-old woman with a BMI of 32 has knee pain on walking that eases with rest, and 10 minutes of morning stiffness.
 > She has crepitus and bony swelling but no warmth or effusion.
@@ -56,6 +59,7 @@ H: Presentation
 - Late deformities: ulnar deviation, swan-neck and boutonnière deformities, Z-thumb.
 - **Extra-articular** features: rheumatoid nodules, interstitial lung disease, pleural and pericardial effusions, scleritis, anaemia, vasculitis and increased cardiovascular risk.
 - **Atlantoaxial subluxation** is a risk in long-standing disease, important before intubation.
+D: med-oa-ra
 H: Investigations and referral
 - **Rheumatoid factor** and **anti-CCP antibodies** (anti-cyclic citrullinated peptide, more specific); CRP and ESR; full blood count.
 - X-rays of hands and feet: periarticular osteopenia, soft-tissue swelling and **erosions**.
@@ -66,6 +70,8 @@ H: Treatment
 - **Treat to target**: review monthly and escalate until remission or low disease activity.
 - If disease stays active despite combination conventional DMARDs, add **biological** (such as TNF inhibitors) or **targeted synthetic** DMARDs (JAK inhibitors) under NICE criteria.
 - Methotrexate needs monitoring of blood counts, liver function and renal function, folic acid supplementation and contraception advice, as it is teratogenic.
+D: nurs-methotrexate-week
+D: med-ra-t2t
 X: Early inflammatory arthritis.
 > A 42-year-old woman has six weeks of painful swollen MCP joints in both hands and two hours of morning stiffness.
 > MCP squeeze test is positive; CRP is raised and anti-CCP is positive.
@@ -102,12 +108,14 @@ H: Gout
 P: Gout is caused by deposition of **monosodium urate** crystals when serum urate is persistently high. Risk factors include male sex, obesity, alcohol (especially beer), purine-rich food, chronic kidney disease, diuretics and metabolic syndrome. The classic attack is sudden severe pain, swelling and redness of the **first metatarsophalangeal joint** (podagra), peaking within 24 hours. Chronic gout causes **tophi** and joint damage.
 H: Pseudogout
 P: **Calcium pyrophosphate deposition (CPPD)** disease causes acute attacks (pseudogout), often in the knee or wrist of an older person, sometimes triggered by illness or surgery. X-rays may show **chondrocalcinosis**. Associations include haemochromatosis, hyperparathyroidism and hypomagnesaemia in younger people.
+D: med-crystals
 H: Diagnosis and management
 - **Joint aspiration**: needle-shaped, **negatively birefringent** urate crystals in gout; rhomboid, **positively birefringent** CPP crystals in pseudogout. Always send fluid for Gram stain and culture.
 - Serum urate may be normal during an attack; recheck two weeks after it settles.
 - Acute gout: an NSAID, **colchicine** or a short course of corticosteroid, with rest, ice and elevation.
 - **Urate-lowering therapy (ULT)**, usually **allopurinol** (or febuxostat), should be offered to people with recurrent attacks, tophi, CKD or erosions, titrated to a target serum urate below 360 micromol/L (300 if tophi or frequent attacks).
 - Give colchicine or an NSAID as prophylaxis when starting ULT, because attacks can flare.
+D: med-gout-plan
 X: A hot big toe.
 > A 55-year-old man on bendroflumethiazide wakes with an exquisitely painful, red first MTP joint.
 > He is afebrile and well; this is his third attack in a year.
@@ -144,11 +152,13 @@ H: Shared features
 - Association with **HLA-B27**, negative rheumatoid factor (hence "seronegative").
 - **Sacroiliitis** and spinal inflammation; **enthesitis** (inflammation where tendons insert, such as the Achilles); **dactylitis** (a whole swollen "sausage" digit).
 - Asymmetrical oligoarthritis of large joints; extra-articular **anterior uveitis**, psoriasis and inflammatory bowel disease.
+D: med-spa-features
 H: The conditions
 - **Axial spondyloarthritis** (including ankylosing spondylitis): young adults with **inflammatory back pain**: onset under 40, gradual onset, morning stiffness, improves with exercise, not with rest, and night pain. Late signs are reduced spinal movement (Schober's test) and a "bamboo spine" on X-ray.
 - **Psoriatic arthritis**: in up to about a third of people with psoriasis; patterns include DIP involvement, asymmetrical oligoarthritis, symmetrical polyarthritis, spondylitis and **arthritis mutilans**; nail pitting and onycholysis are strongly associated.
 - **Reactive arthritis**: an arthritis developing within weeks of a gastrointestinal or genitourinary infection (such as Chlamydia), sometimes with urethritis and conjunctivitis.
 - **Enteropathic arthritis**: linked to Crohn's disease and ulcerative colitis.
+D: med-back-pain-type
 H: Investigation and management
 - MRI of the sacroiliac joints detects early inflammation before X-ray change; HLA-B27 and CRP support the diagnosis.
 - Axial disease: exercise and physiotherapy, NSAIDs first, then **TNF or IL-17 inhibitors** if active despite NSAIDs. Conventional DMARDs do not help axial disease.
@@ -190,10 +200,13 @@ H: Systemic lupus erythematosus
 - Investigations: **ANA** (sensitive but not specific), **anti-dsDNA** (specific, tracks activity), low complement C3 and C4 in active disease, urinalysis for blood and protein.
 - **Antiphospholipid syndrome** may coexist, causing thrombosis and pregnancy loss.
 - Treatment: **hydroxychloroquine** for almost everyone (with eye screening), sun protection, steroids for flares at the lowest dose, and immunosuppressants or biologics for organ involvement.
+D: med-autoantibodies
+D: med-sle-tests
 H: Other connective tissue diseases
 - **Systemic sclerosis**: skin thickening, Raynaud's, digital ulcers; limited cutaneous form (anti-centromere) with CREST features; diffuse form (anti-Scl-70) with lung fibrosis and **scleroderma renal crisis**.
 - **Sjögren's syndrome**: dry eyes and dry mouth, anti-Ro and anti-La antibodies, raised lymphoma risk.
 - **Polymyositis and dermatomyositis**: proximal muscle weakness with raised creatine kinase; dermatomyositis adds a heliotrope rash and Gottron's papules and is associated with underlying cancer.
+D: med-ctd-antibodies
 H: Why it matters
 P: These diseases are uncommon but can threaten organs silently. Regular urine testing and blood pressure checks detect nephritis and renal crisis, and anti-Ro in pregnancy carries a risk of **congenital heart block** in the baby.
 X: A young woman with rash and joint pain.
@@ -232,13 +245,16 @@ H: Classification
 - **Medium vessel**: polyarteritis nodosa (linked to hepatitis B) and Kawasaki disease in children.
 - **Small vessel**: ANCA-associated vasculitis (granulomatosis with polyangiitis, usually PR3-ANCA; microscopic polyangiitis, usually MPO-ANCA; eosinophilic granulomatosis with polyangiitis, with asthma and eosinophilia) and immune-complex vasculitis such as IgA vasculitis.
 - Small-vessel vasculitis can cause rapidly progressive glomerulonephritis and lung haemorrhage: check urine in any unwell patient with suspected vasculitis.
+D: med-vasculitis-size
 H: Giant cell arteritis
 P: GCA affects people over 50 with new headache, **scalp tenderness**, **jaw claudication**, visual disturbance, and systemic upset; ESR and CRP are usually raised. It can cause **irreversible sight loss**. Start high-dose glucocorticoids **immediately** on clinical suspicion, before tests, and refer through a fast-track pathway for **temporal artery ultrasound** (halo sign) or **biopsy**, which remain informative for some days after steroids begin. Any visual symptoms need same-day ophthalmology assessment.
+D: med-headache-flags
 H: Polymyalgia rheumatica
 - People over 50 with bilateral **shoulder and pelvic girdle pain and stiffness**, morning stiffness over 45 minutes, and raised inflammatory markers.
 - Exclude mimics: RA, myositis, hypothyroidism, malignancy and infection.
 - A rapid, marked response to **low-dose** prednisolone supports the diagnosis; steroids are then tapered slowly over 1 to 2 years with bone protection.
 - Up to about a fifth of people with PMR also develop GCA, so warn about headache and visual symptoms.
+D: med-pmr-gca
 X: A new headache.
 > A 72-year-old woman has two weeks of left temporal headache, pain on combing her hair and jaw pain when chewing.
 > CRP is 68 mg/L. She has no visual symptoms.
@@ -276,12 +292,15 @@ H: Septic arthritis
 - Risk factors: existing joint disease (especially RA), a **prosthetic joint**, diabetes, immunosuppression, injecting drug use, recent joint surgery or injection, age over 80.
 - Organisms: **Staphylococcus aureus** is commonest; streptococci; **Neisseria gonorrhoeae** in sexually active young adults; Gram-negative organisms in older or immunosuppressed people.
 - The patient may not be febrile, and inflammatory markers can be misleadingly modest early on.
+D: med-septic-organisms
+D: bio-inflammation
 H: Investigation and treatment
 - **Aspirate the joint** before antibiotics where this does not cause delay: Gram stain, culture, crystals and white cell count. Take **blood cultures**.
 - Do not inject steroid into a possibly infected joint.
 - Start empirical intravenous antibiotics per local guidance once samples are taken; if the patient is septic, give antibiotics without delay.
 - Refer to orthopaedics for **washout** (arthroscopic or open); prosthetic joint infection needs specialist surgical management.
 - Antibiotics usually continue for several weeks, guided by microbiology.
+D: med-hot-joint
 H: Osteomyelitis
 P: Osteomyelitis is infection of bone. **Haematogenous** spread is typical in children, affecting the metaphysis of long bones, and in adults the vertebrae. **Contiguous** spread from a wound or ulcer is common in diabetic foot disease, where probing to bone suggests osteomyelitis. X-rays can be normal for two weeks; **MRI** is the most sensitive imaging. Bone biopsy or deep cultures guide prolonged antibiotics, often six weeks or more, and surgery removes dead bone (sequestrum).
 X: A hot knee.
@@ -322,6 +341,8 @@ H: Red flags
 - **Infection**: fever, injecting drug use, immunosuppression.
 - **Fracture**: osteoporosis, long-term steroids, significant trauma.
 - **Inflammatory**: features of axial spondyloarthritis in a younger adult.
+D: med-cord-cauda
+D: med-back-flags
 H: Assessment
 - Most back pain is **non-specific** (mechanical): no imaging is needed.
 - **Sciatica** is radicular leg pain below the knee in a dermatomal distribution, often with paraesthesia; check power, reflexes, sensation and straight leg raise.
@@ -331,6 +352,7 @@ H: Management
 - Advise staying **active** and returning to normal activities; offer **exercise** programmes and, with exercise, manual therapy or psychological therapy for some.
 - NSAIDs at the lowest effective dose for the shortest time; NICE advises against paracetamol alone, and against opioids for chronic back pain.
 - For sciatica, NICE advises against gabapentinoids, other antiepileptics, oral corticosteroids and benzodiazepines; most cases improve within weeks. Consider spinal decompression for persistent severe radicular pain.
+D: med-back-dodont
 X: Back pain with a red flag.
 > A 45-year-old man has 3 days of low back pain radiating down both legs.
 > He reports numbness around the anus and difficulty starting to pass urine.
@@ -367,15 +389,21 @@ H: Describing and managing fractures
 - Assess the patient first, with an ABCDE approach in major trauma, then the limb: skin, **neurovascular status** distal to the injury.
 - Principles: **reduce** (if displaced), **hold** (cast, splint or internal fixation) and **rehabilitate**.
 - Healing passes through haematoma, soft callus, hard callus and remodelling.
+D: nurs-fracture-healing
+D: med-fracture-describe
 H: Emergencies
 - **Open fracture**: give intravenous antibiotics as soon as possible (ideally within an hour), photograph the wound, cover with a saline-soaked dressing, splint, check tetanus status and arrange surgical debridement.
 - **Compartment syndrome**: rising pressure within a fascial compartment, typically after tibial or forearm fractures. Pain out of proportion to the injury and **pain on passive stretch** are early signs; pulses are often present. Split the cast and dressings, keep the limb at heart level, and arrange urgent **fasciotomy**.
 - Neurovascular compromise needs urgent reduction and senior review.
+D: nurs-neurovascular-obs
+D: med-fracture-emergencies
 H: Common fractures
 - **Hip fracture**: an older person after a fall, with a shortened, externally rotated leg. Surgery on the day of or after admission; displaced intracapsular fractures are treated with arthroplasty, extracapsular with a sliding hip screw or intramedullary nail, with orthogeriatric care.
 - **Distal radius** (Colles' fracture): dorsal displacement after a fall on an outstretched hand.
 - **Scaphoid**: tenderness in the anatomical snuffbox; X-rays may be normal at first and the blood supply puts the proximal pole at risk of **avascular necrosis**, so immobilise and arrange further imaging.
 - Every fragility fracture should prompt assessment of **bone health**.
+D: nurs-hip-fracture-care
+D: med-common-fractures
 X: A fall at home.
 > An 84-year-old woman falls and cannot bear weight. Her left leg is shortened and externally rotated.
 > X-ray shows a displaced intracapsular fracture of the femoral neck.
@@ -413,14 +441,18 @@ H: History
 - Triggers: sun, contacts, occupation, new **drugs**, infections; previous treatments and their effect.
 - Personal and family history of atopy, psoriasis and skin cancer; sun exposure and sunburn.
 - Systemic symptoms and the effect on quality of life, sleep and work.
+D: nurs-skin-assessment
+D: nurs-skin-layers
 H: Terms
 - **Macule**: a flat area of colour change, small; a large one is a **patch**.
 - **Papule**: a small raised lesion; a larger one is a **nodule**; a **plaque** is a raised flat-topped area, broader than it is high.
 - **Vesicle**: a small fluid-filled blister; a large one is a **bulla**; a **pustule** contains pus; a **wheal** is a transient oedematous swelling.
 - Secondary changes: scale, crust, **erosion** (partial loss of epidermis), **ulcer** (loss of epidermis and some dermis), excoriation and lichenification.
 - Size cut-offs between small and large lesions vary between textbooks (commonly 0.5 cm or 1 cm), so give measurements.
+D: med-lesion-terms
 H: Describing systematically
 P: Describe the **distribution** (flexural, extensor, sun-exposed, dermatomal, symmetrical), then each lesion's **site, size, shape, colour, surface, border** and configuration (annular, linear, target). Palpate for texture and tenderness, and examine hair, nails and mucous membranes. In **darker skin**, erythema may look violaceous, brown or grey rather than red, and pigment change is common, so rely on texture and warmth as well as colour. Photographs and dermoscopy support monitoring and referral.
+D: med-describe-rash
 X: Describing a rash.
 > A 30-year-old man has itchy patches on both elbows and knees for six months.
 > Description: symmetrical well-demarcated erythematous plaques with silvery scale on the extensor surfaces of the elbows and knees, with nail pitting.
@@ -456,11 +488,14 @@ H: Atopic eczema
 - Infants: face and extensor surfaces; older children and adults: **flexures** (elbows, knees, neck). Dry skin, excoriation and lichenification in chronic disease.
 - Treatment: generous **emollients** used as soap substitutes and moisturisers; **topical corticosteroids** matched in potency to severity and site (mild for the face, potent for short periods on the body), measured in fingertip units; topical calcineurin inhibitors for the face or steroid-sparing use.
 - Avoid triggers; treat flares early. Severe disease may need phototherapy, systemic immunosuppressants or biologics.
+D: med-steroid-ladder
+D: med-eczema-psoriasis
 H: Psoriasis
 - An immune-mediated disease with rapid keratinocyte turnover: well-demarcated **erythematous plaques with silvery scale** on extensor surfaces, scalp and sacrum; nail pitting and onycholysis; the **Koebner phenomenon**.
 - Types: chronic plaque, **guttate** (raindrop lesions after a streptococcal throat infection), flexural, pustular and **erythrodermic**.
 - Associations: psoriatic arthritis (screen annually with a tool such as PEST), cardiovascular disease, obesity, depression.
 - Treatment: emollients, a potent corticosteroid with a **vitamin D analogue**, then phototherapy (narrowband UVB), systemic drugs (methotrexate, ciclosporin, acitretin) and biologics for severe disease.
+D: nurs-steroid-safety
 H: Emergencies
 P: **Eczema herpeticum** is widespread herpes simplex infection in eczema: clusters of painful punched-out erosions, with fever. It needs same-day aciclovir and urgent referral, with ophthalmology if near the eye. **Erythroderma** (inflammation of over 90% of the skin from psoriasis, eczema or drugs) causes heat loss, fluid loss and infection, and needs hospital care.
 X: A child with a flare.
@@ -499,11 +534,14 @@ H: Keratinocyte cancers
 - **Basal cell carcinoma (BCC)**: the commonest; a pearly nodule with a **rolled edge** and **telangiectasia**, sometimes ulcerated (rodent ulcer); grows slowly and very rarely spreads. Usually a routine referral; treated by excision, Mohs surgery or topical or other therapy.
 - **Squamous cell carcinoma (SCC)**: a keratinising or crusted nodule, often on sun-damaged skin; can metastasise. Refer on the **suspected cancer pathway**. Much commoner in organ transplant recipients on immunosuppression.
 - Premalignant and in situ lesions: **actinic keratosis** (rough scaly patches on sun-exposed skin) and **Bowen's disease** (SCC in situ).
+D: med-skin-cancers
 H: Melanoma
 - Less common but causes most skin cancer deaths. Risk factors: fair skin, sunburn, sunbed use, many or atypical naevi, family or personal history.
 - **Weighted seven-point checklist**: major features (2 points each) are change in size, irregular shape and irregular colour; minor features (1 point each) are diameter 7 mm or more, inflammation, oozing and change in sensation. Refer on the suspected cancer pathway if the score is **3 or more**, or if there is strong concern.
 - **ABCDE**: asymmetry, border irregularity, colour variation, diameter over 6 mm, evolution.
 - Prognosis depends mainly on **Breslow thickness**; treatment is excision with margins, sentinel node biopsy where indicated, and immunotherapy or targeted therapy (such as BRAF inhibitors) for advanced disease.
+D: nurs-melanoma-abcde
+D: med-seven-point
 H: Prevention
 P: Advise sun protection: shade, clothing and hats, broad-spectrum sunscreen and avoiding sunbeds and sunburn. Encourage people at higher risk to check their skin and report changing lesions.
 X: A changing mole.
@@ -541,10 +579,13 @@ H: Bacterial infections
 - **Impetigo**: Staphylococcus aureus or Streptococcus pyogenes; honey-coloured crusts, often around the mouth in children. For localised non-bullous impetigo, NICE advises hydrogen peroxide cream first, then a topical antibiotic; oral antibiotics for widespread disease.
 - **Cellulitis**: spreading erythema, warmth, swelling and tenderness, usually of one lower leg, with or without fever. Mark the edge, look for an entry point, and treat with an oral antibiotic per local guidance; intravenous treatment if severe or systemically unwell. **Bilateral** red legs are much more often venous eczema or lipodermatosclerosis than cellulitis.
 - **Necrotising fasciitis**: pain out of proportion to the visible signs, rapid spread, systemic toxicity, skin necrosis or crepitus. A surgical emergency: urgent debridement and intravenous antibiotics.
+D: nurs-wound-infection
+D: med-skin-infection-depth
 H: Viral and fungal infections
 - **Herpes zoster (shingles)**: reactivation of varicella-zoster virus, painful vesicles in a **dermatome** not crossing the midline. Antivirals help most if started within 72 hours; involvement of the tip of the nose (**Hutchinson's sign**) suggests eye involvement and needs ophthalmology review.
 - **Tinea** (dermatophyte infection): annular scaly patches with a raised active edge (tinea corporis), scaling between the toes (tinea pedis), or nail thickening (onychomycosis). Confirm with skin scrapings or nail clippings; treat with topical or, for nails, oral antifungals.
 - Using a topical steroid on tinea can mask it (**tinea incognito**).
+D: med-viral-fungal-skin
 H: Infestations
 P: **Scabies** is caused by the mite Sarcoptes scabiei. It causes intense itch, worse at night, with **burrows** in finger webs, wrists and genitals. Treat the patient and **all household and close contacts at the same time** with permethrin cream, repeated after 7 days, and wash bedding and clothes. Itch can persist for weeks after cure. **Crusted scabies** in immunosuppressed people is highly contagious and needs specialist management.
 X: A red leg.
@@ -586,11 +627,15 @@ H: Urticaria and angioedema
 - Treatment: a non-sedating H1 antihistamine; in chronic urticaria, the dose can be increased under specialist guidance, then omalizumab for refractory disease.
 - Angioedema without wheals suggests **ACE inhibitor** induced or hereditary angioedema, which does not respond to antihistamines.
 - Urticaria with airway, breathing or circulation problems is **anaphylaxis**: give intramuscular adrenaline at once.
+D: nurs-allergy-vs-intolerance
+D: med-urticaria-types
 H: Drug reactions
 - **Morbilliform (exanthematous) eruption**: the commonest, a widespread measles-like rash 4 to 14 days after starting a drug; usually settles when the drug stops.
 - **Stevens-Johnson syndrome (SJS) and toxic epidermal necrolysis (TEN)**: fever and flu-like illness, then painful dusky skin, blisters and **mucosal erosions** (mouth, eyes, genitals) with epidermal detachment: under 10% body surface in SJS, over 30% in TEN. Common culprits include allopurinol, carbamazepine, lamotrigine, phenytoin and sulfonamides.
 - **DRESS** (drug reaction with eosinophilia and systemic symptoms): fever, widespread rash, facial swelling, lymphadenopathy, eosinophilia and organ involvement (often liver), 2 to 8 weeks after starting a drug.
 - **Fixed drug eruption**: a dusky patch that recurs at the same site with each exposure.
+D: med-hypersensitivity
+D: med-drug-rashes
 H: Management
 P: Stop the suspected drug at once and document it as an allergy. SJS and TEN need urgent specialist care, often in a burns unit or intensive care, with ophthalmology input, as for a severe burn. Report suspected reactions through the **Yellow Card** scheme.
 X: A rash on a new drug.
@@ -628,10 +673,12 @@ H: Assessment
 - Ask about pain, **visual loss**, photophobia, discharge, itch, trauma, chemical exposure and **contact lens** use.
 - Always measure **visual acuity**; examine the pupil, look for ciliary flush (redness around the cornea) and corneal clarity, and stain the cornea with fluorescein.
 - **Red flags**: reduced vision, moderate or severe pain, photophobia, ciliary flush, an abnormal pupil, a hazy cornea, contact lens wear, trauma or chemical injury.
+D: med-eye-flags
 H: Benign causes
 - **Conjunctivitis**: gritty, with diffuse redness and normal vision. Bacterial: purulent discharge; viral: watery, often with a preauricular node; allergic: itchy and bilateral.
 - **Subconjunctival haemorrhage**: painless bright red patch; check blood pressure and, if anticoagulated, the INR.
 - **Episcleritis**: mild discomfort and sectoral redness; usually self-limiting.
+D: med-red-eye
 H: Sight-threatening causes
 - **Acute angle-closure glaucoma**: severe pain, headache, nausea, haloes, a **fixed mid-dilated pupil** and hazy cornea. An emergency: same-day ophthalmology and treatment to lower pressure.
 - **Anterior uveitis (iritis)**: pain, photophobia, ciliary flush, small or irregular pupil; associated with spondyloarthropathies. Needs same-day review.
@@ -676,12 +723,15 @@ H: Painless causes
 - **Retinal detachment**: **flashes**, new **floaters** and a spreading shadow or curtain; same-day ophthalmology, as surgery before the macula detaches preserves central vision.
 - **Vitreous haemorrhage**: sudden floaters or loss of vision, often from proliferative diabetic retinopathy.
 - **Wet age-related macular degeneration**: rapid distortion (straight lines look wavy) and central loss; urgent referral for anti-VEGF injections.
+D: med-vision-loss
+D: bio-gcse-eye
 H: Painful causes
 - **Giant cell arteritis**: ischaemic optic neuropathy in people over 50 with headache and jaw claudication; start steroids immediately.
 - **Optic neuritis**: subacute loss over days, **pain on eye movement**, reduced colour vision; associated with multiple sclerosis.
 - **Acute angle-closure glaucoma**: a painful red eye with haloes and a fixed mid-dilated pupil.
 H: Approach
 P: Check visual acuity, pupils (looking for a relative afferent pupillary defect), fields, fundus and blood pressure. Ask about headache, jaw claudication, vascular risk factors and neurological symptoms. Refer same day to ophthalmology or the stroke service as appropriate. People must not drive until vision meets DVLA standards.
+D: med-vision-exam
 X: A curtain over one eye.
 > A 66-year-old man with atrial fibrillation not on anticoagulation describes losing the vision in his left eye for five minutes, "like a blind coming down", now fully recovered.
 > Acuity and fundus are now normal.
@@ -719,16 +769,20 @@ H: Chronic open-angle glaucoma
 - Symptomless until advanced; detected by **optometrists** through pressure, disc and field checks. Risk factors: age, family history, African or Caribbean descent, myopia, diabetes.
 - Treatment lowers IOP: NICE offers **selective laser trabeculoplasty** first for many people, and eye drops such as **prostaglandin analogues**; surgery (trabeculectomy) if needed. Loss of vision cannot be reversed.
 - People must tell the DVLA if glaucoma affects both eyes or their visual field.
+D: med-glaucoma-cataract
 H: Cataract
 - Opacity of the lens causing gradual blurred vision, **glare** (especially at night), faded colours and frequent glasses changes.
 - Risk factors: age, diabetes, corticosteroids, smoking, UV exposure, trauma.
 - **Phacoemulsification** with an intraocular lens implant is offered when the cataract affects quality of life, not on a visual acuity threshold alone.
+D: bio-gcse-eye-defects
 H: Diabetic eye disease
 - **Background retinopathy**: microaneurysms, dot and blot haemorrhages, hard exudates.
 - **Pre-proliferative**: cotton wool spots, venous beading, intraretinal microvascular abnormalities.
 - **Proliferative**: new vessels on the disc or elsewhere, which can bleed or cause retinal detachment; treated with panretinal laser photocoagulation or anti-VEGF.
 - **Maculopathy**: exudates or oedema near the fovea, the main cause of visual loss; treated with anti-VEGF injections.
 - The NHS Diabetic Eye Screening Programme offers retinal photography from age 12; good control of glucose, blood pressure and lipids reduces progression.
+D: bio-retina-al
+D: med-diabetic-retinopathy
 X: Screening finds new vessels.
 > A 45-year-old with type 1 diabetes attends retinal screening. Photographs show new vessels on the optic disc.
 > This is proliferative diabetic retinopathy, at high risk of vitreous haemorrhage.
@@ -766,11 +820,14 @@ H: Types and causes
 - **Rinne test**: air conduction louder than bone conduction is normal or sensorineural; bone louder than air means conductive loss in that ear.
 - **Weber test**: sound lateralises to the affected ear in conductive loss and to the better ear in sensorineural loss.
 - Audiometry confirms the type and degree.
+D: med-rinne-weber
+D: med-audiogram
 H: Urgent and specialist referral
 - **Sudden sensorineural hearing loss** (developing over 3 days or less within the past 30 days): refer immediately to be seen within 24 hours, as early treatment may help.
 - **Unilateral** or asymmetrical sensorineural loss needs specialist assessment and **MRI** of the internal auditory meatus to exclude vestibular schwannoma.
 - Hearing loss with neurological signs, or after head injury, needs urgent assessment.
 - Age-related loss: refer for audiology and **hearing aids**; hearing loss is linked to social isolation and dementia risk.
+D: med-hearing-referral
 H: Tinnitus
 P: Tinnitus is the perception of sound with no external source. Most is subjective and linked to hearing loss. Assess hearing and ask about distress, sleep and mood. **Pulsatile** tinnitus (in time with the pulse) may have a vascular cause and needs referral; unilateral tinnitus needs assessment like unilateral hearing loss. Management includes information, sound therapy, hearing aids where there is hearing loss, and psychological therapies such as CBT for distress.
 X: One deaf ear.
@@ -809,9 +866,11 @@ H: Peripheral causes
 - **Vestibular neuritis**: sudden severe vertigo lasting days, with nausea and vomiting but no hearing loss, often after a viral illness; **labyrinthitis** adds hearing loss.
 - **Ménière's disease**: recurrent attacks of vertigo lasting 20 minutes to 12 hours, with fluctuating low-frequency hearing loss, tinnitus and aural fullness.
 - **Vestibular migraine** causes episodic vertigo with migraine features.
+D: med-vertigo-timing
 H: Central causes
 - **Posterior circulation stroke** or haemorrhage can present with vertigo. Warning signs: new headache, inability to stand or walk, other neurological signs (diplopia, dysarthria, limb ataxia) and vascular risk factors.
 - In an acute continuous vestibular syndrome, the **HINTS** examination (head impulse, nystagmus, test of skew) by a trained examiner helps: a **normal** head impulse test, direction-changing nystagmus or skew deviation suggest a central cause.
+D: med-central-vertigo
 H: Management
 P: Vestibular suppressants (such as prochlorperazine) may help for a few days in acute attacks but delay compensation if used long term. **Vestibular rehabilitation** exercises help recovery from vestibular neuritis and persistent dizziness. Patients with vertigo must consider whether it is safe to drive and inform the DVLA where required.
 X: Dizzy in bed.
@@ -851,6 +910,7 @@ H: Sore throat
 - **FeverPAIN** (fever, purulence, attend rapidly within 3 days, inflamed tonsils, no cough or coryza) scores 0 to 5: 0 to 1, no antibiotic; 2 to 3, consider no or a back-up prescription; 4 to 5, consider an immediate or back-up antibiotic. **Centor** is an alternative.
 - **Quinsy** (peritonsillar abscess): severe unilateral pain, trismus, a "hot potato" voice and a displaced uvula; needs same-day ENT drainage.
 - Avoid amoxicillin when glandular fever is possible, as it often causes a rash.
+D: med-feverpain
 H: Ear infections
 - **Acute otitis media**: common in young children, with ear pain and fever and a bulging red drum. Most settle within 3 days; consider antibiotics if systemically unwell, under 2 with bilateral infection, or with discharge from a perforation.
 - **Mastoiditis**: tender swelling behind the ear with the ear pushed forward; an emergency.
@@ -859,6 +919,7 @@ H: Sinusitis and airway emergencies
 - **Acute sinusitis** is usually viral; NICE advises no antibiotic for symptoms under 10 days, and considers one only if symptoms persist beyond 10 days or the patient is very unwell.
 - **Orbital cellulitis** (periorbital swelling, painful or reduced eye movements, reduced vision) is an emergency.
 - **Epiglottitis**: rapid sore throat, drooling, stridor and a toxic patient. Do not examine the throat; call senior anaesthetic and ENT help to secure the airway.
+D: med-ent-emergencies
 X: A sore throat.
 > A 22-year-old has had a sore throat for 2 days with fever and pus on swollen tonsils, but no cough.
 > FeverPAIN: fever 1 + purulence 1 + attended within 3 days 1 + inflamed tonsils 1 + no cough 1 = 5.
@@ -897,10 +958,12 @@ H: Risk factors and types
 - Major risk factors: **tobacco** and **alcohol**, which multiply each other's effect; betel quid and areca nut chewing; poor diet.
 - **Human papillomavirus (HPV)**, especially type 16, causes a growing share of **oropharyngeal** cancers, often in younger non-smokers, with a better prognosis.
 - Premalignant lesions: **leukoplakia** (white patch) and **erythroplakia** (red patch, higher risk).
+D: med-hn-risk
 H: Referral
 - Refer on the **suspected cancer pathway** for: unexplained oral ulceration lasting more than 3 weeks; a persistent unexplained **neck lump**; and, in people aged 45 or over, persistent unexplained **hoarseness**.
 - Other warning symptoms: dysphagia or painful swallowing, unilateral earache with a normal ear (referred otalgia), a red or white patch in the mouth, and unilateral nasal obstruction or bleeding.
 - Dentists play a major role in spotting oral lesions.
+D: med-hn-referral
 H: Investigation and treatment
 - **Nasendoscopy**, ultrasound-guided fine-needle aspiration or core biopsy of neck lumps, and biopsy of the primary; CT, MRI and PET-CT for staging; HPV (p16) status for oropharyngeal tumours.
 - A **multidisciplinary team** plans treatment: surgery, radiotherapy or chemoradiotherapy, chosen to balance cure with speech, swallowing and appearance.

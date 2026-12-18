@@ -1,0 +1,48 @@
+{
+ "id": "med-septic-organisms",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Septic arthritis and osteomyelitis",
+ "title": "Who gets which organism in septic arthritis",
+ "caption": "The patient may not be febrile, and early inflammatory markers can mislead.",
+ "alt": "Three boxes: Staphylococcus aureus, commonest overall; Neisseria gonorrhoeae, sexually active young adults; Gram-negative organisms, older or immunosuppressed people.",
+ "description": [
+  "Staph aureus: commonest.",
+  "Gonococcus: young, sexually active.",
+  "Gram-negatives: older, immunosuppressed."
+ ],
+ "terms": [
+  "Staphylococcus aureus",
+  "Neisseria gonorrhoeae",
+  "Gram-negative organisms",
+  "prosthetic joint"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Staph. aureus",
+   "note": "commonest",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "N. gonorrhoeae",
+   "note": "sexually active young adults",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Gram-negatives",
+   "note": "older, immunosuppressed",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

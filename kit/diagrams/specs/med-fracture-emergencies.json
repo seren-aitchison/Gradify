@@ -1,0 +1,40 @@
+{
+ "id": "med-fracture-emergencies",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Fractures and orthopaedic trauma",
+ "title": "Two fracture emergencies",
+ "caption": "Compartment syndrome: pain out of proportion and pain on passive stretch come before pulses are lost.",
+ "alt": "Two columns. Open fracture: IV antibiotics ideally within an hour, photograph, saline-soaked dressing, splint, neurovascular check, tetanus. Compartment syndrome: after tibial or forearm fractures, pain out of proportion, pain on passive stretch; emergency fasciotomy.",
+ "description": [
+  "Open fracture: antibiotics within an hour, cover, splint.",
+  "Compartment syndrome: pain on passive stretch; fasciotomy."
+ ],
+ "terms": [
+  "Open fracture",
+  "within an hour",
+  "Compartment syndrome",
+  "Pain out of proportion"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 160,
+ "blocks": [
+  {
+   "label": "Open fracture",
+   "note": "IV antibiotics ≤1 h; photo; saline dressing; splint",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Compartment syndrome",
+   "note": "pain out of proportion, on passive stretch; fasciotomy",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

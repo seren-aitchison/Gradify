@@ -1,0 +1,48 @@
+{
+ "id": "med-oa-ladder",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u09",
+ "lesson": "Osteoarthritis",
+ "title": "Managing osteoarthritis",
+ "caption": "Exercise and weight loss are the treatment, not optional extras; drugs are adjuncts.",
+ "alt": "A chain: core treatment for everyone, information, therapeutic exercise and weight loss; topical NSAID for the knee; oral NSAID at the lowest dose for the shortest time with gastroprotection; intra-articular steroid for flares; joint replacement if quality of life is still substantially affected.",
+ "description": [
+  "Information, exercise, weight loss.",
+  "Topical NSAID.",
+  "Oral NSAID with gastroprotection.",
+  "Steroid injection for flares.",
+  "Joint replacement."
+ ],
+ "terms": [
+  "Core treatment",
+  "exercise",
+  "weight loss",
+  "topical NSAIDs",
+  "Intra-articular corticosteroid",
+  "joint replacement"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Core",
+   "note": "info, exercise, weight"
+  },
+  {
+   "label": "Topical NSAID",
+   "note": "knee"
+  },
+  {
+   "label": "Oral NSAID",
+   "note": "+ gastroprotection"
+  },
+  {
+   "label": "Steroid injection",
+   "note": "flares"
+  },
+  {
+   "label": "Replacement"
+  }
+ ],
+ "end": "Not routinely: paracetamol alone, weak opioids, glucosamine, lavage"
+}
