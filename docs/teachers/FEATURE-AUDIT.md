@@ -87,7 +87,7 @@
 | Accessibility statement (WCAG 2.2 AA), VPAT | 🟡 (docs/ACCESSIBILITY.md) | P0 |
 | School-wide analytics: department, year group, subject, intervention lists | ✅ (admin tables by department, year group and subject with classes, students, average, share active in 14 days and number needing attention; 8-week trend; intervention list: counts for every class, nicknames only where the teacher opts in; each teacher also gets their own list across classes) | P1 |
 | Audit log; export all data | ✅ (log of task, student, feedback, setting and staff changes; search by text, date and person; CSV download; kept 365 days, or the school's choice from 30 days to 3 years; staff sign-in history for each teacher and, for school admins, last sign-in per teacher; school-wide change log for admins that leaves out entries naming students; one-click JSON export of everything a teacher holds) | P1 |
-| Uptime/status page; SLA; support route | ❌ | P1 |
+| Uptime/status page; SLA; support route | 🟡 (support tickets with replies, school admins can see their school's tickets, a support desk with urgent flag and late marking; a public status page of incidents posted by hand. Reply-time targets are set by you in the desk and shown only once set. Not built: automatic uptime monitoring, a contractual SLA, email notifications, phone support) | P1 |
 | Invoice / purchase-order billing and a quote page | 🟡 (schools request seats with a PO number and billing details; a billing person issues numbered invoices by hand and marks them paid, which switches the seats on; printable invoice. No public quote page, no email sending, no VAT handling, no payment provider) | P0 sales |
 
 ## 7. Student side of homework

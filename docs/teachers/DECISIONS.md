@@ -14,7 +14,7 @@ These are the audit items I did not build, because each one commits you legally,
 
 ## To do on the real Supabase project (reminder)
 Nothing below has been applied yet; this session couldn't reach the project. Run in this order:
-1. `supabase db push`: applies every pending migration, up to `20261231380000_school_billing.sql` (includes `20261231230000_delete_my_account.sql`).
+1. `supabase db push`: applies every pending migration, up to `20261231390000_support_status.sql` (includes `20261231230000_delete_my_account.sql`).
 2. `supabase functions deploy delete-account`.
 Until step 1 is done, the newest class screens (copy a class, opens-on date, student questions, game tasks) and "Delete my account" will show errors.
 
@@ -129,3 +129,10 @@ The activity log records task, student, feedback, setting and assistant changes 
 - Free tier: a school can have 5 people. Paid seats raise that; when the licence lapses the cap returns to 5, which stops new people joining but never removes anyone or any class.
 - The school sees only its own orders. No card details are taken or stored.
 - Not built: sending the invoice by email (the admin prints it from the page), credit notes, tax handling, automatic reminders, or any payment provider.
+
+## Support, status and SLA
+
+- **Support desk** (`#/classes/help`, agents at `#/classes/desk`): tickets are private to their author, the agents (`support_agents`, added in the SQL editor) and admins of the school a ticket was raised for. Five open tickets per person, 60 messages per ticket. Agents see the requester's email because they need it to follow up; teachers are told not to include student names.
+- **Status page** (`#/classes/status`, readable without signing in): incidents are posted and updated by hand by agents. It says plainly that it is not an automatic monitor. I did not build uptime probing: a check running inside the same service can't honestly tell you it is down.
+- **SLA:** no response times are promised in code. Agents set first-reply targets (usual / urgent) in the desk; teachers see them only once set, and the desk marks tickets past target as late. A contractual SLA (credits, uptime percentage) is a legal and commercial decision for you, not something the app can assert.
+- Not built: email or push notifications for replies (teachers see replies on the Help page), attachments, phone support.
