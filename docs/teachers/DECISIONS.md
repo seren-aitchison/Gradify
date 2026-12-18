@@ -14,7 +14,7 @@ These are the audit items I did not build, because each one commits you legally,
 
 ## To do on the real Supabase project (reminder)
 Nothing below has been applied yet; this session couldn't reach the project. Run in this order:
-1. `supabase db push`: applies every pending migration, up to `20261231400000_class_reminders.sql` (the full checklist is in `docs/SUPABASE-TODO.md`) (includes `20261231230000_delete_my_account.sql`).
+1. `supabase db push`: applies every pending migration, up to `20261231410000_class_digest.sql` (the full checklist is in `docs/SUPABASE-TODO.md`) (includes `20261231230000_delete_my_account.sql`).
 2. `supabase functions deploy delete-account`.
 Until step 1 is done, the newest class screens (copy a class, opens-on date, student questions, game tasks) and "Delete my account" will show errors.
 
@@ -147,3 +147,10 @@ The activity log records task, student, feedback, setting and assistant changes 
 - **Students have no account and no email**, so a server cannot message them. The honest channel that works today is a calendar file: one tap adds every unfinished due date to their phone's calendar with an alert at 9am the day before.
 - **Teachers** get a "Needs you" list computed when they open Classes (`class_reminders`), plus an optional browser notification, once a day, only if something is waiting, only on weekdays 7am to 7pm, and only while Gradify is open. Wording is plain and never about guilt or streaks.
 - **Not built, and why:** push to a closed app and email both need a sender running on a schedule (the `push-send` function, its keys, a Supabase scheduled job, and an email provider). Parent reminders also need parent contact details, which Gradify deliberately does not hold. The full list of Supabase steps is in `docs/SUPABASE-TODO.md`.
+
+## Phone notifications
+
+- Reuses the existing `push-send` function rather than a second sender, so a teacher gets at most **one notification a day in total**, never in quiet hours or on a rest day, and the class message only goes when nothing else is. It adds one read-only call, `class_digest_for(user)`, which only the service role can run (a teacher cannot ask for anyone's counts). I updated the secrets test deliberately to allow that one call and nothing else.
+- The words are plain counts ("2 written answers to mark, 1 question from students"): no guilt, no streaks. Teachers can switch it off under notification settings ("My classes").
+- Students are not notified: they have no account. The calendar file is their phone reminder.
+- Not built: the APNs sender for the native iPhone app (needs your Apple push key; web push on a Home Screen app covers iPhones for now), Android push (no Android app), and anything sent to parents.

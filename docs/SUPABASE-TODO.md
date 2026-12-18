@@ -5,7 +5,7 @@ Until the first two steps are done, the newer class screens and "Delete my accou
 
 ## Must do, in this order
 1. **Apply every migration:** `supabase db push`. This runs everything up to the newest file in `supabase/migrations/`
-   (currently `20261231400000_class_reminders.sql`). It is safe to run: the project's migration checker allows only additive changes.
+   (currently `20261231410000_class_digest.sql`). It is safe to run: the project's migration checker allows only additive changes.
 2. **Deploy the functions:** `supabase functions deploy delete-account` and `supabase functions deploy study-tools`
    (the second adds the AI marking mode). Both read the keys already on the project; no new secrets.
 
@@ -24,7 +24,8 @@ Example: `insert into public.support_agents (user_id) values ('<your user id>');
 - **School SSO (phase 12):** SAML needs a Supabase plan that includes it, set up per school with the CLI. Not built.
 
 ## Optional, when you want it
-- **Push reminders to phones:** deploy `push-send`, set the VAPID keys (see `docs/` push notes and `gradify.config.js` `PUSH_PUBLIC_KEY`). Teacher reminders in Classes work without it while the app is open.
+- **Push reminders to phones (web, installed app, iPhone Home Screen):** deploy `push-send` (`supabase functions deploy push-send --no-verify-jwt`), set its secrets `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT`, `PUSH_CRON_SECRET`, put the public key in `gradify.config.js` as `PUSH_PUBLIC_KEY`, and schedule it every 15 minutes (details in `docs/NOTIFICATIONS.md`). Teachers then also get the daily "My classes" message (needs migration `20261231410000`). Without this, reminders in Classes work only while the app is open.
+- **iPhone app push (APNs):** the app already registers its device token (`register_device`); a sender that talks to Apple needs your Apple push key and has not been built. Web push covers iPhones with Gradify on the Home Screen meanwhile.
 - **Old-class clean-up:** `class_purge_old(months)` needs a schedule (Supabase scheduled job). See `docs/CLASSES.md`.
 - **Real-world checks nobody has run:** AI marking with a real Claude call, the new Classes screens against the live database, and Microsoft sign-in end to end. After step 1, click through one class as a teacher and one as a student.
 

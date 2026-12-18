@@ -16,11 +16,12 @@ export const KINDS = {
   fading: { label: "About to forget", what: "When a topic you'd learned is about to slip below 70% recall." },
   deadline: { label: "Deadlines", what: "The day before an exam or deadline." },
   session: { label: "Session starting", what: "A few minutes before a planned study session (while Gradify is open, or installed)." },
+  classes: { label: "My classes", what: "One message on a weekday, only if something is waiting: answers to mark, student questions, or work due soon." },
   admin: { label: "Life Admin", what: "One of your Life Admin tasks, a few days before it's due, at a time you're usually around." },
 };
 // doorMinute: a time the learner chose (minutes since midnight), or null to learn it. restDay / quietDay: a day (YYYY-MM-DD)
 // they chose "rest today" or turned on Quiet Mode: nothing at all is sent that day.
-export const DEFAULT_PREFS = { on: false, digestHour: 8, doorMinute: null, quietFrom: 21 * 60 + 30, quietTo: 8 * 60, cap: 1, restDay: null, quietDay: null, fallowUntil: null, alter: null, kinds: { digest: true, fading: true, deadline: true, session: true, admin: true } };
+export const DEFAULT_PREFS = { on: false, digestHour: 8, doorMinute: null, quietFrom: 21 * 60 + 30, quietTo: 8 * 60, cap: 1, restDay: null, quietDay: null, fallowUntil: null, alter: null, kinds: { digest: true, fading: true, deadline: true, session: true, admin: true, classes: true } };
 // one a day, whatever an older setting said
 export const prefsOf = (p) => ({ ...DEFAULT_PREFS, ...(p || {}), cap: 1, kinds: { ...DEFAULT_PREFS.kinds, ...(p?.kinds || {}) } });
 

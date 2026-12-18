@@ -96,7 +96,7 @@
 | "My tasks" with due chips and progress | ✅ | P0 |
 | Streaks and rewards for completing set work (not just individual study) | 🟡 (a plain "days of set work this week" count, deliberately not a streak: Gradify has no streak-pressure copy; rewards not built) | P1 |
 | Offline: do set work on the bus, sync later | ❌ | P1 |
-| Notifications on the phone | 🟡 (the calendar-file reminder above works on phones today; true push needs the Capacitor app and the push-send function, see docs/SUPABASE-TODO.md) | P0 |
+| Notifications on the phone | 🟡 (built and tested up to the sender: a teacher who has turned notifications on gets one plain message on a weekday between 7am and 7pm when answers wait to be marked, student questions wait, or work is due soon, as part of the existing push-send function and its one-a-day limit; "My classes" is a switch in notification settings. It reaches phones once push-send is deployed with its keys and scheduled (docs/SUPABASE-TODO.md); the iPhone app's own token needs your Apple push key. The calendar-file reminder for students already works on phones) | P0 |
 
 ## 8. The order we should build
 1. **Per-student page + teacher comments + more task types** (set a quiz/mock/lesson, not only cards). This is the biggest gap to Educake/Sparx/Seneca.

@@ -13,6 +13,7 @@
 import webpush from "npm:web-push@3.6.7";
 import { createClient } from "npm:@supabase/supabase-js@2.117.0";
 import { decideNudges, summaryFromRows, localClock, prefsOf, inQuiet } from "../_shared/nudges.js";
+import { classDigest } from "../_shared/class-digest.js";
 
 const SITE = (Deno.env.get("GRADIFY_SITE_URL") ?? "https://getgradify.com").replace(/\/+$/, "");
 
@@ -65,6 +66,13 @@ Deno.serve(async (req) => {
         extra.push({ kind: "brief", title: "Good morning", body: brief.body, url: "journey.html#dots", tag: "brief" });
         await db.from("dot_briefs").update({ sent_day: day }).eq("user_id", userId);
       }
+    }
+    // a teacher with something waiting in their classes (supabase/migrations/20261231410000_class_digest.sql): the same one-a-day slot,
+    // used only when nothing else is going today. Learners with no classes get zero counts, so nothing is sent.
+    if (!nudges.length && !extra.length && !kinds.length && !quiet) {
+      const { data: digest, error: digestError } = await db.rpc("class_digest_for", { p_user: userId });
+      const note = digestError ? null : classDigest(digest, { day, minute, prefs: p });
+      if (note) extra.push(note);
     }
     // one a day in all: anything already sent today (any kind, any device) means nothing more
     const send = kinds.length ? [] : [...nudges, ...extra].slice(0, 1);

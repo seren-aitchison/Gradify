@@ -75,8 +75,9 @@ test("server functions act as the signed-in learner, never with the service role
       for (const m of src.matchAll(/\.from\("profiles"\)\.select\("([^"]*)"\)/g)) assert.equal(m[1], "admin:learner->admin", `${f} may read only learner->admin from profiles`);
       assert.equal([...src.matchAll(/\.from\("profiles"\)/g)].length, [...src.matchAll(/\.from\("profiles"\)\.select\("admin:learner->admin"\)/g)].length, `${f} reads profiles only for learner->admin`);
       assert.doesNotMatch(src, /community_profiles|dot_pings/, `${f} never pushes a partner's ripple`);
-      // the one function it may call: plus_allowed_for(), a read-only check that the learner's plan includes reminders
-      assert.doesNotMatch(src.replace(/\.rpc\("plus_allowed_for", \{ uid: userId \}\)/g, ""), /\.insert\(|\.upsert\(|\.rpc\(/, `${f} must not add rows or call functions`);
+      // the two functions it may call, both read-only and about the one user being notified: plus_allowed_for() (does the plan
+      // include reminders) and class_digest_for() (counts of what is waiting in that teacher's own classes; service role only)
+      assert.doesNotMatch(src.replace(/\.rpc\("plus_allowed_for", \{ uid: userId \}\)/g, "").replace(/\.rpc\("class_digest_for", \{ p_user: userId \}\)/g, ""), /\.insert\(|\.upsert\(|\.rpc\(/, `${f} must not add rows or call functions`);
       for (const m of src.matchAll(/\.from\("(\w+)"\)\.(update|delete)\(([^)]*)\)/g)) {
         // what was sent: the subscriptions' record and a brief's sent day; nothing else
         const ok = m[1] === "push_subscriptions" || (m[2] === "update" && m[1] === "dot_briefs" && m[3].trim() === "{ sent_day: day }");
