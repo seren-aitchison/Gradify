@@ -29,7 +29,7 @@ MALE_LIMBS = {
     "hamwide": (["hamstrings"], {"hamstrings": (0.55, 0.40, 0.10)}, (1.6, 0.7)),   # a touch larger and wider on the back view
     "hamup": (["hamstrings"], {"hamstrings": (0.95, 0.14, 0.22)}),   # the upper hamstrings fill out where they meet the glutes
 }
-MALE_NORMAL_MM = {"deltoid": 6, "trapezius": 5, "chest_muscles": 3, "back_muscles": 2, "shoulder_muscles": 3, "rotator_cuff": 2, "upper_arm_muscles": 3, "hand_muscles": 3.5}
+MALE_NORMAL_MM = {"deltoid": 6, "trapezius": 5, "chest_muscles": 3, "back_muscles": 2, "shoulder_muscles": 3, "rotator_cuff": 2, "upper_arm_muscles": 3, "hand_muscles": 3.5, "gluteal": 3}
 MALE_SHIFT = {"deltoid": -0.003, "upper_arm_muscles": -0.003, "forearm_muscles": -0.003, "hand_muscles": -0.003}
 
 def read(path):
@@ -97,7 +97,8 @@ def main(src, dst, k=1.0, male=False):
                 y = m["P"][:, 1]; t = np.clip((y - 0.95) / 0.15, 0, 1); m["P"][:, 0] *= 1 - 0.045 * k * t * t * (3 - 2 * t)
     if male:   # the gluteals stuck out at the sides like wings: draw them in towards the midline and keep them smooth
         for name, m in mesh.items():
-            if base_key(name) == "gluteal": m["P"][:, 0] *= 0.975
+            if base_key(name) == "gluteal":   # rounder and narrower: less width, more projection
+                m["P"][:, 0] *= 0.945; zc = m["P"][:, 2].mean(); m["P"][:, 2] = zc + (m["P"][:, 2] - zc) * 1.10
             if base_key(name) == "hamstrings":   # reach up under the glutes so no bare strip is left above them
                 y = m["P"][:, 1]; t = np.clip((y - y.min()) / (y.max() - y.min()), 0, 1); m["P"][:, 1] += 0.06 * t ** 3
     if male: limbs(MALE_LIMBS); push(MALE_NORMAL_MM)
