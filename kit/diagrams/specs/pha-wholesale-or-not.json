@@ -1,0 +1,38 @@
+{
+ "id": "pha-wholesale-or-not",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Wholesale dealing and supply",
+ "title": "Is it wholesale?",
+ "caption": "Online pharmacies must be GPhC registered and meet distance-selling standards.",
+ "alt": "Two cases. Supply to a patient against a prescription: retail. Supply to another healthcare professional for use in their practice: wholesale, which needs a licence except in narrow MHRA-described circumstances.",
+ "description": [
+  "To a patient: retail.",
+  "To a professional: wholesale."
+ ],
+ "terms": [
+  "Supplies to other healthcare professionals for use in their practice are wholesale supplies",
+  "Online pharmacies"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "To a patient",
+   "note": "retail supply",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "To a professional for their practice",
+   "note": "wholesale: licence (narrow exceptions)",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

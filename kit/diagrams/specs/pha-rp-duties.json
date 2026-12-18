@@ -1,0 +1,55 @@
+{
+ "id": "pha-rp-duties",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "The responsible pharmacist",
+ "title": "The responsible pharmacist's duties",
+ "caption": "One pharmacy at a time.",
+ "alt": "Four duties: secure safe and effective running; display a notice (name, registration number, in charge); keep the RP record; make sure procedures are in place, followed and reviewed.",
+ "description": [
+  "Safe running.",
+  "Notice.",
+  "RP record.",
+  "Procedures."
+ ],
+ "terms": [
+  "safe and effective running",
+  "Display a notice",
+  "RP record",
+  "pharmacy procedures"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Safe running",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Notice",
+   "note": "name, reg number",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "RP record",
+   "note": "times as RP",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Procedures",
+   "note": "followed, reviewed",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

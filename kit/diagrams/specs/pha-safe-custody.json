@@ -1,0 +1,39 @@
+{
+ "id": "pha-safe-custody",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Safe custody and destruction",
+ "title": "Which CDs go in the cabinet",
+ "caption": "Many pharmacies lock away all Schedule 3 CDs as good practice.",
+ "alt": "Two groups. Required: all Schedule 2 CDs (except quinalbarbitone), plus Schedule 3 buprenorphine and temazepam. Not required: most Schedule 3 (phenobarbital, midazolam, tramadol, gabapentin, pregabalin).",
+ "description": [
+  "Required: Sch 2, buprenorphine, temazepam.",
+  "Not required: most Sch 3."
+ ],
+ "terms": [
+  "quinalbarbitone",
+  "buprenorphine and temazepam",
+  "phenobarbital, midazolam, tramadol, gabapentin, pregabalin"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Must be locked",
+   "note": "Sch 2 · buprenorphine · temazepam",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Not required",
+   "note": "phenobarbital · midazolam · tramadol · gabapentinoids",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  }
+ ]
+}

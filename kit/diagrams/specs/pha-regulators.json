@@ -1,0 +1,49 @@
+{
+ "id": "pha-regulators",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "The legal framework for medicines",
+ "title": "Who regulates what",
+ "caption": "The GPhC covers Great Britain; the PSNI covers Northern Ireland.",
+ "alt": "Medicines and pharmacy regulation in the centre with four bodies: MHRA (medicines and devices, manufacture, wholesale, pharmacovigilance); GPhC (pharmacists, technicians, premises in GB); PSNI (Northern Ireland); Home Office (CD licensing).",
+ "description": [
+  "MHRA.",
+  "GPhC.",
+  "PSNI.",
+  "Home Office."
+ ],
+ "terms": [
+  "MHRA",
+  "GPhC",
+  "Pharmaceutical Society of Northern Ireland",
+  "Home Office"
+ ],
+ "count": 5,
+ "inward": false,
+ "centre": {
+  "label": "Regulation"
+ },
+ "arms": [
+  {
+   "label": "MHRA",
+   "note": "medicines, devices",
+   "dir": 45
+  },
+  {
+   "label": "GPhC",
+   "note": "people, premises (GB)",
+   "dir": 135
+  },
+  {
+   "label": "PSNI",
+   "note": "Northern Ireland",
+   "dir": 225
+  },
+  {
+   "label": "Home Office",
+   "note": "CD licences",
+   "dir": 315
+  }
+ ]
+}

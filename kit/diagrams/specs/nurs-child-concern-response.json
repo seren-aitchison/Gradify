@@ -41,5 +41,12 @@
    "label": "Record",
    "note": "facts, the child's words"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Safeguarding in pharmacy",
+   "unit": "u16"
+  }
  ]
 }

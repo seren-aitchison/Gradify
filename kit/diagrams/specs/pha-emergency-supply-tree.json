@@ -1,0 +1,57 @@
+{
+ "id": "pha-emergency-supply-tree",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Emergency supply",
+ "title": "Emergency supply at a patient's request",
+ "caption": "Label: \"Emergency supply\"; record in the POM register.",
+ "alt": "Immediate need, and a prescription can't be obtained without undue delay? If no, no supply. Treated with it before by a relevant prescriber? If no, no supply. Is it a Schedule 1, 2 or 3 CD (other than phenobarbital for epilepsy)? If yes, no supply. Otherwise supply: usually up to 30 days; CDs 4, 5 and phenobarbital up to 5 days.",
+ "description": [
+  "Immediate need.",
+  "Previously prescribed.",
+  "Not CD 1–3.",
+  "Supply."
+ ],
+ "terms": [
+  "immediate need",
+  "treated with the medicine before",
+  "no more than 30 days",
+  "limited to 5 days",
+  "phenobarbital for epilepsy"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Immediate need, no Rx in time?",
+   "yes": "b",
+   "no": "x1"
+  },
+  "x1": {
+   "outcome": "No supply",
+   "tone": "warn"
+  },
+  "b": {
+   "q": "Prescribed it before?",
+   "yes": "c",
+   "no": "x2"
+  },
+  "x2": {
+   "outcome": "No supply",
+   "tone": "warn"
+  },
+  "c": {
+   "q": "Not Schedule 1–3 (bar phenobarbital)?",
+   "yes": "ok",
+   "no": "x3"
+  },
+  "x3": {
+   "outcome": "No supply of CD",
+   "tone": "warn"
+  },
+  "ok": {
+   "outcome": "≤ 30 days (CD 4–5: 5 days)",
+   "tone": "good"
+  }
+ }
+}

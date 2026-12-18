@@ -1,0 +1,90 @@
+{
+ "id": "pha-retention",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Records and record keeping",
+ "title": "How long to keep records",
+ "caption": "Records: accurate, contemporaneous, attributable, secure.",
+ "alt": "Five records. POM register and private prescriptions: 2 years. CD registers: 2 years from last entry. CD requisitions and invoices: 2 years. RP record: 5 years. Specials supply records: 5 years.",
+ "description": [
+  "POM register: 2 y.",
+  "CD register: 2 y.",
+  "RP record: 5 y.",
+  "Specials: 5 y."
+ ],
+ "terms": [
+  "POM register",
+  "CD registers",
+  "RP record",
+  "Specials"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "POM register, private Rx",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "2 years",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "CD register",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "2 years from last entry",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "CD requisitions, invoices",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "2 years",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "RP record",
+   "col": 0,
+   "row": 3,
+   "colour": "a3"
+  },
+  {
+   "label": "5 years",
+   "col": 1,
+   "row": 3,
+   "colour": "a3"
+  },
+  {
+   "label": "Specials supply",
+   "col": 0,
+   "row": 4,
+   "colour": "a3"
+  },
+  {
+   "label": "5 years",
+   "col": 1,
+   "row": 4,
+   "colour": "a3"
+  }
+ ]
+}

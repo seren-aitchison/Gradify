@@ -1,0 +1,40 @@
+{
+ "id": "pha-supply-chain",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Wholesale dealing and supply",
+ "title": "A legitimate supply chain",
+ "caption": "Falsified medicines enter through unlicensed sellers and online sources.",
+ "alt": "A chain: licensed manufacturer; licensed wholesaler following Good Distribution Practice; verified purchase by the pharmacy; check packs for tampering; supply. Suspected falsified medicines are reported to the MHRA.",
+ "description": [
+  "Manufacturer.",
+  "Wholesaler (GDP).",
+  "Verified purchase.",
+  "Check pack."
+ ],
+ "terms": [
+  "wholesale dealer's licence",
+  "Good Distribution Practice",
+  "licensed wholesalers",
+  "tampering"
+ ],
+ "kind": "chain",
+ "end": "suspect falsified? report to MHRA",
+ "steps": [
+  {
+   "label": "Manufacturer"
+  },
+  {
+   "label": "Wholesaler",
+   "note": "licence, GDP"
+  },
+  {
+   "label": "Verified purchase"
+  },
+  {
+   "label": "Check pack",
+   "note": "tampering"
+  }
+ ]
+}

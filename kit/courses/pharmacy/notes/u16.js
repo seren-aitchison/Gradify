@@ -16,11 +16,13 @@ H: The main laws
 - **Medicines Act 1968**: still the basis of some provisions on pharmacies, including registration of premises.
 - **Pharmacy Order 2010**: establishes the General Pharmaceutical Council (GPhC) and its powers.
 - **Veterinary Medicines Regulations 2013**: medicines for animals.
+D: pha-medicines-laws
 H: Who regulates what
 - **MHRA**: licenses medicines and medical devices and regulates manufacture, wholesale and safety (pharmacovigilance).
 - **GPhC**: regulates pharmacists, pharmacy technicians and registered pharmacies in Great Britain.
 - **Pharmaceutical Society of Northern Ireland (PSNI)**: regulates pharmacists and pharmacies in Northern Ireland.
 - **Home Office**: controlled drug licensing.
+D: pha-regulators
 K: Human Medicines Regulations 2012 for medicines generally; Misuse of Drugs Regulations 2001 for controlled drugs; the GPhC (Great Britain) and PSNI (Northern Ireland) for professionals and premises.
 !: Assuming the GPhC regulates pharmacy in Northern Ireland: that's the PSNI.
 Q: Which law governs the classification and supply of medicines? | The Human Medicines Regulations 2012.
@@ -44,10 +46,12 @@ H: The three classes (Human Medicines Regulations 2012)
 - **POM (prescription-only medicine)**: supplied against a prescription from an appropriate practitioner, or by another legal route (PGD, emergency supply).
 - **P (pharmacy medicine)**: sold or supplied from a registered pharmacy by or under the supervision of a pharmacist, with appropriate questioning.
 - **GSL (general sale list)**: can be sold from other retail premises that can be closed to exclude the public; some have pack-size limits.
+D: pha-med-classes
 H: Pack sizes and reclassification
 - Paracetamol and aspirin: GSL packs are limited to 16 tablets; pharmacy packs up to 32; larger quantities (up to 100) only in exceptional circumstances with professional justification, under MHRA guidance.
 - Medicines can be **reclassified** (switched), for example from POM to P (some emergency contraceptives, some proton pump inhibitors at low strength) when safe for supply without a prescription.
 - A P or GSL medicine may be POM in some strengths, pack sizes or for some indications: check the product's licence.
+D: pha-paracetamol-packs
 K: POM needs a prescription (or another legal authority); P needs a pharmacy and pharmacist supervision; GSL can be sold more widely, with limits.
 !: Assuming a product is P because the medicine is P: the same drug can be POM at a higher strength or larger pack.
 Q: Who must supervise the sale of a P medicine? | A pharmacist, in a registered pharmacy.
@@ -72,11 +76,14 @@ H: Legal requirements for a POM prescription (Human Medicines Regulations 2012)
 - Particulars of the type of prescriber (for example doctor, dentist, nurse independent prescriber).
 - The patient's name and address, and age if under 12.
 - Prescriptions for Schedule 2 and 3 controlled drugs have extra requirements (see the controlled drugs lessons).
+D: med-rx-anatomy
+D: pha-pom-rx-reqs
 H: Validity
 - Most POM prescriptions are valid for 6 months from the appropriate date.
 - Prescriptions for Schedule 2, 3 and 4 controlled drugs are valid for 28 days.
 - **Repeatable prescriptions** state how many times they can be dispensed; there are specific rules where the number isn't stated, set out in the regulations and the RPS Medicines, Ethics and Practice guide.
 - In England, most NHS prescriptions are sent electronically through the Electronic Prescription Service (EPS).
+D: pha-rx-validity
 K: Check the signature, prescriber details, date, patient name and address (and age under 12), and that the prescription is within its validity period.
 !: Supplying a Schedule 4 controlled drug on a prescription dated over 28 days ago, treating it like an ordinary 6-month POM prescription.
 Q: How long is a POM prescription valid for? | 6 months from the appropriate date.
@@ -99,10 +106,12 @@ H: Prescribers
 - **Doctors** can prescribe any medicine; **dentists** prescribe for dental treatment.
 - **Independent prescribers**: pharmacists, nurses and midwives can prescribe any medicine within their competence, including most controlled drugs. Optometrists (eye conditions), physiotherapists, podiatrists, therapeutic radiographers and paramedics have independent prescribing rights with some restrictions on controlled drugs.
 - **Supplementary prescribers** (including dietitians and diagnostic radiographers) prescribe within a clinical management plan.
+D: pha-prescriber-types
 H: Limits
 - Only doctors with a Home Office licence can prescribe diamorphine, dipipanone or cocaine for treating addiction; other prescribers can't prescribe them for addiction.
 - Every prescriber must prescribe only within their competence and scope (GPhC standards for pharmacist prescribers; the RPS Competency Framework for all Prescribers).
 - From 2026, pharmacists qualifying under the GPhC's 2021 education standards join the register as independent prescribers.
+D: pha-addiction-licence
 K: Independent prescribers decide on treatment within their competence; supplementary prescribers work within a clinical management plan.
 !: Assuming any independent prescriber can prescribe any controlled drug for addiction: diamorphine, dipipanone and cocaine for addiction need a Home Office licence.
 Q: What does a supplementary prescriber need? | A clinical management plan agreed with an independent prescriber (doctor or dentist) and the patient.
@@ -126,11 +135,13 @@ H: At the request of a patient (Human Medicines Regulations 2012)
 - The patient must have been treated with the medicine before by a relevant prescriber, and the dose must be appropriate.
 - Quantity: usually no more than 30 days' treatment, with exceptions for products that can't be split (such as an inhaler or cream: the smallest pack).
 - Controlled drugs: no emergency supply of Schedule 1, 2 or 3 CDs, except phenobarbital for epilepsy; Schedule 4 and 5 CDs and phenobarbital for epilepsy are limited to 5 days.
+D: pha-emergency-supply-tree
 H: At the request of a prescriber, and records
 - A prescriber can ask for an emergency supply if they can't provide a prescription immediately but agree to provide one within 72 hours.
 - Records go in the POM register (paper or electronic): the date, patient, medicine, quantity, and the nature of the emergency.
 - The label must include "Emergency supply" (or similar wording) in addition to the usual requirements.
 - NHS emergency supply services (such as NHS 111 referrals in England) may apply alongside the law.
+D: pha-emergency-limits
 K: Patient-requested emergency supply needs an interview, immediate need, previous treatment and an appropriate dose; maximum 30 days, and no Schedule 1 to 3 CDs except phenobarbital for epilepsy (5 days).
 !: Making an emergency supply of a Schedule 2 controlled drug such as morphine at a patient's request: the law doesn't allow it.
 Q: How soon must a prescriber provide the prescription after requesting an emergency supply? | Within 72 hours.
@@ -154,9 +165,11 @@ H: PGDs (Human Medicines Regulations 2012)
 - Specify the medicine, the clinical condition, inclusion and exclusion criteria, dosing, follow-up, records, and the professional groups and named individuals who can use it.
 - Can be used only by named, registered health professionals (such as pharmacists, nurses and paramedics) who have been assessed as competent; they can't be delegated.
 - Some medicines can't be included or have restrictions, such as many controlled drugs and unlicensed medicines; NICE guidance (MPG2) sets good practice.
+D: pha-pgd-contents
 H: PSDs and prescriptions
 - A PSD is a direction for a named patient, often on a hospital chart; it allows administration (for example by a healthcare assistant trained to do so) but isn't a prescription for supply from a community pharmacy.
 - Pharmacy services such as Pharmacy First in England, flu vaccination and emergency contraception often run under national or local PGDs.
+D: pha-pgd-psd
 K: A PGD covers groups of unidentified patients under strict criteria, for named competent registered professionals; a PSD is for a named patient.
 !: Supplying under a PGD to someone who meets an exclusion criterion, or working under a PGD you haven't been authorised to use.
 Q: Who must sign a PGD? | A doctor or dentist and a pharmacist, with authorisation by the organisation.
@@ -179,10 +192,12 @@ H: The rules
 - Under the Human Medicines Regulations 2012, wholesale dealing generally requires a wholesale dealer's licence from the MHRA and compliance with Good Distribution Practice (GDP).
 - Supplies to other healthcare professionals for use in their practice are wholesale supplies. The MHRA's guidance sets out narrow circumstances in which pharmacies can make such supplies without a licence; check it before doing so.
 - Medicines should be bought from licensed wholesalers who can be verified.
+D: pha-wholesale-or-not
 H: Falsified medicines and safeguards
 - Falsified (counterfeit) medicines enter supply chains through unlicensed sellers and online sources.
 - Buy only from verified suppliers, check packs for tampering, and report suspected falsified medicines to the MHRA.
 - Online pharmacies must be registered (with the GPhC in Great Britain) and meet its standards for distance selling.
+D: pha-supply-chain
 K: Supplying medicines to businesses or professionals for their use is wholesale dealing and normally needs an MHRA licence.
 !: Regularly supplying stock to a local clinic from a pharmacy without checking whether a wholesale dealer's licence is needed.
 Q: Which body issues wholesale dealer's licences? | The MHRA.
@@ -208,11 +223,13 @@ H: Required particulars on a dispensed medicine (Human Medicines Regulations 201
 - The name of the medicine (and strength and form, where relevant).
 - Directions for use.
 - Any precautions relating to its use, and "Keep out of the sight and reach of children".
+D: pha-label-reqs
 H: Advisory labels and good practice
 - The BNF recommends cautionary labels for particular medicines, for example "May cause drowsiness" or "Take with or just after food".
 - Labels should be clear and unambiguous: avoid "as directed" where possible, and give the dose in plain terms.
 - Consider large print, translated or pictorial information, and accessible formats where people need them.
 - Emergency supplies, specials and unlicensed medicines have additional considerations.
+D: pha-label-good-practice
 K: Label with the patient's name, pharmacy name and address, date, medicine, directions, precautions and "Keep out of the sight and reach of children".
 !: Labelling "take as directed" for a medicine where the dose has never been explained, leaving the person unsure how to take it.
 Q: Which warning is required on dispensed medicines? | "Keep out of the sight and reach of children".
@@ -237,9 +254,12 @@ H: The schedules
 - **Schedule 3**: buprenorphine, temazepam, midazolam, phenobarbital, tramadol, gabapentin, pregabalin. Prescription requirements apply; some (buprenorphine, temazepam) need safe custody; no register required.
 - **Schedule 4**: Part 1 includes most benzodiazepines and the z-drugs (zolpidem, zopiclone); Part 2 includes anabolic steroids.
 - **Schedule 5**: low-strength preparations such as some codeine, dihydrocodeine and morphine products; the fewest controls, but invoices kept for 2 years.
+D: nurs-cd-schedules
+D: pha-cd-schedule-table
 H: Using the schedules
 - Cannabis-based products for medicinal use moved to Schedule 2 in November 2018 (prescribed only by specialist doctors), and gabapentin and pregabalin became Schedule 3 in April 2019.
 - Check the current schedule in the BNF or the RPS Medicines, Ethics and Practice guide: drugs are added and moved.
+D: pha-cd-moves
 K: Schedule 2 has the strictest healthcare controls (register, safe custody, witnessed destruction); Schedule 3 needs CD prescription requirements; Schedules 4 and 5 have fewer.
 !: Treating pregabalin as an ordinary POM: it has been a Schedule 3 CD since 2019, with 28-day validity and CD prescription requirements.
 Q: Which schedule are gabapentin and pregabalin in? | Schedule 3.
@@ -266,11 +286,14 @@ H: Requirements for Schedule 2 and 3 CDs (Misuse of Drugs Regulations 2001)
 - The prescriber's signature, the date, and the prescriber's address (within the UK).
 - For instalment prescriptions: the amount of each instalment and the interval.
 - Dentists must write "for dental treatment only".
+D: med-cd-rx
+D: pha-cd-rx-checklist
 H: In practice
 - Validity is 28 days from the appropriate date. Good practice is to prescribe no more than 30 days' supply.
 - Pharmacists may amend some minor typographical errors or add the words or figures where one is missing, if the intention is clear, under the regulations; anything else needs a new prescription. Check the RPS guide for exactly what can be amended.
 - Private prescriptions for Schedule 2 and 3 CDs use specific forms and are sent to the NHS Business Services Authority (in England) or the equivalent body.
 - Collection: ask for identification from the person collecting Schedule 2 CDs, and record whether ID was seen.
+D: pha-cd-rx-practice
 K: Schedule 2 and 3 CD prescriptions need the form, strength, dose and total quantity in words and figures, and are valid for 28 days.
 !: Supplying a Schedule 2 CD where the dose is written as "as directed": a specific dose is required.
 Q: How must the total quantity appear on a Schedule 2 CD prescription? | In both words and figures.
@@ -295,10 +318,12 @@ H: Legal requirements (Misuse of Drugs Regulations 2001)
 - Receipts: date, name and address of supplier, quantity, name and form.
 - Supplies: date, name and address of the patient, prescriber details, quantity, and whether ID was asked for and seen.
 - Registers are kept for at least 2 years from the date of the last entry.
+D: pha-cd-register-entries
 H: Good practice
 - Keep a running balance and check it against stock regularly (for example weekly).
 - Investigate discrepancies promptly; report unresolved ones to the controlled drugs accountable officer (CDAO).
 - Patient-returned CDs are recorded separately, not in the main register.
+D: pha-cd-balance
 K: Record every receipt and supply of Schedule 2 CDs the same or next day; keep registers for 2 years; check running balances regularly.
 !: Correcting an entry in the register by crossing out or using correction fluid: corrections should be made by a marginal or footnote entry, signed and dated.
 Q: How long must a CD register be kept? | At least 2 years from the last entry.
@@ -321,10 +346,12 @@ H: Safe custody
 - Required for all Schedule 2 CDs (with some exceptions such as quinalbarbitone) and some Schedule 3 CDs, including buprenorphine and temazepam.
 - Not required for most Schedule 3 CDs (such as phenobarbital, midazolam, tramadol, gabapentin, pregabalin), though many pharmacies store them securely as good practice.
 - The cabinet must meet the specification in the Misuse of Drugs (Safe Custody) Regulations 1973; keys are kept under the pharmacist's control.
+D: pha-safe-custody
 H: Destruction
 - **Stock** Schedule 2 CDs (expired or unwanted) must be destroyed in the presence of an authorised witness, with the destruction recorded in the register.
 - **Patient-returned** CDs don't need an authorised witness, but good practice is to record them and destroy them with another member of staff as witness, using a denaturing kit.
 - Destruction makes the drug irretrievable before waste disposal under environmental rules.
+D: pha-cd-destruction
 K: All Schedule 2 CDs and some Schedule 3 (buprenorphine, temazepam) need safe custody; stock Schedule 2 CDs need an authorised witness for destruction.
 !: Destroying expired Schedule 2 stock without an authorised witness because it's "just out of date".
 Q: Which Schedule 3 CDs need safe custody? | For example buprenorphine and temazepam.
@@ -348,12 +375,14 @@ H: Duties (Medicines (Pharmacies) (Responsible Pharmacist) Regulations 2008)
 - Display a notice with their name and registration number, and that they are in charge.
 - Make sure the RP record is kept, with the times they were RP.
 - Make sure pharmacy procedures are in place, followed and reviewed.
+D: pha-rp-duties
 H: Absence
 - The RP can be absent for up to 2 hours during the pharmacy's business hours, as long as they remain contactable and can return promptly if needed.
 - While no pharmacist is present, P medicines can't be sold and POMs can't be supplied; GSL medicines can be sold. Some preparatory tasks may continue under the pharmacy's procedures.
 - A pharmacist can only be RP for one pharmacy at a time.
 - The RP can't be in charge while absent beyond the permitted time; if they can't return, another pharmacist must take over as RP, or P and POM supplies stop.
 - Pharmacy procedures should cover who does what when the RP is absent, so the team knows which tasks can continue.
+D: pha-rp-absence
 K: The RP must sign in, display a notice, keep the RP record and ensure procedures; absence is limited to 2 hours and no P or POM supply happens while they're away.
 !: Handing out a dispensed prescription while the RP is out of the pharmacy.
 Q: How long can the RP be absent during business hours? | Up to 2 hours, remaining contactable.
@@ -378,10 +407,12 @@ H: Main records
 - **RP record**: 5 years.
 - **Specials (unlicensed medicines)**: records of supply kept for 5 years.
 - NHS records and patient medication records follow NHS and data protection requirements.
+D: pha-retention
 H: Good record keeping
 - Accurate, contemporaneous, attributable (who did it), and legible or electronically secure.
 - Record clinical interventions and the advice given, especially when deviating from a prescription.
 - Store records securely, under UK GDPR and the Data Protection Act 2018, and share only on a lawful basis.
+D: pha-good-records
 K: POM and CD registers: 2 years; RP record and specials: 5 years. Records must be accurate, contemporaneous and secure.
 !: Not recording a clinical intervention, so there's no evidence of the advice given if something later goes wrong.
 Q: How long is the RP record kept? | 5 years.
@@ -404,10 +435,13 @@ H: Concerns and process (Pharmacy Order 2010)
 - Concerns include misconduct, deficient professional performance, adverse health, criminal convictions and dishonesty.
 - The GPhC investigates; some cases are closed or resolved with advice or a warning; serious cases go to the Fitness to Practise Committee.
 - Outcomes include no action, a warning, conditions, suspension and removal from the register. Interim orders can restrict practice during an investigation if needed to protect the public.
+D: pha-ftp-outcomes
+D: pha-ftp-concerns
 H: Staying fit to practise
 - Meet the Standards for pharmacy professionals, keep up to date (revalidation), and reflect on practice.
 - Declare relevant matters to the GPhC (for example convictions) as required.
 - Seek support early for health concerns; raise concerns about others where patients may be at risk.
+D: nurs-current-impairment
 K: The GPhC can warn, impose conditions, suspend or remove a registrant whose fitness to practise is impaired.
 !: Failing to declare a relevant conviction to the GPhC: dishonesty about it can be more serious than the original matter.
 Q: Name three outcomes of a fitness to practise hearing. | For example a warning, conditions, suspension or removal.
@@ -429,11 +463,15 @@ T: Designated safeguarding lead | The named person in an organisation who advise
 H: Recognising concerns
 - Types of abuse: physical, emotional, sexual, neglect, financial, domestic abuse, modern slavery, exploitation (including county lines), female genital mutilation and radicalisation.
 - Signs in pharmacy: repeated requests for medicines that could be misused, unexplained injuries, a child buying medicines inappropriately, a carer controlling someone's medicines, or signs of self-neglect.
+D: nurs-adult-abuse-types
+D: pha-safeguard-signs
 H: Responding
 - Act on concerns: speak to your safeguarding lead and follow local procedures; contact the police or emergency services if someone is in immediate danger.
 - Legal frameworks include the Children Acts 1989 and 2004 and the Care Act 2014 (England), with equivalents in Scotland, Wales and Northern Ireland.
 - Share information appropriately: confidentiality isn't a barrier to sharing to protect someone at risk.
 - Complete safeguarding training at the level required for your role (for example, the Centre for Pharmacy Postgraduate Education's Level 2 in England).
+D: nurs-child-concern-response
+D: pha-safeguard-response
 K: If you suspect abuse or neglect, act: follow local procedures, involve the safeguarding lead, and call 999 if someone is in immediate danger.
 !: Not sharing a safeguarding concern because of confidentiality: sharing to protect someone at risk is justified.
 Q: What should you do if someone is in immediate danger? | Contact the police or emergency services.
@@ -458,10 +496,13 @@ H: Components
 - **Audit**: measure practice against standards and improve it.
 - **Staff training and competence**, and **patient feedback and complaints**.
 - **Information governance**: confidentiality and data security.
+D: nurs-incident-cycle
+D: pha-governance-parts
 H: A just culture
 - Errors usually reflect system weaknesses. A just, open culture encourages reporting without blame, while holding people accountable for reckless behaviour.
 - Since 2018 (registered pharmacies) and 2022 (hospital and other pharmacy services), pharmacy professionals have a legal defence to the criminal offence for inadvertent dispensing errors made in good faith, to encourage reporting and learning.
 - The GPhC's standards for registered pharmacies require the pharmacy to manage risks and continually improve.
+D: pha-dispensing-defence
 K: Clinical governance combines SOPs, incident learning, audit, training, feedback and information governance.
 !: Treating a near miss as unimportant because no harm occurred: near misses show where the system could fail next time.
 Q: Why record near misses? | They reveal system weaknesses before harm occurs.
@@ -488,6 +529,7 @@ H: Services and charges
 - **Minor illness services**: NHS Pharmacy First in England (including seven common conditions under PGDs, launched 2024); NHS Pharmacy First Scotland; the Common Ailments Service (part of the Clinical Community Pharmacy Service) in Wales; Pharmacy First services in Northern Ireland.
 - **Contracts and services** differ: for example, community pharmacy contractual frameworks and independent prescribing services.
 - **Health boards and trusts**: integrated care boards in England; health boards in Scotland and Wales; health and social care trusts in Northern Ireland.
+D: pha-four-nations
 K: Law is mostly UK-wide; regulation (GPhC or PSNI), NHS services and prescription charges differ by nation.
 !: Telling a patient in Wales or Scotland that they must pay a prescription charge.
 Q: Where are prescription charges still payable? | England (with exemptions).
@@ -510,10 +552,13 @@ H: Frameworks
 - **Four principles** (Beauchamp and Childress): autonomy, beneficence (doing good), non-maleficence (avoiding harm) and justice (fairness).
 - **The GPhC's Standards for pharmacy professionals**: person-centred care, partnership, communication, professional judgement, honesty and trust, speaking up and leadership.
 - Professional judgement weighs the law, the standards and the circumstances: the law is the minimum, not the whole answer.
+D: med-ethics-steps
+D: pha-four-principles
 H: Personal values
 - The GPhC's guidance on religion, personal values and beliefs allows pharmacy professionals to decline to provide some services, but they must make sure the person can still get care, refer them appropriately and without delay, and not impose their views.
 - Patient care must come first; you can't refuse to help someone because of who they are.
 - Dilemmas such as requests for emergency contraception, supplying to a partner, or a competent adult refusing advice are reasoned through the principles and the standards.
+D: pha-conscience
 K: Use the four principles and the GPhC standards; the law is a minimum. Personal beliefs must never block a person's access to care.
 !: Refusing a service on personal grounds without ensuring the person can get it elsewhere promptly.
 Q: Name the four principles of biomedical ethics. | Autonomy, beneficence, non-maleficence and justice.
@@ -537,10 +582,12 @@ H: Classes (Veterinary Medicines Regulations 2013)
 - **POM-VPS**: can be prescribed and supplied by a vet, a pharmacist or a suitably qualified person (SQP).
 - **NFA-VPS**: for non-food animals; supplied by a vet, pharmacist or SQP.
 - **AVM-GSL**: authorised veterinary medicines on general sale.
+D: pha-vet-classes
 H: The cascade and records
 - When no authorised veterinary medicine exists for a condition in a species, a vet can use, in order, a medicine authorised for another species or condition, then a human medicine, then an extemporaneous preparation.
 - Records of supply of POM-V and POM-VPS medicines are kept for 5 years.
 - Veterinary prescriptions are valid for 6 months (28 days for CDs in Schedules 2, 3 and 4).
+D: pha-cascade
 K: POM-V needs a vet's prescription; POM-VPS and NFA-VPS can be supplied by a pharmacist; vets use the cascade when no authorised veterinary medicine exists.
 !: Supplying a human medicine for an animal on a pharmacist's own judgement: only a vet can prescribe under the cascade.
 Q: Who can supply POM-VPS medicines? | A vet, a pharmacist or a suitably qualified person.

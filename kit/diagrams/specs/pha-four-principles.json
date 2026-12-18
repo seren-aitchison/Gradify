@@ -1,0 +1,56 @@
+{
+ "id": "pha-four-principles",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Ethics in pharmacy practice",
+ "title": "The four principles in a pharmacy dilemma",
+ "caption": "The law is the minimum, not the whole answer.",
+ "alt": "Four principles: autonomy (the person's choice); beneficence (doing good); non-maleficence (avoiding harm); justice (fairness).",
+ "description": [
+  "Autonomy.",
+  "Beneficence.",
+  "Non-maleficence.",
+  "Justice."
+ ],
+ "terms": [
+  "autonomy",
+  "beneficence",
+  "non-maleficence",
+  "justice"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Autonomy",
+   "note": "their choice",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Beneficence",
+   "note": "do good",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Non-maleficence",
+   "note": "avoid harm",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Justice",
+   "note": "fairness",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

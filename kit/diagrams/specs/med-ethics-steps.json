@@ -40,5 +40,12 @@
    "label": "Context",
    "note": "law, GMC, resources"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Ethics in pharmacy practice",
+   "unit": "u16"
+  }
  ]
 }

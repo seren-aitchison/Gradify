@@ -1,0 +1,40 @@
+{
+ "id": "pha-dispensing-defence",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Clinical governance",
+ "title": "The dispensing error defence",
+ "caption": "Just culture: report without blame, but reckless behaviour is still accountable.",
+ "alt": "Two dates: 2018 for registered pharmacies and 2022 for hospital and other pharmacy services, when a legal defence for inadvertent dispensing errors made in good faith was introduced.",
+ "description": [
+  "2018: registered pharmacies.",
+  "2022: hospital and others."
+ ],
+ "terms": [
+  "Since 2018",
+  "2022",
+  "inadvertent dispensing errors made in good faith",
+  "just, open culture"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "2018",
+   "note": "registered pharmacies",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "2022",
+   "note": "hospital and other services",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

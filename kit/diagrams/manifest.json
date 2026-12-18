@@ -177648,17 +177648,17 @@
   ]
  },
  "pha-four-nations": {
-  "title": "Who commissions services",
-  "caption": "Health is devolved: services and names differ across the UK.",
-  "alt": "Four nations. England: NHS England and integrated care boards. Scotland: territorial NHS boards. Wales: local health boards. Northern Ireland: health and social care trusts with the Department of Health.",
+  "title": "Pharmacy across the four nations",
+  "caption": "HMR 2012 and MDR 2001 apply UK-wide (some NI CD differences).",
+  "alt": "Four nations. England: prescription charges (with exemptions); Pharmacy First with seven conditions (2024); ICBs. Scotland: free; Pharmacy First Scotland; health boards. Wales: free; Common Ailments Service; health boards. Northern Ireland: free; Pharmacy First services; PSNI; HSC trusts.",
   "description": [
-   "England: ICBs.",
-   "Scotland: NHS boards.",
-   "Wales: health boards.",
-   "NI: HSC trusts."
+   "England.",
+   "Scotland.",
+   "Wales.",
+   "Northern Ireland."
   ],
   "course": "pharmacy",
-  "lesson": "The NHS and pharmacy services across the UK",
+  "lesson": "Pharmacy across the four nations",
   "also": [],
   "renderer": "blocks",
   "status": "validated",
@@ -177667,7 +177667,7 @@
    {
     "name": "the lesson exists",
     "ok": true,
-    "detail": "kit/courses/pharmacy/notes/u01.js: The NHS and pharmacy services across the UK"
+    "detail": "kit/courses/pharmacy/notes/u16.js: Pharmacy across the four nations"
    },
    {
     "name": "the lesson places this diagram (D: line)",
@@ -177685,12 +177685,12 @@
    {
     "name": "the blocks cover the whole grid",
     "ok": true,
-    "detail": "4 of 4 cells"
+    "detail": "8 of 8 cells"
    },
    {
     "name": "every term on the diagram is in the lesson",
     "ok": true,
-    "detail": "4 terms found in the lesson text"
+    "detail": "5 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
@@ -203498,6 +203498,2008 @@
     "name": "the blocks cover the whole grid",
     "ok": true,
     "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-addiction-licence": {
+  "title": "Three drugs only licensed doctors prescribe for addiction",
+  "caption": "Every prescriber stays within their competence and scope.",
+  "alt": "Three drugs that only doctors with a Home Office licence may prescribe for treating addiction: diamorphine; dipipanone; cocaine.",
+  "description": [
+   "Diamorphine.",
+   "Dipipanone.",
+   "Cocaine."
+  ],
+  "course": "pharmacy",
+  "lesson": "Who can prescribe",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Who can prescribe"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-cascade": {
+  "title": "The prescribing cascade",
+  "caption": "Vet prescriptions: valid 6 months (28 days for Schedule 2–4 CDs).",
+  "alt": "A chain used only when no authorised veterinary medicine exists for the condition in that species: a vet medicine authorised for another species or condition; then a human medicine; then an extemporaneous preparation.",
+  "description": [
+   "Other species or condition.",
+   "Human medicine.",
+   "Extemporaneous."
+  ],
+  "course": "pharmacy",
+  "lesson": "Veterinary medicines in pharmacy",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Veterinary medicines in pharmacy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-cd-balance": {
+  "title": "Running balance checks",
+  "caption": "Patient-returned CDs are recorded separately, not in the register.",
+  "alt": "A cycle: keep a running balance; check against stock (for example weekly); investigate discrepancies promptly; report unresolved ones to the CDAO.",
+  "description": [
+   "Balance.",
+   "Check weekly.",
+   "Investigate.",
+   "Report to CDAO."
+  ],
+  "course": "pharmacy",
+  "lesson": "Controlled drug registers and records",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Controlled drug registers and records"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-cd-destruction": {
+  "title": "Destroying controlled drugs",
+  "caption": "Denaturing makes the drug irretrievable before waste disposal.",
+  "alt": "Two cases. Stock Schedule 2 CDs: destroyed with an authorised witness, recorded in the register. Patient returns: no authorised witness needed; good practice is a staff witness, a separate record and a denaturing kit.",
+  "description": [
+   "Stock: authorised witness.",
+   "Returns: staff witness."
+  ],
+  "course": "pharmacy",
+  "lesson": "Safe custody and destruction",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Safe custody and destruction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-cd-moves": {
+  "title": "Recent schedule moves",
+  "caption": "Check the current schedule in the BNF or MEP: drugs are added and moved.",
+  "alt": "Two moves: November 2018, cannabis-based products for medicinal use moved to Schedule 2 (specialist doctors only); April 2019, gabapentin and pregabalin became Schedule 3.",
+  "description": [
+   "Nov 2018: cannabis-based to Sch 2.",
+   "Apr 2019: gabapentinoids to Sch 3."
+  ],
+  "course": "pharmacy",
+  "lesson": "The Misuse of Drugs Regulations: schedules",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: The Misuse of Drugs Regulations: schedules"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-cd-register-entries": {
+  "title": "CD register entries",
+  "caption": "Each drug, strength and form on its own page; kept 2 years from the last entry.",
+  "alt": "Two entry types. Receipts: date, supplier name and address, quantity, name and form. Supplies: date, patient name and address, prescriber details, quantity, whether ID was asked for and seen. Made the same day or next, in ink or audited electronic form.",
+  "description": [
+   "Receipts.",
+   "Supplies.",
+   "Same or next day."
+  ],
+  "course": "pharmacy",
+  "lesson": "Controlled drug registers and records",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Controlled drug registers and records"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-cd-rx-checklist": {
+  "title": "Schedule 2 and 3 prescription checklist",
+  "caption": "Total quantity must be in both words and figures.",
+  "alt": "A CD prescription in the centre with seven requirements: patient name and address; form; strength where appropriate; dose; total quantity in words and figures; prescriber signature, date and UK address; instalment amount and interval if relevant.",
+  "description": [
+   "Patient.",
+   "Form.",
+   "Strength.",
+   "Dose.",
+   "Words and figures.",
+   "Signature, date, address.",
+   "Instalments."
+  ],
+  "course": "pharmacy",
+  "lesson": "Controlled drug prescriptions",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Controlled drug prescriptions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "8 elements including the hub",
+    "ok": true,
+    "detail": "7 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Patient, address, Form, Strength, Dose, Total: words + figures, Signature, date, Instalments"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-cd-rx-practice": {
+  "title": "CD prescriptions in practice",
+  "caption": "Pharmacists may fix minor typos or add missing words or figures if intent is clear.",
+  "alt": "Three practice points: valid 28 days; good practice no more than 30 days' supply; ask for ID from the person collecting Schedule 2 CDs and record whether seen.",
+  "description": [
+   "28 days valid.",
+   "≤ 30 days' supply.",
+   "ID for Sch 2."
+  ],
+  "course": "pharmacy",
+  "lesson": "Controlled drug prescriptions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Controlled drug prescriptions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-cd-schedule-table": {
+  "title": "Controlled drug schedules and their controls",
+  "caption": "Gabapentin and pregabalin became Schedule 3 in April 2019.",
+  "alt": "Five schedules. 1: no medicinal use (LSD, raw cannabis); Home Office licence. 2: diamorphine, morphine, methadone, oxycodone, fentanyl, methylphenidate; Rx, register, safe custody, witnessed destruction. 3: buprenorphine, temazepam, midazolam, tramadol, gabapentinoids; Rx rules, some safe custody, no register. 4: benzodiazepines, z-drugs; anabolic steroids. 5: low-strength codeine products; invoices 2 years.",
+  "description": [
+   "Sch 1.",
+   "Sch 2.",
+   "Sch 3.",
+   "Sch 4.",
+   "Sch 5."
+  ],
+  "course": "pharmacy",
+  "lesson": "The Misuse of Drugs Regulations: schedules",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: The Misuse of Drugs Regulations: schedules"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-conscience": {
+  "title": "Declining a service on personal beliefs",
+  "caption": "You can't refuse someone because of who they are.",
+  "alt": "A chain: you may decline some services on religion or beliefs; make sure the person can still get care; refer appropriately and without delay; don't impose your views.",
+  "description": [
+   "Decline service.",
+   "Ensure care.",
+   "Refer promptly.",
+   "Don't impose."
+  ],
+  "course": "pharmacy",
+  "lesson": "Ethics in pharmacy practice",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Ethics in pharmacy practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-dispensing-defence": {
+  "title": "The dispensing error defence",
+  "caption": "Just culture: report without blame, but reckless behaviour is still accountable.",
+  "alt": "Two dates: 2018 for registered pharmacies and 2022 for hospital and other pharmacy services, when a legal defence for inadvertent dispensing errors made in good faith was introduced.",
+  "description": [
+   "2018: registered pharmacies.",
+   "2022: hospital and others."
+  ],
+  "course": "pharmacy",
+  "lesson": "Clinical governance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Clinical governance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-emergency-limits": {
+  "title": "Emergency supply: the numbers",
+  "caption": "At a prescriber's request, the prescription must follow within 72 hours.",
+  "alt": "Three numbers: usually up to 30 days' treatment (smallest pack for inhalers and creams); 5 days for Schedule 4 and 5 CDs and phenobarbital for epilepsy; a prescriber's prescription within 72 hours.",
+  "description": [
+   "30 days.",
+   "5 days.",
+   "72 hours."
+  ],
+  "course": "pharmacy",
+  "lesson": "Emergency supply",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Emergency supply"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-emergency-supply-tree": {
+  "title": "Emergency supply at a patient's request",
+  "caption": "Label: \"Emergency supply\"; record in the POM register.",
+  "alt": "Immediate need, and a prescription can't be obtained without undue delay? If no, no supply. Treated with it before by a relevant prescriber? If no, no supply. Is it a Schedule 1, 2 or 3 CD (other than phenobarbital for epilepsy)? If yes, no supply. Otherwise supply: usually up to 30 days; CDs 4, 5 and phenobarbital up to 5 days.",
+  "description": [
+   "Immediate need.",
+   "Previously prescribed.",
+   "Not CD 1–3.",
+   "Supply."
+  ],
+  "course": "pharmacy",
+  "lesson": "Emergency supply",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Emergency supply"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "pha-four-principles": {
+  "title": "The four principles in a pharmacy dilemma",
+  "caption": "The law is the minimum, not the whole answer.",
+  "alt": "Four principles: autonomy (the person's choice); beneficence (doing good); non-maleficence (avoiding harm); justice (fairness).",
+  "description": [
+   "Autonomy.",
+   "Beneficence.",
+   "Non-maleficence.",
+   "Justice."
+  ],
+  "course": "pharmacy",
+  "lesson": "Ethics in pharmacy practice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Ethics in pharmacy practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ftp-concerns": {
+  "title": "What raises a fitness to practise concern",
+  "caption": "Revalidation and reflection keep you fit to practise.",
+  "alt": "Concern in the centre with five sources: misconduct; deficient professional performance; adverse health; criminal convictions; dishonesty.",
+  "description": [
+   "Misconduct.",
+   "Performance.",
+   "Health.",
+   "Convictions.",
+   "Dishonesty."
+  ],
+  "course": "pharmacy",
+  "lesson": "Fitness to practise",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Fitness to practise"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Misconduct, Performance, Health, Convictions, Dishonesty"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ftp-outcomes": {
+  "title": "GPhC fitness to practise outcomes",
+  "caption": "Interim orders can restrict practice during an investigation.",
+  "alt": "A chain of increasing severity: no action; warning; conditions; suspension; removal from the register.",
+  "description": [
+   "No action.",
+   "Warning.",
+   "Conditions.",
+   "Suspension.",
+   "Removal."
+  ],
+  "course": "pharmacy",
+  "lesson": "Fitness to practise",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Fitness to practise"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-good-records": {
+  "title": "Four qualities of a good record",
+  "caption": "Record interventions, especially when deviating from a prescription.",
+  "alt": "Four qualities: accurate; contemporaneous; attributable (who did it); legible or electronically secure.",
+  "description": [
+   "Accurate.",
+   "Contemporaneous.",
+   "Attributable.",
+   "Legible, secure."
+  ],
+  "course": "pharmacy",
+  "lesson": "Records and record keeping",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Records and record keeping"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-governance-parts": {
+  "title": "Clinical governance in a pharmacy",
+  "caption": "The GPhC requires pharmacies to manage risk and keep improving.",
+  "alt": "Governance in the centre with six components: SOPs; risk management and incident reporting (Learn from Patient Safety Events); audit; training and competence; patient feedback and complaints; information governance.",
+  "description": [
+   "SOPs.",
+   "Incidents.",
+   "Audit.",
+   "Training.",
+   "Feedback.",
+   "Information."
+  ],
+  "course": "pharmacy",
+  "lesson": "Clinical governance",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Clinical governance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "SOPs, Incidents, Audit, Training, Feedback, Info governance"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-label-good-practice": {
+  "title": "Beyond the legal minimum",
+  "caption": "Specials, unlicensed medicines and emergency supplies need extra care.",
+  "alt": "Three good-practice additions: BNF cautionary labels (such as \"May cause drowsiness\"); unambiguous directions, not \"as directed\"; accessible formats (large print, translated, pictorial).",
+  "description": [
+   "Cautionary labels.",
+   "Clear dose.",
+   "Accessible formats."
+  ],
+  "course": "pharmacy",
+  "lesson": "Labelling requirements",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Labelling requirements"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-label-reqs": {
+  "title": "Required particulars on a dispensing label",
+  "caption": "Avoid \"as directed\": give the dose in plain terms.",
+  "alt": "A dispensing label in the centre with six legal particulars: patient name; pharmacy name and address; date of dispensing; medicine name, strength and form; directions; precautions and \"Keep out of the sight and reach of children\".",
+  "description": [
+   "Patient.",
+   "Pharmacy.",
+   "Date.",
+   "Medicine.",
+   "Directions.",
+   "Precautions, children."
+  ],
+  "course": "pharmacy",
+  "lesson": "Labelling requirements",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Labelling requirements"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Patient name, Pharmacy name, address, Date, Medicine, strength, Directions, Precautions; out of reach"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-med-classes": {
+  "title": "Three legal classes of medicine",
+  "caption": "A P or GSL medicine may be POM in some strengths, packs or indications.",
+  "alt": "Three classes. POM: prescription, PGD or emergency supply. P: registered pharmacy, pharmacist supervision, questioning. GSL: other retail premises that can be closed; some pack limits.",
+  "description": [
+   "POM.",
+   "P.",
+   "GSL."
+  ],
+  "course": "pharmacy",
+  "lesson": "Classes of medicines: POM, P and GSL",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Classes of medicines: POM, P and GSL"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-medicines-laws": {
+  "title": "The main medicines laws",
+  "caption": "The Medicines Act 1968 still underpins registration of premises.",
+  "alt": "Five laws. Human Medicines Regulations 2012: licensing, classes, prescriptions, emergency supply, PGDs, labelling. Misuse of Drugs Act 1971 and Regulations 2001: controlled drugs. Safe Custody Regulations 1973: CD storage. Pharmacy Order 2010: the GPhC. Veterinary Medicines Regulations 2013: animal medicines.",
+  "description": [
+   "HMR 2012.",
+   "MDA 1971, MDR 2001.",
+   "Safe Custody 1973.",
+   "Pharmacy Order 2010.",
+   "VMR 2013."
+  ],
+  "course": "pharmacy",
+  "lesson": "The legal framework for medicines",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: The legal framework for medicines"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-paracetamol-packs": {
+  "title": "Paracetamol and aspirin pack limits",
+  "caption": "Up to 100 only in exceptional circumstances, with professional justification.",
+  "alt": "Three limits for paracetamol and aspirin: GSL packs up to 16 tablets; pharmacy packs up to 32; up to 100 only exceptionally with professional justification under MHRA guidance.",
+  "description": [
+   "GSL: 16.",
+   "Pharmacy: 32.",
+   "Exceptional: 100."
+  ],
+  "course": "pharmacy",
+  "lesson": "Classes of medicines: POM, P and GSL",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Classes of medicines: POM, P and GSL"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-pgd-contents": {
+  "title": "What a PGD must specify",
+  "caption": "Many controlled drugs and unlicensed medicines can't be included (NICE MPG2).",
+  "alt": "A PGD in the centre with six contents: the medicine; the clinical condition; inclusion and exclusion criteria; dosing; follow-up and records; the professional groups and named individuals.",
+  "description": [
+   "Medicine.",
+   "Condition.",
+   "Criteria.",
+   "Dosing.",
+   "Records.",
+   "Who."
+  ],
+  "course": "pharmacy",
+  "lesson": "Patient group directions and patient specific directions",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Patient group directions and patient specific directions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Medicine, Condition, In / exclusion, Dosing, Follow-up, records, Named staff"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-pgd-psd": {
+  "title": "PGD or PSD?",
+  "caption": "Pharmacy First, flu vaccination and EHC often run under PGDs.",
+  "alt": "Two directions. PGD: a group of patients meeting criteria; signed by a doctor (or dentist) and pharmacist, authorised by the organisation; named competent registered professionals only; can't be delegated. PSD: a named patient, often a hospital chart; allows administration (even by a trained HCA); isn't a prescription for community supply.",
+  "description": [
+   "PGD: group.",
+   "PSD: named patient."
+  ],
+  "course": "pharmacy",
+  "lesson": "Patient group directions and patient specific directions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Patient group directions and patient specific directions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-pom-rx-reqs": {
+  "title": "What a POM prescription must have",
+  "caption": "Schedule 2 and 3 CDs have extra requirements.",
+  "alt": "A POM prescription in the centre with six requirements: signature in ink or advanced electronic signature; prescriber's address; date; type of prescriber; patient name and address; age if under 12.",
+  "description": [
+   "Signature.",
+   "Prescriber address.",
+   "Date.",
+   "Prescriber type.",
+   "Patient name, address.",
+   "Age if < 12."
+  ],
+  "course": "pharmacy",
+  "lesson": "Prescriptions and prescription requirements",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Prescriptions and prescription requirements"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Signature, Prescriber address, Date, Prescriber type, Patient name, address, Age if < 12"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-prescriber-types": {
+  "title": "Who can prescribe what",
+  "caption": "From 2026 newly registered pharmacists are independent prescribers.",
+  "alt": "Four groups. Doctors: any medicine. Dentists: dental treatment. Independent prescribers (pharmacists, nurses, midwives): any medicine within competence, including most CDs; others with some restrictions. Supplementary prescribers (dietitians, diagnostic radiographers): within a clinical management plan.",
+  "description": [
+   "Doctors.",
+   "Dentists.",
+   "Independent.",
+   "Supplementary."
+  ],
+  "course": "pharmacy",
+  "lesson": "Who can prescribe",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Who can prescribe"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-regulators": {
+  "title": "Who regulates what",
+  "caption": "The GPhC covers Great Britain; the PSNI covers Northern Ireland.",
+  "alt": "Medicines and pharmacy regulation in the centre with four bodies: MHRA (medicines and devices, manufacture, wholesale, pharmacovigilance); GPhC (pharmacists, technicians, premises in GB); PSNI (Northern Ireland); Home Office (CD licensing).",
+  "description": [
+   "MHRA.",
+   "GPhC.",
+   "PSNI.",
+   "Home Office."
+  ],
+  "course": "pharmacy",
+  "lesson": "The legal framework for medicines",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: The legal framework for medicines"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "MHRA, GPhC, PSNI, Home Office"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-retention": {
+  "title": "How long to keep records",
+  "caption": "Records: accurate, contemporaneous, attributable, secure.",
+  "alt": "Five records. POM register and private prescriptions: 2 years. CD registers: 2 years from last entry. CD requisitions and invoices: 2 years. RP record: 5 years. Specials supply records: 5 years.",
+  "description": [
+   "POM register: 2 y.",
+   "CD register: 2 y.",
+   "RP record: 5 y.",
+   "Specials: 5 y."
+  ],
+  "course": "pharmacy",
+  "lesson": "Records and record keeping",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Records and record keeping"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-rp-absence": {
+  "title": "When the RP is absent",
+  "caption": "Up to 2 hours, contactable and able to return promptly.",
+  "alt": "Three columns while no pharmacist is present. Can continue: GSL sales; some preparatory tasks. Stop: P sales. Stop: POM supply.",
+  "description": [
+   "GSL: yes.",
+   "P: no.",
+   "POM: no."
+  ],
+  "course": "pharmacy",
+  "lesson": "The responsible pharmacist",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: The responsible pharmacist"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-rp-duties": {
+  "title": "The responsible pharmacist's duties",
+  "caption": "One pharmacy at a time.",
+  "alt": "Four duties: secure safe and effective running; display a notice (name, registration number, in charge); keep the RP record; make sure procedures are in place, followed and reviewed.",
+  "description": [
+   "Safe running.",
+   "Notice.",
+   "RP record.",
+   "Procedures."
+  ],
+  "course": "pharmacy",
+  "lesson": "The responsible pharmacist",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: The responsible pharmacist"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-rx-validity": {
+  "title": "How long prescriptions last",
+  "caption": "Repeatable prescriptions state how many times they can be dispensed.",
+  "alt": "Two validity periods: most POM prescriptions 6 months from the appropriate date; Schedule 2, 3 and 4 CDs 28 days.",
+  "description": [
+   "POM: 6 months.",
+   "CD 2–4: 28 days."
+  ],
+  "course": "pharmacy",
+  "lesson": "Prescriptions and prescription requirements",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Prescriptions and prescription requirements"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-safe-custody": {
+  "title": "Which CDs go in the cabinet",
+  "caption": "Many pharmacies lock away all Schedule 3 CDs as good practice.",
+  "alt": "Two groups. Required: all Schedule 2 CDs (except quinalbarbitone), plus Schedule 3 buprenorphine and temazepam. Not required: most Schedule 3 (phenobarbital, midazolam, tramadol, gabapentin, pregabalin).",
+  "description": [
+   "Required: Sch 2, buprenorphine, temazepam.",
+   "Not required: most Sch 3."
+  ],
+  "course": "pharmacy",
+  "lesson": "Safe custody and destruction",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Safe custody and destruction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-safeguard-response": {
+  "title": "Responding to a safeguarding concern",
+  "caption": "Train to the level your role requires (CPPE Level 2 in England).",
+  "alt": "Is someone in immediate danger? If yes, contact the police or emergency services. If no, speak to the safeguarding lead and follow local procedures, sharing information appropriately.",
+  "description": [
+   "Danger: 999.",
+   "Else: safeguarding lead."
+  ],
+  "course": "pharmacy",
+  "lesson": "Safeguarding in pharmacy",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Safeguarding in pharmacy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "pha-safeguard-signs": {
+  "title": "Safeguarding signs at the counter",
+  "caption": "Confidentiality isn't a barrier to sharing to protect someone at risk.",
+  "alt": "Concern in the centre with five signs: repeated requests for misusable medicines; unexplained injuries; a child buying medicines inappropriately; a carer controlling someone's medicines; self-neglect.",
+  "description": [
+   "Repeat requests.",
+   "Injuries.",
+   "Child buying.",
+   "Controlling carer.",
+   "Self-neglect."
+  ],
+  "course": "pharmacy",
+  "lesson": "Safeguarding in pharmacy",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Safeguarding in pharmacy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Repeat requests, Unexplained injury, Child buying, Controlling carer, Self-neglect"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-supply-chain": {
+  "title": "A legitimate supply chain",
+  "caption": "Falsified medicines enter through unlicensed sellers and online sources.",
+  "alt": "A chain: licensed manufacturer; licensed wholesaler following Good Distribution Practice; verified purchase by the pharmacy; check packs for tampering; supply. Suspected falsified medicines are reported to the MHRA.",
+  "description": [
+   "Manufacturer.",
+   "Wholesaler (GDP).",
+   "Verified purchase.",
+   "Check pack."
+  ],
+  "course": "pharmacy",
+  "lesson": "Wholesale dealing and supply",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Wholesale dealing and supply"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-vet-classes": {
+  "title": "Veterinary medicine classes",
+  "caption": "POM-V and POM-VPS supply records: 5 years.",
+  "alt": "Four classes. POM-V: vet prescribes; vet or pharmacist supplies on written prescription. POM-VPS: vet, pharmacist or SQP prescribes and supplies. NFA-VPS: non-food animals; vet, pharmacist or SQP. AVM-GSL: general sale.",
+  "description": [
+   "POM-V.",
+   "POM-VPS.",
+   "NFA-VPS.",
+   "AVM-GSL."
+  ],
+  "course": "pharmacy",
+  "lesson": "Veterinary medicines in pharmacy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Veterinary medicines in pharmacy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-wholesale-or-not": {
+  "title": "Is it wholesale?",
+  "caption": "Online pharmacies must be GPhC registered and meet distance-selling standards.",
+  "alt": "Two cases. Supply to a patient against a prescription: retail. Supply to another healthcare professional for use in their practice: wholesale, which needs a licence except in narrow MHRA-described circumstances.",
+  "description": [
+   "To a patient: retail.",
+   "To a professional: wholesale."
+  ],
+  "course": "pharmacy",
+  "lesson": "Wholesale dealing and supply",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u16.js: Wholesale dealing and supply"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
    },
    {
     "name": "every term on the diagram is in the lesson",

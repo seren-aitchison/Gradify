@@ -53,5 +53,12 @@
    "label": "Signature, date",
    "dir": 300
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Controlled drug prescriptions",
+   "unit": "u16"
+  }
  ]
 }

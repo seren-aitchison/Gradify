@@ -1,0 +1,54 @@
+{
+ "id": "pha-rp-absence",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "The responsible pharmacist",
+ "title": "When the RP is absent",
+ "caption": "Up to 2 hours, contactable and able to return promptly.",
+ "alt": "Three columns while no pharmacist is present. Can continue: GSL sales; some preparatory tasks. Stop: P sales. Stop: POM supply.",
+ "description": [
+  "GSL: yes.",
+  "P: no.",
+  "POM: no."
+ ],
+ "terms": [
+  "up to 2 hours",
+  "P medicines can't be sold",
+  "GSL medicines can be sold"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "GSL sales",
+   "note": "continue",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "P sales",
+   "note": "stop",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "POM supply",
+   "note": "stop",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Absence: up to 2 hours, contactable, can return promptly",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "muted"
+  }
+ ]
+}

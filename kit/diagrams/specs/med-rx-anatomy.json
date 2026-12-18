@@ -66,5 +66,12 @@
    "row": 1,
    "colour": "a1"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Prescriptions and prescription requirements",
+   "unit": "u16"
+  }
  ]
 }

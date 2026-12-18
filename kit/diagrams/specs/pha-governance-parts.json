@@ -1,0 +1,55 @@
+{
+ "id": "pha-governance-parts",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Clinical governance",
+ "title": "Clinical governance in a pharmacy",
+ "caption": "The GPhC requires pharmacies to manage risk and keep improving.",
+ "alt": "Governance in the centre with six components: SOPs; risk management and incident reporting (Learn from Patient Safety Events); audit; training and competence; patient feedback and complaints; information governance.",
+ "description": [
+  "SOPs.",
+  "Incidents.",
+  "Audit.",
+  "Training.",
+  "Feedback.",
+  "Information."
+ ],
+ "terms": [
+  "Standard operating procedures",
+  "Learn from Patient Safety Events",
+  "Audit",
+  "Information governance"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Governance"
+ },
+ "arms": [
+  {
+   "label": "SOPs",
+   "dir": 0
+  },
+  {
+   "label": "Incidents",
+   "note": "LFPSE",
+   "dir": 60
+  },
+  {
+   "label": "Audit",
+   "dir": 120
+  },
+  {
+   "label": "Training",
+   "dir": 180
+  },
+  {
+   "label": "Feedback",
+   "dir": 240
+  },
+  {
+   "label": "Info governance",
+   "dir": 300
+  }
+ ]
+}

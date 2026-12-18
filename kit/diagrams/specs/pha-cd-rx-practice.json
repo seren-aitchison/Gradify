@@ -1,0 +1,47 @@
+{
+ "id": "pha-cd-rx-practice",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Controlled drug prescriptions",
+ "title": "CD prescriptions in practice",
+ "caption": "Pharmacists may fix minor typos or add missing words or figures if intent is clear.",
+ "alt": "Three practice points: valid 28 days; good practice no more than 30 days' supply; ask for ID from the person collecting Schedule 2 CDs and record whether seen.",
+ "description": [
+  "28 days valid.",
+  "≤ 30 days' supply.",
+  "ID for Sch 2."
+ ],
+ "terms": [
+  "28 days from the appropriate date",
+  "no more than 30 days' supply",
+  "ask for identification"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "28 days",
+   "note": "validity",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "≤ 30 days",
+   "note": "supply (good practice)",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "ID",
+   "note": "Schedule 2 collection",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  }
+ ]
+}

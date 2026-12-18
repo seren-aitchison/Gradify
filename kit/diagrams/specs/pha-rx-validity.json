@@ -1,0 +1,39 @@
+{
+ "id": "pha-rx-validity",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Prescriptions and prescription requirements",
+ "title": "How long prescriptions last",
+ "caption": "Repeatable prescriptions state how many times they can be dispensed.",
+ "alt": "Two validity periods: most POM prescriptions 6 months from the appropriate date; Schedule 2, 3 and 4 CDs 28 days.",
+ "description": [
+  "POM: 6 months.",
+  "CD 2–4: 28 days."
+ ],
+ "terms": [
+  "valid for 6 months",
+  "valid for 28 days",
+  "Repeatable prescriptions"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "6 months",
+   "note": "most POM prescriptions",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "28 days",
+   "note": "Schedule 2, 3 and 4 CDs",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

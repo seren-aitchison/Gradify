@@ -1,0 +1,92 @@
+{
+ "id": "pha-medicines-laws",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "The legal framework for medicines",
+ "title": "The main medicines laws",
+ "caption": "The Medicines Act 1968 still underpins registration of premises.",
+ "alt": "Five laws. Human Medicines Regulations 2012: licensing, classes, prescriptions, emergency supply, PGDs, labelling. Misuse of Drugs Act 1971 and Regulations 2001: controlled drugs. Safe Custody Regulations 1973: CD storage. Pharmacy Order 2010: the GPhC. Veterinary Medicines Regulations 2013: animal medicines.",
+ "description": [
+  "HMR 2012.",
+  "MDA 1971, MDR 2001.",
+  "Safe Custody 1973.",
+  "Pharmacy Order 2010.",
+  "VMR 2013."
+ ],
+ "terms": [
+  "Human Medicines Regulations 2012",
+  "Misuse of Drugs Act 1971",
+  "Safe Custody",
+  "Pharmacy Order 2010",
+  "Veterinary Medicines Regulations 2013"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Human Medicines Regs 2012",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Licensing, classes, Rx, PGDs, labels",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Misuse of Drugs Act 1971 + Regs 2001",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Controlled drugs",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Safe Custody Regs 1973",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "CD storage",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Pharmacy Order 2010",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Creates the GPhC",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Veterinary Medicines Regs 2013",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Animal medicines",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "pha-vet-classes",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Veterinary medicines in pharmacy",
+ "title": "Veterinary medicine classes",
+ "caption": "POM-V and POM-VPS supply records: 5 years.",
+ "alt": "Four classes. POM-V: vet prescribes; vet or pharmacist supplies on written prescription. POM-VPS: vet, pharmacist or SQP prescribes and supplies. NFA-VPS: non-food animals; vet, pharmacist or SQP. AVM-GSL: general sale.",
+ "description": [
+  "POM-V.",
+  "POM-VPS.",
+  "NFA-VPS.",
+  "AVM-GSL."
+ ],
+ "terms": [
+  "POM-V",
+  "POM-VPS",
+  "NFA-VPS",
+  "AVM-GSL",
+  "suitably qualified person"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "POM-V",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Vet prescribes",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "POM-VPS",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Vet, pharmacist or SQP",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "NFA-VPS",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Non-food animals; vet, pharmacist, SQP",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "AVM-GSL",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "General sale",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

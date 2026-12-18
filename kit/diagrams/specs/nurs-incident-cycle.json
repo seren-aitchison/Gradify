@@ -43,5 +43,12 @@
    "label": "Review patterns",
    "note": "update the plan"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Clinical governance",
+   "unit": "u16"
+  }
  ]
 }

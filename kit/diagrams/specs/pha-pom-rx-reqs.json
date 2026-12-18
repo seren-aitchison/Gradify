@@ -1,0 +1,56 @@
+{
+ "id": "pha-pom-rx-reqs",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Prescriptions and prescription requirements",
+ "title": "What a POM prescription must have",
+ "caption": "Schedule 2 and 3 CDs have extra requirements.",
+ "alt": "A POM prescription in the centre with six requirements: signature in ink or advanced electronic signature; prescriber's address; date; type of prescriber; patient name and address; age if under 12.",
+ "description": [
+  "Signature.",
+  "Prescriber address.",
+  "Date.",
+  "Prescriber type.",
+  "Patient name, address.",
+  "Age if < 12."
+ ],
+ "terms": [
+  "Signed in ink",
+  "advanced electronic signature",
+  "type of prescriber",
+  "age if under 12"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "POM Rx"
+ },
+ "arms": [
+  {
+   "label": "Signature",
+   "note": "ink or e-signature",
+   "dir": 0
+  },
+  {
+   "label": "Prescriber address",
+   "dir": 60
+  },
+  {
+   "label": "Date",
+   "dir": 120
+  },
+  {
+   "label": "Prescriber type",
+   "dir": 180
+  },
+  {
+   "label": "Patient name, address",
+   "dir": 240
+  },
+  {
+   "label": "Age if < 12",
+   "dir": 300
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "pha-cd-register-entries",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Controlled drug registers and records",
+ "title": "CD register entries",
+ "caption": "Each drug, strength and form on its own page; kept 2 years from the last entry.",
+ "alt": "Two entry types. Receipts: date, supplier name and address, quantity, name and form. Supplies: date, patient name and address, prescriber details, quantity, whether ID was asked for and seen. Made the same day or next, in ink or audited electronic form.",
+ "description": [
+  "Receipts.",
+  "Supplies.",
+  "Same or next day."
+ ],
+ "terms": [
+  "Receipts",
+  "Supplies",
+  "whether ID was asked for and seen",
+  "at least 2 years"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Receipt",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Date, supplier, quantity, form",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Supply",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Date, patient, prescriber, quantity, ID",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "When",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Same day or next",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Kept",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "2 years from last entry",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

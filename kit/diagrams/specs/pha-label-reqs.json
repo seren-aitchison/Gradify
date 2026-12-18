@@ -1,0 +1,55 @@
+{
+ "id": "pha-label-reqs",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Labelling requirements",
+ "title": "Required particulars on a dispensing label",
+ "caption": "Avoid \"as directed\": give the dose in plain terms.",
+ "alt": "A dispensing label in the centre with six legal particulars: patient name; pharmacy name and address; date of dispensing; medicine name, strength and form; directions; precautions and \"Keep out of the sight and reach of children\".",
+ "description": [
+  "Patient.",
+  "Pharmacy.",
+  "Date.",
+  "Medicine.",
+  "Directions.",
+  "Precautions, children."
+ ],
+ "terms": [
+  "name and address of the pharmacy",
+  "date of dispensing",
+  "Directions for use",
+  "Keep out of the sight and reach of children"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Label"
+ },
+ "arms": [
+  {
+   "label": "Patient name",
+   "dir": 0
+  },
+  {
+   "label": "Pharmacy name, address",
+   "dir": 60
+  },
+  {
+   "label": "Date",
+   "dir": 120
+  },
+  {
+   "label": "Medicine, strength",
+   "dir": 180
+  },
+  {
+   "label": "Directions",
+   "dir": 240
+  },
+  {
+   "label": "Precautions; out of reach",
+   "dir": 300
+  }
+ ]
+}

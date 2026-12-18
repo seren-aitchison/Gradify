@@ -1,0 +1,63 @@
+{
+ "id": "pha-cd-destruction",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Safe custody and destruction",
+ "title": "Destroying controlled drugs",
+ "caption": "Denaturing makes the drug irretrievable before waste disposal.",
+ "alt": "Two cases. Stock Schedule 2 CDs: destroyed with an authorised witness, recorded in the register. Patient returns: no authorised witness needed; good practice is a staff witness, a separate record and a denaturing kit.",
+ "description": [
+  "Stock: authorised witness.",
+  "Returns: staff witness."
+ ],
+ "terms": [
+  "authorised witness",
+  "Patient-returned",
+  "denaturing kit"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Stock Sch 2",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Authorised witness; register entry",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Patient returns",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Staff witness; separate record",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Both",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Denaturing kit",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "pha-cascade",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Veterinary medicines in pharmacy",
+ "title": "The prescribing cascade",
+ "caption": "Vet prescriptions: valid 6 months (28 days for Schedule 2–4 CDs).",
+ "alt": "A chain used only when no authorised veterinary medicine exists for the condition in that species: a vet medicine authorised for another species or condition; then a human medicine; then an extemporaneous preparation.",
+ "description": [
+  "Other species or condition.",
+  "Human medicine.",
+  "Extemporaneous."
+ ],
+ "terms": [
+  "authorised for another species or condition",
+  "then a human medicine",
+  "extemporaneous preparation"
+ ],
+ "kind": "chain",
+ "end": "each step only if the one before fails",
+ "steps": [
+  {
+   "label": "Authorised vet medicine",
+   "note": "first"
+  },
+  {
+   "label": "Other species or condition"
+  },
+  {
+   "label": "Human medicine"
+  },
+  {
+   "label": "Extemporaneous"
+  }
+ ]
+}

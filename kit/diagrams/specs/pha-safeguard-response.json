@@ -1,0 +1,36 @@
+{
+ "id": "pha-safeguard-response",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Safeguarding in pharmacy",
+ "title": "Responding to a safeguarding concern",
+ "caption": "Train to the level your role requires (CPPE Level 2 in England).",
+ "alt": "Is someone in immediate danger? If yes, contact the police or emergency services. If no, speak to the safeguarding lead and follow local procedures, sharing information appropriately.",
+ "description": [
+  "Danger: 999.",
+  "Else: safeguarding lead."
+ ],
+ "terms": [
+  "immediate danger",
+  "safeguarding lead",
+  "Care Act 2014",
+  "Children Acts 1989 and 2004"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "No immediate danger?",
+   "yes": "lead",
+   "no": "999"
+  },
+  "999": {
+   "outcome": "Police or emergency services",
+   "tone": "warn"
+  },
+  "lead": {
+   "outcome": "Safeguarding lead; local procedure",
+   "tone": "good"
+  }
+ }
+}

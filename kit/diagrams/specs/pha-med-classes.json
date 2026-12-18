@@ -1,0 +1,47 @@
+{
+ "id": "pha-med-classes",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Classes of medicines: POM, P and GSL",
+ "title": "Three legal classes of medicine",
+ "caption": "A P or GSL medicine may be POM in some strengths, packs or indications.",
+ "alt": "Three classes. POM: prescription, PGD or emergency supply. P: registered pharmacy, pharmacist supervision, questioning. GSL: other retail premises that can be closed; some pack limits.",
+ "description": [
+  "POM.",
+  "P.",
+  "GSL."
+ ],
+ "terms": [
+  "POM (prescription-only medicine)",
+  "P (pharmacy medicine)",
+  "GSL (general sale list)"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "POM",
+   "note": "prescription, PGD, emergency supply",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "P",
+   "note": "pharmacy, pharmacist supervision",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "GSL",
+   "note": "other shops; pack limits",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

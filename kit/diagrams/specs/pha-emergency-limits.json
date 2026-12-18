@@ -1,0 +1,47 @@
+{
+ "id": "pha-emergency-limits",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Emergency supply",
+ "title": "Emergency supply: the numbers",
+ "caption": "At a prescriber's request, the prescription must follow within 72 hours.",
+ "alt": "Three numbers: usually up to 30 days' treatment (smallest pack for inhalers and creams); 5 days for Schedule 4 and 5 CDs and phenobarbital for epilepsy; a prescriber's prescription within 72 hours.",
+ "description": [
+  "30 days.",
+  "5 days.",
+  "72 hours."
+ ],
+ "terms": [
+  "30 days' treatment",
+  "limited to 5 days",
+  "within 72 hours"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "30 days",
+   "note": "usual maximum",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "5 days",
+   "note": "CD 4, 5; phenobarbital",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "72 hours",
+   "note": "prescriber's Rx follows",
+   "col": 2,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

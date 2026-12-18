@@ -1,0 +1,77 @@
+{
+ "id": "pha-pgd-psd",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Patient group directions and patient specific directions",
+ "title": "PGD or PSD?",
+ "caption": "Pharmacy First, flu vaccination and EHC often run under PGDs.",
+ "alt": "Two directions. PGD: a group of patients meeting criteria; signed by a doctor (or dentist) and pharmacist, authorised by the organisation; named competent registered professionals only; can't be delegated. PSD: a named patient, often a hospital chart; allows administration (even by a trained HCA); isn't a prescription for community supply.",
+ "description": [
+  "PGD: group.",
+  "PSD: named patient."
+ ],
+ "terms": [
+  "PGDs",
+  "signed by a doctor (or dentist) and a pharmacist",
+  "can't be delegated",
+  "PSD",
+  "healthcare assistant"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Covers",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "PGD: group by criteria · PSD: named patient",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Signed by",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "PGD: doctor + pharmacist · PSD: prescriber",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Who uses it",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "PGD: named registrants · PSD: trained staff",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Delegation",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "PGD: never · PSD: administration only",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

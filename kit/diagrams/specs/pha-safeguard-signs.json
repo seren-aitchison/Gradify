@@ -1,0 +1,51 @@
+{
+ "id": "pha-safeguard-signs",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Safeguarding in pharmacy",
+ "title": "Safeguarding signs at the counter",
+ "caption": "Confidentiality isn't a barrier to sharing to protect someone at risk.",
+ "alt": "Concern in the centre with five signs: repeated requests for misusable medicines; unexplained injuries; a child buying medicines inappropriately; a carer controlling someone's medicines; self-neglect.",
+ "description": [
+  "Repeat requests.",
+  "Injuries.",
+  "Child buying.",
+  "Controlling carer.",
+  "Self-neglect."
+ ],
+ "terms": [
+  "repeated requests",
+  "unexplained injuries",
+  "a child buying medicines",
+  "carer controlling",
+  "self-neglect"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Concern"
+ },
+ "arms": [
+  {
+   "label": "Repeat requests",
+   "dir": 0
+  },
+  {
+   "label": "Unexplained injury",
+   "dir": 72
+  },
+  {
+   "label": "Child buying",
+   "dir": 144
+  },
+  {
+   "label": "Controlling carer",
+   "dir": 216
+  },
+  {
+   "label": "Self-neglect",
+   "dir": 288
+  }
+ ]
+}

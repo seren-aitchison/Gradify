@@ -1,0 +1,54 @@
+{
+ "id": "pha-pgd-contents",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Patient group directions and patient specific directions",
+ "title": "What a PGD must specify",
+ "caption": "Many controlled drugs and unlicensed medicines can't be included (NICE MPG2).",
+ "alt": "A PGD in the centre with six contents: the medicine; the clinical condition; inclusion and exclusion criteria; dosing; follow-up and records; the professional groups and named individuals.",
+ "description": [
+  "Medicine.",
+  "Condition.",
+  "Criteria.",
+  "Dosing.",
+  "Records.",
+  "Who."
+ ],
+ "terms": [
+  "inclusion and exclusion criteria",
+  "named individuals",
+  "MPG2"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "PGD"
+ },
+ "arms": [
+  {
+   "label": "Medicine",
+   "dir": 0
+  },
+  {
+   "label": "Condition",
+   "dir": 60
+  },
+  {
+   "label": "In / exclusion",
+   "dir": 120
+  },
+  {
+   "label": "Dosing",
+   "dir": 180
+  },
+  {
+   "label": "Follow-up, records",
+   "dir": 240
+  },
+  {
+   "label": "Named staff",
+   "dir": 300
+  }
+ ]
+}

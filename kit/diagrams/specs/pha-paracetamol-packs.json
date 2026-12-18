@@ -1,0 +1,48 @@
+{
+ "id": "pha-paracetamol-packs",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Classes of medicines: POM, P and GSL",
+ "title": "Paracetamol and aspirin pack limits",
+ "caption": "Up to 100 only in exceptional circumstances, with professional justification.",
+ "alt": "Three limits for paracetamol and aspirin: GSL packs up to 16 tablets; pharmacy packs up to 32; up to 100 only exceptionally with professional justification under MHRA guidance.",
+ "description": [
+  "GSL: 16.",
+  "Pharmacy: 32.",
+  "Exceptional: 100."
+ ],
+ "terms": [
+  "limited to 16 tablets",
+  "up to 32",
+  "up to 100",
+  "professional justification"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "16",
+   "note": "GSL pack",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "32",
+   "note": "pharmacy pack",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "100",
+   "note": "exceptional, justified",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

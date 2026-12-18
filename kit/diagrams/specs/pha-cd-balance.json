@@ -1,0 +1,36 @@
+{
+ "id": "pha-cd-balance",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Controlled drug registers and records",
+ "title": "Running balance checks",
+ "caption": "Patient-returned CDs are recorded separately, not in the register.",
+ "alt": "A cycle: keep a running balance; check against stock (for example weekly); investigate discrepancies promptly; report unresolved ones to the CDAO.",
+ "description": [
+  "Balance.",
+  "Check weekly.",
+  "Investigate.",
+  "Report to CDAO."
+ ],
+ "terms": [
+  "running balance",
+  "weekly",
+  "controlled drugs accountable officer"
+ ],
+ "kind": "chain",
+ "end": "unresolved: tell the CDAO",
+ "steps": [
+  {
+   "label": "Running balance"
+  },
+  {
+   "label": "Check stock",
+   "note": "e.g. weekly"
+  },
+  {
+   "label": "Investigate",
+   "note": "promptly"
+  }
+ ]
+}

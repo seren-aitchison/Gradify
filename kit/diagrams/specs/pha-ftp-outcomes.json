@@ -1,0 +1,37 @@
+{
+ "id": "pha-ftp-outcomes",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Fitness to practise",
+ "title": "GPhC fitness to practise outcomes",
+ "caption": "Interim orders can restrict practice during an investigation.",
+ "alt": "A chain of increasing severity: no action; warning; conditions; suspension; removal from the register.",
+ "description": [
+  "No action.",
+  "Warning.",
+  "Conditions.",
+  "Suspension.",
+  "Removal."
+ ],
+ "terms": [
+  "no action, a warning, conditions, suspension and removal",
+  "Interim orders"
+ ],
+ "kind": "chain",
+ "end": "removal from the register",
+ "steps": [
+  {
+   "label": "No action"
+  },
+  {
+   "label": "Warning"
+  },
+  {
+   "label": "Conditions"
+  },
+  {
+   "label": "Suspension"
+  }
+ ]
+}

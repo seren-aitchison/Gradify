@@ -1,0 +1,39 @@
+{
+ "id": "pha-cd-moves",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "The Misuse of Drugs Regulations: schedules",
+ "title": "Recent schedule moves",
+ "caption": "Check the current schedule in the BNF or MEP: drugs are added and moved.",
+ "alt": "Two moves: November 2018, cannabis-based products for medicinal use moved to Schedule 2 (specialist doctors only); April 2019, gabapentin and pregabalin became Schedule 3.",
+ "description": [
+  "Nov 2018: cannabis-based to Sch 2.",
+  "Apr 2019: gabapentinoids to Sch 3."
+ ],
+ "terms": [
+  "November 2018",
+  "April 2019",
+  "Cannabis-based products for medicinal use"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "November 2018",
+   "note": "cannabis-based products → Schedule 2",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "April 2019",
+   "note": "gabapentin, pregabalin → Schedule 3",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

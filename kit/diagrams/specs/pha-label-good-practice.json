@@ -1,0 +1,48 @@
+{
+ "id": "pha-label-good-practice",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Labelling requirements",
+ "title": "Beyond the legal minimum",
+ "caption": "Specials, unlicensed medicines and emergency supplies need extra care.",
+ "alt": "Three good-practice additions: BNF cautionary labels (such as \"May cause drowsiness\"); unambiguous directions, not \"as directed\"; accessible formats (large print, translated, pictorial).",
+ "description": [
+  "Cautionary labels.",
+  "Clear dose.",
+  "Accessible formats."
+ ],
+ "terms": [
+  "cautionary labels",
+  "May cause drowsiness",
+  "avoid \"as directed\"",
+  "large print"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "BNF cautionary",
+   "note": "\"May cause drowsiness\"",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Plain dose",
+   "note": "not \"as directed\"",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Accessible",
+   "note": "large print, pictures",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

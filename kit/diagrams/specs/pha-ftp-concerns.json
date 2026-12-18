@@ -1,0 +1,51 @@
+{
+ "id": "pha-ftp-concerns",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Fitness to practise",
+ "title": "What raises a fitness to practise concern",
+ "caption": "Revalidation and reflection keep you fit to practise.",
+ "alt": "Concern in the centre with five sources: misconduct; deficient professional performance; adverse health; criminal convictions; dishonesty.",
+ "description": [
+  "Misconduct.",
+  "Performance.",
+  "Health.",
+  "Convictions.",
+  "Dishonesty."
+ ],
+ "terms": [
+  "misconduct",
+  "deficient professional performance",
+  "adverse health",
+  "criminal convictions",
+  "dishonesty"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "FtP concern"
+ },
+ "arms": [
+  {
+   "label": "Misconduct",
+   "dir": 0
+  },
+  {
+   "label": "Performance",
+   "dir": 72
+  },
+  {
+   "label": "Health",
+   "dir": 144
+  },
+  {
+   "label": "Convictions",
+   "dir": 216
+  },
+  {
+   "label": "Dishonesty",
+   "dir": 288
+  }
+ ]
+}

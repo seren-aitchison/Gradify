@@ -1,0 +1,61 @@
+{
+ "id": "pha-cd-rx-checklist",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Controlled drug prescriptions",
+ "title": "Schedule 2 and 3 prescription checklist",
+ "caption": "Total quantity must be in both words and figures.",
+ "alt": "A CD prescription in the centre with seven requirements: patient name and address; form; strength where appropriate; dose; total quantity in words and figures; prescriber signature, date and UK address; instalment amount and interval if relevant.",
+ "description": [
+  "Patient.",
+  "Form.",
+  "Strength.",
+  "Dose.",
+  "Words and figures.",
+  "Signature, date, address.",
+  "Instalments."
+ ],
+ "terms": [
+  "The form",
+  "The dose",
+  "in both words and figures",
+  "instalment",
+  "for dental treatment only"
+ ],
+ "count": 8,
+ "inward": true,
+ "centre": {
+  "label": "CD Rx"
+ },
+ "arms": [
+  {
+   "label": "Patient, address",
+   "dir": 0
+  },
+  {
+   "label": "Form",
+   "dir": 51
+  },
+  {
+   "label": "Strength",
+   "dir": 103
+  },
+  {
+   "label": "Dose",
+   "dir": 154
+  },
+  {
+   "label": "Total: words + figures",
+   "dir": 206
+  },
+  {
+   "label": "Signature, date",
+   "dir": 257
+  },
+  {
+   "label": "Instalments",
+   "dir": 309
+  }
+ ]
+}

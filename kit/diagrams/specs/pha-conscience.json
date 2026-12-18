@@ -1,0 +1,37 @@
+{
+ "id": "pha-conscience",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Ethics in pharmacy practice",
+ "title": "Declining a service on personal beliefs",
+ "caption": "You can't refuse someone because of who they are.",
+ "alt": "A chain: you may decline some services on religion or beliefs; make sure the person can still get care; refer appropriately and without delay; don't impose your views.",
+ "description": [
+  "Decline service.",
+  "Ensure care.",
+  "Refer promptly.",
+  "Don't impose."
+ ],
+ "terms": [
+  "religion, personal values and beliefs",
+  "refer them appropriately and without delay",
+  "not impose their views"
+ ],
+ "kind": "chain",
+ "end": "patient care comes first",
+ "steps": [
+  {
+   "label": "May decline"
+  },
+  {
+   "label": "Ensure care"
+  },
+  {
+   "label": "Refer without delay"
+  },
+  {
+   "label": "Don't impose views"
+  }
+ ]
+}

@@ -2,55 +2,78 @@
  "id": "pha-four-nations",
  "renderer": "blocks",
  "course": "pharmacy",
- "unit": "u01",
- "lesson": "The NHS and pharmacy services across the UK",
- "title": "Who commissions services",
- "caption": "Health is devolved: services and names differ across the UK.",
- "alt": "Four nations. England: NHS England and integrated care boards. Scotland: territorial NHS boards. Wales: local health boards. Northern Ireland: health and social care trusts with the Department of Health.",
+ "unit": "u16",
+ "lesson": "Pharmacy across the four nations",
+ "title": "Pharmacy across the four nations",
+ "caption": "HMR 2012 and MDR 2001 apply UK-wide (some NI CD differences).",
+ "alt": "Four nations. England: prescription charges (with exemptions); Pharmacy First with seven conditions (2024); ICBs. Scotland: free; Pharmacy First Scotland; health boards. Wales: free; Common Ailments Service; health boards. Northern Ireland: free; Pharmacy First services; PSNI; HSC trusts.",
  "description": [
-  "England: ICBs.",
-  "Scotland: NHS boards.",
-  "Wales: health boards.",
-  "NI: HSC trusts."
+  "England.",
+  "Scotland.",
+  "Wales.",
+  "Northern Ireland."
  ],
  "terms": [
+  "Prescription charges",
+  "seven common conditions",
+  "Common Ailments Service",
   "integrated care boards",
-  "territorial NHS boards",
-  "local health boards",
   "health and social care trusts"
  ],
- "cols": 4,
- "rows": 1,
+ "cols": 2,
+ "rows": 4,
  "cover": true,
- "rowH": 120,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
  "blocks": [
   {
    "label": "England",
-   "note": "NHS England, ICBs",
    "col": 0,
    "row": 0,
    "colour": "a1"
   },
   {
-   "label": "Scotland",
-   "note": "NHS boards",
+   "label": "Charges; Pharmacy First (7 conditions); ICBs",
    "col": 1,
    "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Scotland",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Free; Pharmacy First Scotland",
+   "col": 1,
+   "row": 1,
    "colour": "a3"
   },
   {
    "label": "Wales",
-   "note": "local health boards",
-   "col": 2,
-   "row": 0,
-   "colour": "a2"
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Free; Common Ailments Service",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
   },
   {
    "label": "Northern Ireland",
-   "note": "HSC trusts",
-   "col": 3,
-   "row": 0,
-   "colour": "a4"
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Free; PSNI regulates; HSC trusts",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
   }
  ]
 }

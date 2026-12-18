@@ -1,0 +1,79 @@
+{
+ "id": "pha-prescriber-types",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Who can prescribe",
+ "title": "Who can prescribe what",
+ "caption": "From 2026 newly registered pharmacists are independent prescribers.",
+ "alt": "Four groups. Doctors: any medicine. Dentists: dental treatment. Independent prescribers (pharmacists, nurses, midwives): any medicine within competence, including most CDs; others with some restrictions. Supplementary prescribers (dietitians, diagnostic radiographers): within a clinical management plan.",
+ "description": [
+  "Doctors.",
+  "Dentists.",
+  "Independent.",
+  "Supplementary."
+ ],
+ "terms": [
+  "Doctors",
+  "dentists",
+  "Independent prescribers",
+  "Supplementary prescribers",
+  "clinical management plan"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Doctors",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Any medicine",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dentists",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Dental treatment",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Independent prescribers",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Any medicine within competence",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Supplementary prescribers",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Within a clinical management plan",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

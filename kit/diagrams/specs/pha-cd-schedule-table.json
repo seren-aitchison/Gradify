@@ -1,0 +1,93 @@
+{
+ "id": "pha-cd-schedule-table",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "The Misuse of Drugs Regulations: schedules",
+ "title": "Controlled drug schedules and their controls",
+ "caption": "Gabapentin and pregabalin became Schedule 3 in April 2019.",
+ "alt": "Five schedules. 1: no medicinal use (LSD, raw cannabis); Home Office licence. 2: diamorphine, morphine, methadone, oxycodone, fentanyl, methylphenidate; Rx, register, safe custody, witnessed destruction. 3: buprenorphine, temazepam, midazolam, tramadol, gabapentinoids; Rx rules, some safe custody, no register. 4: benzodiazepines, z-drugs; anabolic steroids. 5: low-strength codeine products; invoices 2 years.",
+ "description": [
+  "Sch 1.",
+  "Sch 2.",
+  "Sch 3.",
+  "Sch 4.",
+  "Sch 5."
+ ],
+ "terms": [
+  "Schedule 1",
+  "Schedule 2",
+  "Schedule 3",
+  "Schedule 4",
+  "Schedule 5",
+  "April 2019"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Schedule 1",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "LSD, raw cannabis: licence only",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Schedule 2",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Morphine, oxycodone: Rx, register, custody",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Schedule 3",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Tramadol, pregabalin: Rx rules, no register",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Schedule 4",
+   "col": 0,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "Benzodiazepines, z-drugs; steroids",
+   "col": 1,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "Schedule 5",
+   "col": 0,
+   "row": 4,
+   "colour": "good"
+  },
+  {
+   "label": "Low-strength codeine: invoices 2 y",
+   "col": 1,
+   "row": 4,
+   "colour": "good"
+  }
+ ]
+}

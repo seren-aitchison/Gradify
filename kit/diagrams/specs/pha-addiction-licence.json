@@ -1,0 +1,50 @@
+{
+ "id": "pha-addiction-licence",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u16",
+ "lesson": "Who can prescribe",
+ "title": "Three drugs only licensed doctors prescribe for addiction",
+ "caption": "Every prescriber stays within their competence and scope.",
+ "alt": "Three drugs that only doctors with a Home Office licence may prescribe for treating addiction: diamorphine; dipipanone; cocaine.",
+ "description": [
+  "Diamorphine.",
+  "Dipipanone.",
+  "Cocaine."
+ ],
+ "terms": [
+  "Home Office licence",
+  "diamorphine, dipipanone or cocaine"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Diamorphine",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Dipipanone",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Cocaine",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "For addiction: only doctors with a Home Office licence",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "muted"
+  }
+ ]
+}

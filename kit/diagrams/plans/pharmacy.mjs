@@ -1,6 +1,7 @@
 // The pharmacy diagram plan: one file per unit in kit/diagrams/plans/pharmacy/, written by
-// scripts/diagrams/pharmacy/uNN.py (scripts/diagrams/specwriter.py); this index by scripts/diagrams/plan-index.py.
-// Run: node scripts/diagrams/coverage.mjs pharmacy
+// scripts/diagrams/pharmacy/uNN.py (scripts/diagrams/specwriter.py). Rows: [lessonId, renderer, diagramId, what it shows],
+// [lessonId, "reuse", diagramId, what it shows] for a diagram placed from another course (spec.also), or
+// [lessonId, null, reason] for a lesson assessed without one. Run: node scripts/diagrams/coverage.mjs pharmacy
 import { PLAN as U01 } from "./pharmacy/u01.mjs";
 import { PLAN as U02 } from "./pharmacy/u02.mjs";
 import { PLAN as U03 } from "./pharmacy/u03.mjs";
@@ -16,5 +17,6 @@ import { PLAN as U12 } from "./pharmacy/u12.mjs";
 import { PLAN as U13 } from "./pharmacy/u13.mjs";
 import { PLAN as U14 } from "./pharmacy/u14.mjs";
 import { PLAN as U15 } from "./pharmacy/u15.mjs";
+import { PLAN as U16 } from "./pharmacy/u16.mjs";
 export const NAME = "Pharmacy";
-export const PLAN = [...U01, ...U02, ...U03, ...U04, ...U05, ...U06, ...U07, ...U08, ...U09, ...U10, ...U11, ...U12, ...U13, ...U14, ...U15];
+export const PLAN = [...U01, ...U02, ...U03, ...U04, ...U05, ...U06, ...U07, ...U08, ...U09, ...U10, ...U11, ...U12, ...U13, ...U14, ...U15, ...U16];
