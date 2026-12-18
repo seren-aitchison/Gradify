@@ -12,17 +12,17 @@ REPORT = sys.argv[-1] if sys.argv[-1].endswith(".json") else None
 
 # key (without _l/_r when sided) -> regex on the Z-Anatomy name with its .l/.r/.g suffix removed
 G = {
-    "abdominal_muscles": r"rectus abdominis|external abdominal oblique|internal abdominal oblique|transversus abdominis|pyramidalis",
+    "abdominal_muscles": r"linea alba|rectus abdominis|external abdominal oblique|internal abdominal oblique|transversus abdominis|pyramidalis",
     "back_muscles": r"latissimus dorsi|rhomboid|serratus posterior|iliocostalis (lumborum|thoracis|colli)|longissimus (thoracis|colli|capitis)|spinalis|multifidus|semispinalis|splenius|quadratus lumborum|interspinales|rotatores|intertransversarii|levator scapulae|obliquus (superior|inferior) capitis|rectus posterior|rectus lateralis capitis|rectus anterior capitis",
-    "calf": r"gastrocnemius|soleus|plantaris|popliteus",
+    "calf": r"gastrocnemius|soleus|plantaris|popliteus|calcaneal tendon",
     "chest_muscles": r"pectoralis major|pectoralis minor|subclavius|serratus anterior",
     "deltoid": r"part of deltoid",
     "diaphragm": r"^diaphragm$",
-    "foot_muscles": r"of foot$|plantar interossei|(abductor|flexor|extensor) hallucis (?!longus)|abductor hallucis|flexor digitorum brevis|extensor digitorum brevis|quadratus plantae|hallucis brevis|adductor hallucis",
+    "foot_muscles": r"of foot$|plantar aponeurosis|plantar interossei|(abductor|flexor|extensor) hallucis (?!longus)|abductor hallucis|flexor digitorum brevis|extensor digitorum brevis|quadratus plantae|hallucis brevis|adductor hallucis",
     "forearm_muscles": r"extensor carpi|extensor digit(orum$|i minimi)|extensor indicis|extensor pollicis|abductor pollicis longus|flexor carpi|flexor digitorum (superficialis|profundus)|humero-ulnar|radial head of flexor|flexor pollicis longus|palmaris longus|pronator|supinator|brachioradialis|anconeus|ulnar head of|humeral head of",
     "gluteal": r"gluteus|piriformis muscle|gemellus|obturator (internus|externus)|quadratus femoris|tensor fasciae latae",
     "hamstrings": r"biceps femoris|semimembranosus muscle|semitendinosus",
-    "hand_muscles": r"of hand$|abductor pollicis brevis|opponens pollicis|flexor pollicis brevis|adductor pollicis|lumbrical muscles of hand|interossei muscles of hand|palmar interossei",
+    "hand_muscles": r"of hand$|palmar aponeurosis|abductor pollicis brevis|opponens pollicis|flexor pollicis brevis|adductor pollicis|lumbrical muscles of hand|interossei muscles of hand|palmar interossei",
     "iliopsoas": r"iliacus|psoas",
     "adductors": r"adductor (longus|brevis|magnus|minimus)|gracilis|pectineus",
     "intercostals": r"intercostal muscles|levatores (breves|longi) costarum|transversus thoracis",
@@ -30,13 +30,17 @@ G = {
     "pelvic_floor": r"coccygeus|iliococcygeus|pubococcygeus|pubo-analis|external anal sphincter",
     "quadriceps": r"rectus femoris|vastus|sartorius",
     "rotator_cuff": r"supraspinatus|infraspinatus|teres minor|subscapularis",
-    "shin_muscles": r"tibialis|extensor digitorum longus|extensor hallucis longus|fibularis|flexor digitorum longus|flexor hallucis longus",
+    "shin_muscles": r"tendon of extensor digitorum longus|tibialis|extensor digitorum longus|extensor hallucis longus|fibularis|flexor digitorum longus|flexor hallucis longus",
     "shoulder_muscles": r"teres major|coracobrachialis",
     "trapezius": r"part of trapezius",
     "upper_arm_muscles": r"biceps brachii|brachialis|triceps brachii",
 }
 UNSIDED = {"abdominal_muscles", "diaphragm", "pelvic_floor"}
 SKIP = re.compile(r"fascia|bursa|ligament|retinaculum|sheath|septum|aponeurosis|tendon$|tendinous|tarsus|trochlea|linea alba|tract$|arch$|^muscular system", re.I)
+
+# the few tendons and aponeuroses that fill visible gaps (the Achilles tendon, the centre line of the abs, the palm and
+# sole, the shin tendons); the large fascial sheets (iliotibial tract, thoracolumbar fascia) would bury the muscles
+ALLOW = re.compile(r"^(calcaneal tendon|linea alba|palmar aponeurosis|plantar aponeurosis|tendon of extensor digitorum longus)$", re.I)
 
 def current_boxes(path):
     b = open(path, "rb").read(); n = struct.unpack("<I", b[12:16])[0]; j = json.loads(b[20:20 + n]); out = {}
@@ -63,7 +67,7 @@ groups, unassigned = {}, []
 for o in list(bpy.data.objects):
     if o.type != "MESH" or not len(o.data.polygons) or not any(c.name.startswith("4:") for c in o.users_collection): continue
     m = re.match(r"^(.*?)(?:\.([lrgx]))?$", o.name); base, side = m.group(1).strip("() "), m.group(2)
-    if SKIP.search(base): continue
+    if SKIP.search(base) and not ALLOW.search(base): continue
     hit = next((g for g, rx in G.items() if re.search(rx, base, re.I)), None)
     if not hit: unassigned.append(f"{base}.{side}"); continue
     if hit in UNSIDED: key = hit

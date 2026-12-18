@@ -200,12 +200,12 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   for (const mesh of skinMeshes) { mesh.material = skinMat; mesh.renderOrder = 3; mesh.userData = { key: "skin" }; register(mesh, "skin"); }
   // the head surface: the same skin geometry, kept only above the jaw (discarded below in the shader)
   const jaw = new THREE.Box3(); for (const m of take(byKey, "mandible")) jaw.expandByObject(m);
-  const headCut = { value: jaw.isEmpty() ? 1.55 : jaw.min.y - 0.015 };
+  const headCut = { value: jaw.isEmpty() ? 1.55 : jaw.min.y - 0.045 };   // a little neck below the jaw, faded out below
   const headMat = new THREE.MeshPhysicalMaterial({ color: clean ? "#9a9a9f" : "#7d7471", roughness: 0.62, clearcoat: 0.08, sheen: 0.2, sheenColor: new THREE.Color("#e8d6cc"), vertexColors: true });
   headMat.onBeforeCompile = (sh) => {
     sh.uniforms.uCut = headCut;
     sh.vertexShader = sh.vertexShader.replace("void main() {", "varying float vWY;\nvoid main() {").replace("#include <project_vertex>", "#include <project_vertex>\n  vWY = (modelMatrix * vec4(transformed, 1.0)).y;");
-    sh.fragmentShader = sh.fragmentShader.replace("void main() {", "uniform float uCut; varying float vWY;\nvoid main() {\n  if (vWY < uCut) discard;");
+    sh.fragmentShader = sh.fragmentShader.replace("void main() {", "uniform float uCut; varying float vWY;\nvoid main() {\n  if (vWY < uCut) discard;").replace("#include <color_fragment>", "#include <color_fragment>\n  diffuseColor.rgb *= mix(0.12, 1.0, smoothstep(uCut, uCut + 0.05, vWY));");
   };
   headMat.customProgramCacheKey = () => "bi-head-surface";
   for (const src of skinMeshes) { const mesh = new THREE.Mesh(src.geometry, headMat); mesh.position.copy(src.position); mesh.castShadow = true; mesh.receiveShadow = true; mesh.userData = { key: "head" }; register(mesh, "head"); }
