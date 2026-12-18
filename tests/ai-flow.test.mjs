@@ -128,7 +128,7 @@ test("conversation ids, token accounting and estimates", () => {
   assert.equal(conversationOf("roleplay", "not-a-uuid"), null);
   assert.deepEqual(tokensOf(msg()), { model: "claude-opus-5-5", input: 9000, output: 700, cacheRead: 0, cacheWrite: 8000 });
   assert.ok(estimateTokens("x".repeat(3000)) >= 1000);
-  for (const [mode, f] of Object.entries(FEATURE_OF)) assert.ok(["tutor", "explain", "pack", "quiz"].includes(f), mode);
+  for (const [mode, f] of Object.entries(FEATURE_OF)) assert.ok(["tutor", "explain", "pack", "quiz", "tools"].includes(f), mode);
 });
 
 // ---------- against the real ledger ----------
