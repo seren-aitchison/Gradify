@@ -1,0 +1,37 @@
+{
+ "id": "vet-notifiable-path",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Biosecurity on farm",
+ "title": "Suspecting a notifiable disease",
+ "caption": "The 2001 foot-and-mouth outbreak led to more than six million animals being culled.",
+ "alt": "A chain: suspicion of a notifiable disease (foot-and-mouth, avian influenza, bluetongue, bovine TB); report immediately to APHA (a legal duty for owners and vets); APHA investigates; movement restrictions, testing and culling as needed.",
+ "description": [
+  "Suspect.",
+  "Report to APHA.",
+  "Investigate.",
+  "Restrict, test, cull."
+ ],
+ "terms": [
+  "notifiable",
+  "Animal and Plant Health Agency",
+  "movement restrictions",
+  "foot-and-mouth disease"
+ ],
+ "kind": "chain",
+ "end": "restrictions, testing, culling",
+ "steps": [
+  {
+   "label": "Suspicion",
+   "note": "FMD, AI, bluetongue, bTB"
+  },
+  {
+   "label": "Report to APHA",
+   "note": "immediately: legal duty"
+  },
+  {
+   "label": "APHA investigates"
+  }
+ ]
+}

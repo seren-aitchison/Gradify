@@ -1,0 +1,53 @@
+{
+ "id": "vet-horse-problems",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Husbandry of horses",
+ "title": "Common equine welfare problems",
+ "caption": "Long periods without forage raise the risk of ulcers and stereotypies.",
+ "alt": "Equine welfare problems in the centre with five: colic (sudden diet change, reduced water); laminitis (obesity, rich grass); obesity; stereotypies (crib-biting, weaving); neglect and abandonment.",
+ "description": [
+  "Colic.",
+  "Laminitis.",
+  "Obesity.",
+  "Stereotypies.",
+  "Neglect."
+ ],
+ "terms": [
+  "Colic",
+  "Laminitis",
+  "Obesity",
+  "crib-biting",
+  "abandonment"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Horse welfare"
+ },
+ "arms": [
+  {
+   "label": "Colic",
+   "note": "diet change",
+   "dir": 0
+  },
+  {
+   "label": "Laminitis",
+   "note": "rich grass",
+   "dir": 72
+  },
+  {
+   "label": "Obesity",
+   "dir": 144
+  },
+  {
+   "label": "Stereotypies",
+   "dir": 216
+  },
+  {
+   "label": "Neglect",
+   "dir": 288
+  }
+ ]
+}

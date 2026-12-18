@@ -217644,5 +217644,2797 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "vet-abnormal-behaviour": {
+  "title": "Abnormal behaviours and what they signal",
+  "caption": "Stereotypies indicate past or present poor welfare.",
+  "alt": "Four kinds. Stereotypies: repetitive, unvarying (crib-biting, weaving, bar-biting, pacing). Redirected: tail-biting, feather-pecking, linked to frustrated foraging. Fear-related: avoidance, freezing, aggression. Learned helplessness and apathy.",
+  "description": [
+   "Stereotypies.",
+   "Redirected.",
+   "Fear-related.",
+   "Learned helplessness."
+  ],
+  "course": "veterinary",
+  "lesson": "Behaviour and its role in welfare",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Behaviour and its role in welfare"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-awa-needs": {
+  "title": "Section 9: the five welfare needs",
+  "caption": "The Act allows action before suffering occurs, e.g. improvement notices.",
+  "alt": "The duty of care in the centre with five needs: a suitable environment; a suitable diet; to exhibit normal behaviour patterns; to be housed with or apart from other animals; protection from pain, suffering, injury and disease.",
+  "description": [
+   "Environment.",
+   "Diet.",
+   "Normal behaviour.",
+   "Company or apart.",
+   "Protection from pain, disease."
+  ],
+  "course": "veterinary",
+  "lesson": "The Animal Welfare Act 2006",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: The Animal Welfare Act 2006"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Environment, Diet, Normal behaviour, With or apart, Protection"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-bcs-dog": {
+  "title": "The 9-point scale for a dog",
+  "caption": "At 5, ribs are easily felt with slight fat cover and a waist is visible from above.",
+  "alt": "A 1–9 scale: 1–3 too thin; 4–5 ideal; 6–9 overweight to obese. Very low scores can be evidence of neglect.",
+  "description": [
+   "1–3 thin.",
+   "4–5 ideal.",
+   "6–9 overweight."
+  ],
+  "course": "veterinary",
+  "lesson": "Body condition scoring",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Body condition scoring"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "ideal band",
+    "ok": true,
+    "detail": "1 at 4.5 = 1; expected 0.9–1.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "vet-bcs-scales": {
+  "title": "Body condition scales by species",
+  "caption": "Changes in score over time are especially informative.",
+  "alt": "Four scales: dogs and cats 9-point (Laflamme), ideal 4–5; horses Henneke 1–9, about 5 ideal; dairy cattle 1–5, about 3 at calving; sheep 1–5 over the loin, with targets at mating and lambing.",
+  "description": [
+   "Dog, cat 1–9.",
+   "Horse 1–9.",
+   "Dairy 1–5.",
+   "Sheep 1–5."
+  ],
+  "course": "veterinary",
+  "lesson": "Body condition scoring",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Body condition scoring"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-beef-systems": {
+  "title": "Beef systems and their welfare issues",
+  "caption": "Castration and disbudding require pain relief.",
+  "alt": "Three systems: suckler herds (cows rear own calves outdoors); dairy-beef (crossbred dairy calves); finishing (grass or housed on concentrates). Issues: calving difficulty in heavily muscled breeds, castration, disbudding, respiratory disease in housed youngstock, winter weather.",
+  "description": [
+   "Suckler.",
+   "Dairy-beef.",
+   "Finishing.",
+   "Issues."
+  ],
+  "course": "veterinary",
+  "lesson": "Dairy and beef cattle systems",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Dairy and beef cattle systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-biosecurity-layers": {
+  "title": "External and internal biosecurity",
+  "caption": "Both reduce antimicrobial use, helping against resistance.",
+  "alt": "External biosecurity keeps disease out: buy known health status and quarantine three to four weeks with testing; limit people and vehicles; bird-proof and control rodents. Internal biosecurity limits spread: all in, all out cleaning; separate age groups; isolate sick animals; handle young stock first.",
+  "description": [
+   "External: keep out.",
+   "Internal: stop spread."
+  ],
+  "course": "veterinary",
+  "lesson": "Biosecurity on farm",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Biosecurity on farm"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-broiler-issues": {
+  "title": "Broiler welfare",
+  "caption": "Fast-growing strains reach slaughter weight in about five to six weeks.",
+  "alt": "Issues: leg problems and lameness, heart and lung disorders, stocking density, footpad dermatitis from wet litter, lack of enrichment. Better Chicken Commitment: slower-growing breeds, more space, natural light, enrichment.",
+  "description": [
+   "Legs.",
+   "Heart, lungs.",
+   "Footpad dermatitis.",
+   "Better Chicken Commitment."
+  ],
+  "course": "veterinary",
+  "lesson": "Poultry systems",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Poultry systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cat-home": {
+  "title": "Setting up a home for a cat",
+  "caption": "Tension between cats in a household is a common cause of stress.",
+  "alt": "A cat's home in the centre with five resources: safe resting places, often high up; hiding places; scratching posts; litter trays in quiet places (one per cat plus one); food, water and litter kept separate.",
+  "description": [
+   "High rest.",
+   "Hiding.",
+   "Scratching.",
+   "Litter n+1.",
+   "Separate resources."
+  ],
+  "course": "veterinary",
+  "lesson": "Husbandry of dogs and cats",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Husbandry of dogs and cats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "High resting place, Hiding place, Scratching post, Litter trays, Food, water, litter apart"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-choosing-pet-diet": {
+  "title": "Choosing a pet diet",
+  "caption": "WSAVA: a nutritional assessment at every consultation.",
+  "alt": "Four checks: complete, not complementary; formulated to recognised standards (FEDIAF); right life stage (growth, adult, senior); large-breed puppies need controlled growth and calcium.",
+  "description": [
+   "Complete.",
+   "FEDIAF.",
+   "Life stage.",
+   "Large-breed puppy."
+  ],
+  "course": "veterinary",
+  "lesson": "Feeding dogs and cats",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Feeding dogs and cats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-dairy-issues": {
+  "title": "Welfare issues in dairy herds",
+  "caption": "Industry policy now aims to rear male dairy calves rather than kill them at birth.",
+  "alt": "Dairy cow welfare in the centre with five issues: lameness; mastitis; metabolic disease around calving; fertility problems; the fate of male dairy calves.",
+  "description": [
+   "Lameness.",
+   "Mastitis.",
+   "Metabolic disease.",
+   "Fertility.",
+   "Male calves."
+  ],
+  "course": "veterinary",
+  "lesson": "Dairy and beef cattle systems",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Dairy and beef cattle systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Lameness, Mastitis, Metabolic disease, Fertility, Male calves"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-digestive-types": {
+  "title": "Three digestive types",
+  "caption": "Digestive type shapes what each species can eat.",
+  "alt": "Monogastrics (dog, cat, pig, poultry): enzymes in a simple stomach and small intestine. Hindgut fermenters (horse, rabbit): fibre fermented in the caecum and colon. Ruminants (cattle, sheep, goats): fibre fermented in the rumen before enzymatic digestion.",
+  "description": [
+   "Monogastric.",
+   "Hindgut.",
+   "Ruminant."
+  ],
+  "course": "veterinary",
+  "lesson": "Principles of animal nutrition",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Principles of animal nutrition"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-dog-needs": {
+  "title": "What a dog needs",
+  "caption": "Socialisation between about three and fourteen weeks reduces later fear.",
+  "alt": "Five needs: company; daily exercise suited to breed and age; mental stimulation; a comfortable resting place; a balanced diet. Early socialisation, about 3–14 weeks.",
+  "description": [
+   "Company.",
+   "Exercise.",
+   "Stimulation.",
+   "Rest.",
+   "Diet."
+  ],
+  "course": "veterinary",
+  "lesson": "Husbandry of dogs and cats",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Husbandry of dogs and cats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-energy-terms": {
+  "title": "Gross, digestible and metabolisable energy",
+  "caption": "UK ruminant rations use ME in MJ per kg of dry matter.",
+  "alt": "Gross energy (total from burning the feed); minus faeces gives digestible energy; minus urine and gases gives metabolisable energy, the energy available to the animal.",
+  "description": [
+   "GE.",
+   "DE.",
+   "ME."
+  ],
+  "course": "veterinary",
+  "lesson": "Principles of animal nutrition",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Principles of animal nutrition"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Gross energy > Digestible energy > Metabolisable energy"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-enrichment": {
+  "title": "Enrichment that meets a real need",
+  "caption": "Check enrichment for safety; play suggests good welfare.",
+  "alt": "Four species: pigs, straw and rooting material; hens, perches and dust-bathing areas; horses, forage and turnout; dogs and cats, toys and puzzle feeders.",
+  "description": [
+   "Pigs: rooting.",
+   "Hens: dust-bathing.",
+   "Horses: forage, turnout.",
+   "Dogs, cats: puzzle feeders."
+  ],
+  "course": "veterinary",
+  "lesson": "Behaviour and its role in welfare",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Behaviour and its role in welfare"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-feline-grimace": {
+  "title": "The Feline Grimace Scale",
+  "caption": "Scores guide analgesia and are reassessed after treatment.",
+  "alt": "Feline Grimace Scale in the centre with five action units: ear position; eye tightening (orbital); muzzle tension; whisker change; head position.",
+  "description": [
+   "Ears.",
+   "Eyes.",
+   "Muzzle.",
+   "Whiskers.",
+   "Head."
+  ],
+  "course": "veterinary",
+  "lesson": "Pain recognition and scoring",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Pain recognition and scoring"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Ear position, Eye tightening, Muzzle tension, Whisker change, Head position"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-fit-to-travel": {
+  "title": "Is the animal fit to travel?",
+  "caption": "Live exports of cattle, sheep, pigs, goats and horses from Great Britain are banned (2024).",
+  "alt": "Is the animal free of injury, lameness and illness? If no, it is not fit to travel. Is it free of late pregnancy? If no, generally not fit. If yes to both, it may travel within rules on journey time, rest, feed, water, space and ventilation.",
+  "description": [
+   "Injured, lame, ill: no.",
+   "Late pregnancy: no.",
+   "Else travel within rules."
+  ],
+  "course": "veterinary",
+  "lesson": "Welfare at transport and slaughter",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Welfare at transport and slaughter"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "vet-five-domains": {
+  "title": "The Five Domains model",
+  "caption": "Positive experiences count too: play, comfort, the satisfaction of foraging.",
+  "alt": "Four physical/functional domains (nutrition, physical environment, health, behavioural interactions including with humans since 2020) feed into the fifth domain, mental state: the animal's overall experience.",
+  "description": [
+   "Nutrition.",
+   "Environment.",
+   "Health.",
+   "Behavioural interactions.",
+   "Mental state."
+  ],
+  "course": "veterinary",
+  "lesson": "The Five Freedoms and the Five Domains",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: The Five Freedoms and the Five Domains"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-five-freedoms": {
+  "title": "The Five Freedoms",
+  "caption": "Each freedom has a matching provision, such as ready access to water.",
+  "alt": "Five Freedoms from the Farm Animal Welfare Council, following the 1965 Brambell Report: freedom from hunger and thirst; from discomfort; from pain, injury and disease; to express normal behaviour; from fear and distress.",
+  "description": [
+   "Hunger, thirst.",
+   "Discomfort.",
+   "Pain, injury, disease.",
+   "Normal behaviour.",
+   "Fear, distress."
+  ],
+  "course": "veterinary",
+  "lesson": "The Five Freedoms and the Five Domains",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: The Five Freedoms and the Five Domains"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Hunger, thirst, Discomfort, Pain, injury, disease, Normal behaviour, Fear, distress"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-five-point-plan": {
+  "title": "The five-point plan for sheep lameness",
+  "caption": "Footrot and CODD are the main causes of lameness in sheep.",
+  "alt": "The five-point plan in the centre: cull persistent cases; quarantine new stock; treat lame sheep promptly; avoid spreading infection; vaccinate.",
+  "description": [
+   "Cull.",
+   "Quarantine.",
+   "Treat.",
+   "Avoid spread.",
+   "Vaccinate."
+  ],
+  "course": "veterinary",
+  "lesson": "Sheep and pig systems",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Sheep and pig systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Cull persistent, Quarantine, Treat promptly, Avoid spread, Vaccinate"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-forage-concentrate": {
+  "title": "Forage against concentrates",
+  "caption": "Dry matter intake limits what a cow can eat.",
+  "alt": "Forage (grass, silage, hay): fibre, rumination, milk fat from acetate. Concentrates (cereals, protein feeds): energy and protein for high yields. Rations meet metabolisable energy (MJ) and metabolisable protein (g) needs.",
+  "description": [
+   "Forage: fibre, milk fat.",
+   "Concentrates: energy, protein."
+  ],
+  "course": "veterinary",
+  "lesson": "Ruminant nutrition and rationing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Ruminant nutrition and rationing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-forage-ration": {
+  "title": "Rationing forage, worked",
+  "caption": "Illustrative: a 500 kg horse.",
+  "alt": "1.5% of 500 kg is 7.5 kg of dry matter a day. Hay is roughly 85% dry matter, so about 8.8 kg of hay as fed, split into several small feeds.",
+  "description": [
+   "1.5% × 500 = 7.5 kg DM.",
+   "÷ 0.85 ≈ 8.8 kg hay."
+  ],
+  "course": "veterinary",
+  "lesson": "Feeding horses",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Feeding horses"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-fraser-views": {
+  "title": "Fraser's three views of welfare",
+  "caption": "They can conflict: a healthy housed cow cannot graze; a free-range hen faces more disease.",
+  "alt": "Three overlapping concerns: biological functioning (health, growth, productivity); affective states (pain, fear, pleasure, comfort); natural living (natural behaviour, a reasonably natural life). Modern frameworks add positive experiences: a life worth living.",
+  "description": [
+   "Functioning.",
+   "Feelings.",
+   "Natural living.",
+   "They can conflict."
+  ],
+  "course": "veterinary",
+  "lesson": "What animal welfare means",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: What animal welfare means"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-freedoms-vs-domains": {
+  "title": "Freedoms against Domains",
+  "caption": "Both are used in assessment, teaching and policy.",
+  "alt": "Five Freedoms: easy to communicate, focus on avoiding negative states, complete freedom unattainable. Five Domains: links physical conditions to mental experience, includes positive experiences, aims for a life worth living.",
+  "description": [
+   "Freedoms: simple, negative.",
+   "Domains: mental state, positive."
+  ],
+  "course": "veterinary",
+  "lesson": "The Five Freedoms and the Five Domains",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: The Five Freedoms and the Five Domains"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-frustration": {
+  "title": "From thwarted motivation to abnormal behaviour",
+  "caption": "Preference and motivation tests show what matters most to animals.",
+  "alt": "A chain: a strongly motivated behaviour (rooting, dust-bathing, grazing); prevented by a barren or restrictive environment; frustration, even with physical needs met; abnormal behaviour such as stereotypies or tail-biting.",
+  "description": [
+   "Motivation.",
+   "Prevented.",
+   "Frustration.",
+   "Abnormal behaviour."
+  ],
+  "course": "veterinary",
+  "lesson": "Behaviour and its role in welfare",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Behaviour and its role in welfare"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-hen-issues": {
+  "title": "Welfare problems of laying hens",
+  "caption": "Infrared beak trimming reduces pecking injuries but is itself a welfare concern.",
+  "alt": "Laying hens in the centre with five problems: feather-pecking; cannibalism; keel bone fractures; red mite; avian influenza outdoors.",
+  "description": [
+   "Feather-pecking.",
+   "Cannibalism.",
+   "Keel fractures.",
+   "Red mite.",
+   "Avian influenza."
+  ],
+  "course": "veterinary",
+  "lesson": "Poultry systems",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Poultry systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Feather-pecking, Cannibalism, Keel fractures, Red mite, Avian influenza"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-hen-systems": {
+  "title": "Laying hen systems",
+  "caption": "Conventional battery cages were banned from 2012.",
+  "alt": "Three permitted systems: enriched (colony) cages; barn; free-range, including organic. A large share of UK eggs is free-range.",
+  "description": [
+   "Enriched cage.",
+   "Barn.",
+   "Free-range."
+  ],
+  "course": "veterinary",
+  "lesson": "Poultry systems",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Poultry systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-herd-health-plan": {
+  "title": "The herd health plan cycle",
+  "caption": "Red Tractor requires a herd health plan and regular vet involvement.",
+  "alt": "A cycle: record lameness, mastitis, fertility and mortality; review with the vet; act on housing, nutrition, vaccination and biosecurity; record again.",
+  "description": [
+   "Record.",
+   "Review.",
+   "Act.",
+   "Re-record."
+  ],
+  "course": "veterinary",
+  "lesson": "Dairy and beef cattle systems",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Dairy and beef cattle systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Monitor → Record"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-horse-care": {
+  "title": "Good equine practice",
+  "caption": "Microchipping and passports are compulsory for all equines in England.",
+  "alt": "Five areas: forage most of the day; daily turnout and exercise; well-ventilated stable with room to lie and sight of others; farrier every six to eight weeks; vaccination, dental checks, worming by faecal egg count, microchip and passport.",
+  "description": [
+   "Forage.",
+   "Turnout.",
+   "Stabling.",
+   "Farrier 6–8 weeks.",
+   "Health care."
+  ],
+  "course": "veterinary",
+  "lesson": "Husbandry of horses",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Husbandry of horses"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-horse-diet-problems": {
+  "title": "Diet-related equine problems",
+  "caption": "Colic with severe pain or rolling needs immediate veterinary attention.",
+  "alt": "Three problems. Colic: sudden diet change, reduced water, large concentrate meals. Gastric ulcers: restricted forage, high starch, stress. Laminitis: obesity, sugary grass, equine metabolic syndrome.",
+  "description": [
+   "Colic.",
+   "Ulcers.",
+   "Laminitis."
+  ],
+  "course": "veterinary",
+  "lesson": "Feeding horses",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Feeding horses"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-horse-feeding-rules": {
+  "title": "Rules of good equine feeding",
+  "caption": "Horses cannot vomit, so gut problems quickly become serious.",
+  "alt": "Good feeding in the centre with six rules: forage-based, at least about 1.5% of body weight in dry matter a day; little and often; change gradually over one to two weeks; constant clean water; concentrates only if forage is not enough, in small meals; weigh feed.",
+  "description": [
+   "Forage 1.5%.",
+   "Little and often.",
+   "Change gradually.",
+   "Water.",
+   "Concentrates only if needed.",
+   "Weigh feed."
+  ],
+  "course": "veterinary",
+  "lesson": "Feeding horses",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Feeding horses"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Forage ≥1.5% BW, Little and often, Change over 1–2 wk, Clean water, Concentrates if needed, Weigh feed"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-horse-fff": {
+  "title": "Friends, forage and freedom",
+  "caption": "Horses naturally graze 14 to 16 hours a day.",
+  "alt": "Three needs of a trickle-feeding, herd-living prey animal: friends (contact with other horses); forage (near-constant fibre); freedom (to move).",
+  "description": [
+   "Friends.",
+   "Forage.",
+   "Freedom."
+  ],
+  "course": "veterinary",
+  "lesson": "Husbandry of horses",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Husbandry of horses"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-horse-problems": {
+  "title": "Common equine welfare problems",
+  "caption": "Long periods without forage raise the risk of ulcers and stereotypies.",
+  "alt": "Equine welfare problems in the centre with five: colic (sudden diet change, reduced water); laminitis (obesity, rich grass); obesity; stereotypies (crib-biting, weaving); neglect and abandonment.",
+  "description": [
+   "Colic.",
+   "Laminitis.",
+   "Obesity.",
+   "Stereotypies.",
+   "Neglect."
+  ],
+  "course": "veterinary",
+  "lesson": "Husbandry of horses",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Husbandry of horses"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Colic, Laminitis, Obesity, Stereotypies, Neglect"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-input-outcome": {
+  "title": "Resource-based against animal-based measures",
+  "caption": "Animal-based measures are increasingly preferred.",
+  "alt": "Two columns. Resource-based (input): space, feed, water, bedding, ventilation; easy to record but do not show how the animal fares. Animal-based (outcome): body condition, lameness, injuries, disease, behaviour, emotion; reflect the real state but take more skill and time.",
+  "description": [
+   "Input: what is given.",
+   "Outcome: the animal itself."
+  ],
+  "course": "veterinary",
+  "lesson": "Assessing welfare in practice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Assessing welfare in practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-me-calc": {
+  "title": "A simple energy calculation",
+  "caption": "Illustrative numbers: check real requirements in feeding tables.",
+  "alt": "Illustrative: a cow needs 200 MJ ME a day. Silage at 11 MJ/kg DM: 12 kg DM supplies 132 MJ. The 68 MJ gap from a concentrate at 13 MJ/kg DM needs about 5.2 kg DM.",
+  "description": [
+   "Need 200 MJ.",
+   "Silage 132 MJ.",
+   "Gap 68 MJ.",
+   "≈ 5.2 kg concentrate."
+  ],
+  "course": "veterinary",
+  "lesson": "Ruminant nutrition and rationing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Ruminant nutrition and rationing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-notifiable-path": {
+  "title": "Suspecting a notifiable disease",
+  "caption": "The 2001 foot-and-mouth outbreak led to more than six million animals being culled.",
+  "alt": "A chain: suspicion of a notifiable disease (foot-and-mouth, avian influenza, bluetongue, bovine TB); report immediately to APHA (a legal duty for owners and vets); APHA investigates; movement restrictions, testing and culling as needed.",
+  "description": [
+   "Suspect.",
+   "Report to APHA.",
+   "Investigate.",
+   "Restrict, test, cull."
+  ],
+  "course": "veterinary",
+  "lesson": "Biosecurity on farm",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Biosecurity on farm"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-nutrient-classes": {
+  "title": "The nutrient classes",
+  "caption": "Animals die of dehydration much faster than starvation.",
+  "alt": "Nutrients in the centre with five classes: water (most important); carbohydrates (energy, fibre); proteins (essential amino acids); fats (concentrated energy, essential fatty acids); vitamins and minerals.",
+  "description": [
+   "Water.",
+   "Carbohydrates.",
+   "Proteins.",
+   "Fats.",
+   "Vitamins, minerals."
+  ],
+  "course": "veterinary",
+  "lesson": "Principles of animal nutrition",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Principles of animal nutrition"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Water, Carbohydrates, Proteins, Fats, Vitamins, minerals"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-obesity-cycle": {
+  "title": "Pet obesity: causes, risks and prevention",
+  "caption": "Limit treats to about 10% of energy.",
+  "alt": "Causes: overfeeding, treats, low activity, neutering. Risks: arthritis, diabetes (especially cats), shorter life. Prevention: weigh food, adjust to body condition, treats about 10% of energy, exercise and play.",
+  "description": [
+   "Causes.",
+   "Risks.",
+   "Prevention."
+  ],
+  "course": "veterinary",
+  "lesson": "Feeding dogs and cats",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Feeding dogs and cats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-pain-loop": {
+  "title": "The pain-scoring loop",
+  "caption": "The WSAVA recommends structured assessment before and after procedures.",
+  "alt": "A cycle: score with a validated tool (Glasgow Composite Measure Pain Scale short form for dogs, grimace scales); if above the threshold, give analgesia; reassess to check treatment works; score again.",
+  "description": [
+   "Score.",
+   "Threshold.",
+   "Analgesia.",
+   "Reassess."
+  ],
+  "course": "veterinary",
+  "lesson": "Pain recognition and scoring",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Pain recognition and scoring"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Reassess → Score"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-pain-signs": {
+  "title": "Pain signs by species",
+  "caption": "Prey animals hide weakness; cats often show very little.",
+  "alt": "Five groups. Dogs: restlessness, panting, hunched, licking a wound. Cats: hiding, hunched, less grooming, squinting. Horses: shifting weight, lowered head, fixed stare; in colic pawing, flank-watching, rolling. Cattle and sheep: separation, teeth grinding, reduced rumination.",
+  "description": [
+   "Dog.",
+   "Cat.",
+   "Horse.",
+   "Cattle, sheep."
+  ],
+  "course": "veterinary",
+  "lesson": "Pain recognition and scoring",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Pain recognition and scoring"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-pet-preventive": {
+  "title": "Preventive care and common problems",
+  "caption": "Microchipping is compulsory for dogs in England, and for cats from June 2024.",
+  "alt": "Preventive care: vaccination, parasite control, dental care, neutering, microchipping. Common problems: obesity, lack of exercise, behaviour problems, extreme conformation.",
+  "description": [
+   "Vaccinate, deworm.",
+   "Teeth, neuter.",
+   "Microchip.",
+   "Obesity, conformation."
+  ],
+  "course": "veterinary",
+  "lesson": "Husbandry of dogs and cats",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Husbandry of dogs and cats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-pig-welfare": {
+  "title": "Pig welfare: the rules",
+  "caption": "Routine tail docking is banned; it is a last resort.",
+  "alt": "Four points. About 40% of breeding sows are outdoors. Sow stalls banned in 1999. Farrowing crates remain common but are debated; free farrowing pens are an alternative. Manipulable material such as straw is required (2007 Regulations).",
+  "description": [
+   "40% sows outdoors.",
+   "Stalls banned 1999.",
+   "Crates debated.",
+   "Manipulable material."
+  ],
+  "course": "veterinary",
+  "lesson": "Sheep and pig systems",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Sheep and pig systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-rabbit-diet": {
+  "title": "A rabbit's diet",
+  "caption": "A hutch is not enough: rabbits need a companion, space and a hiding place.",
+  "alt": "About 85% hay or grass, with some fresh greens and a small amount of pellets. Hay supports continuously growing teeth and a healthy gut.",
+  "description": [
+   "Hay, grass 85%.",
+   "Greens.",
+   "Few pellets."
+  ],
+  "course": "veterinary",
+  "lesson": "Rabbits, small mammals and exotic pets",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Rabbits, small mammals and exotic pets"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "20 of 20 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-reptile-needs": {
+  "title": "What a reptile needs",
+  "caption": "Poor husbandry causes metabolic bone disease.",
+  "alt": "Four needs: a temperature gradient; UVB lighting; correct humidity; a species-appropriate diet.",
+  "description": [
+   "Temperature gradient.",
+   "UVB.",
+   "Humidity.",
+   "Diet."
+  ],
+  "course": "veterinary",
+  "lesson": "Rabbits, small mammals and exotic pets",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Rabbits, small mammals and exotic pets"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-sara-path": {
+  "title": "How SARA develops",
+  "caption": "Total mixed rations help cows eat a consistent balance.",
+  "alt": "A chain: too much rapidly fermentable starch and too little effective fibre; less rumination and saliva; rumen pH falls; subacute ruminal acidosis: reduced milk fat, lameness, poor health.",
+  "description": [
+   "Starch up, fibre down.",
+   "Less saliva.",
+   "pH falls.",
+   "SARA."
+  ],
+  "course": "veterinary",
+  "lesson": "Ruminant nutrition and rationing",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Ruminant nutrition and rationing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-slaughter-roles": {
+  "title": "Who protects welfare at slaughter",
+  "caption": "Official veterinarians work for the Food Standards Agency.",
+  "alt": "Three roles: official veterinarian (checks welfare, inspects before and after slaughter, acts on breaches); animal welfare officer (one in each slaughterhouse); CCTV (mandatory since 2018).",
+  "description": [
+   "Official vet.",
+   "Welfare officer.",
+   "CCTV."
+  ],
+  "course": "veterinary",
+  "lesson": "Welfare at transport and slaughter",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Welfare at transport and slaughter"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-small-mammals": {
+  "title": "Small mammals: social needs",
+  "caption": "Small mammals are often kept in enclosures that are too small.",
+  "alt": "Five species: rabbits with a compatible companion; guinea pigs with other guinea pigs, dietary vitamin C; hamsters usually solitary and nocturnal, deep bedding; rats and mice social, climbing and enrichment.",
+  "description": [
+   "Rabbit: pair.",
+   "Guinea pig: group, vitamin C.",
+   "Hamster: solitary.",
+   "Rats, mice: social."
+  ],
+  "course": "veterinary",
+  "lesson": "Rabbits, small mammals and exotic pets",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Rabbits, small mammals and exotic pets"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-stratified-sheep": {
+  "title": "The stratified sheep system",
+  "caption": "Most sheep live outdoors for much of the year.",
+  "alt": "Three tiers from top to bottom: hill flocks on mountains; upland flocks; lowland flocks where lambs are finished.",
+  "description": [
+   "Hill.",
+   "Upland.",
+   "Lowland."
+  ],
+  "course": "veterinary",
+  "lesson": "Sheep and pig systems",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Sheep and pig systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Hill flocks > Upland flocks > Lowland flocks"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-stunning": {
+  "title": "Stunning methods",
+  "caption": "CCTV has been mandatory in English slaughterhouses since 2018.",
+  "alt": "Three methods that render the animal unconscious before slaughter: electrical; mechanical (captive bolt); controlled atmosphere. An exemption permits some religious slaughter without stunning.",
+  "description": [
+   "Electrical.",
+   "Captive bolt.",
+   "Controlled atmosphere."
+  ],
+  "course": "veterinary",
+  "lesson": "Welfare at transport and slaughter",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Welfare at transport and slaughter"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-vet-welfare-role": {
+  "title": "The vet's welfare role",
+  "caption": "The RCVS Code: welfare is the vet's primary consideration.",
+  "alt": "Three parts: advise and assess (owners and farmers); act (relieve pain, euthanasia when appropriate, report suspected abuse); contribute (welfare science, policy, legislation).",
+  "description": [
+   "Advise, assess.",
+   "Relieve pain, euthanasia, report.",
+   "Science and policy."
+  ],
+  "course": "veterinary",
+  "lesson": "What animal welfare means",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: What animal welfare means"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-welfare-indicators": {
+  "title": "Animal-based indicators",
+  "caption": "Physiological measures are harder to interpret.",
+  "alt": "Five kinds: health (lameness, mastitis, skin lesions, body condition, mortality); behaviour (stereotypies, fear, play); Qualitative Behaviour Assessment (demeanour: relaxed, anxious, curious); physiology (stress hormones, heart rate); records of treatments and deaths.",
+  "description": [
+   "Health.",
+   "Behaviour.",
+   "QBA.",
+   "Physiology.",
+   "Records."
+  ],
+  "course": "veterinary",
+  "lesson": "Assessing welfare in practice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Assessing welfare in practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-welfare-law": {
+  "title": "UK welfare law at a glance",
+  "caption": "Breaching a code of practice is not itself an offence, but courts can consider it.",
+  "alt": "Five items. Animal Welfare Act 2006 (England and Wales): section 4 unnecessary suffering; section 9 duty of care. Scotland 2006 and Northern Ireland 2011 equivalents. Codes of practice. Sentencing Act 2021: up to five years. Sentience Act 2022: vertebrates, decapods, cephalopods.",
+  "description": [
+   "AWA 2006 s4, s9.",
+   "Scotland, NI.",
+   "Codes.",
+   "Sentencing 2021.",
+   "Sentience 2022."
+  ],
+  "course": "veterinary",
+  "lesson": "The Animal Welfare Act 2006",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: The Animal Welfare Act 2006"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-welfare-protocols": {
+  "title": "Welfare assessment in practice",
+  "caption": "Companion practice uses history, examination and quality-of-life scales.",
+  "alt": "Three settings: Welfare Quality protocols (2009) for cattle, pigs and poultry (good feeding, housing, health, behaviour); farm assurance schemes (Red Tractor, RSPCA Assured); vet health planning visits recording lameness and body condition.",
+  "description": [
+   "Welfare Quality.",
+   "Assurance schemes.",
+   "Health planning visits."
+  ],
+  "course": "veterinary",
+  "lesson": "Assessing welfare in practice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: Assessing welfare in practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-welfare-terms": {
+  "title": "Welfare science, ethics and rights",
+  "caption": "Welfare can be assessed and improved even when people disagree about ethics.",
+  "alt": "Three fields. Animal welfare science measures the individual animal's state, from very poor to very good. Animal ethics asks what we owe animals. Animal rights holds that some uses are wrong in principle, whatever the welfare.",
+  "description": [
+   "Welfare science: measures.",
+   "Ethics: what we owe.",
+   "Rights: some uses wrong."
+  ],
+  "course": "veterinary",
+  "lesson": "What animal welfare means",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u04.js: What animal welfare means"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

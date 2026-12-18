@@ -1,0 +1,46 @@
+{
+ "id": "vet-energy-terms",
+ "renderer": "layers",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Principles of animal nutrition",
+ "title": "Gross, digestible and metabolisable energy",
+ "caption": "UK ruminant rations use ME in MJ per kg of dry matter.",
+ "alt": "Gross energy (total from burning the feed); minus faeces gives digestible energy; minus urine and gases gives metabolisable energy, the energy available to the animal.",
+ "description": [
+  "GE.",
+  "DE.",
+  "ME."
+ ],
+ "terms": [
+  "Gross energy",
+  "digestible energy",
+  "metabolisable energy",
+  "megajoules"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "losses",
+ "expect": [
+  "Gross energy",
+  "Digestible energy",
+  "Metabolisable energy"
+ ],
+ "items": [
+  {
+   "label": "Gross energy",
+   "detail": "burn the feed",
+   "colour": "a1"
+  },
+  {
+   "label": "Digestible energy",
+   "detail": "− faeces",
+   "colour": "a3"
+  },
+  {
+   "label": "Metabolisable energy",
+   "detail": "− urine and gases",
+   "colour": "a4"
+  }
+ ]
+}

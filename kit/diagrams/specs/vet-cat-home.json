@@ -1,0 +1,51 @@
+{
+ "id": "vet-cat-home",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Husbandry of dogs and cats",
+ "title": "Setting up a home for a cat",
+ "caption": "Tension between cats in a household is a common cause of stress.",
+ "alt": "A cat's home in the centre with five resources: safe resting places, often high up; hiding places; scratching posts; litter trays in quiet places (one per cat plus one); food, water and litter kept separate.",
+ "description": [
+  "High rest.",
+  "Hiding.",
+  "Scratching.",
+  "Litter n+1.",
+  "Separate resources."
+ ],
+ "terms": [
+  "safe resting places",
+  "hiding places",
+  "scratching posts",
+  "one per cat plus one"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Cat's home"
+ },
+ "arms": [
+  {
+   "label": "High resting place",
+   "dir": 0
+  },
+  {
+   "label": "Hiding place",
+   "dir": 72
+  },
+  {
+   "label": "Scratching post",
+   "dir": 144
+  },
+  {
+   "label": "Litter trays",
+   "note": "one per cat + 1",
+   "dir": 216
+  },
+  {
+   "label": "Food, water, litter apart",
+   "dir": 288
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "vet-herd-health-plan",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Dairy and beef cattle systems",
+ "title": "The herd health plan cycle",
+ "caption": "Red Tractor requires a herd health plan and regular vet involvement.",
+ "alt": "A cycle: record lameness, mastitis, fertility and mortality; review with the vet; act on housing, nutrition, vaccination and biosecurity; record again.",
+ "description": [
+  "Record.",
+  "Review.",
+  "Act.",
+  "Re-record."
+ ],
+ "terms": [
+  "herd health plans",
+  "lameness, mastitis, fertility and mortality",
+  "biosecurity"
+ ],
+ "kind": "cycle",
+ "end": "",
+ "steps": [
+  {
+   "label": "Record",
+   "note": "lameness, mastitis, fertility"
+  },
+  {
+   "label": "Review with vet"
+  },
+  {
+   "label": "Act",
+   "note": "housing, nutrition, vaccines"
+  },
+  {
+   "label": "Monitor"
+  }
+ ]
+}

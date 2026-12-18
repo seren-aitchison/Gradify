@@ -1,0 +1,65 @@
+{
+ "id": "vet-welfare-terms",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "What animal welfare means",
+ "title": "Welfare science, ethics and rights",
+ "caption": "Welfare can be assessed and improved even when people disagree about ethics.",
+ "alt": "Three fields. Animal welfare science measures the individual animal's state, from very poor to very good. Animal ethics asks what we owe animals. Animal rights holds that some uses are wrong in principle, whatever the welfare.",
+ "description": [
+  "Welfare science: measures.",
+  "Ethics: what we owe.",
+  "Rights: some uses wrong."
+ ],
+ "terms": [
+  "Animal welfare science",
+  "animal ethics",
+  "animal rights",
+  "individual animal"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Welfare science",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Measures the animal's state",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Animal ethics",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "What do we owe animals?",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Animal rights",
+   "col": 0,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Some uses wrong in principle",
+   "col": 1,
+   "row": 2,
+   "colour": "a5"
+  }
+ ]
+}

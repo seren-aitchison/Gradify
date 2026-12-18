@@ -1,0 +1,52 @@
+{
+ "id": "vet-awa-needs",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "The Animal Welfare Act 2006",
+ "title": "Section 9: the five welfare needs",
+ "caption": "The Act allows action before suffering occurs, e.g. improvement notices.",
+ "alt": "The duty of care in the centre with five needs: a suitable environment; a suitable diet; to exhibit normal behaviour patterns; to be housed with or apart from other animals; protection from pain, suffering, injury and disease.",
+ "description": [
+  "Environment.",
+  "Diet.",
+  "Normal behaviour.",
+  "Company or apart.",
+  "Protection from pain, disease."
+ ],
+ "terms": [
+  "duty of care",
+  "suitable environment",
+  "suitable diet",
+  "normal behaviour patterns",
+  "housed with, or apart from, other animals"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Duty of care (s9)"
+ },
+ "arms": [
+  {
+   "label": "Environment",
+   "dir": 0
+  },
+  {
+   "label": "Diet",
+   "dir": 72
+  },
+  {
+   "label": "Normal behaviour",
+   "dir": 144
+  },
+  {
+   "label": "With or apart",
+   "dir": 216
+  },
+  {
+   "label": "Protection",
+   "note": "pain, injury, disease",
+   "dir": 288
+  }
+ ]
+}

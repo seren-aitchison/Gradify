@@ -1,0 +1,54 @@
+{
+ "id": "vet-five-freedoms",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "The Five Freedoms and the Five Domains",
+ "title": "The Five Freedoms",
+ "caption": "Each freedom has a matching provision, such as ready access to water.",
+ "alt": "Five Freedoms from the Farm Animal Welfare Council, following the 1965 Brambell Report: freedom from hunger and thirst; from discomfort; from pain, injury and disease; to express normal behaviour; from fear and distress.",
+ "description": [
+  "Hunger, thirst.",
+  "Discomfort.",
+  "Pain, injury, disease.",
+  "Normal behaviour.",
+  "Fear, distress."
+ ],
+ "terms": [
+  "Brambell Report",
+  "Five Freedoms",
+  "hunger and thirst",
+  "discomfort",
+  "pain, injury and disease",
+  "normal behaviour",
+  "fear and distress"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Five Freedoms"
+ },
+ "arms": [
+  {
+   "label": "Hunger, thirst",
+   "dir": 0
+  },
+  {
+   "label": "Discomfort",
+   "dir": 72
+  },
+  {
+   "label": "Pain, injury, disease",
+   "dir": 144
+  },
+  {
+   "label": "Normal behaviour",
+   "note": "freedom to",
+   "dir": 216
+  },
+  {
+   "label": "Fear, distress",
+   "dir": 288
+  }
+ ]
+}

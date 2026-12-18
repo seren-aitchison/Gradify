@@ -1,0 +1,90 @@
+{
+ "id": "vet-pet-preventive",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Husbandry of dogs and cats",
+ "title": "Preventive care and common problems",
+ "caption": "Microchipping is compulsory for dogs in England, and for cats from June 2024.",
+ "alt": "Preventive care: vaccination, parasite control, dental care, neutering, microchipping. Common problems: obesity, lack of exercise, behaviour problems, extreme conformation.",
+ "description": [
+  "Vaccinate, deworm.",
+  "Teeth, neuter.",
+  "Microchip.",
+  "Obesity, conformation."
+ ],
+ "terms": [
+  "Vaccination",
+  "microchipping",
+  "obesity",
+  "extreme conformation"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Vaccination, parasites",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Preventive",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Dental care, neutering",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Preventive",
+   "col": 1,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Microchip",
+   "col": 0,
+   "row": 2,
+   "colour": "good"
+  },
+  {
+   "label": "Dogs; cats from June 2024",
+   "col": 1,
+   "row": 2,
+   "colour": "good"
+  },
+  {
+   "label": "Obesity, inactivity",
+   "col": 0,
+   "row": 3,
+   "colour": "bad"
+  },
+  {
+   "label": "Common problem",
+   "col": 1,
+   "row": 3,
+   "colour": "bad"
+  },
+  {
+   "label": "Extreme conformation",
+   "col": 0,
+   "row": 4,
+   "colour": "bad"
+  },
+  {
+   "label": "Flat-faced breathing",
+   "col": 1,
+   "row": 4,
+   "colour": "bad"
+  }
+ ]
+}

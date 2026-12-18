@@ -1,0 +1,51 @@
+{
+ "id": "vet-dairy-issues",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Dairy and beef cattle systems",
+ "title": "Welfare issues in dairy herds",
+ "caption": "Industry policy now aims to rear male dairy calves rather than kill them at birth.",
+ "alt": "Dairy cow welfare in the centre with five issues: lameness; mastitis; metabolic disease around calving; fertility problems; the fate of male dairy calves.",
+ "description": [
+  "Lameness.",
+  "Mastitis.",
+  "Metabolic disease.",
+  "Fertility.",
+  "Male calves."
+ ],
+ "terms": [
+  "Holstein-Friesians",
+  "lameness",
+  "mastitis",
+  "metabolic disease",
+  "male dairy calves"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Dairy cow"
+ },
+ "arms": [
+  {
+   "label": "Lameness",
+   "dir": 0
+  },
+  {
+   "label": "Mastitis",
+   "dir": 72
+  },
+  {
+   "label": "Metabolic disease",
+   "dir": 144
+  },
+  {
+   "label": "Fertility",
+   "dir": 216
+  },
+  {
+   "label": "Male calves",
+   "dir": 288
+  }
+ ]
+}

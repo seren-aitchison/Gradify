@@ -1,0 +1,77 @@
+{
+ "id": "vet-biosecurity-layers",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Biosecurity on farm",
+ "title": "External and internal biosecurity",
+ "caption": "Both reduce antimicrobial use, helping against resistance.",
+ "alt": "External biosecurity keeps disease out: buy known health status and quarantine three to four weeks with testing; limit people and vehicles; bird-proof and control rodents. Internal biosecurity limits spread: all in, all out cleaning; separate age groups; isolate sick animals; handle young stock first.",
+ "description": [
+  "External: keep out.",
+  "Internal: stop spread."
+ ],
+ "terms": [
+  "External biosecurity",
+  "internal biosecurity",
+  "quarantine",
+  "all in, all out",
+  "young stock first"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 56,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "External: keep it out",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Internal: stop spread",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Quarantine 3–4 weeks, test",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "All in, all out cleaning",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "People, vehicles, boot dips",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Separate age groups",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Birds, rodents, badgers",
+   "col": 0,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "Isolate sick; young first",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": "vet-feline-grimace",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Pain recognition and scoring",
+ "title": "The Feline Grimace Scale",
+ "caption": "Scores guide analgesia and are reassessed after treatment.",
+ "alt": "Feline Grimace Scale in the centre with five action units: ear position; eye tightening (orbital); muzzle tension; whisker change; head position.",
+ "description": [
+  "Ears.",
+  "Eyes.",
+  "Muzzle.",
+  "Whiskers.",
+  "Head."
+ ],
+ "terms": [
+  "Feline Grimace Scale",
+  "ear position",
+  "eye tightening",
+  "muzzle tension",
+  "whisker change",
+  "head position"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Feline Grimace Scale"
+ },
+ "arms": [
+  {
+   "label": "Ear position",
+   "dir": 0
+  },
+  {
+   "label": "Eye tightening",
+   "dir": 72
+  },
+  {
+   "label": "Muzzle tension",
+   "dir": 144
+  },
+  {
+   "label": "Whisker change",
+   "dir": 216
+  },
+  {
+   "label": "Head position",
+   "dir": 288
+  }
+ ]
+}

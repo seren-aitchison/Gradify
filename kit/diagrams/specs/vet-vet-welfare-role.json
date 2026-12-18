@@ -1,0 +1,47 @@
+{
+ "id": "vet-vet-welfare-role",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "What animal welfare means",
+ "title": "The vet's welfare role",
+ "caption": "The RCVS Code: welfare is the vet's primary consideration.",
+ "alt": "Three parts: advise and assess (owners and farmers); act (relieve pain, euthanasia when appropriate, report suspected abuse); contribute (welfare science, policy, legislation).",
+ "description": [
+  "Advise, assess.",
+  "Relieve pain, euthanasia, report.",
+  "Science and policy."
+ ],
+ "terms": [
+  "primary consideration",
+  "euthanasia",
+  "report suspected abuse"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Advise and assess",
+   "note": "owners, farmers",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Act",
+   "note": "pain relief, euthanasia, report abuse",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Contribute",
+   "note": "science, policy, law",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

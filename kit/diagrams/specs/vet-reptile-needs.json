@@ -1,0 +1,52 @@
+{
+ "id": "vet-reptile-needs",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Rabbits, small mammals and exotic pets",
+ "title": "What a reptile needs",
+ "caption": "Poor husbandry causes metabolic bone disease.",
+ "alt": "Four needs: a temperature gradient; UVB lighting; correct humidity; a species-appropriate diet.",
+ "description": [
+  "Temperature gradient.",
+  "UVB.",
+  "Humidity.",
+  "Diet."
+ ],
+ "terms": [
+  "temperature gradients",
+  "UVB lighting",
+  "humidity",
+  "metabolic bone disease"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Temperature gradient",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "UVB lighting",
+   "col": 1,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Humidity",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Species diet",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

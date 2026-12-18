@@ -1,0 +1,78 @@
+{
+ "id": "vet-bcs-scales",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Body condition scoring",
+ "title": "Body condition scales by species",
+ "caption": "Changes in score over time are especially informative.",
+ "alt": "Four scales: dogs and cats 9-point (Laflamme), ideal 4–5; horses Henneke 1–9, about 5 ideal; dairy cattle 1–5, about 3 at calving; sheep 1–5 over the loin, with targets at mating and lambing.",
+ "description": [
+  "Dog, cat 1–9.",
+  "Horse 1–9.",
+  "Dairy 1–5.",
+  "Sheep 1–5."
+ ],
+ "terms": [
+  "9-point scale",
+  "Henneke",
+  "1 to 5",
+  "around 3 at calving"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Dog, cat",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "1–9 (Laflamme); ideal 4–5",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Horse",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Henneke 1–9; ideal ≈ 5",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Dairy cow",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "1–5; ≈ 3 at calving",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sheep",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "1–5 over the loin",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

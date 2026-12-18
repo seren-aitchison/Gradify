@@ -1,0 +1,55 @@
+{
+ "id": "vet-dog-needs",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Husbandry of dogs and cats",
+ "title": "What a dog needs",
+ "caption": "Socialisation between about three and fourteen weeks reduces later fear.",
+ "alt": "Five needs: company; daily exercise suited to breed and age; mental stimulation; a comfortable resting place; a balanced diet. Early socialisation, about 3–14 weeks.",
+ "description": [
+  "Company.",
+  "Exercise.",
+  "Stimulation.",
+  "Rest.",
+  "Diet."
+ ],
+ "terms": [
+  "company",
+  "daily exercise",
+  "mental stimulation",
+  "socialisation",
+  "three and fourteen weeks"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Company",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Daily exercise",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Mental stimulation",
+   "col": 2,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Socialisation",
+   "note": "3–14 weeks",
+   "col": 3,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

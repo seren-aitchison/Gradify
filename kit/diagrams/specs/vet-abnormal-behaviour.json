@@ -1,0 +1,80 @@
+{
+ "id": "vet-abnormal-behaviour",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Behaviour and its role in welfare",
+ "title": "Abnormal behaviours and what they signal",
+ "caption": "Stereotypies indicate past or present poor welfare.",
+ "alt": "Four kinds. Stereotypies: repetitive, unvarying (crib-biting, weaving, bar-biting, pacing). Redirected: tail-biting, feather-pecking, linked to frustrated foraging. Fear-related: avoidance, freezing, aggression. Learned helplessness and apathy.",
+ "description": [
+  "Stereotypies.",
+  "Redirected.",
+  "Fear-related.",
+  "Learned helplessness."
+ ],
+ "terms": [
+  "Stereotypies",
+  "crib-biting",
+  "Redirected behaviours",
+  "tail-biting",
+  "feather-pecking",
+  "Learned helplessness"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Stereotypies",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Crib-biting, weaving, bar-biting",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Redirected",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Tail-biting, feather-pecking",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Fear-related",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Avoid, freeze, aggress",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Learned helplessness",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Apathy in very poor settings",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

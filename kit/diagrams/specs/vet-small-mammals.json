@@ -1,0 +1,79 @@
+{
+ "id": "vet-small-mammals",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Rabbits, small mammals and exotic pets",
+ "title": "Small mammals: social needs",
+ "caption": "Small mammals are often kept in enclosures that are too small.",
+ "alt": "Five species: rabbits with a compatible companion; guinea pigs with other guinea pigs, dietary vitamin C; hamsters usually solitary and nocturnal, deep bedding; rats and mice social, climbing and enrichment.",
+ "description": [
+  "Rabbit: pair.",
+  "Guinea pig: group, vitamin C.",
+  "Hamster: solitary.",
+  "Rats, mice: social."
+ ],
+ "terms": [
+  "compatible rabbit companion",
+  "Guinea pigs",
+  "vitamin C",
+  "Hamsters",
+  "solitary"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Rabbit",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Neutered pair; space to run, dig",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Guinea pig",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Group; needs vitamin C",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Hamster",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Solitary, nocturnal; deep bedding",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Rats, mice",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Social; climbing",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

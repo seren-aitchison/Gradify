@@ -1,0 +1,45 @@
+{
+ "id": "vet-fit-to-travel",
+ "renderer": "decision-tree",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Welfare at transport and slaughter",
+ "title": "Is the animal fit to travel?",
+ "caption": "Live exports of cattle, sheep, pigs, goats and horses from Great Britain are banned (2024).",
+ "alt": "Is the animal free of injury, lameness and illness? If no, it is not fit to travel. Is it free of late pregnancy? If no, generally not fit. If yes to both, it may travel within rules on journey time, rest, feed, water, space and ventilation.",
+ "description": [
+  "Injured, lame, ill: no.",
+  "Late pregnancy: no.",
+  "Else travel within rules."
+ ],
+ "terms": [
+  "fit to travel",
+  "late pregnancy",
+  "journey times"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Free of injury, lameness, illness?",
+   "yes": "b",
+   "no": "x1"
+  },
+  "x1": {
+   "outcome": "Not fit to travel",
+   "tone": "bad"
+  },
+  "b": {
+   "q": "Not in late pregnancy?",
+   "yes": "ok",
+   "no": "x2"
+  },
+  "x2": {
+   "outcome": "Generally not fit",
+   "tone": "bad"
+  },
+  "ok": {
+   "outcome": "Travel within the rules",
+   "tone": "good"
+  }
+ }
+}

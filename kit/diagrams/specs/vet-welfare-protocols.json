@@ -1,0 +1,48 @@
+{
+ "id": "vet-welfare-protocols",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Assessing welfare in practice",
+ "title": "Welfare assessment in practice",
+ "caption": "Companion practice uses history, examination and quality-of-life scales.",
+ "alt": "Three settings: Welfare Quality protocols (2009) for cattle, pigs and poultry (good feeding, housing, health, behaviour); farm assurance schemes (Red Tractor, RSPCA Assured); vet health planning visits recording lameness and body condition.",
+ "description": [
+  "Welfare Quality.",
+  "Assurance schemes.",
+  "Health planning visits."
+ ],
+ "terms": [
+  "Welfare Quality",
+  "Red Tractor",
+  "RSPCA Assured",
+  "quality-of-life scales"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Welfare Quality (2009)",
+   "note": "feeding, housing, health, behaviour",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Assurance schemes",
+   "note": "Red Tractor, RSPCA Assured",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Vet planning visits",
+   "note": "lameness, BCS",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

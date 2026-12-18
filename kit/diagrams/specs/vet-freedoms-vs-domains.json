@@ -1,0 +1,51 @@
+{
+ "id": "vet-freedoms-vs-domains",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "The Five Freedoms and the Five Domains",
+ "title": "Freedoms against Domains",
+ "caption": "Both are used in assessment, teaching and policy.",
+ "alt": "Five Freedoms: easy to communicate, focus on avoiding negative states, complete freedom unattainable. Five Domains: links physical conditions to mental experience, includes positive experiences, aims for a life worth living.",
+ "description": [
+  "Freedoms: simple, negative.",
+  "Domains: mental state, positive."
+ ],
+ "terms": [
+  "easy to communicate",
+  "unattainable",
+  "life worth living"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Five Freedoms",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Simple; avoids negatives; unattainable",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Five Domains",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Links to mental state; positives; life worth living",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "vet-horse-fff",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Husbandry of horses",
+ "title": "Friends, forage and freedom",
+ "caption": "Horses naturally graze 14 to 16 hours a day.",
+ "alt": "Three needs of a trickle-feeding, herd-living prey animal: friends (contact with other horses); forage (near-constant fibre); freedom (to move).",
+ "description": [
+  "Friends.",
+  "Forage.",
+  "Freedom."
+ ],
+ "terms": [
+  "friends, forage and freedom",
+  "trickle feeders",
+  "14 to 16 hours"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Friends",
+   "note": "herd animal",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Forage",
+   "note": "trickle feeder, 14–16 h",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Freedom",
+   "note": "prey animal, needs to move",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

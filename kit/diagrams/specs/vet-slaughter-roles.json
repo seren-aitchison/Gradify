@@ -1,0 +1,65 @@
+{
+ "id": "vet-slaughter-roles",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Welfare at transport and slaughter",
+ "title": "Who protects welfare at slaughter",
+ "caption": "Official veterinarians work for the Food Standards Agency.",
+ "alt": "Three roles: official veterinarian (checks welfare, inspects before and after slaughter, acts on breaches); animal welfare officer (one in each slaughterhouse); CCTV (mandatory since 2018).",
+ "description": [
+  "Official vet.",
+  "Welfare officer.",
+  "CCTV."
+ ],
+ "terms": [
+  "Official veterinarians",
+  "Food Standards Agency",
+  "animal welfare officer",
+  "CCTV"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Official veterinarian",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "FSA: inspect, act on breaches",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Animal welfare officer",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "One per slaughterhouse",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "CCTV",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "Mandatory since 2018",
+   "col": 1,
+   "row": 2,
+   "colour": "muted"
+  }
+ ]
+}

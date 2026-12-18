@@ -1,0 +1,91 @@
+{
+ "id": "vet-pig-welfare",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Sheep and pig systems",
+ "title": "Pig welfare: the rules",
+ "caption": "Routine tail docking is banned; it is a last resort.",
+ "alt": "Four points. About 40% of breeding sows are outdoors. Sow stalls banned in 1999. Farrowing crates remain common but are debated; free farrowing pens are an alternative. Manipulable material such as straw is required (2007 Regulations).",
+ "description": [
+  "40% sows outdoors.",
+  "Stalls banned 1999.",
+  "Crates debated.",
+  "Manipulable material."
+ ],
+ "terms": [
+  "40%",
+  "Sow stalls",
+  "farrowing crates",
+  "Tail-biting",
+  "manipulable material"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Breeding sows",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "About 40% outdoors",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sow stalls",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Banned in UK 1999",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Farrowing crates",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Common; free farrowing pens instead",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Tail-biting",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Docking last resort only",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Manipulable material",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Straw: legal requirement",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

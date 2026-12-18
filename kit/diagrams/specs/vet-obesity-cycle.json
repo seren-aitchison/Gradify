@@ -1,0 +1,49 @@
+{
+ "id": "vet-obesity-cycle",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Feeding dogs and cats",
+ "title": "Pet obesity: causes, risks and prevention",
+ "caption": "Limit treats to about 10% of energy.",
+ "alt": "Causes: overfeeding, treats, low activity, neutering. Risks: arthritis, diabetes (especially cats), shorter life. Prevention: weigh food, adjust to body condition, treats about 10% of energy, exercise and play.",
+ "description": [
+  "Causes.",
+  "Risks.",
+  "Prevention."
+ ],
+ "terms": [
+  "Obesity",
+  "neutering",
+  "arthritis",
+  "diabetes",
+  "about 10% of energy"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Causes",
+   "note": "overfeeding, treats, inactivity, neutering",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Risks",
+   "note": "arthritis, diabetes (cats), shorter life",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Prevention",
+   "note": "weigh food, BCS, treats ≤10%, play",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

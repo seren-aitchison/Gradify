@@ -1,0 +1,56 @@
+{
+ "id": "vet-horse-feeding-rules",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Feeding horses",
+ "title": "Rules of good equine feeding",
+ "caption": "Horses cannot vomit, so gut problems quickly become serious.",
+ "alt": "Good feeding in the centre with six rules: forage-based, at least about 1.5% of body weight in dry matter a day; little and often; change gradually over one to two weeks; constant clean water; concentrates only if forage is not enough, in small meals; weigh feed.",
+ "description": [
+  "Forage 1.5%.",
+  "Little and often.",
+  "Change gradually.",
+  "Water.",
+  "Concentrates only if needed.",
+  "Weigh feed."
+ ],
+ "terms": [
+  "1.5% of body weight",
+  "little and often",
+  "gradually",
+  "clean water",
+  "weigh feed"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Feeding a horse"
+ },
+ "arms": [
+  {
+   "label": "Forage ≥1.5% BW",
+   "dir": 0
+  },
+  {
+   "label": "Little and often",
+   "dir": 60
+  },
+  {
+   "label": "Change over 1–2 wk",
+   "dir": 120
+  },
+  {
+   "label": "Clean water",
+   "dir": 180
+  },
+  {
+   "label": "Concentrates if needed",
+   "dir": 240
+  },
+  {
+   "label": "Weigh feed",
+   "dir": 300
+  }
+ ]
+}

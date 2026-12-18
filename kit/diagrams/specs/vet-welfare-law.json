@@ -1,0 +1,92 @@
+{
+ "id": "vet-welfare-law",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "The Animal Welfare Act 2006",
+ "title": "UK welfare law at a glance",
+ "caption": "Breaching a code of practice is not itself an offence, but courts can consider it.",
+ "alt": "Five items. Animal Welfare Act 2006 (England and Wales): section 4 unnecessary suffering; section 9 duty of care. Scotland 2006 and Northern Ireland 2011 equivalents. Codes of practice. Sentencing Act 2021: up to five years. Sentience Act 2022: vertebrates, decapods, cephalopods.",
+ "description": [
+  "AWA 2006 s4, s9.",
+  "Scotland, NI.",
+  "Codes.",
+  "Sentencing 2021.",
+  "Sentience 2022."
+ ],
+ "terms": [
+  "Animal Welfare Act 2006",
+  "unnecessary suffering",
+  "codes of practice",
+  "five years' imprisonment",
+  "decapod crustaceans and cephalopods"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "AWA 2006 s4",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Unnecessary suffering offence",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "AWA 2006 s9",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Duty of care",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Codes of practice",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Explain how; courts consider",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sentencing Act 2021",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Up to 5 years",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Sentience Act 2022",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Vertebrates, decapods, cephalopods",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "vet-hen-issues",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Poultry systems",
+ "title": "Welfare problems of laying hens",
+ "caption": "Infrared beak trimming reduces pecking injuries but is itself a welfare concern.",
+ "alt": "Laying hens in the centre with five problems: feather-pecking; cannibalism; keel bone fractures; red mite; avian influenza outdoors.",
+ "description": [
+  "Feather-pecking.",
+  "Cannibalism.",
+  "Keel fractures.",
+  "Red mite.",
+  "Avian influenza."
+ ],
+ "terms": [
+  "feather-pecking",
+  "cannibalism",
+  "keel bone fractures",
+  "red mite",
+  "Beak trimming"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Laying hens"
+ },
+ "arms": [
+  {
+   "label": "Feather-pecking",
+   "dir": 0
+  },
+  {
+   "label": "Cannibalism",
+   "dir": 72
+  },
+  {
+   "label": "Keel fractures",
+   "dir": 144
+  },
+  {
+   "label": "Red mite",
+   "dir": 216
+  },
+  {
+   "label": "Avian influenza",
+   "dir": 288
+  }
+ ]
+}

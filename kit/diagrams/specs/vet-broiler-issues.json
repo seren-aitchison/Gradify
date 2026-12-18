@@ -1,0 +1,79 @@
+{
+ "id": "vet-broiler-issues",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Poultry systems",
+ "title": "Broiler welfare",
+ "caption": "Fast-growing strains reach slaughter weight in about five to six weeks.",
+ "alt": "Issues: leg problems and lameness, heart and lung disorders, stocking density, footpad dermatitis from wet litter, lack of enrichment. Better Chicken Commitment: slower-growing breeds, more space, natural light, enrichment.",
+ "description": [
+  "Legs.",
+  "Heart, lungs.",
+  "Footpad dermatitis.",
+  "Better Chicken Commitment."
+ ],
+ "terms": [
+  "leg problems",
+  "heart and lung disorders",
+  "footpad dermatitis",
+  "Better Chicken Commitment",
+  "five to six weeks"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Rapid growth",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Leg problems, heart and lung disorders",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Wet litter",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Footpad dermatitis",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Stocking density",
+   "col": 0,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Little space or enrichment",
+   "col": 1,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Better Chicken Commitment",
+   "col": 0,
+   "row": 3,
+   "colour": "good"
+  },
+  {
+   "label": "Slower breeds, space, light",
+   "col": 1,
+   "row": 3,
+   "colour": "good"
+  }
+ ]
+}

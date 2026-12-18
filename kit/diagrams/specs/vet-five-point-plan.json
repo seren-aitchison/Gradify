@@ -1,0 +1,52 @@
+{
+ "id": "vet-five-point-plan",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Sheep and pig systems",
+ "title": "The five-point plan for sheep lameness",
+ "caption": "Footrot and CODD are the main causes of lameness in sheep.",
+ "alt": "The five-point plan in the centre: cull persistent cases; quarantine new stock; treat lame sheep promptly; avoid spreading infection; vaccinate.",
+ "description": [
+  "Cull.",
+  "Quarantine.",
+  "Treat.",
+  "Avoid spread.",
+  "Vaccinate."
+ ],
+ "terms": [
+  "five-point plan",
+  "cull persistent cases",
+  "quarantine new stock",
+  "treat lame sheep promptly",
+  "vaccinate",
+  "footrot"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Five-point plan"
+ },
+ "arms": [
+  {
+   "label": "Cull persistent",
+   "dir": 0
+  },
+  {
+   "label": "Quarantine",
+   "dir": 72
+  },
+  {
+   "label": "Treat promptly",
+   "dir": 144
+  },
+  {
+   "label": "Avoid spread",
+   "dir": 216
+  },
+  {
+   "label": "Vaccinate",
+   "dir": 288
+  }
+ ]
+}

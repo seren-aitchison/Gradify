@@ -1,0 +1,62 @@
+{
+ "id": "vet-fraser-views",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "What animal welfare means",
+ "title": "Fraser's three views of welfare",
+ "caption": "They can conflict: a healthy housed cow cannot graze; a free-range hen faces more disease.",
+ "alt": "Three overlapping concerns: biological functioning (health, growth, productivity); affective states (pain, fear, pleasure, comfort); natural living (natural behaviour, a reasonably natural life). Modern frameworks add positive experiences: a life worth living.",
+ "description": [
+  "Functioning.",
+  "Feelings.",
+  "Natural living.",
+  "They can conflict."
+ ],
+ "terms": [
+  "Biological functioning",
+  "Affective states",
+  "Natural living",
+  "life worth living"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 86,
+ "blocks": [
+  {
+   "label": "Biological functioning",
+   "note": "health, growth",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Affective states",
+   "note": "pain, fear, pleasure",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Natural living",
+   "note": "natural behaviour",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Housed cow: healthy, can't graze",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "Free-range hen: behaves, more disease",
+   "col": 2,
+   "row": 1,
+   "colour": "muted"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "vet-stratified-sheep",
+ "renderer": "layers",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Sheep and pig systems",
+ "title": "The stratified sheep system",
+ "caption": "Most sheep live outdoors for much of the year.",
+ "alt": "Three tiers from top to bottom: hill flocks on mountains; upland flocks; lowland flocks where lambs are finished.",
+ "description": [
+  "Hill.",
+  "Upland.",
+  "Lowland."
+ ],
+ "terms": [
+  "stratified",
+  "hill flocks",
+  "upland flocks",
+  "lowland flocks"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "altitude ↓",
+ "expect": [
+  "Hill flocks",
+  "Upland flocks",
+  "Lowland flocks"
+ ],
+ "items": [
+  {
+   "label": "Hill flocks",
+   "detail": "mountains",
+   "colour": "a1"
+  },
+  {
+   "label": "Upland flocks",
+   "detail": null,
+   "colour": "a3"
+  },
+  {
+   "label": "Lowland flocks",
+   "detail": "lambs finished",
+   "colour": "a4"
+  }
+ ]
+}

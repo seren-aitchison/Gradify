@@ -1,0 +1,80 @@
+{
+ "id": "vet-beef-systems",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Dairy and beef cattle systems",
+ "title": "Beef systems and their welfare issues",
+ "caption": "Castration and disbudding require pain relief.",
+ "alt": "Three systems: suckler herds (cows rear own calves outdoors); dairy-beef (crossbred dairy calves); finishing (grass or housed on concentrates). Issues: calving difficulty in heavily muscled breeds, castration, disbudding, respiratory disease in housed youngstock, winter weather.",
+ "description": [
+  "Suckler.",
+  "Dairy-beef.",
+  "Finishing.",
+  "Issues."
+ ],
+ "terms": [
+  "Suckler herds",
+  "Dairy-beef",
+  "Finishing",
+  "calving difficulty",
+  "disbudding",
+  "respiratory disease"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Suckler herd",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cows rear calves outdoors",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dairy-beef",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Crossbred dairy calves",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Finishing",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Grass or housed, concentrates",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Welfare issues",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Dystocia, castration, disbudding, pneumonia",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

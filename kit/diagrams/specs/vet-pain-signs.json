@@ -1,0 +1,79 @@
+{
+ "id": "vet-pain-signs",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Pain recognition and scoring",
+ "title": "Pain signs by species",
+ "caption": "Prey animals hide weakness; cats often show very little.",
+ "alt": "Five groups. Dogs: restlessness, panting, hunched, licking a wound. Cats: hiding, hunched, less grooming, squinting. Horses: shifting weight, lowered head, fixed stare; in colic pawing, flank-watching, rolling. Cattle and sheep: separation, teeth grinding, reduced rumination.",
+ "description": [
+  "Dog.",
+  "Cat.",
+  "Horse.",
+  "Cattle, sheep."
+ ],
+ "terms": [
+  "prey animals",
+  "panting",
+  "squinting",
+  "fixed stare",
+  "teeth grinding"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Dog",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Restless, panting, hunched, licking",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cat",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Hiding, hunched, squinting, no grooming",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Horse",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Weight shifting, fixed stare; colic: rolling",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cattle, sheep",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Isolated, teeth grinding, no rumination",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

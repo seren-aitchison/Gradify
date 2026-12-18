@@ -1,0 +1,64 @@
+{
+ "id": "vet-input-outcome",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Assessing welfare in practice",
+ "title": "Resource-based against animal-based measures",
+ "caption": "Animal-based measures are increasingly preferred.",
+ "alt": "Two columns. Resource-based (input): space, feed, water, bedding, ventilation; easy to record but do not show how the animal fares. Animal-based (outcome): body condition, lameness, injuries, disease, behaviour, emotion; reflect the real state but take more skill and time.",
+ "description": [
+  "Input: what is given.",
+  "Outcome: the animal itself."
+ ],
+ "terms": [
+  "Resource-based",
+  "Animal-based",
+  "body condition",
+  "lameness"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 62,
+ "narrowGrid": true,
+ "narrowRowH": 74,
+ "blocks": [
+  {
+   "label": "Resource-based (input)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Animal-based (outcome)",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Space, feed, water, bedding",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "BCS, lameness, injury, behaviour",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Easy; doesn't show outcome",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "Real state; needs skill",
+   "col": 1,
+   "row": 2,
+   "colour": "good"
+  }
+ ]
+}

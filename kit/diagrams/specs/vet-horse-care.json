@@ -1,0 +1,93 @@
+{
+ "id": "vet-horse-care",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Husbandry of horses",
+ "title": "Good equine practice",
+ "caption": "Microchipping and passports are compulsory for all equines in England.",
+ "alt": "Five areas: forage most of the day; daily turnout and exercise; well-ventilated stable with room to lie and sight of others; farrier every six to eight weeks; vaccination, dental checks, worming by faecal egg count, microchip and passport.",
+ "description": [
+  "Forage.",
+  "Turnout.",
+  "Stabling.",
+  "Farrier 6–8 weeks.",
+  "Health care."
+ ],
+ "terms": [
+  "Forage",
+  "Turnout",
+  "Stabling",
+  "six to eight weeks",
+  "faecal egg counts",
+  "passports"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Forage",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Most of the day: fewer ulcers",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Turnout",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Daily, with shelter",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Stable",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Ventilated; sight of horses",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Farrier",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Every 6–8 weeks",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Health care",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Vaccines, teeth, FEC worming, passport",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

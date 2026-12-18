@@ -1,0 +1,39 @@
+{
+ "id": "vet-pain-loop",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Pain recognition and scoring",
+ "title": "The pain-scoring loop",
+ "caption": "The WSAVA recommends structured assessment before and after procedures.",
+ "alt": "A cycle: score with a validated tool (Glasgow Composite Measure Pain Scale short form for dogs, grimace scales); if above the threshold, give analgesia; reassess to check treatment works; score again.",
+ "description": [
+  "Score.",
+  "Threshold.",
+  "Analgesia.",
+  "Reassess."
+ ],
+ "terms": [
+  "Glasgow Composite Measure Pain Scale",
+  "threshold score",
+  "reassessed",
+  "Grimace scales"
+ ],
+ "kind": "cycle",
+ "end": "",
+ "steps": [
+  {
+   "label": "Score",
+   "note": "Glasgow CMPS-SF, grimace"
+  },
+  {
+   "label": "Above threshold?"
+  },
+  {
+   "label": "Give analgesia"
+  },
+  {
+   "label": "Reassess"
+  }
+ ]
+}

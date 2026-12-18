@@ -1,0 +1,37 @@
+{
+ "id": "vet-frustration",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Behaviour and its role in welfare",
+ "title": "From thwarted motivation to abnormal behaviour",
+ "caption": "Preference and motivation tests show what matters most to animals.",
+ "alt": "A chain: a strongly motivated behaviour (rooting, dust-bathing, grazing); prevented by a barren or restrictive environment; frustration, even with physical needs met; abnormal behaviour such as stereotypies or tail-biting.",
+ "description": [
+  "Motivation.",
+  "Prevented.",
+  "Frustration.",
+  "Abnormal behaviour."
+ ],
+ "terms": [
+  "motivated",
+  "frustrated",
+  "barren"
+ ],
+ "kind": "chain",
+ "end": "stereotypies, redirected behaviour",
+ "steps": [
+  {
+   "label": "Strong motivation",
+   "note": "root, dust-bathe, graze"
+  },
+  {
+   "label": "Prevented",
+   "note": "barren environment"
+  },
+  {
+   "label": "Frustration",
+   "note": "physical needs met"
+  }
+ ]
+}

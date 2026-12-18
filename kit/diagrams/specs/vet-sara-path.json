@@ -1,0 +1,36 @@
+{
+ "id": "vet-sara-path",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Ruminant nutrition and rationing",
+ "title": "How SARA develops",
+ "caption": "Total mixed rations help cows eat a consistent balance.",
+ "alt": "A chain: too much rapidly fermentable starch and too little effective fibre; less rumination and saliva; rumen pH falls; subacute ruminal acidosis: reduced milk fat, lameness, poor health.",
+ "description": [
+  "Starch up, fibre down.",
+  "Less saliva.",
+  "pH falls.",
+  "SARA."
+ ],
+ "terms": [
+  "rapidly fermentable starch",
+  "Effective fibre",
+  "subacute ruminal acidosis",
+  "reduced milk fat"
+ ],
+ "kind": "chain",
+ "end": "SARA: low milk fat, lameness",
+ "steps": [
+  {
+   "label": "Starch ↑, fibre ↓"
+  },
+  {
+   "label": "Less rumination",
+   "note": "less saliva buffer"
+  },
+  {
+   "label": "Rumen pH ↓"
+  }
+ ]
+}

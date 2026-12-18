@@ -1,0 +1,53 @@
+{
+ "id": "vet-nutrient-classes",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Principles of animal nutrition",
+ "title": "The nutrient classes",
+ "caption": "Animals die of dehydration much faster than starvation.",
+ "alt": "Nutrients in the centre with five classes: water (most important); carbohydrates (energy, fibre); proteins (essential amino acids); fats (concentrated energy, essential fatty acids); vitamins and minerals.",
+ "description": [
+  "Water.",
+  "Carbohydrates.",
+  "Proteins.",
+  "Fats.",
+  "Vitamins, minerals."
+ ],
+ "terms": [
+  "Water",
+  "Carbohydrates",
+  "Proteins",
+  "Fats",
+  "Vitamins"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Nutrients"
+ },
+ "arms": [
+  {
+   "label": "Water",
+   "note": "most important",
+   "dir": 0
+  },
+  {
+   "label": "Carbohydrates",
+   "dir": 72
+  },
+  {
+   "label": "Proteins",
+   "note": "essential amino acids",
+   "dir": 144
+  },
+  {
+   "label": "Fats",
+   "dir": 216
+  },
+  {
+   "label": "Vitamins, minerals",
+   "dir": 288
+  }
+ ]
+}

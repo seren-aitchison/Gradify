@@ -1,0 +1,92 @@
+{
+ "id": "vet-welfare-indicators",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Assessing welfare in practice",
+ "title": "Animal-based indicators",
+ "caption": "Physiological measures are harder to interpret.",
+ "alt": "Five kinds: health (lameness, mastitis, skin lesions, body condition, mortality); behaviour (stereotypies, fear, play); Qualitative Behaviour Assessment (demeanour: relaxed, anxious, curious); physiology (stress hormones, heart rate); records of treatments and deaths.",
+ "description": [
+  "Health.",
+  "Behaviour.",
+  "QBA.",
+  "Physiology.",
+  "Records."
+ ],
+ "terms": [
+  "Health",
+  "Behaviour",
+  "Qualitative Behaviour Assessment",
+  "Physiology",
+  "stereotypies"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Health",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lameness, mastitis, BCS, mortality",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Behaviour",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Stereotypies, fear, play",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "QBA",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Demeanour: relaxed, anxious",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Physiology",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Stress hormones, heart rate",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Records",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Treatments, deaths",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

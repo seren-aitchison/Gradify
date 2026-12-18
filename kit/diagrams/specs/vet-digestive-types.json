@@ -1,0 +1,65 @@
+{
+ "id": "vet-digestive-types",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Principles of animal nutrition",
+ "title": "Three digestive types",
+ "caption": "Digestive type shapes what each species can eat.",
+ "alt": "Monogastrics (dog, cat, pig, poultry): enzymes in a simple stomach and small intestine. Hindgut fermenters (horse, rabbit): fibre fermented in the caecum and colon. Ruminants (cattle, sheep, goats): fibre fermented in the rumen before enzymatic digestion.",
+ "description": [
+  "Monogastric.",
+  "Hindgut.",
+  "Ruminant."
+ ],
+ "terms": [
+  "Monogastrics",
+  "Hindgut fermenters",
+  "Ruminants",
+  "caecum and colon"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Monogastric",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dog, cat, pig, poultry: enzymes",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hindgut fermenter",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Horse, rabbit: caecum, colon",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Ruminant",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cattle, sheep, goats: rumen first",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

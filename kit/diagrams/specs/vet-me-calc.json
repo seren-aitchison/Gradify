@@ -1,0 +1,52 @@
+{
+ "id": "vet-me-calc",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Ruminant nutrition and rationing",
+ "title": "A simple energy calculation",
+ "caption": "Illustrative numbers: check real requirements in feeding tables.",
+ "alt": "Illustrative: a cow needs 200 MJ ME a day. Silage at 11 MJ/kg DM: 12 kg DM supplies 132 MJ. The 68 MJ gap from a concentrate at 13 MJ/kg DM needs about 5.2 kg DM.",
+ "description": [
+  "Need 200 MJ.",
+  "Silage 132 MJ.",
+  "Gap 68 MJ.",
+  "≈ 5.2 kg concentrate."
+ ],
+ "terms": [
+  "metabolisable energy",
+  "MJ"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Need 200 MJ ME",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Silage 12 kg DM × 11",
+   "note": "= 132 MJ",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Gap 68 MJ",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "68 ÷ 13 ≈ 5.2 kg DM",
+   "note": "concentrate",
+   "col": 3,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "vet-forage-concentrate",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Ruminant nutrition and rationing",
+ "title": "Forage against concentrates",
+ "caption": "Dry matter intake limits what a cow can eat.",
+ "alt": "Forage (grass, silage, hay): fibre, rumination, milk fat from acetate. Concentrates (cereals, protein feeds): energy and protein for high yields. Rations meet metabolisable energy (MJ) and metabolisable protein (g) needs.",
+ "description": [
+  "Forage: fibre, milk fat.",
+  "Concentrates: energy, protein."
+ ],
+ "terms": [
+  "Forage",
+  "Concentrates",
+  "metabolisable protein",
+  "Dry matter intake"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Forage",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Fibre, rumination, milk fat",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Concentrates",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Energy, protein for yield",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Ration targets",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "ME (MJ), MP (g) per day",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  }
+ ]
+}

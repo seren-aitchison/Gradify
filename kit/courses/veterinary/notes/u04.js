@@ -8,6 +8,7 @@ O: Compare biological functioning, affective state and natural living views of w
 O: Explain the veterinary profession's responsibilities for welfare
 H: Defining welfare
 P: Donald Broom defined welfare as an animal's state as regards its attempts to cope with its environment. Most scientists now agree that welfare is a property of the **individual animal** and can range from very poor to very good. **Animal welfare science** measures it; **animal ethics** asks what we owe animals; **animal rights** is an ethical position that some uses of animals are wrong in principle, whatever the welfare. Welfare can be assessed and improved even when people disagree about ethics.
+D: vet-welfare-terms
 H: Three views of welfare
 - David Fraser described three overlapping concerns:
 - **Biological functioning**: health, growth and productivity; an animal that is fit and free of disease.
@@ -15,10 +16,12 @@ H: Three views of welfare
 - **Natural living**: being able to perform important natural behaviours and live a reasonably natural life.
 - These can conflict: a cow may be healthy indoors but unable to graze; a free-range hen may behave naturally but face more disease or predation.
 - Modern frameworks emphasise **positive** experiences as well as the absence of suffering: a "life worth living".
+D: vet-fraser-views
 H: The vet's role
 - The Royal College of Veterinary Surgeons' *Code of Professional Conduct* states that vets' **primary consideration** is the welfare of the animals in their care.
 - Vets advise owners and farmers, assess welfare, relieve pain, perform euthanasia when appropriate and may need to report suspected abuse.
 - Vets also contribute to welfare science, policy and legislation.
+D: vet-vet-welfare-role
 X: Three views of one hen.
 > A laying hen in a modern barn system is healthy, well fed and productive: good biological functioning.
 > She can dust-bathe and perch, but the flock is very large and some hens are pecked: mixed affective states.
@@ -59,15 +62,18 @@ P: The 1965 **Brambell Report** into intensive livestock farming stated that ani
 - Freedom to express **normal behaviour**.
 - Freedom from **fear and distress**.
 - Each freedom has a matching **provision**, such as ready access to water and a suitable diet. They are simple and widely used in codes of practice and assurance schemes.
+D: vet-five-freedoms
 H: The Five Domains
 - Developed by David Mellor and colleagues from 1994, and updated in 2020.
 - Four **physical/functional** domains: **nutrition**, **physical environment**, **health** and **behavioural interactions** (including with humans since 2020).
 - These feed into a fifth domain, **mental state**: the animal's overall experiences.
 - The model considers **positive** as well as negative experiences, such as play, comfort and the satisfaction of foraging.
+D: vet-five-domains
 H: Comparing them
 - The Five Freedoms are easy to communicate but focus mainly on avoiding negative states, and complete freedom is unattainable.
 - The Five Domains links physical conditions to mental experience and supports aiming for a "life worth living".
 - Both are used in assessment, teaching and policy.
+D: vet-freedoms-vs-domains
 X: Assessing a kennelled dog.
 > Nutrition: fed a balanced diet, fresh water available.
 > Physical environment: clean kennel, but noisy and with little space.
@@ -102,6 +108,7 @@ O: State the five welfare needs in the duty of care
 O: Explain the role of codes of practice and recent reforms
 H: The Act
 P: The **Animal Welfare Act 2006** applies in England and Wales; Scotland has the similar Animal Health and Welfare (Scotland) Act 2006, and Northern Ireland the Welfare of Animals Act (Northern Ireland) 2011. It covers **protected animals**: vertebrates under human control. Section 4 makes it an offence to cause **unnecessary suffering**, whether by an act or by failing to act. The Act also covers mutilation, docking of dogs' tails, poisoning and animal fighting.
+D: vet-welfare-law
 H: The duty of care
 - Section 9 places a **duty of care** on anyone responsible for an animal to take reasonable steps to meet its **welfare needs**:
 - a **suitable environment**;
@@ -110,6 +117,7 @@ H: The duty of care
 - to be **housed with, or apart from, other animals** as appropriate;
 - to be **protected from pain, suffering, injury and disease**.
 - Crucially, the Act allows action **before** suffering occurs, for example through improvement notices.
+D: vet-awa-needs
 H: Codes and reforms
 - Statutory **codes of practice**, such as Defra's codes for dogs, cats, horses and farmed species, explain how to meet the needs; breaching a code is not itself an offence, but courts can consider it.
 - The **Animal Welfare (Sentencing) Act 2021** raised the maximum penalty for the worst cruelty offences to five years' imprisonment.
@@ -147,17 +155,20 @@ O: Describe structured welfare assessment protocols
 O: Apply welfare assessment to a practical case
 H: Two types of measure
 P: **Resource-based** (input) measures assess what the animal is given: space, feed, water, bedding, ventilation. They are easy to record but do not show how the animal actually fares. **Animal-based** (outcome) measures assess the animal itself: body condition, lameness, injuries, disease, behaviour and signs of emotion. They reflect the animal's real state and are increasingly preferred, though they take more skill and time.
+D: vet-input-outcome
 H: Animal-based indicators
 - **Health**: lameness, mastitis, skin lesions, body condition, mortality.
 - **Behaviour**: stereotypies, fearfulness, play, social behaviour.
 - **Qualitative Behaviour Assessment**: trained observers score the animals' demeanour, such as relaxed, anxious or curious.
 - **Physiology**: stress hormones, heart rate, though these are harder to interpret.
 - Records of treatments and deaths.
+D: vet-welfare-indicators
 H: Protocols and practice
 - The European **Welfare Quality** protocols (2009) assess cattle, pigs and poultry using animal-based measures under the principles of good feeding, housing, health and appropriate behaviour.
 - Farm assurance schemes, such as Red Tractor and RSPCA Assured, include welfare outcome assessments.
 - On farms, vets often carry out routine welfare and health planning visits, recording lameness and body condition.
 - In companion animal practice, welfare assessment uses history, examination, behaviour and quality-of-life scales.
+D: vet-welfare-protocols
 X: Assessing a dairy herd.
 > Resource measures: cubicles per cow, water troughs and feed space all meet the code.
 > Animal-based measures: 25% of cows are lame, and many have hock injuries.
@@ -191,16 +202,19 @@ O: Recognise abnormal behaviours such as stereotypies
 O: Describe environmental enrichment and its benefits
 H: Motivation and behavioural needs
 P: Animals are **motivated** to perform certain behaviours, such as foraging, rooting in pigs, dust-bathing in hens and grazing in horses. When strongly motivated behaviours are prevented, animals may become **frustrated**, even if their physical needs are met. Preference and motivation tests, such as how hard an animal will work to reach a resource, help identify what matters most to them.
+D: vet-frustration
 H: Abnormal behaviours
 - **Stereotypies**: repetitive, unvarying behaviours with no obvious function, such as crib-biting and weaving in horses, bar-biting in sows and pacing in zoo animals.
 - They often develop in barren or restrictive environments and indicate past or present poor welfare, though they may help some animals cope.
 - **Redirected behaviours**: tail-biting in pigs and feather-pecking in hens, often linked to frustrated foraging.
 - **Fear-related behaviours**: avoidance, freezing or aggression.
 - **Learned helplessness** and apathy in very poor environments.
+D: vet-abnormal-behaviour
 H: Enrichment
 - **Environmental enrichment** adds features that allow natural behaviours: straw and rooting material for pigs, perches and dust-bathing areas for hens, forage and turnout for horses, toys and puzzle feeders for dogs and cats.
 - Enrichment should meet a real behavioural need and be checked for safety.
 - Positive behaviours such as **play** suggest good welfare.
+D: vet-enrichment
 X: Tail-biting in pigs.
 > Growing pigs in a barren pen begin biting each other's tails.
 > The farmer and vet identify a lack of rooting material and high stocking density as risk factors.
@@ -240,11 +254,14 @@ H: Signs of pain
 - **Cats**: hiding, hunched posture, reduced grooming, squinting eyes; cats often show very little.
 - **Horses**: shifting weight, a lowered head, fixed stare, and in colic, pawing, looking at the flank and rolling.
 - **Cattle and sheep**: separation from the group, teeth grinding, reduced rumination.
+D: vet-pain-signs
 H: Scoring tools
 - The **Glasgow Composite Measure Pain Scale (short form)** is a validated tool for acute pain in dogs, with a threshold score above which analgesia is recommended.
 - **Grimace scales** score facial expressions: for mice (the first, in 2010), rats, rabbits, horses, sheep and the **Feline Grimace Scale**, scoring ear position, eye tightening, muzzle tension, whisker change and head position.
 - The WSAVA guidelines on pain recommend regular, structured pain assessment before and after procedures.
 - Scores guide analgesia and are reassessed to check that treatment works.
+D: vet-pain-loop
+D: vet-feline-grimace
 X: Scoring a cat after surgery.
 > A cat is assessed two hours after neutering.
 > It sits hunched at the back of its cage, eyes partly closed, ears rotated outwards and whiskers held straight.
@@ -279,15 +296,18 @@ O: Identify common husbandry-related welfare problems
 O: Advise owners on preventive care and enrichment
 H: Dogs
 P: Dogs are social animals that need **company**, **daily exercise** suited to their breed and age, **mental stimulation**, a comfortable resting place and a balanced diet. Early **socialisation** with people, other dogs and everyday experiences, especially between about three and fourteen weeks of age, reduces fear and behaviour problems later. Dogs should not be left alone for long periods; separation-related problems are common. Defra's code of practice for the welfare of dogs explains how owners can meet their needs under the Animal Welfare Act.
+D: vet-dog-needs
 H: Cats
 - Cats need **safe resting places**, often high up, **hiding places**, **scratching posts**, and **litter trays** in quiet places (often one per cat plus one).
 - Many cats prefer to eat little and often and to have food, water and litter in separate places.
 - Cats are often less tolerant of other cats than owners assume; tension between cats in a household is a common cause of stress.
 - Indoor cats need extra enrichment, such as play and puzzle feeders.
+D: vet-cat-home
 H: Preventive care and common problems
 - Vaccination, parasite control, dental care, neutering and microchipping (compulsory for dogs in England, and for cats from June 2024).
 - Common welfare problems include **obesity**, **lack of exercise**, **behaviour problems** and health issues from **extreme conformation**, such as breathing difficulties in flat-faced breeds.
 - Annual health checks allow vets to give preventive advice.
+D: vet-pet-preventive
 X: Advising a new kitten owner.
 > A family has adopted a ten-week-old kitten and plans to keep it indoors.
 > The vet advises a vaccination course, parasite control, neutering and microchipping.
@@ -322,18 +342,21 @@ O: Explain good practice in stabling, turnout, feeding and hoof care
 O: Identify common welfare problems in horses
 H: Natural behaviour
 P: Horses are **trickle feeders** that naturally graze for **14 to 16 hours a day**, **herd animals** that rely on companions for security, and **prey animals** with a strong flight response. Their welfare depends on management that allows **friends, forage and freedom**: social contact with other horses, near-constant access to fibre, and freedom to move. Defra's code of practice for the welfare of horses, ponies, donkeys and their hybrids sets out owners' responsibilities.
+D: vet-horse-fff
 H: Good practice
 - **Forage**: provide grass, hay or haylage for most of the day; long periods without forage increase the risk of gastric ulcers and stereotypies.
 - **Turnout and exercise**: daily turnout in a safe field with shelter, and regular exercise.
 - **Stabling**: well-ventilated, with enough space to lie down and turn, deep clean bedding and sight of other horses.
 - **Hoof care**: regular trimming or shoeing by a registered farrier, usually every six to eight weeks.
 - **Health care**: vaccination, dental checks, worm control based on faecal egg counts, and microchipping and passports, compulsory for all equines in England.
+D: vet-horse-care
 H: Common problems
 - **Colic**, often linked to sudden diet changes or reduced water.
 - **Laminitis**, linked to obesity and rich grass.
 - **Obesity**, now common in leisure horses and ponies.
 - **Stereotypies** such as crib-biting and weaving in stabled horses.
 - Neglect and abandonment, sometimes involving large groups of horses.
+D: vet-horse-problems
 X: Improving a stabled horse's routine.
 > A competition horse is stabled 22 hours a day and fed two large concentrate meals with little hay.
 > It weaves at the door and has signs of gastric ulcers.
@@ -366,15 +389,18 @@ O: Identify key welfare issues in each system
 O: Explain the vet's role in herd health planning
 H: Dairy systems
 P: Most UK dairy cows are **Holstein-Friesians**, bred for high milk yields. Cows calve roughly once a year to keep producing milk; calves are usually separated from their mothers soon after birth. Systems range from **grazing-based** herds, outside for much of the year, to **year-round housed** herds in cubicle buildings. Key welfare issues include **lameness**, **mastitis**, **metabolic disease** around calving, **fertility** problems, and the fate of **male dairy calves**, which industry policy now aims to rear rather than kill at birth.
+D: vet-dairy-issues
 H: Beef systems
 - **Suckler herds**: beef cows rear their own calves, often outdoors on grassland or hills.
 - **Dairy-beef**: calves from dairy herds, often crossbred, reared for beef.
 - **Finishing**: cattle grow to slaughter weight on grass or in housed systems fed concentrates.
 - Welfare issues include **calving difficulty** in heavily muscled breeds, **castration** and **disbudding** (which require pain relief), **respiratory disease** in housed young cattle, and winter weather in extensive systems.
+D: vet-beef-systems
 H: The vet's role
 - Vets work with farmers on **herd health plans**, recording lameness, mastitis, fertility and mortality.
 - They advise on housing, nutrition, vaccination and biosecurity.
 - Schemes such as Red Tractor require a herd health plan and regular vet involvement.
+D: vet-herd-health-plan
 X: Tackling lameness.
 > A dairy herd's lameness rate is 30%.
 > The vet mobility scores every cow and finds many with digital dermatitis and sole ulcers.
@@ -408,12 +434,15 @@ O: Identify key welfare issues in each species
 O: Explain measures to improve welfare, including the five-point plan and enrichment
 H: Sheep
 P: The UK has one of the largest sheep flocks in Europe, often in a **stratified** system: hill flocks on mountains, upland flocks, and lowland flocks where lambs are finished. Most sheep live outdoors for much of the year. Key welfare issues are **lameness** (especially footrot and contagious ovine digital dermatitis), **flystrike**, **parasites**, **lambing** problems and losses, and exposure in extreme weather. The **five-point plan** for lameness combines cull persistent cases, quarantine new stock, treat lame sheep promptly, avoid spreading infection, and vaccinate.
+D: vet-five-point-plan
+D: vet-stratified-sheep
 H: Pigs
 - Pigs are intelligent and highly motivated to **root** and explore.
 - About 40% of UK breeding sows are kept **outdoors**; most growing pigs are housed.
 - **Sow stalls** were banned in the UK in 1999; **farrowing crates**, which limit sows' movement to protect piglets from crushing, remain common but are debated.
 - **Tail-biting** is a major problem; routine tail docking is banned by law and allowed only as a last resort when other measures have failed.
 - Pigs must have **manipulable material**, such as straw, under the Welfare of Farmed Animals (England) Regulations 2007.
+D: vet-pig-welfare
 H: Improving welfare
 - For sheep: the five-point plan, flystrike prevention, good lambing management and shelter.
 - For pigs: enrichment, appropriate stocking density, good air quality, and alternatives to farrowing crates such as free farrowing pens.
@@ -451,12 +480,15 @@ O: Identify key welfare issues in poultry
 O: Evaluate measures to improve poultry welfare
 H: Broilers
 P: **Broilers** are chickens bred for meat. Modern fast-growing strains reach slaughter weight in around five to six weeks. They are usually kept on litter in large houses. Rapid growth is associated with **leg problems**, **lameness**, **heart and lung disorders** and reduced activity. Other issues include **stocking density**, **footpad dermatitis** from wet litter, and lack of enrichment. Higher-welfare schemes, such as the **Better Chicken Commitment**, specify slower-growing breeds, more space, natural light and enrichment.
+D: vet-broiler-issues
 H: Laying hens
 - **Conventional battery cages** were banned in the UK and EU from 2012.
 - Systems now include **enriched (colony) cages**, **barn** systems and **free-range**, including organic.
 - A large share of UK eggs now comes from free-range hens.
 - Key issues include **feather-pecking** and **cannibalism**, **keel bone fractures**, **parasites** such as red mite, and disease risks outdoors, including avian influenza.
 - **Beak trimming** with infrared technology is used to reduce injurious pecking but is itself a welfare concern.
+D: vet-hen-issues
+D: vet-hen-systems
 H: Improving welfare
 - Enrichment such as pecking objects, perches and dust-bathing areas.
 - Good litter management and lighting.
@@ -496,16 +528,19 @@ O: Explain key husbandry requirements for common exotic pets
 O: Identify common husbandry-related problems
 H: Rabbits
 P: Rabbits are social, active prey animals. They should be kept with at least one **compatible rabbit companion**, usually a neutered pair, and need **space to run, jump and dig**, with constant access to a sheltered hiding place. The Rabbit Welfare Association's campaign "A hutch is not enough" highlights that a small hutch alone does not meet their needs. Their diet should be mostly **hay or grass** (about 85%), with some fresh greens and a small amount of pellets, to support their continuously growing teeth and healthy gut.
+D: vet-rabbit-diet
 H: Guinea pigs and small mammals
 - **Guinea pigs** are social and should live with other guinea pigs; they cannot make their own **vitamin C** and need it in their diet.
 - **Hamsters** are usually solitary and nocturnal, needing deep bedding to burrow and a large enclosure.
 - **Rats** and **mice** are social and benefit from enrichment and climbing.
 - Small mammals are often kept in enclosures that are too small.
+D: vet-small-mammals
 H: Exotic pets
 - **Reptiles** need carefully controlled **temperature gradients**, often **UVB lighting**, correct humidity and species-appropriate diets.
 - Poor husbandry causes **metabolic bone disease** and other problems.
 - **Birds** such as parrots are intelligent and social, needing company and enrichment.
 - Owners should research a species' needs before acquiring it.
+D: vet-reptile-needs
 X: Two rabbits in a hutch.
 > A family keeps two rabbits in a small hutch and feeds mainly a muesli-style mix.
 > One rabbit has overgrown teeth and the other has gut stasis.
@@ -545,10 +580,12 @@ H: Practical measures
 - **Cleaning and disinfection** of buildings and equipment between batches ("all in, all out").
 - **Internal measures**: separate age groups, isolate sick animals and handle young stock first.
 - **Vaccination** and health monitoring.
+D: vet-biosecurity-layers
 H: Notifiable diseases
 - Some diseases, such as foot-and-mouth disease, avian influenza, bluetongue and bovine tuberculosis, are **notifiable**: suspicion must be reported immediately to the **Animal and Plant Health Agency (APHA)**.
 - APHA may impose movement restrictions, testing and culling.
 - Early reporting is a legal duty for owners and vets and can prevent wider outbreaks.
+D: vet-notifiable-path
 X: Bringing in new heifers.
 > A dairy farmer plans to buy ten heifers from another farm.
 > The vet advises checking the seller's herd health status and testing the heifers for key diseases such as bovine viral diarrhoea.
@@ -585,13 +622,16 @@ H: Nutrients
 - **Proteins**: made of **amino acids**; some are **essential** and must come from the diet.
 - **Fats**: concentrated energy and essential fatty acids.
 - **Vitamins** and **minerals**: needed in small amounts for many body functions, such as calcium and phosphorus for bones.
+D: vet-nutrient-classes
 H: Energy
 P: Feed energy is measured in megajoules (MJ). **Gross energy** is the total energy released by burning a feed. Some is lost in faeces, giving **digestible energy (DE)**, and more is lost in urine and gases, giving **metabolisable energy (ME)**, the energy available to the animal. Ruminant rations in the UK are usually formulated using ME, in MJ per kilogram of dry matter. Energy needs depend on maintenance, growth, pregnancy, lactation, work and the environment.
+D: vet-energy-terms
 H: Digestive types
 - **Monogastrics** (dogs, cats, pigs, poultry) digest food mainly by enzymes in a simple stomach and small intestine.
 - **Hindgut fermenters** (horses, rabbits) ferment fibre in the caecum and colon.
 - **Ruminants** (cattle, sheep, goats) ferment fibre in the rumen before enzymatic digestion, using microbes to break down cellulose and make protein.
 - Digestive type shapes what each species can eat and how it should be fed.
+D: vet-digestive-types
 X: Energy needs of a working dog.
 > A sheepdog works long days during lambing.
 > Its energy needs rise well above maintenance because of the extra activity.
@@ -630,11 +670,13 @@ H: Choosing diets
 - Choose the right **life-stage** diet: growth (puppy or kitten), adult maintenance and senior.
 - Large-breed puppies need diets that control growth rate and calcium intake to reduce skeletal problems.
 - The WSAVA Global Nutrition Guidelines recommend a nutritional assessment at every consultation.
+D: vet-choosing-pet-diet
 H: Obesity
 - Obesity is one of the most common health problems in pet dogs and cats.
 - It increases the risk of arthritis, diabetes (especially in cats) and reduced lifespan.
 - Causes include overfeeding, treats, low activity and neutering, which reduces energy needs.
 - Prevention: weigh food, adjust portions to body condition, limit treats to about 10% of energy, and encourage exercise and play.
+D: vet-obesity-cycle
 X: An overweight cat.
 > A neutered indoor cat has gained weight and has a body condition score of 8 out of 9.
 > The owner feeds dry food freely and gives treats daily.
@@ -676,11 +718,14 @@ H: Rules of good feeding
 - Provide constant access to **clean water**.
 - Add concentrates only if energy needs cannot be met by forage, in small meals.
 - Feed according to body condition and workload, and weigh feed rather than using scoops.
+D: vet-forage-ration
+D: vet-horse-feeding-rules
 H: Diet-related problems
 - **Colic**: linked to sudden diet changes, reduced water intake and large concentrate meals.
 - **Gastric ulcers**: linked to restricted forage, high-starch diets and stress.
 - **Laminitis**: linked to obesity, rich grass high in sugars and endocrine disorders such as equine metabolic syndrome.
 - **Colic** with severe pain, rolling or no response to simple measures needs immediate veterinary attention.
+D: vet-horse-diet-problems
 X: Rationing forage.
 > A 500 kg horse at maintenance needs about 1.5% of its body weight as forage dry matter.
 > 1.5% of 500 kg is 7.5 kg of dry matter a day.
@@ -718,10 +763,13 @@ H: Forage and concentrates
 - **Concentrates** (cereals, protein feeds) supply energy and protein for high yields.
 - Too much rapidly fermentable starch and too little fibre lowers rumen pH, causing **subacute ruminal acidosis (SARA)** and reduced milk fat, lameness and poor health.
 - **Total mixed rations** help cows eat a consistent balance.
+D: vet-sara-path
+D: vet-forage-concentrate
 H: Metabolic disease and rationing
 - **Milk fever** (hypocalcaemia), **ketosis** and **displaced abomasum** are common around calving.
 - Rations are formulated to meet requirements for **metabolisable energy (ME)** and **metabolisable protein**, given in MJ and grams per day.
 - Dry matter intake limits how much a cow can eat, so high-yielding cows need energy-dense diets.
+D: vet-me-calc
 X: A simple energy calculation.
 > A cow needs 200 MJ of ME a day for maintenance and milk.
 > Her grass silage provides 11 MJ of ME per kg of dry matter.
@@ -759,6 +807,8 @@ H: Scoring systems
 - **Horses**: the **Henneke 1 to 9** scale scores fat over the neck, withers, loin, tailhead, ribs and shoulder; about 5 is ideal for most.
 - **Dairy cattle**: usually a **1 to 5** scale, with targets varying through lactation, for example around 3 at calving.
 - **Sheep**: a 1 to 5 scale assessed over the loin, with target scores at mating and lambing.
+D: vet-bcs-dog
+D: vet-bcs-scales
 H: Using scores
 - Adjust feeding to move animals towards their target.
 - Track scores over time and alongside weight.
@@ -796,15 +846,18 @@ O: Describe welfare requirements at slaughter, including stunning
 O: Explain the role of official veterinarians and recent reforms
 H: Transport
 P: Animal transport is governed by **Council Regulation (EC) No 1/2005**, retained in UK law, and the **Welfare of Animals (Transport) (England) Order 2006**. No animal may be transported in a way likely to cause injury or unnecessary suffering. Animals must be **fit to travel**: those that are injured, lame, ill or in late pregnancy generally are not. Rules cover journey times, rest, feed and water, space, ventilation and the training of drivers and handlers. The **Animal Welfare (Livestock Exports) Act 2024** banned the export of live cattle, sheep, pigs, goats and horses from Great Britain for slaughter or fattening.
+D: vet-fit-to-travel
 H: Slaughter
 - **Council Regulation (EC) No 1099/2009** and the **Welfare of Animals at the Time of Killing (England) Regulations 2015** apply.
 - Animals must be spared avoidable pain, distress and suffering during handling, **stunning** and killing.
 - Most animals are **stunned** before slaughter, rendering them unconscious, for example by electrical, mechanical (captive bolt) or controlled atmosphere methods.
 - An exemption permits slaughter without stunning for some religious slaughter, which remains debated.
 - **CCTV** has been mandatory in slaughterhouses in England since 2018.
+D: vet-stunning
 H: Official veterinarians
 - **Official veterinarians**, working for the Food Standards Agency, check animal welfare at slaughterhouses, inspect animals before and after slaughter, and act on breaches.
 - Each slaughterhouse must have an **animal welfare officer**.
+D: vet-slaughter-roles
 X: A lame ewe at market.
 > At a livestock market, an official vet sees a ewe that is severely lame and cannot bear weight on one leg.
 > She is unfit to travel to the slaughterhouse.

@@ -1,0 +1,79 @@
+{
+ "id": "vet-choosing-pet-diet",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Feeding dogs and cats",
+ "title": "Choosing a pet diet",
+ "caption": "WSAVA: a nutritional assessment at every consultation.",
+ "alt": "Four checks: complete, not complementary; formulated to recognised standards (FEDIAF); right life stage (growth, adult, senior); large-breed puppies need controlled growth and calcium.",
+ "description": [
+  "Complete.",
+  "FEDIAF.",
+  "Life stage.",
+  "Large-breed puppy."
+ ],
+ "terms": [
+  "Complete",
+  "complementary",
+  "FEDIAF",
+  "life-stage",
+  "Large-breed puppies"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Complete food",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Not complementary (treats)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "FEDIAF guidelines",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Recognised standard",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Life stage",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Growth, adult, senior",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Large-breed puppy",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Control growth and calcium",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

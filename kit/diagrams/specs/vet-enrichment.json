@@ -1,0 +1,79 @@
+{
+ "id": "vet-enrichment",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Behaviour and its role in welfare",
+ "title": "Enrichment that meets a real need",
+ "caption": "Check enrichment for safety; play suggests good welfare.",
+ "alt": "Four species: pigs, straw and rooting material; hens, perches and dust-bathing areas; horses, forage and turnout; dogs and cats, toys and puzzle feeders.",
+ "description": [
+  "Pigs: rooting.",
+  "Hens: dust-bathing.",
+  "Horses: forage, turnout.",
+  "Dogs, cats: puzzle feeders."
+ ],
+ "terms": [
+  "Environmental enrichment",
+  "rooting material",
+  "dust-bathing",
+  "turnout",
+  "puzzle feeders"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Pigs",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Straw, rooting material",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hens",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Perches, dust-bathing",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Horses",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Forage, turnout",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Dogs, cats",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Toys, puzzle feeders",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

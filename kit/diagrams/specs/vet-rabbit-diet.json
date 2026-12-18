@@ -1,0 +1,52 @@
+{
+ "id": "vet-rabbit-diet",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Rabbits, small mammals and exotic pets",
+ "title": "A rabbit's diet",
+ "caption": "A hutch is not enough: rabbits need a companion, space and a hiding place.",
+ "alt": "About 85% hay or grass, with some fresh greens and a small amount of pellets. Hay supports continuously growing teeth and a healthy gut.",
+ "description": [
+  "Hay, grass 85%.",
+  "Greens.",
+  "Few pellets."
+ ],
+ "terms": [
+  "85%",
+  "hay or grass",
+  "fresh greens",
+  "pellets",
+  "continuously growing teeth"
+ ],
+ "cols": 20,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Hay or grass ≈ 85%",
+   "note": "teeth, gut",
+   "col": 0,
+   "row": 0,
+   "cs": 14,
+   "colour": "a4"
+  },
+  {
+   "label": "Greens",
+   "note": "some",
+   "col": 14,
+   "row": 0,
+   "cs": 3,
+   "colour": "good"
+  },
+  {
+   "label": "Pellets",
+   "note": "a little",
+   "col": 17,
+   "row": 0,
+   "cs": 3,
+   "colour": "a3"
+  }
+ ]
+}

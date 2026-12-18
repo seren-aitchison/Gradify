@@ -1,0 +1,47 @@
+{
+ "id": "vet-stunning",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Welfare at transport and slaughter",
+ "title": "Stunning methods",
+ "caption": "CCTV has been mandatory in English slaughterhouses since 2018.",
+ "alt": "Three methods that render the animal unconscious before slaughter: electrical; mechanical (captive bolt); controlled atmosphere. An exemption permits some religious slaughter without stunning.",
+ "description": [
+  "Electrical.",
+  "Captive bolt.",
+  "Controlled atmosphere."
+ ],
+ "terms": [
+  "stunned",
+  "electrical",
+  "captive bolt",
+  "controlled atmosphere",
+  "CCTV"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Electrical",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Captive bolt",
+   "note": "mechanical",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Controlled atmosphere",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

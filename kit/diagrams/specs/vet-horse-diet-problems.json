@@ -1,0 +1,65 @@
+{
+ "id": "vet-horse-diet-problems",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "Feeding horses",
+ "title": "Diet-related equine problems",
+ "caption": "Colic with severe pain or rolling needs immediate veterinary attention.",
+ "alt": "Three problems. Colic: sudden diet change, reduced water, large concentrate meals. Gastric ulcers: restricted forage, high starch, stress. Laminitis: obesity, sugary grass, equine metabolic syndrome.",
+ "description": [
+  "Colic.",
+  "Ulcers.",
+  "Laminitis."
+ ],
+ "terms": [
+  "Colic",
+  "Gastric ulcers",
+  "Laminitis",
+  "equine metabolic syndrome"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Colic",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Sudden change, low water, big meals",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Gastric ulcers",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Restricted forage, starch, stress",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Laminitis",
+   "col": 0,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Obesity, sugary grass, EMS",
+   "col": 1,
+   "row": 2,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "vet-five-domains",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u04",
+ "lesson": "The Five Freedoms and the Five Domains",
+ "title": "The Five Domains model",
+ "caption": "Positive experiences count too: play, comfort, the satisfaction of foraging.",
+ "alt": "Four physical/functional domains (nutrition, physical environment, health, behavioural interactions including with humans since 2020) feed into the fifth domain, mental state: the animal's overall experience.",
+ "description": [
+  "Nutrition.",
+  "Environment.",
+  "Health.",
+  "Behavioural interactions.",
+  "Mental state."
+ ],
+ "terms": [
+  "Five Domains",
+  "nutrition",
+  "physical environment",
+  "health",
+  "behavioural interactions",
+  "mental state"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Nutrition",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Physical environment",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Health",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Behavioural interactions",
+   "note": "incl. humans (2020)",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "5. Mental state",
+   "note": "overall experience: negative and positive",
+   "col": 0,
+   "row": 1,
+   "cs": 4,
+   "colour": "a2"
+  }
+ ]
+}
