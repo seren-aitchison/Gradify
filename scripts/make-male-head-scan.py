@@ -19,7 +19,7 @@ head_mod = load("mmh", "make-male-head.py"); sub = load("sub", "subdivide-anatom
 CHIN_Y, CROWN_Y = -1.25, 3.97            # scan units: the underside of the chin and the top of the head
 TEMPLE = (1.5, 2.3)                       # the band of the cranium whose width is matched to the skull
 
-def main(pm, scan, out, cut_below_jaw=0.09, radius=0.095, levels=2):
+def main(pm, scan, out, cut_below_jaw=0.24, radius=0.10, levels=2):
     M = head_mod.meshes(pm); ms = np.concatenate([M["skull"][0], M["mandible"][0]])
     j, b = head_mod.read(scan)
     meshes = head_mod.meshes(scan); P, I = next(iter(meshes.values()))
@@ -61,22 +61,22 @@ def main(pm, scan, out, cut_below_jaw=0.09, radius=0.095, levels=2):
     axis = np.array([0.0, (M["mandible"][0][:, 2].min() + M["mandible"][0][:, 2].max()) / 2 - 0.035])
     # the scan's head is tipped forward, so its neck runs down and back: straighten it onto the body's neck axis below the jaw
     ss = lambda t: np.clip(t, 0, 1) ** 2 * (3 - 2 * np.clip(t, 0, 1))
-    jaw_y = M["mandible"][0][:, 1].min(); yy = np.linspace(jaw_y - 0.12, jaw_y + 0.03, 31); cz = []
+    jaw_y = M["mandible"][0][:, 1].min(); yy = np.linspace(jaw_y - 0.20, jaw_y + 0.03, 47); cz = []
     for y0 in yy:
         sl = (np.abs(W[:, 1] - y0) < 0.006) & (np.abs(W[:, 0]) < 0.09)
         cz.append((W[sl, 2].min() + W[sl, 2].max()) / 2 if sl.sum() > 3 else np.nan)
     cz = np.array(cz); good = ~np.isnan(cz); cz = np.interp(yy, yy[good], cz[good])
-    dz = (axis[1] - np.interp(W[:, 1], yy, cz)) * ss((jaw_y + 0.02 - W[:, 1]) / 0.06)
+    dz = (axis[1] - np.interp(W[:, 1], yy, cz)) * ss((jaw_y + 0.02 - W[:, 1]) / 0.09)
     W[:, 2] += np.where(W[:, 1] < jaw_y + 0.02, dz, 0.0)
     # a thick neck, as on the male body: scaled out from the neck axis below the jaw, tapering to nothing at the jaw
     below = ss((jaw_y - 0.03 - W[:, 1]) / 0.08); kx = 1 + 0.40 * below
     kz = 1 + 0.0 * below   # depth unchanged: the back of the neck stays a straight line, nothing juts out behind
     W[:, 0] = axis[0] + (W[:, 0] - axis[0]) * kx; W[:, 2] = axis[1] + (W[:, 2] - axis[1]) * kz
     # no double chin: tuck the throat in under the jaw, so the jaw line and chin stand clear of the neck
-    tuck = g(W[:, 1], jaw_y - 0.02, 0.034) * ss((W[:, 2] - axis[1]) / 0.03) * g(W[:, 0], 0, 0.08)
-    W[:, 2] -= 0.034 * tuck; W[:, 1] += 0.012 * g(W[:, 1], jaw_y - 0.005, 0.02) * ss((W[:, 2] - axis[1]) / 0.03) * g(W[:, 0], 0, 0.06)   # and lift the fold under the chin
+    tuck = g(W[:, 1], jaw_y - 0.008, 0.016) * ss((W[:, 2] - axis[1]) / 0.03) * g(W[:, 0], 0, 0.08)
+    W[:, 2] -= 0.030 * tuck; W[:, 1] += 0.012 * g(W[:, 1], jaw_y - 0.005, 0.02) * ss((W[:, 2] - axis[1]) / 0.03) * g(W[:, 0], 0, 0.06)   # and lift the fold under the chin
     # a straight neck: the back of the neck runs vertically down from the nape instead of bowing in and out
-    yy2 = np.linspace(jaw_y - 0.09, jaw_y + 0.03, 25); zb2 = []
+    yy2 = np.linspace(jaw_y - 0.17, jaw_y + 0.03, 41); zb2 = []
     for y0 in yy2:
         sl = (np.abs(W[:, 1] - y0) < 0.005) & (np.abs(W[:, 0]) < 0.05); zb2.append(W[sl, 2].min() if sl.any() else np.nan)
     zb2 = np.array(zb2); okb = ~np.isnan(zb2); zb2 = np.interp(yy2, yy2[okb], zb2[okb]); zb2 = np.convolve(np.pad(zb2, 2, mode="edge"), np.ones(5) / 5, mode="valid")
@@ -90,7 +90,8 @@ def main(pm, scan, out, cut_below_jaw=0.09, radius=0.095, levels=2):
     # drop the near-horizontal shelves of the scan's shoulder slope below the jaw (they cut into ragged flanges): keep the neck
     fn0 = np.cross(W[tri[:, 1]] - W[tri[:, 0]], W[tri[:, 2]] - W[tri[:, 0]]); ny = fn0[:, 1] / np.maximum(np.linalg.norm(fn0, axis=1), 1e-12)
     low = W[tri][:, :, 1].mean(1) < M["mandible"][0][:, 1].min() - 0.015
-    tri = tri[~(low & (ny > 0.6))]
+    wide = np.abs(W[tri][:, :, 0]).mean(1) > 0.05   # only the shoulder slopes to the sides; the front of the throat stays
+    tri = tri[~(low & wide & (ny > 0.6))]
     used = np.unique(tri); remap = -np.ones(len(W), np.int64); remap[used] = np.arange(len(used))
     V, T = W[used], remap[tri]
     N = None
