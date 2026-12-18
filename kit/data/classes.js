@@ -2,14 +2,20 @@
 // function; no table is read directly. Teachers use their account; students use no account at all, only a secret token
 // kept on their device (localStorage "gradify.class") that reads that one student's own tasks and results.
 import { rpc } from "./social.js";
+import { offlineStore } from "./classes-offline.js";
 import { esc } from "../core/text.js";
 
 const list = (r) => (Array.isArray(r) ? r : []);
-export const teacher = (store) => ({
+export const teacher = (store, teacherOff = offlineStore()) => ({
   mine: async () => list(await rpc(store, "my_classes")),
   create: (name) => rpc(store, "class_create", { p_name: name }),
   assign: (id, title, cards, due) => rpc(store, "class_assign", { p_class: id, p_title: title, p_cards: cards.map((c) => ({ front: c.front, back: c.back })), p_due: due || null }),
-  dashboard: (id) => rpc(store, "class_dashboard", { p_class: id }),
+  dashboard: async (id) => {
+    const r = await rpc(store, "class_dashboard", { p_class: id });
+    if (r?.ok) { teacherOff.save(`t:${id}`, r); return r; }
+    if (netFail(r)) { const c = teacherOff.load(`t:${id}`); if (c) return c; }
+    return r;
+  },
   removeStudent: (id) => rpc(store, "class_remove_student", { p_student: id }),
   removeTask: (id) => rpc(store, "class_remove_task", { p_task: id }),
   archive: (id) => rpc(store, "class_archive", { p_class: id }),
@@ -112,14 +118,32 @@ export const teacher = (store) => ({
   seatNote: (student, note) => rpc(store, "class_seat_note", { p_student: student, p_note: note || "" }),
   editTask: (id, title, note, due) => rpc(store, "class_task_edit", { p_task: id, p_title: title, p_note: note || "", p_due: due || null }),
 });
-/** a student's calls; `client` is a Supabase client with no sign-in */
-export const student = (client) => { const s = { mode: "cloud", db: client }; return {
+/** Did this call fail because there is no connection (as opposed to the server saying no)? */
+export const netFail = (r) => r?.reason === "error" && (globalThis.navigator?.onLine === false || /fetch|network|load failed|timed out|offline|aborted/i.test(String(r.error || "")));
+/** a student's calls; `client` is a Supabase client with no sign-in. Offline, tasks come from this device and finished work is queued. */
+export const student = (client, off = offlineStore()) => { const s = { mode: "cloud", db: client };
+  const send = (it) => (it.kind === "written" ? rpc(s, "class_submit_written", { p_token: it.token, p_task: it.task, p_text: it.text }) : rpc(s, "class_submit_v3", { p_token: it.token, p_task: it.task, p_score: it.score, p_total: it.total, p_missed: it.missed, p_seconds: it.seconds }));
+  return {
   preview: (code) => rpc(s, "class_preview", { p_code: code }),
   join: (code, nick) => rpc(s, "class_join", { p_code: code, p_nick: nick }),
   tick: (token) => rpc(s, "class_tick", { p_token: token }),
-  mine: (token) => rpc(s, "class_mine", { p_token: token }),
-  submit: (token, task, score, total, missed = [], seconds = null) => rpc(s, "class_submit_v3", { p_token: token, p_task: task, p_score: score, p_total: total, p_missed: missed, p_seconds: seconds }),
-  submitWritten: (token, task, text) => rpc(s, "class_submit_written", { p_token: token, p_task: task, p_text: text }),
+  mine: async (token) => {
+    await off.flush(token, send);
+    const r = await rpc(s, "class_mine", { p_token: token });
+    if (r?.ok) { off.save(token, r); return r; }
+    if (netFail(r)) { const c = off.load(token); if (c) return { ...c, pending: off.pending(token) }; }
+    if (r?.reason === "missing") off.forget(token);
+    return r;
+  },
+  flush: (token) => off.flush(token, send),
+  submit: async (token, task, score, total, missed = [], seconds = null) => {
+    const r = await send({ kind: "submit", token, task, score, total, missed, seconds });
+    return netFail(r) && off.queue({ kind: "submit", token, task, score, total, missed, seconds }) ? { ok: true, queued: true } : r;
+  },
+  submitWritten: async (token, task, text) => {
+    const r = await send({ kind: "written", token, task, text });
+    return netFail(r) && off.queue({ kind: "written", token, task, text }) ? { ok: true, queued: true } : r;
+  },
   ask: (token, task, body) => rpc(s, "class_ask", { p_token: token, p_task: task, p_body: body }),
   leave: (token) => rpc(s, "class_leave", { p_token: token }),
 }; };

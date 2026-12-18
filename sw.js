@@ -66,6 +66,8 @@ const SHELL = [
   "kit/courses/japanese/course.js", "kit/courses/japanese/syllabus.js", "kit/courses/japanese/ids.js", "kit/courses/japanese/qa.js", "kit/courses/japanese/interactives.js", "kit/courses/japanese/evidence.js", "kit/courses/japanese/registry.js",
   // the shared interactive engine and each course's lab lists and evidence maps (each lab itself is cached when first opened)
   "kit/course/review.js", "kit/course/reviews.js", "kit/course/ix-manifest.js", "kit/courses/biology/evidence.js", "kit/courses/chemistry/evidence.js", "kit/courses/physics/evidence.js", "kit/courses/psychology/evidence.js", "kit/courses/sociology/evidence.js", "kit/courses/maths/evidence.js", "kit/courses/maths/interactives.js", "kit/interactive/scenario.js", "kit/interactive/trainers.js", "kit/interactive/pharmcalc.js", "kit/interactive/mathgen.js", "kit/interactive/grapher.js", "kit/interactive/mathexpr.js", "kit/interactive/stepcheck.js", "kit/interactive/steprules.js", "kit/interactive/reasoning.js", "kit/interactive/clinsim.js", "kit/interactive/news2.js",
+  // classes (teachers and students), so a class opens and finished work is saved with no connection
+  "kit/app/class-views.js", "kit/app/help-views.js", "kit/app/school-views.js", "kit/app/seating-view.js", "kit/app/live-views.js", "kit/data/classes.js", "kit/data/classes-offline.js", "kit/data/seating.js", "kit/ai/tools.js", "kit/live/confetti.js", "kit/live/game.js", "kit/live/host.js", "kit/live/net.js", "kit/live/player.js", "kit/live/sounds.js",
 ];
 
 // installing fetches only the pages and the base styles (a few files, so the worker is ready at once and a first visit

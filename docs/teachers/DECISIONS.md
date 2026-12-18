@@ -154,3 +154,10 @@ The activity log records task, student, feedback, setting and assistant changes 
 - The words are plain counts ("2 written answers to mark, 1 question from students"): no guilt, no streaks. Teachers can switch it off under notification settings ("My classes").
 - Students are not notified: they have no account. The calendar file is their phone reminder.
 - Not built: the APNs sender for the native iPhone app (needs your Apple push key; web push on a Home Screen app covers iPhones for now), Android push (no Android app), and anything sent to parents.
+
+## Offline
+
+- **Students:** the last task list they opened (tasks, cards, their own results) is saved on the device. With no signal it opens from that copy under a plain "You're offline" note. Finished work is queued on the device and sent when the connection returns (also when the page is reopened or the browser fires "online"). Class screens and their code are now in the service worker's shell list so they load without a network.
+- **Queue limits:** 50 items, 14 days, 6 tries each. Only genuine network failures queue; if the server refuses a submission (wrong class, removed task) it is dropped rather than retried forever. A failed network call never clears a student's saved class token (that was a bug fixed here: only a "missing" reply does).
+- **Teachers:** the last dashboard read is cached and shown read-only offline. Editing offline is not allowed.
+- **Not built:** offline teacher edits, joining a class offline, offline AI marking or generation. Untested on a real phone; I checked it in a headless browser with the network cut and restored.
