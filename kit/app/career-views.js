@@ -19,7 +19,7 @@ import { validateProfile, matchProfile, pathLine, shortestPath, shareItems, shar
 import { gradeChip } from "./record-views.js";
 
 const ev_ = (n, p) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
-const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
+const btn = (label, attrs = "", primary = false) => `<button ${/\btype=/.test(attrs ?? "") ? "" : 'type="button" '}class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
 const uuid = () => (globalThis.crypto?.randomUUID?.() || "00000000-0000-4000-8000-000000000000");
 const proofUrl = (token) => new URL(`/proof.html#t=${encodeURIComponent(token)}`, location.origin).href;
 const head = (title, sub) => `<header class="sup-head"><a class="sup-back" href="#/cards" aria-label="Back to your cards">${icon("x")}</a><span class="kicker">${icon("briefcase")}${esc(title)}</span>${sub ? `<p class="sup-sub">${esc(sub)}</p>` : ""}</header>`;
