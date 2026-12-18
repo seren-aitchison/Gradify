@@ -1,0 +1,54 @@
+{
+ "id": "pha-supervisor-role",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u19",
+ "lesson": "Working with your designated supervisor",
+ "title": "What the designated supervisor does",
+ "caption": "Raise problems early; know where to go if it isn't working.",
+ "alt": "Supervisor in the centre with six roles: plan training; supervise; observe practice; give feedback; complete progress reviews and the final declaration; support wellbeing.",
+ "description": [
+  "Plan.",
+  "Supervise.",
+  "Observe.",
+  "Feedback.",
+  "Reviews.",
+  "Wellbeing."
+ ],
+ "terms": [
+  "Plan training",
+  "give feedback",
+  "progress reviews",
+  "Support wellbeing"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Supervisor"
+ },
+ "arms": [
+  {
+   "label": "Plan training",
+   "dir": 0
+  },
+  {
+   "label": "Supervise",
+   "dir": 60
+  },
+  {
+   "label": "Observe",
+   "dir": 120
+  },
+  {
+   "label": "Feedback",
+   "dir": 180
+  },
+  {
+   "label": "Reviews, declaration",
+   "dir": 240
+  },
+  {
+   "label": "Wellbeing",
+   "dir": 300
+  }
+ ]
+}

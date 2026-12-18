@@ -1,0 +1,56 @@
+{
+ "id": "pha-ra-rules",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u19",
+ "lesson": "The GPhC registration assessment",
+ "title": "Rules that shape your preparation",
+ "caption": "Check the GPhC website for current timings, dates and rules.",
+ "alt": "Four rules: limited attempts (currently three); the pass mark is standard-set, not fixed; results include topic feedback; reasonable adjustments if you apply in time.",
+ "description": [
+  "3 attempts.",
+  "Standard-set pass mark.",
+  "Topic feedback.",
+  "Adjustments."
+ ],
+ "terms": [
+  "currently three",
+  "standard setting",
+  "feedback by topic",
+  "Reasonable adjustments"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "3 attempts",
+   "note": "currently",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Pass mark",
+   "note": "standard-set, varies",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Topic feedback",
+   "note": "guides resits",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Adjustments",
+   "note": "apply in time",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

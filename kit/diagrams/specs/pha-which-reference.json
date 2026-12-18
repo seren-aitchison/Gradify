@@ -1,0 +1,119 @@
+{
+ "id": "pha-which-reference",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u19",
+ "lesson": "Using the BNF and resources efficiently",
+ "title": "Which reference for which question",
+ "caption": "In the assessment, answers often hinge on details in the extract.",
+ "alt": "Seven references. SPC: product details, licensing. NICE and CKS: guidance. MEP: law and ethics. Drug Tariff: NHS reimbursement. SPS: specialist advice. UKTIS: pregnancy. TOXBASE: poisoning.",
+ "description": [
+  "SPC.",
+  "NICE, CKS.",
+  "MEP.",
+  "Drug Tariff.",
+  "SPS.",
+  "UKTIS.",
+  "TOXBASE."
+ ],
+ "terms": [
+  "SPC",
+  "MEP",
+  "Drug Tariff",
+  "SPS",
+  "UKTIS",
+  "TOXBASE"
+ ],
+ "cols": 2,
+ "rows": 7,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Licensing, product detail",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "SPC",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Treatment guidance",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "NICE, CKS",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Law and ethics",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "MEP",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "NHS reimbursement",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Drug Tariff",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Specialist advice",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "SPS",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Pregnancy",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "UKTIS",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Poisoning",
+   "col": 0,
+   "row": 6,
+   "colour": "a1"
+  },
+  {
+   "label": "TOXBASE",
+   "col": 1,
+   "row": 6,
+   "colour": "a1"
+  }
+ ]
+}

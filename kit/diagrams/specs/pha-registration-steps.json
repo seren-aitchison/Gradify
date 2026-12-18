@@ -1,0 +1,38 @@
+{
+ "id": "pha-registration-steps",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u19",
+ "lesson": "From trainee to registered pharmacist",
+ "title": "From trainee to registrant",
+ "caption": "You can't practise until your name appears on the register.",
+ "alt": "A chain: pass the registration assessment; complete foundation training with the final declaration; apply to the GPhC (identity, fitness to practise declarations, fee); appear on the register, with prescriber annotation where applicable.",
+ "description": [
+  "Pass.",
+  "Declaration.",
+  "Apply.",
+  "On the register."
+ ],
+ "terms": [
+  "Pass the registration assessment",
+  "final declaration",
+  "fitness to practise declarations",
+  "independent prescriber annotation"
+ ],
+ "kind": "chain",
+ "end": "practise only once registered",
+ "steps": [
+  {
+   "label": "Pass assessment"
+  },
+  {
+   "label": "Final declaration"
+  },
+  {
+   "label": "Apply to GPhC"
+  },
+  {
+   "label": "On the register"
+  }
+ ]
+}

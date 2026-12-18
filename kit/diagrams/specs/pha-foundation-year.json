@@ -1,0 +1,36 @@
+{
+ "id": "pha-foundation-year",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u19",
+ "lesson": "The foundation training year",
+ "title": "The 52-week foundation year",
+ "caption": "Check GPhC and NHS England requirements for your year.",
+ "alt": "A chain: start in an approved setting; progress reviews at intervals; sit the registration assessment; final declaration of competence. Alongside: supervised prescribing practice with a designated prescribing practitioner.",
+ "description": [
+  "Start.",
+  "Progress reviews.",
+  "Assessment.",
+  "Declaration."
+ ],
+ "terms": [
+  "52-week programme",
+  "Progress reviews",
+  "final declaration of competence",
+  "designated prescribing practitioner"
+ ],
+ "kind": "chain",
+ "end": "final declaration → register",
+ "steps": [
+  {
+   "label": "Start",
+   "note": "approved setting"
+  },
+  {
+   "label": "Progress reviews"
+  },
+  {
+   "label": "Registration assessment"
+  }
+ ]
+}

@@ -51,11 +51,11 @@ B.mk("u18-02", "pha-rps-framework", "blocks", "RPS competency framework: 10 comp
      "Two domains. The consultation (6): assess; identify options; shared decision; prescribe; provide information; monitor and review. Prescribing governance (4): safely; professionally; improve practice; as part of a team.",
      ["Consultation: 6.", "Governance: 4."],
      terms=["the consultation", "prescribing governance", "Ten competencies", "Updated in 2021"],
-     cols=5, rows=3, cover=True, rowH=64, narrowGrid=True, narrowRowH=70,
+     cols=5, rows=3, cover=True, rowH=64,
      blocks=[{"label": "The consultation (1–6)", "col": 0, "row": 0, "cs": 3, "colour": "a1"},
              {"label": "Governance (7–10)", "col": 3, "row": 0, "cs": 2, "colour": "a3"},
              {"label": "Assess", "col": 0, "row": 1, "colour": "a1"}, {"label": "Options", "col": 1, "row": 1, "colour": "a1"}, {"label": "Shared decision", "col": 2, "row": 1, "colour": "a1"},
-             {"label": "Safely", "col": 3, "row": 1, "colour": "a3"}, {"label": "Professionally", "col": 4, "row": 1, "colour": "a3"},
+             {"label": "Safely", "col": 3, "row": 1, "colour": "a3"}, {"label": "Professional", "col": 4, "row": 1, "colour": "a3"},
              {"label": "Prescribe", "col": 0, "row": 2, "colour": "a1"}, {"label": "Inform", "col": 1, "row": 2, "colour": "a1"}, {"label": "Monitor, review", "col": 2, "row": 2, "colour": "a1"},
              {"label": "Improve", "col": 3, "row": 2, "colour": "a3"}, {"label": "Team", "col": 4, "row": 2, "colour": "a3"}])
 

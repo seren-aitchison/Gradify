@@ -1,0 +1,56 @@
+{
+ "id": "pha-emq-anatomy",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u19",
+ "lesson": "Extended matching questions",
+ "title": "Anatomy of an EMQ",
+ "caption": "Each option may be used once, more than once, or not at all.",
+ "alt": "Four parts: a theme; an option list; an instruction; two or more scenarios.",
+ "description": [
+  "Theme.",
+  "Options.",
+  "Instruction.",
+  "Scenarios."
+ ],
+ "terms": [
+  "A theme",
+  "an option list",
+  "an instruction",
+  "two or more scenarios",
+  "more than once"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Theme",
+   "note": "e.g. antiepileptic ADRs",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Option list",
+   "note": "reusable",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Instruction",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Scenarios",
+   "note": "2 or more",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

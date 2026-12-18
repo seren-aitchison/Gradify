@@ -1,0 +1,55 @@
+{
+ "id": "pha-lo-domains",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u19",
+ "lesson": "Learning outcomes and evidence",
+ "title": "The four learning outcome domains",
+ "caption": "Outcomes are assessed at levels such as \"does\".",
+ "alt": "Four domains: person-centred care and collaboration; professional practice; leadership and management; education and research.",
+ "description": [
+  "Person-centred care.",
+  "Professional practice.",
+  "Leadership.",
+  "Education, research."
+ ],
+ "terms": [
+  "person-centred care and collaboration",
+  "professional practice",
+  "leadership and management",
+  "education and research"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Person-centred care",
+   "note": "and collaboration",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Professional practice",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Leadership",
+   "note": "and management",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Education",
+   "note": "and research",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

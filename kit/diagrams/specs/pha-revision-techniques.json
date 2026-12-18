@@ -1,0 +1,79 @@
+{
+ "id": "pha-revision-techniques",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u19",
+ "lesson": "Revision strategy",
+ "title": "Revision techniques that work",
+ "caption": "Check calculation answers for reasonableness.",
+ "alt": "Four techniques. Retrieval practice: questions, flashcards, blank-page recall. Spaced repetition: increasing intervals. Interleaving: mix topics. Error analysis: why was it wrong; keep a list and revisit weekly.",
+ "description": [
+  "Retrieval.",
+  "Spacing.",
+  "Interleaving.",
+  "Error analysis."
+ ],
+ "terms": [
+  "Retrieval practice",
+  "Spaced repetition",
+  "Interleaving",
+  "Analyse mistakes",
+  "recurring errors"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Retrieval practice",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Questions, flashcards, blank page",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Spaced repetition",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Increasing intervals",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Interleaving",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mix topics",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Error analysis",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Why wrong? Weekly error list",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

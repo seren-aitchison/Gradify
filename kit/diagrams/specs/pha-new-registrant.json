@@ -1,0 +1,40 @@
+{
+ "id": "pha-new-registrant",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u19",
+ "lesson": "From trainee to registered pharmacist",
+ "title": "New responsibilities and support",
+ "caption": "Plan CPD and revalidation from day one.",
+ "alt": "Two columns. New responsibilities: responsible pharmacist, professional decisions, supervising others, prescribing within scope. Support: preceptorship, mentors, peer networks, Pharmacist Support.",
+ "description": [
+  "Responsibilities.",
+  "Support."
+ ],
+ "terms": [
+  "acting as responsible pharmacist",
+  "preceptorship",
+  "Pharmacist Support",
+  "peer networks"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "New responsibilities",
+   "note": "RP · decisions · supervising · prescribing",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Support",
+   "note": "preceptorship · mentors · peers · Pharmacist Support",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

@@ -14,12 +14,14 @@ H: Structure
 - Delivered on computer at test centres, with an on-screen calculator in Part 1.
 - Part 2 questions provide the reference extracts you need (such as BNF or SPC excerpts); you can't bring your own resources.
 - Check the GPhC website for current timings, dates and rules.
+D: pha-ra-papers
 H: Rules and results
 - You must be eligible through your foundation training and meet GPhC requirements.
 - A limited number of attempts (currently three).
 - The pass mark is set by standard setting, not a fixed percentage, so it can vary between sittings.
 - Results include feedback by topic to guide resits.
 - Reasonable adjustments are available for disability and health conditions if you apply in time.
+D: pha-ra-rules
 K: The assessment has a 40-question calculations paper and a 120-question clinical paper; you get up to three attempts and the pass mark comes from standard setting.
 !: Assuming the pass mark is always the same percentage between sittings.
 Q: How many questions are in Part 1 of the assessment? | 40 calculation questions.
@@ -43,12 +45,14 @@ H: What it contains
 - **Clinical areas** organised by body system and therapeutic area, with weightings for higher-priority topics such as cardiovascular, infection, endocrine and central nervous system conditions.
 - **Professional areas**: law, ethics, governance, public health and safe practice.
 - Calculation types: doses, concentrations, dilutions, infusion rates, displacement values and more.
+D: pha-framework-parts
 H: Using it
 - Map your revision to the framework: tick off topics, weight time by importance and weakness.
 - Questions are set in realistic contexts across community, hospital, primary care and other settings.
 - Expect higher-order questions: applying knowledge to patients, not recalling isolated facts.
 - Check the current version: frameworks are updated, and the GPhC publishes changes in advance.
 - In this course, School 6 covers calculations and School 16 covers law and ethics; the clinical schools map to the therapeutic areas.
+D: pha-revision-weight
 K: The framework lists outcomes, clinical and professional topics and weightings; map revision to it and expect applied questions.
 !: Revising only favourite topics instead of covering the framework.
 Q: What does the assessment framework set out? | The outcomes, topics and weightings for the registration assessment.
@@ -70,6 +74,7 @@ T: Lead-in | The specific question asked after the scenario
 H: Structure
 - A short scenario (patient details, medicines, results), a lead-in (such as "Which is the most appropriate action?") and five options.
 - Distractors are plausible: several may be reasonable, but one is best in the context.
+D: pha-sba-anatomy
 H: Technique
 - Read the lead-in first, then the scenario, noticing key details (age, renal function, pregnancy, interactions).
 - Try to answer before looking at the options.
@@ -79,6 +84,7 @@ H: Technique
 - Manage time: about a minute per question; flag and return.
 - Answer every question: there's no negative marking (check current rules).
 - Practise with the GPhC's sample questions and timed sets to build familiarity with the format.
+D: pha-sba-method
 K: Read the lead-in first, answer before looking at options, eliminate, and pick the best answer for the scenario given; answer every question.
 !: Choosing an option that's true but doesn't answer the specific lead-in.
 Q: What is a lead-in? | The specific question after the scenario.
@@ -100,6 +106,7 @@ T: Option list | A list of possible answers (often 8 or more) used for several q
 H: Structure
 - A theme (such as "adverse effects of antiepileptics"), an option list, an instruction, and two or more scenarios.
 - Each option may be used once, more than once, or not at all.
+D: pha-emq-anatomy
 H: Technique
 - Read the theme and instruction carefully.
 - For each scenario, decide the answer before scanning the list.
@@ -110,6 +117,7 @@ H: Technique
 - Watch time: an EMQ set takes longer to read than a single SBA, so pace yourself across the paper.
 - Similar options (such as two drugs from the same class) are deliberate: identify the feature that separates them.
 - After practice sets, review why each wrong option didn't fit, not just which option was right.
+D: pha-emq-themes
 K: EMQs share an option list across scenarios; decide the answer first, remember options can repeat, and revise by themes.
 !: Ruling out the right answer because it was used in the previous question.
 Q: Can an EMQ option be used more than once? | Yes, options can be used once, more than once or not at all.
@@ -133,11 +141,13 @@ H: The BNF
 - Treatment summaries give overviews of conditions.
 - Appendices cover interactions and other topics; the online BNF (via NICE) is updated monthly.
 - **BNFC** for children.
+D: pha-bnf-monograph
 H: Other references
 - **SPC** (product details and licensing), **NICE** and **CKS** (guidance), **MEP** (law and ethics), **Drug Tariff** (NHS reimbursement), **SPS** (specialist advice), **UKTIS**, **TOXBASE**.
 - In the assessment, extracts are provided within questions: read them carefully, as answers often depend on details in them.
 - Practise answering questions using BNF extracts within time limits.
 - During training, use the BNF daily to build speed: look up each new medicine you meet.
+D: pha-which-reference
 K: Know the BNF layout (monographs, treatment summaries, appendices), choose the right reference, and read provided extracts carefully.
 !: Answering from memory when the question provides an extract with different information.
 Q: Where would you find a drug's renal impairment advice? | In its BNF monograph.
@@ -170,6 +180,8 @@ H: Techniques
 - Check calculation answers for reasonableness.
 - Use group study to explain topics to each other: teaching reveals gaps.
 - Keep a list of recurring errors and revisit it weekly.
+D: pha-spacing-curve
+D: pha-revision-techniques
 K: Start early, plan with the framework, use retrieval practice, spacing and mocks, and learn from mistakes while protecting your wellbeing.
 !: Rereading notes repeatedly instead of testing yourself.
 Q: What is retrieval practice? | Testing yourself to strengthen memory.
@@ -193,6 +205,8 @@ H: Structure
 - Organised in England by NHS England's workforce, training and education teams (with similar arrangements in Scotland and Wales).
 - Progress reviews (at intervals through the year) and a final declaration of competence.
 - Trainees work towards the GPhC learning outcomes and sit the registration assessment during the year.
+D: pha-foundation-year
+D: pha-foundation-sectors
 H: Prescribing in the foundation year
 - From the 2025/26 year, trainees develop prescribing competence, supervised by a designated prescribing practitioner, so they can register as independent prescribers in 2026.
 - Trainees complete supervised learning in practice in prescribing, with evidence of competence.
@@ -219,6 +233,7 @@ T: E-portfolio | An online record of training activities, evidence and reviews
 H: The learning outcomes
 - Four domains: **person-centred care and collaboration**, **professional practice**, **leadership and management**, and **education and research**.
 - Outcomes are assessed at levels (such as "does"), showing performance in practice.
+D: pha-lo-domains
 H: Evidence
 - Supervised learning events: case-based discussions, mini clinical evaluation exercises (mini-CEX), direct observation of practical skills, and medication-related consultation frameworks.
 - Multi-source feedback from colleagues and patients.
@@ -227,6 +242,7 @@ H: Evidence
 - Store evidence in the e-portfolio; review with your supervisor regularly.
 - Follow local and national guidance, including NHS England's assessment strategy.
 - Keep evidence confidential: remove patient-identifiable details.
+D: pha-evidence-types
 K: The learning outcomes have four domains assessed in practice; collect evidence through supervised learning events, feedback and reflection.
 !: Recording dozens of tasks without reflection or mapping to outcomes.
 Q: Name the four domains of the GPhC learning outcomes. | Person-centred care and collaboration, professional practice, leadership and management, and education and research.
@@ -249,6 +265,7 @@ H: The supervisor's role
 - Plan training, provide supervision, observe practice, give feedback, and complete progress reviews and the final declaration.
 - Ensure the trainee works safely within competence and has suitable learning opportunities.
 - Support wellbeing and raise concerns early.
+D: pha-supervisor-role
 H: Making it work
 - Agree expectations and a learning plan early.
 - Seek feedback actively; respond constructively.
@@ -256,6 +273,7 @@ H: Making it work
 - Be honest about mistakes: openness supports learning and patient safety.
 - Use models such as Pendleton's rules for feedback conversations.
 - Follow GPhC guidance on supervising pharmacy professionals and NHS England processes.
+D: pha-pendleton-rules
 K: Supervisors plan, observe, feed back and sign off; trainees should agree expectations, seek feedback, raise issues early and be open about mistakes.
 !: Hiding a dispensing error from your supervisor for fear of failing.
 Q: What is a progress review? | A formal meeting at set points to review development.
@@ -279,6 +297,7 @@ H: Registration
 - Apply to the GPhC with identity, fitness to practise declarations and the fee.
 - You can't practise as a pharmacist until your name appears on the register.
 - Check the register entry includes independent prescriber annotation where applicable.
+D: pha-registration-steps
 H: The transition
 - New responsibilities: acting as responsible pharmacist, making professional decisions, supervising others, prescribing within scope.
 - Seek support: preceptorship or early careers programmes, mentors, peer networks.
@@ -286,6 +305,7 @@ H: The transition
 - Plan your CPD and revalidation from the start.
 - Look after wellbeing; use support services (such as Pharmacist Support).
 - Follow GPhC standards and law from day one.
+D: pha-new-registrant
 K: Register only after passing the assessment and completing training; don't practise until registered; use early-career support, know your limits and plan CPD.
 !: Working as a pharmacist on the day after the assessment results, before appearing on the register.
 Q: When can you start practising as a pharmacist? | Only once your name appears on the GPhC register.
@@ -308,12 +328,14 @@ H: Requirements
 - Each year: **four CPD records** (at least **two planned**), **one peer discussion** and **one reflective account**, submitted online by the deadline.
 - Records describe what you learned, how it affected your practice, and the benefit to people using your services.
 - A sample of records is reviewed; feedback is given.
+D: pha-revalidation
 H: Writing good records
 - **CPD**: link learning to real practice and patients; describe actions and impact.
 - **Peer discussion**: with someone you trust who understands your work (not necessarily a pharmacist), reflecting on your practice and changes.
 - **Reflective account**: reflect on how you meet one or more GPhC standards, using a recent example.
 - Missing the deadline risks removal from the register; extensions are possible in some circumstances.
 - In this course, the revalidation helper supports these records; check GPhC templates for current wording.
+D: pha-good-cpd
 K: Each year submit four CPD records (two planned), a peer discussion and a reflective account, linked to your practice and the people you serve.
 !: Writing CPD that lists courses attended without showing any change in practice.
 Q: How many CPD records must be submitted each year? | Four, at least two of them planned.

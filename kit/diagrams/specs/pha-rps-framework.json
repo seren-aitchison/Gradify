@@ -21,8 +21,6 @@
  "rows": 3,
  "cover": true,
  "rowH": 64,
- "narrowGrid": true,
- "narrowRowH": 70,
  "blocks": [
   {
    "label": "The consultation (1–6)",
@@ -63,7 +61,7 @@
    "colour": "a3"
   },
   {
-   "label": "Professionally",
+   "label": "Professional",
    "col": 4,
    "row": 1,
    "colour": "a3"

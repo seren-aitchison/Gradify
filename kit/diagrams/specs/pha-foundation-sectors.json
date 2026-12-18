@@ -1,0 +1,51 @@
+{
+ "id": "pha-foundation-sectors",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u19",
+ "lesson": "The foundation training year",
+ "title": "Where foundation training happens",
+ "caption": "From 2025/26, trainees build prescribing competence for registration in 2026.",
+ "alt": "Four settings: community; hospital; general practice; split across sectors.",
+ "description": [
+  "Community.",
+  "Hospital.",
+  "GP.",
+  "Split."
+ ],
+ "terms": [
+  "community, hospital, general practice, or split across sectors",
+  "2025/26"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Community",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hospital",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "General practice",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Split",
+   "note": "across sectors",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

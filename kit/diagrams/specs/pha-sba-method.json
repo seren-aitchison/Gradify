@@ -1,0 +1,39 @@
+{
+ "id": "pha-sba-method",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u19",
+ "lesson": "Single best answer questions",
+ "title": "Answering an SBA",
+ "caption": "About a minute per question; no negative marking (check current rules).",
+ "alt": "A chain: read the lead-in first; read the scenario for key details (age, renal function, pregnancy, interactions); answer before looking at the options; eliminate, then compare the rest against the exact question.",
+ "description": [
+  "Lead-in.",
+  "Scenario.",
+  "Answer first.",
+  "Eliminate."
+ ],
+ "terms": [
+  "Read the lead-in first",
+  "answer before looking at the options",
+  "Eliminate clearly wrong options",
+  "about a minute per question"
+ ],
+ "kind": "chain",
+ "end": "flag and return if stuck",
+ "steps": [
+  {
+   "label": "Lead-in first"
+  },
+  {
+   "label": "Scenario",
+   "note": "age, eGFR, pregnancy"
+  },
+  {
+   "label": "Answer first"
+  },
+  {
+   "label": "Eliminate, compare"
+  }
+ ]
+}

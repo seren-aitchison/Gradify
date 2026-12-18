@@ -1,0 +1,48 @@
+{
+ "id": "pha-framework-parts",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u19",
+ "lesson": "The assessment framework",
+ "title": "What the assessment framework covers",
+ "caption": "Higher-weighted: cardiovascular, infection, endocrine, CNS.",
+ "alt": "Three parts. Clinical areas by body system with weightings. Professional areas: law, ethics, governance, public health, safe practice. Calculation types: doses, concentrations, dilutions, infusion rates, displacement values.",
+ "description": [
+  "Clinical.",
+  "Professional.",
+  "Calculations."
+ ],
+ "terms": [
+  "Clinical areas",
+  "weightings",
+  "Professional areas",
+  "displacement values"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Clinical",
+   "note": "by system; weighted (CV, infection, endocrine, CNS)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Professional",
+   "note": "law, ethics, governance, safety",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Calculations",
+   "note": "doses, dilutions, infusions, displacement",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

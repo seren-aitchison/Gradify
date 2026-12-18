@@ -1,0 +1,80 @@
+{
+ "id": "pha-revision-weight",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u19",
+ "lesson": "The assessment framework",
+ "title": "Where to spend revision time",
+ "caption": "Map revision to the framework: weight by importance and weakness.",
+ "alt": "A two-by-two grid of framework weighting against personal weakness. High-weighted and weak: top priority. High-weighted and strong: regular practice. Low-weighted and weak: prioritise next. Low-weighted and strong: light review.",
+ "description": [
+  "Weighted + weak: top.",
+  "Weighted + strong: regular.",
+  "Low + weak: next.",
+  "Low + strong: light."
+ ],
+ "terms": [
+  "weight time by importance and weakness",
+  "Map your revision to the framework"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "blocks": [
+  {
+   "label": "",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Weak for you",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Strong for you",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "High-weighted",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "Top priority",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Regular practice",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lower-weighted",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "Prioritise next",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Light review",
+   "col": 2,
+   "row": 2,
+   "colour": "good"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "pha-bnf-monograph",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u19",
+ "lesson": "Using the BNF and resources efficiently",
+ "title": "What a BNF monograph gives you",
+ "caption": "The online BNF (via NICE) is updated monthly; BNFC for children.",
+ "alt": "A monograph in the centre with eight sections: indications and doses; contraindications; cautions; interactions; side effects; renal and hepatic impairment; pregnancy and breastfeeding; monitoring and patient advice.",
+ "description": [
+  "Doses.",
+  "Contraindications.",
+  "Cautions.",
+  "Interactions.",
+  "Side effects.",
+  "Renal, hepatic.",
+  "Pregnancy.",
+  "Monitoring."
+ ],
+ "terms": [
+  "Monographs",
+  "renal and hepatic impairment",
+  "Treatment summaries",
+  "BNFC"
+ ],
+ "count": 9,
+ "inward": false,
+ "centre": {
+  "label": "Monograph"
+ },
+ "arms": [
+  {
+   "label": "Doses",
+   "dir": 0
+  },
+  {
+   "label": "Contraindications",
+   "dir": 45
+  },
+  {
+   "label": "Cautions",
+   "dir": 90
+  },
+  {
+   "label": "Interactions",
+   "dir": 135
+  },
+  {
+   "label": "Side effects",
+   "dir": 180
+  },
+  {
+   "label": "Renal, hepatic",
+   "dir": 225
+  },
+  {
+   "label": "Pregnancy, BF",
+   "dir": 270
+  },
+  {
+   "label": "Monitoring, advice",
+   "dir": 315
+  }
+ ]
+}

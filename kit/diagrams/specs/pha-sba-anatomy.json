@@ -1,0 +1,44 @@
+{
+ "id": "pha-sba-anatomy",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u19",
+ "lesson": "Single best answer questions",
+ "title": "Anatomy of an SBA",
+ "caption": "Several options may be reasonable; one is best in context.",
+ "alt": "Three parts: a short scenario (patient, medicines, results); a lead-in (\"Which is the most appropriate action?\"); five options with plausible distractors.",
+ "description": [
+  "Scenario.",
+  "Lead-in.",
+  "Five options."
+ ],
+ "terms": [
+  "a lead-in",
+  "five options",
+  "Distractors are plausible"
+ ],
+ "cols": 1,
+ "rows": 3,
+ "cover": true,
+ "rowH": 60,
+ "blocks": [
+  {
+   "label": "Scenario: patient, medicines, results",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lead-in: \"Which is the most appropriate action?\"",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Five options: plausible distractors, one best",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

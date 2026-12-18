@@ -1,0 +1,41 @@
+{
+ "id": "pha-ra-papers",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u19",
+ "lesson": "The GPhC registration assessment",
+ "title": "The registration assessment: two papers",
+ "caption": "Part 2 provides the reference extracts; bring nothing.",
+ "alt": "Two papers. Part 1: calculations, 40 questions, on-screen calculator. Part 2: clinical and professional practice, 120 SBA and EMQ questions with extracts provided.",
+ "description": [
+  "Part 1: 40 calculations.",
+  "Part 2: 120 SBA and EMQ."
+ ],
+ "terms": [
+  "Part 1",
+  "40 questions",
+  "Part 2",
+  "120 single best answer and extended matching questions",
+  "on-screen calculator"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Part 1",
+   "note": "40 calculations · on-screen calculator",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Part 2",
+   "note": "120 SBA + EMQ · extracts provided",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

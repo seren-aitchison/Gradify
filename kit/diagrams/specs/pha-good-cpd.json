@@ -1,0 +1,64 @@
+{
+ "id": "pha-good-cpd",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u19",
+ "lesson": "GPhC revalidation",
+ "title": "Writing records that count",
+ "caption": "A sample is reviewed and feedback given.",
+ "alt": "Three records. CPD: link learning to real practice and patients; describe action and impact. Peer discussion: someone you trust who understands your work, not necessarily a pharmacist. Reflective account: how you meet GPhC standards, using a recent example.",
+ "description": [
+  "CPD: impact.",
+  "Peer: trusted, any profession.",
+  "Reflective: standards."
+ ],
+ "terms": [
+  "link learning to real practice",
+  "not necessarily a pharmacist",
+  "one or more GPhC standards"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "CPD record",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Learning → action → benefit to people",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Peer discussion",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Trusted peer; needn't be a pharmacist",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Reflective account",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Meeting GPhC standards: recent example",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

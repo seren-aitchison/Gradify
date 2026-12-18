@@ -1,0 +1,78 @@
+{
+ "id": "pha-evidence-types",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u19",
+ "lesson": "Learning outcomes and evidence",
+ "title": "Evidence for the e-portfolio",
+ "caption": "Quality over quantity; remove patient-identifiable details.",
+ "alt": "Four types. Supervised learning events: case-based discussion, mini-CEX, DOPS, medication-related consultation frameworks. Multi-source feedback from colleagues and patients. Reflective accounts. Records of learning.",
+ "description": [
+  "SLEs.",
+  "MSF.",
+  "Reflective accounts.",
+  "Records of learning."
+ ],
+ "terms": [
+  "Supervised learning events",
+  "mini-CEX",
+  "Multi-source feedback",
+  "Reflective accounts"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Supervised learning events",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "CbD, mini-CEX, DOPS, MRCF",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Multi-source feedback",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Colleagues and patients",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Reflective accounts",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "On feedback",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Records of learning",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Mapped to outcomes",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

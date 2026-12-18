@@ -1,0 +1,57 @@
+{
+ "id": "pha-emq-themes",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u19",
+ "lesson": "Extended matching questions",
+ "title": "Themes that suit EMQ revision",
+ "caption": "Similar options are deliberate: find the feature that separates them.",
+ "alt": "Five themes: adverse effects; interactions; monitoring; counselling points; classifications.",
+ "description": [
+  "ADRs.",
+  "Interactions.",
+  "Monitoring.",
+  "Counselling.",
+  "Classifications."
+ ],
+ "terms": [
+  "adverse effects, interactions, monitoring, counselling points, and classifications",
+  "discriminating features"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Adverse effects",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Interactions",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Monitoring",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Counselling",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Classifications",
+   "col": 4,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "pha-pendleton-rules",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u19",
+ "lesson": "Working with your designated supervisor",
+ "title": "Pendleton's rules for feedback",
+ "caption": "Seek feedback actively; respond constructively.",
+ "alt": "A chain: the learner says what went well; the observer adds what went well; the learner says what could be better; the observer adds; agree an action plan.",
+ "description": [
+  "Learner: well.",
+  "Observer: well.",
+  "Learner: better.",
+  "Observer: better.",
+  "Plan."
+ ],
+ "terms": [
+  "Pendleton's rules",
+  "Seek feedback actively"
+ ],
+ "kind": "chain",
+ "end": "agree an action plan",
+ "steps": [
+  {
+   "label": "Learner: went well"
+  },
+  {
+   "label": "Observer: went well"
+  },
+  {
+   "label": "Learner: improve"
+  },
+  {
+   "label": "Observer: improve"
+  }
+ ]
+}
