@@ -1,0 +1,66 @@
+{
+ "id": "pha-granulation-routes",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Tablets",
+ "title": "Three ways to make tablets",
+ "caption": "Problems: capping, lamination and sticking to punches.",
+ "alt": "Three routes. Wet granulation: binder solution, dry, size, compress; robust but uses water and heat. Dry granulation: roller compaction or slugging, then mill; for moisture- or heat-sensitive drugs. Direct compression: blend and compress; simple but needs good flow.",
+ "description": [
+  "Wet: robust; water, heat.",
+  "Dry: for sensitive drugs.",
+  "Direct: simplest; needs flow."
+ ],
+ "terms": [
+  "Wet granulation",
+  "Dry granulation",
+  "Direct compression",
+  "capping"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Wet granulation",
+   "note": "binder, dry, compress",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dry granulation",
+   "note": "roller compaction",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Direct compression",
+   "note": "blend and press",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Uses water and heat",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Moisture-sensitive drugs",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Needs good flow",
+   "col": 2,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "pha-sterilisation-methods",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Sterile products and aseptic manufacture",
+ "title": "Sterilisation methods",
+ "caption": "Terminal sterilisation gives the highest sterility assurance.",
+ "alt": "Four methods. Moist heat (autoclave) 121 °C for 15 minutes: preferred for aqueous products. Dry heat 160 °C for at least 2 hours: glassware, oils. Ionising (gamma) radiation: devices, some heat-sensitive products. Filtration through 0.22 µm then aseptic filling: heat-sensitive solutions.",
+ "description": [
+  "Autoclave 121 °C 15 min.",
+  "Dry heat 160 °C 2 h.",
+  "Gamma.",
+  "0.22 µm filter."
+ ],
+ "terms": [
+  "121 °C for 15 minutes",
+  "160 °C",
+  "Ionising radiation",
+  "0.22 µm"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Moist heat",
+   "note": "121 °C, 15 min: aqueous",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dry heat",
+   "note": "160 °C, ≥ 2 h: glass, oils",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Gamma radiation",
+   "note": "devices",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "0.22 µm filtration",
+   "note": "heat-sensitive + aseptic fill",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

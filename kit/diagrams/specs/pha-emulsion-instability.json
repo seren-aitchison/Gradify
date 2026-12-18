@@ -1,0 +1,43 @@
+{
+ "id": "pha-emulsion-instability",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Emulsions",
+ "title": "From creaming to cracking",
+ "caption": "Cracked IV lipid emulsions must be discarded: large droplets risk fat embolism.",
+ "alt": "A chain of worsening instability: creaming (droplets rise or sink, reversible by shaking); flocculation (droplets cluster without merging); coalescence (droplets merge); cracking (phases separate irreversibly).",
+ "description": [
+  "Creaming: shake.",
+  "Flocculation.",
+  "Coalescence.",
+  "Cracking: discard."
+ ],
+ "terms": [
+  "Creaming",
+  "Flocculation",
+  "Coalescence",
+  "cracking",
+  "fat embolism"
+ ],
+ "kind": "chain",
+ "end": "cracked: discard",
+ "steps": [
+  {
+   "label": "Creaming",
+   "note": "reversible"
+  },
+  {
+   "label": "Flocculation",
+   "note": "clusters"
+  },
+  {
+   "label": "Coalescence",
+   "note": "merge"
+  },
+  {
+   "label": "Cracking",
+   "note": "irreversible"
+  }
+ ]
+}

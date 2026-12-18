@@ -1,0 +1,56 @@
+{
+ "id": "pha-mr-crush",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Modified-release dosage forms",
+ "title": "Can this tablet be crushed?",
+ "caption": "Crushing an MR product can dump the whole dose at once.",
+ "alt": "Is it modified release? If yes, don't crush: dose dumping; look for an alternative. If no, is it enteric coated? If yes, don't crush. If no, is it hazardous (cytotoxic) or unpleasant tasting? If yes, seek another form. If no, crushing may be acceptable: check the product information.",
+ "description": [
+  "MR: never.",
+  "Enteric: no.",
+  "Hazardous: no.",
+  "Otherwise: check."
+ ],
+ "terms": [
+  "crush or chew",
+  "dose dumping",
+  "enteric",
+  "Do not"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Plain tablet (not MR)?",
+   "yes": "b",
+   "no": "mr"
+  },
+  "b": {
+   "q": "No enteric coat?",
+   "yes": "c",
+   "no": "ent"
+  },
+  "c": {
+   "q": "Safe to handle, tolerable taste?",
+   "yes": "ok",
+   "no": "haz"
+  },
+  "mr": {
+   "outcome": "Don't crush: dose dumping",
+   "tone": "warn"
+  },
+  "ent": {
+   "outcome": "Don't crush: coat lost",
+   "tone": "warn"
+  },
+  "haz": {
+   "outcome": "Find another formulation",
+   "tone": "warn"
+  },
+  "ok": {
+   "outcome": "May be OK: check SPC",
+   "tone": "good"
+  }
+ }
+}

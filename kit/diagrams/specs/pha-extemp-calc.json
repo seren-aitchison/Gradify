@@ -1,0 +1,48 @@
+{
+ "id": "pha-extemp-calc",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Extemporaneous preparation",
+ "title": "An extemporaneous calculation, worked",
+ "caption": "Always have an independent second check.",
+ "alt": "To make 150 mL of a 10 mg in 5 mL suspension: 150 ÷ 5 = 30 doses-worth; 30 × 10 mg = 300 mg of drug, which is 30 tablets of 10 mg.",
+ "description": [
+  "150 ÷ 5 = 30.",
+  "× 10 mg = 300 mg.",
+  "= 30 × 10 mg tablets."
+ ],
+ "terms": [
+  "150 mL of a 10 mg in 5 mL suspension",
+  "300 mg",
+  "30 tablets",
+  "second check"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "150 mL ÷ 5 mL",
+   "note": "= 30",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "30 × 10 mg",
+   "note": "= 300 mg",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "300 ÷ 10 mg",
+   "note": "= 30 tablets",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

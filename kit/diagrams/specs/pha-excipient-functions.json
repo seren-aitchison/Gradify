@@ -1,0 +1,55 @@
+{
+ "id": "pha-excipient-functions",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Excipients",
+ "title": "What excipients do",
+ "caption": "Excipients aren't inert fillers: each has a job.",
+ "alt": "Excipients in the centre with five roles: solid-dose processing (fillers, binders, disintegrants, lubricants, glidants); liquid vehicles (solvents, buffers, tonicity, viscosity); stability (preservatives, antioxidants, chelators); acceptability (sweeteners, flavours, colours); release control (polymers, coatings).",
+ "description": [
+  "Solids.",
+  "Liquids.",
+  "Stability.",
+  "Acceptability.",
+  "Release."
+ ],
+ "terms": [
+  "Fillers and diluents",
+  "tonicity agents",
+  "antioxidants",
+  "Sweeteners",
+  "Release-controlling polymers"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "Excipients"
+ },
+ "arms": [
+  {
+   "label": "Solids",
+   "note": "fillers, binders",
+   "dir": 0
+  },
+  {
+   "label": "Liquids",
+   "note": "buffers, tonicity",
+   "dir": 72
+  },
+  {
+   "label": "Stability",
+   "note": "preservatives",
+   "dir": 144
+  },
+  {
+   "label": "Acceptability",
+   "note": "flavour",
+   "dir": 216
+  },
+  {
+   "label": "Release",
+   "note": "polymers, coats",
+   "dir": 288
+  }
+ ]
+}

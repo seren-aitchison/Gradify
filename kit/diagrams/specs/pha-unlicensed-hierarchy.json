@@ -1,0 +1,43 @@
+{
+ "id": "pha-unlicensed-hierarchy",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Extemporaneous preparation",
+ "title": "Before you make it yourself",
+ "caption": "Extemporaneous preparation is a last resort.",
+ "alt": "A chain in order of preference: a licensed product; a licensed product used off-label; an imported licensed product; a special from a licensed manufacturer; extemporaneous preparation.",
+ "description": [
+  "Licensed.",
+  "Off-label.",
+  "Imported.",
+  "Special.",
+  "Extemporaneous."
+ ],
+ "terms": [
+  "licensed",
+  "off-label",
+  "imported licensed product",
+  "special",
+  "last resort"
+ ],
+ "kind": "chain",
+ "end": "last resort",
+ "steps": [
+  {
+   "label": "Licensed"
+  },
+  {
+   "label": "Off-label"
+  },
+  {
+   "label": "Imported"
+  },
+  {
+   "label": "Special"
+  },
+  {
+   "label": "Extemporaneous"
+  }
+ ]
+}

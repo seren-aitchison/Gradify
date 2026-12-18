@@ -1,0 +1,55 @@
+{
+ "id": "pha-pharmaceutics-branches",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Introduction to pharmaceutics",
+ "title": "The branches of pharmaceutics",
+ "caption": "Preformulation studies feed every branch: solubility, pKa, log P, polymorphism and stability.",
+ "alt": "Pharmaceutics in the centre with five branches: physical pharmacy (solubility, particle size, flow, rheology); formulation science (excipients, dosage forms); biopharmaceutics (how the dosage form affects absorption); pharmaceutical technology (manufacture, packaging); pharmaceutical microbiology (sterility, preservation).",
+ "description": [
+  "Physical pharmacy.",
+  "Formulation.",
+  "Biopharmaceutics.",
+  "Technology.",
+  "Microbiology."
+ ],
+ "terms": [
+  "Physical pharmacy",
+  "Formulation science",
+  "Biopharmaceutics",
+  "Pharmaceutical technology",
+  "Pharmaceutical microbiology"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "Pharmaceutics"
+ },
+ "arms": [
+  {
+   "label": "Physical pharmacy",
+   "note": "solubility, flow",
+   "dir": 0
+  },
+  {
+   "label": "Formulation",
+   "note": "excipients",
+   "dir": 72
+  },
+  {
+   "label": "Biopharmaceutics",
+   "note": "absorption",
+   "dir": 144
+  },
+  {
+   "label": "Technology",
+   "note": "manufacture",
+   "dir": 216
+  },
+  {
+   "label": "Microbiology",
+   "note": "sterility",
+   "dir": 288
+  }
+ ]
+}

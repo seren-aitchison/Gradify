@@ -1,0 +1,48 @@
+{
+ "id": "pha-particle-deposition",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Inhaled dosage forms",
+ "title": "Where inhaled particles land",
+ "caption": "Rinse the mouth after inhaled corticosteroids to prevent thrush and hoarseness.",
+ "alt": "By particle size. Over about 5 µm: mouth and throat, then swallowed. About 1 to 5 µm: lower airways, where they work. Under about 1 µm: may be breathed out.",
+ "description": [
+  "> 5 µm: mouth, throat.",
+  "1–5 µm: lungs.",
+  "< 1 µm: exhaled."
+ ],
+ "terms": [
+  "1 to 5 µm",
+  "mouth and throat",
+  "breathed out",
+  "oral thrush"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "> 5 µm",
+   "note": "mouth, throat: thrush",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "1–5 µm",
+   "note": "lower airways",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "< 1 µm",
+   "note": "breathed out",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  }
+ ]
+}

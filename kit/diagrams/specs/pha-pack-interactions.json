@@ -1,0 +1,48 @@
+{
+ "id": "pha-pack-interactions",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Packaging and storage",
+ "title": "When packaging and product interact",
+ "caption": "Glyceryl trinitrate tablets stay in their original glass bottle.",
+ "alt": "Three interactions. Sorption: GTN, diazepam and insulin taken up by plastics such as PVC. Leaching: plastic components move into the product. Permeation: moisture or oxygen passes through plastic walls.",
+ "description": [
+  "Sorption.",
+  "Leaching.",
+  "Permeation."
+ ],
+ "terms": [
+  "Sorption",
+  "Leaching",
+  "Permeation",
+  "PVC"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Sorption",
+   "note": "drug into plastic: GTN, diazepam, insulin",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Leaching",
+   "note": "plastic into drug",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Permeation",
+   "note": "water, O₂ through walls",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

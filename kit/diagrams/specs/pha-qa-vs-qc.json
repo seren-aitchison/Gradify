@@ -1,0 +1,62 @@
+{
+ "id": "pha-qa-vs-qc",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Manufacturing and quality assurance",
+ "title": "QA, QC and the ICH guidelines",
+ "caption": "QC is part of QA, not the whole of it.",
+ "alt": "Quality control: tests materials and products against specifications. Quality assurance: everything that affects quality (GMP, training, documentation, audit). ICH Q8 quality by design; Q9 quality risk management; Q10 pharmaceutical quality systems.",
+ "description": [
+  "QC: testing.",
+  "QA: everything.",
+  "Q8, Q9, Q10."
+ ],
+ "terms": [
+  "Quality control",
+  "Quality assurance",
+  "ICH Q8",
+  "Q9",
+  "Q10"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "QC: test against specification",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "QA: GMP, training, documents, audit",
+   "col": 1,
+   "row": 0,
+   "cs": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Q8",
+   "note": "quality by design",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "Q9",
+   "note": "risk management",
+   "col": 1,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "Q10",
+   "note": "quality systems",
+   "col": 2,
+   "row": 1,
+   "colour": "muted"
+  }
+ ]
+}

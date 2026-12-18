@@ -1,0 +1,57 @@
+{
+ "id": "pha-surfactant-classes",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Surfactants and interfacial phenomena",
+ "title": "Surfactant classes",
+ "caption": "Surfactants can irritate, sensitise and bind preservatives.",
+ "alt": "Four classes. Anionic: sodium lauryl sulfate (wetting, detergent). Cationic: benzalkonium chloride, cetrimide (antimicrobial). Non-ionic: polysorbates (Tweens), sorbitan esters (Spans); low-irritant emulsifiers. Amphoteric: lecithin.",
+ "description": [
+  "Anionic: SLS.",
+  "Cationic: benzalkonium.",
+  "Non-ionic: Tweens, Spans.",
+  "Amphoteric: lecithin."
+ ],
+ "terms": [
+  "Anionic",
+  "Cationic",
+  "Non-ionic",
+  "Amphoteric",
+  "polysorbates"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Anionic",
+   "note": "sodium lauryl sulfate",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cationic",
+   "note": "benzalkonium: antimicrobial",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Non-ionic",
+   "note": "Tweens, Spans: low irritancy",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Amphoteric",
+   "note": "lecithin",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

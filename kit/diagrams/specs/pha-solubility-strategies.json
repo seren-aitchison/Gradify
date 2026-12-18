@@ -1,0 +1,60 @@
+{
+ "id": "pha-solubility-strategies",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Solubility and dissolution",
+ "title": "Ways to improve solubility and dissolution",
+ "caption": "For BCS Class II drugs these strategies can change bioavailability markedly.",
+ "alt": "Better dissolution in the centre with six strategies: salt formation; a more soluble polymorph or amorphous form; micronising or nanoparticles; cosolvents; surfactants or cyclodextrins; solid dispersions in polymers.",
+ "description": [
+  "Salt.",
+  "Polymorph.",
+  "Micronise.",
+  "Cosolvent.",
+  "Surfactant, cyclodextrin.",
+  "Solid dispersion."
+ ],
+ "terms": [
+  "salt",
+  "polymorph",
+  "micronising",
+  "cosolvents",
+  "cyclodextrins",
+  "solid dispersions"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Dissolve faster"
+ },
+ "arms": [
+  {
+   "label": "Salt form",
+   "dir": 0
+  },
+  {
+   "label": "Polymorph",
+   "note": "or amorphous",
+   "dir": 60
+  },
+  {
+   "label": "Micronise",
+   "note": "nanoparticles",
+   "dir": 120
+  },
+  {
+   "label": "Cosolvents",
+   "dir": 180
+  },
+  {
+   "label": "Surfactants",
+   "note": "cyclodextrins",
+   "dir": 240
+  },
+  {
+   "label": "Solid dispersion",
+   "dir": 300
+  }
+ ]
+}

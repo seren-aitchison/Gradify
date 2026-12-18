@@ -53,5 +53,12 @@
    "row": 1,
    "colour": "a4"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Modified-release dosage forms",
+   "unit": "u05"
+  }
  ]
 }

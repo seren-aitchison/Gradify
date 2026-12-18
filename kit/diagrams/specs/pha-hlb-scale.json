@@ -1,0 +1,48 @@
+{
+ "id": "pha-hlb-scale",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Surfactants and interfacial phenomena",
+ "title": "The HLB scale, with a blend worked",
+ "caption": "The HLB of a blend is the weighted average of its components.",
+ "alt": "Low HLB (about 3 to 6): water-in-oil emulsifiers. High HLB (about 8 to 18): oil-in-water emulsifiers. Worked: 60% of a surfactant with HLB 15 plus 40% of one with HLB 4.3 gives 0.6 × 15 + 0.4 × 4.3 = 10.7, suited to an o/w emulsion.",
+ "description": [
+  "Low 3–6: w/o.",
+  "High 8–18: o/w.",
+  "Blend = weighted average."
+ ],
+ "terms": [
+  "hydrophile-lipophile balance",
+  "water-in-oil",
+  "oil-in-water",
+  "weighted average"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "HLB 3–6",
+   "note": "water-in-oil",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "HLB 8–18",
+   "note": "oil-in-water",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Blend: 0.6 × 15 + 0.4 × 4.3 = 10.7 → o/w",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "muted"
+  }
+ ]
+}

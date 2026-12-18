@@ -1,0 +1,45 @@
+{
+ "id": "pha-deviation-capa",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Manufacturing and quality assurance",
+ "title": "Deviation to CAPA",
+ "caption": "Community pharmacies apply the same ideas through SOPs, near-miss logs and incident reports.",
+ "alt": "A cycle: a deviation occurs from an SOP or batch record; record it; investigate the root cause; corrective and preventive action (CAPA); change control assesses any change; self-inspection checks it worked.",
+ "description": [
+  "Deviation.",
+  "Record.",
+  "Investigate.",
+  "CAPA.",
+  "Check."
+ ],
+ "terms": [
+  "Deviations",
+  "CAPA",
+  "Change control",
+  "Self-inspection",
+  "near-miss logs"
+ ],
+ "kind": "cycle",
+ "steps": [
+  {
+   "label": "Deviation"
+  },
+  {
+   "label": "Record"
+  },
+  {
+   "label": "Investigate"
+  },
+  {
+   "label": "CAPA"
+  },
+  {
+   "label": "Change control"
+  },
+  {
+   "label": "Self-inspect"
+  }
+ ]
+}

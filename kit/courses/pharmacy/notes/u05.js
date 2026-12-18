@@ -14,6 +14,7 @@ H: Branches of pharmaceutics
 - **Biopharmaceutics**: how the dosage form affects absorption.
 - **Pharmaceutical technology**: manufacturing, packaging and quality.
 - **Pharmaceutical microbiology**: sterility and preservation.
+D: pha-pharmaceutics-branches
 H: Aims of dosage form design
 - Deliver the **right dose** reliably to the right site.
 - Keep the drug **stable** until it is used.
@@ -21,6 +22,7 @@ H: Aims of dosage form design
 - Allow **manufacture** at scale with consistent quality.
 - Match the **route** and clinical need, such as rapid action, long action or local effect.
 P: Preformulation studies measure solubility, pKa, log P, polymorphism, particle properties and stability. These guide the choice of salt form, excipients and dosage form. The same drug can behave very differently in different formulations: a modified-release tablet, an oral solution and an injection of the same drug can give very different peak levels and durations of action, which is why some products are not interchangeable.
+D: pha-dosage-aims
 X: One drug, several forms.
 > Morphine is available as an oral solution, immediate-release tablets, modified-release tablets and injections.
 > The oral solution acts quickly and is used for breakthrough pain.
@@ -53,11 +55,15 @@ H: Solubility
 - Pharmacopoeias use terms such as **very soluble** (less than 1 part of solvent per part of solute) to **practically insoluble** (more than 10,000 parts).
 - Solubility depends on the drug's structure, **pH** and pKa, temperature, crystal form (**polymorphs**) and salt form.
 - The **Biopharmaceutics Classification System (BCS)** groups drugs by solubility and permeability: Class I high and high, Class II low solubility, Class III low permeability, Class IV low and low.
+D: pha-bcs
+D: pha-solubility-terms
 H: Dissolution
 - In the **Noyes-Whitney equation**, D is the diffusion coefficient, A the surface area, Cs the solubility, C the concentration in bulk solution and h the diffusion layer thickness.
 - Dissolution increases with **surface area** (smaller particles), higher **solubility** and stirring, which thins the diffusion layer.
 - **Sink conditions**, where C stays low because the drug is absorbed, keep dissolution going.
 P: Ways to improve solubility and dissolution include forming a **salt**, choosing a more soluble **polymorph** or amorphous form, **micronising** or making nanoparticles, using **cosolvents**, **surfactants** or cyclodextrins, and making **solid dispersions** in polymers. For BCS Class II drugs, such as many antifungals and kinase inhibitors, dissolution is the main barrier to absorption, so these strategies can change bioavailability markedly.
+D: pha-solubility-strategies
+D: pha-noyes-whitney
 X: Improving a poorly soluble drug.
 > A new drug is practically insoluble in water but crosses membranes easily, so it is BCS Class II.
 > Tablets of coarse powder give low and variable blood levels.
@@ -91,6 +97,7 @@ H: Size reduction and measurement
 - Benefits: faster dissolution, better content uniformity, suitable particles for inhalation.
 - Measurement: **sieving**, **microscopy** and **laser diffraction**.
 - Results are often given as a median diameter and a size distribution.
+D: pha-particle-flow
 H: Flow and mixing
 - Small, irregular or cohesive particles flow poorly; larger, rounder particles flow better.
 - Flow is tested by **angle of repose**, **Carr's index** and **Hausner ratio** (tapped ÷ bulk density).
@@ -98,6 +105,7 @@ H: Flow and mixing
 - **Segregation**, where particles separate by size or density, can ruin content uniformity.
 - **Glidants** such as colloidal silica improve flow.
 P: Good flow is essential for tablet and capsule filling, because machines fill by volume: poor flow gives variable fill weight and therefore variable doses. Granulation enlarges and densifies particles to improve flow and reduce segregation. For low-dose potent drugs, very fine particles and careful mixing are needed to achieve content uniformity, as each tablet may contain only micrograms of drug.
+D: pha-flow-indices
 X: Checking flow.
 > A powder has a bulk density of 0.40 g/mL and a tapped density of 0.50 g/mL.
 > Carr's index = (0.50 − 0.40) ÷ 0.50 × 100 = 20%.
@@ -131,11 +139,13 @@ H: Types of flow
 - **Pseudoplastic** (shear thinning): viscosity falls as shear increases, as for many polymer solutions such as methylcellulose.
 - **Plastic** (Bingham): no flow until a **yield value** is exceeded, as for many ointments and pastes.
 - **Dilatant** (shear thickening): viscosity rises with shear, as for concentrated deflocculated suspensions.
+D: pha-rheograms
 H: Time-dependent flow
 - **Thixotropic** systems become thinner on shaking and thicken again at rest.
 - This is useful in suspensions: they pour after shaking but resist settling during storage.
 - Viscosity also falls with **temperature**, which affects pouring and spreading.
 P: Rheology affects every semisolid and liquid product. Suspensions should be viscous at rest to slow sedimentation, but thin enough to pour and measure accurately after shaking. Creams and ointments need a yield value so they stay put, but should spread easily on rubbing. Injections should be thin enough to pass through a fine needle. Viscometers and rheometers measure flow, and results are part of product specifications.
+D: pha-rheology-products
 X: A suspension design.
 > A formulator chooses xanthan gum as a suspending agent for an oral antibiotic.
 > At rest, the high viscosity slows settling of drug particles.
@@ -169,11 +179,14 @@ H: Classes of surfactant
 - **Cationic**: benzalkonium chloride and cetrimide, also used as antimicrobials.
 - **Non-ionic**: polysorbates (Tweens) and sorbitan esters (Spans), widely used as low-irritant emulsifiers.
 - **Amphoteric**: lecithin, with both charges depending on pH.
+D: chem-surfactant-interface
+D: pha-surfactant-classes
 H: Micelles and HLB
 - Above the **CMC**, surfactants form **micelles** with tails inward, which can **solubilise** poorly soluble drugs.
 - The **hydrophile-lipophile balance (HLB)** scale ranks surfactants: low HLB (about 3 to 6) favours water-in-oil emulsions; high HLB (about 8 to 18) favours oil-in-water emulsions.
 - The HLB of a blend is the weighted average of its components.
 P: Surfactants have several uses. As **wetting agents**, they help water penetrate hydrophobic powders in tablets and suspensions. As **emulsifiers**, they stabilise droplets. As **solubilisers**, they carry poorly soluble drugs in micelles, as polysorbate does in some injections. Some, such as benzalkonium chloride, are **preservatives**. Surfactants can also irritate skin and eyes, cause hypersensitivity, and bind preservatives, reducing their activity.
+D: pha-hlb-scale
 X: Blending emulsifiers.
 > A formulator needs an HLB of about 12 for an oil-in-water cream.
 > She mixes 70% polysorbate 80 (HLB 15.0) with 30% sorbitan oleate (HLB 4.3).
@@ -208,11 +221,13 @@ H: Types and components
 - **Buffers** keep pH where the drug is stable and soluble.
 - **Sweeteners**, **flavours** and colours improve acceptability.
 - **Preservatives** prevent microbial growth in multi-dose products.
+D: pha-solution-parts
 H: Advantages and disadvantages
 - Advantages: **rapid absorption** as no dissolution is needed, flexible doses, easy to swallow.
 - Disadvantages: bulky to carry, often **less stable** than solids, unpleasant taste, risk of microbial growth and dose errors from inaccurate measuring.
 - Some excipients need care: ethanol in children, sugar for dental health, and propylene glycol in neonates.
 P: Formulators balance solubility and stability. A pH that improves solubility may speed hydrolysis, and cosolvents can taste unpleasant or have their own toxicity. Pharmacists should advise on measuring doses with an oral syringe or measuring spoon rather than household spoons, and check whether a product is sugar free or contains ethanol when supplying it to children or people with diabetes or alcohol dependence.
+D: pha-solution-pros-cons
 X: Choosing a liquid.
 > A child with diabetes needs an oral liquid antibiotic.
 > The pharmacist checks the product information and chooses a sugar-free formulation.
@@ -245,11 +260,13 @@ H: Components and sedimentation
 - **Drug particles**, a **vehicle**, **wetting agents** to help water coat the particles, and **suspending agents** such as xanthan gum, tragacanth or methylcellulose.
 - **Stokes' law**: sedimentation velocity rises with the square of particle radius and the density difference, and falls with viscosity.
 - So smaller particles, a denser vehicle and higher viscosity slow settling.
+D: pha-stokes-graph
 H: Flocculated and deflocculated
 - **Deflocculated**: particles stay separate and settle slowly, but form a dense **cake** that is hard to redisperse.
 - **Flocculated**: particles form loose clusters that settle quickly into a bulky sediment that **redisperses easily**.
 - **Controlled flocculation**, using electrolytes or polymers, plus a suspending agent, gives the best balance.
 P: Suspensions are labelled "Shake the bottle", because unless they are shaken well, early doses may be too weak and later doses too strong. Many antibiotic suspensions are supplied as dry powders to be reconstituted with a set volume of water, then kept in a fridge and discarded after a stated time. Pharmacists should reconstitute accurately and show patients how to measure doses with an oral syringe.
+D: pha-floc-defloc
 X: A Stokes' law prediction.
 > A formulator halves the radius of drug particles in a suspension.
 > Because velocity depends on r², settling slows to a quarter of its previous rate.
@@ -282,6 +299,8 @@ H: Types and identification
 - **Oil-in-water (o/w)**: oil droplets in water; feels non-greasy and washes off. Examples: aqueous creams and lipid emulsions for intravenous nutrition.
 - **Water-in-oil (w/o)**: water droplets in oil; greasy and occlusive. Examples: oily creams.
 - Tests: **dilution test** (an o/w emulsion mixes with water), **dye test** (a water-soluble dye colours the continuous phase of an o/w emulsion) and **conductivity** (o/w conducts electricity).
+D: chem-colloid
+D: pha-emulsion-tests
 H: Emulsifiers and instability
 - **Emulsifying agents**: surfactants, hydrophilic colloids such as acacia, and finely divided solids.
 - **Creaming**: droplets rise or sink but can be redispersed by shaking.
@@ -289,6 +308,7 @@ H: Emulsifiers and instability
 - **Coalescence** and **cracking**: droplets merge, irreversibly separating the phases.
 - **Phase inversion**: o/w changes to w/o or the reverse.
 P: Instability can be caused by heat, freezing, microbial growth, incompatible ingredients or the wrong emulsifier. Intravenous lipid emulsions, such as those in parenteral nutrition, must be checked for cracking, because large oil droplets could cause fat embolism. Adding electrolytes or other drugs to these emulsions is controlled by compatibility data. Creaming is acceptable if shaking restores uniformity, but cracked emulsions must be discarded.
+D: pha-emulsion-instability
 X: Spotting instability.
 > A pharmacist inspects a parenteral nutrition bag before it goes to the ward.
 > She sees a yellow oily layer that does not mix when gently inverted.
@@ -322,11 +342,14 @@ H: The main types
 - **Creams**: emulsions. **Aqueous creams** (o/w) are non-greasy and need preservatives; **oily creams** (w/o) are more emollient.
 - **Gels**: polymer networks, such as carbomer, that are cooling and non-greasy, suitable for hairy areas.
 - **Pastes**: high powder content, protective and drying.
+D: pha-topical-bases
 H: Choosing and using
 - Dry, scaly skin: ointments. Weeping or moist skin and the face: creams. Scalp and hairy skin: gels, lotions or foams.
 - The base affects drug penetration: occlusive ointments increase hydration and absorption.
 - **Fingertip units** guide amounts: one fingertip unit covers an area about the size of two adult hands.
 P: Patients use what they find acceptable, so preference matters. People with sensitive skin may react to preservatives or fragrances in creams. The MHRA warns that paraffin-based and other emollients can soak into clothing and bedding and act as fuel, increasing fire risk: patients should not smoke or go near naked flames, and fabrics should be washed often. Corticosteroid creams are applied thinly, while emollients are applied liberally and often.
+D: nurs-topical-safety
+D: pha-emollient-fire
 X: Choosing a base.
 > A man has very dry, cracked eczema on his hands.
 > The pharmacist recommends an ointment-based emollient, applied often, because it is more occlusive than a cream.
@@ -360,10 +383,12 @@ H: Making tablets
 - **Dry granulation**: compact powders by roller compaction or slugging, then mill. Suits moisture- or heat-sensitive drugs.
 - **Direct compression**: compress a blend of drug and excipients without granulation; simple but needs good flow.
 - Problems include **capping**, **lamination** and **sticking** to punches.
+D: pha-granulation-routes
 H: Excipients and coatings
 - **Diluents** (lactose, microcrystalline cellulose), **binders** (povidone), **disintegrants** (croscarmellose, starch), **lubricants** (magnesium stearate) and **glidants** (colloidal silica).
 - **Film coats** protect, mask taste and aid swallowing; **enteric coats** resist stomach acid.
 P: Pharmacopoeial tests include **uniformity of mass** and **uniformity of content**, **disintegration** (uncoated tablets usually within 15 minutes), **dissolution**, **friability** (usually under 1% loss) and **crushing strength**. In practice, tablets should not be crushed or split unless this is known to be safe: crushing can destroy modified-release or enteric coatings, expose staff to hazardous drugs or give an unpleasant taste.
+D: pha-tablet-excipients
 X: A crushing request.
 > A care home nurse asks whether a resident's enteric-coated tablet can be crushed for easier swallowing.
 > The pharmacist explains that crushing would remove the acid-resistant coat.
@@ -396,11 +421,13 @@ H: Hard and soft capsules
 - **Hard capsules**: two pieces, a body and a cap, filled with powders, granules or pellets; sizes range from 000 (largest) to 5 (smallest).
 - **Soft capsules**: one piece, plasticised with glycerol or sorbitol, filled with oils or solutions, such as vitamin D or nifedipine capsules.
 - Pellets in capsules can be coated to give **modified release**.
+D: pha-hard-soft-capsules
 H: Shell materials and storage
 - **Gelatin** is the usual shell material; **hydroxypropyl methylcellulose (HPMC)** shells suit vegetarian, vegan and some religious needs.
 - Gelatin shells become **brittle** in very dry conditions and **soft and sticky** in humidity.
 - Ageing can cause gelatin **cross-linking**, slowing dissolution.
 P: Patients may ask about gelatin for religious, ethical or dietary reasons; pharmacists can check the product information and look for HPMC alternatives. Opening capsules and sprinkling the contents is sometimes allowed, as with some modified-release pellets on soft food, but it is often unlicensed and can destroy release properties. Patients should swallow capsules with water while upright, because capsules can stick in the oesophagus.
+D: pha-capsule-shells
 X: A dietary request.
 > A vegan patient asks whether her new capsules contain animal products.
 > The pharmacist checks the product information and finds a gelatin shell.
@@ -433,12 +460,16 @@ H: Types and technologies
 - **Delayed release**: **enteric (gastro-resistant) coats** dissolve above pH 5 to 6, protecting acid-labile drugs such as omeprazole or protecting the stomach.
 - **Prolonged release**: **matrix** systems (drug in a polymer that slowly dissolves or swells), **reservoir** systems (drug core with a rate-controlling membrane) and **osmotic pumps** that push drug through a laser-drilled hole.
 - Release can also be targeted to the colon, as with some mesalazine products.
+D: pha-mr-curves
+D: pha-mr-types
 H: Safe use
 - Do not **crush or chew**: this can cause **dose dumping**, releasing the whole dose at once.
 - Alcohol can disrupt some formulations and cause dose dumping.
 - Osmotic tablet shells may appear intact in stools; this is normal.
 - Some products are not interchangeable, so the **MHRA** advises prescribing some by brand, such as some modified-release nifedipine and diltiazem products, theophylline and lithium.
 P: Modified-release products have clear benefits: once-daily dosing improves adherence, steady levels reduce peak-related side effects, and enteric coats protect drugs and stomachs. But they also have risks. Release depends on transit through the gut, so they may be unsuitable for people with very rapid transit or short bowel. Pharmacists should check that the formulation is right for the patient and that brand continuity is maintained where needed.
+D: pha-keep-brand
+D: pha-mr-crush
 X: A brand switch.
 > A patient's repeat prescription for a modified-release diltiazem product is written generically.
 > The pharmacist notes that different brands have different release profiles.
@@ -473,6 +504,7 @@ H: Functions
 - Preservatives, antioxidants and chelating agents for stability.
 - Sweeteners, flavours and colours for acceptability.
 - Release-controlling polymers and coatings.
+D: pha-excipient-functions
 H: Excipients with known effects
 - **Lactose**: usually tolerated by people with lactose intolerance in tablet amounts, but declared.
 - **Aspartame**: a source of phenylalanine, important in **phenylketonuria**.
@@ -481,6 +513,7 @@ H: Excipients with known effects
 - **Propylene glycol** and **benzyl alcohol**: toxicity risk in neonates.
 - **Gelatin** and some colourants: dietary, religious or allergy concerns.
 P: Excipients with known effects are listed in the product information and patient leaflet. Pharmacists check them for patients with allergies, intolerances, dietary or religious needs, diabetes, phenylketonuria or alcohol dependence, and for neonates. Different brands of the same drug may contain different excipients, so switching brand can matter. When no suitable product exists, an unlicensed special may be needed.
+D: pha-excipient-effects
 X: Checking an excipient.
 > A child with phenylketonuria is prescribed a chewable tablet.
 > The pharmacist checks the product information and finds aspartame.
@@ -514,6 +547,8 @@ H: Routes and products
 - **Intramuscular** (IM) and **subcutaneous** (SC): slower absorption; depot formulations possible.
 - **Intradermal**, **intrathecal** and **epidural** routes for specialist uses.
 - **Small-volume** parenterals (ampoules and vials) and **large-volume** parenterals (infusion bags).
+D: pha-never-event-vinca
+D: nurs-iv-methods
 H: Quality requirements
 - **Sterile** and **pyrogen-free**; endotoxins are tested by the limulus amebocyte lysate (LAL) or recombinant tests.
 - **Free from visible particles**.
@@ -521,6 +556,7 @@ H: Quality requirements
 - **Water for injections** is the usual vehicle.
 - Multi-dose vials need **preservatives**; intrathecal products must be preservative free.
 P: Parenteral errors can cause serious harm. Wrong-route errors, such as intrathecal vincristine, are fatal and are NHS **Never Events**; vinca alkaloids are given in minibags rather than syringes to prevent this. Pharmacists check doses, dilutions, rates, compatibility and stability, and use resources such as the Injectable Medicines Guide. Isotonic sodium chloride 0.9% contains 9 g of sodium chloride per litre.
+D: pha-parenteral-requirements
 X: A compatibility check.
 > A nurse wants to add a drug to a running infusion of another medicine.
 > The pharmacist checks compatibility data and finds the drugs precipitate when mixed.
@@ -555,12 +591,15 @@ H: Sterilisation methods
 - **Ionising radiation**, such as gamma rays, for devices and some heat-sensitive products.
 - **Filtration** through a **0.22 µm** filter for heat-sensitive solutions, followed by aseptic filling.
 - Terminal sterilisation is preferred because it gives the highest **sterility assurance**.
+D: nurs-decontamination-levels
+D: pha-sterilisation-methods
 H: Aseptic processing
 - Used when products cannot be terminally sterilised.
 - Carried out in **Grade A** zones (laminar airflow cabinets or **isolators**) within controlled background rooms.
 - Staff are trained, gowned and monitored; processes are validated by **media fills**.
 - Environmental monitoring checks air, surfaces and gloves.
 P: Hospital pharmacy **aseptic units** prepare products such as parenteral nutrition, chemotherapy, monoclonal antibodies and ready-to-administer injections (CIVAS). They work under GMP or specials licences, or under pharmacy exemptions with strict standards and audit. Products have short expiries because aseptic processing cannot guarantee the same level of sterility as terminal sterilisation. Cytotoxic products are made in negative-pressure isolators to protect staff.
+D: pha-sterile-choice
 X: Making chemotherapy.
 > An aseptic unit receives a prescription for an intravenous chemotherapy dose.
 > A pharmacist checks the prescription, worksheet and calculations.
@@ -594,12 +633,14 @@ H: Types and requirements
 - Must be **sterile**, ideally **isotonic** and close to tear **pH**, and free of irritant particles.
 - Multi-dose drops contain preservatives such as **benzalkonium chloride** and are usually discarded **28 days** after opening.
 - **Preservative-free** single-dose units suit people with preservative sensitivity, long-term glaucoma treatment or soft contact lenses.
+D: pha-eye-drop-steps
 H: Absorption and technique
 - A drop is about 30 to 50 µL, but the eye holds only about 7 to 10 µL, so **one drop** is enough.
 - Most of a drop drains away within minutes into the nasolacrimal duct, where it can be absorbed systemically.
 - **Nasolacrimal occlusion** and closing the eye for a minute or two reduce systemic effects, such as from timolol.
 - Wait about **5 minutes** between different drops; apply ointments last.
 P: Benzalkonium chloride can damage the corneal surface with long-term use and is absorbed by soft contact lenses, so patients should usually remove lenses before using preserved drops and wait about 15 minutes before reinserting them. Patients should wash their hands, avoid touching the tip to the eye, and not share eye products. Many find instilling drops difficult, and compliance aids can help.
+D: pha-eye-drop-volume
 X: Counselling on glaucoma drops.
 > A patient with asthma is prescribed timolol eye drops.
 > The pharmacist notes that timolol is a beta-blocker and can be absorbed systemically.
@@ -633,12 +674,15 @@ H: Devices
 - **DPIs**: breath actuated, needing a **quick, forceful** inhalation; no coordination needed.
 - **Soft mist inhalers**: a slow-moving mist that is easier to inhale.
 - **Nebulisers**: convert solutions into a mist for patients unable to use inhalers.
+D: nurs-inhaler-devices
+D: pha-inhaler-breath
 H: Particle size and deposition
 - Particles of about **1 to 5 µm** reach the lower airways.
 - Larger particles deposit in the mouth and throat and are swallowed.
 - Particles under about 1 µm may be breathed out.
 - Inhaled corticosteroid deposited in the mouth can cause **oral thrush** and hoarseness, so patients rinse their mouths after use.
 P: Poor technique is very common and reduces benefit. Pharmacists should check technique at every opportunity, using placebo devices or watching patients use their own. The choice of device should consider the patient's inspiratory flow, coordination, dexterity and preference. pMDIs use propellants with a high carbon footprint, so UK guidance encourages lower-carbon devices, such as DPIs, where clinically suitable.
+D: pha-particle-deposition
 X: Choosing a device.
 > An older woman with arthritis struggles to press her pMDI and breathe in at the same time.
 > The pharmacist checks her inspiratory flow and finds it strong enough for a DPI.
@@ -672,12 +716,15 @@ H: Crossing the skin
 - Drugs cross by **passive diffusion**, described by Fick's law, through or between cells and via hair follicles.
 - Suitable drugs are **potent** (low daily dose), have **moderate lipophilicity** and a low molecular weight (usually under about 500).
 - Hydration, occlusion, temperature and skin damage increase absorption.
+D: pha-transdermal-candidate
 H: Patch design and examples
 - **Reservoir patches**: drug in a reservoir with a rate-controlling membrane.
 - **Matrix patches**: drug dispersed in the adhesive or a polymer matrix.
 - Examples: **fentanyl**, **buprenorphine**, **nicotine**, **oestradiol** for HRT, **rivastigmine** and **glyceryl trinitrate**.
 - Benefits: steady levels, avoids first-pass metabolism, useful when swallowing is difficult.
 P: Heat increases absorption, so patients using **fentanyl patches** must avoid hot water bottles, electric blankets, saunas and hot baths, and seek advice if they have a fever; the MHRA has warned about accidental overdose. Patches are applied to clean, dry, hairless skin, with **site rotation**. Used patches still contain drug, so they are **folded in half**, sticky sides together, and disposed of safely, because children and pets have been harmed by exposure.
+D: nurs-patch-steps
+D: pha-fentanyl-patch-heat
 X: Patch counselling.
 > A patient is starting a 72-hour fentanyl patch for chronic cancer pain.
 > The pharmacist explains to apply it to clean, dry, hairless skin on the upper arm or chest and rotate sites.
@@ -711,12 +758,14 @@ H: Products and bases
 - **Enemas**: liquids or foams for rectal use, such as mesalazine or corticosteroid enemas in ulcerative colitis.
 - **Pessaries**, vaginal creams, gels and rings, such as clotrimazole pessaries or oestradiol vaginal tablets.
 - Rectal tubes of diazepam and paracetamol suppositories are used when oral dosing is not possible.
+D: pha-suppository-bases
 H: Absorption
 - Rectal absorption can be slow and variable.
 - The lower rectum drains partly into veins that bypass the liver, so **first-pass metabolism** can be partly avoided.
 - The upper rectum drains into the portal system.
 - Vaginal absorption is mainly used for **local** effects but can be systemic.
 P: Rectal and vaginal routes are useful in vomiting, unconsciousness, seizures, swallowing difficulties and palliative care, and for local treatment. Patients may find them embarrassing, so clear, private counselling is important. For suppositories, the patient lies on their side and inserts the suppository beyond the anal sphincter. Some products, such as vaginal creams, may weaken latex condoms and diaphragms, which affects contraception.
+D: pha-rectal-drainage
 X: Counselling on a pessary.
 > A woman is supplied a clotrimazole pessary for vaginal thrush.
 > The pharmacist explains to insert it high into the vagina at bedtime, lying on her back with knees bent.
@@ -749,6 +798,7 @@ H: When it is appropriate
 - Only when no suitable **licensed** medicine is available, for example for children who need a liquid of an unusual strength.
 - Prefer, in order: a licensed product, a licensed product used off-label, an imported licensed product, then a **special** from a licensed manufacturer.
 - Extemporaneous preparation is a last resort when these are unsuitable or not available in time.
+D: pha-unlicensed-hierarchy
 H: Good practice
 - Use a recognised **formula** with stability data, such as from pharmacopoeias or professional sources.
 - Use **pharmaceutical-grade** ingredients and calibrated equipment.
@@ -756,6 +806,7 @@ H: Good practice
 - Give a **short expiry** based on data, and label clearly.
 - The prescriber and patient should know the product is unlicensed.
 P: Extemporaneous products lack the quality testing of licensed medicines, and errors have caused serious harm, especially with concentrated ingredients and calculations. Pharmacists must be competent, follow standard operating procedures and consider whether a special or another formulation would be safer. Accurate calculation is essential: for example, making 150 mL of a 10 mg in 5 mL suspension needs 300 mg of drug, which is 30 tablets of 10 mg.
+D: pha-extemp-calc
 X: Calculating a preparation.
 > A prescription asks for 100 mL of a 5 mg in 5 mL oral suspension, with no licensed product available.
 > The total drug needed is 100 mL ÷ 5 mL × 5 mg = 100 mg.
@@ -791,12 +842,16 @@ H: Functions and types
 - **Glass**: Type I borosilicate for injections; other types for oral products. Amber glass blocks light.
 - **Plastics**: light, unbreakable, but may be permeable or interact.
 - **Child-resistant closures** and **tamper-evident** seals.
+D: pha-degradation-protect
 H: Interactions with packaging
 - **Sorption**: drugs such as glyceryl trinitrate, diazepam and insulin can be taken up by some plastics such as PVC.
 - **Leaching**: components of plastics may move into the product.
 - **Permeation**: moisture or oxygen passes through plastic walls.
 - Glyceryl trinitrate tablets are kept in their original glass bottle.
 P: Storage requirements are set from stability data: "store below 25 °C", "store in a refrigerator (2 to 8 °C)" or "protect from light". Vaccines and many biologics need a strict **cold chain**, with fridge temperatures monitored and recorded daily, and any breach investigated before stock is used. Patients should keep medicines in original packaging, away from heat and moisture, such as bathrooms, and out of the reach and sight of children.
+D: pha-expiry-types
+D: pha-cold-chain
+D: pha-pack-interactions
 X: A cold chain breach.
 > A pharmacy fridge alarm shows the temperature reached 12 °C overnight.
 > The team quarantines the vaccines and other fridge items and labels them "do not use".
@@ -830,12 +885,14 @@ H: Contamination
 - Consequences: infection, toxins, spoilage, loss of potency and changes in appearance or smell.
 - **Water-containing** products, such as aqueous creams, oral liquids and eye drops, are most at risk.
 - Non-sterile products must meet **microbial limits**, such as total aerobic microbial count (TAMC).
+D: pha-preservative-table
 H: Preservatives
 - Examples: **parabens** (hydroxybenzoates), **benzalkonium chloride**, **chlorocresol**, **benzyl alcohol**, **sorbic acid** and **benzoic acid**.
 - Efficacy depends on **concentration**, **pH**, binding to other ingredients and containers, and the oil-water ratio.
 - Weak acid preservatives, such as sorbic and benzoic acids, work best at low pH where they are un-ionised.
 - Preservatives can be inactivated by surfactants such as polysorbates, or absorbed by plastics and rubber.
 P: Preservative efficacy is tested by challenging the product with organisms such as Pseudomonas aeruginosa, Staphylococcus aureus, Candida albicans and Aspergillus brasiliensis and showing the required reduction over time. Preservatives also have drawbacks: parabens and some others can cause sensitisation, benzalkonium can damage the eye surface, and benzyl alcohol is toxic in neonates. Good manufacturing and sensible in-use expiry dates reduce reliance on preservatives.
+D: pha-preservative-factors
 X: A preservative problem.
 > A formulator adds a paraben to a cream that also contains polysorbate 80.
 > Challenge testing shows poor preservative efficacy.
@@ -869,6 +926,8 @@ H: QA, QC and GMP
 - **Quality assurance** covers everything that affects quality, including GMP, training, documentation and audit.
 - **ICH Q8** quality by design, **Q9** quality risk management and **Q10** pharmaceutical quality systems guide modern practice.
 - **Process validation** shows a process consistently produces quality products.
+D: pha-batch-release
+D: pha-qa-vs-qc
 H: The quality system
 - **Standard operating procedures**, batch records and training.
 - **Deviations** are recorded and investigated, leading to **CAPA**.
@@ -876,6 +935,7 @@ H: The quality system
 - **Self-inspection**, audits and regulatory inspections.
 - **Complaints** and **recalls** procedures.
 P: In the UK, manufacturers need a manufacturer's licence from the MHRA, and makers of specials need a specials licence. Hospital pharmacies that make products such as aseptic preparations may work under these licences or under exemptions that allow preparation under the supervision of a pharmacist, with strict standards and external audit. Community pharmacies apply the same principles through SOPs, near-miss logs, incident reporting and audits.
+D: pha-deviation-capa
 X: A deviation and CAPA.
 > During tablet manufacture, a compression machine produces tablets below the weight limit.
 > The deviation is recorded and the affected tablets are quarantined.

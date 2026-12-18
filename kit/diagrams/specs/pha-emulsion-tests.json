@@ -1,0 +1,102 @@
+{
+ "id": "pha-emulsion-tests",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Emulsions",
+ "title": "Telling o/w from w/o",
+ "caption": "Aqueous creams and IV lipid emulsions are o/w; oily creams are w/o.",
+ "alt": "Three tests. Dilution: o/w mixes with water; w/o doesn't. Dye: a water-soluble dye colours the continuous phase of o/w. Conductivity: o/w conducts; w/o doesn't.",
+ "description": [
+  "Dilution.",
+  "Dye.",
+  "Conductivity."
+ ],
+ "terms": [
+  "dilution test",
+  "dye test",
+  "conductivity",
+  "Oil-in-water",
+  "Water-in-oil"
+ ],
+ "cols": 3,
+ "rows": 4,
+ "cover": true,
+ "rowH": 56,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Water-soluble dye",
+   "col": 0,
+   "row": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "Colours it all",
+   "col": 1,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "Droplets only",
+   "col": 2,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Test",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "o/w",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "w/o",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Dilute with water",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "Mixes",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Doesn't mix",
+   "col": 2,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Conductivity",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "Conducts",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Doesn't",
+   "col": 2,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

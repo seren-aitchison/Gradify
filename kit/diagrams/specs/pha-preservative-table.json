@@ -1,0 +1,57 @@
+{
+ "id": "pha-preservative-table",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Pharmaceutical microbiology and preservation",
+ "title": "Common preservatives and their drawbacks",
+ "caption": "Efficacy is proven by challenge testing with Pseudomonas, Staph aureus, Candida and Aspergillus.",
+ "alt": "Four examples. Parabens: sensitisation. Benzalkonium chloride: corneal damage with long-term use. Benzyl alcohol: toxic in neonates. Sorbic and benzoic acids: need low pH.",
+ "description": [
+  "Parabens.",
+  "Benzalkonium.",
+  "Benzyl alcohol.",
+  "Sorbic, benzoic acid."
+ ],
+ "terms": [
+  "parabens",
+  "benzalkonium",
+  "benzyl alcohol",
+  "sorbic and benzoic acids",
+  "Pseudomonas aeruginosa"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Parabens",
+   "note": "sensitisation",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Benzalkonium",
+   "note": "eye surface damage",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Benzyl alcohol",
+   "note": "neonatal toxicity",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Sorbic, benzoic acid",
+   "note": "need low pH",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

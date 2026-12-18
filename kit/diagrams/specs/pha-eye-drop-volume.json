@@ -1,0 +1,49 @@
+{
+ "id": "pha-eye-drop-volume",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Ophthalmic preparations",
+ "title": "Why one drop is enough",
+ "caption": "Wait about 5 minutes between different drops; ointments last.",
+ "alt": "A drop is about 30 to 50 µL; the eye holds only about 7 to 10 µL. The excess drains into the nasolacrimal duct and can be absorbed systemically (timolol). Nasolacrimal occlusion and closing the eye reduce this.",
+ "description": [
+  "Drop 30–50 µL.",
+  "Eye holds 7–10 µL.",
+  "Excess → nasolacrimal duct."
+ ],
+ "terms": [
+  "30 to 50 µL",
+  "7 to 10 µL",
+  "one drop",
+  "Nasolacrimal occlusion",
+  "timolol"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "One drop",
+   "note": "30–50 µL",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Eye holds",
+   "note": "7–10 µL",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "The rest drains",
+   "note": "systemic: occlude duct",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

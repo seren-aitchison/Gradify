@@ -1,0 +1,74 @@
+{
+ "id": "pha-excipient-effects",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Excipients",
+ "title": "Excipients with known effects",
+ "caption": "Switching brand can change excipients.",
+ "alt": "Six to check. Aspartame: phenylalanine, matters in phenylketonuria. Lactose: declared; usually tolerated. Ethanol, sucrose, sodium, potassium: diabetes, alcohol dependence, diet. Arachis (peanut) oil and soya: allergy. Propylene glycol and benzyl alcohol: neonatal toxicity. Gelatin and colourants: religious, dietary, allergy.",
+ "description": [
+  "Aspartame: PKU.",
+  "Lactose.",
+  "Ethanol, sugar, sodium.",
+  "Peanut, soya.",
+  "PG, benzyl alcohol: neonates.",
+  "Gelatin."
+ ],
+ "terms": [
+  "Aspartame",
+  "phenylketonuria",
+  "Arachis",
+  "benzyl alcohol",
+  "Gelatin",
+  "Lactose"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Aspartame",
+   "note": "phenylketonuria",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Lactose",
+   "note": "declared; usually OK",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ethanol, sugar, Na, K",
+   "note": "diabetes, alcohol, diet",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Arachis oil, soya",
+   "note": "allergy",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "PG, benzyl alcohol",
+   "note": "neonates",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Gelatin, colours",
+   "note": "religion, diet",
+   "col": 2,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

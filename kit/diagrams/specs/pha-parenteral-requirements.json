@@ -1,0 +1,52 @@
+{
+ "id": "pha-parenteral-requirements",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Parenteral products",
+ "title": "What every injection must be",
+ "caption": "Intrathecal products must be preservative free.",
+ "alt": "An injection in the centre with five requirements: sterile; pyrogen-free (endotoxin tested by LAL or recombinant tests); free from visible particles; ideally isotonic and near physiological pH; water for injections as vehicle.",
+ "description": [
+  "Sterile.",
+  "Pyrogen-free.",
+  "Particle-free.",
+  "Isotonic, right pH.",
+  "Water for injections."
+ ],
+ "terms": [
+  "Sterile",
+  "pyrogen-free",
+  "visible particles",
+  "isotonic",
+  "Water for injections"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Injection"
+ },
+ "arms": [
+  {
+   "label": "Sterile",
+   "dir": 0
+  },
+  {
+   "label": "Pyrogen-free",
+   "note": "LAL test",
+   "dir": 72
+  },
+  {
+   "label": "No particles",
+   "dir": 144
+  },
+  {
+   "label": "Isotonic, pH",
+   "dir": 216
+  },
+  {
+   "label": "WFI vehicle",
+   "dir": 288
+  }
+ ]
+}

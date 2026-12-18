@@ -1,0 +1,55 @@
+{
+ "id": "pha-flow-indices",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Particle size and powders",
+ "title": "Measuring powder flow",
+ "caption": "Machines fill by volume: poor flow means variable doses.",
+ "alt": "Carr's index and Hausner ratio from bulk and tapped density. Good flow: Carr's index under about 15%, Hausner ratio under 1.25. Worked: bulk 0.40 g/mL, tapped 0.48 g/mL gives Hausner 1.2 and Carr's index 16.7%: borderline.",
+ "description": [
+  "Hausner = tapped ÷ bulk.",
+  "Good: < 1.25.",
+  "Carr's: < 15%."
+ ],
+ "terms": [
+  "Carr's index",
+  "Hausner ratio",
+  "under 1.25",
+  "angle of repose"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Hausner = tapped ÷ bulk",
+   "note": "good < 1.25",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Carr's = (tapped − bulk) ÷ tapped",
+   "note": "good < 15%",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Angle of repose",
+   "note": "lower = better flow",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Example: bulk 0.40, tapped 0.48 g/mL → Hausner 1.2, Carr's 16.7%: borderline",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "muted"
+  }
+ ]
+}

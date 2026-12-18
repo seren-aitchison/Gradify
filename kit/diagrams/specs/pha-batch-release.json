@@ -38,5 +38,12 @@
   {
    "label": "Release"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Manufacturing and quality assurance",
+   "unit": "u05"
+  }
  ]
 }

@@ -1,0 +1,36 @@
+{
+ "id": "pha-sterile-choice",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Sterile products and aseptic manufacture",
+ "title": "Choosing how to make it sterile",
+ "caption": "Aseptic products get short expiries: sterility can't be assured as well.",
+ "alt": "Can the product survive heat? If yes, terminal sterilisation by autoclave (or dry heat for oils). If no, filter through 0.22 µm and fill aseptically in a Grade A zone, validated by media fills.",
+ "description": [
+  "Heat-stable: terminal.",
+  "Heat-labile: filter + aseptic."
+ ],
+ "terms": [
+  "Terminal sterilisation",
+  "Grade A",
+  "media fills",
+  "isolators"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Withstands heat?",
+   "yes": "t",
+   "no": "f"
+  },
+  "t": {
+   "outcome": "Terminal: autoclave",
+   "tone": "good"
+  },
+  "f": {
+   "outcome": "0.22 µm filter, aseptic fill (Grade A)",
+   "tone": "neutral"
+  }
+ }
+}

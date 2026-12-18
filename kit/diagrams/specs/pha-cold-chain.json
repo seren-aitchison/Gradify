@@ -1,0 +1,39 @@
+{
+ "id": "pha-cold-chain",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Packaging and storage",
+ "title": "The cold chain",
+ "caption": "Keep medicines away from heat and moisture: not in the bathroom.",
+ "alt": "A cycle for vaccines and biologics: store at 2 to 8 °C; monitor and record fridge temperatures daily; if out of range, quarantine stock and investigate the breach before use; restore and resume.",
+ "description": [
+  "2–8 °C.",
+  "Record daily.",
+  "Breach: quarantine.",
+  "Investigate."
+ ],
+ "terms": [
+  "cold chain",
+  "2 to 8 °C",
+  "monitored and recorded daily",
+  "breach"
+ ],
+ "kind": "cycle",
+ "steps": [
+  {
+   "label": "Store 2–8 °C"
+  },
+  {
+   "label": "Record daily"
+  },
+  {
+   "label": "Breach?",
+   "note": "quarantine"
+  },
+  {
+   "label": "Investigate",
+   "note": "before use"
+  }
+ ]
+}

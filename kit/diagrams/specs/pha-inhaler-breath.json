@@ -1,0 +1,57 @@
+{
+ "id": "pha-inhaler-breath",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Inhaled dosage forms",
+ "title": "Device, breath and technique",
+ "caption": "Check technique at every opportunity.",
+ "alt": "Four devices. pMDI: slow, steady breath, coordinated with pressing; a spacer helps. DPI: quick, forceful breath; no coordination needed. Soft mist: slow-moving mist, easier. Nebuliser: for those unable to use inhalers.",
+ "description": [
+  "pMDI: slow.",
+  "DPI: fast.",
+  "Soft mist.",
+  "Nebuliser."
+ ],
+ "terms": [
+  "pMDIs",
+  "DPIs",
+  "Soft mist inhalers",
+  "Nebulisers",
+  "quick, forceful"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "pMDI",
+   "note": "slow, steady; spacer",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "DPI",
+   "note": "quick, forceful",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Soft mist",
+   "note": "slow mist",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Nebuliser",
+   "note": "can't use inhalers",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

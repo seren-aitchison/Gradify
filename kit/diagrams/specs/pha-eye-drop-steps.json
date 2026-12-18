@@ -1,0 +1,45 @@
+{
+ "id": "pha-eye-drop-steps",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Ophthalmic preparations",
+ "title": "Using eye drops well",
+ "caption": "Benzalkonium is absorbed by soft lenses: remove them and wait about 15 minutes.",
+ "alt": "A chain: wash hands; remove soft contact lenses; one drop without touching the tip to the eye; close the eye and press the inner corner for a minute or two; wait 5 minutes before another drop; discard multi-dose bottles 28 days after opening.",
+ "description": [
+  "Wash hands.",
+  "Lenses out.",
+  "One drop.",
+  "Occlude.",
+  "Wait 5 min.",
+  "Discard at 28 days."
+ ],
+ "terms": [
+  "28 days",
+  "wait about 15 minutes",
+  "about 5 minutes",
+  "benzalkonium chloride"
+ ],
+ "kind": "chain",
+ "end": "discard 28 days after opening",
+ "steps": [
+  {
+   "label": "Wash hands"
+  },
+  {
+   "label": "Lenses out"
+  },
+  {
+   "label": "One drop",
+   "note": "tip off the eye"
+  },
+  {
+   "label": "Close, press corner"
+  },
+  {
+   "label": "Wait 5 min",
+   "note": "next drop"
+  }
+ ]
+}

@@ -53,5 +53,12 @@
    "note": "fluids, heparin, insulin; via a pump",
    "colour": "a5"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Parenteral products",
+   "unit": "u05"
+  }
  ]
 }

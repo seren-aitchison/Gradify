@@ -1,0 +1,49 @@
+{
+ "id": "pha-suppository-bases",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Rectal and vaginal dosage forms",
+ "title": "Suppository bases and uses",
+ "caption": "Some vaginal creams weaken latex condoms and diaphragms.",
+ "alt": "Fatty bases (hard fat, theobroma oil): melt at body temperature. Water-soluble bases (glycerol-gelatin, macrogols): dissolve in body fluids. Uses: vomiting, seizures (rectal diazepam), swallowing difficulty, palliative care, local treatment (mesalazine enemas, clotrimazole pessaries).",
+ "description": [
+  "Fatty: melt.",
+  "Water-soluble: dissolve.",
+  "When oral isn't possible."
+ ],
+ "terms": [
+  "fatty bases",
+  "water-soluble bases",
+  "theobroma oil",
+  "macrogols",
+  "latex condoms"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Fatty base",
+   "note": "melts at 37 °C",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Water-soluble base",
+   "note": "dissolves in fluid",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Uses: vomiting, seizures, can't swallow, palliative care, local treatment",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "muted"
+  }
+ ]
+}

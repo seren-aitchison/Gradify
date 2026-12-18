@@ -1,0 +1,142 @@
+{
+ "id": "pha-rheograms",
+ "renderer": "graph",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Rheology",
+ "title": "Four kinds of flow",
+ "caption": "Illustrative rheograms. Viscosity is the slope: stress ÷ shear rate.",
+ "alt": "Shear stress against shear rate. Newtonian: a straight line through the origin (water, syrup), constant slope. Pseudoplastic: starts steep and flattens, so it thins as shear rises. Plastic (Bingham): no flow until a yield value of 3, then a straight line (ointments, pastes). Dilatant: starts flat and steepens, so it thickens.",
+ "description": [
+  "Newtonian: straight.",
+  "Pseudoplastic: flattens.",
+  "Plastic: yield value.",
+  "Dilatant: steepens."
+ ],
+ "terms": [
+  "Newtonian",
+  "Pseudoplastic",
+  "yield value",
+  "Dilatant"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   10
+  ],
+  "y": [
+   0,
+   14
+  ]
+ },
+ "ticks": [
+  [
+   2,
+   4,
+   6,
+   8,
+   10
+  ],
+  [
+   3,
+   6,
+   9,
+   12
+  ]
+ ],
+ "grid": [
+  1,
+  1
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "shear rate",
+  "shear stress"
+ ],
+ "curves": [
+  {
+   "expr": "0.6*x",
+   "domain": [
+    0,
+    10
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "Newtonian",
+   "labelAt": [
+    8.5,
+    3.7
+   ]
+  },
+  {
+   "expr": "2.4*sqrt(x)",
+   "domain": [
+    0,
+    10
+   ],
+   "colour": "a2",
+   "width": 3,
+   "label": "pseudoplastic",
+   "labelAt": [
+    5.4,
+    4.3
+   ]
+  },
+  {
+   "expr": "3+0.6*x",
+   "domain": [
+    0,
+    10
+   ],
+   "colour": "a4",
+   "width": 3,
+   "label": "plastic",
+   "labelAt": [
+    2,
+    6.4
+   ]
+  },
+  {
+   "expr": "0.13*x^2",
+   "domain": [
+    0,
+    10
+   ],
+   "colour": "a3",
+   "width": 3,
+   "label": "dilatant",
+   "labelAt": [
+    8.6,
+    12.4
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 0,
+   "y": 3,
+   "label": "yield value",
+   "anchor": "start",
+   "dx": 8,
+   "dy": 16,
+   "colour": "a4"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "3+0.6*x",
+   "x": 0,
+   "between": [
+    2.99,
+    3.01
+   ],
+   "name": "yield value"
+  }
+ ]
+}

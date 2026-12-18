@@ -1,0 +1,117 @@
+{
+ "id": "pha-stokes-graph",
+ "renderer": "graph",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Suspensions",
+ "title": "Stokes' law: particle size and settling",
+ "caption": "Illustrative. Velocity ∝ r² × density difference ÷ viscosity: halve the radius, quarter the speed.",
+ "alt": "Relative sedimentation velocity against particle radius in micrometres. Velocity rises with the square of radius: radius 10 gives 100 units, radius 5 gives 25. A vehicle twice as viscous halves every value.",
+ "description": [
+  "v ∝ r².",
+  "Halve r: quarter v.",
+  "Double viscosity: halve v."
+ ],
+ "terms": [
+  "Stokes' law",
+  "square of particle radius",
+  "falls with viscosity"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   10
+  ],
+  "y": [
+   0,
+   100
+  ]
+ },
+ "ticks": [
+  [
+   2,
+   4,
+   6,
+   8,
+   10
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "grid": [
+  1,
+  25
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "particle radius (µm)",
+  "settling speed (relative)"
+ ],
+ "curves": [
+  {
+   "expr": "x^2",
+   "domain": [
+    0,
+    10
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "water-like vehicle",
+   "labelAt": [
+    5.3,
+    60
+   ]
+  },
+  {
+   "expr": "0.5*x^2",
+   "domain": [
+    0,
+    10
+   ],
+   "colour": "a2",
+   "width": 3,
+   "label": "twice as viscous",
+   "labelAt": [
+    8.4,
+    24
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 5,
+   "y": 25,
+   "label": "r 5: 25",
+   "anchor": "end",
+   "dx": -6,
+   "dy": -10,
+   "colour": "a1"
+  },
+  {
+   "x": 10,
+   "y": 100,
+   "colour": "a1"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "x^2",
+   "x": 5,
+   "between": [
+    24.9,
+    25.1
+   ],
+   "name": "r 5"
+  }
+ ]
+}

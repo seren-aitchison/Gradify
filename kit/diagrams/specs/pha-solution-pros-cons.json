@@ -1,0 +1,51 @@
+{
+ "id": "pha-solution-pros-cons",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Solutions",
+ "title": "Solutions: for and against",
+ "caption": "Measure with an oral syringe, not a household spoon.",
+ "alt": "For: rapid absorption (no dissolution), flexible doses, easy to swallow. Against: bulky, often less stable, unpleasant taste, microbial growth, measuring errors. Watch excipients: ethanol in children, sugar and teeth, propylene glycol in neonates.",
+ "description": [
+  "For: fast, flexible.",
+  "Against: stability, measuring.",
+  "Excipient care."
+ ],
+ "terms": [
+  "rapid absorption",
+  "less stable",
+  "ethanol in children",
+  "propylene glycol in neonates",
+  "oral syringe"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "For",
+   "note": "fast absorption; flexible dose; easy to swallow",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Against",
+   "note": "bulky; less stable; taste; measuring errors",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Excipients to check: ethanol (children), sugar (teeth, diabetes), propylene glycol (neonates)",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "muted"
+  }
+ ]
+}

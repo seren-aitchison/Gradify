@@ -1,0 +1,72 @@
+{
+ "id": "pha-tablet-excipients",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Tablets",
+ "title": "Tablet excipients and tests",
+ "caption": "Uncoated tablets usually disintegrate within 15 minutes; friability usually under 1% loss.",
+ "alt": "Excipients: diluents (lactose, microcrystalline cellulose); binders (povidone); disintegrants (croscarmellose, starch); lubricants (magnesium stearate); glidants (colloidal silica). Coats: film (protect, mask taste) and enteric (resist acid). Tests: uniformity, disintegration, dissolution, friability, crushing strength.",
+ "description": [
+  "Diluent.",
+  "Binder.",
+  "Disintegrant.",
+  "Lubricant.",
+  "Glidant."
+ ],
+ "terms": [
+  "Diluents",
+  "binders",
+  "disintegrants",
+  "lubricants",
+  "friability"
+ ],
+ "cols": 5,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Diluent",
+   "note": "lactose, MCC",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Binder",
+   "note": "povidone",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Disintegrant",
+   "note": "croscarmellose",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Lubricant",
+   "note": "Mg stearate",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Glidant",
+   "note": "silica",
+   "col": 4,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Tests: disintegration ≤ 15 min (uncoated) · friability < 1% · dissolution · uniformity",
+   "col": 0,
+   "row": 1,
+   "cs": 5,
+   "colour": "muted"
+  }
+ ]
+}

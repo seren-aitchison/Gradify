@@ -1,0 +1,56 @@
+{
+ "id": "pha-rheology-products",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Rheology",
+ "title": "Rheology in products",
+ "caption": "Thixotropic suspensions pour after shaking but resist settling at rest.",
+ "alt": "Four needs. Suspensions: viscous at rest, thin when shaken (thixotropy). Creams and ointments: a yield value so they stay put, but spread on rubbing. Injections: thin enough for a fine needle. Temperature: viscosity falls as it warms.",
+ "description": [
+  "Suspensions: thixotropic.",
+  "Semisolids: yield value.",
+  "Injections: thin.",
+  "Heat thins."
+ ],
+ "terms": [
+  "Thixotropic",
+  "yield value",
+  "fine needle",
+  "temperature"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Suspensions",
+   "note": "thixotropic: thick at rest",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Creams, ointments",
+   "note": "yield value; spread on rubbing",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Injections",
+   "note": "thin for fine needles",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Temperature",
+   "note": "warmer = thinner",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  }
+ ]
+}

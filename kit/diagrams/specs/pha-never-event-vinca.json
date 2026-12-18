@@ -1,0 +1,34 @@
+{
+ "id": "pha-never-event-vinca",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Parenteral products",
+ "title": "Preventing wrong-route vinca alkaloids",
+ "caption": "Intrathecal vincristine is fatal and an NHS Never Event.",
+ "alt": "A chain: vinca alkaloids (vincristine) are supplied diluted in minibags, not syringes; minibags can't connect to intrathecal devices; the wrong-route error is designed out; intrathecal drugs are given separately with their own checks.",
+ "description": [
+  "Minibag, not syringe.",
+  "Can't connect intrathecally.",
+  "Error designed out."
+ ],
+ "terms": [
+  "intrathecal vincristine",
+  "Never Events",
+  "minibags rather than syringes"
+ ],
+ "kind": "chain",
+ "end": "error designed out",
+ "steps": [
+  {
+   "label": "Vinca alkaloid"
+  },
+  {
+   "label": "In a minibag",
+   "note": "not a syringe"
+  },
+  {
+   "label": "Can't fit spinal device"
+  }
+ ]
+}

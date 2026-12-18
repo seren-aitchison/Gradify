@@ -1,0 +1,79 @@
+{
+ "id": "pha-topical-bases",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Creams, ointments and gels",
+ "title": "Matching the base to the skin",
+ "caption": "Corticosteroids thinly; emollients liberally and often.",
+ "alt": "Four bases. Ointment (white soft paraffin, wool fat, macrogols): greasy, occlusive; dry, thickened skin; few preservatives. Cream: o/w aqueous creams non-greasy, need preservatives; w/o oily creams more emollient; weeping skin and face. Gel (carbomer): cooling; hairy areas. Paste: high powder; protective.",
+ "description": [
+  "Ointment: dry skin.",
+  "Cream: weeping, face.",
+  "Gel: hairy areas.",
+  "Paste: protective."
+ ],
+ "terms": [
+  "Ointments",
+  "Creams",
+  "Gels",
+  "Pastes",
+  "Dry, scaly skin"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Ointment",
+   "col": 0,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Dry, scaly skin",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Cream",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Weeping skin, face",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Gel, lotion, foam",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Scalp, hairy skin",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Paste",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Protective, drying",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

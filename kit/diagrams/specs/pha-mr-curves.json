@@ -1,0 +1,103 @@
+{
+ "id": "pha-mr-curves",
+ "renderer": "graph",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Modified-release dosage forms",
+ "title": "Immediate and prolonged release",
+ "caption": "Illustrative: the same daily dose, as three immediate-release doses or one prolonged-release dose.",
+ "alt": "Concentration against time over 24 hours. Immediate release three times daily: three sharp peaks and deep troughs. Prolonged release once daily: one low, broad plateau with smaller swings, reducing peak-related side effects.",
+ "description": [
+  "IR: peaks and troughs.",
+  "MR: steady plateau.",
+  "Once daily helps adherence."
+ ],
+ "terms": [
+  "Prolonged release",
+  "once-daily dosing",
+  "peak-related side effects"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   24
+  ],
+  "y": [
+   0,
+   10
+  ]
+ },
+ "ticks": [
+  [
+   4,
+   8,
+   12,
+   16,
+   20,
+   24
+  ],
+  [
+   2,
+   4,
+   6,
+   8,
+   10
+  ]
+ ],
+ "grid": [
+  2,
+  2
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "hours",
+  "concentration"
+ ],
+ "curves": [
+  {
+   "expr": "10*(exp(-0.35*(x-0+abs(x-0))/2)-exp(-1.5*(x-0+abs(x-0))/2))+10*(exp(-0.35*(x-8+abs(x-8))/2)-exp(-1.5*(x-8+abs(x-8))/2))+10*(exp(-0.35*(x-16+abs(x-16))/2)-exp(-1.5*(x-16+abs(x-16))/2))",
+   "domain": [
+    0,
+    24
+   ],
+   "colour": "a2",
+   "width": 2.5,
+   "label": "immediate release × 3",
+   "labelAt": [
+    5.5,
+    9.3
+   ]
+  },
+  {
+   "expr": "4.6*(1-exp(-0.5*x))",
+   "domain": [
+    0,
+    24
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "prolonged release × 1",
+   "labelAt": [
+    19,
+    5.4
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "4.6*(1-exp(-0.5*x))",
+   "x": 20,
+   "between": [
+    4.55,
+    4.6
+   ],
+   "name": "MR plateau"
+  }
+ ]
+}

@@ -181547,7 +181547,13 @@
   ],
   "course": "pharmacy",
   "lesson": "Biopharmaceutics and dissolution",
-  "also": [],
+  "also": [
+   {
+    "course": "pharmacy",
+    "lesson": "Solubility and dissolution",
+    "unit": "u05"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -181560,6 +181566,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in pharmacy: Solubility and dissolution",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -182305,7 +182316,13 @@
   ],
   "course": "pharmacy",
   "lesson": "Bioequivalence",
-  "also": [],
+  "also": [
+   {
+    "course": "pharmacy",
+    "lesson": "Modified-release dosage forms",
+    "unit": "u05"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -182318,6 +182335,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in pharmacy: Modified-release dosage forms",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -182658,7 +182680,13 @@
   ],
   "course": "pharmacy",
   "lesson": "Biopharmaceutics and dissolution",
-  "also": [],
+  "also": [
+   {
+    "course": "pharmacy",
+    "lesson": "Solubility and dissolution",
+    "unit": "u05"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -182671,6 +182699,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in pharmacy: Solubility and dissolution",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -183560,7 +183593,13 @@
   ],
   "course": "pharmacy",
   "lesson": "Quality control and pharmacopoeias",
-  "also": [],
+  "also": [
+   {
+    "course": "pharmacy",
+    "lesson": "Manufacturing and quality assurance",
+    "unit": "u05"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -183573,6 +183612,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in pharmacy: Manufacturing and quality assurance",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -184151,7 +184195,13 @@
   ],
   "course": "pharmacy",
   "lesson": "Chemical degradation pathways",
-  "also": [],
+  "also": [
+   {
+    "course": "pharmacy",
+    "lesson": "Packaging and storage",
+    "unit": "u05"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -184164,6 +184214,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in pharmacy: Packaging and storage",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -184353,7 +184408,13 @@
   ],
   "course": "pharmacy",
   "lesson": "Drug stability and shelf life",
-  "also": [],
+  "also": [
+   {
+    "course": "pharmacy",
+    "lesson": "Packaging and storage",
+    "unit": "u05"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -184366,6 +184427,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in pharmacy: Packaging and storage",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -185536,6 +185602,2422 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-capsule-shells": {
+  "title": "Shell materials and storage",
+  "caption": "Check product information for gelatin; HPMC alternatives may exist.",
+  "alt": "Gelatin: usual shell; brittle when very dry, soft and sticky when humid; ageing cross-links slow dissolution. HPMC: suits vegetarian, vegan and some religious needs.",
+  "description": [
+   "Gelatin: humidity-sensitive.",
+   "Cross-linking slows dissolution.",
+   "HPMC: vegetarian."
+  ],
+  "course": "pharmacy",
+  "lesson": "Capsules",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Capsules"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-cold-chain": {
+  "title": "The cold chain",
+  "caption": "Keep medicines away from heat and moisture: not in the bathroom.",
+  "alt": "A cycle for vaccines and biologics: store at 2 to 8 °C; monitor and record fridge temperatures daily; if out of range, quarantine stock and investigate the breach before use; restore and resume.",
+  "description": [
+   "2–8 °C.",
+   "Record daily.",
+   "Breach: quarantine.",
+   "Investigate."
+  ],
+  "course": "pharmacy",
+  "lesson": "Packaging and storage",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Packaging and storage"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Investigate → Store 2–8 °C"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-deviation-capa": {
+  "title": "Deviation to CAPA",
+  "caption": "Community pharmacies apply the same ideas through SOPs, near-miss logs and incident reports.",
+  "alt": "A cycle: a deviation occurs from an SOP or batch record; record it; investigate the root cause; corrective and preventive action (CAPA); change control assesses any change; self-inspection checks it worked.",
+  "description": [
+   "Deviation.",
+   "Record.",
+   "Investigate.",
+   "CAPA.",
+   "Check."
+  ],
+  "course": "pharmacy",
+  "lesson": "Manufacturing and quality assurance",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Manufacturing and quality assurance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Self-inspect → Deviation"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-dosage-aims": {
+  "title": "What a good dosage form does",
+  "caption": "An MR tablet, a solution and an injection of one drug can give very different levels: they're not interchangeable.",
+  "alt": "Five aims: the right dose to the right site; stable until used; acceptable to patients (taste, size, ease); manufacturable at scale; matched to route and need (rapid, long or local action).",
+  "description": [
+   "Right dose.",
+   "Stable.",
+   "Acceptable.",
+   "Manufacturable.",
+   "Matched to need."
+  ],
+  "course": "pharmacy",
+  "lesson": "Introduction to pharmaceutics",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Introduction to pharmaceutics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-emollient-fire": {
+  "title": "Emollients and fire risk",
+  "caption": "MHRA warning: paraffin-based and other emollients.",
+  "alt": "A chain: emollient soaks into clothing and bedding; dried residue acts as fuel; a naked flame or cigarette ignites it; severe burns. Advice: don't smoke or go near flames; wash fabrics often.",
+  "description": [
+   "Soaks into fabric.",
+   "Acts as fuel.",
+   "Ignites.",
+   "Advice."
+  ],
+  "course": "pharmacy",
+  "lesson": "Creams, ointments and gels",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Creams, ointments and gels"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-emulsion-instability": {
+  "title": "From creaming to cracking",
+  "caption": "Cracked IV lipid emulsions must be discarded: large droplets risk fat embolism.",
+  "alt": "A chain of worsening instability: creaming (droplets rise or sink, reversible by shaking); flocculation (droplets cluster without merging); coalescence (droplets merge); cracking (phases separate irreversibly).",
+  "description": [
+   "Creaming: shake.",
+   "Flocculation.",
+   "Coalescence.",
+   "Cracking: discard."
+  ],
+  "course": "pharmacy",
+  "lesson": "Emulsions",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Emulsions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-emulsion-tests": {
+  "title": "Telling o/w from w/o",
+  "caption": "Aqueous creams and IV lipid emulsions are o/w; oily creams are w/o.",
+  "alt": "Three tests. Dilution: o/w mixes with water; w/o doesn't. Dye: a water-soluble dye colours the continuous phase of o/w. Conductivity: o/w conducts; w/o doesn't.",
+  "description": [
+   "Dilution.",
+   "Dye.",
+   "Conductivity."
+  ],
+  "course": "pharmacy",
+  "lesson": "Emulsions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Emulsions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-excipient-effects": {
+  "title": "Excipients with known effects",
+  "caption": "Switching brand can change excipients.",
+  "alt": "Six to check. Aspartame: phenylalanine, matters in phenylketonuria. Lactose: declared; usually tolerated. Ethanol, sucrose, sodium, potassium: diabetes, alcohol dependence, diet. Arachis (peanut) oil and soya: allergy. Propylene glycol and benzyl alcohol: neonatal toxicity. Gelatin and colourants: religious, dietary, allergy.",
+  "description": [
+   "Aspartame: PKU.",
+   "Lactose.",
+   "Ethanol, sugar, sodium.",
+   "Peanut, soya.",
+   "PG, benzyl alcohol: neonates.",
+   "Gelatin."
+  ],
+  "course": "pharmacy",
+  "lesson": "Excipients",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Excipients"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-excipient-functions": {
+  "title": "What excipients do",
+  "caption": "Excipients aren't inert fillers: each has a job.",
+  "alt": "Excipients in the centre with five roles: solid-dose processing (fillers, binders, disintegrants, lubricants, glidants); liquid vehicles (solvents, buffers, tonicity, viscosity); stability (preservatives, antioxidants, chelators); acceptability (sweeteners, flavours, colours); release control (polymers, coatings).",
+  "description": [
+   "Solids.",
+   "Liquids.",
+   "Stability.",
+   "Acceptability.",
+   "Release."
+  ],
+  "course": "pharmacy",
+  "lesson": "Excipients",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Excipients"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Solids, Liquids, Stability, Acceptability, Release"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-extemp-calc": {
+  "title": "An extemporaneous calculation, worked",
+  "caption": "Always have an independent second check.",
+  "alt": "To make 150 mL of a 10 mg in 5 mL suspension: 150 ÷ 5 = 30 doses-worth; 30 × 10 mg = 300 mg of drug, which is 30 tablets of 10 mg.",
+  "description": [
+   "150 ÷ 5 = 30.",
+   "× 10 mg = 300 mg.",
+   "= 30 × 10 mg tablets."
+  ],
+  "course": "pharmacy",
+  "lesson": "Extemporaneous preparation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Extemporaneous preparation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-eye-drop-steps": {
+  "title": "Using eye drops well",
+  "caption": "Benzalkonium is absorbed by soft lenses: remove them and wait about 15 minutes.",
+  "alt": "A chain: wash hands; remove soft contact lenses; one drop without touching the tip to the eye; close the eye and press the inner corner for a minute or two; wait 5 minutes before another drop; discard multi-dose bottles 28 days after opening.",
+  "description": [
+   "Wash hands.",
+   "Lenses out.",
+   "One drop.",
+   "Occlude.",
+   "Wait 5 min.",
+   "Discard at 28 days."
+  ],
+  "course": "pharmacy",
+  "lesson": "Ophthalmic preparations",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Ophthalmic preparations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-eye-drop-volume": {
+  "title": "Why one drop is enough",
+  "caption": "Wait about 5 minutes between different drops; ointments last.",
+  "alt": "A drop is about 30 to 50 µL; the eye holds only about 7 to 10 µL. The excess drains into the nasolacrimal duct and can be absorbed systemically (timolol). Nasolacrimal occlusion and closing the eye reduce this.",
+  "description": [
+   "Drop 30–50 µL.",
+   "Eye holds 7–10 µL.",
+   "Excess → nasolacrimal duct."
+  ],
+  "course": "pharmacy",
+  "lesson": "Ophthalmic preparations",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Ophthalmic preparations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-fentanyl-patch-heat": {
+  "title": "Fentanyl patches and heat",
+  "caption": "MHRA has warned about accidental overdose; children and pets have been harmed by used patches.",
+  "alt": "A chain: heat (hot water bottle, electric blanket, sauna, hot bath, fever); more drug absorbed through the skin; higher fentanyl levels; respiratory depression. Safe disposal: fold used patches in half, sticky sides together.",
+  "description": [
+   "Heat.",
+   "More absorption.",
+   "Overdose.",
+   "Fold and dispose."
+  ],
+  "course": "pharmacy",
+  "lesson": "Transdermal and topical delivery",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Transdermal and topical delivery"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-floc-defloc": {
+  "title": "Flocculated or deflocculated",
+  "caption": "Controlled flocculation plus a suspending agent gives the best balance.",
+  "alt": "Two columns. Deflocculated: particles separate, settle slowly, but form a dense cake that is hard to redisperse. Flocculated: loose clusters settle quickly into a bulky sediment that redisperses easily.",
+  "description": [
+   "Deflocculated: slow, cakes.",
+   "Flocculated: fast, redisperses."
+  ],
+  "course": "pharmacy",
+  "lesson": "Suspensions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Suspensions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-flow-indices": {
+  "title": "Measuring powder flow",
+  "caption": "Machines fill by volume: poor flow means variable doses.",
+  "alt": "Carr's index and Hausner ratio from bulk and tapped density. Good flow: Carr's index under about 15%, Hausner ratio under 1.25. Worked: bulk 0.40 g/mL, tapped 0.48 g/mL gives Hausner 1.2 and Carr's index 16.7%: borderline.",
+  "description": [
+   "Hausner = tapped ÷ bulk.",
+   "Good: < 1.25.",
+   "Carr's: < 15%."
+  ],
+  "course": "pharmacy",
+  "lesson": "Particle size and powders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Particle size and powders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-granulation-routes": {
+  "title": "Three ways to make tablets",
+  "caption": "Problems: capping, lamination and sticking to punches.",
+  "alt": "Three routes. Wet granulation: binder solution, dry, size, compress; robust but uses water and heat. Dry granulation: roller compaction or slugging, then mill; for moisture- or heat-sensitive drugs. Direct compression: blend and compress; simple but needs good flow.",
+  "description": [
+   "Wet: robust; water, heat.",
+   "Dry: for sensitive drugs.",
+   "Direct: simplest; needs flow."
+  ],
+  "course": "pharmacy",
+  "lesson": "Tablets",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Tablets"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-hard-soft-capsules": {
+  "title": "Hard and soft capsules",
+  "caption": "Swallow capsules with water while upright: they can stick in the oesophagus.",
+  "alt": "Two columns. Hard: two pieces (body and cap); powders, granules or pellets; sizes 000 (largest) to 5 (smallest); pellets can be coated for modified release. Soft: one piece plasticised with glycerol or sorbitol; oils or solutions (vitamin D, nifedipine).",
+  "description": [
+   "Hard: two pieces, powders.",
+   "Soft: one piece, liquids."
+  ],
+  "course": "pharmacy",
+  "lesson": "Capsules",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Capsules"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-hlb-scale": {
+  "title": "The HLB scale, with a blend worked",
+  "caption": "The HLB of a blend is the weighted average of its components.",
+  "alt": "Low HLB (about 3 to 6): water-in-oil emulsifiers. High HLB (about 8 to 18): oil-in-water emulsifiers. Worked: 60% of a surfactant with HLB 15 plus 40% of one with HLB 4.3 gives 0.6 × 15 + 0.4 × 4.3 = 10.7, suited to an o/w emulsion.",
+  "description": [
+   "Low 3–6: w/o.",
+   "High 8–18: o/w.",
+   "Blend = weighted average."
+  ],
+  "course": "pharmacy",
+  "lesson": "Surfactants and interfacial phenomena",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Surfactants and interfacial phenomena"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-inhaler-breath": {
+  "title": "Device, breath and technique",
+  "caption": "Check technique at every opportunity.",
+  "alt": "Four devices. pMDI: slow, steady breath, coordinated with pressing; a spacer helps. DPI: quick, forceful breath; no coordination needed. Soft mist: slow-moving mist, easier. Nebuliser: for those unable to use inhalers.",
+  "description": [
+   "pMDI: slow.",
+   "DPI: fast.",
+   "Soft mist.",
+   "Nebuliser."
+  ],
+  "course": "pharmacy",
+  "lesson": "Inhaled dosage forms",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Inhaled dosage forms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-mr-crush": {
+  "title": "Can this tablet be crushed?",
+  "caption": "Crushing an MR product can dump the whole dose at once.",
+  "alt": "Is it modified release? If yes, don't crush: dose dumping; look for an alternative. If no, is it enteric coated? If yes, don't crush. If no, is it hazardous (cytotoxic) or unpleasant tasting? If yes, seek another form. If no, crushing may be acceptable: check the product information.",
+  "description": [
+   "MR: never.",
+   "Enteric: no.",
+   "Hazardous: no.",
+   "Otherwise: check."
+  ],
+  "course": "pharmacy",
+  "lesson": "Modified-release dosage forms",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Modified-release dosage forms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "pha-mr-curves": {
+  "title": "Immediate and prolonged release",
+  "caption": "Illustrative: the same daily dose, as three immediate-release doses or one prolonged-release dose.",
+  "alt": "Concentration against time over 24 hours. Immediate release three times daily: three sharp peaks and deep troughs. Prolonged release once daily: one low, broad plateau with smaller swings, reducing peak-related side effects.",
+  "description": [
+   "IR: peaks and troughs.",
+   "MR: steady plateau.",
+   "Once daily helps adherence."
+  ],
+  "course": "pharmacy",
+  "lesson": "Modified-release dosage forms",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Modified-release dosage forms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "MR plateau",
+    "ok": true,
+    "detail": "4.6*(1-exp(-0.5*x)) at 20 = 4.6; expected 4.55–4.6"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "pha-mr-types": {
+  "title": "Modified-release technologies",
+  "caption": "Osmotic tablet shells may appear intact in stools: this is normal.",
+  "alt": "Delayed release: enteric coats dissolve above pH 5 to 6 (omeprazole; colon-targeted mesalazine). Prolonged release: matrix (polymer slowly dissolves or swells); reservoir (core with a rate-controlling membrane); osmotic pump (pushed through a laser-drilled hole).",
+  "description": [
+   "Enteric.",
+   "Matrix.",
+   "Reservoir.",
+   "Osmotic pump."
+  ],
+  "course": "pharmacy",
+  "lesson": "Modified-release dosage forms",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Modified-release dosage forms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-never-event-vinca": {
+  "title": "Preventing wrong-route vinca alkaloids",
+  "caption": "Intrathecal vincristine is fatal and an NHS Never Event.",
+  "alt": "A chain: vinca alkaloids (vincristine) are supplied diluted in minibags, not syringes; minibags can't connect to intrathecal devices; the wrong-route error is designed out; intrathecal drugs are given separately with their own checks.",
+  "description": [
+   "Minibag, not syringe.",
+   "Can't connect intrathecally.",
+   "Error designed out."
+  ],
+  "course": "pharmacy",
+  "lesson": "Parenteral products",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Parenteral products"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-pack-interactions": {
+  "title": "When packaging and product interact",
+  "caption": "Glyceryl trinitrate tablets stay in their original glass bottle.",
+  "alt": "Three interactions. Sorption: GTN, diazepam and insulin taken up by plastics such as PVC. Leaching: plastic components move into the product. Permeation: moisture or oxygen passes through plastic walls.",
+  "description": [
+   "Sorption.",
+   "Leaching.",
+   "Permeation."
+  ],
+  "course": "pharmacy",
+  "lesson": "Packaging and storage",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Packaging and storage"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-parenteral-requirements": {
+  "title": "What every injection must be",
+  "caption": "Intrathecal products must be preservative free.",
+  "alt": "An injection in the centre with five requirements: sterile; pyrogen-free (endotoxin tested by LAL or recombinant tests); free from visible particles; ideally isotonic and near physiological pH; water for injections as vehicle.",
+  "description": [
+   "Sterile.",
+   "Pyrogen-free.",
+   "Particle-free.",
+   "Isotonic, right pH.",
+   "Water for injections."
+  ],
+  "course": "pharmacy",
+  "lesson": "Parenteral products",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Parenteral products"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Sterile, Pyrogen-free, No particles, Isotonic, pH, WFI vehicle"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-particle-deposition": {
+  "title": "Where inhaled particles land",
+  "caption": "Rinse the mouth after inhaled corticosteroids to prevent thrush and hoarseness.",
+  "alt": "By particle size. Over about 5 µm: mouth and throat, then swallowed. About 1 to 5 µm: lower airways, where they work. Under about 1 µm: may be breathed out.",
+  "description": [
+   "> 5 µm: mouth, throat.",
+   "1–5 µm: lungs.",
+   "< 1 µm: exhaled."
+  ],
+  "course": "pharmacy",
+  "lesson": "Inhaled dosage forms",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Inhaled dosage forms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-particle-flow": {
+  "title": "Particle shape, flow and fixes",
+  "caption": "For low-dose potent drugs each tablet may contain only micrograms: mixing must be excellent.",
+  "alt": "Small, irregular or cohesive particles flow poorly; larger, rounder ones flow better. Fixes: granulation enlarges and densifies particles and reduces segregation; glidants such as colloidal silica improve flow.",
+  "description": [
+   "Small, irregular: poor flow.",
+   "Large, round: good.",
+   "Granulation, glidants."
+  ],
+  "course": "pharmacy",
+  "lesson": "Particle size and powders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Particle size and powders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-pharmaceutics-branches": {
+  "title": "The branches of pharmaceutics",
+  "caption": "Preformulation studies feed every branch: solubility, pKa, log P, polymorphism and stability.",
+  "alt": "Pharmaceutics in the centre with five branches: physical pharmacy (solubility, particle size, flow, rheology); formulation science (excipients, dosage forms); biopharmaceutics (how the dosage form affects absorption); pharmaceutical technology (manufacture, packaging); pharmaceutical microbiology (sterility, preservation).",
+  "description": [
+   "Physical pharmacy.",
+   "Formulation.",
+   "Biopharmaceutics.",
+   "Technology.",
+   "Microbiology."
+  ],
+  "course": "pharmacy",
+  "lesson": "Introduction to pharmaceutics",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Introduction to pharmaceutics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Physical pharmacy, Formulation, Biopharmaceutics, Technology, Microbiology"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-preservative-factors": {
+  "title": "What decides whether a preservative works",
+  "caption": "Weak acid preservatives work best at low pH, where they're un-ionised.",
+  "alt": "Preservative efficacy in the centre with five factors: concentration; pH (sorbic and benzoic acids need low pH); binding to surfactants such as polysorbates; absorption into plastics and rubber; oil-water ratio.",
+  "description": [
+   "Concentration.",
+   "pH.",
+   "Surfactant binding.",
+   "Container uptake.",
+   "Oil-water ratio."
+  ],
+  "course": "pharmacy",
+  "lesson": "Pharmaceutical microbiology and preservation",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Pharmaceutical microbiology and preservation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Concentration, pH, Surfactants, Container, Oil : water"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-preservative-table": {
+  "title": "Common preservatives and their drawbacks",
+  "caption": "Efficacy is proven by challenge testing with Pseudomonas, Staph aureus, Candida and Aspergillus.",
+  "alt": "Four examples. Parabens: sensitisation. Benzalkonium chloride: corneal damage with long-term use. Benzyl alcohol: toxic in neonates. Sorbic and benzoic acids: need low pH.",
+  "description": [
+   "Parabens.",
+   "Benzalkonium.",
+   "Benzyl alcohol.",
+   "Sorbic, benzoic acid."
+  ],
+  "course": "pharmacy",
+  "lesson": "Pharmaceutical microbiology and preservation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Pharmaceutical microbiology and preservation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-qa-vs-qc": {
+  "title": "QA, QC and the ICH guidelines",
+  "caption": "QC is part of QA, not the whole of it.",
+  "alt": "Quality control: tests materials and products against specifications. Quality assurance: everything that affects quality (GMP, training, documentation, audit). ICH Q8 quality by design; Q9 quality risk management; Q10 pharmaceutical quality systems.",
+  "description": [
+   "QC: testing.",
+   "QA: everything.",
+   "Q8, Q9, Q10."
+  ],
+  "course": "pharmacy",
+  "lesson": "Manufacturing and quality assurance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Manufacturing and quality assurance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-rectal-drainage": {
+  "title": "Rectal absorption and first pass",
+  "caption": "Rectal absorption can be slow and variable.",
+  "alt": "Two regions. Lower rectum: drains partly into veins that bypass the liver, so first-pass metabolism is partly avoided. Upper rectum: drains into the portal system, so first pass applies.",
+  "description": [
+   "Lower: bypasses liver.",
+   "Upper: portal."
+  ],
+  "course": "pharmacy",
+  "lesson": "Rectal and vaginal dosage forms",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Rectal and vaginal dosage forms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-rheograms": {
+  "title": "Four kinds of flow",
+  "caption": "Illustrative rheograms. Viscosity is the slope: stress ÷ shear rate.",
+  "alt": "Shear stress against shear rate. Newtonian: a straight line through the origin (water, syrup), constant slope. Pseudoplastic: starts steep and flattens, so it thins as shear rises. Plastic (Bingham): no flow until a yield value of 3, then a straight line (ointments, pastes). Dilatant: starts flat and steepens, so it thickens.",
+  "description": [
+   "Newtonian: straight.",
+   "Pseudoplastic: flattens.",
+   "Plastic: yield value.",
+   "Dilatant: steepens."
+  ],
+  "course": "pharmacy",
+  "lesson": "Rheology",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Rheology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "yield value",
+    "ok": true,
+    "detail": "3+0.6*x at 0 = 3; expected 2.99–3.01"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "pha-rheology-products": {
+  "title": "Rheology in products",
+  "caption": "Thixotropic suspensions pour after shaking but resist settling at rest.",
+  "alt": "Four needs. Suspensions: viscous at rest, thin when shaken (thixotropy). Creams and ointments: a yield value so they stay put, but spread on rubbing. Injections: thin enough for a fine needle. Temperature: viscosity falls as it warms.",
+  "description": [
+   "Suspensions: thixotropic.",
+   "Semisolids: yield value.",
+   "Injections: thin.",
+   "Heat thins."
+  ],
+  "course": "pharmacy",
+  "lesson": "Rheology",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Rheology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-solubility-strategies": {
+  "title": "Ways to improve solubility and dissolution",
+  "caption": "For BCS Class II drugs these strategies can change bioavailability markedly.",
+  "alt": "Better dissolution in the centre with six strategies: salt formation; a more soluble polymorph or amorphous form; micronising or nanoparticles; cosolvents; surfactants or cyclodextrins; solid dispersions in polymers.",
+  "description": [
+   "Salt.",
+   "Polymorph.",
+   "Micronise.",
+   "Cosolvent.",
+   "Surfactant, cyclodextrin.",
+   "Solid dispersion."
+  ],
+  "course": "pharmacy",
+  "lesson": "Solubility and dissolution",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Solubility and dissolution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Salt form, Polymorph, Micronise, Cosolvents, Surfactants, Solid dispersion"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-solubility-terms": {
+  "title": "Pharmacopoeial solubility terms",
+  "caption": "Parts of solvent needed to dissolve one part of solute.",
+  "alt": "From very soluble (less than 1 part of solvent per part of solute) to practically insoluble (more than 10,000 parts). Solubility depends on structure, pH and pKa, temperature, polymorph and salt form.",
+  "description": [
+   "Very soluble: < 1 part.",
+   "Practically insoluble: > 10,000."
+  ],
+  "course": "pharmacy",
+  "lesson": "Solubility and dissolution",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Solubility and dissolution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-solution-parts": {
+  "title": "What goes into an oral solution",
+  "caption": "A pH that improves solubility may speed hydrolysis: formulators balance the two.",
+  "alt": "Five components: vehicle (purified water; cosolvents such as ethanol, glycerol, propylene glycol); buffers; sweeteners, flavours, colours; preservatives for multi-dose products; the drug in solution.",
+  "description": [
+   "Vehicle.",
+   "Buffer.",
+   "Sweetener, flavour.",
+   "Preservative."
+  ],
+  "course": "pharmacy",
+  "lesson": "Solutions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Solutions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-solution-pros-cons": {
+  "title": "Solutions: for and against",
+  "caption": "Measure with an oral syringe, not a household spoon.",
+  "alt": "For: rapid absorption (no dissolution), flexible doses, easy to swallow. Against: bulky, often less stable, unpleasant taste, microbial growth, measuring errors. Watch excipients: ethanol in children, sugar and teeth, propylene glycol in neonates.",
+  "description": [
+   "For: fast, flexible.",
+   "Against: stability, measuring.",
+   "Excipient care."
+  ],
+  "course": "pharmacy",
+  "lesson": "Solutions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Solutions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-sterile-choice": {
+  "title": "Choosing how to make it sterile",
+  "caption": "Aseptic products get short expiries: sterility can't be assured as well.",
+  "alt": "Can the product survive heat? If yes, terminal sterilisation by autoclave (or dry heat for oils). If no, filter through 0.22 µm and fill aseptically in a Grade A zone, validated by media fills.",
+  "description": [
+   "Heat-stable: terminal.",
+   "Heat-labile: filter + aseptic."
+  ],
+  "course": "pharmacy",
+  "lesson": "Sterile products and aseptic manufacture",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Sterile products and aseptic manufacture"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "pha-sterilisation-methods": {
+  "title": "Sterilisation methods",
+  "caption": "Terminal sterilisation gives the highest sterility assurance.",
+  "alt": "Four methods. Moist heat (autoclave) 121 °C for 15 minutes: preferred for aqueous products. Dry heat 160 °C for at least 2 hours: glassware, oils. Ionising (gamma) radiation: devices, some heat-sensitive products. Filtration through 0.22 µm then aseptic filling: heat-sensitive solutions.",
+  "description": [
+   "Autoclave 121 °C 15 min.",
+   "Dry heat 160 °C 2 h.",
+   "Gamma.",
+   "0.22 µm filter."
+  ],
+  "course": "pharmacy",
+  "lesson": "Sterile products and aseptic manufacture",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Sterile products and aseptic manufacture"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-stokes-graph": {
+  "title": "Stokes' law: particle size and settling",
+  "caption": "Illustrative. Velocity ∝ r² × density difference ÷ viscosity: halve the radius, quarter the speed.",
+  "alt": "Relative sedimentation velocity against particle radius in micrometres. Velocity rises with the square of radius: radius 10 gives 100 units, radius 5 gives 25. A vehicle twice as viscous halves every value.",
+  "description": [
+   "v ∝ r².",
+   "Halve r: quarter v.",
+   "Double viscosity: halve v."
+  ],
+  "course": "pharmacy",
+  "lesson": "Suspensions",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Suspensions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "r 5",
+    "ok": true,
+    "detail": "x^2 at 5 = 25; expected 24.9–25.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "pha-suppository-bases": {
+  "title": "Suppository bases and uses",
+  "caption": "Some vaginal creams weaken latex condoms and diaphragms.",
+  "alt": "Fatty bases (hard fat, theobroma oil): melt at body temperature. Water-soluble bases (glycerol-gelatin, macrogols): dissolve in body fluids. Uses: vomiting, seizures (rectal diazepam), swallowing difficulty, palliative care, local treatment (mesalazine enemas, clotrimazole pessaries).",
+  "description": [
+   "Fatty: melt.",
+   "Water-soluble: dissolve.",
+   "When oral isn't possible."
+  ],
+  "course": "pharmacy",
+  "lesson": "Rectal and vaginal dosage forms",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Rectal and vaginal dosage forms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-surfactant-classes": {
+  "title": "Surfactant classes",
+  "caption": "Surfactants can irritate, sensitise and bind preservatives.",
+  "alt": "Four classes. Anionic: sodium lauryl sulfate (wetting, detergent). Cationic: benzalkonium chloride, cetrimide (antimicrobial). Non-ionic: polysorbates (Tweens), sorbitan esters (Spans); low-irritant emulsifiers. Amphoteric: lecithin.",
+  "description": [
+   "Anionic: SLS.",
+   "Cationic: benzalkonium.",
+   "Non-ionic: Tweens, Spans.",
+   "Amphoteric: lecithin."
+  ],
+  "course": "pharmacy",
+  "lesson": "Surfactants and interfacial phenomena",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Surfactants and interfacial phenomena"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-tablet-excipients": {
+  "title": "Tablet excipients and tests",
+  "caption": "Uncoated tablets usually disintegrate within 15 minutes; friability usually under 1% loss.",
+  "alt": "Excipients: diluents (lactose, microcrystalline cellulose); binders (povidone); disintegrants (croscarmellose, starch); lubricants (magnesium stearate); glidants (colloidal silica). Coats: film (protect, mask taste) and enteric (resist acid). Tests: uniformity, disintegration, dissolution, friability, crushing strength.",
+  "description": [
+   "Diluent.",
+   "Binder.",
+   "Disintegrant.",
+   "Lubricant.",
+   "Glidant."
+  ],
+  "course": "pharmacy",
+  "lesson": "Tablets",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Tablets"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-topical-bases": {
+  "title": "Matching the base to the skin",
+  "caption": "Corticosteroids thinly; emollients liberally and often.",
+  "alt": "Four bases. Ointment (white soft paraffin, wool fat, macrogols): greasy, occlusive; dry, thickened skin; few preservatives. Cream: o/w aqueous creams non-greasy, need preservatives; w/o oily creams more emollient; weeping skin and face. Gel (carbomer): cooling; hairy areas. Paste: high powder; protective.",
+  "description": [
+   "Ointment: dry skin.",
+   "Cream: weeping, face.",
+   "Gel: hairy areas.",
+   "Paste: protective."
+  ],
+  "course": "pharmacy",
+  "lesson": "Creams, ointments and gels",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Creams, ointments and gels"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-transdermal-candidate": {
+  "title": "What makes a good transdermal drug",
+  "caption": "Fentanyl, buprenorphine, nicotine, oestradiol, rivastigmine and glyceryl trinitrate all qualify.",
+  "alt": "Three properties: potent (low daily dose); moderately lipophilic; low molecular weight (usually under about 500). The stratum corneum is the main barrier; drugs cross by passive diffusion (Fick's law).",
+  "description": [
+   "Potent.",
+   "Moderately lipophilic.",
+   "MW < 500."
+  ],
+  "course": "pharmacy",
+  "lesson": "Transdermal and topical delivery",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Transdermal and topical delivery"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-unlicensed-hierarchy": {
+  "title": "Before you make it yourself",
+  "caption": "Extemporaneous preparation is a last resort.",
+  "alt": "A chain in order of preference: a licensed product; a licensed product used off-label; an imported licensed product; a special from a licensed manufacturer; extemporaneous preparation.",
+  "description": [
+   "Licensed.",
+   "Off-label.",
+   "Imported.",
+   "Special.",
+   "Extemporaneous."
+  ],
+  "course": "pharmacy",
+  "lesson": "Extemporaneous preparation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u05.js: Extemporaneous preparation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

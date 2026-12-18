@@ -1,0 +1,40 @@
+{
+ "id": "pha-rectal-drainage",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Rectal and vaginal dosage forms",
+ "title": "Rectal absorption and first pass",
+ "caption": "Rectal absorption can be slow and variable.",
+ "alt": "Two regions. Lower rectum: drains partly into veins that bypass the liver, so first-pass metabolism is partly avoided. Upper rectum: drains into the portal system, so first pass applies.",
+ "description": [
+  "Lower: bypasses liver.",
+  "Upper: portal."
+ ],
+ "terms": [
+  "lower rectum",
+  "upper rectum",
+  "portal system",
+  "first-pass metabolism"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Lower rectum",
+   "note": "partly bypasses liver",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Upper rectum",
+   "note": "portal: first pass",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

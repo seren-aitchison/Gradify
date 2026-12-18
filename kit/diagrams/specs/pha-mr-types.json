@@ -1,0 +1,57 @@
+{
+ "id": "pha-mr-types",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Modified-release dosage forms",
+ "title": "Modified-release technologies",
+ "caption": "Osmotic tablet shells may appear intact in stools: this is normal.",
+ "alt": "Delayed release: enteric coats dissolve above pH 5 to 6 (omeprazole; colon-targeted mesalazine). Prolonged release: matrix (polymer slowly dissolves or swells); reservoir (core with a rate-controlling membrane); osmotic pump (pushed through a laser-drilled hole).",
+ "description": [
+  "Enteric.",
+  "Matrix.",
+  "Reservoir.",
+  "Osmotic pump."
+ ],
+ "terms": [
+  "Delayed release",
+  "matrix",
+  "reservoir",
+  "osmotic pumps",
+  "laser-drilled hole"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Enteric coat",
+   "note": "dissolves above pH 5–6",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Matrix",
+   "note": "polymer dissolves or swells",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Reservoir",
+   "note": "rate-controlling membrane",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Osmotic pump",
+   "note": "laser-drilled hole; ghost shell",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

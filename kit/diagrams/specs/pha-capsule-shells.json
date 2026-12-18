@@ -1,0 +1,48 @@
+{
+ "id": "pha-capsule-shells",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Capsules",
+ "title": "Shell materials and storage",
+ "caption": "Check product information for gelatin; HPMC alternatives may exist.",
+ "alt": "Gelatin: usual shell; brittle when very dry, soft and sticky when humid; ageing cross-links slow dissolution. HPMC: suits vegetarian, vegan and some religious needs.",
+ "description": [
+  "Gelatin: humidity-sensitive.",
+  "Cross-linking slows dissolution.",
+  "HPMC: vegetarian."
+ ],
+ "terms": [
+  "Gelatin",
+  "hydroxypropyl methylcellulose",
+  "brittle",
+  "cross-linking"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Too dry",
+   "note": "gelatin brittle",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Too humid",
+   "note": "soft, sticky; cross-linking",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "HPMC shell",
+   "note": "vegetarian, vegan, religious",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

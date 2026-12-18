@@ -1,0 +1,38 @@
+{
+ "id": "pha-emollient-fire",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Creams, ointments and gels",
+ "title": "Emollients and fire risk",
+ "caption": "MHRA warning: paraffin-based and other emollients.",
+ "alt": "A chain: emollient soaks into clothing and bedding; dried residue acts as fuel; a naked flame or cigarette ignites it; severe burns. Advice: don't smoke or go near flames; wash fabrics often.",
+ "description": [
+  "Soaks into fabric.",
+  "Acts as fuel.",
+  "Ignites.",
+  "Advice."
+ ],
+ "terms": [
+  "fire risk",
+  "clothing and bedding",
+  "naked flames",
+  "fabrics should be washed often"
+ ],
+ "kind": "chain",
+ "end": "no smoking or flames; wash fabrics often",
+ "steps": [
+  {
+   "label": "Into fabric"
+  },
+  {
+   "label": "Fuel"
+  },
+  {
+   "label": "Flame or cigarette"
+  },
+  {
+   "label": "Burns"
+  }
+ ]
+}

@@ -80,5 +80,12 @@
    "row": 2,
    "colour": "a3"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Packaging and storage",
+   "unit": "u05"
+  }
  ]
 }

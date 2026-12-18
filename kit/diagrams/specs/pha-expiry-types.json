@@ -44,5 +44,12 @@
    "row": 0,
    "colour": "a2"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Packaging and storage",
+   "unit": "u05"
+  }
  ]
 }

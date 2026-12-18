@@ -1,0 +1,48 @@
+{
+ "id": "pha-particle-flow",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Particle size and powders",
+ "title": "Particle shape, flow and fixes",
+ "caption": "For low-dose potent drugs each tablet may contain only micrograms: mixing must be excellent.",
+ "alt": "Small, irregular or cohesive particles flow poorly; larger, rounder ones flow better. Fixes: granulation enlarges and densifies particles and reduces segregation; glidants such as colloidal silica improve flow.",
+ "description": [
+  "Small, irregular: poor flow.",
+  "Large, round: good.",
+  "Granulation, glidants."
+ ],
+ "terms": [
+  "cohesive",
+  "Segregation",
+  "Glidants",
+  "Granulation enlarges"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Poor flow",
+   "note": "small, irregular, cohesive",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Good flow",
+   "note": "larger, rounder",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Fixes",
+   "note": "granulate; add glidant (silica)",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  }
+ ]
+}

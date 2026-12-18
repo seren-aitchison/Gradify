@@ -1,0 +1,54 @@
+{
+ "id": "pha-preservative-factors",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Pharmaceutical microbiology and preservation",
+ "title": "What decides whether a preservative works",
+ "caption": "Weak acid preservatives work best at low pH, where they're un-ionised.",
+ "alt": "Preservative efficacy in the centre with five factors: concentration; pH (sorbic and benzoic acids need low pH); binding to surfactants such as polysorbates; absorption into plastics and rubber; oil-water ratio.",
+ "description": [
+  "Concentration.",
+  "pH.",
+  "Surfactant binding.",
+  "Container uptake.",
+  "Oil-water ratio."
+ ],
+ "terms": [
+  "concentration",
+  "pH",
+  "polysorbates",
+  "plastics and rubber",
+  "oil-water ratio"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Preservative works?"
+ },
+ "arms": [
+  {
+   "label": "Concentration",
+   "dir": 0
+  },
+  {
+   "label": "pH",
+   "note": "acids: low pH",
+   "dir": 72
+  },
+  {
+   "label": "Surfactants",
+   "note": "bind it",
+   "dir": 144
+  },
+  {
+   "label": "Container",
+   "note": "absorbs it",
+   "dir": 216
+  },
+  {
+   "label": "Oil : water",
+   "dir": 288
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "pha-fentanyl-patch-heat",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u05",
+ "lesson": "Transdermal and topical delivery",
+ "title": "Fentanyl patches and heat",
+ "caption": "MHRA has warned about accidental overdose; children and pets have been harmed by used patches.",
+ "alt": "A chain: heat (hot water bottle, electric blanket, sauna, hot bath, fever); more drug absorbed through the skin; higher fentanyl levels; respiratory depression. Safe disposal: fold used patches in half, sticky sides together.",
+ "description": [
+  "Heat.",
+  "More absorption.",
+  "Overdose.",
+  "Fold and dispose."
+ ],
+ "terms": [
+  "fentanyl patches",
+  "hot water bottles",
+  "fever",
+  "folded in half"
+ ],
+ "kind": "chain",
+ "end": "fold used patches; dispose safely",
+ "steps": [
+  {
+   "label": "Heat or fever"
+  },
+  {
+   "label": "Absorption ↑"
+  },
+  {
+   "label": "Fentanyl ↑"
+  },
+  {
+   "label": "Overdose risk"
+  }
+ ]
+}

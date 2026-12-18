@@ -69,6 +69,11 @@
    "course": "medicine",
    "lesson": "Asthma",
    "unit": "u04"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Inhaled dosage forms",
+   "unit": "u05"
   }
  ]
 }
