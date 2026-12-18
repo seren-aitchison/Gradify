@@ -1,0 +1,73 @@
+{
+ "id": "nurs-med-education",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Patient education",
+ "title": "What to cover when teaching about a medicine",
+ "caption": "Refer questions you can't answer to the prescriber or pharmacist rather than guessing. Check understanding with teach-back.",
+ "alt": "Six boxes: what it's for; how and when to take it; side effects, and which need urgent help; interactions including alcohol and over-the-counter products; how long, and what to do if a dose is missed; monitoring and where to get help.",
+ "description": [
+  "What the medicine is for.",
+  "How and when to take it.",
+  "Side effects and serious effects.",
+  "Interactions, including alcohol and over-the-counter products.",
+  "How long to take it; missed doses.",
+  "Monitoring; where to get help."
+ ],
+ "terms": [
+  "What the medicine is for",
+  "How and when to take it",
+  "side effects",
+  "Interactions",
+  "miss a dose",
+  "Monitoring",
+  "community pharmacy"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "What it's for",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "How and when",
+   "col": 1,
+   "row": 0,
+   "note": "food, timing, technique",
+   "colour": "a1"
+  },
+  {
+   "label": "Side effects",
+   "col": 2,
+   "row": 0,
+   "note": "which need urgent help",
+   "colour": "bad"
+  },
+  {
+   "label": "Interactions",
+   "col": 0,
+   "row": 1,
+   "note": "alcohol, over the counter",
+   "colour": "a4"
+  },
+  {
+   "label": "Duration, missed doses",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Monitoring, help",
+   "col": 2,
+   "row": 1,
+   "note": "tests; pharmacy, GP",
+   "colour": "a5"
+  }
+ ]
+}

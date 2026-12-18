@@ -1,0 +1,50 @@
+{
+ "id": "nurs-prescriber-types",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Prescribing and administration responsibilities",
+ "title": "Nurse prescribers",
+ "caption": "Good practice separates prescribing from administering where possible, so one person's error is caught by another.",
+ "alt": "Two boxes. V100 and V150 community practitioner nurse prescribers: a limited formulary. V300 independent and supplementary prescribers: any medicine within their competence, including most controlled drugs. Beneath: the RPS Competency Framework for All Prescribers and NMC standards.",
+ "description": [
+  "V100/V150: limited formulary.",
+  "V300: any medicine within competence.",
+  "Competency Framework for All Prescribers."
+ ],
+ "terms": [
+  "V100",
+  "V150",
+  "limited formulary",
+  "V300",
+  "within their competence",
+  "Competency Framework for All Prescribers"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "V100 / V150",
+   "col": 0,
+   "row": 0,
+   "note": "community practitioners: limited formulary",
+   "colour": "a1"
+  },
+  {
+   "label": "V300",
+   "col": 1,
+   "row": 0,
+   "note": "independent: any medicine within competence",
+   "colour": "a5"
+  },
+  {
+   "label": "RPS Competency Framework for All Prescribers · NMC standards",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "muted"
+  }
+ ]
+}

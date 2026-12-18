@@ -52,5 +52,12 @@
    "note": "haloperidol, metoclopramide, prochlorperazine; ask a pharmacist",
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Neurological and psychiatric medicines",
+   "unit": "u04"
+  }
  ]
 }

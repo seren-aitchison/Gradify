@@ -123,7 +123,6 @@ B.mk("u04-34", "nurs-medication-error-response", "process", "If you make or find
             {"label": "Follow instructions", "note": "monitoring or treatment"}, {"label": "Be open", "note": "explain and apologise (duty of candour)"},
             {"label": "Document", "note": "factually, in the record"}, {"label": "Report", "note": "local incident system"}, {"label": "Reflect and learn", "note": "with support"}])
 
-B.skip("u04-01", "definitions of key terms; the concepts are drawn in u04-02 and u04-03")
 IV = "10*exp(-0.3*x)"
 ORAL = "8*(exp(-0.3*x)-exp(-1.2*x))"
 B.mk("u04-04", "nurs-iv-vs-oral", "graph", "Why the route changes the concentration curve",
@@ -287,5 +286,252 @@ B.mk("u04-33", "nurs-medicine-safety-barriers", "blocks", "High-alert medicines 
              {"label": "E-prescribing, barcodes", "col": 0, "row": 1, "colour": "a1"}, {"label": "Tall-man lettering", "col": 1, "row": 1, "note": "predniSOLONE / prednisONE", "colour": "a1"},
              {"label": "Non-IV syringes", "col": 2, "row": 1, "note": "oral and enteral can't fit IV lines", "colour": "a5"}, {"label": "Separate storage", "col": 3, "row": 1, "note": "look-alike packs", "colour": "a5"},
              {"label": "Fewer interruptions", "col": 4, "row": 1, "note": "on medicine rounds", "colour": "a4"}])
+
+B.mk("u04-01", "nurs-pk-pd", "blocks", "Pharmacokinetics and pharmacodynamics",
+     "Pharmacokinetics is what the body does to the drug; pharmacodynamics is what the drug does to the body. The therapeutic index is the margin between an effective and a toxic dose.",
+     "Top row: pharmacokinetics, what the body does to the drug, split into absorption, distribution, metabolism and excretion. Bottom row: pharmacodynamics, what the drug does to the body (mechanisms and effects), and the therapeutic index.",
+     ["Pharmacokinetics: absorption, distribution, metabolism, excretion.", "Pharmacodynamics: mechanisms and effects.", "Therapeutic index: margin between effective and toxic dose."],
+     terms=["Pharmacokinetics", "absorption", "distribution", "metabolism", "excretion", "Pharmacodynamics", "Therapeutic index"],
+     cols=4, rows=3, cover=True, rowH=76,
+     blocks=[{"label": "Pharmacokinetics: what the body does to the drug", "col": 0, "row": 0, "cs": 4, "colour": "a1"},
+             {"label": "Absorption", "col": 0, "row": 1, "colour": "a1"}, {"label": "Distribution", "col": 1, "row": 1, "colour": "a1"},
+             {"label": "Metabolism", "col": 2, "row": 1, "colour": "a1"}, {"label": "Excretion", "col": 3, "row": 1, "colour": "a1"},
+             {"label": "Pharmacodynamics", "col": 0, "row": 2, "cs": 2, "note": "what the drug does to the body", "colour": "a5"},
+             {"label": "Therapeutic index", "col": 2, "row": 2, "cs": 2, "note": "effective vs toxic dose margin", "colour": "a4"}])
+
+B.mk("u04-06", "nurs-inducers-inhibitors", "blocks", "Enzyme inducers and inhibitors",
+     "Check for these before giving a new medicine. An inducer can make the pill or warfarin fail; an inhibitor can make a normal dose toxic.",
+     "Two columns. Inducers speed up metabolism of other drugs, lowering their levels: rifampicin, carbamazepine, phenytoin, St John's wort. Inhibitors slow metabolism, raising levels and toxicity: clarithromycin, fluconazole, grapefruit juice.",
+     ["Enzyme inducers: rifampicin, carbamazepine, phenytoin, St John's wort.", "Enzyme inhibitors: clarithromycin, fluconazole, grapefruit juice."],
+     terms=["Enzyme inducers", "rifampicin", "carbamazepine", "phenytoin", "St John's wort", "Enzyme inhibitors", "clarithromycin", "fluconazole", "grapefruit juice"],
+     cols=2, rows=2, cover=True, rowH=90, narrowGrid=True, narrowRowH=110,
+     blocks=[{"label": "Inducers", "col": 0, "row": 0, "note": "speed metabolism → other drugs' levels fall", "colour": "a1"},
+             {"label": "Inhibitors", "col": 1, "row": 0, "note": "slow metabolism → levels and toxicity rise", "colour": "bad"},
+             {"label": "Rifampicin, carbamazepine, phenytoin, St John's wort", "col": 0, "row": 1, "colour": "a1"},
+             {"label": "Clarithromycin, fluconazole, grapefruit juice", "col": 1, "row": 1, "colour": "bad"}])
+
+B.mk("u04-06", "nurs-metabolism-phases", "process", "How the liver metabolises drugs",
+     "Prodrugs such as codeine and clopidogrel are inactive until metabolised. Ultra-rapid metabolisers turn codeine into dangerous levels of morphine.",
+     "A chain: drug; phase 1 (oxidation, reduction, hydrolysis, largely by cytochrome P450 enzymes); phase 2 (conjugation makes it more water-soluble); excretion.",
+     ["Phase 1: oxidation, reduction, hydrolysis by cytochrome P450.", "Phase 2: conjugation makes molecules more water-soluble.", "Prodrugs are activated by metabolism: codeine to morphine."],
+     terms=["Phase 1", "cytochrome P450", "Phase 2", "conjugation", "water-soluble", "Prodrugs", "codeine"],
+     kind="chain", end="prodrugs (codeine → morphine) become active through these steps",
+     steps=[{"label": "Drug"}, {"label": "Phase 1", "note": "oxidation etc. by CYP450"},
+            {"label": "Phase 2", "note": "conjugation: more water-soluble"}, {"label": "Excretion", "note": "urine or bile"}])
+
+B.mk("u04-07", "nurs-triple-whammy", "blocks", "The 'triple whammy' and the kidneys",
+     "Together these three drugs attack kidney perfusion from three directions. During acute illness some are paused under sick day guidance, as directed by the prescriber.",
+     "Three boxes add up to a risk: an ACE inhibitor or ARB, plus a diuretic, plus an NSAID, giving a high risk of acute kidney injury. Below: renally cleared drugs needing caution: gentamicin, vancomycin, lithium, digoxin, metformin, DOACs.",
+     ["ACE inhibitor or ARB, diuretic and NSAID: the triple whammy raises the risk of acute kidney injury.", "Renally cleared drugs needing caution: gentamicin, vancomycin, lithium, digoxin, metformin, DOACs."],
+     terms=["triple whammy", "ACE inhibitor", "diuretic", "NSAID", "acute kidney injury", "gentamicin", "lithium", "metformin"],
+     cols=3, rows=3, cover=True, rowH=80,
+     blocks=[{"label": "ACE inhibitor or ARB", "col": 0, "row": 0, "colour": "a1"}, {"label": "+ Diuretic", "col": 1, "row": 0, "colour": "a3"},
+             {"label": "+ NSAID", "col": 2, "row": 0, "colour": "a4"},
+             {"label": "= high risk of acute kidney injury", "col": 0, "row": 1, "cs": 3, "colour": "bad"},
+             {"label": "Watch renally cleared drugs: gentamicin, vancomycin, lithium, digoxin, metformin, DOACs", "col": 0, "row": 2, "cs": 3, "colour": "muted"}])
+
+B.mk("u04-10", "nurs-contraindications", "blocks", "Contraindications and cautions",
+     "A prescription doesn't remove the nurse's responsibility. If you find a possible contraindication, don't give the medicine: discuss with the prescriber and pharmacist and document.",
+     "Two kinds across the top: absolute (must not be used, e.g. previous anaphylaxis to the drug) and relative or caution (only if benefit outweighs risk, e.g. NSAIDs in mild kidney impairment). Below, common examples: pregnancy (ACE inhibitors, warfarin, valproate); conditions (beta-blockers in asthma, NSAIDs with peptic ulcer, metoclopramide in Parkinson's); age (aspirin under 16, codeine under 12).",
+     ["Absolute contraindication.", "Relative contraindication or caution.", "Pregnancy: ACE inhibitors, warfarin, sodium valproate.", "Beta-blockers in asthma; metoclopramide in Parkinson's disease.", "Aspirin under 16; codeine under 12."],
+     terms=["Absolute contraindication", "Relative contraindication", "Pregnancy", "beta-blockers in asthma", "metoclopramide in Parkinson's disease", "Reye's syndrome", "codeine in children under 12"],
+     cols=3, rows=2, cover=True, rowH=96,
+     blocks=[{"label": "Absolute", "col": 0, "row": 0, "note": "never: e.g. previous anaphylaxis", "colour": "bad"},
+             {"label": "Relative, caution", "col": 1, "row": 0, "cs": 2, "note": "only if benefit outweighs risk: e.g. NSAID, mild kidney impairment", "colour": "a4"},
+             {"label": "Pregnancy", "col": 0, "row": 1, "note": "ACE inhibitors, warfarin, valproate", "colour": "a5"},
+             {"label": "Conditions", "col": 1, "row": 1, "note": "β-blockers in asthma; metoclopramide in Parkinson's", "colour": "a1"},
+             {"label": "Age", "col": 2, "row": 1, "note": "aspirin < 16 (Reye's); codeine < 12", "colour": "a3"}])
+
+B.mk("u04-14", "nurs-prescription-check", "blocks", "Checking a prescription before giving",
+     "If a prescription is unclear, unsafe or incomplete, don't give the medicine. Query it, document and escalate.",
+     "Six checks: legible, signed and dated; drug and dose; route and frequency; duration and indication where required; allergies; your own knowledge of the medicine (purpose, dose, side effects, monitoring). Beneath: query anything that seems wrong before administering.",
+     ["Legible, complete, signed, dated.", "Drug, dose, route, frequency, duration, indication.", "Allergies.", "Know the medicine.", "Query any prescription that seems wrong."],
+     terms=["legible", "signed", "dated", "drug, dose, route, frequency, duration", "allergies", "Know the medicine", "Query"],
+     cols=3, rows=3, cover=True, rowH=80,
+     blocks=[{"label": "Legible, signed, dated", "col": 0, "row": 0, "colour": "a1"}, {"label": "Drug and dose", "col": 1, "row": 0, "colour": "a1"},
+             {"label": "Route, frequency", "col": 2, "row": 0, "colour": "a1"}, {"label": "Duration, indication", "col": 0, "row": 1, "colour": "a3"},
+             {"label": "Allergies", "col": 1, "row": 1, "colour": "bad"}, {"label": "Know the medicine", "col": 2, "row": 1, "note": "purpose, side effects, monitoring", "colour": "a5"},
+             {"label": "Anything wrong? Don't give: query, document, escalate", "col": 0, "row": 2, "cs": 3, "colour": "a4"}])
+
+B.mk("u04-14", "nurs-prescriber-types", "blocks", "Nurse prescribers",
+     "Good practice separates prescribing from administering where possible, so one person's error is caught by another.",
+     "Two boxes. V100 and V150 community practitioner nurse prescribers: a limited formulary. V300 independent and supplementary prescribers: any medicine within their competence, including most controlled drugs. Beneath: the RPS Competency Framework for All Prescribers and NMC standards.",
+     ["V100/V150: limited formulary.", "V300: any medicine within competence.", "Competency Framework for All Prescribers."],
+     terms=["V100", "V150", "limited formulary", "V300", "within their competence", "Competency Framework for All Prescribers"],
+     cols=2, rows=2, cover=True, rowH=90,
+     blocks=[{"label": "V100 / V150", "col": 0, "row": 0, "note": "community practitioners: limited formulary", "colour": "a1"},
+             {"label": "V300", "col": 1, "row": 0, "note": "independent: any medicine within competence", "colour": "a5"},
+             {"label": "RPS Competency Framework for All Prescribers · NMC standards", "col": 0, "row": 1, "cs": 2, "colour": "muted"}])
+
+B.mk("u04-17", "nurs-oral-timing", "blocks", "Food, timing and swallowing",
+     "Never crush or open a medicine without checking with a pharmacist: modified-release, enteric-coated and cytotoxic medicines can be unsafe crushed.",
+     "Three boxes for timing: empty stomach (levothyroxine, some antibiotics); with food (NSAIDs, metformin); bisphosphonates with water, sitting upright for 30 minutes. Beneath: don't crush without asking a pharmacist; measure liquids with an oral syringe.",
+     ["Empty stomach: levothyroxine, some antibiotics.", "With food: NSAIDs, metformin.", "Bisphosphonates: water, upright for 30 minutes.", "Don't crush without checking with a pharmacist.", "Oral syringe, never a household spoon."],
+     terms=["empty stomach", "levothyroxine", "with food", "metformin", "bisphosphonates", "30 minutes", "crush", "oral syringe"],
+     cols=3, rows=2, cover=True, rowH=96,
+     blocks=[{"label": "Empty stomach", "col": 0, "row": 0, "note": "levothyroxine, some antibiotics", "colour": "a1"},
+             {"label": "With food", "col": 1, "row": 0, "note": "NSAIDs, metformin", "colour": "a3"},
+             {"label": "Bisphosphonates", "col": 2, "row": 0, "note": "full glass of water; upright 30 min", "colour": "a5"},
+             {"label": "Don't crush or open without a pharmacist · measure liquids with an oral syringe", "col": 0, "row": 1, "cs": 3, "colour": "bad"}])
+
+B.mk("u04-17", "nurs-covert-meds", "process", "Covert administration",
+     "Hiding medicine in food or drink is lawful only for a person who lacks capacity for that decision, and only through this process.",
+     "A chain: the person lacks capacity to decide about the medicine; a best interests decision involving the prescriber, pharmacist, nurse and family; a documented plan, with pharmacist advice on how to give each medicine; regular review.",
+     ["Only for a person who lacks capacity.", "Best interests decision with the prescriber and pharmacist.", "Documented plan.", "Regular review."],
+     terms=["Covert administration", "lacks capacity", "best interests decision", "prescriber", "pharma"],
+     kind="chain",
+     steps=[{"label": "Lacks capacity", "note": "for this decision"}, {"label": "Best interests", "note": "prescriber, pharmacist, family"},
+            {"label": "Documented plan", "note": "how each medicine is given"}, {"label": "Review", "note": "regularly"}])
+
+B.mk("u04-18", "nurs-patch-steps", "process", "Applying a transdermal patch",
+     "Patches can deliver strong medicines such as opioids. A forgotten old patch doubles the dose.",
+     "A chain: remove the old patch first; choose clean, dry, hairless, intact skin at a new site; apply; record the site, date and time; fold the used patch and dispose of it safely.",
+     ["Remove the old patch before applying the new one.", "Clean, dry, hairless, intact skin; rotate sites.", "Record site, date and time.", "Fold used patches and dispose of them safely."],
+     terms=["Transdermal patches", "remove the old patch", "hairless", "rotate sites", "record the site", "fold used patches"],
+     kind="chain",
+     steps=[{"label": "Remove old patch", "note": "first"}, {"label": "Choose skin", "note": "clean, dry, hairless; new site"},
+            {"label": "Apply"}, {"label": "Record", "note": "site, date, time"}, {"label": "Dispose", "note": "fold; safely"}])
+
+B.mk("u04-18", "nurs-topical-safety", "blocks", "Topical doesn't mean harmless",
+     "Emollients soaked into fabric make it flammable, including paraffin-free ones. Warn people not to smoke or go near naked flames.",
+     "Four boxes: fire risk from emollients in clothing and bedding; topical steroids applied thinly for the shortest time (fingertip unit), overuse thins skin; gloves and a separate supply for each person; label tubes and eye drops with opening dates (most eye drops discarded after 28 days).",
+     ["Fire risk: emollients soak into clothing and bedding.", "Topical corticosteroids: thinly, fingertip unit; overuse thins the skin.", "Gloves; separate supply for each person.", "Label with opening dates; eye drops usually 28 days."],
+     terms=["Fire risk", "emollients", "Topical corticosteroids", "fingertip unit", "thins the skin", "separate supply", "28 days"],
+     cols=2, rows=2, cover=True, rowH=96,
+     blocks=[{"label": "Fire risk", "col": 0, "row": 0, "note": "emollient-soaked fabric burns: no smoking, flames", "colour": "bad"},
+             {"label": "Steroid creams", "col": 1, "row": 0, "note": "thinly, fingertip unit, shortest time", "colour": "a4"},
+             {"label": "Infection control", "col": 0, "row": 1, "note": "gloves; one supply per person", "colour": "a1"},
+             {"label": "Opening dates", "col": 1, "row": 1, "note": "label tubes; eye drops usually 28 days", "colour": "a3"}])
+
+B.mk("u04-19", "nurs-inhaler-devices", "blocks", "Inhaler devices and how to breathe",
+     "Most inhaler failures are technique failures: watch the person use it, and use teach-back.",
+     "Four devices. pMDI: slow, steady breath while pressing; a spacer improves delivery. Dry powder inhaler: quick, deep breath; lower carbon footprint. Soft mist inhaler. Nebuliser: acute or severe illness, driven by oxygen or air as prescribed.",
+     ["pMDI: slow, steady inhalation; spacer.", "DPI: quick, deep breath.", "Soft mist inhalers.", "Nebulisers: oxygen or air as prescribed.", "Rinse the mouth after inhaled corticosteroids."],
+     terms=["Pressurised metered-dose inhalers", "slow, steady inhalation", "spacer", "Dry powder inhalers", "quick, deep breath", "Soft mist", "Nebulisers"],
+     cols=4, rows=2, cover=True, rowH=96,
+     blocks=[{"label": "pMDI", "col": 0, "row": 0, "note": "slow, steady breath; use a spacer", "colour": "a1"},
+             {"label": "Dry powder", "col": 1, "row": 0, "note": "quick, deep breath; lower carbon", "colour": "good"},
+             {"label": "Soft mist", "col": 2, "row": 0, "note": "slow breath", "colour": "a3"},
+             {"label": "Nebuliser", "col": 3, "row": 0, "note": "acute illness; oxygen or air", "colour": "a5"},
+             {"label": "Check technique every time · rinse mouth after steroid inhalers", "col": 0, "row": 1, "cs": 4, "colour": "muted"}])
+
+B.mk("u04-27", "nurs-steroid-safety", "blocks", "Long-term corticosteroids",
+     "Never stop long-term steroids abruptly, and never omit them in hospital without a prescriber's decision. Adrenal crisis is an emergency.",
+     "Top: long-term use suppresses the body's own cortisol. Three safety rules: don't stop suddenly; steroid emergency card; sick day rules (extra doses during illness, as advised). Below: side effects: raised glucose, infection, osteoporosis, mood change, weight gain, thin skin.",
+     ["Long-term use suppresses the body's own cortisol.", "Don't stop suddenly.", "Steroid emergency card.", "Sick day rules.", "Side effects: raised blood glucose, infection, osteoporosis, mood, weight, thin skin.", "Adrenal crisis: weakness, vomiting, low blood pressure, confusion."],
+     terms=["suppresses the body's own cortisol", "don't stop suddenly", "steroid emergency card", "sick day rules", "raised blood glucose", "osteoporosis", "adrenal crisis"],
+     cols=3, rows=3, cover=True, rowH=80,
+     blocks=[{"label": "Long-term steroids suppress the body's own cortisol", "col": 0, "row": 0, "cs": 3, "colour": "a5"},
+             {"label": "Never stop suddenly", "col": 0, "row": 1, "note": "or omit in hospital", "colour": "bad"},
+             {"label": "Emergency card", "col": 1, "row": 1, "note": "carry it", "colour": "a4"},
+             {"label": "Sick day rules", "col": 2, "row": 1, "note": "extra doses in illness", "colour": "a4"},
+             {"label": "Watch: glucose · infection · bones · mood · weight · thin skin", "col": 0, "row": 2, "cs": 3, "colour": "muted"}])
+
+B.mk("u04-27", "nurs-thyroid-medicines", "blocks", "Thyroid medicines",
+     "Carbimazole can rarely wipe out white cells. A sore throat, fever or mouth ulcers must be reported at once.",
+     "Two boxes. Levothyroxine for hypothyroidism: empty stomach 30–60 minutes before breakfast, apart from calcium and iron; dose by thyroid function tests. Carbimazole for hyperthyroidism: report sore throat, fever or mouth ulcers (agranulocytosis).",
+     ["Levothyroxine: empty stomach, separate from calcium and iron.", "Carbimazole: sore throat, fever or mouth ulcers may signal agranulocytosis."],
+     terms=["Levothyroxine", "empty stomach", "calcium and iron", "Carbimazole", "sore throat", "agranulocytosis"],
+     cols=2, rows=1, cover=True, rowH=120,
+     blocks=[{"label": "Levothyroxine", "col": 0, "row": 0, "note": "hypothyroidism: empty stomach, 30–60 min before breakfast; apart from calcium, iron", "colour": "a1"},
+             {"label": "Carbimazole", "col": 1, "row": 0, "note": "hyperthyroidism: report sore throat, fever, ulcers (agranulocytosis)", "colour": "bad"}])
+
+B.mk("u04-29", "nurs-antiepileptic-safety", "blocks", "Antiepileptic safety",
+     "Antiepileptic doses are time-critical: a missed or late dose can cause a seizure.",
+     "Three boxes: never omit or delay doses; keep the same brand for some (carbamazepine, phenytoin); sodium valproate carries serious pregnancy risks and must not be started in anyone under 55 unless specific conditions are met.",
+     ["Never omit or delay doses.", "Brand consistency matters for carbamazepine and phenytoin.", "Sodium valproate: serious risks in pregnancy; not started under 55 unless conditions are met."],
+     terms=["Never omit or delay", "Brand consistency", "carbamazepine", "phenytoin", "Sodium valproate", "pregnancy", "under 55"],
+     cols=3, rows=1, cover=True, rowH=110,
+     blocks=[{"label": "On time, every time", "col": 0, "row": 0, "note": "never omit or delay", "colour": "bad"},
+             {"label": "Same brand", "col": 1, "row": 0, "note": "carbamazepine, phenytoin", "colour": "a1"},
+             {"label": "Valproate", "col": 2, "row": 0, "note": "pregnancy risks; not started under 55 unless conditions met", "colour": "a5"}])
+
+B.mk("u04-29", "nurs-ssri-cautions", "radial", "SSRIs: what to watch",
+     "Monitor mood when starting, especially in young people: suicidal thoughts can increase early on.",
+     "SSRIs such as sertraline and citalopram in the centre, with five cautions: nausea; hyponatraemia in older people; bleeding with NSAIDs or anticoagulants; serotonin syndrome with other serotonergic drugs; worsening mood or suicidal thoughts when starting.",
+     ["Nausea.", "Hyponatraemia in older people.", "Bleeding risk with NSAIDs or anticoagulants.", "Serotonin syndrome.", "Worsening mood or suicidal thoughts when starting."],
+     terms=["SSRIs", "nausea", "hyponatraemia", "bleeding risk", "serotonin syndrome", "suicidal thoughts"],
+     count=6, inward=False, centre={"label": "SSRIs", "note": "sertraline, citalopram"},
+     arms=[{"label": "Nausea", "dir": 0}, {"label": "Hyponatraemia", "note": "older people", "dir": 72},
+           {"label": "Bleeding", "note": "with NSAIDs, anticoagulants", "dir": 144}, {"label": "Serotonin syndrome", "note": "with other serotonergic drugs", "dir": 216},
+           {"label": "Mood on starting", "note": "suicidal thoughts, young people", "dir": 288}])
+
+B.mk("u04-32", "nurs-polypharmacy-causes", "radial", "Why polypharmacy happens",
+     "Every medicine should have a current reason. If no one knows why it was started, ask for a review.",
+     "Polypharmacy in the centre with four causes: multiple long-term conditions, each with its own guideline; prescribing cascades; short-term medicines never stopped; care across many settings and prescribers.",
+     ["Multiple long-term conditions.", "Prescribing cascades.", "Medicines started for short-term problems but never stopped.", "Care across many settings and prescribers."],
+     terms=["Multiple long-term conditions", "Prescribing cascades", "never stopped", "many settings and prescribers"],
+     count=5, centre={"label": "Polypharmacy"},
+     arms=[{"label": "Many conditions", "note": "a guideline each", "dir": "top"}, {"label": "Cascades", "note": "side effect treated with a drug", "dir": "right"},
+           {"label": "Never stopped", "note": "short-term starts", "dir": "bottom"}, {"label": "Many prescribers", "note": "many settings", "dir": "left"}])
+
+B.mk("u04-35", "nurs-med-education", "blocks", "What to cover when teaching about a medicine",
+     "Refer questions you can't answer to the prescriber or pharmacist rather than guessing. Check understanding with teach-back.",
+     "Six boxes: what it's for; how and when to take it; side effects, and which need urgent help; interactions including alcohol and over-the-counter products; how long, and what to do if a dose is missed; monitoring and where to get help.",
+     ["What the medicine is for.", "How and when to take it.", "Side effects and serious effects.", "Interactions, including alcohol and over-the-counter products.", "How long to take it; missed doses.", "Monitoring; where to get help."],
+     terms=["What the medicine is for", "How and when to take it", "side effects", "Interactions", "miss a dose", "Monitoring", "community pharmacy"],
+     cols=3, rows=2, cover=True, rowH=90,
+     blocks=[{"label": "What it's for", "col": 0, "row": 0, "colour": "a1"}, {"label": "How and when", "col": 1, "row": 0, "note": "food, timing, technique", "colour": "a1"},
+             {"label": "Side effects", "col": 2, "row": 0, "note": "which need urgent help", "colour": "bad"},
+             {"label": "Interactions", "col": 0, "row": 1, "note": "alcohol, over the counter", "colour": "a4"},
+             {"label": "Duration, missed doses", "col": 1, "row": 1, "colour": "a3"},
+             {"label": "Monitoring, help", "col": 2, "row": 1, "note": "tests; pharmacy, GP", "colour": "a5"}])
+
+B.mk("u04-35", "nurs-adherence-reasons", "radial", "Why people don't take medicines",
+     "Explore the reason without judgement, respect informed choices, and simplify where you can.",
+     "Not taking medicines in the centre with six reasons: side effects; beliefs; cost; complexity; forgetting; health literacy.",
+     ["Side effects.", "Beliefs.", "Cost.", "Complexity.", "Forgetting.", "Health literacy."],
+     terms=["side effects", "beliefs", "cost", "complexity", "forgetting", "health literacy"],
+     count=7, centre={"label": "Not taking medicines", "note": "explore without judgement"},
+     arms=[{"label": "Side effects", "dir": 0}, {"label": "Beliefs", "dir": 60}, {"label": "Cost", "dir": 120},
+           {"label": "Complexity", "note": "simplify regimens", "dir": 180}, {"label": "Forgetting", "note": "link to routines", "dir": 240},
+           {"label": "Health literacy", "dir": 300}])
+
+B.mk("u04-36", "nurs-optimisation-principles", "blocks", "Medicines optimisation",
+     "Optimisation is not about more or fewer medicines: it's the right medicines for this person now.",
+     "Four principles: understand the person's experience; evidence-based choice; make medicines use as safe as possible; make it part of routine practice. Below, in practice: shared decisions, reconciliation at every transfer, structured medication reviews, communication at discharge.",
+     ["Understand the person's experience.", "Evidence-based choice.", "Safe as possible.", "Routine practice.", "Shared decision-making, reconciliation, structured reviews, discharge communication."],
+     terms=["person's experience", "Evidence-based", "as safe as possible", "routine practice", "Shared decision-making", "Medicines reconciliation", "Structured medication reviews"],
+     cols=4, rows=2, cover=True, rowH=90,
+     blocks=[{"label": "The person's experience", "col": 0, "row": 0, "colour": "a1"}, {"label": "Evidence-based choice", "col": 1, "row": 0, "colour": "a3"},
+             {"label": "As safe as possible", "col": 2, "row": 0, "colour": "bad"}, {"label": "Routine practice", "col": 3, "row": 0, "colour": "a5"},
+             {"label": "Shared decisions · reconciliation at every transfer · structured reviews · discharge communication", "col": 0, "row": 1, "cs": 4, "colour": "muted"}])
+
+B.mk("u04-36", "nurs-discharge-meds", "process", "Medicines at discharge",
+     "A large share of medication problems happen after discharge.",
+     "A chain: check changes with the prescriber or pharmacist; make sure the person understands the changes; supply in hand; they know who to contact; accurate information to the GP and community pharmacy, with referral to discharge medicines services.",
+     ["Make sure the person understands changes.", "Has a supply.", "Knows who to contact.", "GP and community pharmacy receive accurate information.", "Discharge medicines services."],
+     terms=["understands any changes", "supply", "who to contact", "community pharmacy", "discharge medicines services"],
+     kind="chain",
+     steps=[{"label": "Check changes", "note": "prescriber, pharmacist"}, {"label": "Explain", "note": "what changed and why"},
+            {"label": "Supply", "note": "in hand"}, {"label": "Contacts", "note": "who to call"}, {"label": "Handover", "note": "GP, community pharmacy"}])
+
+B.mk("u04-37", "nurs-abx-review", "blocks", "The 48–72 hour antibiotic review",
+     "Every unnecessary antibiotic dose is a step towards resistance. Take cultures before starting where possible, so the review has results to act on.",
+     "Top: at 48–72 hours ask, is it still needed? Four outcomes: stop; switch to oral; change based on culture results; continue with a documented review date.",
+     ["Ask at 48–72 hours whether the antimicrobial is still needed.", "Switch to oral.", "Change based on results.", "Take cultures before antibiotics."],
+     terms=["48–72 hours", "still needed", "switched to oral", "results", "cultures before antibiotics"],
+     cols=4, rows=2, cover=True, rowH=84,
+     blocks=[{"label": "At 48–72 hours: is it still needed?", "col": 0, "row": 0, "cs": 4, "note": "cultures taken before starting make this possible", "colour": "a5"},
+             {"label": "Stop", "col": 0, "row": 1, "colour": "good"}, {"label": "Switch to oral", "col": 1, "row": 1, "colour": "a1"},
+             {"label": "Change", "col": 2, "row": 1, "note": "to the culture result", "colour": "a3"},
+             {"label": "Continue", "col": 3, "row": 1, "note": "with a review date", "colour": "a4"}])
+
+B.reuse("u04-06", "nurs-interaction-types", "Types of drug interaction")
+B.reuse("u04-10", "nurs-allergy-vs-intolerance", "Allergy or intolerance?")
+B.reuse("u04-14", "nurs-administration-process", "Before, during and after giving a medicine")
+B.reuse("u04-17", "nurs-routes", "Routes of administration")
+B.reuse("u04-19", "nurs-bronchodilators", "Bronchodilators")
+B.reuse("u04-19", "nurs-nebuliser-gas", "Oxygen or air to drive the nebuliser?")
+B.reuse("u04-29", "nurs-time-critical-meds", "Time-critical medicines")
+B.reuse("u04-29", "nurs-lithium-safety", "Lithium safety")
+B.reuse("u04-29", "nurs-psych-med-classes", "Psychiatric medicines and what to monitor")
+B.reuse("u04-29", "nurs-parkinsons-medicines", "Parkinson's medicines in hospital")
+B.reuse("u04-32", "nurs-prescribing-cascade", "The prescribing cascade")
+B.reuse("u04-32", "nurs-deprescribing", "Deprescribing safely")
+B.reuse("u04-35", "nurs-teach-back", "Teach-back")
+B.reuse("u04-36", "nurs-med-reconciliation", "Medicines reconciliation")
+B.reuse("u04-37", "nurs-start-smart", "Start Smart then Focus")
+B.reuse("u04-37", "nurs-nurse-stewardship", "How nurses support antimicrobial stewardship")
 
 B.save()

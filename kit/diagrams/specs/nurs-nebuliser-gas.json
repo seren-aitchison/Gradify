@@ -39,5 +39,12 @@
    "outcome": "Air-driven nebuliser, plus oxygen by nasal cannulae to target",
    "tone": "warn"
   }
- }
+ },
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Inhaled medication",
+   "unit": "u04"
+  }
+ ]
 }

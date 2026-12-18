@@ -1,0 +1,68 @@
+{
+ "id": "nurs-contraindications",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Contraindications",
+ "title": "Contraindications and cautions",
+ "caption": "A prescription doesn't remove the nurse's responsibility. If you find a possible contraindication, don't give the medicine: discuss with the prescriber and pharmacist and document.",
+ "alt": "Two kinds across the top: absolute (must not be used, e.g. previous anaphylaxis to the drug) and relative or caution (only if benefit outweighs risk, e.g. NSAIDs in mild kidney impairment). Below, common examples: pregnancy (ACE inhibitors, warfarin, valproate); conditions (beta-blockers in asthma, NSAIDs with peptic ulcer, metoclopramide in Parkinson's); age (aspirin under 16, codeine under 12).",
+ "description": [
+  "Absolute contraindication.",
+  "Relative contraindication or caution.",
+  "Pregnancy: ACE inhibitors, warfarin, sodium valproate.",
+  "Beta-blockers in asthma; metoclopramide in Parkinson's disease.",
+  "Aspirin under 16; codeine under 12."
+ ],
+ "terms": [
+  "Absolute contraindication",
+  "Relative contraindication",
+  "Pregnancy",
+  "beta-blockers in asthma",
+  "metoclopramide in Parkinson's disease",
+  "Reye's syndrome",
+  "codeine in children under 12"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Absolute",
+   "col": 0,
+   "row": 0,
+   "note": "never: e.g. previous anaphylaxis",
+   "colour": "bad"
+  },
+  {
+   "label": "Relative, caution",
+   "col": 1,
+   "row": 0,
+   "cs": 2,
+   "note": "only if benefit outweighs risk: e.g. NSAID, mild kidney impairment",
+   "colour": "a4"
+  },
+  {
+   "label": "Pregnancy",
+   "col": 0,
+   "row": 1,
+   "note": "ACE inhibitors, warfarin, valproate",
+   "colour": "a5"
+  },
+  {
+   "label": "Conditions",
+   "col": 1,
+   "row": 1,
+   "note": "β-blockers in asthma; metoclopramide in Parkinson's",
+   "colour": "a1"
+  },
+  {
+   "label": "Age",
+   "col": 2,
+   "row": 1,
+   "note": "aspirin < 16 (Reye's); codeine < 12",
+   "colour": "a3"
+  }
+ ]
+}

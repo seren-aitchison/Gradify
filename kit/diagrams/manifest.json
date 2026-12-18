@@ -118738,7 +118738,13 @@
   ],
   "course": "nursing",
   "lesson": "The medicines administration process",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Prescribing and administration responsibilities",
+    "unit": "u04"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -118751,6 +118757,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Prescribing and administration responsibilities",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -119068,7 +119079,13 @@
   ],
   "course": "nursing",
   "lesson": "Medication reconciliation",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Medicines optimisation",
+    "unit": "u04"
+   }
+  ],
   "renderer": "process",
   "status": "validated",
   "review": null,
@@ -119081,6 +119098,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Medicines optimisation",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -123154,7 +123176,13 @@
   ],
   "course": "nursing",
   "lesson": "Bipolar disorder",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Neurological and psychiatric medicines",
+    "unit": "u04"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -123167,6 +123195,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Neurological and psychiatric medicines",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -123509,7 +123542,13 @@
   ],
   "course": "nursing",
   "lesson": "Psychiatric medication",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Neurological and psychiatric medicines",
+    "unit": "u04"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -123522,6 +123561,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Neurological and psychiatric medicines",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -127424,7 +127468,13 @@
   ],
   "course": "nursing",
   "lesson": "Allergies",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Contraindications",
+    "unit": "u04"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -127437,6 +127487,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Contraindications",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -127593,7 +127648,13 @@
   ],
   "course": "nursing",
   "lesson": "Respiratory medicines",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Inhaled medication",
+    "unit": "u04"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -127606,6 +127667,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Inhaled medication",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -127876,7 +127942,13 @@
   ],
   "course": "nursing",
   "lesson": "Drug interactions",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Metabolism",
+    "unit": "u04"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -127889,6 +127961,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Metabolism",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -128206,7 +128283,13 @@
   ],
   "course": "nursing",
   "lesson": "Absorption",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Oral medication",
+    "unit": "u04"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -128219,6 +128302,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Oral medication",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -129805,7 +129893,13 @@
   ],
   "course": "nursing",
   "lesson": "Parkinson's disease",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Neurological and psychiatric medicines",
+    "unit": "u04"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -129818,6 +129912,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Neurological and psychiatric medicines",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -130987,7 +131086,13 @@
   ],
   "course": "nursing",
   "lesson": "Nebuliser administration principles",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Inhaled medication",
+    "unit": "u04"
+   }
+  ],
   "renderer": "decision-tree",
   "status": "validated",
   "review": null,
@@ -131000,6 +131105,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Inhaled medication",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -132201,7 +132311,13 @@
   ],
   "course": "nursing",
   "lesson": "Medication administration",
-  "also": [],
+  "also": [
+   {
+    "course": "nursing",
+    "lesson": "Neurological and psychiatric medicines",
+    "unit": "u04"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -132214,6 +132330,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in nursing: Neurological and psychiatric medicines",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -140561,7 +140682,7 @@
    {
     "course": "nursing",
     "lesson": "Polypharmacy",
-    "unit": "u15"
+    "unit": "u04"
    }
   ],
   "renderer": "process",
@@ -140580,7 +140701,7 @@
    {
     "name": "also placed in nursing: Polypharmacy",
     "ok": true,
-    "detail": "kit/courses/nursing/notes/u15.js"
+    "detail": "kit/courses/nursing/notes/u04.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -148534,6 +148655,1148 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-abx-review": {
+  "title": "The 48–72 hour antibiotic review",
+  "caption": "Every unnecessary antibiotic dose is a step towards resistance. Take cultures before starting where possible, so the review has results to act on.",
+  "alt": "Top: at 48–72 hours ask, is it still needed? Four outcomes: stop; switch to oral; change based on culture results; continue with a documented review date.",
+  "description": [
+   "Ask at 48–72 hours whether the antimicrobial is still needed.",
+   "Switch to oral.",
+   "Change based on results.",
+   "Take cultures before antibiotics."
+  ],
+  "course": "nursing",
+  "lesson": "Antimicrobial stewardship",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Antimicrobial stewardship"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-adherence-reasons": {
+  "title": "Why people don't take medicines",
+  "caption": "Explore the reason without judgement, respect informed choices, and simplify where you can.",
+  "alt": "Not taking medicines in the centre with six reasons: side effects; beliefs; cost; complexity; forgetting; health literacy.",
+  "description": [
+   "Side effects.",
+   "Beliefs.",
+   "Cost.",
+   "Complexity.",
+   "Forgetting.",
+   "Health literacy."
+  ],
+  "course": "nursing",
+  "lesson": "Patient education",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Patient education"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Side effects, Beliefs, Cost, Complexity, Forgetting, Health literacy"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-antiepileptic-safety": {
+  "title": "Antiepileptic safety",
+  "caption": "Antiepileptic doses are time-critical: a missed or late dose can cause a seizure.",
+  "alt": "Three boxes: never omit or delay doses; keep the same brand for some (carbamazepine, phenytoin); sodium valproate carries serious pregnancy risks and must not be started in anyone under 55 unless specific conditions are met.",
+  "description": [
+   "Never omit or delay doses.",
+   "Brand consistency matters for carbamazepine and phenytoin.",
+   "Sodium valproate: serious risks in pregnancy; not started under 55 unless conditions are met."
+  ],
+  "course": "nursing",
+  "lesson": "Neurological and psychiatric medicines",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Neurological and psychiatric medicines"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-contraindications": {
+  "title": "Contraindications and cautions",
+  "caption": "A prescription doesn't remove the nurse's responsibility. If you find a possible contraindication, don't give the medicine: discuss with the prescriber and pharmacist and document.",
+  "alt": "Two kinds across the top: absolute (must not be used, e.g. previous anaphylaxis to the drug) and relative or caution (only if benefit outweighs risk, e.g. NSAIDs in mild kidney impairment). Below, common examples: pregnancy (ACE inhibitors, warfarin, valproate); conditions (beta-blockers in asthma, NSAIDs with peptic ulcer, metoclopramide in Parkinson's); age (aspirin under 16, codeine under 12).",
+  "description": [
+   "Absolute contraindication.",
+   "Relative contraindication or caution.",
+   "Pregnancy: ACE inhibitors, warfarin, sodium valproate.",
+   "Beta-blockers in asthma; metoclopramide in Parkinson's disease.",
+   "Aspirin under 16; codeine under 12."
+  ],
+  "course": "nursing",
+  "lesson": "Contraindications",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Contraindications"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-covert-meds": {
+  "title": "Covert administration",
+  "caption": "Hiding medicine in food or drink is lawful only for a person who lacks capacity for that decision, and only through this process.",
+  "alt": "A chain: the person lacks capacity to decide about the medicine; a best interests decision involving the prescriber, pharmacist, nurse and family; a documented plan, with pharmacist advice on how to give each medicine; regular review.",
+  "description": [
+   "Only for a person who lacks capacity.",
+   "Best interests decision with the prescriber and pharmacist.",
+   "Documented plan.",
+   "Regular review."
+  ],
+  "course": "nursing",
+  "lesson": "Oral medication",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Oral medication"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-discharge-meds": {
+  "title": "Medicines at discharge",
+  "caption": "A large share of medication problems happen after discharge.",
+  "alt": "A chain: check changes with the prescriber or pharmacist; make sure the person understands the changes; supply in hand; they know who to contact; accurate information to the GP and community pharmacy, with referral to discharge medicines services.",
+  "description": [
+   "Make sure the person understands changes.",
+   "Has a supply.",
+   "Knows who to contact.",
+   "GP and community pharmacy receive accurate information.",
+   "Discharge medicines services."
+  ],
+  "course": "nursing",
+  "lesson": "Medicines optimisation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Medicines optimisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-inducers-inhibitors": {
+  "title": "Enzyme inducers and inhibitors",
+  "caption": "Check for these before giving a new medicine. An inducer can make the pill or warfarin fail; an inhibitor can make a normal dose toxic.",
+  "alt": "Two columns. Inducers speed up metabolism of other drugs, lowering their levels: rifampicin, carbamazepine, phenytoin, St John's wort. Inhibitors slow metabolism, raising levels and toxicity: clarithromycin, fluconazole, grapefruit juice.",
+  "description": [
+   "Enzyme inducers: rifampicin, carbamazepine, phenytoin, St John's wort.",
+   "Enzyme inhibitors: clarithromycin, fluconazole, grapefruit juice."
+  ],
+  "course": "nursing",
+  "lesson": "Metabolism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Metabolism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "9 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-inhaler-devices": {
+  "title": "Inhaler devices and how to breathe",
+  "caption": "Most inhaler failures are technique failures: watch the person use it, and use teach-back.",
+  "alt": "Four devices. pMDI: slow, steady breath while pressing; a spacer improves delivery. Dry powder inhaler: quick, deep breath; lower carbon footprint. Soft mist inhaler. Nebuliser: acute or severe illness, driven by oxygen or air as prescribed.",
+  "description": [
+   "pMDI: slow, steady inhalation; spacer.",
+   "DPI: quick, deep breath.",
+   "Soft mist inhalers.",
+   "Nebulisers: oxygen or air as prescribed.",
+   "Rinse the mouth after inhaled corticosteroids."
+  ],
+  "course": "nursing",
+  "lesson": "Inhaled medication",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Inhaled medication"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-med-education": {
+  "title": "What to cover when teaching about a medicine",
+  "caption": "Refer questions you can't answer to the prescriber or pharmacist rather than guessing. Check understanding with teach-back.",
+  "alt": "Six boxes: what it's for; how and when to take it; side effects, and which need urgent help; interactions including alcohol and over-the-counter products; how long, and what to do if a dose is missed; monitoring and where to get help.",
+  "description": [
+   "What the medicine is for.",
+   "How and when to take it.",
+   "Side effects and serious effects.",
+   "Interactions, including alcohol and over-the-counter products.",
+   "How long to take it; missed doses.",
+   "Monitoring; where to get help."
+  ],
+  "course": "nursing",
+  "lesson": "Patient education",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Patient education"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-metabolism-phases": {
+  "title": "How the liver metabolises drugs",
+  "caption": "Prodrugs such as codeine and clopidogrel are inactive until metabolised. Ultra-rapid metabolisers turn codeine into dangerous levels of morphine.",
+  "alt": "A chain: drug; phase 1 (oxidation, reduction, hydrolysis, largely by cytochrome P450 enzymes); phase 2 (conjugation makes it more water-soluble); excretion.",
+  "description": [
+   "Phase 1: oxidation, reduction, hydrolysis by cytochrome P450.",
+   "Phase 2: conjugation makes molecules more water-soluble.",
+   "Prodrugs are activated by metabolism: codeine to morphine."
+  ],
+  "course": "nursing",
+  "lesson": "Metabolism",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Metabolism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-optimisation-principles": {
+  "title": "Medicines optimisation",
+  "caption": "Optimisation is not about more or fewer medicines: it's the right medicines for this person now.",
+  "alt": "Four principles: understand the person's experience; evidence-based choice; make medicines use as safe as possible; make it part of routine practice. Below, in practice: shared decisions, reconciliation at every transfer, structured medication reviews, communication at discharge.",
+  "description": [
+   "Understand the person's experience.",
+   "Evidence-based choice.",
+   "Safe as possible.",
+   "Routine practice.",
+   "Shared decision-making, reconciliation, structured reviews, discharge communication."
+  ],
+  "course": "nursing",
+  "lesson": "Medicines optimisation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Medicines optimisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-oral-timing": {
+  "title": "Food, timing and swallowing",
+  "caption": "Never crush or open a medicine without checking with a pharmacist: modified-release, enteric-coated and cytotoxic medicines can be unsafe crushed.",
+  "alt": "Three boxes for timing: empty stomach (levothyroxine, some antibiotics); with food (NSAIDs, metformin); bisphosphonates with water, sitting upright for 30 minutes. Beneath: don't crush without asking a pharmacist; measure liquids with an oral syringe.",
+  "description": [
+   "Empty stomach: levothyroxine, some antibiotics.",
+   "With food: NSAIDs, metformin.",
+   "Bisphosphonates: water, upright for 30 minutes.",
+   "Don't crush without checking with a pharmacist.",
+   "Oral syringe, never a household spoon."
+  ],
+  "course": "nursing",
+  "lesson": "Oral medication",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Oral medication"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-patch-steps": {
+  "title": "Applying a transdermal patch",
+  "caption": "Patches can deliver strong medicines such as opioids. A forgotten old patch doubles the dose.",
+  "alt": "A chain: remove the old patch first; choose clean, dry, hairless, intact skin at a new site; apply; record the site, date and time; fold the used patch and dispose of it safely.",
+  "description": [
+   "Remove the old patch before applying the new one.",
+   "Clean, dry, hairless, intact skin; rotate sites.",
+   "Record site, date and time.",
+   "Fold used patches and dispose of them safely."
+  ],
+  "course": "nursing",
+  "lesson": "Topical medication",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Topical medication"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-pk-pd": {
+  "title": "Pharmacokinetics and pharmacodynamics",
+  "caption": "Pharmacokinetics is what the body does to the drug; pharmacodynamics is what the drug does to the body. The therapeutic index is the margin between an effective and a toxic dose.",
+  "alt": "Top row: pharmacokinetics, what the body does to the drug, split into absorption, distribution, metabolism and excretion. Bottom row: pharmacodynamics, what the drug does to the body (mechanisms and effects), and the therapeutic index.",
+  "description": [
+   "Pharmacokinetics: absorption, distribution, metabolism, excretion.",
+   "Pharmacodynamics: mechanisms and effects.",
+   "Therapeutic index: margin between effective and toxic dose."
+  ],
+  "course": "nursing",
+  "lesson": "Principles of pharmacology",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Principles of pharmacology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-polypharmacy-causes": {
+  "title": "Why polypharmacy happens",
+  "caption": "Every medicine should have a current reason. If no one knows why it was started, ask for a review.",
+  "alt": "Polypharmacy in the centre with four causes: multiple long-term conditions, each with its own guideline; prescribing cascades; short-term medicines never stopped; care across many settings and prescribers.",
+  "description": [
+   "Multiple long-term conditions.",
+   "Prescribing cascades.",
+   "Medicines started for short-term problems but never stopped.",
+   "Care across many settings and prescribers."
+  ],
+  "course": "nursing",
+  "lesson": "Polypharmacy",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Polypharmacy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Many conditions, Cascades, Never stopped, Many prescribers"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-prescriber-types": {
+  "title": "Nurse prescribers",
+  "caption": "Good practice separates prescribing from administering where possible, so one person's error is caught by another.",
+  "alt": "Two boxes. V100 and V150 community practitioner nurse prescribers: a limited formulary. V300 independent and supplementary prescribers: any medicine within their competence, including most controlled drugs. Beneath: the RPS Competency Framework for All Prescribers and NMC standards.",
+  "description": [
+   "V100/V150: limited formulary.",
+   "V300: any medicine within competence.",
+   "Competency Framework for All Prescribers."
+  ],
+  "course": "nursing",
+  "lesson": "Prescribing and administration responsibilities",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Prescribing and administration responsibilities"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-prescription-check": {
+  "title": "Checking a prescription before giving",
+  "caption": "If a prescription is unclear, unsafe or incomplete, don't give the medicine. Query it, document and escalate.",
+  "alt": "Six checks: legible, signed and dated; drug and dose; route and frequency; duration and indication where required; allergies; your own knowledge of the medicine (purpose, dose, side effects, monitoring). Beneath: query anything that seems wrong before administering.",
+  "description": [
+   "Legible, complete, signed, dated.",
+   "Drug, dose, route, frequency, duration, indication.",
+   "Allergies.",
+   "Know the medicine.",
+   "Query any prescription that seems wrong."
+  ],
+  "course": "nursing",
+  "lesson": "Prescribing and administration responsibilities",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Prescribing and administration responsibilities"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-ssri-cautions": {
+  "title": "SSRIs: what to watch",
+  "caption": "Monitor mood when starting, especially in young people: suicidal thoughts can increase early on.",
+  "alt": "SSRIs such as sertraline and citalopram in the centre, with five cautions: nausea; hyponatraemia in older people; bleeding with NSAIDs or anticoagulants; serotonin syndrome with other serotonergic drugs; worsening mood or suicidal thoughts when starting.",
+  "description": [
+   "Nausea.",
+   "Hyponatraemia in older people.",
+   "Bleeding risk with NSAIDs or anticoagulants.",
+   "Serotonin syndrome.",
+   "Worsening mood or suicidal thoughts when starting."
+  ],
+  "course": "nursing",
+  "lesson": "Neurological and psychiatric medicines",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Neurological and psychiatric medicines"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Nausea, Hyponatraemia, Bleeding, Serotonin syndrome, Mood on starting"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-steroid-safety": {
+  "title": "Long-term corticosteroids",
+  "caption": "Never stop long-term steroids abruptly, and never omit them in hospital without a prescriber's decision. Adrenal crisis is an emergency.",
+  "alt": "Top: long-term use suppresses the body's own cortisol. Three safety rules: don't stop suddenly; steroid emergency card; sick day rules (extra doses during illness, as advised). Below: side effects: raised glucose, infection, osteoporosis, mood change, weight gain, thin skin.",
+  "description": [
+   "Long-term use suppresses the body's own cortisol.",
+   "Don't stop suddenly.",
+   "Steroid emergency card.",
+   "Sick day rules.",
+   "Side effects: raised blood glucose, infection, osteoporosis, mood, weight, thin skin.",
+   "Adrenal crisis: weakness, vomiting, low blood pressure, confusion."
+  ],
+  "course": "nursing",
+  "lesson": "Endocrine medicines",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Endocrine medicines"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-thyroid-medicines": {
+  "title": "Thyroid medicines",
+  "caption": "Carbimazole can rarely wipe out white cells. A sore throat, fever or mouth ulcers must be reported at once.",
+  "alt": "Two boxes. Levothyroxine for hypothyroidism: empty stomach 30–60 minutes before breakfast, apart from calcium and iron; dose by thyroid function tests. Carbimazole for hyperthyroidism: report sore throat, fever or mouth ulcers (agranulocytosis).",
+  "description": [
+   "Levothyroxine: empty stomach, separate from calcium and iron.",
+   "Carbimazole: sore throat, fever or mouth ulcers may signal agranulocytosis."
+  ],
+  "course": "nursing",
+  "lesson": "Endocrine medicines",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Endocrine medicines"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-topical-safety": {
+  "title": "Topical doesn't mean harmless",
+  "caption": "Emollients soaked into fabric make it flammable, including paraffin-free ones. Warn people not to smoke or go near naked flames.",
+  "alt": "Four boxes: fire risk from emollients in clothing and bedding; topical steroids applied thinly for the shortest time (fingertip unit), overuse thins skin; gloves and a separate supply for each person; label tubes and eye drops with opening dates (most eye drops discarded after 28 days).",
+  "description": [
+   "Fire risk: emollients soak into clothing and bedding.",
+   "Topical corticosteroids: thinly, fingertip unit; overuse thins the skin.",
+   "Gloves; separate supply for each person.",
+   "Label with opening dates; eye drops usually 28 days."
+  ],
+  "course": "nursing",
+  "lesson": "Topical medication",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Topical medication"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "nurs-triple-whammy": {
+  "title": "The 'triple whammy' and the kidneys",
+  "caption": "Together these three drugs attack kidney perfusion from three directions. During acute illness some are paused under sick day guidance, as directed by the prescriber.",
+  "alt": "Three boxes add up to a risk: an ACE inhibitor or ARB, plus a diuretic, plus an NSAID, giving a high risk of acute kidney injury. Below: renally cleared drugs needing caution: gentamicin, vancomycin, lithium, digoxin, metformin, DOACs.",
+  "description": [
+   "ACE inhibitor or ARB, diuretic and NSAID: the triple whammy raises the risk of acute kidney injury.",
+   "Renally cleared drugs needing caution: gentamicin, vancomycin, lithium, digoxin, metformin, DOACs."
+  ],
+  "course": "nursing",
+  "lesson": "Excretion",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/nursing/notes/u04.js: Excretion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "8 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

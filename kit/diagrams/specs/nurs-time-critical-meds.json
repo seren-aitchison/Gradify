@@ -56,5 +56,12 @@
    "note": "infection worsens, sepsis",
    "colour": "bad"
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Neurological and psychiatric medicines",
+   "unit": "u04"
+  }
  ]
 }

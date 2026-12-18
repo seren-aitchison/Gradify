@@ -1,0 +1,57 @@
+{
+ "id": "nurs-ssri-cautions",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Neurological and psychiatric medicines",
+ "title": "SSRIs: what to watch",
+ "caption": "Monitor mood when starting, especially in young people: suicidal thoughts can increase early on.",
+ "alt": "SSRIs such as sertraline and citalopram in the centre, with five cautions: nausea; hyponatraemia in older people; bleeding with NSAIDs or anticoagulants; serotonin syndrome with other serotonergic drugs; worsening mood or suicidal thoughts when starting.",
+ "description": [
+  "Nausea.",
+  "Hyponatraemia in older people.",
+  "Bleeding risk with NSAIDs or anticoagulants.",
+  "Serotonin syndrome.",
+  "Worsening mood or suicidal thoughts when starting."
+ ],
+ "terms": [
+  "SSRIs",
+  "nausea",
+  "hyponatraemia",
+  "bleeding risk",
+  "serotonin syndrome",
+  "suicidal thoughts"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "SSRIs",
+  "note": "sertraline, citalopram"
+ },
+ "arms": [
+  {
+   "label": "Nausea",
+   "dir": 0
+  },
+  {
+   "label": "Hyponatraemia",
+   "note": "older people",
+   "dir": 72
+  },
+  {
+   "label": "Bleeding",
+   "note": "with NSAIDs, anticoagulants",
+   "dir": 144
+  },
+  {
+   "label": "Serotonin syndrome",
+   "note": "with other serotonergic drugs",
+   "dir": 216
+  },
+  {
+   "label": "Mood on starting",
+   "note": "suicidal thoughts, young people",
+   "dir": 288
+  }
+ ]
+}

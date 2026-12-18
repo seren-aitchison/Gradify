@@ -1,0 +1,47 @@
+{
+ "id": "nurs-discharge-meds",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Medicines optimisation",
+ "title": "Medicines at discharge",
+ "caption": "A large share of medication problems happen after discharge.",
+ "alt": "A chain: check changes with the prescriber or pharmacist; make sure the person understands the changes; supply in hand; they know who to contact; accurate information to the GP and community pharmacy, with referral to discharge medicines services.",
+ "description": [
+  "Make sure the person understands changes.",
+  "Has a supply.",
+  "Knows who to contact.",
+  "GP and community pharmacy receive accurate information.",
+  "Discharge medicines services."
+ ],
+ "terms": [
+  "understands any changes",
+  "supply",
+  "who to contact",
+  "community pharmacy",
+  "discharge medicines services"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Check changes",
+   "note": "prescriber, pharmacist"
+  },
+  {
+   "label": "Explain",
+   "note": "what changed and why"
+  },
+  {
+   "label": "Supply",
+   "note": "in hand"
+  },
+  {
+   "label": "Contacts",
+   "note": "who to call"
+  },
+  {
+   "label": "Handover",
+   "note": "GP, community pharmacy"
+  }
+ ]
+}

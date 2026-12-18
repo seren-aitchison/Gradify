@@ -1,0 +1,48 @@
+{
+ "id": "nurs-polypharmacy-causes",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Polypharmacy",
+ "title": "Why polypharmacy happens",
+ "caption": "Every medicine should have a current reason. If no one knows why it was started, ask for a review.",
+ "alt": "Polypharmacy in the centre with four causes: multiple long-term conditions, each with its own guideline; prescribing cascades; short-term medicines never stopped; care across many settings and prescribers.",
+ "description": [
+  "Multiple long-term conditions.",
+  "Prescribing cascades.",
+  "Medicines started for short-term problems but never stopped.",
+  "Care across many settings and prescribers."
+ ],
+ "terms": [
+  "Multiple long-term conditions",
+  "Prescribing cascades",
+  "never stopped",
+  "many settings and prescribers"
+ ],
+ "count": 5,
+ "centre": {
+  "label": "Polypharmacy"
+ },
+ "arms": [
+  {
+   "label": "Many conditions",
+   "note": "a guideline each",
+   "dir": "top"
+  },
+  {
+   "label": "Cascades",
+   "note": "side effect treated with a drug",
+   "dir": "right"
+  },
+  {
+   "label": "Never stopped",
+   "note": "short-term starts",
+   "dir": "bottom"
+  },
+  {
+   "label": "Many prescribers",
+   "note": "many settings",
+   "dir": "left"
+  }
+ ]
+}

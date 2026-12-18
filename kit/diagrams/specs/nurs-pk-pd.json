@@ -1,0 +1,77 @@
+{
+ "id": "nurs-pk-pd",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Principles of pharmacology",
+ "title": "Pharmacokinetics and pharmacodynamics",
+ "caption": "Pharmacokinetics is what the body does to the drug; pharmacodynamics is what the drug does to the body. The therapeutic index is the margin between an effective and a toxic dose.",
+ "alt": "Top row: pharmacokinetics, what the body does to the drug, split into absorption, distribution, metabolism and excretion. Bottom row: pharmacodynamics, what the drug does to the body (mechanisms and effects), and the therapeutic index.",
+ "description": [
+  "Pharmacokinetics: absorption, distribution, metabolism, excretion.",
+  "Pharmacodynamics: mechanisms and effects.",
+  "Therapeutic index: margin between effective and toxic dose."
+ ],
+ "terms": [
+  "Pharmacokinetics",
+  "absorption",
+  "distribution",
+  "metabolism",
+  "excretion",
+  "Pharmacodynamics",
+  "Therapeutic index"
+ ],
+ "cols": 4,
+ "rows": 3,
+ "cover": true,
+ "rowH": 76,
+ "blocks": [
+  {
+   "label": "Pharmacokinetics: what the body does to the drug",
+   "col": 0,
+   "row": 0,
+   "cs": 4,
+   "colour": "a1"
+  },
+  {
+   "label": "Absorption",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Distribution",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Metabolism",
+   "col": 2,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Excretion",
+   "col": 3,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Pharmacodynamics",
+   "col": 0,
+   "row": 2,
+   "cs": 2,
+   "note": "what the drug does to the body",
+   "colour": "a5"
+  },
+  {
+   "label": "Therapeutic index",
+   "col": 2,
+   "row": 2,
+   "cs": 2,
+   "note": "effective vs toxic dose margin",
+   "colour": "a4"
+  }
+ ]
+}

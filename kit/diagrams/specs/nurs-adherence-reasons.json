@@ -1,0 +1,59 @@
+{
+ "id": "nurs-adherence-reasons",
+ "renderer": "radial",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Patient education",
+ "title": "Why people don't take medicines",
+ "caption": "Explore the reason without judgement, respect informed choices, and simplify where you can.",
+ "alt": "Not taking medicines in the centre with six reasons: side effects; beliefs; cost; complexity; forgetting; health literacy.",
+ "description": [
+  "Side effects.",
+  "Beliefs.",
+  "Cost.",
+  "Complexity.",
+  "Forgetting.",
+  "Health literacy."
+ ],
+ "terms": [
+  "side effects",
+  "beliefs",
+  "cost",
+  "complexity",
+  "forgetting",
+  "health literacy"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Not taking medicines",
+  "note": "explore without judgement"
+ },
+ "arms": [
+  {
+   "label": "Side effects",
+   "dir": 0
+  },
+  {
+   "label": "Beliefs",
+   "dir": 60
+  },
+  {
+   "label": "Cost",
+   "dir": 120
+  },
+  {
+   "label": "Complexity",
+   "note": "simplify regimens",
+   "dir": 180
+  },
+  {
+   "label": "Forgetting",
+   "note": "link to routines",
+   "dir": 240
+  },
+  {
+   "label": "Health literacy",
+   "dir": 300
+  }
+ ]
+}

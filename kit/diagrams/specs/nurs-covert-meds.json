@@ -1,0 +1,42 @@
+{
+ "id": "nurs-covert-meds",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Oral medication",
+ "title": "Covert administration",
+ "caption": "Hiding medicine in food or drink is lawful only for a person who lacks capacity for that decision, and only through this process.",
+ "alt": "A chain: the person lacks capacity to decide about the medicine; a best interests decision involving the prescriber, pharmacist, nurse and family; a documented plan, with pharmacist advice on how to give each medicine; regular review.",
+ "description": [
+  "Only for a person who lacks capacity.",
+  "Best interests decision with the prescriber and pharmacist.",
+  "Documented plan.",
+  "Regular review."
+ ],
+ "terms": [
+  "Covert administration",
+  "lacks capacity",
+  "best interests decision",
+  "prescriber",
+  "pharma"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Lacks capacity",
+   "note": "for this decision"
+  },
+  {
+   "label": "Best interests",
+   "note": "prescriber, pharmacist, family"
+  },
+  {
+   "label": "Documented plan",
+   "note": "how each medicine is given"
+  },
+  {
+   "label": "Review",
+   "note": "regularly"
+  }
+ ]
+}

@@ -43,5 +43,12 @@
    "note": "resolve with prescriber and pharmacist; document why"
   }
  ],
- "end": "Within 24 hours of admission, and at every transfer of care"
+ "end": "Within 24 hours of admission, and at every transfer of care",
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Medicines optimisation",
+   "unit": "u04"
+  }
+ ]
 }

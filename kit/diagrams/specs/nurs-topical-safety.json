@@ -1,0 +1,59 @@
+{
+ "id": "nurs-topical-safety",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Topical medication",
+ "title": "Topical doesn't mean harmless",
+ "caption": "Emollients soaked into fabric make it flammable, including paraffin-free ones. Warn people not to smoke or go near naked flames.",
+ "alt": "Four boxes: fire risk from emollients in clothing and bedding; topical steroids applied thinly for the shortest time (fingertip unit), overuse thins skin; gloves and a separate supply for each person; label tubes and eye drops with opening dates (most eye drops discarded after 28 days).",
+ "description": [
+  "Fire risk: emollients soak into clothing and bedding.",
+  "Topical corticosteroids: thinly, fingertip unit; overuse thins the skin.",
+  "Gloves; separate supply for each person.",
+  "Label with opening dates; eye drops usually 28 days."
+ ],
+ "terms": [
+  "Fire risk",
+  "emollients",
+  "Topical corticosteroids",
+  "fingertip unit",
+  "thins the skin",
+  "separate supply",
+  "28 days"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Fire risk",
+   "col": 0,
+   "row": 0,
+   "note": "emollient-soaked fabric burns: no smoking, flames",
+   "colour": "bad"
+  },
+  {
+   "label": "Steroid creams",
+   "col": 1,
+   "row": 0,
+   "note": "thinly, fingertip unit, shortest time",
+   "colour": "a4"
+  },
+  {
+   "label": "Infection control",
+   "col": 0,
+   "row": 1,
+   "note": "gloves; one supply per person",
+   "colour": "a1"
+  },
+  {
+   "label": "Opening dates",
+   "col": 1,
+   "row": 1,
+   "note": "label tubes; eye drops usually 28 days",
+   "colour": "a3"
+  }
+ ]
+}

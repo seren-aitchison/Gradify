@@ -1,0 +1,76 @@
+{
+ "id": "nurs-prescription-check",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Prescribing and administration responsibilities",
+ "title": "Checking a prescription before giving",
+ "caption": "If a prescription is unclear, unsafe or incomplete, don't give the medicine. Query it, document and escalate.",
+ "alt": "Six checks: legible, signed and dated; drug and dose; route and frequency; duration and indication where required; allergies; your own knowledge of the medicine (purpose, dose, side effects, monitoring). Beneath: query anything that seems wrong before administering.",
+ "description": [
+  "Legible, complete, signed, dated.",
+  "Drug, dose, route, frequency, duration, indication.",
+  "Allergies.",
+  "Know the medicine.",
+  "Query any prescription that seems wrong."
+ ],
+ "terms": [
+  "legible",
+  "signed",
+  "dated",
+  "drug, dose, route, frequency, duration",
+  "allergies",
+  "Know the medicine",
+  "Query"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Legible, signed, dated",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Drug and dose",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Route, frequency",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Duration, indication",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Allergies",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Know the medicine",
+   "col": 2,
+   "row": 1,
+   "note": "purpose, side effects, monitoring",
+   "colour": "a5"
+  },
+  {
+   "label": "Anything wrong? Don't give: query, document, escalate",
+   "col": 0,
+   "row": 2,
+   "cs": 3,
+   "colour": "a4"
+  }
+ ]
+}

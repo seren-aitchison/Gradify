@@ -1,0 +1,43 @@
+{
+ "id": "nurs-metabolism-phases",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Metabolism",
+ "title": "How the liver metabolises drugs",
+ "caption": "Prodrugs such as codeine and clopidogrel are inactive until metabolised. Ultra-rapid metabolisers turn codeine into dangerous levels of morphine.",
+ "alt": "A chain: drug; phase 1 (oxidation, reduction, hydrolysis, largely by cytochrome P450 enzymes); phase 2 (conjugation makes it more water-soluble); excretion.",
+ "description": [
+  "Phase 1: oxidation, reduction, hydrolysis by cytochrome P450.",
+  "Phase 2: conjugation makes molecules more water-soluble.",
+  "Prodrugs are activated by metabolism: codeine to morphine."
+ ],
+ "terms": [
+  "Phase 1",
+  "cytochrome P450",
+  "Phase 2",
+  "conjugation",
+  "water-soluble",
+  "Prodrugs",
+  "codeine"
+ ],
+ "kind": "chain",
+ "end": "prodrugs (codeine → morphine) become active through these steps",
+ "steps": [
+  {
+   "label": "Drug"
+  },
+  {
+   "label": "Phase 1",
+   "note": "oxidation etc. by CYP450"
+  },
+  {
+   "label": "Phase 2",
+   "note": "conjugation: more water-soluble"
+  },
+  {
+   "label": "Excretion",
+   "note": "urine or bile"
+  }
+ ]
+}

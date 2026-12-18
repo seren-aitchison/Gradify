@@ -21,6 +21,7 @@ H: Key terms
 - **Pharmacodynamics**: what the drug does to the body (mechanisms and effects).
 - **Indication**, **contraindication**, **caution**, **side effect**, **adverse drug reaction**, **interaction**.
 - **Therapeutic index**: the margin between an effective dose and a toxic one.
+D: nurs-pk-pd
 H: Sources of information
 - The **British National Formulary (BNF)** and **BNF for Children**: indications, doses, cautions, interactions and monitoring.
 - The **Summary of Product Characteristics (SmPC)** and patient information leaflet.
@@ -218,14 +219,17 @@ H: The liver and enzymes
 - **Phase 1** reactions (oxidation, reduction, hydrolysis), largely by the **cytochrome P450** (CYP) enzymes.
 - **Phase 2** reactions (conjugation) make molecules more water-soluble.
 - **Prodrugs** are activated by metabolism (for example, codeine is converted to morphine; clopidogrel to its active form).
+D: nurs-metabolism-phases
 H: Changes in metabolism
 - **Enzyme inducers** speed up metabolism of other drugs, reducing their effect: for example, rifampicin, carbamazepine, phenytoin and St John's wort.
 - **Enzyme inhibitors** slow metabolism, increasing levels and toxicity: for example, clarithromycin, fluconazole and grapefruit juice.
 - **Genetic variation**: some people are "ultra-rapid metabolisers" of codeine, producing high morphine levels; codeine is therefore contraindicated in some groups (for example, children under 12 and breastfeeding mothers).
 - **Liver disease** reduces metabolism; some drugs need dose reductions or avoiding.
 - **Age**: neonates and older people may metabolise drugs more slowly.
+D: nurs-inducers-inhibitors
 H: Toxic metabolites
 P: In paracetamol overdose, the normal pathways are overwhelmed and a toxic metabolite damages the liver. Acetylcysteine is the antidote; timing matters, so treat suspected overdose as an emergency.
+D: nurs-interaction-types
 K: Before giving a new medicine, check for interactions with enzyme inducers and inhibitors the person already takes.
 Q: Name two enzyme inducers. | Rifampicin, carbamazepine, phenytoin, St John's wort (any two).
 Q: What is a prodrug? | An inactive drug converted to its active form by metabolism (for example, codeine to morphine).
@@ -259,6 +263,7 @@ H: Renal excretion
 H: Acute kidney injury and medicines
 - During acute illness, some medicines should be paused to protect the kidneys or prevent toxicity, as directed by the prescriber and local "sick day" guidance: for example, ACE inhibitors and ARBs, diuretics, NSAIDs, metformin and SGLT2 inhibitors.
 - The combination of an ACE inhibitor or ARB, a diuretic and an NSAID (the "triple whammy") raises the risk of acute kidney injury.
+D: nurs-triple-whammy
 H: Other routes
 - **Biliary** excretion into faeces (some drugs are reabsorbed: enterohepatic recirculation).
 - **Breast milk**: check suitability during breastfeeding.
@@ -371,6 +376,7 @@ SRC: Nursing and Midwifery Council, The Code, section 18 | standard | 2018 | htt
 H: Absolute and relative
 - **Absolute contraindication**: the medicine must not be used (for example, a previous anaphylactic reaction to the drug).
 - **Relative contraindication or caution**: use only if the benefit outweighs the risk, with appropriate precautions (for example, NSAIDs in someone with mild kidney impairment).
+D: nurs-contraindications
 H: Common contraindications and cautions
 - **Pregnancy**: for example, ACE inhibitors, warfarin, sodium valproate, isotretinoin, methotrexate.
 - **Kidney or liver impairment**.
@@ -380,6 +386,7 @@ H: Common contraindications and cautions
 H: The nurse's role
 - Check the record, ask the person and family, and check the BNF before giving a medicine.
 - If you identify a possible contraindication, don't give the medicine; discuss with the prescriber and pharmacist and document.
+D: nurs-allergy-vs-intolerance
 K: A prescription doesn't remove the nurse's responsibility to check that a medicine is safe for this person.
 Q: What is the difference between a contraindication and a caution? | A contraindication means the medicine shouldn't be used; a caution means it can be used with care, monitoring or dose adjustment.
 Q: Why is aspirin avoided in children under 16 (except under specialist advice)? | Because of the risk of Reye's syndrome.
@@ -530,6 +537,7 @@ H: Nurse prescribing
 - **Community practitioner nurse prescribers (V100/V150)**: prescribe from a limited formulary.
 - **Independent and supplementary prescribers (V300)**: independent prescribers can prescribe any medicine within their competence (including most controlled drugs), after an NMC-approved programme.
 - Prescribers follow the Royal Pharmaceutical Society's **Competency Framework for All Prescribers** and the NMC Standards for prescribing.
+D: nurs-prescriber-types
 H: Responsibilities when administering
 - Confirm the prescription is legible, complete, signed, dated and appropriate (drug, dose, route, frequency, duration, indication where required, allergies).
 - Know the medicine: its purpose, usual dose, side effects, interactions and monitoring.
@@ -537,8 +545,10 @@ H: Responsibilities when administering
 - Check calculations independently, and get a second check where policy requires.
 - Administer, document immediately, and monitor the effect.
 - Query any prescription that seems wrong, and don't administer until it's resolved.
+D: nurs-prescription-check
 H: Separation of duties
 P: Good practice separates prescribing from administering or supplying where possible, so that one person's error is caught by another. Nurses should not prescribe and administer for the same person without a second check unless local policy allows it in specific situations.
+D: nurs-administration-process
 K: If a prescription is unclear, unsafe or incomplete, don't give the medicine. Query it, document and escalate.
 Q: What can a V300 independent nurse prescriber prescribe? | Any medicine within their competence and scope, including most controlled drugs, subject to legal restrictions.
 Q: What must be checked on a prescription before administering? | Patient details, drug, dose, route, frequency, timing, duration, signature and date, allergies and that the medicine is appropriate.
@@ -656,6 +666,7 @@ SRC: Specialist Pharmacy Service, Using medicines in people with swallowing diff
 H: Formulations
 - Tablets, capsules, modified-release and enteric-coated preparations, orodispersible tablets, liquids (solutions and suspensions), sachets.
 - Shake suspensions; measure liquids with an oral syringe or medicine pot, never a household spoon. Oral syringes are designed so they can't connect to IV lines.
+D: nurs-routes
 H: Swallowing difficulties
 - Check swallowing: dysphagia increases the risk of choking and aspiration.
 - Don't crush or open medicines without checking with a pharmacist. Crushing is usually "off-label" and can be unsafe (modified-release, enteric-coated, cytotoxic medicines).
@@ -663,8 +674,10 @@ H: Swallowing difficulties
 - Thickened fluids for people with dysphagia may change how some medicines work; ask a pharmacist.
 H: Food and timing
 - Some medicines must be taken on an empty stomach (levothyroxine, some antibiotics), some with food (NSAIDs, metformin), and bisphosphonates with water, sitting upright for 30 minutes.
+D: nurs-oral-timing
 H: Covert administration
 P: Hiding medicine in food or drink without the person's knowledge is only lawful for a person who lacks capacity to make the decision, after a best interests decision involving the prescriber, pharmacist and family or advocate, documented and regularly reviewed, in line with mental capacity law and local policy.
+D: nurs-covert-meds
 K: Stay with the person until oral medicines are taken. Don't leave them on the table.
 Q: Why use an oral syringe for liquid medicines? | For accurate measurement, and because oral syringes can't connect to IV devices, preventing wrong-route errors.
 Q: How should bisphosphonate tablets such as alendronic acid be taken? | On an empty stomach with a full glass of water, staying upright for at least 30 minutes.
@@ -700,8 +713,10 @@ H: Safety
 - Wear gloves to protect yourself and avoid cross-contamination; use a separate supply for each person.
 - **Fire risk**: emollients (including paraffin-free ones) soak into clothing and bedding and make them flammable. Warn people not to smoke or go near naked flames.
 - Label tubes with opening dates and follow expiry guidance.
+D: nurs-topical-safety
 H: Transdermal patches
 - Apply to clean, dry, hairless, intact skin; rotate sites; record the site, date and time; remove the old patch before applying the new one; fold used patches and dispose of them safely (controlled drug patches have specific disposal rules).
+D: nurs-patch-steps
 H: Eye, ear and nasal preparations
 - Eye drops: wash hands, pull down the lower lid, instil into the lower conjunctival sac without touching the eye; leave 5 minutes between different drops; ointment after drops.
 - Label eye drops with the date of opening; most are discarded after 28 days (check the product).
@@ -736,15 +751,18 @@ H: Devices
 - **Dry powder inhalers (DPI)**: need a quick, deep breath.
 - **Soft mist inhalers**.
 - **Nebulisers**: used in acute or severe illness. Oxygen or air as the driving gas, as prescribed (air for people at risk of hypercapnic respiratory failure, with supplemental oxygen as needed).
+D: nurs-inhaler-devices
 H: Medicines
 - **Relievers**: short-acting beta-2 agonists (SABA, such as salbutamol).
 - **Preventers**: inhaled corticosteroids (ICS, such as beclometasone, budesonide).
 - **Long-acting bronchodilators**: LABA (such as formoterol, salmeterol) and LAMA (such as tiotropium).
 - Current UK asthma guidance (BTS, NICE and SIGN, 2024) favours an inhaled corticosteroid in every treatment step, including combined ICS-formoterol inhalers used as anti-inflammatory relievers in many adults. Follow the person's prescribed plan.
+D: nurs-bronchodilators
 H: Teaching technique
 - Check technique at every opportunity and use the teach-back method.
 - Rinse the mouth after inhaled corticosteroids to reduce oral thrush.
 - Recognise poor control: using a reliever more than a few times a week, night waking, or reduced activity.
+D: nurs-nebuliser-gas
 H: Environmental impact
 P: pMDIs contain propellant gases that are potent greenhouse gases; dry powder inhalers have a lower carbon footprint. Inhaler choice should be agreed with the person, considering ability and preference.
 K: Most inhaler failures are technique failures. Watch the person use it.
@@ -1076,10 +1094,12 @@ SRC: Society for Endocrinology, Adrenal crisis guidance | guidance | 2020 | http
 H: Thyroid
 - **Levothyroxine** (hypothyroidism): take on an empty stomach, usually 30–60 minutes before breakfast, separate from calcium and iron; dose adjusted by thyroid function tests.
 - **Carbimazole** (hyperthyroidism): warn about sore throat, fever or mouth ulcers, which may signal a rare but serious drop in white cells (agranulocytosis); report immediately.
+D: nurs-thyroid-medicines
 H: Corticosteroids
 - Prednisolone, hydrocortisone, dexamethasone: anti-inflammatory and immunosuppressive.
 - Long-term use suppresses the body's own cortisol: don't stop suddenly; people on long-term steroids may need a **steroid emergency card** and "sick day rules" (extra doses during illness, as advised).
 - Side effects: raised blood glucose, infection risk, osteoporosis, mood changes, weight gain, thin skin.
+D: nurs-steroid-safety
 H: Other endocrine medicines
 - **Hormone replacement therapy** and **hormonal contraception**: venous thromboembolism risk; interactions with enzyme inducers.
 - **Bisphosphonates** (alendronic acid) for osteoporosis: strict administration instructions.
@@ -1162,18 +1182,24 @@ H: Antiepileptics
 - Levetiracetam, lamotrigine, carbamazepine, phenytoin, sodium valproate.
 - Never omit or delay doses; seizures can result. Brand consistency matters for some (for example, carbamazepine, phenytoin).
 - **Sodium valproate** carries serious risks in pregnancy (birth defects and developmental disorders); in the UK it must not be started in anyone under 55 unless specific conditions are met, and a pregnancy prevention programme applies. Check current MHRA guidance.
+D: nurs-time-critical-meds
+D: nurs-antiepileptic-safety
 H: Parkinson's medicines
 - Levodopa preparations (co-careldopa, co-beneldopa) and dopamine agonists: **time-critical**; give within the prescribed time window. Missed doses can cause severe rigidity, swallowing problems and a rare, dangerous syndrome.
+D: nurs-parkinsons-medicines
 H: Antidepressants
 - **SSRIs** (sertraline, citalopram): nausea, hyponatraemia in older people, bleeding risk with NSAIDs or anticoagulants, serotonin syndrome with other serotonergic drugs.
 - Monitor for worsening mood or suicidal thoughts when starting, especially in young people.
+D: nurs-ssri-cautions
 H: Antipsychotics
 - Haloperidol, olanzapine, risperidone, quetiapine, clozapine.
 - Side effects: extrapyramidal symptoms, weight gain, diabetes, QT prolongation, sedation.
 - **Clozapine**: risk of neutropenia, requiring regular blood monitoring; constipation can be life-threatening.
 - **Neuroleptic malignant syndrome**: fever, rigidity, confusion, autonomic instability: an emergency.
+D: nurs-psych-med-classes
 H: Lithium
 - Narrow therapeutic index; regular levels, kidney and thyroid function. Toxicity: vomiting, diarrhoea, coarse tremor, confusion. Risk increases with dehydration, NSAIDs, ACE inhibitors and diuretics.
+D: nurs-lithium-safety
 H: Benzodiazepines and Z-drugs
 P: Sedation, falls, respiratory depression with opioids, dependence and withdrawal. Use short term.
 K: Parkinson's and antiepileptic doses are time-critical. Get them on time, every time.
@@ -1288,11 +1314,14 @@ H: Why it happens
 - Prescribing cascades: a side effect treated with another medicine (for example, ankle swelling from amlodipine treated with a diuretic).
 - Medicines started for short-term problems but never stopped.
 - Care across many settings and prescribers.
+D: nurs-prescribing-cascade
+D: nurs-polypharmacy-causes
 H: Reducing harm
 - **Structured medication reviews** with the person: what matters to them, what each medicine is for, whether it's still needed.
 - Tools such as **STOPP/START** criteria (for older people), the anticholinergic burden scale, and national polypharmacy guidance.
 - **Deprescribing**: planned, supervised reduction or stopping of medicines, with monitoring.
 - Simplify regimens, use compliance aids only where appropriate, and coordinate with community pharmacy.
+D: nurs-deprescribing
 H: The nurse's role
 - Notice possible adverse effects (falls, confusion, constipation, low blood pressure) and link them to medicines.
 - Ask people about their experience and what they actually take.
@@ -1422,16 +1451,19 @@ H: What to cover
 - How long to take it, and what happens if they miss a dose.
 - Monitoring needed (blood tests, blood pressure).
 - Where to get more information and help (community pharmacy, GP, helplines).
+D: nurs-med-education
 H: How to teach
 - Assess what the person already knows and what matters to them.
 - Plain language, small chunks, written information in accessible formats.
 - **Teach-back**: ask the person to explain in their own words.
 - Involve carers with consent.
 - Use professional interpreters.
+D: nurs-teach-back
 H: Adherence
 - Explore reasons for not taking medicines: side effects, beliefs, cost, complexity, forgetting, health literacy.
 - Respect informed choices; support shared decision-making.
 - Simplify regimens and consider aids, linking to routines, reminders and pharmacy services such as new medicine services.
+D: nurs-adherence-reasons
 K: Teach-back checks your explanation, not the person's intelligence.
 Q: What is teach-back? | Asking the person to explain information in their own words to confirm they have understood it.
 Q: Name three reasons people may not take medicines as prescribed. | Side effects, beliefs about the medicine, complexity, forgetting, cost, poor understanding (any three).
@@ -1464,6 +1496,7 @@ H: Principles
 - Evidence-based choice of medicines.
 - Make medicines use as safe as possible.
 - Make medicines optimisation part of routine practice.
+D: nurs-optimisation-principles
 H: In practice
 - **Shared decision-making** about starting, continuing and stopping medicines.
 - **Medicines reconciliation** at every transfer of care.
@@ -1471,8 +1504,10 @@ H: In practice
 - **Communication** between hospital, GP and community pharmacy at discharge (for example, discharge medicines services).
 - **Self-administration** schemes in hospital where safe.
 - **Monitoring** outcomes and adverse effects.
+D: nurs-med-reconciliation
 H: Discharge
 P: A large share of medication problems happen after discharge. Make sure the person understands any changes, has a supply, knows who to contact, and that the GP and community pharmacy receive accurate information.
+D: nurs-discharge-meds
 K: Optimisation is not about using fewer or more medicines; it's about the right medicines for this person now.
 Q: What NICE guideline covers medicines optimisation? | NICE NG5, Medicines optimisation (2015).
 Q: Name three activities that support medicines optimisation. | Shared decision-making, medicines reconciliation, structured medication review, monitoring, good discharge communication (any three).
@@ -1511,8 +1546,11 @@ H: Nurses' role
 - **Prompt review**: ask at 48–72 hours whether the antimicrobial is still needed, can be switched to oral, or changed based on results.
 - **Allergy labels**: help clarify penicillin allergy labels, which often lead to broader-spectrum alternatives.
 - **Education**: explain why antibiotics aren't always needed (for example, viral infections) and the importance of completing the agreed course or stopping when advised.
+D: nurs-nurse-stewardship
 H: Programmes
 P: Hospitals have antimicrobial stewardship teams and policies; primary care uses resources such as the TARGET toolkit (England). Nurses can become Antibiotic Guardians and lead local audits.
+D: nurs-abx-review
+D: nurs-start-smart
 K: Every unnecessary antibiotic dose is a step towards resistance. Ask: is it still needed?
 Q: What is antimicrobial stewardship? | A coordinated approach to promoting the appropriate use of antimicrobials to improve outcomes and reduce resistance.
 Q: Name three ways nurses contribute to antimicrobial stewardship. | Infection prevention, timely administration, correct sampling, prompting review at 48–72 hours, clarifying allergy labels, patient education (any three).

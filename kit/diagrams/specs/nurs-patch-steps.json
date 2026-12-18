@@ -1,0 +1,46 @@
+{
+ "id": "nurs-patch-steps",
+ "renderer": "process",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Topical medication",
+ "title": "Applying a transdermal patch",
+ "caption": "Patches can deliver strong medicines such as opioids. A forgotten old patch doubles the dose.",
+ "alt": "A chain: remove the old patch first; choose clean, dry, hairless, intact skin at a new site; apply; record the site, date and time; fold the used patch and dispose of it safely.",
+ "description": [
+  "Remove the old patch before applying the new one.",
+  "Clean, dry, hairless, intact skin; rotate sites.",
+  "Record site, date and time.",
+  "Fold used patches and dispose of them safely."
+ ],
+ "terms": [
+  "Transdermal patches",
+  "remove the old patch",
+  "hairless",
+  "rotate sites",
+  "record the site",
+  "fold used patches"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Remove old patch",
+   "note": "first"
+  },
+  {
+   "label": "Choose skin",
+   "note": "clean, dry, hairless; new site"
+  },
+  {
+   "label": "Apply"
+  },
+  {
+   "label": "Record",
+   "note": "site, date, time"
+  },
+  {
+   "label": "Dispose",
+   "note": "fold; safely"
+  }
+ ]
+}

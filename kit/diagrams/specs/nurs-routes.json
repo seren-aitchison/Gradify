@@ -83,5 +83,12 @@
    "colour": "bad",
    "cs": 2
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Oral medication",
+   "unit": "u04"
+  }
  ]
 }

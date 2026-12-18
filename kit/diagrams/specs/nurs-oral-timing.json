@@ -1,0 +1,61 @@
+{
+ "id": "nurs-oral-timing",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Oral medication",
+ "title": "Food, timing and swallowing",
+ "caption": "Never crush or open a medicine without checking with a pharmacist: modified-release, enteric-coated and cytotoxic medicines can be unsafe crushed.",
+ "alt": "Three boxes for timing: empty stomach (levothyroxine, some antibiotics); with food (NSAIDs, metformin); bisphosphonates with water, sitting upright for 30 minutes. Beneath: don't crush without asking a pharmacist; measure liquids with an oral syringe.",
+ "description": [
+  "Empty stomach: levothyroxine, some antibiotics.",
+  "With food: NSAIDs, metformin.",
+  "Bisphosphonates: water, upright for 30 minutes.",
+  "Don't crush without checking with a pharmacist.",
+  "Oral syringe, never a household spoon."
+ ],
+ "terms": [
+  "empty stomach",
+  "levothyroxine",
+  "with food",
+  "metformin",
+  "bisphosphonates",
+  "30 minutes",
+  "crush",
+  "oral syringe"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Empty stomach",
+   "col": 0,
+   "row": 0,
+   "note": "levothyroxine, some antibiotics",
+   "colour": "a1"
+  },
+  {
+   "label": "With food",
+   "col": 1,
+   "row": 0,
+   "note": "NSAIDs, metformin",
+   "colour": "a3"
+  },
+  {
+   "label": "Bisphosphonates",
+   "col": 2,
+   "row": 0,
+   "note": "full glass of water; upright 30 min",
+   "colour": "a5"
+  },
+  {
+   "label": "Don't crush or open without a pharmacist · measure liquids with an oral syringe",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "bad"
+  }
+ ]
+}

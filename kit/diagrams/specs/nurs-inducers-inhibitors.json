@@ -1,0 +1,59 @@
+{
+ "id": "nurs-inducers-inhibitors",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Metabolism",
+ "title": "Enzyme inducers and inhibitors",
+ "caption": "Check for these before giving a new medicine. An inducer can make the pill or warfarin fail; an inhibitor can make a normal dose toxic.",
+ "alt": "Two columns. Inducers speed up metabolism of other drugs, lowering their levels: rifampicin, carbamazepine, phenytoin, St John's wort. Inhibitors slow metabolism, raising levels and toxicity: clarithromycin, fluconazole, grapefruit juice.",
+ "description": [
+  "Enzyme inducers: rifampicin, carbamazepine, phenytoin, St John's wort.",
+  "Enzyme inhibitors: clarithromycin, fluconazole, grapefruit juice."
+ ],
+ "terms": [
+  "Enzyme inducers",
+  "rifampicin",
+  "carbamazepine",
+  "phenytoin",
+  "St John's wort",
+  "Enzyme inhibitors",
+  "clarithromycin",
+  "fluconazole",
+  "grapefruit juice"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Inducers",
+   "col": 0,
+   "row": 0,
+   "note": "speed metabolism → other drugs' levels fall",
+   "colour": "a1"
+  },
+  {
+   "label": "Inhibitors",
+   "col": 1,
+   "row": 0,
+   "note": "slow metabolism → levels and toxicity rise",
+   "colour": "bad"
+  },
+  {
+   "label": "Rifampicin, carbamazepine, phenytoin, St John's wort",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Clarithromycin, fluconazole, grapefruit juice",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  }
+ ]
+}

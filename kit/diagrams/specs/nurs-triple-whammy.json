@@ -1,0 +1,62 @@
+{
+ "id": "nurs-triple-whammy",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Excretion",
+ "title": "The 'triple whammy' and the kidneys",
+ "caption": "Together these three drugs attack kidney perfusion from three directions. During acute illness some are paused under sick day guidance, as directed by the prescriber.",
+ "alt": "Three boxes add up to a risk: an ACE inhibitor or ARB, plus a diuretic, plus an NSAID, giving a high risk of acute kidney injury. Below: renally cleared drugs needing caution: gentamicin, vancomycin, lithium, digoxin, metformin, DOACs.",
+ "description": [
+  "ACE inhibitor or ARB, diuretic and NSAID: the triple whammy raises the risk of acute kidney injury.",
+  "Renally cleared drugs needing caution: gentamicin, vancomycin, lithium, digoxin, metformin, DOACs."
+ ],
+ "terms": [
+  "triple whammy",
+  "ACE inhibitor",
+  "diuretic",
+  "NSAID",
+  "acute kidney injury",
+  "gentamicin",
+  "lithium",
+  "metformin"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "ACE inhibitor or ARB",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "+ Diuretic",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "+ NSAID",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "= high risk of acute kidney injury",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "bad"
+  },
+  {
+   "label": "Watch renally cleared drugs: gentamicin, vancomycin, lithium, digoxin, metformin, DOACs",
+   "col": 0,
+   "row": 2,
+   "cs": 3,
+   "colour": "muted"
+  }
+ ]
+}

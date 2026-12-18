@@ -1,0 +1,42 @@
+{
+ "id": "nurs-thyroid-medicines",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Endocrine medicines",
+ "title": "Thyroid medicines",
+ "caption": "Carbimazole can rarely wipe out white cells. A sore throat, fever or mouth ulcers must be reported at once.",
+ "alt": "Two boxes. Levothyroxine for hypothyroidism: empty stomach 30–60 minutes before breakfast, apart from calcium and iron; dose by thyroid function tests. Carbimazole for hyperthyroidism: report sore throat, fever or mouth ulcers (agranulocytosis).",
+ "description": [
+  "Levothyroxine: empty stomach, separate from calcium and iron.",
+  "Carbimazole: sore throat, fever or mouth ulcers may signal agranulocytosis."
+ ],
+ "terms": [
+  "Levothyroxine",
+  "empty stomach",
+  "calcium and iron",
+  "Carbimazole",
+  "sore throat",
+  "agranulocytosis"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Levothyroxine",
+   "col": 0,
+   "row": 0,
+   "note": "hypothyroidism: empty stomach, 30–60 min before breakfast; apart from calcium, iron",
+   "colour": "a1"
+  },
+  {
+   "label": "Carbimazole",
+   "col": 1,
+   "row": 0,
+   "note": "hyperthyroidism: report sore throat, fever, ulcers (agranulocytosis)",
+   "colour": "bad"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "nurs-inhaler-devices",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Inhaled medication",
+ "title": "Inhaler devices and how to breathe",
+ "caption": "Most inhaler failures are technique failures: watch the person use it, and use teach-back.",
+ "alt": "Four devices. pMDI: slow, steady breath while pressing; a spacer improves delivery. Dry powder inhaler: quick, deep breath; lower carbon footprint. Soft mist inhaler. Nebuliser: acute or severe illness, driven by oxygen or air as prescribed.",
+ "description": [
+  "pMDI: slow, steady inhalation; spacer.",
+  "DPI: quick, deep breath.",
+  "Soft mist inhalers.",
+  "Nebulisers: oxygen or air as prescribed.",
+  "Rinse the mouth after inhaled corticosteroids."
+ ],
+ "terms": [
+  "Pressurised metered-dose inhalers",
+  "slow, steady inhalation",
+  "spacer",
+  "Dry powder inhalers",
+  "quick, deep breath",
+  "Soft mist",
+  "Nebulisers"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "pMDI",
+   "col": 0,
+   "row": 0,
+   "note": "slow, steady breath; use a spacer",
+   "colour": "a1"
+  },
+  {
+   "label": "Dry powder",
+   "col": 1,
+   "row": 0,
+   "note": "quick, deep breath; lower carbon",
+   "colour": "good"
+  },
+  {
+   "label": "Soft mist",
+   "col": 2,
+   "row": 0,
+   "note": "slow breath",
+   "colour": "a3"
+  },
+  {
+   "label": "Nebuliser",
+   "col": 3,
+   "row": 0,
+   "note": "acute illness; oxygen or air",
+   "colour": "a5"
+  },
+  {
+   "label": "Check technique every time · rinse mouth after steroid inhalers",
+   "col": 0,
+   "row": 1,
+   "cs": 4,
+   "colour": "muted"
+  }
+ ]
+}

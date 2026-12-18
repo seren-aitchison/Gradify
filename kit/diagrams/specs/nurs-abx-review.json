@@ -1,0 +1,63 @@
+{
+ "id": "nurs-abx-review",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Antimicrobial stewardship",
+ "title": "The 48–72 hour antibiotic review",
+ "caption": "Every unnecessary antibiotic dose is a step towards resistance. Take cultures before starting where possible, so the review has results to act on.",
+ "alt": "Top: at 48–72 hours ask, is it still needed? Four outcomes: stop; switch to oral; change based on culture results; continue with a documented review date.",
+ "description": [
+  "Ask at 48–72 hours whether the antimicrobial is still needed.",
+  "Switch to oral.",
+  "Change based on results.",
+  "Take cultures before antibiotics."
+ ],
+ "terms": [
+  "48–72 hours",
+  "still needed",
+  "switched to oral",
+  "results",
+  "cultures before antibiotics"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 84,
+ "blocks": [
+  {
+   "label": "At 48–72 hours: is it still needed?",
+   "col": 0,
+   "row": 0,
+   "cs": 4,
+   "note": "cultures taken before starting make this possible",
+   "colour": "a5"
+  },
+  {
+   "label": "Stop",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Switch to oral",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Change",
+   "col": 2,
+   "row": 1,
+   "note": "to the culture result",
+   "colour": "a3"
+  },
+  {
+   "label": "Continue",
+   "col": 3,
+   "row": 1,
+   "note": "with a review date",
+   "colour": "a4"
+  }
+ ]
+}

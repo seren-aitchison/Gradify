@@ -1,0 +1,68 @@
+{
+ "id": "nurs-steroid-safety",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Endocrine medicines",
+ "title": "Long-term corticosteroids",
+ "caption": "Never stop long-term steroids abruptly, and never omit them in hospital without a prescriber's decision. Adrenal crisis is an emergency.",
+ "alt": "Top: long-term use suppresses the body's own cortisol. Three safety rules: don't stop suddenly; steroid emergency card; sick day rules (extra doses during illness, as advised). Below: side effects: raised glucose, infection, osteoporosis, mood change, weight gain, thin skin.",
+ "description": [
+  "Long-term use suppresses the body's own cortisol.",
+  "Don't stop suddenly.",
+  "Steroid emergency card.",
+  "Sick day rules.",
+  "Side effects: raised blood glucose, infection, osteoporosis, mood, weight, thin skin.",
+  "Adrenal crisis: weakness, vomiting, low blood pressure, confusion."
+ ],
+ "terms": [
+  "suppresses the body's own cortisol",
+  "don't stop suddenly",
+  "steroid emergency card",
+  "sick day rules",
+  "raised blood glucose",
+  "osteoporosis",
+  "adrenal crisis"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Long-term steroids suppress the body's own cortisol",
+   "col": 0,
+   "row": 0,
+   "cs": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Never stop suddenly",
+   "col": 0,
+   "row": 1,
+   "note": "or omit in hospital",
+   "colour": "bad"
+  },
+  {
+   "label": "Emergency card",
+   "col": 1,
+   "row": 1,
+   "note": "carry it",
+   "colour": "a4"
+  },
+  {
+   "label": "Sick day rules",
+   "col": 2,
+   "row": 1,
+   "note": "extra doses in illness",
+   "colour": "a4"
+  },
+  {
+   "label": "Watch: glucose · infection · bones · mood · weight · thin skin",
+   "col": 0,
+   "row": 2,
+   "cs": 3,
+   "colour": "muted"
+  }
+ ]
+}

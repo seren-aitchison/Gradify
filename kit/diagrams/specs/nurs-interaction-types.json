@@ -70,5 +70,12 @@
    "colour": "a3",
    "cs": 2
   }
+ ],
+ "also": [
+  {
+   "course": "nursing",
+   "lesson": "Metabolism",
+   "unit": "u04"
+  }
  ]
 }

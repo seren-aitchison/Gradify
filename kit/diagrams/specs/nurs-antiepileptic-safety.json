@@ -1,0 +1,51 @@
+{
+ "id": "nurs-antiepileptic-safety",
+ "renderer": "blocks",
+ "course": "nursing",
+ "unit": "u04",
+ "lesson": "Neurological and psychiatric medicines",
+ "title": "Antiepileptic safety",
+ "caption": "Antiepileptic doses are time-critical: a missed or late dose can cause a seizure.",
+ "alt": "Three boxes: never omit or delay doses; keep the same brand for some (carbamazepine, phenytoin); sodium valproate carries serious pregnancy risks and must not be started in anyone under 55 unless specific conditions are met.",
+ "description": [
+  "Never omit or delay doses.",
+  "Brand consistency matters for carbamazepine and phenytoin.",
+  "Sodium valproate: serious risks in pregnancy; not started under 55 unless conditions are met."
+ ],
+ "terms": [
+  "Never omit or delay",
+  "Brand consistency",
+  "carbamazepine",
+  "phenytoin",
+  "Sodium valproate",
+  "pregnancy",
+  "under 55"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "On time, every time",
+   "col": 0,
+   "row": 0,
+   "note": "never omit or delay",
+   "colour": "bad"
+  },
+  {
+   "label": "Same brand",
+   "col": 1,
+   "row": 0,
+   "note": "carbamazepine, phenytoin",
+   "colour": "a1"
+  },
+  {
+   "label": "Valproate",
+   "col": 2,
+   "row": 0,
+   "note": "pregnancy risks; not started under 55 unless conditions met",
+   "colour": "a5"
+  }
+ ]
+}
