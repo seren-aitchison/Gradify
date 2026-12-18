@@ -14,7 +14,7 @@ These are the audit items I did not build, because each one commits you legally,
 
 ## To do on the real Supabase project (reminder)
 Nothing below has been applied yet; this session couldn't reach the project. Run in this order:
-1. `supabase db push`: applies every pending migration, up to `20261231330000_teacher_library.sql` (includes `20261231230000_delete_my_account.sql`).
+1. `supabase db push`: applies every pending migration, up to `20261231340000_co_teachers.sql` (includes `20261231230000_delete_my_account.sql`).
 2. `supabase functions deploy delete-account`.
 Until step 1 is done, the newest class screens (copy a class, opens-on date, student questions, game tasks) and "Delete my account" will show errors.
 
@@ -92,3 +92,10 @@ The activity log records task, student, feedback, setting and assistant changes 
 - Editing the details of a shared task sends it back to review. Three different teachers reporting a task hides it until a moderator looks again.
 - **Exam boards:** the board is only a label teachers type. Gradify does not ship any specification text or past-paper material; the copyright check blocks the obvious cases, and moderators reject the rest.
 - School-only collections need school accounts (roadmap phase 6) and are not built yet.
+
+## Co-teachers and handing a class over
+
+- One shared check, `class_set_ok(class)`: owner or co-teacher. The migration rewrites the work-setting functions to use it, so a co-teacher can do what the owner does day to day. Anything that changes who has access (invites, roles, removing staff, handing over), the activity log, finishing the class and the data export stay owner-only.
+- A co-teacher's templates are their own: saving a task from a shared class copies it into their private templates. "Shared resources" inside a class is simply the class's tasks, which every co-teacher sees and can duplicate.
+- Handing over needs the new owner to be a co-teacher already, so ownership never goes to someone who was only an invited assistant. The previous owner is kept as a co-teacher and can then leave.
+- Students only ever see "your teacher"; they are not told who is owner.
