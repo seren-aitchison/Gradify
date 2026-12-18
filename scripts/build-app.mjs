@@ -16,6 +16,8 @@ export function nameFiles(html) {
   return html.split(/(<script\b[\s\S]*?<\/script>|<style\b[\s\S]*?<\/style>)/i).map((part, i) => (i % 2 ? part : nameFilesIn(part))).join("");
 }
 function nameFilesIn(html) {
+  // a <meta http-equiv="refresh" content="0; url=/features/streaks/"> redirect names a folder too
+  html = html.replace(/(<meta[^>]+http-equiv="refresh"[^>]*content="[^"]*?url=)([^"#?]*\/)([#?][^"]*)?(")/gi, (all, a, path, rest = "", z) => (path === "/" || /^(https?:|\/\/)/.test(path) ? all : `${a}${path}index.html${rest}${z}`));
   return html.replace(/(\shref=")([^"#?]*\/)([#?][^"]*)?(")/g, (all, a, path, rest = "", z) => {
     if (path === "/" || /^(https?:|mailto:|tel:|data:|javascript:|\/\/)/.test(path) || path.includes("${")) return all;
     return `${a}${path}index.html${rest}${z}`;
