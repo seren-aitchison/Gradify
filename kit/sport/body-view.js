@@ -210,7 +210,7 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
     sh.uniforms.uCut = headCut; sh.uniforms.uNeck = neckCyl;
     sh.vertexShader = sh.vertexShader.replace("void main() {", "varying float vWY; varying vec2 vWXZ;\nvoid main() {").replace("#include <project_vertex>", "#include <project_vertex>\n  vec4 wp = modelMatrix * vec4(transformed, 1.0); vWY = wp.y; vWXZ = wp.xz;");
     // below the jaw only a neck-sized cylinder survives: the skin there also holds the shoulder slopes, which would show as thin flaps
-    sh.fragmentShader = sh.fragmentShader.replace("void main() {", "uniform float uCut; uniform vec4 uNeck; varying float vWY; varying vec2 vWXZ;\nvoid main() {\n  if (vWY < uCut || (vWY < uNeck.w && length(vWXZ - uNeck.xy) > uNeck.z)) discard;").replace("#include <color_fragment>", "#include <color_fragment>\n  diffuseColor.a *= smoothstep(uCut, uCut + 0.075, vWY);");
+    sh.fragmentShader = sh.fragmentShader.replace("void main() {", "uniform float uCut; uniform vec4 uNeck; varying float vWY; varying vec2 vWXZ;\nvoid main() {\n  if (vWY < uCut || (vWY < uNeck.w && length(vWXZ - uNeck.xy) > uNeck.z)) discard;").replace("#include <color_fragment>", "#include <color_fragment>\n  diffuseColor.a *= smoothstep(uCut, uCut + 0.022, vWY);");
   };
   headMat.customProgramCacheKey = () => "bi-head-surface";
   const headMeshes = headSrc.length ? headSrc : skinMeshes;   // the male model carries a finer head surface (scripts/make-male-head.py)

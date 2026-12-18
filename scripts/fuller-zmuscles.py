@@ -105,7 +105,8 @@ def main(src, dst, k=1.0, male=False):
     if male:   # a thin sheet at the front of the neck stood proud of the throat, under the chin: flatten whatever is ahead of the skin
         for name, m in mesh.items():
             if base_key(name) == "neck_muscles":
-                Pn = m["P"]; f = (Pn[:, 1] > 1.43) & (Pn[:, 2] > 0.04); Pn[f, 2] = 0.04 + (Pn[f, 2] - 0.04) * 0.2
+                Pn = m["P"]; lim = np.clip(0.04 - (Pn[:, 1] - 1.46) * 1.0, -0.02, 0.05)   # how far forward the throat skin reaches at each height
+                f = (Pn[:, 1] > 1.43) & (np.abs(Pn[:, 0]) < 0.07) & (Pn[:, 2] > lim); Pn[f, 2] = lim[f] + (Pn[f, 2] - lim[f]) * 0.1
 
     for name, m in mesh.items():
         W = m["P"].astype(np.float32); b[m["o"]:m["o"] + W.nbytes] = W.tobytes(); m["a"]["min"], m["a"]["max"] = [float(x) for x in W.min(0)], [float(x) for x in W.max(0)]

@@ -19,7 +19,7 @@ head_mod = load("mmh", "make-male-head.py"); sub = load("sub", "subdivide-anatom
 CHIN_Y, CROWN_Y = -1.25, 3.97            # scan units: the underside of the chin and the top of the head
 TEMPLE = (1.5, 2.3)                       # the band of the cranium whose width is matched to the skull
 
-def main(pm, scan, out, cut_below_jaw=0.09, radius=0.095, levels=2):
+def main(pm, scan, out, cut_below_jaw=0.06, radius=0.11, levels=2):
     M = head_mod.meshes(pm); ms = np.concatenate([M["skull"][0], M["mandible"][0]])
     j, b = head_mod.read(scan)
     meshes = head_mod.meshes(scan); P, I = next(iter(meshes.values()))
@@ -38,6 +38,19 @@ def main(pm, scan, out, cut_below_jaw=0.09, radius=0.095, levels=2):
     W[:, 2] = P[:, 2] * s
     # depth: the back of the scan's head on the back of the skull (plus skin)
     back = (P[:, 1] > 0.5) & (P[:, 1] < 3.0); dz = (sk[:, 2].min() - 0.006) - W[back, 2].min(); W[:, 2] += dz
+    # a little sculpting towards a rugged male face (millimetres, broad smooth patches along the surface normal): heavier brow,
+    # deeper-set eyes, hollow cheeks under the cheekbones, a stronger jawline
+    g = lambda x, mu, sd: np.exp(-0.5 * ((x - mu) / sd) ** 2)
+    fy = (W[:, 1] - chin_m) / (top_m - chin_m); fax = np.abs(W[:, 0]); front = np.clip((W[:, 2] - 0.0) / 0.05, 0, 1)
+    fn = np.cross(W[I[:, 1]] - W[I[:, 0]], W[I[:, 2]] - W[I[:, 0]]); Nn = np.zeros_like(W)
+    for c in range(3): np.add.at(Nn, I[:, c], fn)
+    Nn /= np.maximum(np.linalg.norm(Nn, axis=1, keepdims=True), 1e-12)
+    d = np.zeros(len(W))
+    d += 0.0035 * g(fy, 0.585, 0.045) * (0.6 + 0.4 * g(fax, 0.032, 0.020)) * g(fax, 0.03, 0.04) * front   # brow ridge
+    d -= 0.0030 * g(fy, 0.515, 0.035) * g(fax, 0.034, 0.024) * front                                       # deeper-set eyes
+    d -= 0.0030 * g(fy, 0.30, 0.07) * g(fax, 0.062, 0.032) * front                                         # hollow cheeks
+    d += 0.0025 * g(fy, 0.11, 0.09) * g(fax, 0.058, 0.04)                                                  # jawline
+    W = W + Nn * d[:, None]
     axis = np.array([0.0, (M["mandible"][0][:, 2].min() + M["mandible"][0][:, 2].max()) / 2 - 0.035])
     # the scan's head is tipped forward, so its neck runs down and back: straighten it onto the body's neck axis below the jaw
     ss = lambda t: np.clip(t, 0, 1) ** 2 * (3 - 2 * np.clip(t, 0, 1))
@@ -53,8 +66,13 @@ def main(pm, scan, out, cut_below_jaw=0.09, radius=0.095, levels=2):
     W[:, 0] = axis[0] + (W[:, 0] - axis[0]) * kk; W[:, 2] = axis[1] + (W[:, 2] - axis[1]) * kk
     rad = np.hypot(W[:, 0] - axis[0], W[:, 2] - axis[1])
     ym = M["mandible"][0][:, 1].min() - cut_below_jaw
-    ok = (W[:, 1] > ym) & ((W[:, 1] > M["mandible"][0][:, 1].min() - 0.02) | (rad < radius))
+    rmax = radius - 0.0 * np.clip(M["mandible"][0][:, 1].min() - W[:, 1], 0, 0.09)   # the neck skin narrows towards its lower edge, so no shoulder-slope flange is left
+    ok = (W[:, 1] > ym) & ((W[:, 1] > M["mandible"][0][:, 1].min() - 0.02) | (rad < rmax))
     tri = I[ok[I].all(1)]
+    # drop the near-horizontal shelves of the scan's shoulder slope below the jaw (they cut into ragged flanges): keep the neck
+    fn0 = np.cross(W[tri[:, 1]] - W[tri[:, 0]], W[tri[:, 2]] - W[tri[:, 0]]); ny = fn0[:, 1] / np.maximum(np.linalg.norm(fn0, axis=1), 1e-12)
+    low = W[tri][:, :, 1].mean(1) < M["mandible"][0][:, 1].min() - 0.015
+    tri = tri[~(low & (ny > 0.38))]
     used = np.unique(tri); remap = -np.ones(len(W), np.int64); remap[used] = np.arange(len(used))
     V, T = W[used], remap[tri]
     N = None
