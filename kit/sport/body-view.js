@@ -203,7 +203,7 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
   const headCut = { value: jaw.isEmpty() ? 1.55 : jaw.min.y - 0.045 };   // a little neck below the jaw, faded out below
   // matte, slightly warm and finely pitted so it reads as skin and not moulded plastic: no clearcoat, little specular, soft velvet sheen
   const jawC = jaw.isEmpty() ? new THREE.Vector3(0, 1.5, 0.03) : jaw.getCenter(new THREE.Vector3());
-  const neckCyl = { value: new THREE.Vector4(0, jawC.z - 0.05, 0.065, jaw.isEmpty() ? 1.55 : jaw.min.y - 0.005) };   // axis x, axis z, radius, height below which it applies
+  const neckCyl = { value: new THREE.Vector4(0, jawC.z - 0.05, 0.082, jaw.isEmpty() ? 1.55 : jaw.min.y - 0.02) };   // axis x, axis z, radius, height below which it applies
   const headMat = new THREE.MeshPhysicalMaterial({ color: clean ? "#a69f9b" : "#7d7471", roughness: 0.9, clearcoat: 0, specularIntensity: 0.3, sheen: 0.55, sheenRoughness: 0.8, sheenColor: new THREE.Color("#f0cfc0"), bumpMap: helpers.detail("tissue"), bumpScale: 0.22, vertexColors: true });
   headMat.onBeforeCompile = (sh) => {
     sh.uniforms.uCut = headCut; sh.uniforms.uNeck = neckCyl;

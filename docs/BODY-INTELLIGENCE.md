@@ -169,6 +169,6 @@ smooth files are CC BY-SA 4.0 (see `kit/vendor/anatomy/LICENSE-MODELS.md`). Memo
 The male model's own head (BodyParts3D skin: 20k triangles, no ears) is coarse, so `anatomy-male-smooth.glb` carries an extra
 mesh, `head_surface`: the female model's head (MakeHuman, CC0: ears, lips, eyelids) warped onto the male skull and jaw with a
 thin-plate spline (`scripts/make-male-head.py`, run by `build-anatomy-zmuscles.sh`). The face therefore takes the male
-skull's brow, jaw and proportions but keeps MakeHuman's features, so it read soft; `masculinise()` in the same script then pushes a heavier brow ridge, a squarer and wider jaw with angles, a stronger chin and cheekbones onto it (optional 4th argument scales it, default 1.0). The body
+skull's brow, jaw and proportions but keeps MakeHuman's features, so it read soft; `masculinise()` in the same script then gives it a heavy brow ridge, a wide square jaw with angles and a strong chin, cheekbones, eyes and nose set wider, a narrower and flatter cranium, and a thick neck (the neck muscles are thickened in `fuller-zmuscles.py`); the optional 4th argument scales it, default 1.0. The body
 view uses `head_surface` when the model has one. Both heads are matte (no clearcoat) and, below the jaw, only a neck-sized
 cylinder is kept, so the shoulder-slope skin does not show as thin flaps; the rest fades out.

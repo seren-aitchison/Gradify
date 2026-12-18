@@ -12,9 +12,10 @@ LIMBS = {
     "thigh": (["quadriceps", "hamstrings", "adductors"], {"quadriceps": (0.62, 0.30, 0.17), "hamstrings": (0.68, 0.28, 0.22), "adductors": (0.70, 0.30, 0.13)}),
     "calf": (["calf", "shin_muscles"], {"calf": (0.68, 0.25, 0.15), "shin_muscles": (0.55, 0.30, 0.06)}),
     "upper_arm": (["upper_arm_muscles"], {"upper_arm_muscles": (0.5, 0.35, 0.26)}),
+    "neck": (["neck_muscles"], {"neck_muscles": (0.2, 0.35, 0.30)}),
     "forearm": (["forearm_muscles"], {"forearm_muscles": (0.28, 0.32, 0.20)}),
 }
-NORMAL_MM = {"gluteal": 8, "deltoid": 6, "chest_muscles": 4, "back_muscles": 3, "abdominal_muscles": 3, "trapezius": 4, "shoulder_muscles": 4, "rotator_cuff": 3, "iliopsoas": 0}
+NORMAL_MM = {"gluteal": 8, "deltoid": 6, "chest_muscles": 4, "back_muscles": 3, "abdominal_muscles": 3, "trapezius": 8, "shoulder_muscles": 4, "rotator_cuff": 3, "iliopsoas": 0}
 
 def read(path):
     f = open(path, "rb").read(); l = struct.unpack("<I", f[12:16])[0]; return json.loads(f[20:20 + l]), bytearray(f[20 + l + 8:])
@@ -26,9 +27,10 @@ def main(src, dst, k=1.0):
         p = j["meshes"][n["mesh"]]["primitives"][0]; a = j["accessors"][p["attributes"]["POSITION"]]; v = j["bufferViews"][a["bufferView"]]
         o = v.get("byteOffset", 0) + a.get("byteOffset", 0)
         mesh[n["name"]] = dict(p=p, a=a, o=o, P=np.frombuffer(b, np.float32, a["count"] * 3, o).reshape(-1, 3).astype(np.float64).copy())
-    for side in ("l", "r"):
+    for side in ("l", "r", "lr"):
         for seg, (keys, prof) in LIMBS.items():
-            ks = [f"{x}_{side}" for x in keys if f"{x}_{side}" in mesh]
+            if (side == "lr") != (seg == "neck"): continue   # the neck is one column: both sides scale about one centre line
+            ks = [f"{x}_{s}" for x in keys for s in side if f"{x}_{s}" in mesh]
             if not ks: continue
             U = np.concatenate([mesh[x]["P"] for x in ks]); y0, y1 = U[:, 1].min(), U[:, 1].max()
             bins = np.linspace(y0, y1, 41); idx = np.clip(np.digitize(U[:, 1], bins) - 1, 0, 39)

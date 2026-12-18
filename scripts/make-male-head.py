@@ -26,25 +26,39 @@ def meshes(path):
         out[n["name"]] = (P, acc(p["indices"], {5125: np.uint32, 5123: np.uint16}[ia["componentType"]], 1).reshape(-1, 3).astype(np.int64))
     return out
 
-def masculinise(V, N, chin_y, top_y, strength=1.0):
-    """Push the borrowed MakeHuman face towards a male one, in the male frame: a heavier brow ridge, a squarer and wider
-    jaw with prominent angles, a stronger chin, a broader lower face and nose bridge. Normal-direction bumps on Gaussian
-    patches (positions as fractions of the head height from chin to crown), so the surface stays smooth."""
-    H = top_y - chin_y; g = lambda x, mu, sd: np.exp(-0.5 * ((x - mu) / sd) ** 2)
-    y = (V[:, 1] - chin_y) / H; ax = np.abs(V[:, 0]); front = np.clip((V[:, 2] - 0.0) / 0.05, 0, 1)
-    d = np.zeros(len(V))
-    d += 0.0060 * g(y, 0.635, 0.045) * g(ax, 0.0, 0.040) * front          # brow ridge
-    d += 0.0035 * g(y, 0.575, 0.030) * g(ax, 0.0, 0.012) * front          # nasion / nose bridge
-    d += 0.0070 * g(y, 0.040, 0.050) * g(ax, 0.0, 0.020) * front          # chin
-    d += 0.0050 * g(y, 0.130, 0.060) * g(ax, 0.052, 0.020)                # jaw angles, both sides
-    d += 0.0040 * g(y, 0.300, 0.080) * g(ax, 0.070, 0.025) * front        # cheekbones / masseter
+def masculinise(V, N, chin_y, top_y, axis_z, strength=1.0):
+    """Push the borrowed MakeHuman face towards a strong male one, in the male frame (positions as fractions of the head
+    height from chin to crown; Gaussian patches, so the surface stays smooth): a heavy brow ridge, a wide square jaw
+    with prominent angles and a strong chin, cheekbones, eyes and nose set wider, a flatter, narrower cranium (less
+    bulbous) and a thick neck."""
+    H = top_y - chin_y; g = lambda x, mu, sd: np.exp(-0.5 * ((x - mu) / sd) ** 2); st = lambda x, a, b: np.clip((x - a) / (b - a), 0, 1) ** 2 * (3 - 2 * np.clip((x - a) / (b - a), 0, 1))
+    y = (V[:, 1] - chin_y) / H; ax = np.abs(V[:, 0]); front = np.clip(V[:, 2] / 0.05, 0, 1)
+    # 1. cranium: narrower above the temples and flatter at the back, so the head is less of a balloon
+    V = V.copy(); up = st(y, 0.50, 0.85); back = np.clip(-(V[:, 2] - axis_z) / 0.06, 0, 1)
+    V[:, 0] *= 1 - 0.075 * strength * up
+    V[:, 2] = axis_z + (V[:, 2] - axis_z) * (1 - 0.07 * strength * up * back)
+    V[:, 1] -= 0.004 * strength * st(y, 0.8, 1.0)
+    # 2. wider-set features: eyes, nose, cheekbones (x stretched, on the front of the face only)
+    V[:, 0] *= 1 + strength * (0.13 * g(y, 0.575, 0.05) * front + 0.30 * g(y, 0.44, 0.04) * g(ax, 0.0, 0.03) * front + 0.10 * g(y, 0.37, 0.06) * front)
+    # 3. bumps along the normal
+    y = (V[:, 1] - chin_y) / H; ax = np.abs(V[:, 0]); d = np.zeros(len(V))
+    d += 0.0070 * g(y, 0.635, 0.045) * g(ax, 0.0, 0.045) * front           # brow ridge
+    d += 0.0035 * g(y, 0.575, 0.030) * g(ax, 0.0, 0.012) * front           # nose bridge
+    d += 0.0095 * g(y, 0.040, 0.055) * g(ax, 0.0, 0.026) * front           # chin
+    d += 0.0105 * g(y, 0.130, 0.065) * g(ax, 0.056, 0.022)                 # jaw angles, both sides
+    d += 0.0050 * g(y, 0.290, 0.060) * g(ax, 0.060, 0.022) * front         # masseter / jawline
+    d += 0.0060 * g(y, 0.380, 0.060) * g(ax, 0.075, 0.025) * front         # cheekbones
     V = V + N * (d * strength)[:, None]
-    wide = 1.0 + 0.07 * strength * g(y, 0.14, 0.12)                        # a broader lower face
-    V[:, 0] *= wide
-    V[:, 1] -= 0.004 * strength * g(y, 0.02, 0.05) * g(ax, 0.0, 0.03) * front   # chin a touch lower
+    # 4. a broader, squarer lower face, a stronger chin line
+    V[:, 0] *= 1.0 + 0.11 * strength * g(y, 0.13, 0.11)
+    V[:, 1] -= 0.003 * strength * g(y, 0.02, 0.05) * g(ax, 0.0, 0.03) * front
+    # 5. a thick neck: scaled out from its own axis below the jaw, tapering to nothing at the jaw
+    below = st(np.clip((chin_y - 0.012 - V[:, 1]) / 0.06, 0, 1), 0, 1)
+    ax0 = np.array([0.0, axis_z - 0.05]); k = 1 + 0.30 * strength * below
+    V[:, 0] = ax0[0] + (V[:, 0] - ax0[0]) * k; V[:, 2] = ax0[1] + (V[:, 2] - ax0[1]) * k
     return V
 
-def main(pm, pf, out, cut_below_jaw=0.045, radius=0.062, strength=1.0):
+def main(pm, pf, out, cut_below_jaw=0.045, radius=0.082, strength=1.0):
     M, F = meshes(pm), meshes(pf)
     ms = np.concatenate([M["skull"][0], M["mandible"][0]]); fs = np.concatenate([F["skull"][0], F["mandible"][0]])
     # 1. per-axis box fit of the female skull + jaw onto the male's
@@ -62,14 +76,14 @@ def main(pm, pf, out, cut_below_jaw=0.045, radius=0.062, strength=1.0):
     W = aff(P); W = W + warp(W)
     axis = np.array([0.0, (M["mandible"][0][:, 2].min() + M["mandible"][0][:, 2].max()) / 2 - 0.05])   # the neck sits well behind the jaw
     rad = np.hypot(W[:, 0] - axis[0], W[:, 2] - axis[1])
-    ok = keep & (W[:, 1] > ym) & (rad < np.where(W[:, 1] > M["mandible"][0][:, 1].min() - 0.005, 0.14, radius))
+    ok = keep & (W[:, 1] > ym) & (rad < np.where(W[:, 1] > M["mandible"][0][:, 1].min() - 0.02, 0.14, radius))
     tri = I[ok[I].all(1)]
     used = np.unique(tri); remap = -np.ones(len(W), np.int64); remap[used] = np.arange(len(used))
     V, T = W[used], remap[tri]
     fn = np.cross(V[T[:, 1]] - V[T[:, 0]], V[T[:, 2]] - V[T[:, 0]]); N = np.zeros_like(V)
     for c in range(3): np.add.at(N, T[:, c], fn)
     N /= np.maximum(np.linalg.norm(N, axis=1, keepdims=True), 1e-12)
-    V = masculinise(V, N, float(M["mandible"][0][:, 1].min()), float(M["skull"][0][:, 1].max()), strength)
+    V = masculinise(V, N, float(M["mandible"][0][:, 1].min()), float(M["skull"][0][:, 1].max()), float(axis[1]) + 0.05, strength)
     fn = np.cross(V[T[:, 1]] - V[T[:, 0]], V[T[:, 2]] - V[T[:, 0]]); N = np.zeros_like(V)
     for c in range(3): np.add.at(N, T[:, c], fn)
     N /= np.maximum(np.linalg.norm(N, axis=1, keepdims=True), 1e-12)
