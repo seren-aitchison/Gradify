@@ -591,7 +591,7 @@ The learner already has recall flashcards for these notes. Write only the deeper
 
     const content: Anthropic.Beta.BetaContentBlockParam[] = [];
     // Scanned or handwritten PDFs have no text layer: send the pages for Claude to read.
-    const sendPdf = hasPdf && text.trim().length < 200;
+    const sendPdf = hasPdf; // the browser only sends a PDF when it has no text layer, even if other sources add text
     if (sendPdf) content.push({ type: "document", source: { type: "base64", media_type: "application/pdf", data: body.pdfBase64 } });
     // photos of notes come before the instructions, in the order taken, like the pages of a scanned PDF
     for (const im of images) content.push({ type: "image", source: { type: "base64", media_type: im.type as "image/jpeg" | "image/png" | "image/webp", data: im.data } });
