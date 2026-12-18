@@ -123,7 +123,7 @@ Kahoot!'s own page; marketing claims, not a test of the product.
 | Low-stakes mode where students can show what they know at their own pace | 🟡 (class tasks are untimed; live games always timed) | P1 |
 | Students create their own quizzes | ✅ (students make their own flashcard sets and can play them as a live game as host) | P2 |
 | Presentation tools for whole lessons (slides with interactive questions) | 🟡 (slides you type plus cards from any set, with reveal, a timer, a no-repeat student picker and random groups. Not built: images, saving lessons across devices, questions that students answer from their own devices inside a slide; use the live game for that) | P2 |
-| A library of millions of teacher-made, verified quizzes; remix and customise | ❌ (a public library exists but is small: content volume is the gap) | P1 |
+| A library of millions of teacher-made, verified quizzes; remix and customise | 🟡 (the library has remix counts, a "Checked" mark set by a moderator, licence and credit, moderator pack import with checks, and problems shown in the review queue. Content volume is still the gap and cannot be built by code: see LIBRARY-PROGRAMME.md) | P1 |
 | Group/team games | ✅ (teams of 2 to 4) | P2 |
 
 **What this says about priorities:** the clearest gaps against Kahoot! are more question types, a self-paced low-stakes live-game mode, extra time inside timed questions for students who need it, and library volume. Those are now on the list below.

@@ -5,7 +5,7 @@ Until the first two steps are done, the newer class screens and "Delete my accou
 
 ## Must do, in this order
 1. **Apply every migration:** `supabase db push`. This runs everything up to the newest file in `supabase/migrations/`
-   (currently `20261231410000_class_digest.sql`). It is safe to run: the project's migration checker allows only additive changes.
+   (currently `20261231420000_library_programme.sql`). It is safe to run: the project's migration checker allows only additive changes.
 2. **Deploy the functions:** `supabase functions deploy delete-account` and `supabase functions deploy study-tools`
    (the second adds the AI marking mode). Both read the keys already on the project; no new secrets.
 

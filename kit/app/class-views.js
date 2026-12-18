@@ -11,6 +11,7 @@ import { makeExam, markWork } from "../ai/tools.js";
 import { seatingEditor } from "./seating-view.js";
 import { buildQuestions, isRight, points } from "../live/game.js";
 import { BOARDS, boardName, specTag, specChoices } from "../data/exam-boards.js";
+import { checkCards, checkPack, blocking, LICENCE_NAMES } from "../data/quiz-quality.js";
 import { teacher, student, savedToken, saveToken, dashboardCsv, taskStats, shuffle, taskState, needsAttention, sees, tagStats, trend, parseRoster, summaryHtml, fastFinish, activeDays, parseAnswers, markingSummary, tasksIcs, reminderLines, reminderHour } from "../data/classes.js";
 import { offlineNote } from "../data/classes-offline.js";
 import { qrSvg } from "../wallet/qr.js";
@@ -97,12 +98,13 @@ export async function libraryBox(api, id, tpls, again, root = document) {
     <p>${btn("Search", 'type="submit"', true)}</p></form><div id="cl-libres" aria-live="polite"></div>
     <h4>Your templates</h4>${mine ? `<ul class="cl-list">${mine}</ul>` : `<p class="sub">Save a task as a template (Edit tasks) to share it.</p>`}<p id="cl-libmsg" class="sub" role="status"></p><div id="cl-libmod"></div>`;
   const msg = (t) => { $("#cl-libmsg").textContent = t; };
-  let found = [];
-  const draw = () => { $("#cl-libres").innerHTML = found.length ? `<ul class="cl-list">${found.map((x, i) => `<li class="panel glass"><b>${esc(x.title)}</b> <span class="sub">${esc(x.subject || "")} · ${esc(x.year || "")}${x.topic ? ` · ${esc(x.topic)}` : ""}${x.board ? ` · ${esc(x.board)}` : ""} · ${x.cards} cards · by ${esc(x.author)} · used ${x.uses}</span>${x.description ? `<p class="sub">${esc(x.description)}</p>` : ""}
-    <p>${btn("Set in this class", `data-use="${i}"`, true)} ${btn("Save a copy", `data-copy="${i}"`)} ${x.mine ? "" : btn("Report", `data-rep="${i}"`)}</p></li>`).join("")}</ul>` : `<p class="sub">Nothing found. Try fewer filters.</p>`; };
+  let found = [], mod = false;
+  const draw = () => { $("#cl-libres").innerHTML = found.length ? `<ul class="cl-list">${found.map((x, i) => `<li class="panel glass"><b>${esc(x.title)}</b>${x.verified ? ` <span class="cl-chip" title="A Gradify moderator checked this set on ${esc(x.verified)}">Checked</span>` : ""} <span class="sub">${esc(x.subject || "")} · ${esc(x.year || "")}${x.topic ? ` · ${esc(x.topic)}` : ""}${x.board ? ` · ${esc(x.board)}` : ""} · ${x.cards} cards · by ${esc(x.author)} · used ${x.uses}${x.remixes ? ` · ${x.remixes} cop${x.remixes === 1 ? "y" : "ies"} edited` : ""}</span>${x.credit ? `<p class="sub">Credit: ${esc(x.credit)}${x.licence ? ` (${esc(LICENCE_NAMES[x.licence] || x.licence)})` : ""}</p>` : ""}${x.description ? `<p class="sub">${esc(x.description)}</p>` : ""}
+    <p>${btn("Set in this class", `data-use="${i}"`, true)} ${btn("Save a copy", `data-copy="${i}"`)} ${x.mine ? "" : btn("Report", `data-rep="${i}"`)} ${mod ? btn(x.verified ? "Remove checked mark" : "Mark as checked", `data-ver="${i}"`) : ""}</p></li>`).join("")}</ul>` : `<p class="sub">Nothing found. Try fewer filters.</p>`; };
   $("#cl-libq").onsubmit = async (e) => { e.preventDefault(); const f = e.target; found = await api.libSearch({ q: f.q.value, subject: f.subject.value, year: f.year.value, board: boardName(f.board.value), mode: f.mode.value }); draw(); };
   box.onclick = async (e) => {
     const g = (a) => { const b = e.target.closest(`[${a}]`); return b ? found[+b.getAttribute(a)] : null; };
+    const vr = g("data-ver"); if (vr) { const r = await api.libVerify(vr.id, !vr.verified); if (r?.ok) { found = await api.libSearch({ q: $("#cl-libq").q.value, subject: $("#cl-libq").subject.value, year: $("#cl-libq").year.value, board: boardName($("#cl-libq").board.value), mode: $("#cl-libq").mode.value }); draw(); } else msg(say(r)); return; }
     const u = g("data-use"), cp = g("data-copy"), rp = g("data-rep");
     if (u) { const r = await api.libUse(u.id, id, null); if (r?.ok) return again(); msg(say(r)); }
     else if (cp) { const r = await api.libSave(cp.id); if (r?.ok) return again(); msg(say(r)); }
@@ -111,16 +113,36 @@ export async function libraryBox(api, id, tpls, again, root = document) {
   };
   box.onsubmit = async (e) => { const f = e.target.closest("form[data-meta]"); if (!f) return; e.preventDefault(); const r = await api.templateMeta(f.dataset.meta, Object.fromEntries(new FormData(f))); if (r?.ok) return again(); msg(say(r)); };
   const q = await api.libQueue();
+  if (q?.ok) { mod = true; $("#cl-libmod").innerHTML = packBox(); wirePack($("#cl-libmod"), api, msg, again); }
   if (q?.ok && q.items.length) {
-    $("#cl-libmod").innerHTML = `<h4>For review (${q.items.length})</h4><ul class="cl-list">${q.items.map((x) => `<li class="panel glass"><b>${esc(x.title)}</b> <span class="sub">${esc(x.subject || "")} · ${esc(x.year || "")} · ${esc(x.mode)} · ${x.cards.length} cards</span><p class="sub">${esc(x.description || "")}</p>
-      <details><summary>Look at the cards</summary><ol>${x.cards.slice(0, 40).map((k) => `<li>${esc(k.front || "")} → ${esc(k.back || "")}</li>`).join("")}</ol></details>${x.reports.length ? `<p class="sub" role="alert">Reported: ${x.reports.map(esc).join("; ")}</p>` : ""}
-      <p>${btn("Approve", `data-appr="${esc(x.id)}"`, true)} ${btn("Reject", `data-rej="${esc(x.id)}"`)}</p></li>`).join("")}</ul>`;
+    $("#cl-libmod").insertAdjacentHTML("beforeend", `<h4>For review (${q.items.length})</h4><ul class="cl-list">${q.items.map((x) => `<li class="panel glass"><b>${esc(x.title)}</b> <span class="sub">${esc(x.subject || "")} · ${esc(x.year || "")} · ${esc(x.mode)} · ${x.cards.length} cards</span><p class="sub">${esc(x.description || "")}</p>
+      ${(() => { const pr = checkCards(x.cards); return pr.length ? `<ul class="sub" role="alert">${pr.map((p) => `<li>${p.level === "block" ? "Fix: " : "Check: "}${esc(p.text)}</li>`).join("")}</ul>` : ""; })()}<details><summary>Look at the cards</summary><ol>${x.cards.slice(0, 40).map((k) => `<li>${esc(k.front || "")} → ${esc(k.back || "")}</li>`).join("")}</ol></details>${x.reports.length ? `<p class="sub" role="alert">Reported: ${x.reports.map(esc).join("; ")}</p>` : ""}
+      <p>${btn("Approve", `data-appr="${esc(x.id)}"`, true)} ${btn("Reject", `data-rej="${esc(x.id)}"`)}</p></li>`).join("")}</ul>`);
     $("#cl-libmod").onclick = async (e) => {
       const a = e.target.closest("[data-appr]"), r = e.target.closest("[data-rej]"); if (!a && !r) return;
       const note = r ? await askText("Reject", "Say what to fix (the teacher sees this).") : ""; if (r && !note) return;
       const res = await api.libReview((a || r).dataset.appr || (a || r).dataset.rej, !!a, note); if (res?.ok) again(); else msg(say(res));
     };
   }
+}
+
+/** moderators: import a pack of sets (JSON) that is checked here first, then again by the database */
+function packBox() {
+  return `<details class="panel glass"><summary><b>Import a pack of sets</b> <span class="sub">moderators only</span></summary><form id="cl-pack">
+    <label class="field"><span>Pack (JSON list of sets: title, subject, year, topic, board, description, licence, credit, cards)</span><textarea name="json" rows="6" maxlength="200000" spellcheck="false"></textarea></label>
+    <p class="sub">Only your own work, public domain or Creative Commons sets with a credit line. Never exam board wording or past-paper questions. Imported sets are shown straight away but are not marked as checked until you mark them.</p>
+    <p>${btn("Check", 'data-pk="check"')} ${btn("Import", 'type="submit"', true)}</p><ul id="cl-packlist" class="sub" role="status"></ul></form></details>`;
+}
+function wirePack(box, api, msg, again) {
+  const f = box.querySelector("#cl-pack"), list = box.querySelector("#cl-packlist");
+  const read = () => { try { const v = JSON.parse(f.json.value); return Array.isArray(v) ? v : [v]; } catch { return null; } };
+  const show = (ps) => { list.innerHTML = ps.length ? ps.map((p) => `<li>${p.item ? `Set ${p.item}: ` : ""}${p.level === "block" ? "Fix: " : "Check: "}${esc(p.text)}</li>`).join("") : `<li>No problems found.</li>`; };
+  f.addEventListener("click", (e) => { if (!e.target.closest('[data-pk="check"]')) return; e.preventDefault(); const it = read(); show(it ? checkPack(it) : [{ item: 0, level: "block", text: "That isn't valid JSON." }]); });
+  f.addEventListener("submit", async (e) => {
+    e.preventDefault(); const it = read(); if (!it) { show([{ item: 0, level: "block", text: "That isn't valid JSON." }]); return; }
+    const ps = checkPack(it); show(ps); if (blocking(ps).length) return;
+    const r = await api.libSeed(it); if (r?.ok) { msg(`Added ${r.added} set${r.added === 1 ? "" : "s"}${r.rejected?.length ? `; the database refused set ${r.rejected.join(", ")}` : ""}.`); f.json.value = ""; } else msg(say(r));
+  });
 }
 
 const SCHED_MODES = [["cards", "Flip the cards"], ["quiz", "Quiz"], ["game", "Game"]];

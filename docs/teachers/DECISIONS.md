@@ -14,7 +14,7 @@ These are the audit items I did not build, because each one commits you legally,
 
 ## To do on the real Supabase project (reminder)
 Nothing below has been applied yet; this session couldn't reach the project. Run in this order:
-1. `supabase db push`: applies every pending migration, up to `20261231410000_class_digest.sql` (the full checklist is in `docs/SUPABASE-TODO.md`) (includes `20261231230000_delete_my_account.sql`).
+1. `supabase db push`: applies every pending migration, up to `20261231420000_library_programme.sql` (the full checklist is in `docs/SUPABASE-TODO.md`) (includes `20261231230000_delete_my_account.sql`).
 2. `supabase functions deploy delete-account`.
 Until step 1 is done, the newest class screens (copy a class, opens-on date, student questions, game tasks) and "Delete my account" will show errors.
 
@@ -175,3 +175,9 @@ The activity log records task, student, feedback, setting and assistant changes 
 - **Built:** "Present a lesson" in each class. The teacher types slides (a line of `---` between them, first line is the title) and can add the cards of any of their sets, whose answers show on tap. The presenter fills the screen with large type (six sizes), a dark or light high-contrast screen, a blank-screen key, a countdown timer (1, 2, 5, 10 minutes, announced to screen readers when time is up), a student picker that doesn't repeat until everyone has had a turn, and random groups. All controls work by keyboard and by button.
 - **Privacy:** student nicknames are used only on the teacher's own screen for the picker and groups. Nothing is sent anywhere; typed slides are saved only in this browser, per class.
 - **Not built:** images or video on slides, lessons saved to the account or shared between devices, and slides where students answer from their own devices (the live game does that; joining the two is a bigger design). No database change.
+
+## Library programme
+
+- Built: tooling for growing a *checked* library, not the library itself (see `LIBRARY-PROGRAMME.md`). Moderators can import packs of up to 25 sets with a recorded licence and credit; mark sets "Checked" after reading them; search puts checked sets first; copies teachers edit are counted; the review queue lists problems.
+- Not done on purpose: no sets were invented or loaded from Gradify's AI-checked lessons, and nothing from exam boards or other quiz sites. The honest volume target is a few hundred checked sets, not a million.
+- New migration `20261231420000_library_programme.sql` (additive). **It is not applied to your Supabase yet.** The newest migration is now `20261231420000_library_programme.sql`.

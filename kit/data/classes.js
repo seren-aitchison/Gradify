@@ -65,6 +65,8 @@ export const teacher = (store, teacherOff = offlineStore()) => ({
   libSave: (tpl) => rpc(store, "library_teacher_save", { p_template: tpl }),
   libReport: (tpl, reason) => rpc(store, "library_teacher_report", { p_template: tpl, p_reason: reason }),
   libQueue: () => rpc(store, "library_teacher_queue"),
+  libVerify: (tpl, on) => rpc(store, "library_verify", { p_template: tpl, p_on: !!on }),
+  libSeed: (items) => rpc(store, "library_seed", { p_items: items }),
   libReview: (tpl, approve, note) => rpc(store, "library_teacher_review", { p_template: tpl, p_approve: !!approve, p_note: note || "" }),
   schools: async () => list(await rpc(store, "my_schools")),
   schoolCreate: (name) => rpc(store, "school_create", { p_name: name }),
