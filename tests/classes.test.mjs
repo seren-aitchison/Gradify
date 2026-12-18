@@ -88,3 +88,11 @@ test("the parents' summary carries scores and comments, escaped, and never a tok
   const h = summaryHtml(r, { today: "2027-01-01" });
   assert.match(h, /&lt;b&gt;Ada/); assert.ok(!h.includes("<script>")); assert.match(h, /4\/5 \(B\)/); assert.match(h, /Not done \(late\)/); assert.match(h, /Excused/); assert.match(h, /average <b>80%<\/b>/); assert.match(h, /Mitosis/); assert.ok(!h.includes("secret"));
 });
+
+test("a finish too quick to have read the questions is flagged for a look", async () => {
+  const { fastFinish } = await import("../kit/data/classes.js");
+  assert.equal(fastFinish({ mode: "cards", cards: 20 }, { seconds: 15 }), true);
+  assert.equal(fastFinish({ mode: "cards", cards: 20 }, { seconds: 90 }), false);
+  assert.equal(fastFinish({ mode: "cards", cards: 20 }, { seconds: null }), false, "no timing, no flag");
+  assert.equal(fastFinish({ mode: "link", cards: 0 }, { seconds: 1 }), false);
+});

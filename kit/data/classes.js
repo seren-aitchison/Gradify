@@ -26,6 +26,10 @@ export const teacher = (store) => ({
   rosterAdd: (id, names, group) => rpc(store, "class_roster_add", { p_class: id, p_names: names, p_group: group || "" }),
   slips: (id) => rpc(store, "class_roster_slips", { p_class: id }),
   newCode: (id) => rpc(store, "class_new_code", { p_class: id }),
+  duplicate: (id, name) => rpc(store, "class_duplicate", { p_class: id, p_name: name || "" }),
+  opens: (task, date) => rpc(store, "class_task_opens", { p_task: task, p_opens: date || null }),
+  questions: async (id) => list(await rpc(store, "class_questions_list", { p_class: id })),
+  reply: (q, text) => rpc(store, "class_reply", { p_question: q, p_reply: text }),
   editTask: (id, title, note, due) => rpc(store, "class_task_edit", { p_task: id, p_title: title, p_note: note || "", p_due: due || null }),
 });
 /** a student's calls; `client` is a Supabase client with no sign-in */
@@ -34,6 +38,7 @@ export const student = (client) => { const s = { mode: "cloud", db: client }; re
   join: (code, nick) => rpc(s, "class_join", { p_code: code, p_nick: nick }),
   mine: (token) => rpc(s, "class_mine", { p_token: token }),
   submit: (token, task, score, total, missed = [], seconds = null) => rpc(s, "class_submit_v3", { p_token: token, p_task: task, p_score: score, p_total: total, p_missed: missed, p_seconds: seconds }),
+  ask: (token, task, body) => rpc(s, "class_ask", { p_token: token, p_task: task, p_body: body }),
   leave: (token) => rpc(s, "class_leave", { p_token: token }),
 }; };
 
@@ -120,4 +125,11 @@ export function summaryHtml(r, { today = new Date().toISOString().slice(0, 10) }
 <table><thead><tr><th>Task</th><th>Due</th><th>Result</th><th>Teacher comment</th></tr></thead><tbody>${rows || `<tr><td colspan="4">No tasks set yet.</td></tr>`}</tbody></table>
 ${missed.length ? `<h2>Worth revising</h2><ul>${missed.map((m) => `<li>${e(m)}</li>`).join("")}</ul>` : ""}
 <p><small>Made by Gradify. Only a nickname and scores are held; no email or account.</small></p>`;
+}
+
+/** a finish too quick to have read the questions (under 2 seconds a card, or 15 seconds an exam question); a prompt to look, never proof */
+export function fastFinish(task, attempt) {
+  const n = task.mode === "exam" ? task.questions || task.cards : task.cards;
+  if (!attempt || attempt.seconds == null || !n || task.mode === "link") return false;
+  return attempt.seconds < n * (task.mode === "exam" ? 15 : 2);
 }

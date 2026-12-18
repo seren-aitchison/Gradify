@@ -20,7 +20,7 @@
 | Roster import: paste a register, per-student login slips | ✅ (Google Classroom, Microsoft, Wonde/MIS sync: need decisions) | P0 for schools |
 | Co-teachers and teaching assistants, with roles | ❌ | P0 |
 | Several classes in one view, year groups, subjects, archive and restore | 🟡 | P1 |
-| Duplicate a class for next term; carry the work over | ❌ | P1 |
+| Duplicate a class for next term; carry the work over | ✅ (tasks copy over; students, results and dates stay behind) | P1 |
 | Student groups / sets inside a class (differentiated work) | ✅ (group per student; task for everyone or one group) | P1 |
 | Seating plan | ❌ | P2 |
 | Parent/guardian: printable summary per student | ✅ (email/portal need decisions) | P1 |
@@ -33,7 +33,7 @@
 | Set a quiz (multiple choice from a set) or an AI-made practice exam as a task | ✅ (past paper as a link task; course lesson/unit not yet) | P0 |
 | Set a live game as homework (self-paced mode of the live quiz) | ❌ | P1 |
 | Assign to the whole class, a group or one student | ✅ | P0 |
-| Schedule a task to open later; repeat weekly | ❌ | P1 |
+| Schedule a task to open later; repeat weekly | 🟡 (opens on a date; weekly repeat not built) | P1 |
 | Set a link (lesson, past paper, video) as a task | ✅ (file upload not yet) | P1 |
 | Tags (topic / spec point) on tasks, with average by tag | ✅ (a reusable question bank: see DECISIONS.md) | P0 |
 | AI: make a task from a topic, a spec point or an uploaded page; AI-generated variants for differentiation | 🟡 (AI study tools exist, not wired to tasks) | P1 |
@@ -53,7 +53,7 @@
 | Predicted-grade view from mock exams and boundaries | 🟡 (student-side grades exist) | P1 |
 | Gradebook export to Google Sheets / Excel / MIS | 🟡 (CSV only) | P0 |
 | Late work flagged; extensions per student; excused | ✅ | P1 |
-| Cheating / integrity signals (very fast finish, copy-paste) | ❌ | P2 |
+| Cheating / integrity signals (very fast finish, copy-paste) | 🟡 (very fast finish flagged on the student page; copy-paste not detectable) | P2 |
 
 ## 4. Live teaching
 | Feature | Status | Tier |
@@ -72,7 +72,7 @@
 | Feature | Status | Tier |
 |---|---|---|
 | Message to the class | ✅ | P0 |
-| Per-student private comment; student can ask a question | ❌ | P1 |
+| Per-student private comment; student can ask a question | ✅ (teacher comment; student asks per task, teacher replies) | P1 |
 | Push and email reminders for due work (student and parent) | ❌ | P0 |
 | Class stream / announcements history | ❌ | P2 |
 
