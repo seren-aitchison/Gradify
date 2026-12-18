@@ -1,0 +1,45 @@
+{
+ "id": "pha-mass-ladder",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Units and conversions",
+ "title": "The mass ladder",
+ "caption": "Each step is a factor of 1,000; two steps is 1,000,000.",
+ "alt": "A chain of units, each 1,000 times smaller than the last: kilogram; gram; milligram; microgram; nanogram. Going down multiplies by 1,000; going up divides.",
+ "description": [
+  "kg.",
+  "g.",
+  "mg.",
+  "microgram.",
+  "nanogram."
+ ],
+ "terms": [
+  "1 kilogram (kg) = 1,000 grams",
+  "1 microgram = 1,000 nanograms",
+  "factor of 1,000,000"
+ ],
+ "kind": "chain",
+ "end": "× 1,000 each step down",
+ "steps": [
+  {
+   "label": "kg"
+  },
+  {
+   "label": "g",
+   "note": "× 1,000"
+  },
+  {
+   "label": "mg",
+   "note": "× 1,000"
+  },
+  {
+   "label": "micrograms",
+   "note": "× 1,000"
+  },
+  {
+   "label": "nanograms",
+   "note": "× 1,000"
+  }
+ ]
+}

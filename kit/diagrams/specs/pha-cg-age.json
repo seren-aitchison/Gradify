@@ -1,0 +1,115 @@
+{
+ "id": "pha-cg-age",
+ "renderer": "graph",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Estimating renal function",
+ "title": "How age changes creatinine clearance",
+ "caption": "Illustrative: a man of 70 kg with creatinine 100 micromol/L. The same creatinine means less clearance with age.",
+ "alt": "Cockcroft–Gault creatinine clearance against age for a 70 kg man with serum creatinine 100 micromol/L. It falls in a straight line from about 103 mL/min at 20 to about 52 mL/min at 80. For a woman (constant 1.04 not 1.23) each value is about 15% lower.",
+ "description": [
+  "Falls with age.",
+  "80 years: ≈ 52 mL/min.",
+  "Women ≈ 15% lower."
+ ],
+ "terms": [
+  "Cockcroft-Gault",
+  "1.23 for men and 1.04 for women",
+  "(140 − age)"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   20,
+   90
+  ],
+  "y": [
+   0,
+   120
+  ]
+ },
+ "ticks": [
+  [
+   20,
+   30,
+   40,
+   50,
+   60,
+   70,
+   80,
+   90
+  ],
+  [
+   30,
+   60,
+   90,
+   120
+  ]
+ ],
+ "grid": [
+  10,
+  30
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "age (years)",
+  "CrCl (mL/min)"
+ ],
+ "curves": [
+  {
+   "expr": "(140-x)*70*1.23/100",
+   "domain": [
+    20,
+    90
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "man",
+   "labelAt": [
+    36,
+    101
+   ]
+  },
+  {
+   "expr": "(140-x)*70*1.04/100",
+   "domain": [
+    20,
+    90
+   ],
+   "colour": "a2",
+   "width": 3,
+   "label": "woman",
+   "labelAt": [
+    34,
+    62
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 80,
+   "y": 51.7,
+   "label": "80: 52",
+   "anchor": "start",
+   "dx": 6,
+   "dy": -10,
+   "colour": "a1"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "(140-x)*70*1.23/100",
+   "x": 80,
+   "between": [
+    51.5,
+    51.8
+   ],
+   "name": "age 80"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "pha-rounding-practice",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Significant figures and rounding",
+ "title": "Rounding a real dose",
+ "caption": "Never round a dose above a maximum.",
+ "alt": "A calculated dose in the centre with four checks: can the device measure it (oral syringes in 0.1 or 0.2 mL; a 5 mL spoon can't measure 3.8 mL); does rounding take it above a maximum; is dose banding allowed under a local protocol; did you follow the precision asked for?",
+ "description": [
+  "Measurable?",
+  "Below maximum?",
+  "Banding protocol?",
+  "Precision asked?"
+ ],
+ "terms": [
+  "oral syringe",
+  "Dose banding",
+  "above a maximum",
+  "to one decimal place"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Round it?"
+ },
+ "arms": [
+  {
+   "label": "Measurable?",
+   "note": "0.1 or 0.2 mL",
+   "dir": 45
+  },
+  {
+   "label": "Under maximum?",
+   "dir": 135
+  },
+  {
+   "label": "Banding protocol?",
+   "dir": 225
+  },
+  {
+   "label": "Precision asked?",
+   "dir": 315
+  }
+ ]
+}

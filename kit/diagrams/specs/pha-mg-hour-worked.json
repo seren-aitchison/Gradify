@@ -1,0 +1,51 @@
+{
+ "id": "pha-mg-hour-worked",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Drug infusions in mg per hour",
+ "title": "Dose rate from pump rate, worked",
+ "caption": "Dose rate = concentration × pump rate; pump rate = dose rate ÷ concentration.",
+ "alt": "50 mg in 50 mL is 1 mg/mL; at 4 mL/hour that delivers 4 mg/hour. To give 6 mg/hour, run at 6 mL/hour.",
+ "description": [
+  "1 mg/mL.",
+  "× 4 mL/h.",
+  "4 mg/h."
+ ],
+ "terms": [
+  "50 mg in 50 mL (1 mg/mL) at 4 mL/hour gives 4 mg/hour",
+  "Pump rate = dose rate ÷ concentration"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "50 mg in 50 mL",
+   "col": 0,
+   "row": 0,
+   "colour": "muted",
+   "note": "= 1 mg/mL"
+  },
+  {
+   "label": "× 4 mL/h",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "4 mg/h",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "6 mg/h needed?",
+   "col": 3,
+   "row": 0,
+   "colour": "good",
+   "note": "run 6 mL/h"
+  }
+ ]
+}

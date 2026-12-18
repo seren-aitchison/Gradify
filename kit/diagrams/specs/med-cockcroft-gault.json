@@ -58,6 +58,11 @@
    "course": "pharmacy",
    "lesson": "Pharmacokinetics in renal impairment",
    "unit": "u03"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Estimating renal function",
+   "unit": "u06"
   }
  ]
 }

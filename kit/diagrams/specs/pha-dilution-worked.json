@@ -1,0 +1,51 @@
+{
+ "id": "pha-dilution-worked",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Dilutions",
+ "title": "Dilution, worked",
+ "caption": "C1 × V1 = C2 × V2: the drug before equals the drug after.",
+ "alt": "25 mL of 4% made up to 200 mL: C2 = C1 × V1 ÷ V2 = 4 × 25 ÷ 200 = 0.5%. Label with the final strength.",
+ "description": [
+  "C1V1 = C2V2.",
+  "4 × 25 ÷ 200.",
+  "0.5%."
+ ],
+ "terms": [
+  "C1 × V1 = C2 × V2",
+  "4 × 25 ÷ 200 = 0.5%"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "25 mL of 4%",
+   "col": 0,
+   "row": 0,
+   "colour": "muted",
+   "note": "to 200 mL"
+  },
+  {
+   "label": "C2 = C1V1 ÷ V2",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "4 × 25 ÷ 200",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "0.5%",
+   "col": 3,
+   "row": 0,
+   "colour": "good",
+   "note": "label final strength"
+  }
+ ]
+}

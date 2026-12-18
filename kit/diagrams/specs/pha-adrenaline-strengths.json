@@ -1,0 +1,48 @@
+{
+ "id": "pha-adrenaline-strengths",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Ratio strengths and parts per million",
+ "title": "Two adrenaline strengths: a known hazard",
+ "caption": "Mixing them up has caused serious harm: read the mg/mL label.",
+ "alt": "Two products tenfold apart. 1 mg/mL (1 in 1,000): used for IM anaphylaxis. 100 micrograms/mL (1 in 10,000): ten times weaker, used for cardiac arrest. Also: ppm to percentage, divide by 10,000 (10 ppm = 0.001%).",
+ "description": [
+  "1 mg/mL = 1 in 1,000.",
+  "100 micrograms/mL = 1 in 10,000.",
+  "Tenfold apart."
+ ],
+ "terms": [
+  "Adrenaline injection",
+  "1 mg/mL (1 in 1,000)",
+  "100 micrograms/mL (1 in 10,000)",
+  "10 ppm is 0.001%"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "1 mg/mL",
+   "note": "1 in 1,000",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "100 micrograms/mL",
+   "note": "1 in 10,000",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Tenfold difference: check mg/mL every time",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "bad"
+  }
+ ]
+}

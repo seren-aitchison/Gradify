@@ -1,0 +1,56 @@
+{
+ "id": "pha-calc-traps",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Calculations in the registration assessment",
+ "title": "Common traps in calculation questions",
+ "caption": "Most wrong answers come from reading, not arithmetic.",
+ "alt": "Four traps: per dose versus per day; mg versus micrograms (a factor of 1,000); which weight (actual, ideal, adjusted); decimal places asked for.",
+ "description": [
+  "Per dose or day.",
+  "mg or micrograms.",
+  "Which weight.",
+  "Precision."
+ ],
+ "terms": [
+  "per dose or per day",
+  "mg or micrograms",
+  "which weight",
+  "decimal places"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Per dose or per day?",
+   "note": "×4 error",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "mg or micrograms?",
+   "note": "×1,000 error",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Which weight?",
+   "note": "actual, ideal, adjusted",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Decimal places?",
+   "note": "as asked",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

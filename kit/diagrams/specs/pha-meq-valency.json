@@ -1,0 +1,47 @@
+{
+ "id": "pha-meq-valency",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Molarity, millimoles and milliequivalents",
+ "title": "mmol and mEq",
+ "caption": "UK products are labelled in mmol; mEq appears in older and international sources.",
+ "alt": "mEq = mmol × valency. Sodium and potassium (valency 1): 1 mmol = 1 mEq. Calcium and magnesium (valency 2): 1 mmol = 2 mEq. Calcium chloride gives two chloride ions per unit.",
+ "description": [
+  "Na⁺, K⁺: 1 mmol = 1 mEq.",
+  "Ca²⁺, Mg²⁺: 1 mmol = 2 mEq."
+ ],
+ "terms": [
+  "mEq = mmol × valency",
+  "monovalent",
+  "divalent",
+  "CaCl₂"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Na⁺, K⁺",
+   "note": "1 mmol = 1 mEq",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ca²⁺, Mg²⁺",
+   "note": "1 mmol = 2 mEq",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Concentrated potassium: restricted, high-risk; use ready-made infusions",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "bad"
+  }
+ ]
+}

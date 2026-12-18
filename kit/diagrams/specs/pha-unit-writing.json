@@ -1,0 +1,83 @@
+{
+ "id": "pha-unit-writing",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Units and conversions",
+ "title": "Writing doses safely",
+ "caption": "500 micrograms is safer than 0.5 mg in many settings.",
+ "alt": "Three rules with the error each prevents. Write micrograms, nanograms and units in full: µg is misread as mg, U as 0. Use a leading zero: .5 mg can be read as 5 mg; write 0.5 mg. Never a trailing zero: 5.0 mg can be read as 50 mg; write 5 mg.",
+ "description": [
+  "Units in full.",
+  "Leading zero.",
+  "No trailing zero."
+ ],
+ "terms": [
+  "leading zero",
+  "trailing zero",
+  "in full",
+  "500 micrograms is safer than 0.5 mg"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 56,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Rule",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Unsafe",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Safe",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Leading zero",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": ".5 mg → read as 5",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "0.5 mg",
+   "col": 2,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "No trailing zero",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "5.0 mg → read as 50",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "5 mg",
+   "col": 2,
+   "row": 2,
+   "colour": "good"
+  }
+ ]
+}

@@ -63,5 +63,12 @@
    "row": 1,
    "colour": "a1"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Dose adjustment in renal impairment",
+   "unit": "u06"
+  }
  ]
 }

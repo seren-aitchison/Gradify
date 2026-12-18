@@ -1,0 +1,47 @@
+{
+ "id": "pha-tenfold-error",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Doses in children",
+ "title": "How a tenfold error happens",
+ "caption": "A misplaced decimal point changes a dose tenfold.",
+ "alt": "Illustrative. Intended: 1.5 mL. Decimal missed: 15 mL, ten times too much. Decimal moved: 0.15 mL, ten times too little. Prevent: estimate first, double-check decimals, choose a strength giving a sensible volume.",
+ "description": [
+  "Intended 1.5 mL.",
+  "15 mL: ×10.",
+  "0.15 mL: ÷10."
+ ],
+ "terms": [
+  "tenfold errors",
+  "double-check decimals",
+  "sensible volume"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "0.15 mL",
+   "note": "÷ 10: underdose",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "1.5 mL",
+   "note": "intended",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "15 mL",
+   "note": "× 10: overdose",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

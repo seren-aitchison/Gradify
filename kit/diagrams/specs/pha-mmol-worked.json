@@ -1,0 +1,54 @@
+{
+ "id": "pha-mmol-worked",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Molarity, millimoles and milliequivalents",
+ "title": "Millimoles, worked",
+ "caption": "Each NaCl gives one sodium, so mmol NaCl = mmol Na⁺.",
+ "alt": "Sodium in 1 litre of sodium chloride 0.9%: 9 g = 9,000 mg; Mr of NaCl 58.5; 9,000 ÷ 58.5 = 154 mmol of NaCl; so 154 mmol of sodium.",
+ "description": [
+  "9,000 mg.",
+  "Mr 58.5.",
+  "154 mmol.",
+  "154 mmol Na⁺."
+ ],
+ "terms": [
+  "mmol = mg ÷ Mr",
+  "NaCl"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "0.9% × 1 L",
+   "col": 0,
+   "row": 0,
+   "colour": "muted",
+   "note": "9 g = 9,000 mg"
+  },
+  {
+   "label": "Mr NaCl",
+   "col": 1,
+   "row": 0,
+   "colour": "a1",
+   "note": "58.5"
+  },
+  {
+   "label": "9,000 ÷ 58.5",
+   "col": 2,
+   "row": 0,
+   "colour": "a3",
+   "note": "= 154 mmol"
+  },
+  {
+   "label": "154 mmol Na⁺",
+   "col": 3,
+   "row": 0,
+   "colour": "good",
+   "note": "per litre"
+  }
+ ]
+}

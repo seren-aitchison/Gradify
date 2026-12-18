@@ -1,0 +1,45 @@
+{
+ "id": "pha-child-dose-method",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Doses in children",
+ "title": "Working out a child's dose",
+ "caption": "Don't scale adult doses by age (Young's or Clark's rule).",
+ "alt": "A chain: current measured weight; BNFC dose for age band and indication (mg/kg or BSA); calculate; check it doesn't exceed the adult dose; choose a strength giving a sensible volume for an oral syringe; double-check decimals.",
+ "description": [
+  "Measured weight.",
+  "BNFC dose.",
+  "Calculate.",
+  "≤ adult dose.",
+  "Measurable volume.",
+  "Double-check."
+ ],
+ "terms": [
+  "BNFC",
+  "Young's rule",
+  "adult dose",
+  "tenfold errors",
+  "oral syringe"
+ ],
+ "kind": "chain",
+ "end": "double-check decimals: tenfold errors",
+ "steps": [
+  {
+   "label": "Measured weight"
+  },
+  {
+   "label": "BNFC dose",
+   "note": "age band"
+  },
+  {
+   "label": "Calculate"
+  },
+  {
+   "label": "≤ adult dose?"
+  },
+  {
+   "label": "Sensible volume"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "pha-ibw-devine",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Weight-based dosing",
+ "title": "Ideal body weight (Devine), worked",
+ "caption": "Which weight to use is drug-specific: follow the BNF, SPC or local guideline.",
+ "alt": "Devine IBW: men 50 kg, women 45.5 kg, plus 2.3 kg per inch over 5 feet. Worked: a woman 5 feet 6 inches: 45.5 + 6 × 2.3 = 59.3 kg.",
+ "description": [
+  "Men 50, women 45.5.",
+  "+ 2.3 kg per inch.",
+  "5′6″ woman: 59.3 kg."
+ ],
+ "terms": [
+  "Devine formula",
+  "men 50 kg, women 45.5 kg",
+  "2.3 kg for each inch over 5 feet"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Base",
+   "note": "men 50 kg; women 45.5 kg",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "+ 2.3 kg per inch",
+   "note": "over 5 feet",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Woman 5′6″",
+   "note": "45.5 + 13.8 = 59.3 kg",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

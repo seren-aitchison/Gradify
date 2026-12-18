@@ -1,0 +1,48 @@
+{
+ "id": "pha-bsa-limits",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Body surface area dosing",
+ "title": "Why BSA, and its limits",
+ "caption": "A unit should use one formula consistently.",
+ "alt": "Why: BSA tracks blood volume, metabolic rate and kidney function better than weight, so it's used for narrow-range drugs like cytotoxics. Limits: formulas differ (Mosteller, Du Bois, Haycock for children); in very obese patients some protocols cap BSA (for example at 2.0 m²).",
+ "description": [
+  "Tracks physiology.",
+  "Formulas differ.",
+  "Caps in obesity."
+ ],
+ "terms": [
+  "cytotoxics",
+  "Du Bois",
+  "Haycock",
+  "2.0 m²"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Why",
+   "note": "tracks blood volume, metabolism",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Formulas differ",
+   "note": "Mosteller, Du Bois, Haycock",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Obesity",
+   "note": "cap, e.g. 2.0 m²",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

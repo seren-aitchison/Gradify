@@ -1,0 +1,52 @@
+{
+ "id": "pha-displacement-injection",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Displacement values",
+ "title": "Displacement in a powder vial, worked",
+ "caption": "Use the displacement value for the product in your hand: brands differ.",
+ "alt": "A 1 g vial with displacement 0.8 mL, to give 100 mg/mL: final volume 1,000 ÷ 100 = 10 mL; diluent = 10 − 0.8 = 9.2 mL.",
+ "description": [
+  "Final volume 10 mL.",
+  "− 0.8 mL.",
+  "Add 9.2 mL."
+ ],
+ "terms": [
+  "displacement of 0.8 mL",
+  "add 9.2 mL",
+  "Diluent to add = final volume − displacement volume"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "1 g → 100 mg/mL",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Final volume",
+   "col": 1,
+   "row": 0,
+   "colour": "a1",
+   "note": "1,000 ÷ 100 = 10 mL"
+  },
+  {
+   "label": "− displacement",
+   "col": 2,
+   "row": 0,
+   "colour": "a3",
+   "note": "0.8 mL"
+  },
+  {
+   "label": "Add 9.2 mL",
+   "col": 3,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

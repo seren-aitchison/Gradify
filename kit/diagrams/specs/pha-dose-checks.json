@@ -1,0 +1,50 @@
+{
+ "id": "pha-dose-checks",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Dose calculations",
+ "title": "Five checks on any dose",
+ "caption": "More than four tablets per dose prompts a recheck.",
+ "alt": "A dose in the centre with five checks: per dose or per day; against the BNF usual and maximum for indication, age, kidney function; a sensible number of tablets; measurable with the product; recorded with volume and strength so another person can check.",
+ "description": [
+  "Per dose or per day.",
+  "BNF range.",
+  "Sensible tablets.",
+  "Measurable.",
+  "Recorded."
+ ],
+ "terms": [
+  "per dose or per day",
+  "maximum doses in the current BNF",
+  "More than four tablets",
+  "measured"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Dose"
+ },
+ "arms": [
+  {
+   "label": "Per dose or day?",
+   "dir": 0
+  },
+  {
+   "label": "BNF range?",
+   "dir": 72
+  },
+  {
+   "label": "≤ 4 tablets?",
+   "dir": 144
+  },
+  {
+   "label": "Measurable?",
+   "dir": 216
+  },
+  {
+   "label": "Recorded?",
+   "dir": 288
+  }
+ ]
+}

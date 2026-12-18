@@ -1,0 +1,36 @@
+{
+ "id": "pha-serial-dilution",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Dilutions",
+ "title": "Successive dilutions multiply",
+ "caption": "Make up 'to' a final volume, not 'with' a volume of diluent.",
+ "alt": "A chain: a 1 in 50 stock; diluted 1 in 10 (1 part made up to 10 parts); gives 1 in 500 (50 × 10).",
+ "description": [
+  "1 in 50.",
+  "Dilute 1 in 10.",
+  "1 in 500."
+ ],
+ "terms": [
+  "1 in 50",
+  "1 in 500",
+  "Successive dilutions multiply",
+  "Make up \"to\" a final volume"
+ ],
+ "kind": "chain",
+ "end": "1 in 500",
+ "steps": [
+  {
+   "label": "Stock 1 in 50"
+  },
+  {
+   "label": "× 1 in 10",
+   "note": "1 part to 10"
+  },
+  {
+   "label": "1 in 500",
+   "note": "50 × 10"
+  }
+ ]
+}

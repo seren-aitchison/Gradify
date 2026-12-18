@@ -1,0 +1,53 @@
+{
+ "id": "pha-weight-dose-worked",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Weight-based dosing",
+ "title": "Weight-based dose, worked",
+ "caption": "Illustrative numbers. Always check against the adult maximum.",
+ "alt": "7 mg/kg for a 60 kg patient from a 40 mg/mL injection: dose 7 × 60 = 420 mg; volume 420 ÷ 40 = 10.5 mL; check against any maximum.",
+ "description": [
+  "7 × 60 = 420 mg.",
+  "420 ÷ 40 = 10.5 mL.",
+  "Check maximum."
+ ],
+ "terms": [
+  "Dose = mg/kg × weight in kg",
+  "volume = dose ÷ concentration",
+  "maximum"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "7 mg/kg × 60 kg",
+   "col": 0,
+   "row": 0,
+   "colour": "muted",
+   "note": "= 420 mg"
+  },
+  {
+   "label": "÷ 40 mg/mL",
+   "col": 1,
+   "row": 0,
+   "colour": "a1",
+   "note": "= 10.5 mL"
+  },
+  {
+   "label": "Below maximum?",
+   "col": 2,
+   "row": 0,
+   "colour": "a3",
+   "note": "check BNF"
+  },
+  {
+   "label": "10.5 mL",
+   "col": 3,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

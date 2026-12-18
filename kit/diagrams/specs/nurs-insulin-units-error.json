@@ -82,6 +82,11 @@
    "course": "medicine",
    "lesson": "Writing a safe prescription",
    "unit": "u12"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Units and conversions",
+   "unit": "u06"
   }
  ]
 }

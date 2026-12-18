@@ -1,0 +1,53 @@
+{
+ "id": "pha-ampoule-worked",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Dose calculations",
+ "title": "Volume and ampoules, worked",
+ "caption": "Record the dose, volume and product strength together.",
+ "alt": "150 mg from 100 mg in 2 mL ampoules: volume 150 ÷ 100 × 2 = 3 mL; each ampoule holds 2 mL, so two ampoules, discarding 1 mL.",
+ "description": [
+  "3 mL.",
+  "Two ampoules.",
+  "Discard 1 mL."
+ ],
+ "terms": [
+  "100 mg in 2 mL ampoules",
+  "two ampoules",
+  "Volume = dose ÷ concentration"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "150 mg from 100 mg/2 mL",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "150 ÷ 100 × 2",
+   "col": 1,
+   "row": 0,
+   "colour": "a1",
+   "note": "= 3 mL"
+  },
+  {
+   "label": "2 mL per ampoule",
+   "col": 2,
+   "row": 0,
+   "colour": "a3",
+   "note": "need 2"
+  },
+  {
+   "label": "2 ampoules",
+   "col": 3,
+   "row": 0,
+   "colour": "good",
+   "note": "discard 1 mL"
+  }
+ ]
+}

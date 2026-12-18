@@ -1,0 +1,38 @@
+{
+ "id": "pha-triple-whammy",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Dose adjustment in renal impairment",
+ "title": "The 'triple whammy'",
+ "caption": "Together these three raise the risk of acute kidney injury.",
+ "alt": "Acute kidney injury in the centre with three drugs: an ACE inhibitor; a diuretic; an NSAID.",
+ "description": [
+  "ACE inhibitor.",
+  "Diuretic.",
+  "NSAID."
+ ],
+ "terms": [
+  "an ACE inhibitor, a diuretic and an NSAID",
+  "acute kidney injury"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "AKI risk"
+ },
+ "arms": [
+  {
+   "label": "ACE inhibitor",
+   "dir": 90
+  },
+  {
+   "label": "Diuretic",
+   "dir": 210
+  },
+  {
+   "label": "NSAID",
+   "dir": 330
+  }
+ ]
+}

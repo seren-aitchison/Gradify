@@ -1,0 +1,53 @@
+{
+ "id": "pha-reduce-or-extend",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Dose adjustment in renal impairment",
+ "title": "Reduce the dose or extend the interval",
+ "caption": "Loading doses usually stay the same; maintenance doses fall with clearance.",
+ "alt": "Two strategies. Dose reduction: same interval, smaller doses; steadier levels. Interval extension: same dose, less often; higher peaks, useful where peaks matter (aminoglycosides).",
+ "description": [
+  "Reduce: steadier.",
+  "Extend: keeps peaks."
+ ],
+ "terms": [
+  "Dose reduction keeps levels steadier",
+  "interval extension keeps peaks higher",
+  "aminoglycosides"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Reduce dose",
+   "note": "same interval",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Extend interval",
+   "note": "same dose",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Steadier levels",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Higher peaks: aminoglycosides",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

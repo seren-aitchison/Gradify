@@ -1,0 +1,52 @@
+{
+ "id": "pha-mixing-worked",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Concentrating and mixing",
+ "title": "Diluting an ointment, worked",
+ "caption": "Amount of drug in each part, add, divide by total.",
+ "alt": "100 g of 4% ointment mixed with 300 g of plain base: drug 4 g; total 400 g; strength 4 ÷ 400 = 1%.",
+ "description": [
+  "4 g drug.",
+  "400 g total.",
+  "1%."
+ ],
+ "terms": [
+  "100 g of 4% ointment",
+  "300 g of plain base",
+  "4 g in 400 g, which is 1%"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "100 g of 4%",
+   "col": 0,
+   "row": 0,
+   "colour": "muted",
+   "note": "= 4 g drug"
+  },
+  {
+   "label": "+ 300 g base",
+   "col": 1,
+   "row": 0,
+   "colour": "a1",
+   "note": "0 g drug"
+  },
+  {
+   "label": "4 g in 400 g",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "1%",
+   "col": 3,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

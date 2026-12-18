@@ -1,0 +1,66 @@
+{
+ "id": "pha-rounding-rules",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Significant figures and rounding",
+ "title": "Rounding, worked",
+ "caption": "Keep full precision through the working; round only the final answer.",
+ "alt": "Three examples. 12.35 to one decimal place is 12.4 (second decimal 5, round up). 12.34 to one decimal place is 12.3. 0.004567 to two significant figures is 0.0046 (count from the first non-zero digit).",
+ "description": [
+  "12.35 → 12.4.",
+  "12.34 → 12.3.",
+  "0.004567 → 0.0046."
+ ],
+ "terms": [
+  "12.35 becomes 12.4",
+  "12.34 becomes 12.3",
+  "0.004567",
+  "0.0046"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 70,
+ "blocks": [
+  {
+   "label": "12.35",
+   "note": "1 d.p.",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "12.34",
+   "note": "1 d.p.",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "0.004567",
+   "note": "2 s.f.",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "12.4",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "12.3",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "0.0046",
+   "col": 2,
+   "row": 1,
+   "colour": "a1"
+  }
+ ]
+}

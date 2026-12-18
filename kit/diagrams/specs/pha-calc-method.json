@@ -1,0 +1,43 @@
+{
+ "id": "pha-calc-method",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Calculations in the registration assessment",
+ "title": "A method for every calculation question",
+ "caption": "Answers are numerical: units and decimal places matter.",
+ "alt": "A chain: read the question twice (per dose or per day? mg or micrograms? which weight?); convert units first; estimate the answer's size; calculate with units at every step; check against the estimate; give the unit and precision asked.",
+ "description": [
+  "Read twice.",
+  "Convert.",
+  "Estimate.",
+  "Calculate.",
+  "Check.",
+  "Answer as asked."
+ ],
+ "terms": [
+  "Read the whole question twice",
+  "Write the units at every step",
+  "Estimate the answer's size",
+  "unit and precision asked for"
+ ],
+ "kind": "chain",
+ "end": "unit and precision as asked",
+ "steps": [
+  {
+   "label": "Read twice"
+  },
+  {
+   "label": "Convert units"
+  },
+  {
+   "label": "Estimate"
+  },
+  {
+   "label": "Calculate"
+  },
+  {
+   "label": "Check"
+  }
+ ]
+}

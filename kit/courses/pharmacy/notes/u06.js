@@ -13,6 +13,7 @@ H: The units you'll use
 - Mass: 1 kilogram (kg) = 1,000 grams (g); 1 g = 1,000 milligrams (mg); 1 mg = 1,000 micrograms; 1 microgram = 1,000 nanograms.
 - Volume: 1 litre (L) = 1,000 millilitres (mL).
 - Each step down the mass ladder multiplies by 1,000; each step up divides by 1,000. Moving two steps (for example grams to micrograms) means a factor of 1,000,000.
+D: pha-mass-ladder
 X: Convert 0.075 mg to micrograms.
 > One step down the ladder: multiply by 1,000.
 > 0.075 × 1,000 = 75 micrograms.
@@ -20,6 +21,8 @@ H: Writing units safely
 - Write "micrograms", "nanograms" and "units" in full. Abbreviations such as µg, mcg, ng and IU are easily misread (µg as mg; U as 0).
 - Use a leading zero for values below 1 (0.5 mg, never .5 mg) and never a trailing zero (5 mg, never 5.0 mg), which can be misread as 50.
 - Change to the smaller unit to avoid decimals where it helps: 500 micrograms is safer than 0.5 mg in many settings.
+D: nurs-insulin-units-error
+D: pha-unit-writing
 K: Check every answer's unit as well as its number. A thousandfold error usually comes from moving between milligrams and micrograms.
 !: Abbreviating micrograms as "mcg" or "µg" on a label or record: the convention in UK practice is to write it in full.
 Q: How many micrograms are in 1 mg? | 1,000
@@ -44,6 +47,7 @@ H: Rules for rounding
 - To round to one decimal place, look at the second decimal place: 5 or more rounds up (12.35 becomes 12.4), less than 5 rounds down (12.34 becomes 12.3).
 - Significant figures count from the first non-zero digit: 0.004567 to two significant figures is 0.0046.
 - Follow the instruction in the question exactly: "to one decimal place" and "to the nearest whole number" give different answers.
+D: pha-rounding-rules
 X: A calculation gives 3.4762 mL. Round to the nearest 0.1 mL.
 > Look at the second decimal place: 7, which is 5 or more.
 > Round the first decimal place up: 3.5 mL.
@@ -51,6 +55,7 @@ H: Rounding in practice
 - Round to something the person can measure: an oral syringe may be graduated in 0.1 mL or 0.2 mL; a 5 mL spoon can't measure 3.8 mL.
 - Dose banding (for example in chemotherapy) deliberately rounds to standard doses within an agreed tolerance, under local protocols.
 - Never round in a way that takes a dose above a maximum.
+D: pha-rounding-practice
 K: Carry full precision through the working; round once, at the end, to what's asked and to what can be measured.
 !: Rounding an intermediate step (for example a concentration) and then using the rounded figure in the next step.
 Q: When should you round in a multi-step calculation? | Only at the end, keeping full precision in the working.
@@ -73,6 +78,7 @@ H: Setting up a proportion
 - Write what you have and what you want with the same units in the same positions: 250 mg in 5 mL; 400 mg in x mL.
 - Cross-multiply: x = 400 × 5 ÷ 250 = 8 mL.
 - The same thing as a formula: volume = (what you want ÷ what you've got) × what it's in.
+D: pha-proportion-worked
 X: A suspension contains 125 mg in 5 mL. What volume contains 300 mg?
 > Volume = 300 ÷ 125 × 5.
 > = 2.4 × 5 = 12 mL.
@@ -85,6 +91,7 @@ H: A second example: an injection
 - Estimate: 30 mg is three-quarters of 40 mg, so expect three-quarters of 2 mL.
 - Calculate: 30 ÷ 40 × 2 = 1.5 mL, which matches the estimate.
 - The same method works for any "amount in a volume" product: tablets per dose, inhaler doses, or grams of cream.
+D: pha-proportion-injection
 K: Estimate before calculating. If the dose you want is more than the stock strength, the volume must be more than the stock volume, and vice versa.
 !: Inverting the ratio (dividing the stock by the dose), which gives an answer that is wrong by a large factor.
 Q: State the formula method for a liquid dose. | Volume = (dose needed ÷ stock strength) × stock volume.
@@ -108,6 +115,7 @@ H: The three kinds of percentage
 - **w/w** (weight in weight): grams per 100 g. Used for creams, ointments and powders.
 - **v/v** (volume in volume): millilitres per 100 mL. Used for liquids mixed with liquids, such as ethanol.
 - A quick rule for w/v: multiply the percentage by 10 to get mg/mL. 2% w/v = 20 mg/mL; 0.9% w/v = 9 mg/mL.
+D: pha-percent-types
 X: How many milligrams of lidocaine hydrochloride are in 5 mL of a 2% w/v solution?
 > 2% w/v = 2 g in 100 mL = 20 mg/mL.
 > 20 mg/mL × 5 mL = 100 mg.
@@ -116,6 +124,7 @@ H: Products you'll meet
 - Sodium chloride 0.9% w/v contains 9 g per litre.
 - Hydrocortisone 1% w/w cream contains 1 g in 100 g, so 30 g contains 0.3 g (300 mg).
 P: **Investigate with the lab.** Practise percentage strength calculations, converting between % w/v and mg per mL.
+D: pha-percent-products
 IX: pharmcalc
 K: For w/v, percentage × 10 = mg/mL. Always check whether a percentage is w/v, w/w or v/v before using it.
 !: Treating a w/w cream strength as if it were w/v, or forgetting that the percentage refers to the final product, not the solvent.
@@ -141,6 +150,7 @@ H: Ratio strengths
 - For w/v, 1 in 1,000 means 1 g in 1,000 mL, which is 1 mg/mL. 1 in 10,000 is 0.1 mg/mL (100 micrograms/mL).
 - To convert a ratio to a percentage: 1 in 1,000 = 1 g per 1,000 mL = 0.1 g per 100 mL = 0.1%.
 - Adrenaline injection is now labelled 1 mg/mL (1 in 1,000) and 100 micrograms/mL (1 in 10,000); mixing them up has caused serious harm.
+D: pha-adrenaline-strengths
 X: How many micrograms of adrenaline are in 10 mL of a 1 in 10,000 solution?
 > 1 in 10,000 = 1 g in 10,000 mL = 0.1 mg/mL = 100 micrograms/mL.
 > 100 × 10 = 1,000 micrograms (1 mg).
@@ -153,6 +163,7 @@ H: Converting between the forms
 - ppm to percentage: divide by 10,000. 10 ppm is 0.001%.
 - Write the conversion out each time: these small numbers are where decimal-point errors happen.
 P: **Investigate with the lab.** Convert ratio strengths such as 1 in 1,000 into mg per mL and percentages.
+D: pha-ratio-convert
 IX: pharmcalc
 K: For w/v ratios, 1 in 1,000 is 1 mg/mL. Each extra zero in the ratio divides the concentration by 10.
 !: Confusing 1 in 1,000 with 1 in 10,000 adrenaline: a tenfold error. Read the mg/mL strength on the label.
@@ -178,6 +189,7 @@ H: Moles and millimoles
 - mmol = mg ÷ Mr. One mmol of a substance weighs its Mr in milligrams.
 - Each formula unit of NaCl gives one sodium ion, so mmol of NaCl = mmol of sodium. For calcium chloride (CaCl₂), each unit gives two chloride ions.
 - Molar concentration: mol/L. A 1 mmol/mL solution is 1 molar (1 M).
+D: pha-mmol-worked
 X: How many mmol of sodium are in 1 litre of sodium chloride 0.9% (Mr NaCl 58.5)?
 > 0.9% w/v = 9 g/L = 9,000 mg/L.
 > 9,000 ÷ 58.5 = 153.8, about 154 mmol/L of sodium (and of chloride).
@@ -186,6 +198,7 @@ H: Milliequivalents
 - UK products are labelled in mmol; mEq appears in older and international sources.
 - Concentrated potassium solutions are high-risk medicines: they are restricted, and infusions use ready-made products where possible under local policy.
 P: **Investigate with the lab.** Work through millimole calculations, converting between mass and millimoles using molecular weight.
+D: pha-meq-valency
 IX: pharmcalc
 K: mmol = mg ÷ Mr. Know which ions each formula unit releases, and multiply by the valency for mEq.
 !: Forgetting that one unit of calcium chloride releases two chloride ions, or treating mEq and mmol as the same for divalent ions.
@@ -211,6 +224,8 @@ H: The dilution equation
 - C1 × V1 = C2 × V2: the amount of drug before equals the amount after.
 - To find the volume of stock needed: V1 = C2 × V2 ÷ C1.
 - Use the same concentration units on both sides.
+D: chem-dilution
+D: pha-dilution-worked
 X: What volume of a 10% w/v stock is needed to make 500 mL of a 2% w/v solution?
 > V1 = 2 × 500 ÷ 10 = 100 mL.
 > Take 100 mL of stock and make up to 500 mL with diluent.
@@ -218,6 +233,7 @@ H: Ratio dilutions
 - Diluting "1 in 10" means 1 part stock made up to 10 parts in total, a tenfold dilution.
 - Successive dilutions multiply: a 1 in 50 stock diluted 1 in 10 gives 1 in 500.
 - Make up "to" a final volume, not "with" a volume of diluent: adding 400 mL to 100 mL may not give exactly 500 mL for some liquids.
+D: pha-serial-dilution
 H: In practice
 - Measure the stock with a suitably sized measure, then make up to volume in a calibrated container.
 - Check the diluent is compatible (for injections, the SPC or the Injectable Medicines Guide says which diluents are suitable).
@@ -247,10 +263,12 @@ T: Diluent or base | The drug-free vehicle, which counts as 0% in mixing calcula
 H: Working out a mixture's strength
 - Find the amount of drug in each part, add them, and divide by the total quantity.
 - Example: 100 g of 4% ointment mixed with 300 g of plain base (0%) contains 4 g in 400 g, which is 1%.
+D: pha-mixing-worked
 H: Alligation
 - To make 5% from 10% and 2%: parts of 10% = 5 − 2 = 3; parts of 2% = 10 − 5 = 5; total 8 parts.
 - For 400 g: 10% component = 3/8 × 400 = 150 g; 2% component = 5/8 × 400 = 250 g.
 - Check: (150 × 10% + 250 × 2%) = 15 + 5 = 20 g in 400 g = 5%.
+D: pha-alligation
 X: How much 1% and 0% (base) do you mix to make 60 g of 0.25%?
 > Parts of 1% = 0.25 − 0 = 0.25; parts of 0% = 1 − 0.25 = 0.75; total 1 part.
 > 1%: 0.25 × 60 = 15 g; base: 45 g. Check: 0.15 g in 60 g = 0.25%.
@@ -287,10 +305,12 @@ H: Checks
 - Compare with the usual and maximum doses in the current BNF for the indication, age and kidney function.
 - Is the number of tablets sensible? More than four tablets per dose or an unusual fraction prompts a recheck.
 - Can the dose be measured with the product available?
+D: pha-dose-checks
 H: Liquids and injections
 - Volume = dose ÷ concentration. 300 mg from a 250 mg in 5 mL suspension is 300 ÷ 250 × 5 = 6 mL.
 - For injections, also check the number of ampoules or vials needed: 150 mg from 100 mg in 2 mL ampoules needs 3 mL, which is two ampoules (with some left over to discard).
 - Record the dose, the volume and the product strength together so another person can check them.
+D: pha-ampoule-worked
 K: Separate the dose per administration, the frequency and the daily total, and check the result against the BNF.
 !: Confusing a daily dose with a per-dose amount ("in four divided doses"), giving four times the intended dose.
 Q: Total daily dose of 250 mg four times a day? | 1 g (1,000 mg)
@@ -314,6 +334,7 @@ H: Calculating the dose
 - Dose = mg/kg × weight in kg. Then volume = dose ÷ concentration.
 - Check the result against any maximum (adult) dose: a weight-based dose for a heavy patient can exceed it.
 - Use a recent, measured weight: an estimated weight is a common source of error.
+D: pha-weight-dose-worked
 X: A 70 kg adult is prescribed Medicine D 5 mg/kg. The injection contains 40 mg/mL. What volume?
 > Dose = 5 × 70 = 350 mg.
 > Volume = 350 ÷ 40 = 8.75 mL.
@@ -321,6 +342,7 @@ H: Which weight?
 - Some drugs (for example certain aminoglycosides and some anaesthetic and antimicrobial drugs) are dosed on ideal or adjusted body weight in obesity: follow the BNF, SPC or local guideline for each drug.
 - The Devine formula estimates IBW: men 50 kg, women 45.5 kg, plus 2.3 kg for each inch over 5 feet.
 P: **Investigate with the lab.** Calculate weight-based doses, checking each against any maximum dose given.
+D: pha-ibw-devine
 IX: pharmcalc
 K: Dose = mg/kg × the right weight, then check against the maximum. Confirm which weight the drug's guidance uses.
 !: Using an estimated or out-of-date weight, or forgetting a maximum dose for a heavy patient.
@@ -352,11 +374,13 @@ X: Calculate the BSA of a person 170 cm tall weighing 70 kg.
 H: Dose from BSA
 - Dose = dose per m² × BSA. For 75 mg/m² and a BSA of 1.6 m², the dose is 120 mg.
 - Chemotherapy doses are often banded or capped (for example a BSA cap) and are checked independently under local protocols. These are specialist calculations.
+D: pha-bsa-worked
 H: Why BSA, and its limits
 - BSA tracks blood volume, metabolic rate and kidney function better than weight alone, so it's used for drugs with narrow therapeutic ranges such as cytotoxics.
 - Other formulas exist (Du Bois, Haycock for children); results differ slightly, so a unit should use one formula consistently.
 - In very obese patients, some protocols cap the BSA (for example at 2.0 m²) or use adjusted weight. Follow the local protocol and the oncology pharmacist's advice.
 P: **Investigate with the lab.** Calculate doses from body surface area and compare them with weight-based doses.
+D: pha-bsa-limits
 IX: pharmcalc
 K: BSA = √(height × weight ÷ 3,600); dose = mg/m² × BSA, then apply protocol rules on banding and capping.
 !: Using height in metres or inches in the Mosteller formula, which gives a wrong BSA.
@@ -382,6 +406,8 @@ H: How children's doses are worked out
 - Use the BNFC dose for the child's age band and the indication, by weight (mg/kg) or BSA where stated, and a current measured weight.
 - Don't scale adult doses by age (Young's rule or Clark's rule): they ignore developmental differences in drug handling.
 - Check that a weight-based dose doesn't exceed the adult dose, and that the dose is measurable with the product's strength.
+D: med-paeds-rx-checks
+D: pha-child-dose-method
 X: A 16 kg child is prescribed Medicine F 15 mg/kg; the liquid is 120 mg in 5 mL. What volume?
 > Dose = 15 × 16 = 240 mg.
 > Volume = 240 ÷ 120 × 5 = 10 mL.
@@ -389,6 +415,7 @@ H: Safety checks
 - Use an oral syringe for oral liquids, and choose a strength that gives a sensible volume.
 - Check for excipients unsuitable in young children (for example some alcohol-containing or high-sugar products), using the BNFC and SPC.
 - Count tenfold errors as a known risk in children: double-check decimals.
+D: pha-tenfold-error
 K: Use the BNFC by age and weight, check against the adult maximum, and make sure the volume is measurable with an oral syringe.
 !: Scaling an adult dose by age, or giving a dose that is 10 times too high because of a misplaced decimal point.
 Q: Which reference is used for children's doses in the UK? | The BNF for Children (BNFC).
@@ -413,6 +440,8 @@ H: Calculating quantities
 - Liquids: volume per dose × doses per day × days. 5 mL four times a day for 7 days is 140 mL.
 - Inhalers: doses per inhaler ÷ puffs per day gives the days each lasts. A 200-dose inhaler used 2 puffs twice a day lasts 50 days.
 - Topicals: fingertip units guide quantities; one FTU (about 0.5 g) covers an area of about two adult palms.
+D: pha-ftu
+D: pha-quantity-worked
 X: How many days does a 120-dose inhaler last at two puffs twice daily?
 > Puffs a day: 2 × 2 = 4.
 > 120 ÷ 4 = 30 days.
@@ -448,9 +477,11 @@ T: Drop factor | The number of drops per mL a giving set delivers (usually 20 fo
 H: mL per hour
 - Rate (mL/hour) = volume (mL) ÷ time (hours). 1 litre over 8 hours is 125 mL/hour.
 - Convert minutes to hours where needed: 100 mL over 30 minutes is 200 mL/hour.
+D: pha-ml-hour-worked
 H: Drops per minute
 - Drops/minute = volume (mL) × drop factor ÷ time (minutes).
 - 1,000 mL over 8 hours with a 20 drops/mL set: 1,000 × 20 ÷ 480 = 41.7, about 42 drops a minute.
+D: pha-drops-worked
 X: 500 mL is to run over 4 hours by pump. What rate?
 > 500 ÷ 4 = 125 mL/hour.
 H: Practical checks
@@ -458,6 +489,7 @@ H: Practical checks
 - Pumps are preferred for medicines and for anyone at risk from fluid overload (children, older people, heart failure); gravity sets are less accurate.
 - Fluid prescriptions follow NICE guidance on assessment, the 5 Rs (resuscitation, routine maintenance, replacement, redistribution, reassessment) and monitoring of fluid balance and electrolytes.
 - Example: 250 mL over 2 hours is 125 mL/hour, the same rate as 1 litre over 8 hours.
+D: nurs-infusion-devices
 K: mL/hour = volume ÷ hours; drops/minute = volume × drop factor ÷ minutes. Check the drop factor on the giving set.
 !: Using hours instead of minutes in the drops-per-minute formula.
 Q: What is the rate for 1 litre over 8 hours? | 125 mL/hour
@@ -480,6 +512,7 @@ T: Concentration of an infusion | Total drug ÷ total volume, for example 50 mg 
 H: From pump rate to dose rate
 - Dose rate = concentration × pump rate. 50 mg in 50 mL (1 mg/mL) at 4 mL/hour gives 4 mg/hour.
 - Pump rate = dose rate ÷ concentration.
+D: pha-mg-hour-worked
 H: Micrograms per kg per minute
 - Micrograms per hour = micrograms/kg/minute × weight × 60.
 - Then mL/hour = micrograms per hour ÷ concentration in micrograms/mL.
@@ -492,6 +525,7 @@ H: Checking an infusion
 - Example: 13.1 mL/hour × 1,600 micrograms/mL = 20,960 micrograms/hour; ÷ 60 ÷ 70 = 4.99 micrograms/kg/minute, which matches 5.
 - Standard concentrations (agreed locally) reduce calculation errors; use them where they exist, and the Injectable Medicines Guide for preparation and compatibility.
 P: **Investigate with the lab.** Convert doses in mg per hour into pump rates in mL per hour, then back again.
+D: pha-mcg-kg-min-worked
 IX: pharmcalc
 K: Convert everything to the same units (usually micrograms and hours) before dividing.
 !: Forgetting to multiply by 60 when converting a per-minute dose to per hour, a sixtyfold error.
@@ -517,10 +551,12 @@ H: Powder injections
 - Final volume = amount of drug ÷ concentration wanted.
 - Diluent to add = final volume − displacement volume.
 - Example: a 1 g vial with a displacement of 0.8 mL, to give 100 mg/mL: final volume 10 mL; add 9.2 mL.
+D: pha-displacement-injection
 H: Suppositories
 - Base needed = (number of suppositories × mould capacity) − (total drug ÷ displacement value).
 - Example: 10 suppositories in a 1 g mould, each with 200 mg of a drug with displacement value 1.5: total drug 2 g displaces 2 ÷ 1.5 = 1.33 g of base, so 10 − 1.33 = 8.67 g of base.
 - In practice, calculate for a few extra suppositories to allow for losses.
+D: pha-displacement-suppository
 X: A 500 mg vial has a displacement value of 0.4 mL. What diluent gives 250 mg/mL?
 > Final volume: 500 ÷ 250 = 2 mL.
 > Diluent: 2 − 0.4 = 1.6 mL.
@@ -554,6 +590,8 @@ H: Cockcroft-Gault
 - CrCl (mL/min) = (140 − age) × weight (kg) × constant ÷ serum creatinine (micromol/L).
 - The constant is 1.23 for men and 1.04 for women.
 - Which weight to use (actual, ideal or adjusted) depends on the drug and the patient; follow the BNF and local guidance.
+D: pha-cg-age
+D: med-cockcroft-gault
 X: A woman aged 80, weighing 60 kg, has a serum creatinine of 100 micromol/L. Estimate her CrCl.
 > (140 − 80) × 60 × 1.04 = 3,744.
 > 3,744 ÷ 100 = 37.4, about 37 mL/minute.
@@ -562,6 +600,7 @@ H: eGFR or CrCl?
 - eGFR is normalised to 1.73 m², which can overestimate function in small, older people.
 - Check the drug's SPC: dosing thresholds are usually given as CrCl.
 P: **Investigate with the lab.** Estimate creatinine clearance with the Cockcroft–Gault equation and see how age and weight change it.
+D: pha-crcl-or-egfr
 IX: pharmcalc
 K: Use Cockcroft-Gault CrCl for DOACs and for narrow-margin renally cleared drugs, especially in older people and at extremes of weight.
 !: Using eGFR for a DOAC dose in a frail older person, which may overestimate renal function and lead to overdose.
@@ -588,6 +627,8 @@ H: Principles
 - Maintenance doses fall in proportion to clearance for drugs mainly excreted unchanged by the kidney.
 - Dose reduction keeps levels steadier; interval extension keeps peaks higher (useful for some drugs, such as aminoglycosides, where peaks matter).
 - Avoid nephrotoxic drugs where possible, and watch for combinations (an ACE inhibitor, a diuretic and an NSAID together raise the risk of acute kidney injury).
+D: pha-load-maint-renal
+D: pha-reduce-or-extend
 X: Illustrative only: a drug entirely cleared by the kidneys is given at 500 mg 12-hourly. If clearance is 40% of normal and the interval is kept, what dose gives similar exposure?
 > Maintenance dose scales with clearance: 500 × 0.4 = 200 mg 12-hourly.
 > In practice, use the dose in the BNF or SPC for that level of renal function, not a proportional estimate.
@@ -595,6 +636,8 @@ H: Where to look
 - The BNF's renal impairment advice and the SPC give specific thresholds and doses.
 - Specialist references (such as the Renal Drug Database) and renal pharmacists help in complex cases.
 - Recheck renal function if the patient's condition changes.
+D: med-renal-drug-groups
+D: pha-triple-whammy
 K: Loading doses rarely change; maintenance doses or intervals do. Always use the drug-specific BNF or SPC advice.
 !: Reducing a loading dose in renal impairment and leaving the patient sub-therapeutic for longer.
 Q: Which dose usually stays the same in renal impairment? | The loading dose.
@@ -620,16 +663,20 @@ H: The key equations
 - Loading dose = target concentration × Vd ÷ F (bioavailability).
 - Maintenance dose rate = CL × target steady-state concentration ÷ F.
 - Steady state is reached after about 4 to 5 half-lives.
+D: pha-loading-worked
+D: pha-pk-equations
 X: A drug has a Vd of 50 L. What loading dose gives a plasma concentration of 10 mg/L (F = 1)?
 > Loading dose = 10 mg/L × 50 L = 500 mg.
 H: Exponential decline
 - After one half-life, 50% remains; after two, 25%; after three, 12.5%.
 - C = C₀ × e^(−kt) gives the concentration at any time.
+D: pha-half-lives-left
 H: Putting it to use
 - A drug with a long half-life (days) takes a long time to reach steady state, which is why some are started with a loading dose.
 - If a drug is stopped, it takes about 4 to 5 half-lives to be largely eliminated: relevant to switching medicines and to washout periods.
 - Therapeutic drug monitoring compares a measured level with the target, then adjusts the dose; for drugs with linear kinetics, a level changes in proportion to the dose.
 - Example: if a steady-state level is 5 mg/L on 200 mg daily and the target is 7.5 mg/L, the new dose for a linear drug is 200 × 7.5 ÷ 5 = 300 mg daily (in practice, follow the drug's TDM guidance).
+D: pha-tdm-adjust-worked
 K: Half-life gives k and the time to steady state; Vd gives the loading dose; clearance gives the maintenance dose.
 !: Expecting steady state after one half-life: it takes about 4 to 5.
 Q: How is k calculated from half-life? | k = 0.693 ÷ t½
@@ -651,11 +698,13 @@ T: Systematic method | Read, identify units, estimate, calculate, check, then an
 H: The paper
 - The assessment has a calculations paper (Part 1) and a paper of single best answer and extended matching questions (Part 2). The GPhC sets the number of questions, timings, resources provided and calculator arrangements: check its current information before you sit.
 - Answers are numerical, so the units and the number of decimal places asked for matter.
+D: pha-calc-traps
 H: A method that works
 - Read the whole question twice: per dose or per day? mg or micrograms? which weight?
 - Write the units at every step and convert first.
 - Estimate the answer's size before calculating, then check the result against your estimate.
 - Give the answer in the unit and precision asked for.
+D: pha-calc-method
 X: "Medicine Z 2 mg/kg/day in four divided doses for a 20 kg child. What is each dose?"
 > Daily: 2 × 20 = 40 mg.
 > Each dose: 40 ÷ 4 = 10 mg.

@@ -1,0 +1,52 @@
+{
+ "id": "pha-displacement-suppository",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Displacement values",
+ "title": "Displacement in suppositories, worked",
+ "caption": "Make a few extra to allow for losses.",
+ "alt": "Ten 1 g suppositories each with 200 mg of drug, displacement value 1.5: total drug 2 g; it displaces 2 ÷ 1.5 = 1.33 g of base; base needed 10 − 1.33 = 8.67 g.",
+ "description": [
+  "2 g drug.",
+  "Displaces 1.33 g.",
+  "8.67 g base."
+ ],
+ "terms": [
+  "displacement value 1.5",
+  "2 ÷ 1.5 = 1.33 g",
+  "8.67 g of base"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "10 × 1 g mould",
+   "col": 0,
+   "row": 0,
+   "colour": "muted",
+   "note": "= 10 g"
+  },
+  {
+   "label": "Drug 2 g",
+   "col": 1,
+   "row": 0,
+   "colour": "a1",
+   "note": "÷ 1.5 = 1.33 g"
+  },
+  {
+   "label": "10 − 1.33",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "8.67 g base",
+   "col": 3,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

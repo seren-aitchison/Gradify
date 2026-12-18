@@ -1,0 +1,53 @@
+{
+ "id": "pha-drops-worked",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Infusion rates",
+ "title": "Drops per minute, worked",
+ "caption": "Pumps are preferred for medicines and for anyone at risk from fluid overload.",
+ "alt": "Drops/minute = volume × drop factor ÷ minutes. 1,000 mL over 8 hours with a 20 drops/mL set: 1,000 × 20 ÷ 480 = 41.7, about 42 drops a minute.",
+ "description": [
+  "1,000 × 20.",
+  "÷ 480 minutes.",
+  "≈ 42 drops/min."
+ ],
+ "terms": [
+  "Drops/minute = volume (mL) × drop factor ÷ time (minutes)",
+  "41.7",
+  "20 drops/mL"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "1,000 mL, 8 h",
+   "col": 0,
+   "row": 0,
+   "colour": "muted",
+   "note": "20 drops/mL set"
+  },
+  {
+   "label": "1,000 × 20",
+   "col": 1,
+   "row": 0,
+   "colour": "a1",
+   "note": "= 20,000 drops"
+  },
+  {
+   "label": "÷ 480 min",
+   "col": 2,
+   "row": 0,
+   "colour": "a3",
+   "note": "= 41.7"
+  },
+  {
+   "label": "≈ 42 drops/min",
+   "col": 3,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

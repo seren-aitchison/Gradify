@@ -182048,7 +182048,13 @@
   ],
   "course": "pharmacy",
   "lesson": "Half-life and the elimination rate constant",
-  "also": [],
+  "also": [
+   {
+    "course": "pharmacy",
+    "lesson": "Pharmacokinetic calculations",
+    "unit": "u06"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -182061,6 +182067,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in pharmacy: Pharmacokinetic calculations",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -182475,7 +182486,13 @@
   ],
   "course": "pharmacy",
   "lesson": "Loading and maintenance doses",
-  "also": [],
+  "also": [
+   {
+    "course": "pharmacy",
+    "lesson": "Dose adjustment in renal impairment",
+    "unit": "u06"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -182488,6 +182505,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in pharmacy: Dose adjustment in renal impairment",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -182525,7 +182547,13 @@
   ],
   "course": "pharmacy",
   "lesson": "Loading and maintenance doses",
-  "also": [],
+  "also": [
+   {
+    "course": "pharmacy",
+    "lesson": "Pharmacokinetic calculations",
+    "unit": "u06"
+   }
+  ],
   "renderer": "blocks",
   "status": "validated",
   "review": null,
@@ -182538,6 +182566,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in pharmacy: Pharmacokinetic calculations",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -188018,6 +188051,2055 @@
     "name": "every term on the diagram is in the lesson",
     "ok": true,
     "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-adrenaline-strengths": {
+  "title": "Two adrenaline strengths: a known hazard",
+  "caption": "Mixing them up has caused serious harm: read the mg/mL label.",
+  "alt": "Two products tenfold apart. 1 mg/mL (1 in 1,000): used for IM anaphylaxis. 100 micrograms/mL (1 in 10,000): ten times weaker, used for cardiac arrest. Also: ppm to percentage, divide by 10,000 (10 ppm = 0.001%).",
+  "description": [
+   "1 mg/mL = 1 in 1,000.",
+   "100 micrograms/mL = 1 in 10,000.",
+   "Tenfold apart."
+  ],
+  "course": "pharmacy",
+  "lesson": "Ratio strengths and parts per million",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Ratio strengths and parts per million"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-alligation": {
+  "title": "Alligation, worked",
+  "caption": "Check by recalculating: 15 + 5 = 20 g in 400 g = 5%.",
+  "alt": "Make 400 g of 5% from 10% and 2%. Parts of 10% = 5 − 2 = 3; parts of 2% = 10 − 5 = 5; 8 parts in all. 10%: 3/8 × 400 = 150 g. 2%: 5/8 × 400 = 250 g.",
+  "description": [
+   "Differences: 3 and 5.",
+   "150 g of 10%.",
+   "250 g of 2%.",
+   "Check: 20 g in 400 g."
+  ],
+  "course": "pharmacy",
+  "lesson": "Concentrating and mixing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Concentrating and mixing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ampoule-worked": {
+  "title": "Volume and ampoules, worked",
+  "caption": "Record the dose, volume and product strength together.",
+  "alt": "150 mg from 100 mg in 2 mL ampoules: volume 150 ÷ 100 × 2 = 3 mL; each ampoule holds 2 mL, so two ampoules, discarding 1 mL.",
+  "description": [
+   "3 mL.",
+   "Two ampoules.",
+   "Discard 1 mL."
+  ],
+  "course": "pharmacy",
+  "lesson": "Dose calculations",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Dose calculations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-bsa-limits": {
+  "title": "Why BSA, and its limits",
+  "caption": "A unit should use one formula consistently.",
+  "alt": "Why: BSA tracks blood volume, metabolic rate and kidney function better than weight, so it's used for narrow-range drugs like cytotoxics. Limits: formulas differ (Mosteller, Du Bois, Haycock for children); in very obese patients some protocols cap BSA (for example at 2.0 m²).",
+  "description": [
+   "Tracks physiology.",
+   "Formulas differ.",
+   "Caps in obesity."
+  ],
+  "course": "pharmacy",
+  "lesson": "Body surface area dosing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Body surface area dosing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-bsa-worked": {
+  "title": "BSA dose, worked",
+  "caption": "Specialist calculation: chemotherapy is banded or capped and independently checked.",
+  "alt": "Mosteller BSA for 160 cm and 57.6 kg: √(160 × 57.6 ÷ 3,600) = √2.56 = 1.6 m². Dose at 75 mg/m²: 75 × 1.6 = 120 mg.",
+  "description": [
+   "√(h × w ÷ 3,600).",
+   "1.6 m².",
+   "× 75 mg/m².",
+   "120 mg."
+  ],
+  "course": "pharmacy",
+  "lesson": "Body surface area dosing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Body surface area dosing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-calc-method": {
+  "title": "A method for every calculation question",
+  "caption": "Answers are numerical: units and decimal places matter.",
+  "alt": "A chain: read the question twice (per dose or per day? mg or micrograms? which weight?); convert units first; estimate the answer's size; calculate with units at every step; check against the estimate; give the unit and precision asked.",
+  "description": [
+   "Read twice.",
+   "Convert.",
+   "Estimate.",
+   "Calculate.",
+   "Check.",
+   "Answer as asked."
+  ],
+  "course": "pharmacy",
+  "lesson": "Calculations in the registration assessment",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Calculations in the registration assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-calc-traps": {
+  "title": "Common traps in calculation questions",
+  "caption": "Most wrong answers come from reading, not arithmetic.",
+  "alt": "Four traps: per dose versus per day; mg versus micrograms (a factor of 1,000); which weight (actual, ideal, adjusted); decimal places asked for.",
+  "description": [
+   "Per dose or day.",
+   "mg or micrograms.",
+   "Which weight.",
+   "Precision."
+  ],
+  "course": "pharmacy",
+  "lesson": "Calculations in the registration assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Calculations in the registration assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-cg-age": {
+  "title": "How age changes creatinine clearance",
+  "caption": "Illustrative: a man of 70 kg with creatinine 100 micromol/L. The same creatinine means less clearance with age.",
+  "alt": "Cockcroft–Gault creatinine clearance against age for a 70 kg man with serum creatinine 100 micromol/L. It falls in a straight line from about 103 mL/min at 20 to about 52 mL/min at 80. For a woman (constant 1.04 not 1.23) each value is about 15% lower.",
+  "description": [
+   "Falls with age.",
+   "80 years: ≈ 52 mL/min.",
+   "Women ≈ 15% lower."
+  ],
+  "course": "pharmacy",
+  "lesson": "Estimating renal function",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Estimating renal function"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "age 80",
+    "ok": true,
+    "detail": "(140-x)*70*1.23/100 at 80 = 51.66; expected 51.5–51.8"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "pha-child-dose-method": {
+  "title": "Working out a child's dose",
+  "caption": "Don't scale adult doses by age (Young's or Clark's rule).",
+  "alt": "A chain: current measured weight; BNFC dose for age band and indication (mg/kg or BSA); calculate; check it doesn't exceed the adult dose; choose a strength giving a sensible volume for an oral syringe; double-check decimals.",
+  "description": [
+   "Measured weight.",
+   "BNFC dose.",
+   "Calculate.",
+   "≤ adult dose.",
+   "Measurable volume.",
+   "Double-check."
+  ],
+  "course": "pharmacy",
+  "lesson": "Doses in children",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Doses in children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-crcl-or-egfr": {
+  "title": "CrCl or eGFR?",
+  "caption": "MHRA advice. Dosing thresholds in SPCs are usually CrCl.",
+  "alt": "Is it a DOAC, or a renally cleared narrow-therapeutic-index drug, or is the patient older or at an extreme of weight? If yes, use Cockcroft–Gault CrCl. If no, eGFR is usually acceptable.",
+  "description": [
+   "DOAC, NTI, older, extreme weight: CrCl.",
+   "Otherwise eGFR."
+  ],
+  "course": "pharmacy",
+  "lesson": "Estimating renal function",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Estimating renal function"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "pha-dilution-worked": {
+  "title": "Dilution, worked",
+  "caption": "C1 × V1 = C2 × V2: the drug before equals the drug after.",
+  "alt": "25 mL of 4% made up to 200 mL: C2 = C1 × V1 ÷ V2 = 4 × 25 ÷ 200 = 0.5%. Label with the final strength.",
+  "description": [
+   "C1V1 = C2V2.",
+   "4 × 25 ÷ 200.",
+   "0.5%."
+  ],
+  "course": "pharmacy",
+  "lesson": "Dilutions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Dilutions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-displacement-injection": {
+  "title": "Displacement in a powder vial, worked",
+  "caption": "Use the displacement value for the product in your hand: brands differ.",
+  "alt": "A 1 g vial with displacement 0.8 mL, to give 100 mg/mL: final volume 1,000 ÷ 100 = 10 mL; diluent = 10 − 0.8 = 9.2 mL.",
+  "description": [
+   "Final volume 10 mL.",
+   "− 0.8 mL.",
+   "Add 9.2 mL."
+  ],
+  "course": "pharmacy",
+  "lesson": "Displacement values",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Displacement values"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-displacement-suppository": {
+  "title": "Displacement in suppositories, worked",
+  "caption": "Make a few extra to allow for losses.",
+  "alt": "Ten 1 g suppositories each with 200 mg of drug, displacement value 1.5: total drug 2 g; it displaces 2 ÷ 1.5 = 1.33 g of base; base needed 10 − 1.33 = 8.67 g.",
+  "description": [
+   "2 g drug.",
+   "Displaces 1.33 g.",
+   "8.67 g base."
+  ],
+  "course": "pharmacy",
+  "lesson": "Displacement values",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Displacement values"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-dose-checks": {
+  "title": "Five checks on any dose",
+  "caption": "More than four tablets per dose prompts a recheck.",
+  "alt": "A dose in the centre with five checks: per dose or per day; against the BNF usual and maximum for indication, age, kidney function; a sensible number of tablets; measurable with the product; recorded with volume and strength so another person can check.",
+  "description": [
+   "Per dose or per day.",
+   "BNF range.",
+   "Sensible tablets.",
+   "Measurable.",
+   "Recorded."
+  ],
+  "course": "pharmacy",
+  "lesson": "Dose calculations",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Dose calculations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Per dose or day?, BNF range?, ≤ 4 tablets?, Measurable?, Recorded?"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-drops-worked": {
+  "title": "Drops per minute, worked",
+  "caption": "Pumps are preferred for medicines and for anyone at risk from fluid overload.",
+  "alt": "Drops/minute = volume × drop factor ÷ minutes. 1,000 mL over 8 hours with a 20 drops/mL set: 1,000 × 20 ÷ 480 = 41.7, about 42 drops a minute.",
+  "description": [
+   "1,000 × 20.",
+   "÷ 480 minutes.",
+   "≈ 42 drops/min."
+  ],
+  "course": "pharmacy",
+  "lesson": "Infusion rates",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Infusion rates"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ftu": {
+  "title": "Fingertip units",
+  "caption": "One FTU (about 0.5 g) covers about two adult palms.",
+  "alt": "One fingertip unit: a line of cream from the tip to the first crease of an adult finger, about 0.5 g, covering about two adult palms. Worked: an area of 8 palms twice daily for 14 days needs 4 FTU × 2 × 14 × 0.5 g = 56 g.",
+  "description": [
+   "1 FTU ≈ 0.5 g.",
+   "Covers 2 palms.",
+   "8 palms bd × 14 d = 56 g."
+  ],
+  "course": "pharmacy",
+  "lesson": "Quantities to supply",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Quantities to supply"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ibw-devine": {
+  "title": "Ideal body weight (Devine), worked",
+  "caption": "Which weight to use is drug-specific: follow the BNF, SPC or local guideline.",
+  "alt": "Devine IBW: men 50 kg, women 45.5 kg, plus 2.3 kg per inch over 5 feet. Worked: a woman 5 feet 6 inches: 45.5 + 6 × 2.3 = 59.3 kg.",
+  "description": [
+   "Men 50, women 45.5.",
+   "+ 2.3 kg per inch.",
+   "5′6″ woman: 59.3 kg."
+  ],
+  "course": "pharmacy",
+  "lesson": "Weight-based dosing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Weight-based dosing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-mass-ladder": {
+  "title": "The mass ladder",
+  "caption": "Each step is a factor of 1,000; two steps is 1,000,000.",
+  "alt": "A chain of units, each 1,000 times smaller than the last: kilogram; gram; milligram; microgram; nanogram. Going down multiplies by 1,000; going up divides.",
+  "description": [
+   "kg.",
+   "g.",
+   "mg.",
+   "microgram.",
+   "nanogram."
+  ],
+  "course": "pharmacy",
+  "lesson": "Units and conversions",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Units and conversions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-mcg-kg-min-worked": {
+  "title": "Micrograms/kg/minute, checked backwards",
+  "caption": "Standard concentrations reduce calculation errors.",
+  "alt": "A chain for a 70 kg patient on 1,600 micrograms/mL at 13.1 mL/hour: 13.1 × 1,600 = 20,960 micrograms/hour; ÷ 60 = 349 micrograms/minute; ÷ 70 kg = 4.99 micrograms/kg/minute, matching a prescription of 5.",
+  "description": [
+   "× concentration.",
+   "÷ 60.",
+   "÷ weight.",
+   "≈ 5."
+  ],
+  "course": "pharmacy",
+  "lesson": "Drug infusions in mg per hour",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Drug infusions in mg per hour"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-meq-valency": {
+  "title": "mmol and mEq",
+  "caption": "UK products are labelled in mmol; mEq appears in older and international sources.",
+  "alt": "mEq = mmol × valency. Sodium and potassium (valency 1): 1 mmol = 1 mEq. Calcium and magnesium (valency 2): 1 mmol = 2 mEq. Calcium chloride gives two chloride ions per unit.",
+  "description": [
+   "Na⁺, K⁺: 1 mmol = 1 mEq.",
+   "Ca²⁺, Mg²⁺: 1 mmol = 2 mEq."
+  ],
+  "course": "pharmacy",
+  "lesson": "Molarity, millimoles and milliequivalents",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Molarity, millimoles and milliequivalents"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-mg-hour-worked": {
+  "title": "Dose rate from pump rate, worked",
+  "caption": "Dose rate = concentration × pump rate; pump rate = dose rate ÷ concentration.",
+  "alt": "50 mg in 50 mL is 1 mg/mL; at 4 mL/hour that delivers 4 mg/hour. To give 6 mg/hour, run at 6 mL/hour.",
+  "description": [
+   "1 mg/mL.",
+   "× 4 mL/h.",
+   "4 mg/h."
+  ],
+  "course": "pharmacy",
+  "lesson": "Drug infusions in mg per hour",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Drug infusions in mg per hour"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-mixing-worked": {
+  "title": "Diluting an ointment, worked",
+  "caption": "Amount of drug in each part, add, divide by total.",
+  "alt": "100 g of 4% ointment mixed with 300 g of plain base: drug 4 g; total 400 g; strength 4 ÷ 400 = 1%.",
+  "description": [
+   "4 g drug.",
+   "400 g total.",
+   "1%."
+  ],
+  "course": "pharmacy",
+  "lesson": "Concentrating and mixing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Concentrating and mixing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ml-hour-worked": {
+  "title": "mL per hour, worked",
+  "caption": "Check backwards: at 125 mL/hour, 1 litre takes 8 hours.",
+  "alt": "Rate = volume ÷ time. 1 litre over 8 hours = 1,000 ÷ 8 = 125 mL/hour. 100 mL over 30 minutes = 200 mL/hour.",
+  "description": [
+   "1,000 ÷ 8.",
+   "125 mL/hour.",
+   "100 mL in 30 min = 200 mL/h."
+  ],
+  "course": "pharmacy",
+  "lesson": "Infusion rates",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Infusion rates"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-mmol-worked": {
+  "title": "Millimoles, worked",
+  "caption": "Each NaCl gives one sodium, so mmol NaCl = mmol Na⁺.",
+  "alt": "Sodium in 1 litre of sodium chloride 0.9%: 9 g = 9,000 mg; Mr of NaCl 58.5; 9,000 ÷ 58.5 = 154 mmol of NaCl; so 154 mmol of sodium.",
+  "description": [
+   "9,000 mg.",
+   "Mr 58.5.",
+   "154 mmol.",
+   "154 mmol Na⁺."
+  ],
+  "course": "pharmacy",
+  "lesson": "Molarity, millimoles and milliequivalents",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Molarity, millimoles and milliequivalents"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-percent-products": {
+  "title": "Percentages in real products",
+  "caption": "Multiply the % w/v by 10 to get mg/mL, and by 10 again for g/L.",
+  "alt": "Four products. Sodium chloride 0.9% w/v: 9 mg/mL, 9 g per litre. Glucose 5% w/v: 50 g per litre. Glucose 10%: 100 g per litre. Hydrocortisone 1% w/w: 1 g in 100 g, so a 30 g tube holds 300 mg.",
+  "description": [
+   "NaCl 0.9%: 9 g/L.",
+   "Glucose 5%: 50 g/L.",
+   "Glucose 10%: 100 g/L.",
+   "HC 1%: 300 mg in 30 g."
+  ],
+  "course": "pharmacy",
+  "lesson": "Percentage concentrations",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Percentage concentrations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-percent-types": {
+  "title": "Three kinds of percentage",
+  "caption": "For w/v: multiply the percentage by 10 to get mg/mL.",
+  "alt": "Three kinds. w/v: grams per 100 mL (solutions, injections); 1% = 10 mg/mL. w/w: grams per 100 g (creams, ointments). v/v: mL per 100 mL (liquids in liquids, such as ethanol).",
+  "description": [
+   "w/v: g per 100 mL.",
+   "w/w: g per 100 g.",
+   "v/v: mL per 100 mL."
+  ],
+  "course": "pharmacy",
+  "lesson": "Percentage concentrations",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Percentage concentrations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-pk-equations": {
+  "title": "The PK equations in one place",
+  "caption": "Steady state and washout both take about 4 to 5 half-lives.",
+  "alt": "Five equations: k = 0.693 ÷ t½; CL = k × Vd; loading dose = target × Vd ÷ F; maintenance rate = CL × target ÷ F; C = C₀ × e^(−kt).",
+  "description": [
+   "k = 0.693 ÷ t½.",
+   "CL = k × Vd.",
+   "LD = C × Vd ÷ F.",
+   "MD = CL × C ÷ F.",
+   "C = C₀e^(−kt)."
+  ],
+  "course": "pharmacy",
+  "lesson": "Pharmacokinetic calculations",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Pharmacokinetic calculations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-proportion-injection": {
+  "title": "Proportion, worked: an injection",
+  "caption": "Estimate first; if the answer is far off, recheck which number is on top.",
+  "alt": "Four steps for 30 mg from 40 mg in 2 mL: identify; estimate three-quarters of 2 mL; calculate 30 ÷ 40 × 2; answer 1.5 mL.",
+  "description": [
+   "40 mg in 2 mL.",
+   "Three-quarters.",
+   "30 ÷ 40 × 2.",
+   "1.5 mL."
+  ],
+  "course": "pharmacy",
+  "lesson": "Ratio and proportion",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Ratio and proportion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-proportion-worked": {
+  "title": "Proportion, worked: a suspension",
+  "caption": "Want ÷ got × what it's in.",
+  "alt": "Four steps for 400 mg from 250 mg in 5 mL: same units in the same positions; estimate (a bit less than twice 5 mL); calculate 400 × 5 ÷ 250; answer 8 mL, close to the estimate.",
+  "description": [
+   "Line up.",
+   "Estimate.",
+   "Calculate.",
+   "8 mL."
+  ],
+  "course": "pharmacy",
+  "lesson": "Ratio and proportion",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Ratio and proportion"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-quantity-worked": {
+  "title": "Quantities to supply, worked",
+  "caption": "For controlled drugs, write the quantity in words and figures.",
+  "alt": "Three examples. Liquid: 5 mL four times a day for 7 days = 140 mL. Inhaler: 200 doses ÷ 4 puffs a day = 50 days. Reducing course: 4, 3, 2, 1 tablets daily for 3 days each = (4 + 3 + 2 + 1) × 3 = 30 tablets.",
+  "description": [
+   "140 mL.",
+   "50 days.",
+   "30 tablets."
+  ],
+  "course": "pharmacy",
+  "lesson": "Quantities to supply",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Quantities to supply"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ratio-convert": {
+  "title": "Converting ratio strengths",
+  "caption": "mg/mL = 1,000 ÷ ratio; % = 100 ÷ ratio.",
+  "alt": "Three ratios converted. 1 in 1,000: 1 mg/mL, 0.1%. 1 in 5,000: 0.2 mg/mL, 0.02%. 1 in 10,000: 0.1 mg/mL (100 micrograms/mL), 0.01%.",
+  "description": [
+   "1 in 1,000: 1 mg/mL.",
+   "1 in 5,000: 0.2 mg/mL.",
+   "1 in 10,000: 0.1 mg/mL."
+  ],
+  "course": "pharmacy",
+  "lesson": "Ratio strengths and parts per million",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Ratio strengths and parts per million"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-reduce-or-extend": {
+  "title": "Reduce the dose or extend the interval",
+  "caption": "Loading doses usually stay the same; maintenance doses fall with clearance.",
+  "alt": "Two strategies. Dose reduction: same interval, smaller doses; steadier levels. Interval extension: same dose, less often; higher peaks, useful where peaks matter (aminoglycosides).",
+  "description": [
+   "Reduce: steadier.",
+   "Extend: keeps peaks."
+  ],
+  "course": "pharmacy",
+  "lesson": "Dose adjustment in renal impairment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Dose adjustment in renal impairment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-rounding-practice": {
+  "title": "Rounding a real dose",
+  "caption": "Never round a dose above a maximum.",
+  "alt": "A calculated dose in the centre with four checks: can the device measure it (oral syringes in 0.1 or 0.2 mL; a 5 mL spoon can't measure 3.8 mL); does rounding take it above a maximum; is dose banding allowed under a local protocol; did you follow the precision asked for?",
+  "description": [
+   "Measurable?",
+   "Below maximum?",
+   "Banding protocol?",
+   "Precision asked?"
+  ],
+  "course": "pharmacy",
+  "lesson": "Significant figures and rounding",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Significant figures and rounding"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Measurable?, Under maximum?, Banding protocol?, Precision asked?"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-rounding-rules": {
+  "title": "Rounding, worked",
+  "caption": "Keep full precision through the working; round only the final answer.",
+  "alt": "Three examples. 12.35 to one decimal place is 12.4 (second decimal 5, round up). 12.34 to one decimal place is 12.3. 0.004567 to two significant figures is 0.0046 (count from the first non-zero digit).",
+  "description": [
+   "12.35 → 12.4.",
+   "12.34 → 12.3.",
+   "0.004567 → 0.0046."
+  ],
+  "course": "pharmacy",
+  "lesson": "Significant figures and rounding",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Significant figures and rounding"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-serial-dilution": {
+  "title": "Successive dilutions multiply",
+  "caption": "Make up 'to' a final volume, not 'with' a volume of diluent.",
+  "alt": "A chain: a 1 in 50 stock; diluted 1 in 10 (1 part made up to 10 parts); gives 1 in 500 (50 × 10).",
+  "description": [
+   "1 in 50.",
+   "Dilute 1 in 10.",
+   "1 in 500."
+  ],
+  "course": "pharmacy",
+  "lesson": "Dilutions",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Dilutions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-tdm-adjust-worked": {
+  "title": "Adjusting a dose from a level, worked",
+  "caption": "For linear drugs only, and following the drug's TDM guidance.",
+  "alt": "Steady-state level 5 mg/L on 200 mg daily; target 7.5 mg/L. New dose = 200 × 7.5 ÷ 5 = 300 mg daily.",
+  "description": [
+   "Level 5 on 200 mg.",
+   "Target 7.5.",
+   "200 × 7.5 ÷ 5.",
+   "300 mg."
+  ],
+  "course": "pharmacy",
+  "lesson": "Pharmacokinetic calculations",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Pharmacokinetic calculations"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-tenfold-error": {
+  "title": "How a tenfold error happens",
+  "caption": "A misplaced decimal point changes a dose tenfold.",
+  "alt": "Illustrative. Intended: 1.5 mL. Decimal missed: 15 mL, ten times too much. Decimal moved: 0.15 mL, ten times too little. Prevent: estimate first, double-check decimals, choose a strength giving a sensible volume.",
+  "description": [
+   "Intended 1.5 mL.",
+   "15 mL: ×10.",
+   "0.15 mL: ÷10."
+  ],
+  "course": "pharmacy",
+  "lesson": "Doses in children",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Doses in children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-triple-whammy": {
+  "title": "The 'triple whammy'",
+  "caption": "Together these three raise the risk of acute kidney injury.",
+  "alt": "Acute kidney injury in the centre with three drugs: an ACE inhibitor; a diuretic; an NSAID.",
+  "description": [
+   "ACE inhibitor.",
+   "Diuretic.",
+   "NSAID."
+  ],
+  "course": "pharmacy",
+  "lesson": "Dose adjustment in renal impairment",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Dose adjustment in renal impairment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "ACE inhibitor, Diuretic, NSAID"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-unit-writing": {
+  "title": "Writing doses safely",
+  "caption": "500 micrograms is safer than 0.5 mg in many settings.",
+  "alt": "Three rules with the error each prevents. Write micrograms, nanograms and units in full: µg is misread as mg, U as 0. Use a leading zero: .5 mg can be read as 5 mg; write 0.5 mg. Never a trailing zero: 5.0 mg can be read as 50 mg; write 5 mg.",
+  "description": [
+   "Units in full.",
+   "Leading zero.",
+   "No trailing zero."
+  ],
+  "course": "pharmacy",
+  "lesson": "Units and conversions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Units and conversions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-weight-dose-worked": {
+  "title": "Weight-based dose, worked",
+  "caption": "Illustrative numbers. Always check against the adult maximum.",
+  "alt": "7 mg/kg for a 60 kg patient from a 40 mg/mL injection: dose 7 × 60 = 420 mg; volume 420 ÷ 40 = 10.5 mL; check against any maximum.",
+  "description": [
+   "7 × 60 = 420 mg.",
+   "420 ÷ 40 = 10.5 mL.",
+   "Check maximum."
+  ],
+  "course": "pharmacy",
+  "lesson": "Weight-based dosing",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u06.js: Weight-based dosing"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

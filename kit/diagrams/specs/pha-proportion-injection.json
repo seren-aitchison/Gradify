@@ -1,0 +1,54 @@
+{
+ "id": "pha-proportion-injection",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Ratio and proportion",
+ "title": "Proportion, worked: an injection",
+ "caption": "Estimate first; if the answer is far off, recheck which number is on top.",
+ "alt": "Four steps for 30 mg from 40 mg in 2 mL: identify; estimate three-quarters of 2 mL; calculate 30 ÷ 40 × 2; answer 1.5 mL.",
+ "description": [
+  "40 mg in 2 mL.",
+  "Three-quarters.",
+  "30 ÷ 40 × 2.",
+  "1.5 mL."
+ ],
+ "terms": [
+  "40 mg in 2 mL",
+  "30 ÷ 40 × 2 = 1.5 mL",
+  "three-quarters"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "40 mg in 2 mL",
+   "col": 0,
+   "row": 0,
+   "colour": "muted",
+   "note": "dose 30 mg"
+  },
+  {
+   "label": "Estimate",
+   "col": 1,
+   "row": 0,
+   "colour": "a1",
+   "note": "¾ of 2 mL"
+  },
+  {
+   "label": "30 ÷ 40 × 2",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "1.5 mL",
+   "col": 3,
+   "row": 0,
+   "colour": "good",
+   "note": "matches"
+  }
+ ]
+}

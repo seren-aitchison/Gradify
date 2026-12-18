@@ -1,0 +1,77 @@
+{
+ "id": "pha-percent-products",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Percentage concentrations",
+ "title": "Percentages in real products",
+ "caption": "Multiply the % w/v by 10 to get mg/mL, and by 10 again for g/L.",
+ "alt": "Four products. Sodium chloride 0.9% w/v: 9 mg/mL, 9 g per litre. Glucose 5% w/v: 50 g per litre. Glucose 10%: 100 g per litre. Hydrocortisone 1% w/w: 1 g in 100 g, so a 30 g tube holds 300 mg.",
+ "description": [
+  "NaCl 0.9%: 9 g/L.",
+  "Glucose 5%: 50 g/L.",
+  "Glucose 10%: 100 g/L.",
+  "HC 1%: 300 mg in 30 g."
+ ],
+ "terms": [
+  "Sodium chloride 0.9% w/v contains 9 g per litre",
+  "Glucose 5% w/v contains 50 g per litre",
+  "300 mg"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Sodium chloride 0.9% w/v",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "9 mg/mL · 9 g/L",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Glucose 5% w/v",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "50 g/L",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Glucose 10% w/v",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "100 g/L",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Hydrocortisone 1% w/w, 30 g",
+   "col": 0,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "0.3 g = 300 mg",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  }
+ ]
+}

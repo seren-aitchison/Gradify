@@ -1,0 +1,66 @@
+{
+ "id": "pha-percent-types",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Percentage concentrations",
+ "title": "Three kinds of percentage",
+ "caption": "For w/v: multiply the percentage by 10 to get mg/mL.",
+ "alt": "Three kinds. w/v: grams per 100 mL (solutions, injections); 1% = 10 mg/mL. w/w: grams per 100 g (creams, ointments). v/v: mL per 100 mL (liquids in liquids, such as ethanol).",
+ "description": [
+  "w/v: g per 100 mL.",
+  "w/w: g per 100 g.",
+  "v/v: mL per 100 mL."
+ ],
+ "terms": [
+  "w/v",
+  "w/w",
+  "v/v",
+  "1% w/v = 1 g in 100 mL = 10 mg/mL"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "w/v",
+   "note": "g per 100 mL",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "w/w",
+   "note": "g per 100 g",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "v/v",
+   "note": "mL per 100 mL",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Solutions: 1% = 10 mg/mL",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Creams, ointments",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Ethanol mixtures",
+   "col": 2,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

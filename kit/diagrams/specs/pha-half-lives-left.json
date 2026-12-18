@@ -60,5 +60,12 @@
    "row": 0,
    "colour": "good"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Pharmacokinetic calculations",
+   "unit": "u06"
+  }
  ]
 }

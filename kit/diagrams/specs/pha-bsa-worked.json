@@ -1,0 +1,54 @@
+{
+ "id": "pha-bsa-worked",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Body surface area dosing",
+ "title": "BSA dose, worked",
+ "caption": "Specialist calculation: chemotherapy is banded or capped and independently checked.",
+ "alt": "Mosteller BSA for 160 cm and 57.6 kg: √(160 × 57.6 ÷ 3,600) = √2.56 = 1.6 m². Dose at 75 mg/m²: 75 × 1.6 = 120 mg.",
+ "description": [
+  "√(h × w ÷ 3,600).",
+  "1.6 m².",
+  "× 75 mg/m².",
+  "120 mg."
+ ],
+ "terms": [
+  "Mosteller",
+  "75 mg/m²",
+  "120 mg",
+  "3,600"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "160 cm, 57.6 kg",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "√(160 × 57.6 ÷ 3,600)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1",
+   "note": "= √2.56"
+  },
+  {
+   "label": "BSA 1.6 m²",
+   "col": 2,
+   "row": 0,
+   "colour": "a3",
+   "note": "× 75 mg/m²"
+  },
+  {
+   "label": "120 mg",
+   "col": 3,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

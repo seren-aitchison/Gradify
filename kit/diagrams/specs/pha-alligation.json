@@ -1,0 +1,85 @@
+{
+ "id": "pha-alligation",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Concentrating and mixing",
+ "title": "Alligation, worked",
+ "caption": "Check by recalculating: 15 + 5 = 20 g in 400 g = 5%.",
+ "alt": "Make 400 g of 5% from 10% and 2%. Parts of 10% = 5 − 2 = 3; parts of 2% = 10 − 5 = 5; 8 parts in all. 10%: 3/8 × 400 = 150 g. 2%: 5/8 × 400 = 250 g.",
+ "description": [
+  "Differences: 3 and 5.",
+  "150 g of 10%.",
+  "250 g of 2%.",
+  "Check: 20 g in 400 g."
+ ],
+ "terms": [
+  "Alligation",
+  "parts of 10% = 5 − 2 = 3",
+  "150 g",
+  "250 g",
+  "20 g in 400 g"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 60,
+ "narrowGrid": true,
+ "narrowRowH": 70,
+ "blocks": [
+  {
+   "label": "10%",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "target 5%",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "2%",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "5 − 2 = 3 parts",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "8 parts",
+   "col": 1,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "10 − 5 = 5 parts",
+   "col": 2,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "150 g",
+   "col": 0,
+   "row": 2,
+   "colour": "a2"
+  },
+  {
+   "label": "check: 20 g in 400 g",
+   "col": 1,
+   "row": 2,
+   "colour": "good"
+  },
+  {
+   "label": "250 g",
+   "col": 2,
+   "row": 2,
+   "colour": "a1"
+  }
+ ]
+}

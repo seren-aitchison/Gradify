@@ -1,0 +1,61 @@
+{
+ "id": "pha-pk-equations",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Pharmacokinetic calculations",
+ "title": "The PK equations in one place",
+ "caption": "Steady state and washout both take about 4 to 5 half-lives.",
+ "alt": "Five equations: k = 0.693 ÷ t½; CL = k × Vd; loading dose = target × Vd ÷ F; maintenance rate = CL × target ÷ F; C = C₀ × e^(−kt).",
+ "description": [
+  "k = 0.693 ÷ t½.",
+  "CL = k × Vd.",
+  "LD = C × Vd ÷ F.",
+  "MD = CL × C ÷ F.",
+  "C = C₀e^(−kt)."
+ ],
+ "terms": [
+  "k = 0.693 ÷ t½",
+  "Clearance (CL) = k × Vd",
+  "Loading dose",
+  "Maintenance dose rate",
+  "C = C₀ × e^(−kt)"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "blocks": [
+  {
+   "label": "k = 0.693 ÷ t½",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "CL = k × Vd",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "LD = target × Vd ÷ F",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "MD = CL × target ÷ F",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "C = C₀ × e^(−kt) · steady state in 4–5 half-lives",
+   "col": 0,
+   "row": 2,
+   "cs": 2,
+   "colour": "muted"
+  }
+ ]
+}

@@ -65,5 +65,12 @@
    "less": 1,
    "ratio": 2
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Dilutions",
+   "unit": "u06"
+  }
  ]
 }

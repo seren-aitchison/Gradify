@@ -1,0 +1,46 @@
+{
+ "id": "pha-ftu",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Quantities to supply",
+ "title": "Fingertip units",
+ "caption": "One FTU (about 0.5 g) covers about two adult palms.",
+ "alt": "One fingertip unit: a line of cream from the tip to the first crease of an adult finger, about 0.5 g, covering about two adult palms. Worked: an area of 8 palms twice daily for 14 days needs 4 FTU × 2 × 14 × 0.5 g = 56 g.",
+ "description": [
+  "1 FTU ≈ 0.5 g.",
+  "Covers 2 palms.",
+  "8 palms bd × 14 d = 56 g."
+ ],
+ "terms": [
+  "fingertip units",
+  "about 0.5 g",
+  "two adult palms"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "1 FTU",
+   "note": "≈ 0.5 g",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Covers 2 palms",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "8 palms bd × 14 d",
+   "note": "4 × 2 × 14 × 0.5 = 56 g",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

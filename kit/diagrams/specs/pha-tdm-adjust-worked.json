@@ -1,0 +1,50 @@
+{
+ "id": "pha-tdm-adjust-worked",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Pharmacokinetic calculations",
+ "title": "Adjusting a dose from a level, worked",
+ "caption": "For linear drugs only, and following the drug's TDM guidance.",
+ "alt": "Steady-state level 5 mg/L on 200 mg daily; target 7.5 mg/L. New dose = 200 × 7.5 ÷ 5 = 300 mg daily.",
+ "description": [
+  "Level 5 on 200 mg.",
+  "Target 7.5.",
+  "200 × 7.5 ÷ 5.",
+  "300 mg."
+ ],
+ "terms": [
+  "200 × 7.5 ÷ 5 = 300 mg daily",
+  "linear kinetics"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "5 mg/L on 200 mg",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Target 7.5 mg/L",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "200 × 7.5 ÷ 5",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "300 mg daily",
+   "col": 3,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "pha-mcg-kg-min-worked",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Drug infusions in mg per hour",
+ "title": "Micrograms/kg/minute, checked backwards",
+ "caption": "Standard concentrations reduce calculation errors.",
+ "alt": "A chain for a 70 kg patient on 1,600 micrograms/mL at 13.1 mL/hour: 13.1 × 1,600 = 20,960 micrograms/hour; ÷ 60 = 349 micrograms/minute; ÷ 70 kg = 4.99 micrograms/kg/minute, matching a prescription of 5.",
+ "description": [
+  "× concentration.",
+  "÷ 60.",
+  "÷ weight.",
+  "≈ 5."
+ ],
+ "terms": [
+  "13.1 mL/hour × 1,600 micrograms/mL",
+  "20,960 micrograms/hour",
+  "4.99 micrograms/kg/minute"
+ ],
+ "kind": "chain",
+ "end": "matches 5 micrograms/kg/min",
+ "steps": [
+  {
+   "label": "13.1 mL/h",
+   "note": "× 1,600 micrograms/mL"
+  },
+  {
+   "label": "20,960 /h",
+   "note": "÷ 60"
+  },
+  {
+   "label": "349 /min",
+   "note": "÷ 70 kg"
+  },
+  {
+   "label": "4.99",
+   "note": "micrograms/kg/min"
+  }
+ ]
+}

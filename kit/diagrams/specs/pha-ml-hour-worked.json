@@ -1,0 +1,52 @@
+{
+ "id": "pha-ml-hour-worked",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Infusion rates",
+ "title": "mL per hour, worked",
+ "caption": "Check backwards: at 125 mL/hour, 1 litre takes 8 hours.",
+ "alt": "Rate = volume ÷ time. 1 litre over 8 hours = 1,000 ÷ 8 = 125 mL/hour. 100 mL over 30 minutes = 200 mL/hour.",
+ "description": [
+  "1,000 ÷ 8.",
+  "125 mL/hour.",
+  "100 mL in 30 min = 200 mL/h."
+ ],
+ "terms": [
+  "1 litre over 8 hours is 125 mL/hour",
+  "100 mL over 30 minutes is 200 mL/hour"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "1,000 mL",
+   "col": 0,
+   "row": 0,
+   "colour": "muted",
+   "note": "over 8 h"
+  },
+  {
+   "label": "1,000 ÷ 8",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "125 mL/h",
+   "col": 2,
+   "row": 0,
+   "colour": "a3",
+   "note": "check: × 8 = 1 L"
+  },
+  {
+   "label": "100 mL in 30 min",
+   "col": 3,
+   "row": 0,
+   "colour": "good",
+   "note": "= 200 mL/h"
+  }
+ ]
+}

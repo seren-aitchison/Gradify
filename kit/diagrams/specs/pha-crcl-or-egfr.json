@@ -1,0 +1,36 @@
+{
+ "id": "pha-crcl-or-egfr",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u06",
+ "lesson": "Estimating renal function",
+ "title": "CrCl or eGFR?",
+ "caption": "MHRA advice. Dosing thresholds in SPCs are usually CrCl.",
+ "alt": "Is it a DOAC, or a renally cleared narrow-therapeutic-index drug, or is the patient older or at an extreme of weight? If yes, use Cockcroft–Gault CrCl. If no, eGFR is usually acceptable.",
+ "description": [
+  "DOAC, NTI, older, extreme weight: CrCl.",
+  "Otherwise eGFR."
+ ],
+ "terms": [
+  "direct oral anticoagulants",
+  "extremes of body weight",
+  "narrow therapeutic index",
+  "eGFR is normalised to 1.73 m²"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "DOAC, narrow-index renal drug, older or extreme weight?",
+   "yes": "c",
+   "no": "e"
+  },
+  "c": {
+   "outcome": "Use CrCl (Cockcroft–Gault)",
+   "tone": "warn"
+  },
+  "e": {
+   "outcome": "eGFR usually acceptable",
+   "tone": "good"
+  }
+ }
+}
