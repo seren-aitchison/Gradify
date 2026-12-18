@@ -1,0 +1,55 @@
+{
+ "id": "pha-child-safe-supply",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u15",
+ "lesson": "Children and young people",
+ "title": "Supplying a child's medicine safely",
+ "caption": "Watch for tenfold errors in every calculation.",
+ "alt": "A child's prescription in the centre with five checks: recent weight in kg; calculation checked; formulation and excipients (alcohol, sugar, propylene glycol); oral syringe for measuring; involve child and family (Gillick competence).",
+ "description": [
+  "Weight in kg.",
+  "Check calculation.",
+  "Formulation, excipients.",
+  "Oral syringe.",
+  "Involve family."
+ ],
+ "terms": [
+  "recent and in kg",
+  "tenfold errors",
+  "propylene glycol",
+  "oral syringes",
+  "Gillick competence"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Child's Rx"
+ },
+ "arms": [
+  {
+   "label": "Weight",
+   "note": "recent, kg",
+   "dir": 0
+  },
+  {
+   "label": "Check sum",
+   "note": "× 10?",
+   "dir": 72
+  },
+  {
+   "label": "Excipients",
+   "note": "alcohol, sugar",
+   "dir": 144
+  },
+  {
+   "label": "Oral syringe",
+   "dir": 216
+  },
+  {
+   "label": "Child, family",
+   "note": "Gillick",
+   "dir": 288
+  }
+ ]
+}

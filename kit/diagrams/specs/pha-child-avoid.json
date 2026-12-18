@@ -1,0 +1,65 @@
+{
+ "id": "pha-child-avoid",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u15",
+ "lesson": "Children and young people",
+ "title": "Medicines to avoid in children",
+ "caption": "Never exceed the adult dose.",
+ "alt": "Three age limits. Aspirin: avoid under 16 (Reye's syndrome) except specialist use. Codeine: avoid under 12. Some OTC cough and cold medicines: avoid under 6.",
+ "description": [
+  "Aspirin < 16.",
+  "Codeine < 12.",
+  "Cough and cold < 6."
+ ],
+ "terms": [
+  "aspirin under 16",
+  "Reye's syndrome",
+  "codeine under 12",
+  "cough and cold medicines under 6"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Aspirin",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Not under 16 (Reye's)",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Codeine",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Not under 12",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Some cough and cold",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Not under 6",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  }
+ ]
+}

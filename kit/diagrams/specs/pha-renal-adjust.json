@@ -1,0 +1,101 @@
+{
+ "id": "pha-renal-adjust",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u15",
+ "lesson": "Prescribing in renal impairment",
+ "title": "Renal impairment: adjust or avoid",
+ "caption": "Morphine metabolites accumulate: oxycodone or alfentanil may be preferred.",
+ "alt": "Two groups. Reduce dose or extend interval: gentamicin, vancomycin, DOACs, LMWHs, gabapentin, pregabalin. Avoid or take care: metformin, NSAIDs, nitrofurantoin, lithium, morphine, sulfonylureas.",
+ "description": [
+  "Adjust list.",
+  "Avoid list."
+ ],
+ "terms": [
+  "Reduce dose or extend interval",
+  "gabapentin and pregabalin",
+  "nitrofurantoin",
+  "oxycodone or alfentanil",
+  "sulfonylureas"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Gentamicin, vancomycin",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Extend interval; levels",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "DOACs, LMWHs",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Reduce dose",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Gabapentin, pregabalin",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Reduce dose",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Morphine",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Metabolites build up: oxycodone, alfentanil",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Nitrofurantoin",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Less effective, more toxic",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Sulfonylureas",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Hypoglycaemia",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

@@ -50,6 +50,11 @@
    "course": "medicine",
    "lesson": "Prescribing in pregnancy, children and older people",
    "unit": "u12"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Polypharmacy and deprescribing",
+   "unit": "u15"
   }
  ]
 }

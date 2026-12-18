@@ -1,0 +1,48 @@
+{
+ "id": "pha-pregnancy-stages",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u15",
+ "lesson": "Pregnancy",
+ "title": "Drug risk changes through pregnancy",
+ "caption": "Weeks 3 to 8 (organogenesis) carry the highest risk of structural defects.",
+ "alt": "Three stages. First trimester: structural defects, especially weeks 3 to 8. Second and third: growth and function (NSAIDs and fetal kidneys and ductus arteriosus). Near delivery: labour and the newborn (withdrawal, breathing).",
+ "description": [
+  "1st: structure.",
+  "2nd–3rd: growth, function.",
+  "Delivery: newborn."
+ ],
+ "terms": [
+  "weeks 3 to 8",
+  "Second and third trimesters",
+  "ductus arteriosus",
+  "Near delivery"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "First trimester",
+   "note": "structural defects (wk 3–8)",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "2nd and 3rd",
+   "note": "growth, function: NSAIDs, kidney, ductus",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Near delivery",
+   "note": "withdrawal, breathing",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  }
+ ]
+}

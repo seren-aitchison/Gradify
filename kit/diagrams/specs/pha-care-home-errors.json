@@ -1,0 +1,36 @@
+{
+ "id": "pha-care-home-errors",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u15",
+ "lesson": "Care homes",
+ "title": "Where care home errors happen (CHUMS)",
+ "caption": "Errors occur at every stage, and at transfers between hospital and home.",
+ "alt": "A chain of four stages, each with errors: prescribing; monitoring; dispensing; administration.",
+ "description": [
+  "Prescribing.",
+  "Monitoring.",
+  "Dispensing.",
+  "Administration."
+ ],
+ "terms": [
+  "prescribing, monitoring, dispensing and administration",
+  "Transfers between hospital and care home"
+ ],
+ "kind": "chain",
+ "end": "plus discrepancies at transfer",
+ "steps": [
+  {
+   "label": "Prescribing"
+  },
+  {
+   "label": "Monitoring"
+  },
+  {
+   "label": "Dispensing"
+  },
+  {
+   "label": "Administration"
+  }
+ ]
+}

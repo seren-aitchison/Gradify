@@ -1,0 +1,50 @@
+{
+ "id": "pha-seven-steps",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u15",
+ "lesson": "Polypharmacy and deprescribing",
+ "title": "The 7 steps of a medication review",
+ "caption": "Prioritise high harm, low benefit medicines.",
+ "alt": "A chain: aims; essential medicines; unnecessary medicines; effectiveness; safety; cost-effectiveness; adherence and the person's views.",
+ "description": [
+  "Aims.",
+  "Essential.",
+  "Unnecessary.",
+  "Effective.",
+  "Safe.",
+  "Cost.",
+  "Adherence."
+ ],
+ "terms": [
+  "7 steps",
+  "essential medicines",
+  "unnecessary medicines",
+  "cost-effectiveness"
+ ],
+ "kind": "chain",
+ "end": "agree, monitor, review",
+ "steps": [
+  {
+   "label": "Aims"
+  },
+  {
+   "label": "Essential"
+  },
+  {
+   "label": "Unnecessary"
+  },
+  {
+   "label": "Effective"
+  },
+  {
+   "label": "Safe"
+  },
+  {
+   "label": "Cost"
+  },
+  {
+   "label": "Adherence, views"
+  }
+ ]
+}

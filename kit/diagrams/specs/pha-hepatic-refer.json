@@ -1,0 +1,39 @@
+{
+ "id": "pha-hepatic-refer",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u15",
+ "lesson": "Prescribing in hepatic impairment",
+ "title": "Signs of decompensation: refer urgently",
+ "caption": "Reduced first-pass raises levels of high-extraction drugs.",
+ "alt": "Urgent referral in the centre with three signs: jaundice; confusion; bleeding.",
+ "description": [
+  "Jaundice.",
+  "Confusion.",
+  "Bleeding."
+ ],
+ "terms": [
+  "jaundice, confusion or bleeding",
+  "decompensated liver disease",
+  "high-extraction drugs"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Decompensation?"
+ },
+ "arms": [
+  {
+   "label": "Jaundice",
+   "dir": 90
+  },
+  {
+   "label": "Confusion",
+   "dir": 210
+  },
+  {
+   "label": "Bleeding",
+   "dir": 330
+  }
+ ]
+}

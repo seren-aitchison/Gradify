@@ -1,0 +1,51 @@
+{
+ "id": "pha-frailty-meds",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u15",
+ "lesson": "Frailty",
+ "title": "Adjusting medicines in frailty",
+ "caption": "Sudden falls, confusion or not eating may signal medicine harm.",
+ "alt": "Frailty in the centre with five actions: reassess goals (long time-to-benefit preventives); relax targets (avoid hypoglycaemia, low BP); review falls-risk and anticholinergic drugs; simplify regimens and formulations; check swallowing and dexterity.",
+ "description": [
+  "Reassess goals.",
+  "Relax targets.",
+  "Review risky drugs.",
+  "Simplify.",
+  "Swallowing, dexterity."
+ ],
+ "terms": [
+  "Reassess goals",
+  "Relax targets",
+  "anticholinergic medicines",
+  "Simplify regimens",
+  "STOPPFrail"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "Frailty"
+ },
+ "arms": [
+  {
+   "label": "Reassess goals",
+   "dir": 0
+  },
+  {
+   "label": "Relax targets",
+   "note": "no hypos",
+   "dir": 72
+  },
+  {
+   "label": "Falls, anticholinergics",
+   "dir": 144
+  },
+  {
+   "label": "Simplify",
+   "dir": 216
+  },
+  {
+   "label": "Swallow, dexterity",
+   "dir": 288
+  }
+ ]
+}

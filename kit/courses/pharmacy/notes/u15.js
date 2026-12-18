@@ -12,12 +12,17 @@ H: Differences in children
 - **Absorption** varies with gastric pH and emptying; **distribution** differs with body water and fat; **metabolism** matures over the first years; **renal clearance** reaches adult levels in infancy.
 - Doses are usually by weight or age bands, sometimes by body surface area; check the BNFC and never exceed the adult dose.
 - Many medicines are used off-label because trials in children are limited.
+D: pha-child-dose-method
+D: nurs-children-differences
 H: Safe practice
 - Confirm weight (recent and in kg), check the calculation, and watch for tenfold errors.
 - Choose suitable formulations: liquids (check strength and excipients such as alcohol, sugar and propylene glycol), dispersible tablets; supply oral syringes for accurate measuring.
 - Involve the child and family; consider Gillick competence for young people.
 - Refer unwell children with red flags (non-blanching rash, breathing difficulty, drowsiness, dehydration) for urgent assessment.
 - Medicines to avoid: aspirin under 16 (Reye's syndrome, except specialist use), codeine under 12, and some OTC cough and cold medicines under 6.
+D: pha-child-avoid
+D: pha-tenfold-error
+D: pha-child-safe-supply
 K: Dose children by weight or age using the BNFC, check for tenfold errors, choose suitable formulations and avoid aspirin, codeine under 12 and some cough remedies.
 !: Using a kitchen teaspoon to measure a child's antibiotic dose.
 Q: Why is aspirin avoided in children under 16? | Because of the risk of Reye's syndrome.
@@ -46,6 +51,8 @@ H: Common medicines and safety
 - **Caffeine citrate** for apnoea of prematurity: caffeine citrate and caffeine base doses differ, so check the product and units.
 - Dose calculations involve very small volumes: double checks, standard concentrations and smart pumps reduce tenfold errors.
 - Use neonatal formularies, the BNFC and local protocols.
+D: pha-neonate-meds
+D: pha-caffeine-salt
 K: Neonates clear drugs slowly and need doses by gestational and postnatal age; use standard concentrations and double checks to avoid tenfold errors.
 !: Confusing caffeine citrate with caffeine base when calculating a dose.
 Q: Why is vitamin K given at birth? | To prevent haemorrhagic disease of the newborn.
@@ -68,12 +75,15 @@ H: Risk by stage
 - **First trimester** (organogenesis, especially weeks 3 to 8): highest risk of structural defects.
 - **Second and third trimesters**: effects on growth and function (for example NSAIDs and the fetal kidneys and ductus arteriosus).
 - **Near delivery**: effects on labour and the newborn (such as withdrawal or breathing problems).
+D: pha-pregnancy-stages
 H: Advice and key medicines
 - Known teratogens: valproate, isotretinoin, warfarin, methotrexate, mycophenolate, ACE inhibitors (later pregnancy), some antiepileptics, retinoids.
 - **Folic acid** before conception and in early pregnancy (higher doses for some women, such as those with diabetes, obesity or on antiepileptics, as specified in NICE guidance; check the BNF).
 - **Safer choices** exist for many conditions: paracetamol for pain, some antihistamines, and specific antibiotics.
 - Don't stop essential medicines (antiepileptics, antidepressants, asthma inhalers) suddenly: refer for specialist advice.
 - Use UKTIS and Best Use of Medicines in Pregnancy (BUMPS) resources.
+D: pha-pregnancy-dont-stop
+D: med-teratogens
 K: The first trimester carries the highest risk of defects; avoid known teratogens, give folic acid, and use UKTIS to support decisions; don't stop essential medicines suddenly.
 !: Advising a pregnant woman to stop her antiepileptic immediately without specialist advice.
 Q: When is the risk of structural birth defects highest? | In the first trimester, especially weeks 3 to 8.
@@ -96,12 +106,14 @@ H: Transfer into milk
 - Higher transfer: small, lipid-soluble, non-ionised, low protein-bound drugs with long half-lives.
 - Infant factors: premature or ill infants are more vulnerable; risk falls as feeding reduces.
 - Timing doses after feeds can reduce infant exposure.
+D: pha-milk-transfer
 H: Advice
 - Most common medicines (paracetamol, ibuprofen, many antibiotics, most antidepressants such as sertraline) are compatible.
 - Avoid or use with care: codeine (opioid toxicity in infants of ultrarapid metabolisers), high-dose aspirin, some cytotoxics, amiodarone, lithium (specialist advice).
 - Monitor infants for drowsiness, poor feeding, rash or diarrhoea.
 - Use SPS (Specialist Pharmacy Service) breastfeeding resources, the BNF, LactMed and UK Drugs in Lactation Advisory Service.
 - Encourage mothers to tell every prescriber and pharmacist they're breastfeeding, and refer for specialist advice on long-term or high-risk medicines.
+D: pha-bf-compatible
 K: Most medicines are compatible with breastfeeding; avoid codeine; use specialist resources and monitor the infant.
 !: Advising a mother to stop breastfeeding to take amoxicillin.
 Q: Why is codeine avoided when breastfeeding? | Ultrarapid metabolisers can pass on enough morphine to harm the infant.
@@ -124,6 +136,8 @@ H: Changes with age
 - Reduced kidney function (estimate with creatinine clearance for narrow-margin drugs), reduced liver metabolism, more body fat and less water.
 - Increased sensitivity to sedatives, anticholinergics, opioids and antihypertensives.
 - More conditions and medicines, so more interactions.
+D: med-older-rx
+D: pha-ageing-pk
 H: High-risk medicines
 - **Falls**: sedatives, antihypertensives, antipsychotics, opioids.
 - **Confusion**: anticholinergics (oxybutynin, amitriptyline, chlorphenamine), benzodiazepines.
@@ -131,6 +145,7 @@ H: High-risk medicines
 - **AKI**: NSAIDs, ACE inhibitors and diuretics in dehydration.
 - Use STOPP/START, anticholinergic burden scales and the BNF; involve the person in decisions about what matters to them.
 - Start low and go slow with new medicines; review regularly, including after falls, confusion or hospital admissions.
+D: pha-older-harms
 K: Ageing reduces clearance and increases sensitivity; watch sedatives, anticholinergics, NSAIDs and antihypertensives, and use STOPP/START.
 !: Recommending a sedating antihistamine for sleep to an 85-year-old with dementia.
 Q: What does STOPP stand for? | Screening Tool of Older Persons' Prescriptions.
@@ -152,11 +167,14 @@ T: Renally cleared drug | A drug or active metabolite mainly excreted by the kid
 H: Estimating function
 - **eGFR** (CKD-EPI) for most drugs; **creatinine clearance** (Cockcroft-Gault) for narrow-margin drugs, older people, and extremes of weight, as the BNF advises.
 - Use actual body weight unless the SPC or local guidance says otherwise.
+D: pha-crcl-or-egfr
 H: Adjusting medicines
 - **Reduce dose or extend interval**: gentamicin, vancomycin, DOACs, low-molecular-weight heparins, many antibiotics, gabapentin and pregabalin.
 - **Avoid or use with care**: metformin (review at reduced eGFR), NSAIDs, nitrofurantoin (reduced efficacy and toxicity), lithium, morphine (metabolites accumulate: oxycodone or alfentanil may be preferred in severe impairment), sulfonylureas (hypoglycaemia).
 - Check the BNF renal impairment sections, SPC and the Renal Drug Database.
 - Monitor kidney function and levels where needed; review when function changes.
+D: pha-renal-adjust
+D: pha-renal-accumulate
 K: Estimate function properly (creatinine clearance for narrow-margin drugs), then reduce, extend or avoid renally cleared and nephrotoxic drugs using the BNF and SPC.
 !: Continuing morphine at the usual dose in someone with severe kidney impairment.
 Q: Which equation estimates creatinine clearance? | Cockcroft-Gault.
@@ -179,12 +197,15 @@ H: Why it's complicated
 - No test reliably predicts drug handling in liver disease; Child-Pugh grades severity.
 - Reduced first-pass metabolism increases bioavailability of high-extraction drugs (some opioids, beta-blockers).
 - Low albumin, clotting problems, ascites, encephalopathy and kidney dysfunction add to risks.
+D: pha-hepatic-pk-changes
 H: Safer choices
 - **Avoid**: NSAIDs (bleeding, renal failure, fluid retention), sedatives that precipitate encephalopathy, constipating drugs, hepatotoxic drugs.
 - **Use with care**: opioids (lower doses, longer intervals), paracetamol (usually suitable, sometimes reduced dose in risk factors).
 - Monitor clinical response and liver tests; involve hepatology teams.
 - Check the BNF hepatic impairment section and SPC.
 - Refer people with jaundice, confusion or bleeding urgently; these may signal decompensated liver disease.
+D: pha-hepatic-refer
+D: pha-hepatic-choices
 K: No test guides dosing in liver disease; avoid NSAIDs, sedatives and constipating drugs, start opioids low, and use the BNF and specialist advice.
 !: Prescribing naproxen to someone with cirrhosis and ascites.
 Q: Why is liver disease harder to dose for than kidney disease? | There's no single test that predicts drug handling.
@@ -212,6 +233,9 @@ H: Deprescribing
 - Prioritise medicines with high harm and low benefit (sedatives, anticholinergics, long-term PPIs without indication, preventive medicines with limited life expectancy).
 - Taper medicines that cause withdrawal (benzodiazepines, antidepressants, opioids, beta-blockers, gabapentinoids).
 - Agree decisions with the person; monitor and review after changes.
+D: pha-taper-list
+D: nurs-deprescribing
+D: pha-seven-steps
 K: Review polypharmacy with structured approaches, deprescribe high-harm, low-benefit medicines with the person, and taper those causing withdrawal.
 !: Stopping a long-term benzodiazepine abruptly as part of a medication review.
 Q: What is deprescribing? | The planned, supervised reduction or stopping of medicines that may no longer help.
@@ -233,6 +257,8 @@ T: Clinical Frailty Scale | A 9-point scale describing fitness to terminal illne
 H: Recognising frailty
 - Presentations: falls, immobility, delirium, incontinence, and sensitivity to medicines.
 - Tools: Clinical Frailty Scale, electronic frailty index in primary care.
+D: nurs-clinical-frailty-scale
+D: pha-frailty-presentations
 H: Medicines in frailty
 - Reassess goals: preventive medicines with long time to benefit (such as tight glucose or blood pressure targets) may cause more harm than good.
 - Relax targets: avoid hypoglycaemia and low blood pressure.
@@ -240,6 +266,7 @@ H: Medicines in frailty
 - Simplify regimens and formulations; check swallowing and dexterity.
 - Use tools such as STOPPFrail, comprehensive geriatric assessment and the BNF; plan together with the person and carers.
 - Monitor for sudden changes (falls, confusion, not eating or drinking) that may signal medicine harm or acute illness, and refer promptly.
+D: pha-frailty-meds
 K: Frailty increases sensitivity to medicines; relax targets, stop medicines with little remaining benefit, and reduce falls and confusion risks.
 !: Keeping a frail 90-year-old on intensive glucose targets that cause hypoglycaemia.
 Q: Name a tool to assess frailty. | For example the Clinical Frailty Scale.
@@ -263,11 +290,14 @@ H: Reasonable adjustments
 - Check communication needs and capacity (Mental Capacity Act 2005); support supported decision-making.
 - Recognise diagnostic overshadowing: attributing symptoms to the learning disability rather than illness.
 - Annual health checks and the LeDeR programme highlight avoidable deaths.
+D: nurs-avoidable-deaths
+D: pha-ld-adjustments
 H: STOMP
 - Psychotropic medicines (antipsychotics, antidepressants, sedatives) are often used to manage behaviour without a diagnosed mental illness.
 - STOMP encourages regular review, non-drug approaches (positive behaviour support), and reducing or stopping where appropriate.
 - Monitor physical health effects (weight, diabetes, movement disorders); check the BNF and SPC.
 - Pharmacists review and support reductions with specialists.
+D: pha-stomp
 K: Make reasonable adjustments, avoid diagnostic overshadowing, and support STOMP reviews of psychotropic medicines.
 !: Assuming a person with learning disabilities is agitated because of their disability when they have untreated pain.
 Q: What does STOMP stand for? | Stopping over-medication of people with a learning disability, autism or both.
@@ -291,11 +321,15 @@ H: Swallowing difficulties
 - Crushing or opening capsules makes use unlicensed and may be unsafe: modified-release, enteric-coated and cytotoxic products, and drugs with narrow therapeutic ranges, usually mustn't be crushed.
 - Check with references (the NEWT Guidelines, SPS) and the SPC; involve speech and language therapists, who may recommend thickened fluids (which can affect some medicines).
 - Enteral tube administration needs specific advice.
+D: pha-dont-crush
 H: Covert administration
 - Only for people who lack capacity to decide (Mental Capacity Act 2005) and when it's in their best interests.
 - Requires a best interests meeting (prescriber, care staff, family), documentation, and pharmacist advice on how to give each medicine safely.
 - Never for people with capacity who refuse: they have the right to refuse.
 - Review regularly; follow NICE SC1 and local policy.
+D: med-capacity-tree
+D: nurs-covert-meds
+D: pha-covert-tree
 K: Find safe alternatives for dysphagia, don't crush modified-release or enteric-coated forms, and use covert administration only after a capacity assessment and best interests decision.
 !: Crushing a modified-release tablet into a yoghurt.
 Q: When can covert administration be used? | Only for people lacking capacity, after a best interests decision.
@@ -318,6 +352,7 @@ H: Challenges
 - High rates of errors in prescribing, monitoring, dispensing and administration (shown by the CHUMS study).
 - Transfers between hospital and care home cause discrepancies.
 - Antipsychotic use in dementia, falls and swallowing problems.
+D: pha-care-home-errors
 H: Pharmacist roles and good practice
 - **Structured medication reviews** in care homes (as part of the Enhanced Health in Care Homes framework).
 - Clear ordering, supply and MAR processes (paper or electronic); safe storage and controlled drug procedures.
@@ -325,6 +360,8 @@ H: Pharmacist roles and good practice
 - Training care staff; covert administration processes; medicines reconciliation at transfer.
 - Follow NICE SC1 and CQC guidance; check the BNF for interactions and monitoring.
 - Monitor high-risk medicines (anticoagulants, insulin, antipsychotics) and refer residents with signs of adverse effects.
+D: nurs-ehch
+D: pha-care-home-roles
 K: Care homes have high error rates; pharmacists support SMRs, safe ordering and MARs, homely remedy protocols and staff training.
 !: Accepting a hospital discharge letter without reconciling it against the care home MAR.
 Q: What is a MAR chart? | The record of each dose given, refused or omitted.

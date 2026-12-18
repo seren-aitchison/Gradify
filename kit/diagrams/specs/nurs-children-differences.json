@@ -72,6 +72,11 @@
    "course": "medicine",
    "lesson": "The sick child",
    "unit": "u11"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Children and young people",
+   "unit": "u15"
   }
  ]
 }

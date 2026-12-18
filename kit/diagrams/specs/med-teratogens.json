@@ -73,6 +73,11 @@
    "course": "pharmacy",
    "lesson": "Acne",
    "unit": "u13"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Pregnancy",
+   "unit": "u15"
   }
  ]
 }

@@ -1,0 +1,41 @@
+{
+ "id": "pha-pregnancy-dont-stop",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u15",
+ "lesson": "Pregnancy",
+ "title": "Don't stop these suddenly in pregnancy",
+ "caption": "Refer for specialist advice; use UKTIS and BUMPS.",
+ "alt": "Essential medicines in the centre: antiepileptics; antidepressants; asthma inhalers. Stopping suddenly can harm mother and baby.",
+ "description": [
+  "Antiepileptics.",
+  "Antidepressants.",
+  "Asthma inhalers."
+ ],
+ "terms": [
+  "Don't stop essential medicines",
+  "antiepileptics, antidepressants, asthma inhalers",
+  "UKTIS",
+  "BUMPS"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Keep taking",
+  "note": "seek advice"
+ },
+ "arms": [
+  {
+   "label": "Antiepileptics",
+   "dir": 90
+  },
+  {
+   "label": "Antidepressants",
+   "dir": 210
+  },
+  {
+   "label": "Asthma inhalers",
+   "dir": 330
+  }
+ ]
+}

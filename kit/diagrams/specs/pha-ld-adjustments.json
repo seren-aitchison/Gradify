@@ -1,0 +1,49 @@
+{
+ "id": "pha-ld-adjustments",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u15",
+ "lesson": "People with learning disabilities",
+ "title": "Reasonable adjustments in the pharmacy",
+ "caption": "Diagnostic overshadowing: don't blame new symptoms on the disability.",
+ "alt": "Reasonable adjustments in the centre with five examples: easy-read information; longer appointments; pictures; consistent staff; involving family and carers.",
+ "description": [
+  "Easy-read.",
+  "Longer.",
+  "Pictures.",
+  "Same staff.",
+  "Family."
+ ],
+ "terms": [
+  "Easy-read information",
+  "longer appointments",
+  "consistent staff",
+  "diagnostic overshadowing"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "Adjustments"
+ },
+ "arms": [
+  {
+   "label": "Easy-read",
+   "dir": 0
+  },
+  {
+   "label": "Longer time",
+   "dir": 72
+  },
+  {
+   "label": "Pictures",
+   "dir": 144
+  },
+  {
+   "label": "Same staff",
+   "dir": 216
+  },
+  {
+   "label": "Family, carers",
+   "dir": 288
+  }
+ ]
+}

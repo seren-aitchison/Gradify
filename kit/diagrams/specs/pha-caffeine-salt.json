@@ -1,0 +1,43 @@
+{
+ "id": "pha-caffeine-salt",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u15",
+ "lesson": "Neonates",
+ "title": "Caffeine citrate is not caffeine base",
+ "caption": "Check the product and the units: doses differ by a factor of two.",
+ "alt": "A worked comparison: caffeine citrate is about half caffeine by weight, so 20 mg of caffeine citrate contains about 10 mg of caffeine base. Confusing the two doubles or halves the dose.",
+ "description": [
+  "20 mg citrate.",
+  "= 10 mg base.",
+  "Mix-up: 2× error."
+ ],
+ "terms": [
+  "caffeine citrate and caffeine base doses differ",
+  "apnoea of prematurity"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "20 mg caffeine citrate",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "≈ 10 mg caffeine base",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Mix-up = 2× error",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

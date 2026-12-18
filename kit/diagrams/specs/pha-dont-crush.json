@@ -1,0 +1,53 @@
+{
+ "id": "pha-dont-crush",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u15",
+ "lesson": "Swallowing difficulties and covert administration",
+ "title": "Usually must not be crushed",
+ "caption": "Crushing or opening capsules makes use unlicensed.",
+ "alt": "Four product types: modified-release; enteric-coated; cytotoxic; narrow therapeutic range. Check the NEWT Guidelines, SPS and the SPC.",
+ "description": [
+  "Modified-release.",
+  "Enteric-coated.",
+  "Cytotoxic.",
+  "Narrow range."
+ ],
+ "terms": [
+  "modified-release, enteric-coated and cytotoxic products",
+  "narrow therapeutic ranges",
+  "NEWT Guidelines"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Modified-release",
+   "note": "dose dumping",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Enteric-coated",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Cytotoxic",
+   "note": "exposure",
+   "col": 2,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Narrow range",
+   "col": 3,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "pha-covert-tree",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u15",
+ "lesson": "Swallowing difficulties and covert administration",
+ "title": "Can medicines be given covertly?",
+ "caption": "Review regularly; follow NICE SC1.",
+ "alt": "Does the person have capacity to decide? If yes, never covert: they may refuse. If no, is it in their best interests after a best interests meeting? If yes, document and get pharmacist advice on each medicine. If no, don't give covertly.",
+ "description": [
+  "Capacity: never.",
+  "Best interests meeting.",
+  "Pharmacist advice."
+ ],
+ "terms": [
+  "lack capacity",
+  "best interests meeting",
+  "right to refuse",
+  "pharmacist advice"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Lacks capacity to decide?",
+   "yes": "b",
+   "no": "never"
+  },
+  "never": {
+   "outcome": "Never covert: may refuse",
+   "tone": "warn"
+  },
+  "b": {
+   "q": "Best interests agreed at a meeting?",
+   "yes": "ok",
+   "no": "no"
+  },
+  "ok": {
+   "outcome": "Document; pharmacist advises how",
+   "tone": "good"
+  },
+  "no": {
+   "outcome": "Don't give covertly",
+   "tone": "neutral"
+  }
+ }
+}

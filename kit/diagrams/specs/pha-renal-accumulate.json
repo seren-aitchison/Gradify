@@ -60,5 +60,12 @@
    "label": "Gabapentinoids",
    "dir": 309
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Prescribing in renal impairment",
+   "unit": "u15"
+  }
  ]
 }

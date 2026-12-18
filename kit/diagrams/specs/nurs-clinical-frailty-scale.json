@@ -85,6 +85,11 @@
    "course": "medicine",
    "lesson": "Frailty and comprehensive geriatric assessment",
    "unit": "u10"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Frailty",
+   "unit": "u15"
   }
  ]
 }

@@ -1,0 +1,48 @@
+{
+ "id": "pha-milk-transfer",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u15",
+ "lesson": "Breastfeeding",
+ "title": "What makes a drug pass into breast milk",
+ "caption": "Timing doses after feeds can reduce infant exposure.",
+ "alt": "Higher milk transfer in the centre with five properties: small molecules; lipid-soluble; non-ionised; low protein binding; long half-life.",
+ "description": [
+  "Small.",
+  "Lipid-soluble.",
+  "Non-ionised.",
+  "Low protein binding.",
+  "Long half-life."
+ ],
+ "terms": [
+  "small, lipid-soluble, non-ionised, low protein-bound drugs with long half-lives",
+  "after feeds"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "More in milk"
+ },
+ "arms": [
+  {
+   "label": "Small",
+   "dir": 0
+  },
+  {
+   "label": "Lipid-soluble",
+   "dir": 72
+  },
+  {
+   "label": "Non-ionised",
+   "dir": 144
+  },
+  {
+   "label": "Low protein binding",
+   "dir": 216
+  },
+  {
+   "label": "Long half-life",
+   "dir": 288
+  }
+ ]
+}

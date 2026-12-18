@@ -1,0 +1,91 @@
+{
+ "id": "pha-neonate-meds",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u15",
+ "lesson": "Neonates",
+ "title": "Common neonatal medicines",
+ "caption": "Standard concentrations, double checks and smart pumps reduce tenfold errors.",
+ "alt": "Three medicines and two hazards. Vitamin K at birth: prevents haemorrhagic disease of the newborn. Benzylpenicillin with gentamicin: suspected early-onset infection; gentamicin levels. Caffeine citrate: apnoea of prematurity. Hazards: chloramphenicol (grey baby syndrome); benzyl alcohol excipient.",
+ "description": [
+  "Vitamin K.",
+  "Benzylpenicillin + gentamicin.",
+  "Caffeine.",
+  "Avoid chloramphenicol."
+ ],
+ "terms": [
+  "Vitamin K",
+  "benzylpenicillin with gentamicin",
+  "Caffeine citrate",
+  "grey baby syndrome",
+  "benzyl alcohol"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Vitamin K at birth",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Haemorrhagic disease of the newborn",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Benzylpenicillin + gentamicin",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Early-onset infection; levels",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Caffeine citrate",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Apnoea of prematurity",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Chloramphenicol",
+   "col": 0,
+   "row": 3,
+   "colour": "a2"
+  },
+  {
+   "label": "Grey baby syndrome: avoid",
+   "col": 1,
+   "row": 3,
+   "colour": "a2"
+  },
+  {
+   "label": "Benzyl alcohol",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Dangerous excipient",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

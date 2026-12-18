@@ -1,0 +1,48 @@
+{
+ "id": "pha-hepatic-choices",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u15",
+ "lesson": "Prescribing in hepatic impairment",
+ "title": "Hepatic impairment: avoid, take care, usually fine",
+ "caption": "No test reliably predicts drug handling; Child-Pugh grades severity.",
+ "alt": "Three columns. Avoid: NSAIDs, sedatives, constipating drugs, hepatotoxic drugs. Take care: opioids (lower dose, longer interval). Usually suitable: paracetamol, sometimes at a reduced dose.",
+ "description": [
+  "Avoid.",
+  "Opioids: care.",
+  "Paracetamol: usually fine."
+ ],
+ "terms": [
+  "NSAIDs (bleeding, renal failure, fluid retention)",
+  "lower doses, longer intervals",
+  "usually suitable",
+  "Child-Pugh"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Avoid",
+   "note": "NSAIDs · sedatives · constipating · hepatotoxic",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Take care",
+   "note": "opioids: lower dose, longer interval",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Usually suitable",
+   "note": "paracetamol (↓ dose if at risk)",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "pha-care-home-roles",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u15",
+ "lesson": "Care homes",
+ "title": "Pharmacist roles in care homes",
+ "caption": "The CHUMS study found high error rates at every stage.",
+ "alt": "Care home medicines in the centre with six roles: structured medication reviews; ordering, supply and MAR processes; storage and CD procedures; homely remedy protocols; staff training; reconciliation at transfer.",
+ "description": [
+  "SMRs.",
+  "MAR.",
+  "Storage, CDs.",
+  "Homely remedies.",
+  "Training.",
+  "Transfers."
+ ],
+ "terms": [
+  "Structured medication reviews",
+  "MAR",
+  "Homely remedies",
+  "medicines reconciliation at transfer",
+  "CHUMS"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Care home"
+ },
+ "arms": [
+  {
+   "label": "SMRs",
+   "dir": 0
+  },
+  {
+   "label": "Ordering, MAR",
+   "dir": 60
+  },
+  {
+   "label": "Storage, CDs",
+   "dir": 120
+  },
+  {
+   "label": "Homely remedies",
+   "dir": 180
+  },
+  {
+   "label": "Staff training",
+   "dir": 240
+  },
+  {
+   "label": "Transfers",
+   "dir": 300
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "pha-ageing-pk",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u15",
+ "lesson": "Older people",
+ "title": "How ageing changes drug handling",
+ "caption": "Use creatinine clearance for narrow-margin drugs.",
+ "alt": "Ageing in the centre with five changes: reduced kidney function; reduced liver metabolism; more body fat, less water; increased sensitivity (sedatives, anticholinergics, opioids, antihypertensives); more medicines, more interactions.",
+ "description": [
+  "Kidneys ↓.",
+  "Liver ↓.",
+  "Fat ↑, water ↓.",
+  "Sensitivity ↑.",
+  "Interactions ↑."
+ ],
+ "terms": [
+  "Reduced kidney function",
+  "reduced liver metabolism",
+  "more body fat and less water",
+  "Increased sensitivity"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Older age"
+ },
+ "arms": [
+  {
+   "label": "Kidneys ↓",
+   "dir": 0
+  },
+  {
+   "label": "Liver ↓",
+   "dir": 72
+  },
+  {
+   "label": "Fat ↑, water ↓",
+   "dir": 144
+  },
+  {
+   "label": "Sensitivity ↑",
+   "dir": 216
+  },
+  {
+   "label": "More medicines",
+   "dir": 288
+  }
+ ]
+}

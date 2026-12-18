@@ -38,6 +38,11 @@
    "course": "pharmacy",
    "lesson": "Chronic kidney disease",
    "unit": "u12"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Prescribing in renal impairment",
+   "unit": "u15"
   }
  ]
 }

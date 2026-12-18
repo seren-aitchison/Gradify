@@ -1,0 +1,79 @@
+{
+ "id": "pha-older-harms",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u15",
+ "lesson": "Older people",
+ "title": "High-risk medicines in older people",
+ "caption": "Start low, go slow; review after falls, confusion or admission.",
+ "alt": "Four harms. Falls: sedatives, antihypertensives, antipsychotics, opioids. Confusion: anticholinergics (oxybutynin, amitriptyline, chlorphenamine), benzodiazepines. Bleeding: NSAIDs; anticoagulants with antiplatelets. AKI: NSAIDs, ACE inhibitors and diuretics in dehydration.",
+ "description": [
+  "Falls.",
+  "Confusion.",
+  "Bleeding.",
+  "AKI."
+ ],
+ "terms": [
+  "Falls",
+  "Confusion",
+  "oxybutynin, amitriptyline, chlorphenamine",
+  "Bleeding",
+  "AKI"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Falls",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sedatives, antihypertensives, antipsychotics, opioids",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Confusion",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Oxybutynin, amitriptyline, chlorphenamine; benzos",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Bleeding",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "NSAIDs; anticoagulant + antiplatelet",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "AKI",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "NSAID, ACEi, diuretic when dehydrated",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "id": "pha-stomp",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u15",
+ "lesson": "People with learning disabilities",
+ "title": "STOMP: reviewing psychotropics",
+ "caption": "Psychotropics are often used for behaviour without a diagnosed mental illness.",
+ "alt": "A chain: identify psychotropics used for behaviour; regular review; non-drug approaches (positive behaviour support); reduce or stop where appropriate with specialists; monitor physical health (weight, diabetes, movement).",
+ "description": [
+  "Identify.",
+  "Review.",
+  "Non-drug support.",
+  "Reduce.",
+  "Monitor."
+ ],
+ "terms": [
+  "STOMP",
+  "positive behaviour support",
+  "reducing or stopping",
+  "movement disorders"
+ ],
+ "kind": "chain",
+ "end": "monitor weight, diabetes, movement",
+ "steps": [
+  {
+   "label": "Identify",
+   "note": "for behaviour?"
+  },
+  {
+   "label": "Review"
+  },
+  {
+   "label": "Positive behaviour support"
+  },
+  {
+   "label": "Reduce, stop",
+   "note": "with specialist"
+  }
+ ]
+}

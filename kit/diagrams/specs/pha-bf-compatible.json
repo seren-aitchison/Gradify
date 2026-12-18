@@ -1,0 +1,40 @@
+{
+ "id": "pha-bf-compatible",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u15",
+ "lesson": "Breastfeeding",
+ "title": "Breastfeeding: usually fine, or take care",
+ "caption": "Monitor the infant for drowsiness, poor feeding, rash, diarrhoea.",
+ "alt": "Two columns. Usually compatible: paracetamol, ibuprofen, many antibiotics, most antidepressants such as sertraline. Avoid or take care: codeine (ultrarapid metabolisers), high-dose aspirin, some cytotoxics, amiodarone, lithium.",
+ "description": [
+  "Compatible list.",
+  "Take-care list."
+ ],
+ "terms": [
+  "paracetamol, ibuprofen, many antibiotics",
+  "sertraline",
+  "ultrarapid metabolisers",
+  "amiodarone, lithium"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Usually compatible",
+   "note": "paracetamol · ibuprofen · many antibiotics · sertraline",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Avoid or take care",
+   "note": "codeine · high-dose aspirin · cytotoxics · amiodarone · lithium",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

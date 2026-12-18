@@ -57,6 +57,11 @@
    "course": "pharmacy",
    "lesson": "Liver disease and drug handling",
    "unit": "u12"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Prescribing in hepatic impairment",
+   "unit": "u15"
   }
  ]
 }
