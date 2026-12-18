@@ -40,22 +40,23 @@ def masculinise(V, N, chin_y, top_y, axis_z, strength=1.0):
     V[:, 1] -= 0.008 * strength * st(y, 0.7, 1.0)
     # 2. wider-set features: eyes (much wider), nose, cheekbones (x stretched, on the front of the face only)
     V[:, 0] *= 1 + strength * (0.15 * g(y, 0.575, 0.060) * front + 0.09 * g(y, 0.44, 0.05) * g(ax, 0.0, 0.03) * front)
-    V[:, 1] -= 0.013 * strength * g(y, 0.14, 0.09) * st(ax, 0.04, 0.07)   # lower jaw angles: a longer ramus
+    V[:, 1] -= 0.012 * strength * g(y, 0.14, 0.09) * st(ax, 0.04, 0.07)   # lower jaw angles: a longer ramus
     # 3. bumps along the normal (negative = pressed in)
     y = (V[:, 1] - chin_y) / H; ax = np.abs(V[:, 0]); d = np.zeros(len(V))
-    d += 0.0003 * g(y, 0.640, 0.040) * g(ax, 0.034, 0.022) * front          # brow: two lateral ridges, not one bar
+    d += 0.0008 * g(y, 0.640, 0.040) * g(ax, 0.034, 0.022) * front          # brow: two lateral ridges, not one bar
     d += 0.0006 * g(y, 0.640, 0.040) * g(ax, 0.0, 0.018) * front            #   ... with a lighter glabella between
     d += 0.0034 * g(y, 0.575, 0.050) * g(ax, 0.034, 0.024) * front          # fill the eye sockets: eyes less deep set
-    nr = np.clip((0.545 - y) / 0.095, 0, 1); nf = st(y, 0.39, 0.45)   # a straight nose: projection grows in a line from the root down to the tip
-    d += (0.0085 * nr) * nf * g(ax, 0.0, 0.014) * st(y, 0.39, 0.45) * front
+    d += 0.0042 * g(y, 0.600, 0.045) * g(ax, 0.0, 0.016) * front            # nose bridge, higher and stronger (root of the nose)
+    d += 0.0045 * g(y, 0.500, 0.080) * g(ax, 0.0, 0.014) * front
+    d += 0.0045 * g(y, 0.450, 0.040) * g(ax, 0.0, 0.017) * front            # fuller nose tip and base, in proportion to the face            # straight, raised dorsum
     d -= 0.0040 * g(y, 0.300, 0.020) * g(ax, 0.0, 0.020) * front            # thinner upper lip
     d -= 0.0046 * g(y, 0.232, 0.022) * g(ax, 0.0, 0.020) * front            # thinner lower lip
     d += 0.0075 * g(y, 0.040, 0.045) * g(ax, 0.0, 0.026) * front            # chin: wider and squarer, well defined
     d += 0.0045 * g(y, 0.140, 0.100) * g(ax, 0.060, 0.040)                  # a strong, continuous jawline
-    d -= 0.0045 * g(y, 0.340, 0.075) * g(ax, 0.070, 0.036) * front          # hollow, chiselled cheeks (no cheekbone lump)
+    d += 0.0065 * g(y, 0.410, 0.060) * g(ax, 0.078, 0.032) * front          # cheekbones: one smooth plane
     V = V + N * (d * strength)[:, None]
     # 4. a strong lower face without the box: broad, but the chin and jaw line taper a little
-    V[:, 0] *= 1.0 + 0.055 * strength * g(y, 0.15, 0.09) - 0.04 * strength * g(y, 0.03, 0.04)
+    V[:, 0] *= 1.0 + 0.05 * strength * g(y, 0.15, 0.09) - 0.04 * strength * g(y, 0.03, 0.04)
     V[:, 0] *= 1.0 + 0.20 * strength * g(y, 0.265, 0.040) * g(ax, 0.0, 0.05) * front   # wider mouth
     V[:, 1] -= 0.003 * strength * g(y, 0.02, 0.05) * g(ax, 0.0, 0.03) * front
     # 4b. longer and narrower, not bulbous: the whole head slims, the chin and lower face drop
