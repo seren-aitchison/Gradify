@@ -26,6 +26,8 @@ export const makeExam = (store, p) => call(store, "exam", p);
 export const podcast = (store, p) => call(store, "podcast", p);
 export const rewrite = (store, p) => call(store, "rewrite", p);
 export const gaps = (store, p) => call(store, "gaps", p);
+/** A teacher's marking helper (used from a class, not listed with the study tools): suggested marks and feedback, never final. */
+export const markWork = (store, p) => call(store, "markwork", p);
 
 // ---------- no AI needed from here ----------
 /** Podcast turns for the browser's voices: A and B alternate, runs of short lines are merged so speech sounds natural. */

@@ -38,6 +38,10 @@ export const teacher = (store) => ({
   seats: (id, seats) => rpc(store, "class_set_seats", { p_class: id, p_seats: seats }),
   audit: async (id) => list(await rpc(store, "class_audit_list", { p_class: id })),
   exportAll: () => rpc(store, "class_export"),
+  assignWritten: (id, title, question, scheme, marks, due) => rpc(store, "class_assign_written", { p_class: id, p_title: title, p_question: question, p_scheme: scheme, p_marks: Number(marks), p_due: due || null }),
+  writtenList: (task) => rpc(store, "class_written_list", { p_task: task }),
+  writtenSuggest: (task, suggestions) => rpc(store, "class_written_suggest", { p_task: task, p_suggestions: suggestions }),
+  writtenMark: (task, student, mark, feedback) => rpc(store, "class_written_mark", { p_task: task, p_student: student, p_mark: Number(mark), p_feedback: feedback || "" }),
   editTask: (id, title, note, due) => rpc(store, "class_task_edit", { p_task: id, p_title: title, p_note: note || "", p_due: due || null }),
 });
 /** a student's calls; `client` is a Supabase client with no sign-in */
@@ -46,6 +50,7 @@ export const student = (client) => { const s = { mode: "cloud", db: client }; re
   join: (code, nick) => rpc(s, "class_join", { p_code: code, p_nick: nick }),
   mine: (token) => rpc(s, "class_mine", { p_token: token }),
   submit: (token, task, score, total, missed = [], seconds = null) => rpc(s, "class_submit_v3", { p_token: token, p_task: task, p_score: score, p_total: total, p_missed: missed, p_seconds: seconds }),
+  submitWritten: (token, task, text) => rpc(s, "class_submit_written", { p_token: token, p_task: task, p_text: text }),
   ask: (token, task, body) => rpc(s, "class_ask", { p_token: token, p_task: task, p_body: body }),
   leave: (token) => rpc(s, "class_leave", { p_token: token }),
 }; };

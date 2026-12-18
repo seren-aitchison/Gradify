@@ -6,6 +6,7 @@
 //   podcast    { title?, minutes?, level?, text }
 //   rewrite    { action: "simplify" | "expand" | "shorten" | "fix" | "structure" | "custom", instruction?, text }
 //   gaps       { syllabus, text, level? }
+//   markwork   { question, scheme, maxMarks, answers: [{ id, text }] }   (a teacher's marking helper: up to 15 answers, suggestions only)
 // Every reply carries { usage }; a refusal carries { error, reason, ... } (docs/APP-API.md). Prompts, schemas and
 // answer cleaning are in _shared/tools.js (tested without Claude in tests/study-tools.test.mjs). Counted against
 // the "tools" allowance (public.ai_limits), on the model public.ai_feature_models names for it. Off for every account
@@ -26,7 +27,7 @@ const cors = (req: Request) => {
 };
 const json = (req: Request, body: unknown, status = 200) => new Response(JSON.stringify(body), { status, headers: { ...cors(req), "Content-Type": "application/json" } });
 const textOf = (msg: Anthropic.Beta.BetaMessage) => msg.content.filter((b) => b.type === "text").map((b) => (b as { text: string }).text).join("");
-const EFFORT: Record<string, "low" | "medium" | "high"> = { summarise: "medium", predict: "high", exam: "high", podcast: "medium", rewrite: "low", gaps: "medium" };
+const EFFORT: Record<string, "low" | "medium" | "high"> = { summarise: "medium", predict: "high", exam: "high", podcast: "medium", rewrite: "low", gaps: "medium", markwork: "medium" };
 
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors(req) });
@@ -63,8 +64,8 @@ Deno.serve(async (req) => {
         messages: [{ role: "user", content: [{ type: "text", text: prompt }] }],
       }).finalMessage(),
       parse: (msg: Anthropic.Beta.BetaMessage) => {
-        const result = clean(mode, JSON.parse(textOf(msg)));
-        const empty = mode === "exam" ? !result.questions.length : mode === "podcast" ? !result.turns.length : mode === "predict" ? !result.topics.length : mode === "rewrite" ? !result.text : false;
+        const result = clean(mode, JSON.parse(textOf(msg)), body);
+        const empty = mode === "exam" ? !result.questions.length : mode === "podcast" ? !result.turns.length : mode === "predict" ? !result.topics.length : mode === "rewrite" ? !result.text : mode === "markwork" ? !result.marks.length : false;
         if (empty) fail(502, "Gradify AI's answer wasn't usable. Please try again.", "empty");
         return { result, model: msg.model };
       },
