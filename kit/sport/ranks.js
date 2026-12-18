@@ -8,7 +8,7 @@
 //  - "Strength · 30 days" is the average change in estimated one-rep max (Epley) on the exercises
 //    logged in both the last 30 days and the 30 days before. Estimated, not measured.
 import { MUSCLES, EXERCISES } from "./exercises.js";
-import { stimulus, meshKeys, e1rm, dayTime } from "./body-intel.js";
+import { stimulus, meshKeys, e1rm, dayTime, setLoads } from "./body-intel.js";
 
 const DAY = 864e5;
 
@@ -31,6 +31,19 @@ export function ranks(workouts, at = Date.now()) {
     const weekly = Math.max(...meshKeys(m).map((k) => st[k]?.weekly || 0));
     out[m] = { muscle: m, name: MUSCLES[m].name, weekly, tier: tierOf(weekly) };
   }
+  return out;
+}
+
+/** How much each muscle has been trained over all logged workouts: { meshKey: 0..1 }, only for muscles that have been
+ *  worked. Cumulative (it never shrinks when a week is missed), saturating: about 120 effective sets reaches 63%, 360
+ *  reaches 95%. Drives the "muscles grow" animation in the 3D view. It is a picture of logged training, not a
+ *  measurement of muscle size. */
+export const GROWTH_SETS = 120;
+export function growth(workouts) {
+  const tot = {};
+  for (const w of workouts || []) for (const s of w.sets || []) for (const [k, v] of Object.entries(setLoads(s))) tot[k] = (tot[k] || 0) + v;
+  const out = {};
+  for (const [k, v] of Object.entries(tot)) if (v > 0) out[k] = 1 - Math.exp(-v / GROWTH_SETS);
   return out;
 }
 

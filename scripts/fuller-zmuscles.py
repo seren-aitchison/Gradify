@@ -4,9 +4,9 @@ upper arms and calves read thin next to a trained body. Limb groups are scaled o
 (taken from all the muscles of that limb segment together, so neighbours stay in step) with a profile that peaks at the
 belly and fades to nothing at the tendons; trunk and hip muscles are pushed out along their normals.
 Usage: fuller-zmuscles.py in.glb out.glb [strength] [--male]      (strength 1.0 = the amounts below)
---male adds the male-only sculpt on top (never applied to the female, which is warped from the plain fuller layer): a V-taper
-(wider across the lats and shoulders, narrower at the waist), arms and shoulders carried outward and made much bigger,
-boulder deltoids, a heavy trapezius yoke, fuller pecs and lats, and a thick neck."""
+--male adds the male-only sculpt on top (never applied to the female, which is warped from the plain fuller layer): arms
+that are deep front-to-back (read from the side), a modest deltoid and trapezius, fuller pecs and lats, a thick neck, and
+more shapely legs (quad sweep, diamond calves, fuller hamstrings and glutes). No V-taper: the trunk keeps its natural width."""
 import json, struct, sys
 import numpy as np
 
@@ -20,13 +20,15 @@ LIMBS = {
 NORMAL_MM = {"gluteal": 8, "deltoid": 6, "chest_muscles": 4, "back_muscles": 3, "abdominal_muscles": 3, "trapezius": 4, "shoulder_muscles": 4, "rotator_cuff": 3}
 # the male-only sculpt, applied after the above
 MALE_LIMBS = {
-    "upper_arm": (["upper_arm_muscles"], {"upper_arm_muscles": (0.5, 0.35, 0.22)}),
-    "forearm": (["forearm_muscles"], {"forearm_muscles": (0.28, 0.32, 0.12)}),
+    # a 3rd element (x, z) weights the radial growth, so the arms gain depth (seen from the side) more than width
+    "upper_arm": (["upper_arm_muscles"], {"upper_arm_muscles": (0.5, 0.35, 0.30)}, (0.35, 1.0)),
+    "forearm": (["forearm_muscles"], {"forearm_muscles": (0.28, 0.32, 0.16)}, (0.4, 1.0)),
     "neck": (["neck_muscles"], {"neck_muscles": (0.2, 0.35, 0.22)}),   # both sides scale about one centre line
+    "thigh": (["quadriceps", "hamstrings"], {"quadriceps": (0.55, 0.30, 0.10), "hamstrings": (0.66, 0.28, 0.05)}),
+    "calf": (["calf"], {"calf": (0.70, 0.20, 0.12)}),
 }
-MALE_NORMAL_MM = {"deltoid": 10, "trapezius": 9, "chest_muscles": 4, "back_muscles": 3, "shoulder_muscles": 5, "rotator_cuff": 2, "upper_arm_muscles": 3}
-MALE_SHIFT = {"deltoid": 0.016, "upper_arm_muscles": 0.016, "forearm_muscles": 0.016, "hand_muscles": 0.016, "shoulder_muscles": 0.012, "rotator_cuff": 0.010}
-TRUNK = ("abdominal_muscles", "back_muscles", "chest_muscles", "intercostals", "trapezius")
+MALE_NORMAL_MM = {"deltoid": 6, "trapezius": 5, "chest_muscles": 3, "back_muscles": 2, "shoulder_muscles": 3, "rotator_cuff": 2, "upper_arm_muscles": 3, "gluteal": 4}
+MALE_SHIFT = {"deltoid": 0.003, "upper_arm_muscles": 0.003, "forearm_muscles": 0.003, "hand_muscles": 0.003}
 
 def read(path):
     f = open(path, "rb").read(); l = struct.unpack("<I", f[12:16])[0]; return json.loads(f[20:20 + l]), bytearray(f[20 + l + 8:])
@@ -49,7 +51,8 @@ def main(src, dst, k=1.0, male=False):
 
     def limbs(table):
         for side in ("l", "r", "lr"):
-            for seg, (keys, prof) in table.items():
+            for seg, (keys, prof, *aw) in table.items():
+                xw, zw = aw[0] if aw else (1.0, 1.0)
                 if (side == "lr") != (seg == "neck"): continue
                 ks = [f"{x}_{sd}" for x in keys for sd in side if f"{x}_{sd}" in mesh]
                 if not ks: continue
@@ -63,7 +66,7 @@ def main(src, dst, k=1.0, male=False):
                     tp, w, amp = prof[base_key(x)]; P = mesh[x]["P"]; t = (P[:, 1] - y0) / max(1e-9, y1 - y0)
                     sc = 1.0 + k * amp * np.exp(-(((t - tp) / w) ** 2))
                     i = np.clip(np.digitize(P[:, 1], bins) - 1, 0, 39); c = cen[i]
-                    P[:, 0] = c[:, 0] + (P[:, 0] - c[:, 0]) * sc; P[:, 2] = c[:, 1] + (P[:, 2] - c[:, 1]) * sc
+                    P[:, 0] = c[:, 0] + (P[:, 0] - c[:, 0]) * (1 + (sc - 1) * xw); P[:, 2] = c[:, 1] + (P[:, 2] - c[:, 1]) * (1 + (sc - 1) * zw)
 
     def push(table):
         for name, m in mesh.items():
@@ -75,10 +78,6 @@ def main(src, dst, k=1.0, male=False):
         for name, m in mesh.items():
             sh = MALE_SHIFT.get(base_key(name), 0) * k
             if sh and name[-2:] in ("_l", "_r"): m["P"][:, 0] += sh * (1 if name.endswith("_l") else -1)
-        # V-taper: wider across the lats and upper back, narrower at the waist (about the midline)
-        for name, m in mesh.items():
-            if base_key(name) in TRUNK:
-                y = m["P"][:, 1]; m["P"][:, 0] *= 1 + k * (0.07 * g(y, 1.33, 0.09) - 0.07 * g(y, 1.07, 0.07))
     limbs(LIMBS); push(NORMAL_MM)
     if male: limbs(MALE_LIMBS); push(MALE_NORMAL_MM)
 

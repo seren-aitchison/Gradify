@@ -256,7 +256,7 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
     }
     // outlines around the selection
     for (const o of outlines.splice(0)) o.removeFromParent();
-    if (state.selected && !state.xray) for (const list of Object.values(meshes)) for (const mesh of list) if (isSel(mesh.userData)) { const o = new THREE.Mesh(mesh.geometry, outlineMat); o.position.copy(mesh.position); o.renderOrder = -1; body.add(o); outlines.push(o); }
+    if (state.selected && !state.xray) for (const list of Object.values(meshes)) for (const mesh of list) if (isSel(mesh.userData)) { const o = new THREE.Mesh(mesh.geometry, outlineMat); o.position.copy(mesh.position); o.scale.copy(mesh.scale); o.userData.src = mesh; o.renderOrder = -1; body.add(o); outlines.push(o); }
   }
   refresh(); applyLayers();
 
@@ -329,6 +329,19 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
     pin.hidden = false;
     pin.style.transform = `translate(${((tmp.x + 1) / 2) * stage.clientWidth}px, ${((1 - tmp.y) / 2) * stage.clientHeight}px)`;
   }
+  // muscle growth: each muscle eases towards a size set by how much it has been trained (0 = lean, 1 = fully developed)
+  const gTarget = {}, gNow = {}; let gOn = false;
+  const gScale = (g) => 0.92 + 0.15 * g;
+  function growStep() {
+    let moving = false;
+    for (const [k, list] of Object.entries(meshes)) {
+      const t = gTarget[k] ?? 0, c = gNow[k] ?? 0, d = t - c; if (Math.abs(d) < 0.002) { if (d) gNow[k] = t; else continue; } else { gNow[k] = c + d * 0.045 + Math.sign(d) * 0.0006; moving = true; }
+      const sx = gScale(gNow[k]), sy = 1 + (sx - 1) * 0.35;
+      for (const m of list) m.scale.set(sx, sy, sx);
+    }
+    for (const o of outlines) if (o.userData.src) o.scale.copy(o.userData.src.scale);
+    gOn = moving;
+  }
   function loop() {
     cancelAnimationFrame(raf);
     if (!visible || document.hidden) return;
@@ -338,12 +351,14 @@ export async function mountBody(stage, { onSelect = () => {}, onHover = () => {}
       camera.position.lerpVectors(tween.p0, tween.p1, s); controls.target.lerpVectors(tween.t0, tween.t1, s);
       if (f >= 1) tween = null;
     }
+    if (gOn) growStep();
     controls.update(); if (composer) composer.render(); else renderer.render(scene, camera); placePin();
   }
   document.addEventListener("visibilitychange", loop);
   loop();
 
   return {
+    grow(map = {}, instant = false) { for (const k of Object.keys(meshes)) gTarget[k] = map[k] || 0; if (instant) for (const k of Object.keys(meshes)) gNow[k] = gTarget[k]; gOn = true; if (instant) growStep(); },
     paint(colours = {}, organColours = {}, partColours = {}) { state.colours = colours; state.organColours = organColours; state.partColours = partColours; refresh(); },
     select(m, { part = null, zoom = false } = {}) {
       state.selected = m; state.selPart = part; state.preview = null; refresh();

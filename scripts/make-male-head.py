@@ -39,25 +39,29 @@ def masculinise(V, N, chin_y, top_y, axis_z, strength=1.0):
     V[:, 2] = axis_z + (V[:, 2] - axis_z) * (1 - 0.07 * strength * up * back)
     V[:, 1] -= 0.004 * strength * st(y, 0.8, 1.0)
     # 2. wider-set features: eyes (much wider), nose, cheekbones (x stretched, on the front of the face only)
-    V[:, 0] *= 1 + strength * (0.20 * g(y, 0.575, 0.055) * front + 0.30 * g(y, 0.44, 0.04) * g(ax, 0.0, 0.03) * front + 0.10 * g(y, 0.37, 0.06) * front)
+    V[:, 0] *= 1 + strength * (0.10 * g(y, 0.575, 0.055) * front + 0.05 * g(y, 0.44, 0.04) * g(ax, 0.0, 0.03) * front)
     # 3. bumps along the normal (negative = pressed in)
     y = (V[:, 1] - chin_y) / H; ax = np.abs(V[:, 0]); d = np.zeros(len(V))
-    d += 0.0050 * g(y, 0.640, 0.038) * g(ax, 0.034, 0.020) * front          # brow: two lateral ridges, not one bar
-    d += 0.0022 * g(y, 0.640, 0.038) * g(ax, 0.0, 0.018) * front            #   ... with a lighter glabella between
+    d += 0.0030 * g(y, 0.640, 0.038) * g(ax, 0.034, 0.020) * front          # brow: two lateral ridges, not one bar
+    d += 0.0012 * g(y, 0.640, 0.038) * g(ax, 0.0, 0.018) * front            #   ... with a lighter glabella between
     d += 0.0034 * g(y, 0.575, 0.050) * g(ax, 0.034, 0.024) * front          # fill the eye sockets: eyes less deep set
     d += 0.0058 * g(y, 0.610, 0.035) * g(ax, 0.0, 0.013) * front            # nose bridge, higher and stronger (root of the nose)
     d += 0.0040 * g(y, 0.520, 0.060) * g(ax, 0.0, 0.010) * front            # straight, raised dorsum
     d -= 0.0022 * g(y, 0.300, 0.022) * g(ax, 0.0, 0.020) * front            # thinner upper lip
     d -= 0.0026 * g(y, 0.232, 0.024) * g(ax, 0.0, 0.020) * front            # thinner lower lip
-    d += 0.0085 * g(y, 0.040, 0.050) * g(ax, 0.0, 0.022) * front            # chin
-    d += 0.0090 * g(y, 0.130, 0.070) * g(ax, 0.056, 0.024)                  # jaw angles, both sides
-    d += 0.0045 * g(y, 0.290, 0.060) * g(ax, 0.060, 0.022) * front          # masseter / jawline
-    d += 0.0060 * g(y, 0.380, 0.060) * g(ax, 0.075, 0.025) * front          # cheekbones
+    d += 0.0045 * g(y, 0.040, 0.050) * g(ax, 0.0, 0.022) * front            # chin
+    d += 0.0030 * g(y, 0.130, 0.070) * g(ax, 0.056, 0.024)                  # jaw angles, both sides
+    d += 0.0015 * g(y, 0.290, 0.060) * g(ax, 0.060, 0.022) * front          # masseter / jawline
+    d += 0.0030 * g(y, 0.380, 0.060) * g(ax, 0.075, 0.025) * front          # cheekbones
     V = V + N * (d * strength)[:, None]
     # 4. a strong lower face without the box: broad, but the chin and jaw line taper a little
-    V[:, 0] *= 1.0 + 0.075 * strength * g(y, 0.14, 0.11) - 0.04 * strength * g(y, 0.03, 0.04)
+    V[:, 0] *= 1.0 + 0.0 * strength * g(y, 0.14, 0.11) - 0.05 * strength * g(y, 0.03, 0.04)
     V[:, 0] *= 1.0 - 0.03 * strength * g(y, 0.275, 0.030) * g(ax, 0.0, 0.03) * front   # narrower mouth
     V[:, 1] -= 0.003 * strength * g(y, 0.02, 0.05) * g(ax, 0.0, 0.03) * front
+    # 4b. longer and narrower, not bulbous: the whole head slims, the chin and lower face drop
+    head = st(y, -0.06, 0.08)
+    V[:, 0] *= 1 - 0.07 * strength * head
+    V[:, 1] -= 0.020 * strength * st(1 - y, 0.35, 1.0) * head
     # 5. a thick neck: scaled out from its own axis below the jaw, tapering to nothing at the jaw
     below = st(np.clip((chin_y - 0.012 - V[:, 1]) / 0.09, 0, 1), 0, 1)
     ax0 = np.array([0.0, axis_z - 0.05]); k = 1 + 0.30 * strength * below

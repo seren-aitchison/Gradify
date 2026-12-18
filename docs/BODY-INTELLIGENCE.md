@@ -173,12 +173,18 @@ skull's brow, jaw and proportions but keeps MakeHuman's features, so it read sof
 view uses `head_surface` when the model has one. Both heads are matte (no clearcoat) and, below the jaw, only a neck-sized
 cylinder is kept, so the shoulder-slope skin does not show as thin flaps; the rest fades out.
 
-### Male sculpt (V-taper, shoulders, face)
+### Male sculpt (arms, legs, face) and muscle growth
 
 The male layer is built in two passes so the female stays proportionate: `fuller-zmuscles.py` (shared, written to
-`zmuscles-base.glb`, which the female is warped from) and the same script with `--male` (V-taper: wider across the lats and
-upper back and narrower at the waist; arms and shoulders carried 16 mm outward and enlarged; boulder deltoids; a heavy
-trapezius yoke; fuller pecs and lats; a thick neck). The face (`masculinise()` in `make-male-head.py`) has a raised nose bridge,
-lateral brow ridges instead of one bar, filled eye sockets and wider-set eyes, thinner lips, and a strong, broad but tapering
-jaw. The head surface runs about 9 cm below the jaw and fades out by alpha (`transparent` head material), so the neck
-blends into the trapezius.
+`zmuscles-base.glb`, which the female is warped from) and the same script with `--male`. There is no V-taper: the trunk
+keeps its natural width. The male pass makes the arms deep front-to-back (anisotropic radial growth, so they read as big
+from the side without widening the frame), keeps deltoids and trapezius modest, thickens the neck, and shapes the legs
+(quad sweep, diamond calves, fuller hamstrings and glutes). The face (`masculinise()` in `make-male-head.py`) is long and
+narrow rather than bulbous: a raised nose bridge, light brow ridges, thinner lips, a softly defined jaw and a chin that
+drops a little. The head surface runs about 9 cm below the jaw and fades out by alpha (`transparent` head material), so
+the neck blends into the trapezius.
+
+**Muscles grow as you train.** `growth(workouts)` in `kit/sport/ranks.js` totals the effective sets per muscle over all
+logged workouts (cumulative, never decays; 1 - exp(-sets/120)). `mountBody(...).grow(map)` eases each muscle mesh from a
+lean size (0.92x) to up to 1.07x about its own centre, with less change in height than in girth. The Progress screen
+calls it on load, and says that it is a picture of logged training volume, not a measurement of muscle size.

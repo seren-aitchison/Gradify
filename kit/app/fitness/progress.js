@@ -12,7 +12,7 @@ import { segmentedHtml, wireSegmented, wireAccordion } from "../../ui/disclosure
 import { mountBody } from "../../sport/body-view.js";
 import { heatColour, hex, recovery } from "../../sport/body-intel.js";
 import { MUSCLES } from "../../sport/exercises.js";
-import { ranks, rankColours, newRanks, snapshot, strength30, workoutsThisWeek, weightGoal, TIERS } from "../../sport/ranks.js";
+import { ranks, rankColours, growth, newRanks, snapshot, strength30, workoutsThisWeek, weightGoal, TIERS } from "../../sport/ranks.js";
 import { totals, athleteRank, xpOf, levelOf, streakWeeks, records, weeklyVolume, neglected, imbalances, weightTrend, badges, muscleWeekly } from "../../sport/stats.js";
 import { GOALS, goalCheck } from "../../sport/coach.js";
 import { today, kg1, pct, tag, acc, bar, stat, spark, columns, dayLabel } from "./ui.js";
@@ -116,7 +116,7 @@ export async function drawProgress(root, ctx, { go }) {
   </div>
   <div class="fp-tiles"></div>
   <div class="fp-accs"></div>
-  <p class="fp-credit">3D anatomy: BodyParts3D © DBCLS (CC BY 4.0) via open-anatomy-3d; muscles and HD skull by Z-Anatomy (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>). Modified by Gradify.</p>`;
+  <p class="fp-credit">Your muscles grow on the model as you log more sets. That is a picture of your training volume, not a measurement of muscle size. 3D anatomy: BodyParts3D © DBCLS (CC BY 4.0) via open-anatomy-3d; muscles and HD skull by Z-Anatomy (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>). Modified by Gradify.</p>`;
   const $ = (s) => root.querySelector(s);
 
   // ----- body -----
@@ -150,7 +150,7 @@ export async function drawProgress(root, ctx, { go }) {
       });
       if (gone) { v.dispose(); return; }
       body = v; $(".fp-loading")?.remove(); v.view(st.view); v.spin(true);
-      paint();
+      paint(); v.grow(growth(ctx.workouts));
     } catch (e) { const l = $(".fp-loading"); if (l) l.textContent = "The 3D body needs WebGL, which this device has switched off. Everything below still works."; console.error(e); }
   }
 

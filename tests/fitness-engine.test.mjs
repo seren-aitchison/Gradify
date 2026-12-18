@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { athleteRank, xpOf, levelOf, totals, streakWeeks, records, weeklyVolume, muscleWeekly, neglected, imbalances, weightTrend, LADDER } from "../kit/sport/stats.js";
 import { readiness, todaysPlan, suggestLoad, insights, answer, programme, equipmentOf, KITS } from "../kit/sport/coach.js";
 import { bmr, targets, dayTotals, remaining, recentFoods, suggestFromHistory, waterTarget, ageOf } from "../kit/sport/nutrition.js";
+import { growth } from "../kit/sport/ranks.js";
 import { EXERCISES } from "../kit/sport/exercises.js";
 
 const AT = Date.parse("2026-10-31T12:00:00Z");   // a Saturday
@@ -207,4 +208,13 @@ test("programme requests are recognised in questions", () => {
   assert.deepEqual(programmeRequest("Can you redesign my programme for better shoulder development?"), { goal: "shoulders", days: 4 });
   assert.deepEqual(programmeRequest("build me a 5 day plan to get stronger"), { goal: "strength", days: 5 });
   assert.equal(programmeRequest("What should I train today?"), null);
+});
+
+test("growth is cumulative, per muscle, and saturates below 1", () => {
+  assert.deepEqual(growth([]), {});
+  const few = growth([W(1, sets("bench_press", 3, 8, 60))]), many = growth(Array.from({ length: 40 }, (_, i) => W(i + 1, sets("bench_press", 4, 8, 60))));
+  const k = Object.keys(few).find((x) => x.startsWith("chest_muscles"));
+  assert.ok(k && few[k] > 0 && few[k] < many[k] && many[k] < 1);
+  assert.equal(growth([W(1, sets("bench_press", 3, 8, 60))])[k], growth([W(300, sets("bench_press", 3, 8, 60))])[k]);   // old training still counts
+  assert.equal(few["calf_l"], undefined);
 });
