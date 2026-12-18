@@ -115,3 +115,13 @@ test("pasted paper answers are matched to nicknames; the marking summary counts 
   assert.equal(s.answered, 4); assert.equal(s.marked, 3); assert.equal(s.avg, 42); assert.deepEqual(s.bands, [2, 0, 0, 1]);
   assert.deepEqual(s.criteria.map((c) => [c.criterion, c.pct]), [["B", 0], ["A", 75]], "weakest first");
 });
+
+test("reminders: plain sentences, working hours, and a calendar file with a day-before alert", async () => {
+  const { reminderLines, reminderHour, tasksIcs } = await import("../kit/data/classes.js");
+  const l = reminderLines([{ kind: "marking", classId: "c", class: "9A", task: "Osmosis", count: 1 }, { kind: "questions", classId: "c", class: "9A", count: 3 }, { kind: "due", classId: "c", class: "9A", task: "Cells", due: new Date(Date.now() + 864e5).toISOString().slice(0, 10), done: 1, of: 4 }]);
+  assert.equal(l[0].text, "1 written answer to mark in 9A: Osmosis"); assert.equal(l[1].text, "3 questions from students in 9A"); assert.match(l[2].text, /Cells \(9A\) is due (tomorrow|today): 1 of 4 have done it/);
+  assert.equal(reminderHour(new Date(2027, 0, 6, 9)), true); assert.equal(reminderHour(new Date(2027, 0, 6, 20)), false); assert.equal(reminderHour(new Date(2027, 0, 9, 9)), false, "not at weekends");
+  const ics = tasksIcs([{ id: "a-1", title: "Cells, part 1", due: "2027-02-03" }, { id: "b", title: "Done", due: "2027-02-04", result: { score: 1 } }, { id: "c", title: "No date" }], { name: "9A" });
+  assert.match(ics, /^BEGIN:VCALENDAR/); assert.match(ics, /DTSTART;VALUE=DATE:20270203/); assert.match(ics, /DTEND;VALUE=DATE:20270204/); assert.match(ics, /SUMMARY:Due: Cells\\, part 1/); assert.match(ics, /TRIGGER:-PT15H/);
+  assert.equal((ics.match(/BEGIN:VEVENT/g) || []).length, 1, "finished and undated tasks are left out");
+});

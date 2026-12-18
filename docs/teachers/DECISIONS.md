@@ -14,7 +14,7 @@ These are the audit items I did not build, because each one commits you legally,
 
 ## To do on the real Supabase project (reminder)
 Nothing below has been applied yet; this session couldn't reach the project. Run in this order:
-1. `supabase db push`: applies every pending migration, up to `20261231390000_support_status.sql` (includes `20261231230000_delete_my_account.sql`).
+1. `supabase db push`: applies every pending migration, up to `20261231400000_class_reminders.sql` (the full checklist is in `docs/SUPABASE-TODO.md`) (includes `20261231230000_delete_my_account.sql`).
 2. `supabase functions deploy delete-account`.
 Until step 1 is done, the newest class screens (copy a class, opens-on date, student questions, game tasks) and "Delete my account" will show errors.
 
@@ -141,3 +141,9 @@ The activity log records task, student, feedback, setting and assistant changes 
 
 - Built: a "Continue with Microsoft" button on the welcome, account and save screens, using Supabase's `azure` provider. Like Google, it stays hidden until the project reports the provider as on, so nothing breaks before setup. Setup steps are in `docs/SIGN-IN.md`; they happen in Azure and the Supabase dashboard and I could not do or test them from here, so Microsoft sign-in is untested end to end.
 - Not built: sign-in for students (they stay nickname-only by design), Google Classroom or Microsoft roster sync (needs school-approved API access and a decision on real names for under-13s), and school SSO (phase 12).
+
+## Reminders
+
+- **Students have no account and no email**, so a server cannot message them. The honest channel that works today is a calendar file: one tap adds every unfinished due date to their phone's calendar with an alert at 9am the day before.
+- **Teachers** get a "Needs you" list computed when they open Classes (`class_reminders`), plus an optional browser notification, once a day, only if something is waiting, only on weekdays 7am to 7pm, and only while Gradify is open. Wording is plain and never about guilt or streaks.
+- **Not built, and why:** push to a closed app and email both need a sender running on a schedule (the `push-send` function, its keys, a Supabase scheduled job, and an email provider). Parent reminders also need parent contact details, which Gradify deliberately does not hold. The full list of Supabase steps is in `docs/SUPABASE-TODO.md`.

@@ -102,6 +102,7 @@ export const teacher = (store) => ({
   status: () => rpc(store, "status_public"),
   statusPost: (title, severity, body) => rpc(store, "status_post", { p_title: title, p_severity: severity, p_body: body }),
   statusUpdate: (id, state, body) => rpc(store, "status_update", { p_incident: id, p_state: state, p_body: body }),
+  reminders: async () => list(await rpc(store, "class_reminders")),
   schedule: (id) => rpc(store, "class_schedule_get", { p_class: id }),
   scheduleSet: (id, on, every, size, mode, dueDays) => rpc(store, "class_schedule_set", { p_class: id, p_enabled: !!on, p_every: every, p_size: size, p_mode: mode, p_due_days: dueDays }),
   scheduleNow: (id) => rpc(store, "class_schedule_now", { p_class: id }),
@@ -238,4 +239,31 @@ export function markingSummary(w) {
   const bands = [0, 0, 0, 0]; for (const a of marked) bands[Math.max(0, Math.min(3, Math.ceil((a.mark / max) * 4) - 1))]++;
   const crit = new Map(); for (const a of w.answers) for (const c of a.ai_criteria || []) { const k = c.criterion; const r = crit.get(k) || { criterion: k, earned: 0, available: 0 }; r.earned += c.marks_earned; r.available += c.marks_available; crit.set(k, r); }
   return { answered: w.answers.length, marked: n, avg, bands, criteria: [...crit.values()].map((c) => ({ ...c, pct: c.available ? Math.round((c.earned / c.available) * 100) : null })).sort((a, b) => (a.pct ?? 101) - (b.pct ?? 101)) };
+}
+
+// ---------- Reminders ----------
+/** Plain sentences for the reminders the database found. Pure. */
+export function reminderLines(items) {
+  const n = (c, one, many) => `${c} ${c === 1 ? one : many}`;
+  return (items || []).map((r) => {
+    if (r.kind === "marking") return { href: `#/classes/${r.classId}`, text: `${n(r.count, "written answer", "written answers")} to mark in ${r.class}: ${r.task}` };
+    if (r.kind === "questions") return { href: `#/classes/${r.classId}`, text: `${n(r.count, "question", "questions")} from students in ${r.class}` };
+    return { href: `#/classes/${r.classId}`, text: `${r.task} (${r.class}) is due ${dueWord(r.due)}: ${r.done} of ${r.of} have done it` };
+  });
+}
+const dueWord = (d, today = new Date()) => { const t = Date.UTC(today.getFullYear(), today.getMonth(), today.getDate()), x = Date.parse(`${String(d).slice(0, 10)}T00:00:00Z`), days = Math.round((x - t) / 86400000); return days <= 0 ? "today" : days === 1 ? "tomorrow" : `in ${days} days`; };
+/** Whether a reminder may pop up on this device now: weekdays, 7am to 7pm, local time. Pure. */
+export const reminderHour = (now = new Date()) => { const day = now.getDay(), h = now.getHours(); return day !== 0 && day !== 6 && h >= 7 && h < 19; };
+
+/** A calendar file (.ics) with one all-day event per task that has a due date, and a reminder at 9am the day before. Pure. */
+export function tasksIcs(tasks, { name = "Class work", now = new Date() } = {}) {
+  const esc2 = (t) => String(t ?? "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
+  const fold = (l) => (l.length <= 74 ? l : l.match(/.{1,74}/g).join("\r\n "));
+  const stamp = now.toISOString().replace(/[-:]/g, "").replace(/\.\d+/, "");
+  const ev = (tasks || []).filter((t) => /^\d{4}-\d{2}-\d{2}/.test(String(t.due || "")) && !t.result).map((t) => {
+    const d = String(t.due).slice(0, 10).replace(/-/g, ""), next = new Date(Date.parse(`${String(t.due).slice(0, 10)}T00:00:00Z`) + 86400000).toISOString().slice(0, 10).replace(/-/g, "");
+    return ["BEGIN:VEVENT", `UID:task-${String(t.id).replace(/\W/g, "")}@getgradify.com`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${d}`, `DTEND;VALUE=DATE:${next}`, `SUMMARY:${esc2(`Due: ${t.title}`)}`, `DESCRIPTION:${esc2(`Set by your teacher in ${name}.`)}`,
+      "BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${esc2(`${t.title} is due tomorrow`)}`, "TRIGGER:-PT15H", "END:VALARM", "END:VEVENT"].map(fold).join("\r\n");
+  });
+  return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Gradify//Class work//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", `X-WR-CALNAME:${esc2(name)}`, ...ev, "END:VCALENDAR"].join("\r\n");
 }

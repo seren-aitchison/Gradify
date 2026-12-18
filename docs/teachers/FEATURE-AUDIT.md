@@ -73,7 +73,7 @@
 |---|---|---|
 | Message to the class | ✅ | P0 |
 | Per-student private comment; student can ask a question | ✅ (teacher comment; student asks per task, teacher replies) | P1 |
-| Push and email reminders for due work (student and parent) | ❌ | P0 |
+| Push and email reminders for due work (student and parent) | 🟡 (students: "Add due dates to my calendar" downloads a calendar file with a reminder at 9am the day before, so it works on any phone with no account. Teachers: a "Needs you" list on Classes (answers to mark, questions waiting, work due soon that under half the class has done) with an optional once-a-day browser notification while Gradify is open, weekdays 7am to 7pm. Not built: push to a closed app, email, parent reminders; they need a sender and a schedule) | P0 |
 | Class stream / announcements history | ✅ (every new message is kept; students see the latest five) | P2 |
 
 ## 6. School and trust (what a head of IT / DPO asks)
@@ -96,7 +96,7 @@
 | "My tasks" with due chips and progress | ✅ | P0 |
 | Streaks and rewards for completing set work (not just individual study) | 🟡 (a plain "days of set work this week" count, deliberately not a streak: Gradify has no streak-pressure copy; rewards not built) | P1 |
 | Offline: do set work on the bus, sync later | ❌ | P1 |
-| Notifications on the phone | ❌ | P0 |
+| Notifications on the phone | 🟡 (the calendar-file reminder above works on phones today; true push needs the Capacitor app and the push-send function, see docs/SUPABASE-TODO.md) | P0 |
 
 ## 8. The order we should build
 1. **Per-student page + teacher comments + more task types** (set a quiz/mock/lesson, not only cards). This is the biggest gap to Educake/Sparx/Seneca.
