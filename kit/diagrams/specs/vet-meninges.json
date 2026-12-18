@@ -1,0 +1,61 @@
+{
+ "id": "vet-meninges",
+ "renderer": "layers",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The vertebral column and spinal cord",
+ "title": "The meninges, outside to inside",
+ "caption": "CSF lies in the subarachnoid space.",
+ "alt": "From outside in: epidural space (fat); dura mater; arachnoid; subarachnoid space with CSF; pia mater on the cord.",
+ "description": [
+  "Epidural.",
+  "Dura.",
+  "Arachnoid.",
+  "CSF.",
+  "Pia."
+ ],
+ "terms": [
+  "dura mater",
+  "arachnoid",
+  "pia mater",
+  "epidural space",
+  "subarachnoid space"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "arrowLabel": "outside → inside",
+ "expect": [
+  "Epidural space",
+  "Dura mater",
+  "Arachnoid",
+  "Subarachnoid space",
+  "Pia mater"
+ ],
+ "items": [
+  {
+   "label": "Epidural space",
+   "detail": "fat, between bone and dura",
+   "colour": "a1"
+  },
+  {
+   "label": "Dura mater",
+   "detail": "tough",
+   "colour": "a3"
+  },
+  {
+   "label": "Arachnoid",
+   "detail": "",
+   "colour": "a4"
+  },
+  {
+   "label": "Subarachnoid space",
+   "detail": "CSF",
+   "colour": "a5"
+  },
+  {
+   "label": "Pia mater",
+   "detail": "on the cord",
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "vet-avian-skeleton",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "Avian anatomy",
+ "title": "Avian skeletal adaptations",
+ "caption": "A fracture of a pneumatic bone can connect the airways to the outside.",
+ "alt": "Bird skeleton in the centre with five adaptations: pneumatic bones; fused notarium and synsacrum; pygostyle; keel for flight muscles; medullary bone for eggshell calcium.",
+ "description": [
+  "Pneumatic.",
+  "Fused.",
+  "Pygostyle.",
+  "Keel.",
+  "Medullary bone."
+ ],
+ "terms": [
+  "pneumatic",
+  "notarium",
+  "synsacrum",
+  "pygostyle",
+  "keel",
+  "medullary bone"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Bird skeleton"
+ },
+ "arms": [
+  {
+   "label": "Pneumatic bones",
+   "dir": 0
+  },
+  {
+   "label": "Notarium, synsacrum",
+   "dir": 72
+  },
+  {
+   "label": "Pygostyle",
+   "dir": 144
+  },
+  {
+   "label": "Keel",
+   "note": "flight muscles",
+   "dir": 216
+  },
+  {
+   "label": "Medullary bone",
+   "note": "eggshell Ca",
+   "dir": 288
+  }
+ ]
+}

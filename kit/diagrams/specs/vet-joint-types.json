@@ -1,0 +1,92 @@
+{
+ "id": "vet-joint-types",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The skeleton and joints compared",
+ "title": "Synovial joint shapes, with examples",
+ "caption": "The domestic shoulder lacks strong collateral ligaments.",
+ "alt": "Five shapes: hinge (elbow, equine fetlock); ball-and-socket (hip, shoulder); pivot (atlantoaxial); condylar (stifle); plane (between carpal bones).",
+ "description": [
+  "Hinge.",
+  "Ball-and-socket.",
+  "Pivot.",
+  "Condylar.",
+  "Plane."
+ ],
+ "terms": [
+  "hinge",
+  "ball-and-socket",
+  "pivot",
+  "condylar",
+  "plane"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Hinge",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Elbow, equine fetlock",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ball-and-socket",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Hip, shoulder",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pivot",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Atlantoaxial",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Condylar",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Stifle",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Plane",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Between carpal bones",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

@@ -21,12 +21,14 @@ P: In a person standing upright, "anterior" (front) and "ventral" (belly side) p
 - **Palmar** (back of the forelimb distal to the carpus) and **plantar** (back of the hindlimb distal to the tarsus). Above those joints, caudal is used.
 - **Axial** and **abaxial**: towards or away from the axis of the limb, which runs between digits III and IV in ruminants and pigs. In the horse, with one digit, medial and lateral are used instead.
 - **Superficial** and **deep**; **internal** and **external** (for cavities and organs).
+D: vet-direction-terms
 H: Planes and positions
 - The **median plane** divides the body into equal left and right halves; a **sagittal plane** is any plane parallel to it (a paramedian plane).
 - A **transverse plane** cuts across the body or a limb at right angles to its long axis.
 - A **dorsal plane** runs parallel to the back, dividing dorsal from ventral (the equivalent of the human frontal or coronal plane).
 - Recumbency: **sternal** (lying on the sternum), **lateral** (on its side, named for the side down, e.g. right lateral) and **dorsal** (on its back).
 P: Radiographic projections are named from the entry point to the exit point of the X-ray beam: a **ventrodorsal** (VD) thoracic view enters the ventral surface with the animal on its back; a **dorsopalmar** (DPa) view of a horse's fetlock enters the dorsal surface; a **lateromedial** view enters from the lateral side.
+D: vet-planes-projections
 X: A radiology report on a horse's left fore reads: "a fragment at the dorsoproximal aspect of the proximal phalanx, seen on the lateromedial projection". Where is it?
 > Proximal phalanx: the long pastern bone (first phalanx) of the left forelimb.
 > Dorsoproximal: on its front (dorsal) surface, at the end nearest the fetlock (proximal).
@@ -36,6 +38,7 @@ K: Describe direction relative to the animal, not to the room or table: rostral 
 !: Using anterior and posterior for the limbs or trunk of a quadruped. In veterinary anatomy they are reserved for the eye (the anterior chamber, the posterior segment) and a few human-derived terms; elsewhere they are ambiguous.
 H: Everyday and anatomical names
 P: Owners and practitioners use traditional names that do not match the anatomy, and a vet must translate both ways: the horse's "knee" is the **carpus** and its "hock" the **tarsus**; the true knee is the **stifle**; the "fetlock" is the metacarpophalangeal joint; the dog's "wrist" is the carpus and its "dewclaw" is digit I. A clear clinical record uses the anatomical term.
+D: vet-everyday-names
 EV: established | The NAV terms are the internationally agreed standard for veterinary anatomical description and are used in UK veterinary teaching, imaging and publications.
 EV: contested | Some colloquial and anatomical names are still used inconsistently in practice (for example "knee" for the equine carpus), and teaching differs in how strictly it insists on NAV forms.
 T: Palmar | The caudal surface of the forelimb distal to the carpus (plantar is the equivalent surface of the hindlimb distal to the tarsus)
@@ -65,13 +68,16 @@ H: Bones and how they grow
 P: The **axial skeleton** is the skull, vertebral column, ribs and sternum; the **appendicular skeleton** is the limbs and their girdles. Domestic mammals have lost or reduced the clavicle (the cat keeps a small one embedded in muscle; the horse and ruminants have none), so the forelimb is attached to the trunk only by muscles, a **synsarcosis**. A third group, the **splanchnic** (visceral) skeleton, forms in soft tissue: the os penis of the dog and the ossa cordis in the heart of cattle.
 - **Long bones** (femur, humerus, metacarpals), **short bones** (carpal and tarsal bones), **flat bones** (scapula, skull), **irregular bones** (vertebrae), **sesamoid bones** (in tendons: the patella, the equine proximal sesamoids and navicular bone) and **pneumatic bones** containing air spaces (the frontal bone in cattle, many bones in birds).
 P: A long bone has a shaft (**diaphysis**) of compact bone around a marrow cavity, and ends (**epiphyses**) of cancellous bone capped with articular cartilage. In the young animal a cartilage **physis** (growth plate) between them produces lengthwise growth by endochondral ossification, then closes at an age that varies with bone, species and breed. The **periosteum** covers the outside and is the source of callus after a fracture.
+D: vet-long-bone
 !: Forgetting the open physis. In a young animal it is mechanically weaker than the surrounding bone and ligaments, so trauma that would sprain an adult joint often fractures the growth plate instead (Salter–Harris fractures), with a risk of shortened or angular growth.
 H: Joints
 - **Fibrous joints**: bones joined by connective tissue with little movement, such as skull sutures and the syndesmosis between the equine splint bones and cannon bone.
 - **Cartilaginous joints**: joined by cartilage, such as the pelvic symphysis and the intervertebral joints between vertebral bodies.
 - **Synovial joints**: a cavity enclosed by a joint capsule whose inner synovial membrane secretes **synovial fluid**, with articular (hyaline) cartilage on the bone ends; often with collateral ligaments, menisci (the stifle) or intra-articular ligaments.
 P: Synovial joints are classed by shape: hinge (ginglymus, the elbow and equine fetlock), ball-and-socket (spheroidal, the hip and shoulder), pivot (trochoid, the atlantoaxial joint), condylar (the stifle) and plane (between carpal bones). The shoulder of domestic mammals has no strong collateral ligaments of the human kind and relies largely on surrounding muscles and their tendons for stability. The horse's hip has an **accessory ligament** of the femoral head, which limits abduction: the horse kicks mainly backwards and to the side in a narrow arc, and rarely luxates the hip.
+D: vet-joint-types
 H: Comparative skeletal formulae
+D: vet-vertebral-formulae
 E: Dog and cat: C7 T13 L7 S3 Cd about 20 :: vertebral formula; the cat's caudal count varies with breed (the Manx has few or none)
 E: Horse: C7 T18 L6 S5 Cd about 15–21 :: some horses (often Arabians) have 5 lumbar vertebrae
 E: Ox: C7 T13 L6 S5 Cd about 18–20; sheep: C7 T13 L6–7 S4 Cd variable; pig: C7 T14–15 L6–7 S4 Cd about 20 :: thoracic count equals the pairs of ribs
@@ -110,12 +116,14 @@ P: A skeletal muscle is a bundle of **fascicles**, each a bundle of multinucleat
 - **Origin** and **insertion**: the usually fixed and the usually moving attachments; which is which depends on whether the limb is weight-bearing.
 - **Synovial bursa**: a fluid-filled sac where a tendon passes over bone (the navicular bursa of the horse; the olecranon bursa).
 - **Tendon sheath**: a bursa wrapped around a tendon along its length, as in the digital flexor tendon sheath at the equine fetlock.
+D: vet-muscle-wraps
 H: Architecture and fibre types
 P: Muscles with long parallel fibres shorten far and fast; **pennate** muscles, with short fibres set at an angle to the tendon, pack in more fibres and generate greater force over a shorter range. The horse's distal limb takes this to an extreme: muscles sit high on the limb, near the body, and long tendons run down to the hoof, so the lower limb is light and can swing quickly. Some muscles have become almost entirely tendon: the equine **suspensory ligament** is the interosseous muscle, now nearly all collagen.
 - **Type I** (slow-twitch, oxidative): fatigue-resistant, used for posture and endurance.
 - **Type IIA** (fast-twitch, oxidative-glycolytic): intermediate; increased by endurance training.
 - **Type IIX** (fast, glycolytic): powerful, fatigable; the horse's sprint muscles are rich in type II fibres. (Small rodents also have type IIB; most domestic mammals have little or none.)
 P: Species and breed differ: Thoroughbreds and Quarter Horses have a higher proportion of fast fibres in the gluteal muscles than draught breeds, and the dog's muscles are notably oxidative, suited to sustained trotting.
+D: vet-fibre-types
 X: Choosing an intramuscular injection site in a horse (illustrative reasoning, not a procedure guide).
 > The lateral neck has a triangle bounded by the nuchal ligament dorsally, the cervical vertebrae ventrally and the scapula caudally; injecting within it avoids the ligament, the vertebrae and the major vessels.
 > The semitendinosus and semimembranosus in the caudal thigh are alternatives, but an abscess there drains poorly, and a kick risk to the handler is high.
@@ -154,12 +162,14 @@ H: Bones, joints and attachment
 - The limb hangs from the trunk in a muscular sling: **serratus ventralis** is the main weight-bearing muscle, helped by the pectorals, trapezius, rhomboideus, brachiocephalicus and latissimus dorsi.
 - The pads (digital, metacarpal and carpal) are thick, keratinised skin over fat and connective tissue.
 P: The cat differs: it keeps a small clavicle in the brachiocephalicus, has a **supracondylar foramen** in the distal humerus through which the median nerve and brachial artery pass, and its forearm rotates (pronates and supinates) far more freely than the dog's, which suits climbing and catching prey. Cats have retractile claws, held sheathed by elastic dorsal ligaments and protruded by the deep digital flexor.
+D: vet-cat-forelimb
 H: Nerves of the forelimb
 P: The **brachial plexus** arises from spinal nerves C6 to T2 and runs through the axilla. Its main branches:
 - **Suprascapular** (C6–C7): supraspinatus and infraspinatus; injury causes shoulder muscle atrophy.
 - **Musculocutaneous** (C6–C8): biceps brachii and brachialis; flexes the elbow.
 - **Radial** (C7–T2): triceps and the extensors of the carpus and digits; essential for weight-bearing.
 - **Median** and **ulnar** (C8–T2): flexors of the carpus and digits, and sensation to the palmar paw.
+D: vet-brachial-plexus
 X: A dog is hit by a car and drags its forelimb, standing on the dorsum of the paw with the elbow dropped. Which nerve is most likely injured?
 > The dog cannot extend the elbow (dropped elbow) or the carpus and digits (knuckling onto the dorsum of the paw).
 > The triceps and the carpal and digital extensors are supplied by the radial nerve, so a high radial nerve or brachial plexus root injury is suspected.
@@ -169,6 +179,7 @@ H: Clinically important sites
 - **Elbow dysplasia** is a group of developmental conditions of the canine elbow: fragmented medial coronoid process, ununited anconeal process, osteochondrosis of the humeral condyle and joint incongruity. It is common in young large breeds and is screened for under the BVA/KC Elbow Dysplasia Scheme.
 - The **cephalic vein** runs on the cranial (dorsal) surface of the forearm and is a common site for intravenous catheters and blood sampling; the **accessory cephalic vein** lies on the dorsum of the carpus.
 - The **axillary lymph node** drains the thoracic wall and cranial mammary glands, which matters for staging mammary tumours.
+D: vet-elbow-dysplasia
 !: Assuming the cat's humerus is the same as the dog's. The feline supracondylar foramen carries the median nerve and brachial artery, so fracture repair of the distal humerus must avoid them.
 EV: established | Elbow dysplasia has a substantial heritable component, which is the basis for breed screening schemes.
 EV: contested | The relative contributions of genetics, rapid growth, diet and exercise to fragmented medial coronoid process, and its exact mechanism (joint incongruity versus primary cartilage disease), are still debated.
@@ -199,14 +210,17 @@ H: Bones and joints
 - Two **proximal sesamoid bones** sit behind the **fetlock** (metacarpophalangeal) joint.
 - The **proximal phalanx** (long pastern, P1), **middle phalanx** (short pastern, P2) and **distal phalanx** (pedal or coffin bone, P3) form the **pastern** (proximal interphalangeal) and **coffin** (distal interphalangeal) joints.
 - The **navicular bone** (distal sesamoid) lies behind the coffin joint; the deep digital flexor tendon runs over it, cushioned by the **navicular bursa**.
+D: vet-equine-digit
 H: Tendons and the suspensory apparatus
 P: On the palmar surface run the **superficial digital flexor tendon** (SDFT), which inserts on P1 and P2, and the **deep digital flexor tendon** (DDFT), which runs deeper and inserts on P3. Each has an **accessory ligament** ("check ligament"): the SDFT's from the radius above the carpus, the DDFT's from the palmar carpal ligament below it. These let the tendons carry load without continuous muscle effort. The **suspensory ligament** runs from the proximal cannon to the sesamoids and continues as the distal sesamoidean ligaments and extensor branches; together with the sesamoids it forms the **suspensory apparatus**, a sling that stops the fetlock collapsing.
 P: Dorsally, the **common digital extensor** tendon (forelimb; the long digital extensor in the hindlimb) inserts on P3. The **digital flexor tendon sheath** wraps the flexor tendons at the back of the fetlock.
+D: vet-flexor-tendons
 K: At the gallop the fetlock sinks under load, stretching the SDFT and suspensory ligament, which store and return elastic energy. The SDFT in its mid-metacarpal region is the commonest site of tendon strain in racehorses.
 H: The hoof
 - **External**: the **wall** (toe, quarters, heels), bending into the **bars**; the **sole**; the **frog**, a wedge of soft horn; the **white line** (zona alba), where wall meets sole, a key landmark for farriers.
 - **Internal**: the **coronary band** (coronary corium) produces the wall, which grows down from it; the **laminar corium** carries about 550–600 **dermal laminae** that interdigitate with the epidermal laminae of the wall, each primary lamina bearing many secondary laminae; this **suspensory apparatus of the distal phalanx** holds P3 inside the hoof capsule.
 - The **digital cushion** and the **lateral (ungular) cartilages** in the heel absorb concussion and help pump blood out of the foot.
+D: vet-hoof-layers
 X: A horse with laminitis has a bounding digital pulse and the pedal bone is seen on radiographs to have rotated. Explain the anatomy.
 > The digital arteries run over the abaxial surfaces of the sesamoids at the fetlock, where their pulse can be felt; inflammation in the foot increases it.
 > In laminitis the lamellar attachment fails. The DDFT pulls on the palmar P3 while the weakened dorsal laminae cannot resist, so the tip of P3 rotates away from the hoof wall, or the whole bone sinks.
@@ -241,8 +255,10 @@ H: Bones, joints and muscles
 - The **femur** meets the pelvis at the hip; the **stifle** joins femur, **patella** and **tibia**; the **hock** (tarsus) includes the **talus** and the **calcaneus**, whose tuber is the insertion of the common calcanean (Achilles) tendon.
 - **Quadriceps femoris** extends the stifle through the patella and patellar ligament; the **hamstrings** (biceps femoris, semitendinosus, semimembranosus) extend the hip and help propulsion; **gastrocnemius** and the superficial digital flexor extend the hock.
 P: The **femoral nerve** (L4–L6) supplies the quadriceps; its loss makes the stifle collapse and abolishes the patellar reflex. The **sciatic nerve** (L6–S1, with S2 in some dogs) leaves the pelvis behind the hip and divides into the **tibial** nerve (hock extensors, digital flexors) and the **common fibular (peroneal)** nerve (hock flexors, digital extensors). Fibular injury makes the dog knuckle onto the dorsum of the hind paw.
+D: vet-hindlimb-nerves
 H: The stifle
 P: The stifle is a condylar joint whose bones fit poorly; stability comes from the **cranial and caudal cruciate ligaments**, the collateral ligaments, the **medial and lateral menisci** and the joint capsule. The **cranial cruciate ligament** runs from the caudal lateral femur to the cranial tibia and stops the tibia sliding forward and rotating inwards. Dogs have one patellar ligament; horses and cattle have three (medial, middle and lateral).
+D: vet-stifle-stability
 X: A dog has a positive cranial drawer sign. What does it mean?
 > With the femur held still, the tibia can be pushed cranially relative to it.
 > The cranial cruciate ligament normally prevents this, so it is torn or stretched.
@@ -251,6 +267,7 @@ K: The cranial cruciate ligament prevents cranial translation and internal rotat
 H: The equine stay apparatus
 P: A horse can stand for hours with little muscular effort and can doze standing up. In the forelimb, the **biceps brachii** and its tendinous **lacertus fibrosus**, which joins the extensor carpi radialis, keep the shoulder and carpus extended; the check ligaments, flexor tendons and suspensory apparatus support the fetlock and pastern.
 P: In the hindlimb two mechanisms work together. The **reciprocal apparatus** links stifle and hock so they flex and extend together: the **fibularis (peroneus) tertius** cranially and the **superficial digital flexor** caudally are almost entirely tendinous. **Locking of the patella**: by rotating the patella, the horse hooks the **medial patellar ligament** and parapatellar fibrocartilage over the enlarged **medial trochlear ridge** of the femur, locking the stifle in extension. With the stifle locked, the reciprocal apparatus also locks the hock, and the horse rests one hindlimb at a time.
+D: vet-stay-apparatus
 !: Confusing the reciprocal apparatus with patellar locking. The reciprocal apparatus ties the stifle and hock together; patellar locking fixes the stifle, and only together do they hold the whole hindlimb. Failure to unlock is upward fixation of the patella.
 EV: established | The equine stay apparatus, including patellar locking over the medial trochlear ridge, lets horses stand for long periods with minimal muscular effort.
 EV: contested | Why canine cranial cruciate ligament disease is so common, and the relative roles of tibial plateau angle, conformation, genetics, obesity and immune-mediated change, is still debated.
@@ -282,11 +299,13 @@ H: Structure of the digit
 - Each digit has a proximal, middle and distal phalanx and a **distal sesamoid** (navicular) bone; the deep digital flexor tendon inserts on the distal phalanx, the **pedal bone**.
 - The **claw capsule** has a wall (abaxial and axial), a sole and a soft heel (the bulb). The **white line** joins wall and sole; the **corium** (dermis) beneath produces the horn and is attached by laminae, less elaborate than the horse's.
 - The **digital cushion**, pads of fat and connective tissue in the heel, absorbs concussion beneath the pedal bone.
+D: vet-bovine-digits
 H: Load and lesions
 P: In the hindlimb the **lateral claw** carries more of the load than the medial, especially on hard floors and when the udder is full, so it overgrows and is the commonest site of horn lesions. In the forelimb the medial claw is more often affected. Around calving, hormonal changes loosen the suspensory tissues of the pedal bone, and the digital cushion is thinner in thin cows and heifers, so the bone can sink and press on the corium.
 - **Sole ulcer**: classically at the sole–heel junction, towards the axial side of the lateral hind claw, beneath the flexor tuberosity of the pedal bone, where the corium is compressed.
 - **White line disease**: separation and infection of the white line, usually in the abaxial wall near the heel, where the white line is weakest.
 - **Digital dermatitis**: an infectious skin lesion (treponemes are strongly implicated) at the skin–horn junction, usually on the plantar aspect between the heel bulbs.
+D: vet-claw-lesions
 X: A dairy cow is lame on the right hind, and the foot trimmer finds a red, bleeding area of sole near the heel of the lateral claw, towards the axial side. Explain the anatomy.
 > The lateral hind claw bears more load, especially on concrete, so its horn is overgrown and the heel overloaded.
 > The pedal bone's flexor tuberosity lies above this site; if the bone has sunk, it pinches the corium between bone and horn.
@@ -321,11 +340,14 @@ PRE: The skeleton and joints compared
 H: Vertebrae and discs
 P: A vertebra has a **body** ventrally and an **arch** dorsally enclosing the **vertebral canal**, with a dorsal **spinous process**, **transverse processes** and articular processes forming synovial facet joints. The **atlas** (C1) and **axis** (C2) are specialised: the atlas rotates on the dens of the axis. Thoracic vertebrae carry tall spines (the withers in the horse) and rib facets; lumbar vertebrae have long transverse processes.
 P: Between vertebral bodies lies the **intervertebral disc**: a gelatinous **nucleus pulposus** inside a fibrous **annulus fibrosus**, thinner dorsally, towards the spinal cord. In chondrodystrophic breeds (dachshund, French bulldog, Pekingese) the nucleus degenerates early into cartilage-like material and can burst through the annulus (**Hansen type I extrusion**), often at the thoracolumbar junction. In older, larger dogs the annulus bulges slowly (**Hansen type II protrusion**).
+D: vet-disc-structure
 K: Between about T2 and T10 the dog's rib heads are joined across the disc by an **intercapital ligament**, so disc extrusions are rare in the cranial thoracic spine; they cluster at T11–L2 and in the neck.
 H: Spinal cord and meninges
 - Three meninges: the tough **dura mater**, the **arachnoid** and the **pia mater** on the cord. Cerebrospinal fluid (CSF) lies in the subarachnoid space; fat fills the **epidural space** between dura and bone.
 - The cord grows less than the column, so cord segments lie cranial to their vertebrae in the caudal spine, and the nerve roots run caudally to form the **cauda equina**.
 - The **cervical intumescence** (C6–T2) supplies the forelimbs; the **lumbar intumescence** (L4–S3) supplies the hindlimbs, pelvic organs and tail.
+D: vet-cord-ends
+D: vet-meninges
 E: Dog: the cord ends at about L6 (the dural sac about L7) :: some variation with size; it reaches further caudally in small dogs
 E: Cat: the cord ends at about L7 and the dural sac may extend into the sacrum :: so a lumbosacral needle is more likely to enter CSF in a cat
 E: Horse and ox: the cord ends in the sacrum :: caudal epidural injection is made at the sacrococcygeal or first intercoccygeal space, well behind the cord
@@ -363,8 +385,10 @@ H: The skull
 P: The **cranium** encloses the brain; the **face** carries the nasal cavity, the orbits and the jaws. The **paranasal sinuses** are air spaces that lighten the skull: the horse has extensive maxillary sinuses into which the roots of its caudal cheek teeth project, so tooth-root infection can cause sinusitis and a one-sided nasal discharge. The ox's **frontal sinus** extends into the horn core, so dehorning an adult opens the sinus.
 - **Dolichocephalic** skulls are long and narrow (greyhound); **mesaticephalic**, medium (Labrador); **brachycephalic**, short and wide (pug, bulldog, Persian cat).
 - Brachycephaly shortens the facial bones without proportionally reducing the soft tissues, crowding the airway and teeth: the basis of **brachycephalic obstructive airway syndrome** (BOAS) and of rotated, crowded teeth.
+D: vet-skull-types
 H: Teeth
 P: A tooth has a **crown** of enamel and a **root** covered in cementum, held in its alveolus by the **periodontal ligament**; dentine surrounds the **pulp** with its nerves and vessels. **Brachydont** teeth (carnivores, pigs, ruminant incisors) stop growing once formed. **Hypsodont** teeth (equine and ruminant cheek teeth) have long reserve crowns that erupt continuously as the surface wears. Rabbit and rodent incisors, and rabbit cheek teeth, are **elodont**: they grow throughout life with open roots.
+D: vet-dental-formulae
 E: Dog: 2 × (I 3/3, C 1/1, P 4/4, M 2/3) = 42 :: deciduous 28
 E: Cat: 2 × (I 3/3, C 1/1, P 3/2, M 1/1) = 30 :: deciduous 26
 E: Horse: 2 × (I 3/3, C 1/1, P 3–4/3, M 3/3) = 36–44 :: canines usually only in males; the "wolf tooth" is P1
@@ -372,6 +396,7 @@ E: Ox and sheep: 2 × (I 0/3, C 0/1, P 3/3, M 3/3) = 32 :: no upper incisors (a 
 E: Pig: 2 × (I 3/3, C 1/1, P 4/4, M 3/3) = 44; rabbit: 2 × (I 2/1, C 0/0, P 3/2, M 3/3) = 28 :: the rabbit's second upper incisors are the small "peg teeth"
 H: Naming teeth: the modified Triadan system
 P: Each tooth gets a three-digit number. The first digit is the quadrant: 1 upper right, 2 upper left, 3 lower left, 4 lower right (5 to 8 for deciduous teeth). The next two digits count from the midline: incisors 01–03, the canine always 04, the first molar always 09. Where a species has fewer teeth, numbers are skipped so the "rule of 4 and 9" still holds.
+D: vet-triadan
 X: Name the dog's upper and lower carnassial teeth.
 > The upper carnassial is the fourth upper premolar. Upper right is quadrant 1; premolars are 05–08, so P4 is 08: tooth **108** (and 208 on the left).
 > The lower carnassial is the first lower molar, always 09: on the lower right, **409** (and 309 on the left).
@@ -411,11 +436,14 @@ H: The cranial nerves
 - **I Olfactory**: smell. **II Optic**: vision. **III Oculomotor**: most extraocular muscles and pupil constriction (parasympathetic). **IV Trochlear**: dorsal oblique muscle.
 - **V Trigeminal**: sensation to the face; motor to the muscles of mastication. **VI Abducens**: lateral rectus and retractor bulbi. **VII Facial**: muscles of facial expression, including eyelid closure; taste, lacrimal and salivary glands.
 - **VIII Vestibulocochlear**: hearing and balance. **IX Glossopharyngeal** and **X Vagus**: swallowing; the vagus also carries parasympathetic supply to thoracic and abdominal viscera. **XI Accessory**: neck muscles (trapezius, part of the brachiocephalicus). **XII Hypoglossal**: the tongue.
+D: vet-cranial-nerves
 H: Testing them
 - **Menace response**: a threatening gesture makes the animal blink; afferent II, efferent VII, via the visual cortex and cerebellum. It is learned and may be absent in young animals until about 10–12 weeks.
 - **Pupillary light reflex**: light in one eye constricts both pupils; afferent II, efferent III (parasympathetic). A blind animal with an intact reflex may have a lesion beyond the optic tracts, in the forebrain.
 - **Palpebral reflex**: touching the eyelids causes a blink; afferent V, efferent VII.
 - **Horner's syndrome**: loss of sympathetic supply to the eye causes miosis, ptosis, enophthalmos and third eyelid protrusion; the pathway runs from the brainstem down the cord to T1–T3, back up the neck in the vagosympathetic trunk and through the middle ear.
+D: vet-horner
+D: vet-cn-reflexes
 X: A horse has nosebleeds, difficulty swallowing and a drooping upper eyelid on the left. Why might the guttural pouch be involved?
 > The guttural pouches are paired air-filled diverticula of the auditory tubes, found in horses and a few related species, lying in the caudal head.
 > Their walls carry cranial nerves IX, X, XI and XII, the sympathetic trunk and the internal carotid artery.
@@ -449,11 +477,14 @@ PRE: The skeleton and joints compared
 H: The thoracic cavity
 P: The thorax is bounded by the thoracic vertebrae, ribs and sternum, and caudally by the dome of the **diaphragm**, which bulges far forward, so much of the liver and stomach lie within the rib cage. Each lung sits in a **pleural sac**: visceral pleura on the lung, parietal pleura on the wall, with a thin film of fluid between. The **mediastinum** is the partition between the two sacs, containing the heart, trachea, oesophagus, great vessels, thymus and lymph nodes.
 P: In the dog and the horse the caudal mediastinum is thin and often fenestrated, so fluid, pus or air on one side can spread to the other (bilateral pneumothorax or pleural effusion). In ruminants the mediastinum is thicker and more often complete, so pleural disease can stay one-sided.
+D: vet-mediastinum
 H: The heart
 - Four chambers: the **right atrium** receives systemic venous blood through the cranial and caudal venae cavae; the **right ventricle** pumps it through the **pulmonary valve** to the lungs; the **left atrium** receives oxygenated blood from the pulmonary veins; the thick-walled **left ventricle** pumps it through the **aortic valve**.
 - The **atrioventricular valves**, tricuspid (right) and mitral (left), are held by chordae tendineae and papillary muscles. Myxomatous degeneration of the mitral valve is the commonest heart disease of older small-breed dogs.
 - The heart lies obliquely between about the 3rd and 6th ribs in the dog, most of it left of the midline. Cattle have one or two small bones in the fibrous skeleton of the heart, the **ossa cordis**.
 - In the fetus the **ductus arteriosus** links pulmonary artery to aorta; if it stays open after birth (patent ductus arteriosus) it causes a continuous "machinery" murmur, one of the commonest congenital heart defects in dogs.
+D: vet-valve-areas
+D: vet-heart-path
 E: Dog, left side: pulmonic valve at the 3rd intercostal space, aortic at the 4th, mitral at the 5th near the costochondral junction :: "P-A-M, 3-4-5"
 E: Dog, right side: tricuspid valve at about the 3rd to 5th intercostal space, low on the chest :: in the horse and cow the valve areas lie under the triceps
 H: The lungs
@@ -494,9 +525,11 @@ H: Mouth to colon
 - **Small intestine**: duodenum, a long mobile jejunum and a short ileum. It is short compared with herbivores' intestines.
 - **Large intestine**: a small **caecum** (comma-shaped in the dog, tiny in the cat), then ascending, transverse and descending colon to the rectum. There is no large fermentation chamber.
 - **Anal sacs**: paired glandular sacs between the internal and external anal sphincters at about 4 and 8 o'clock, emptying through ducts at the anal margin.
+D: vet-carnivore-tract
 H: Liver and pancreas
 P: The **liver** lies against the diaphragm and has several lobes (left lateral and medial, quadrate, right medial and lateral, and caudate with its processes). The **gall bladder** sits between the quadrate and right medial lobes. The **pancreas** has a right lobe in the mesoduodenum and a left lobe along the stomach.
 P: In the dog the pancreatic duct and the bile duct open close together at the major duodenal papilla, and most dogs also have an **accessory pancreatic duct** at the minor papilla, which is often the main one. In the cat the main pancreatic duct usually joins the **common bile duct** before entering the duodenum, and most cats have no accessory duct. This shared opening, with the cat's relatively high bacterial load in the proximal intestine, is thought to help explain why feline pancreatitis, cholangitis and inflammatory bowel disease often occur together (**triaditis**).
+D: vet-pancreatic-ducts
 H: Clinical anatomy
 X: A Great Dane is retching unproductively with a distended abdomen. Explain the anatomy of gastric dilatation and volvulus (GDV).
 > The stomach of a deep-chested dog is loosely held by its ligaments, so a gas-distended stomach can rotate about its long axis.
@@ -531,10 +564,12 @@ PRE: The carnivore digestive tract
 H: Stomach and small intestine
 P: The equine **stomach** is small for the animal's size, holding only about 8–15 litres. Its mucosa has two parts divided by an irregular line, the **margo plicatus**: a non-glandular **squamous** region (lined by stratified squamous epithelium) dorsally and a **glandular** region that secretes acid continuously. Squamous mucosa lacks the glandular mucosa's protection against acid, so most equine gastric ulcers form along the margo plicatus. A strong cardiac sphincter and the oblique entry of the oesophagus mean horses almost never vomit, so a distended stomach may rupture.
 P: The **small intestine** is about 20–25 m long: the duodenum, a jejunum on a long mesentery that lets it move freely and become entrapped or twisted, and the ileum, which enters the caecum. The horse has **no gall bladder**; bile flows continuously.
+D: vet-equine-gut-sizes
 H: The hindgut
 - **Caecum**: a comma-shaped blind sac about 1 m long, holding about 25–35 litres, lying mainly on the right, with its base in the right flank.
 - **Large (ascending) colon**: about 3–4 m long and holding perhaps 50–80 litres, folded into a double horseshoe: right ventral colon, sternal flexure, left ventral colon, **pelvic flexure**, left dorsal colon, diaphragmatic flexure and right dorsal colon. Only its right-hand parts are attached to the body wall; the left limbs lie free on the abdominal floor.
 - **Transverse colon** and **small (descending) colon**, about 3 m, where faecal balls are formed, then the rectum.
+D: vet-equine-colon
 X: Why is the pelvic flexure a common site of impaction, and why can the left colon displace?
 > At the pelvic flexure the diameter of the colon narrows sharply from the left ventral to the left dorsal colon, and the gut turns back on itself, so dry, fibrous ingesta can lodge there.
 > The left ventral and dorsal colon have no attachment to the body wall, so they can move: they may slip up between the spleen and left kidney over the **nephrosplenic ligament** (left dorsal displacement, or nephrosplenic entrapment) or twist on themselves (large colon volvulus).
@@ -574,10 +609,13 @@ H: Four compartments
 - **Omasum**: a round organ on the right filled with leaf-like laminae (the "bible"), which absorb water and minerals and sieve particles.
 - **Abomasum**: the glandular "true stomach", secreting acid and pepsin, lying on the ventral abdominal floor and extending to the right.
 P: The rumen, reticulum and omasum are the **forestomachs**: non-glandular, lined by stratified squamous epithelium, and dependent on microbial fermentation. Sheep and goats have the same plan. Camelids (llamas, alpacas) are not true ruminants and have three compartments, C1 to C3.
+D: vet-rumen-compartments
 H: The calf
 P: At birth the abomasum is the largest compartment and the rumen is small. When the calf suckles, the **reticular (oesophageal) groove** closes into a tube that carries milk from the cardia directly to the omasum and abomasum, bypassing the rumen. Once the calf eats solid feed, microbial fermentation and volatile fatty acids, especially butyrate, stimulate the rumen and its papillae to grow; by a few months old the adult proportions are reached.
+D: vet-reticular-groove
 !: Assuming the reticular groove always works. If a calf drinks too fast, is tube-fed or is stressed, the groove may not close fully, and milk entering the rumen ferments abnormally ("rumen drinking"), causing bloat, diarrhoea and poor growth.
 H: Clinical anatomy
+D: vet-lda
 X: A cow has suddenly stopped eating, stands with an arched back and grunts when her withers are pinched. Why might a swallowed wire be the cause?
 > Cattle do not sort feed carefully with their lips, so metal objects such as wire can be swallowed.
 > Heavy objects sink into the reticulum, whose contractions can drive a sharp object through its wall: **traumatic reticuloperitonitis** ("hardware disease").
@@ -614,12 +652,14 @@ P: Each kidney has a fibrous capsule, an outer **cortex** containing glomeruli, 
 - **Horse**: the right kidney is heart-shaped and the left bean-shaped; both have a renal crest, and the left kidney's caudal pole can be felt rectally.
 - **Ox**: lobulated kidneys with about 20 lobes visible on the surface, no renal pelvis, and calyces draining into the ureter. The left kidney hangs loosely, pushed to the right by the rumen.
 - **Pig**: smooth but internally multipyramidal, with separate papillae and calyces, like a human kidney. **Sheep and goats**: smooth bean-shaped kidneys with a renal crest.
+D: vet-kidney-species
 H: Ureters, bladder and urethra
 P: The ureters run retroperitoneally to the dorsal bladder neck, entering obliquely through the wall so that bladder pressure closes them (a one-way valve). The **bladder** lies in the pelvis when empty and extends into the abdomen when full. In females the urethra is short and opens into the vestibule; in males it is long and passes through the penis, which is why males obstruct.
 - **Male cat**: the penile urethra is narrow, and plugs of protein and crystals or small stones lodge there: urethral obstruction is a common emergency.
 - **Male dog**: stones commonly lodge just caudal to the **os penis**, where the urethra runs in a groove of bone and cannot dilate.
 - **Steer and bull**: the urethra follows the **sigmoid flexure** of the penis; stones lodge at the distal bend of the flexure, more often in steers castrated young, whose urethra is narrower.
 - **Ram, wether and goat**: the urethra ends in a thin **urethral process** (vermiform appendage) beyond the glans, the commonest site of obstruction.
+D: vet-urethral-obstruction
 X: A male cat is straining repeatedly in the litter tray and producing no urine. Why is this urgent?
 > The narrow feline penile urethra is easily blocked by a plug or stone.
 > With the outflow blocked, the bladder distends and the kidneys cannot excrete potassium, acid and urea, so blood potassium rises within hours to a day or two.
@@ -658,6 +698,7 @@ P: The tract runs from the **ovaries** through the **uterine tubes** (oviducts) 
 - **Mare**: a large uterine body with short horns (T-shaped), a soft cervix without rings. The ovary is bean-shaped and has its cortex inside and medulla outside, so it ovulates only through the **ovulation fossa**.
 - **Cow and ewe**: the horns curl ventrally like ram's horns, joined by an intercornual ligament; the uterine wall has **caruncles** where the placenta attaches. The cervix is firm, with three or four annular rings in the cow and more interlocking rings in the ewe, which makes passing an insemination pipette in the ewe hard.
 - **Sow**: very long, coiled horns (over a metre) that carry large litters, and a cervix with interdigitating pads that grip the boar's corkscrew penis.
+D: vet-uterus-species
 X: Why is rectal palpation useful in the cow and mare but not used in the bitch?
 > In large animals the arm in the rectum lies directly above the tract: the cervix, uterine horns and ovaries can be felt through the rectal wall, allowing pregnancy diagnosis and ovarian assessment.
 > In the cow the cervix acts as a firm handle, and the uterus can be retracted into the pelvis.
@@ -667,6 +708,7 @@ P: The **testes** lie in the scrotum, which keeps them a few degrees below body 
 - **Accessory glands**: the dog has only a prostate; the cat has a prostate and bulbourethral glands; the stallion, bull, ram and boar have vesicular glands, a prostate and bulbourethral glands (very large in the boar).
 - **Penis types**: **musculocavernous** penises (stallion, dog, cat) enlarge greatly by filling erectile tissue; **fibroelastic** penises (bull, ram, boar) are firm and extend by straightening the **sigmoid flexure**, retracted by the retractor penis muscle.
 - The dog has an **os penis** and a **bulbus glandis** that swells during mating, causing the copulatory tie; the tomcat's glans carries backward-pointing **spines**, which depend on testosterone and disappear after castration.
+D: vet-accessory-glands
 K: The bitch's ovaries lie close to the kidneys in a fat-filled bursa, tethered by the suspensory ligament, with the ovarian vessels in the broad ligament: the anatomy every spay depends on.
 !: Treating all uteri alike. Equine and bovine uteri are palpated per rectum, the sow's very long horns carry large litters, and the bitch's ovarian pedicle and uterine vessels are the main sites of haemorrhage at ovariohysterectomy.
 EV: established | Cryptorchidism is heritable in several domestic species, so affected males are not used for breeding.
@@ -698,11 +740,14 @@ H: The skeleton
 - Bones are fused for rigidity: the **notarium** (fused thoracic vertebrae), the **synsacrum** (lumbar, sacral and some caudal vertebrae fused with the pelvis), the **pygostyle** (fused tail vertebrae carrying the tail feathers), the **carpometacarpus** and the **tarsometatarsus**.
 - The sternum carries a large **keel** (carina) for the flight muscles (pectoral and supracoracoideus); the clavicles fuse into the **furcula** (wishbone).
 - Laying hens store calcium for eggshell in **medullary bone**, a labile bone inside the long bones laid down under oestrogen.
+D: vet-avian-skeleton
 H: Digestive and urogenital tracts
 - There are no teeth: a horny **beak** and tongue take food to the oesophagus and the **crop** (ingluvies), a storage pouch at the thoracic inlet.
 - The stomach has two parts: the glandular **proventriculus**, secreting acid and pepsin, and the muscular **ventriculus** (gizzard), which grinds food, often with grit.
 - The intestine leads to paired **caeca** (large in the chicken, where fibre is fermented) and a short colon ending in the **cloaca**: the **coprodeum** (faeces), **urodeum** (ureters and genital ducts open here) and **proctodeum**, whose dorsal wall carries the **bursa of Fabricius**, where B lymphocytes mature in young birds.
 - The hen has only a **left ovary and oviduct**; the right regresses. The oviduct has the infundibulum (fertilisation), magnum (albumen), isthmus (shell membranes), uterus or **shell gland** (shell, about 20 hours) and vagina. An egg takes about 24–26 hours to pass.
+D: vet-oviduct
+D: vet-avian-gut
 X: A pet budgerigar hen is fluffed up, straining and has a swollen abdomen. Explain the anatomy of egg binding.
 > The egg is made as it passes down the single left oviduct, and the shell is added in the shell gland.
 > If the egg cannot be laid (from calcium deficiency weakening oviduct contraction, an oversized or malformed egg, obesity or lack of exercise) it lodges in the caudal oviduct or cloaca.
@@ -740,6 +785,7 @@ P: Skin has an outer **epidermis** of keratinised stratified squamous epithelium
 - **Sebaceous glands** open into hair follicles and oil the coat.
 - **Sweat glands**: the horse sweats profusely from apocrine (epitrichial) glands over the body, and its sweat contains a protein, latherin, that helps it spread (the lather on a hot horse). Cattle sweat moderately. Dogs and cats have functional merocrine sweat glands mainly on the footpads and lose heat chiefly by panting. Pigs have few effective sweat glands and wallow to keep cool.
 - **Specialised glands**: the anal sacs and the supracaudal (tail) gland of dogs and cats, the infraorbital and interdigital glands of sheep, and the uropygial (preen) gland of birds, their only skin gland.
+D: vet-skin-layers
 H: Claws and horn
 P: Claws, hooves and horns are modified epidermis that produce hard keratin over a vascular dermis. In the cat the claw grows from the third phalanx, which is why declawing (onychectomy) removes the distal phalanx; it is prohibited in the UK except for veterinary reasons. The bovine **horn** is a keratin sheath over the **cornual process** of the frontal bone, which in adults contains an extension of the frontal sinus. In young calves the horn bud is not yet attached to the skull and can be destroyed (disbudding); in older cattle removing the horn (dehorning) cuts through bone and opens the sinus.
 SAFE: Disbudding and dehorning are regulated procedures. In the UK they are permitted only under conditions set by law (including the use of anaesthetic and age limits); check the current regulations for the nation concerned. They are done only by those legally entitled and trained to do them.
@@ -748,6 +794,8 @@ P: Mammary glands are modified apocrine skin glands. Each gland has secretory al
 - **Cow**: four quarters, each a separate gland, in one udder supported by the **median and lateral suspensory ligaments**. The **teat canal** (streak canal) is closed by a sphincter and lined by keratin, the main barrier to bacteria; the rosette of Fürstenberg lies at its inner end. Each quarter can be infected independently, which is why mastitis is assessed quarter by quarter.
 - **Mare**: two glands, each teat with two (sometimes three) separate duct systems. **Ewe and goat**: two glands. **Sow**: usually 12–14 glands in two rows.
 - **Bitch**: usually five pairs (thoracic, abdominal and inguinal); **queen**: usually four pairs. Lymph from the cranial glands drains to the axillary nodes and from the caudal glands to the superficial inguinal nodes, which guides the extent of surgery for mammary tumours.
+D: vet-teat-path
+D: vet-mammary-species
 X: A dairy cow's milk from one quarter contains clots, and that quarter is hot and swollen. Why can the other three quarters be normal?
 > Each quarter is a separate gland with its own teat canal, cisterns and ducts, separated by connective tissue.
 > Bacteria enter through the teat canal of one quarter, usually between milkings or when the canal is open after milking.

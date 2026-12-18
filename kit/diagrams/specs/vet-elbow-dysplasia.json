@@ -1,0 +1,46 @@
+{
+ "id": "vet-elbow-dysplasia",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The thoracic limb of the dog and cat",
+ "title": "Elbow dysplasia: four conditions",
+ "caption": "Screened under the BVA/KC Elbow Dysplasia Scheme.",
+ "alt": "Elbow dysplasia in the centre with four developmental conditions: fragmented medial coronoid process; ununited anconeal process; osteochondrosis of the humeral condyle; joint incongruity.",
+ "description": [
+  "FMCP.",
+  "UAP.",
+  "OC.",
+  "Incongruity."
+ ],
+ "terms": [
+  "Elbow dysplasia",
+  "fragmented medial coronoid process",
+  "ununited anconeal process",
+  "joint incongruity"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Elbow dysplasia"
+ },
+ "arms": [
+  {
+   "label": "Fragmented coronoid",
+   "dir": 45
+  },
+  {
+   "label": "Ununited anconeal",
+   "dir": 135
+  },
+  {
+   "label": "Osteochondrosis",
+   "note": "humeral condyle",
+   "dir": 225
+  },
+  {
+   "label": "Incongruity",
+   "dir": 315
+  }
+ ]
+}

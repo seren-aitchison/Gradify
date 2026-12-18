@@ -1,0 +1,115 @@
+{
+ "id": "vet-cranial-nerves",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The brain and cranial nerves",
+ "title": "The twelve cranial nerves",
+ "caption": "Cranial nerve nuclei III to XII lie in the brainstem.",
+ "alt": "Twelve nerves: I olfactory; II optic; III oculomotor (most eye muscles, pupil constriction); IV trochlear (dorsal oblique); V trigeminal (face sensation, chewing); VI abducens (lateral rectus, retractor bulbi); VII facial (expression, blink); VIII vestibulocochlear; IX glossopharyngeal; X vagus (swallowing, viscera); XI accessory; XII hypoglossal (tongue).",
+ "description": [
+  "I–IV.",
+  "V–VIII.",
+  "IX–XII."
+ ],
+ "terms": [
+  "Olfactory",
+  "Oculomotor",
+  "Trigeminal",
+  "Facial",
+  "Vagus",
+  "Accessory"
+ ],
+ "cols": 2,
+ "rows": 7,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "I, II",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Smell; vision",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "III, IV, VI",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Eye movement; III constricts pupil",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "V",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Face sensation; chewing",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "VII",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Facial expression; blink",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "VIII",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Hearing, balance",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "IX, X",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Swallowing; vagus to viscera",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "XI, XII",
+   "col": 0,
+   "row": 6,
+   "colour": "a1"
+  },
+  {
+   "label": "Neck muscles; tongue",
+   "col": 1,
+   "row": 6,
+   "colour": "a1"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "vet-rumen-compartments",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The ruminant stomach",
+ "title": "The four ruminant compartments",
+ "caption": "Rumen, reticulum and omasum are non-glandular forestomachs.",
+ "alt": "Four compartments. Rumen: largest (over 100 L), left side, papillae absorb VFAs. Reticulum: honeycomb, against the diaphragm near the heart. Omasum: leaf-like laminae, absorbs water. Abomasum: glandular true stomach, acid and pepsin.",
+ "description": [
+  "Rumen.",
+  "Reticulum.",
+  "Omasum.",
+  "Abomasum."
+ ],
+ "terms": [
+  "Rumen",
+  "Reticulum",
+  "Omasum",
+  "Abomasum",
+  "forestomachs"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Rumen",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "> 100 L, left side; papillae",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Reticulum",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Honeycomb; near the heart",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Omasum",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Leaves: water, minerals",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Abomasum",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "True stomach: acid, pepsin",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

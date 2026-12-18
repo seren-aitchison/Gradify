@@ -1,0 +1,92 @@
+{
+ "id": "vet-equine-gut-sizes",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The equine digestive tract",
+ "title": "The equine gut by the numbers",
+ "caption": "The horse has no gall bladder: bile flows continuously.",
+ "alt": "Five figures: stomach about 8–15 litres; small intestine about 20–25 m; caecum about 1 m long, 25–35 litres; large colon 3–4 m, 50–80 litres; small colon about 3 m.",
+ "description": [
+  "Stomach 8–15 L.",
+  "SI 20–25 m.",
+  "Caecum 25–35 L.",
+  "Large colon 50–80 L.",
+  "Small colon 3 m."
+ ],
+ "terms": [
+  "8–15 litres",
+  "20–25 m",
+  "25–35 litres",
+  "50–80 litres",
+  "no gall bladder"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Stomach",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "8–15 L (small!)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Small intestine",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "20–25 m",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Caecum",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "~1 m, 25–35 L",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Large colon",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "3–4 m, 50–80 L",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Small colon",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "~3 m: faecal balls",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

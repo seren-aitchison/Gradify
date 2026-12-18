@@ -1,0 +1,106 @@
+{
+ "id": "vet-direction-terms",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "Anatomical terms of position and direction",
+ "title": "Directional terms for a quadruped",
+ "caption": "Rostral is used only within the head.",
+ "alt": "Six pairs of terms. Cranial and caudal: towards head or tail (trunk, proximal limbs). Rostral: towards the nose, within the head. Dorsal and ventral: back or belly; on distal limbs dorsal is the front. Medial and lateral. Proximal and distal. Palmar and plantar: back of the fore or hind limb below the carpus or tarsus.",
+ "description": [
+  "Cranial, caudal.",
+  "Rostral.",
+  "Dorsal, ventral.",
+  "Medial, lateral.",
+  "Proximal, distal.",
+  "Palmar, plantar."
+ ],
+ "terms": [
+  "Cranial",
+  "Rostral",
+  "Dorsal",
+  "Medial",
+  "Proximal",
+  "Palmar"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cranial / caudal",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Head / tail (trunk, upper limb)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Rostral",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Towards the nose: head only",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Dorsal / ventral",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Back / belly; distal limb front = dorsal",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Medial / lateral",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Towards / away from midline",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Proximal / distal",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Nearer / further from trunk",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Palmar / plantar",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Back of fore / hind limb below carpus, tarsus",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

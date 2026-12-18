@@ -1,0 +1,78 @@
+{
+ "id": "vet-urethral-obstruction",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The urinary system",
+ "title": "Where urethral stones lodge",
+ "caption": "Narrow male urethras obstruct: often an emergency.",
+ "alt": "Four species. Male cat: narrow penile urethra (plugs, stones). Male dog: just caudal to the os penis. Steer and bull: distal bend of the sigmoid flexure. Ram, wether, goat: the urethral process.",
+ "description": [
+  "Cat: penile urethra.",
+  "Dog: behind os penis.",
+  "Steer: sigmoid flexure.",
+  "Ram: urethral process."
+ ],
+ "terms": [
+  "Male cat",
+  "os penis",
+  "sigmoid flexure",
+  "urethral process"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Tomcat",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Narrow penile urethra",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Male dog",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Just behind the os penis",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Steer, bull",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Distal sigmoid flexure",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Ram, wether, goat",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Urethral process",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

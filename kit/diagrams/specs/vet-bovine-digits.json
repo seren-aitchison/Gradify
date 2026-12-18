@@ -1,0 +1,56 @@
+{
+ "id": "vet-bovine-digits",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The bovine foot and claw",
+ "title": "The bovine foot",
+ "caption": "The cannon bone is fused metacarpal (metatarsal) III and IV.",
+ "alt": "Four digits: II and V are small dewclaws behind the fetlock; III (medial) and IV (lateral) bear weight.",
+ "description": [
+  "II: dewclaw.",
+  "III: medial.",
+  "IV: lateral.",
+  "V: dewclaw."
+ ],
+ "terms": [
+  "dewclaws",
+  "III",
+  "IV",
+  "cannon bone"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "II",
+   "note": "dewclaw",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "III",
+   "note": "medial, weight-bearing",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "IV",
+   "note": "lateral, weight-bearing",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "V",
+   "note": "dewclaw",
+   "col": 3,
+   "row": 0,
+   "colour": "muted"
+  }
+ ]
+}

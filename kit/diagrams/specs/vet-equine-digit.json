@@ -1,0 +1,62 @@
+{
+ "id": "vet-equine-digit",
+ "renderer": "layers",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The equine distal limb and hoof",
+ "title": "The equine digit, top to bottom",
+ "caption": "The navicular bursa cushions the DDFT over the navicular bone.",
+ "alt": "From proximal to distal: cannon bone (MC III) with splint bones; fetlock joint with proximal sesamoids; proximal phalanx (P1); pastern joint; middle phalanx (P2); coffin joint; distal phalanx (P3) with the navicular bone behind.",
+ "description": [
+  "Cannon.",
+  "Fetlock.",
+  "P1.",
+  "P2.",
+  "P3."
+ ],
+ "terms": [
+  "cannon bone",
+  "fetlock",
+  "proximal phalanx",
+  "middle phalanx",
+  "distal phalanx",
+  "navicular bone"
+ ],
+ "shape": "stack",
+ "count": 5,
+ "arrowLabel": "proximal → distal",
+ "expect": [
+  "Cannon bone (MC III)",
+  "Fetlock joint",
+  "P1: long pastern",
+  "P2: short pastern",
+  "P3: coffin bone"
+ ],
+ "items": [
+  {
+   "label": "Cannon bone (MC III)",
+   "detail": "splint bones either side",
+   "colour": "a1"
+  },
+  {
+   "label": "Fetlock joint",
+   "detail": "proximal sesamoids behind",
+   "colour": "a3"
+  },
+  {
+   "label": "P1: long pastern",
+   "detail": "pastern joint below",
+   "colour": "a4"
+  },
+  {
+   "label": "P2: short pastern",
+   "detail": "coffin joint below",
+   "colour": "a5"
+  },
+  {
+   "label": "P3: coffin bone",
+   "detail": "navicular bone behind",
+   "colour": "a2"
+  }
+ ]
+}

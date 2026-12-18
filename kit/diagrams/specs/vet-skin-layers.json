@@ -1,0 +1,45 @@
+{
+ "id": "vet-skin-layers",
+ "renderer": "layers",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "Skin, hoof, horn and the mammary gland",
+ "title": "Layers of the skin",
+ "caption": "Skin is thickest over the back.",
+ "alt": "From outside in: epidermis (keratinised stratified squamous); dermis (vessels, nerves, follicles, glands); hypodermis (fat, loose connective tissue).",
+ "description": [
+  "Epidermis.",
+  "Dermis.",
+  "Hypodermis."
+ ],
+ "terms": [
+  "epidermis",
+  "dermis",
+  "hypodermis"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "outside → inside",
+ "expect": [
+  "Epidermis",
+  "Dermis",
+  "Hypodermis"
+ ],
+ "items": [
+  {
+   "label": "Epidermis",
+   "detail": "keratinised stratified squamous",
+   "colour": "a1"
+  },
+  {
+   "label": "Dermis",
+   "detail": "vessels, nerves, follicles, glands",
+   "colour": "a3"
+  },
+  {
+   "label": "Hypodermis",
+   "detail": "fat, loose connective tissue",
+   "colour": "a4"
+  }
+ ]
+}

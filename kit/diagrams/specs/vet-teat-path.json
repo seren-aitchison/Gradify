@@ -1,0 +1,39 @@
+{
+ "id": "vet-teat-path",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "Skin, hoof, horn and the mammary gland",
+ "title": "From alveolus to teat",
+ "caption": "The keratin-lined teat canal is the main barrier to bacteria.",
+ "alt": "A chain: secretory alveoli; ducts; gland cistern; teat cistern; teat canal (streak canal) closed by a sphincter.",
+ "description": [
+  "Alveoli.",
+  "Ducts.",
+  "Gland cistern.",
+  "Teat cistern.",
+  "Teat canal."
+ ],
+ "terms": [
+  "alveoli",
+  "gland cistern",
+  "teat cistern",
+  "teat canal"
+ ],
+ "kind": "chain",
+ "end": "teat canal: keratin barrier",
+ "steps": [
+  {
+   "label": "Alveoli"
+  },
+  {
+   "label": "Ducts"
+  },
+  {
+   "label": "Gland cistern"
+  },
+  {
+   "label": "Teat cistern"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "vet-brachial-plexus",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The thoracic limb of the dog and cat",
+ "title": "Brachial plexus: nerves and their jobs",
+ "caption": "Plexus from C6 to T2; the radial nerve is essential for weight-bearing.",
+ "alt": "Four nerve groups. Suprascapular (C6–C7): supraspinatus and infraspinatus. Musculocutaneous (C6–C8): biceps, brachialis, elbow flexion. Radial (C7–T2): triceps and extensors, weight-bearing. Median and ulnar (C8–T2): flexors and palmar sensation.",
+ "description": [
+  "Suprascapular.",
+  "Musculocutaneous.",
+  "Radial.",
+  "Median, ulnar."
+ ],
+ "terms": [
+  "Suprascapular",
+  "Musculocutaneous",
+  "Radial",
+  "Median",
+  "C6 to T2"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Suprascapular (C6–7)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Shoulder muscles: atrophy if injured",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Musculocutaneous (C6–8)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Biceps: flexes elbow",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Radial (C7–T2)",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Triceps, extensors: weight-bearing",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Median, ulnar (C8–T2)",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Flexors; palmar sensation",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

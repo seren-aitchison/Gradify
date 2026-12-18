@@ -210017,5 +210017,2520 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "vet-accessory-glands": {
+  "title": "Male accessory glands and penis types",
+  "caption": "The dog's bulbus glandis causes the copulatory tie.",
+  "alt": "Accessory glands: dog prostate only; cat prostate and bulbourethral; stallion, bull, ram, boar all three. Penis: musculocavernous (stallion, dog, cat) or fibroelastic with sigmoid flexure (bull, ram, boar).",
+  "description": [
+   "Dog: prostate only.",
+   "Cat: + bulbourethral.",
+   "Large animals: all three.",
+   "Penis types."
+  ],
+  "course": "veterinary",
+  "lesson": "Male and female reproductive anatomy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: Male and female reproductive anatomy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-avian-gut": {
+  "title": "The avian digestive tract",
+  "caption": "No teeth: the gizzard grinds, often with grit.",
+  "alt": "A chain: beak; oesophagus; crop (storage); proventriculus (glandular: acid, pepsin); ventriculus (gizzard: grinding); intestine; paired caeca; cloaca.",
+  "description": [
+   "Beak.",
+   "Crop.",
+   "Proventriculus.",
+   "Gizzard.",
+   "Caeca.",
+   "Cloaca."
+  ],
+  "course": "veterinary",
+  "lesson": "Avian anatomy",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: Avian anatomy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-avian-skeleton": {
+  "title": "Avian skeletal adaptations",
+  "caption": "A fracture of a pneumatic bone can connect the airways to the outside.",
+  "alt": "Bird skeleton in the centre with five adaptations: pneumatic bones; fused notarium and synsacrum; pygostyle; keel for flight muscles; medullary bone for eggshell calcium.",
+  "description": [
+   "Pneumatic.",
+   "Fused.",
+   "Pygostyle.",
+   "Keel.",
+   "Medullary bone."
+  ],
+  "course": "veterinary",
+  "lesson": "Avian anatomy",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: Avian anatomy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Pneumatic bones, Notarium, synsacrum, Pygostyle, Keel, Medullary bone"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-bovine-digits": {
+  "title": "The bovine foot",
+  "caption": "The cannon bone is fused metacarpal (metatarsal) III and IV.",
+  "alt": "Four digits: II and V are small dewclaws behind the fetlock; III (medial) and IV (lateral) bear weight.",
+  "description": [
+   "II: dewclaw.",
+   "III: medial.",
+   "IV: lateral.",
+   "V: dewclaw."
+  ],
+  "course": "veterinary",
+  "lesson": "The bovine foot and claw",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The bovine foot and claw"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-brachial-plexus": {
+  "title": "Brachial plexus: nerves and their jobs",
+  "caption": "Plexus from C6 to T2; the radial nerve is essential for weight-bearing.",
+  "alt": "Four nerve groups. Suprascapular (C6–C7): supraspinatus and infraspinatus. Musculocutaneous (C6–C8): biceps, brachialis, elbow flexion. Radial (C7–T2): triceps and extensors, weight-bearing. Median and ulnar (C8–T2): flexors and palmar sensation.",
+  "description": [
+   "Suprascapular.",
+   "Musculocutaneous.",
+   "Radial.",
+   "Median, ulnar."
+  ],
+  "course": "veterinary",
+  "lesson": "The thoracic limb of the dog and cat",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The thoracic limb of the dog and cat"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-carnivore-tract": {
+  "title": "The carnivore digestive tract",
+  "caption": "A short tract with no fermentation chamber.",
+  "alt": "A chain: oesophagus (striated throughout in the dog); stomach (simple, glandular); duodenum, jejunum, ileum; small caecum; colon; rectum; anal sacs at 4 and 8 o'clock.",
+  "description": [
+   "Oesophagus.",
+   "Stomach.",
+   "Small intestine.",
+   "Caecum.",
+   "Colon."
+  ],
+  "course": "veterinary",
+  "lesson": "The carnivore digestive tract",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The carnivore digestive tract"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cat-forelimb": {
+  "title": "How the cat's forelimb differs",
+  "caption": "Cats pronate and supinate far more freely: suited to climbing and catching prey.",
+  "alt": "Three differences: a small clavicle in the brachiocephalicus; a supracondylar foramen for the median nerve and brachial artery; freer forearm rotation.",
+  "description": [
+   "Clavicle.",
+   "Supracondylar foramen.",
+   "Rotation."
+  ],
+  "course": "veterinary",
+  "lesson": "The thoracic limb of the dog and cat",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The thoracic limb of the dog and cat"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-claw-lesions": {
+  "title": "Claw lesions and where they occur",
+  "caption": "In the hindlimb the lateral claw carries more load.",
+  "alt": "Three lesions. Sole ulcer: sole–heel junction, axial side of the lateral hind claw, under the flexor tuberosity. White line disease: abaxial wall near the heel. Digital dermatitis: skin–horn junction between the heel bulbs, plantar; treponemes implicated.",
+  "description": [
+   "Sole ulcer.",
+   "White line disease.",
+   "Digital dermatitis."
+  ],
+  "course": "veterinary",
+  "lesson": "The bovine foot and claw",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The bovine foot and claw"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cn-reflexes": {
+  "title": "Cranial nerve tests: afferent and efferent",
+  "caption": "The menace response is learned: absent until about 10–12 weeks.",
+  "alt": "Three tests. Menace response: afferent II, efferent VII, via visual cortex and cerebellum. Pupillary light reflex: afferent II, efferent III. Palpebral reflex: afferent V, efferent VII.",
+  "description": [
+   "Menace: II → VII.",
+   "PLR: II → III.",
+   "Palpebral: V → VII."
+  ],
+  "course": "veterinary",
+  "lesson": "The brain and cranial nerves",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The brain and cranial nerves"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cord-ends": {
+  "title": "Where the spinal cord ends",
+  "caption": "Lumbosacral needles are more likely to hit CSF in a cat.",
+  "alt": "Three species. Dog: cord ends about L6, dural sac about L7. Cat: cord ends about L7, dural sac into the sacrum. Horse and ox: cord ends in the sacrum; caudal epidural at sacrococcygeal or first intercoccygeal space.",
+  "description": [
+   "Dog: L6.",
+   "Cat: L7.",
+   "Horse, ox: sacrum."
+  ],
+  "course": "veterinary",
+  "lesson": "The vertebral column and spinal cord",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The vertebral column and spinal cord"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cranial-nerves": {
+  "title": "The twelve cranial nerves",
+  "caption": "Cranial nerve nuclei III to XII lie in the brainstem.",
+  "alt": "Twelve nerves: I olfactory; II optic; III oculomotor (most eye muscles, pupil constriction); IV trochlear (dorsal oblique); V trigeminal (face sensation, chewing); VI abducens (lateral rectus, retractor bulbi); VII facial (expression, blink); VIII vestibulocochlear; IX glossopharyngeal; X vagus (swallowing, viscera); XI accessory; XII hypoglossal (tongue).",
+  "description": [
+   "I–IV.",
+   "V–VIII.",
+   "IX–XII."
+  ],
+  "course": "veterinary",
+  "lesson": "The brain and cranial nerves",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The brain and cranial nerves"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "14 of 14 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-dental-formulae": {
+  "title": "Permanent dental formulae",
+  "caption": "Each formula is one side: multiply by 2.",
+  "alt": "Formulae: dog 2 × (I 3/3, C 1/1, P 4/4, M 2/3) = 42; cat 2 × (I 3/3, C 1/1, P 3/2, M 1/1) = 30; horse 36–44; ox and sheep 2 × (I 0/3, C 0/1, P 3/3, M 3/3) = 32 with a dental pad; pig 44; rabbit 28.",
+  "description": [
+   "Dog 42.",
+   "Cat 30.",
+   "Horse 36–44.",
+   "Ox 32.",
+   "Pig 44.",
+   "Rabbit 28."
+  ],
+  "course": "veterinary",
+  "lesson": "The skull, teeth and dental formulae",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The skull, teeth and dental formulae"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-direction-terms": {
+  "title": "Directional terms for a quadruped",
+  "caption": "Rostral is used only within the head.",
+  "alt": "Six pairs of terms. Cranial and caudal: towards head or tail (trunk, proximal limbs). Rostral: towards the nose, within the head. Dorsal and ventral: back or belly; on distal limbs dorsal is the front. Medial and lateral. Proximal and distal. Palmar and plantar: back of the fore or hind limb below the carpus or tarsus.",
+  "description": [
+   "Cranial, caudal.",
+   "Rostral.",
+   "Dorsal, ventral.",
+   "Medial, lateral.",
+   "Proximal, distal.",
+   "Palmar, plantar."
+  ],
+  "course": "veterinary",
+  "lesson": "Anatomical terms of position and direction",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: Anatomical terms of position and direction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-disc-structure": {
+  "title": "Intervertebral disc and chondrodystrophic breeds",
+  "caption": "Dachshunds, French bulldogs and Pekingese are prone to disc extrusion.",
+  "alt": "Two parts: a gelatinous nucleus pulposus inside a fibrous annulus fibrosus, thinner dorsally towards the cord. In chondrodystrophic breeds the nucleus degenerates early into cartilage-like material and can burst through dorsally.",
+  "description": [
+   "Nucleus.",
+   "Annulus, thin dorsally.",
+   "Chondrodystrophic risk."
+  ],
+  "course": "veterinary",
+  "lesson": "The vertebral column and spinal cord",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The vertebral column and spinal cord"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-elbow-dysplasia": {
+  "title": "Elbow dysplasia: four conditions",
+  "caption": "Screened under the BVA/KC Elbow Dysplasia Scheme.",
+  "alt": "Elbow dysplasia in the centre with four developmental conditions: fragmented medial coronoid process; ununited anconeal process; osteochondrosis of the humeral condyle; joint incongruity.",
+  "description": [
+   "FMCP.",
+   "UAP.",
+   "OC.",
+   "Incongruity."
+  ],
+  "course": "veterinary",
+  "lesson": "The thoracic limb of the dog and cat",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The thoracic limb of the dog and cat"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Fragmented coronoid, Ununited anconeal, Osteochondrosis, Incongruity"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-equine-colon": {
+  "title": "The equine large colon's double horseshoe",
+  "caption": "The pelvic flexure narrows: a common impaction site.",
+  "alt": "A chain: caecum; right ventral colon; sternal flexure; left ventral colon; pelvic flexure; left dorsal colon; diaphragmatic flexure; right dorsal colon; transverse and small colon.",
+  "description": [
+   "Caecum.",
+   "RVC.",
+   "LVC.",
+   "Pelvic flexure.",
+   "LDC.",
+   "RDC."
+  ],
+  "course": "veterinary",
+  "lesson": "The equine digestive tract",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The equine digestive tract"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-equine-digit": {
+  "title": "The equine digit, top to bottom",
+  "caption": "The navicular bursa cushions the DDFT over the navicular bone.",
+  "alt": "From proximal to distal: cannon bone (MC III) with splint bones; fetlock joint with proximal sesamoids; proximal phalanx (P1); pastern joint; middle phalanx (P2); coffin joint; distal phalanx (P3) with the navicular bone behind.",
+  "description": [
+   "Cannon.",
+   "Fetlock.",
+   "P1.",
+   "P2.",
+   "P3."
+  ],
+  "course": "veterinary",
+  "lesson": "The equine distal limb and hoof",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The equine distal limb and hoof"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Cannon bone (MC III) > Fetlock joint > P1: long pastern > P2: short pastern > P3: coffin bone"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "5 layers"
+   },
+   {
+    "name": "the lesson names 5 layers",
+    "ok": true,
+    "detail": "5 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-equine-gut-sizes": {
+  "title": "The equine gut by the numbers",
+  "caption": "The horse has no gall bladder: bile flows continuously.",
+  "alt": "Five figures: stomach about 8–15 litres; small intestine about 20–25 m; caecum about 1 m long, 25–35 litres; large colon 3–4 m, 50–80 litres; small colon about 3 m.",
+  "description": [
+   "Stomach 8–15 L.",
+   "SI 20–25 m.",
+   "Caecum 25–35 L.",
+   "Large colon 50–80 L.",
+   "Small colon 3 m."
+  ],
+  "course": "veterinary",
+  "lesson": "The equine digestive tract",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The equine digestive tract"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-everyday-names": {
+  "title": "Owners' names and anatomical names",
+  "caption": "Translate both ways: the horse's \"knee\" is its carpus.",
+  "alt": "Five translations: horse's knee is the carpus; hock is the tarsus; the true knee is the stifle; fetlock is the metacarpophalangeal joint; the dog's dewclaw is digit I.",
+  "description": [
+   "Knee = carpus.",
+   "Hock = tarsus.",
+   "Stifle = true knee.",
+   "Fetlock = MCP joint.",
+   "Dewclaw = digit I."
+  ],
+  "course": "veterinary",
+  "lesson": "Anatomical terms of position and direction",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: Anatomical terms of position and direction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-fibre-types": {
+  "title": "Muscle fibre types",
+  "caption": "Thoroughbreds have more fast fibres in the gluteals than draught breeds.",
+  "alt": "Three types. Type I: slow, oxidative, fatigue-resistant; posture and endurance. Type IIA: fast, oxidative-glycolytic; increased by endurance training. Type IIX: fast, glycolytic, powerful but fatigable.",
+  "description": [
+   "Type I.",
+   "Type IIA.",
+   "Type IIX."
+  ],
+  "course": "veterinary",
+  "lesson": "Muscles, tendons and fascia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: Muscles, tendons and fascia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-flexor-tendons": {
+  "title": "Palmar tendons of the equine limb",
+  "caption": "Each flexor has an accessory (check) ligament.",
+  "alt": "Three structures. SDFT: superficial, inserts on P1 and P2; check ligament from the radius. DDFT: deeper, inserts on P3, runs over the navicular bone; check ligament from the palmar carpal ligament. Common digital extensor: dorsal, inserts on P3.",
+  "description": [
+   "SDFT.",
+   "DDFT.",
+   "Extensor."
+  ],
+  "course": "veterinary",
+  "lesson": "The equine distal limb and hoof",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The equine distal limb and hoof"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-heart-path": {
+  "title": "Blood through the heart",
+  "caption": "Mitral valve degeneration is the commonest heart disease of older small dogs.",
+  "alt": "A cycle: right atrium (venae cavae); tricuspid valve; right ventricle; pulmonary valve to the lungs; left atrium (pulmonary veins); mitral valve; left ventricle; aortic valve to the body.",
+  "description": [
+   "RA.",
+   "RV.",
+   "Lungs.",
+   "LA.",
+   "LV.",
+   "Body."
+  ],
+  "course": "veterinary",
+  "lesson": "The thorax, heart and lungs",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The thorax, heart and lungs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "6 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Body → Right atrium"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-hindlimb-nerves": {
+  "title": "Hindlimb nerves and what loss looks like",
+  "caption": "The sciatic leaves the pelvis behind the hip.",
+  "alt": "Three nerves. Femoral (L4–L6): quadriceps; loss collapses the stifle and abolishes the patellar reflex. Tibial (from sciatic): hock extensors, digital flexors. Common fibular (from sciatic): hock flexors, digital extensors.",
+  "description": [
+   "Femoral.",
+   "Tibial.",
+   "Fibular."
+  ],
+  "course": "veterinary",
+  "lesson": "The pelvic limb and the equine stay apparatus",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The pelvic limb and the equine stay apparatus"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-hoof-layers": {
+  "title": "The hoof wall, outside to inside",
+  "caption": "About 550–600 laminae suspend the distal phalanx.",
+  "alt": "From outside in: hoof wall (grows down from the coronary band); epidermal laminae; dermal laminae of the laminar corium (about 550–600, with secondary laminae); distal phalanx.",
+  "description": [
+   "Wall.",
+   "Epidermal laminae.",
+   "Dermal laminae.",
+   "P3."
+  ],
+  "course": "veterinary",
+  "lesson": "The equine distal limb and hoof",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The equine distal limb and hoof"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Hoof wall > Epidermal laminae > Dermal laminae > Distal phalanx (P3)"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-horner": {
+  "title": "Horner's syndrome: four signs",
+  "caption": "The pathway runs brainstem → T1–T3 → vagosympathetic trunk → middle ear → eye.",
+  "alt": "Loss of sympathetic supply in the centre with four signs: miosis; ptosis; enophthalmos; third eyelid protrusion.",
+  "description": [
+   "Miosis.",
+   "Ptosis.",
+   "Enophthalmos.",
+   "Third eyelid."
+  ],
+  "course": "veterinary",
+  "lesson": "The brain and cranial nerves",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The brain and cranial nerves"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Miosis, Ptosis, Enophthalmos, Third eyelid up"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-joint-types": {
+  "title": "Synovial joint shapes, with examples",
+  "caption": "The domestic shoulder lacks strong collateral ligaments.",
+  "alt": "Five shapes: hinge (elbow, equine fetlock); ball-and-socket (hip, shoulder); pivot (atlantoaxial); condylar (stifle); plane (between carpal bones).",
+  "description": [
+   "Hinge.",
+   "Ball-and-socket.",
+   "Pivot.",
+   "Condylar.",
+   "Plane."
+  ],
+  "course": "veterinary",
+  "lesson": "The skeleton and joints compared",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The skeleton and joints compared"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-kidney-species": {
+  "title": "Kidneys across species",
+  "caption": "The cat's kidneys are mobile and easy to palpate.",
+  "alt": "Four types. Dog, cat, sheep: smooth, unilobar, renal crest. Horse: right heart-shaped, left bean-shaped. Ox: lobulated (about 20 lobes), no renal pelvis. Pig: smooth outside, multipyramidal inside like a human's.",
+  "description": [
+   "Dog, cat: smooth.",
+   "Horse: heart-shaped right.",
+   "Ox: lobulated.",
+   "Pig: multipyramidal."
+  ],
+  "course": "veterinary",
+  "lesson": "The urinary system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The urinary system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-lda": {
+  "title": "Left displaced abomasum",
+  "caption": "Usually high-yielding dairy cows in the weeks after calving.",
+  "alt": "A chain: after calving; abomasum fills with gas; moves up the left side between rumen and body wall; a ping on percussing the left flank while listening.",
+  "description": [
+   "After calving.",
+   "Gas.",
+   "Moves left.",
+   "Ping."
+  ],
+  "course": "veterinary",
+  "lesson": "The ruminant stomach",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The ruminant stomach"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-long-bone": {
+  "title": "Parts of a growing long bone",
+  "caption": "The physis closes at an age that varies with bone and species.",
+  "alt": "A long bone from end to end: epiphysis (cancellous bone with articular cartilage); physis (growth plate, lengthwise growth by endochondral ossification); diaphysis (compact shaft around the marrow cavity); physis; epiphysis.",
+  "description": [
+   "Epiphysis.",
+   "Physis.",
+   "Diaphysis."
+  ],
+  "course": "veterinary",
+  "lesson": "The skeleton and joints compared",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The skeleton and joints compared"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-mammary-species": {
+  "title": "Mammary glands across species",
+  "caption": "Cranial glands drain to axillary nodes, caudal to superficial inguinal.",
+  "alt": "Five species. Cow: four quarters in one udder, suspensory ligaments. Mare: two glands, each teat two or three duct systems. Ewe and goat: two glands. Sow: 12–14 in two rows. Bitch: usually five pairs; queen: four pairs.",
+  "description": [
+   "Cow 4.",
+   "Mare 2.",
+   "Ewe 2.",
+   "Sow 12–14.",
+   "Bitch 10, queen 8."
+  ],
+  "course": "veterinary",
+  "lesson": "Skin, hoof, horn and the mammary gland",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: Skin, hoof, horn and the mammary gland"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-mediastinum": {
+  "title": "Mediastinum: fenestrated or complete",
+  "caption": "So effusion or pneumothorax can be bilateral in dogs and horses.",
+  "alt": "Two patterns. Dog and horse: caudal mediastinum thin, often fenestrated; fluid or air crosses sides. Ruminants: thicker, more often complete; disease stays one-sided.",
+  "description": [
+   "Dog, horse: fenestrated.",
+   "Ruminant: complete."
+  ],
+  "course": "veterinary",
+  "lesson": "The thorax, heart and lungs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The thorax, heart and lungs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-meninges": {
+  "title": "The meninges, outside to inside",
+  "caption": "CSF lies in the subarachnoid space.",
+  "alt": "From outside in: epidural space (fat); dura mater; arachnoid; subarachnoid space with CSF; pia mater on the cord.",
+  "description": [
+   "Epidural.",
+   "Dura.",
+   "Arachnoid.",
+   "CSF.",
+   "Pia."
+  ],
+  "course": "veterinary",
+  "lesson": "The vertebral column and spinal cord",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The vertebral column and spinal cord"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Epidural space > Dura mater > Arachnoid > Subarachnoid space > Pia mater"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "5 layers"
+   },
+   {
+    "name": "the lesson names 5 layers",
+    "ok": true,
+    "detail": "5 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-muscle-wraps": {
+  "title": "Connective tissue wrappings of muscle",
+  "caption": "These layers merge with the tendon.",
+  "alt": "From outside in: epimysium around the muscle; perimysium around each fascicle; endomysium around each fibre; the fibre itself.",
+  "description": [
+   "Epimysium.",
+   "Perimysium.",
+   "Endomysium.",
+   "Fibre."
+  ],
+  "course": "veterinary",
+  "lesson": "Muscles, tendons and fascia",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: Muscles, tendons and fascia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Epimysium > Perimysium > Endomysium > Muscle fibre"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-oviduct": {
+  "title": "The hen's oviduct",
+  "caption": "An egg takes about 24–26 hours; the shell about 20.",
+  "alt": "Five parts: infundibulum (fertilisation); magnum (albumen); isthmus (shell membranes); shell gland (shell, about 20 hours); vagina.",
+  "description": [
+   "Infundibulum.",
+   "Magnum.",
+   "Isthmus.",
+   "Shell gland.",
+   "Vagina."
+  ],
+  "course": "veterinary",
+  "lesson": "Avian anatomy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: Avian anatomy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-pancreatic-ducts": {
+  "title": "Pancreatic ducts: dog versus cat",
+  "caption": "Shared ducts in the cat link pancreatitis, cholangitis and IBD.",
+  "alt": "Two patterns. Dog: pancreatic and bile ducts open close together at the major papilla, plus an accessory duct at the minor papilla, often the main one. Cat: the main pancreatic duct usually joins the bile duct before opening.",
+  "description": [
+   "Dog: two openings.",
+   "Cat: joins bile duct."
+  ],
+  "course": "veterinary",
+  "lesson": "The carnivore digestive tract",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The carnivore digestive tract"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-planes-projections": {
+  "title": "Planes and radiographic projections",
+  "caption": "Projections are named from beam entry to exit.",
+  "alt": "Planes: median (equal halves), sagittal (parallel to median), transverse (across the long axis), dorsal (parallel to the back). Projections: ventrodorsal enters the ventral surface; dorsopalmar enters the dorsal surface; lateromedial enters from the lateral side.",
+  "description": [
+   "Median, sagittal.",
+   "Transverse.",
+   "Dorsal plane.",
+   "VD, DPa, LM."
+  ],
+  "course": "veterinary",
+  "lesson": "Anatomical terms of position and direction",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: Anatomical terms of position and direction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-reticular-groove": {
+  "title": "The calf's reticular groove",
+  "caption": "At birth the abomasum is the largest compartment.",
+  "alt": "A chain: the calf suckles; the reticular (oesophageal) groove closes into a tube; milk bypasses the rumen; milk goes straight to the omasum and abomasum.",
+  "description": [
+   "Suckle.",
+   "Groove closes.",
+   "Bypass rumen.",
+   "Abomasum."
+  ],
+  "course": "veterinary",
+  "lesson": "The ruminant stomach",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The ruminant stomach"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-rumen-compartments": {
+  "title": "The four ruminant compartments",
+  "caption": "Rumen, reticulum and omasum are non-glandular forestomachs.",
+  "alt": "Four compartments. Rumen: largest (over 100 L), left side, papillae absorb VFAs. Reticulum: honeycomb, against the diaphragm near the heart. Omasum: leaf-like laminae, absorbs water. Abomasum: glandular true stomach, acid and pepsin.",
+  "description": [
+   "Rumen.",
+   "Reticulum.",
+   "Omasum.",
+   "Abomasum."
+  ],
+  "course": "veterinary",
+  "lesson": "The ruminant stomach",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The ruminant stomach"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-skin-layers": {
+  "title": "Layers of the skin",
+  "caption": "Skin is thickest over the back.",
+  "alt": "From outside in: epidermis (keratinised stratified squamous); dermis (vessels, nerves, follicles, glands); hypodermis (fat, loose connective tissue).",
+  "description": [
+   "Epidermis.",
+   "Dermis.",
+   "Hypodermis."
+  ],
+  "course": "veterinary",
+  "lesson": "Skin, hoof, horn and the mammary gland",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: Skin, hoof, horn and the mammary gland"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Epidermis > Dermis > Hypodermis"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-skull-types": {
+  "title": "Three skull shapes",
+  "caption": "Brachycephaly crowds airway and teeth: the basis of BOAS.",
+  "alt": "Three skull types: dolichocephalic (long, narrow: greyhound); mesaticephalic (medium: Labrador); brachycephalic (short, wide: pug, bulldog, Persian).",
+  "description": [
+   "Dolichocephalic.",
+   "Mesaticephalic.",
+   "Brachycephalic."
+  ],
+  "course": "veterinary",
+  "lesson": "The skull, teeth and dental formulae",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The skull, teeth and dental formulae"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-stay-apparatus": {
+  "title": "How a horse stands asleep",
+  "caption": "Patellar locking lets the horse rest one hindlimb at a time.",
+  "alt": "Three mechanisms. Forelimb: biceps and lacertus fibrosus keep shoulder and carpus extended; check ligaments and flexor tendons support the fetlock. Hindlimb reciprocal apparatus: fibularis tertius and SDF link stifle and hock. Patellar locking: the patella hooks over the medial trochlear ridge.",
+  "description": [
+   "Forelimb: biceps, lacertus.",
+   "Reciprocal apparatus.",
+   "Patellar locking."
+  ],
+  "course": "veterinary",
+  "lesson": "The pelvic limb and the equine stay apparatus",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The pelvic limb and the equine stay apparatus"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-stifle-stability": {
+  "title": "What holds the stifle together",
+  "caption": "Bones fit poorly; ligaments and menisci provide stability.",
+  "alt": "The stifle in the centre with four stabilisers: cranial cruciate ligament (stops the tibia sliding forward); caudal cruciate ligament; collateral ligaments; medial and lateral menisci.",
+  "description": [
+   "Cranial cruciate.",
+   "Caudal cruciate.",
+   "Collaterals.",
+   "Menisci."
+  ],
+  "course": "veterinary",
+  "lesson": "The pelvic limb and the equine stay apparatus",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The pelvic limb and the equine stay apparatus"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Cranial cruciate, Caudal cruciate, Collaterals, Menisci"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-teat-path": {
+  "title": "From alveolus to teat",
+  "caption": "The keratin-lined teat canal is the main barrier to bacteria.",
+  "alt": "A chain: secretory alveoli; ducts; gland cistern; teat cistern; teat canal (streak canal) closed by a sphincter.",
+  "description": [
+   "Alveoli.",
+   "Ducts.",
+   "Gland cistern.",
+   "Teat cistern.",
+   "Teat canal."
+  ],
+  "course": "veterinary",
+  "lesson": "Skin, hoof, horn and the mammary gland",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: Skin, hoof, horn and the mammary gland"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-triadan": {
+  "title": "The modified Triadan system",
+  "caption": "Canine is always 04; first molar always 09.",
+  "alt": "Four quadrants seen facing the animal: 1 upper right, 2 upper left, 3 lower left, 4 lower right (5–8 deciduous). The next two digits count from the midline: incisors 01–03, canine 04, first molar 09. So 108 is the dog's upper right fourth premolar.",
+  "description": [
+   "Quadrants 1–4.",
+   "01–03 incisors.",
+   "04 canine.",
+   "09 first molar."
+  ],
+  "course": "veterinary",
+  "lesson": "The skull, teeth and dental formulae",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The skull, teeth and dental formulae"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-urethral-obstruction": {
+  "title": "Where urethral stones lodge",
+  "caption": "Narrow male urethras obstruct: often an emergency.",
+  "alt": "Four species. Male cat: narrow penile urethra (plugs, stones). Male dog: just caudal to the os penis. Steer and bull: distal bend of the sigmoid flexure. Ram, wether, goat: the urethral process.",
+  "description": [
+   "Cat: penile urethra.",
+   "Dog: behind os penis.",
+   "Steer: sigmoid flexure.",
+   "Ram: urethral process."
+  ],
+  "course": "veterinary",
+  "lesson": "The urinary system",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The urinary system"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-uterus-species": {
+  "title": "Uterus shapes across species",
+  "caption": "All domestic species have a bicornuate uterus; proportions differ.",
+  "alt": "Four types. Bitch and queen: long narrow horns, short body. Mare: large body, short horns (T-shaped), soft cervix. Cow and ewe: curled horns, caruncles, ringed cervix. Sow: very long coiled horns.",
+  "description": [
+   "Bitch: long horns.",
+   "Mare: T-shaped.",
+   "Cow: caruncles.",
+   "Sow: coiled."
+  ],
+  "course": "veterinary",
+  "lesson": "Male and female reproductive anatomy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: Male and female reproductive anatomy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-valve-areas": {
+  "title": "Where to listen: canine valve areas",
+  "caption": "\"P-A-M, 3-4-5\" on the left.",
+  "alt": "Left side: pulmonic at the 3rd intercostal space, aortic at the 4th, mitral at the 5th near the costochondral junction. Right side: tricuspid at about the 3rd to 5th, low on the chest.",
+  "description": [
+   "Pulmonic 3.",
+   "Aortic 4.",
+   "Mitral 5.",
+   "Tricuspid right."
+  ],
+  "course": "veterinary",
+  "lesson": "The thorax, heart and lungs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The thorax, heart and lungs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-vertebral-formulae": {
+  "title": "Vertebral formulae compared",
+  "caption": "Thoracic vertebrae = pairs of ribs; every mammal has 7 cervical.",
+  "alt": "Formulae: dog and cat C7 T13 L7 S3 Cd about 20; horse C7 T18 L6 S5 Cd 15–21; ox C7 T13 L6 S5 Cd 18–20; pig C7 T14–15 L6–7 S4. The chicken has 14 cervical vertebrae.",
+  "description": [
+   "Dog, cat: T13 L7.",
+   "Horse: T18 L6.",
+   "Ox: T13 L6.",
+   "Pig: T14–15.",
+   "Chicken: 14 cervical."
+  ],
+  "course": "veterinary",
+  "lesson": "The skeleton and joints compared",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u01.js: The skeleton and joints compared"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

@@ -1,0 +1,91 @@
+{
+ "id": "vet-accessory-glands",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "Male and female reproductive anatomy",
+ "title": "Male accessory glands and penis types",
+ "caption": "The dog's bulbus glandis causes the copulatory tie.",
+ "alt": "Accessory glands: dog prostate only; cat prostate and bulbourethral; stallion, bull, ram, boar all three. Penis: musculocavernous (stallion, dog, cat) or fibroelastic with sigmoid flexure (bull, ram, boar).",
+ "description": [
+  "Dog: prostate only.",
+  "Cat: + bulbourethral.",
+  "Large animals: all three.",
+  "Penis types."
+ ],
+ "terms": [
+  "prostate",
+  "bulbourethral",
+  "musculocavernous",
+  "fibroelastic",
+  "bulbus glandis"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Dog",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Prostate only",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cat",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Prostate + bulbourethral",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Stallion, bull, ram, boar",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Vesicular + prostate + bulbourethral",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Musculocavernous",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Stallion, dog, cat",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Fibroelastic",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Bull, ram, boar: sigmoid flexure",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

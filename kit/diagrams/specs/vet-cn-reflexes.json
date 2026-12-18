@@ -1,0 +1,65 @@
+{
+ "id": "vet-cn-reflexes",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The brain and cranial nerves",
+ "title": "Cranial nerve tests: afferent and efferent",
+ "caption": "The menace response is learned: absent until about 10–12 weeks.",
+ "alt": "Three tests. Menace response: afferent II, efferent VII, via visual cortex and cerebellum. Pupillary light reflex: afferent II, efferent III. Palpebral reflex: afferent V, efferent VII.",
+ "description": [
+  "Menace: II → VII.",
+  "PLR: II → III.",
+  "Palpebral: V → VII."
+ ],
+ "terms": [
+  "Menace response",
+  "Pupillary light reflex",
+  "Palpebral reflex",
+  "10–12 weeks"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Menace response",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "II in → VII out (cortex, cerebellum)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pupillary light reflex",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "II in → III out",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Palpebral reflex",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "V in → VII out",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "vet-avian-gut",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "Avian anatomy",
+ "title": "The avian digestive tract",
+ "caption": "No teeth: the gizzard grinds, often with grit.",
+ "alt": "A chain: beak; oesophagus; crop (storage); proventriculus (glandular: acid, pepsin); ventriculus (gizzard: grinding); intestine; paired caeca; cloaca.",
+ "description": [
+  "Beak.",
+  "Crop.",
+  "Proventriculus.",
+  "Gizzard.",
+  "Caeca.",
+  "Cloaca."
+ ],
+ "terms": [
+  "crop",
+  "proventriculus",
+  "ventriculus",
+  "caeca",
+  "cloaca"
+ ],
+ "kind": "chain",
+ "end": "cloaca",
+ "steps": [
+  {
+   "label": "Beak"
+  },
+  {
+   "label": "Crop",
+   "note": "storage"
+  },
+  {
+   "label": "Proventriculus",
+   "note": "acid, pepsin"
+  },
+  {
+   "label": "Gizzard",
+   "note": "grinds"
+  },
+  {
+   "label": "Intestine, caeca"
+  }
+ ]
+}

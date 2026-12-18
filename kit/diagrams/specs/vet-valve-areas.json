@@ -1,0 +1,78 @@
+{
+ "id": "vet-valve-areas",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The thorax, heart and lungs",
+ "title": "Where to listen: canine valve areas",
+ "caption": "\"P-A-M, 3-4-5\" on the left.",
+ "alt": "Left side: pulmonic at the 3rd intercostal space, aortic at the 4th, mitral at the 5th near the costochondral junction. Right side: tricuspid at about the 3rd to 5th, low on the chest.",
+ "description": [
+  "Pulmonic 3.",
+  "Aortic 4.",
+  "Mitral 5.",
+  "Tricuspid right."
+ ],
+ "terms": [
+  "pulmonic valve at the 3rd intercostal space",
+  "aortic at the 4th",
+  "mitral at the 5th",
+  "P-A-M, 3-4-5"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Pulmonic",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Left 3rd ICS",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Aortic",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Left 4th ICS",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Mitral",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Left 5th ICS, costochondral",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Tricuspid",
+   "col": 0,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Right 3rd–5th ICS, low",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  }
+ ]
+}

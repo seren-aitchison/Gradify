@@ -1,0 +1,47 @@
+{
+ "id": "vet-carnivore-tract",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The carnivore digestive tract",
+ "title": "The carnivore digestive tract",
+ "caption": "A short tract with no fermentation chamber.",
+ "alt": "A chain: oesophagus (striated throughout in the dog); stomach (simple, glandular); duodenum, jejunum, ileum; small caecum; colon; rectum; anal sacs at 4 and 8 o'clock.",
+ "description": [
+  "Oesophagus.",
+  "Stomach.",
+  "Small intestine.",
+  "Caecum.",
+  "Colon."
+ ],
+ "terms": [
+  "Oesophagus",
+  "Stomach",
+  "Small intestine",
+  "caecum",
+  "Anal sacs"
+ ],
+ "kind": "chain",
+ "end": "anal sacs at 4 and 8 o'clock",
+ "steps": [
+  {
+   "label": "Oesophagus",
+   "note": "dog: all striated"
+  },
+  {
+   "label": "Stomach",
+   "note": "simple, left"
+  },
+  {
+   "label": "Small intestine",
+   "note": "short"
+  },
+  {
+   "label": "Caecum",
+   "note": "small"
+  },
+  {
+   "label": "Colon, rectum"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "vet-muscle-wraps",
+ "renderer": "layers",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "Muscles, tendons and fascia",
+ "title": "Connective tissue wrappings of muscle",
+ "caption": "These layers merge with the tendon.",
+ "alt": "From outside in: epimysium around the muscle; perimysium around each fascicle; endomysium around each fibre; the fibre itself.",
+ "description": [
+  "Epimysium.",
+  "Perimysium.",
+  "Endomysium.",
+  "Fibre."
+ ],
+ "terms": [
+  "epimysium",
+  "perimysium",
+  "endomysium",
+  "fascicles"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "outside → inside",
+ "expect": [
+  "Epimysium",
+  "Perimysium",
+  "Endomysium",
+  "Muscle fibre"
+ ],
+ "items": [
+  {
+   "label": "Epimysium",
+   "detail": "around the whole muscle",
+   "colour": "a1"
+  },
+  {
+   "label": "Perimysium",
+   "detail": "around each fascicle",
+   "colour": "a3"
+  },
+  {
+   "label": "Endomysium",
+   "detail": "around each fibre",
+   "colour": "a4"
+  },
+  {
+   "label": "Muscle fibre",
+   "detail": "multinucleate cell",
+   "colour": "a5"
+  }
+ ]
+}

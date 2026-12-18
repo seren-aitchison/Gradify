@@ -1,0 +1,38 @@
+{
+ "id": "vet-mediastinum",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The thorax, heart and lungs",
+ "title": "Mediastinum: fenestrated or complete",
+ "caption": "So effusion or pneumothorax can be bilateral in dogs and horses.",
+ "alt": "Two patterns. Dog and horse: caudal mediastinum thin, often fenestrated; fluid or air crosses sides. Ruminants: thicker, more often complete; disease stays one-sided.",
+ "description": [
+  "Dog, horse: fenestrated.",
+  "Ruminant: complete."
+ ],
+ "terms": [
+  "fenestrated",
+  "In ruminants the mediastinum is thicker"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Dog, horse",
+   "note": "thin, fenestrated: bilateral spread",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Ruminants",
+   "note": "thicker, complete: one-sided",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  }
+ ]
+}

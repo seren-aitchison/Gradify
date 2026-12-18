@@ -1,0 +1,92 @@
+{
+ "id": "vet-oviduct",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "Avian anatomy",
+ "title": "The hen's oviduct",
+ "caption": "An egg takes about 24–26 hours; the shell about 20.",
+ "alt": "Five parts: infundibulum (fertilisation); magnum (albumen); isthmus (shell membranes); shell gland (shell, about 20 hours); vagina.",
+ "description": [
+  "Infundibulum.",
+  "Magnum.",
+  "Isthmus.",
+  "Shell gland.",
+  "Vagina."
+ ],
+ "terms": [
+  "infundibulum",
+  "magnum",
+  "isthmus",
+  "shell gland",
+  "about 20 hours"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Infundibulum",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fertilisation",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Magnum",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Albumen",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Isthmus",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Shell membranes",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Shell gland",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Shell: ~20 hours",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Vagina",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Lays the egg",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

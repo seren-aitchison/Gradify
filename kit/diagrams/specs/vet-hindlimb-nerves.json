@@ -1,0 +1,77 @@
+{
+ "id": "vet-hindlimb-nerves",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The pelvic limb and the equine stay apparatus",
+ "title": "Hindlimb nerves and what loss looks like",
+ "caption": "The sciatic leaves the pelvis behind the hip.",
+ "alt": "Three nerves. Femoral (L4–L6): quadriceps; loss collapses the stifle and abolishes the patellar reflex. Tibial (from sciatic): hock extensors, digital flexors. Common fibular (from sciatic): hock flexors, digital extensors.",
+ "description": [
+  "Femoral.",
+  "Tibial.",
+  "Fibular."
+ ],
+ "terms": [
+  "femoral nerve",
+  "sciatic nerve",
+  "tibial",
+  "common fibular"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Femoral (L4–6)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Quadriceps: stifle collapses, no patellar reflex",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sciatic (L6–S1)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Splits into tibial and fibular",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Tibial",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hock extensors, digital flexors",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Common fibular",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Hock flexors, digital extensors",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

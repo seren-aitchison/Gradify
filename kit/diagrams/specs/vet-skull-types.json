@@ -1,0 +1,48 @@
+{
+ "id": "vet-skull-types",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The skull, teeth and dental formulae",
+ "title": "Three skull shapes",
+ "caption": "Brachycephaly crowds airway and teeth: the basis of BOAS.",
+ "alt": "Three skull types: dolichocephalic (long, narrow: greyhound); mesaticephalic (medium: Labrador); brachycephalic (short, wide: pug, bulldog, Persian).",
+ "description": [
+  "Dolichocephalic.",
+  "Mesaticephalic.",
+  "Brachycephalic."
+ ],
+ "terms": [
+  "Dolichocephalic",
+  "mesaticephalic",
+  "brachycephalic",
+  "BOAS"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Dolichocephalic",
+   "note": "greyhound",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Mesaticephalic",
+   "note": "Labrador",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Brachycephalic",
+   "note": "pug, bulldog: BOAS",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "vet-dental-formulae",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The skull, teeth and dental formulae",
+ "title": "Permanent dental formulae",
+ "caption": "Each formula is one side: multiply by 2.",
+ "alt": "Formulae: dog 2 × (I 3/3, C 1/1, P 4/4, M 2/3) = 42; cat 2 × (I 3/3, C 1/1, P 3/2, M 1/1) = 30; horse 36–44; ox and sheep 2 × (I 0/3, C 0/1, P 3/3, M 3/3) = 32 with a dental pad; pig 44; rabbit 28.",
+ "description": [
+  "Dog 42.",
+  "Cat 30.",
+  "Horse 36–44.",
+  "Ox 32.",
+  "Pig 44.",
+  "Rabbit 28."
+ ],
+ "terms": [
+  "= 42",
+  "= 30",
+  "36–44",
+  "= 32",
+  "dental pad",
+  "= 28"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Dog",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "I3/3 C1/1 P4/4 M2/3 = 42",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cat",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "I3/3 C1/1 P3/2 M1/1 = 30",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Horse",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "I3/3 C1/1 P3–4/3 M3/3 = 36–44",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Ox, sheep",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "I0/3 C0/1 P3/3 M3/3 = 32",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Pig",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "I3/3 C1/1 P4/4 M3/3 = 44",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Rabbit",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "I2/1 C0/0 P3/2 M3/3 = 28",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

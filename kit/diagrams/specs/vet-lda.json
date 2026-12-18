@@ -1,0 +1,35 @@
+{
+ "id": "vet-lda",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The ruminant stomach",
+ "title": "Left displaced abomasum",
+ "caption": "Usually high-yielding dairy cows in the weeks after calving.",
+ "alt": "A chain: after calving; abomasum fills with gas; moves up the left side between rumen and body wall; a ping on percussing the left flank while listening.",
+ "description": [
+  "After calving.",
+  "Gas.",
+  "Moves left.",
+  "Ping."
+ ],
+ "terms": [
+  "left displacement of the abomasum",
+  "after calving",
+  "Percussing the left flank"
+ ],
+ "kind": "chain",
+ "end": "\"ping\" on the left flank",
+ "steps": [
+  {
+   "label": "Post-calving cow"
+  },
+  {
+   "label": "Gassy abomasum"
+  },
+  {
+   "label": "Rises on the left",
+   "note": "rumen and wall"
+  }
+ ]
+}

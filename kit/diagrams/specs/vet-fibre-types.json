@@ -1,0 +1,65 @@
+{
+ "id": "vet-fibre-types",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "Muscles, tendons and fascia",
+ "title": "Muscle fibre types",
+ "caption": "Thoroughbreds have more fast fibres in the gluteals than draught breeds.",
+ "alt": "Three types. Type I: slow, oxidative, fatigue-resistant; posture and endurance. Type IIA: fast, oxidative-glycolytic; increased by endurance training. Type IIX: fast, glycolytic, powerful but fatigable.",
+ "description": [
+  "Type I.",
+  "Type IIA.",
+  "Type IIX."
+ ],
+ "terms": [
+  "Type I",
+  "Type IIA",
+  "Type IIX",
+  "Thoroughbreds"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Type I",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Slow, oxidative: posture, endurance",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Type IIA",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Fast, oxidative-glycolytic: trainable",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Type IIX",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fast, glycolytic: power, fatigues",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

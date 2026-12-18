@@ -1,0 +1,47 @@
+{
+ "id": "vet-disc-structure",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The vertebral column and spinal cord",
+ "title": "Intervertebral disc and chondrodystrophic breeds",
+ "caption": "Dachshunds, French bulldogs and Pekingese are prone to disc extrusion.",
+ "alt": "Two parts: a gelatinous nucleus pulposus inside a fibrous annulus fibrosus, thinner dorsally towards the cord. In chondrodystrophic breeds the nucleus degenerates early into cartilage-like material and can burst through dorsally.",
+ "description": [
+  "Nucleus.",
+  "Annulus, thin dorsally.",
+  "Chondrodystrophic risk."
+ ],
+ "terms": [
+  "nucleus pulposus",
+  "annulus fibrosus",
+  "chondrodystrophic"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Nucleus pulposus",
+   "note": "gelatinous centre",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Annulus fibrosus",
+   "note": "thinner dorsally",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Chondrodystrophic",
+   "note": "early degeneration, extrusion",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

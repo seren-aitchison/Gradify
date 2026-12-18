@@ -1,0 +1,51 @@
+{
+ "id": "vet-heart-path",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The thorax, heart and lungs",
+ "title": "Blood through the heart",
+ "caption": "Mitral valve degeneration is the commonest heart disease of older small dogs.",
+ "alt": "A cycle: right atrium (venae cavae); tricuspid valve; right ventricle; pulmonary valve to the lungs; left atrium (pulmonary veins); mitral valve; left ventricle; aortic valve to the body.",
+ "description": [
+  "RA.",
+  "RV.",
+  "Lungs.",
+  "LA.",
+  "LV.",
+  "Body."
+ ],
+ "terms": [
+  "right atrium",
+  "right ventricle",
+  "pulmonary valve",
+  "left atrium",
+  "mitral"
+ ],
+ "kind": "cycle",
+ "end": "",
+ "steps": [
+  {
+   "label": "Right atrium"
+  },
+  {
+   "label": "Right ventricle",
+   "note": "via tricuspid"
+  },
+  {
+   "label": "Lungs",
+   "note": "pulmonary valve"
+  },
+  {
+   "label": "Left atrium"
+  },
+  {
+   "label": "Left ventricle",
+   "note": "via mitral"
+  },
+  {
+   "label": "Body",
+   "note": "aortic valve"
+  }
+ ]
+}

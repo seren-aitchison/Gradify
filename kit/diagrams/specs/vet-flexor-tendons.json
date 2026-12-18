@@ -1,0 +1,65 @@
+{
+ "id": "vet-flexor-tendons",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The equine distal limb and hoof",
+ "title": "Palmar tendons of the equine limb",
+ "caption": "Each flexor has an accessory (check) ligament.",
+ "alt": "Three structures. SDFT: superficial, inserts on P1 and P2; check ligament from the radius. DDFT: deeper, inserts on P3, runs over the navicular bone; check ligament from the palmar carpal ligament. Common digital extensor: dorsal, inserts on P3.",
+ "description": [
+  "SDFT.",
+  "DDFT.",
+  "Extensor."
+ ],
+ "terms": [
+  "superficial digital flexor tendon",
+  "deep digital flexor tendon",
+  "accessory ligament",
+  "common digital extensor"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "SDFT",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Inserts P1, P2; check lig. from radius",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "DDFT",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Inserts P3; over navicular bone",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Common digital extensor",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Dorsal; inserts P3",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

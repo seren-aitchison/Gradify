@@ -1,0 +1,45 @@
+{
+ "id": "vet-stifle-stability",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The pelvic limb and the equine stay apparatus",
+ "title": "What holds the stifle together",
+ "caption": "Bones fit poorly; ligaments and menisci provide stability.",
+ "alt": "The stifle in the centre with four stabilisers: cranial cruciate ligament (stops the tibia sliding forward); caudal cruciate ligament; collateral ligaments; medial and lateral menisci.",
+ "description": [
+  "Cranial cruciate.",
+  "Caudal cruciate.",
+  "Collaterals.",
+  "Menisci."
+ ],
+ "terms": [
+  "cranial and caudal cruciate ligaments",
+  "menisci",
+  "condylar joint"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Stifle"
+ },
+ "arms": [
+  {
+   "label": "Cranial cruciate",
+   "note": "stops tibial thrust",
+   "dir": 45
+  },
+  {
+   "label": "Caudal cruciate",
+   "dir": 135
+  },
+  {
+   "label": "Collaterals",
+   "dir": 225
+  },
+  {
+   "label": "Menisci",
+   "dir": 315
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "vet-uterus-species",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "Male and female reproductive anatomy",
+ "title": "Uterus shapes across species",
+ "caption": "All domestic species have a bicornuate uterus; proportions differ.",
+ "alt": "Four types. Bitch and queen: long narrow horns, short body. Mare: large body, short horns (T-shaped), soft cervix. Cow and ewe: curled horns, caruncles, ringed cervix. Sow: very long coiled horns.",
+ "description": [
+  "Bitch: long horns.",
+  "Mare: T-shaped.",
+  "Cow: caruncles.",
+  "Sow: coiled."
+ ],
+ "terms": [
+  "bicornuate",
+  "T-shaped",
+  "caruncles",
+  "coiled horns"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Bitch, queen",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Long horns, short body",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Mare",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "T-shaped; soft cervix",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cow, ewe",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Curled horns; caruncles; ringed cervix",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sow",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Horns over 1 m, coiled",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

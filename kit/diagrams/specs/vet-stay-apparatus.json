@@ -1,0 +1,48 @@
+{
+ "id": "vet-stay-apparatus",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The pelvic limb and the equine stay apparatus",
+ "title": "How a horse stands asleep",
+ "caption": "Patellar locking lets the horse rest one hindlimb at a time.",
+ "alt": "Three mechanisms. Forelimb: biceps and lacertus fibrosus keep shoulder and carpus extended; check ligaments and flexor tendons support the fetlock. Hindlimb reciprocal apparatus: fibularis tertius and SDF link stifle and hock. Patellar locking: the patella hooks over the medial trochlear ridge.",
+ "description": [
+  "Forelimb: biceps, lacertus.",
+  "Reciprocal apparatus.",
+  "Patellar locking."
+ ],
+ "terms": [
+  "lacertus fibrosus",
+  "reciprocal apparatus",
+  "fibularis (peroneus) tertius",
+  "Locking of the patella"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 150,
+ "blocks": [
+  {
+   "label": "Forelimb",
+   "note": "biceps + lacertus fibrosus; check ligaments",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Reciprocal apparatus",
+   "note": "fibularis tertius + SDF link stifle and hock",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Patellar locking",
+   "note": "patella hooked: stifle held extended",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

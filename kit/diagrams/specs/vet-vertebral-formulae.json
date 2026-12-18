@@ -1,0 +1,91 @@
+{
+ "id": "vet-vertebral-formulae",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The skeleton and joints compared",
+ "title": "Vertebral formulae compared",
+ "caption": "Thoracic vertebrae = pairs of ribs; every mammal has 7 cervical.",
+ "alt": "Formulae: dog and cat C7 T13 L7 S3 Cd about 20; horse C7 T18 L6 S5 Cd 15–21; ox C7 T13 L6 S5 Cd 18–20; pig C7 T14–15 L6–7 S4. The chicken has 14 cervical vertebrae.",
+ "description": [
+  "Dog, cat: T13 L7.",
+  "Horse: T18 L6.",
+  "Ox: T13 L6.",
+  "Pig: T14–15.",
+  "Chicken: 14 cervical."
+ ],
+ "terms": [
+  "C7 T13 L7 S3",
+  "C7 T18 L6 S5",
+  "seven cervical vertebrae",
+  "fourteen"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Dog, cat",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "C7 T13 L7 S3 Cd ~20",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Horse",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "C7 T18 L6 S5 Cd 15–21",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Ox",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "C7 T13 L6 S5 Cd 18–20",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Pig",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "C7 T14–15 L6–7 S4",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Chicken",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "14 cervical",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

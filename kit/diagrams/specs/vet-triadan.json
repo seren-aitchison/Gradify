@@ -1,0 +1,59 @@
+{
+ "id": "vet-triadan",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The skull, teeth and dental formulae",
+ "title": "The modified Triadan system",
+ "caption": "Canine is always 04; first molar always 09.",
+ "alt": "Four quadrants seen facing the animal: 1 upper right, 2 upper left, 3 lower left, 4 lower right (5–8 deciduous). The next two digits count from the midline: incisors 01–03, canine 04, first molar 09. So 108 is the dog's upper right fourth premolar.",
+ "description": [
+  "Quadrants 1–4.",
+  "01–03 incisors.",
+  "04 canine.",
+  "09 first molar."
+ ],
+ "terms": [
+  "modified Triadan",
+  "1 upper right, 2 upper left, 3 lower left, 4 lower right",
+  "always 04",
+  "the first molar always 09"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "1: upper right",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "2: upper left",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "4: lower right",
+   "col": 0,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "3: lower left",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Then from midline: 01–03 incisors · 04 canine · 09 first molar",
+   "col": 0,
+   "row": 2,
+   "cs": 2,
+   "colour": "muted"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "vet-long-bone",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The skeleton and joints compared",
+ "title": "Parts of a growing long bone",
+ "caption": "The physis closes at an age that varies with bone and species.",
+ "alt": "A long bone from end to end: epiphysis (cancellous bone with articular cartilage); physis (growth plate, lengthwise growth by endochondral ossification); diaphysis (compact shaft around the marrow cavity); physis; epiphysis.",
+ "description": [
+  "Epiphysis.",
+  "Physis.",
+  "Diaphysis."
+ ],
+ "terms": [
+  "diaphysis",
+  "epiphyses",
+  "physis",
+  "endochondral ossification"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Epiphysis",
+   "note": "cartilage cap",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Physis",
+   "note": "growth plate",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Diaphysis",
+   "note": "compact shaft, marrow",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Physis",
+   "note": "growth plate",
+   "col": 3,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Epiphysis",
+   "note": "cartilage cap",
+   "col": 4,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

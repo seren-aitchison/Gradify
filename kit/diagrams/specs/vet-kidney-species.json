@@ -1,0 +1,78 @@
+{
+ "id": "vet-kidney-species",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The urinary system",
+ "title": "Kidneys across species",
+ "caption": "The cat's kidneys are mobile and easy to palpate.",
+ "alt": "Four types. Dog, cat, sheep: smooth, unilobar, renal crest. Horse: right heart-shaped, left bean-shaped. Ox: lobulated (about 20 lobes), no renal pelvis. Pig: smooth outside, multipyramidal inside like a human's.",
+ "description": [
+  "Dog, cat: smooth.",
+  "Horse: heart-shaped right.",
+  "Ox: lobulated.",
+  "Pig: multipyramidal."
+ ],
+ "terms": [
+  "renal crest",
+  "heart-shaped",
+  "about 20 lobes",
+  "multipyramidal"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Dog, cat, sheep",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Smooth, bean, renal crest",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Horse",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Right heart-shaped, left bean",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Ox",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "~20 lobes, no pelvis",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Pig",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Smooth; multipyramidal inside",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

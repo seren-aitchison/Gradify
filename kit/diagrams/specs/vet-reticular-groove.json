@@ -1,0 +1,34 @@
+{
+ "id": "vet-reticular-groove",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The ruminant stomach",
+ "title": "The calf's reticular groove",
+ "caption": "At birth the abomasum is the largest compartment.",
+ "alt": "A chain: the calf suckles; the reticular (oesophageal) groove closes into a tube; milk bypasses the rumen; milk goes straight to the omasum and abomasum.",
+ "description": [
+  "Suckle.",
+  "Groove closes.",
+  "Bypass rumen.",
+  "Abomasum."
+ ],
+ "terms": [
+  "reticular (oesophageal) groove",
+  "bypassing the rumen",
+  "abomasum is the largest"
+ ],
+ "kind": "chain",
+ "end": "milk digested in the abomasum",
+ "steps": [
+  {
+   "label": "Calf suckles"
+  },
+  {
+   "label": "Groove closes"
+  },
+  {
+   "label": "Bypasses rumen"
+  }
+ ]
+}

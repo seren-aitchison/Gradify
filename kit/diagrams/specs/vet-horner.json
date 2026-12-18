@@ -1,0 +1,44 @@
+{
+ "id": "vet-horner",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The brain and cranial nerves",
+ "title": "Horner's syndrome: four signs",
+ "caption": "The pathway runs brainstem → T1–T3 → vagosympathetic trunk → middle ear → eye.",
+ "alt": "Loss of sympathetic supply in the centre with four signs: miosis; ptosis; enophthalmos; third eyelid protrusion.",
+ "description": [
+  "Miosis.",
+  "Ptosis.",
+  "Enophthalmos.",
+  "Third eyelid."
+ ],
+ "terms": [
+  "Horner's syndrome",
+  "miosis, ptosis, enophthalmos and third eyelid protrusion",
+  "vagosympathetic trunk"
+ ],
+ "count": 5,
+ "inward": false,
+ "centre": {
+  "label": "Horner's"
+ },
+ "arms": [
+  {
+   "label": "Miosis",
+   "dir": 45
+  },
+  {
+   "label": "Ptosis",
+   "dir": 135
+  },
+  {
+   "label": "Enophthalmos",
+   "dir": 225
+  },
+  {
+   "label": "Third eyelid up",
+   "dir": 315
+  }
+ ]
+}

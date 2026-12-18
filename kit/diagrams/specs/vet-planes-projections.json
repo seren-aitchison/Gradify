@@ -1,0 +1,92 @@
+{
+ "id": "vet-planes-projections",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "Anatomical terms of position and direction",
+ "title": "Planes and radiographic projections",
+ "caption": "Projections are named from beam entry to exit.",
+ "alt": "Planes: median (equal halves), sagittal (parallel to median), transverse (across the long axis), dorsal (parallel to the back). Projections: ventrodorsal enters the ventral surface; dorsopalmar enters the dorsal surface; lateromedial enters from the lateral side.",
+ "description": [
+  "Median, sagittal.",
+  "Transverse.",
+  "Dorsal plane.",
+  "VD, DPa, LM."
+ ],
+ "terms": [
+  "median plane",
+  "transverse plane",
+  "dorsal plane",
+  "ventrodorsal",
+  "dorsopalmar",
+  "lateromedial"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Median / sagittal",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Left–right halves / parallel to it",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Transverse",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Across the long axis",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Dorsal plane",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Parallel to the back (human coronal)",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Ventrodorsal (VD)",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Beam in ventral, out dorsal",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Dorsopalmar (DPa)",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Beam in at the front of the fetlock",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

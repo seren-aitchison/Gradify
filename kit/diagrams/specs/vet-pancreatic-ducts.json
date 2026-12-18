@@ -1,0 +1,39 @@
+{
+ "id": "vet-pancreatic-ducts",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The carnivore digestive tract",
+ "title": "Pancreatic ducts: dog versus cat",
+ "caption": "Shared ducts in the cat link pancreatitis, cholangitis and IBD.",
+ "alt": "Two patterns. Dog: pancreatic and bile ducts open close together at the major papilla, plus an accessory duct at the minor papilla, often the main one. Cat: the main pancreatic duct usually joins the bile duct before opening.",
+ "description": [
+  "Dog: two openings.",
+  "Cat: joins bile duct."
+ ],
+ "terms": [
+  "accessory pancreatic duct",
+  "major duodenal papilla",
+  "the main pancreatic duct usually joins"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Dog",
+   "note": "major + minor papilla (accessory duct)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cat",
+   "note": "pancreatic duct joins bile duct",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

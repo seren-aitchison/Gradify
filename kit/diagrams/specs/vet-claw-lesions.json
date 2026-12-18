@@ -1,0 +1,66 @@
+{
+ "id": "vet-claw-lesions",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The bovine foot and claw",
+ "title": "Claw lesions and where they occur",
+ "caption": "In the hindlimb the lateral claw carries more load.",
+ "alt": "Three lesions. Sole ulcer: sole–heel junction, axial side of the lateral hind claw, under the flexor tuberosity. White line disease: abaxial wall near the heel. Digital dermatitis: skin–horn junction between the heel bulbs, plantar; treponemes implicated.",
+ "description": [
+  "Sole ulcer.",
+  "White line disease.",
+  "Digital dermatitis."
+ ],
+ "terms": [
+  "Sole ulcer",
+  "White line disease",
+  "Digital dermatitis",
+  "lateral claw",
+  "treponemes"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Sole ulcer",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sole–heel junction, lateral hind claw",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "White line disease",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Abaxial wall near the heel",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Digital dermatitis",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Between heel bulbs; treponemes",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "vet-everyday-names",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "Anatomical terms of position and direction",
+ "title": "Owners' names and anatomical names",
+ "caption": "Translate both ways: the horse's \"knee\" is its carpus.",
+ "alt": "Five translations: horse's knee is the carpus; hock is the tarsus; the true knee is the stifle; fetlock is the metacarpophalangeal joint; the dog's dewclaw is digit I.",
+ "description": [
+  "Knee = carpus.",
+  "Hock = tarsus.",
+  "Stifle = true knee.",
+  "Fetlock = MCP joint.",
+  "Dewclaw = digit I."
+ ],
+ "terms": [
+  "carpus",
+  "tarsus",
+  "stifle",
+  "metacarpophalangeal joint",
+  "digit I"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Horse's \"knee\"",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Carpus",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hock",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Tarsus",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "True knee",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Stifle",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fetlock",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Metacarpophalangeal joint",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Dog's dewclaw",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Digit I",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

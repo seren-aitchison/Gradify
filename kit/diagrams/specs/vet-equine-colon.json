@@ -1,0 +1,49 @@
+{
+ "id": "vet-equine-colon",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The equine digestive tract",
+ "title": "The equine large colon's double horseshoe",
+ "caption": "The pelvic flexure narrows: a common impaction site.",
+ "alt": "A chain: caecum; right ventral colon; sternal flexure; left ventral colon; pelvic flexure; left dorsal colon; diaphragmatic flexure; right dorsal colon; transverse and small colon.",
+ "description": [
+  "Caecum.",
+  "RVC.",
+  "LVC.",
+  "Pelvic flexure.",
+  "LDC.",
+  "RDC."
+ ],
+ "terms": [
+  "right ventral colon",
+  "sternal flexure",
+  "pelvic flexure",
+  "diaphragmatic flexure",
+  "right dorsal colon"
+ ],
+ "kind": "chain",
+ "end": "transverse and small colon",
+ "steps": [
+  {
+   "label": "Caecum"
+  },
+  {
+   "label": "Right ventral"
+  },
+  {
+   "label": "Left ventral",
+   "note": "via sternal flexure"
+  },
+  {
+   "label": "Pelvic flexure"
+  },
+  {
+   "label": "Left dorsal"
+  },
+  {
+   "label": "Right dorsal",
+   "note": "via diaphragmatic flexure"
+  }
+ ]
+}

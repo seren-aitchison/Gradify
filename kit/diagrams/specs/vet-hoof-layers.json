@@ -1,0 +1,53 @@
+{
+ "id": "vet-hoof-layers",
+ "renderer": "layers",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "The equine distal limb and hoof",
+ "title": "The hoof wall, outside to inside",
+ "caption": "About 550–600 laminae suspend the distal phalanx.",
+ "alt": "From outside in: hoof wall (grows down from the coronary band); epidermal laminae; dermal laminae of the laminar corium (about 550–600, with secondary laminae); distal phalanx.",
+ "description": [
+  "Wall.",
+  "Epidermal laminae.",
+  "Dermal laminae.",
+  "P3."
+ ],
+ "terms": [
+  "coronary band",
+  "laminar corium",
+  "550–600",
+  "dermal laminae"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "outside → inside",
+ "expect": [
+  "Hoof wall",
+  "Epidermal laminae",
+  "Dermal laminae",
+  "Distal phalanx (P3)"
+ ],
+ "items": [
+  {
+   "label": "Hoof wall",
+   "detail": "grows down from the coronary band",
+   "colour": "a1"
+  },
+  {
+   "label": "Epidermal laminae",
+   "detail": "interlock with dermal",
+   "colour": "a3"
+  },
+  {
+   "label": "Dermal laminae",
+   "detail": "~550–600, laminar corium",
+   "colour": "a4"
+  },
+  {
+   "label": "Distal phalanx (P3)",
+   "detail": "suspended by the laminae",
+   "colour": "a5"
+  }
+ ]
+}

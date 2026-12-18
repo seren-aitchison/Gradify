@@ -1,0 +1,92 @@
+{
+ "id": "vet-mammary-species",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u01",
+ "lesson": "Skin, hoof, horn and the mammary gland",
+ "title": "Mammary glands across species",
+ "caption": "Cranial glands drain to axillary nodes, caudal to superficial inguinal.",
+ "alt": "Five species. Cow: four quarters in one udder, suspensory ligaments. Mare: two glands, each teat two or three duct systems. Ewe and goat: two glands. Sow: 12–14 in two rows. Bitch: usually five pairs; queen: four pairs.",
+ "description": [
+  "Cow 4.",
+  "Mare 2.",
+  "Ewe 2.",
+  "Sow 12–14.",
+  "Bitch 10, queen 8."
+ ],
+ "terms": [
+  "four quarters",
+  "two glands",
+  "12–14 glands",
+  "five pairs",
+  "four pairs"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cow",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "4 quarters, one udder",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Mare",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "2 glands; 2–3 ducts per teat",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Ewe, goat",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "2 glands",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sow",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "12–14 in two rows",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Bitch / queen",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "5 pairs / 4 pairs",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}
