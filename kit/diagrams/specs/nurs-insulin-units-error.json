@@ -87,6 +87,11 @@
    "course": "pharmacy",
    "lesson": "Units and conversions",
    "unit": "u06"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Insulins",
+   "unit": "u09"
   }
  ]
 }

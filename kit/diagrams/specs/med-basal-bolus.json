@@ -98,5 +98,12 @@
    ],
    "name": "breakfast peak"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Type 1 diabetes",
+   "unit": "u09"
+  }
  ]
 }

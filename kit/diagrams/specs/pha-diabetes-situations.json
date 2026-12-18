@@ -1,0 +1,92 @@
+{
+ "id": "pha-diabetes-situations",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Diabetes in special situations",
+ "title": "Diabetes in special situations",
+ "caption": "Communicate changes clearly at transfers of care.",
+ "alt": "Five situations. Steroids: raise glucose, often later in the day; monitor and adjust. Pregnancy: plan, tight control, high-dose folic acid; metformin and insulin; stop statins, review ACE inhibitors. Older and frail: relaxed targets, avoid hypos, simplify. Ramadan: risk-assess; adjust sulfonylureas and insulin; know when to break the fast. Surgery: follow local perioperative guidance.",
+ "description": [
+  "Steroids.",
+  "Pregnancy.",
+  "Frailty.",
+  "Ramadan.",
+  "Surgery."
+ ],
+ "terms": [
+  "Corticosteroids",
+  "Pregnancy",
+  "Older and frail people",
+  "Ramadan",
+  "Surgery and procedures"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 50,
+ "narrowGrid": true,
+ "narrowRowH": 62,
+ "blocks": [
+  {
+   "label": "Steroids",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Glucose ↑ later in day",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Pregnancy",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Folic acid; stop statin",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Older, frail",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Relax targets; avoid hypos",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Ramadan",
+   "col": 0,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Adjust SU, insulin; when to break",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Surgery",
+   "col": 0,
+   "row": 4,
+   "colour": "a5"
+  },
+  {
+   "label": "Local perioperative guidance",
+   "col": 1,
+   "row": 4,
+   "colour": "a5"
+  }
+ ]
+}

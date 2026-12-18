@@ -1,0 +1,40 @@
+{
+ "id": "pha-hypo-15-rule",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Hypoglycaemia",
+ "title": "Treating a hypo in someone who can swallow",
+ "caption": "Unconscious or can't swallow: 999, glucagon if trained, nothing by mouth.",
+ "alt": "A cycle: 15 to 20 g fast-acting carbohydrate (glucose tablets or non-diet juice); recheck after 10 to 15 minutes; still low, repeat (up to three times); once recovered, longer-acting carbohydrate.",
+ "description": [
+  "15–20 g fast carbs.",
+  "Recheck 10–15 min.",
+  "Repeat up to 3 times.",
+  "Then long-acting carbs."
+ ],
+ "terms": [
+  "15 to 20 g of fast-acting carbohydrate",
+  "10 to 15 minutes",
+  "repeat up to three times",
+  "glucagon"
+ ],
+ "kind": "chain",
+ "end": "unconscious: 999, nothing by mouth",
+ "steps": [
+  {
+   "label": "15–20 g fast carbs"
+  },
+  {
+   "label": "Recheck",
+   "note": "10–15 min"
+  },
+  {
+   "label": "Repeat",
+   "note": "up to 3 times"
+  },
+  {
+   "label": "Long-acting carbs"
+  }
+ ]
+}

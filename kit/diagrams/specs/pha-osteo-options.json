@@ -1,0 +1,57 @@
+{
+ "id": "pha-osteo-options",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Osteoporosis",
+ "title": "Osteoporosis treatments and their catches",
+ "caption": "Calcium and vitamin D if intake is low; falls prevention for all.",
+ "alt": "Four options. Oral bisphosphonates (alendronic acid weekly, risedronate): first line; review at about 5 years. IV zoledronic acid yearly: review at 3 years. Denosumab 6-monthly: don't delay or stop without a plan (rebound vertebral fractures). Teriparatide, romosozumab: very high risk, specialist.",
+ "description": [
+  "Oral bisphosphonate.",
+  "Zoledronic acid.",
+  "Denosumab: don't stop.",
+  "Anabolic."
+ ],
+ "terms": [
+  "alendronic acid weekly",
+  "zoledronic acid yearly",
+  "Denosumab",
+  "rebound vertebral fractures",
+  "teriparatide"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Oral bisphosphonate",
+   "note": "first line; review ~5 years",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Zoledronic acid IV",
+   "note": "yearly; review 3 years",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Denosumab",
+   "note": "6-monthly: never just stop",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Teriparatide, romosozumab",
+   "note": "specialist",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

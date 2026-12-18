@@ -40,5 +40,12 @@
    "label": "Insulin"
   }
  ],
- "end": "Blood pressure and statin throughout"
+ "end": "Blood pressure and statin throughout",
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Type 2 diabetes",
+   "unit": "u09"
+  }
+ ]
 }

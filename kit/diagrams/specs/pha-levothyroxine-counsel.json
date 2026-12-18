@@ -1,0 +1,55 @@
+{
+ "id": "pha-levothyroxine-counsel",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Thyroid disorders",
+ "title": "Levothyroxine: taking it and monitoring",
+ "caption": "Start lower in older people and those with heart disease.",
+ "alt": "Taking it: empty stomach, 30 to 60 minutes before breakfast or caffeine; separate from calcium, iron and antacids by several hours. Monitoring: TSH 6 to 8 weeks after starting or changing the dose, then at least yearly.",
+ "description": [
+  "Empty stomach.",
+  "Separate Ca, Fe, antacids.",
+  "TSH 6–8 weeks.",
+  "Then yearly."
+ ],
+ "terms": [
+  "empty stomach",
+  "30 to 60 minutes before breakfast",
+  "calcium, iron and antacids",
+  "6 to 8 weeks"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Empty stomach",
+   "note": "30–60 min before breakfast",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Separate",
+   "note": "calcium, iron, antacids",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "TSH at 6–8 weeks",
+   "note": "after any change",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Then yearly",
+   "col": 1,
+   "row": 1,
+   "colour": "good"
+  }
+ ]
+}

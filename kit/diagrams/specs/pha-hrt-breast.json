@@ -1,0 +1,39 @@
+{
+ "id": "pha-hrt-breast",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Menopause and hormone replacement therapy",
+ "title": "HRT and breast cancer risk",
+ "caption": "Review at least annually; continue while benefits outweigh risks.",
+ "alt": "Two types. Combined HRT: slightly increases breast cancer risk; rises with duration, falls after stopping. Oestrogen-only HRT: little or no increase. In England, an HRT prescription prepayment certificate reduces costs.",
+ "description": [
+  "Combined: small ↑, duration-related.",
+  "Oestrogen-only: little or none."
+ ],
+ "terms": [
+  "Combined HRT slightly increases breast cancer risk",
+  "oestrogen-only HRT has little or no increase",
+  "prepayment certificate"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Combined HRT",
+   "note": "small ↑; rises with years, falls after",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Oestrogen-only",
+   "note": "little or no increase",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

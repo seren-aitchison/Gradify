@@ -1,0 +1,44 @@
+{
+ "id": "pha-dka-risk-meds",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Diabetic emergencies",
+ "title": "Medicines and situations that raise DKA risk",
+ "caption": "Teach sick day rules and ketone testing.",
+ "alt": "DKA risk in the centre with three contributors from the lesson: SGLT2 inhibitors; steroids; missed insulin. Infection is often the trigger.",
+ "description": [
+  "SGLT2 inhibitors.",
+  "Steroids.",
+  "Missed insulin.",
+  "Infection."
+ ],
+ "terms": [
+  "SGLT2 inhibitors, steroids, missed insulin",
+  "ketone testing",
+  "infection or missed insulin"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "DKA risk"
+ },
+ "arms": [
+  {
+   "label": "SGLT2 inhibitor",
+   "dir": 45
+  },
+  {
+   "label": "Steroids",
+   "dir": 135
+  },
+  {
+   "label": "Missed insulin",
+   "dir": 225
+  },
+  {
+   "label": "Infection",
+   "dir": 315
+  }
+ ]
+}

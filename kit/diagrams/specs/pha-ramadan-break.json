@@ -1,0 +1,45 @@
+{
+ "id": "pha-ramadan-break",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Diabetes in special situations",
+ "title": "When to break the fast",
+ "caption": "Risk assessment before fasting; adjust timing and doses.",
+ "alt": "Breaking the fast in the centre with two triggers from the lesson: hypoglycaemia; high glucose. Higher-risk drugs to adjust beforehand: sulfonylureas; insulin.",
+ "description": [
+  "Hypoglycaemia.",
+  "High glucose.",
+  "Adjust SU and insulin."
+ ],
+ "terms": [
+  "Ramadan",
+  "break the fast",
+  "sulfonylureas and insulin"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Break the fast?"
+ },
+ "arms": [
+  {
+   "label": "Hypoglycaemia",
+   "dir": 45
+  },
+  {
+   "label": "High glucose",
+   "dir": 135
+  },
+  {
+   "label": "Sulfonylurea",
+   "note": "adjust before",
+   "dir": 225
+  },
+  {
+   "label": "Insulin",
+   "note": "adjust before",
+   "dir": 315
+  }
+ ]
+}

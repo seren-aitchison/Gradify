@@ -1,0 +1,48 @@
+{
+ "id": "pha-hrt-routes",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Menopause and hormone replacement therapy",
+ "title": "HRT: route matters",
+ "caption": "People with a uterus need a progestogen as well as oestrogen.",
+ "alt": "Three routes. Oral oestrogen: raises VTE risk. Transdermal (patch, gel, spray): no increase in VTE risk. Vaginal oestrogen for genitourinary symptoms: very low risk, can be long term.",
+ "description": [
+  "Oral: VTE ↑.",
+  "Transdermal: no VTE ↑.",
+  "Vaginal: very low risk."
+ ],
+ "terms": [
+  "Transdermal oestrogen",
+  "Oral HRT increases VTE risk",
+  "Vaginal oestrogen",
+  "progestogen"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Oral",
+   "note": "VTE risk ↑",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Transdermal",
+   "note": "no VTE rise",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Vaginal",
+   "note": "very low risk; long term",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  }
+ ]
+}

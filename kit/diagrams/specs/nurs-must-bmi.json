@@ -62,6 +62,11 @@
    "course": "nursing",
    "lesson": "Nutrition",
    "unit": "u14"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Obesity and weight management",
+   "unit": "u09"
   }
  ]
 }

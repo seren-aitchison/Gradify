@@ -1,0 +1,37 @@
+{
+ "id": "pha-carbimazole-warning",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Thyroid disorders",
+ "title": "Carbimazole and agranulocytosis",
+ "caption": "Carbimazole can harm the fetus: contraception is needed.",
+ "alt": "A chain: on carbimazole; sore throat, mouth ulcers, fever or other infection; report immediately; full blood count; stop if neutropenia confirmed.",
+ "description": [
+  "Sore throat, fever.",
+  "Report now.",
+  "FBC.",
+  "Stop if neutropenic."
+ ],
+ "terms": [
+  "sore throat, mouth ulcers, fever",
+  "agranulocytosis",
+  "carbimazole"
+ ],
+ "kind": "chain",
+ "end": "stop if neutropenia",
+ "steps": [
+  {
+   "label": "On carbimazole"
+  },
+  {
+   "label": "Sore throat, fever"
+  },
+  {
+   "label": "Report at once"
+  },
+  {
+   "label": "FBC"
+  }
+ ]
+}

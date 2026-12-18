@@ -75,6 +75,11 @@
    "course": "medicine",
    "lesson": "Eczema and psoriasis",
    "unit": "u09"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Adrenal insufficiency and corticosteroids",
+   "unit": "u09"
   }
  ]
 }

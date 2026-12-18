@@ -1,0 +1,72 @@
+{
+ "id": "pha-pop-windows",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Contraception",
+ "title": "Missed-pill windows and EC timings",
+ "caption": "Enzyme inducers reduce hormonal contraception: use an IUD or injection instead.",
+ "alt": "Progestogen-only pills: desogestrel 12-hour window; traditional POPs 3 hours. Emergency contraception: copper IUD up to 5 days (most effective); ulipristal up to 120 hours (affected by recent progestogen); levonorgestrel up to 72 hours (higher dose with higher weight or enzyme inducers).",
+ "description": [
+  "Desogestrel 12 h.",
+  "Old POP 3 h.",
+  "IUD 5 days.",
+  "Ulipristal 120 h.",
+  "Levonorgestrel 72 h."
+ ],
+ "terms": [
+  "desogestrel has a 12-hour",
+  "traditional POPs 3 hours",
+  "Copper IUD",
+  "Ulipristal acetate",
+  "Levonorgestrel"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Desogestrel POP",
+   "note": "12-hour window",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Traditional POP",
+   "note": "3-hour window",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Copper IUD",
+   "note": "≤ 5 days: most effective",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Ulipristal",
+   "note": "≤ 120 hours",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Levonorgestrel",
+   "note": "≤ 72 hours",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Inducers",
+   "note": "rifampicin, carbamazepine, St John's wort",
+   "col": 2,
+   "row": 1,
+   "colour": "bad"
+  }
+ ]
+}

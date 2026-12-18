@@ -1,0 +1,40 @@
+{
+ "id": "pha-t1-sick-day",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Type 1 diabetes",
+ "title": "Type 1 diabetes sick day rules",
+ "caption": "Illness often raises glucose even without eating.",
+ "alt": "A chain: never stop basal insulin; check glucose more often and test ketones; drink fluids; extra insulin as the person's plan says; urgent help for vomiting, high ketones or not keeping fluids down (DKA risk).",
+ "description": [
+  "Keep basal.",
+  "Test glucose, ketones.",
+  "Fluids.",
+  "Extra insulin.",
+  "Urgent help."
+ ],
+ "terms": [
+  "Never stop basal insulin",
+  "test ketones",
+  "drink fluids",
+  "risk of DKA"
+ ],
+ "kind": "chain",
+ "end": "vomiting or high ketones: urgent help",
+ "steps": [
+  {
+   "label": "Keep basal insulin"
+  },
+  {
+   "label": "Test glucose + ketones"
+  },
+  {
+   "label": "Fluids"
+  },
+  {
+   "label": "Extra insulin",
+   "note": "per plan"
+  }
+ ]
+}

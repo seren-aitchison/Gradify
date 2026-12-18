@@ -15,10 +15,14 @@ H: Management (NICE NG17)
 - An HbA1c target of 48 mmol/mol (6.5%) or lower is suggested for many adults, individualised to avoid hypoglycaemia.
 - NICE recommends offering real-time CGM or intermittently scanned CGM to adults with type 1 diabetes.
 - Screen for complications: eyes, kidneys, feet; manage cardiovascular risk.
+D: med-basal-bolus
+D: med-t1-care
+D: pha-t1-pillars
 H: Sick day rules
 - Never stop basal insulin, even if not eating: illness often raises glucose.
 - Check glucose more often and test ketones; drink fluids; follow the person's plan for extra insulin.
 - Seek urgent help for vomiting, high ketones, or inability to keep fluids down (risk of DKA).
+D: pha-t1-sick-day
 K: Type 1 diabetes needs lifelong insulin (basal-bolus or pump), education, CGM and sick day rules: never stop basal insulin.
 !: Advising someone with type 1 diabetes who isn't eating because of a stomach bug to stop their insulin.
 Q: What is a basal-bolus regimen? | Long-acting insulin for background needs plus rapid-acting insulin with meals.
@@ -53,11 +57,15 @@ H: Types
 - **Intermediate** (isophane): twice daily or with others.
 - **Long-acting analogues** (glargine, detemir, degludec): basal.
 - **Premixed** combinations of short or rapid with intermediate insulin.
+D: nurs-insulin-types
+D: pha-insulin-classes
 H: Safety
 - Write and say "units" in full: abbreviations such as "U" or "IU" cause tenfold errors.
 - Prescribe by brand and device; confirm the strength. High-strength insulins must only be given with their own pen, never drawn up with a syringe.
 - Never use an IV syringe to measure insulin; use insulin syringes or pens.
 - Counsel: injection technique, rotating sites to avoid lipohypertrophy, storage (unopened in the fridge; in-use at room temperature for the time the SPC states), hypoglycaemia and sick day rules, and carrying an insulin passport.
+D: nurs-insulin-units-error
+D: pha-insulin-safety
 DRUG: Insulin glargine | Long-acting insulin analogue (basal insulin) | Type 1 and type 2 diabetes | Hypoglycaemia, weight gain, injection-site reactions and lipohypertrophy | Prescribe by brand and strength (100 or 300 units/mL are not interchangeable unit for unit without review); rotate sites; glucose monitoring; never stop in type 1 diabetes (check the BNF and SPC)
 K: Insulin is high risk: write "units" in full, prescribe by brand, device and strength, never draw high-strength insulin into a syringe, and counsel on technique and hypos.
 !: Writing "10U" on a prescription, which can be read as 100 units.
@@ -92,10 +100,14 @@ H: Treatment (NICE NG28)
 - **First line**: metformin (modified-release if standard metformin isn't tolerated).
 - **Add an SGLT2 inhibitor** for people with heart failure, established cardiovascular disease or high cardiovascular risk.
 - Further options: DPP-4 inhibitors, pioglitazone, sulfonylureas, GLP-1 receptor agonists (with criteria such as BMI), tirzepatide, and insulin, chosen by risk of hypoglycaemia, weight, cost and the person's preferences.
+D: med-t2-steps
+D: pha-t2-first-steps
 H: Targets
 - HbA1c 48 mmol/mol for people managed by lifestyle or a single drug not causing hypoglycaemia; 53 mmol/mol for people on drugs that can cause hypoglycaemia.
 - Relax targets for older or frail people and those at risk of hypoglycaemia.
 - Treat cardiovascular risk and kidney disease too: blood pressure, statins, and ACE inhibitors or ARBs where albuminuria is present.
+D: med-hba1c-bands
+D: pha-t2-targets
 K: Metformin first, add an SGLT2 inhibitor for cardiovascular or heart failure risk, and individualise HbA1c targets and later choices.
 !: Chasing a tight HbA1c target in a frail older person, causing hypoglycaemia and falls.
 Q: What is first-line drug treatment for type 2 diabetes? | Metformin.
@@ -131,9 +143,12 @@ H: The classes
 - **SGLT2 inhibitors**: genital fungal infections, volume depletion, DKA including euglycaemic DKA, rarely Fournier's gangrene; pause during acute illness and before surgery.
 - **Pioglitazone**: weight gain, fluid retention (avoid in heart failure), fractures, bladder cancer risk.
 - **GLP-1 receptor agonists**: nausea, vomiting, weight loss; pancreatitis and gallbladder disease risks.
+D: pha-glucose-drug-adrs
 H: Safety
 - Hypoglycaemia mainly with insulin and sulfonylureas.
 - Sick day guidance: pause metformin and SGLT2 inhibitors (and others such as ACE inhibitors and diuretics) during dehydrating illness, and restart when eating and drinking normally.
+D: med-sick-day
+D: pha-metformin-egfr
 DRUG: Metformin | Biguanide: reduces hepatic glucose output and improves insulin sensitivity | First-line treatment of type 2 diabetes | GI upset, vitamin B12 deficiency with long-term use, rare lactic acidosis | Take with food; renal function (review if eGFR below 45, stop below 30); pause during dehydrating illness; check B12 if symptoms (check the BNF)
 DRUG: Dapagliflozin | SGLT2 inhibitor: blocks glucose reabsorption in the kidney | Type 2 diabetes, heart failure, chronic kidney disease | Genital fungal infections, volume depletion, diabetic ketoacidosis (including euglycaemic), rarely Fournier's gangrene | Genital hygiene; pause during acute illness or before surgery; check renal function; seek help for symptoms of DKA even if glucose isn't very high (check the BNF)
 K: Know each class's risks: hypos (insulin, sulfonylureas), DKA (SGLT2 inhibitors), fluid retention (pioglitazone), GI effects (metformin, GLP-1 agonists), and apply sick day guidance.
@@ -168,10 +183,14 @@ H: Recognition and treatment (JBDS)
 - Symptoms: shaking, sweating, hunger, palpitations, then confusion, irritability, drowsiness; severe episodes cause fits or unconsciousness.
 - If conscious and able to swallow: 15 to 20 g of fast-acting carbohydrate (for example glucose tablets or a small glass of non-diet fruit juice), recheck after 10 to 15 minutes, repeat up to three times, then have a longer-acting carbohydrate (sandwich, the next meal).
 - If unconscious or unable to swallow: call 999; glucagon by injection if available and trained; nothing by mouth.
+D: nurs-hypo-treatment
+D: pha-hypo-15-rule
+D: med-hypo-symptoms
 H: Prevention and driving
 - Look for causes: missed meals, exercise, alcohol, dose errors, kidney decline, weight loss; refer recurrent or severe hypos to the prescriber for review.
 - Review doses, especially sulfonylureas in older people and declining renal function.
 - Driving (DVLA): people on insulin check glucose before driving and regularly on long journeys; don't drive if below 5 mmol/L ("five to drive") without treating; if hypoglycaemic, stop, treat and wait until recovered (at least 45 minutes after glucose returns to normal).
+D: pha-five-to-drive
 K: Under 4 mmol/L: 15 to 20 g fast-acting carbohydrate, recheck in 10 to 15 minutes, then a longer-acting snack; unconscious means 999 and nothing by mouth.
 !: Giving a sugary drink to someone who is unconscious from hypoglycaemia, risking choking.
 Q: What is the threshold for hypoglycaemia? | Below 4 mmol/L.
@@ -206,9 +225,11 @@ H: Situations
 - **Older and frail people**: relaxed targets; avoid hypoglycaemia; simplify regimens.
 - **Ramadan**: risk assessment before fasting; adjust timing and doses (especially of sulfonylureas and insulin); know when to break the fast (hypoglycaemia or high glucose).
 - **Surgery and procedures**: follow local perioperative guidance for which medicines to omit or adjust.
+D: pha-diabetes-situations
 H: Supporting people
 - Use individualised plans; involve diabetes specialist teams.
 - Communicate changes clearly at transfers of care.
+D: pha-ramadan-break
 K: Anticipate how illness, steroids, pregnancy, fasting and surgery change glucose, and plan medicine changes with the person and their team.
 !: Starting a course of prednisolone in someone with diabetes without advising extra glucose monitoring.
 Q: When does steroid-induced hyperglycaemia typically peak after a morning dose? | In the afternoon and evening.
@@ -241,12 +262,16 @@ H: DKA
 - Mostly in type 1 diabetes (also with SGLT2 inhibitors, sometimes with normal glucose).
 - Symptoms: thirst, frequent urination, vomiting, abdominal pain, rapid deep breathing, ketone smell, drowsiness.
 - Hospital treatment: IV fluids, fixed-rate IV insulin infusion, potassium replacement and monitoring, continuing long-acting insulin, and treating the cause (often infection or missed insulin).
+D: med-dka-criteria
 H: HHS
 - Mostly in older people with type 2 diabetes; develops over days with severe dehydration and very high glucose; high risk of thrombosis.
 - Treatment: careful IV fluid replacement, insulin as needed, VTE prophylaxis.
+D: med-dka-plan
+D: pha-dka-hhs-compare
 H: Pharmacy's role
 - Recognise symptoms and send people for urgent assessment.
 - Teach sick day rules and ketone testing; review medicines that raise risk (SGLT2 inhibitors, steroids, missed insulin).
+D: pha-dka-risk-meds
 K: DKA (ketones, acidosis, usually type 1) and HHS (very high glucose and dehydration, usually type 2) are emergencies needing hospital care.
 !: Sending someone with type 1 diabetes, vomiting and high ketones home to "rest and drink water".
 Q: Which emergency is usually seen in older people with type 2 diabetes? | Hyperosmolar hyperglycaemic state.
@@ -279,11 +304,15 @@ H: Hypothyroidism
 - Levothyroxine replacement, starting lower in older people and those with heart disease.
 - Monitor TSH 6 to 8 weeks after starting or changing the dose, then at least yearly once stable.
 - Take on an empty stomach, about 30 to 60 minutes before breakfast or caffeine; separate from calcium, iron and antacids by several hours.
+D: nurs-thyroid-tests
+D: pha-levothyroxine-counsel
 H: Hyperthyroidism
 - Antithyroid drugs: carbimazole (first line for most) or propylthiouracil (in early pregnancy, under specialist care); radioiodine and surgery are alternatives.
 - Beta-blockers relieve symptoms such as tremor and palpitations.
 - Carbimazole: report sore throat, mouth ulcers, fever or other signs of infection immediately (agranulocytosis); risk of pancreatitis; contraception, because it can harm the fetus.
 - Amiodarone can cause both hypo- and hyperthyroidism.
+D: med-hyperthyroid-treatment
+D: pha-carbimazole-warning
 DRUG: Levothyroxine | Synthetic thyroid hormone (T4) acting on nuclear thyroid receptors | Hypothyroidism | Symptoms of over-replacement (palpitations, tremor, weight loss, insomnia); angina in people with heart disease | TSH 6 to 8 weeks after dose changes; take on an empty stomach; separate from calcium, iron and antacids (check the BNF)
 DRUG: Carbimazole | Antithyroid drug: inhibits thyroid hormone synthesis | Hyperthyroidism | Agranulocytosis (rare, serious), rash, itch, nausea; acute pancreatitis; congenital malformations | Report sore throat, mouth ulcers, fever or infection immediately for a blood count; effective contraception (check the BNF and MHRA advice)
 K: Levothyroxine on an empty stomach with TSH checks; carbimazole needs immediate reporting of sore throat or fever for agranulocytosis.
@@ -318,12 +347,16 @@ H: Management
 - **Primary adrenal insufficiency (Addison's disease)**: hydrocortisone replacement, usually in divided doses, plus fludrocortisone.
 - **Secondary or steroid-induced**: long-term oral steroids (and some high-dose inhaled, topical or injected steroids) suppress the adrenal axis.
 - National guidance sets who needs a steroid emergency card, including people on longer-term oral steroids above set thresholds.
+D: nurs-steroid-safety
+D: pha-addison-vs-secondary
 H: Safety
 - **Sick day rules**: during illness with fever or vomiting, increase the steroid dose as advised (often doubling), and seek help.
 - **Emergency**: people at risk carry injectable hydrocortisone and know when to use it and call 999.
 - Don't stop long-term steroids suddenly: taper under medical advice.
 - Tell all professionals; carry the steroid emergency card.
 - Check steroid doses and interactions in the BNF, and refer anyone unwell on long-term steroids for prompt assessment.
+D: med-adrenal-crisis
+D: pha-steroid-sick-day
 K: People with adrenal insufficiency or long-term steroid use need a steroid card, sick day rules and emergency hydrocortisone; never stop steroids abruptly.
 !: Allowing someone on long-term prednisolone who is vomiting to miss doses without advice, risking adrenal crisis.
 Q: What is the usual replacement for Addison's disease? | Hydrocortisone with fludrocortisone.
@@ -358,11 +391,14 @@ H: Assessment and treatment (NOGG and NICE)
 - **Denosumab** injection every 6 months: don't delay or stop without a plan, because rebound vertebral fractures can occur.
 - Anabolic treatments (teriparatide, romosozumab) for very high risk, under specialist care.
 - Calcium and vitamin D if intake is low; falls prevention.
+D: pha-osteo-options
+D: med-frax-path
 H: Bisphosphonate counselling
 - Take first thing in the morning on an empty stomach with a full glass of plain water; stay upright for at least 30 minutes and don't eat, drink or take other medicines in that time.
 - Report swallowing difficulty or chest pain (oesophageal irritation).
 - Dental check before starting and good oral hygiene (osteonecrosis of the jaw is rare); report thigh or groin pain (atypical femoral fracture).
 - Review after about 5 years (3 years for zoledronic acid) for a possible drug holiday.
+D: pha-bisphosphonate-counsel
 DRUG: Alendronic acid | Bisphosphonate: inhibits osteoclast-mediated bone resorption | Treatment and prevention of osteoporosis | Oesophageal irritation, GI upset; rarely osteonecrosis of the jaw and atypical femoral fractures | Take on an empty stomach with plain water and stay upright 30 minutes; dental review; correct calcium and vitamin D; review need after about 5 years (check the BNF)
 K: Bisphosphonates first line; take on an empty stomach with water, stay upright 30 minutes, and review after about 5 years. Don't let denosumab doses lapse.
 !: Taking alendronic acid with breakfast and coffee, which stops it being absorbed.
@@ -397,11 +433,15 @@ H: Methods (FSRH)
 - **Combined hormonal contraception** (pill, patch, ring): small increased VTE and stroke risk; UKMEC 4 (unacceptable risk) includes migraine with aura and some cardiovascular conditions.
 - **Progestogen-only pills**: desogestrel has a 12-hour missed-pill window; traditional POPs 3 hours.
 - **Injection**: may reduce bone density with long use.
+D: med-chc-ukmec4
+D: pha-contraception-risks
 H: Emergency contraception
 - **Copper IUD**: most effective; up to 5 days after unprotected sex (or ovulation).
 - **Ulipristal acetate**: up to 120 hours; affected by recent progestogen use.
 - **Levonorgestrel**: up to 72 hours; a higher dose may be advised with higher body weight or with enzyme-inducing drugs, following FSRH guidance.
 - Offer advice on ongoing contraception and sexually transmitted infections.
+D: med-ec-windows
+D: pha-pop-windows
 H: Interactions
 - Enzyme inducers (rifampicin, carbamazepine, St John's wort) reduce hormonal contraceptive effectiveness: use a method unaffected, such as an IUD or injection.
 - Most antibiotics don't affect hormonal contraception.
@@ -439,11 +479,14 @@ H: Treatment (NICE NG23)
 - **Transdermal oestrogen** (patch, gel, spray) doesn't increase VTE risk, unlike oral oestrogen.
 - **Vaginal oestrogen** for genitourinary symptoms is very low risk and can be used long term.
 - Non-hormonal options include cognitive behavioural therapy and some medicines where HRT isn't suitable.
+D: med-hrt-choice
+D: pha-hrt-routes
 H: Risks and review
 - Combined HRT slightly increases breast cancer risk, which rises with duration and falls after stopping; oestrogen-only HRT has little or no increase.
 - Oral HRT increases VTE risk; stroke risk is small.
 - Review at least annually; HRT can be continued as long as benefits outweigh risks.
 - In England, an HRT prescription prepayment certificate reduces costs.
+D: pha-hrt-breast
 K: HRT is effective for menopause symptoms; add a progestogen if the uterus is present, prefer transdermal oestrogen where VTE risk matters, and review annually.
 !: Prescribing oestrogen-only HRT to someone with a uterus, which increases endometrial cancer risk.
 Q: Why is a progestogen added to HRT? | To protect the womb lining in people with a uterus.
@@ -478,10 +521,13 @@ H: Assessment and management (NICE)
 - **Orlistat**: reduces fat absorption; GI effects if the diet is high in fat; may reduce absorption of fat-soluble vitamins and some medicines.
 - **Semaglutide and tirzepatide**: substantial weight loss, used within NICE criteria and specialist services; nausea, vomiting and constipation are common; gallbladder disease and pancreatitis risks.
 - Bariatric surgery for selected people.
+D: pha-weight-drugs
+D: nurs-must-bmi
 H: Safe supply
 - Weight-loss injections bought from unregulated online sources or beauty settings may be fake or unsafe: advise using regulated pharmacies and prescribers.
 - Online pharmacies must follow GPhC guidance, including identity and clinical checks.
 - GLP-1 medicines can reduce the effectiveness of oral contraceptives in some situations (for example with vomiting): check the SPC and advise accordingly.
+D: pha-safe-supply-glp1
 K: Lifestyle change underpins treatment; weight-loss medicines work within NICE criteria and safe, regulated supply.
 !: Using a BMI of 30 as the obesity threshold for someone of South Asian background, for whom NICE uses a lower threshold.
 Q: How is BMI calculated? | Weight (kg) divided by height (m) squared.

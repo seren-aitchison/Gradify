@@ -1,0 +1,49 @@
+{
+ "id": "pha-contraception-risks",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Contraception",
+ "title": "Method-specific risks",
+ "caption": "LARC methods are most effective because they don't depend on daily use.",
+ "alt": "Three methods. Combined hormonal: small rise in VTE and stroke; UKMEC 4 includes migraine with aura. Injection: may reduce bone density with long use. LARC (implant, IUD, IUS): most effective. Most antibiotics don't affect hormonal contraception.",
+ "description": [
+  "Combined: VTE, migraine with aura.",
+  "Injection: bone.",
+  "LARC: most effective."
+ ],
+ "terms": [
+  "LARC",
+  "Combined hormonal contraception",
+  "migraine with aura",
+  "reduce bone density",
+  "Most antibiotics don't affect"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Combined",
+   "note": "VTE, stroke; no with aura",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Injection",
+   "note": "bone density with long use",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "LARC",
+   "note": "most effective",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

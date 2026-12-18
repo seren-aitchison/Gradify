@@ -1,0 +1,35 @@
+{
+ "id": "pha-safe-supply-glp1",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Obesity and weight management",
+ "title": "Is this weight-loss injection safe to use?",
+ "caption": "Online pharmacies must follow GPhC guidance, including identity and clinical checks.",
+ "alt": "Is it from a regulated pharmacy or prescriber (not an unregulated online source or a beauty setting)? If yes, use within NICE criteria with monitoring. If no, it may be fake or unsafe: advise against.",
+ "description": [
+  "Regulated source?",
+  "No: may be fake."
+ ],
+ "terms": [
+  "unregulated online sources or beauty settings",
+  "regulated pharmacies and prescribers",
+  "GPhC guidance"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "From a regulated pharmacy or prescriber?",
+   "yes": "y",
+   "no": "n"
+  },
+  "y": {
+   "outcome": "Use with monitoring",
+   "tone": "good"
+  },
+  "n": {
+   "outcome": "May be fake: don't use",
+   "tone": "warn"
+  }
+ }
+}

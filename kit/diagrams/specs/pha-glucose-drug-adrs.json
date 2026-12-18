@@ -1,0 +1,106 @@
+{
+ "id": "pha-glucose-drug-adrs",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Glucose-lowering drugs",
+ "title": "Glucose-lowering drugs: what to watch",
+ "caption": "Hypoglycaemia mainly with insulin and sulfonylureas.",
+ "alt": "Six classes. Metformin: GI upset, B12 deficiency, rare lactic acidosis. Sulfonylureas (gliclazide): hypoglycaemia, weight gain. DPP-4 inhibitors: weight-neutral; rare pancreatitis. SGLT2 inhibitors: genital infections, volume depletion, DKA (including euglycaemic), Fournier's gangrene. Pioglitazone: weight gain, fluid retention, fractures, bladder cancer. GLP-1 agonists: nausea, weight loss, pancreatitis, gallbladder disease.",
+ "description": [
+  "Metformin: GI, B12.",
+  "SU: hypos.",
+  "DPP-4i: neutral.",
+  "SGLT2i: DKA, infections.",
+  "Pioglitazone: fluid.",
+  "GLP-1: nausea."
+ ],
+ "terms": [
+  "Metformin",
+  "Sulfonylureas",
+  "DPP-4 inhibitors",
+  "SGLT2 inhibitors",
+  "Pioglitazone",
+  "GLP-1 receptor agonists"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 50,
+ "narrowGrid": true,
+ "narrowRowH": 62,
+ "blocks": [
+  {
+   "label": "Metformin",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "GI upset, B12 ↓, lactic acidosis (rare)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sulfonylurea",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Hypoglycaemia, weight gain",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "DPP-4 inhibitor",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Weight-neutral; pancreatitis (rare)",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "SGLT2 inhibitor",
+   "col": 0,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Genital infection, DKA, Fournier's",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Pioglitazone",
+   "col": 0,
+   "row": 4,
+   "colour": "a5"
+  },
+  {
+   "label": "Fluid (not in HF), fractures",
+   "col": 1,
+   "row": 4,
+   "colour": "a5"
+  },
+  {
+   "label": "GLP-1 agonist",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Nausea, weight loss, gallbladder",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

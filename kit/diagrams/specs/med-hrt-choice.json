@@ -54,5 +54,12 @@
    "row": 1,
    "colour": "a2"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Menopause and hormone replacement therapy",
+   "unit": "u09"
+  }
  ]
 }

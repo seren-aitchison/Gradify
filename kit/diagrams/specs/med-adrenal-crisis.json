@@ -36,5 +36,12 @@
    "label": "Hospital care"
   }
  ],
- "end": "Never wait for test results"
+ "end": "Never wait for test results",
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Adrenal insufficiency and corticosteroids",
+   "unit": "u09"
+  }
+ ]
 }

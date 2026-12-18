@@ -55,6 +55,11 @@
    "course": "medicine",
    "lesson": "Hypoglycaemia",
    "unit": "u06"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Hypoglycaemia",
+   "unit": "u09"
   }
  ]
 }

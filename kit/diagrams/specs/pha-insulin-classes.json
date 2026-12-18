@@ -1,0 +1,92 @@
+{
+ "id": "pha-insulin-classes",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Insulins",
+ "title": "Insulin types and when they're used",
+ "caption": "Prescribe by brand and device.",
+ "alt": "Five types. Rapid-acting analogues (aspart, lispro, glulisine): with meals. Short-acting soluble: before meals; IV in hospital. Intermediate (isophane): twice daily or with others. Long-acting analogues (glargine, detemir, degludec): basal. Premixed: short or rapid with intermediate.",
+ "description": [
+  "Rapid: meals.",
+  "Soluble: IV.",
+  "Isophane.",
+  "Long: basal.",
+  "Premixed."
+ ],
+ "terms": [
+  "Rapid-acting analogues",
+  "Short-acting soluble insulin",
+  "isophane",
+  "Long-acting analogues",
+  "Premixed"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 50,
+ "narrowGrid": true,
+ "narrowRowH": 62,
+ "blocks": [
+  {
+   "label": "Rapid analogue",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Aspart, lispro: with meals",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Soluble",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Before meals; IV in hospital",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Intermediate",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Isophane",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Long-acting",
+   "col": 0,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "Glargine, degludec: basal",
+   "col": 1,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "Premixed",
+   "col": 0,
+   "row": 4,
+   "colour": "a5"
+  },
+  {
+   "label": "Rapid/short + intermediate",
+   "col": 1,
+   "row": 4,
+   "colour": "a5"
+  }
+ ]
+}

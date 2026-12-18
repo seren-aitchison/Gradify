@@ -1,0 +1,65 @@
+{
+ "id": "pha-dka-hhs-compare",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Diabetic emergencies",
+ "title": "DKA and HHS",
+ "caption": "SGLT2 inhibitors can cause DKA even with normal glucose.",
+ "alt": "Two columns. DKA: mostly type 1; thirst, vomiting, abdominal pain, deep breathing, ketone smell; IV fluids, fixed-rate insulin, potassium, keep long-acting insulin. HHS: mostly older people with type 2; over days; severe dehydration, very high glucose, thrombosis risk; careful fluids, insulin as needed, VTE prophylaxis.",
+ "description": [
+  "DKA: type 1, ketones.",
+  "HHS: type 2, dehydration, thrombosis."
+ ],
+ "terms": [
+  "DKA",
+  "HHS",
+  "fixed-rate IV insulin infusion",
+  "high risk of thrombosis",
+  "euglycaemic DKA"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 64,
+ "narrowGrid": true,
+ "narrowRowH": 74,
+ "blocks": [
+  {
+   "label": "DKA",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "HHS",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Mostly type 1; ketones",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Older, type 2; days; dehydration",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Fluids, FRIII, K⁺, keep basal",
+   "col": 0,
+   "row": 2,
+   "colour": "a2"
+  },
+  {
+   "label": "Careful fluids, VTE prophylaxis",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "pha-five-to-drive",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Hypoglycaemia",
+ "title": "Five to drive",
+ "caption": "Look for causes of recurrent hypos and refer them for review.",
+ "alt": "On insulin and about to drive: is glucose 5 mmol/L or above? If yes, drive, checking regularly on long journeys. If no, don't drive: treat and wait until recovered.",
+ "description": [
+  "≥ 5: drive.",
+  "< 5: treat, wait."
+ ],
+ "terms": [
+  "five to drive",
+  "below 5 mmol/L",
+  "long journeys"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Glucose ≥ 5 mmol/L?",
+   "yes": "d",
+   "no": "n"
+  },
+  "d": {
+   "outcome": "Drive; recheck on long trips",
+   "tone": "good"
+  },
+  "n": {
+   "outcome": "Don't drive: treat, wait",
+   "tone": "warn"
+  }
+ }
+}

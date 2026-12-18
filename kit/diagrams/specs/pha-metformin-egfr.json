@@ -1,0 +1,47 @@
+{
+ "id": "pha-metformin-egfr",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Glucose-lowering drugs",
+ "title": "Metformin and kidney function",
+ "caption": "Pause metformin and SGLT2 inhibitors during dehydrating illness; restart when eating and drinking normally.",
+ "alt": "Three bands. eGFR 45 or more: usual dosing. eGFR 30 to 44: review the dose. eGFR below 30: stop.",
+ "description": [
+  "≥ 45: usual.",
+  "30–44: review dose.",
+  "< 30: stop."
+ ],
+ "terms": [
+  "eGFR falls below 45",
+  "stop below 30",
+  "pause during dehydrating illness"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "eGFR ≥ 45",
+   "note": "usual dose",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "eGFR 30–44",
+   "note": "review dose",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "eGFR < 30",
+   "note": "stop",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

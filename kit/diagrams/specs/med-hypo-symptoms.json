@@ -45,5 +45,12 @@
    "cs": 2,
    "colour": "muted"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Hypoglycaemia",
+   "unit": "u09"
+  }
  ]
 }

@@ -37,5 +37,12 @@
    "label": "Treat",
    "note": "bisphosphonate, Ca + vitamin D"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Osteoporosis",
+   "unit": "u09"
+  }
  ]
 }

@@ -1,0 +1,38 @@
+{
+ "id": "pha-bisphosphonate-counsel",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Osteoporosis",
+ "title": "Taking an oral bisphosphonate",
+ "caption": "Report swallowing difficulty, chest pain, or thigh or groin pain.",
+ "alt": "A chain: first thing in the morning, empty stomach; full glass of plain water; stay upright at least 30 minutes; no food, drink or other medicines in that time.",
+ "description": [
+  "Morning, empty stomach.",
+  "Plain water.",
+  "Upright 30 min.",
+  "Nothing else."
+ ],
+ "terms": [
+  "first thing in the morning",
+  "full glass of plain water",
+  "at least 30 minutes",
+  "atypical femoral fracture"
+ ],
+ "kind": "chain",
+ "end": "review at 5 years for a drug holiday",
+ "steps": [
+  {
+   "label": "Morning, empty stomach"
+  },
+  {
+   "label": "Full glass of water"
+  },
+  {
+   "label": "Upright 30 min"
+  },
+  {
+   "label": "Then eat"
+  }
+ ]
+}

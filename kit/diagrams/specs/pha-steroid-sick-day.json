@@ -1,0 +1,40 @@
+{
+ "id": "pha-steroid-sick-day",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Adrenal insufficiency and corticosteroids",
+ "title": "Steroid sick day rules",
+ "caption": "Don't stop long-term steroids suddenly: taper under advice.",
+ "alt": "A chain: illness with fever or vomiting; increase the steroid dose as advised (often double); seek help; if vomiting or collapsing, inject hydrocortisone and call 999.",
+ "description": [
+  "Fever or vomiting.",
+  "Double dose.",
+  "Seek help.",
+  "Injection + 999."
+ ],
+ "terms": [
+  "increase the steroid dose",
+  "often doubling",
+  "injectable hydrocortisone",
+  "call 999"
+ ],
+ "kind": "chain",
+ "end": "carry the steroid emergency card",
+ "steps": [
+  {
+   "label": "Fever or vomiting"
+  },
+  {
+   "label": "Increase dose",
+   "note": "often double"
+  },
+  {
+   "label": "Seek help"
+  },
+  {
+   "label": "Can't keep down?",
+   "note": "IM hydrocortisone, 999"
+  }
+ ]
+}

@@ -65,6 +65,11 @@
    "course": "medicine",
    "lesson": "Type 1 diabetes",
    "unit": "u06"
+  },
+  {
+   "course": "pharmacy",
+   "lesson": "Insulins",
+   "unit": "u09"
   }
  ]
 }

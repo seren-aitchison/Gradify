@@ -1,0 +1,52 @@
+{
+ "id": "pha-weight-drugs",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Obesity and weight management",
+ "title": "Weight-management medicines",
+ "caption": "Lifestyle underpins all treatment.",
+ "alt": "Two groups. Orlistat: reduces fat absorption; GI effects with high-fat diets; may reduce fat-soluble vitamins and some medicines. Semaglutide and tirzepatide: substantial loss within NICE criteria and specialist services; nausea, vomiting, constipation; gallbladder disease and pancreatitis; may reduce oral contraceptive effect (with vomiting).",
+ "description": [
+  "Orlistat: fat absorption.",
+  "Semaglutide, tirzepatide: GI; contraception."
+ ],
+ "terms": [
+  "Orlistat",
+  "Semaglutide and tirzepatide",
+  "fat-soluble vitamins",
+  "oral contraceptives"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 110,
+ "narrowGrid": true,
+ "narrowRowH": 120,
+ "blocks": [
+  {
+   "label": "Orlistat",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Semaglutide, tirzepatide",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Fat absorption ↓; oily GI effects; vitamins",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Nausea, gallbladder, pancreatitis; check OC",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

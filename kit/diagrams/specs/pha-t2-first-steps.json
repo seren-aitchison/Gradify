@@ -1,0 +1,36 @@
+{
+ "id": "pha-t2-first-steps",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Type 2 diabetes",
+ "title": "Starting type 2 diabetes treatment",
+ "caption": "Further options are chosen by hypoglycaemia risk, weight, cost and preference.",
+ "alt": "Start metformin (modified-release if standard isn't tolerated). Heart failure, established cardiovascular disease or high cardiovascular risk? If yes, add an SGLT2 inhibitor. If no, metformin alone, then add other options as needed.",
+ "description": [
+  "Metformin.",
+  "CV disease or risk: + SGLT2i."
+ ],
+ "terms": [
+  "First line",
+  "metformin",
+  "Add an SGLT2 inhibitor",
+  "high cardiovascular risk"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Heart failure, CVD or high CV risk?",
+   "yes": "s",
+   "no": "m"
+  },
+  "s": {
+   "outcome": "Metformin + SGLT2 inhibitor",
+   "tone": "good"
+  },
+  "m": {
+   "outcome": "Metformin; add options later",
+   "tone": "neutral"
+  }
+ }
+}

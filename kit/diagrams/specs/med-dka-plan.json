@@ -41,5 +41,12 @@
   {
    "label": "Treat cause"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Diabetic emergencies",
+   "unit": "u09"
+  }
  ]
 }

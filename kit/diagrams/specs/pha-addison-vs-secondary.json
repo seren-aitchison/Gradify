@@ -1,0 +1,52 @@
+{
+ "id": "pha-addison-vs-secondary",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Adrenal insufficiency and corticosteroids",
+ "title": "Primary and steroid-induced adrenal insufficiency",
+ "caption": "National guidance sets who needs a steroid emergency card.",
+ "alt": "Two columns. Primary (Addison's): hydrocortisone in divided doses plus fludrocortisone. Secondary or steroid-induced: adrenal axis suppressed by long-term oral (and some high-dose inhaled, topical or injected) steroids.",
+ "description": [
+  "Addison's: hydrocortisone + fludrocortisone.",
+  "Steroid-induced: suppressed axis."
+ ],
+ "terms": [
+  "Addison's disease",
+  "fludrocortisone",
+  "steroid-induced",
+  "steroid emergency card"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "Primary (Addison's)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Secondary / steroid-induced",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Hydrocortisone + fludrocortisone",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Long-term oral or high-dose ICS",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "pha-t1-pillars",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Type 1 diabetes",
+ "title": "Managing type 1 diabetes",
+ "caption": "HbA1c 48 mmol/mol (6.5%) or lower for many adults, individualised to avoid hypoglycaemia.",
+ "alt": "Four pillars. Insulin: basal-bolus injections or a pump (often hybrid closed loop). Education: DAFNE, carbohydrate counting. Monitoring: real-time or intermittently scanned CGM. Complications: eyes, kidneys, feet, cardiovascular risk.",
+ "description": [
+  "Insulin.",
+  "Education.",
+  "CGM.",
+  "Complications."
+ ],
+ "terms": [
+  "basal-bolus",
+  "DAFNE",
+  "CGM",
+  "48 mmol/mol (6.5%)",
+  "hybrid closed-loop"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Insulin",
+   "note": "basal-bolus or pump",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Education",
+   "note": "DAFNE: carb counting",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "CGM",
+   "note": "real-time or scanned",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Screen",
+   "note": "eyes, kidneys, feet, CV",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

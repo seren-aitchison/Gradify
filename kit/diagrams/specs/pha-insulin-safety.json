@@ -1,0 +1,56 @@
+{
+ "id": "pha-insulin-safety",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u09",
+ "lesson": "Insulins",
+ "title": "Insulin safety rules",
+ "caption": "Abbreviations such as 'U' or 'IU' cause tenfold errors.",
+ "alt": "Insulin safety in the centre with six rules: write 'units' in full; prescribe by brand and device; high-strength insulin only with its own pen; never measure insulin with an IV syringe; rotate sites to avoid lipohypertrophy; carry an insulin passport.",
+ "description": [
+  "'Units' in full.",
+  "Brand and device.",
+  "High-strength: own pen.",
+  "No IV syringes.",
+  "Rotate sites.",
+  "Passport."
+ ],
+ "terms": [
+  "\"units\" in full",
+  "High-strength insulins",
+  "IV syringe",
+  "lipohypertrophy",
+  "Prescribe by brand"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Insulin safety"
+ },
+ "arms": [
+  {
+   "label": "'Units' in full",
+   "dir": 0
+  },
+  {
+   "label": "Brand + device",
+   "dir": 60
+  },
+  {
+   "label": "High-strength: own pen",
+   "dir": 120
+  },
+  {
+   "label": "Never an IV syringe",
+   "dir": 180
+  },
+  {
+   "label": "Rotate sites",
+   "dir": 240
+  },
+  {
+   "label": "Storage",
+   "note": "fridge until opened",
+   "dir": 300
+  }
+ ]
+}
