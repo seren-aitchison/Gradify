@@ -518,5 +518,14 @@
   "field": "title, description and depth",
   "reason": "the next 12 most-shown term pages with only a one-line definition per subject, all already on Google's first two pages: each now has a worked example, the common mistake, how it's examined and three common questions, with a title in the words people search (transient response, conservation law, reaction rate) and a description offering the worked example",
   "evidence": "Search Console, Performance on Search, last 3 months to 2026-12-12 (web): the 12 pages average positions 9.2 to 26.8 with 0 clicks; by search query, for example conservation law 296 impressions at 8.0, transient response 260 at 7.2, condensation reaction 192 at 6.9, coherence length 143 at 10.3; measure CTR and position on these pages from 2026-12-15"
+ },
+ {
+  "date": "2026-12-18",
+  "pages": [
+   "tools/revision-timetable-generator/index.html"
+  ],
+  "field": "title and description",
+  "reason": "the page's tracked head search is \"revision timetable maker\" (and 3 more \"maker\" variants), but the title and description only said \"generator\": both now name the maker and keep generator",
+  "evidence": "data/growth/tracking/baseline-2026-12-05.csv: q049-q055, the 7 tracked revision timetable searches targeting this page, had 0 impressions in the UK; queries.csv lists \"revision timetable maker\" as the head term. Measure impressions for q049-q055 from 2026-12-19"
  }
 ]
