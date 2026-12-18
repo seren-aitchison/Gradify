@@ -4058,7 +4058,7 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
   body:has(.co.co-reading.co-stepmode) .sub-nav { display: none; }
   :root:not(#gl) .co.co-reading.co-stepmode .ls-bar { position: sticky; top: 0; z-index: 5; margin-inline: -16px; padding: calc(8px + env(safe-area-inset-top, 0px)) 16px 8px; background: color-mix(in srgb, var(--bg, #fff) 92%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
   :root:not(#gl) .co.co-reading.co-stepmode > .co-notice { margin-top: calc(10px + env(safe-area-inset-top, 0px)); }
-  :root:not(#gl) .co .ls-bar button, :root:not(#gl) .co .ls-bar a { min-width: 44px; min-height: 44px; }
+  :root:not(#gl) .co .ls-bar button, :root:not(#gl) .co .ls-bar a:not(.ls-prog a) { min-width: 44px; min-height: 44px; }
   :root:not(#gl) .co .ls-lead { font-size: 17px; line-height: 1.55; }
 }
 .ls-exit { display: none; }
@@ -4342,3 +4342,12 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
   background: radial-gradient(48% 90% at 100% 100%, color-mix(in oklch, var(--hx-sb-warm, #ff6a1a) 22%, transparent), transparent 72%),
     linear-gradient(in oklch 100deg, var(--ci) 0%, var(--ci) 66%, color-mix(in oklch, var(--ci) 92%, var(--hx-sb-base, #4641ff)) 100%); }
 :root:not(#gl) .ls-cover { --ci: color-mix(in oklch, var(--hx-sb-ink, #2a1f9e) 70%, #0a0618); }
+/* in a lesson step the course notice stays hidden, as the reading view intends: it sits outside the page landmarks */
+:root:not(#gl) .co.co-reading .co-notice { display: none !important; }
+/* phone: the step segments take their own full-width row under the bar, so each is wide enough and far enough from
+   its neighbours to tap (WCAG 2.5.8) */
+@media (max-width: 640px) {
+  :root:not(#gl) .co .ls-bar { flex-wrap: wrap; row-gap: 10px; }
+  :root:not(#gl) .co .ls-bar > .ls-prog { order: 10; flex: 1 0 100%; gap: 8px; }
+  :root:not(#gl) .co .ls-prog li { height: 10px; }
+}
