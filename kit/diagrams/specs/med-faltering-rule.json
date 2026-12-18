@@ -1,0 +1,57 @@
+{
+ "id": "med-faltering-rule",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Growth and nutrition in children",
+ "title": "NICE: how far is too far?",
+ "caption": "Infants starting low have less room to fall before it matters.",
+ "alt": "Faltering growth in infants: a fall across one or more centile spaces if birth weight was below the 9th centile; two or more if between the 9th and 91st; three or more if above the 91st; or any weight below the 2nd centile.",
+ "description": [
+  "Birth weight <9th: 1 space.",
+  "9th–91st: 2 spaces.",
+  ">91st: 3 spaces.",
+  "Or below the 2nd."
+ ],
+ "terms": [
+  "faltering growth",
+  "below the 9th centile",
+  "between the 9th and 91st",
+  "above the 91st",
+  "2nd centile"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Birth <9th",
+   "note": "fall ≥1 space",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Birth 9th–91st",
+   "note": "fall ≥2 spaces",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Birth >91st",
+   "note": "fall ≥3 spaces",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Any",
+   "note": "weight <2nd centile",
+   "col": 3,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

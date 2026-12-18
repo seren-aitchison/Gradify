@@ -1,0 +1,50 @@
+{
+ "id": "med-nipe",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "The newborn",
+ "title": "The NIPE: four targets",
+ "caption": "Within 72 hours of birth and again at 6 to 8 weeks.",
+ "alt": "Newborn examination in the centre with four arms: eyes (red reflex: cataract, retinoblastoma); heart (murmurs, congenital disease); hips (developmental dysplasia); testes (undescended).",
+ "description": [
+  "Eyes: red reflex.",
+  "Heart.",
+  "Hips.",
+  "Testes."
+ ],
+ "terms": [
+  "NIPE",
+  "72 hours",
+  "red reflex",
+  "developmental dysplasia",
+  "undescended"
+ ],
+ "count": 5,
+ "centre": {
+  "label": "NIPE",
+  "note": "72 h and 6–8 wk"
+ },
+ "arms": [
+  {
+   "label": "Eyes",
+   "note": "red reflex",
+   "dir": 45
+  },
+  {
+   "label": "Heart",
+   "note": "murmurs",
+   "dir": 135
+  },
+  {
+   "label": "Hips",
+   "note": "DDH",
+   "dir": 225
+  },
+  {
+   "label": "Testes",
+   "note": "undescended",
+   "dir": 315
+  }
+ ]
+}

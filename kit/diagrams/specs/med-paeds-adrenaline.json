@@ -1,0 +1,49 @@
+{
+ "id": "med-paeds-adrenaline",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Common paediatric emergencies",
+ "title": "IM adrenaline doses in anaphylaxis",
+ "caption": "1 mg/mL (1:1000) into the anterolateral thigh; repeat after 5 minutes if needed.",
+ "alt": "Three age bands: 6 months to 6 years, 150 micrograms (0.15 mL); 6 to 12 years, 300 micrograms (0.3 mL); over 12, 500 micrograms (0.5 mL).",
+ "description": [
+  "6 m–6 y: 150 µg.",
+  "6–12 y: 300 µg.",
+  ">12: 500 µg."
+ ],
+ "terms": [
+  "intramuscular adrenaline",
+  "150 micrograms",
+  "300 micrograms",
+  "500 micrograms",
+  "1 mg/mL"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "6 months–6 years",
+   "note": "150 µg = 0.15 mL",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "6–12 years",
+   "note": "300 µg = 0.3 mL",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Over 12",
+   "note": "500 µg = 0.5 mL",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

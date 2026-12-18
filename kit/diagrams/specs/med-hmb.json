@@ -1,0 +1,63 @@
+{
+ "id": "med-hmb",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "The menstrual cycle and its disorders",
+ "title": "Heavy menstrual bleeding",
+ "caption": "Defined by its effect on life, not a volume. LNG-IUS is first line without a significant structural cause.",
+ "alt": "Causes in three groups: structural (fibroids, polyps, adenomyosis); bleeding disorders; endometrial hyperplasia or cancer. Check a full blood count. First line where no significant structural cause: the LNG-IUS.",
+ "description": [
+  "Structural causes.",
+  "Bleeding disorders.",
+  "Hyperplasia or cancer.",
+  "FBC; LNG-IUS first line."
+ ],
+ "terms": [
+  "Heavy menstrual bleeding",
+  "fibroids",
+  "adenomyosis",
+  "bleeding disorders",
+  "full blood count",
+  "levonorgestrel intrauterine system"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Structural",
+   "note": "fibroids, polyps, adenomyosis",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Bleeding disorder",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Hyperplasia / cancer",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Check FBC",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "LNG-IUS first line",
+   "note": "if no significant structural cause",
+   "col": 1,
+   "row": 1,
+   "cs": 2,
+   "colour": "a3"
+  }
+ ]
+}

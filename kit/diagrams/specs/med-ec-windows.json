@@ -1,0 +1,49 @@
+{
+ "id": "med-ec-windows",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Contraception",
+ "title": "Emergency contraception: how long after?",
+ "caption": "The copper IUD is the most effective, and also gives ongoing contraception.",
+ "alt": "Three options by time window after unprotected intercourse: levonorgestrel, licensed up to 72 hours; ulipristal acetate, up to 120 hours; copper IUD, up to 5 days (or 5 days after the earliest likely ovulation), the most effective.",
+ "description": [
+  "Levonorgestrel: 72 h.",
+  "Ulipristal: 120 h.",
+  "Copper IUD: 5 days, most effective."
+ ],
+ "terms": [
+  "levonorgestrel",
+  "ulipristal acetate",
+  "72 hours",
+  "120 hours",
+  "copper IUD"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Levonorgestrel",
+   "note": "up to 72 h",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Ulipristal",
+   "note": "up to 120 h",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Copper IUD",
+   "note": "up to 5 days; most effective",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

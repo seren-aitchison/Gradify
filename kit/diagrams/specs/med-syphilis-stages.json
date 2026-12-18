@@ -1,0 +1,42 @@
+{
+ "id": "med-syphilis-stages",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Sexually transmitted infections",
+ "title": "The stages of syphilis",
+ "caption": "Secondary syphilis is the great mimic: a rash that includes the palms and soles.",
+ "alt": "A chain: primary, a painless chancre; secondary, rash including palms and soles; latent, no symptoms; tertiary, heart and nervous system disease.",
+ "description": [
+  "Primary: painless chancre.",
+  "Secondary: rash on palms and soles.",
+  "Latent.",
+  "Tertiary: heart and nerves."
+ ],
+ "terms": [
+  "primary",
+  "painless chancre",
+  "palms and soles",
+  "latent",
+  "tertiary"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Primary",
+   "note": "painless chancre"
+  },
+  {
+   "label": "Secondary",
+   "note": "rash, palms and soles"
+  },
+  {
+   "label": "Latent",
+   "note": "silent"
+  },
+  {
+   "label": "Tertiary",
+   "note": "heart, nervous system"
+  }
+ ]
+}

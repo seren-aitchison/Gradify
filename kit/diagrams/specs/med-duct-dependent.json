@@ -1,0 +1,41 @@
+{
+ "id": "med-duct-dependent",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Congenital heart disease",
+ "title": "A duct-dependent lesion declares itself",
+ "caption": "Prostaglandin E keeps the duct open until surgery.",
+ "alt": "A chain: duct-dependent lesion such as transposition or severe coarctation; the ductus arteriosus closes in the first days; collapse or cyanosis; prostaglandin E reopens or keeps the duct open.",
+ "description": [
+  "Duct-dependent lesion.",
+  "Duct closes.",
+  "Collapse or cyanosis.",
+  "Prostaglandin E."
+ ],
+ "terms": [
+  "Duct-dependent lesions",
+  "ductus arteriosus",
+  "prostaglandin E",
+  "collapse or cyanosis"
+ ],
+ "kind": "chain",
+ "end": "then definitive surgery",
+ "steps": [
+  {
+   "label": "Duct-dependent lesion",
+   "note": "TGA, severe coarctation"
+  },
+  {
+   "label": "Duct closes",
+   "note": "first days"
+  },
+  {
+   "label": "Collapse / cyanosis"
+  },
+  {
+   "label": "Prostaglandin E",
+   "note": "keeps duct open"
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "med-centile-crossing",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Growth and nutrition in children",
+ "title": "Crossing centiles",
+ "caption": "Illustrative curves. One measurement shows size; the trend shows growth.",
+ "alt": "Three centile lines (9th, 50th, 91st) for weight against age to 24 months. A child born on the 50th centile tracks it to 6 months, then falls to below the 9th by 18 months: crossing two centile spaces, faltering growth.",
+ "description": [
+  "Plot serial weights.",
+  "Compare with centile lines.",
+  "Falling two spaces from the middle: faltering growth."
+ ],
+ "terms": [
+  "growth charts",
+  "serial measurements",
+  "faltering growth",
+  "centile spaces"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   24
+  ],
+  "y": [
+   2,
+   16
+  ]
+ },
+ "ticks": [
+  [
+   6,
+   12,
+   18,
+   24
+  ],
+  [
+   4,
+   8,
+   12,
+   16
+  ]
+ ],
+ "grid": [
+  6,
+  2
+ ],
+ "height": [
+  320,
+  300
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "age (months)",
+  "weight (kg)"
+ ],
+ "curves": [
+  {
+   "expr": "4.2+10*(1-exp(-x/7))",
+   "domain": [
+    0,
+    24
+   ],
+   "colour": "a3",
+   "width": 2,
+   "label": "91st",
+   "labelAt": [
+    22,
+    14.6
+   ]
+  },
+  {
+   "expr": "3.5+8.6*(1-exp(-x/7))",
+   "domain": [
+    0,
+    24
+   ],
+   "colour": "a3",
+   "width": 2,
+   "label": "50th",
+   "labelAt": [
+    22,
+    12.4
+   ]
+  },
+  {
+   "expr": "2.8+7.3*(1-exp(-x/7))",
+   "domain": [
+    0,
+    24
+   ],
+   "colour": "a3",
+   "width": 2,
+   "label": "9th",
+   "labelAt": [
+    22,
+    9.2
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 0,
+   "y": 3.5,
+   "colour": "a1"
+  },
+  {
+   "x": 3,
+   "y": 6.4,
+   "colour": "a1"
+  },
+  {
+   "x": 6,
+   "y": 8.0,
+   "colour": "a1"
+  },
+  {
+   "x": 9,
+   "y": 8.4,
+   "colour": "bad"
+  },
+  {
+   "x": 12,
+   "y": 8.6,
+   "colour": "bad"
+  },
+  {
+   "x": 18,
+   "y": 8.9,
+   "label": "below 9th: faltering",
+   "anchor": "start",
+   "dx": 8,
+   "dy": 18,
+   "colour": "bad"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "2.8+7.3*(1-exp(-x/7))",
+   "x": 18,
+   "between": [
+    9.1,
+    9.7
+   ],
+   "name": "9th at 18"
+  }
+ ]
+}

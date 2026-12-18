@@ -1,0 +1,46 @@
+{
+ "id": "med-amenorrhoea-tree",
+ "renderer": "decision-tree",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "The menstrual cycle and its disorders",
+ "title": "Absent periods",
+ "caption": "Always exclude pregnancy first.",
+ "alt": "A decision tree. Pregnancy test negative? If not, pregnancy. If negative: have periods ever started (by 15)? If not, primary amenorrhoea: assess. If they have, secondary amenorrhoea: consider low weight, exercise, stress, PCOS, hyperprolactinaemia, thyroid disease and premature ovarian insufficiency.",
+ "description": [
+  "Pregnancy test first.",
+  "Never started by 15: primary.",
+  "Stopped: secondary causes."
+ ],
+ "terms": [
+  "Amenorrhoea",
+  "pregnancy",
+  "hyperprolactinaemia",
+  "premature ovarian insufficiency"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Pregnancy test negative?",
+   "yes": "b",
+   "no": "o1"
+  },
+  "b": {
+   "q": "Periods started by 15?",
+   "yes": "o3",
+   "no": "o2"
+  },
+  "o1": {
+   "outcome": "Pregnant",
+   "tone": "neutral"
+  },
+  "o2": {
+   "outcome": "Primary: assess",
+   "tone": "warn"
+  },
+  "o3": {
+   "outcome": "Secondary: weight, stress, PCOS, prolactin, thyroid, POI",
+   "tone": "warn"
+  }
+ }
+}

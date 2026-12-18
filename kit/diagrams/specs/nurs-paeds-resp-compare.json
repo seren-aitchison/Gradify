@@ -59,5 +59,12 @@
    "note": "bronchodilator via spacer, oral steroids; SpO2 < 92% or silent chest: life-threatening",
    "colour": "a3"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Respiratory illness in children",
+   "unit": "u11"
+  }
  ]
 }

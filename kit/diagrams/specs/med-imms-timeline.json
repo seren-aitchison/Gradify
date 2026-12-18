@@ -1,0 +1,44 @@
+{
+ "id": "med-imms-timeline",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Childhood infections and immunisation",
+ "title": "The UK routine schedule, outline",
+ "caption": "Always check the current Green Book: the schedule changes.",
+ "alt": "A chain: 8 weeks, 6-in-1 (diphtheria, tetanus, pertussis, polio, Hib, hepatitis B), MenB and rotavirus; further doses in the first year; 1 year, MMR; early childhood, second MMR dose.",
+ "description": [
+  "8 weeks: 6-in-1, MenB, rotavirus.",
+  "More doses in year 1.",
+  "1 year: MMR.",
+  "Early childhood: MMR 2."
+ ],
+ "terms": [
+  "8 weeks",
+  "6-in-1",
+  "MenB",
+  "rotavirus",
+  "MMR",
+  "Green Book"
+ ],
+ "kind": "chain",
+ "end": "check the current Green Book",
+ "steps": [
+  {
+   "label": "8 weeks",
+   "note": "6-in-1, MenB, rotavirus"
+  },
+  {
+   "label": "First year",
+   "note": "further doses"
+  },
+  {
+   "label": "1 year",
+   "note": "MMR"
+  },
+  {
+   "label": "Early childhood",
+   "note": "MMR 2nd dose"
+  }
+ ]
+}

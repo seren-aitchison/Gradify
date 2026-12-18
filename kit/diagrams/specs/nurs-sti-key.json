@@ -54,5 +54,12 @@
    "cs": 3,
    "colour": "good"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Sexually transmitted infections",
+   "unit": "u11"
+  }
  ]
 }

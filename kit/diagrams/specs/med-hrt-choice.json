@@ -1,0 +1,58 @@
+{
+ "id": "med-hrt-choice",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "The menopause",
+ "title": "Choosing HRT",
+ "caption": "A uterus needs a progestogen; a clot risk favours the skin over the mouth.",
+ "alt": "Two questions. Uterus present: oestrogen with a progestogen, to protect against endometrial hyperplasia and cancer. No uterus: oestrogen alone. Route: transdermal oestrogen does not increase VTE risk; oral oestrogen does.",
+ "description": [
+  "Uterus: add progestogen.",
+  "No uterus: oestrogen alone.",
+  "Transdermal: no VTE rise."
+ ],
+ "terms": [
+  "oestrogen with a progestogen",
+  "endometrial hyperplasia",
+  "oestrogen alone",
+  "Transdermal",
+  "VTE risk"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "narrowGrid": true,
+ "narrowRowH": 90,
+ "blocks": [
+  {
+   "label": "Uterus",
+   "note": "oestrogen + progestogen",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "No uterus",
+   "note": "oestrogen alone",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Transdermal",
+   "note": "no rise in VTE",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Oral",
+   "note": "raises VTE risk",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  }
+ ]
+}

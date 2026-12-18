@@ -1,0 +1,54 @@
+{
+ "id": "med-postnatal-complications",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "The postnatal period and perinatal mental health",
+ "title": "What can go wrong after birth",
+ "caption": "VTE risk peaks after birth, especially after caesarean.",
+ "alt": "The postnatal woman in the centre with five arms: infection (endometritis, wound, mastitis, sepsis); venous thromboembolism; secondary PPH (retained tissue or infection); pelvic floor problems and incontinence; perinatal mental illness.",
+ "description": [
+  "Infection.",
+  "VTE.",
+  "Secondary PPH.",
+  "Pelvic floor.",
+  "Mental health."
+ ],
+ "terms": [
+  "endometritis",
+  "Venous thromboembolism",
+  "Secondary PPH",
+  "Pelvic floor",
+  "mastitis"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "After birth"
+ },
+ "arms": [
+  {
+   "label": "Infection",
+   "note": "endometritis, mastitis",
+   "dir": 0
+  },
+  {
+   "label": "VTE",
+   "note": "esp. after caesarean",
+   "dir": 72
+  },
+  {
+   "label": "Secondary PPH",
+   "note": "retained tissue",
+   "dir": 144
+  },
+  {
+   "label": "Pelvic floor",
+   "dir": 216
+  },
+  {
+   "label": "Mental health",
+   "dir": 288
+  }
+ ]
+}

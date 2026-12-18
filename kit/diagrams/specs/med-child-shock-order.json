@@ -1,0 +1,40 @@
+{
+ "id": "med-child-shock-order",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "The sick child",
+ "title": "Shock in children: early and late signs",
+ "caption": "Hypotension is a late, pre-arrest sign: act on the earlier ones.",
+ "alt": "A chain from early to late: tachycardia; prolonged capillary refill; reduced urine output; hypotension (late).",
+ "description": [
+  "Tachycardia.",
+  "Slow capillary refill.",
+  "Less urine.",
+  "Hypotension: late."
+ ],
+ "terms": [
+  "hypotension is a late sign",
+  "tachycardia",
+  "prolonged capillary refill",
+  "reduced urine output"
+ ],
+ "kind": "chain",
+ "end": "hypotension = decompensation",
+ "steps": [
+  {
+   "label": "Tachycardia",
+   "note": "early"
+  },
+  {
+   "label": "Capillary refill ↑"
+  },
+  {
+   "label": "Urine output ↓"
+  },
+  {
+   "label": "Hypotension",
+   "note": "late"
+  }
+ ]
+}

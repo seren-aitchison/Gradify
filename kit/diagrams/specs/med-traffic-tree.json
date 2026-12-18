@@ -1,0 +1,47 @@
+{
+ "id": "med-traffic-tree",
+ "renderer": "decision-tree",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "The sick child",
+ "title": "Using the traffic light system",
+ "caption": "Simplified from NICE NG143. Any infant under 3 months with 38 °C or higher is high risk.",
+ "alt": "A decision tree for a feverish child under 5. No red features, and aged 3 months or over (or under 3 months without fever of 38 °C)? If not, red: urgent assessment. If so: no amber features? If there are, amber: face-to-face assessment and safety-netting. If not, green: home care with safety-netting.",
+ "description": [
+  "Red or young infant with fever: urgent.",
+  "Amber: assess, safety-net.",
+  "Green: home, safety-net."
+ ],
+ "terms": [
+  "traffic light system",
+  "Red",
+  "Amber",
+  "green features",
+  "38 °C or higher"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "No red features, and not <3 m with ≥38 °C?",
+   "yes": "b",
+   "no": "o1"
+  },
+  "b": {
+   "q": "No amber features?",
+   "yes": "o3",
+   "no": "o2"
+  },
+  "o1": {
+   "outcome": "Red: urgent",
+   "tone": "warn"
+  },
+  "o2": {
+   "outcome": "Amber: assess",
+   "tone": "neutral"
+  },
+  "o3": {
+   "outcome": "Green: home with safety-netting",
+   "tone": "good"
+  }
+ }
+}

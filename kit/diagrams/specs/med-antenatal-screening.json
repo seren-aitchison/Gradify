@@ -1,0 +1,57 @@
+{
+ "id": "med-antenatal-screening",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Normal pregnancy and antenatal care",
+ "title": "What antenatal screening looks for",
+ "caption": "Screening is offered, not imposed: each test needs informed choice.",
+ "alt": "Four groups. Infections: HIV, hepatitis B, syphilis. Haemoglobinopathies: sickle cell and thalassaemia. Blood group and antibodies: RhD-negative women are offered anti-D prophylaxis. Chromosomal: the combined test for Down's, Edwards' and Patau's syndromes, then the anomaly scan.",
+ "description": [
+  "Infections.",
+  "Sickle cell and thalassaemia.",
+  "Blood group: anti-D if RhD negative.",
+  "Combined test, then anomaly scan."
+ ],
+ "terms": [
+  "HIV, hepatitis B, syphilis",
+  "sickle cell and thalassaemia",
+  "RhD negative",
+  "anti-D",
+  "Patau"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Infections",
+   "note": "HIV, hepatitis B, syphilis",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Haemoglobinopathies",
+   "note": "sickle cell, thalassaemia",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Blood group, antibodies",
+   "note": "RhD negative: anti-D",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Combined test",
+   "note": "Down's, Edwards', Patau's",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

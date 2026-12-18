@@ -1,0 +1,39 @@
+{
+ "id": "med-gdm-ladder",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Diabetes in pregnancy",
+ "title": "Treating gestational diabetes",
+ "caption": "Step up when targets are not met within one to two weeks.",
+ "alt": "A chain: diet and exercise; then metformin; then insulin if targets are not met; fetal growth scans throughout; birth by 40+6 weeks for uncomplicated GDM.",
+ "description": [
+  "Diet and exercise.",
+  "Metformin.",
+  "Insulin.",
+  "Birth by 40+6 weeks."
+ ],
+ "terms": [
+  "diet and exercise",
+  "metformin",
+  "insulin",
+  "40+6 weeks"
+ ],
+ "kind": "chain",
+ "end": "birth by 40+6 weeks if uncomplicated",
+ "steps": [
+  {
+   "label": "Diet, exercise"
+  },
+  {
+   "label": "Metformin"
+  },
+  {
+   "label": "Insulin",
+   "note": "targets not met"
+  },
+  {
+   "label": "Growth scans"
+  }
+ ]
+}

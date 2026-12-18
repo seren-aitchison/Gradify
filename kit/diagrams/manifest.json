@@ -170678,5 +170678,3483 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "med-amenorrhoea-tree": {
+  "title": "Absent periods",
+  "caption": "Always exclude pregnancy first.",
+  "alt": "A decision tree. Pregnancy test negative? If not, pregnancy. If negative: have periods ever started (by 15)? If not, primary amenorrhoea: assess. If they have, secondary amenorrhoea: consider low weight, exercise, stress, PCOS, hyperprolactinaemia, thyroid disease and premature ovarian insufficiency.",
+  "description": [
+   "Pregnancy test first.",
+   "Never started by 15: primary.",
+   "Stopped: secondary causes."
+  ],
+  "course": "medicine",
+  "lesson": "The menstrual cycle and its disorders",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: The menstrual cycle and its disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "med-antenatal-screening": {
+  "title": "What antenatal screening looks for",
+  "caption": "Screening is offered, not imposed: each test needs informed choice.",
+  "alt": "Four groups. Infections: HIV, hepatitis B, syphilis. Haemoglobinopathies: sickle cell and thalassaemia. Blood group and antibodies: RhD-negative women are offered anti-D prophylaxis. Chromosomal: the combined test for Down's, Edwards' and Patau's syndromes, then the anomaly scan.",
+  "description": [
+   "Infections.",
+   "Sickle cell and thalassaemia.",
+   "Blood group: anti-D if RhD negative.",
+   "Combined test, then anomaly scan."
+  ],
+  "course": "medicine",
+  "lesson": "Normal pregnancy and antenatal care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Normal pregnancy and antenatal care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-antenatal-timeline": {
+  "title": "The antenatal schedule",
+  "caption": "Dating by the 11 to 14 week scan is more reliable than the last menstrual period.",
+  "alt": "A timeline: booking ideally by 10 weeks; dating scan and combined screening test at 11 to 14 weeks; anomaly scan at 18 to 20+6 weeks; symphysis–fundal height measured from 24 weeks; term at about 40 weeks (280 days from the last menstrual period).",
+  "description": [
+   "Book by 10 weeks.",
+   "Dating scan 11–14 weeks.",
+   "Anomaly scan 18–20+6.",
+   "SFH from 24 weeks.",
+   "Term about 40 weeks."
+  ],
+  "course": "medicine",
+  "lesson": "Normal pregnancy and antenatal care",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Normal pregnancy and antenatal care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-apls-weight": {
+  "title": "Estimating a child's weight (APLS)",
+  "caption": "Use a measured weight when you can; the formula is for emergencies.",
+  "alt": "Two straight lines of estimated weight against age. 1 to 5 years: (2 × age) + 8, from 10 kg at 1 year to 18 kg at 5. 6 to 12 years: (3 × age) + 7, from 25 kg at 6 to 43 kg at 12. Worked: a 4-year-old is about 16 kg.",
+  "description": [
+   "1–5 years: 2 × age + 8.",
+   "6–12 years: 3 × age + 7.",
+   "4 years ≈ 16 kg."
+  ],
+  "course": "medicine",
+  "lesson": "Common paediatric emergencies",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Common paediatric emergencies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "16 kg",
+    "ok": true,
+    "detail": "2*x+8 at 4 = 16; expected 15.9–16.1"
+   },
+   {
+    "name": "37 kg",
+    "ok": true,
+    "detail": "3*x+7 at 10 = 37; expected 36.9–37.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-blood-spot": {
+  "title": "The newborn blood spot test",
+  "caption": "Taken ideally on day 5.",
+  "alt": "Blood spot test in the centre with five arms: sickle cell disease; cystic fibrosis; congenital hypothyroidism; phenylketonuria; MCADD deficiency and other inherited metabolic diseases.",
+  "description": [
+   "Sickle cell.",
+   "Cystic fibrosis.",
+   "Hypothyroidism.",
+   "PKU.",
+   "MCADD."
+  ],
+  "course": "medicine",
+  "lesson": "The newborn",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: The newborn"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Sickle cell, Cystic fibrosis, Hypothyroidism, PKU, MCADD"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-blues-vs-pnd": {
+  "title": "Baby blues or postnatal depression?",
+  "caption": "Timing and duration separate them: blues pass within two weeks.",
+  "alt": "Two columns. Baby blues: most women, tearful and low around days 3 to 10, resolves within two weeks, reassurance. Postnatal depression: about 1 in 10, persists, asked about low mood and loss of interest at contacts; psychological therapy, antidepressants where needed.",
+  "description": [
+   "Blues: most women, gone in 2 weeks.",
+   "PND: 1 in 10, persists, treat."
+  ],
+  "course": "medicine",
+  "lesson": "The postnatal period and perinatal mental health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: The postnatal period and perinatal mental health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-centile-crossing": {
+  "title": "Crossing centiles",
+  "caption": "Illustrative curves. One measurement shows size; the trend shows growth.",
+  "alt": "Three centile lines (9th, 50th, 91st) for weight against age to 24 months. A child born on the 50th centile tracks it to 6 months, then falls to below the 9th by 18 months: crossing two centile spaces, faltering growth.",
+  "description": [
+   "Plot serial weights.",
+   "Compare with centile lines.",
+   "Falling two spaces from the middle: faltering growth."
+  ],
+  "course": "medicine",
+  "lesson": "Growth and nutrition in children",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Growth and nutrition in children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "9th at 18",
+    "ok": true,
+    "detail": "2.8+7.3*(1-exp(-x/7)) at 18 = 9.54; expected 9.1–9.7"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-cervical-screening": {
+  "title": "Cervical screening with HPV primary testing",
+  "caption": "Testing for the virus first means most people need no cytology at all.",
+  "alt": "A chain: invite people with a cervix aged 25 to 64; test the sample for high-risk HPV; HPV-positive samples go to cytology; abnormal cytology leads to colposcopy.",
+  "description": [
+   "Invite 25–64.",
+   "HPV test.",
+   "HPV positive: cytology.",
+   "Abnormal: colposcopy."
+  ],
+  "course": "medicine",
+  "lesson": "Gynaecological cancers",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Gynaecological cancers"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-chc-ukmec4": {
+  "title": "When combined hormonal contraception is UKMEC 4",
+  "caption": "Oestrogen raises the risk of stroke and thrombosis; progestogen-only and copper methods remain options.",
+  "alt": "Combined hormonal contraception (UKMEC 4) in the centre with four arms: migraine with aura; smoker aged 35 or over smoking 15 or more a day; history of VTE; some cardiovascular risks.",
+  "description": [
+   "Migraine with aura.",
+   "Heavy smoker 35+.",
+   "Previous VTE.",
+   "Cardiovascular risk."
+  ],
+  "course": "medicine",
+  "lesson": "Contraception",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Contraception"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Migraine with aura, Smoker ≥35, Previous VTE, CV risk"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-chd-groups": {
+  "title": "Three groups of congenital heart disease",
+  "caption": "VSD is the most common lesion; AVSD is common in Down syndrome.",
+  "alt": "Three columns. Acyanotic left-to-right shunts: VSD, ASD, PDA, AVSD. Outflow obstruction: aortic and pulmonary stenosis, coarctation. Cyanotic right-to-left: tetralogy of Fallot, transposition of the great arteries.",
+  "description": [
+   "Left-to-right: VSD, ASD, PDA.",
+   "Obstruction: stenoses, coarctation.",
+   "Cyanotic: Fallot, transposition."
+  ],
+  "course": "medicine",
+  "lesson": "Congenital heart disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Congenital heart disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-child-shock-order": {
+  "title": "Shock in children: early and late signs",
+  "caption": "Hypotension is a late, pre-arrest sign: act on the earlier ones.",
+  "alt": "A chain from early to late: tachycardia; prolonged capillary refill; reduced urine output; hypotension (late).",
+  "description": [
+   "Tachycardia.",
+   "Slow capillary refill.",
+   "Less urine.",
+   "Hypotension: late."
+  ],
+  "course": "medicine",
+  "lesson": "The sick child",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: The sick child"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-childhood-rashes": {
+  "title": "Four childhood infections",
+  "caption": "Measles and scarlet fever are notifiable.",
+  "alt": "Four infections. Measles: fever, cough, coryza, conjunctivitis, Koplik spots, rash from behind the ears; notifiable. Scarlet fever: group A strep, sandpaper rash, strawberry tongue; penicillin V for 10 days; notifiable. Chickenpox: itchy vesicles in crops. Hand, foot and mouth: coxsackievirus, mouth ulcers, vesicles on hands and feet.",
+  "description": [
+   "Measles: Koplik spots.",
+   "Scarlet fever: sandpaper rash.",
+   "Chickenpox: crops.",
+   "HFMD: hands, feet, mouth."
+  ],
+  "course": "medicine",
+  "lesson": "Childhood infections and immunisation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Childhood infections and immunisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-chlamydia-harms": {
+  "title": "Why asymptomatic chlamydia matters",
+  "caption": "Most infections cause no symptoms, so testing, not symptoms, finds them.",
+  "alt": "Untreated chlamydia in the centre with four arms: pelvic inflammatory disease; ectopic pregnancy; tubal subfertility; epididymo-orchitis.",
+  "description": [
+   "PID.",
+   "Ectopic pregnancy.",
+   "Tubal subfertility.",
+   "Epididymo-orchitis."
+  ],
+  "course": "medicine",
+  "lesson": "Sexually transmitted infections",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Sexually transmitted infections"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "PID, Ectopic, Tubal subfertility, Epididymo-orchitis"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-conception-curve": {
+  "title": "How quickly couples conceive",
+  "caption": "84% conceive within a year and 92% within two: why NICE assesses after one year.",
+  "alt": "A rising curve of the percentage of couples who have conceived against months of trying. It reaches 84% at 12 months and 92% at 24 months, flattening out.",
+  "description": [
+   "84% by 1 year.",
+   "92% by 2 years.",
+   "Assess after 1 year (earlier if 36+)."
+  ],
+  "course": "medicine",
+  "lesson": "Subfertility",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Subfertility"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "84 at 12",
+    "ok": true,
+    "detail": "92.84*(1-exp(-0.196*x)) at 12 = 84; expected 83–85"
+   },
+   {
+    "name": "92 at 24",
+    "ok": true,
+    "detail": "92.84*(1-exp(-0.196*x)) at 24 = 92; expected 91–93"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-corrected-age": {
+  "title": "Correcting for prematurity, worked",
+  "caption": "Correct until about 2 years by subtracting the weeks born early.",
+  "alt": "A worked example. Born at 32 weeks: 8 weeks early. At 6 months (26 weeks) after birth, corrected age is 26 − 8 = 18 weeks, about 4 months. Judge milestones against 4 months, not 6.",
+  "description": [
+   "Born 8 weeks early.",
+   "Actual 6 months.",
+   "Corrected about 4 months."
+  ],
+  "course": "medicine",
+  "lesson": "Child development and the developmental assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Child development and the developmental assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-croup-steps": {
+  "title": "Treating croup",
+  "caption": "One dose of oral dexamethasone for every child with croup.",
+  "alt": "A chain: barking cough and stridor; oral dexamethasone 0.15 mg/kg; if severe, nebulised adrenaline; senior help.",
+  "description": [
+   "Recognise: bark, stridor.",
+   "Dexamethasone 0.15 mg/kg.",
+   "Severe: nebulised adrenaline.",
+   "Senior help."
+  ],
+  "course": "medicine",
+  "lesson": "Respiratory illness in children",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Respiratory illness in children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-diabetes-fetal": {
+  "title": "Why glucose matters for the baby",
+  "caption": "Maternal glucose crosses the placenta; fetal insulin drives growth, then hypoglycaemia after birth.",
+  "alt": "Diabetes in pregnancy in the centre with six arms: macrosomia; shoulder dystocia; polyhydramnios; pre-eclampsia; caesarean birth; neonatal hypoglycaemia. Pre-existing diabetes adds congenital anomalies, miscarriage and stillbirth.",
+  "description": [
+   "Macrosomia.",
+   "Shoulder dystocia.",
+   "Polyhydramnios.",
+   "Neonatal hypoglycaemia."
+  ],
+  "course": "medicine",
+  "lesson": "Diabetes in pregnancy",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Diabetes in pregnancy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Macrosomia, Shoulder dystocia, Polyhydramnios, Pre-eclampsia, Neonatal hypo, Anomalies"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-duct-dependent": {
+  "title": "A duct-dependent lesion declares itself",
+  "caption": "Prostaglandin E keeps the duct open until surgery.",
+  "alt": "A chain: duct-dependent lesion such as transposition or severe coarctation; the ductus arteriosus closes in the first days; collapse or cyanosis; prostaglandin E reopens or keeps the duct open.",
+  "description": [
+   "Duct-dependent lesion.",
+   "Duct closes.",
+   "Collapse or cyanosis.",
+   "Prostaglandin E."
+  ],
+  "course": "medicine",
+  "lesson": "Congenital heart disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Congenital heart disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-dystocia-prolapse": {
+  "title": "Shoulder dystocia and cord prolapse",
+  "caption": "Both are timed emergencies: call for help first.",
+  "alt": "Two columns. Shoulder dystocia: anterior shoulder behind the symphysis; call for help, McRoberts manoeuvre, suprapubic pressure, then internal manoeuvres; avoid excessive traction. Cord prolapse: cord below the presenting part; elevate the presenting part or fill the bladder, knee-chest or left lateral position, urgent birth, usually category 1 caesarean.",
+  "description": [
+   "Dystocia: McRoberts, suprapubic pressure.",
+   "Prolapse: lift presenting part, category 1 caesarean."
+  ],
+  "course": "medicine",
+  "lesson": "Obstetric emergencies",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Obstetric emergencies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ec-windows": {
+  "title": "Emergency contraception: how long after?",
+  "caption": "The copper IUD is the most effective, and also gives ongoing contraception.",
+  "alt": "Three options by time window after unprotected intercourse: levonorgestrel, licensed up to 72 hours; ulipristal acetate, up to 120 hours; copper IUD, up to 5 days (or 5 days after the earliest likely ovulation), the most effective.",
+  "description": [
+   "Levonorgestrel: 72 h.",
+   "Ulipristal: 120 h.",
+   "Copper IUD: 5 days, most effective."
+  ],
+  "course": "medicine",
+  "lesson": "Contraception",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Contraception"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-ectopic-options": {
+  "title": "Managing an ectopic pregnancy",
+  "caption": "Methotrexate suits a stable woman with a low hCG and no fetal heartbeat; surgery when not.",
+  "alt": "Three options. Expectant: stable, with a low and falling hCG. Medical: methotrexate if criteria are met. Surgical: salpingectomy, or salpingotomy. Anti-D is offered where indicated.",
+  "description": [
+   "Expectant: low, falling hCG.",
+   "Methotrexate if criteria met.",
+   "Surgery: salpingectomy."
+  ],
+  "course": "medicine",
+  "lesson": "Bleeding in early pregnancy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Bleeding in early pregnancy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-epau-tree": {
+  "title": "Pain or bleeding with a positive pregnancy test",
+  "caption": "Simplified. An unstable woman goes to theatre before any scan.",
+  "alt": "A decision tree. Haemodynamically stable? If not, resuscitate and operate. If so: is a pregnancy seen on transvaginal ultrasound? If not, it is a pregnancy of unknown location, followed with serum hCG 48 hours apart. If seen: is it inside the uterus? If not, ectopic pregnancy. If so, intrauterine: assess viability or miscarriage.",
+  "description": [
+   "Unstable: resuscitate, theatre.",
+   "Nothing seen: PUL, serial hCG.",
+   "Outside uterus: ectopic.",
+   "Inside: intrauterine."
+  ],
+  "course": "medicine",
+  "lesson": "Bleeding in early pregnancy",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Bleeding in early pregnancy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "med-fallot": {
+  "title": "Tetralogy of Fallot",
+  "caption": "Four features from one developmental fault; it causes cyanotic spells.",
+  "alt": "Tetralogy of Fallot in the centre with four arms: ventricular septal defect; pulmonary stenosis; overriding aorta; right ventricular hypertrophy.",
+  "description": [
+   "VSD.",
+   "Pulmonary stenosis.",
+   "Overriding aorta.",
+   "RV hypertrophy."
+  ],
+  "course": "medicine",
+  "lesson": "Congenital heart disease",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Congenital heart disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "VSD, Pulmonary stenosis, Overriding aorta, RV hypertrophy"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-faltering-rule": {
+  "title": "NICE: how far is too far?",
+  "caption": "Infants starting low have less room to fall before it matters.",
+  "alt": "Faltering growth in infants: a fall across one or more centile spaces if birth weight was below the 9th centile; two or more if between the 9th and 91st; three or more if above the 91st; or any weight below the 2nd centile.",
+  "description": [
+   "Birth weight <9th: 1 space.",
+   "9th–91st: 2 spaces.",
+   ">91st: 3 spaces.",
+   "Or below the 2nd."
+  ],
+  "course": "medicine",
+  "lesson": "Growth and nutrition in children",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Growth and nutrition in children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-febrile-seizure": {
+  "title": "A simple febrile seizure",
+  "caption": "Any feature outside these makes it complex: look harder for a cause.",
+  "alt": "Simple febrile seizure: age about 6 months to 5 years, with fever; generalised; lasting under 15 minutes; not recurring within 24 hours.",
+  "description": [
+   "6 months to 5 years.",
+   "Generalised.",
+   "Under 15 minutes.",
+   "No repeat in 24 hours."
+  ],
+  "course": "medicine",
+  "lesson": "Common paediatric emergencies",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Common paediatric emergencies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-fertility-tests": {
+  "title": "Three questions, three tests",
+  "caption": "Is she ovulating, are the tubes open, and is the sperm normal?",
+  "alt": "Ovulation: mid-luteal (day 21 of a 28-day cycle) progesterone. Tubes: hysterosalpingography or HyCoSy; laparoscopy and dye if pelvic disease. Sperm: semen analysis, repeated if abnormal.",
+  "description": [
+   "Day 21 progesterone.",
+   "HSG or HyCoSy.",
+   "Semen analysis."
+  ],
+  "course": "medicine",
+  "lesson": "Subfertility",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Subfertility"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-four-ts": {
+  "title": "The four Ts of postpartum haemorrhage",
+  "caption": "Tone is by far the most common: rub up a contraction while treating.",
+  "alt": "Four causes: tone (uterine atony, most common); trauma (tears); tissue (retained placenta); thrombin (clotting problems). Primary PPH is 500 mL or more within 24 hours; major PPH over 1,000 mL.",
+  "description": [
+   "Tone.",
+   "Trauma.",
+   "Tissue.",
+   "Thrombin."
+  ],
+  "course": "medicine",
+  "lesson": "Obstetric emergencies",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Obstetric emergencies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-gdm-ladder": {
+  "title": "Treating gestational diabetes",
+  "caption": "Step up when targets are not met within one to two weeks.",
+  "alt": "A chain: diet and exercise; then metformin; then insulin if targets are not met; fetal growth scans throughout; birth by 40+6 weeks for uncomplicated GDM.",
+  "description": [
+   "Diet and exercise.",
+   "Metformin.",
+   "Insulin.",
+   "Birth by 40+6 weeks."
+  ],
+  "course": "medicine",
+  "lesson": "Diabetes in pregnancy",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Diabetes in pregnancy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-gdm-numbers": {
+  "title": "GDM: diagnosis and targets",
+  "caption": "Diagnosis uses the 75 g OGTT; treatment targets are tighter than the diagnostic cut-offs.",
+  "alt": "A two-by-two table. Fasting glucose: diagnose GDM at 5.6 mmol/L or above; aim below 5.3 on treatment. After glucose or meals: diagnose at a 2-hour value of 7.8 or above; aim below 7.8 one hour after meals.",
+  "description": [
+   "Diagnose: fasting ≥5.6 or 2 h ≥7.8.",
+   "Treat to: fasting <5.3, 1 h after meals <7.8."
+  ],
+  "course": "medicine",
+  "lesson": "Diabetes in pregnancy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Diabetes in pregnancy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-gynae-cancer-clues": {
+  "title": "Three cancers, three clues",
+  "caption": "Postmenopausal bleeding is endometrial cancer until proven otherwise.",
+  "alt": "Three columns. Cervix: postcoital or intermenstrual bleeding; HPV 16 and 18. Endometrium: postmenopausal bleeding, transvaginal ultrasound for endometrial thickness. Ovary: persistent bloating and early satiety; CA125, ultrasound if 35 IU/mL or above.",
+  "description": [
+   "Cervix: postcoital bleeding.",
+   "Endometrium: postmenopausal bleeding.",
+   "Ovary: bloating; CA125."
+  ],
+  "course": "medicine",
+  "lesson": "Gynaecological cancers",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Gynaecological cancers"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-hmb": {
+  "title": "Heavy menstrual bleeding",
+  "caption": "Defined by its effect on life, not a volume. LNG-IUS is first line without a significant structural cause.",
+  "alt": "Causes in three groups: structural (fibroids, polyps, adenomyosis); bleeding disorders; endometrial hyperplasia or cancer. Check a full blood count. First line where no significant structural cause: the LNG-IUS.",
+  "description": [
+   "Structural causes.",
+   "Bleeding disorders.",
+   "Hyperplasia or cancer.",
+   "FBC; LNG-IUS first line."
+  ],
+  "course": "medicine",
+  "lesson": "The menstrual cycle and its disorders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: The menstrual cycle and its disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-hrt-choice": {
+  "title": "Choosing HRT",
+  "caption": "A uterus needs a progestogen; a clot risk favours the skin over the mouth.",
+  "alt": "Two questions. Uterus present: oestrogen with a progestogen, to protect against endometrial hyperplasia and cancer. No uterus: oestrogen alone. Route: transdermal oestrogen does not increase VTE risk; oral oestrogen does.",
+  "description": [
+   "Uterus: add progestogen.",
+   "No uterus: oestrogen alone.",
+   "Transdermal: no VTE rise."
+  ],
+  "course": "medicine",
+  "lesson": "The menopause",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: The menopause"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-htn-pregnancy-types": {
+  "title": "Three hypertensive disorders of pregnancy",
+  "caption": "20 weeks is the dividing line: before it, hypertension was probably there already.",
+  "alt": "Chronic hypertension: before pregnancy or before 20 weeks. Gestational hypertension: new after 20 weeks, no significant proteinuria. Pre-eclampsia: new after 20 weeks with proteinuria or other maternal organ dysfunction or uteroplacental dysfunction such as fetal growth restriction.",
+  "description": [
+   "Chronic: before 20 weeks.",
+   "Gestational: after 20, no proteinuria.",
+   "Pre-eclampsia: after 20, plus proteinuria or organ dysfunction."
+  ],
+  "course": "medicine",
+  "lesson": "Hypertensive disorders of pregnancy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Hypertensive disorders of pregnancy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-imms-timeline": {
+  "title": "The UK routine schedule, outline",
+  "caption": "Always check the current Green Book: the schedule changes.",
+  "alt": "A chain: 8 weeks, 6-in-1 (diphtheria, tetanus, pertussis, polio, Hib, hepatitis B), MenB and rotavirus; further doses in the first year; 1 year, MMR; early childhood, second MMR dose.",
+  "description": [
+   "8 weeks: 6-in-1, MenB, rotavirus.",
+   "More doses in year 1.",
+   "1 year: MMR.",
+   "Early childhood: MMR 2."
+  ],
+  "course": "medicine",
+  "lesson": "Childhood infections and immunisation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Childhood infections and immunisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-injury-concern": {
+  "title": "Injuries that raise concern",
+  "caption": "\"Those who don't cruise rarely bruise.\"",
+  "alt": "Concern in the centre with six arms: an inconsistent or changing explanation; delay in seeking care; bruising in a non-mobile baby; patterned bruises or bruises on ears, neck or torso; posterior rib or metaphyseal fractures; burns from cigarettes or immersion, or a torn frenulum.",
+  "description": [
+   "Inconsistent story.",
+   "Delay.",
+   "Bruise in a non-mobile baby.",
+   "Pattern or site.",
+   "Rib or metaphyseal fracture.",
+   "Burns, torn frenulum."
+  ],
+  "course": "medicine",
+  "lesson": "Safeguarding children",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Safeguarding children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Story doesn't fit, Delay, Non-mobile bruise, Pattern, site, Rib, metaphysis, Burns, frenulum"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-jaundice-timing": {
+  "title": "Neonatal jaundice: timing tells you",
+  "caption": "Jaundice in the first 24 hours is never physiological.",
+  "alt": "Three windows. Within 24 hours: pathological (for example haemolysis), urgent bilirubin. After 24 hours, settling by about 2 weeks: physiological. Beyond 14 days at term (21 preterm): prolonged, check conjugated bilirubin; pale stools and dark urine suggest biliary atresia.",
+  "description": [
+   "<24 h: pathological.",
+   "24 h–2 weeks: physiological.",
+   ">14 days: conjugated bilirubin."
+  ],
+  "course": "medicine",
+  "lesson": "The newborn",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: The newborn"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-kawasaki": {
+  "title": "Kawasaki disease",
+  "caption": "Fever for 5 days or more plus the features; untreated it risks coronary artery aneurysms.",
+  "alt": "Fever for 5 days or more in the centre with five arms: bilateral conjunctival injection; red cracked lips and strawberry tongue; rash; cervical lymphadenopathy; changes in hands and feet, later peeling. Complication: coronary artery aneurysms.",
+  "description": [
+   "Conjunctivae.",
+   "Lips and tongue.",
+   "Rash.",
+   "Neck nodes.",
+   "Hands and feet."
+  ],
+  "course": "medicine",
+  "lesson": "Childhood infections and immunisation",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Childhood infections and immunisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Conjunctivae, Lips, tongue, Rash, Neck nodes, Hands, feet"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-labour-stages": {
+  "title": "The stages of labour",
+  "caption": "Active management of the third stage with oxytocin reduces postpartum haemorrhage.",
+  "alt": "A chain: latent first stage (contractions, cervix up to 4 cm); established first stage (4 cm to full dilatation, 10 cm); second stage (full dilatation to birth: passive then active pushing); third stage (birth to delivery of placenta and membranes).",
+  "description": [
+   "Latent: to 4 cm.",
+   "Established: 4 to 10 cm.",
+   "Second: to birth.",
+   "Third: placenta."
+  ],
+  "course": "medicine",
+  "lesson": "Labour and delivery",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Labour and delivery"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-mechanism-birth": {
+  "title": "The mechanism of birth",
+  "caption": "The head enters the pelvis transverse and leaves it anteroposterior.",
+  "alt": "A chain of seven movements: engagement; descent; flexion; internal rotation; extension; restitution; external rotation.",
+  "description": [
+   "Engagement.",
+   "Descent.",
+   "Flexion.",
+   "Internal rotation.",
+   "Extension.",
+   "Restitution.",
+   "External rotation."
+  ],
+  "course": "medicine",
+  "lesson": "Labour and delivery",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Labour and delivery"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "7 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-median-limit": {
+  "title": "Median age and limit age",
+  "caption": "Illustrative. Not walking by 18 months needs assessment even though many walk later than 12.",
+  "alt": "An S-shaped curve of the percentage of children walking independently against age in months. Half walk by about 12 months (the median age). Almost all walk by 18 months (the limit age): not walking by then prompts assessment.",
+  "description": [
+   "Median: half have the skill.",
+   "Limit: almost all have it.",
+   "Past the limit: assess."
+  ],
+  "course": "medicine",
+  "lesson": "Child development and the developmental assessment",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Child development and the developmental assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "median",
+    "ok": true,
+    "detail": "100/(1+exp(-0.8*(x-12))) at 12 = 50; expected 49–51"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-menopause-defs": {
+  "title": "Perimenopause, menopause and POI",
+  "caption": "Over 45 with typical symptoms: a clinical diagnosis, no FSH test needed.",
+  "alt": "Three terms. Perimenopause: changing cycles and symptoms before the last period. Menopause: defined after 12 months without a period; average UK age 51. Premature ovarian insufficiency: before 40; raised FSH on two samples 4 to 6 weeks apart; hormone treatment until at least the usual age of menopause.",
+  "description": [
+   "Perimenopause: the run-up.",
+   "Menopause: 12 months, average 51.",
+   "POI: before 40, two FSH levels."
+  ],
+  "course": "medicine",
+  "lesson": "The menopause",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: The menopause"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-menopause-effects": {
+  "title": "Effects of the menopause",
+  "caption": "Short-term symptoms and long-term risks both come from falling oestrogen.",
+  "alt": "Falling oestrogen in the centre with five arms: vasomotor (hot flushes, night sweats); mood, sleep and concentration; genitourinary syndrome of menopause; osteoporosis; cardiovascular risk.",
+  "description": [
+   "Hot flushes.",
+   "Mood and sleep.",
+   "Genitourinary syndrome.",
+   "Osteoporosis.",
+   "Cardiovascular risk."
+  ],
+  "course": "medicine",
+  "lesson": "The menopause",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: The menopause"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Vasomotor, Mood, sleep, GSM, Osteoporosis, CV risk"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-milestones": {
+  "title": "Milestones by domain",
+  "caption": "Median ages: half of children have the skill by then. Limit ages are later.",
+  "alt": "A table of four domains by three milestones. Gross motor: head control 3 months, sits 6–8 months, walks 12 months. Fine motor and vision: reaches 4–6 months, pincer 10–12 months, draws a circle 3 years. Speech and language: babbles 6 months, first words 12 months, two-word phrases 2 years. Social: smile 6 weeks, stranger awareness 8–10 months, plays alongside others 2 years.",
+  "description": [
+   "Gross motor: walks at 12 months.",
+   "Fine motor: pincer at 10–12 months.",
+   "Speech: two words at 2 years.",
+   "Social: smile at 6 weeks."
+  ],
+  "course": "medicine",
+  "lesson": "Child development and the developmental assessment",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Child development and the developmental assessment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "25 of 25 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-miscarriage-types": {
+  "title": "Types of miscarriage",
+  "caption": "The cervix and the scan, not the amount of bleeding, separate the types.",
+  "alt": "Five types. Threatened: bleeding with a closed cervix, pregnancy may continue. Inevitable: cervix open. Incomplete: some tissue remains. Complete: uterus empty. Missed: no symptoms, but non-viable on scan.",
+  "description": [
+   "Threatened: closed cervix.",
+   "Inevitable: open cervix.",
+   "Incomplete: tissue remains.",
+   "Complete: empty.",
+   "Missed: found on scan."
+  ],
+  "course": "medicine",
+  "lesson": "Bleeding in early pregnancy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Bleeding in early pregnancy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-murmur-innocent": {
+  "title": "Innocent or pathological murmur?",
+  "caption": "A well child with a soft, short systolic murmur that changes with posture is usually fine.",
+  "alt": "Two columns. Innocent: soft, systolic, short, left sternal edge, varies with posture, no thrill, normal heart sounds, well child. Pathological: diastolic or loud (grade 3 or more), thrill, symptoms such as breathlessness or poor feeding.",
+  "description": [
+   "Innocent: soft, systolic, varies, well.",
+   "Pathological: diastolic, loud, thrill, symptoms."
+  ],
+  "course": "medicine",
+  "lesson": "Congenital heart disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Congenital heart disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-nipe": {
+  "title": "The NIPE: four targets",
+  "caption": "Within 72 hours of birth and again at 6 to 8 weeks.",
+  "alt": "Newborn examination in the centre with four arms: eyes (red reflex: cataract, retinoblastoma); heart (murmurs, congenital disease); hips (developmental dysplasia); testes (undescended).",
+  "description": [
+   "Eyes: red reflex.",
+   "Heart.",
+   "Hips.",
+   "Testes."
+  ],
+  "course": "medicine",
+  "lesson": "The newborn",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: The newborn"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Eyes, Heart, Hips, Testes"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-paeds-adrenaline": {
+  "title": "IM adrenaline doses in anaphylaxis",
+  "caption": "1 mg/mL (1:1000) into the anterolateral thigh; repeat after 5 minutes if needed.",
+  "alt": "Three age bands: 6 months to 6 years, 150 micrograms (0.15 mL); 6 to 12 years, 300 micrograms (0.3 mL); over 12, 500 micrograms (0.5 mL).",
+  "description": [
+   "6 m–6 y: 150 µg.",
+   "6–12 y: 300 µg.",
+   ">12: 500 µg."
+  ],
+  "course": "medicine",
+  "lesson": "Common paediatric emergencies",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Common paediatric emergencies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-paeds-status": {
+  "title": "A seizure that won't stop",
+  "caption": "Treat at 5 minutes; no more than two benzodiazepine doses.",
+  "alt": "A chain: seizure lasting 5 minutes or more; buccal midazolam or IV lorazepam; a second dose; then a second-line drug: levetiracetam, phenytoin or phenobarbital.",
+  "description": [
+   "5 minutes: treat.",
+   "Midazolam or lorazepam.",
+   "Second dose.",
+   "Levetiracetam, phenytoin or phenobarbital."
+  ],
+  "course": "medicine",
+  "lesson": "Common paediatric emergencies",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Common paediatric emergencies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-partogram": {
+  "title": "Spotting delay on the partogram",
+  "caption": "Illustrative. NICE: suspect delay in a first labour if dilatation is under 2 cm in 4 hours.",
+  "alt": "A graph of cervical dilatation (cm) against hours since 4 cm. A reference line rises at 0.5 cm per hour (2 cm in 4 hours). A slow labour rises at 0.3 cm per hour, reaching 5.2 cm at 4 hours: under 2 cm in 4 hours, so delay is suspected.",
+  "description": [
+   "Plot dilatation over time.",
+   "Under 2 cm in 4 hours: suspect delay.",
+   "Options: amniotomy, oxytocin."
+  ],
+  "course": "medicine",
+  "lesson": "Labour and delivery",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Labour and delivery"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "2 cm in 4 h",
+    "ok": true,
+    "detail": "4+0.5*x at 4 = 6; expected 5.99–6.01"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "med-pet-aspirin": {
+  "title": "Who takes aspirin to prevent pre-eclampsia",
+  "caption": "Aspirin 75 to 150 mg nightly from 12 weeks until birth.",
+  "alt": "Two routes to aspirin. One high-risk factor (previous hypertensive disease in pregnancy, chronic kidney disease, autoimmune disease, diabetes, chronic hypertension), or two or more moderate risk factors. Either way: aspirin 75 to 150 mg daily from 12 weeks until birth.",
+  "description": [
+   "One high-risk factor, or two moderate.",
+   "Aspirin 75–150 mg from 12 weeks."
+  ],
+  "course": "medicine",
+  "lesson": "Hypertensive disorders of pregnancy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Hypertensive disorders of pregnancy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-postnatal-complications": {
+  "title": "What can go wrong after birth",
+  "caption": "VTE risk peaks after birth, especially after caesarean.",
+  "alt": "The postnatal woman in the centre with five arms: infection (endometritis, wound, mastitis, sepsis); venous thromboembolism; secondary PPH (retained tissue or infection); pelvic floor problems and incontinence; perinatal mental illness.",
+  "description": [
+   "Infection.",
+   "VTE.",
+   "Secondary PPH.",
+   "Pelvic floor.",
+   "Mental health."
+  ],
+  "course": "medicine",
+  "lesson": "The postnatal period and perinatal mental health",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: The postnatal period and perinatal mental health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Infection, VTE, Secondary PPH, Pelvic floor, Mental health"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-postnatal-timeline": {
+  "title": "The postnatal weeks",
+  "caption": "Contraception is needed from day 21, even if breastfeeding and before periods return.",
+  "alt": "A timeline: 0–24 hours, primary PPH; days 3–10, baby blues; day 21, contraception needed; about 6 weeks, the puerperium ends; 6–8 weeks, postnatal check; up to 12 weeks, secondary PPH possible.",
+  "description": [
+   "Days 3–10: baby blues.",
+   "Day 21: contraception.",
+   "6 weeks: puerperium ends.",
+   "6–8 weeks: check.",
+   "To 12 weeks: secondary PPH."
+  ],
+  "course": "medicine",
+  "lesson": "The postnatal period and perinatal mental health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: The postnatal period and perinatal mental health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-pph-ladder": {
+  "title": "Uterotonics for atonic PPH, in order",
+  "caption": "Check the contraindications as you go: ergometrine and hypertension, carboprost and asthma.",
+  "alt": "A chain alongside ABC and large-bore access: uterine massage; oxytocin; ergometrine (avoid in hypertension); carboprost (avoid in asthma); misoprostol; tranexamic acid; theatre if bleeding continues.",
+  "description": [
+   "Massage.",
+   "Oxytocin.",
+   "Ergometrine: not in hypertension.",
+   "Carboprost: not in asthma.",
+   "Misoprostol, TXA.",
+   "Theatre."
+  ],
+  "course": "medicine",
+  "lesson": "Obstetric emergencies",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Obstetric emergencies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-pregnancy-physiology": {
+  "title": "How pregnancy changes the body",
+  "caption": "Each change explains a 'normal' result that would be abnormal outside pregnancy.",
+  "alt": "Pregnancy in the centre with five arms. Cardiovascular: cardiac output up about 40%, blood pressure falls in the second trimester, dilutional anaemia. Respiratory: tidal volume up, mild respiratory alkalosis. Renal: GFR up about 50%, so creatinine falls. Haematological: prothrombotic, VTE risk. Metabolic: insulin resistance rises.",
+  "description": [
+   "Cardiac output up 40%; dilutional anaemia.",
+   "Mild respiratory alkalosis.",
+   "GFR up 50%: creatinine falls.",
+   "Prothrombotic.",
+   "Insulin resistance."
+  ],
+  "course": "medicine",
+  "lesson": "Normal pregnancy and antenatal care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Normal pregnancy and antenatal care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Cardiovascular, Respiratory, Renal, Blood, Metabolic"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-resp-red-flags": {
+  "title": "Red flags in a breathless child",
+  "caption": "Any of these means severe illness: senior review.",
+  "alt": "A breathless child in the centre with seven arms: grunting; marked chest wall recession; tracheal tug; cyanosis; apnoea; exhaustion; inability to feed.",
+  "description": [
+   "Grunting.",
+   "Recession.",
+   "Tracheal tug.",
+   "Cyanosis.",
+   "Apnoea.",
+   "Exhaustion.",
+   "Can't feed."
+  ],
+  "course": "medicine",
+  "lesson": "Respiratory illness in children",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Respiratory illness in children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "8 elements including the hub",
+    "ok": true,
+    "detail": "7 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Grunting, Recession, Tracheal tug, Cyanosis, Apnoea, Exhaustion, Can't feed"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-rotterdam": {
+  "title": "PCOS: the Rotterdam criteria",
+  "caption": "Two of three, after excluding other causes such as thyroid disease and hyperprolactinaemia.",
+  "alt": "Three criteria: oligo- or anovulation; clinical or biochemical hyperandrogenism; polycystic ovaries on ultrasound. Two of the three make the diagnosis.",
+  "description": [
+   "Anovulation.",
+   "Hyperandrogenism.",
+   "Polycystic ovaries.",
+   "Two of three."
+  ],
+  "course": "medicine",
+  "lesson": "The menstrual cycle and its disorders",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: The menstrual cycle and its disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-safeguard-steps": {
+  "title": "Acting on a concern",
+  "caption": "The child's welfare is paramount (Children Act 1989).",
+  "alt": "A chain: listen to the child; record accurately with body maps; discuss with a senior or the named safeguarding lead; refer to children's social care, or the police if the child is in immediate danger.",
+  "description": [
+   "Listen.",
+   "Record, body map.",
+   "Discuss with named lead.",
+   "Refer: social care or police."
+  ],
+  "course": "medicine",
+  "lesson": "Safeguarding children",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Safeguarding children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-safety-net": {
+  "title": "Safety-netting: come back if…",
+  "caption": "Verbal and written advice, and how to seek help.",
+  "alt": "Safety-netting in the centre with six arms: non-blanching rash; fits; breathing difficulty; drowsiness; reduced fluid intake or urine output; and how to seek help.",
+  "description": [
+   "Non-blanching rash.",
+   "Fits.",
+   "Breathing difficulty.",
+   "Drowsiness.",
+   "Less fluid or urine."
+  ],
+  "course": "medicine",
+  "lesson": "The sick child",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: The sick child"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Non-blanching rash, Fits, Breathing difficulty, Drowsy, Less fluid, urine"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-severe-pet": {
+  "title": "Severe pre-eclampsia: what to ask and look for",
+  "caption": "Any of these needs same-day hospital assessment.",
+  "alt": "Severe pre-eclampsia in the centre with six arms: severe headache; visual disturbance; epigastric or right upper quadrant pain; vomiting and sudden swelling; brisk reflexes or clonus; complications: eclampsia (seizures) and HELLP (haemolysis, elevated liver enzymes, low platelets).",
+  "description": [
+   "Headache.",
+   "Visual disturbance.",
+   "Epigastric or RUQ pain.",
+   "Clonus.",
+   "Eclampsia and HELLP."
+  ],
+  "course": "medicine",
+  "lesson": "Hypertensive disorders of pregnancy",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Hypertensive disorders of pregnancy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Severe headache, Visual disturbance, Epigastric / RUQ pain, Vomiting, swelling, Clonus, Eclampsia, HELLP"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-short-stature": {
+  "title": "Short stature: normal variants and disease",
+  "caption": "Slowing height velocity is more worrying than short height alone.",
+  "alt": "Normal variants: familial (short parents, normal velocity) and constitutional delay (late puberty, catches up). Pathological: hypothyroidism, growth hormone deficiency, Turner syndrome, coeliac disease, chronic illness. Check velocity and mid-parental height.",
+  "description": [
+   "Familial.",
+   "Constitutional delay.",
+   "Pathological: thyroid, GH, Turner, coeliac.",
+   "Velocity matters most."
+  ],
+  "course": "medicine",
+  "lesson": "Growth and nutrition in children",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Growth and nutrition in children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-sti-treatment": {
+  "title": "Test and treat",
+  "caption": "Culture gonorrhoea before treating: resistance is rising.",
+  "alt": "Five rows. Chlamydia: NAAT; doxycycline 100 mg twice daily for 7 days. Gonorrhoea: culture for sensitivities; ceftriaxone 1 g IM. Syphilis: benzathine penicillin. Genital herpes: aciclovir. Trichomonas: metronidazole.",
+  "description": [
+   "Chlamydia: doxycycline.",
+   "Gonorrhoea: ceftriaxone.",
+   "Syphilis: benzathine penicillin.",
+   "Herpes: aciclovir.",
+   "Trichomonas: metronidazole."
+  ],
+  "course": "medicine",
+  "lesson": "Sexually transmitted infections",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Sexually transmitted infections"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-subfertility-causes": {
+  "title": "Causes of subfertility",
+  "caption": "Approximate NICE figures; they add to more than 100% because some couples have more than one cause.",
+  "alt": "Five causes with approximate shares: male factor about 30%; unexplained about 25%; ovulatory disorders about 25%; tubal damage about 20%; uterine or peritoneal about 10%.",
+  "description": [
+   "Male 30%.",
+   "Unexplained 25%.",
+   "Ovulatory 25%.",
+   "Tubal 20%.",
+   "Uterine 10%."
+  ],
+  "course": "medicine",
+  "lesson": "Subfertility",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Subfertility"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-syphilis-stages": {
+  "title": "The stages of syphilis",
+  "caption": "Secondary syphilis is the great mimic: a rash that includes the palms and soles.",
+  "alt": "A chain: primary, a painless chancre; secondary, rash including palms and soles; latent, no symptoms; tertiary, heart and nervous system disease.",
+  "description": [
+   "Primary: painless chancre.",
+   "Secondary: rash on palms and soles.",
+   "Latent.",
+   "Tertiary: heart and nerves."
+  ],
+  "course": "medicine",
+  "lesson": "Sexually transmitted infections",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Sexually transmitted infections"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-traffic-tree": {
+  "title": "Using the traffic light system",
+  "caption": "Simplified from NICE NG143. Any infant under 3 months with 38 °C or higher is high risk.",
+  "alt": "A decision tree for a feverish child under 5. No red features, and aged 3 months or over (or under 3 months without fever of 38 °C)? If not, red: urgent assessment. If so: no amber features? If there are, amber: face-to-face assessment and safety-netting. If not, green: home care with safety-netting.",
+  "description": [
+   "Red or young infant with fever: urgent.",
+   "Amber: assess, safety-net.",
+   "Green: home, safety-net."
+  ],
+  "course": "medicine",
+  "lesson": "The sick child",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: The sick child"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "med-ukmec": {
+  "title": "UKMEC categories",
+  "caption": "Each method is graded separately for each condition.",
+  "alt": "Four grades: 1, no restriction; 2, benefits generally outweigh risks; 3, risks generally outweigh benefits; 4, unacceptable health risk.",
+  "description": [
+   "1: no restriction.",
+   "2: benefits outweigh risks.",
+   "3: risks outweigh benefits.",
+   "4: unacceptable."
+  ],
+  "course": "medicine",
+  "lesson": "Contraception",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Contraception"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-unopposed-oestrogen": {
+  "title": "Endometrial cancer: unopposed oestrogen",
+  "caption": "Each risk factor means more oestrogen, or less progesterone, acting on the endometrium.",
+  "alt": "Unopposed oestrogen in the centre with six arms: obesity; nulliparity; late menopause; PCOS; tamoxifen; and, separately, Lynch syndrome.",
+  "description": [
+   "Obesity.",
+   "Nulliparity.",
+   "Late menopause.",
+   "PCOS.",
+   "Tamoxifen.",
+   "Lynch syndrome."
+  ],
+  "course": "medicine",
+  "lesson": "Gynaecological cancers",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Gynaecological cancers"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Obesity, Nulliparity, Late menopause, PCOS, Tamoxifen, Lynch syndrome"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "med-wheeze-or-asthma": {
+  "title": "Viral-induced wheeze or asthma?",
+  "caption": "Wheeze only with colds, in a preschool child, is not asthma.",
+  "alt": "Two columns. Viral-induced wheeze: preschool, only with colds, well between. Asthma: recurrent wheeze, cough and breathlessness with several triggers, often atopy; over 5, confirm with objective tests.",
+  "description": [
+   "Viral wheeze: only with colds.",
+   "Asthma: multiple triggers, atopy, objective tests over 5."
+  ],
+  "course": "medicine",
+  "lesson": "Respiratory illness in children",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/medicine/notes/u11.js: Respiratory illness in children"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

@@ -1,0 +1,45 @@
+{
+ "id": "med-fallot",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Congenital heart disease",
+ "title": "Tetralogy of Fallot",
+ "caption": "Four features from one developmental fault; it causes cyanotic spells.",
+ "alt": "Tetralogy of Fallot in the centre with four arms: ventricular septal defect; pulmonary stenosis; overriding aorta; right ventricular hypertrophy.",
+ "description": [
+  "VSD.",
+  "Pulmonary stenosis.",
+  "Overriding aorta.",
+  "RV hypertrophy."
+ ],
+ "terms": [
+  "Tetralogy of Fallot",
+  "pulmonary stenosis",
+  "overriding aorta",
+  "right ventricular hypertrophy"
+ ],
+ "count": 5,
+ "centre": {
+  "label": "Fallot",
+  "note": "cyanotic spells"
+ },
+ "arms": [
+  {
+   "label": "VSD",
+   "dir": 45
+  },
+  {
+   "label": "Pulmonary stenosis",
+   "dir": 135
+  },
+  {
+   "label": "Overriding aorta",
+   "dir": 225
+  },
+  {
+   "label": "RV hypertrophy",
+   "dir": 315
+  }
+ ]
+}

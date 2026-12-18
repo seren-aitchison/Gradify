@@ -1,0 +1,68 @@
+{
+ "id": "med-dystocia-prolapse",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Obstetric emergencies",
+ "title": "Shoulder dystocia and cord prolapse",
+ "caption": "Both are timed emergencies: call for help first.",
+ "alt": "Two columns. Shoulder dystocia: anterior shoulder behind the symphysis; call for help, McRoberts manoeuvre, suprapubic pressure, then internal manoeuvres; avoid excessive traction. Cord prolapse: cord below the presenting part; elevate the presenting part or fill the bladder, knee-chest or left lateral position, urgent birth, usually category 1 caesarean.",
+ "description": [
+  "Dystocia: McRoberts, suprapubic pressure.",
+  "Prolapse: lift presenting part, category 1 caesarean."
+ ],
+ "terms": [
+  "McRoberts manoeuvre",
+  "suprapubic pressure",
+  "Cord prolapse",
+  "category 1 caesarean",
+  "knee-chest"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "narrowGrid": true,
+ "narrowRowH": 80,
+ "blocks": [
+  {
+   "label": "Shoulder dystocia",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cord prolapse",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Help → McRoberts",
+   "note": "+ suprapubic pressure",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Lift presenting part",
+   "note": "or fill bladder; knee-chest",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Internal manoeuvres",
+   "note": "no excess traction",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Category 1 caesarean",
+   "col": 1,
+   "row": 2,
+   "colour": "a2"
+  }
+ ]
+}

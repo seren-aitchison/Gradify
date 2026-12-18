@@ -1,0 +1,53 @@
+{
+ "id": "med-menopause-effects",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "The menopause",
+ "title": "Effects of the menopause",
+ "caption": "Short-term symptoms and long-term risks both come from falling oestrogen.",
+ "alt": "Falling oestrogen in the centre with five arms: vasomotor (hot flushes, night sweats); mood, sleep and concentration; genitourinary syndrome of menopause; osteoporosis; cardiovascular risk.",
+ "description": [
+  "Hot flushes.",
+  "Mood and sleep.",
+  "Genitourinary syndrome.",
+  "Osteoporosis.",
+  "Cardiovascular risk."
+ ],
+ "terms": [
+  "Vasomotor",
+  "hot flushes",
+  "Genitourinary syndrome of menopause",
+  "osteoporosis",
+  "cardiovascular risk"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Oestrogen ↓"
+ },
+ "arms": [
+  {
+   "label": "Vasomotor",
+   "note": "flushes, sweats",
+   "dir": 0
+  },
+  {
+   "label": "Mood, sleep",
+   "dir": 72
+  },
+  {
+   "label": "GSM",
+   "note": "dryness, urinary",
+   "dir": 144
+  },
+  {
+   "label": "Osteoporosis",
+   "dir": 216
+  },
+  {
+   "label": "CV risk",
+   "dir": 288
+  }
+ ]
+}

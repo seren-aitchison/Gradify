@@ -1,0 +1,41 @@
+{
+ "id": "med-paeds-status",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Common paediatric emergencies",
+ "title": "A seizure that won't stop",
+ "caption": "Treat at 5 minutes; no more than two benzodiazepine doses.",
+ "alt": "A chain: seizure lasting 5 minutes or more; buccal midazolam or IV lorazepam; a second dose; then a second-line drug: levetiracetam, phenytoin or phenobarbital.",
+ "description": [
+  "5 minutes: treat.",
+  "Midazolam or lorazepam.",
+  "Second dose.",
+  "Levetiracetam, phenytoin or phenobarbital."
+ ],
+ "terms": [
+  "5 minutes or more",
+  "buccal midazolam",
+  "IV lorazepam",
+  "levetiracetam",
+  "phenytoin",
+  "phenobarbital"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "≥5 minutes"
+  },
+  {
+   "label": "Benzodiazepine",
+   "note": "buccal midazolam / IV lorazepam"
+  },
+  {
+   "label": "Second dose"
+  },
+  {
+   "label": "Second line",
+   "note": "levetiracetam, phenytoin, phenobarbital"
+  }
+ ]
+}

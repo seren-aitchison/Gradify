@@ -1,0 +1,59 @@
+{
+ "id": "med-childhood-rashes",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Childhood infections and immunisation",
+ "title": "Four childhood infections",
+ "caption": "Measles and scarlet fever are notifiable.",
+ "alt": "Four infections. Measles: fever, cough, coryza, conjunctivitis, Koplik spots, rash from behind the ears; notifiable. Scarlet fever: group A strep, sandpaper rash, strawberry tongue; penicillin V for 10 days; notifiable. Chickenpox: itchy vesicles in crops. Hand, foot and mouth: coxsackievirus, mouth ulcers, vesicles on hands and feet.",
+ "description": [
+  "Measles: Koplik spots.",
+  "Scarlet fever: sandpaper rash.",
+  "Chickenpox: crops.",
+  "HFMD: hands, feet, mouth."
+ ],
+ "terms": [
+  "Measles",
+  "Koplik spots",
+  "Scarlet fever",
+  "sandpaper",
+  "Chickenpox",
+  "coxsackievirus",
+  "penicillin V for 10 days"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Measles",
+   "note": "3 Cs, Koplik spots, rash behind ears; notifiable",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Scarlet fever",
+   "note": "sandpaper rash, strawberry tongue; pen V 10 days",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Chickenpox",
+   "note": "itchy vesicles in crops",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Hand, foot and mouth",
+   "note": "coxsackie: ulcers, vesicles",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  }
+ ]
+}

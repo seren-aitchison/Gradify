@@ -1,0 +1,113 @@
+{
+ "id": "med-partogram",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Labour and delivery",
+ "title": "Spotting delay on the partogram",
+ "caption": "Illustrative. NICE: suspect delay in a first labour if dilatation is under 2 cm in 4 hours.",
+ "alt": "A graph of cervical dilatation (cm) against hours since 4 cm. A reference line rises at 0.5 cm per hour (2 cm in 4 hours). A slow labour rises at 0.3 cm per hour, reaching 5.2 cm at 4 hours: under 2 cm in 4 hours, so delay is suspected.",
+ "description": [
+  "Plot dilatation over time.",
+  "Under 2 cm in 4 hours: suspect delay.",
+  "Options: amniotomy, oxytocin."
+ ],
+ "terms": [
+  "partogram",
+  "less than 2 cm in 4 hours",
+  "established"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   12
+  ],
+  "y": [
+   4,
+   10
+  ]
+ },
+ "ticks": [
+  [
+   2,
+   4,
+   6,
+   8,
+   10,
+   12
+  ],
+  [
+   4,
+   6,
+   8,
+   10
+  ]
+ ],
+ "grid": [
+  2,
+  1
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "hours since 4 cm",
+  "cervix (cm)"
+ ],
+ "curves": [
+  {
+   "expr": "4+0.5*x",
+   "domain": [
+    0,
+    12
+   ],
+   "colour": "a3",
+   "width": 2,
+   "label": "2 cm in 4 h",
+   "labelAt": [
+    8.5,
+    7.6
+   ]
+  },
+  {
+   "expr": "4+0.3*x",
+   "domain": [
+    0,
+    12
+   ],
+   "colour": "bad",
+   "width": 3,
+   "label": "slow labour",
+   "labelAt": [
+    10,
+    6.4
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 4,
+   "y": 5.2,
+   "label": "5.2 cm at 4 h: delay",
+   "anchor": "start",
+   "dx": 10,
+   "dy": 18,
+   "colour": "bad"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "4+0.5*x",
+   "x": 4,
+   "between": [
+    5.99,
+    6.01
+   ],
+   "name": "2 cm in 4 h"
+  }
+ ]
+}

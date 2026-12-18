@@ -50,5 +50,12 @@
    "label": "AED",
    "note": "paediatric pads or attenuation"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Common paediatric emergencies",
+   "unit": "u11"
+  }
  ]
 }

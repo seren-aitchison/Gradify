@@ -1,0 +1,125 @@
+{
+ "id": "med-apls-weight",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Common paediatric emergencies",
+ "title": "Estimating a child's weight (APLS)",
+ "caption": "Use a measured weight when you can; the formula is for emergencies.",
+ "alt": "Two straight lines of estimated weight against age. 1 to 5 years: (2 × age) + 8, from 10 kg at 1 year to 18 kg at 5. 6 to 12 years: (3 × age) + 7, from 25 kg at 6 to 43 kg at 12. Worked: a 4-year-old is about 16 kg.",
+ "description": [
+  "1–5 years: 2 × age + 8.",
+  "6–12 years: 3 × age + 7.",
+  "4 years ≈ 16 kg."
+ ],
+ "terms": [
+  "(2 × age in years) + 8 kg",
+  "(3 × age in years) + 7 kg",
+  "APLS"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   12
+  ],
+  "y": [
+   0,
+   50
+  ]
+ },
+ "ticks": [
+  [
+   1,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12
+  ],
+  [
+   10,
+   20,
+   30,
+   40,
+   50
+  ]
+ ],
+ "grid": [
+  2,
+  10
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "age (years)",
+  "weight (kg)"
+ ],
+ "curves": [
+  {
+   "expr": "2*x+8",
+   "domain": [
+    1,
+    5
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "2 × age + 8",
+   "labelAt": [
+    2.2,
+    24
+   ]
+  },
+  {
+   "expr": "3*x+7",
+   "domain": [
+    6,
+    12
+   ],
+   "colour": "a2",
+   "width": 3,
+   "label": "3 × age + 7",
+   "labelAt": [
+    8.2,
+    42
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 4,
+   "y": 16,
+   "label": "4 y ≈ 16 kg",
+   "anchor": "start",
+   "dx": 10,
+   "dy": 16,
+   "colour": "a1"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "2*x+8",
+   "x": 4,
+   "between": [
+    15.9,
+    16.1
+   ],
+   "name": "16 kg"
+  },
+  {
+   "type": "value",
+   "expr": "3*x+7",
+   "x": 10,
+   "between": [
+    36.9,
+    37.1
+   ],
+   "name": "37 kg"
+  }
+ ]
+}

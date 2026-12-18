@@ -1,0 +1,67 @@
+{
+ "id": "med-blues-vs-pnd",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "The postnatal period and perinatal mental health",
+ "title": "Baby blues or postnatal depression?",
+ "caption": "Timing and duration separate them: blues pass within two weeks.",
+ "alt": "Two columns. Baby blues: most women, tearful and low around days 3 to 10, resolves within two weeks, reassurance. Postnatal depression: about 1 in 10, persists, asked about low mood and loss of interest at contacts; psychological therapy, antidepressants where needed.",
+ "description": [
+  "Blues: most women, gone in 2 weeks.",
+  "PND: 1 in 10, persists, treat."
+ ],
+ "terms": [
+  "baby blues",
+  "Postnatal depression",
+  "1 in 10",
+  "within two weeks",
+  "loss of interest"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 64,
+ "narrowGrid": true,
+ "narrowRowH": 74,
+ "blocks": [
+  {
+   "label": "Baby blues",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Postnatal depression",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Most women",
+   "note": "days 3–10",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "≈1 in 10",
+   "note": "persists",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Resolves in 2 weeks",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Therapy ± antidepressant",
+   "col": 1,
+   "row": 2,
+   "colour": "a2"
+  }
+ ]
+}

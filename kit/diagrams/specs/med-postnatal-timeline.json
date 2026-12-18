@@ -1,0 +1,65 @@
+{
+ "id": "med-postnatal-timeline",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "The postnatal period and perinatal mental health",
+ "title": "The postnatal weeks",
+ "caption": "Contraception is needed from day 21, even if breastfeeding and before periods return.",
+ "alt": "A timeline: 0–24 hours, primary PPH; days 3–10, baby blues; day 21, contraception needed; about 6 weeks, the puerperium ends; 6–8 weeks, postnatal check; up to 12 weeks, secondary PPH possible.",
+ "description": [
+  "Days 3–10: baby blues.",
+  "Day 21: contraception.",
+  "6 weeks: puerperium ends.",
+  "6–8 weeks: check.",
+  "To 12 weeks: secondary PPH."
+ ],
+ "terms": [
+  "day 21",
+  "6 to 8 week postnatal check",
+  "puerperium",
+  "days 3 to 10",
+  "12 weeks"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Days 3–10",
+   "note": "baby blues",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Day 21",
+   "note": "contraception needed",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "~6 weeks",
+   "note": "puerperium ends",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "6–8 weeks",
+   "note": "postnatal check",
+   "col": 3,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "To 12 weeks",
+   "note": "secondary PPH window",
+   "col": 4,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

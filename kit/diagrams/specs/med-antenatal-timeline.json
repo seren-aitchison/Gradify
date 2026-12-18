@@ -1,0 +1,48 @@
+{
+ "id": "med-antenatal-timeline",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Normal pregnancy and antenatal care",
+ "title": "The antenatal schedule",
+ "caption": "Dating by the 11 to 14 week scan is more reliable than the last menstrual period.",
+ "alt": "A timeline: booking ideally by 10 weeks; dating scan and combined screening test at 11 to 14 weeks; anomaly scan at 18 to 20+6 weeks; symphysis–fundal height measured from 24 weeks; term at about 40 weeks (280 days from the last menstrual period).",
+ "description": [
+  "Book by 10 weeks.",
+  "Dating scan 11–14 weeks.",
+  "Anomaly scan 18–20+6.",
+  "SFH from 24 weeks.",
+  "Term about 40 weeks."
+ ],
+ "terms": [
+  "dating scan",
+  "anomaly scan",
+  "symphysis–fundal height",
+  "280 days",
+  "combined test"
+ ],
+ "kind": "chain",
+ "end": "blood pressure and urine protein at every visit",
+ "steps": [
+  {
+   "label": "Booking",
+   "note": "by 10 weeks"
+  },
+  {
+   "label": "Dating scan",
+   "note": "11–14 wk + combined test"
+  },
+  {
+   "label": "Anomaly scan",
+   "note": "18–20+6 wk"
+  },
+  {
+   "label": "Fundal height",
+   "note": "from 24 wk"
+  },
+  {
+   "label": "Term",
+   "note": "≈40 wk"
+  }
+ ]
+}

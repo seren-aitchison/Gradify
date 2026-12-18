@@ -19,6 +19,11 @@
    "course": "biology",
    "unit": "u10",
    "lesson": "Vaccination"
+  },
+  {
+   "course": "medicine",
+   "lesson": "Childhood infections and immunisation",
+   "unit": "u11"
   }
  ],
  "range": {
@@ -44,7 +49,7 @@
    0.25,
    0.5,
    0.75,
-   1.0
+   1
   ]
  ],
  "height": [

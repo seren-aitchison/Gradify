@@ -1,0 +1,54 @@
+{
+ "id": "med-blood-spot",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "The newborn",
+ "title": "The newborn blood spot test",
+ "caption": "Taken ideally on day 5.",
+ "alt": "Blood spot test in the centre with five arms: sickle cell disease; cystic fibrosis; congenital hypothyroidism; phenylketonuria; MCADD deficiency and other inherited metabolic diseases.",
+ "description": [
+  "Sickle cell.",
+  "Cystic fibrosis.",
+  "Hypothyroidism.",
+  "PKU.",
+  "MCADD."
+ ],
+ "terms": [
+  "blood spot",
+  "day 5",
+  "cystic fibrosis",
+  "congenital hypothyroidism",
+  "phenylketonuria",
+  "MCADD"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Blood spot",
+  "note": "day 5"
+ },
+ "arms": [
+  {
+   "label": "Sickle cell",
+   "dir": 0
+  },
+  {
+   "label": "Cystic fibrosis",
+   "dir": 72
+  },
+  {
+   "label": "Hypothyroidism",
+   "dir": 144
+  },
+  {
+   "label": "PKU",
+   "dir": 216
+  },
+  {
+   "label": "MCADD",
+   "note": "+ other metabolic",
+   "dir": 288
+  }
+ ]
+}

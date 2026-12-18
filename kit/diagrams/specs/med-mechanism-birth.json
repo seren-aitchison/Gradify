@@ -1,0 +1,52 @@
+{
+ "id": "med-mechanism-birth",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Labour and delivery",
+ "title": "The mechanism of birth",
+ "caption": "The head enters the pelvis transverse and leaves it anteroposterior.",
+ "alt": "A chain of seven movements: engagement; descent; flexion; internal rotation; extension; restitution; external rotation.",
+ "description": [
+  "Engagement.",
+  "Descent.",
+  "Flexion.",
+  "Internal rotation.",
+  "Extension.",
+  "Restitution.",
+  "External rotation."
+ ],
+ "terms": [
+  "engagement",
+  "descent",
+  "flexion",
+  "internal rotation",
+  "extension",
+  "restitution",
+  "external rotation"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Engagement"
+  },
+  {
+   "label": "Descent"
+  },
+  {
+   "label": "Flexion"
+  },
+  {
+   "label": "Internal rotation"
+  },
+  {
+   "label": "Extension"
+  },
+  {
+   "label": "Restitution"
+  },
+  {
+   "label": "External rotation"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "med-safeguard-steps",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Safeguarding children",
+ "title": "Acting on a concern",
+ "caption": "The child's welfare is paramount (Children Act 1989).",
+ "alt": "A chain: listen to the child; record accurately with body maps; discuss with a senior or the named safeguarding lead; refer to children's social care, or the police if the child is in immediate danger.",
+ "description": [
+  "Listen.",
+  "Record, body map.",
+  "Discuss with named lead.",
+  "Refer: social care or police."
+ ],
+ "terms": [
+  "paramount",
+  "body maps",
+  "named safeguarding lead",
+  "children's social care",
+  "immediate danger"
+ ],
+ "kind": "chain",
+ "end": "police if in immediate danger",
+ "steps": [
+  {
+   "label": "Listen"
+  },
+  {
+   "label": "Record",
+   "note": "body map"
+  },
+  {
+   "label": "Discuss",
+   "note": "named lead"
+  },
+  {
+   "label": "Refer",
+   "note": "children's social care"
+  }
+ ]
+}

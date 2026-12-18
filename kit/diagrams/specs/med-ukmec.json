@@ -1,0 +1,55 @@
+{
+ "id": "med-ukmec",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Contraception",
+ "title": "UKMEC categories",
+ "caption": "Each method is graded separately for each condition.",
+ "alt": "Four grades: 1, no restriction; 2, benefits generally outweigh risks; 3, risks generally outweigh benefits; 4, unacceptable health risk.",
+ "description": [
+  "1: no restriction.",
+  "2: benefits outweigh risks.",
+  "3: risks outweigh benefits.",
+  "4: unacceptable."
+ ],
+ "terms": [
+  "UKMEC",
+  "no restriction",
+  "unacceptable health risk"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "1",
+   "note": "no restriction",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "2",
+   "note": "benefits generally outweigh risks",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "3",
+   "note": "risks generally outweigh benefits",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "4",
+   "note": "unacceptable risk",
+   "col": 3,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

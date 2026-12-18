@@ -1,0 +1,58 @@
+{
+ "id": "med-injury-concern",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Safeguarding children",
+ "title": "Injuries that raise concern",
+ "caption": "\"Those who don't cruise rarely bruise.\"",
+ "alt": "Concern in the centre with six arms: an inconsistent or changing explanation; delay in seeking care; bruising in a non-mobile baby; patterned bruises or bruises on ears, neck or torso; posterior rib or metaphyseal fractures; burns from cigarettes or immersion, or a torn frenulum.",
+ "description": [
+  "Inconsistent story.",
+  "Delay.",
+  "Bruise in a non-mobile baby.",
+  "Pattern or site.",
+  "Rib or metaphyseal fracture.",
+  "Burns, torn frenulum."
+ ],
+ "terms": [
+  "inconsistent",
+  "Delay in seeking care",
+  "Bruising in a non-mobile baby",
+  "Patterned bruises",
+  "posterior rib or metaphyseal fractures",
+  "torn frenulum"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Concern"
+ },
+ "arms": [
+  {
+   "label": "Story doesn't fit",
+   "dir": 0
+  },
+  {
+   "label": "Delay",
+   "dir": 60
+  },
+  {
+   "label": "Non-mobile bruise",
+   "dir": 120
+  },
+  {
+   "label": "Pattern, site",
+   "note": "ears, neck, torso",
+   "dir": 180
+  },
+  {
+   "label": "Rib, metaphysis",
+   "note": "fractures",
+   "dir": 240
+  },
+  {
+   "label": "Burns, frenulum",
+   "dir": 300
+  }
+ ]
+}

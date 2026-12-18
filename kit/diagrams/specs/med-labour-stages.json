@@ -1,0 +1,44 @@
+{
+ "id": "med-labour-stages",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Labour and delivery",
+ "title": "The stages of labour",
+ "caption": "Active management of the third stage with oxytocin reduces postpartum haemorrhage.",
+ "alt": "A chain: latent first stage (contractions, cervix up to 4 cm); established first stage (4 cm to full dilatation, 10 cm); second stage (full dilatation to birth: passive then active pushing); third stage (birth to delivery of placenta and membranes).",
+ "description": [
+  "Latent: to 4 cm.",
+  "Established: 4 to 10 cm.",
+  "Second: to birth.",
+  "Third: placenta."
+ ],
+ "terms": [
+  "First stage",
+  "Second stage",
+  "Third stage",
+  "latent",
+  "established",
+  "full dilatation",
+  "Active management"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Latent",
+   "note": "to 4 cm"
+  },
+  {
+   "label": "Established",
+   "note": "4 → 10 cm"
+  },
+  {
+   "label": "Second stage",
+   "note": "10 cm → baby"
+  },
+  {
+   "label": "Third stage",
+   "note": "baby → placenta"
+  }
+ ]
+}

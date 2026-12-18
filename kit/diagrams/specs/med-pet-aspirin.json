@@ -1,0 +1,46 @@
+{
+ "id": "med-pet-aspirin",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Hypertensive disorders of pregnancy",
+ "title": "Who takes aspirin to prevent pre-eclampsia",
+ "caption": "Aspirin 75 to 150 mg nightly from 12 weeks until birth.",
+ "alt": "Two routes to aspirin. One high-risk factor (previous hypertensive disease in pregnancy, chronic kidney disease, autoimmune disease, diabetes, chronic hypertension), or two or more moderate risk factors. Either way: aspirin 75 to 150 mg daily from 12 weeks until birth.",
+ "description": [
+  "One high-risk factor, or two moderate.",
+  "Aspirin 75–150 mg from 12 weeks."
+ ],
+ "terms": [
+  "aspirin 75 to 150 mg",
+  "from 12 weeks",
+  "two or more moderate risk factors",
+  "chronic kidney disease"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "1 high-risk factor",
+   "note": "previous HDP, CKD, autoimmune, diabetes, chronic HTN",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "or ≥2 moderate factors",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Aspirin 75–150 mg daily, from 12 weeks until birth",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "a1"
+  }
+ ]
+}

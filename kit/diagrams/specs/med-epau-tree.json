@@ -1,0 +1,57 @@
+{
+ "id": "med-epau-tree",
+ "renderer": "decision-tree",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Bleeding in early pregnancy",
+ "title": "Pain or bleeding with a positive pregnancy test",
+ "caption": "Simplified. An unstable woman goes to theatre before any scan.",
+ "alt": "A decision tree. Haemodynamically stable? If not, resuscitate and operate. If so: is a pregnancy seen on transvaginal ultrasound? If not, it is a pregnancy of unknown location, followed with serum hCG 48 hours apart. If seen: is it inside the uterus? If not, ectopic pregnancy. If so, intrauterine: assess viability or miscarriage.",
+ "description": [
+  "Unstable: resuscitate, theatre.",
+  "Nothing seen: PUL, serial hCG.",
+  "Outside uterus: ectopic.",
+  "Inside: intrauterine."
+ ],
+ "terms": [
+  "haemodynamically unstable",
+  "Transvaginal ultrasound",
+  "pregnancy of unknown location",
+  "serum hCG",
+  "48 hours apart"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Haemodynamically stable?",
+   "yes": "b",
+   "no": "o1"
+  },
+  "b": {
+   "q": "Pregnancy seen on transvaginal scan?",
+   "yes": "c",
+   "no": "o2"
+  },
+  "c": {
+   "q": "Inside the uterus?",
+   "yes": "o4",
+   "no": "o3"
+  },
+  "o1": {
+   "outcome": "Resuscitate; surgery",
+   "tone": "warn"
+  },
+  "o2": {
+   "outcome": "PUL: hCG 48 h apart",
+   "tone": "neutral"
+  },
+  "o3": {
+   "outcome": "Ectopic pregnancy",
+   "tone": "warn"
+  },
+  "o4": {
+   "outcome": "Intrauterine: viability or miscarriage care",
+   "tone": "good"
+  }
+ }
+}

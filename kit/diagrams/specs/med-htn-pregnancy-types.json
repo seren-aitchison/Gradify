@@ -1,0 +1,50 @@
+{
+ "id": "med-htn-pregnancy-types",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Hypertensive disorders of pregnancy",
+ "title": "Three hypertensive disorders of pregnancy",
+ "caption": "20 weeks is the dividing line: before it, hypertension was probably there already.",
+ "alt": "Chronic hypertension: before pregnancy or before 20 weeks. Gestational hypertension: new after 20 weeks, no significant proteinuria. Pre-eclampsia: new after 20 weeks with proteinuria or other maternal organ dysfunction or uteroplacental dysfunction such as fetal growth restriction.",
+ "description": [
+  "Chronic: before 20 weeks.",
+  "Gestational: after 20, no proteinuria.",
+  "Pre-eclampsia: after 20, plus proteinuria or organ dysfunction."
+ ],
+ "terms": [
+  "Chronic hypertension",
+  "Gestational hypertension",
+  "Pre-eclampsia",
+  "before 20 weeks",
+  "after 20 weeks",
+  "proteinuria"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Chronic",
+   "note": "before pregnancy or <20 weeks",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Gestational",
+   "note": "new >20 weeks; no proteinuria",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Pre-eclampsia",
+   "note": "new >20 weeks + proteinuria or organ or placental dysfunction",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

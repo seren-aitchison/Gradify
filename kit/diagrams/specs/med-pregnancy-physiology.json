@@ -1,0 +1,57 @@
+{
+ "id": "med-pregnancy-physiology",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Normal pregnancy and antenatal care",
+ "title": "How pregnancy changes the body",
+ "caption": "Each change explains a 'normal' result that would be abnormal outside pregnancy.",
+ "alt": "Pregnancy in the centre with five arms. Cardiovascular: cardiac output up about 40%, blood pressure falls in the second trimester, dilutional anaemia. Respiratory: tidal volume up, mild respiratory alkalosis. Renal: GFR up about 50%, so creatinine falls. Haematological: prothrombotic, VTE risk. Metabolic: insulin resistance rises.",
+ "description": [
+  "Cardiac output up 40%; dilutional anaemia.",
+  "Mild respiratory alkalosis.",
+  "GFR up 50%: creatinine falls.",
+  "Prothrombotic.",
+  "Insulin resistance."
+ ],
+ "terms": [
+  "cardiac output rises by about 40%",
+  "physiological (dilutional) anaemia",
+  "respiratory alkalosis",
+  "serum creatinine falls",
+  "prothrombotic",
+  "insulin resistance"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Pregnancy"
+ },
+ "arms": [
+  {
+   "label": "Cardiovascular",
+   "note": "CO +40%; dilutional Hb",
+   "dir": 0
+  },
+  {
+   "label": "Respiratory",
+   "note": "mild resp. alkalosis",
+   "dir": 72
+  },
+  {
+   "label": "Renal",
+   "note": "GFR +50%; creatinine ↓",
+   "dir": 144
+  },
+  {
+   "label": "Blood",
+   "note": "prothrombotic: VTE",
+   "dir": 216
+  },
+  {
+   "label": "Metabolic",
+   "note": "insulin resistance",
+   "dir": 288
+  }
+ ]
+}

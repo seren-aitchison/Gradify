@@ -63,5 +63,12 @@
    "note": "too fast or too slow",
    "colour": "a1"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Growth and nutrition in children",
+   "unit": "u11"
+  }
  ]
 }

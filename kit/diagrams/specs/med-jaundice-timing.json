@@ -1,0 +1,49 @@
+{
+ "id": "med-jaundice-timing",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "The newborn",
+ "title": "Neonatal jaundice: timing tells you",
+ "caption": "Jaundice in the first 24 hours is never physiological.",
+ "alt": "Three windows. Within 24 hours: pathological (for example haemolysis), urgent bilirubin. After 24 hours, settling by about 2 weeks: physiological. Beyond 14 days at term (21 preterm): prolonged, check conjugated bilirubin; pale stools and dark urine suggest biliary atresia.",
+ "description": [
+  "<24 h: pathological.",
+  "24 h–2 weeks: physiological.",
+  ">14 days: conjugated bilirubin."
+ ],
+ "terms": [
+  "Jaundice within 24 hours",
+  "physiological jaundice",
+  "Prolonged jaundice",
+  "conjugated bilirubin",
+  "biliary atresia"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "< 24 hours",
+   "note": "pathological: urgent bilirubin",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "24 h → 2 weeks",
+   "note": "physiological",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "> 14 days (21 preterm)",
+   "note": "conjugated bilirubin; biliary atresia?",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

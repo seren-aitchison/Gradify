@@ -1,0 +1,47 @@
+{
+ "id": "med-corrected-age",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Child development and the developmental assessment",
+ "title": "Correcting for prematurity, worked",
+ "caption": "Correct until about 2 years by subtracting the weeks born early.",
+ "alt": "A worked example. Born at 32 weeks: 8 weeks early. At 6 months (26 weeks) after birth, corrected age is 26 − 8 = 18 weeks, about 4 months. Judge milestones against 4 months, not 6.",
+ "description": [
+  "Born 8 weeks early.",
+  "Actual 6 months.",
+  "Corrected about 4 months."
+ ],
+ "terms": [
+  "Correct for prematurity",
+  "subtracting the weeks born early",
+  "2 years"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "Born at 32 weeks",
+   "note": "8 weeks early",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Actual age 6 months",
+   "note": "≈26 weeks",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Corrected ≈4 months",
+   "note": "26 − 8 = 18 weeks",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

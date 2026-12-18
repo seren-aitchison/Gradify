@@ -1,0 +1,47 @@
+{
+ "id": "med-chlamydia-harms",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Sexually transmitted infections",
+ "title": "Why asymptomatic chlamydia matters",
+ "caption": "Most infections cause no symptoms, so testing, not symptoms, finds them.",
+ "alt": "Untreated chlamydia in the centre with four arms: pelvic inflammatory disease; ectopic pregnancy; tubal subfertility; epididymo-orchitis.",
+ "description": [
+  "PID.",
+  "Ectopic pregnancy.",
+  "Tubal subfertility.",
+  "Epididymo-orchitis."
+ ],
+ "terms": [
+  "asymptomatic",
+  "pelvic inflammatory disease",
+  "ectopic pregnancy",
+  "tubal subfertility",
+  "epididymo-orchitis"
+ ],
+ "count": 5,
+ "inward": false,
+ "centre": {
+  "label": "Chlamydia",
+  "note": "often silent"
+ },
+ "arms": [
+  {
+   "label": "PID",
+   "dir": 45
+  },
+  {
+   "label": "Ectopic",
+   "dir": 135
+  },
+  {
+   "label": "Tubal subfertility",
+   "dir": 225
+  },
+  {
+   "label": "Epididymo-orchitis",
+   "dir": 315
+  }
+ ]
+}

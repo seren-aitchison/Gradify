@@ -1,0 +1,57 @@
+{
+ "id": "med-unopposed-oestrogen",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Gynaecological cancers",
+ "title": "Endometrial cancer: unopposed oestrogen",
+ "caption": "Each risk factor means more oestrogen, or less progesterone, acting on the endometrium.",
+ "alt": "Unopposed oestrogen in the centre with six arms: obesity; nulliparity; late menopause; PCOS; tamoxifen; and, separately, Lynch syndrome.",
+ "description": [
+  "Obesity.",
+  "Nulliparity.",
+  "Late menopause.",
+  "PCOS.",
+  "Tamoxifen.",
+  "Lynch syndrome."
+ ],
+ "terms": [
+  "unopposed oestrogen",
+  "obesity",
+  "nulliparity",
+  "late menopause",
+  "tamoxifen",
+  "Lynch syndrome"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Endometrial cancer"
+ },
+ "arms": [
+  {
+   "label": "Obesity",
+   "dir": 0
+  },
+  {
+   "label": "Nulliparity",
+   "dir": 60
+  },
+  {
+   "label": "Late menopause",
+   "dir": 120
+  },
+  {
+   "label": "PCOS",
+   "dir": 180
+  },
+  {
+   "label": "Tamoxifen",
+   "dir": 240
+  },
+  {
+   "label": "Lynch syndrome",
+   "note": "genetic",
+   "dir": 300
+  }
+ ]
+}

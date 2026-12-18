@@ -13,12 +13,15 @@ H: Physiological changes
 - **Renal**: glomerular filtration rate rises by about 50%, so serum creatinine falls.
 - **Haematological**: pregnancy is **prothrombotic**, raising the risk of venous thromboembolism.
 - **Metabolic**: insulin resistance increases, especially in the second half of pregnancy.
+D: med-pregnancy-physiology
 H: Dating and the schedule
 - Pregnancy lasts about **280 days (40 weeks)** from the first day of the last menstrual period; the **dating scan** at about 11 to 14 weeks gives the most reliable estimate.
 - NICE advises booking ideally by **10 weeks**, with 10 appointments for a first pregnancy without complications and 7 for later ones.
 - Routine checks include blood pressure, urine for protein, and from 24 weeks the **symphysis–fundal height**.
+D: med-antenatal-timeline
 H: Screening and supplements
 P: Women are offered screening for infections (HIV, hepatitis B, syphilis), sickle cell and thalassaemia, blood group and antibodies, and the **combined test** for Down's, Edwards' and Patau's syndromes, followed by the **anomaly scan** at 18 to 20+6 weeks. Women who are **RhD negative** are offered anti-D prophylaxis. Women with risk factors are offered an oral glucose tolerance test at 24 to 28 weeks. All women should take **folic acid 400 micrograms** daily until 12 weeks (5 mg if at higher risk of neural tube defects) and **vitamin D 10 micrograms** daily. Women at high risk of pre-eclampsia are advised aspirin from 12 weeks. Screening is always a choice.
+D: med-antenatal-screening
 X: A booking appointment.
 > A 29-year-old in her first pregnancy books with the midwife at 8 weeks.
 > She has blood tests for blood group, full blood count, infections and haemoglobinopathies.
@@ -56,12 +59,15 @@ H: Causes
 - Types: **threatened** (bleeding, closed cervix), **inevitable** (open cervix), **incomplete**, **complete** and **missed** (no symptoms, non-viable on scan).
 - **Ectopic pregnancy**: implantation outside the uterus, usually in the fallopian tube; risk factors include previous ectopic, pelvic inflammatory disease, tubal surgery, IVF and pregnancy with an intrauterine device.
 - **Molar pregnancy** (gestational trophoblastic disease): very high hCG, hyperemesis and an abnormal scan.
+D: med-miscarriage-types
 H: Assessment
 - Any woman of reproductive age with abdominal pain or bleeding needs a **pregnancy test**.
 - Ectopic pregnancy may cause pain, bleeding, shoulder tip pain, dizziness or collapse; a woman who is haemodynamically unstable needs immediate resuscitation and surgery.
 - **Transvaginal ultrasound** locates the pregnancy; if it cannot be seen it is a **pregnancy of unknown location**, followed by serial **serum hCG** 48 hours apart.
+D: med-epau-tree
 H: Management
 P: Miscarriage may be managed **expectantly**, **medically** (misoprostol, with mifepristone for missed miscarriage) or **surgically**. Ectopic pregnancy can be managed expectantly if stable with low and falling hCG, with **methotrexate** if criteria are met, or surgically by **salpingectomy** (or salpingotomy). Anti-D is offered to RhD-negative women having surgical management of miscarriage or ectopic pregnancy. Miscarriage is often a significant loss; women should be offered support and information.
+D: med-ectopic-options
 X: Pain and bleeding at 7 weeks.
 > A 31-year-old with a previous chlamydia infection has left iliac fossa pain and light bleeding at 7 weeks.
 > Her pregnancy test is positive and she is stable.
@@ -98,13 +104,16 @@ H: Classification
 - **Gestational hypertension**: new hypertension after 20 weeks without significant proteinuria.
 - **Pre-eclampsia**: new hypertension after 20 weeks with **proteinuria** or other maternal organ dysfunction (renal, liver, neurological, haematological) or uteroplacental dysfunction such as fetal growth restriction.
 - Pre-eclampsia arises from abnormal placentation, causing widespread endothelial dysfunction.
+D: med-htn-pregnancy-types
 H: Severe disease
 - Warning symptoms: severe **headache**, **visual disturbance**, **epigastric or right upper quadrant pain**, vomiting and sudden swelling; signs include brisk reflexes or **clonus**.
 - **Eclampsia**: seizures in a woman with pre-eclampsia.
 - **HELLP syndrome**: haemolysis, elevated liver enzymes and low platelets.
 - Fetal risks include growth restriction, placental abruption and preterm birth.
+D: med-severe-pet
 H: Prevention and management
 P: Women at high risk (for example previous hypertensive disease in pregnancy, chronic kidney disease, autoimmune disease, diabetes or chronic hypertension), or with two or more moderate risk factors, are advised **aspirin 75 to 150 mg** daily from 12 weeks until birth. NICE recommends treating hypertension in pregnancy to a target of 135/85 mmHg, with **labetalol** first line and **nifedipine** or methyldopa as alternatives. Placental growth factor-based testing can help rule out pre-eclampsia. **Magnesium sulfate** prevents and treats eclamptic seizures. The definitive treatment is **delivery** of the placenta, with timing balancing maternal and fetal risks. Pre-eclampsia can develop or worsen after birth, so monitoring continues.
+D: med-pet-aspirin
 X: Headache at 34 weeks.
 > A 26-year-old in her first pregnancy has a headache and blurred vision at 34 weeks.
 > Her blood pressure is 168/112 mmHg with 2+ proteinuria and brisk reflexes.
@@ -140,12 +149,15 @@ H: Risks
 - **Pre-existing diabetes** raises the risk of congenital anomalies, miscarriage and stillbirth, especially with poor control around conception.
 - Both types raise the risk of **macrosomia**, **shoulder dystocia**, polyhydramnios, pre-eclampsia, caesarean birth and **neonatal hypoglycaemia**.
 - **Gestational diabetes (GDM)** develops as insulin resistance rises in pregnancy; risk factors include BMI above 30, previous GDM or macrosomic baby, family history of diabetes, and family origin with high prevalence of diabetes.
+D: med-diabetes-fetal
 H: Diagnosis and preconception care
 - Women with risk factors are offered a 75 g **oral glucose tolerance test** at 24 to 28 weeks (earlier if previous GDM).
 - NICE diagnoses GDM with a fasting glucose of **5.6 mmol/L or above** or a 2-hour glucose of **7.8 mmol/L or above**.
 - Women with pre-existing diabetes should aim for HbA1c below 48 mmol/mol before conception if safely achievable, take **folic acid 5 mg**, and review medicines.
+D: med-gdm-numbers
 H: Management
 P: Women monitor capillary glucose, aiming for fasting below 5.3 mmol/L and 1 hour after meals below 7.8 mmol/L. GDM is managed with diet and exercise, then **metformin**, then **insulin** if targets are not met. Fetal growth is monitored by ultrasound. NICE advises birth by 40+6 weeks for uncomplicated GDM and between 37+0 and 38+6 weeks for pre-existing diabetes. Babies are fed early and their glucose monitored. After birth, GDM treatment stops; women have a fasting glucose or HbA1c test and then annual HbA1c, because their lifetime risk of type 2 diabetes is high.
+D: med-gdm-ladder
 X: A glucose tolerance test.
 > A 34-year-old with BMI 33 and a mother with type 2 diabetes has an OGTT at 26 weeks.
 > Fasting glucose is 5.9 mmol/L and the 2-hour value 8.4 mmol/L.
@@ -182,10 +194,13 @@ H: The stages
 - **Second stage**: from full dilatation to the birth of the baby, with a passive and an active (pushing) phase.
 - **Third stage**: from birth of the baby to delivery of the placenta and membranes. **Active management** with oxytocin reduces postpartum haemorrhage.
 - The mechanism of birth includes engagement, descent, flexion, internal rotation, extension, restitution and external rotation.
+D: med-mechanism-birth
+D: med-labour-stages
 H: Monitoring
 - Progress is recorded on a **partogram**; NICE suggests suspecting delay in established first stage if dilatation is less than 2 cm in 4 hours in a first labour.
 - Low-risk women are offered **intermittent auscultation** of the fetal heart; **cardiotocography (CTG)** is used where there are risk factors.
 - Maternal observations include pulse, blood pressure, temperature and bladder care.
+D: med-partogram
 H: Interventions
 P: **Induction of labour** is offered, for example, for prolonged pregnancy (from 41 weeks) or maternal or fetal conditions, using prostaglandins, membrane sweeps, balloon catheters, amniotomy and oxytocin. Delay may be treated with amniotomy and **oxytocin**. **Assisted vaginal birth** uses a ventouse or forceps in the second stage. **Caesarean birth** is used for conditions such as failure to progress, fetal compromise or placenta praevia; it is categorised by urgency from category 1 (immediate threat to life) to 4 (elective). Pain relief options range from breathing techniques and Entonox to opioids and **epidural** analgesia.
 X: A first labour.
@@ -223,9 +238,12 @@ H: Postpartum haemorrhage
 - **Primary PPH**: blood loss of 500 mL or more within 24 hours of birth; **major PPH** is more than 1,000 mL.
 - Causes, the **four Ts**: **tone** (uterine atony, the most common), **trauma**, **tissue** (retained placenta) and **thrombin** (clotting problems).
 - Management: call for help, ABC, large-bore IV access, bloods and cross-match, **uterine massage**, **oxytocin**, ergometrine (avoid in hypertension), carboprost (avoid in asthma), misoprostol and **tranexamic acid**; then theatre if bleeding continues.
+D: med-pph-ladder
+D: med-four-ts
 H: Shoulder dystocia and cord prolapse
 - **Shoulder dystocia**: the anterior shoulder impacts behind the pubic symphysis after the head is born; call for help, then **McRoberts manoeuvre** and **suprapubic pressure**, then internal manoeuvres. Avoid excessive traction on the head.
 - **Cord prolapse**: the cord descends below the presenting part after membranes rupture; relieve compression by elevating the presenting part (or filling the bladder), with the woman in knee-chest or left lateral position, and arrange urgent birth, usually by category 1 caesarean.
+D: med-dystocia-prolapse
 H: Maternal collapse
 P: Causes include haemorrhage, pulmonary embolism, sepsis, amniotic fluid embolism, eclampsia and cardiac disease. Resuscitation follows standard ABC principles with **left lateral uterine displacement** after 20 weeks, to relieve compression of the inferior vena cava. If there is no return of spontaneous circulation, **perimortem caesarean birth** should be performed within about 5 minutes of arrest, to aid maternal resuscitation. Regular multidisciplinary skills drills improve outcomes.
 X: Bleeding after birth.
@@ -263,13 +281,17 @@ H: Normal recovery
 - The **puerperium** lasts about 6 weeks as the uterus involutes and **lochia** (vaginal discharge) settles.
 - Routine care includes checks of mother and baby, feeding support and advice on contraception, which is needed from **day 21** after birth.
 - A **6 to 8 week postnatal check** reviews physical and mental health.
+D: med-postnatal-timeline
 H: Complications
 - **Infection**: endometritis, wound and breast infection (mastitis); sepsis remains a cause of maternal death.
 - **Venous thromboembolism**: risk is highest in the weeks after birth, especially after caesarean birth.
 - **Secondary PPH**: abnormal bleeding from 24 hours to 12 weeks, often from infection or retained tissue.
 - Pelvic floor problems and urinary incontinence are common and often under-reported.
+D: nurs-maternal-warning-signs
+D: med-postnatal-complications
 H: Perinatal mental health
 P: The **baby blues**, with tearfulness and low mood around days 3 to 10, affect most women and resolve within two weeks. **Postnatal depression** affects around 1 in 10 women; screening questions about low mood and loss of interest are asked at contacts, and treatment includes psychological therapy and, where needed, antidepressants compatible with breastfeeding. **Postpartum psychosis** affects about 1 to 2 in 1,000 women, usually starting within two weeks of birth, with mania, confusion, hallucinations or delusions; it is a **psychiatric emergency**, often needing admission to a mother and baby unit. Women with bipolar disorder are at particularly high risk. MBRRACE-UK reports have repeatedly found suicide to be a leading cause of maternal death in the year after pregnancy.
+D: med-blues-vs-pnd
 X: Not sleeping after birth.
 > A woman with a history of bipolar disorder gave birth five days ago.
 > Her partner reports she has barely slept, is talking rapidly and believes the baby has been swapped.
@@ -310,9 +332,12 @@ H: The normal cycle
 H: Common disorders
 - **Heavy menstrual bleeding** is defined by its effect on quality of life. Causes include fibroids, polyps, adenomyosis, bleeding disorders and endometrial hyperplasia or cancer. Check a full blood count. The **levonorgestrel intrauterine system (LNG-IUS)** is first line where there is no significant structural cause; alternatives include tranexamic acid, NSAIDs and hormonal options.
 - **Amenorrhoea**: primary if periods have not started by 15 with normal secondary sexual characteristics; secondary if periods stop for 3 to 6 months. Always exclude **pregnancy**. Causes include low weight, excess exercise, stress, PCOS, hyperprolactinaemia, thyroid disease and premature ovarian insufficiency.
+D: med-amenorrhoea-tree
+D: med-hmb
 D: bio-menstrual-cycle
 H: PCOS and endometriosis
 P: **Polycystic ovary syndrome** is diagnosed by the Rotterdam criteria: two of oligo- or anovulation, clinical or biochemical hyperandrogenism, and polycystic ovaries on ultrasound, after excluding other causes. It is linked to insulin resistance, type 2 diabetes and subfertility; management includes weight management, cycle regulation and treatment of hirsutism. **Endometriosis** is endometrial-like tissue outside the uterus, causing painful periods, deep dyspareunia, chronic pelvic pain and subfertility. Diagnosis is often delayed by years; laparoscopy is the definitive test, and treatment includes analgesia, hormonal suppression and surgery.
+D: med-rotterdam
 X: Irregular periods and acne.
 > A 22-year-old has periods every two to four months, acne and excess facial hair.
 > Pregnancy test is negative; testosterone is mildly raised and prolactin and thyroid tests are normal.
@@ -350,12 +375,17 @@ H: Methods and effectiveness
 - **Combined hormonal contraception** (pill, patch or ring) prevents ovulation; with typical use about 9 in 100 users become pregnant each year.
 - The **progestogen-only pill** mainly thickens cervical mucus or inhibits ovulation, depending on type.
 - **Condoms** are the only method that also protects against sexually transmitted infections.
+D: nurs-contraception-methods
 H: UK Medical Eligibility Criteria
 - UKMEC grades each method for each condition from **1** (no restriction) to **4** (unacceptable health risk).
 - Combined hormonal contraception is UKMEC 4 for **migraine with aura**, smokers aged 35 or over smoking 15 or more cigarettes a day, history of VTE, and some cardiovascular risks, because oestrogen increases the risk of stroke and thrombosis.
 - Progestogen-only and copper methods are suitable for most people who cannot use oestrogen.
+D: med-chc-ukmec4
+D: med-ukmec
 H: Emergency contraception
 P: The **copper IUD** is the most effective emergency contraception and can be fitted up to 5 days after unprotected intercourse or up to 5 days after the earliest likely ovulation. Oral options are **levonorgestrel** (licensed up to 72 hours) and **ulipristal acetate** (up to 120 hours); both work mainly by delaying ovulation and are less effective after ovulation. People under 16 can be given contraception without parental consent if they are competent, using the **Fraser guidelines**, with attention to safeguarding.
+D: nurs-emergency-contraception
+D: med-ec-windows
 X: Choosing a method.
 > A 36-year-old who smokes 20 cigarettes a day asks to start the combined pill.
 > She also has migraines with visual aura.
@@ -392,13 +422,17 @@ H: Definition and causes
 - About 84% of couples conceive within a year and 92% within two years.
 - NICE gives approximate causes: **male factor** about 30%, **unexplained** about 25%, **ovulatory disorders** about 25%, **tubal damage** about 20% and uterine or peritoneal causes about 10%; some couples have more than one cause.
 - Female fertility declines with age, especially after 35.
+D: med-subfertility-causes
+D: med-conception-curve
 H: Investigations
 - **Female**: mid-luteal (day 21 of a 28-day cycle) **progesterone** to confirm ovulation; rubella status; tests of ovarian reserve such as anti-Müllerian hormone; thyroid and prolactin if indicated.
 - **Tubal patency**: hysterosalpingography or hysterosalpingo-contrast sonography; laparoscopy and dye if there is pelvic disease.
 - **Male**: **semen analysis**, repeated if abnormal.
 - Lifestyle advice: stop smoking, limit alcohol, healthy weight and folic acid.
+D: med-fertility-tests
 H: Treatment
 P: Ovulation induction, for example with **clomifene** or **letrozole** in PCOS, treats anovulation. Tubal disease may need surgery or IVF. **Intrauterine insemination** has a limited role. **In vitro fertilisation (IVF)** stimulates the ovaries, collects eggs, fertilises them in the laboratory and transfers embryos; **ICSI** injects a single sperm into an egg for male factor subfertility. NICE recommends up to 3 full IVF cycles on the NHS for women under 40 who meet criteria, though local funding varies. Risks include **ovarian hyperstimulation syndrome** and multiple pregnancy, reduced by single embryo transfer. Subfertility carries a heavy emotional burden, so counselling should be offered.
+D: bio-gcse-ivf-steps
 X: Two years of trying.
 > A couple aged 33 and 35 have tried to conceive for two years.
 > Her day 21 progesterone confirms ovulation and her tubes are patent on HyCoSy.
@@ -435,13 +469,16 @@ H: Definitions and diagnosis
 - **Perimenopause** is the time of changing cycles and symptoms before it.
 - In women over 45 with typical symptoms, diagnosis is clinical, without FSH testing.
 - **Premature ovarian insufficiency (POI)** is menopause before 40; it is diagnosed with symptoms and raised FSH on two samples 4 to 6 weeks apart, and hormone treatment is advised until at least the usual age of menopause.
+D: med-menopause-defs
 H: Symptoms and effects
 - **Vasomotor**: hot flushes and night sweats.
 - Mood changes, sleep disturbance, poor concentration and joint pain.
 - **Genitourinary syndrome of menopause**: vaginal dryness, discomfort and urinary symptoms.
 - Long-term: loss of bone density (**osteoporosis**) and rising cardiovascular risk.
+D: med-menopause-effects
 H: Treatment
 P: **Hormone replacement therapy (HRT)** is the most effective treatment for vasomotor symptoms. Women with a uterus need **oestrogen with a progestogen** to protect against endometrial hyperplasia and cancer; women without a uterus can take oestrogen alone. **Transdermal** oestrogen does not increase VTE risk, unlike oral oestrogen. Combined HRT is associated with a small increase in breast cancer risk that rises with duration. HRT reduces fracture risk. Vaginal oestrogen treats genitourinary symptoms with minimal systemic absorption. Alternatives include CBT and some non-hormonal medicines. Decisions should be individual, weighing symptoms, risks and preferences.
+D: med-hrt-choice
 X: Night sweats at 50.
 > A 50-year-old with irregular periods has hot flushes and night sweats that disturb her sleep.
 > She has a uterus and a family history of VTE.
@@ -478,11 +515,14 @@ H: Cervical cancer
 - The NHS cervical screening programme invites people with a cervix aged **25 to 64**, using **HPV primary testing**; HPV-positive samples are checked by cytology and abnormal results lead to **colposcopy**.
 - **HPV vaccination** is offered to all children aged 12 to 13 and is expected to greatly reduce cervical cancer.
 - Symptoms include postcoital or intermenstrual bleeding and discharge.
+D: med-cervical-screening
 H: Endometrial and ovarian cancer
 - **Endometrial cancer** is the most common gynaecological cancer in the UK. Risk factors involve unopposed oestrogen: obesity, nulliparity, late menopause, PCOS, tamoxifen and Lynch syndrome. **Postmenopausal bleeding** is the key symptom and needs urgent assessment with transvaginal ultrasound; endometrial thickness of 4 mm or more needs biopsy.
 - **Ovarian cancer** often presents late with vague symptoms: persistent **bloating**, early satiety, pelvic pain and urinary frequency. NICE advises measuring **CA125**, with ultrasound if it is 35 IU/mL or above. BRCA1 and BRCA2 variants raise risk.
+D: med-unopposed-oestrogen
 H: Vulval cancer and referral
 P: Vulval cancer is less common and mainly affects older women, often linked to lichen sclerosus or HPV; it presents with itch, a lump or ulceration. Suspected gynaecological cancers are referred on urgent suspected cancer pathways. Treatment depends on stage and may include surgery, radiotherapy and chemotherapy, with multidisciplinary team care and attention to fertility, sexual function and psychological wellbeing.
+D: med-gynae-cancer-clues
 X: Bleeding after the menopause.
 > A 62-year-old with obesity has had spotting for two weeks, five years after her menopause.
 > She is referred on an urgent suspected cancer pathway.
@@ -518,13 +558,17 @@ H: Bacterial STIs
 - **Chlamydia** is the most commonly diagnosed bacterial STI in England; it is often asymptomatic and can cause **pelvic inflammatory disease**, ectopic pregnancy, tubal subfertility and epididymo-orchitis. Tested by **NAAT**; first-line treatment is **doxycycline 100 mg twice daily for 7 days**.
 - **Gonorrhoea** causes discharge and dysuria but may be asymptomatic; antimicrobial resistance is a growing concern. Culture is taken before treatment to test sensitivities; first line is **ceftriaxone 1 g intramuscularly**.
 - **Syphilis** passes through primary (painless chancre), secondary (rash, including palms and soles) and latent stages, with tertiary disease affecting the heart and nervous system. It is treated with **benzathine penicillin**. Diagnoses have risen in England.
+D: med-syphilis-stages
+D: med-chlamydia-harms
 H: Viral and other STIs
 - **Genital herpes** causes painful ulcers and recurrences; treated with aciclovir.
 - **Anogenital warts** are caused by low-risk HPV types.
 - **Trichomonas vaginalis** causes discharge and is treated with metronidazole.
 - **HIV**, hepatitis B and hepatitis C can be sexually transmitted.
+D: med-sti-treatment
 H: Principles of care
 P: Sexual health services offer confidential, open-access care. A sexual history guides testing. **Partner notification** identifies and treats contacts to prevent reinfection and onward spread. Prevention includes condoms, vaccination against HPV, hepatitis A and B and mpox for those at risk, and **HIV pre-exposure prophylaxis (PrEP)**. People diagnosed with one STI should be offered testing for others, including HIV and syphilis. Young people and some groups are at higher risk, and safeguarding should be considered.
+D: nurs-sti-key
 X: Pelvic pain and discharge.
 > A 20-year-old has lower abdominal pain, discharge and pain during sex.
 > Examination shows cervical motion tenderness; pregnancy test is negative.
@@ -562,12 +606,16 @@ H: Domains and milestones
 - **Fine motor and vision**: reaches for objects by about 4 to 6 months, pincer grip by about 10 to 12 months, draws a circle around 3 years.
 - **Speech, language and hearing**: babbles by about 6 months, first words around 12 months, two-word phrases by about 2 years.
 - **Social, emotional and behavioural**: social smile by about 6 weeks, stranger awareness around 8 to 10 months, plays alongside others by about 2 years.
+D: med-milestones
 H: Limit ages and red flags
 - **Median ages** describe when half of children achieve a skill; **limit ages** are when failure to achieve it should prompt assessment, for example not walking by 18 months.
 - Red flags include **loss of previously acquired skills** (regression), no social smile by 8 weeks, asymmetric movements, persistent primitive reflexes and parental concern about hearing or vision.
 - Correct for prematurity until about 2 years by subtracting the weeks born early.
+D: med-corrected-age
+D: med-median-limit
 H: Assessment and causes
 P: Developmental assessment combines history, observation of play, structured checks and examination, including growth, head circumference, dysmorphic features, neurology, vision and hearing. The **Healthy Child Programme** includes reviews at the new baby visit, 6 to 8 weeks, 1 year and 2 to 2½ years. Delay may affect one domain (for example speech delay from hearing loss) or several (**global developmental delay**). Causes include genetic conditions such as Down syndrome, cerebral palsy, sensory impairment, autism, neglect and environmental deprivation. Children with concerns are referred to a child development team.
+D: nurs-dev-red-flags
 X: Not yet walking.
 > A boy aged 20 months is not walking and says only a few words.
 > He was born at term and his growth is normal.
@@ -603,13 +651,20 @@ H: Children are different
 - Normal heart and respiratory rates are **higher** in younger children and fall with age; for example an infant's respiratory rate may be 30 to 40 breaths per minute.
 - Children compensate well, so **hypotension is a late sign** of shock; tachycardia, prolonged capillary refill and reduced urine output come earlier.
 - The ABCDE approach is used with paediatric early warning scores such as the national PEWS system.
+D: nurs-child-compensation
+D: med-child-shock-order
+D: nurs-paeds-abcde
+D: nurs-children-differences
 H: The traffic light system
 - NICE's traffic light system grades feverish children under 5 for the risk of serious illness.
 - **Red** features include pale, mottled or blue skin; no response to social cues; appearing ill to a healthcare professional; weak, high-pitched or continuous cry; grunting; respiratory rate above 60; reduced skin turgor; **non-blanching rash**; bulging fontanelle; neck stiffness; and focal neurological signs.
 - **Any infant under 3 months with a temperature of 38 °C or higher** is high risk; infants under 1 month with fever need urgent assessment and usually antibiotics.
 - Amber features include pallor reported by parents, reduced activity, nasal flaring, poor feeding, dry mucous membranes and fever for 5 days or more.
+D: med-traffic-tree
+D: nurs-fever-traffic-light
 H: Safety-netting
 P: Children with green features can usually be managed at home with clear **safety-netting**: verbal and written advice on warning signs, such as a non-blanching rash, fits, breathing difficulty, drowsiness, reduced fluid intake or urine output, and how to seek help. Antipyretics such as paracetamol or ibuprofen may be used for distress but do not prevent febrile seizures. Fever for 5 days or more should prompt consideration of Kawasaki disease.
+D: med-safety-net
 X: A floppy baby with fever.
 > A 7-week-old has a temperature of 38.4 °C and is feeding less.
 > She is mottled with a capillary refill of 4 seconds.
@@ -645,11 +700,15 @@ H: Examination and screening
 - The **newborn and infant physical examination (NIPE)** is done within 72 hours and again at 6 to 8 weeks, checking the **eyes** (red reflex for cataract and retinoblastoma), **heart** (murmurs and congenital disease), **hips** (developmental dysplasia) and **testes** (undescended).
 - The **newborn blood spot test**, ideally on day 5, screens for sickle cell disease, cystic fibrosis, congenital hypothyroidism and inherited metabolic diseases such as phenylketonuria and MCADD deficiency.
 - The **newborn hearing screen** uses automated tests, ideally within weeks of birth.
+D: med-blood-spot
+D: med-nipe
+D: nurs-newborn-checks
 H: Neonatal jaundice
 - Jaundice is common because newborns break down fetal red cells and have immature liver conjugation; **physiological jaundice** appears after 24 hours and settles within about 2 weeks.
 - **Jaundice within 24 hours** of birth is pathological, for example from haemolysis, and needs urgent bilirubin measurement.
 - Bilirubin is measured and plotted on treatment threshold graphs for gestation; **phototherapy** is the main treatment, with exchange transfusion for very high levels, to prevent **kernicterus**.
 - **Prolonged jaundice** (beyond 14 days at term, 21 days preterm) needs a conjugated bilirubin test; pale stools and dark urine suggest **biliary atresia**, which needs early surgery.
+D: med-jaundice-timing
 H: Routine care
 P: **Vitamin K** is offered at birth to prevent vitamin K deficiency bleeding. Breastfeeding is encouraged and supported. Babies commonly lose weight in the first days and most regain their birth weight by about 2 weeks; losing more than 10% needs feeding assessment. Safe sleep advice, placing babies on their back in their own cot, reduces the risk of sudden infant death. Babies at risk of **hypoglycaemia**, such as those of mothers with diabetes, have glucose monitored.
 X: A yellow baby.
@@ -686,12 +745,16 @@ PRE: Asthma
 H: Bronchiolitis and croup
 - **Bronchiolitis** affects children under 2, most often due to **respiratory syncytial virus (RSV)** in winter. It causes coryza, cough, wheeze and crackles. Management is **supportive**: fluids or feeding support and oxygen if needed. Admission is advised for apnoea, oxygen saturation persistently below 90% (92% in babies under 6 weeks or with underlying conditions), respiratory rate over 70, severe distress or poor feeding. An RSV vaccine is offered in pregnancy in the UK to protect infants.
 - **Croup** affects children from about 6 months to 3 years, usually from parainfluenza virus, with a **barking cough**, hoarseness and **stridor**, worse at night. A single dose of **oral dexamethasone (0.15 mg/kg)** is given; severe croup needs nebulised adrenaline and senior help.
+D: med-croup-steps
+D: nurs-paeds-resp-compare
 H: Wheeze and asthma
 - **Viral-induced wheeze** occurs in preschool children only with colds and is not asthma.
 - **Asthma** causes recurrent wheeze, cough and breathlessness with triggers, often with atopy. Diagnosis in children over 5 uses objective tests where possible.
 - Acute asthma is assessed by ability to talk, respiratory rate, oxygen saturation and peak flow, and treated with bronchodilators, oral steroids and oxygen if needed.
+D: med-wheeze-or-asthma
 H: Pneumonia and red flags
 P: Pneumonia causes fever, cough, tachypnoea and focal chest signs; it is treated with antibiotics such as amoxicillin. Red flags for severe respiratory illness include grunting, marked chest wall recession, tracheal tug, cyanosis, apnoea, exhaustion and inability to feed. **Epiglottitis** is now rare because of Hib vaccination, but a drooling child with stridor must not have their throat examined and needs senior airway help. A sudden onset of choking and cough suggests **inhaled foreign body**.
+D: med-resp-red-flags
 X: A barking cough.
 > A 2-year-old wakes at night with a barking cough and stridor at rest.
 > He has a low-grade fever and a runny nose.
@@ -729,13 +792,18 @@ H: Immunisation
 - **MMR** is given at 1 year with a second dose in early childhood; the schedule is updated from time to time, so always check the current Green Book.
 - **Herd immunity** protects those who cannot be vaccinated; WHO recommends 95% coverage with two doses of MMR to prevent measles outbreaks, and UK uptake is below this.
 - Vaccine hesitancy is best addressed by listening and giving clear, honest information.
+D: nurs-vaccine-types
+D: bio-herd-immunity
+D: med-imms-timeline
 H: Childhood infections
 - **Measles**: fever, cough, coryza and conjunctivitis, Koplik spots, then a rash starting behind the ears; complications include pneumonia and encephalitis. It is **notifiable** and very contagious.
 - **Scarlet fever**: group A streptococcus causing sore throat, a sandpaper-like rash and strawberry tongue; notifiable and treated with **penicillin V for 10 days**.
 - **Chickenpox**: itchy vesicular rash in crops; usually mild but can cause secondary bacterial infection.
 - **Hand, foot and mouth disease**: coxsackievirus causing mouth ulcers and vesicles on hands and feet.
+D: med-childhood-rashes
 H: Kawasaki disease
 P: **Kawasaki disease** is a vasculitis of young children, diagnosed by **fever for 5 days or more** with features such as bilateral conjunctival injection, red cracked lips and strawberry tongue, a rash, cervical lymphadenopathy and changes in the hands and feet, including later peeling. It can cause **coronary artery aneurysms**, so it is treated urgently with **intravenous immunoglobulin** and aspirin under specialist care, with echocardiography to check the coronary arteries.
+D: med-kawasaki
 X: A rash after a cold.
 > An unvaccinated 4-year-old has fever, cough, red eyes and a runny nose for 3 days.
 > White spots are seen inside the cheeks, and a red rash starts behind his ears and spreads down.
@@ -771,10 +839,14 @@ H: Measuring growth
 - Weight, length or height and head circumference are plotted on **UK-WHO growth charts**.
 - A single measurement shows size; **serial measurements** show growth over time.
 - **Mid-parental height** estimates a child's genetic target height.
+D: med-centile-crossing
 H: Faltering growth and short stature
 - NICE defines **faltering growth** in infants as a fall across one or more centile spaces if birth weight was below the 9th centile, two or more if between the 9th and 91st, or three or more if above the 91st, or a weight below the 2nd centile.
 - Causes include inadequate intake, feeding difficulties, malabsorption (such as coeliac disease and cystic fibrosis), chronic disease and neglect.
 - **Short stature** is often **familial** or **constitutional delay**; pathological causes include hypothyroidism, growth hormone deficiency, Turner syndrome, coeliac disease and chronic illness. Slowing height velocity is more worrying than short height alone.
+D: med-short-stature
+D: nurs-growth-flags
+D: med-faltering-rule
 H: Nutrition and obesity
 P: Exclusive **breastfeeding** is recommended for around the first 6 months, with solid foods introduced at about 6 months. Breastfed babies should receive vitamin D supplements. In England, the National Child Measurement Programme has found that more than 1 in 5 children in Year 6 are living with obesity, with higher rates in deprived areas. In UK clinical practice, a BMI on or above the 98th centile indicates obesity. Management is family-based, focusing on diet, physical activity, sleep and screen time, with specialist care for severe obesity and screening for complications such as type 2 diabetes and sleep apnoea.
 X: Dropping centiles.
@@ -813,14 +885,18 @@ H: Classification
 - **Acyanotic, left-to-right shunts**: ventricular septal defect (**VSD**, the most common), atrial septal defect (ASD), patent ductus arteriosus (PDA) and atrioventricular septal defect (common in Down syndrome).
 - **Outflow obstruction**: aortic and pulmonary stenosis, and **coarctation of the aorta**.
 - **Cyanotic, right-to-left**: **tetralogy of Fallot** and **transposition of the great arteries**, among others.
+D: med-chd-groups
 H: Presentation
 - Many lesions are found on the **antenatal anomaly scan** or at the newborn check; **pulse oximetry** screening also helps detect critical lesions.
 - Large left-to-right shunts cause **heart failure** in infancy: poor feeding, sweating, breathlessness, faltering growth and hepatomegaly.
 - **Duct-dependent lesions** (such as transposition or severe coarctation) cause collapse or cyanosis when the ductus arteriosus closes in the first days; **prostaglandin E** is given to keep it open.
 - **Coarctation** may cause weak or absent femoral pulses and upper limb hypertension.
 - **Tetralogy of Fallot** includes VSD, pulmonary stenosis, overriding aorta and right ventricular hypertrophy, causing cyanotic spells.
+D: med-duct-dependent
+D: med-fallot
 H: Murmurs
 P: Most childhood murmurs are **innocent**: soft, systolic, short, heard at the left sternal edge, varying with posture, with no thrill and normal heart sounds in a well child. Features suggesting a pathological murmur include a diastolic or loud (grade 3 or more) murmur, a thrill, symptoms such as breathlessness or poor feeding, cyanosis, abnormal pulses or faltering growth; these need echocardiography and paediatric cardiology review. Untreated large shunts can lead to **Eisenmenger syndrome**, where pulmonary hypertension reverses the shunt. Many children now have corrective surgery or catheter procedures and survive into adulthood, needing lifelong follow-up.
+D: med-murmur-innocent
 X: A breathless baby.
 > A 6-week-old takes a long time to feed, sweats during feeds and is gaining weight slowly.
 > She is tachypnoeic, with a loud pansystolic murmur at the lower left sternal edge and an enlarged liver.
@@ -857,6 +933,7 @@ H: Categories of maltreatment
 - **Emotional abuse**: persistent emotional ill-treatment, including witnessing domestic abuse.
 - **Sexual abuse**: forcing or enticing a child into sexual activity, including **child sexual exploitation** and online abuse.
 - **Neglect**: persistent failure to meet basic physical or psychological needs, the most common category in child protection plans in England.
+D: nurs-child-abuse-categories
 H: Features of concern
 - An explanation that is **inconsistent**, changes or does not fit the injury or the child's development.
 - **Delay in seeking care**.
@@ -864,8 +941,11 @@ H: Features of concern
 - Patterned bruises, bruises on the ears, neck or torso, burns from cigarettes or immersion, torn frenulum in an infant.
 - Fractures such as posterior rib or metaphyseal fractures in infants, and unexplained head injury.
 - **Female genital mutilation**: regulated professionals in England and Wales must report known cases in under-18s to the police.
+D: med-injury-concern
 H: Taking action
 P: The child's welfare is **paramount** under the Children Act 1989. If concerned, listen to the child, record findings accurately with body maps, discuss with a senior colleague or the **named safeguarding lead**, and refer to **children's social care** (or the police if a child is in immediate danger). Sharing information to protect a child is lawful and expected. Investigations may include a skeletal survey and blood tests to exclude bleeding disorders. Consider other children in the household. Doctors should not investigate alone or confront carers in a way that puts the child at risk. Statutory guidance is set out in **Working Together to Safeguard Children 2023**.
+D: nurs-child-protection-process
+D: med-safeguard-steps
 X: Bruising in a baby.
 > A 4-month-old who cannot yet roll is brought in with a cough.
 > The doctor notices bruises on the baby's ear and chest; the parents have no explanation.
@@ -903,10 +983,16 @@ H: Resuscitation principles
 - Paediatric basic life support begins with **5 rescue breaths**, then compressions at a ratio of **15:2**.
 - Weight can be estimated by age (APLS): for 1 to 5 years, (2 × age in years) + 8 kg; for 6 to 12 years, (3 × age in years) + 7 kg.
 - Drug doses and fluid volumes are calculated by weight.
+D: med-apls-weight
+D: nurs-paeds-bls
 H: Anaphylaxis and seizures
 - **Anaphylaxis**: give **intramuscular adrenaline** into the thigh: 150 micrograms for children aged 6 months to 6 years, 300 micrograms for 6 to 12 years and 500 micrograms over 12 (using a 1 mg/mL solution); repeat after 5 minutes if needed, with oxygen and fluids.
 - **Febrile seizures** occur in children aged about 6 months to 5 years with fever; simple febrile seizures are generalised, last under 15 minutes and do not recur within 24 hours.
 - A seizure lasting **5 minutes or more** is treated with buccal midazolam or IV lorazepam, followed by a second dose and then a second-line drug such as levetiracetam, phenytoin or phenobarbital if it continues.
+D: nurs-seizure-response
+D: med-paeds-status
+D: med-febrile-seizure
+D: med-paeds-adrenaline
 H: Sepsis and surgical emergencies
 P: **Sepsis** in children is recognised by abnormal observations, altered behaviour and poor perfusion; treatment includes oxygen, IV or intraosseous access, cultures, broad-spectrum antibiotics within an hour and careful fluid boluses. **Meningococcal septicaemia** with a non-blanching rash needs immediate antibiotics. **Intussusception** typically affects children aged 3 months to 3 years, with episodes of colicky pain and drawing up the legs, vomiting and later redcurrant jelly stools; it is diagnosed by ultrasound and usually reduced by air enema. **Testicular torsion** causes sudden severe scrotal pain and needs urgent surgical exploration, ideally within 6 hours. **Diabetic ketoacidosis** in children needs cautious fluids because of the risk of cerebral oedema.
 X: A child with anaphylaxis.

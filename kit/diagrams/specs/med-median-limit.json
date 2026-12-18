@@ -1,0 +1,104 @@
+{
+ "id": "med-median-limit",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Child development and the developmental assessment",
+ "title": "Median age and limit age",
+ "caption": "Illustrative. Not walking by 18 months needs assessment even though many walk later than 12.",
+ "alt": "An S-shaped curve of the percentage of children walking independently against age in months. Half walk by about 12 months (the median age). Almost all walk by 18 months (the limit age): not walking by then prompts assessment.",
+ "description": [
+  "Median: half have the skill.",
+  "Limit: almost all have it.",
+  "Past the limit: assess."
+ ],
+ "terms": [
+  "Median ages",
+  "limit ages",
+  "not walking by 18 months"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   6,
+   24
+  ],
+  "y": [
+   0,
+   100
+  ]
+ },
+ "ticks": [
+  [
+   6,
+   9,
+   12,
+   15,
+   18,
+   21,
+   24
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "grid": [
+  3,
+  25
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "age (months)",
+  "% walking"
+ ],
+ "curves": [
+  {
+   "expr": "100/(1+exp(-0.8*(x-12)))",
+   "domain": [
+    6,
+    24
+   ],
+   "colour": "a1",
+   "width": 3
+  }
+ ],
+ "points": [
+  {
+   "x": 12,
+   "y": 50,
+   "label": "median 12 m",
+   "anchor": "start",
+   "dx": 10,
+   "dy": 4,
+   "colour": "a1"
+  },
+  {
+   "x": 18,
+   "y": 99.2,
+   "label": "limit 18 m",
+   "anchor": "start",
+   "dx": 8,
+   "dy": 20,
+   "colour": "bad"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "100/(1+exp(-0.8*(x-12)))",
+   "x": 12,
+   "between": [
+    49,
+    51
+   ],
+   "name": "median"
+  }
+ ]
+}

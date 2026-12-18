@@ -1,0 +1,50 @@
+{
+ "id": "med-menopause-defs",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "The menopause",
+ "title": "Perimenopause, menopause and POI",
+ "caption": "Over 45 with typical symptoms: a clinical diagnosis, no FSH test needed.",
+ "alt": "Three terms. Perimenopause: changing cycles and symptoms before the last period. Menopause: defined after 12 months without a period; average UK age 51. Premature ovarian insufficiency: before 40; raised FSH on two samples 4 to 6 weeks apart; hormone treatment until at least the usual age of menopause.",
+ "description": [
+  "Perimenopause: the run-up.",
+  "Menopause: 12 months, average 51.",
+  "POI: before 40, two FSH levels."
+ ],
+ "terms": [
+  "Perimenopause",
+  "12 months without a period",
+  "51",
+  "Premature ovarian insufficiency",
+  "before 40",
+  "4 to 6 weeks apart"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Perimenopause",
+   "note": "changing cycles, symptoms",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Menopause",
+   "note": "12 months no period; average 51",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "POI",
+   "note": "<40; FSH raised twice, 4–6 wk apart",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

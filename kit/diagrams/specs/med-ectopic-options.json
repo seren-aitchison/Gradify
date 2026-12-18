@@ -1,0 +1,49 @@
+{
+ "id": "med-ectopic-options",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Bleeding in early pregnancy",
+ "title": "Managing an ectopic pregnancy",
+ "caption": "Methotrexate suits a stable woman with a low hCG and no fetal heartbeat; surgery when not.",
+ "alt": "Three options. Expectant: stable, with a low and falling hCG. Medical: methotrexate if criteria are met. Surgical: salpingectomy, or salpingotomy. Anti-D is offered where indicated.",
+ "description": [
+  "Expectant: low, falling hCG.",
+  "Methotrexate if criteria met.",
+  "Surgery: salpingectomy."
+ ],
+ "terms": [
+  "expectantly",
+  "methotrexate",
+  "salpingectomy",
+  "salpingotomy",
+  "low and falling hCG"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Expectant",
+   "note": "stable; hCG low and falling",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Methotrexate",
+   "note": "if criteria met",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Surgery",
+   "note": "salpingectomy or salpingotomy",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

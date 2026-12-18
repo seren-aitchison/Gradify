@@ -391,7 +391,7 @@ B.mk("u09-18", "med-audiogram", "graph", "Patterns of hearing loss",
      terms=["Conductive", "presbycusis", "high-frequency", "Audiometry"],
      labelHalo=True, range={"x": [1, 6], "y": [0, 80]}, ticks=[[1, 2, 3, 4, 5, 6], [20, 40, 60, 80]], grid=[1, 20], height=[290, 270], xLabelBelow=True,
      axisLabels=["frequency (1 = 250 Hz, 3 = 1 kHz, 6 = 8 kHz)", "hearing loss (dB)"],
-     curves=[{"expr": "5", "domain": [1, 6], "colour": "muted", "width": 2.4, "label": "normal", "labelAt": [1.5, 10]},
+     curves=[{"expr": "5", "domain": [1, 6], "colour": "a3", "width": 2.4, "label": "normal", "labelAt": [1.5, 10]},
              {"expr": "35", "domain": [1, 6], "colour": "a1", "width": 3, "label": "conductive", "labelAt": [1.6, 40]},
              {"expr": "8+2.2*(x-1)^2", "domain": [1, 6], "colour": "a4", "width": 3, "label": "presbycusis", "labelAt": [4.6, 46]}],
      checks=[{"type": "value", "expr": "8+2.2*(x-1)^2", "x": 6, "between": [60, 70], "name": "8 kHz loss"}])

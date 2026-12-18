@@ -1,0 +1,55 @@
+{
+ "id": "med-kawasaki",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Childhood infections and immunisation",
+ "title": "Kawasaki disease",
+ "caption": "Fever for 5 days or more plus the features; untreated it risks coronary artery aneurysms.",
+ "alt": "Fever for 5 days or more in the centre with five arms: bilateral conjunctival injection; red cracked lips and strawberry tongue; rash; cervical lymphadenopathy; changes in hands and feet, later peeling. Complication: coronary artery aneurysms.",
+ "description": [
+  "Conjunctivae.",
+  "Lips and tongue.",
+  "Rash.",
+  "Neck nodes.",
+  "Hands and feet."
+ ],
+ "terms": [
+  "Kawasaki disease",
+  "fever for 5 days or more",
+  "conjunctival injection",
+  "strawberry tongue",
+  "cervical lymphadenopathy",
+  "coronary artery aneurysms"
+ ],
+ "count": 6,
+ "centre": {
+  "label": "Fever ≥5 days",
+  "note": "risk: coronary aneurysm"
+ },
+ "arms": [
+  {
+   "label": "Conjunctivae",
+   "note": "bilateral",
+   "dir": 0
+  },
+  {
+   "label": "Lips, tongue",
+   "note": "cracked, strawberry",
+   "dir": 72
+  },
+  {
+   "label": "Rash",
+   "dir": 144
+  },
+  {
+   "label": "Neck nodes",
+   "dir": 216
+  },
+  {
+   "label": "Hands, feet",
+   "note": "later peeling",
+   "dir": 288
+  }
+ ]
+}

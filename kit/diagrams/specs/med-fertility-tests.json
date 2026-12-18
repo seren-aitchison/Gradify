@@ -1,0 +1,68 @@
+{
+ "id": "med-fertility-tests",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Subfertility",
+ "title": "Three questions, three tests",
+ "caption": "Is she ovulating, are the tubes open, and is the sperm normal?",
+ "alt": "Ovulation: mid-luteal (day 21 of a 28-day cycle) progesterone. Tubes: hysterosalpingography or HyCoSy; laparoscopy and dye if pelvic disease. Sperm: semen analysis, repeated if abnormal.",
+ "description": [
+  "Day 21 progesterone.",
+  "HSG or HyCoSy.",
+  "Semen analysis."
+ ],
+ "terms": [
+  "progesterone",
+  "hysterosalpingography",
+  "laparoscopy and dye",
+  "semen analysis",
+  "Tubal patency"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "narrowGrid": true,
+ "narrowRowH": 80,
+ "blocks": [
+  {
+   "label": "Ovulating?",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Tubes open?",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Sperm normal?",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Day-21 progesterone",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "HSG / HyCoSy",
+   "note": "laparoscopy if pelvic disease",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Semen analysis",
+   "note": "repeat if abnormal",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

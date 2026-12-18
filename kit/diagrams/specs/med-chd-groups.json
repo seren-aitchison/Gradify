@@ -1,0 +1,50 @@
+{
+ "id": "med-chd-groups",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Congenital heart disease",
+ "title": "Three groups of congenital heart disease",
+ "caption": "VSD is the most common lesion; AVSD is common in Down syndrome.",
+ "alt": "Three columns. Acyanotic left-to-right shunts: VSD, ASD, PDA, AVSD. Outflow obstruction: aortic and pulmonary stenosis, coarctation. Cyanotic right-to-left: tetralogy of Fallot, transposition of the great arteries.",
+ "description": [
+  "Left-to-right: VSD, ASD, PDA.",
+  "Obstruction: stenoses, coarctation.",
+  "Cyanotic: Fallot, transposition."
+ ],
+ "terms": [
+  "left-to-right",
+  "ventricular septal defect",
+  "coarctation of the aorta",
+  "right-to-left",
+  "tetralogy of Fallot",
+  "transposition of the great arteries"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "L → R shunt",
+   "note": "VSD, ASD, PDA, AVSD; acyanotic",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Outflow obstruction",
+   "note": "AS, PS, coarctation",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "R → L, cyanotic",
+   "note": "Fallot, transposition",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

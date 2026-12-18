@@ -1,0 +1,62 @@
+{
+ "id": "med-resp-red-flags",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Respiratory illness in children",
+ "title": "Red flags in a breathless child",
+ "caption": "Any of these means severe illness: senior review.",
+ "alt": "A breathless child in the centre with seven arms: grunting; marked chest wall recession; tracheal tug; cyanosis; apnoea; exhaustion; inability to feed.",
+ "description": [
+  "Grunting.",
+  "Recession.",
+  "Tracheal tug.",
+  "Cyanosis.",
+  "Apnoea.",
+  "Exhaustion.",
+  "Can't feed."
+ ],
+ "terms": [
+  "grunting",
+  "chest wall recession",
+  "tracheal tug",
+  "cyanosis",
+  "apnoea",
+  "exhaustion",
+  "inability to feed"
+ ],
+ "count": 8,
+ "centre": {
+  "label": "Severe"
+ },
+ "arms": [
+  {
+   "label": "Grunting",
+   "dir": 0
+  },
+  {
+   "label": "Recession",
+   "dir": 51
+  },
+  {
+   "label": "Tracheal tug",
+   "dir": 103
+  },
+  {
+   "label": "Cyanosis",
+   "dir": 154
+  },
+  {
+   "label": "Apnoea",
+   "dir": 206
+  },
+  {
+   "label": "Exhaustion",
+   "dir": 257
+  },
+  {
+   "label": "Can't feed",
+   "dir": 309
+  }
+ ]
+}

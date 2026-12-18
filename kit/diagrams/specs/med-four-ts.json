@@ -1,0 +1,59 @@
+{
+ "id": "med-four-ts",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Obstetric emergencies",
+ "title": "The four Ts of postpartum haemorrhage",
+ "caption": "Tone is by far the most common: rub up a contraction while treating.",
+ "alt": "Four causes: tone (uterine atony, most common); trauma (tears); tissue (retained placenta); thrombin (clotting problems). Primary PPH is 500 mL or more within 24 hours; major PPH over 1,000 mL.",
+ "description": [
+  "Tone.",
+  "Trauma.",
+  "Tissue.",
+  "Thrombin."
+ ],
+ "terms": [
+  "four Ts",
+  "tone",
+  "trauma",
+  "tissue",
+  "thrombin",
+  "uterine atony",
+  "500 mL or more"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Tone",
+   "note": "atony: most common",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Trauma",
+   "note": "tears",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Tissue",
+   "note": "retained placenta",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Thrombin",
+   "note": "clotting",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

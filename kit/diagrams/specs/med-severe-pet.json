@@ -1,0 +1,57 @@
+{
+ "id": "med-severe-pet",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Hypertensive disorders of pregnancy",
+ "title": "Severe pre-eclampsia: what to ask and look for",
+ "caption": "Any of these needs same-day hospital assessment.",
+ "alt": "Severe pre-eclampsia in the centre with six arms: severe headache; visual disturbance; epigastric or right upper quadrant pain; vomiting and sudden swelling; brisk reflexes or clonus; complications: eclampsia (seizures) and HELLP (haemolysis, elevated liver enzymes, low platelets).",
+ "description": [
+  "Headache.",
+  "Visual disturbance.",
+  "Epigastric or RUQ pain.",
+  "Clonus.",
+  "Eclampsia and HELLP."
+ ],
+ "terms": [
+  "headache",
+  "visual disturbance",
+  "epigastric or right upper quadrant pain",
+  "clonus",
+  "Eclampsia",
+  "HELLP syndrome"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Severe disease"
+ },
+ "arms": [
+  {
+   "label": "Severe headache",
+   "dir": 0
+  },
+  {
+   "label": "Visual disturbance",
+   "dir": 60
+  },
+  {
+   "label": "Epigastric / RUQ pain",
+   "dir": 120
+  },
+  {
+   "label": "Vomiting, swelling",
+   "dir": 180
+  },
+  {
+   "label": "Clonus",
+   "note": "brisk reflexes",
+   "dir": 240
+  },
+  {
+   "label": "Eclampsia, HELLP",
+   "note": "complications",
+   "dir": 300
+  }
+ ]
+}

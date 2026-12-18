@@ -1,0 +1,95 @@
+{
+ "id": "med-sti-treatment",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Sexually transmitted infections",
+ "title": "Test and treat",
+ "caption": "Culture gonorrhoea before treating: resistance is rising.",
+ "alt": "Five rows. Chlamydia: NAAT; doxycycline 100 mg twice daily for 7 days. Gonorrhoea: culture for sensitivities; ceftriaxone 1 g IM. Syphilis: benzathine penicillin. Genital herpes: aciclovir. Trichomonas: metronidazole.",
+ "description": [
+  "Chlamydia: doxycycline.",
+  "Gonorrhoea: ceftriaxone.",
+  "Syphilis: benzathine penicillin.",
+  "Herpes: aciclovir.",
+  "Trichomonas: metronidazole."
+ ],
+ "terms": [
+  "doxycycline 100 mg twice daily for 7 days",
+  "ceftriaxone 1 g intramuscularly",
+  "benzathine penicillin",
+  "aciclovir",
+  "metronidazole",
+  "NAAT"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 56,
+ "narrowGrid": true,
+ "narrowRowH": 64,
+ "blocks": [
+  {
+   "label": "Chlamydia",
+   "note": "NAAT",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Doxycycline 7 days",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Gonorrhoea",
+   "note": "culture first",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Ceftriaxone 1 g IM",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Syphilis",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Benzathine penicillin",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Genital herpes",
+   "col": 0,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Aciclovir",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Trichomonas",
+   "col": 0,
+   "row": 4,
+   "colour": "muted"
+  },
+  {
+   "label": "Metronidazole",
+   "col": 1,
+   "row": 4,
+   "colour": "muted"
+  }
+ ]
+}

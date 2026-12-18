@@ -1,0 +1,47 @@
+{
+ "id": "med-pph-ladder",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Obstetric emergencies",
+ "title": "Uterotonics for atonic PPH, in order",
+ "caption": "Check the contraindications as you go: ergometrine and hypertension, carboprost and asthma.",
+ "alt": "A chain alongside ABC and large-bore access: uterine massage; oxytocin; ergometrine (avoid in hypertension); carboprost (avoid in asthma); misoprostol; tranexamic acid; theatre if bleeding continues.",
+ "description": [
+  "Massage.",
+  "Oxytocin.",
+  "Ergometrine: not in hypertension.",
+  "Carboprost: not in asthma.",
+  "Misoprostol, TXA.",
+  "Theatre."
+ ],
+ "terms": [
+  "uterine massage",
+  "oxytocin",
+  "ergometrine",
+  "carboprost",
+  "misoprostol",
+  "tranexamic acid"
+ ],
+ "kind": "chain",
+ "end": "theatre if bleeding continues",
+ "steps": [
+  {
+   "label": "Massage"
+  },
+  {
+   "label": "Oxytocin"
+  },
+  {
+   "label": "Ergometrine",
+   "note": "not if hypertensive"
+  },
+  {
+   "label": "Carboprost",
+   "note": "not if asthma"
+  },
+  {
+   "label": "Misoprostol, TXA"
+  }
+ ]
+}

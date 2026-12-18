@@ -1,0 +1,54 @@
+{
+ "id": "med-febrile-seizure",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Common paediatric emergencies",
+ "title": "A simple febrile seizure",
+ "caption": "Any feature outside these makes it complex: look harder for a cause.",
+ "alt": "Simple febrile seizure: age about 6 months to 5 years, with fever; generalised; lasting under 15 minutes; not recurring within 24 hours.",
+ "description": [
+  "6 months to 5 years.",
+  "Generalised.",
+  "Under 15 minutes.",
+  "No repeat in 24 hours."
+ ],
+ "terms": [
+  "Febrile seizures",
+  "6 months to 5 years",
+  "generalised",
+  "under 15 minutes",
+  "within 24 hours"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 110,
+ "blocks": [
+  {
+   "label": "6 m–5 y",
+   "note": "with fever",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Generalised",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "< 15 minutes",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "No repeat in 24 h",
+   "col": 3,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

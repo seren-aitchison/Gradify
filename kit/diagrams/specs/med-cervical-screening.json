@@ -1,0 +1,41 @@
+{
+ "id": "med-cervical-screening",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Gynaecological cancers",
+ "title": "Cervical screening with HPV primary testing",
+ "caption": "Testing for the virus first means most people need no cytology at all.",
+ "alt": "A chain: invite people with a cervix aged 25 to 64; test the sample for high-risk HPV; HPV-positive samples go to cytology; abnormal cytology leads to colposcopy.",
+ "description": [
+  "Invite 25–64.",
+  "HPV test.",
+  "HPV positive: cytology.",
+  "Abnormal: colposcopy."
+ ],
+ "terms": [
+  "25 to 64",
+  "HPV primary testing",
+  "cytology",
+  "colposcopy"
+ ],
+ "kind": "chain",
+ "end": "HPV vaccination at 12–13 prevents most cases",
+ "steps": [
+  {
+   "label": "Invite",
+   "note": "aged 25–64"
+  },
+  {
+   "label": "HPV test"
+  },
+  {
+   "label": "Cytology",
+   "note": "if HPV positive"
+  },
+  {
+   "label": "Colposcopy",
+   "note": "if abnormal"
+  }
+ ]
+}

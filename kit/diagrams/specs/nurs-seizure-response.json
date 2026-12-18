@@ -59,5 +59,12 @@
    "label": "Afterwards",
    "note": "obs, glucose, reorient, document"
   }
+ ],
+ "also": [
+  {
+   "course": "medicine",
+   "lesson": "Common paediatric emergencies",
+   "unit": "u11"
+  }
  ]
 }

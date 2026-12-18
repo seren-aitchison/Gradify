@@ -1,0 +1,67 @@
+{
+ "id": "med-miscarriage-types",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Bleeding in early pregnancy",
+ "title": "Types of miscarriage",
+ "caption": "The cervix and the scan, not the amount of bleeding, separate the types.",
+ "alt": "Five types. Threatened: bleeding with a closed cervix, pregnancy may continue. Inevitable: cervix open. Incomplete: some tissue remains. Complete: uterus empty. Missed: no symptoms, but non-viable on scan.",
+ "description": [
+  "Threatened: closed cervix.",
+  "Inevitable: open cervix.",
+  "Incomplete: tissue remains.",
+  "Complete: empty.",
+  "Missed: found on scan."
+ ],
+ "terms": [
+  "threatened",
+  "inevitable",
+  "incomplete",
+  "complete",
+  "missed",
+  "closed cervix",
+  "open cervix"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Threatened",
+   "note": "bleeding, cervix closed",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Inevitable",
+   "note": "cervix open",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Incomplete",
+   "note": "tissue remains",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Complete",
+   "note": "uterus empty",
+   "col": 3,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Missed",
+   "note": "no symptoms; non-viable on scan",
+   "col": 4,
+   "row": 0,
+   "colour": "a1"
+  }
+ ]
+}

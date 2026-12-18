@@ -1,0 +1,56 @@
+{
+ "id": "med-diabetes-fetal",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Diabetes in pregnancy",
+ "title": "Why glucose matters for the baby",
+ "caption": "Maternal glucose crosses the placenta; fetal insulin drives growth, then hypoglycaemia after birth.",
+ "alt": "Diabetes in pregnancy in the centre with six arms: macrosomia; shoulder dystocia; polyhydramnios; pre-eclampsia; caesarean birth; neonatal hypoglycaemia. Pre-existing diabetes adds congenital anomalies, miscarriage and stillbirth.",
+ "description": [
+  "Macrosomia.",
+  "Shoulder dystocia.",
+  "Polyhydramnios.",
+  "Neonatal hypoglycaemia."
+ ],
+ "terms": [
+  "macrosomia",
+  "shoulder dystocia",
+  "polyhydramnios",
+  "neonatal hypoglycaemia",
+  "congenital anomalies"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "Diabetes",
+  "note": "in pregnancy"
+ },
+ "arms": [
+  {
+   "label": "Macrosomia",
+   "dir": 0
+  },
+  {
+   "label": "Shoulder dystocia",
+   "dir": 60
+  },
+  {
+   "label": "Polyhydramnios",
+   "dir": 120
+  },
+  {
+   "label": "Pre-eclampsia",
+   "dir": 180
+  },
+  {
+   "label": "Neonatal hypo",
+   "dir": 240
+  },
+  {
+   "label": "Anomalies",
+   "note": "pre-existing",
+   "dir": 300
+  }
+ ]
+}

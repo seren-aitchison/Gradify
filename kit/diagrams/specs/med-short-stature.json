@@ -1,0 +1,58 @@
+{
+ "id": "med-short-stature",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Growth and nutrition in children",
+ "title": "Short stature: normal variants and disease",
+ "caption": "Slowing height velocity is more worrying than short height alone.",
+ "alt": "Normal variants: familial (short parents, normal velocity) and constitutional delay (late puberty, catches up). Pathological: hypothyroidism, growth hormone deficiency, Turner syndrome, coeliac disease, chronic illness. Check velocity and mid-parental height.",
+ "description": [
+  "Familial.",
+  "Constitutional delay.",
+  "Pathological: thyroid, GH, Turner, coeliac.",
+  "Velocity matters most."
+ ],
+ "terms": [
+  "familial",
+  "constitutional delay",
+  "growth hormone deficiency",
+  "Turner syndrome",
+  "height velocity",
+  "Mid-parental height"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Familial",
+   "note": "matches parents",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Constitutional delay",
+   "note": "late, catches up",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Pathological",
+   "note": "thyroid, GH, Turner, coeliac, chronic",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Slowing velocity worries more than short height",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "a1"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "med-chc-ukmec4",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Contraception",
+ "title": "When combined hormonal contraception is UKMEC 4",
+ "caption": "Oestrogen raises the risk of stroke and thrombosis; progestogen-only and copper methods remain options.",
+ "alt": "Combined hormonal contraception (UKMEC 4) in the centre with four arms: migraine with aura; smoker aged 35 or over smoking 15 or more a day; history of VTE; some cardiovascular risks.",
+ "description": [
+  "Migraine with aura.",
+  "Heavy smoker 35+.",
+  "Previous VTE.",
+  "Cardiovascular risk."
+ ],
+ "terms": [
+  "migraine with aura",
+  "15 or more cigarettes a day",
+  "history of VTE",
+  "stroke and thrombosis"
+ ],
+ "count": 5,
+ "centre": {
+  "label": "No oestrogen",
+  "note": "UKMEC 4"
+ },
+ "arms": [
+  {
+   "label": "Migraine with aura",
+   "dir": 45
+  },
+  {
+   "label": "Smoker ≥35",
+   "note": "≥15 a day",
+   "dir": 135
+  },
+  {
+   "label": "Previous VTE",
+   "dir": 225
+  },
+  {
+   "label": "CV risk",
+   "dir": 315
+  }
+ ]
+}

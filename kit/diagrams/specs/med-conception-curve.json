@@ -1,0 +1,112 @@
+{
+ "id": "med-conception-curve",
+ "renderer": "graph",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Subfertility",
+ "title": "How quickly couples conceive",
+ "caption": "84% conceive within a year and 92% within two: why NICE assesses after one year.",
+ "alt": "A rising curve of the percentage of couples who have conceived against months of trying. It reaches 84% at 12 months and 92% at 24 months, flattening out.",
+ "description": [
+  "84% by 1 year.",
+  "92% by 2 years.",
+  "Assess after 1 year (earlier if 36+)."
+ ],
+ "terms": [
+  "84%",
+  "92%",
+  "1 year",
+  "36 or over"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   24
+  ],
+  "y": [
+   0,
+   100
+  ]
+ },
+ "ticks": [
+  [
+   6,
+   12,
+   18,
+   24
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "grid": [
+  6,
+  25
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "months trying",
+  "% conceived"
+ ],
+ "curves": [
+  {
+   "expr": "92.84*(1-exp(-0.196*x))",
+   "domain": [
+    0,
+    24
+   ],
+   "colour": "a1",
+   "width": 3
+  }
+ ],
+ "points": [
+  {
+   "x": 12,
+   "y": 84,
+   "label": "84% at 1 year",
+   "anchor": "end",
+   "dx": -8,
+   "dy": -14,
+   "colour": "a1"
+  },
+  {
+   "x": 24,
+   "y": 92,
+   "label": "92% at 2 years",
+   "anchor": "end",
+   "dx": -8,
+   "dy": 22,
+   "colour": "a1"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "92.84*(1-exp(-0.196*x))",
+   "x": 12,
+   "between": [
+    83,
+    85
+   ],
+   "name": "84 at 12"
+  },
+  {
+   "type": "value",
+   "expr": "92.84*(1-exp(-0.196*x))",
+   "x": 24,
+   "between": [
+    91,
+    93
+   ],
+   "name": "92 at 24"
+  }
+ ]
+}

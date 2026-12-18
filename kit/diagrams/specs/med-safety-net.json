@@ -1,0 +1,51 @@
+{
+ "id": "med-safety-net",
+ "renderer": "radial",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "The sick child",
+ "title": "Safety-netting: come back if…",
+ "caption": "Verbal and written advice, and how to seek help.",
+ "alt": "Safety-netting in the centre with six arms: non-blanching rash; fits; breathing difficulty; drowsiness; reduced fluid intake or urine output; and how to seek help.",
+ "description": [
+  "Non-blanching rash.",
+  "Fits.",
+  "Breathing difficulty.",
+  "Drowsiness.",
+  "Less fluid or urine."
+ ],
+ "terms": [
+  "safety-netting",
+  "non-blanching rash",
+  "fits",
+  "breathing difficulty",
+  "drowsiness"
+ ],
+ "count": 6,
+ "inward": false,
+ "centre": {
+  "label": "Come back if"
+ },
+ "arms": [
+  {
+   "label": "Non-blanching rash",
+   "dir": 0
+  },
+  {
+   "label": "Fits",
+   "dir": 72
+  },
+  {
+   "label": "Breathing difficulty",
+   "dir": 144
+  },
+  {
+   "label": "Drowsy",
+   "dir": 216
+  },
+  {
+   "label": "Less fluid, urine",
+   "dir": 288
+  }
+ ]
+}

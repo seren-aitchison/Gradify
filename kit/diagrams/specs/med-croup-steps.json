@@ -1,0 +1,40 @@
+{
+ "id": "med-croup-steps",
+ "renderer": "process",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Respiratory illness in children",
+ "title": "Treating croup",
+ "caption": "One dose of oral dexamethasone for every child with croup.",
+ "alt": "A chain: barking cough and stridor; oral dexamethasone 0.15 mg/kg; if severe, nebulised adrenaline; senior help.",
+ "description": [
+  "Recognise: bark, stridor.",
+  "Dexamethasone 0.15 mg/kg.",
+  "Severe: nebulised adrenaline.",
+  "Senior help."
+ ],
+ "terms": [
+  "barking cough",
+  "stridor",
+  "dexamethasone (0.15 mg/kg)",
+  "nebulised adrenaline"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Bark, stridor",
+   "note": "6 m–3 y"
+  },
+  {
+   "label": "Dexamethasone",
+   "note": "0.15 mg/kg oral"
+  },
+  {
+   "label": "Severe?",
+   "note": "nebulised adrenaline"
+  },
+  {
+   "label": "Senior help"
+  }
+ ]
+}

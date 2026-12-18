@@ -1,0 +1,66 @@
+{
+ "id": "med-murmur-innocent",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Congenital heart disease",
+ "title": "Innocent or pathological murmur?",
+ "caption": "A well child with a soft, short systolic murmur that changes with posture is usually fine.",
+ "alt": "Two columns. Innocent: soft, systolic, short, left sternal edge, varies with posture, no thrill, normal heart sounds, well child. Pathological: diastolic or loud (grade 3 or more), thrill, symptoms such as breathlessness or poor feeding.",
+ "description": [
+  "Innocent: soft, systolic, varies, well.",
+  "Pathological: diastolic, loud, thrill, symptoms."
+ ],
+ "terms": [
+  "innocent",
+  "soft, systolic, short",
+  "varying with posture",
+  "diastolic",
+  "grade 3 or more",
+  "thrill"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 60,
+ "narrowGrid": true,
+ "narrowRowH": 70,
+ "blocks": [
+  {
+   "label": "Innocent",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Pathological",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Soft, systolic, short",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Diastolic or grade ≥3",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Varies with posture",
+   "col": 0,
+   "row": 2,
+   "colour": "good"
+  },
+  {
+   "label": "Thrill, symptoms",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  }
+ ]
+}

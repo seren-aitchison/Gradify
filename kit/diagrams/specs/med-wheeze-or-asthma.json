@@ -1,0 +1,64 @@
+{
+ "id": "med-wheeze-or-asthma",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Respiratory illness in children",
+ "title": "Viral-induced wheeze or asthma?",
+ "caption": "Wheeze only with colds, in a preschool child, is not asthma.",
+ "alt": "Two columns. Viral-induced wheeze: preschool, only with colds, well between. Asthma: recurrent wheeze, cough and breathlessness with several triggers, often atopy; over 5, confirm with objective tests.",
+ "description": [
+  "Viral wheeze: only with colds.",
+  "Asthma: multiple triggers, atopy, objective tests over 5."
+ ],
+ "terms": [
+  "Viral-induced wheeze",
+  "only with colds",
+  "atopy",
+  "objective tests"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 60,
+ "narrowGrid": true,
+ "narrowRowH": 70,
+ "blocks": [
+  {
+   "label": "Viral-induced wheeze",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Asthma",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Preschool",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Recurrent, many triggers",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Only with colds",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Atopy; tests if over 5",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  }
+ ]
+}

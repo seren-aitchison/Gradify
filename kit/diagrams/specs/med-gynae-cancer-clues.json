@@ -1,0 +1,69 @@
+{
+ "id": "med-gynae-cancer-clues",
+ "renderer": "blocks",
+ "course": "medicine",
+ "unit": "u11",
+ "lesson": "Gynaecological cancers",
+ "title": "Three cancers, three clues",
+ "caption": "Postmenopausal bleeding is endometrial cancer until proven otherwise.",
+ "alt": "Three columns. Cervix: postcoital or intermenstrual bleeding; HPV 16 and 18. Endometrium: postmenopausal bleeding, transvaginal ultrasound for endometrial thickness. Ovary: persistent bloating and early satiety; CA125, ultrasound if 35 IU/mL or above.",
+ "description": [
+  "Cervix: postcoital bleeding.",
+  "Endometrium: postmenopausal bleeding.",
+  "Ovary: bloating; CA125."
+ ],
+ "terms": [
+  "postcoital",
+  "Postmenopausal bleeding",
+  "bloating",
+  "CA125",
+  "35 IU/mL"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "narrowGrid": true,
+ "narrowRowH": 90,
+ "blocks": [
+  {
+   "label": "Cervix",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Endometrium",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Ovary",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Postcoital, IMB",
+   "note": "HPV 16, 18",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Postmenopausal bleed",
+   "note": "TV ultrasound",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Bloating",
+   "note": "CA125 ≥35 → US",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}
