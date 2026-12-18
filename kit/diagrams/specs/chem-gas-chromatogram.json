@@ -100,5 +100,12 @@
    "y": 40,
    "name": "octane (highest bp) elutes last, 5.2 min"
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Chromatography",
+   "unit": "u04"
+  }
  ]
 }

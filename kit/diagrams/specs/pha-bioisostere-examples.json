@@ -1,0 +1,120 @@
+{
+ "id": "pha-bioisostere-examples",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Bioisosteres",
+ "title": "Bioisosteres in real drugs",
+ "caption": "A group that mimics one property may differ in others that matter.",
+ "alt": "Four swaps. Carboxylic acid to tetrazole (losartan): still acidic, more lipophilic, stable. H to F: blocks oxidation. Ester to amide (procaine to procainamide): slower hydrolysis, longer action. H to F on uracil (5-fluorouracil): accepted by enzymes, then blocks DNA synthesis.",
+ "description": [
+  "COOH → tetrazole.",
+  "H → F.",
+  "Ester → amide.",
+  "5-FU."
+ ],
+ "terms": [
+  "tetrazole",
+  "Fluorine",
+  "procainamide",
+  "5-fluorouracil"
+ ],
+ "cols": 3,
+ "rows": 5,
+ "cover": true,
+ "rowH": 50,
+ "narrowGrid": true,
+ "narrowRowH": 62,
+ "blocks": [
+  {
+   "label": "Swap",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Example",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Gain",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "COOH → tetrazole",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Losartan",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Lipophilic, stable",
+   "col": 2,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "H → F",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Many modern drugs",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Blocks oxidation",
+   "col": 2,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Ester → amide",
+   "col": 0,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Procainamide",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Slower hydrolysis",
+   "col": 2,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "H → F on uracil",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "5-fluorouracil",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Blocks DNA synthesis",
+   "col": 2,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

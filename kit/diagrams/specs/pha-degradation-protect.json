@@ -1,0 +1,84 @@
+{
+ "id": "pha-degradation-protect",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Chemical degradation pathways",
+ "title": "Degradation and protection",
+ "caption": "Adrenaline that turns pink or brown has oxidised: don't use it.",
+ "alt": "Three pathways and protections. Hydrolysis (aspirin, procaine, penicillins): keep dry, buffer, supply as dry powder. Oxidation (adrenaline, phenols, thiols): antioxidants such as sodium metabisulfite, edetate, nitrogen headspace. Photolysis (nifedipine, sodium nitroprusside): amber glass, opaque packaging, light-protective covers.",
+ "description": [
+  "Hydrolysis: keep dry.",
+  "Oxidation: antioxidants.",
+  "Photolysis: amber glass."
+ ],
+ "terms": [
+  "Hydrolysis",
+  "Oxidation",
+  "Photolysis",
+  "sodium metabisulfite",
+  "amber glass"
+ ],
+ "cols": 3,
+ "rows": 3,
+ "cover": true,
+ "rowH": 60,
+ "narrowGrid": true,
+ "narrowRowH": 74,
+ "blocks": [
+  {
+   "label": "Hydrolysis",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Oxidation",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Photolysis",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Aspirin, penicillins",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Adrenaline, phenols",
+   "col": 1,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Nifedipine, nitroprusside",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Dry; buffer; powder",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Antioxidant; edetate; N₂",
+   "col": 1,
+   "row": 2,
+   "colour": "a2"
+  },
+  {
+   "label": "Amber glass; covers",
+   "col": 2,
+   "row": 2,
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "id": "pha-beta-lactam-family",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Beta-lactam chemistry",
+ "title": "The beta-lactam family",
+ "caption": "Ring strain makes the amide reactive: it acylates the serine of PBPs.",
+ "alt": "Four classes sharing the beta-lactam ring. Penicillins: fused to a five-membered thiazolidine ring. Cephalosporins: fused to a six-membered dihydrothiazine ring. Carbapenems. Monobactams.",
+ "description": [
+  "Penicillins: 5-ring.",
+  "Cephalosporins: 6-ring.",
+  "Carbapenems.",
+  "Monobactams."
+ ],
+ "terms": [
+  "Penicillins",
+  "thiazolidine",
+  "dihydrothiazine",
+  "Carbapenems",
+  "monobactams"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Penicillins",
+   "note": "+ thiazolidine (5-ring)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cephalosporins",
+   "note": "+ dihydrothiazine (6-ring)",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Carbapenems",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Monobactams",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

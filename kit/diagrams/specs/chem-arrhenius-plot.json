@@ -25,7 +25,7 @@
  "ticks": [
   [
    2.8,
-   3.0,
+   3,
    3.2,
    3.4,
    3.6
@@ -59,6 +59,13 @@
    "x": 3,
    "value": -6.014,
    "name": "gradient = −Ea/R; with Ea = 50 kJ mol⁻¹ that is −6.01 × 10³ K"
+  }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Drug stability and shelf life",
+   "unit": "u04"
   }
  ]
 }

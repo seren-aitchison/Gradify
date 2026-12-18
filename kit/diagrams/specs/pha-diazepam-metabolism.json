@@ -1,0 +1,39 @@
+{
+ "id": "pha-diazepam-metabolism",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Benzodiazepine chemistry",
+ "title": "Diazepam's long tail",
+ "caption": "Drugs with a 3-hydroxyl (lorazepam, oxazepam, temazepam) are glucuronidated directly, with no active metabolites.",
+ "alt": "A chain: diazepam; demethylated to desmethyldiazepam (nordazepam), active with a very long half-life; hydroxylated to oxazepam; glucuronidated and excreted.",
+ "description": [
+  "Diazepam.",
+  "Nordazepam: long t½.",
+  "Oxazepam.",
+  "Glucuronide."
+ ],
+ "terms": [
+  "desmethyldiazepam",
+  "nordazepam",
+  "oxazepam",
+  "glucuronidation"
+ ],
+ "kind": "chain",
+ "end": "excreted",
+ "steps": [
+  {
+   "label": "Diazepam"
+  },
+  {
+   "label": "Nordazepam",
+   "note": "active; very long t½"
+  },
+  {
+   "label": "Oxazepam"
+  },
+  {
+   "label": "Glucuronide"
+  }
+ ]
+}

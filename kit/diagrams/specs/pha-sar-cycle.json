@@ -1,0 +1,40 @@
+{
+ "id": "pha-sar-cycle",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Structure-activity relationships",
+ "title": "The SAR cycle",
+ "caption": "Change one feature at a time so you know what caused the effect.",
+ "alt": "A cycle: make an analogue changing one feature; test activity, selectivity and other properties; identify which groups are essential and which can change; design the next analogue.",
+ "description": [
+  "Make analogue.",
+  "Test.",
+  "Find essential groups.",
+  "Redesign."
+ ],
+ "terms": [
+  "analogues",
+  "one feature at a time",
+  "essential",
+  "QSAR"
+ ],
+ "kind": "cycle",
+ "steps": [
+  {
+   "label": "Make analogue",
+   "note": "change one feature"
+  },
+  {
+   "label": "Test",
+   "note": "activity, selectivity"
+  },
+  {
+   "label": "Analyse",
+   "note": "essential groups?"
+  },
+  {
+   "label": "Redesign"
+  }
+ ]
+}

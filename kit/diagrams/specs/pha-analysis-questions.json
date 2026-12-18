@@ -1,0 +1,57 @@
+{
+ "id": "pha-analysis-questions",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Pharmaceutical analysis",
+ "title": "Four questions analysis answers",
+ "caption": "Together they confirm a batch meets its specification.",
+ "alt": "Identity: is it the right substance (IR, retention time)? Assay: how much (titration, UV, HPLC)? Purity: related substances by HPLC, residual solvents by GC, water by Karl Fischer. Performance: dissolution, uniformity of content, disintegration.",
+ "description": [
+  "Identity.",
+  "Assay.",
+  "Purity.",
+  "Performance."
+ ],
+ "terms": [
+  "Identity",
+  "Assay",
+  "Purity",
+  "Performance",
+  "Karl Fischer"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Identity",
+   "note": "IR; retention time",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Assay",
+   "note": "titration, UV, HPLC",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Purity",
+   "note": "HPLC; GC solvents; Karl Fischer",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Performance",
+   "note": "dissolution; uniformity",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

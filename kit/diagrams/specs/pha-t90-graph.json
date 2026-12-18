@@ -1,0 +1,128 @@
+{
+ "id": "pha-t90-graph",
+ "renderer": "graph",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Drug stability and shelf life",
+ "title": "First-order loss and t90",
+ "caption": "Illustrative: k = 0.0105 per day gives t90 = 0.105 ÷ k = 10 days.",
+ "alt": "Percent of drug remaining against days. A first-order solution with k = 0.0105 per day falls exponentially and reaches 90% at 10 days (t90). A suspension shows apparent zero-order loss, a straight line, because only dissolved drug degrades.",
+ "description": [
+  "First order: curve.",
+  "t90 = 0.105 ÷ k.",
+  "Suspension: straight line."
+ ],
+ "terms": [
+  "first-order",
+  "t90 = 0.105 ÷ k",
+  "apparent zero-order",
+  "Suspensions"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   40
+  ],
+  "y": [
+   50,
+   100
+  ]
+ },
+ "ticks": [
+  [
+   10,
+   20,
+   30,
+   40
+  ],
+  [
+   60,
+   70,
+   80,
+   90,
+   100
+  ]
+ ],
+ "grid": [
+  5,
+  10
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "days",
+  "% remaining"
+ ],
+ "curves": [
+  {
+   "expr": "100*exp(-0.0105*x)",
+   "domain": [
+    0,
+    40
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "solution (first order)",
+   "labelAt": [
+    26,
+    79
+   ]
+  },
+  {
+   "expr": "100-0.5*x",
+   "domain": [
+    0,
+    40
+   ],
+   "colour": "a2",
+   "width": 3,
+   "label": "suspension (zero order)",
+   "labelAt": [
+    24,
+    92
+   ]
+  },
+  {
+   "expr": "90",
+   "domain": [
+    0,
+    10
+   ],
+   "colour": "a3",
+   "width": 1.5
+  }
+ ],
+ "points": [
+  {
+   "x": 10,
+   "y": 90,
+   "label": "t90 = 10 days",
+   "anchor": "end",
+   "dx": -6,
+   "dy": 16,
+   "colour": "a3"
+  }
+ ],
+ "marks": [
+  {
+   "x": 10,
+   "to": 90
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "100*exp(-0.0105*x)",
+   "x": 10,
+   "between": [
+    89.9,
+    90.1
+   ],
+   "name": "t90"
+  }
+ ]
+}

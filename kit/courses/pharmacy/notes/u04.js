@@ -15,12 +15,15 @@ H: Common groups and what they do
 - **Esters** and **amides**: hydrogen bond acceptors; esters hydrolyse readily, amides more slowly.
 - **Aromatic rings**: flat, lipophilic, binding by van der Waals and pi-stacking interactions.
 - **Halogens**: increase lipophilicity and can block metabolism at that position.
+D: chem-functional-groups
+D: pha-groups-roles
 H: Why it matters in practice
 - Groups that ionise improve water solubility and allow salt formation, such as sodium or hydrochloride salts.
 - Groups that hydrolyse or oxidise predict storage problems, such as aspirin smelling of vinegar.
 - Groups that are targets for phase I and II metabolism predict clearance and some interactions.
 - Polar groups reduce membrane permeability; lipophilic groups increase it.
 P: Pharmacists use functional groups to reason about real problems. A carboxylic acid suggests the drug will bind albumin and may be displaced by other acidic drugs. A phenol or catechol warns of oxidation and the need for light protection. An ester points to hydrolysis in liquid formulations, and a basic amine suggests the drug can be made into a soluble hydrochloride salt for injection.
+D: pha-group-predicts
 X: Reading a structure.
 > A pharmacist is asked why an oral liquid of a new drug has a short shelf life.
 > The structure shows an ester linking two parts of the molecule.
@@ -53,12 +56,15 @@ H: Acids and bases
 - A **weak base** (B) accepts a proton: B + H+ ⇌ BH+. The pKa quoted for a base is that of its conjugate acid BH+; the higher the pKa, the stronger the base.
 - Typical acidic drugs: aspirin, ibuprofen, warfarin, furosemide. Typical basic drugs: morphine, amitriptyline, propranolol.
 - Some drugs are **amphoteric**, with both acidic and basic groups, such as ciprofloxacin.
+D: pha-acid-base-rules
 H: The pKa rule of thumb
 - At pH = pKa, the drug is 50% ionised.
 - An acid is mostly **un-ionised** when the pH is below its pKa, and mostly **ionised** when the pH is above it.
 - A base is mostly **ionised** when the pH is below its pKa, and mostly un-ionised above it.
 - Each pH unit away from the pKa changes the ratio of ionised to un-ionised forms tenfold.
 P: pKa has direct practical effects. Weak acids such as aspirin are more un-ionised in the acidic stomach, while weak bases are mostly un-ionised in the more alkaline small intestine, although most absorption of both happens in the small intestine because of its large surface area. Salt forms are chosen to improve solubility: sodium salts for weak acids and hydrochloride salts for weak bases. Mixing an acidic and a basic drug in the same infusion can cause precipitation.
+D: chem-half-equivalence
+D: pha-ionisation-curves
 X: Predicting ionisation.
 > Amitriptyline is a weak base with a pKa of about 9.4.
 > In plasma at pH 7.4, the pH is two units below its pKa.
@@ -91,12 +97,15 @@ H: The equations
 - For a weak base: pKa − pH = log ([BH+] ÷ [B]), so the ratio ionised to un-ionised is 10 to the power (pKa − pH).
 - Example: a weak acid with pKa 5.4 at pH 7.4 has a ratio of 10², so 100 parts ionised to 1 part un-ionised.
 - Only the un-ionised form crosses lipid membranes readily by passive diffusion.
+D: chem-weak-acid-fraction
+D: pha-hh-worked
 H: Ion trapping in practice
 - At equilibrium, un-ionised concentrations are equal on both sides of a membrane, but total drug is higher where ionisation is greater.
 - Weak acids concentrate in alkaline compartments; weak bases concentrate in acidic ones.
 - **Urinary alkalinisation** with sodium bicarbonate increases ionisation and excretion of salicylate in overdose.
 - Basic drugs can concentrate in **breast milk**, which is slightly more acidic than plasma.
 P: To use the equation safely, first decide which form is ionised: A− for acids and BH+ for bases. Then subtract in the right order and raise 10 to that power. Percent ionised equals ratio ÷ (ratio + 1) × 100. In practice, these calculations explain why aspirin is excreted faster in alkaline urine, why amphetamine excretion rises in acidic urine, and why basic drugs can reach higher concentrations in breast milk than in plasma.
+D: pha-ion-trapping
 X: Calculating percent ionised.
 > Pethidine is a weak base with a pKa of 8.7.
 > At pH 7.7, the ratio ionised to un-ionised is 10^(8.7 − 7.7) = 10.
@@ -129,12 +138,14 @@ H: Measuring lipophilicity
 - A log P of 3 means the drug is 1,000 times more concentrated in octanol than in water.
 - **log D** includes ionised forms at a given pH, usually 7.4, so it is lower than log P for ionisable drugs.
 - Octanol is used as a model for lipid membranes.
+D: pha-logp-scale
 H: Effects on drug behaviour
 - Higher lipophilicity generally increases **membrane permeability** and **CNS penetration**.
 - Very lipophilic drugs have poor water solubility, high protein binding, a large volume of distribution and more hepatic metabolism.
 - Most oral drugs have a log P between about 1 and 4.
 - Topical and depot formulations exploit lipophilicity, for example lipophilic steroid esters and fluphenazine decanoate.
 P: Log P describes only the un-ionised molecule, so for a drug that ionises at body pH, log D at pH 7.4 is a better guide to real behaviour. For an acid, log D falls as pH rises above the pKa; for a base, log D rises as pH increases. Very hydrophilic drugs, such as aminoglycosides, are poorly absorbed orally and must be injected, while very lipophilic drugs, such as amiodarone, accumulate in fat and have very long half-lives.
+D: pha-logp-logd
 X: Comparing two beta-blockers.
 > Atenolol has low lipophilicity, while propranolol is much more lipophilic.
 > Propranolol crosses into the brain and causes more sleep disturbance and vivid dreams.
@@ -167,12 +178,16 @@ H: Describing stereochemistry
 - They have identical physical properties except the direction they rotate plane-polarised light, (+) or (−).
 - A **racemate** is a 50:50 mixture of two enantiomers.
 - **Diastereomers** are stereoisomers that are not mirror images and have different physical properties.
+D: chem-optical-activity
+D: chem-chirality
+D: pha-stereo-terms
 H: Why it matters
 - Receptors and enzymes are chiral, so enantiomers can differ in **potency**, effects and metabolism.
 - The more active enantiomer is the **eutomer**; the less active is the **distomer**.
 - **Single-enantiomer** products include esomeprazole, escitalopram and levocetirizine.
 - Thalidomide's enantiomers interconvert in the body, so giving one form alone would not have prevented its harm.
 P: Enantiomers can differ not only in activity but also in metabolism. Warfarin is given as a racemate; S-warfarin is more potent and is metabolised mainly by CYP2C9, while R-warfarin is metabolised by other enzymes, so interacting drugs can affect the two forms differently. Some drugs are labelled with prefixes such as levo- or dex-, as in levothyroxine and dexamfetamine, showing the stereochemistry of the active form.
+D: pha-warfarin-enantiomers
 X: A racemic drug and an interaction.
 > A patient on warfarin starts a drug that inhibits CYP2C9.
 > Clearance of the more potent S-warfarin falls more than that of R-warfarin.
@@ -205,12 +220,14 @@ H: How SAR studies work
 - Test each for activity, selectivity and other properties.
 - Identify groups that are **essential** for binding and those that can be changed.
 - Common changes: varying alkyl chain length, adding or removing rings, changing substituents and their positions.
+D: pha-sar-cycle
 H: Lessons from SAR
 - Removing a group needed for a key **hydrogen bond** or **ionic bond** often abolishes activity.
 - **Chain extension** can reach a new binding pocket or switch an agonist to an antagonist.
 - Changing the size of the group on the nitrogen of adrenaline analogues shifts selectivity: larger groups favour beta receptors, as in isoprenaline and salbutamol.
 - **QSAR** uses properties such as log P, electronic effects and size to predict activity.
 P: SAR is used throughout the life of drug families. The beta-blockers were developed by changing the structure of isoprenaline: adding an aryloxypropanolamine chain and changing the aromatic ring produced antagonists such as propranolol. Later changes to the ring substituents gave cardioselective drugs such as atenolol and bisoprolol. Each step kept the essential groups, such as the secondary amine and the hydroxyl, needed for binding to beta-adrenoceptors.
+D: pha-beta-blocker-sar
 X: Interpreting SAR data.
 > A series of analogues varies the length of an alkyl chain from one to six carbons.
 > Activity rises up to four carbons, then falls sharply.
@@ -242,6 +259,7 @@ H: From hit to lead
 - **Hits** come from high-throughput screening, fragment screening, natural products or computer-based design.
 - A **lead** shows reproducible activity and a structure that can be modified.
 - The **pharmacophore** is defined from SAR and target structures, and guides design of new analogues.
+D: pha-discovery-pipeline
 H: Optimising the lead
 - Improve **potency** and **selectivity** against related targets.
 - Improve **ADME** properties: absorption, distribution, metabolism and excretion.
@@ -249,6 +267,7 @@ H: Optimising the lead
 - Strategies include **rigidification** to lock the active shape, adding or removing groups, ring variation and bioisosteres.
 - The aim is a **candidate drug** suitable for preclinical and clinical development.
 P: Lead optimisation is a balancing act often guided by a target product profile, which states the desired dose, route, frequency and safety margin. Improving one property can worsen another: adding lipophilic groups may increase potency but also increase metabolism, protein binding and hERG risk. Teams therefore track several measures at once, such as potency, selectivity, solubility, metabolic stability, permeability and early toxicity signals, before selecting a candidate for development.
+D: pha-optimise-tradeoffs
 X: A trade-off in optimisation.
 > A lead compound is highly potent but is metabolised very quickly in liver microsomes.
 > Chemists add a fluorine to block the main site of oxidation.
@@ -282,12 +301,14 @@ H: Why prodrugs are used
 - **Cross barriers**: levodopa is carried into the brain and converted to dopamine.
 - **Improve solubility** for injection, such as fosphenytoin.
 - **Prolong action**, as with depot esters.
+D: pha-prodrug-reasons
 H: Activation and variability
 - Activation is often by **esterases**, or by cytochrome P450 enzymes.
 - **Codeine** is activated to morphine by CYP2D6; ultra-rapid metabolisers risk toxicity, and poor metabolisers get little benefit.
 - **Clopidogrel** needs CYP2C19 activation; poor metabolisers have reduced antiplatelet effect.
 - Liver disease or interacting drugs can reduce activation.
 P: Because activation varies, some prodrugs carry specific warnings. In the UK, codeine is contraindicated in children under 12 for pain and in breastfeeding mothers, because ultra-rapid CYP2D6 metabolisers can form dangerous amounts of morphine. Omeprazole and esomeprazole inhibit CYP2C19 and can reduce clopidogrel's effect, so the combination is avoided. Pharmacists should check interactions that block activation as well as those that block elimination.
+D: pha-codeine-metabolisers
 X: Counselling on codeine.
 > A breastfeeding mother asks for co-codamol for pain after birth.
 > The pharmacist explains that some women convert codeine to morphine very quickly, which can harm the baby.
@@ -319,12 +340,14 @@ H: Types of bioisostere
 - **Classical**: atoms or groups with similar size and valency, such as F for H, NH for O, or S for CH=CH in rings.
 - **Non-classical**: groups that differ in atoms but mimic key properties, such as a **tetrazole** for a carboxylic acid.
 - The replacement must keep the features needed in the pharmacophore.
+D: pha-bioisostere-kinds
 H: Examples and benefits
 - Losartan uses a **tetrazole**, which is acidic like a carboxylic acid but more lipophilic and metabolically stable.
 - **Fluorine** replacing hydrogen blocks oxidation and can increase potency, as in many modern drugs.
 - Replacing an **ester** with an **amide** reduces hydrolysis, as procainamide replaced procaine for longer action.
 - 5-fluorouracil uses F in place of H on uracil, so it is accepted by enzymes but then blocks DNA synthesis.
 P: Bioisosteric replacement is a trade-off. A tetrazole keeps the acidity of a carboxylic acid but changes its size and lipophilicity, improving oral absorption in the sartans. Replacing hydrogen with fluorine can block metabolism, but it also changes electron distribution and may alter binding or pKa of nearby groups. Chemists must test each replacement, because a group that mimics one property may differ in others that matter for the target.
+D: pha-bioisostere-examples
 X: Making a drug longer acting.
 > Procaine, an ester local anaesthetic, is rapidly hydrolysed by plasma esterases.
 > Replacing the ester with an amide gives procainamide.
@@ -359,12 +382,14 @@ H: The rule of five
 - More than 5 **hydrogen bond donors** (OH and NH groups).
 - More than 10 **hydrogen bond acceptors** (N and O atoms).
 - The name comes from all the cut-offs being multiples of five.
+D: pha-lipinski
 H: Limitations
 - It applies to **passive** absorption; drugs carried by transporters may break it.
 - Many **natural products**, antibiotics and newer drugs such as some kinase inhibitors break it.
 - Other measures include **polar surface area** and the number of rotatable bonds (Veber rules).
 - It predicts absorption, not activity, safety or metabolism.
 P: Drug-likeness rules are used early in discovery to filter large compound libraries. Veber and colleagues added that oral bioavailability is more likely with a polar surface area of 140 Å² or less and 10 or fewer rotatable bonds. These rules describe trends from historical drugs, not limits of chemistry. Newer modalities, such as macrocycles and protein degraders, deliberately work outside them and need other strategies, such as special formulations, to achieve absorption.
+D: pha-lipinski-worked
 X: Applying the rule.
 > A compound has a molecular weight of 420, log P of 3.2, 2 hydrogen bond donors and 6 acceptors.
 > It breaks none of Lipinski's limits.
@@ -396,6 +421,8 @@ H: Structure and action
 - **Penicillins** have a beta-lactam ring fused to a five-membered thiazolidine ring; **cephalosporins** fuse it to a six-membered dihydrothiazine ring.
 - **Carbapenems** and **monobactams** are other members of the family.
 - Ring strain makes the amide reactive: it **acylates** the serine of PBPs, blocking cell wall cross-linking and causing cell lysis.
+D: pha-beta-lactam-action
+D: pha-beta-lactam-family
 H: Resistance, stability and allergy
 - **Beta-lactamases** hydrolyse the ring. Inhibitors such as **clavulanic acid** and tazobactam protect the antibiotic.
 - Bulky side chains, as in flucloxacillin, block staphylococcal penicillinase.
@@ -403,6 +430,8 @@ H: Resistance, stability and allergy
 - Opened beta-lactam rings bind proteins to form the **penicilloyl** groups that trigger allergy.
 - Ampicillin and amoxicillin solutions degrade quickly, so reconstituted suspensions have short expiry.
 P: The chemistry has direct practice consequences. Reconstituted amoxicillin and co-amoxiclav suspensions have short expiry dates and often need refrigeration because the beta-lactam ring hydrolyses in water. Penicillin allergy is linked to the beta-lactam core and side chains; cross-reactivity with cephalosporins is low but higher where side chains are similar, so a careful allergy history matters. Flucloxacillin's bulky side chain explains its use for staphylococcal skin infections.
+D: med-penicillin-label
+D: pha-beta-lactam-practice
 X: Checking stability.
 > A parent asks whether a co-amoxiclav suspension from last month can be used for a new infection.
 > The pharmacist explains that the reconstituted suspension has a short expiry because the antibiotic degrades in water.
@@ -435,12 +464,15 @@ H: The steroid skeleton
 - Substituents point **alpha** (below the plane) or **beta** (above it).
 - Natural steroids include cholesterol, cortisol (hydrocortisone), aldosterone, oestradiol and testosterone.
 - The rigid shape fits **nuclear receptors** that regulate gene transcription.
+D: pha-steroid-skeleton
 H: Modifying corticosteroids
 - A **1,2 double bond** in ring A, as in prednisolone, increases glucocorticoid activity relative to mineralocorticoid activity.
 - A **9-alpha fluorine** increases potency, as in dexamethasone, betamethasone and fludrocortisone.
 - A **16-methyl** group, as in dexamethasone and betamethasone, cancels most mineralocorticoid effects.
 - **Esters** at C17 or C21, such as betamethasone valerate or clobetasol propionate, increase lipophilicity and skin penetration.
 P: Topical corticosteroids in the UK are grouped as mild, moderately potent, potent and very potent. Hydrocortisone 1% is mild; clobetasone butyrate is moderately potent; betamethasone valerate 0.1% is potent; and clobetasol propionate 0.05% is very potent. These differences come mainly from fluorination, methyl groups and esters. Systemic corticosteroids also differ: hydrocortisone has significant mineralocorticoid activity, while dexamethasone has almost none, so they are chosen for different uses.
+D: med-steroid-ladder
+D: pha-steroid-mods
 X: Choosing a corticosteroid.
 > A patient with adrenal insufficiency needs replacement of both glucocorticoid and mineralocorticoid activity.
 > Hydrocortisone provides glucocorticoid action with some mineralocorticoid action, and fludrocortisone is added if needed.
@@ -472,12 +504,14 @@ H: Morphine's key features
 - A rigid five-ring structure containing a **phenol** at position 3, an **alcohol** at position 6 and a **tertiary amine**.
 - The protonated amine forms an **ionic bond** with an aspartate in the mu receptor.
 - The 3-phenol is important for binding; the 6-hydroxyl is a site of glucuronidation, forming active morphine-6-glucuronide.
+D: pha-morphine-sites
 H: Structural changes
 - **Codeine** is 3-methyl morphine: weaker binding, and it acts mainly after CYP2D6 converts it back to morphine.
 - **Diamorphine** (heroin) is 3,6-diacetylmorphine: more lipophilic, so it enters the brain faster, then is deacetylated.
 - Replacing the N-methyl with an **allyl** or cyclopropylmethyl group gives antagonists such as **naloxone** and naltrexone, or partial agonists such as buprenorphine.
 - Simplified synthetic opioids include **pethidine**, **fentanyl** (very lipophilic and potent) and **methadone**.
 P: Opioid chemistry explains practical points. Fentanyl's high lipophilicity allows transdermal patches and rapid-onset buccal products, but also accumulation in fat. Morphine-6-glucuronide is active and cleared by the kidneys, so morphine accumulates in renal impairment. Naloxone has a shorter duration than many opioids, so repeated doses or an infusion may be needed after overdose with long-acting drugs such as methadone. Buprenorphine binds tightly and is only partly reversed by naloxone.
+D: pha-opioid-variants
 X: Reversing an overdose.
 > A patient is given naloxone after a methadone overdose and wakes up.
 > Thirty minutes later, they become drowsy again with slow breathing.
@@ -511,11 +545,13 @@ H: Structure and activity
 - A halogen at the **2'** position of the phenyl ring increases potency, as in lorazepam.
 - Fused **triazolo** rings give potent, short-acting drugs such as alprazolam and midazolam (an imidazo ring).
 - They are positive allosteric modulators of **GABA-A** receptors; **flumazenil** is the antagonist.
+D: pha-benzo-choice
 H: Metabolism and duration
 - **Diazepam** is demethylated to **desmethyldiazepam** (nordazepam), with a very long half-life, then hydroxylated to oxazepam.
 - Drugs with a **3-hydroxyl**, such as lorazepam, oxazepam and temazepam, undergo direct **glucuronidation** without active metabolites.
 - These 3-hydroxy drugs are preferred in **hepatic impairment** and older people, as glucuronidation is less affected.
 P: Duration and metabolism guide choice. Short-acting drugs such as temazepam are used as hypnotics to limit next-day sedation, while long-acting diazepam is used for alcohol withdrawal and muscle spasm and for tapering. Midazolam's imidazole ring makes it water soluble at acidic pH for injection, then more lipophilic at body pH, giving rapid onset. All benzodiazepines can cause dependence, so courses should be short, and they add to the sedative effects of opioids and alcohol.
+D: pha-diazepam-metabolism
 X: Choosing a benzodiazepine.
 > An older man with cirrhosis needs short-term treatment of severe anxiety.
 > Diazepam would form long-acting metabolites that accumulate.
@@ -550,12 +586,14 @@ H: Main pathways
 - **Racemisation**: conversion of one enantiomer into a mixture.
 - **Polymerisation**: as with concentrated ampicillin solutions.
 - **Decarboxylation** and other reactions under heat.
+D: pha-degradation-protect
 H: Protecting medicines
 - Against **hydrolysis**: keep products dry, buffer to the pH of greatest stability, or supply as dry powder for reconstitution.
 - Against **oxidation**: antioxidants such as sodium metabisulfite or ascorbic acid, chelating agents such as edetate, and nitrogen in the headspace.
 - Against **photolysis**: amber glass, opaque packaging or light-protective covers on infusions.
 - Store at the stated **temperature**, as heat speeds all reactions.
 P: Pharmacists see degradation in practice. Aspirin tablets that smell of vinegar have hydrolysed. Adrenaline solutions that turn pink or brown have oxidised and must not be used. Glyceryl trinitrate tablets lose potency once opened and are kept in their original glass bottle. Some infusions, such as sodium nitroprusside and amphotericin, need protection from light. Following storage instructions, keeping products in original packaging and checking appearance help protect patients.
+D: pha-degradation-signs
 X: A discoloured injection.
 > A nurse finds an adrenaline ampoule that has turned brown.
 > The pharmacist explains that the catechol groups have oxidised, reducing potency.
@@ -588,11 +626,14 @@ H: Kinetics of degradation
 - For first-order reactions, **t90 = 0.105 ÷ k**, where k is the rate constant.
 - Suspensions often show **apparent zero-order** kinetics, as only dissolved drug degrades.
 - The **Arrhenius equation** links rate to temperature, so higher temperatures shorten shelf life.
+D: chem-arrhenius-plot
+D: pha-t90-graph
 H: Stability testing
 - ICH Q1A sets standard conditions: **long-term** testing at 25 °C and 60% relative humidity, and **accelerated** testing at 40 °C and 75% relative humidity for 6 months.
 - Results support the **expiry date** and storage instructions such as "store below 25 °C" or "store in a refrigerator".
 - In-use shelf life applies after opening or reconstitution, such as 7 days for some antibiotic suspensions.
 P: In practice, pharmacists apply several types of expiry. The unopened shelf life comes from stability studies. Once reconstituted or opened, an in-use shelf life applies, such as 7 or 14 days for some antibiotic suspensions or 28 days for many eye drops. Products moved out of the fridge may have a reduced expiry, which the manufacturer specifies. Extemporaneous preparations have short expiries because full stability data are not available.
+D: pha-expiry-types
 X: Calculating an expiry.
 > An amoxicillin suspension is reconstituted on 3 March and has a 14-day in-use shelf life.
 > The pharmacist labels it to be discarded after 17 March.
@@ -626,6 +667,8 @@ H: What analysis checks
 - **Purity**: related substances, degradation products, residual solvents and heavy metals.
 - **Performance**: dissolution, uniformity of content and disintegration.
 - Classical methods include **acid-base titration**, non-aqueous titration for weak bases, and redox titration.
+D: chem-titration-curves
+D: pha-analysis-questions
 H: Validating methods
 - ICH Q2 lists **accuracy** (closeness to the true value) and **precision** (closeness of repeated results).
 - **Specificity**: measuring the analyte without interference from impurities or excipients.
@@ -633,6 +676,7 @@ H: Validating methods
 - **Limit of detection** and **limit of quantification** for impurities.
 - **Robustness**: reliability despite small changes in conditions.
 P: Different tests answer different questions. Identity tests confirm the substance, often by IR spectroscopy compared with a reference. Assays measure content, usually by HPLC or UV for products and titration for raw materials. Purity tests look for related substances by HPLC, residual solvents by gas chromatography and water by Karl Fischer titration. Performance tests, such as dissolution, check that the medicine releases its drug properly. Together they confirm a batch meets its specification.
+D: pha-validation
 X: Choosing tests.
 > A quality control analyst receives a batch of paracetamol powder.
 > She confirms identity by IR, measures content by titration and checks related substances by HPLC.
@@ -665,12 +709,16 @@ H: Main techniques
 - **Infrared (IR)**: shows functional groups, such as C=O near 1700 cm⁻¹ and O-H near 3300 cm⁻¹; the **fingerprint region** gives a unique pattern for identity tests.
 - **Nuclear magnetic resonance (NMR)**: shows the arrangement of hydrogen and carbon atoms; used for structure confirmation.
 - **Mass spectrometry (MS)**: measures mass-to-charge ratios; often linked to chromatography for impurity identification.
+D: chem-mass-spec
+D: chem-ir-ethanoic-acid
+D: pha-spectro-choose
 H: The Beer-Lambert law
 - **A = εcl**: absorbance equals molar absorptivity × concentration (mol/L) × path length (cm).
 - Pharmacopoeias often use **A(1%, 1 cm)**: the absorbance of a 1% w/v solution in a 1 cm cell.
 - Absorbance is measured at the wavelength of maximum absorbance (**λmax**).
 - The law holds best for dilute solutions, typically absorbances of about 0.2 to 0.8.
 P: Each technique answers a different question. To confirm the identity of a raw material, IR compared with a reference spectrum is quick and specific. To measure the amount of drug in a tablet or a dissolution sample, UV absorbance with the Beer-Lambert law is simple and cheap. To confirm the structure of a new compound or identify an unknown impurity, NMR and mass spectrometry give detailed structural information, often combined with HPLC separation.
+D: pha-beer-lambert-worked
 X: A UV assay.
 > An analyst dilutes a tablet extract and measures an absorbance of 0.50 at λmax.
 > A reference standard of known concentration gives an absorbance of 0.48 under the same conditions.
@@ -704,12 +752,17 @@ H: Principles and techniques
 - **Thin-layer chromatography (TLC)**: simple identity and impurity tests, using Rf values.
 - **Gas chromatography (GC)**: for volatile compounds, such as **residual solvents**.
 - Detectors include UV, fluorescence and mass spectrometry.
+D: chem-gas-chromatogram
+D: chem-tlc
+D: pha-chrom-techniques
 H: Using HPLC data
 - **Identity**: the retention time matches a reference standard.
 - **Assay**: peak area is proportional to concentration, compared with a standard.
 - **Impurities**: extra peaks are measured against limits.
 - **System suitability**: checks of resolution, peak symmetry and repeatability before analysis.
 P: Reading a chromatogram means looking at retention times for identity, peak areas for amount, and extra peaks for impurities. Good separation needs adequate resolution between neighbouring peaks, usually a resolution of at least 1.5. Changing the mobile phase composition, pH or column alters retention. Methods are validated and checked with system suitability tests each day, and results are compared with reference standards analysed under the same conditions.
+D: chem-hplc
+D: pha-chromatogram-reading
 X: Reading a chromatogram.
 > An HPLC trace for a tablet shows a main peak at 5.2 minutes and a small peak at 7.8 minutes.
 > The reference standard also elutes at 5.2 minutes, confirming identity.
@@ -742,6 +795,7 @@ H: Pharmacopoeias
 - The **United States Pharmacopeia (USP)** is used in the USA and internationally.
 - **Monographs** give the specification for a substance or product: identity tests, assay limits, impurities and other tests.
 - General **appendices** describe test methods such as dissolution and uniformity of content.
+D: pha-pharmacopoeias
 H: Quality control and GMP
 - **Good manufacturing practice (GMP)** sets standards for premises, staff, documentation and processes.
 - In the UK, the MHRA's **Rules and Guidance for Pharmaceutical Manufacturers and Distributors** (the **Orange Guide**) sets out GMP.
@@ -749,6 +803,7 @@ H: Quality control and GMP
 - The **QP** certifies each batch for release.
 - **Out-of-specification** results must be investigated before any batch is released.
 P: Quality concerns reach pharmacy practice. When a defect is found, the MHRA issues drug alerts and recalls, classed by risk, and pharmacies must act on them promptly, checking stock and sometimes contacting patients. Pharmacists who notice a suspected defect, such as wrong labelling, contamination or unusual appearance, should report it to the MHRA. Unlicensed specials and extemporaneous products also need quality assurance, such as using pharmacopoeial-grade ingredients.
+D: pha-batch-release
 X: Acting on a recall.
 > The MHRA issues a class 2 recall for a batch of an antibiotic due to an impurity.
 > The pharmacy team checks stock, quarantines the affected batch and returns it.

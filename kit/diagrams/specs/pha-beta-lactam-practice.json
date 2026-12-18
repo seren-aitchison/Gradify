@@ -1,0 +1,57 @@
+{
+ "id": "pha-beta-lactam-practice",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Beta-lactam chemistry",
+ "title": "Chemistry in the dispensary",
+ "caption": "A careful allergy history matters: cephalosporin cross-reactivity is low but higher with similar side chains.",
+ "alt": "Four points. Benzylpenicillin is destroyed by stomach acid; phenoxymethylpenicillin is acid stable. Flucloxacillin's bulky side chain resists staphylococcal penicillinase. Reconstituted amoxicillin and co-amoxiclav hydrolyse: short expiry, often refrigerated. Opened rings form penicilloyl groups that trigger allergy.",
+ "description": [
+  "Pen V: acid stable.",
+  "Fluclox: bulky.",
+  "Suspensions: short expiry.",
+  "Penicilloyl: allergy."
+ ],
+ "terms": [
+  "Benzylpenicillin",
+  "phenoxymethylpenicillin",
+  "flucloxacillin",
+  "short expiry",
+  "penicilloyl"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Acid stability",
+   "note": "pen V oral; benzylpenicillin IV",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Bulky side chain",
+   "note": "flucloxacillin vs staph",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Hydrolysis",
+   "note": "suspensions: short expiry, fridge",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Allergy",
+   "note": "penicilloyl groups",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  }
+ ]
+}

@@ -5,5 +5,6 @@
 import { PLAN as U01 } from "./pharmacy/u01.mjs";
 import { PLAN as U02 } from "./pharmacy/u02.mjs";
 import { PLAN as U03 } from "./pharmacy/u03.mjs";
+import { PLAN as U04 } from "./pharmacy/u04.mjs";
 export const NAME = "Pharmacy";
-export const PLAN = [...U01, ...U02, ...U03];
+export const PLAN = [...U01, ...U02, ...U03, ...U04];

@@ -1,0 +1,40 @@
+{
+ "id": "pha-hh-worked",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Ionisation and the Henderson-Hasselbalch equation",
+ "title": "Henderson–Hasselbalch, worked",
+ "caption": "Decide which form is ionised before you subtract.",
+ "alt": "A chain for a weak acid with pKa 5.4 at pH 7.4: identify the ionised form (A− for an acid); subtract: pH − pKa = 2; ratio ionised to un-ionised = 10² = 100; percent ionised = 100 ÷ 101 × 100 ≈ 99%.",
+ "description": [
+  "Ionised form: A⁻.",
+  "pH − pKa = 2.",
+  "Ratio 100 : 1.",
+  "≈99% ionised."
+ ],
+ "terms": [
+  "pKa 5.4 at pH 7.4",
+  "100 parts ionised to 1 part un-ionised",
+  "Percent ionised equals ratio ÷ (ratio + 1) × 100"
+ ],
+ "kind": "chain",
+ "end": "≈99% ionised",
+ "steps": [
+  {
+   "label": "Acid: A⁻ is ionised"
+  },
+  {
+   "label": "pH − pKa",
+   "note": "7.4 − 5.4 = 2"
+  },
+  {
+   "label": "Ratio",
+   "note": "10² = 100 : 1"
+  },
+  {
+   "label": "% ionised",
+   "note": "100 ÷ 101"
+  }
+ ]
+}

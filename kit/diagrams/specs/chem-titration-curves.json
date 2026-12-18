@@ -138,5 +138,12 @@
    "rel": "<",
    "value": 7
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Pharmaceutical analysis",
+   "unit": "u04"
+  }
  ]
 }

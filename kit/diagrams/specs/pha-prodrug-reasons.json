@@ -1,0 +1,92 @@
+{
+ "id": "pha-prodrug-reasons",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Prodrugs",
+ "title": "Why use a prodrug",
+ "caption": "Activation is usually by esterases or CYP450 enzymes.",
+ "alt": "Five reasons. Absorption: enalapril to enalaprilat. Bioavailability: valaciclovir to aciclovir. Crossing barriers: levodopa to dopamine. Solubility for injection: fosphenytoin. Prolonged action: depot esters.",
+ "description": [
+  "Absorption.",
+  "Bioavailability.",
+  "Barriers.",
+  "Solubility.",
+  "Duration."
+ ],
+ "terms": [
+  "enalaprilat",
+  "valaciclovir",
+  "levodopa",
+  "fosphenytoin",
+  "depot esters"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 50,
+ "narrowGrid": true,
+ "narrowRowH": 62,
+ "blocks": [
+  {
+   "label": "Absorption",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Enalapril → enalaprilat",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Bioavailability",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Valaciclovir → aciclovir",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Into the brain",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Levodopa → dopamine",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Injectable solubility",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Fosphenytoin",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Longer action",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Depot esters",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

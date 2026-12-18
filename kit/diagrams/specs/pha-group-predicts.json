@@ -1,0 +1,78 @@
+{
+ "id": "pha-group-predicts",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Functional groups in drugs",
+ "title": "From a group to a practical problem",
+ "caption": "Spot the group, predict the problem.",
+ "alt": "Four predictions. Carboxylic acid: binds albumin and may be displaced by other acidic drugs. Phenol or catechol: oxidation, so protect from light. Ester: hydrolysis in liquid formulations. Basic amine: can form a soluble hydrochloride salt for injection.",
+ "description": [
+  "Acid → albumin binding.",
+  "Catechol → oxidation.",
+  "Ester → hydrolysis.",
+  "Amine → HCl salt."
+ ],
+ "terms": [
+  "carboxylic acid suggests the drug will bind albumin",
+  "catechol warns of oxidation",
+  "An ester points to hydrolysis",
+  "soluble hydrochloride salt"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Carboxylic acid",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Albumin binding; displacement",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Phenol, catechol",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Oxidation: protect from light",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Ester",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hydrolysis in liquids",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Basic amine",
+   "col": 0,
+   "row": 3,
+   "colour": "a3"
+  },
+  {
+   "label": "Soluble HCl salt for injection",
+   "col": 1,
+   "row": 3,
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "pha-chromatogram-reading",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Chromatography",
+ "title": "Reading an HPLC chromatogram",
+ "caption": "Good separation needs a resolution of at least 1.5 between neighbouring peaks.",
+ "alt": "Three readings. Retention time: matches a reference standard, so identity. Peak area: proportional to concentration, so assay. Extra peaks: impurities measured against limits. Before analysis: system suitability (resolution, symmetry, repeatability).",
+ "description": [
+  "Time: identity.",
+  "Area: amount.",
+  "Extra peaks: impurities."
+ ],
+ "terms": [
+  "retention time",
+  "Peak area",
+  "Extra peaks",
+  "System suitability",
+  "resolution of at least 1.5"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Retention time",
+   "note": "identity",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Peak area",
+   "note": "amount",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Extra peaks",
+   "note": "impurities",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "System suitability first: resolution ≥ 1.5, symmetry, repeatability",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "muted"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "pha-optimise-tradeoffs",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Pharmacophores and lead optimisation",
+ "title": "What lead optimisation balances",
+ "caption": "Adding lipophilic groups may raise potency but also metabolism, protein binding and hERG risk.",
+ "alt": "A lead in the centre with six properties tracked together: potency; selectivity; solubility; metabolic stability; permeability; early toxicity (hERG).",
+ "description": [
+  "Potency.",
+  "Selectivity.",
+  "Solubility.",
+  "Metabolic stability.",
+  "Permeability.",
+  "Toxicity."
+ ],
+ "terms": [
+  "potency, selectivity, solubility, metabolic stability, permeability",
+  "hERG"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Lead"
+ },
+ "arms": [
+  {
+   "label": "Potency",
+   "dir": 0
+  },
+  {
+   "label": "Selectivity",
+   "dir": 60
+  },
+  {
+   "label": "Solubility",
+   "dir": 120
+  },
+  {
+   "label": "Metabolic stability",
+   "dir": 180
+  },
+  {
+   "label": "Permeability",
+   "dir": 240
+  },
+  {
+   "label": "Toxicity",
+   "note": "hERG → QT",
+   "dir": 300
+  }
+ ]
+}

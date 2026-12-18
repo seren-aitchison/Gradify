@@ -1,0 +1,100 @@
+{
+ "id": "pha-acid-base-rules",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Acids, bases and pKa",
+ "title": "Acid or base: which form where",
+ "caption": "Choose salts to match: sodium salts for weak acids, hydrochloride salts for weak bases.",
+ "alt": "A grid. Weak acid (aspirin, ibuprofen, warfarin, furosemide): un-ionised when pH < pKa, ionised when pH > pKa; sodium salts. Weak base (morphine, amitriptyline, propranolol): ionised when pH < pKa, un-ionised when pH > pKa; hydrochloride salts.",
+ "description": [
+  "Acid: ionised above pKa.",
+  "Base: ionised below pKa.",
+  "Salts: Na for acids, HCl for bases."
+ ],
+ "terms": [
+  "Typical acidic drugs",
+  "Typical basic drugs",
+  "sodium salts for weak acids and hydrochloride salts for weak bases"
+ ],
+ "cols": 3,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Weak acid",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Weak base",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "pH below pKa",
+   "col": 0,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "Un-ionised",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Ionised (BH⁺)",
+   "col": 2,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "pH above pKa",
+   "col": 0,
+   "row": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "Ionised (A⁻)",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Un-ionised",
+   "col": 2,
+   "row": 2,
+   "colour": "a2"
+  },
+  {
+   "label": "Examples",
+   "col": 0,
+   "row": 3,
+   "colour": "muted"
+  },
+  {
+   "label": "Aspirin, warfarin",
+   "col": 1,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "Morphine, propranolol",
+   "col": 2,
+   "row": 3,
+   "colour": "a2"
+  }
+ ]
+}

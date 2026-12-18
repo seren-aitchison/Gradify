@@ -1,0 +1,42 @@
+{
+ "id": "pha-beta-blocker-sar",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Structure-activity relationships",
+ "title": "From isoprenaline to bisoprolol",
+ "caption": "Each step kept the secondary amine and the hydroxyl needed to bind beta-adrenoceptors.",
+ "alt": "A chain: adrenaline; a larger N-substituent gives beta selectivity (isoprenaline, salbutamol); an aryloxypropanolamine chain and new aromatic ring give an antagonist (propranolol); changed ring substituents give cardioselective drugs (atenolol, bisoprolol).",
+ "description": [
+  "Adrenaline.",
+  "Bigger N-group: isoprenaline.",
+  "Aryloxypropanolamine: propranolol.",
+  "Ring changes: atenolol, bisoprolol."
+ ],
+ "terms": [
+  "isoprenaline",
+  "aryloxypropanolamine",
+  "propranolol",
+  "atenolol and bisoprolol",
+  "secondary amine"
+ ],
+ "kind": "chain",
+ "end": "kept: secondary amine + hydroxyl",
+ "steps": [
+  {
+   "label": "Adrenaline"
+  },
+  {
+   "label": "Isoprenaline",
+   "note": "bigger N-group: β"
+  },
+  {
+   "label": "Propranolol",
+   "note": "aryloxypropanolamine"
+  },
+  {
+   "label": "Bisoprolol",
+   "note": "cardioselective"
+  }
+ ]
+}

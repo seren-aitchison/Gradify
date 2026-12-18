@@ -1,0 +1,55 @@
+{
+ "id": "pha-warfarin-enantiomers",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Stereochemistry and chirality",
+ "title": "Warfarin's two enantiomers",
+ "caption": "Interacting drugs can affect the two forms differently.",
+ "alt": "Warfarin is given as a racemate. S-warfarin: more potent, metabolised mainly by CYP2C9. R-warfarin: less potent, metabolised by other enzymes.",
+ "description": [
+  "Racemate.",
+  "S: potent, CYP2C9.",
+  "R: other enzymes."
+ ],
+ "terms": [
+  "Warfarin is given as a racemate",
+  "S-warfarin is more potent",
+  "CYP2C9",
+  "R-warfarin"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "narrowGrid": true,
+ "narrowRowH": 110,
+ "blocks": [
+  {
+   "label": "S-warfarin",
+   "note": "more potent",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "R-warfarin",
+   "note": "less potent",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Mainly CYP2C9",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Other enzymes",
+   "col": 1,
+   "row": 1,
+   "colour": "a1"
+  }
+ ]
+}

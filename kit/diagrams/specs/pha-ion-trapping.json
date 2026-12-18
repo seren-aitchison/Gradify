@@ -1,0 +1,48 @@
+{
+ "id": "pha-ion-trapping",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Ionisation and the Henderson-Hasselbalch equation",
+ "title": "Ion trapping",
+ "caption": "Only the un-ionised form crosses membranes, so total drug piles up where it ionises more.",
+ "alt": "Three uses. Urinary alkalinisation with sodium bicarbonate ionises salicylate and speeds its excretion in overdose. Acidic urine increases amphetamine excretion. Basic drugs concentrate in breast milk, which is slightly more acidic than plasma.",
+ "description": [
+  "Alkaline urine: salicylate out.",
+  "Acidic urine: amphetamine out.",
+  "Bases into breast milk."
+ ],
+ "terms": [
+  "Urinary alkalinisation",
+  "amphetamine excretion rises in acidic urine",
+  "breast milk",
+  "Weak acids concentrate in alkaline compartments"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Alkaline urine",
+   "note": "traps acids: salicylate excreted",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Acidic urine",
+   "note": "traps bases: amphetamine excreted",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Breast milk",
+   "note": "slightly acidic: bases concentrate",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

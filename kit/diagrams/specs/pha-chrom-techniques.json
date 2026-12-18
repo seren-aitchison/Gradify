@@ -1,0 +1,48 @@
+{
+ "id": "pha-chrom-techniques",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Chromatography",
+ "title": "Which chromatography",
+ "caption": "Reversed-phase HPLC: polar compounds elute first.",
+ "alt": "Three techniques. Reversed-phase HPLC: non-polar C18 stationary phase, polar mobile phase; assays and impurities. TLC: simple identity and impurity tests by Rf. GC: volatile compounds such as residual solvents.",
+ "description": [
+  "HPLC.",
+  "TLC.",
+  "GC."
+ ],
+ "terms": [
+  "Reversed-phase HPLC",
+  "Thin-layer chromatography",
+  "Gas chromatography",
+  "residual solvents"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Reversed-phase HPLC",
+   "note": "C18; polar elutes first",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "TLC",
+   "note": "Rf: quick identity",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "GC",
+   "note": "volatile: residual solvents",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "pha-beta-lactam-action",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Beta-lactam chemistry",
+ "title": "How the ring kills, and how bacteria resist",
+ "caption": "Clavulanic acid and tazobactam protect the ring from beta-lactamases.",
+ "alt": "A chain: strained beta-lactam ring; acylates the serine of penicillin-binding proteins; cell wall cross-linking blocked; cell lysis. Resistance: beta-lactamases hydrolyse the ring first.",
+ "description": [
+  "Strained ring.",
+  "Acylates PBP serine.",
+  "No cross-links.",
+  "Lysis."
+ ],
+ "terms": [
+  "acylates",
+  "PBPs",
+  "cross-linking",
+  "Beta-lactamases",
+  "clavulanic acid"
+ ],
+ "kind": "chain",
+ "end": "beta-lactamases hydrolyse the ring first",
+ "steps": [
+  {
+   "label": "Strained ring"
+  },
+  {
+   "label": "Acylates PBP",
+   "note": "serine"
+  },
+  {
+   "label": "No cross-links"
+  },
+  {
+   "label": "Lysis"
+  }
+ ]
+}

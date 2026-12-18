@@ -1,0 +1,62 @@
+{
+ "id": "pha-lipinski",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Drug-likeness and Lipinski's rule of five",
+ "title": "Lipinski's rule of five",
+ "caption": "Poor absorption is likely if more than one rule is broken.",
+ "alt": "Four cut-offs, all multiples of five: molecular weight over 500; log P over 5; more than 5 hydrogen bond donors; more than 10 hydrogen bond acceptors. Veber adds: polar surface area 140 Å² or less and 10 or fewer rotatable bonds.",
+ "description": [
+  "MW > 500.",
+  "Log P > 5.",
+  "Donors > 5.",
+  "Acceptors > 10."
+ ],
+ "terms": [
+  "Molecular weight",
+  "Log P",
+  "hydrogen bond donors",
+  "hydrogen bond acceptors",
+  "more than one"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 70,
+ "blocks": [
+  {
+   "label": "MW > 500",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Log P > 5",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "> 5 H-bond donors",
+   "note": "OH, NH",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "> 10 H-bond acceptors",
+   "note": "N, O",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "Veber: PSA ≤ 140 Å², ≤ 10 rotatable bonds",
+   "col": 0,
+   "row": 2,
+   "cs": 2,
+   "colour": "muted"
+  }
+ ]
+}

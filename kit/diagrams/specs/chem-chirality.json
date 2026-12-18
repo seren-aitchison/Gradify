@@ -31,5 +31,12 @@
    "sub": "no chiral centre",
    "chiralCentres": 0
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Stereochemistry and chirality",
+   "unit": "u04"
+  }
  ]
 }

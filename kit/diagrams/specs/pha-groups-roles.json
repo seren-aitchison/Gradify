@@ -1,0 +1,74 @@
+{
+ "id": "pha-groups-roles",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Functional groups in drugs",
+ "title": "Functional groups and what they do",
+ "caption": "Read a structure group by group to predict binding, solubility and metabolism.",
+ "alt": "Six groups. Hydroxyl: hydrogen bond donor and acceptor; phenols oxidise and are glucuronidated. Carboxylic acid: pKa about 3 to 5, ionised at plasma pH, forms salts. Amines: basic, protonated, ionic bond with aspartate. Esters and amides: acceptors; esters hydrolyse readily, amides more slowly. Aromatic rings: flat, lipophilic, pi-stacking. Halogens: more lipophilic, block metabolism.",
+ "description": [
+  "Hydroxyl.",
+  "Carboxylic acid.",
+  "Amine.",
+  "Ester, amide.",
+  "Aromatic ring.",
+  "Halogen."
+ ],
+ "terms": [
+  "Hydroxyl",
+  "Carboxylic acid",
+  "Amines",
+  "Esters",
+  "Aromatic rings",
+  "Halogens"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Hydroxyl",
+   "note": "H-bonds; phenols oxidise",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Carboxylic acid",
+   "note": "pKa 3–5; ionised; salts",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Amine",
+   "note": "basic; ionic bond to Asp",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Ester, amide",
+   "note": "esters hydrolyse faster",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Aromatic ring",
+   "note": "lipophilic; pi-stacking",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "Halogen",
+   "note": "lipophilic; blocks metabolism",
+   "col": 2,
+   "row": 1,
+   "colour": "muted"
+  }
+ ]
+}

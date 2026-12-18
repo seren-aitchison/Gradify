@@ -1,0 +1,57 @@
+{
+ "id": "pha-pharmacopoeias",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Quality control and pharmacopoeias",
+ "title": "Pharmacopoeias",
+ "caption": "The BP is the UK's legally enforceable standard.",
+ "alt": "Three pharmacopoeias. British Pharmacopoeia: UK legal standard, incorporates Ph. Eur. monographs. European Pharmacopoeia. United States Pharmacopeia: USA and international. Monographs give identity, assay limits and impurities; appendices give methods such as dissolution.",
+ "description": [
+  "BP.",
+  "Ph. Eur.",
+  "USP.",
+  "Monographs and appendices."
+ ],
+ "terms": [
+  "British Pharmacopoeia",
+  "European Pharmacopoeia",
+  "United States Pharmacopeia",
+  "Monographs",
+  "appendices"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "BP",
+   "note": "UK legal standard",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ph. Eur.",
+   "note": "incorporated into BP",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "USP",
+   "note": "USA, international",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Monographs: identity, assay limits, impurities · Appendices: methods",
+   "col": 0,
+   "row": 1,
+   "cs": 3,
+   "colour": "muted"
+  }
+ ]
+}

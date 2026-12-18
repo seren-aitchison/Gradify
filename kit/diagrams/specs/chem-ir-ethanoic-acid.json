@@ -46,5 +46,12 @@
  "absent": [
   "O–H (alcohol)",
   "C≡N"
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Spectroscopy in pharmaceutical analysis",
+   "unit": "u04"
+  }
  ]
 }

@@ -1,0 +1,57 @@
+{
+ "id": "pha-opioid-variants",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Opioid chemistry",
+ "title": "Small changes, different drugs",
+ "caption": "Naloxone is shorter acting than many opioids: repeat doses or infuse after methadone overdose.",
+ "alt": "Four modifications. Codeine (3-methyl): weak; needs CYP2D6 to morphine. Diamorphine (3,6-diacetyl): more lipophilic, enters brain faster. N-allyl: naloxone, naltrexone (antagonists); buprenorphine (partial agonist, binds tightly). Fentanyl: very lipophilic, potent; patches, buccal; accumulates in fat.",
+ "description": [
+  "Codeine.",
+  "Diamorphine.",
+  "Naloxone.",
+  "Fentanyl."
+ ],
+ "terms": [
+  "Codeine",
+  "Diamorphine",
+  "naloxone",
+  "fentanyl",
+  "buprenorphine"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Codeine",
+   "note": "3-methyl: needs CYP2D6",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Diamorphine",
+   "note": "diacetyl: faster into brain",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Naloxone",
+   "note": "N-allyl: antagonist",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Fentanyl",
+   "note": "lipophilic: patches",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

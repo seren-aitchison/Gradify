@@ -52,5 +52,12 @@
    "ion": "C2H3",
    "dx": -14
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Spectroscopy in pharmaceutical analysis",
+   "unit": "u04"
+  }
  ]
 }

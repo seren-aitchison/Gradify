@@ -1,0 +1,49 @@
+{
+ "id": "pha-morphine-sites",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Opioid chemistry",
+ "title": "Morphine's key sites",
+ "caption": "The 6-hydroxyl is glucuronidated to active morphine-6-glucuronide, cleared by the kidneys.",
+ "alt": "Morphine in the centre with four sites: 3-phenol (binding; methylated in codeine); 6-alcohol (glucuronidation to M6G); tertiary amine (protonated, ionic bond with aspartate; swapping N-methyl for allyl gives naloxone); 3,6-acetylation gives diamorphine.",
+ "description": [
+  "3-phenol.",
+  "6-OH.",
+  "N-methyl amine.",
+  "Diacetylation."
+ ],
+ "terms": [
+  "phenol",
+  "alcohol",
+  "tertiary amine",
+  "aspartate",
+  "morphine-6-glucuronide"
+ ],
+ "count": 5,
+ "centre": {
+  "label": "Morphine"
+ },
+ "arms": [
+  {
+   "label": "3-phenol",
+   "note": "binding; codeine = 3-methyl",
+   "dir": 45
+  },
+  {
+   "label": "6-OH",
+   "note": "→ M6G (active)",
+   "dir": 135
+  },
+  {
+   "label": "N-methyl amine",
+   "note": "ionic bond; allyl → naloxone",
+   "dir": 225
+  },
+  {
+   "label": "3,6-diacetyl",
+   "note": "diamorphine",
+   "dir": 315
+  }
+ ]
+}

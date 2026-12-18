@@ -1,0 +1,42 @@
+{
+ "id": "pha-batch-release",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Quality control and pharmacopoeias",
+ "title": "From batch to patient",
+ "caption": "Out-of-specification results must be investigated before release.",
+ "alt": "A chain: manufactured under GMP (the Orange Guide); QC tests raw materials, in-process samples and finished batch against the specification (BP or Ph. Eur. monograph); the QP certifies the batch for release; distribution; if a defect appears, an MHRA drug alert or recall.",
+ "description": [
+  "GMP.",
+  "QC against spec.",
+  "QP certifies.",
+  "Release.",
+  "Alerts, recalls."
+ ],
+ "terms": [
+  "Good manufacturing practice",
+  "Orange Guide",
+  "Quality control",
+  "QP",
+  "recalls"
+ ],
+ "kind": "chain",
+ "end": "defect: MHRA alert or recall",
+ "steps": [
+  {
+   "label": "GMP",
+   "note": "Orange Guide"
+  },
+  {
+   "label": "QC",
+   "note": "vs monograph"
+  },
+  {
+   "label": "QP certifies"
+  },
+  {
+   "label": "Release"
+  }
+ ]
+}

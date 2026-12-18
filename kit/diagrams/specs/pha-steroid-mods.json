@@ -1,0 +1,78 @@
+{
+ "id": "pha-steroid-mods",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Steroid chemistry",
+ "title": "Modifying the corticosteroid skeleton",
+ "caption": "Hydrocortisone keeps mineralocorticoid activity; dexamethasone has almost none.",
+ "alt": "Four changes. 1,2 double bond in ring A (prednisolone): more glucocorticoid relative to mineralocorticoid activity. 9-alpha fluorine (dexamethasone, betamethasone, fludrocortisone): more potent. 16-methyl (dexamethasone, betamethasone): cancels most mineralocorticoid effect. C17 or C21 esters (betamethasone valerate, clobetasol propionate): more lipophilic, better skin penetration.",
+ "description": [
+  "1,2 double bond.",
+  "9α-fluorine.",
+  "16-methyl.",
+  "Esters."
+ ],
+ "terms": [
+  "1,2 double bond",
+  "9-alpha fluorine",
+  "16-methyl",
+  "Esters"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "1,2 double bond",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Prednisolone: glucocorticoid ↑",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "9α-fluorine",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Potency ↑ (dexamethasone)",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "16-methyl",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mineralocorticoid ↓",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "C17 / C21 ester",
+   "col": 0,
+   "row": 3,
+   "colour": "a2"
+  },
+  {
+   "label": "Skin penetration ↑",
+   "col": 1,
+   "row": 3,
+   "colour": "a2"
+  }
+ ]
+}

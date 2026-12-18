@@ -1,0 +1,48 @@
+{
+ "id": "pha-expiry-types",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Drug stability and shelf life",
+ "title": "Three kinds of expiry",
+ "caption": "Extemporaneous preparations have short expiries because full stability data are lacking.",
+ "alt": "Three expiries. Unopened shelf life: from ICH stability studies (long-term 25 °C / 60% RH; accelerated 40 °C / 75% RH for 6 months). In-use: after opening or reconstitution (7 or 14 days for some antibiotic suspensions; 28 days for many eye drops). Out of the fridge: reduced expiry as the manufacturer specifies.",
+ "description": [
+  "Unopened: stability studies.",
+  "In-use: 7, 14, 28 days.",
+  "Out of fridge: reduced."
+ ],
+ "terms": [
+  "unopened shelf life",
+  "in-use shelf life",
+  "28 days for many eye drops",
+  "40 °C and 75% relative humidity"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 140,
+ "blocks": [
+  {
+   "label": "Unopened",
+   "note": "ICH: 25 °C/60%; 40 °C/75% accelerated",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "In use",
+   "note": "suspensions 7–14 d; eye drops 28 d",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Out of fridge",
+   "note": "reduced, per manufacturer",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

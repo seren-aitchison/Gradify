@@ -1,0 +1,74 @@
+{
+ "id": "pha-stereo-terms",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Stereochemistry and chirality",
+ "title": "Stereochemistry vocabulary",
+ "caption": "Receptors and enzymes are chiral, so enantiomers can behave differently.",
+ "alt": "Six terms. Enantiomers: non-superimposable mirror images, labelled R or S. Racemate: a 50:50 mixture. Diastereomers: stereoisomers that are not mirror images, with different physical properties. Eutomer: the more active enantiomer. Distomer: the less active. Single-enantiomer products: esomeprazole, escitalopram, levocetirizine.",
+ "description": [
+  "Enantiomer.",
+  "Racemate.",
+  "Diastereomer.",
+  "Eutomer.",
+  "Distomer.",
+  "Single enantiomer."
+ ],
+ "terms": [
+  "racemate",
+  "Diastereomers",
+  "eutomer",
+  "distomer",
+  "Single-enantiomer",
+  "esomeprazole"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "Enantiomers",
+   "note": "mirror images; R or S",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Racemate",
+   "note": "50 : 50 mixture",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Diastereomers",
+   "note": "not mirror images",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Eutomer",
+   "note": "more active form",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Distomer",
+   "note": "less active form",
+   "col": 1,
+   "row": 1,
+   "colour": "muted"
+  },
+  {
+   "label": "Single enantiomer",
+   "note": "esomeprazole, escitalopram",
+   "col": 2,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

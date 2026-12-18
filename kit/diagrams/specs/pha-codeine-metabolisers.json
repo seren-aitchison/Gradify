@@ -1,0 +1,48 @@
+{
+ "id": "pha-codeine-metabolisers",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Prodrugs",
+ "title": "Codeine and CYP2D6 status",
+ "caption": "UK: codeine is contraindicated for pain in children under 12 and in breastfeeding mothers.",
+ "alt": "Three outcomes of the same dose. Poor metabolisers: little morphine, little benefit. Normal metabolisers: expected effect. Ultra-rapid metabolisers: dangerous amounts of morphine.",
+ "description": [
+  "Poor: little effect.",
+  "Normal.",
+  "Ultra-rapid: toxicity."
+ ],
+ "terms": [
+  "ultra-rapid metabolisers",
+  "poor metabolisers",
+  "children under 12",
+  "breastfeeding mothers"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Poor",
+   "note": "little morphine: little benefit",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Normal",
+   "note": "expected effect",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Ultra-rapid",
+   "note": "too much morphine: danger",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

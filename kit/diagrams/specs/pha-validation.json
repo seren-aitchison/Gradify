@@ -1,0 +1,56 @@
+{
+ "id": "pha-validation",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Pharmaceutical analysis",
+ "title": "ICH Q2 method validation",
+ "caption": "Accuracy is closeness to the truth; precision is closeness of repeats.",
+ "alt": "A validated method in the centre with six characteristics: accuracy; precision; specificity; linearity and range; limits of detection and quantification; robustness.",
+ "description": [
+  "Accuracy.",
+  "Precision.",
+  "Specificity.",
+  "Linearity.",
+  "LOD/LOQ.",
+  "Robustness."
+ ],
+ "terms": [
+  "accuracy",
+  "precision",
+  "Specificity",
+  "Linearity",
+  "Limit of detection",
+  "Robustness"
+ ],
+ "count": 7,
+ "centre": {
+  "label": "Validated method"
+ },
+ "arms": [
+  {
+   "label": "Accuracy",
+   "dir": 0
+  },
+  {
+   "label": "Precision",
+   "dir": 60
+  },
+  {
+   "label": "Specificity",
+   "dir": 120
+  },
+  {
+   "label": "Linearity, range",
+   "dir": 180
+  },
+  {
+   "label": "LOD, LOQ",
+   "dir": 240
+  },
+  {
+   "label": "Robustness",
+   "dir": 300
+  }
+ ]
+}

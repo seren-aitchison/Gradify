@@ -1,0 +1,69 @@
+{
+ "id": "pha-steroid-skeleton",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Steroid chemistry",
+ "title": "The steroid skeleton",
+ "caption": "The rigid shape fits nuclear receptors that regulate gene transcription.",
+ "alt": "Four fused rings: A, B and C have six carbons; D has five. Substituents point alpha (below the plane) or beta (above).",
+ "description": [
+  "A, B, C: six carbons.",
+  "D: five.",
+  "Alpha below, beta above."
+ ],
+ "terms": [
+  "A, B and C",
+  "have six carbons",
+  "alpha",
+  "nuclear receptors"
+ ],
+ "cols": 4,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "A",
+   "note": "6 C",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "B",
+   "note": "6 C",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "C",
+   "note": "6 C",
+   "col": 2,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "D",
+   "note": "5 C",
+   "col": 3,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "α: below the plane",
+   "col": 0,
+   "row": 1,
+   "cs": 2,
+   "colour": "muted"
+  },
+  {
+   "label": "β: above the plane",
+   "col": 2,
+   "row": 1,
+   "cs": 2,
+   "colour": "muted"
+  }
+ ]
+}

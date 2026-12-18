@@ -1,0 +1,39 @@
+{
+ "id": "pha-bioisostere-kinds",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Bioisosteres",
+ "title": "Classical and non-classical",
+ "caption": "The replacement must keep the pharmacophore's essential features.",
+ "alt": "Two kinds. Classical: similar size and valency (F for H, NH for O, S for CH=CH). Non-classical: different atoms that mimic key properties (tetrazole for carboxylic acid).",
+ "description": [
+  "Classical: size, valency.",
+  "Non-classical: mimic properties."
+ ],
+ "terms": [
+  "Classical",
+  "Non-classical",
+  "similar size and valency"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Classical",
+   "note": "F for H; NH for O; S for CH=CH",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Non-classical",
+   "note": "tetrazole for COOH",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

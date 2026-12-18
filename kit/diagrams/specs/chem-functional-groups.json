@@ -106,5 +106,12 @@
     }
    ]
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Functional groups in drugs",
+   "unit": "u04"
+  }
  ]
 }

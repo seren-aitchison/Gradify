@@ -1,0 +1,49 @@
+{
+ "id": "pha-logp-scale",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Lipophilicity and partition coefficients",
+ "title": "The log P scale",
+ "caption": "Most oral drugs sit between log P 1 and 4.",
+ "alt": "A scale of log P. Low (below about 0): very hydrophilic, poorly absorbed, injected (aminoglycosides). About 1 to 4: most oral drugs. High (above 5): poor water solubility, high protein binding, large Vd, accumulates in fat (amiodarone). Log P 3 means 1,000 times more in octanol than water.",
+ "description": [
+  "Low: aminoglycosides, injected.",
+  "1–4: most oral drugs.",
+  "High: amiodarone, in fat."
+ ],
+ "terms": [
+  "log P",
+  "1,000 times",
+  "between about 1 and 4",
+  "aminoglycosides",
+  "amiodarone"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Hydrophilic",
+   "note": "aminoglycosides: injected",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "log P 1–4",
+   "note": "most oral drugs",
+   "col": 1,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Very lipophilic",
+   "note": "amiodarone: fat, long t½",
+   "col": 2,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

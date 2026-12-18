@@ -1,0 +1,45 @@
+{
+ "id": "pha-degradation-signs",
+ "renderer": "radial",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Chemical degradation pathways",
+ "title": "Spotting degradation",
+ "caption": "Keep products in original packaging and check their appearance.",
+ "alt": "Degradation in the centre with four signs: aspirin smells of vinegar (hydrolysis); adrenaline turns pink or brown (oxidation); GTN tablets lose potency once opened (keep in original glass bottle); light-sensitive infusions (nitroprusside, amphotericin) need protection.",
+ "description": [
+  "Vinegar smell.",
+  "Pink adrenaline.",
+  "Opened GTN.",
+  "Light-sensitive infusions."
+ ],
+ "terms": [
+  "smell of vinegar",
+  "pink or brown",
+  "Glyceryl trinitrate tablets lose potency",
+  "amphotericin"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Degraded?"
+ },
+ "arms": [
+  {
+   "label": "Aspirin: vinegar",
+   "dir": 45
+  },
+  {
+   "label": "Adrenaline: pink",
+   "dir": 135
+  },
+  {
+   "label": "GTN: once opened",
+   "dir": 225
+  },
+  {
+   "label": "Nitroprusside: light",
+   "dir": 315
+  }
+ ]
+}

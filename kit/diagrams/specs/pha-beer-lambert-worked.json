@@ -1,0 +1,100 @@
+{
+ "id": "pha-beer-lambert-worked",
+ "renderer": "graph",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Spectroscopy in pharmaceutical analysis",
+ "title": "A UV calibration line",
+ "caption": "Illustrative: absorbance is proportional to concentration in the working range (about 0.2 to 0.8).",
+ "alt": "Absorbance against concentration (mg/L) for a 1 cm cell, a straight line through the origin with slope 0.05 per mg/L. A sample reading 0.6 corresponds to 12 mg/L.",
+ "description": [
+  "A = εcl.",
+  "Straight line.",
+  "0.6 → 12 mg/L."
+ ],
+ "terms": [
+  "A = εcl",
+  "λmax",
+  "about 0.2 to 0.8"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   20
+  ],
+  "y": [
+   0,
+   1
+  ]
+ },
+ "ticks": [
+  [
+   4,
+   8,
+   12,
+   16,
+   20
+  ],
+  [
+   0.2,
+   0.4,
+   0.6,
+   0.8,
+   1
+  ]
+ ],
+ "grid": [
+  2,
+  0.1
+ ],
+ "height": [
+  280,
+  260
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "concentration (mg/L)",
+  "absorbance"
+ ],
+ "curves": [
+  {
+   "expr": "0.05*x",
+   "domain": [
+    0,
+    20
+   ],
+   "colour": "a1",
+   "width": 3
+  }
+ ],
+ "points": [
+  {
+   "x": 12,
+   "y": 0.6,
+   "label": "sample: A 0.6 → 12 mg/L",
+   "anchor": "start",
+   "dx": 8,
+   "dy": 14,
+   "colour": "a2"
+  }
+ ],
+ "marks": [
+  {
+   "x": 12,
+   "to": 0.6
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "0.05*x",
+   "x": 12,
+   "between": [
+    0.59,
+    0.61
+   ],
+   "name": "sample"
+  }
+ ]
+}

@@ -183443,5 +183443,2105 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "pha-acid-base-rules": {
+  "title": "Acid or base: which form where",
+  "caption": "Choose salts to match: sodium salts for weak acids, hydrochloride salts for weak bases.",
+  "alt": "A grid. Weak acid (aspirin, ibuprofen, warfarin, furosemide): un-ionised when pH < pKa, ionised when pH > pKa; sodium salts. Weak base (morphine, amitriptyline, propranolol): ionised when pH < pKa, un-ionised when pH > pKa; hydrochloride salts.",
+  "description": [
+   "Acid: ionised above pKa.",
+   "Base: ionised below pKa.",
+   "Salts: Na for acids, HCl for bases."
+  ],
+  "course": "pharmacy",
+  "lesson": "Acids, bases and pKa",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Acids, bases and pKa"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-analysis-questions": {
+  "title": "Four questions analysis answers",
+  "caption": "Together they confirm a batch meets its specification.",
+  "alt": "Identity: is it the right substance (IR, retention time)? Assay: how much (titration, UV, HPLC)? Purity: related substances by HPLC, residual solvents by GC, water by Karl Fischer. Performance: dissolution, uniformity of content, disintegration.",
+  "description": [
+   "Identity.",
+   "Assay.",
+   "Purity.",
+   "Performance."
+  ],
+  "course": "pharmacy",
+  "lesson": "Pharmaceutical analysis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Pharmaceutical analysis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-batch-release": {
+  "title": "From batch to patient",
+  "caption": "Out-of-specification results must be investigated before release.",
+  "alt": "A chain: manufactured under GMP (the Orange Guide); QC tests raw materials, in-process samples and finished batch against the specification (BP or Ph. Eur. monograph); the QP certifies the batch for release; distribution; if a defect appears, an MHRA drug alert or recall.",
+  "description": [
+   "GMP.",
+   "QC against spec.",
+   "QP certifies.",
+   "Release.",
+   "Alerts, recalls."
+  ],
+  "course": "pharmacy",
+  "lesson": "Quality control and pharmacopoeias",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Quality control and pharmacopoeias"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-beer-lambert-worked": {
+  "title": "A UV calibration line",
+  "caption": "Illustrative: absorbance is proportional to concentration in the working range (about 0.2 to 0.8).",
+  "alt": "Absorbance against concentration (mg/L) for a 1 cm cell, a straight line through the origin with slope 0.05 per mg/L. A sample reading 0.6 corresponds to 12 mg/L.",
+  "description": [
+   "A = εcl.",
+   "Straight line.",
+   "0.6 → 12 mg/L."
+  ],
+  "course": "pharmacy",
+  "lesson": "Spectroscopy in pharmaceutical analysis",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Spectroscopy in pharmaceutical analysis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "sample",
+    "ok": true,
+    "detail": "0.05*x at 12 = 0.6; expected 0.59–0.61"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "pha-benzo-choice": {
+  "title": "Choosing a benzodiazepine",
+  "caption": "All cause dependence and add to opioid and alcohol sedation.",
+  "alt": "Three uses. Temazepam: short acting, hypnotic, little next-day sedation. Diazepam: long acting, for alcohol withdrawal, muscle spasm, tapering. Lorazepam or oxazepam: 3-hydroxy, direct glucuronidation, preferred in hepatic impairment and older people.",
+  "description": [
+   "Temazepam: hypnotic.",
+   "Diazepam: long.",
+   "3-OH: liver disease."
+  ],
+  "course": "pharmacy",
+  "lesson": "Benzodiazepine chemistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Benzodiazepine chemistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-beta-blocker-sar": {
+  "title": "From isoprenaline to bisoprolol",
+  "caption": "Each step kept the secondary amine and the hydroxyl needed to bind beta-adrenoceptors.",
+  "alt": "A chain: adrenaline; a larger N-substituent gives beta selectivity (isoprenaline, salbutamol); an aryloxypropanolamine chain and new aromatic ring give an antagonist (propranolol); changed ring substituents give cardioselective drugs (atenolol, bisoprolol).",
+  "description": [
+   "Adrenaline.",
+   "Bigger N-group: isoprenaline.",
+   "Aryloxypropanolamine: propranolol.",
+   "Ring changes: atenolol, bisoprolol."
+  ],
+  "course": "pharmacy",
+  "lesson": "Structure-activity relationships",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Structure-activity relationships"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-beta-lactam-action": {
+  "title": "How the ring kills, and how bacteria resist",
+  "caption": "Clavulanic acid and tazobactam protect the ring from beta-lactamases.",
+  "alt": "A chain: strained beta-lactam ring; acylates the serine of penicillin-binding proteins; cell wall cross-linking blocked; cell lysis. Resistance: beta-lactamases hydrolyse the ring first.",
+  "description": [
+   "Strained ring.",
+   "Acylates PBP serine.",
+   "No cross-links.",
+   "Lysis."
+  ],
+  "course": "pharmacy",
+  "lesson": "Beta-lactam chemistry",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Beta-lactam chemistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-beta-lactam-family": {
+  "title": "The beta-lactam family",
+  "caption": "Ring strain makes the amide reactive: it acylates the serine of PBPs.",
+  "alt": "Four classes sharing the beta-lactam ring. Penicillins: fused to a five-membered thiazolidine ring. Cephalosporins: fused to a six-membered dihydrothiazine ring. Carbapenems. Monobactams.",
+  "description": [
+   "Penicillins: 5-ring.",
+   "Cephalosporins: 6-ring.",
+   "Carbapenems.",
+   "Monobactams."
+  ],
+  "course": "pharmacy",
+  "lesson": "Beta-lactam chemistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Beta-lactam chemistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-beta-lactam-practice": {
+  "title": "Chemistry in the dispensary",
+  "caption": "A careful allergy history matters: cephalosporin cross-reactivity is low but higher with similar side chains.",
+  "alt": "Four points. Benzylpenicillin is destroyed by stomach acid; phenoxymethylpenicillin is acid stable. Flucloxacillin's bulky side chain resists staphylococcal penicillinase. Reconstituted amoxicillin and co-amoxiclav hydrolyse: short expiry, often refrigerated. Opened rings form penicilloyl groups that trigger allergy.",
+  "description": [
+   "Pen V: acid stable.",
+   "Fluclox: bulky.",
+   "Suspensions: short expiry.",
+   "Penicilloyl: allergy."
+  ],
+  "course": "pharmacy",
+  "lesson": "Beta-lactam chemistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Beta-lactam chemistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-bioisostere-examples": {
+  "title": "Bioisosteres in real drugs",
+  "caption": "A group that mimics one property may differ in others that matter.",
+  "alt": "Four swaps. Carboxylic acid to tetrazole (losartan): still acidic, more lipophilic, stable. H to F: blocks oxidation. Ester to amide (procaine to procainamide): slower hydrolysis, longer action. H to F on uracil (5-fluorouracil): accepted by enzymes, then blocks DNA synthesis.",
+  "description": [
+   "COOH → tetrazole.",
+   "H → F.",
+   "Ester → amide.",
+   "5-FU."
+  ],
+  "course": "pharmacy",
+  "lesson": "Bioisosteres",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Bioisosteres"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "15 of 15 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-bioisostere-kinds": {
+  "title": "Classical and non-classical",
+  "caption": "The replacement must keep the pharmacophore's essential features.",
+  "alt": "Two kinds. Classical: similar size and valency (F for H, NH for O, S for CH=CH). Non-classical: different atoms that mimic key properties (tetrazole for carboxylic acid).",
+  "description": [
+   "Classical: size, valency.",
+   "Non-classical: mimic properties."
+  ],
+  "course": "pharmacy",
+  "lesson": "Bioisosteres",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Bioisosteres"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-chrom-techniques": {
+  "title": "Which chromatography",
+  "caption": "Reversed-phase HPLC: polar compounds elute first.",
+  "alt": "Three techniques. Reversed-phase HPLC: non-polar C18 stationary phase, polar mobile phase; assays and impurities. TLC: simple identity and impurity tests by Rf. GC: volatile compounds such as residual solvents.",
+  "description": [
+   "HPLC.",
+   "TLC.",
+   "GC."
+  ],
+  "course": "pharmacy",
+  "lesson": "Chromatography",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Chromatography"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-chromatogram-reading": {
+  "title": "Reading an HPLC chromatogram",
+  "caption": "Good separation needs a resolution of at least 1.5 between neighbouring peaks.",
+  "alt": "Three readings. Retention time: matches a reference standard, so identity. Peak area: proportional to concentration, so assay. Extra peaks: impurities measured against limits. Before analysis: system suitability (resolution, symmetry, repeatability).",
+  "description": [
+   "Time: identity.",
+   "Area: amount.",
+   "Extra peaks: impurities."
+  ],
+  "course": "pharmacy",
+  "lesson": "Chromatography",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Chromatography"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-codeine-metabolisers": {
+  "title": "Codeine and CYP2D6 status",
+  "caption": "UK: codeine is contraindicated for pain in children under 12 and in breastfeeding mothers.",
+  "alt": "Three outcomes of the same dose. Poor metabolisers: little morphine, little benefit. Normal metabolisers: expected effect. Ultra-rapid metabolisers: dangerous amounts of morphine.",
+  "description": [
+   "Poor: little effect.",
+   "Normal.",
+   "Ultra-rapid: toxicity."
+  ],
+  "course": "pharmacy",
+  "lesson": "Prodrugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Prodrugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-degradation-protect": {
+  "title": "Degradation and protection",
+  "caption": "Adrenaline that turns pink or brown has oxidised: don't use it.",
+  "alt": "Three pathways and protections. Hydrolysis (aspirin, procaine, penicillins): keep dry, buffer, supply as dry powder. Oxidation (adrenaline, phenols, thiols): antioxidants such as sodium metabisulfite, edetate, nitrogen headspace. Photolysis (nifedipine, sodium nitroprusside): amber glass, opaque packaging, light-protective covers.",
+  "description": [
+   "Hydrolysis: keep dry.",
+   "Oxidation: antioxidants.",
+   "Photolysis: amber glass."
+  ],
+  "course": "pharmacy",
+  "lesson": "Chemical degradation pathways",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Chemical degradation pathways"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "9 of 9 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-degradation-signs": {
+  "title": "Spotting degradation",
+  "caption": "Keep products in original packaging and check their appearance.",
+  "alt": "Degradation in the centre with four signs: aspirin smells of vinegar (hydrolysis); adrenaline turns pink or brown (oxidation); GTN tablets lose potency once opened (keep in original glass bottle); light-sensitive infusions (nitroprusside, amphotericin) need protection.",
+  "description": [
+   "Vinegar smell.",
+   "Pink adrenaline.",
+   "Opened GTN.",
+   "Light-sensitive infusions."
+  ],
+  "course": "pharmacy",
+  "lesson": "Chemical degradation pathways",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Chemical degradation pathways"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Aspirin: vinegar, Adrenaline: pink, GTN: once opened, Nitroprusside: light"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-diazepam-metabolism": {
+  "title": "Diazepam's long tail",
+  "caption": "Drugs with a 3-hydroxyl (lorazepam, oxazepam, temazepam) are glucuronidated directly, with no active metabolites.",
+  "alt": "A chain: diazepam; demethylated to desmethyldiazepam (nordazepam), active with a very long half-life; hydroxylated to oxazepam; glucuronidated and excreted.",
+  "description": [
+   "Diazepam.",
+   "Nordazepam: long t½.",
+   "Oxazepam.",
+   "Glucuronide."
+  ],
+  "course": "pharmacy",
+  "lesson": "Benzodiazepine chemistry",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Benzodiazepine chemistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-discovery-pipeline": {
+  "title": "Hit to candidate",
+  "caption": "A target product profile states the desired dose, route, frequency and safety margin.",
+  "alt": "A chain: hits from screening, fragments, natural products or computer design; a lead with reproducible activity; optimisation of potency, selectivity, ADME and toxicity (for example hERG); a candidate drug for preclinical and clinical development.",
+  "description": [
+   "Hit.",
+   "Lead.",
+   "Optimise.",
+   "Candidate."
+  ],
+  "course": "pharmacy",
+  "lesson": "Pharmacophores and lead optimisation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Pharmacophores and lead optimisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-expiry-types": {
+  "title": "Three kinds of expiry",
+  "caption": "Extemporaneous preparations have short expiries because full stability data are lacking.",
+  "alt": "Three expiries. Unopened shelf life: from ICH stability studies (long-term 25 °C / 60% RH; accelerated 40 °C / 75% RH for 6 months). In-use: after opening or reconstitution (7 or 14 days for some antibiotic suspensions; 28 days for many eye drops). Out of the fridge: reduced expiry as the manufacturer specifies.",
+  "description": [
+   "Unopened: stability studies.",
+   "In-use: 7, 14, 28 days.",
+   "Out of fridge: reduced."
+  ],
+  "course": "pharmacy",
+  "lesson": "Drug stability and shelf life",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Drug stability and shelf life"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-group-predicts": {
+  "title": "From a group to a practical problem",
+  "caption": "Spot the group, predict the problem.",
+  "alt": "Four predictions. Carboxylic acid: binds albumin and may be displaced by other acidic drugs. Phenol or catechol: oxidation, so protect from light. Ester: hydrolysis in liquid formulations. Basic amine: can form a soluble hydrochloride salt for injection.",
+  "description": [
+   "Acid → albumin binding.",
+   "Catechol → oxidation.",
+   "Ester → hydrolysis.",
+   "Amine → HCl salt."
+  ],
+  "course": "pharmacy",
+  "lesson": "Functional groups in drugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Functional groups in drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-groups-roles": {
+  "title": "Functional groups and what they do",
+  "caption": "Read a structure group by group to predict binding, solubility and metabolism.",
+  "alt": "Six groups. Hydroxyl: hydrogen bond donor and acceptor; phenols oxidise and are glucuronidated. Carboxylic acid: pKa about 3 to 5, ionised at plasma pH, forms salts. Amines: basic, protonated, ionic bond with aspartate. Esters and amides: acceptors; esters hydrolyse readily, amides more slowly. Aromatic rings: flat, lipophilic, pi-stacking. Halogens: more lipophilic, block metabolism.",
+  "description": [
+   "Hydroxyl.",
+   "Carboxylic acid.",
+   "Amine.",
+   "Ester, amide.",
+   "Aromatic ring.",
+   "Halogen."
+  ],
+  "course": "pharmacy",
+  "lesson": "Functional groups in drugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Functional groups in drugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-hh-worked": {
+  "title": "Henderson–Hasselbalch, worked",
+  "caption": "Decide which form is ionised before you subtract.",
+  "alt": "A chain for a weak acid with pKa 5.4 at pH 7.4: identify the ionised form (A− for an acid); subtract: pH − pKa = 2; ratio ionised to un-ionised = 10² = 100; percent ionised = 100 ÷ 101 × 100 ≈ 99%.",
+  "description": [
+   "Ionised form: A⁻.",
+   "pH − pKa = 2.",
+   "Ratio 100 : 1.",
+   "≈99% ionised."
+  ],
+  "course": "pharmacy",
+  "lesson": "Ionisation and the Henderson-Hasselbalch equation",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Ionisation and the Henderson-Hasselbalch equation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ion-trapping": {
+  "title": "Ion trapping",
+  "caption": "Only the un-ionised form crosses membranes, so total drug piles up where it ionises more.",
+  "alt": "Three uses. Urinary alkalinisation with sodium bicarbonate ionises salicylate and speeds its excretion in overdose. Acidic urine increases amphetamine excretion. Basic drugs concentrate in breast milk, which is slightly more acidic than plasma.",
+  "description": [
+   "Alkaline urine: salicylate out.",
+   "Acidic urine: amphetamine out.",
+   "Bases into breast milk."
+  ],
+  "course": "pharmacy",
+  "lesson": "Ionisation and the Henderson-Hasselbalch equation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Ionisation and the Henderson-Hasselbalch equation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-ionisation-curves": {
+  "title": "Ionisation against pH",
+  "caption": "At pH = pKa the drug is 50% ionised; each pH unit away changes the ratio tenfold.",
+  "alt": "Percent ionised against pH. A weak acid with pKa 3.5 (like aspirin) is un-ionised at low pH and becomes ionised as pH rises past 3.5. A weak base with pKa 9.5 is ionised at low pH and becomes un-ionised as pH rises past 9.5. Both cross 50% at their pKa.",
+  "description": [
+   "Acid: ionised above its pKa.",
+   "Base: ionised below its pKa.",
+   "50% at pH = pKa."
+  ],
+  "course": "pharmacy",
+  "lesson": "Acids, bases and pKa",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Acids, bases and pKa"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "acid 50% at pKa",
+    "ok": true,
+    "detail": "100/(1+10^(3.5-x)) at 3.5 = 50; expected 49.9–50.1"
+   },
+   {
+    "name": "one unit: 10:1",
+    "ok": true,
+    "detail": "100/(1+10^(3.5-x)) at 4.5 = 90.91; expected 90.5–91.5"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "pha-lipinski-worked": {
+  "title": "Will it be absorbed? Applying the rule",
+  "caption": "A screen, not a verdict: transporters, natural products and new modalities break it.",
+  "alt": "Count the rules broken. None or one: oral absorption plausible. More than one: is the drug carried by a transporter or a special formulation? If yes, may still work. If no, poor passive absorption likely.",
+  "description": [
+   "Count breaches.",
+   "0–1: plausible.",
+   ">1: transporter?"
+  ],
+  "course": "pharmacy",
+  "lesson": "Drug-likeness and Lipinski's rule of five",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Drug-likeness and Lipinski's rule of five"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "pha-lipinski": {
+  "title": "Lipinski's rule of five",
+  "caption": "Poor absorption is likely if more than one rule is broken.",
+  "alt": "Four cut-offs, all multiples of five: molecular weight over 500; log P over 5; more than 5 hydrogen bond donors; more than 10 hydrogen bond acceptors. Veber adds: polar surface area 140 Å² or less and 10 or fewer rotatable bonds.",
+  "description": [
+   "MW > 500.",
+   "Log P > 5.",
+   "Donors > 5.",
+   "Acceptors > 10."
+  ],
+  "course": "pharmacy",
+  "lesson": "Drug-likeness and Lipinski's rule of five",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Drug-likeness and Lipinski's rule of five"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-logp-logd": {
+  "title": "Log P or log D?",
+  "caption": "For a drug that ionises at body pH, log D at pH 7.4 is the better guide.",
+  "alt": "Two columns. Log P: octanol ÷ water for the un-ionised form only; a fixed number. Log D: includes ionised forms at a stated pH, usually 7.4; lower than log P for ionisable drugs. For an acid, log D falls as pH rises above the pKa; for a base, log D rises as pH increases.",
+  "description": [
+   "Log P: un-ionised only.",
+   "Log D: at a pH.",
+   "Acid: falls as pH rises.",
+   "Base: rises as pH rises."
+  ],
+  "course": "pharmacy",
+  "lesson": "Lipophilicity and partition coefficients",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Lipophilicity and partition coefficients"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-logp-scale": {
+  "title": "The log P scale",
+  "caption": "Most oral drugs sit between log P 1 and 4.",
+  "alt": "A scale of log P. Low (below about 0): very hydrophilic, poorly absorbed, injected (aminoglycosides). About 1 to 4: most oral drugs. High (above 5): poor water solubility, high protein binding, large Vd, accumulates in fat (amiodarone). Log P 3 means 1,000 times more in octanol than water.",
+  "description": [
+   "Low: aminoglycosides, injected.",
+   "1–4: most oral drugs.",
+   "High: amiodarone, in fat."
+  ],
+  "course": "pharmacy",
+  "lesson": "Lipophilicity and partition coefficients",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Lipophilicity and partition coefficients"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-morphine-sites": {
+  "title": "Morphine's key sites",
+  "caption": "The 6-hydroxyl is glucuronidated to active morphine-6-glucuronide, cleared by the kidneys.",
+  "alt": "Morphine in the centre with four sites: 3-phenol (binding; methylated in codeine); 6-alcohol (glucuronidation to M6G); tertiary amine (protonated, ionic bond with aspartate; swapping N-methyl for allyl gives naloxone); 3,6-acetylation gives diamorphine.",
+  "description": [
+   "3-phenol.",
+   "6-OH.",
+   "N-methyl amine.",
+   "Diacetylation."
+  ],
+  "course": "pharmacy",
+  "lesson": "Opioid chemistry",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Opioid chemistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "3-phenol, 6-OH, N-methyl amine, 3,6-diacetyl"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-opioid-variants": {
+  "title": "Small changes, different drugs",
+  "caption": "Naloxone is shorter acting than many opioids: repeat doses or infuse after methadone overdose.",
+  "alt": "Four modifications. Codeine (3-methyl): weak; needs CYP2D6 to morphine. Diamorphine (3,6-diacetyl): more lipophilic, enters brain faster. N-allyl: naloxone, naltrexone (antagonists); buprenorphine (partial agonist, binds tightly). Fentanyl: very lipophilic, potent; patches, buccal; accumulates in fat.",
+  "description": [
+   "Codeine.",
+   "Diamorphine.",
+   "Naloxone.",
+   "Fentanyl."
+  ],
+  "course": "pharmacy",
+  "lesson": "Opioid chemistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Opioid chemistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-optimise-tradeoffs": {
+  "title": "What lead optimisation balances",
+  "caption": "Adding lipophilic groups may raise potency but also metabolism, protein binding and hERG risk.",
+  "alt": "A lead in the centre with six properties tracked together: potency; selectivity; solubility; metabolic stability; permeability; early toxicity (hERG).",
+  "description": [
+   "Potency.",
+   "Selectivity.",
+   "Solubility.",
+   "Metabolic stability.",
+   "Permeability.",
+   "Toxicity."
+  ],
+  "course": "pharmacy",
+  "lesson": "Pharmacophores and lead optimisation",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Pharmacophores and lead optimisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Potency, Selectivity, Solubility, Metabolic stability, Permeability, Toxicity"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-pharmacopoeias": {
+  "title": "Pharmacopoeias",
+  "caption": "The BP is the UK's legally enforceable standard.",
+  "alt": "Three pharmacopoeias. British Pharmacopoeia: UK legal standard, incorporates Ph. Eur. monographs. European Pharmacopoeia. United States Pharmacopeia: USA and international. Monographs give identity, assay limits and impurities; appendices give methods such as dissolution.",
+  "description": [
+   "BP.",
+   "Ph. Eur.",
+   "USP.",
+   "Monographs and appendices."
+  ],
+  "course": "pharmacy",
+  "lesson": "Quality control and pharmacopoeias",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Quality control and pharmacopoeias"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-prodrug-reasons": {
+  "title": "Why use a prodrug",
+  "caption": "Activation is usually by esterases or CYP450 enzymes.",
+  "alt": "Five reasons. Absorption: enalapril to enalaprilat. Bioavailability: valaciclovir to aciclovir. Crossing barriers: levodopa to dopamine. Solubility for injection: fosphenytoin. Prolonged action: depot esters.",
+  "description": [
+   "Absorption.",
+   "Bioavailability.",
+   "Barriers.",
+   "Solubility.",
+   "Duration."
+  ],
+  "course": "pharmacy",
+  "lesson": "Prodrugs",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Prodrugs"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-sar-cycle": {
+  "title": "The SAR cycle",
+  "caption": "Change one feature at a time so you know what caused the effect.",
+  "alt": "A cycle: make an analogue changing one feature; test activity, selectivity and other properties; identify which groups are essential and which can change; design the next analogue.",
+  "description": [
+   "Make analogue.",
+   "Test.",
+   "Find essential groups.",
+   "Redesign."
+  ],
+  "course": "pharmacy",
+  "lesson": "Structure-activity relationships",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Structure-activity relationships"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Redesign → Make analogue"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-spectro-choose": {
+  "title": "Which technique for which question",
+  "caption": "NMR and MS are often combined with HPLC to identify unknown impurities.",
+  "alt": "Four techniques. UV-visible: chromophores; assays and dissolution. IR: functional groups (C=O near 1700, O-H near 3300 cm⁻¹); fingerprint for identity. NMR: arrangement of H and C; structure. Mass spectrometry: mass-to-charge; impurity identification.",
+  "description": [
+   "UV: how much.",
+   "IR: identity.",
+   "NMR: structure.",
+   "MS: mass."
+  ],
+  "course": "pharmacy",
+  "lesson": "Spectroscopy in pharmaceutical analysis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Spectroscopy in pharmaceutical analysis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-stereo-terms": {
+  "title": "Stereochemistry vocabulary",
+  "caption": "Receptors and enzymes are chiral, so enantiomers can behave differently.",
+  "alt": "Six terms. Enantiomers: non-superimposable mirror images, labelled R or S. Racemate: a 50:50 mixture. Diastereomers: stereoisomers that are not mirror images, with different physical properties. Eutomer: the more active enantiomer. Distomer: the less active. Single-enantiomer products: esomeprazole, escitalopram, levocetirizine.",
+  "description": [
+   "Enantiomer.",
+   "Racemate.",
+   "Diastereomer.",
+   "Eutomer.",
+   "Distomer.",
+   "Single enantiomer."
+  ],
+  "course": "pharmacy",
+  "lesson": "Stereochemistry and chirality",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Stereochemistry and chirality"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-steroid-mods": {
+  "title": "Modifying the corticosteroid skeleton",
+  "caption": "Hydrocortisone keeps mineralocorticoid activity; dexamethasone has almost none.",
+  "alt": "Four changes. 1,2 double bond in ring A (prednisolone): more glucocorticoid relative to mineralocorticoid activity. 9-alpha fluorine (dexamethasone, betamethasone, fludrocortisone): more potent. 16-methyl (dexamethasone, betamethasone): cancels most mineralocorticoid effect. C17 or C21 esters (betamethasone valerate, clobetasol propionate): more lipophilic, better skin penetration.",
+  "description": [
+   "1,2 double bond.",
+   "9α-fluorine.",
+   "16-methyl.",
+   "Esters."
+  ],
+  "course": "pharmacy",
+  "lesson": "Steroid chemistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Steroid chemistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-steroid-skeleton": {
+  "title": "The steroid skeleton",
+  "caption": "The rigid shape fits nuclear receptors that regulate gene transcription.",
+  "alt": "Four fused rings: A, B and C have six carbons; D has five. Substituents point alpha (below the plane) or beta (above).",
+  "description": [
+   "A, B, C: six carbons.",
+   "D: five.",
+   "Alpha below, beta above."
+  ],
+  "course": "pharmacy",
+  "lesson": "Steroid chemistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Steroid chemistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-t90-graph": {
+  "title": "First-order loss and t90",
+  "caption": "Illustrative: k = 0.0105 per day gives t90 = 0.105 ÷ k = 10 days.",
+  "alt": "Percent of drug remaining against days. A first-order solution with k = 0.0105 per day falls exponentially and reaches 90% at 10 days (t90). A suspension shows apparent zero-order loss, a straight line, because only dissolved drug degrades.",
+  "description": [
+   "First order: curve.",
+   "t90 = 0.105 ÷ k.",
+   "Suspension: straight line."
+  ],
+  "course": "pharmacy",
+  "lesson": "Drug stability and shelf life",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Drug stability and shelf life"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "t90",
+    "ok": true,
+    "detail": "100*exp(-0.0105*x) at 10 = 90.03; expected 89.9–90.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "pha-validation": {
+  "title": "ICH Q2 method validation",
+  "caption": "Accuracy is closeness to the truth; precision is closeness of repeats.",
+  "alt": "A validated method in the centre with six characteristics: accuracy; precision; specificity; linearity and range; limits of detection and quantification; robustness.",
+  "description": [
+   "Accuracy.",
+   "Precision.",
+   "Specificity.",
+   "Linearity.",
+   "LOD/LOQ.",
+   "Robustness."
+  ],
+  "course": "pharmacy",
+  "lesson": "Pharmaceutical analysis",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Pharmaceutical analysis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Accuracy, Precision, Specificity, Linearity, range, LOD, LOQ, Robustness"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "pha-warfarin-enantiomers": {
+  "title": "Warfarin's two enantiomers",
+  "caption": "Interacting drugs can affect the two forms differently.",
+  "alt": "Warfarin is given as a racemate. S-warfarin: more potent, metabolised mainly by CYP2C9. R-warfarin: less potent, metabolised by other enzymes.",
+  "description": [
+   "Racemate.",
+   "S: potent, CYP2C9.",
+   "R: other enzymes."
+  ],
+  "course": "pharmacy",
+  "lesson": "Stereochemistry and chirality",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/pharmacy/notes/u04.js: Stereochemistry and chirality"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

@@ -1,0 +1,46 @@
+{
+ "id": "pha-lipinski-worked",
+ "renderer": "decision-tree",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Drug-likeness and Lipinski's rule of five",
+ "title": "Will it be absorbed? Applying the rule",
+ "caption": "A screen, not a verdict: transporters, natural products and new modalities break it.",
+ "alt": "Count the rules broken. None or one: oral absorption plausible. More than one: is the drug carried by a transporter or a special formulation? If yes, may still work. If no, poor passive absorption likely.",
+ "description": [
+  "Count breaches.",
+  "0–1: plausible.",
+  ">1: transporter?"
+ ],
+ "terms": [
+  "more than one",
+  "passive",
+  "transporters",
+  "natural products"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "More than one rule broken?",
+   "yes": "b",
+   "no": "ok"
+  },
+  "b": {
+   "q": "Transporter or special formulation?",
+   "yes": "maybe",
+   "no": "poor"
+  },
+  "ok": {
+   "outcome": "Passive absorption plausible",
+   "tone": "good"
+  },
+  "maybe": {
+   "outcome": "May still be absorbed",
+   "tone": "neutral"
+  },
+  "poor": {
+   "outcome": "Poor absorption likely",
+   "tone": "warn"
+  }
+ }
+}

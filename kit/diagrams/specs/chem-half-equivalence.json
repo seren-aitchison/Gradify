@@ -62,5 +62,12 @@
    "type": "veq",
    "value": 25
   }
+ ],
+ "also": [
+  {
+   "course": "pharmacy",
+   "lesson": "Acids, bases and pKa",
+   "unit": "u04"
+  }
  ]
 }

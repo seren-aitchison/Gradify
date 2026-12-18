@@ -1,0 +1,40 @@
+{
+ "id": "pha-discovery-pipeline",
+ "renderer": "process",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Pharmacophores and lead optimisation",
+ "title": "Hit to candidate",
+ "caption": "A target product profile states the desired dose, route, frequency and safety margin.",
+ "alt": "A chain: hits from screening, fragments, natural products or computer design; a lead with reproducible activity; optimisation of potency, selectivity, ADME and toxicity (for example hERG); a candidate drug for preclinical and clinical development.",
+ "description": [
+  "Hit.",
+  "Lead.",
+  "Optimise.",
+  "Candidate."
+ ],
+ "terms": [
+  "Hits",
+  "lead",
+  "candidate drug",
+  "target product profile"
+ ],
+ "kind": "chain",
+ "steps": [
+  {
+   "label": "Hit",
+   "note": "HTS, fragments"
+  },
+  {
+   "label": "Lead",
+   "note": "reproducible"
+  },
+  {
+   "label": "Optimise",
+   "note": "potency, ADME, hERG"
+  },
+  {
+   "label": "Candidate"
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "pha-ionisation-curves",
+ "renderer": "graph",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Acids, bases and pKa",
+ "title": "Ionisation against pH",
+ "caption": "At pH = pKa the drug is 50% ionised; each pH unit away changes the ratio tenfold.",
+ "alt": "Percent ionised against pH. A weak acid with pKa 3.5 (like aspirin) is un-ionised at low pH and becomes ionised as pH rises past 3.5. A weak base with pKa 9.5 is ionised at low pH and becomes un-ionised as pH rises past 9.5. Both cross 50% at their pKa.",
+ "description": [
+  "Acid: ionised above its pKa.",
+  "Base: ionised below its pKa.",
+  "50% at pH = pKa."
+ ],
+ "terms": [
+  "50% ionised",
+  "weak acid",
+  "weak base",
+  "Each pH unit away from the pKa"
+ ],
+ "labelHalo": true,
+ "range": {
+  "x": [
+   0,
+   14
+  ],
+  "y": [
+   0,
+   100
+  ]
+ },
+ "ticks": [
+  [
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14
+  ],
+  [
+   25,
+   50,
+   75,
+   100
+  ]
+ ],
+ "grid": [
+  1,
+  25
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "pH",
+  "% ionised"
+ ],
+ "curves": [
+  {
+   "expr": "100/(1+10^(3.5-x))",
+   "domain": [
+    0,
+    14
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "weak acid, pKa 3.5",
+   "labelAt": [
+    5.2,
+    90
+   ]
+  },
+  {
+   "expr": "100/(1+10^(x-9.5))",
+   "domain": [
+    0,
+    14
+   ],
+   "colour": "a2",
+   "width": 3,
+   "label": "weak base, pKa 9.5",
+   "labelAt": [
+    11.6,
+    70
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 3.5,
+   "y": 50,
+   "colour": "a1"
+  },
+  {
+   "x": 9.5,
+   "y": 50,
+   "colour": "a2"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "100/(1+10^(3.5-x))",
+   "x": 3.5,
+   "between": [
+    49.9,
+    50.1
+   ],
+   "name": "acid 50% at pKa"
+  },
+  {
+   "type": "value",
+   "expr": "100/(1+10^(3.5-x))",
+   "x": 4.5,
+   "between": [
+    90.5,
+    91.5
+   ],
+   "name": "one unit: 10:1"
+  }
+ ]
+}

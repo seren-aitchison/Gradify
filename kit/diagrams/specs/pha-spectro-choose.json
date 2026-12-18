@@ -1,0 +1,57 @@
+{
+ "id": "pha-spectro-choose",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Spectroscopy in pharmaceutical analysis",
+ "title": "Which technique for which question",
+ "caption": "NMR and MS are often combined with HPLC to identify unknown impurities.",
+ "alt": "Four techniques. UV-visible: chromophores; assays and dissolution. IR: functional groups (C=O near 1700, O-H near 3300 cm⁻¹); fingerprint for identity. NMR: arrangement of H and C; structure. Mass spectrometry: mass-to-charge; impurity identification.",
+ "description": [
+  "UV: how much.",
+  "IR: identity.",
+  "NMR: structure.",
+  "MS: mass."
+ ],
+ "terms": [
+  "UV-visible",
+  "Infrared",
+  "fingerprint region",
+  "Nuclear magnetic resonance",
+  "Mass spectrometry"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 96,
+ "blocks": [
+  {
+   "label": "UV-visible",
+   "note": "assay, dissolution",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Infrared",
+   "note": "identity: fingerprint",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "NMR",
+   "note": "structure",
+   "col": 0,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Mass spectrometry",
+   "note": "m/z; impurities",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

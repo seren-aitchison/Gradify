@@ -1,0 +1,48 @@
+{
+ "id": "pha-benzo-choice",
+ "renderer": "blocks",
+ "course": "pharmacy",
+ "unit": "u04",
+ "lesson": "Benzodiazepine chemistry",
+ "title": "Choosing a benzodiazepine",
+ "caption": "All cause dependence and add to opioid and alcohol sedation.",
+ "alt": "Three uses. Temazepam: short acting, hypnotic, little next-day sedation. Diazepam: long acting, for alcohol withdrawal, muscle spasm, tapering. Lorazepam or oxazepam: 3-hydroxy, direct glucuronidation, preferred in hepatic impairment and older people.",
+ "description": [
+  "Temazepam: hypnotic.",
+  "Diazepam: long.",
+  "3-OH: liver disease."
+ ],
+ "terms": [
+  "temazepam",
+  "alcohol withdrawal",
+  "hepatic impairment",
+  "lorazepam"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 130,
+ "blocks": [
+  {
+   "label": "Temazepam",
+   "note": "short: hypnotic",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Diazepam",
+   "note": "long: withdrawal, spasm, taper",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Lorazepam, oxazepam",
+   "note": "3-OH: liver disease, elderly",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}
