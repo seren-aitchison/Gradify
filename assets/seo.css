@@ -1177,3 +1177,14 @@ main.seo .topic-exam .ex-from { font-size: 13px; color: rgba(var(--ink-rgb), .7)
 :root:not(#gl) main.seo ul.fit-list > li:has(.fit-aligned) { --fk: #4641ff; }
 :root:not(#gl) main.seo ul.fit-list > li:has(.fit-gradify) { --fk: #c42a8c; }
 :root[data-theme="dark"]:not(#gl) main.seo ul.fit-list .fit { color: color-mix(in srgb, var(--fk) 45%, #fff); }
+
+/* Tool pages finish: the tool is a white card with an indigo edge and ledge, fields are white with a fine border and a focus ring,
+   and the result card carries a soft accent edge. */
+:root:not(#gl) main.seo .tool { background: var(--tile, #fff); border: 1px solid color-mix(in srgb, #4641ff 26%, var(--tile-edge, #ddd)); box-shadow: 0 2px 0 color-mix(in srgb, #4641ff 20%, rgba(22, 22, 48, .08)), 0 10px 28px rgba(22, 22, 48, .05); }
+:root:not(#gl) main.seo .tool :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), select, textarea) { background: var(--tile, #fff); border: 1px solid var(--tile-edge, rgba(22, 22, 48, .14)); border-radius: 12px; box-shadow: inset 0 1px 0 rgba(22, 22, 48, .03); }
+:root:not(#gl) main.seo .tool :is(input, select, textarea):focus-visible { outline: none; border-color: #4641ff; box-shadow: 0 0 0 3px rgba(70, 65, 255, .18); }
+:root:not(#gl) main.seo .tool textarea::placeholder { color: var(--sub); opacity: .8; }
+:root:not(#gl) main.seo .tool .result { background: color-mix(in srgb, #4641ff 3%, var(--tile, #fff)); border: 1px solid color-mix(in srgb, #f055dd 24%, var(--tile-edge, #ddd)); box-shadow: 0 2px 0 color-mix(in srgb, #f055dd 16%, transparent); }
+:root[data-theme="dark"]:not(#gl) main.seo .tool { box-shadow: 0 2px 0 color-mix(in srgb, #4641ff 35%, transparent); }
+:root[data-theme="dark"]:not(#gl) main.seo .tool :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), select, textarea) { background: rgba(255, 250, 246, .05); }
+:root[data-theme="dark"]:not(#gl) main.seo .tool .result { background: rgba(255, 250, 246, .03); }

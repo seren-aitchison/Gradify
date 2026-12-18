@@ -3000,3 +3000,20 @@ html.onb .app-body main#view, html.onb body.app-body main#view { background: non
 :root:not(#gl) .pw-form .pw-links { display: flex; justify-content: center; margin: 4px 0 0; }
 :root:not(#gl) .pw-form .pw-switch { border: 0 !important; background: none !important; box-shadow: none !important; color: var(--g-accent, #4641ff) !important; font-weight: 650; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: color-mix(in srgb, var(--g-accent, #4641ff) 40%, transparent); }
 :root[data-theme="dark"]:not(#gl) .pw-form .pw-switch { color: color-mix(in srgb, var(--g-accent, #8b87ff) 55%, #fff) !important; }
+
+/* App coloured edges: the app's cards take a colour from the accent range in a tinted hairline and a 2px ledge, as the
+   Explore picker and the public card grids do. The colour cycles down a screen so neighbours differ. */
+:root:not(#gl) main .panel.glass:not(.plus-lock):not(.g-action) { --pk: #4641ff; border: 1px solid color-mix(in srgb, var(--pk) 26%, var(--line, #ddd)) !important; box-shadow: 0 2px 0 color-mix(in srgb, var(--pk) 20%, rgba(22, 22, 48, .08)), 0 6px 18px rgba(22, 22, 48, .04) !important; }
+:root:not(#gl) main .panel.glass:not(.plus-lock):not(.g-action):nth-child(5n+2) { --pk: #ff4d6d; }
+:root:not(#gl) main .panel.glass:not(.plus-lock):not(.g-action):nth-child(5n+3) { --pk: #0fa889; }
+:root:not(#gl) main .panel.glass:not(.plus-lock):not(.g-action):nth-child(5n+4) { --pk: #ff6a1a; }
+:root:not(#gl) main .panel.glass:not(.plus-lock):not(.g-action):nth-child(5n+5) { --pk: #8a5cff; }
+:root[data-theme="dark"]:not(#gl) main .panel.glass:not(.plus-lock):not(.g-action) { box-shadow: 0 2px 0 color-mix(in srgb, var(--pk) 34%, transparent) !important; }
+/* Wallet: the record buttons keep their icon at icon size */
+:root:not(#gl) .pp-actions .pp-btn { display: inline-flex; align-items: center; gap: 8px; }
+:root:not(#gl) .pp-btn > svg { flex: none; width: 18px; height: 18px; }
+/* Card stack: on a wide screen the card is not a phone-height poster with an empty top */
+@media (min-width: 900px) { :root:not(#gl) .cstack { min-height: 0; } :root:not(#gl) .pcard { min-height: 340px; } }
+:root:not(#gl) .w-compass { grid-column: 1 / -1; }
+/* Progress: the XP count and the shortcut key keep 4.5:1 on their tinted chips */
+:root:not([data-theme="dark"]):not(#gl) :is(.dt-player > small, .dt-kbtn > kbd) { color: #55555c; }
