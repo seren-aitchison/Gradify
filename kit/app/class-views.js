@@ -15,7 +15,8 @@ import { qrSvg } from "../wallet/qr.js";
 import { confetti } from "../live/confetti.js";
 import { cue } from "../live/sounds.js";
 import { haptic } from "../native/bridge.js";
-import { confirmDestructive } from "../ui/overlay.js";
+import { confirmDestructive, askText as askTextBox } from "../ui/overlay.js";
+const askText = (title, label) => askTextBox({ title, label, confirm: "Send", multiline: true });
 import { CSS } from "./live-views.js";   // the live quiz's look (tiles, big text, rainbow bar), shared
 const ok = (title, body, confirm) => confirmDestructive({ title, body, confirm });
 
@@ -24,7 +25,7 @@ const chip = (st) => (CHIPS[st] ? `<span class="cl-chip ${CHIPS[st][1]}">${CHIPS
 const btn = (label, attrs = "", primary = false) => `<button ${/\btype=/.test(attrs ?? "") ? "" : 'type="button" '}class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
 const head = (title, back = "#/cards") => `<header class="sup-head"><a class="sup-back" href="${back}" aria-label="Back">${icon("x")}</a><span class="kicker">${icon("people")}${esc(title)}</span></header>`;
 const joinLink = (code) => `${publicOrigin()}${inApp() ? "/" : location.pathname.replace(/[^/]*$/, "")}app.html#/class/join/${code}`;
-const REASONS = { "signed out": "Sign in to run a class.", limit: "That's the limit for now. Archive a class you've finished with, then try again.", name: "Give it a name.", "too few": "A task needs at least three cards.", full: "That class is full (60 students).", missing: "That class code isn't right, or the class has finished.", offline: "Classes need Gradify's online service, which isn't available here.", "not yours": "That isn't one of your classes.", rude_name: "Please pick a friendlier name. Your teacher and class will see it.", few: "The class hasn't missed enough cards yet (at least three different ones).", marked: "That answer has been marked, so it can't be changed.", written: "Add a question (at least a few words), a mark scheme, and the marks (1 to 50).", empty: "Write something first.", "too many": "You have a few questions waiting already. Your teacher will answer them soon.", locked: "This class isn't taking new students right now. Ask your teacher." };
+const REASONS = { meta: "Add a subject and a year first (under Share).", personal: "Remove email addresses, phone numbers and handles: shared tasks can't contain contact details.", copyright: "It looks like it includes copyrighted material (a paid guide or past paper). Only share what you wrote yourself.", "signed out": "Sign in to run a class.", limit: "That's the limit for now. Archive a class you've finished with, then try again.", name: "Give it a name.", "too few": "A task needs at least three cards.", full: "That class is full (60 students).", missing: "That class code isn't right, or the class has finished.", offline: "Classes need Gradify's online service, which isn't available here.", "not yours": "That isn't one of your classes.", rude_name: "Please pick a friendlier name. Your teacher and class will see it.", few: "The class hasn't missed enough cards yet (at least three different ones).", marked: "That answer has been marked, so it can't be changed.", written: "Add a question (at least a few words), a mark scheme, and the marks (1 to 50).", empty: "Write something first.", "too many": "You have a few questions waiting already. Your teacher will answer them soon.", locked: "This class isn't taking new students right now. Ask your teacher." };
 const say = (r, fallback = "Something went wrong. Try again.") => REASONS[r?.reason] || fallback;
 async function anonClient() {
   if (!cloudConfigured() || !(await loadSupabase())) throw new Error(REASONS.offline);
@@ -52,8 +53,56 @@ export async function renderClasses(view, c, arg) {
   });
 }
 
+const YEARS = ["Year 7", "Year 8", "Year 9", "Year 10", "Year 11", "Year 12", "Year 13", "University"];
+const STATUS_TEXT = { private: "Private", pending: "Waiting for review", public: "Shared", rejected: "Not accepted" };
+export async function libraryBox(api, id, tpls, again, root = document) {
+  const $ = (q) => root.querySelector(q);
+  const box = $("#cl-libbox"); if (!box) return;
+  const opts = (arr, cur) => `<option value="">Any</option>${arr.map((v) => `<option${v === cur ? " selected" : ""}>${esc(v)}</option>`).join("")}`;
+  const mine = tpls.map((x) => `<li class="panel glass"><b>${esc(x.title)}</b> <span class="cl-chip">${esc(STATUS_TEXT[x.status] || x.status)}</span>${x.note ? ` <span class="sub">${esc(x.note)}</span>` : ""}${x.status === "public" ? ` <span class="sub">used ${x.uses} time${x.uses === 1 ? "" : "s"}</span>` : ""}
+    <details><summary>Share details</summary><form data-meta="${esc(x.id)}"><label class="field"><span>Subject</span><input name="subject" maxlength="40" value="${esc(x.subject || "")}" placeholder="Biology"></label>
+      <label class="field"><span>Year</span><select name="year">${opts(YEARS, x.year)}</select></label><label class="field"><span>Topic</span><input name="topic" maxlength="80" value="${esc(x.topic || "")}" placeholder="Cell transport"></label>
+      <label class="field"><span>Exam board (optional)</span><input name="board" maxlength="30" value="${esc(x.board || "")}" placeholder="AQA"></label>
+      <label class="field"><span>Description</span><textarea name="description" rows="2" maxlength="400">${esc(x.description || "")}</textarea></label>
+      <label class="field"><span>Shown as</span><input name="author" maxlength="40" value="${esc(x.author || "")}" placeholder="A Gradify teacher"></label>
+      <p>${btn("Save details", 'type="submit"')} ${x.status === "private" || x.status === "rejected" ? btn("Offer to all teachers", 'data-share="1"', true) : btn("Make private", 'data-share="0"')}</p>
+      <p class="sub">Shared tasks are checked by a person before anyone else sees them. Don\'t include contact details or other people\'s copyrighted material.</p></form></details></li>`).join("");
+  box.innerHTML = `<form id="cl-libq"><label class="field"><span>Search</span><input name="q" maxlength="60" placeholder="osmosis"></label>
+    <label class="field"><span>Subject</span><input name="subject" maxlength="40"></label><label class="field"><span>Year</span><select name="year">${opts(YEARS)}</select></label>
+    <label class="field"><span>Exam board</span><input name="board" maxlength="30"></label>
+    <label class="field"><span>Kind</span><select name="mode"><option value="">Any</option><option value="cards">Cards</option><option value="quiz">Quiz</option><option value="game">Game</option><option value="exam">Exam</option><option value="written">Written</option></select></label>
+    <p>${btn("Search", 'type="submit"', true)}</p></form><div id="cl-libres" aria-live="polite"></div>
+    <h4>Your templates</h4>${mine ? `<ul class="cl-list">${mine}</ul>` : `<p class="sub">Save a task as a template (Edit tasks) to share it.</p>`}<p id="cl-libmsg" class="sub" role="status"></p><div id="cl-libmod"></div>`;
+  const msg = (t) => { $("#cl-libmsg").textContent = t; };
+  let found = [];
+  const draw = () => { $("#cl-libres").innerHTML = found.length ? `<ul class="cl-list">${found.map((x, i) => `<li class="panel glass"><b>${esc(x.title)}</b> <span class="sub">${esc(x.subject || "")} · ${esc(x.year || "")}${x.topic ? ` · ${esc(x.topic)}` : ""}${x.board ? ` · ${esc(x.board)}` : ""} · ${x.cards} cards · by ${esc(x.author)} · used ${x.uses}</span>${x.description ? `<p class="sub">${esc(x.description)}</p>` : ""}
+    <p>${btn("Set in this class", `data-use="${i}"`, true)} ${btn("Save a copy", `data-copy="${i}"`)} ${x.mine ? "" : btn("Report", `data-rep="${i}"`)}</p></li>`).join("")}</ul>` : `<p class="sub">Nothing found. Try fewer filters.</p>`; };
+  $("#cl-libq").onsubmit = async (e) => { e.preventDefault(); const f = e.target; found = await api.libSearch({ q: f.q.value, subject: f.subject.value, year: f.year.value, board: f.board.value, mode: f.mode.value }); draw(); };
+  box.onclick = async (e) => {
+    const g = (a) => { const b = e.target.closest(`[${a}]`); return b ? found[+b.getAttribute(a)] : null; };
+    const u = g("data-use"), cp = g("data-copy"), rp = g("data-rep");
+    if (u) { const r = await api.libUse(u.id, id, null); if (r?.ok) return again(); msg(say(r)); }
+    else if (cp) { const r = await api.libSave(cp.id); if (r?.ok) return again(); msg(say(r)); }
+    else if (rp) { const why = await askText("Report this task", "What is wrong with it?"); if (why) { const r = await api.libReport(rp.id, why); msg(r?.ok ? "Thanks. A moderator will look if others report it too." : say(r)); } }
+    const sh = e.target.closest("[data-share]"); if (sh) { e.preventDefault(); const f = sh.closest("form"); await api.templateMeta(f.dataset.meta, Object.fromEntries(new FormData(f))); const r = await api.templateShare(f.dataset.meta, sh.dataset.share === "1"); if (r?.ok) return again(); msg(say(r)); }
+  };
+  box.onsubmit = async (e) => { const f = e.target.closest("form[data-meta]"); if (!f) return; e.preventDefault(); const r = await api.templateMeta(f.dataset.meta, Object.fromEntries(new FormData(f))); if (r?.ok) return again(); msg(say(r)); };
+  const q = await api.libQueue();
+  if (q?.ok && q.items.length) {
+    $("#cl-libmod").innerHTML = `<h4>For review (${q.items.length})</h4><ul class="cl-list">${q.items.map((x) => `<li class="panel glass"><b>${esc(x.title)}</b> <span class="sub">${esc(x.subject || "")} · ${esc(x.year || "")} · ${esc(x.mode)} · ${x.cards.length} cards</span><p class="sub">${esc(x.description || "")}</p>
+      <details><summary>Look at the cards</summary><ol>${x.cards.slice(0, 40).map((k) => `<li>${esc(k.front || "")} → ${esc(k.back || "")}</li>`).join("")}</ol></details>${x.reports.length ? `<p class="sub" role="alert">Reported: ${x.reports.map(esc).join("; ")}</p>` : ""}
+      <p>${btn("Approve", `data-appr="${esc(x.id)}"`, true)} ${btn("Reject", `data-rej="${esc(x.id)}"`)}</p></li>`).join("")}</ul>`;
+    $("#cl-libmod").onclick = async (e) => {
+      const a = e.target.closest("[data-appr]"), r = e.target.closest("[data-rej]"); if (!a && !r) return;
+      const note = r ? await askText("Reject", "Say what to fix (the teacher sees this).") : ""; if (r && !note) return;
+      const res = await api.libReview((a || r).dataset.appr || (a || r).dataset.rej, !!a, note); if (res?.ok) again(); else msg(say(res));
+    };
+  }
+}
+
 const SCHED_MODES = [["cards", "Flip the cards"], ["quiz", "Quiz"], ["game", "Game"]];
-async function scheduleBox(c, api, id, again, canEdit) {
+export async function scheduleBox(c, api, id, again, canEdit, root = document) {
+  const $ = (q) => root.querySelector(q);
   const f = $("#cl-schedf"), msg = $("#cl-schedmsg"); if (!f) return;
   const g = await api.schedule(id);
   if (!g?.ok) { msg.textContent = say(g); return; }
@@ -168,7 +217,8 @@ async function renderClass(view, c, api, id) {
     } catch (err) { msg.textContent = err.message || "Couldn't make the exam."; }
   });
   $("#cl-tpl").addEventListener("submit", async (e) => { e.preventDefault(); if (!e.target.t.value) return; const r = await api.useTemplate(e.target.t.value, id, e.target.due.value); if (r?.ok) renderClass(view, c, api, id); else $("#cl-tmsg").textContent = say(r); });
-  $("#cl-sched")?.addEventListener("toggle", (ev) => { if (ev.target.open && !ev.target.dataset.on) { ev.target.dataset.on = "1"; scheduleBox(c, api, id, () => renderClass(view, c, api, id), d.role !== "assistant"); } });
+  $("#cl-lib").addEventListener("toggle", (ev) => { if (ev.target.open && !ev.target.dataset.on) { ev.target.dataset.on = "1"; libraryBox(api, id, tpls, () => renderClass(view, c, api, id), view); } });
+  $("#cl-sched")?.addEventListener("toggle", (ev) => { if (ev.target.open && !ev.target.dataset.on) { ev.target.dataset.on = "1"; scheduleBox(c, api, id, () => renderClass(view, c, api, id), d.role !== "assistant", view); } });
   $("#cl-rev").addEventListener("submit", async (e) => { e.preventDefault(); const r = await api.revision(id, "", e.target.m.value, e.target.due.value); if (r?.ok) renderClass(view, c, api, id); else $("#cl-revmsg").textContent = say(r); });
   $("#cl-written").addEventListener("submit", async (e) => {
     e.preventDefault(); const f = e.target, r = await api.assignWritten(id, f.title.value, f.question.value, f.scheme.value, f.marks.value, f.due.value);

@@ -14,7 +14,7 @@ These are the audit items I did not build, because each one commits you legally,
 
 ## To do on the real Supabase project (reminder)
 Nothing below has been applied yet; this session couldn't reach the project. Run in this order:
-1. `supabase db push`: applies every pending migration, up to `20261231320000_retrieval_schedule.sql` (includes `20261231230000_delete_my_account.sql`).
+1. `supabase db push`: applies every pending migration, up to `20261231330000_teacher_library.sql` (includes `20261231230000_delete_my_account.sql`).
 2. `supabase functions deploy delete-account`.
 Until step 1 is done, the newest class screens (copy a class, opens-on date, student questions, game tasks) and "Delete my account" will show errors.
 
@@ -83,3 +83,12 @@ The activity log records task, student, feedback, setting and assistant changes 
 - **Levels per card, per class**, matched on the card's front text (case-insensitive). Intervals 2, 5, 10, 21, 42 days. A scheduled task is marked at the next run: if more than 40% of students who did it missed a card, it restarts (level 0, back tomorrow); otherwise it moves up a level. If nobody did the task, its cards are released to be chosen again.
 - Priority: cards the class has missed most, then lower levels. Needs at least 3 cards due and fewer than 30 tasks in the class.
 - Completion tracking uses the normal results screen: the task is tagged `scheduled`.
+
+## Shared teacher library
+
+- Built on the saved templates (one table), not a second copy of tasks: a template has a status of private, pending, public or rejected.
+- **Moderators are the same people as the student library** (`library_moderators`, added in the SQL editor). Nobody else can approve. Moderators see the queue in the "Teacher library" panel.
+- Checks before it is even queued: subject and year set, no email/phone/handle, no obvious copyright text (same idea as the student library). A person still reads everything before it is public.
+- Editing the details of a shared task sends it back to review. Three different teachers reporting a task hides it until a moderator looks again.
+- **Exam boards:** the board is only a label teachers type. Gradify does not ship any specification text or past-paper material; the copyright check blocks the obvious cases, and moderators reject the rest.
+- School-only collections need school accounts (roadmap phase 6) and are not built yet.

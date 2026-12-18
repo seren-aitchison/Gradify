@@ -37,7 +37,7 @@
 | Set a link (lesson, past paper, video) as a task | ✅ (file upload not yet) | P1 |
 | Tags (topic / spec point) on tasks, with average by tag | ✅ (a reusable question bank: see DECISIONS.md) | P0 |
 | AI: make a task from a topic, a spec point or an uploaded page; AI-generated variants for differentiation | 🟡 (AI study tools exist, not wired to tasks) | P1 |
-| Templates and a shared library of teacher-made sets (school-wide) | 🟡 (private templates: save any task, set it in any of your classes; school-wide sharing needs school accounts) | P1 |
+| Templates and a shared library of teacher-made sets (school-wide) | ✅ for all teachers (save any task as a template; add subject, year, topic, exam board and a description; offer it to every teacher after a moderator approves it; search and filter; set it in a class and edit there, or save a copy; report; three reports hide it for re-review). 🟡 school-only collections wait for school accounts | P1 |
 | Exam-board alignment: AQA, Edexcel, OCR, WJEC/Eduqas, CCEA, SQA tags on every task | ❌ | P0 UK |
 | Retrieval-practice scheduler (spaced, interleaved homework set automatically) | ✅ (switch on per class: frequency, size, style and days to do it; cards return after 2, 5, 10, 21 then 42 days; cards most of the class missed start again; most-missed come first; made the first time the teacher or a student opens the class once due, so no timer is needed; "Make one now" button) | P1 (our edge: FSRS) |
 
