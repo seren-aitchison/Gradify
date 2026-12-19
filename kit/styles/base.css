@@ -1250,3 +1250,6 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   background:
     linear-gradient(115deg, transparent 34%, var(--g-glint) 48%, transparent 62%) 0 0 / 260% 100% no-repeat,
     linear-gradient(115deg, #ff2e88 0%, #ffc400 22%, #ff6a00 44%, #4641ff 66%, #ff2e88 88%, #ffc400 100%) 0 0 / 220% 100%; }
+/* Active filter chip: the site colour as text, deepened (light) or lifted (dark) to clear 4.5:1 on its tint */
+:root:not([data-theme="dark"]):not(#gl) .cx-chips button[aria-pressed="true"] { color: color-mix(in srgb, var(--g-accent) 68%, #0d0d18); }
+:root[data-theme="dark"]:not(#gl) .cx-chips button[aria-pressed="true"] { color: color-mix(in srgb, var(--g-accent) 55%, #fff); }

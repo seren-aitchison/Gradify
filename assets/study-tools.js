@@ -334,7 +334,7 @@ const ICON = {
 const TOOLS = {
   degree(root) {
     const out = root.querySelector(".result"), w = root.querySelector("[name=w3]"), live = root.querySelector("[data-live]"), grid = root.querySelector("[data-mod-grid]"), list = root.querySelector(".rows");
-    const row = () => `<div class="row mod"><span class="row-sub" data-row-sub aria-hidden="true"></span><div class="f-name"><label>Module</label><input name="name" type="text" maxlength="60" autocomplete="off" placeholder="e.g. Organic Chemistry"></div><div class="f-mark"><label>Mark %</label><input name="mark" type="number" min="0" max="100" step="0.1" inputmode="decimal" placeholder="–" aria-describedby="mark-help"></div><div class="f-cr"><label>Credits</label><input name="credits" type="number" min="0" step="5" value="20" inputmode="numeric"></div><div class="f-yr"><label>Year</label><select name="year"><option value="2">Year 2</option><option value="3">Final</option></select></div><div class="f-due"><label>Due (if not marked)</label><input name="due" type="date"></div>${del}</div>`;
+    const row = () => `<div class="row mod"><span class="row-sub" data-row-sub aria-hidden="true"></span><div class="f-name"><label>Module</label><input aria-label="Module" name="name" type="text" maxlength="60" autocomplete="off" placeholder="e.g. Organic Chemistry"></div><div class="f-mark"><label>Mark %</label><input aria-label="Mark %" name="mark" type="number" min="0" max="100" step="0.1" inputmode="decimal" placeholder="–" aria-describedby="mark-help"></div><div class="f-cr"><label>Credits</label><input aria-label="Credits" name="credits" type="number" min="0" step="5" value="20" inputmode="numeric"></div><div class="f-yr"><label>Year</label><select aria-label="Year" name="year"><option value="2">Year 2</option><option value="3">Final</option></select></div><div class="f-due"><label>Due (if not marked)</label><input aria-label="Due (if not marked)" name="due" type="date"></div>${del}</div>`;
     let intel = null, subs = [];
     const pct1 = (n) => `${fmt(n)}%`;
     const dueText = (p) => p.days === null ? "No due date" : p.days < 0 ? `${-p.days} day${p.days === -1 ? "" : "s"} overdue` : p.days === 0 ? "Due today" : p.days === 1 ? "Due tomorrow" : `Due in ${p.days} days`;
@@ -429,10 +429,10 @@ const TOOLS = {
         <ul class="hb-list">${found.map((m, i) => `<li class="hb-mod${m.sure ? "" : " check"}" data-hb="${i}">
           <label class="hb-take"><input type="checkbox" data-k="take" ${m.dup || m.year === "1" ? "" : "checked"}><span class="sr-only">Add ${esc(m.name)}</span></label>
           <div class="hb-fields">
-            <div class="hb-name"><label>Module</label><input type="text" data-k="name" value="${esc(m.name)}" maxlength="60"></div>
-            <div><label>Credits</label><input type="number" data-k="credits" value="${m.credits ?? ""}" min="0" max="200" inputmode="numeric"></div>
-            <div><label>Year</label><select data-k="year"><option value="2"${m.year !== "3" ? " selected" : ""}>Year 2</option><option value="3"${m.year === "3" ? " selected" : ""}>Final year</option></select></div>
-            <div><label>Next deadline</label><input type="date" data-k="due" value="${esc(m.due)}"></div>
+            <div class="hb-name"><label>Module</label><input aria-label="Module" type="text" data-k="name" value="${esc(m.name)}" maxlength="60"></div>
+            <div><label>Credits</label><input aria-label="Credits" type="number" data-k="credits" value="${m.credits ?? ""}" min="0" max="200" inputmode="numeric"></div>
+            <div><label>Year</label><select aria-label="Year" data-k="year"><option value="2"${m.year !== "3" ? " selected" : ""}>Year 2</option><option value="3"${m.year === "3" ? " selected" : ""}>Final year</option></select></div>
+            <div><label>Next deadline</label><input aria-label="Next deadline" type="date" data-k="due" value="${esc(m.due)}"></div>
           </div>
           <p class="hb-meta">${m.code ? `<span class="hb-code">${esc(m.code)}</span>` : ""}${m.dup ? `<span class="hb-flag">Already in your tracker</span>` : !m.sure ? `<span class="hb-flag">Check this one</span>` : ""}${m.year === "1" ? `<span class="hb-flag">Year 1</span>` : ""} ${asmt(m)}</p>
           <p class="hb-from">From: “${esc(m.from)}”</p>
@@ -482,9 +482,9 @@ const TOOLS = {
           <label class="hb-take"><input type="checkbox" data-k="take"><span class="sr-only">Add ${esc(it.title)}</span></label>
           <p class="cx-title">${esc(it.title)}</p>
           <div class="cx-fields">
-            <div><label>Date</label><input type="date" data-k="date" value="${esc(it.date)}"></div>
-            <div><label>Module</label><select data-k="module">${opts(sel)}</select></div>
-            <div class="cx-new" data-cx-new${sel === "new" ? "" : " hidden"}><div><label>New module's name</label><input type="text" data-k="name" maxlength="60" value="${esc(bracket(it.title))}"></div><div><label>Year</label><select data-k="year"><option value="2">Year 2</option><option value="3">Final year</option></select></div></div>
+            <div><label>Date</label><input aria-label="Date" type="date" data-k="date" value="${esc(it.date)}"></div>
+            <div><label>Module</label><select aria-label="Module" data-k="module">${opts(sel)}</select></div>
+            <div class="cx-new" data-cx-new${sel === "new" ? "" : " hidden"}><div><label>New module's name</label><input aria-label="New module's name" type="text" data-k="name" maxlength="60" value="${esc(bracket(it.title))}"></div><div><label>Year</label><select aria-label="Year" data-k="year"><option value="2">Year 2</option><option value="3">Final year</option></select></div></div>
           </div>
           <p class="hb-meta"><span class="cx-kind">${it.kind === "exam" ? "Exam?" : "Deadline?"}</span>${it.time ? `${esc(it.time)} · ` : ""}${esc(cxDate(it.date))}${it.dup ? ` <span class="hb-flag">Already in your tracker</span>` : ""}${it.marked ? ` <span class="hb-flag">This module already has a mark</span>` : ""}${it.module == null ? ` <span class="hb-flag">Choose its module</span>` : ""}</p>
         </li>`; }).join("")}</ul>
@@ -652,7 +652,7 @@ const TOOLS = {
   },
   weighted(root) {
     const out = root.querySelector(".result");
-    const row = () => `<div class="row two"><div><label>Score %</label><input name="score" type="number" min="0" max="100" step="0.1" inputmode="decimal"></div><div><label>Weight %</label><input name="weight" type="number" min="0" max="100" step="1" inputmode="numeric"></div>${del}</div>`;
+    const row = () => `<div class="row two"><div><label>Score %</label><input aria-label="Score %" name="score" type="number" min="0" max="100" step="0.1" inputmode="decimal"></div><div><label>Weight %</label><input aria-label="Weight %" name="weight" type="number" min="0" max="100" step="1" inputmode="numeric"></div>${del}</div>`;
     rowsTool(root, "weighted", row, val, (rows) => {
       const r = weighted(rows);
       setNext(root, r && r.done < 100 ? `<a href="/tools/final-grade-calculator/">see what you need on what's left</a>.` : "");

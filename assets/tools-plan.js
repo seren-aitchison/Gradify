@@ -612,7 +612,7 @@ const TOOLS = {
     });
   },
   revtable(root) {
-    const row = () => `<div class="row"><div><label>Subject</label><input name="name" maxlength="40" placeholder="e.g. Biology"></div><div><label>Exam date</label><input name="date" type="date"></div><div><label>How hard 1–5</label><input name="difficulty" type="number" min="1" max="5" value="3"></div>${del}</div>`;
+    const row = () => `<div class="row"><div><label>Subject</label><input aria-label="Subject" name="name" maxlength="40" placeholder="e.g. Biology"></div><div><label>Exam date</label><input aria-label="Exam date" name="date" type="date"></div><div><label>How hard 1–5</label><input aria-label="How hard 1–5" name="difficulty" type="number" min="1" max="5" value="3"></div>${del}</div>`;
     const f = (n) => root.querySelector(`[name=${n}]`)?.value;
     let plan = null;
     rowsTool(root, "revtable", row, val, (rows) => {
@@ -761,7 +761,7 @@ const TOOLS = {
     root.querySelector("[data-ics]").addEventListener("click", () => download("gradify-deadline.ics", icsEvents(plan.milestones.map((m) => ({ date: m.by, title: m.name }))), "text/calendar"));
   },
   timetable(root) {
-    const row = () => `<div class="row"><div><label>Exam</label><input name="name" maxlength="40"></div><div><label>Date</label><input name="date" type="date"></div><div><label>Weight 1–5</label><input name="weight" type="number" min="1" max="5" value="3"></div><div><label>Difficulty 1–5</label><input name="difficulty" type="number" min="1" max="5" value="3"></div><button type="button" class="icon" data-del aria-label="Remove this exam">✕</button></div>`;
+    const row = () => `<div class="row"><div><label>Exam</label><input aria-label="Exam" name="name" maxlength="40"></div><div><label>Date</label><input aria-label="Date" name="date" type="date"></div><div><label>Weight 1–5</label><input aria-label="Weight 1–5" name="weight" type="number" min="1" max="5" value="3"></div><div><label>Difficulty 1–5</label><input aria-label="Difficulty 1–5" name="difficulty" type="number" min="1" max="5" value="3"></div><button type="button" class="icon" data-del aria-label="Remove this exam">✕</button></div>`;
     rowsTool(root, "timetable", row, val, (rows) => {
       const t = timetable(rows.map((r) => ({ ...r, date: r.date ? new Date(`${r.date}T00:00`) : null, weight: Number(r.weight), difficulty: Number(r.difficulty) })));
       if (!t.days.length) { out(root).textContent = "Add at least one exam with a future date."; return; }
@@ -785,7 +785,7 @@ const TOOLS = {
     });
   },
   prioritise(root) {
-    const row = () => `<div class="row"><div><label>Topic</label><input name="topic" maxlength="60"></div><div><label>Exam weight 1–5</label><input name="weight" type="number" min="1" max="5" value="3"></div><div><label>Confidence 1–5</label><input name="conf" type="number" min="1" max="5" value="3"></div><button type="button" class="icon" data-del aria-label="Remove this topic">✕</button></div>`;
+    const row = () => `<div class="row"><div><label>Topic</label><input aria-label="Topic" name="topic" maxlength="60"></div><div><label>Exam weight 1–5</label><input aria-label="Exam weight 1–5" name="weight" type="number" min="1" max="5" value="3"></div><div><label>Confidence 1–5</label><input aria-label="Confidence 1–5" name="conf" type="number" min="1" max="5" value="3"></div><button type="button" class="icon" data-del aria-label="Remove this topic">✕</button></div>`;
     rowsTool(root, "prioritise", row, val, (rows) => {
       const p = prioritise(rows), li = (l) => (l.length ? `<ul>${l.map((r) => `<li>${esc(r.topic)}</li>`).join("")}</ul>` : "<p>None.</p>");
       out(root).innerHTML = `<h2 class="h3">1. Urgent, high-yield: start here</h2>${li(p.first)}<h2 class="h3">2. Build confidence next</h2>${li(p.next)}<h2 class="h3">3. Quick polish later</h2>${li(p.later)}`;
@@ -793,7 +793,7 @@ const TOOLS = {
     });
   },
   module(root) {
-    const row = () => `<div class="row two"><div><label>Mark %</label><input name="mark" type="number" min="0" max="100" step="0.1"></div><div><label>Weight %</label><input name="weight" type="number" min="0" max="100"></div><button type="button" class="icon" data-del aria-label="Remove this assessment">✕</button></div>`;
+    const row = () => `<div class="row two"><div><label>Mark %</label><input aria-label="Mark %" name="mark" type="number" min="0" max="100" step="0.1"></div><div><label>Weight %</label><input aria-label="Weight %" name="weight" type="number" min="0" max="100"></div><button type="button" class="icon" data-del aria-label="Remove this assessment">✕</button></div>`;
     {
       const go = (rows) => {
         const t = Number(root.querySelector("[name=target]").value), m = moduleNeed(rows, t);

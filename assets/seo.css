@@ -1188,3 +1188,8 @@ main.seo .topic-exam .ex-from { font-size: 13px; color: rgba(var(--ink-rgb), .7)
 :root[data-theme="dark"]:not(#gl) main.seo .tool { box-shadow: 0 2px 0 color-mix(in srgb, #4641ff 35%, transparent); }
 :root[data-theme="dark"]:not(#gl) main.seo .tool :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), select, textarea) { background: rgba(255, 250, 246, .05); }
 :root[data-theme="dark"]:not(#gl) main.seo .tool .result { background: rgba(255, 250, 246, .03); }
+/* Tool rows: the remove button gets the field's fine frame so it reads as a button, not a stray mark */
+main.seo .tool .rows button.icon { border: 1px solid rgba(22,22,48,.12); background: var(--tile, #fff); width: 48px; min-width: 48px; height: 50px; align-self: end; justify-self: end; border-radius: 12px; display: inline-grid; place-items: center; padding: 0 12px; }
+main.seo .tool .rows button.icon:hover { color: #c42a8c; border-color: color-mix(in srgb, #c42a8c 40%, var(--line, #ddd)); }
+:root[data-theme="dark"] main.seo .tool .rows button.icon { border-color: rgba(255,255,255,.14); background: transparent; }
+@media (max-width: 560px) { main.seo .tool .rows > .row + .row { padding-top: 12px; border-top: 1px solid rgba(22,22,48,.07); } :root[data-theme="dark"] main.seo .tool .rows > .row + .row { border-top-color: rgba(255,255,255,.08); } }

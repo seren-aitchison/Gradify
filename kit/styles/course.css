@@ -4351,3 +4351,14 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
   :root:not(#gl) .co .ls-bar > .ls-prog { order: 10; flex: 1 0 100%; gap: 8px; }
   :root:not(#gl) .co .ls-prog li { height: 10px; }
 }
+/* Phone: the title block never grows past the screen; a long breadcrumb scrolls inside its own strip */
+:root:not(#gl) .co-head > .co-title { min-width: 0; flex: 1 1 auto; max-width: 100%; }
+:root:not(#gl) .co-title > .cx-crumbs { max-width: 100%; scrollbar-width: none; }
+:root:not(#gl) .co-title > .cx-crumbs::-webkit-scrollbar { display: none; }
+:root:not(#gl) .co-title > h1 { overflow-wrap: anywhere; }
+:root:not(#gl) .co .co-side { grid-template-columns: minmax(0, 1fr); }
+:root:not(#gl) .co .co-side > * { min-width: 0; }
+:root:not(#gl) .cx-q { grid-template-columns: 30px minmax(0, 1fr) auto; }
+/* Active tab and active filter chip: the site colour as text is deepened (light) or lifted (dark) so every site clears 4.5:1 on its own tint */
+:root:not([data-theme="dark"]):not(#gl) :is(.co .co-tabs > a[aria-current], .co-tabs > a[aria-current], .cx-chips button[aria-pressed="true"]) { color: color-mix(in srgb, var(--g-accent) 68%, #0d0d18); }
+:root[data-theme="dark"]:not(#gl) :is(.co .co-tabs > a[aria-current], .co-tabs > a[aria-current], .cx-chips button[aria-pressed="true"]) { color: color-mix(in srgb, var(--g-accent) 55%, #fff); }
