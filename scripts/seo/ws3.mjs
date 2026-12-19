@@ -337,9 +337,57 @@ function nursingCarePlan() {
     <p>Each activity where the person needs help can become a problem in the care plan. The ABCDE approach and NEWS2 suit acutely unwell patients, where breathing and circulation come first.</p>
     ${f.html}
     ${sources(CARE_PLAN_SOURCES)}
-    ${related("Nursing revision", [["tools/news2-score-calculator/", "NEWS2 score calculator", "score observations, with the escalation response"], ["terms/sbar/", "SBAR", "handing over and escalating"], ["terms/abcde/", "The ABCDE approach", "assessing an acutely unwell patient"], ["terms/person-centred-care/", "Person-centred care", "planning care with the patient"], ["nursegradify/nmc-code/", "The NMC Code", "the four themes"], ["nursegradify/", "NurseGradify", "free nursing notes and practice"]])}`,
+    ${related("Nursing revision", [["tools/news2-score-calculator/", "NEWS2 score calculator", "score observations, with the escalation response"], ["terms/sbar/", "SBAR", "handing over and escalating"], ["nursegradify/abcde-assessment/", "The ABCDE assessment", "step by step, for placement and OSCEs"], ["terms/person-centred-care/", "Person-centred care", "planning care with the patient"], ["nursegradify/nmc-code/", "The NMC Code", "the four themes"], ["nursegradify/", "NurseGradify", "free nursing notes and practice"]])}`,
     schema: [article("How to write a nursing care plan", "The five parts of a nursing care plan, with a worked example, a template, the nursing process and the activities of living.", { dateModified: "2026-12-18" }), f.schema],
   };
 }
 
-export function ws3Pages() { return [harvard(), dissertation(), litReview(), sqe(), nmcCode(), nursingCarePlan()]; }
+const ABCDE_SOURCES = [
+  ["https://www.resus.org.uk/library/abcde-approach", "Resuscitation Council UK: The ABCDE approach"],
+  ["https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/", "Royal College of Physicians: National Early Warning Score (NEWS) 2"],
+];
+function abcdeAssessment() {
+  const qs = [
+    ["What does ABCDE stand for?", "Airway, Breathing, Circulation, Disability and Exposure. Disability means neurological function: conscious level, pupils and blood glucose."],
+    ["Why is the ABCDE assessment done in that order?", "Problems that kill fastest come first: a blocked airway kills in minutes, then breathing problems, then circulatory failure. Treat each problem you find before moving to the next letter."],
+    ["How often should you reassess with ABCDE?", "Start again from A after every intervention, whenever the patient changes, and until they're stable or help has taken over. A patient who doesn't improve needs escalating."],
+    ["What is the difference between ABCDE and NEWS2?", "ABCDE is the method for assessing and treating an acutely unwell patient. NEWS2 scores one set of observations to show how unwell they are and how urgently to escalate. Use both: the observations you take in B, C and D feed the NEWS2 score."],
+    ["How do you pass an ABCDE OSCE station?", "Introduce yourself, call for help early, say what you're looking, listening and feeling for at each letter, treat what you find before moving on, reassess out loud, and finish with an SBAR handover."],
+  ];
+  const f = faq(qs);
+  const STEPS = [
+    ["A: Airway", "Is the airway open? A patient who talks in full sentences has a patent airway.", "Signs of obstruction: noisy breathing (stridor, gurgling, snoring), see-saw chest and abdominal movement, use of accessory muscles. Silence with breathing effort can mean complete obstruction.", "Call for help immediately. Open the airway with a head tilt and chin lift or a jaw thrust, suction secretions, and use airway adjuncts if trained. Give oxygen as your local policy sets out for a critically ill patient."],
+    ["B: Breathing", "Is the patient breathing well enough to oxygenate?", "Respiration rate, SpO₂, depth and pattern of breathing, symmetry of chest movement, accessory muscle use, cyanosis, the ability to speak in sentences; listen to the chest for wheeze or crackles if trained.", "Sit the patient up, give oxygen to the target saturation (94–98% for most patients, 88–92% if at risk of hypercapnic respiratory failure), and give prescribed treatment such as nebulisers. Escalate a rising respiratory rate early."],
+    ["C: Circulation", "Is blood reaching the organs?", "Pulse rate and rhythm, blood pressure, capillary refill time (normally 2 seconds or less), skin colour and temperature, urine output, and signs of bleeding or fluid loss.", "Lie the patient flat with legs raised if hypotensive and there's no contraindication, help with IV access and bloods, give a fluid challenge as prescribed or by protocol, stop bleeding with pressure, and record a fluid balance chart."],
+    ["D: Disability", "Is the brain getting what it needs?", "Conscious level with ACVPU (or the Glasgow Coma Scale), pupil size and reaction, blood glucose, pain, and medicines that could cause drowsiness, such as opioids or sedatives.", "Treat a blood glucose below 4 mmol/L following your hypoglycaemia policy, protect the airway of a patient who is not alert, and report new confusion: it scores 3 on NEWS2 on its own."],
+    ["E: Exposure", "What haven't you seen yet?", "Expose the patient fully, with dignity and keeping them warm: temperature, rashes, bleeding, swelling, wounds, drains, catheters, pressure areas, and calf swelling or tenderness.", "Treat what you find, keep the patient warm, and check charts and notes for anything that explains the picture, such as missed medicines or a fluid balance that doesn't add up."],
+  ];
+  return {
+    path: "nursegradify/abcde-assessment/index.html", title: "ABCDE Assessment: Step-by-Step Guide for Nurses and OSCEs", updated: "2026-12-19",
+    description: "The ABCDE assessment step by step: what to look, listen and feel for at each letter, what to do about it, when to reassess and how to escalate.",
+    crumbs: [["NurseGradify", "nursegradify/"], ["The ABCDE assessment", "nursegradify/abcde-assessment/"]],
+    body: `<h1>The ABCDE assessment, step by step</h1>
+    <p class="answer">The ABCDE assessment is a systematic way to assess and treat an acutely unwell patient: Airway, Breathing, Circulation, Disability and Exposure. Work through the letters in order, treat each problem as you find it before moving on, call for help early, and reassess from A after every intervention.</p>
+    <h2>Before you start</h2>
+    <ul>
+      <li>Check the area is safe, and use the personal protective equipment the situation needs.</li>
+      <li>Speak to the patient: "Hello, can you tell me how you're feeling?" A normal reply means the airway is open and the brain is perfused for now.</li>
+      <li>Call for help early: don't wait until the end of the assessment if the patient looks unwell.</li>
+    </ul>
+    ${STEPS.map(([h, q, look, act]) => `<h2>${h}</h2><p><b>The question:</b> ${esc(q)}</p><p><b>Look, listen and feel for:</b> ${esc(look)}</p><p><b>What to do:</b> ${esc(act)}</p>`).join("\n    ")}
+    <h2>After E: reassess, score and escalate</h2>
+    <ul>
+      <li><b>Reassess</b> from A after every intervention, and whenever the patient changes.</li>
+      <li><b>Score the observations</b> with <a href="/tools/news2-score-calculator/">NEWS2</a>: the total sets how often to monitor and how urgently to escalate.</li>
+      <li><b>Escalate with SBAR</b>: situation, background, assessment, recommendation. Say what you found at each letter and what you've done.</li>
+      <li><b>Document</b> what you found, what you did, the response and who you told.</li>
+    </ul>
+    <p class="small">For learning and practice. In clinical practice, follow your organisation's policies and act within your competence; Resuscitation Council UK publishes the full ABCDE approach.</p>
+    ${f.html}
+    ${sources(ABCDE_SOURCES)}
+    ${related("Nursing revision", [["tools/news2-score-calculator/", "NEWS2 score calculator", "score observations, with the escalation response"], ["terms/sbar/", "SBAR", "handing over and escalating"], ["terms/acvpu/", "ACVPU", "assessing conscious level"], ["nursegradify/care-plan/", "Nursing care plans", "with a template and an example"], ["terms/abcde/", "ABCDE: the definition", "with flashcards"], ["nursegradify/", "NurseGradify", "free nursing notes and practice"]])}`,
+    schema: [article("The ABCDE assessment, step by step", "How to assess an acutely unwell patient with the ABCDE approach: what to check at each letter, what to do, and how to reassess and escalate.", { dateModified: "2026-12-19" }), f.schema],
+  };
+}
+
+export function ws3Pages() { return [harvard(), dissertation(), litReview(), sqe(), nmcCode(), nursingCarePlan(), abcdeAssessment()]; }
