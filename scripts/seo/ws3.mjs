@@ -84,7 +84,7 @@ function dissertation() {
   ];
   const f = faq(qs);
   return {
-    path: "postgradify/dissertation/index.html", title: "How to Write a Dissertation: Structure, Chapters and Word Counts", updated: U,
+    path: "postgradify/dissertation/index.html", title: "How to Write a Dissertation: Structure, Outline and Proposal", updated: U,
     description: "How to write a dissertation: the structure chapter by chapter with word counts, the proposal, methodology and acknowledgements, and a plan to submission.",
     crumbs: [["PostGradify", "postgradify/"], ["How to write a dissertation", "postgradify/dissertation/"]],
     body: `<h1>How to write a dissertation</h1>
@@ -131,8 +131,8 @@ function litReview() {
   ];
   const f = faq(qs);
   return {
-    path: "postgradify/literature-review/index.html", title: "How to Write a Literature Review: Format, Template and Example", updated: U,
-    description: "How to write a literature review: search, read and group sources by theme, then synthesise. A format to follow, a template and a worked example paragraph with real studies.",
+    path: "postgradify/literature-review/index.html", title: "How to Write a Literature Review: Example, Format, Template", updated: U,
+    description: "How to write a literature review: search, group sources by theme and synthesise, with a format to follow, a template and a worked example paragraph.",
     crumbs: [["PostGradify", "postgradify/"], ["How to write a literature review", "postgradify/literature-review/"]],
     body: `<h1>How to write a literature review</h1>
     <p class="answer">Search for the key research on your question, read it with a table of what each study found, and group the studies by theme. Then write about each theme, comparing studies rather than summarising them one at a time, and finish with the gap your own research fills.</p>
