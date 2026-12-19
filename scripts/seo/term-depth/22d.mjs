@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  station: {
+    e: "An SQE2 candidate might have a 30-minute station to draft a letter of advice on a property matter, followed by an interview station with an actor playing a client. In circuit training, a circuit might have stations for press-ups, step-ups and shuttle runs.",
+    m: "In SQE2, spending too long on one part of a station and running out of time. Each station is timed, so plan your time before starting.",
+    x: "Prepare for SQE2 stations by practising skills such as interviewing, advocacy and drafting under timed conditions; in PE, design circuits with balanced stations.",
+    q: [["How many SQE2 stations are there?", "Sixteen written and oral stations across several days."],
+      ["How should circuit stations be ordered?", "Alternate muscle groups so one recovers while another works."]],
+  },
+  undertaking: {
+    e: "On completion of a house sale, the seller's solicitor gives an undertaking to pay off the mortgage from the sale proceeds and send proof of discharge. The buyer's solicitor relies on it to complete.",
+    m: "Giving an undertaking casually or about matters outside your control. Undertakings are personally binding, and failing to honour one is a serious professional breach.",
+    x: "Explain what undertakings are, when they are given, how they are enforced by the court and the SRA, and how to word them precisely.",
+    q: [["Who is bound by an undertaking?", "The solicitor who gives it, personally, even if the client changes their mind."],
+      ["Can an undertaking be oral?", "Yes, but it should be confirmed in writing to avoid disputes."]],
+  },
+  "undue-influence": {
+    e: "In Royal Bank of Scotland v Etridge, a wife guaranteed her husband's business debts. Banks must take steps, such as ensuring she receives independent legal advice, to avoid being affected by undue influence. In wills, coercion that overrides the testator's wishes invalidates the will.",
+    m: "Assuming a close relationship proves undue influence. It raises the possibility; the claimant must still show the transaction calls for explanation or prove actual pressure.",
+    x: "Distinguish actual and presumed undue influence, apply Etridge's requirements for banks, and contrast the stricter test for wills.",
+    q: [["What relationships raise a presumption?", "Relationships of trust and confidence, such as solicitor and client or doctor and patient."],
+      ["Why is undue influence hard to prove for wills?", "Claimants must show coercion, not just persuasion, and the testator cannot give evidence."]],
+  },
+  "without-prejudice": {
+    e: "During a dispute over unpaid invoices, a business writes a letter headed without prejudice offering to pay 70% to settle. If the case goes to trial, the judge cannot be shown the letter as an admission that money was owed.",
+    m: "Assuming a heading makes a letter privileged. The protection depends on a genuine attempt to settle a dispute, not just the label.",
+    x: "Explain the without prejudice rule and its exceptions, such as unambiguous impropriety, and distinguish it from without prejudice save as to costs offers.",
+    q: [["What does save as to costs mean?", "The offer can be shown to the judge after judgment when deciding costs."],
+      ["When can without prejudice material be used?", "In exceptions such as proving a settlement was reached or exposing unambiguous impropriety."]],
+  },
+  allegory: {
+    e: "In Orwell's Animal Farm, the farm stands for Soviet Russia, Napoleon for Stalin and Snowball for Trotsky. The story about animals is really about how revolutions can be betrayed by those in power.",
+    m: "Treating an allegory as simply a story with a moral. Allegory is sustained: characters and events consistently map onto ideas or real events.",
+    x: "Explain what elements of a text represent and why the writer chose allegory, and discuss its effects on readers in different contexts.",
+    q: [["Why might writers use allegory?", "To criticise powerful people or ideas indirectly, or to make complex ideas easier to grasp."],
+      ["What is a famous religious allegory?", "John Bunyan's The Pilgrim's Progress (1678)."]],
+  },
+  "blank-verse": {
+    e: "Shakespeare's Macbeth speaks in blank verse: Is this a dagger which I see before me, ten syllables of unrhymed iambic pentameter. Wordsworth used it in Tintern Abbey to give a natural, reflective voice.",
+    m: "Confusing blank verse with free verse. Blank verse has a regular metre but no rhyme; free verse has neither regular metre nor rhyme.",
+    x: "Identify blank verse, comment on shifts between verse and prose for status or emotion, and analyse moments where the metre breaks.",
+    q: [["Who usually speaks in prose in Shakespeare?", "Servants, comic characters and nobles in informal or mad moments."],
+      ["Why might the metre break?", "To show emotional disturbance, emphasis or a change in a character's state of mind."]],
+  },
+  cadence: {
+    e: "A perfect cadence, chord V to chord I, sounds like a full stop at the end of a phrase. An interrupted cadence, V to vi, surprises the listener. In free verse, Whitman's long lines rise and fall with a speech-like cadence.",
+    m: "Mixing up imperfect and plagal cadences. An imperfect cadence ends on V and sounds unfinished; a plagal cadence, IV to I, is the Amen cadence.",
+    x: "Identify perfect, imperfect, plagal and interrupted cadences by ear and on a score; in poetry, comment on rhythm in free verse.",
+    q: [["Which cadence sounds final?", "The perfect cadence, V to I."],
+      ["What is an interrupted cadence?", "V moving to an unexpected chord, usually vi, delaying the resolution."]],
+  },
+  connective: {
+    e: "In Spanish, me gusta el fútbol; sin embargo, prefiero el tenis uses sin embargo to show contrast. In an English essay, whereas helps compare two poems, and consequently shows cause and effect.",
+    m: "Overusing the same connective, such as also or and, which makes writing repetitive. Vary connectives to show different relationships between ideas.",
+    x: "Use connectives to show comparison, contrast, cause and sequence, aiming for a range of more complex ones in language writing tasks.",
+    q: [["What are useful Spanish connectives?", "Sin embargo, por lo tanto, además, aunque and mientras que."],
+      ["How do connectives help essays?", "They make the logic of the argument clear, especially in comparisons."]],
+  },
+  "dramatic-monologue": {
+    e: "In Browning's My Last Duchess, the Duke shows a visitor a portrait of his late wife, and as he talks he reveals, without meaning to, that he had her killed for being too free with her smiles.",
+    m: "Assuming the speaker is the poet. A dramatic monologue uses a character's voice, and much of the effect comes from what the speaker reveals unintentionally.",
+    x: "Analyse the speaker's voice, the silent listener and dramatic irony, and compare dramatic monologues such as Duffy's work with Browning's.",
+    q: [["Who is the listener in My Last Duchess?", "An envoy arranging the Duke's next marriage."],
+      ["Which modern poets use dramatic monologue?", "Carol Ann Duffy, in poems such as Education for Leisure and Medusa."]],
+  },
+  elegy: {
+    e: "Tennyson's In Memoriam mourns his friend Arthur Hallam over many years, moving from grief to doubt and finally to faith. Gray's Elegy Written in a Country Churchyard reflects on the forgotten lives of ordinary people.",
+    m: "Thinking an elegy only expresses sadness. Many move through stages of grief towards consolation, acceptance or reflection on mortality.",
+    x: "Trace the movement of feeling in an elegy, identify conventions such as lament, praise and consolation, and compare elegies across periods.",
+    q: [["What are the stages of a traditional elegy?", "Lament for the dead, praise of them, and consolation."],
+      ["What is a pastoral elegy?", "An elegy set among shepherds and nature, such as Milton's Lycidas."]],
+  },
+};

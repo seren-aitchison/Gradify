@@ -518,5 +518,37 @@
   "field": "title, description and depth",
   "reason": "the next 12 most-shown term pages with only a one-line definition per subject, all already on Google's first two pages: each now has a worked example, the common mistake, how it's examined and three common questions, with a title in the words people search (transient response, conservation law, reaction rate) and a description offering the worked example",
   "evidence": "Search Console, Performance on Search, last 3 months to 2026-12-12 (web): the 12 pages average positions 9.2 to 26.8 with 0 clicks; by search query, for example conservation law 296 impressions at 8.0, transient response 260 at 7.2, condensation reaction 192 at 6.9, coherence length 143 at 10.3; measure CTR and position on these pages from 2026-12-15"
+ },
+ {
+  "date": "2026-12-18",
+  "pages": [
+   "tools/revision-timetable-generator/index.html"
+  ],
+  "field": "title and description",
+  "reason": "the page's tracked head search is \"revision timetable maker\" (and 3 more \"maker\" variants), but the title and description only said \"generator\": both now name the maker and keep generator",
+  "evidence": "data/growth/tracking/baseline-2026-12-05.csv: q049-q055, the 7 tracked revision timetable searches targeting this page, had 0 impressions in the UK; queries.csv lists \"revision timetable maker\" as the head term. Measure impressions for q049-q055 from 2026-12-19"
+ },
+ {
+  "date": "2026-12-19",
+  "pages": [
+   "postgradify/dissertation/index.html",
+   "postgradify/literature-review/index.html"
+  ],
+  "field": "title (and the literature review's description)",
+  "reason": "a defect: both written titles were over 60 characters, so fitTitle (scripts/seo/shell.mjs) cut them at the colon and search showed only \"How to Write a Dissertation\" and \"How to Write a Literature Review\"; the literature review description was over 155 and was cut to its first sentence. Rewritten to fit, naming the tracked searches the pages answer (structure, outline, proposal; example, format, template)",
+  "evidence": "published <title> before the change: \"How to Write a Dissertation\" and \"How to Write a Literature Review\"; data/growth/tracking/queries.csv targets these pages with dissertation structure, outline and proposal (mid) and literature review example (head) and format (mid), none of them in the published titles. Measure q-ids for these searches from 2026-12-20"
+ },
+ {
+  "date": "2026-12-19",
+  "pages": [
+   "tools/drug-calculation-practice/index.html",
+   "teachers.html",
+   "guides/organic-mechanisms-revision/index.html",
+   "ambassadors.html"
+  ],
+  "field": "title",
+  "reason": "a defect: the written titles were over 60 characters, so fitTitle cut them at the colon or mid-phrase: search showed \"Drug Calculations for Nurses\", \"Gradify for Teachers\", \"Gradify Campus Ambassadors\" and \"How to Revise Organic Chemistry Mechanisms Without Rote\". Rewritten to fit; the drug calculation title now also matches the tracked search \"nursing drug calculations\". tests/title-fit.test.mjs now fails on any hand-written title that would be cut",
+  "evidence": "published <title> before the change, as above (written titles 61 to 64 characters, before the · Gradify suffix); data/growth/tracking/queries.csv targets the drug tool with \"nursing drug calculations\" (mid)",
+  "override": "a defect, not a wording test: the 2026-12-14 changes to the drug tool, the organic mechanisms guide and the ambassadors page were to their descriptions; these written titles were never shown whole to measure"
  }
 ]

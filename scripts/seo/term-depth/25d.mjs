@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  insar: {
+    e: "Satellite radar images taken weeks apart over a volcano are combined, and the phase differences show the ground has risen by 3 cm as magma accumulates. InSAR also measures subsidence of cities from groundwater pumping.",
+    m: "Thinking InSAR measures all three dimensions of movement directly. Each satellite pass measures motion along its line of sight, so combining passes is needed for full 3D movement.",
+    x: "Explain how phase differences in radar signals reveal ground deformation, and apply InSAR to earthquakes, volcanoes and subsidence.",
+    q: [["What does a fringe on an interferogram represent?", "A line-of-sight change of half the radar wavelength, a few centimetres."],
+      ["Why use radar rather than optical images?", "Radar works through cloud and at night."]],
+  },
+  "larmor-frequency": {
+    e: "In a 1.5 T MRI scanner, hydrogen nuclei precess at 42.58 × 1.5 ≈ 63.9 MHz. Radio pulses at this frequency flip the spins, and the signal they emit while relaxing is used to build images.",
+    m: "Thinking the Larmor frequency is fixed for a nucleus. It is proportional to the magnetic field, so stronger scanners use higher frequencies.",
+    x: "Calculate Larmor frequencies, explain resonance in NMR and MRI, and describe how field gradients encode position in images.",
+    q: [["Why do MRI scanners use gradients?", "Varying the field across the body changes the Larmor frequency with position, allowing spatial encoding."],
+      ["Why is hydrogen used?", "It is abundant in water and fat and has a large gyromagnetic ratio."]],
+  },
+  "look-elsewhere-effect": {
+    e: "When searching for a new particle across a wide mass range, a 3σ bump at one mass is less impressive because there were many places a fluctuation could appear. The Higgs discovery required 5σ and accounted for this effect.",
+    m: "Quoting only the local significance of a bump. The global significance, corrected for the number of places searched, is lower.",
+    x: "Explain local and global significance, the trials factor, and why particle physics uses a 5σ discovery threshold.",
+    q: [["What is the trials factor?", "The ratio of local to global p-values, roughly the number of independent places searched."],
+      ["Why use 5σ?", "It corresponds to about a 1 in 3.5 million chance of a fluctuation, guarding against false discoveries."]],
+  },
+  "magnetic-pressure": {
+    e: "A 20 T magnet produces magnetic pressure of about 160 MPa, so its coils must be held with strong steel structures. In the solar corona, magnetic pressure dominates gas pressure, shaping loops and flares.",
+    m: "Forgetting the square: doubling B quadruples magnetic pressure, so strong magnets need much stronger supports.",
+    x: "Calculate magnetic pressure and plasma β, and explain its role in fusion confinement and solar physics.",
+    q: [["What is plasma β?", "The ratio of plasma pressure to magnetic pressure."],
+      ["Why does β matter in fusion?", "It measures how efficiently the magnetic field confines the plasma."]],
+  },
+  "matthiessens-rule": {
+    e: "Copper's resistivity falls on cooling, but levels off at a residual value set by impurities and defects. Very pure copper has a higher residual resistance ratio, a measure of purity.",
+    m: "Expecting a metal's resistance to fall to zero at absolute zero. Impurities and defects scatter electrons even at 0 K, so resistance only reaches zero in superconductors.",
+    x: "Use Matthiessen's rule to separate resistivity contributions, and interpret the residual resistance ratio.",
+    q: [["What is residual resistivity?", "The resistivity remaining at very low temperatures due to impurities and defects."],
+      ["When does the rule fail?", "When scattering mechanisms are not independent, such as in some alloys."]],
+  },
+  "meissner-effect": {
+    e: "A small magnet levitates above a superconductor cooled with liquid nitrogen, because the superconductor expels the magnetic field. This shows superconductivity is more than perfect conductivity.",
+    m: "Thinking levitation is just from zero resistance. A perfect conductor would trap existing field; a superconductor actively expels it.",
+    x: "Explain the Meissner effect, the difference between type I and type II superconductors, and applications such as maglev trains.",
+    q: [["What is flux pinning?", "In type II superconductors, field lines get trapped at defects, holding a magnet in place."],
+      ["What is the critical field?", "The field strength above which superconductivity is destroyed."]],
+  },
+  "metropolis-algorithm": {
+    e: "To simulate a magnet in the Ising model, a computer flips a random spin. If the energy falls, the flip is kept; if it rises, it is kept with probability e^(−ΔE/kT). Repeated millions of times, the spins sample the equilibrium state.",
+    m: "Accepting only moves that lower energy. That finds a minimum but does not sample thermal behaviour; occasional uphill moves are essential.",
+    x: "Implement the Metropolis algorithm, explain detailed balance, and use it to simulate phase transitions in the Ising model.",
+    q: [["Why accept moves that raise energy?", "So the system samples the Boltzmann distribution rather than getting stuck in one state."],
+      ["What is simulated annealing?", "Using Metropolis steps while slowly lowering temperature to find low-energy solutions."]],
+  },
+  michelsonmorley: {
+    e: "In 1887, Michelson and Morley split a light beam along two perpendicular arms and rotated the apparatus, expecting fringe shifts as Earth moved through the ether. They saw almost none, suggesting no ether wind.",
+    m: "Saying the experiment proved relativity directly. It ruled out a simple ether wind, and Einstein's theory later explained the result.",
+    x: "Describe the interferometer, the expected and observed results, and how the null result led to length contraction and special relativity.",
+    q: [["What did they expect to see?", "Shifts in interference fringes as the apparatus rotated relative to the ether wind."],
+      ["How did Lorentz explain the result?", "He proposed length contraction along the direction of motion."]],
+  },
+  microlensing: {
+    e: "When a star passes in front of a more distant star, its gravity bends and focuses the light, so the background star brightens over weeks. A short extra blip reveals a planet orbiting the lens star.",
+    m: "Thinking microlensing images can be seen separately. The images are too close to resolve; only the brightening is measured.",
+    x: "Explain gravitational microlensing, how it finds planets and dark objects, and its strengths, such as detecting distant, small planets.",
+    q: [["Why can events not be repeated?", "The alignment of stars is temporary and does not recur."],
+      ["What can microlensing find that other methods miss?", "Planets far from their stars and even free-floating planets."]],
+  },
+  mobility: {
+    e: "Electrons in silicon have a mobility of about 1,400 cm²/V s, while holes have about 450, so n-type transistors switch faster. Gallium arsenide has even higher electron mobility, useful for high-frequency electronics.",
+    m: "Confusing mobility with conductivity. Conductivity also depends on how many carriers there are: σ = nqμ.",
+    x: "Use μ = v/E and σ = nqμ, explain how temperature and impurities affect mobility, and compare materials for electronics.",
+    q: [["Why does mobility fall with temperature?", "More lattice vibrations scatter carriers more often."],
+      ["Why do electrons have higher mobility than holes in silicon?", "They have a smaller effective mass."]],
+  },
+};

@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  staging: {
+    e: "A patient with 6 mm of bone loss and two lost teeth from gum disease may be classed as periodontitis stage III. Cancer staging, such as TNM, records tumour size, lymph node spread and metastasis. Rockets use staging, dropping empty fuel tanks to shed dead mass.",
+    m: "Confusing stage with grade. In periodontitis, stage reflects severity and complexity, while grade (A to C) reflects the rate of progression; in cancer, grade describes how abnormal the cells look.",
+    x: "In dentistry, stage and grade periodontitis using the 2017 classification; in physics, use the rocket equation to show why multi-stage rockets reach higher speeds.",
+    q: [["Why do rockets use stages?", "Dropping empty tanks and engines reduces the mass to be accelerated, so the remaining fuel gives more speed."],
+      ["What does TNM stand for?", "Tumour size, Node involvement and Metastasis."]],
+  },
+  "upper-motor-neurone": {
+    e: "After a stroke affecting the left motor cortex, a patient's right arm becomes weak and stiff, with brisk reflexes and an upgoing plantar response. These are upper motor neurone signs, because the lesion lies above the anterior horn cell.",
+    m: "Expecting floppy muscles and wasting with upper motor neurone lesions. Those are lower motor neurone signs; UMN lesions cause increased tone, brisk reflexes and little wasting.",
+    x: "Compare UMN and LMN signs, localise lesions from examination findings, and explain why facial weakness from a UMN lesion spares the forehead.",
+    q: [["What are the signs of a UMN lesion?", "Weakness, increased tone (spasticity), brisk reflexes, clonus and an upgoing plantar response."],
+      ["Why is the forehead spared in UMN facial palsy?", "The forehead muscles receive input from both sides of the motor cortex."]],
+  },
+  "valid-consent": {
+    e: "Before an extraction, the dentist explains the benefits, risks such as nerve damage, and alternatives including no treatment, checks the patient understands, and makes sure no one is pressuring them. Only then is the consent valid.",
+    m: "Treating a signed form as consent. The signature is only evidence; consent is valid only if the person has capacity, is properly informed and agrees voluntarily.",
+    x: "Apply the three elements of valid consent, refer to Montgomery v Lanarkshire on material risks, and explain how the Mental Capacity Act applies when capacity is lacking.",
+    q: [["What did Montgomery change?", "Clinicians must disclose risks that a reasonable patient would consider material, not only what other doctors would disclose."],
+      ["Can a patient withdraw consent?", "Yes, at any time, even during treatment, if they have capacity."]],
+  },
+  "very-brief-advice": {
+    e: "During a routine check-up, the dental nurse asks whether the patient smokes, advises that the best way to stop is with support and medication, and offers a referral to the local stop smoking service. The whole exchange takes about 30 seconds.",
+    m: "Lecturing patients about the harms of smoking or asking whether they want to quit. VBA advises on how to quit successfully and offers help to everyone who smokes, whatever their readiness.",
+    x: "Describe the Ask, Advise, Act steps, explain why offering support to all smokers is more effective than waiting until they are ready, and record the intervention.",
+    q: [["What are the three As?", "Ask about smoking, Advise on the best way to quit, and Act by offering referral or support."],
+      ["Why is it so short?", "So it can be given at every contact, increasing quit attempts without taking much time."]],
+  },
+  "vocal-resonance": {
+    e: "Listening over a pneumonia, the doctor asks the patient to say ninety-nine. The words sound loud and clear through the stethoscope because solid lung conducts sound well. Over a pleural effusion they sound muffled.",
+    m: "Confusing vocal resonance with breath sounds. Vocal resonance tests how the voice is transmitted; breath sounds are what you hear during breathing alone.",
+    x: "Use vocal resonance alongside percussion and breath sounds to distinguish consolidation, effusion, collapse and pneumothorax in a respiratory examination.",
+    q: [["What increases vocal resonance?", "Consolidation, because solid lung transmits sound better than air-filled lung."],
+      ["What decreases it?", "Pleural effusion, pneumothorax and collapse, which block or dampen sound transmission."]],
+  },
+  "warning-shot": {
+    e: "Before sharing a biopsy result, the doctor says: I am afraid the results are not as good as we hoped. They then pause to let the patient prepare and decide how much they want to hear before the diagnosis is given.",
+    m: "Following the warning shot immediately with all the details. The pause matters: it gives the patient time to absorb the change and signal how they want to continue.",
+    x: "Use the SPIKES framework for breaking bad news, place the warning shot within it, and demonstrate pausing and responding to emotion in an OSCE.",
+    q: [["What is SPIKES?", "Setting, Perception, Invitation, Knowledge, Emotions and Strategy, a framework for breaking bad news."],
+      ["Why give a warning shot?", "It prepares the patient and reduces the shock of sudden bad news."]],
+  },
+  accessibility: {
+    e: "A website with alt text on images, captions on videos, keyboard navigation and text contrast of at least 4.5:1 can be used by people who are blind, deaf, have motor impairments or low vision. Ramps and lifts do the same for buildings.",
+    m: "Treating accessibility as only for a small minority. Captions help people in noisy places, and clear layouts help everyone; accessible design often improves usability for all.",
+    x: "Apply WCAG principles (perceivable, operable, understandable, robust) to evaluate a design, and in research ensure materials and methods do not exclude participants.",
+    q: [["What does WCAG stand for?", "Web Content Accessibility Guidelines."],
+      ["What is the law in the UK?", "The Equality Act 2010 requires reasonable adjustments, and public sector websites must meet WCAG 2.2 AA."]],
+  },
+  assumption: {
+    e: "A designer assumes older users dislike apps, but interviews show many use them daily. In an essay, the argument that exams are fair assumes that all students have equal preparation, an unstated premise worth challenging.",
+    m: "Treating assumptions as facts and building a design or argument on them without testing. Making assumptions explicit lets you check them or acknowledge them as limitations.",
+    x: "Identify hidden assumptions in arguments and research designs, evaluate whether they are justified, and in design use user research to test assumptions early.",
+    q: [["How can you spot an assumption in an argument?", "Ask what must be true for the conclusion to follow that the author has not stated."],
+      ["How do designers test assumptions?", "Through user research, prototypes and testing with real users."]],
+  },
+  buckling: {
+    e: "Press down on the ends of a plastic ruler and it suddenly bows sideways long before the plastic would crush. Euler's formula shows the buckling load falls with the square of length, so tall thin columns need bracing.",
+    m: "Assuming a column fails only when the stress reaches the material's compressive strength. Slender columns usually buckle at much lower loads.",
+    x: "Use Euler's formula, P = π²EI/L², explain the effect of end conditions and cross-section shape, and design members to avoid buckling.",
+    q: [["How can buckling be prevented?", "Shorter lengths, bracing, stiffer materials or sections with a larger second moment of area, such as tubes."],
+      ["Why are hollow tubes good columns?", "They place material far from the axis, raising the second moment of area for little extra mass."]],
+  },
+  compatibility: {
+    e: "For a beam fixed at both ends, equilibrium equations alone cannot find the reactions. A compatibility condition, such as zero deflection at the supports, provides the extra equation. In maths, a 2 × 3 matrix can multiply a 3 × 4 matrix, giving a 2 × 4 result.",
+    m: "Trying to multiply matrices whose inner dimensions do not match. The number of columns in the first must equal the number of rows in the second.",
+    x: "In engineering, combine equilibrium, compatibility and material laws for statically indeterminate structures; in maths, check matrix dimensions before multiplying.",
+    q: [["Is matrix multiplication commutative?", "No. AB and BA are usually different and may not both be defined."],
+      ["What is a statically indeterminate structure?", "One where equilibrium equations alone cannot find all forces, so compatibility is needed."]],
+  },
+};

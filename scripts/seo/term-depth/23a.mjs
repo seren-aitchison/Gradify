@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "epistolary-novel": {
+    e: "Dracula is told through diary entries, letters, telegrams and newspaper cuttings, so readers piece the horror together as the characters do. Richardson's Pamela and Shelley's Frankenstein, framed by Walton's letters, are also epistolary.",
+    m: "Assuming the letters give an objective account. Each writer has limited knowledge and their own bias, so the form creates unreliability and gaps.",
+    x: "Analyse how the epistolary form creates intimacy, suspense and multiple perspectives, and how it shapes what readers know and when.",
+    q: [["Why might a writer choose the epistolary form?", "It creates immediacy and intimacy, and lets the writer show events from several viewpoints."],
+      ["What is a modern example?", "Novels told through emails or text messages, such as Where'd You Go, Bernadette."]],
+  },
+  "free-verse": {
+    e: "In Wilfred Owen's time most poetry rhymed, but modern poets such as Imtiaz Dharker use free verse, with lines that follow the rhythm of speech and break where the poet chooses for emphasis.",
+    m: "Thinking free verse has no structure. Poets still shape it carefully through line breaks, enjambment, repetition and the rhythms of speech.",
+    x: "Comment on how line length, enjambment and white space create effects in free verse, and why a poet might reject traditional form.",
+    q: [["Why might a poet use free verse?", "To sound natural, reflect freedom or disorder, or avoid the constraints of traditional forms."],
+      ["Who popularised free verse in English?", "Walt Whitman in the nineteenth century, followed by modernists such as T. S. Eliot."]],
+  },
+  gender: {
+    e: "In Victorian literature, women such as Bertha Mason in Jane Eyre are punished for not fitting ideals of the angel in the house. In sociology, Oakley argued that girls are socialised into gender roles through manipulation and canalisation, such as being given dolls.",
+    m: "Using sex and gender interchangeably. In sociology, sex refers to biological differences, while gender refers to socially constructed roles and expectations.",
+    x: "Analyse representations of gender in texts using feminist criticism, and in sociology explain gender socialisation and inequality using theories and evidence.",
+    q: [["What is canalisation?", "Channelling children towards toys and activities seen as appropriate for their gender."],
+      ["What is feminist literary criticism?", "Reading texts for how they represent women and gender, and whose voices are heard or silenced."]],
+  },
+  octave: {
+    e: "A Petrarchan sonnet's octave often presents a problem, and the sestet answers it. In music, middle A is 440 Hz and the A an octave above is 880 Hz, twice the frequency.",
+    m: "In sonnets, confusing the octave with a quatrain. An octave is eight lines, often two quatrains, followed by a six-line sestet and a turn, or volta.",
+    x: "Analyse the shift between octave and sestet in Petrarchan sonnets; in music and physics, use the doubling of frequency to identify octaves.",
+    q: [["What is the volta?", "The turn in argument or tone, usually at the start of the sestet in a Petrarchan sonnet."],
+      ["Why do octaves sound alike?", "The frequencies are in a simple 2:1 ratio, so their harmonics line up closely."]],
+  },
+  ode: {
+    e: "Keats's Ode to a Nightingale addresses the bird directly, longing to escape the pain of the world through its song. Shelley's Ode to the West Wind asks the wind to spread his words like dead leaves.",
+    m: "Treating an ode as simple praise. Romantic odes often explore complex feelings, such as the tension between beauty and death.",
+    x: "Analyse an ode's address, elevated language and stanza form, and explore how it develops ideas, in Romantic poetry especially.",
+    q: [["What are Keats's great odes?", "Ode to a Nightingale, Ode on a Grecian Urn, To Autumn, Ode on Melancholy, Ode to Psyche and Ode on Indolence."],
+      ["What is apostrophe?", "Addressing an absent person, object or idea directly, a key device in odes."]],
+  },
+  "omniscient-narrator": {
+    e: "In A Christmas Carol, Dickens's narrator knows Scrooge's thoughts, comments directly to the reader and moves freely between scenes. In Middlemarch, George Eliot's narrator explains the inner lives of many characters.",
+    m: "Assuming the omniscient narrator is the author. The narrator is a constructed voice; it may have its own tone, opinions and irony.",
+    x: "Analyse how an omniscient narrator shapes sympathy, creates dramatic irony and guides judgement, and compare it with first-person or limited narration.",
+    q: [["What is limited third-person narration?", "A narrator who follows one character's thoughts, rather than knowing everyone's."],
+      ["Why is omniscient narration common in Victorian novels?", "It suits large casts and allows moral commentary on society."]],
+  },
+  "pathetic-fallacy": {
+    e: "In Macbeth, the night Duncan is murdered is stormy, with chimneys blown down and strange screams heard, reflecting the disorder in nature. In Wuthering Heights, wild moors and storms mirror the characters' passions.",
+    m: "Labelling any weather as pathetic fallacy. It must reflect characters' feelings or the mood of events, not just describe the setting.",
+    x: "Explain how pathetic fallacy reinforces mood and themes, linking it to context, such as the Jacobean belief in a natural order disrupted by regicide.",
+    q: [["Who coined the term?", "John Ruskin, in 1856, who criticised it as false emotion."],
+      ["How is it different from personification?", "Personification gives human qualities to anything; pathetic fallacy specifically uses nature to reflect human feeling."]],
+  },
+  performativity: {
+    e: "Butler argues that gender is not something we are but something we do: repeated acts such as clothing, gestures and speech create the appearance of a natural gender. Drag can expose this by imitating gender performances.",
+    m: "Confusing performativity with simply performing or pretending. Butler means that gender is produced through repeated social acts, not a free choice made by an individual.",
+    x: "Apply Butler's theory in queer or feminist readings of texts, and in sociology use it to discuss gender identity and social norms.",
+    q: [["Which book introduced the idea?", "Judith Butler's Gender Trouble (1990)."],
+      ["How can performativity be applied to literature?", "By exploring how characters perform gender and what happens when they do not conform."]],
+  },
+  setting: {
+    e: "Frankenstein's icy Arctic opening reflects isolation and the danger of ambition. In primary writing, a story set in a spooky forest at night builds suspense. In schools, a pupil may be in the top set for maths but a middle set for English.",
+    m: "In sociology, confusing setting with streaming. Setting groups pupils by attainment in each subject; streaming places them in one ability band for all subjects.",
+    x: "In literature, analyse how setting creates mood and reflects themes; in sociology, evaluate the effects of setting on achievement and self-esteem.",
+    q: [["What does research say about setting?", "It may help high attainers slightly, but can lower expectations and outcomes for those in lower sets."],
+      ["How can setting reflect character?", "Places can mirror a character's feelings or situation, such as an isolated house for an isolated person."]],
+  },
+  "thesis-statement": {
+    e: "Asked whether Macbeth is responsible for his downfall, a student writes: although the witches and Lady Macbeth influence him, Shakespeare presents Macbeth's own ambition as the decisive cause of his ruin. Every paragraph then supports this claim.",
+    m: "Writing a thesis that is a fact or too vague, such as this essay will discuss Macbeth. A thesis must take a clear, arguable position.",
+    x: "Write a thesis that directly answers the question, can be argued with evidence, and guides each paragraph, and refine it after planning.",
+    q: [["Where should the thesis go?", "Usually at the end of the introduction."],
+      ["Can a thesis acknowledge other views?", "Yes. A nuanced thesis often concedes a point before stating its main claim."]],
+  },
+};

@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  "collective-conscience": {
+    e: "When a public figure is punished for a serious crime, Durkheim would say the shared outrage reaffirms society's values. National mourning after a disaster also expresses the collective conscience.",
+    m: "Assuming the collective conscience is the same in all societies. Durkheim argued it is strong in traditional societies and weaker in modern ones with a complex division of labour.",
+    x: "Use the concept to explain the functions of crime, religion and education, and evaluate Durkheim's functionalist view.",
+    q: [["How does crime strengthen the collective conscience?", "Punishing offenders reminds people of shared rules and unites them against wrongdoing."],
+      ["What is anomie?", "A state of normlessness when the collective conscience is weak, which Durkheim linked to suicide."]],
+  },
+  "contextual-admissions": {
+    e: "A university makes a standard offer of AAA but offers ABB to applicants from areas with low progression to higher education, or who have been in care, recognising they achieved their grades against greater obstacles.",
+    m: "Seeing contextual offers as lowering standards. Research suggests students admitted with contextual offers often do as well as peers with higher entry grades.",
+    x: "Evaluate contextual admissions as a widening participation policy, using evidence on attainment, fairness and social mobility.",
+    q: [["What contextual factors are used?", "School performance, area deprivation (POLAR), care experience and free school meal eligibility."],
+      ["Do contextually admitted students succeed?", "Studies generally show they perform as well as or better than peers with similar grades."]],
+  },
+  "cumulative-disadvantage": {
+    e: "A child born into poverty may have poorer nutrition, attend a struggling school, gain fewer qualifications, get lower-paid work, and in later life have worse health and smaller pensions. Each disadvantage feeds the next.",
+    m: "Looking at one stage of life in isolation. Cumulative disadvantage explains why gaps widen over the life course.",
+    x: "Apply the concept to education, health and ageing, and link it to the Matthew effect and life course approaches.",
+    q: [["What is the Matthew effect?", "The rich get richer: early advantages lead to greater gains over time."],
+      ["How can policies interrupt cumulative disadvantage?", "Early years support, targeted funding and second-chance education."]],
+  },
+  disproportionality: {
+    e: "Black people in England and Wales are several times more likely to be stopped and searched than white people, relative to their share of the population. In moral panic theory, the reaction to a threat may be out of proportion to its real scale.",
+    m: "Assuming disproportionality proves discrimination on its own. It shows a pattern that needs explaining, which may include bias, deprivation or policing practices.",
+    x: "Use statistics to describe disproportionality in criminal justice, education exclusions or health, and evaluate explanations.",
+    q: [["Which groups face disproportionate exclusion from school?", "Gypsy, Roma and Traveller pupils and Black Caribbean pupils."],
+      ["How do sociologists explain it?", "Using labelling, institutional racism, and social and economic factors."]],
+  },
+  "ecological-fallacy": {
+    e: "Areas with more immigrants had higher literacy in early US census data, but immigrants themselves were less likely to be literate. Robinson showed that area-level correlations did not apply to individuals.",
+    m: "Assuming a group pattern applies to everyone in the group. Associations at area level can differ or even reverse at individual level.",
+    x: "Identify the ecological fallacy in studies using area data, and explain why individual-level data is needed for claims about individuals.",
+    q: [["Who identified the ecological fallacy?", "William Robinson, in 1950."],
+      ["Is area data useless?", "No. It is valid for conclusions about areas, just not about individuals."]],
+  },
+  "elaborated-code": {
+    e: "A teacher says: please put your books in the blue tray on the left before going to lunch. It is explicit and understandable without context. Bernstein argued middle-class children are more used to this code, which matches school language.",
+    m: "Treating restricted code as wrong or inferior speech. Bernstein saw it as suited to close-knit contexts; the problem is that schools reward the elaborated code.",
+    x: "Use Bernstein's theory to explain class differences in achievement, and evaluate it as a cultural deprivation or cultural capital explanation.",
+    q: [["What is restricted code?", "Speech relying on shared context and short, simple forms, often used in close groups."],
+      ["Why does it matter in school?", "Teaching, textbooks and exams use the elaborated code, advantaging pupils familiar with it."]],
+  },
+  elaboration: {
+    e: "A student learning that mitochondria release energy asks: why do muscle cells have so many? Explaining the link deepens learning. In quantitative sociology, elaboration tests whether a link between class and voting holds within age groups.",
+    m: "Confusing elaboration with rereading. Elaboration requires connecting ideas and asking how and why, which is more effortful.",
+    x: "Use elaborative interrogation as a study strategy, and in research methods explain how controlling for a third variable can reveal spurious links.",
+    q: [["What is elaborative interrogation?", "Asking why and how questions about facts to connect them with prior knowledge."],
+      ["What can elaboration reveal in data?", "Whether a relationship is spurious, explained by another variable, or differs across groups."]],
+  },
+  "emotional-labour": {
+    e: "Hochschild studied flight attendants trained to smile and stay calm with rude passengers. Nurses, call centre staff and teachers also manage their feelings as part of their jobs, often without recognition or pay.",
+    m: "Treating emotional labour as just being friendly. It is managing feelings to meet job demands, which can be exhausting, especially through surface acting.",
+    x: "Explain Hochschild's concepts of surface and deep acting, link emotional labour to gender and burnout, and evaluate its effects.",
+    q: [["What is surface acting?", "Displaying emotions you do not feel."],
+      ["Why is it linked to gender?", "Jobs requiring emotional labour, such as caring, are mainly done by women and often lower paid."]],
+  },
+  "ethnic-penalty": {
+    e: "Pakistani and Bangladeshi graduates in the UK are less likely to be employed in professional jobs than white British graduates with similar degrees. The gap that remains after controlling for qualifications is called the ethnic penalty.",
+    m: "Assuming the ethnic penalty is only about discrimination. Factors such as networks, location and unmeasured differences also play a part, though discrimination is well documented.",
+    x: "Use the concept to analyse employment and pay gaps, and evaluate evidence from field experiments with matched CVs.",
+    q: [["What do CV experiments show?", "Applicants with ethnic minority names need to send more applications for the same number of callbacks."],
+      ["Who coined the term?", "Anthony Heath and colleagues, studying ethnic minority employment."]],
+  },
+  "ethnocentric-curriculum": {
+    e: "A history curriculum focused on British kings and the empire, with little on other civilisations or the experiences of colonised people, is described as ethnocentric. Critics like Coard argued it lowered the self-esteem of Black pupils.",
+    m: "Assuming curriculum is neutral. Choices about what is taught reflect particular cultural perspectives and values.",
+    x: "Evaluate the ethnocentric curriculum as an explanation of ethnic differences in achievement, and discuss decolonising initiatives.",
+    q: [["Who wrote about ethnocentric curricula in Britain?", "Bernard Coard, in 1971, and later sociologists such as Troyna and Williams."],
+      ["What does decolonising the curriculum mean?", "Broadening content and perspectives to include voices and histories that were left out."]],
+  },
+};

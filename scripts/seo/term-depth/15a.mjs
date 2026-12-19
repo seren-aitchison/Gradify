@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  intensity: {
+    e: "In atomic absorption spectroscopy, a more concentrated sample absorbs more light, so the measured intensity of transmitted light falls. In physics, doubling a wave's amplitude makes it four times as intense.",
+    m: "Thinking intensity is proportional to amplitude. It's proportional to amplitude squared.",
+    x: "Use I = P/A and the inverse square law for a point source (I ∝ 1/r²), and link intensity to amplitude.",
+    q: [["What is the inverse square law?", "For a point source, intensity falls with the square of distance: double the distance, quarter the intensity."],
+      ["What unit is intensity measured in?", "Watts per square metre (W m⁻²)."]],
+  },
+  interference: {
+    e: "In a blood glucose test, vitamin C can interfere and give a false reading. In human rights law, a stop-and-search is an interference with Article 8, so it must be justified. A French speaker learning English saying 'I have 20 years' shows language interference.",
+    m: "In law, thinking any interference is a breach. Many rights allow interference that is lawful, necessary and proportionate.",
+    x: "In law, apply the structure: is the right engaged, is there an interference, and is it justified? In chemistry, explain why interfering substances are removed or controlled.",
+    q: [["What is constructive interference in physics?", "Waves meeting in phase and adding to a larger amplitude."],
+      ["What is language transfer?", "Using patterns from your first language in a new one, which can help or interfere."]],
+  },
+  "intermolecular-force": {
+    e: "Water boils at 100 °C but methane at −162 °C, though they're similar in size. Water molecules form hydrogen bonds, much stronger than the London forces between methane molecules.",
+    m: "Thinking boiling breaks covalent bonds. Boiling simple molecular substances only overcomes intermolecular forces; the molecules stay intact.",
+    x: "Identify the strongest intermolecular force (London, permanent dipole-dipole, hydrogen bonding) and use it to explain boiling points and solubility.",
+    q: [["What are London forces?", "Weak attractions from temporary dipoles, present between all molecules and stronger in larger molecules."],
+      ["When can hydrogen bonds form?", "When H is bonded to N, O or F and attracted to a lone pair on N, O or F in another molecule."]],
+  },
+  interpolation: {
+    e: "A calibration curve for a colorimeter runs from 0 to 1.0 mol dm⁻³. A sample with an absorbance in that range can be read off the curve by interpolation.",
+    m: "Extrapolating far beyond the data and calling it interpolation. Interpolation is within the range of known points; outside it is extrapolation and less reliable.",
+    x: "Read values accurately from a calibration curve, and explain why estimates within the range are more reliable than extrapolated ones.",
+    q: [["What is extrapolation?", "Extending a line beyond the measured data to estimate values."],
+      ["What is linear interpolation?", "Assuming a straight line between two known points to estimate a value."]],
+  },
+  lattice: {
+    e: "In sodium chloride, Na⁺ and Cl⁻ ions alternate in a cubic lattice, each surrounded by six of the opposite charge. Diamond has a giant covalent lattice.",
+    m: "Drawing an ionic lattice with molecules. There are no separate NaCl molecules; the formula shows the ratio.",
+    x: "Relate lattice types (ionic, giant covalent, metallic, simple molecular) to melting points, conductivity and hardness.",
+    q: [["Why does NaCl have a high melting point?", "Lots of energy is needed to overcome the strong electrostatic attractions throughout the lattice."],
+      ["What is lattice enthalpy?", "The enthalpy change when one mole of ionic lattice forms from gaseous ions, or is broken into them."]],
+  },
+  "lewis-acid": {
+    e: "Aluminium chloride, AlCl₃, is a Lewis acid: its aluminium accepts a lone pair from a chlorine atom, which is how it acts as a catalyst in Friedel-Crafts reactions.",
+    m: "Thinking a Lewis acid must contain hydrogen or release H⁺. Many, such as BF₃, AlCl₃ and metal ions, have no acidic hydrogen at all.",
+    x: "Identify Lewis acids and bases in reactions, including dative bonds in complex ions, where the metal ion is the Lewis acid.",
+    q: [["What is a Lewis base?", "An electron-pair donor, such as ammonia or water."],
+      ["Is H⁺ a Lewis acid?", "Yes; it accepts a lone pair, which fits both the Brønsted–Lowry and Lewis definitions."]],
+  },
+  "life-cycle": {
+    e: "A life cycle assessment of a plastic bag compares the energy and emissions of making, using and disposing of it with a paper bag. A frog's life cycle runs from egg to tadpole to adult.",
+    m: "In LCAs, comparing only one stage, such as disposal. A fair comparison needs every stage, from raw materials to end of life.",
+    x: "Carry out or evaluate a life cycle assessment, noting that some values, such as pollution effects, are hard to measure objectively.",
+    q: [["What are the stages of a life cycle assessment?", "Extracting raw materials, manufacturing, use and operation, and disposal."],
+      ["Why can LCAs be biased?", "They involve judgements about what to include and how to value effects, which companies may choose to suit themselves."]],
+  },
+  lithosphere: {
+    e: "The lithosphere is broken into tectonic plates that move a few centimetres a year. It supplies minerals, ores and fossil fuels, and soil forms at its surface.",
+    m: "Treating the lithosphere as the same as the crust. It includes the crust and the rigid upper part of the mantle.",
+    x: "Explain the resources the lithosphere provides and the impacts of extracting them, such as quarrying.",
+    q: [["How thick is the lithosphere?", "Roughly 100 km under the continents, thinner under oceans."],
+      ["What is the asthenosphere?", "The weaker, partly flowing layer of mantle under the lithosphere."]],
+  },
+  lubricant: {
+    e: "Oil in a car engine keeps moving parts from rubbing directly. Graphite is a dry lubricant because its layers slide over each other easily.",
+    m: "Thinking lubricants remove friction completely. They reduce it, and wear still happens.",
+    x: "Explain how graphite's structure (weak forces between layers) makes it a lubricant, and how lubricants reduce energy wasted as heat.",
+    q: [["Why is graphite slippery?", "Its layers are held by weak forces, so they slide over each other."],
+      ["How do lubricants save energy?", "Less energy is wasted as heat from friction."]],
+  },
+  "mass-number": {
+    e: "Carbon-14 has 6 protons and 8 neutrons, so its mass number is 14. Carbon-12 has the same atomic number but a mass number of 12.",
+    m: "Confusing mass number with relative atomic mass. Mass number is a whole number for one isotope; relative atomic mass is an average across isotopes.",
+    x: "Calculate protons, neutrons and electrons from atomic and mass numbers, including in ions and isotopes.",
+    q: [["How do you find the number of neutrons?", "Mass number minus atomic number."],
+      ["Why is chlorine's relative atomic mass 35.5?", "It's an average of chlorine-35 and chlorine-37, weighted by abundance."]],
+  },
+};

@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  polyploidy: {
+    e: "Modern bread wheat is hexaploid, with six sets of chromosomes, from crosses between wild grasses. Many cultivated strawberries are octoploid.",
+    m: "Thinking polyploidy is always harmful. It's usually lethal in animals but common and often useful in plants, giving larger fruit and vigour.",
+    x: "Explain how polyploidy can cause sympatric speciation: a polyploid plant can't produce fertile offspring with its diploid parents, so it is reproductively isolated at once.",
+    q: [["How does polyploidy arise?", "When chromosomes fail to separate in meiosis or mitosis, or when two species hybridise and the chromosome number doubles."],
+      ["Why are seedless bananas sterile?", "They are triploid, so chromosomes can't pair evenly in meiosis and few viable gametes form."]],
+  },
+  "post-translational-modification": {
+    e: "Insulin is made as a single polypeptide, proinsulin, which is folded and then cut into two chains joined by disulfide bridges. Many membrane proteins have sugar chains added in the Golgi apparatus.",
+    m: "Thinking a protein is finished once translation ends. Many need folding, cutting or added groups before they work.",
+    x: "Give examples such as glycosylation, phosphorylation and cleavage, and explain the roles of the rough ER and Golgi apparatus.",
+    q: [["What is phosphorylation of proteins?", "Adding a phosphate group, often switching an enzyme on or off."],
+      ["Where do most post-translational modifications happen?", "In the rough endoplasmic reticulum and the Golgi apparatus."]],
+  },
+  "potable-water": {
+    e: "In the UK, rainwater from reservoirs is filtered through sand beds and sterilised with chlorine before reaching taps. Some dry countries make potable water by desalinating sea water.",
+    m: "Confusing potable water with pure water. Potable water contains dissolved substances in safe amounts; pure water contains only H₂O.",
+    x: "Describe the stages of treating fresh water (filtration and sterilisation by chlorine, ozone or UV) and compare with desalination by distillation or reverse osmosis.",
+    q: [["Is tap water pure?", "No, it contains dissolved minerals and a little chlorine, but it is safe to drink."],
+      ["How is water sterilised?", "With chlorine, ozone or ultraviolet light."]],
+  },
+  "power-stroke": {
+    e: "Once a myosin head is bound to actin, it releases ADP and phosphate and pivots, pulling the actin filament about 10 nm towards the centre of the sarcomere.",
+    m: "Saying ATP powers the power stroke directly. The energy comes from earlier ATP hydrolysis that 'cocked' the head; ATP binding then detaches the head.",
+    x: "Sequence the cross-bridge cycle: attachment, power stroke, detachment by ATP, re-cocking by ATP hydrolysis. Link to sarcomere shortening in the sliding filament model.",
+    q: [["What happens to the sarcomere during contraction?", "The H zone and I band shorten while the A band stays the same length."],
+      ["What releases the myosin head after the power stroke?", "A new ATP molecule binding to it."]],
+  },
+  "preconception-care": {
+    e: "A woman with type 1 diabetes planning a pregnancy works with her team to improve blood glucose control and takes 5 mg of folic acid a day, a higher dose than usual, to reduce risks to the baby.",
+    m: "Thinking care starts once pregnancy is confirmed. Major organs form in the first weeks, often before a pregnancy is known.",
+    x: "List preconception advice: folic acid, stopping smoking and alcohol, reviewing medicines that could harm a fetus, and controlling conditions such as diabetes and epilepsy.",
+    q: [["How much folic acid is advised before pregnancy?", "400 micrograms a day for most women, and 5 mg for those at higher risk, such as women with diabetes."],
+      ["Why review medicines before pregnancy?", "Some, such as sodium valproate, can cause serious birth defects."]],
+  },
+  "primary-structure": {
+    e: "In sickle cell anaemia, one amino acid in the beta chain of haemoglobin is changed, from glutamic acid to valine. That single change in primary structure alters how the protein folds and behaves.",
+    m: "Thinking primary structure includes folding. It's only the sequence of amino acids.",
+    x: "Explain how primary structure determines the position of hydrogen, ionic and disulfide bonds, and so the protein's final 3D shape and function.",
+    q: [["What bonds hold the primary structure together?", "Peptide bonds between amino acids."],
+      ["What decides the primary structure?", "The sequence of bases in the gene, read as codons in mRNA."]],
+  },
+  primer: {
+    e: "To copy a gene by PCR, two primers about 20 bases long are designed, one complementary to each end of the target sequence, so only that section is copied.",
+    m: "Saying primers bind anywhere. They bind only to complementary sequences, which is what makes PCR specific.",
+    x: "Explain why two different primers are needed (one for each strand) and why DNA polymerase needs a primer to start.",
+    q: [["Why does DNA polymerase need a primer?", "It can only add nucleotides to an existing strand, not start one from nothing."],
+      ["Are primers DNA or RNA?", "In PCR they are DNA; in cells, RNA primers start DNA replication."]],
+  },
+  promoter: {
+    e: "Before a gene can be transcribed, transcription factors bind to its promoter, helping RNA polymerase attach. Oestrogen switches on genes by activating a transcription factor.",
+    m: "Confusing the promoter with the start codon. The promoter is a DNA sequence before the gene that controls transcription; the start codon begins translation on mRNA.",
+    x: "Explain how transcription factors and promoters control gene expression, and why genetic engineers add a promoter when inserting a gene.",
+    q: [["What is a TATA box?", "A common promoter sequence in eukaryotes, rich in T and A bases."],
+      ["Why add a promoter to a transferred gene?", "Without one, RNA polymerase can't bind, so the gene won't be transcribed."]],
+  },
+  proteome: {
+    e: "Humans have about 20,000 protein-coding genes but many more different proteins, because alternative splicing and modifications let one gene make several.",
+    m: "Thinking the proteome equals the number of genes. It's larger, and it changes with cell type and time.",
+    x: "Compare genome and proteome, and explain why knowing the proteome of a pathogen helps vaccine development.",
+    q: [["Why is the proteome larger than the genome?", "Alternative splicing and post-translational modification give several proteins from one gene."],
+      ["What is proteomics?", "The study of all the proteins in a cell or organism."]],
+  },
+  protist: {
+    e: "Plasmodium, which causes malaria, and Amoeba are protists. Some algae are protists too, though they photosynthesise.",
+    m: "Calling protists bacteria. Protists are eukaryotes, with a nucleus and membrane-bound organelles, while bacteria are prokaryotes.",
+    x: "Name a disease caused by a protist, describe how it spreads, and give control measures.",
+    q: [["Are protists single-celled?", "Most are, though some algae such as kelp are multicellular."],
+      ["What diseases do protists cause?", "Malaria, sleeping sickness, toxoplasmosis and amoebic dysentery."]],
+  },
+};

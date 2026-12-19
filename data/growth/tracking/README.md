@@ -11,7 +11,7 @@ every two weeks, and they decide the 1 February 2027 gate.
 |---|---|---|
 | 1 Study-tool landing pages | 65 | PDF, notes and PowerPoint to flashcards, study guide maker, YouTube to flashcards, lecture notes to mind map, Quizlet alternatives and the revision timetable generator; AI flashcard maker on hold (below) |
 | 2 US finals tools | 36 | citation, GPA, final-grade and weighted-grade tools (existing); good-GPA and note-taking pages (planned) |
-| 3 UK university and professional | 49 | Harvard referencing, dissertation, literature review, SQE and NMC Code pages (planned); citation, degree classification and nursing pages (existing) |
+| 3 UK university and professional | 49 | Harvard referencing, dissertation, literature review, SQE and NMC Code pages (planned); citation, degree classification and nursing pages and the NEWS2 calculator (existing) |
 | 4 Search features | 13 | equation tools that get MathSolver markup (existing) |
 | Brand | 5 | home page |
 | 5 to 13 | 21 | watch only: a baseline taken before anything is unlocked |

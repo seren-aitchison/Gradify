@@ -155,6 +155,7 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Module grade calculator](https://getgradify.com/tools/module-grade-calculator/): Coursework in: what the exam needs for a 2:1 or First.
 - [Grade boundary checker](https://getgradify.com/tools/grade-boundaries/): Your past-paper score against the boundaries.
 - [Drug calculation practice for nurses](https://getgradify.com/tools/drug-calculation-practice/): Tablets, liquids, IV and drip rates, mg/kg doses: worked answers and practice questions.
+- [NEWS2 score calculator](https://getgradify.com/tools/news2-score-calculator/): Score a set of observations on the NEWS2 chart: each parameter, the total, the risk band and the response.
 - [Science unit converter](https://getgradify.com/tools/unit-converter/): mol to mmol, µg to mg, cm³ to dm³, with a sanity check.
 - [Molarity calculator](https://getgradify.com/tools/molarity-calculator/): Mass, Mr and volume to moles and mol/dm³, with the working.
 - [Dilution calculator (C₁V₁ = C₂V₂)](https://getgradify.com/tools/dilution-calculator/): Leave one box blank and it solves for it.

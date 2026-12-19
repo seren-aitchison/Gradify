@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  distillation: {
+    e: "Simple distillation of sea water boils off water, which condenses in a Liebig condenser, leaving salt behind. Fractional distillation separates ethanol (78 °C) from water (100 °C).",
+    m: "Placing the thermometer bulb in the liquid. It should be at the side arm, to measure the temperature of the vapour going into the condenser.",
+    x: "Draw and label distillation apparatus, choose simple or fractional distillation, and explain separation by boiling point.",
+    q: [["Why does cold water enter at the bottom of the condenser?", "So the condenser fills completely and cools most efficiently."],
+      ["How is crude oil separated?", "By fractional distillation, using a column hotter at the bottom than the top."]],
+  },
+  "effective-nuclear-charge": {
+    e: "Sodium has 11 protons, but its outer electron is shielded by 10 inner electrons, so it feels roughly +1. Chlorine's outer electrons feel roughly +7, which is why chlorine's atoms are smaller.",
+    m: "Thinking outer electrons feel the full nuclear charge. Inner electrons shield them, reducing the attraction.",
+    x: "Use effective nuclear charge to explain trends in atomic radius, ionisation energy and electronegativity.",
+    q: [["What is shielding?", "The reduction in attraction felt by outer electrons because inner electrons repel them."],
+      ["Why does ionisation energy increase across a period?", "Effective nuclear charge increases, so outer electrons are held more tightly."]],
+  },
+  eigenvalue: {
+    e: "For the matrix with rows (2, 0) and (0, 3), the vector (1, 0) is stretched by 2 and (0, 1) by 3, so the eigenvalues are 2 and 3. In quantum chemistry, energy levels are eigenvalues of the Hamiltonian.",
+    m: "Forgetting the eigenvector must be non-zero. The zero vector always satisfies Av = λv, so it's excluded.",
+    x: "Find eigenvalues by solving det(A − λI) = 0, then eigenvectors, and use them to diagonalise matrices or analyse vibrations.",
+    q: [["What is the characteristic equation?", "det(A − λI) = 0, whose solutions are the eigenvalues."],
+      ["Where are eigenvalues used?", "In vibrations, stability analysis, quantum mechanics and data analysis such as PCA."]],
+  },
+  electrode: {
+    e: "In electrolysis of brine, inert graphite or titanium electrodes carry current into the solution. Chlorine forms at the anode, hydrogen at the cathode.",
+    m: "Assuming electrodes never take part. Inert electrodes don't, but copper electrodes in copper sulfate solution do.",
+    x: "Choose inert or active electrodes and predict products, and explain why graphite anodes in aluminium extraction wear away.",
+    q: [["What are inert electrodes?", "Electrodes like graphite or platinum that don't react."],
+      ["Why do carbon anodes need replacing in aluminium extraction?", "Oxygen formed at the anode reacts with the carbon to form CO₂."]],
+  },
+  electrophile: {
+    e: "In bromination of ethene, the Br₂ molecule becomes polarised as it approaches the double bond; the δ+ bromine accepts electrons from the C=C and acts as the electrophile.",
+    m: "Confusing electrophiles with nucleophiles. Electrophiles accept electron pairs; nucleophiles donate them.",
+    x: "Identify the electrophile in a mechanism, draw curly arrows from the electron-rich bond to it, and name electrophilic addition and substitution.",
+    q: [["What are examples of electrophiles?", "H⁺, NO₂⁺, Br₂ (when polarised) and carbocations."],
+      ["Why does benzene undergo substitution rather than addition?", "Substitution keeps the stable delocalised ring."]],
+  },
+  "electrostatic-attraction": {
+    e: "In sodium chloride, each Na⁺ is attracted to six surrounding Cl⁻ ions, creating a strong giant lattice with a high melting point.",
+    m: "Thinking ionic bonds are between pairs of ions. The attraction acts in all directions throughout the lattice.",
+    x: "Explain melting points of ionic compounds and metals using electrostatic attraction, and how charge and ion size affect it.",
+    q: [["Why does MgO have a higher melting point than NaCl?", "Its ions have charges of 2+ and 2−, so the attraction is much stronger."],
+      ["Is metallic bonding electrostatic?", "Yes, between positive metal ions and delocalised electrons."]],
+  },
+  enantiomers: {
+    e: "Thalidomide was sold as a mixture of enantiomers in the 1950s and 1960s; it caused severe birth defects. Even a single enantiomer converts to the other in the body.",
+    m: "Thinking enantiomers have different physical properties. They have the same melting points and boiling points; they differ in how they rotate polarised light and interact with other chiral molecules.",
+    x: "Draw 3D enantiomers, identify chiral centres and explain why drug companies often make single-enantiomer drugs.",
+    q: [["What is a racemic mixture?", "Equal amounts of both enantiomers, which doesn't rotate polarised light overall."],
+      ["How do enantiomers affect light?", "They rotate plane-polarised light by equal amounts in opposite directions."]],
+  },
+  "energy-density": {
+    e: "Petrol stores about 46 MJ per kilogram; a lithium-ion battery stores under 1 MJ per kilogram. That's why electric cars need heavy batteries for the same range.",
+    m: "Confusing energy per mass (specific energy) with energy per volume. Hydrogen has high energy per kilogram but very low per litre unless compressed.",
+    x: "Compare fuels and batteries using energy density, and evaluate their use in transport.",
+    q: [["Why is hydrogen hard to store?", "It has very low energy density by volume, so it must be compressed or liquefied."],
+      ["What is energy density in an electric field?", "The energy stored per unit volume, ½ε₀εᵣE²."]],
+  },
+  "energy-level": {
+    e: "Sodium's 11 electrons are arranged 2, 8, 1: two in the first level, eight in the second and one in the third. The single outer electron explains its reactivity.",
+    m: "Thinking electrons orbit like planets. Energy levels describe energy and probability, not fixed paths.",
+    x: "Write electron configurations (GCSE 2,8,1 or A level 1s² 2s² 2p⁶ 3s¹) and link them to group, period and reactivity.",
+    q: [["How many electrons fit in the second shell?", "Up to eight in the simple GCSE model."],
+      ["How do energy levels explain flame colours?", "Electrons absorb energy, jump up, then fall back, giving out light of particular colours."]],
+  },
+  "enthalpy-change": {
+    e: "Burning methane has ΔH = −890 kJ mol⁻¹; the negative sign means energy is given out (exothermic). Dissolving ammonium nitrate in water has a positive ΔH and feels cold.",
+    m: "Getting the sign wrong. Exothermic reactions have negative ΔH; endothermic have positive ΔH.",
+    x: "Calculate ΔH from experiments (q = mcΔT), Hess's law or bond enthalpies, and draw energy profile diagrams.",
+    q: [["What does ΔH stand for?", "The enthalpy change: heat energy transferred at constant pressure."],
+      ["What are standard conditions?", "100 kPa and a stated temperature, usually 298 K."]],
+  },
+};

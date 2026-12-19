@@ -1,0 +1,73 @@
+export const UPDATED = "2026-12-17";
+export const DEPTH = {
+  abduction: {
+    e: "The grass is wet; the best explanation is that it rained overnight, so we infer that. Astronomers inferred Neptune from irregularities in Uranus's orbit before seeing it. In sport, raising your arm out to the side is abduction at the shoulder.",
+    m: "Treating abductive conclusions as proved. The best explanation can be wrong; a sprinkler could have wet the grass, so further evidence is needed.",
+    x: "Compare deduction, induction and abduction in scientific reasoning; in PE, describe abduction and adduction at joints during sporting actions.",
+    q: [["What is adduction?", "Movement of a limb towards the body's midline, the opposite of abduction."],
+      ["How is abduction used in research?", "To generate plausible hypotheses that explain surprising observations."]],
+  },
+  alignment: {
+    e: "At CERN, millions of cosmic ray and collision tracks are used to work out the exact positions of detector modules to micrometre precision. In teaching, if a lesson aims for analysis but the test only checks recall, curriculum and assessment are out of alignment.",
+    m: "In teaching, designing assessments after teaching without checking they test the intended outcomes. Biggs's constructive alignment starts from the outcomes.",
+    x: "Apply constructive alignment to plan outcomes, teaching activities and assessment that match, and in physics explain why detector alignment affects measurement precision.",
+    q: [["What is constructive alignment?", "Biggs's approach of aligning learning outcomes, activities and assessment."],
+      ["Why does detector alignment matter?", "Misplaced modules distort track positions and reduce the precision of measurements."]],
+  },
+  "asymptotic-freedom": {
+    e: "Inside a proton, quarks probed at very high energies behave almost as free particles, because the strong coupling weakens at short distances. At low energies the coupling grows, binding quarks into hadrons.",
+    m: "Thinking the strong force gets weaker with distance like electromagnetism. It becomes weaker at short distances and stronger at long ones, which leads to confinement.",
+    x: "Explain asymptotic freedom and confinement in QCD, the running of the coupling, and the 2004 Nobel Prize for its discovery.",
+    q: [["Why does the coupling weaken at high energy?", "Gluon self-interaction produces anti-screening, the opposite of the screening in electromagnetism."],
+      ["What is confinement?", "The fact that quarks are never seen alone, because the force grows as they separate."]],
+  },
+  blackbody: {
+    e: "The Sun's surface acts roughly as a blackbody at 5,800 K, peaking in visible light. The cosmic microwave background is the most perfect blackbody known, at 2.7255 K, peaking in microwaves.",
+    m: "Thinking a blackbody looks black. A hot blackbody glows; the name refers to absorbing all incoming radiation, not to its colour.",
+    x: "Use Wien's law to find peak wavelength, the Stefan–Boltzmann law to find power, and explain how Planck's law resolved the ultraviolet catastrophe.",
+    q: [["What is Wien's displacement law?", "Peak wavelength × temperature = 2.9 × 10⁻³ m K."],
+      ["What was the ultraviolet catastrophe?", "Classical theory predicted infinite energy at short wavelengths, which Planck fixed by quantising energy."]],
+  },
+  "conceptual-change": {
+    e: "Many pupils think heavier objects fall faster. A teacher asks for predictions, drops two balls of different mass together, and pupils see them land at the same time, then explains with forces and acceleration. This sequence aims to change the underlying idea.",
+    m: "Assuming that telling pupils the correct answer replaces a misconception. Without confronting and restructuring the old idea, many revert to it later.",
+    x: "Describe conceptual change models, such as Posner's conditions (dissatisfaction, intelligibility, plausibility, fruitfulness), and plan lessons that address common misconceptions.",
+    q: [["What are Posner's four conditions?", "Dissatisfaction with the old idea, and a new one that is intelligible, plausible and fruitful."],
+      ["Why do misconceptions persist?", "They are based on everyday experience and often seem to work in daily life."]],
+  },
+  "cooper-pairs": {
+    e: "In a superconductor such as niobium below 9 K, an electron distorts the lattice and attracts a second electron, forming a pair. The pairs act as bosons and move through the material with zero resistance.",
+    m: "Picturing Cooper pairs as two electrons close together. The paired electrons can be hundreds of nanometres apart, with many other pairs overlapping in between.",
+    x: "Explain the BCS theory of superconductivity, the role of phonons in pairing, and the energy gap that prevents scattering.",
+    q: [["Why can Cooper pairs carry current without resistance?", "Breaking a pair needs energy above the gap, so small scatterings cannot disrupt the current."],
+      ["Who developed BCS theory?", "Bardeen, Cooper and Schrieffer, in 1957."]],
+  },
+  coriolis: {
+    e: "Air moving towards a low-pressure area is deflected to the right in the Northern Hemisphere, so hurricanes spin anticlockwise. Long-range artillery shells must be corrected for the Coriolis effect.",
+    m: "Believing the Coriolis effect decides which way a sink drains. In a small basin, its effect is tiny compared with the water's initial motion and shape of the basin.",
+    x: "Use F = −2mω × v to find the size and direction of the Coriolis force, and explain its effects on winds, ocean currents and projectiles.",
+    q: [["Why is it called fictitious?", "It appears only because the observer is in a rotating frame, not from a physical interaction."],
+      ["Why is there no Coriolis effect at the equator for horizontal winds?", "There the horizontal component of the effect is zero."]],
+  },
+  "correspondence-principle": {
+    e: "For a hydrogen atom at very large n, the frequency of light emitted between neighbouring levels matches the classical orbit frequency. In sociology, Bowles and Gintis argued that school rules and hierarchy mirror the workplace, training obedient workers.",
+    m: "In sociology, assuming all pupils passively accept school values. Interactionist studies such as Willis's Learning to Labour show pupils can resist.",
+    x: "In physics, show how quantum results approach classical ones at large quantum numbers; in sociology, evaluate the Marxist view of education and the hidden curriculum.",
+    q: [["Who proposed the correspondence principle in physics?", "Niels Bohr, around 1920, while developing early quantum theory."],
+      ["What is the hidden curriculum?", "The unwritten lessons of school, such as obedience, punctuality and acceptance of hierarchy."]],
+  },
+  "curie-temperature": {
+    e: "Heat an iron nail above 770 °C (1,043 K) and it no longer sticks to a magnet. As volcanic rocks cool through their Curie temperature, their magnetic minerals record Earth's field direction, giving evidence of sea-floor spreading.",
+    m: "Thinking materials above the Curie temperature are non-magnetic. They become paramagnetic: they respond weakly to a field but lose spontaneous magnetisation.",
+    x: "Explain the transition from ferromagnetism to paramagnetism, the Curie–Weiss law, and the use of rock magnetism in plate tectonics.",
+    q: [["What is the Curie temperature of iron?", "About 1,043 K, or 770 °C."],
+      ["How does rock magnetism support plate tectonics?", "Stripes of reversed magnetisation on the sea floor show new crust forming at ridges."]],
+  },
+  "data-management-plan": {
+    e: "A PhD student studying patients' experiences writes a DMP saying interview recordings will be stored on an encrypted university drive, transcripts anonymised, and recordings deleted after transcription, with anonymised data archived for ten years.",
+    m: "Writing the DMP as a formality and then not following it. Funders and ethics committees expect the plan to be used and updated.",
+    x: "Draft a DMP covering data collection, storage, security, documentation, sharing and preservation, aligned with GDPR and FAIR principles.",
+    q: [["What are the FAIR principles?", "Data should be Findable, Accessible, Interoperable and Reusable."],
+      ["Who requires DMPs?", "Most UK research funders, including UKRI, and many universities."]],
+  },
+};

@@ -11,6 +11,7 @@ import { readFileSync, existsSync } from "node:fs";
 import { specsFor } from "../../kit/specs/index.js";
 import { esc, related, toc, faq, fitDesc, SUBJECT_FIRST, flashcardQuiz, inSentence } from "./shell.mjs";
 import { TERM_EXTRAS } from "./term-extras.mjs";
+import { TERM_DEPTH } from "./term-depth.mjs";
 import { TERM_SERP } from "./term-serp.mjs";
 import { termQuestion, termHeading } from "./term-grammar.mjs";
 import { coverageOf, QUALIFICATIONS, STATUS } from "../../kit/curriculum/coverage.js";
@@ -437,7 +438,7 @@ export function termIndex(all) {
     const words = defs.join(" ").split(/\s+/).length;
     out.set(e.key, { ...e, slug, courses, defs, // a term with hand-written depth (example, common mistake, exam use, FAQs: scripts/seo/term-extras.mjs) has
     // plenty of its own content, so it clears the quality floor however few lessons use it
-    indexed: (Boolean(TERM_EXTRAS[slug]) && !GLOSSARY_TWIN.has(slug)) || (words >= 40 && (courses.length >= 2 || e.uses.length >= 4)) });
+    indexed: (Boolean(TERM_EXTRAS[slug] || TERM_DEPTH[slug]) && !GLOSSARY_TWIN.has(slug)) || (words >= 40 && (courses.length >= 2 || e.uses.length >= 4)) });
   }
   return out;
 }
@@ -465,11 +466,17 @@ export function termTitle(name) {
 // the definition as Google shows it, then what a dictionary can't offer: every term page links a free lesson with
 // flashcards and practice questions (termCta). The term keeps its own case ("Fourier series", "pKa") and the definition
 // carries on the sentence ("Fourier series, explained simply: a representation of …")
-export function termDesc(name, def, courseNames = []) {
+// `depth` (the page has a written example, common mistake and exam advice) adds them to the promise, since they're
+// what a dictionary result lacks; without it the wording is unchanged
+export function termDesc(name, def, courseNames = [], depth = false) {
   const n = courseNames.length, d0 = String(def).trim().replace(/\.+$/, ""), w = d0.split(" ")[0];
   const d = /^[A-Z][a-z]*$/.test(w) && (w.length === 1 || inSentence(w) !== w) ? d0[0].toLowerCase() + d0.slice(1) : d0;
   const they = termQuestion(name).verb === "Are", where = n > 1 ? `How ${they ? "they're" : "it's"} used in ${n} subjects` : n === 1 ? `How ${courseNames[0]} uses ${they ? "them" : "it"}` : "Examples";
   const fit = firstFit([
+    ...(depth ? [`${name}, explained simply: ${d}. An example, the common mistake and exam tips, plus free flashcards.`,
+      `${name}: ${d}. An example, the common mistake and exam tips, plus free flashcards.`,
+      `${name}: ${d}. An example, the common mistake and exam tips.`,
+      `${name}: ${d}. With an example and exam tips.`] : []),
     `${name}, explained simply: ${d}. ${where}, plus free flashcards and practice questions.`,
     `${name}: ${d}. ${where}, plus free flashcards and practice questions.`,
     `${name}: ${d}. ${where}, plus free flashcards.`,
@@ -484,7 +491,11 @@ export function termDesc(name, def, courseNames = []) {
 const TERM_TOOLS = { concentration: ["molarity-calculator", "Molarity calculator"], buffer: ["ph-calculator", "pH calculator"], "standard-deviation": ["standard-deviation-calculator", "Standard deviation calculator"],
   magnification: ["magnification-calculator", "Magnification calculator"], "specific-heat-capacity": ["specific-heat-capacity-calculator", "Specific heat capacity calculator"],
   "significant-figures": ["significant-figures-calculator", "Significant figures calculator"], "standard-form": ["significant-figures-calculator", "Significant figures and standard form calculator"],
-  velocity: ["speed-distance-time-calculator", "Speed, distance and time calculator"], "percentage-change": ["percentage-change-calculator", "Percentage change calculator"] };
+  velocity: ["speed-distance-time-calculator", "Speed, distance and time calculator"], "percentage-change": ["percentage-change-calculator", "Percentage change calculator"],
+  news2: ["news2-score-calculator", "NEWS2 score calculator"], acvpu: ["news2-score-calculator", "NEWS2 score calculator"] };
+// a step-by-step guide for a term whose searches want the method, not only the meaning
+const TERM_GUIDES = { abcde: ["nursegradify/abcde-assessment/", "The ABCDE assessment, step by step", "what to check at each letter, what to do, and how to escalate"] };
+const termGuide = (slug) => (TERM_GUIDES[slug] ? `<p class="term-tool"><b>Step by step:</b> <a href="/${TERM_GUIDES[slug][0]}" data-cta="term-guide">${esc(TERM_GUIDES[slug][1])}</a>: ${esc(TERM_GUIDES[slug][2])}.</p>` : "");
 // the revision hub(s) a term belongs to: the whole topic, with calculators and practice questions
 const termHubs = (slug) => clustersOfTerm(slug).map((c) => `<p class="term-tool"><b>Revise the whole topic:</b> <a href="/revision/${c.slug}/" data-cta="term-hub">${esc(c.h1)}</a>, with ${c.questions.length} practice questions and answers.</p>`).join("");
 const termTool = (slug) => (TERM_TOOLS[slug] ? `<p class="term-tool"><b>Work it out:</b> <a href="/tools/${TERM_TOOLS[slug][0]}/" data-cta="term-tool">${esc(TERM_TOOLS[slug][1])}</a>, free, with every step of the working.</p>` : "");
@@ -528,19 +539,19 @@ function termPage(e, terms) {
   const card = (x) => x.l.cards.find(([q]) => new RegExp(`\\b${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(plain(q)));
   const near = nearTerms(e, terms);
   const courseNames = [...byCourse.keys()].map((c) => c.name);
-  // hand-written depth for the most-searched terms (scripts/seo/term-extras.mjs)
-  const X = TERM_EXTRAS[e.slug] || {}, F = X.faq?.length ? faq(X.faq, `${titleCase(name)}: common questions`) : null;
+  // hand-written depth for the most-searched terms (scripts/seo/term-extras.mjs), then for the rest (term-depth.mjs)
+  const X = TERM_EXTRAS[e.slug] || TERM_DEPTH[e.slug] || {}, F = X.faq?.length ? faq(X.faq, `${titleCase(name)}: common questions`) : null;
   return {
     path: `terms/${e.slug}/index.html`, noindex: !e.indexed, cite: termHeading(name), updated: X.updated || "2026-11-23",
     // a title and description that earn the click, not just repeat the answer: the term in title case, what's
     // different about this page (its meaning in each subject), and what's on it (examples and how to remember it)
     title: S.title || X.title || termTitle(name),
-    description: S.desc || X.desc || termDesc(name, first.d, courseNames),
+    description: S.desc || X.desc || termDesc(name, first.d, courseNames, Boolean(X.example && X.mistake && X.exam)),
     // breadcrumbs follow where the term is mainly taught (its subject and topic), so they lead deeper into that topic
     crumbs: first.u && unitIndexed(first.u) ? [["Subjects", "subjects/"], [first.c.name, `topics/${first.c.slug}/`], [first.u.title, `topics/${first.c.slug}/${first.u.id}/`], [name, `terms/${e.slug}/`]] : [["Key terms", "terms/"], [name, `terms/${e.slug}/`]],
     schema: [{ "@type": "DefinedTerm", name, description: first.d, url: `https://getgradify.com/terms/${e.slug}/`, inDefinedTermSet: { "@type": "DefinedTermSet", name: "Gradify key terms", url: "https://getgradify.com/terms/" } }, ...(F ? [F.schema] : [])],
     body: `<h1>${esc(termHeading(name))}</h1><p class="answer"><b>${esc(name)}</b>: ${esc(first.d)}</p>
-    ${termCta(lower, first)}${termTool(e.slug)}${termHubs(e.slug)}${X.lead ? `<p>${esc(X.lead)}</p>` : ""}
+    ${termCta(lower, first)}${termTool(e.slug)}${termGuide(e.slug)}${termHubs(e.slug)}${X.lead ? `<p>${esc(X.lead)}</p>` : ""}
     ${X.example ? `<h2>Example</h2><p>${esc(X.example)}</p>` : ""}${X.mistake ? `<h2>The common mistake</h2><p>${esc(X.mistake)}</p>` : ""}${X.exam ? `<h2>How to use it in an exam</h2><p>${esc(X.exam)}</p>` : ""}
     <p>It comes up in ${e.uses.length} Gradify lessons${courseNames.length > 1 ? ` across ${courseNames.length} subjects (${esc(courseNames.join(", "))}), and the meaning shifts a little with the subject` : ""}.</p>
     ${[...byCourse.entries()].slice(0, 6).map(([c, xs]) => { const cd = xs.map(card).find(Boolean); return `<h2>${esc(name)} in ${esc(c.name)}</h2><p>${esc(xs[0].d)}</p><ul>${[...new Map(xs.map((x) => [x.u.id, x])).values()].slice(0, 4).map((x) => `<li><a href="/topics/${c.slug}/${x.u.id}/">${esc(x.u.title)}</a>: ${esc(x.l.title)}</li>`).join("")}</ul>${cd ? `<details class="flash"><summary>${inline(cd[0])}</summary><p>${inline(cd[1])}</p></details>` : ""}`; }).join("")}
