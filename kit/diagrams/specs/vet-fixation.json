@@ -1,0 +1,78 @@
+{
+ "id": "vet-fixation",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Fracture management principles",
+ "title": "Ways to fix a fracture",
+ "caption": "AO principles: reduce joints anatomically, fix stably, preserve blood supply, move early.",
+ "alt": "Four rows: plates and screws (rigid, primary healing); intramedullary pins and interlocking nails; external skeletal fixators; external coaptation with casts and splints for some stable fractures below the elbow or stifle.",
+ "description": [
+  "Plates.",
+  "Pins, nails.",
+  "External fixator.",
+  "Casts."
+ ],
+ "terms": [
+  "Bone plates and screws",
+  "Intramedullary pins",
+  "external skeletal fixators",
+  "External coaptation"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Plates and screws",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Rigid: primary healing",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pins, interlocking nails",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Inside the bone",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "External fixator",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Frame outside the limb",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cast or splint",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Stable, below elbow or stifle",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "vet-hip-dysplasia",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Hip and elbow dysplasia",
+ "title": "How hip dysplasia develops",
+ "caption": "Rapid growth, overfeeding and obesity in young large-breed dogs make it worse.",
+ "alt": "A chain: joint laxity; the socket stays shallow and the femoral head misshapen; abnormal wear; osteoarthritis, with lameness, stiffness after rest and a bunny-hopping gait.",
+ "description": [
+  "Laxity.",
+  "Shallow socket.",
+  "Osteoarthritis."
+ ],
+ "terms": [
+  "joint laxity",
+  "shallow socket",
+  "osteoarthritis",
+  "bunny-hopping"
+ ],
+ "kind": "chain",
+ "end": "Osteoarthritis, lameness",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Joint laxity"
+  },
+  {
+   "label": "Shallow socket",
+   "note": "misshapen femoral head"
+  },
+  {
+   "label": "Abnormal wear"
+  }
+ ]
+}

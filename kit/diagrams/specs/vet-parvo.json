@@ -1,0 +1,38 @@
+{
+ "id": "vet-parvo",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Infectious diseases of dogs and cats",
+ "title": "Canine parvovirus",
+ "caption": "Diagnose with a faecal antigen test; treat in isolation.",
+ "alt": "A chain: virus attacks rapidly dividing cells; gut lining damaged, causing vomiting and bloody diarrhoea; bone marrow damaged, causing low white cell counts; intensive supportive care in isolation.",
+ "description": [
+  "Dividing cells.",
+  "Gut: bloody diarrhoea.",
+  "Marrow: low white cells.",
+  "Isolation care."
+ ],
+ "terms": [
+  "rapidly dividing cells",
+  "gut lining",
+  "bone marrow",
+  "antigen test",
+  "isolation"
+ ],
+ "kind": "chain",
+ "end": "Supportive care in isolation",
+ "steps": [
+  {
+   "label": "Rapidly dividing cells"
+  },
+  {
+   "label": "Gut lining",
+   "note": "vomiting, bloody diarrhoea"
+  },
+  {
+   "label": "Bone marrow",
+   "note": "low white cells"
+  }
+ ]
+}

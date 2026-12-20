@@ -1,0 +1,51 @@
+{
+ "id": "vet-diabetes-emergencies",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Diabetes mellitus",
+ "title": "Two diabetic emergencies",
+ "caption": "A diabetic pet that is unwell or not eating must be seen urgently.",
+ "alt": "Two rows. Hypoglycaemia (too much insulin): weakness, wobbliness, seizures, collapse; follow the vet's emergency plan and call. Diabetic ketoacidosis: vomiting, lethargy, dehydration, not eating; life-threatening.",
+ "description": [
+  "Hypoglycaemia.",
+  "DKA."
+ ],
+ "terms": [
+  "Hypoglycaemia",
+  "Diabetic ketoacidosis",
+  "emergency plan"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Hypoglycaemia: too much insulin",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Weak, wobbly, seizures, collapse",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ketoacidosis (DKA)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Vomiting, lethargy, dehydration",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "vet-linear-fb",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Intestinal foreign bodies",
+ "title": "Why a linear foreign body is so dangerous",
+ "caption": "Always check under the tongue of a vomiting cat for string.",
+ "alt": "A chain: one end of string catches under the tongue or at the pylorus; the gut keeps contracting along it; the intestine bunches up (plication); the string saws through the gut wall; peritonitis.",
+ "description": [
+  "Anchored.",
+  "Peristalsis.",
+  "Plication.",
+  "Cuts wall."
+ ],
+ "terms": [
+  "Linear foreign bodies",
+  "under the tongue",
+  "pylorus",
+  "plication"
+ ],
+ "kind": "chain",
+ "end": "String cuts through the wall",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "One end anchors",
+   "note": "tongue or pylorus"
+  },
+  {
+   "label": "Gut contracts along it"
+  },
+  {
+   "label": "Plication",
+   "note": "intestine bunches"
+  }
+ ]
+}

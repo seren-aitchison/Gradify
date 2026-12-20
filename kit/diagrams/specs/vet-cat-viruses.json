@@ -1,0 +1,91 @@
+{
+ "id": "vet-cat-viruses",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Infectious diseases of dogs and cats",
+ "title": "Feline infections",
+ "caption": "FIP antiviral treatment prescribed by vets is now available in the UK.",
+ "alt": "Five rows: FeLV, close contact, anaemia, immunosuppression, lymphoma; FIV, mainly bites, many live normally; FIP, mutated coronavirus, effusions or dry disease; cat flu, herpesvirus and calicivirus; panleucopenia, a parvovirus prevented by core vaccination.",
+ "description": [
+  "FeLV.",
+  "FIV.",
+  "FIP.",
+  "Cat flu.",
+  "Panleucopenia."
+ ],
+ "terms": [
+  "Feline leukaemia virus",
+  "Feline immunodeficiency virus",
+  "Feline infectious peritonitis",
+  "Feline panleucopenia"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "FeLV",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Close contact; anaemia, lymphoma",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "FIV",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Bites; often normal life",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "FIP",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mutated coronavirus; effusions",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cat flu",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Herpesvirus, calicivirus",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Panleucopenia",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Parvovirus; core vaccine",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

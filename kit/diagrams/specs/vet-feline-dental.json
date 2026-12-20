@@ -1,0 +1,51 @@
+{
+ "id": "vet-feline-dental",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Dental disease",
+ "title": "Feline dental disease",
+ "caption": "Cats hide dental pain but may drool, drop food or chew on one side.",
+ "alt": "Two rows. Tooth resorption: odontoclasts destroy the tooth from the gum line; painful; dental radiographs needed. Chronic gingivostomatitis: severe inflammation at the back of the mouth; often extraction of many or all teeth.",
+ "description": [
+  "Tooth resorption.",
+  "Gingivostomatitis."
+ ],
+ "terms": [
+  "Tooth resorption",
+  "odontoclasts",
+  "gingivostomatitis"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Tooth resorption",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Odontoclasts; needs radiographs",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Gingivostomatitis",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Back of mouth; many extractions",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

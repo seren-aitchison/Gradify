@@ -1,0 +1,78 @@
+{
+ "id": "vet-neutering-ops",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Neutering",
+ "title": "Neutering operations",
+ "caption": "Neutering is an act of veterinary surgery under the Veterinary Surgeons Act 1966.",
+ "alt": "Four rows: ovariohysterectomy removes ovaries and uterus; ovariectomy removes ovaries only; castration removes the testes; chemical castration with a hormone implant is temporary and reversible in male dogs.",
+ "description": [
+  "Ovariohysterectomy.",
+  "Ovariectomy.",
+  "Castration.",
+  "Chemical castration."
+ ],
+ "terms": [
+  "ovariohysterectomy",
+  "ovariectomy",
+  "castration",
+  "Chemical castration"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Ovariohysterectomy",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ovaries and uterus",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ovariectomy",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Ovaries only",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Castration",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Testes",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Chemical castration",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Implant: temporary",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

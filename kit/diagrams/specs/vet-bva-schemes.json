@@ -1,0 +1,78 @@
+{
+ "id": "vet-bva-schemes",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Hip and elbow dysplasia",
+ "title": "The BVA/KC hip and elbow schemes",
+ "caption": "Breeders should choose dogs scoring well below the breed median.",
+ "alt": "Two columns. Hips: nine features scored per hip, 0 to 53 each, total 0 to 106, lower is better. Elbows: each graded 0 to 3, overall grade is the higher. Both: dogs at least 12 months old and permanently identified.",
+ "description": [
+  "Hips: 0–106.",
+  "Elbows: 0–3.",
+  "12 months."
+ ],
+ "terms": [
+  "BVA/KC Hip Dysplasia Scheme",
+  "0 to 106",
+  "0 to 3",
+  "breed median",
+  "12 months"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Hips",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Elbows",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Each hip 0–53",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Each elbow 0–3",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Total 0–106: lower better",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Overall: the higher grade",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Compare to breed median",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Age 12 months +",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

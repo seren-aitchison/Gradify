@@ -1,0 +1,39 @@
+{
+ "id": "vet-hyperthyroid",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Hyperthyroidism and hypothyroidism",
+ "title": "Feline hyperthyroidism",
+ "caption": "Diagnosis is usually a raised total T4.",
+ "alt": "A chain: benign adenomatous hyperplasia of the thyroid; excess thyroid hormone; weight loss despite good appetite, hyperactivity, fast heart rate; complications: hypertension and thyroid heart disease.",
+ "description": [
+  "Hyperplasia.",
+  "Excess hormone.",
+  "Signs.",
+  "Complications."
+ ],
+ "terms": [
+  "benign adenomatous hyperplasia",
+  "weight loss despite a good appetite",
+  "total T4",
+  "thyroid heart disease"
+ ],
+ "kind": "chain",
+ "end": "Hypertension, thyroid heart disease",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Adenomatous hyperplasia",
+   "note": "benign"
+  },
+  {
+   "label": "Excess thyroid hormone",
+   "note": "raised TT4"
+  },
+  {
+   "label": "Weight loss, good appetite",
+   "note": "fast heart"
+  }
+ ]
+}

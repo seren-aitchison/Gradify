@@ -2,40 +2,46 @@
  "id": "vet-gdv",
  "renderer": "process",
  "course": "veterinary",
- "unit": "u05",
- "lesson": "Pathology of the alimentary system",
- "title": "Gastric dilatation and volvulus",
- "caption": "A surgical emergency in large, deep-chested dogs.",
- "alt": "A chain: the stomach distends with gas; it twists; blood supply and venous return are cut off; shock; gastric wall necrosis.",
+ "unit": "u09",
+ "lesson": "Gastric dilatation and volvulus",
+ "title": "How GDV kills",
+ "caption": "Without treatment, GDV is fatal within hours.",
+ "alt": "A chain: the stomach fills with gas and twists; trapped gas swells it further; it presses on the caudal vena cava and portal vein; less blood returns to the heart, causing shock; the stomach wall and spleen lose blood supply; reperfusion injury and arrhythmias.",
  "description": [
-  "Distends.",
-  "Twists.",
-  "Blood flow cut.",
+  "Twist.",
+  "Swelling.",
+  "Vena cava compressed.",
   "Shock.",
-  "Necrosis."
+  "Necrosis, arrhythmias."
  ],
  "terms": [
-  "Gastric dilatation and volvulus",
-  "deep-chested",
-  "venous return",
+  "dilatation",
+  "volvulus",
+  "caudal vena cava",
   "shock",
-  "gastric wall necrosis"
+  "necrotic",
+  "reperfusion injury"
  ],
  "kind": "chain",
- "end": "gastric wall necrosis",
+ "end": "Arrhythmias, death in hours",
+ "endColour": "bad",
  "steps": [
   {
-   "label": "Gas distension"
+   "label": "Gas and twist"
   },
   {
-   "label": "Volvulus",
-   "note": "twist"
+   "label": "Stomach swells",
+   "note": "gas trapped"
   },
   {
-   "label": "Venous return cut"
+   "label": "Vena cava compressed"
   },
   {
    "label": "Shock"
+  },
+  {
+   "label": "Wall necrosis",
+   "note": "spleen may twist"
   }
  ]
 }

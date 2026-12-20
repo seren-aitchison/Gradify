@@ -1,0 +1,77 @@
+{
+ "id": "vet-vomit-regurg",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Vomiting and diarrhoea in dogs and cats",
+ "title": "Vomiting or regurgitation?",
+ "caption": "Regurgitation points to oesophageal disease such as megaoesophagus.",
+ "alt": "Two columns. Vomiting: active, with nausea and abdominal effort; from the stomach or upper small intestine. Regurgitation: passive, without abdominal effort; from the oesophagus; food often undigested and tube-shaped.",
+ "description": [
+  "Vomiting: active.",
+  "Regurgitation: passive.",
+  "Oesophageal source."
+ ],
+ "terms": [
+  "Vomiting",
+  "Regurgitation",
+  "abdominal effort",
+  "megaoesophagus"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Vomiting",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Regurgitation",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Active: nausea, abdominal effort",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Passive: no abdominal effort",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "From stomach or upper small intestine",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "From the oesophagus",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Food or fluid",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Undigested, tube-shaped",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

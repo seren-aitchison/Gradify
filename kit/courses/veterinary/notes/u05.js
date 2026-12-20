@@ -70,8 +70,8 @@ H: Types of exudate
 - **Suppurative** (purulent): pus, with many neutrophils, such as an abscess.
 - **Haemorrhagic**: with many red blood cells, seen in severe vascular damage.
 - Outcomes: **resolution**, **healing by fibrosis**, **abscess formation** or progression to **chronic inflammation**.
-D: med-inflammation-outcomes
 D: vet-exudate-types
+D: med-inflammation-outcomes
 X: A cat bite abscess.
 > A cat is bitten during a fight, inoculating bacteria such as *Pasteurella multocida*.
 > Within days, the area is hot, swollen and painful, and the cat is lame.
@@ -158,8 +158,8 @@ H: Thrombosis, embolism and infarction
 - **Feline aortic thromboembolism**: a thrombus from the left atrium in cardiomyopathy lodges at the aortic bifurcation, causing sudden hindlimb paralysis.
 - **Infarction** is necrosis from loss of blood supply.
 - In horses, migrating *Strongylus vulgaris* larvae historically caused thrombosis of the cranial mesenteric artery.
-D: vet-fate
 D: med-virchow
+D: vet-fate
 H: Shock
 - **Shock** is failure of the circulation to deliver enough oxygen to tissues.
 - **Hypovolaemic**: from blood or fluid loss.
@@ -249,8 +249,8 @@ H: Causes and hallmarks
 - **Viruses**: feline leukaemia virus (FeLV) causes lymphoma; bovine leukaemia virus causes enzootic bovine leukosis.
 - **Chemicals**, **radiation** such as UV light (squamous cell carcinoma on white cats' ears) and **hormones** (mammary tumours in entire bitches).
 - Hanahan and Weinberg's **hallmarks of cancer** include sustained growth signalling, evading growth suppressors, resisting cell death, replicative immortality, angiogenesis and invasion and metastasis.
-D: med-cancer-hallmarks
 D: vet-tumour-causes
+D: med-cancer-hallmarks
 H: Metastasis
 - **Lymphatic** spread: common for carcinomas, to regional lymph nodes.
 - **Haematogenous** spread: common for sarcomas, often to the lungs.

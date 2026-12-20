@@ -1,0 +1,47 @@
+{
+ "id": "vet-gdv-recognise",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Gastric dilatation and volvulus",
+ "title": "Recognising GDV",
+ "caption": "Any dog retching without producing anything, with a swollen belly, needs an emergency vet.",
+ "alt": "Three boxes: signs (unproductive retching, swollen abdomen, restlessness, drooling, collapse); risk (large deep-chested breeds, older age, relatives with GDV, one large meal a day); radiograph (double bubble on a right lateral view).",
+ "description": [
+  "Signs.",
+  "Risk factors.",
+  "Double bubble."
+ ],
+ "terms": [
+  "unproductive retching",
+  "deep-chested",
+  "double bubble"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Unproductive retching",
+   "note": "swollen belly, drooling",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Deep-chested breed",
+   "note": "Great Dane, GSD, Setter",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Double bubble",
+   "note": "right lateral radiograph",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

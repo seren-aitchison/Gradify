@@ -1,0 +1,78 @@
+{
+ "id": "vet-crcl-surgery",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Cruciate ligament disease",
+ "title": "Treating cruciate disease",
+ "caption": "All dogs benefit from weight control and rehabilitation.",
+ "alt": "Four rows: TPLO levels the tibial plateau; TTA advances the tibial tuberosity to neutralise thrust; lateral suture outside the joint, often in small dogs; conservative care with weight loss, controlled exercise, physiotherapy and analgesia.",
+ "description": [
+  "TPLO.",
+  "TTA.",
+  "Lateral suture.",
+  "Conservative."
+ ],
+ "terms": [
+  "Tibial plateau levelling osteotomy",
+  "Tibial tuberosity advancement",
+  "lateral suture",
+  "Conservative management"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "TPLO",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Levels tibial plateau",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "TTA",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Advances tibial tuberosity",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lateral suture",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Outside joint; small dogs",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Conservative",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Weight loss, physio, analgesia",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

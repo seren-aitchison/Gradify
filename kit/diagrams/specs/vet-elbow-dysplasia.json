@@ -1,46 +1,56 @@
 {
  "id": "vet-elbow-dysplasia",
- "renderer": "radial",
+ "renderer": "blocks",
  "course": "veterinary",
- "unit": "u01",
- "lesson": "The thoracic limb of the dog and cat",
+ "unit": "u09",
+ "lesson": "Hip and elbow dysplasia",
  "title": "Elbow dysplasia: four conditions",
- "caption": "Screened under the BVA/KC Elbow Dysplasia Scheme.",
- "alt": "Elbow dysplasia in the centre with four developmental conditions: fragmented medial coronoid process; ununited anconeal process; osteochondrosis of the humeral condyle; joint incongruity.",
+ "caption": "Elbow dysplasia causes forelimb lameness, often in young dogs.",
+ "alt": "Four boxes: fragmented medial coronoid process (FCP); ununited anconeal process (UAP); osteochondrosis of the humeral condyle; joint incongruity.",
  "description": [
-  "FMCP.",
+  "FCP.",
   "UAP.",
-  "OC.",
+  "Osteochondrosis.",
   "Incongruity."
  ],
  "terms": [
-  "Elbow dysplasia",
   "fragmented medial coronoid process",
   "ununited anconeal process",
+  "osteochondrosis",
   "joint incongruity"
  ],
- "count": 5,
- "inward": true,
- "centre": {
-  "label": "Elbow dysplasia"
- },
- "arms": [
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
   {
-   "label": "Fragmented coronoid",
-   "dir": 45
+   "label": "FCP",
+   "note": "coronoid fragment",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
   },
   {
-   "label": "Ununited anconeal",
-   "dir": 135
+   "label": "UAP",
+   "note": "anconeal process",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
   },
   {
-   "label": "Osteochondrosis",
+   "label": "OC",
    "note": "humeral condyle",
-   "dir": 225
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
   },
   {
    "label": "Incongruity",
-   "dir": 315
+   "note": "joint mismatch",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
   }
  ]
 }

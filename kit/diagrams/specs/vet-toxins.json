@@ -1,0 +1,92 @@
+{
+ "id": "vet-toxins",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Common poisonings",
+ "title": "Common household poisons",
+ "caption": "Dark chocolate is the most dangerous; there is no known safe amount of grapes.",
+ "alt": "Five rows: chocolate (theobromine: vomiting, fast heart, seizures); grapes and raisins (acute kidney injury); xylitol (hypoglycaemia, liver failure); anticoagulant rodenticides (bleeding days later); lilies in cats (acute kidney failure).",
+ "description": [
+  "Chocolate.",
+  "Grapes.",
+  "Xylitol.",
+  "Rodenticide.",
+  "Lilies."
+ ],
+ "terms": [
+  "theobromine",
+  "Grapes, raisins",
+  "Xylitol",
+  "Anticoagulant rodenticides",
+  "lilies"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Chocolate (theobromine)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Vomiting, fast heart, seizures",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Grapes, raisins",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Acute kidney injury",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Xylitol",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hypoglycaemia, liver failure",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Rodenticide",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Bleeding days later",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Lilies (cats)",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Acute kidney failure",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

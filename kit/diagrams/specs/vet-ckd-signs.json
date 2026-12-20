@@ -1,0 +1,41 @@
+{
+ "id": "vet-ckd-signs",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Chronic kidney disease",
+ "title": "How CKD shows itself",
+ "caption": "Dehydration can raise creatinine without kidney disease, so tests are repeated.",
+ "alt": "A chain: kidneys lose concentrating ability; polyuria and polydipsia; weight loss and poor appetite; vomiting and poor coat. Diagnosis combines creatinine, SDMA and urine specific gravity.",
+ "description": [
+  "Concentrating ability lost.",
+  "PU/PD.",
+  "Weight loss.",
+  "Vomiting."
+ ],
+ "terms": [
+  "concentrate urine",
+  "polyuria and polydipsia",
+  "SDMA",
+  "urine specific gravity"
+ ],
+ "kind": "chain",
+ "end": "Confirm: creatinine, SDMA + USG",
+ "steps": [
+  {
+   "label": "Cannot concentrate urine"
+  },
+  {
+   "label": "Polyuria, polydipsia",
+   "note": "early sign"
+  },
+  {
+   "label": "Weight loss",
+   "note": "poor appetite"
+  },
+  {
+   "label": "Vomiting",
+   "note": "poor coat"
+  }
+ ]
+}

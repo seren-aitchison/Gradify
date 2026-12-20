@@ -1,0 +1,46 @@
+{
+ "id": "vet-cancer-goals",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Oncology in practice",
+ "title": "Goals of cancer care",
+ "caption": "Quality-of-life scales help owners and vets track how the animal is doing.",
+ "alt": "Three boxes: cure; control; palliative care. Euthanasia may be kindest when quality of life cannot be maintained.",
+ "description": [
+  "Cure.",
+  "Control.",
+  "Palliative."
+ ],
+ "terms": [
+  "cure",
+  "control",
+  "palliative care",
+  "Euthanasia"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Cure",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Control",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Palliative care",
+   "note": "comfort, pain relief",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

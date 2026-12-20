@@ -57,5 +57,12 @@
    "row": 0,
    "colour": "a5"
   }
+ ],
+ "also": [
+  {
+   "course": "veterinary",
+   "lesson": "Fracture management principles",
+   "unit": "u09"
+  }
  ]
 }

@@ -1,0 +1,44 @@
+{
+ "id": "vet-dental-procedure",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Dental disease",
+ "title": "A proper dental procedure",
+ "caption": "Anaesthesia-free scaling is not recommended.",
+ "alt": "A chain: general anaesthesia with an intubated, protected airway; dental radiographs; scale above and below the gum line; polish and chart; extract diseased teeth; then daily brushing at home.",
+ "description": [
+  "Anaesthesia.",
+  "Radiographs.",
+  "Scale.",
+  "Polish, chart.",
+  "Extract."
+ ],
+ "terms": [
+  "general anaesthesia",
+  "Dental radiographs",
+  "below the gum line",
+  "Daily tooth brushing"
+ ],
+ "kind": "chain",
+ "end": "Home: daily brushing",
+ "steps": [
+  {
+   "label": "GA, intubated"
+  },
+  {
+   "label": "Dental radiographs"
+  },
+  {
+   "label": "Scale",
+   "note": "above and below gums"
+  },
+  {
+   "label": "Polish and chart"
+  },
+  {
+   "label": "Extract",
+   "note": "diseased teeth"
+  }
+ ]
+}

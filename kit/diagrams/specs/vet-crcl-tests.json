@@ -1,0 +1,78 @@
+{
+ "id": "vet-crcl-tests",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Cruciate ligament disease",
+ "title": "Examining the stifle",
+ "caption": "Radiographs show effusion and arthritis; arthroscopy shows the ligament and meniscus.",
+ "alt": "Four rows: cranial drawer test, tibia moves forward on the femur; tibial thrust test, tibia moves forward when the hock is flexed; medial buttress, firm swelling on the inner stifle; a click on walking suggests a meniscal tear.",
+ "description": [
+  "Drawer.",
+  "Tibial thrust.",
+  "Medial buttress.",
+  "Click."
+ ],
+ "terms": [
+  "cranial drawer test",
+  "tibial thrust",
+  "medial buttress",
+  "meniscal tear"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cranial drawer",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Tibia slides forward",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Tibial thrust",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Hock flexed: tibia moves",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Medial buttress",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Firm inner swelling",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Click on walking",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Meniscal tear?",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

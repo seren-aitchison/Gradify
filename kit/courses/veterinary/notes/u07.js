@@ -22,8 +22,8 @@ H: Using half-life
 - With repeated dosing, **steady state** is reached after about **four to five half-lives**.
 - A **loading dose** can be used to reach target levels quickly when a drug has a long half-life.
 - Liver or kidney disease can lengthen half-life, so drug choice may need review by the vet.
-D: nurs-steady-state
 D: med-half-life
+D: nurs-steady-state
 X: Thinking through a drug's half-life.
 > A drug has a half-life of 6 hours in a dog.
 > After 6 hours, half the peak plasma concentration remains; after 12 hours, a quarter.
@@ -696,8 +696,8 @@ H: Risk and monitoring
 - Risk rises with ASA grade, extremes of age and body size, and emergency procedures.
 - Monitor heart rate, breathing, oxygen saturation, blood pressure and temperature.
 - Use a **safety checklist** and keep the animal warm during recovery.
-D: vet-cepsaf
 D: med-asa
+D: vet-cepsaf
 X: Planning anaesthesia for an older dog.
 > A 12-year-old dog with mild heart disease needs dental surgery.
 > The vet classes it as ASA III and chooses drugs with less effect on the heart and blood pressure.

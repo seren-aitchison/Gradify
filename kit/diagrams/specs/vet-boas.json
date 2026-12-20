@@ -1,45 +1,47 @@
 {
  "id": "vet-boas",
- "renderer": "radial",
+ "renderer": "blocks",
  "course": "veterinary",
- "unit": "u05",
- "lesson": "Pathology of the respiratory system",
- "title": "Brachycephalic obstructive airway syndrome",
- "caption": "Snoring, exercise and heat intolerance, collapse; Cambridge has a functional grading scheme.",
- "alt": "BOAS in Pugs, French Bulldogs and Bulldogs in the centre with four lesions: stenotic nares; elongated soft palate; everted laryngeal saccules; narrow trachea.",
+ "unit": "u09",
+ "lesson": "Respiratory disease in dogs and cats",
+ "title": "BOAS: three narrow points",
+ "caption": "The Respiratory Function Grading Scheme grades Pugs, French Bulldogs and Bulldogs.",
+ "alt": "Three boxes along the airway: narrow nostrils; long soft palate; narrow trachea. Surgery can widen nostrils and shorten the soft palate. Heatstroke risk is high.",
  "description": [
-  "Stenotic nares.",
-  "Long soft palate.",
-  "Everted saccules.",
-  "Narrow trachea."
+  "Nostrils.",
+  "Soft palate.",
+  "Trachea."
  ],
  "terms": [
-  "stenotic nares",
-  "elongated soft palate",
-  "everted laryngeal saccules",
-  "narrow trachea"
+  "narrow nostrils",
+  "long soft palate",
+  "narrow trachea",
+  "Respiratory Function Grading Scheme"
  ],
- "count": 5,
- "inward": true,
- "centre": {
-  "label": "BOAS"
- },
- "arms": [
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
   {
-   "label": "Stenotic nares",
-   "dir": 45
+   "label": "Narrow nostrils",
+   "note": "can be widened",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
   },
   {
-   "label": "Elongated soft palate",
-   "dir": 135
-  },
-  {
-   "label": "Everted saccules",
-   "dir": 225
+   "label": "Long soft palate",
+   "note": "can be shortened",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
   },
   {
    "label": "Narrow trachea",
-   "dir": 315
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
   }
  ]
 }

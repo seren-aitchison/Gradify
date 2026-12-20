@@ -1,0 +1,79 @@
+{
+ "id": "vet-resp-localise",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Respiratory disease in dogs and cats",
+ "title": "The breathing pattern localises disease",
+ "caption": "Cyanosis means severe hypoxaemia and is an emergency.",
+ "alt": "Four rows. Upper airway: stertor or stridor, worse on inspiration. Lower airway: expiratory effort, wheezes, cough. Pulmonary parenchyma: fast breathing, crackles. Pleural space: rapid shallow breathing, quiet lung sounds.",
+ "description": [
+  "Upper: noisy, inspiratory.",
+  "Lower: expiratory.",
+  "Parenchyma: crackles.",
+  "Pleural: quiet, shallow."
+ ],
+ "terms": [
+  "breathing pattern",
+  "Upper airway",
+  "Lower airway",
+  "parenchymal",
+  "Pleural space"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Upper airway",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Stertor, stridor; inspiratory",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lower airway",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Expiratory effort, wheeze, cough",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lung parenchyma",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fast breathing, crackles",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Pleural space",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Rapid, shallow; quiet sounds",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "vet-pdh",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Hyperadrenocorticism and hypoadrenocorticism",
+ "title": "Pituitary-dependent hyperadrenocorticism",
+ "caption": "About 80 to 85 percent of natural cases; the rest are adrenal tumours.",
+ "alt": "A chain: a pituitary tumour; excess ACTH; both adrenal glands overstimulated; excess cortisol; signs: polyuria and polydipsia, polyphagia, pot belly, panting, thin skin, hair loss, raised ALP.",
+ "description": [
+  "Pituitary tumour.",
+  "Excess ACTH.",
+  "Adrenals.",
+  "Excess cortisol."
+ ],
+ "terms": [
+  "pituitary-dependent",
+  "ACTH",
+  "pot-bellied",
+  "alkaline phosphatase"
+ ],
+ "kind": "chain",
+ "end": "PU/PD, pot belly, panting, raised ALP",
+ "steps": [
+  {
+   "label": "Pituitary tumour"
+  },
+  {
+   "label": "Excess ACTH"
+  },
+  {
+   "label": "Adrenals overstimulated"
+  },
+  {
+   "label": "Excess cortisol"
+  }
+ ]
+}

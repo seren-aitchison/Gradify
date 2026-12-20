@@ -1,0 +1,46 @@
+{
+ "id": "vet-ivetf-tiers",
+ "renderer": "layers",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Seizures and neurological disease",
+ "title": "IVETF confidence tiers for idiopathic epilepsy",
+ "caption": "A normal examination between seizures supports idiopathic epilepsy.",
+ "alt": "Three tiers, each adding to the one below: tier I, age at onset, normal examination and normal blood and urine tests; tier II, adds normal MRI and cerebrospinal fluid; tier III, adds EEG changes.",
+ "description": [
+  "Tier I.",
+  "Tier II: MRI, CSF.",
+  "Tier III: EEG."
+ ],
+ "terms": [
+  "tier I",
+  "Tier II",
+  "tier III",
+  "cerebrospinal fluid"
+ ],
+ "shape": "stack",
+ "count": 3,
+ "arrowLabel": "more confidence",
+ "expect": [
+  "Tier III",
+  "Tier II",
+  "Tier I"
+ ],
+ "items": [
+  {
+   "label": "Tier III",
+   "detail": "adds EEG changes",
+   "colour": "a1"
+  },
+  {
+   "label": "Tier II",
+   "detail": "adds normal MRI and CSF",
+   "colour": "a3"
+  },
+  {
+   "label": "Tier I",
+   "detail": "age, normal exam, normal tests",
+   "colour": "a4"
+  }
+ ]
+}

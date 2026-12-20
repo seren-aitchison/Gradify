@@ -1,0 +1,39 @@
+{
+ "id": "vet-iris-substage",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Chronic kidney disease",
+ "title": "IRIS substaging",
+ "caption": "Hypertension damages eyes, brain, heart and kidneys.",
+ "alt": "Two boxes: proteinuria, measured by the urine protein to creatinine ratio (UPC); systolic blood pressure.",
+ "description": [
+  "Proteinuria: UPC.",
+  "Systolic blood pressure."
+ ],
+ "terms": [
+  "Substaging",
+  "urine protein to creatinine ratio",
+  "systolic blood pressure"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Proteinuria",
+   "note": "UPC ratio",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Blood pressure",
+   "note": "systolic",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

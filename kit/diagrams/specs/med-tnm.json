@@ -54,5 +54,12 @@
    "cs": 3,
    "colour": "muted"
   }
+ ],
+ "also": [
+  {
+   "course": "veterinary",
+   "lesson": "Oncology in practice",
+   "unit": "u09"
+  }
  ]
 }

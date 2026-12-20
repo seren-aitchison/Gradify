@@ -1,0 +1,42 @@
+{
+ "id": "vet-lump-pathway",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Oncology in practice",
+ "title": "See something, do something",
+ "caption": "Appearance alone cannot tell benign from malignant.",
+ "alt": "A chain: measure the lump; aspirate it if larger than a pea or present for a month; fine needle aspirate cytology identifies common tumours; biopsy and histopathology confirm and grade; knowing the type plans surgical margins.",
+ "description": [
+  "Measure.",
+  "Aspirate.",
+  "Cytology.",
+  "Biopsy and grade.",
+  "Plan margins."
+ ],
+ "terms": [
+  "see something, do something",
+  "larger than a pea",
+  "Fine needle aspirate",
+  "histopathology",
+  "surgical margins"
+ ],
+ "kind": "chain",
+ "end": "Plan surgical margins",
+ "steps": [
+  {
+   "label": "Measure"
+  },
+  {
+   "label": "Aspirate",
+   "note": "> pea or > 1 month"
+  },
+  {
+   "label": "FNA cytology"
+  },
+  {
+   "label": "Biopsy",
+   "note": "histopathology, grade"
+  }
+ ]
+}

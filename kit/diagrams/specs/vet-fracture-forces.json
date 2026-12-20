@@ -1,0 +1,45 @@
+{
+ "id": "vet-fracture-forces",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Fracture management principles",
+ "title": "Forces on a fracture",
+ "caption": "Any repair must resist them all.",
+ "alt": "A centre, fracture repair, with four arms: bending; rotation; compression; tension.",
+ "description": [
+  "Bending.",
+  "Rotation.",
+  "Compression.",
+  "Tension."
+ ],
+ "terms": [
+  "bending",
+  "rotation",
+  "compression",
+  "tension"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Repair must resist"
+ },
+ "arms": [
+  {
+   "label": "Bending",
+   "dir": 45
+  },
+  {
+   "label": "Rotation",
+   "dir": 135
+  },
+  {
+   "label": "Compression",
+   "dir": 225
+  },
+  {
+   "label": "Tension",
+   "dir": 315
+  }
+ ]
+}

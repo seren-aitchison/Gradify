@@ -1,0 +1,36 @@
+{
+ "id": "vet-masked-ckd",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Hyperthyroidism and hypothyroidism",
+ "title": "How hyperthyroidism masks CKD",
+ "caption": "Recheck kidney values once the cat is treated.",
+ "alt": "A chain: hyperthyroidism increases kidney blood flow; filtration rises; creatinine looks lower; treatment removes the effect; underlying CKD can appear.",
+ "description": [
+  "More kidney blood flow.",
+  "Creatinine looks lower.",
+  "CKD unmasked after treatment."
+ ],
+ "terms": [
+  "mask CKD",
+  "kidney blood flow",
+  "rechecked"
+ ],
+ "kind": "chain",
+ "end": "Recheck: CKD may appear",
+ "steps": [
+  {
+   "label": "Hyperthyroid"
+  },
+  {
+   "label": "More kidney blood flow"
+  },
+  {
+   "label": "Creatinine looks lower"
+  },
+  {
+   "label": "Treat thyroid"
+  }
+ ]
+}

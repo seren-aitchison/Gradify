@@ -1,0 +1,78 @@
+{
+ "id": "vet-bird-problems",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Reptiles and birds in practice",
+ "title": "Problems in pet birds",
+ "caption": "A fluffed-up, sleepy bird on the cage floor is seriously ill.",
+ "alt": "Four rows: feather damaging behaviour linked to stress and husbandry; egg binding, possibly life-threatening; seed-only diets cause malnutrition; avian influenza is notifiable to APHA.",
+ "description": [
+  "Feather damage.",
+  "Egg binding.",
+  "Seed diet.",
+  "Avian influenza."
+ ],
+ "terms": [
+  "feather damaging behaviour",
+  "Egg binding",
+  "Seed-only diets",
+  "Avian influenza"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Feather damaging",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Stress, husbandry",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Egg binding",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Can be life-threatening",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Seed-only diet",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Malnutrition",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Avian influenza",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Notifiable: report to APHA",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

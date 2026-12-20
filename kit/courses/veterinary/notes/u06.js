@@ -58,8 +58,8 @@ O: Explain how viruses are classified
 O: Identify important viral diseases of domestic animals, including notifiable diseases
 H: Structure and replication
 P: A virus consists of a **genome** of either **DNA or RNA**, surrounded by a protein coat called the **capsid**. Many viruses also have a lipid **envelope** taken from the host cell membrane. Viruses cannot replicate on their own: they **attach** to receptors, **penetrate** the cell, **uncoat**, use host machinery to make new genomes and proteins, **assemble** new virions and are **released** by lysis or budding. **Enveloped viruses**, such as influenza, are fragile and easily destroyed by detergents and drying, while **non-enveloped viruses**, such as **canine parvovirus**, survive for months in the environment. RNA viruses mutate rapidly, which helps them evade immunity.
-D: vet-envelope
 D: bio-viral-replication
+D: vet-envelope
 H: Classification
 - The **Baltimore classification** groups viruses by genome type and how they make messenger RNA.
 - Families are defined by the International Committee on Taxonomy of Viruses (ICTV).
@@ -157,8 +157,8 @@ O: Describe how resistance spreads within and between species
 O: Apply responsible use principles to veterinary prescribing
 H: How resistance arises
 P: **Antimicrobial resistance (AMR)** is the ability of a microorganism to survive an antimicrobial that would normally kill it or stop its growth. Some bacteria are **intrinsically resistant**, for example Gram-negative bacteria to penicillin G. Others **acquire resistance** through **mutation** or by gaining genes through **horizontal gene transfer**: **conjugation** (via **plasmids**), **transformation** (uptake of free DNA) and **transduction** (via bacteriophages). Resistance mechanisms include **enzymes** that destroy the drug, such as **beta-lactamases**, **altered targets**, as in **methicillin resistance** via the *mecA* gene, **efflux pumps** and **reduced permeability**. Every use of an antimicrobial applies **selection pressure** that favours resistant bacteria.
-D: vet-gene-transfer
 D: bio-resistance-selection
+D: vet-gene-transfer
 H: Spread and One Health
 - Resistant bacteria and genes spread between animals, people and the environment, a **One Health** problem.
 - Examples include **MRSA** and **MRSP** in companion animals and **ESBL-producing** *E. coli* in livestock.
@@ -748,8 +748,8 @@ H: Herd immunity, DIVA and safety
 - Adverse events range from mild lethargy to rare anaphylaxis and **feline injection site sarcoma**.
 - Suspected adverse reactions should be reported to the **Veterinary Medicines Directorate** through its adverse event reporting scheme.
 - Vaccination decisions balance benefit, risk and lifestyle, following data sheets and guidance such as **WSAVA**.
-D: vet-adverse-events
 D: vet-herd-immunity
+D: vet-adverse-events
 X: Choosing a vaccine for a pregnant herd.
 > A suckler herd needs protection against a viral disease during the breeding season.
 > Some of the cows are already pregnant.

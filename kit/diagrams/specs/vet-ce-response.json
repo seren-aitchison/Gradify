@@ -1,0 +1,46 @@
+{
+ "id": "vet-ce-response",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Vomiting and diarrhoea in dogs and cats",
+ "title": "Chronic enteropathy: classed by response",
+ "caption": "Each trial is tried in turn, under veterinary direction.",
+ "alt": "Three boxes: responds to diet; responds to antimicrobials; responds to immunosuppression.",
+ "description": [
+  "Diet.",
+  "Antimicrobials.",
+  "Immunosuppression."
+ ],
+ "terms": [
+  "Chronic enteropathies",
+  "response to diet, antimicrobials or immunosuppression"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Diet",
+   "note": "responsive",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Antimicrobial",
+   "note": "responsive",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Immunosuppressant",
+   "note": "responsive",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

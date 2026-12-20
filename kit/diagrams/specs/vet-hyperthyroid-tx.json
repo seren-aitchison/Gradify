@@ -1,0 +1,78 @@
+{
+ "id": "vet-hyperthyroid-tx",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Hyperthyroidism and hypothyroidism",
+ "title": "Treating feline hyperthyroidism",
+ "caption": "The choice depends on the cat's health, kidney function, cost and owner preference.",
+ "alt": "Four rows: anti-thyroid drugs (lifelong, monitoring); radioiodine (often curative, specialist centre, hospital stay); thyroidectomy (risk of low calcium); iodine-restricted diet (only if fed exclusively).",
+ "description": [
+  "Drugs.",
+  "Radioiodine.",
+  "Surgery.",
+  "Diet."
+ ],
+ "terms": [
+  "Anti-thyroid drugs",
+  "Radioiodine",
+  "Thyroidectomy",
+  "iodine-restricted diet"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Methimazole, carbimazole",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lifelong; monitor",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Radioiodine",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Often curative; specialist centre",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Thyroidectomy",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Risk: low calcium",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Iodine-restricted diet",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Only if fed exclusively",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

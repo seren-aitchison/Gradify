@@ -1,0 +1,44 @@
+{
+ "id": "vet-rabbit-dental",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Rabbit medicine",
+ "title": "How a low-fibre diet ruins rabbit teeth",
+ "caption": "A rabbit should eat about its own body size in hay or grass each day.",
+ "alt": "A chain: low-fibre diet such as muesli; teeth not worn down; overgrown cheek teeth form spurs that cut tongue and cheeks; roots grow into jaw and eye socket; abscesses and weeping eyes.",
+ "description": [
+  "Low fibre.",
+  "Less wear.",
+  "Spurs.",
+  "Roots grow.",
+  "Abscesses."
+ ],
+ "terms": [
+  "teeth grow continuously",
+  "muesli",
+  "spurs",
+  "abscesses"
+ ],
+ "kind": "chain",
+ "end": "Abscesses, weeping eyes",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Low-fibre diet",
+   "note": "muesli"
+  },
+  {
+   "label": "Teeth not worn",
+   "note": "grow continuously"
+  },
+  {
+   "label": "Spurs",
+   "note": "cut tongue, cheeks"
+  },
+  {
+   "label": "Roots overgrow",
+   "note": "jaw, eye socket"
+  }
+ ]
+}

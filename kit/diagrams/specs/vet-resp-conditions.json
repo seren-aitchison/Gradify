@@ -1,0 +1,91 @@
+{
+ "id": "vet-resp-conditions",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Respiratory disease in dogs and cats",
+ "title": "Matching the patient to the condition",
+ "caption": "Kennel cough follows mixing with other dogs; cat flu also causes mouth ulcers.",
+ "alt": "Five rows: BOAS in flat-faced breeds; feline asthma with cough and expiratory effort; kennel cough, harsh cough after mixing; tracheal collapse, honking cough in small breeds; laryngeal paralysis, stridor in older large dogs, worse in heat.",
+ "description": [
+  "BOAS.",
+  "Feline asthma.",
+  "Kennel cough.",
+  "Tracheal collapse.",
+  "Laryngeal paralysis."
+ ],
+ "terms": [
+  "Feline asthma",
+  "kennel cough",
+  "Tracheal collapse",
+  "Laryngeal paralysis"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Flat-faced breed",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "BOAS",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cat, cough, expiratory effort",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Feline asthma",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Harsh cough after kennels",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Kennel cough",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Small breed, honking cough",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Tracheal collapse",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Old large dog, stridor",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Laryngeal paralysis",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

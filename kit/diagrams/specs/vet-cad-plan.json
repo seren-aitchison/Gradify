@@ -1,0 +1,53 @@
+{
+ "id": "vet-cad-plan",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Skin and ear disease",
+ "title": "Managing atopic dermatitis",
+ "caption": "cAD is lifelong: managed, not cured.",
+ "alt": "Four boxes: anti-itch drugs; skin barrier care (shampoos, fatty acids); infection control; allergen-specific immunotherapy. Flare factors such as fleas, infection and food must be controlled.",
+ "description": [
+  "Anti-itch.",
+  "Barrier.",
+  "Infection.",
+  "Immunotherapy."
+ ],
+ "terms": [
+  "ICADA",
+  "skin barrier",
+  "Allergen-specific immunotherapy"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Anti-itch drugs",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Skin barrier",
+   "note": "shampoos, fatty acids",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Infection control",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Immunotherapy",
+   "note": "over months",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

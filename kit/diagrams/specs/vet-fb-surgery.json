@@ -1,0 +1,48 @@
+{
+ "id": "vet-fb-surgery",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Intestinal foreign bodies",
+ "title": "Removing a foreign body",
+ "caption": "The biggest risk is septic peritonitis if the repair leaks, usually 3 to 5 days after surgery.",
+ "alt": "Three boxes: endoscopy for some objects in the stomach; enterotomy, cutting into healthy intestine next to the object; resection and anastomosis, removing damaged intestine and joining healthy ends.",
+ "description": [
+  "Endoscopy.",
+  "Enterotomy.",
+  "Resection and anastomosis."
+ ],
+ "terms": [
+  "endoscopy",
+  "enterotomy",
+  "Resection and anastomosis",
+  "septic peritonitis"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Endoscopy",
+   "note": "stomach objects",
+   "col": 0,
+   "row": 0,
+   "colour": "good"
+  },
+  {
+   "label": "Enterotomy",
+   "note": "cut beside object",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Resection, anastomosis",
+   "note": "remove damaged gut",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

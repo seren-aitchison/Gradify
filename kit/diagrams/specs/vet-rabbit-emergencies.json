@@ -1,0 +1,51 @@
+{
+ "id": "vet-rabbit-emergencies",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Rabbit medicine",
+ "title": "Rabbit emergencies",
+ "caption": "Rabbits hide illness and pain, so subtle changes matter.",
+ "alt": "Two rows. Gastrointestinal stasis: stops eating or passing droppings; vet the same day. Flystrike: maggots eat into soiled skin within hours; check rear ends at least twice daily in warm weather.",
+ "description": [
+  "GI stasis.",
+  "Flystrike."
+ ],
+ "terms": [
+  "Gastrointestinal stasis",
+  "Flystrike",
+  "at least twice daily"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "GI stasis: no food, no droppings",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Vet the same day",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Flystrike",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Check rear twice daily in warm weather",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

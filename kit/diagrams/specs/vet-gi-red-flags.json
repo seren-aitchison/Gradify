@@ -1,0 +1,55 @@
+{
+ "id": "vet-gi-red-flags",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Vomiting and diarrhoea in dogs and cats",
+ "title": "Vomiting and diarrhoea: red flags",
+ "caption": "Any of these means the animal should see a vet urgently.",
+ "alt": "A centre, see a vet urgently, with five arms: repeated vomiting with no faeces (obstruction); haematemesis or melaena; lethargy, collapse, pale gums or pain; bloody diarrhoea in a young unvaccinated dog (parvovirus); very young, old or chronically ill patients.",
+ "description": [
+  "Obstruction.",
+  "Blood.",
+  "Collapse, pale gums.",
+  "Parvovirus.",
+  "Vulnerable patients."
+ ],
+ "terms": [
+  "obstruction",
+  "haematemesis",
+  "melaena",
+  "parvovirus",
+  "see a vet urgently"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "See a vet urgently"
+ },
+ "arms": [
+  {
+   "label": "Repeated vomiting",
+   "note": "no faeces: obstruction?",
+   "dir": 0
+  },
+  {
+   "label": "Haematemesis or melaena",
+   "dir": 72
+  },
+  {
+   "label": "Collapse, pale gums",
+   "note": "or pain",
+   "dir": 144
+  },
+  {
+   "label": "Puppy, bloody diarrhoea",
+   "note": "parvovirus?",
+   "dir": 216
+  },
+  {
+   "label": "Very young, old, ill",
+   "note": "dehydrate fast",
+   "dir": 288
+  }
+ ]
+}

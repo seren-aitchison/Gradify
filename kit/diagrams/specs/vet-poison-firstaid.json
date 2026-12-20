@@ -1,0 +1,37 @@
+{
+ "id": "vet-poison-firstaid",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Common poisonings",
+ "title": "A possible poisoning: what the owner does",
+ "caption": "Never make the pet vomit at home: salt and home remedies can be fatal.",
+ "alt": "A chain: contact a vet immediately even if the pet seems well; bring the packet or plant; note the time and amount; the vet may induce vomiting, give activated charcoal, antidotes and supportive care, and can call the VPIS.",
+ "description": [
+  "Call a vet.",
+  "Bring packet.",
+  "Time and amount.",
+  "Vet treats."
+ ],
+ "terms": [
+  "contact a vet immediately",
+  "packet",
+  "activated charcoal",
+  "VPIS"
+ ],
+ "kind": "chain",
+ "end": "Vet treats; VPIS advice",
+ "steps": [
+  {
+   "label": "Call a vet now",
+   "note": "even if well"
+  },
+  {
+   "label": "Bring the packet",
+   "note": "or plant"
+  },
+  {
+   "label": "Note time, amount"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": "vet-seizure-emergencies",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Seizures and neurological disease",
+ "title": "When seizures are an emergency",
+ "caption": "Owners should contact a vet immediately and keep a seizure diary.",
+ "alt": "Two rows. Status epilepticus: a seizure over five minutes, or repeated seizures without recovery between. Cluster seizures: two or more seizures within 24 hours.",
+ "description": [
+  "Status epilepticus.",
+  "Cluster seizures."
+ ],
+ "terms": [
+  "Status epilepticus",
+  "five minutes",
+  "Cluster seizures",
+  "seizure diary"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Status epilepticus",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Over 5 min, or no recovery between",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cluster seizures",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "2 or more in 24 hours",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

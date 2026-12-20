@@ -8,6 +8,8 @@ O: Identify red flags that need urgent investigation
 O: Plan a logical approach to acute and chronic cases
 H: Defining the problem
 P: **Vomiting** is an active process with **nausea**, abdominal effort and ejection of food or fluid from the stomach or upper small intestine. **Regurgitation** is passive return of food from the **oesophagus**, often undigested and tube-shaped, without abdominal effort, and points to oesophageal disease such as **megaoesophagus**. **Small bowel diarrhoea** gives large volumes of faeces, often with **weight loss**, at a slightly increased frequency. **Large bowel diarrhoea** gives small, frequent amounts with **mucus**, fresh blood (**haematochezia**) and **tenesmus** (straining). Cases are **acute** (under about three weeks) or **chronic**, and causes may be **primary gut disease** or **extra-intestinal**, such as kidney or liver disease, pancreatitis, hypoadrenocorticism or hyperthyroidism in cats.
+D: vet-vomit-regurg
+D: vet-sb-lb
 H: Red flags
 - Repeated vomiting, especially with no faeces passed: possible **obstruction**.
 - Blood in vomit (**haematemesis**) or black faeces (**melaena**).
@@ -15,12 +17,15 @@ H: Red flags
 - Young unvaccinated dogs with bloody diarrhoea: possible **parvovirus**.
 - Very young, old or chronically ill patients, who dehydrate quickly.
 - Any of these signs means the animal should **see a vet urgently**.
+D: vet-gi-red-flags
 H: Approach
 - Take a full history, including diet, scavenging, vaccination, worming and toxins.
 - Examine for dehydration, abdominal pain, masses and fever.
 - Mild acute cases in bright animals often need only supportive care, without antimicrobials.
 - Chronic cases need step-wise investigation: faecal tests, blood tests, imaging, diet trials and biopsy.
 - **Chronic enteropathies** in dogs are classed by response to diet, antimicrobials or immunosuppression.
+D: vet-chronic-gi
+D: vet-ce-response
 X: A dog with chronic diarrhoea.
 > A 4-year-old dog has had soft, large-volume faeces for two months and has lost weight.
 > Faecal tests and blood tests, including bile acids and a basal cortisol, are normal.
@@ -54,18 +59,22 @@ O: Recognise the clinical signs of congestive heart failure
 O: Explain screening and emergency management principles
 H: Common heart diseases
 P: In **dogs**, the most common acquired heart disease is **myxomatous mitral valve disease (MMVD)**, especially in small breeds such as the **Cavalier King Charles Spaniel**, causing a **left apical systolic murmur**. Large breeds such as the **Dobermann** develop **dilated cardiomyopathy (DCM)**, with a weak, enlarged heart and often **arrhythmias**; it may cause sudden death before signs appear. In **cats**, the most common heart disease is **hypertrophic cardiomyopathy (HCM)**, with thickened left ventricular walls. Many cats with HCM have no murmur, and some show no signs until they develop heart failure or **aortic thromboembolism (ATE)**. Congenital diseases include **patent ductus arteriosus**, with a continuous murmur.
+D: vet-heart-diseases
 H: Signs of heart failure
 - **Left-sided congestive heart failure** causes pulmonary oedema: fast breathing, cough in dogs and breathlessness.
 - **Right-sided failure** causes ascites and pleural effusion.
 - Cats with heart failure rarely cough; they breathe fast, often with an open mouth.
 - **Low output** causes weakness, exercise intolerance and fainting (syncope).
 - ATE in cats causes sudden painful hind limb paralysis with cold limbs and no pulses.
+D: vet-hf-signs
+D: vet-ate
 H: Screening and emergencies
 - Dobermanns are screened for DCM with **echocardiography** and **24-hour Holter** monitoring.
 - Breed schemes screen Cavaliers for mitral valve disease before breeding.
 - In cats, **NT-proBNP** testing can support a suspicion of cardiomyopathy.
 - Breathlessness, open-mouth breathing in a cat, blue gums or collapse are **emergencies**: see a vet immediately.
 - Stressed breathless animals need oxygen and gentle handling before tests.
+D: vet-cardiac-screening
 X: A cat with sudden hind limb paralysis.
 > A 7-year-old cat suddenly cries out and cannot use its back legs.
 > The vet finds cold, pale paw pads, no femoral pulses and fast breathing.
@@ -98,6 +107,7 @@ O: Describe common respiratory diseases of dogs and cats
 O: Recognise respiratory emergencies and the need for urgent care
 H: Localising disease
 P: The **breathing pattern** helps localise disease. **Upper airway** obstruction causes noisy breathing: **stertor** (snoring) from the nose and pharynx and **stridor** (high-pitched) from the larynx, worse on **inspiration**. **Lower airway** disease, such as feline asthma, causes an **expiratory effort** and wheezes, and cough. **Pulmonary parenchymal** disease, such as pneumonia or oedema, causes fast breathing and crackles. **Pleural space** disease, such as effusion or pneumothorax, causes rapid, shallow breathing with quiet lung sounds. **Cyanosis** (blue gums) means severe hypoxaemia and is an emergency.
+D: vet-resp-localise
 H: Common conditions
 - **Brachycephalic obstructive airway syndrome (BOAS)**: narrow nostrils, long soft palate and narrow trachea in flat-faced breeds.
 - **Feline asthma**: lower airway inflammation with cough and expiratory effort.
@@ -105,12 +115,14 @@ H: Common conditions
 - **Cat flu**: feline herpesvirus and calicivirus, causing sneezing, eye discharge and mouth ulcers.
 - **Tracheal collapse**: a honking cough in small breeds such as Yorkshire Terriers.
 - **Laryngeal paralysis**: stridor in older large-breed dogs, worse in heat.
+D: vet-resp-conditions
 H: BOAS and emergencies
 - The **Respiratory Function Grading Scheme** run by the Kennel Club and the University of Cambridge grades BOAS in Pugs, French Bulldogs and Bulldogs.
 - BOAS affects welfare, and surgery can widen nostrils and shorten the soft palate.
 - Brachycephalic dogs are at high risk of **heatstroke**, so owners should avoid exercise in heat.
 - Collapse, blue gums or severe effort need an emergency vet straight away.
 - Handle breathless animals gently and give oxygen before stressful tests.
+D: vet-boas
 X: A French Bulldog in summer.
 > A French Bulldog collapses during a walk on a hot day, breathing very noisily.
 > The owner cools the dog with cool water and drives straight to the vet.
@@ -144,12 +156,15 @@ O: Apply IRIS staging and substaging
 O: Explain the management of CKD and its complications
 H: Diagnosis
 P: **Chronic kidney disease (CKD)** is a long-term loss of kidney function, present for three months or more, and is very common in **older cats**. Kidneys lose the ability to **concentrate urine**, so early signs are increased thirst and urination (**polyuria and polydipsia**), followed by weight loss, poor appetite, vomiting and poor coat. Diagnosis uses **blood creatinine** and **symmetric dimethylarginine (SDMA)**, together with **urine specific gravity (USG)**. A raised creatinine with poorly concentrated urine in a stable, hydrated patient supports CKD. Tests should be repeated, as **dehydration** can raise creatinine without kidney disease.
+D: vet-ckd-signs
 H: IRIS staging
 - The **International Renal Interest Society (IRIS)** stages CKD from 1 to 4 using fasting creatinine and SDMA.
 - In cats, stage 2 corresponds to a creatinine of 140 to 250 micromol per litre and stage 4 to over 440.
 - **Substaging** uses **proteinuria**, measured by the **urine protein to creatinine ratio (UPC)**.
 - Substaging also uses **systolic blood pressure**, as hypertension damages the eyes, brain, heart and kidneys.
 - Staging guides treatment and prognosis.
+D: vet-iris-cat
+D: vet-iris-substage
 H: Management
 - A **renal diet** with restricted phosphate and modified protein prolongs survival in cats and dogs with CKD.
 - Ensure good water intake, for example with wet food and water fountains.
@@ -157,6 +172,7 @@ H: Management
 - Manage complications: **hyperphosphataemia**, **hypokalaemia** in cats, anaemia, nausea and poor appetite.
 - Recheck bloods, urine and blood pressure regularly.
 - Sudden worsening, not eating or vomiting needs prompt veterinary attention, as acute-on-chronic injury can occur.
+D: vet-ckd-management
 X: Staging an elderly cat.
 > A 15-year-old cat drinks more and has lost weight.
 > Repeated blood tests show a creatinine of 220 micromol per litre with a raised SDMA, and the USG is 1.018.
@@ -190,18 +206,21 @@ O: Describe diagnosis and monitoring of diabetes
 O: Recognise diabetic emergencies and when to escalate
 H: Dogs and cats compared
 P: **Diabetes mellitus** is persistent **hyperglycaemia** caused by lack of **insulin** or resistance to it. In **dogs**, diabetes resembles human type 1: **beta cells** are destroyed, and dogs need **insulin for life**. It is often linked to entire females in **dioestrus**, when progesterone causes insulin resistance, and to pancreatitis. In **cats**, diabetes resembles human type 2, with **insulin resistance** linked to **obesity**, inactivity and some drugs such as corticosteroids. With early insulin and a **low-carbohydrate diet**, many cats achieve **diabetic remission**. Signs in both species are **polyuria, polydipsia, polyphagia and weight loss**; dogs often develop **cataracts**, and cats may develop a **plantigrade stance** from neuropathy.
+D: vet-diabetes-species
 H: Diagnosis and monitoring
 - Diagnosis needs persistent hyperglycaemia and **glucosuria**.
 - Cats can have **stress hyperglycaemia**, so **fructosamine** helps confirm diabetes.
 - Monitoring includes clinical signs, body weight, **blood glucose curves** and **continuous glucose monitors**.
 - Owners are taught to give insulin injections and to recognise problems.
 - Insulin type and amount are always chosen by the vet, following AAHA and ISFM guidance.
+D: vet-glucose-curve
 H: Emergencies
 - **Hypoglycaemia** from too much insulin causes weakness, wobbliness, seizures and collapse.
 - If a diabetic pet seems hypoglycaemic, owners should follow the vet's emergency plan and contact a vet immediately.
 - **Diabetic ketoacidosis (DKA)** causes vomiting, lethargy, dehydration and not eating, and is life-threatening.
 - A diabetic pet that is unwell or not eating must be seen by a vet urgently.
 - Never give insulin to a pet that has not eaten without veterinary advice.
+D: vet-diabetes-emergencies
 X: A newly diabetic cat.
 > An overweight 10-year-old cat drinks and urinates more and has lost weight.
 > Blood glucose and fructosamine are high, with glucose in the urine.
@@ -234,18 +253,22 @@ O: Compare treatment options for hyperthyroid cats
 O: Describe the signs and diagnosis of canine hypothyroidism
 H: Feline hyperthyroidism
 P: **Hyperthyroidism** is the most common endocrine disease of **older cats**, usually caused by **benign adenomatous hyperplasia** of one or both **thyroid glands**. Excess thyroid hormone causes **weight loss despite a good appetite**, hyperactivity, vomiting, diarrhoea, increased thirst, a poor coat and a fast heart rate. A **thyroid nodule** (goitre) may be felt in the neck. Diagnosis is usually by a raised **total T4 (TT4)**. Hyperthyroidism can cause **hypertension** and **thyroid heart disease**, and it can **mask CKD** by increasing kidney blood flow, so kidney values should be rechecked once the cat is treated.
+D: vet-hyperthyroid
+D: vet-masked-ckd
 H: Treatment options
 - **Anti-thyroid drugs**, such as methimazole or carbimazole, control hormone production but need lifelong use and monitoring.
 - **Radioiodine** (iodine-131) destroys abnormal tissue and is often curative, but needs a specialist centre and hospital stay.
 - **Thyroidectomy** removes the affected glands, with a risk of low calcium if the parathyroids are damaged.
 - An **iodine-restricted diet** controls hormone levels if fed exclusively.
 - The choice depends on the cat's health, kidney function, cost and owner preference, as ISFM guidelines discuss.
+D: vet-hyperthyroid-tx
 H: Canine hypothyroidism
 - **Hypothyroidism** in dogs is usually caused by **lymphocytic thyroiditis** or idiopathic atrophy.
 - Signs: lethargy, weight gain, heat seeking, symmetrical hair loss and recurrent skin infections.
 - Diagnosis uses low **TT4** with high **TSH**, and sometimes free T4 and thyroglobulin antibodies.
 - Many illnesses and drugs lower TT4 (**non-thyroidal illness**), so testing sick dogs can mislead.
 - Treatment is lifelong thyroid hormone supplementation, with monitoring by the vet.
+D: vet-hypothyroid
 X: An older cat losing weight.
 > A 13-year-old cat eats more than ever but has lost a kilogram and is vomiting.
 > The vet feels a small nodule in the neck and hears a fast heart rate.
@@ -278,18 +301,22 @@ O: Describe the causes and signs of hypoadrenocorticism
 O: Choose appropriate diagnostic tests and recognise emergencies
 H: Hyperadrenocorticism
 P: **Hyperadrenocorticism (Cushing's syndrome)** is excess cortisol, common in middle-aged and older dogs. About **80 to 85 percent** of naturally occurring cases are **pituitary-dependent (PDH)**, caused by a pituitary tumour producing **ACTH**, and the rest are caused by an **adrenal tumour**. **Iatrogenic** Cushing's results from long-term glucocorticoids. Signs include **polyuria and polydipsia**, **polyphagia**, a **pot-bellied** appearance, panting, muscle weakness, thin skin and symmetrical hair loss. Bloods often show raised **alkaline phosphatase (ALP)**. Diagnosis uses the **low-dose dexamethasone suppression test (LDDST)** or the **ACTH stimulation test**, with the urine cortisol to creatinine ratio as a screening test to rule it out, and abdominal ultrasound to examine the adrenals.
+D: vet-pdh
+D: vet-cushings-tests
 H: Hypoadrenocorticism
 - **Hypoadrenocorticism (Addison's disease)** is lack of cortisol and often aldosterone, usually from immune-mediated destruction of the adrenal cortex.
 - It is more common in young to middle-aged female dogs and breeds such as Standard Poodles and Bearded Collies.
 - Signs are vague and wax and wane: lethargy, vomiting, diarrhoea and weight loss, so it is called **the great pretender**.
 - Bloods may show **hyponatraemia** and **hyperkalaemia**, with a low sodium to potassium ratio, and no stress leukogram.
 - The **ACTH stimulation test** confirms the diagnosis.
+D: vet-addisons
 H: Addisonian crisis
 - An **Addisonian crisis** is collapse with shock, slow heart rate from high potassium, and dehydration.
 - It is a **life-threatening emergency**: the dog needs a vet immediately.
 - Treatment involves intravenous fluids and replacement hormones under veterinary care.
 - Once stable, dogs need lifelong treatment and extra support during stress, planned by the vet.
 - Addison's is rare in cats.
+D: vet-addisonian-crisis
 X: A collapsed young dog.
 > A 3-year-old Standard Poodle has had vague vomiting for weeks and now collapses.
 > The heart rate is slow, the gums are pale and the dog is shocked.
@@ -323,6 +350,7 @@ O: Describe the diagnosis and management of canine atopic dermatitis
 O: Explain the causes and management of otitis externa
 H: The itchy patient
 P: **Pruritus** (itch) is the main sign of many skin diseases. A logical approach first rules out **ectoparasites**, such as fleas and sarcoptic mites, then identifies and treats **secondary infections** with bacteria (**pyoderma**) or *Malassezia* yeast, using **cytology** of tape strips and impression smears. If itch persists, **food allergy** (cutaneous adverse food reaction) is investigated with a strict **elimination diet trial** using a hydrolysed or novel protein for about **eight weeks**. **Canine atopic dermatitis (cAD)** is a **clinical diagnosis** made after other causes are excluded; **allergy tests** (intradermal or serum IgE) do not diagnose it but help choose allergens for **allergen-specific immunotherapy**. Typical cAD itch affects the face, ears, paws, armpits and groin.
+D: vet-itch-workup
 H: Managing atopic dermatitis
 - cAD is a lifelong condition that is managed, not cured.
 - **ICADA** guidelines recommend combining treatments: anti-itch drugs, skin barrier care and infection control.
@@ -330,12 +358,14 @@ H: Managing atopic dermatitis
 - **Allergen-specific immunotherapy** can reduce signs in many dogs over months.
 - Flare factors such as fleas, infections and food must be controlled.
 - Owners need clear plans for flares and regular reviews.
+D: vet-cad-plan
 H: Otitis externa
 - Otitis externa is classed as **primary causes** (such as allergy, foreign bodies and ear mites) and **secondary causes** (bacteria and yeast).
 - **Predisposing factors** include narrow or hairy ear canals and swimming; **perpetuating factors** include chronic changes in the canal.
 - Diagnosis uses **otoscopy** and **ear cytology**, with culture in chronic cases.
 - Treatment cleans the canal and treats infection, but the primary cause must be found to stop recurrence.
 - A head tilt, loss of balance or facial nerve signs suggest **middle or inner ear** involvement and need prompt veterinary assessment.
+D: vet-otitis-pspp
 X: An itchy Labrador with recurrent ear infections.
 > A 2-year-old Labrador licks its paws and has had three ear infections in a year.
 > Flea control is up to date, and skin scrapes are negative.
@@ -369,6 +399,7 @@ O: Describe the key infectious diseases of cats in the UK
 O: Explain the risks of imported diseases and infection control in practice
 H: Dogs
 P: **Canine parvovirus** attacks rapidly dividing cells in the **gut lining** and **bone marrow**, causing vomiting, **bloody diarrhoea** and low white cell counts, mainly in young, unvaccinated dogs. It is diagnosed with a faecal **antigen test** and treated with intensive supportive care in **isolation**. **Leptospirosis** is a **zoonotic** bacterial disease spread in the urine of rats and other animals, often through water; it causes **acute kidney injury**, **liver disease** and sometimes **pulmonary haemorrhage**. **Canine infectious respiratory disease** spreads where dogs mix. **Lungworm** (*Angiostrongylus vasorum*) causes cough and bleeding disorders in many parts of the UK.
+D: vet-parvo
 H: Cats
 - **Feline leukaemia virus (FeLV)**: spread by close contact, causing anaemia, immunosuppression and lymphoma.
 - **Feline immunodeficiency virus (FIV)**: spread mainly by bites; many infected cats live normal lives.
@@ -376,12 +407,14 @@ H: Cats
 - FIP was almost always fatal, but **antiviral treatment** prescribed by vets is now available in the UK.
 - **Cat flu**: feline herpesvirus and calicivirus.
 - **Feline panleucopenia**: a parvovirus, prevented by core vaccination.
+D: vet-cat-viruses
 H: Imported disease and infection control
 - Dogs imported from southern Europe may carry **leishmaniosis**, **babesiosis**, **ehrlichiosis** or **heartworm**.
 - *Brucella canis* in imported dogs is **zoonotic**, and UK cases must be reported to APHA.
 - Practices isolate infectious patients and use **barrier nursing** and disinfectants effective against parvovirus.
 - Leptospirosis cases need gloves and care with urine to protect staff.
 - Vomiting and bloody diarrhoea in an unvaccinated puppy needs urgent veterinary care.
+D: vet-imported-disease
 X: An imported rescue dog.
 > A dog imported from Romania six months ago has weight loss, skin lesions and nosebleeds.
 > The vet takes a careful travel history and runs blood tests.
@@ -416,6 +449,7 @@ O: Describe the diagnosis of idiopathic epilepsy
 O: Recognise seizure emergencies and give owner advice
 H: Seizures and their causes
 P: A **seizure** is a sudden, abnormal electrical discharge in the brain, causing loss of awareness, muscle activity or behaviour change. It must be told apart from **syncope** (fainting from poor blood flow) and **vestibular** or movement disorders. The **International Veterinary Epilepsy Task Force (IVETF)** classifies seizures as **focal** (affecting one part of the brain) or **generalised**. Causes are **reactive** (from a metabolic problem or toxin, such as low blood glucose, liver disease or poisoning), **structural** (brain disease such as a tumour, inflammation or trauma) or **idiopathic epilepsy**, which is presumed genetic or of unknown cause. **Idiopathic epilepsy** typically starts between **six months and six years** of age.
+D: vet-seizure-causes
 H: Diagnosis
 - History: age at onset, description or video of the episode, toxin access and breed.
 - A normal neurological examination between seizures supports idiopathic epilepsy.
@@ -423,6 +457,7 @@ H: Diagnosis
 - **IVETF tier I** confidence: age, normal examination and normal tests.
 - **Tier II** adds normal MRI and cerebrospinal fluid; tier III adds EEG changes.
 - Older dogs with new seizures are more likely to have structural disease.
+D: vet-ivetf-tiers
 H: Emergencies and owner advice
 - **Status epilepticus** is a seizure lasting more than **five minutes** or repeated seizures without recovery between them.
 - **Cluster seizures** are two or more seizures within 24 hours.
@@ -430,6 +465,7 @@ H: Emergencies and owner advice
 - During a seizure, keep the animal away from stairs and water, and do not put hands near its mouth.
 - Owners should keep a **seizure diary** and follow the vet's emergency plan.
 - Long-term treatment is started when seizures are frequent or severe, as IVETF advises.
+D: vet-seizure-emergencies
 X: A young dog with seizures.
 > A 2-year-old Border Collie has had two generalised seizures a month apart.
 > Neurological examination between episodes is normal.
@@ -463,6 +499,8 @@ O: Describe the main clinical effects of common toxins
 O: Give correct first-aid and escalation advice
 H: Common toxins
 P: The **Veterinary Poisons Information Service (VPIS)** records the commonest poisonings in UK pets. In dogs, **chocolate** contains **theobromine**, which causes vomiting, restlessness, a fast heart rate and seizures; dark chocolate is most dangerous. **Grapes, raisins, sultanas and currants** can cause **acute kidney injury**, and there is no known safe amount. **Xylitol**, a sweetener in sugar-free gum, causes **hypoglycaemia** and liver failure in dogs. **Anticoagulant rodenticides** stop vitamin K recycling and cause **bleeding** days after ingestion. In cats, **lilies** cause acute kidney failure, even from pollen or vase water, and **permethrin** causes tremors and seizures. Human medicines, such as **NSAIDs** and **paracetamol**, are also common causes.
+D: vet-toxins
+D: vet-rodenticide
 H: Other important toxins
 - **Ethylene glycol** (antifreeze) causes kidney failure and is often fatal unless treated very early.
 - **Onions, garlic and leeks** damage red blood cells, causing anaemia.
@@ -476,6 +514,7 @@ H: First aid and escalation
 - Vets can contact the VPIS for expert advice, and owners can use the **Animal PoisonLine**.
 - Treatment may include induced vomiting by the vet, activated charcoal, antidotes and supportive care.
 - Early treatment improves outcome, and delayed signs, such as bleeding or kidney injury, may appear days later.
+D: vet-poison-firstaid
 X: A dog that ate raisins.
 > A Labrador eats a handful of raisins from a cake.
 > The owner phones the vet straight away, without trying to make the dog sick.
@@ -509,6 +548,7 @@ O: Explain staging and the main treatment options for cancer
 O: Apply quality-of-life principles to decisions about cancer care
 H: Investigating lumps
 P: Every new or changing lump should be investigated, because appearance alone cannot tell benign from malignant. A useful rule is to **see something, do something**: measure the lump, and aspirate it if it is larger than a pea or has been present for a month. **Fine needle aspirate (FNA)** cytology is quick and often identifies common tumours such as **lipomas** and **mast cell tumours (MCTs)**. **Biopsy** and **histopathology** confirm diagnosis and give the **grade**. Knowing the tumour type before surgery helps plan **surgical margins**. MCTs are the commonest skin cancer of dogs and can release **histamine** when handled, while **lymphoma** is one of the commonest cancers overall.
+D: vet-lump-pathway
 H: Staging and treatment
 - **Staging** finds how far the cancer has spread, using lymph node aspirates, chest imaging and abdominal ultrasound.
 - The **TNM** system describes tumour size, node involvement and metastasis.
@@ -516,12 +556,15 @@ H: Staging and treatment
 - **Chemotherapy** is used for lymphoma and to slow spread; animals usually tolerate it well, with fewer side effects than people.
 - **Radiotherapy** treats tumours that cannot be fully removed.
 - Chemotherapy drugs are hazardous, so practices follow strict handling rules.
+D: med-tnm
+D: vet-cancer-treatments
 H: Quality of life and communication
 - Goals may be **cure**, **control** or **palliative care**.
 - Quality-of-life scales help owners and vets track how the animal is doing.
 - Pain must be assessed and treated throughout.
 - Honest discussion of prognosis, cost and the animal's welfare supports shared decisions.
 - **Euthanasia** may be the kindest choice when quality of life cannot be maintained.
+D: vet-cancer-goals
 X: A lump on a dog's leg.
 > A 7-year-old Boxer has a small skin lump that has grown over a month.
 > FNA shows mast cells, so the vet diagnoses a mast cell tumour.
@@ -555,12 +598,14 @@ O: Evaluate the health benefits and risks of neutering
 O: Apply evidence to advice on timing for individual animals
 H: Procedures
 P: **Neutering** removes reproductive organs. In females, **ovariohysterectomy** removes the ovaries and uterus, and **ovariectomy** removes only the ovaries; both prevent pregnancy and heat. In males, **castration** removes the testes. Operations can be open or **laparoscopic**. Neutering is an **act of veterinary surgery** under the Veterinary Surgeons Act 1966 and must be performed under anaesthesia with analgesia. **Chemical castration** with a hormone implant offers a temporary, reversible alternative in male dogs. Neutering helps control populations of stray and unwanted animals, a major welfare benefit, especially for cats.
+D: vet-neutering-ops
 H: Benefits and risks
 - Spaying prevents **pyometra**, a life-threatening infection of the uterus.
 - Early spaying in bitches is associated with lower **mammary tumour** risk, though the strength of this evidence has been questioned.
 - Castration prevents testicular tumours and reduces some prostate disease.
 - Risks include **weight gain**, **urinary incontinence** in bitches and, in some large breeds, higher risk of **joint disorders** such as cruciate disease when neutered young.
 - Neutering does not reliably fix behaviour problems, and in some dogs it may worsen fear.
+D: vet-neutering-balance
 H: Timing
 - Cats are commonly neutered at **four months** old, before they can breed, as the Cat Group recommends.
 - Timing in dogs depends on breed, size, sex, lifestyle and owner circumstances.
@@ -601,18 +646,21 @@ O: Recognise the signs and risk factors of GDV
 O: Outline the emergency management and prevention of GDV
 H: What happens
 P: **Gastric dilatation and volvulus (GDV)** occurs when the stomach fills with gas (**dilatation**) and twists on its axis (**volvulus**), usually clockwise when viewed from behind. The twist traps gas, so the stomach swells further. The swollen stomach presses on the **caudal vena cava** and **portal vein**, reducing blood returning to the heart and causing **shock**. The stomach wall may lose its blood supply and become **necrotic**, and the **spleen** can twist with it. Low blood flow and **reperfusion injury** cause **cardiac arrhythmias**, which are common after surgery. Without treatment, GDV is fatal within hours.
+D: vet-gdv
 H: Signs and risk factors
 - Signs: **unproductive retching**, a swollen abdomen, restlessness, drooling and collapse.
 - Risk factors: large and giant **deep-chested** breeds such as Great Danes, German Shepherds and Setters.
 - Other factors: older age, a relative with GDV, a fearful temperament and eating one large meal a day.
 - On radiographs, a right lateral view shows a **double bubble** or **compartmentalised** stomach.
 - Any dog trying to vomit without producing anything, with a swollen belly, needs an **emergency vet immediately**.
+D: vet-gdv-recognise
 H: Management and prevention
 - **Stabilise first**: intravenous fluids, oxygen and pain relief.
 - **Decompress** the stomach with a tube or needle.
 - **Surgery** untwists the stomach, assesses its wall and spleen, and performs a **gastropexy** to fix the stomach to the body wall.
 - ECG monitoring after surgery detects arrhythmias.
 - **Prophylactic gastropexy**, for example at neutering, greatly reduces risk in high-risk breeds.
+D: vet-gdv-treatment
 X: A Great Dane at night.
 > A Great Dane is restless after its evening meal and keeps retching with nothing coming up.
 > The owner notices a swollen abdomen and drives straight to the emergency vet.
@@ -646,6 +694,7 @@ O: Describe the imaging used to diagnose obstruction
 O: Explain surgical management and complications
 H: Presentation
 P: **Gastrointestinal foreign bodies** are objects such as toys, stones, corn cobs, fruit stones, socks and bones that become stuck in the stomach or intestine. Young dogs that scavenge are most often affected. A complete **obstruction** high in the small intestine causes **frequent vomiting**, often soon after eating or drinking, with **dehydration** and electrolyte loss. Lower or partial obstructions cause intermittent vomiting, poor appetite and abdominal pain. **Linear foreign bodies**, such as string, thread or tinsel, are common in **cats**: one end catches, often under the **tongue** or at the **pylorus**, and the gut bunches up along it (**plication**), which can cut through the intestinal wall.
+D: vet-linear-fb
 H: Diagnosis
 - Always check under the tongue of a vomiting cat for string.
 - Abdominal palpation may find a mass or painful, bunched intestine.
@@ -653,12 +702,14 @@ H: Diagnosis
 - Plicated intestine can look like clustered gas bubbles on radiographs.
 - **Ultrasound** can find radiolucent objects, such as fabric, and assess gut wall and motility.
 - Blood tests show dehydration and electrolyte changes.
+D: vet-fb-imaging
 H: Surgery and complications
 - Some objects in the stomach can be removed by **endoscopy**.
 - An **enterotomy** cuts into healthy intestine next to the object to remove it.
 - **Resection and anastomosis** removes dead or damaged intestine and joins the healthy ends.
 - The biggest risk is **septic peritonitis** if the repair leaks, usually 3 to 5 days after surgery.
 - Owners must never pull string from a pet's mouth or bottom, and should see a vet urgently.
+D: vet-fb-surgery
 X: A cat with string under its tongue.
 > A young cat has vomited for two days and will not eat.
 > The vet looks under the tongue and finds a loop of thread caught around its base.
@@ -691,6 +742,8 @@ O: Outline first aid and assessment of a fracture patient
 O: Explain the principles of fracture fixation and healing
 H: Describing fractures
 P: A **fracture** is a break in a bone. It is described as **open** (with a wound connecting to the bone) or **closed**, and as **simple** (one fracture line) or **comminuted** (several fragments). The fracture line may be **transverse**, **oblique** or **spiral**. In young animals, fractures through the **growth plate** (physis) are graded by the **Salter-Harris** classification. Fractures are also described by location: **diaphyseal** (shaft), **metaphyseal** or **articular** (involving a joint). Forces acting on a fracture include **bending**, **rotation**, **compression** and **tension**, and any repair must resist them all.
+D: med-fracture-describe
+D: vet-fracture-forces
 H: First aid and assessment
 - Treat life-threatening problems first: airway, breathing and circulation, as in any trauma patient.
 - Many trauma patients have chest injuries, such as **pneumothorax** or lung bruising.
@@ -705,6 +758,8 @@ H: Fixation and healing
 - **Secondary bone healing** forms a **callus** and occurs when there is some movement.
 - The **AO principles** guide repair: anatomical reduction of joints, stable fixation, preserving blood supply and early movement.
 - Complications include **delayed union**, **non-union**, **malunion** and infection.
+D: vet-fixation
+D: nurs-fracture-healing
 X: A cat hit by a car.
 > A cat is brought in after a road accident with a swollen, painful hind leg.
 > The vet first checks breathing, finds a small pneumothorax and stabilises the cat.
@@ -737,6 +792,8 @@ O: Describe the clinical signs and diagnostic tests
 O: Compare surgical and conservative treatment options
 H: Anatomy and pathogenesis
 P: The **cranial cruciate ligament (CrCL)** in the dog's **stifle** (knee) stops the tibia sliding forward relative to the femur, limits internal rotation and prevents hyperextension. Unlike in people, where the ligament usually tears from sudden trauma, the canine CrCL usually fails through **gradual degeneration**, often with a **partial tear** before complete rupture. Risk factors include **breed** (such as Labradors, Rottweilers, Newfoundlands and West Highland White Terriers), **obesity**, a steep **tibial plateau** and genetics. Around half of affected dogs develop disease in the **other stifle** later. A torn ligament makes the stifle unstable, causing **osteoarthritis** and often damage to the **medial meniscus**.
+D: vet-crcl-jobs
+D: vet-crcl-disease
 H: Signs and diagnosis
 - Hind limb lameness, which may be sudden or gradual, and difficulty sitting squarely.
 - Stifle swelling, especially a firm swelling on the inner side (**medial buttress**).
@@ -744,6 +801,7 @@ H: Signs and diagnosis
 - The **tibial thrust (compression) test**: the tibia moves forward when the hock is flexed.
 - A click on walking may indicate a **meniscal tear**.
 - Radiographs show joint effusion and osteoarthritis; arthroscopy shows the ligament and meniscus.
+D: vet-crcl-tests
 H: Treatment
 - **Tibial plateau levelling osteotomy (TPLO)** changes the angle of the tibial plateau so that the stifle is stable without the ligament.
 - **Tibial tuberosity advancement (TTA)** moves the patellar tendon forward to neutralise tibial thrust.
@@ -751,6 +809,7 @@ H: Treatment
 - Damaged meniscus is removed or released during surgery.
 - **Conservative management** with weight loss, controlled exercise, physiotherapy and analgesia can work in some small dogs.
 - All dogs benefit from weight control and rehabilitation after surgery.
+D: vet-crcl-surgery
 X: A lame Labrador.
 > A 6-year-old overweight Labrador is suddenly lame on the right hind leg after playing.
 > The vet finds stifle swelling, a medial buttress and a positive cranial drawer test.
@@ -785,6 +844,8 @@ O: Explain the BVA/KC hip and elbow schemes
 O: Advise on breeding and management to reduce disease
 H: The conditions
 P: **Hip dysplasia** is abnormal development of the hip joint, with **joint laxity** that leads to a shallow socket, a misshapen femoral head and **osteoarthritis**. **Elbow dysplasia** is a group of developmental conditions: **fragmented medial coronoid process (FCP)**, **ununited anconeal process (UAP)**, **osteochondrosis** of the humeral condyle and **joint incongruity**. Both are **polygenic** inherited diseases influenced by environment, especially **rapid growth**, **overfeeding** and **obesity** in young large-breed dogs. Signs include lameness, stiffness after rest, a **bunny-hopping** gait or reluctance to exercise in hip dysplasia, and forelimb lameness in elbow dysplasia, often in young dogs.
+D: vet-hip-dysplasia
+D: vet-elbow-dysplasia
 H: The BVA/KC schemes
 - The **BVA/KC Hip Dysplasia Scheme** scores nine features on a radiograph of each hip.
 - Each hip scores 0 to 53, giving a total of **0 to 106**; lower is better.
@@ -792,6 +853,7 @@ H: The BVA/KC schemes
 - The **BVA/KC Elbow Dysplasia Scheme** grades each elbow from **0 to 3**, and the overall grade is the higher of the two.
 - Dogs must be at least **12 months** old and permanently identified.
 - **Estimated breeding values (EBVs)** from the Kennel Club combine results from relatives to improve selection.
+D: vet-bva-schemes
 H: Management
 - Keep growing puppies lean, and feed a diet formulated for large-breed growth.
 - Weight control is the most important long-term measure for affected dogs.
@@ -830,12 +892,14 @@ O: Recognise common dental diseases specific to cats
 O: Explain dental treatment and home prevention
 H: Periodontal disease
 P: **Periodontal disease** is inflammation and destruction of the tissues supporting the teeth. It starts with **plaque**, a bacterial biofilm, which causes **gingivitis** (red, swollen gums) within days if not removed. Plaque mineralises into **calculus** (tartar). Gingivitis is reversible, but if it continues, the **periodontal ligament** and **alveolar bone** are destroyed, forming **periodontal pockets** and **attachment loss**, which leads to loose teeth and tooth loss. **Small and toy breeds** are most affected. Most of the disease is below the gum line, so it cannot be judged from the visible tartar alone. Periodontal disease causes pain and is linked to effects elsewhere in the body.
+D: vet-periodontal
 H: Feline dental disease
 - **Tooth resorption** is common in cats: the tooth is destroyed by odontoclasts, often starting at the gum line.
 - Resorptive lesions are painful, and dental radiographs are needed to classify and treat them.
 - **Feline chronic gingivostomatitis** causes severe inflammation at the back of the mouth, with pain and poor appetite.
 - Treatment of gingivostomatitis often involves extraction of many or all teeth.
 - Cats hide dental pain, but may drool, drop food or chew on one side.
+D: vet-feline-dental
 H: Treatment and prevention
 - Proper dental treatment needs **general anaesthesia** with an intubated, protected airway.
 - **Dental radiographs** are essential to assess roots and bone.
@@ -843,6 +907,7 @@ H: Treatment and prevention
 - Anaesthesia-free scaling is not recommended: it does not clean below the gums and causes stress.
 - **Daily tooth brushing** is the gold standard of home care; dental diets and chews with a **VOHC** seal can help.
 - WSAVA global dental guidelines recommend an oral examination at every health check.
+D: vet-dental-procedure
 X: A small dog with bad breath.
 > A 9-year-old Yorkshire Terrier has bad breath and tartar on its teeth.
 > Under anaesthesia, the vet charts the mouth and takes dental radiographs.
@@ -876,18 +941,21 @@ O: Recognise rabbit emergencies such as gut stasis and flystrike
 O: Explain the prevention of infectious diseases in rabbits
 H: Diet and teeth
 P: Rabbits are **herbivores** whose **teeth grow continuously** throughout life (**aradicular hypsodont** teeth). Grinding long, tough **hay or grass** wears the teeth down, so a rabbit's diet should be mostly hay or grass, about its own body size each day, with fresh greens and only a small amount of pellets. Diets low in fibre, such as **muesli** mixes, lead to **acquired dental disease**: overgrown cheek teeth form **spurs** that cut the tongue and cheeks, and roots grow into the jaw and eye socket, causing **abscesses** and weeping eyes. Fibre also keeps the **caecum** working. Rabbits eat **caecotrophs**, soft night droppings that provide nutrients.
+D: vet-rabbit-dental
 H: Emergencies
 - **Gastrointestinal stasis**: a rabbit that stops eating or passing droppings is an **emergency** and needs a vet the same day.
 - Causes include pain, stress, dental disease and poor diet.
 - **Flystrike** (myiasis): flies lay eggs on soiled fur, and maggots eat into the skin within hours.
 - Check rabbits' rear ends **at least twice daily** in warm weather.
 - Rabbits hide illness and pain, so subtle changes matter.
+D: vet-rabbit-emergencies
 H: Infectious diseases and welfare
 - **Myxomatosis**, a virus spread by fleas and mosquitoes, causes swollen eyes and genitals.
 - **Rabbit haemorrhagic disease** (RHDV1 and **RHDV2**) causes sudden death.
 - Vaccination protects against myxomatosis and both RHD strains.
 - *Encephalitozoon cuniculi* is a parasite causing head tilt, kidney disease and cataracts.
 - Rabbits are social and need a companion rabbit, space to exercise and places to hide, as the Rabbit Welfare Association advises.
+D: vet-rabbit-infections
 X: A rabbit that stops eating.
 > An owner notices their rabbit has not eaten since the morning and has passed no droppings.
 > They phone the vet, who sees the rabbit the same day.
@@ -921,6 +989,8 @@ O: Recognise common husbandry-related diseases
 O: Explain zoonotic risks and when to escalate
 H: Reptile husbandry
 P: Reptiles are **ectotherms**: they rely on their environment to control body temperature. Each species needs a **temperature gradient** within its **preferred optimum temperature zone (POTZ)**, with a warm basking spot and a cooler end, and the right **humidity**. Many species, such as bearded dragons and tortoises, need **ultraviolet B (UVB)** light to make **vitamin D3** and absorb calcium. Without correct UVB, calcium and diet, reptiles develop **metabolic bone disease (nutritional secondary hyperparathyroidism)**, with soft, bent bones, swollen jaws, tremors and fractures. Poor temperature causes poor appetite, infections and failure to shed skin properly (**dysecdysis**).
+D: vet-reptile-gradient
+D: vet-mbd
 H: Birds
 - Pet birds include parrots, budgerigars, canaries and backyard poultry.
 - Birds **hide illness**; a fluffed-up, sleepy bird on the cage floor is seriously ill and needs a vet urgently.
@@ -928,12 +998,14 @@ H: Birds
 - **Egg binding** in females can be life-threatening.
 - Seed-only diets cause malnutrition; birds need a balanced formulated diet.
 - **Avian influenza** is notifiable, and keepers must report suspicion to APHA; poultry keepers in Great Britain must register their birds.
+D: vet-bird-problems
 H: Zoonoses and escalation
 - Reptiles often carry *Salmonella*, so owners should wash hands after handling and keep reptiles away from kitchens.
 - Young children, older people, pregnant women and people with weak immunity are at higher risk.
 - **Psittacosis** (*Chlamydia psittaci*) from birds can cause serious illness in people.
 - Owners should tell their doctor they keep birds if they develop flu-like illness.
 - A reptile that stops eating for long periods, has trouble breathing or cannot move normally should see a vet with exotics experience.
+D: vet-exotic-zoonoses
 X: A bearded dragon with trembling legs.
 > A young bearded dragon has twitching legs, a soft, swollen jaw and cannot lift its body.
 > The owner has been using a basic light without UVB and feeding insects without calcium supplementation.

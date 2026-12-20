@@ -109,8 +109,8 @@ H: Neuromuscular transmission
 - Calcium triggers fusion of vesicles and release of **acetylcholine** (ACh) into the synaptic cleft.
 - ACh binds **nicotinic receptors** on the motor end-plate, opening cation channels; the end-plate potential triggers a muscle action potential.
 - **Acetylcholinesterase** in the cleft breaks ACh down within milliseconds, ending the signal.
-D: vet-nmj-steps
 D: bio-nmj-al
+D: vet-nmj-steps
 IX: synapse
 H: Excitation–contraction coupling
 P: The muscle action potential runs along the sarcolemma and down the **T-tubules**, where voltage sensors (dihydropyridine receptors) are linked to **ryanodine receptors** (RYR1) on the sarcoplasmic reticulum. These release calcium into the cytoplasm. Calcium binds **troponin C**, which shifts **tropomyosin** off the myosin-binding sites on actin. Myosin heads then bind actin, pivot (the power stroke) and, after binding **ATP**, detach and re-cock: the **cross-bridge cycle**. The filaments slide past each other and the sarcomere shortens; the filaments themselves do not shorten. Relaxation needs ATP to pump calcium back into the sarcoplasmic reticulum.
@@ -158,8 +158,8 @@ H: Two divisions
 - **Parasympathetic** (craniosacral): preganglionic fibres leave in cranial nerves III, VII, IX and X and sacral nerves, synapsing in ganglia near or in the target organ; short postganglionic fibres release **acetylcholine** onto **muscarinic receptors**. The vagus (X) supplies the heart and most of the gut.
 - In both, preganglionic fibres release ACh onto **nicotinic** receptors in the ganglia.
 P: The sympathetic system prepares for "fight or flight": it raises heart rate and contractility (β1), constricts skin and gut vessels (α1), relaxes bronchi (β2), dilates pupils, mobilises glucose, and inhibits gut motility. The parasympathetic system supports "rest and digest": it slows the heart, increases salivation and gut motility and secretion, constricts the pupil and bronchi, and empties the bladder. Most organs receive both, with a resting **tone**; the heart of a fit horse at rest is dominated by vagal tone.
-D: vet-adrenergic-receptors
 D: vet-ans-divisions
+D: vet-adrenergic-receptors
 E: β1 (heart): ↑ rate and force; α1 (vessels): constriction; β2 (bronchi, some vessels): relaxation; α2 (presynaptic and central): ↓ noradrenaline release, sedation :: the main adrenergic receptors
 H: Species differences
 - **α2-agonists** (xylazine, detomidine, medetomidine and dexmedetomidine) sedate and relieve pain by reducing central noradrenaline release, and cause bradycardia and initial hypertension. Ruminants are much more sensitive to xylazine than horses, so doses differ greatly between species; they also cause hyperglycaemia and, in pregnant cattle, can increase uterine tone.
@@ -262,8 +262,8 @@ H: Control
 - **Renin–angiotensin–aldosterone system** (minutes to days): reduced renal perfusion releases **renin** from the juxtaglomerular cells; renin converts angiotensinogen to angiotensin I, and angiotensin-converting enzyme (ACE) makes **angiotensin II**, a vasoconstrictor that stimulates **aldosterone** (sodium retention) and thirst.
 - **ADH** (vasopressin) retains water and, at high levels, constricts vessels.
 - **Natriuretic peptides** (ANP from the atria, BNP from the ventricles) are released by stretch and promote sodium loss; NT-proBNP is measured in dogs and cats as a marker of heart disease.
-D: med-raas
 D: vet-bp-control
+D: med-raas
 K: Arterial pressure is cardiac output times resistance. The baroreceptor reflex corrects it within seconds; the kidney, through renin–angiotensin–aldosterone and sodium balance, sets it in the long term.
 H: Hypertension and hypotension
 P: In cats and dogs, systemic hypertension is usually **secondary**, most often to chronic kidney disease, hyperthyroidism in cats and hyperadrenocorticism in dogs. Sustained high pressure damages **target organs**: the eye (retinal haemorrhage and detachment, causing sudden blindness), kidney, heart (left ventricular hypertrophy) and brain. The ACVIM consensus (2018) classifies risk of target-organ damage by systolic pressure measured carefully under standard conditions, with values of 160 mmHg or more considered hypertensive. Measurements are repeated because stress ("white-coat" effect) raises pressure.
@@ -307,8 +307,8 @@ H: Haemostasis
 - **Secondary haemostasis**: the coagulation cascade generates **thrombin**, which turns fibrinogen into **fibrin**, stabilising the plug. Defects cause bleeding into body cavities, joints and haematomas.
 - **Fibrinolysis**: plasmin later dissolves the clot.
 P: Factors II, VII, IX and X need **vitamin K** to become active. Anticoagulant rodenticides block the recycling of vitamin K, so after a delay of a few days, as existing factors run out, a poisoned dog bleeds, often into the chest. **Haemophilia A** (factor VIII deficiency) is X-linked, so it is seen mostly in males; **von Willebrand disease** is common in Dobermanns and other breeds.
-D: vet-rodenticide
 D: vet-haemostasis
+D: vet-rodenticide
 H: Blood groups
 P: **Cats** have the AB system: types A, B and the rare AB. Type B cats have strong naturally occurring anti-A antibodies, so a single transfusion of type A blood into a type B cat can cause a fatal reaction; type A cats have weaker anti-B. Every cat must be blood typed (and ideally cross-matched) before transfusion. The frequency of type B varies by breed and region, being higher in breeds such as the British Shorthair and Devon Rex.
 P: **Dogs** have the dog erythrocyte antigen (DEA) system; **DEA 1** is the most antigenic. Dogs have no clinically important naturally occurring antibodies against DEA 1, so a first mismatched transfusion rarely causes an immediate reaction, but it sensitises the recipient and later transfusions can be dangerous. Typing before the first transfusion is still recommended.
@@ -602,9 +602,9 @@ H: Interpreting urine and blood
 P: **Urine specific gravity** (USG) measures concentration. A healthy dehydrated dog should produce urine above about 1.030 and a cat above about 1.035; cats, descended from desert-dwelling ancestors, concentrate urine very efficiently. Urine of 1.008–1.012, the same as filtrate, is **isosthenuric**: the kidney is neither concentrating nor diluting. A sample is interpreted with the animal's hydration and any drugs (diuretics, corticosteroids) in mind.
 - **Azotaemia** is a raised blood urea and creatinine. **Prerenal**: reduced renal perfusion (dehydration, shock) with concentrated urine. **Renal**: loss of functioning nephrons, with inadequately concentrated urine. **Postrenal**: obstruction or rupture of the urinary tract.
 - About two-thirds of nephrons are lost before concentrating ability fails, and about three-quarters before azotaemia appears, so kidney disease is advanced by the time creatinine rises; symmetric dimethylarginine (SDMA) may rise earlier.
-D: vet-usg
-D: vet-nephron-loss
 D: vet-azotaemia
+D: vet-nephron-loss
+D: vet-usg
 X: A dehydrated, vomiting dog has raised urea and creatinine. Its USG is 1.010. How is the azotaemia classified?
 > Dehydration should make healthy kidneys concentrate urine well above 1.030.
 > Isosthenuric urine in a dehydrated, azotaemic dog means the kidneys cannot concentrate: the azotaemia has a renal component.
@@ -783,8 +783,8 @@ H: Hormonal control
 - **Luteal phase**: the ruptured follicle becomes the **corpus luteum** (CL), secreting **progesterone**, which prepares the uterus for pregnancy and suppresses further ovulation.
 - **Luteolysis**: in the non-pregnant cow, ewe, mare and sow, the uterus releases **prostaglandin F2α** (PGF2α), which destroys the CL and starts a new cycle. Pregnancy prevents this (maternal recognition of pregnancy): interferon-tau from the ruminant conceptus, oestrogens from the pig conceptus, and migration of the equine conceptus around the uterus.
 P: The cycle's phases are **proestrus**, **oestrus** (sexual receptivity), **metoestrus**, **dioestrus** (CL active) and, in seasonal or monoestrous species, **anoestrus** (inactivity).
-D: vet-mrp
 D: vet-oestrous-cycle
+D: vet-mrp
 H: Species patterns
 - **Cow**: polyoestrous all year; cycle about 21 days; standing oestrus about 12–18 hours; ovulation roughly 10–14 hours after oestrus ends.
 - **Ewe**: seasonally polyoestrous, a **short-day breeder** (breeding in autumn as days shorten, via melatonin); cycle about 17 days.

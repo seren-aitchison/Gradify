@@ -1,0 +1,45 @@
+{
+ "id": "vet-periodontal",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Dental disease",
+ "title": "How periodontal disease progresses",
+ "caption": "Most of the disease is below the gum line, so tartar alone misleads.",
+ "alt": "A chain: plaque, a bacterial biofilm; gingivitis within days (reversible); plaque mineralises into calculus; the periodontal ligament and alveolar bone are destroyed, forming pockets and attachment loss; loose teeth and tooth loss.",
+ "description": [
+  "Plaque.",
+  "Gingivitis.",
+  "Calculus.",
+  "Attachment loss.",
+  "Tooth loss."
+ ],
+ "terms": [
+  "plaque",
+  "gingivitis",
+  "calculus",
+  "attachment loss",
+  "alveolar bone"
+ ],
+ "kind": "chain",
+ "end": "Loose teeth, tooth loss",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Plaque",
+   "note": "bacterial biofilm"
+  },
+  {
+   "label": "Gingivitis",
+   "note": "reversible"
+  },
+  {
+   "label": "Calculus",
+   "note": "tartar"
+  },
+  {
+   "label": "Attachment loss",
+   "note": "pockets, bone lost"
+  }
+ ]
+}

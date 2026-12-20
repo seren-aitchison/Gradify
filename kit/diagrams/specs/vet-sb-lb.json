@@ -1,0 +1,76 @@
+{
+ "id": "vet-sb-lb",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Vomiting and diarrhoea in dogs and cats",
+ "title": "Small bowel or large bowel diarrhoea?",
+ "caption": "Weight loss suggests small bowel disease; straining suggests large bowel.",
+ "alt": "Two columns. Small bowel: large volumes, slightly increased frequency, weight loss. Large bowel: small amounts, very frequent, mucus, fresh blood (haematochezia) and tenesmus.",
+ "description": [
+  "Small bowel: volume, weight loss.",
+  "Large bowel: frequency, mucus, blood, tenesmus."
+ ],
+ "terms": [
+  "Small bowel diarrhoea",
+  "Large bowel diarrhoea",
+  "haematochezia",
+  "tenesmus"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Small bowel",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Large bowel",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Large volumes",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Small amounts",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Slightly more often",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Very frequent",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Weight loss",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Mucus, fresh blood, tenesmus",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

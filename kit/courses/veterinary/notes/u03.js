@@ -27,8 +27,8 @@ H: The organelles
 - **Lysosomes**: membrane-bound sacs of acid hydrolases that break down worn-out organelles and engulfed material.
 - **Peroxisomes**: oxidise very long-chain fatty acids and break down hydrogen peroxide.
 - **Cytoskeleton**: microfilaments (actin), intermediate filaments and microtubules give shape and movement; **cilia** (microtubule-based) clear mucus from airways.
-D: vet-organelle-jobs
 D: bio-organelles-al
+D: vet-organelle-jobs
 K: Each organelle has one main job: the nucleus stores the code, the RER and Golgi make and package proteins, the SER makes lipids and metabolises drugs, mitochondria make ATP, lysosomes digest, and cilia move fluid.
 H: When an organelle fails
 D: vet-pcd
@@ -213,8 +213,8 @@ H: Disposing of nitrogen
 - **Deamination**: glutamate releases **ammonia**, which is toxic, especially to the brain.
 - **Urea cycle** (liver): ammonia and CO₂ are combined into **urea**, using aspartate and **arginine** as intermediates; urea is excreted by the kidney.
 P: Animals differ in their nitrogen waste. Most fish excrete ammonia (**ammonotelic**); mammals excrete urea (**ureotelic**); birds and most reptiles excrete **uric acid** (**uricotelic**), which is insoluble and needs little water, suiting an egg-bound embryo and flight.
-D: vet-nitrogen-waste
 D: vet-urea-cycle-path
+D: vet-nitrogen-waste
 X: A young Yorkshire Terrier is small, behaves strangely and seems blind or circles after meals. Why is a portosystemic shunt suspected?
 > In a portosystemic shunt an abnormal vessel carries portal blood from the gut past the liver into the systemic circulation.
 > Ammonia and other toxins absorbed from the gut, especially after a protein meal, are not removed by the liver's urea cycle.
@@ -587,8 +587,8 @@ P: **Effective population size** (Ne) is the size of an idealised population tha
 - **Popular-sire effect**: one male (a show champion or AI bull) siring very many offspring spreads his alleles, including hidden recessives, through a breed in a few generations.
 - **Closed stud books**: no new genes can enter a breed, so inbreeding rises steadily even without close matings.
 - The Kennel Club's **Mate Select** tool calculates the expected inbreeding coefficient of a proposed mating.
-D: vet-ne-erosion
 D: vet-inbreeding-f
+D: vet-ne-erosion
 !: Thinking avoiding close relatives is enough. In a closed breed with a small Ne all animals become related, so inbreeding rises even with unrelated-looking pedigrees; limiting sire use and considering outcrossing are also needed.
 EV: established | Inbreeding increases homozygosity and is associated with reduced fertility, survival and litter size in domestic animals (inbreeding depression).
 EV: contested | Whether, and how, to open closed stud books or cross breeds to restore diversity is debated among breed societies, breeders and vets.
@@ -671,9 +671,9 @@ P: In **neurulation** the ectoderm over the notochord folds into the **neural tu
 - **Extraembryonic membranes**: the **amnion** encloses the embryo in fluid; the **chorion** forms the outer layer of the placenta; the **allantois** collects waste and fuses with the chorion to form the chorioallantoic placenta; the **yolk sac** is important early, especially in the horse, dog and cat.
 - **Heart**: a tube that loops and divides into four chambers, with fetal shunts (foramen ovale, ductus arteriosus) bypassing the lungs; failure of these steps causes congenital heart defects.
 - **Gonads**: indifferent at first; **SRY** on the Y chromosome turns them into testes, whose anti-Müllerian hormone makes the female ducts regress and whose testosterone builds the male tract. Testes later descend, guided by the **gubernaculum**.
-D: vet-sex-determination
-D: vet-extraembryonic
 D: bio-germ-layers
+D: vet-extraembryonic
+D: vet-sex-determination
 X: Why does a calf infected with bovine viral diarrhoea virus at a particular stage of pregnancy become persistently infected for life?
 > Before the fetal immune system matures (roughly before days 110–125 of gestation), the fetus cannot recognise the virus as foreign.
 > Infection then induces immune tolerance: the calf is born carrying and shedding virus for life without producing antibody against it.

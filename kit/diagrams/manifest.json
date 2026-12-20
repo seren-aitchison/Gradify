@@ -210745,25 +210745,25 @@
  },
  "vet-elbow-dysplasia": {
   "title": "Elbow dysplasia: four conditions",
-  "caption": "Screened under the BVA/KC Elbow Dysplasia Scheme.",
-  "alt": "Elbow dysplasia in the centre with four developmental conditions: fragmented medial coronoid process; ununited anconeal process; osteochondrosis of the humeral condyle; joint incongruity.",
+  "caption": "Elbow dysplasia causes forelimb lameness, often in young dogs.",
+  "alt": "Four boxes: fragmented medial coronoid process (FCP); ununited anconeal process (UAP); osteochondrosis of the humeral condyle; joint incongruity.",
   "description": [
-   "FMCP.",
+   "FCP.",
    "UAP.",
-   "OC.",
+   "Osteochondrosis.",
    "Incongruity."
   ],
   "course": "veterinary",
-  "lesson": "The thoracic limb of the dog and cat",
+  "lesson": "Hip and elbow dysplasia",
   "also": [],
-  "renderer": "radial",
+  "renderer": "blocks",
   "status": "validated",
   "review": null,
   "checks": [
    {
     "name": "the lesson exists",
     "ok": true,
-    "detail": "kit/courses/veterinary/notes/u01.js: The thoracic limb of the dog and cat"
+    "detail": "kit/courses/veterinary/notes/u09.js: Hip and elbow dysplasia"
    },
    {
     "name": "the lesson places this diagram (D: line)",
@@ -210774,19 +210774,14 @@
     "ok": true
    },
    {
-    "name": "5 elements including the hub",
+    "name": "no two blocks overlap and all fit the grid",
     "ok": true,
-    "detail": "4 arms plus the hub"
+    "detail": "0 overlaps, 0 outside"
    },
    {
-    "name": "arms are distinct and none repeats the hub",
+    "name": "the blocks cover the whole grid",
     "ok": true,
-    "detail": "Fragmented coronoid, Ununited anconeal, Osteochondrosis, Incongruity"
-   },
-   {
-    "name": "no two arms share a side",
-    "ok": true,
-    "detail": ""
+    "detail": "4 of 4 cells"
    },
    {
     "name": "every term on the diagram is in the lesson",
@@ -213534,16 +213529,16 @@
   ]
  },
  "vet-diabetes-species": {
-  "title": "Diabetes mellitus by species",
-  "caption": "Some diabetic cats go into remission with good control and diet.",
-  "alt": "Three patterns. Dog: like type 1, loss of β cells, insulin-dependent for life. Cat: like type 2, insulin resistance linked to obesity; remission possible. Horse: insulin dysregulation in equine metabolic syndrome, a major risk for laminitis.",
+  "title": "Diabetes in dogs and cats compared",
+  "caption": "Signs in both: polyuria, polydipsia, polyphagia and weight loss.",
+  "alt": "Two columns. Dog: like human type 1, beta cells destroyed, insulin for life; linked to dioestrus and pancreatitis; cataracts. Cat: like human type 2, insulin resistance with obesity; diabetic remission possible with early insulin and a low-carbohydrate diet; plantigrade stance.",
   "description": [
    "Dog: type 1-like.",
    "Cat: type 2-like.",
-   "Horse: EMS."
+   "Remission in cats."
   ],
   "course": "veterinary",
-  "lesson": "Thyroid, adrenal and endocrine pancreas",
+  "lesson": "Diabetes mellitus",
   "also": [],
   "renderer": "blocks",
   "status": "validated",
@@ -213552,7 +213547,7 @@
    {
     "name": "the lesson exists",
     "ok": true,
-    "detail": "kit/courses/veterinary/notes/u02.js: Thyroid, adrenal and endocrine pancreas"
+    "detail": "kit/courses/veterinary/notes/u09.js: Diabetes mellitus"
    },
    {
     "name": "the lesson places this diagram (D: line)",
@@ -213570,12 +213565,12 @@
    {
     "name": "the blocks cover the whole grid",
     "ok": true,
-    "detail": "3 of 3 cells"
+    "detail": "10 of 10 cells"
    },
    {
     "name": "every term on the diagram is in the lesson",
     "ok": true,
-    "detail": "4 terms found in the lesson text"
+    "detail": "5 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
@@ -214780,16 +214775,15 @@
  },
  "vet-rodenticide": {
   "title": "Why rodenticide bleeding is delayed",
-  "caption": "A poisoned dog often bleeds into the chest.",
-  "alt": "A chain: anticoagulant rodenticide blocks vitamin K recycling; factors II, VII, IX and X cannot be activated; existing factors run out over a few days; the dog bleeds.",
+  "caption": "A pet that ate rodenticide needs a vet now, even if it looks well.",
+  "alt": "A chain: anticoagulant rodenticide stops vitamin K recycling; new clotting factors cannot be activated; existing factors are used up over days; bleeding appears days after ingestion.",
   "description": [
    "Vitamin K recycling blocked.",
-   "II, VII, IX, X not made active.",
-   "Stores run out.",
-   "Bleeding."
+   "Factors run down.",
+   "Delayed bleeding."
   ],
   "course": "veterinary",
-  "lesson": "Blood: cells, clotting and blood groups in animals",
+  "lesson": "Common poisonings",
   "also": [],
   "renderer": "process",
   "status": "validated",
@@ -214798,7 +214792,7 @@
    {
     "name": "the lesson exists",
     "ok": true,
-    "detail": "kit/courses/veterinary/notes/u02.js: Blood: cells, clotting and blood groups in animals"
+    "detail": "kit/courses/veterinary/notes/u09.js: Common poisonings"
    },
    {
     "name": "the lesson places this diagram (D: line)",
@@ -214811,12 +214805,12 @@
    {
     "name": "steps are distinct and there are at least three",
     "ok": true,
-    "detail": "4 steps"
+    "detail": "3 steps"
    },
    {
     "name": "every term on the diagram is in the lesson",
     "ok": true,
-    "detail": "4 terms found in the lesson text"
+    "detail": "3 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
@@ -220659,26 +220653,25 @@
   ]
  },
  "vet-boas": {
-  "title": "Brachycephalic obstructive airway syndrome",
-  "caption": "Snoring, exercise and heat intolerance, collapse; Cambridge has a functional grading scheme.",
-  "alt": "BOAS in Pugs, French Bulldogs and Bulldogs in the centre with four lesions: stenotic nares; elongated soft palate; everted laryngeal saccules; narrow trachea.",
+  "title": "BOAS: three narrow points",
+  "caption": "The Respiratory Function Grading Scheme grades Pugs, French Bulldogs and Bulldogs.",
+  "alt": "Three boxes along the airway: narrow nostrils; long soft palate; narrow trachea. Surgery can widen nostrils and shorten the soft palate. Heatstroke risk is high.",
   "description": [
-   "Stenotic nares.",
-   "Long soft palate.",
-   "Everted saccules.",
-   "Narrow trachea."
+   "Nostrils.",
+   "Soft palate.",
+   "Trachea."
   ],
   "course": "veterinary",
-  "lesson": "Pathology of the respiratory system",
+  "lesson": "Respiratory disease in dogs and cats",
   "also": [],
-  "renderer": "radial",
+  "renderer": "blocks",
   "status": "validated",
   "review": null,
   "checks": [
    {
     "name": "the lesson exists",
     "ok": true,
-    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the respiratory system"
+    "detail": "kit/courses/veterinary/notes/u09.js: Respiratory disease in dogs and cats"
    },
    {
     "name": "the lesson places this diagram (D: line)",
@@ -220689,19 +220682,14 @@
     "ok": true
    },
    {
-    "name": "5 elements including the hub",
+    "name": "no two blocks overlap and all fit the grid",
     "ok": true,
-    "detail": "4 arms plus the hub"
+    "detail": "0 overlaps, 0 outside"
    },
    {
-    "name": "arms are distinct and none repeats the hub",
+    "name": "the blocks cover the whole grid",
     "ok": true,
-    "detail": "Stenotic nares, Elongated soft palate, Everted saccules, Narrow trachea"
-   },
-   {
-    "name": "no two arms share a side",
-    "ok": true,
-    "detail": ""
+    "detail": "3 of 3 cells"
    },
    {
     "name": "every term on the diagram is in the lesson",
@@ -221389,18 +221377,18 @@
   ]
  },
  "vet-gdv": {
-  "title": "Gastric dilatation and volvulus",
-  "caption": "A surgical emergency in large, deep-chested dogs.",
-  "alt": "A chain: the stomach distends with gas; it twists; blood supply and venous return are cut off; shock; gastric wall necrosis.",
+  "title": "How GDV kills",
+  "caption": "Without treatment, GDV is fatal within hours.",
+  "alt": "A chain: the stomach fills with gas and twists; trapped gas swells it further; it presses on the caudal vena cava and portal vein; less blood returns to the heart, causing shock; the stomach wall and spleen lose blood supply; reperfusion injury and arrhythmias.",
   "description": [
-   "Distends.",
-   "Twists.",
-   "Blood flow cut.",
+   "Twist.",
+   "Swelling.",
+   "Vena cava compressed.",
    "Shock.",
-   "Necrosis."
+   "Necrosis, arrhythmias."
   ],
   "course": "veterinary",
-  "lesson": "Pathology of the alimentary system",
+  "lesson": "Gastric dilatation and volvulus",
   "also": [],
   "renderer": "process",
   "status": "validated",
@@ -221409,7 +221397,7 @@
    {
     "name": "the lesson exists",
     "ok": true,
-    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the alimentary system"
+    "detail": "kit/courses/veterinary/notes/u09.js: Gastric dilatation and volvulus"
    },
    {
     "name": "the lesson places this diagram (D: line)",
@@ -221422,12 +221410,12 @@
    {
     "name": "steps are distinct and there are at least three",
     "ok": true,
-    "detail": "4 steps"
+    "detail": "5 steps"
    },
    {
     "name": "every term on the diagram is in the lesson",
     "ok": true,
-    "detail": "5 terms found in the lesson text"
+    "detail": "6 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
@@ -222468,18 +222456,16 @@
   ]
  },
  "vet-seizure-causes": {
-  "title": "Seizures and metabolic brain disease",
-  "caption": "A seizure lasting over five minutes (status epilepticus) is an emergency.",
-  "alt": "Five. Idiopathic epilepsy: commonest recurrent cause in dogs, onset 6 months to 6 years. Structural: tumours, inflammation. Toxic and metabolic: hypoglycaemia, hepatic encephalopathy. Ruminant polioencephalomalacia: thiamine or sulphur. Listeriosis: circling.",
+  "title": "Three kinds of seizure cause",
+  "caption": "Idiopathic epilepsy typically starts between six months and six years.",
+  "alt": "Three boxes: reactive (metabolic problem or toxin: low glucose, liver disease, poisoning); structural (tumour, inflammation, trauma); idiopathic epilepsy (presumed genetic or unknown).",
   "description": [
-   "Idiopathic epilepsy.",
+   "Reactive.",
    "Structural.",
-   "Metabolic.",
-   "PEM.",
-   "Listeriosis."
+   "Idiopathic."
   ],
   "course": "veterinary",
-  "lesson": "Pathology of the nervous system",
+  "lesson": "Seizures and neurological disease",
   "also": [],
   "renderer": "blocks",
   "status": "validated",
@@ -222488,7 +222474,7 @@
    {
     "name": "the lesson exists",
     "ok": true,
-    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the nervous system"
+    "detail": "kit/courses/veterinary/notes/u09.js: Seizures and neurological disease"
    },
    {
     "name": "the lesson places this diagram (D: line)",
@@ -222506,12 +222492,12 @@
    {
     "name": "the blocks cover the whole grid",
     "ok": true,
-    "detail": "10 of 10 cells"
+    "detail": "3 of 3 cells"
    },
    {
     "name": "every term on the diagram is in the lesson",
     "ok": true,
-    "detail": "5 terms found in the lesson text"
+    "detail": "3 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
@@ -227644,6 +227630,3183 @@
     "name": "the blocks cover the whole grid",
     "ok": true,
     "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-addisonian-crisis": {
+  "title": "An Addisonian crisis",
+  "caption": "A life-threatening emergency: the dog needs a vet immediately.",
+  "alt": "A chain: lack of cortisol and aldosterone; sodium lost, potassium retained; dehydration and shock; high potassium slows the heart; collapse. Treatment: intravenous fluids and replacement hormones.",
+  "description": [
+   "No aldosterone.",
+   "High K+.",
+   "Slow heart, shock.",
+   "Collapse."
+  ],
+  "course": "veterinary",
+  "lesson": "Hyperadrenocorticism and hypoadrenocorticism",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Hyperadrenocorticism and hypoadrenocorticism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-addisons": {
+  "title": "Hypoadrenocorticism: the great pretender",
+  "caption": "The ACTH stimulation test confirms it.",
+  "alt": "Three rows. Who: young to middle-aged female dogs, Standard Poodles, Bearded Collies. Signs: vague, waxing and waning lethargy, vomiting, diarrhoea, weight loss. Bloods: low sodium, high potassium, low Na:K ratio, no stress leukogram.",
+  "description": [
+   "Who.",
+   "Vague signs.",
+   "Low Na, high K."
+  ],
+  "course": "veterinary",
+  "lesson": "Hyperadrenocorticism and hypoadrenocorticism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Hyperadrenocorticism and hypoadrenocorticism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ate": {
+  "title": "Aortic thromboembolism in a cat",
+  "caption": "ATE is an emergency: the cat needs a vet immediately.",
+  "alt": "A chain: cardiomyopathy such as HCM; a clot forms in the heart; it travels down the aorta; it lodges where the aorta divides to the hind limbs; sudden painful hind limb paralysis with cold limbs and no pulses.",
+  "description": [
+   "HCM.",
+   "Clot.",
+   "Lodges.",
+   "Cold, pulseless hind limbs."
+  ],
+  "course": "veterinary",
+  "lesson": "Cardiac disease in dogs and cats",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Cardiac disease in dogs and cats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-bird-problems": {
+  "title": "Problems in pet birds",
+  "caption": "A fluffed-up, sleepy bird on the cage floor is seriously ill.",
+  "alt": "Four rows: feather damaging behaviour linked to stress and husbandry; egg binding, possibly life-threatening; seed-only diets cause malnutrition; avian influenza is notifiable to APHA.",
+  "description": [
+   "Feather damage.",
+   "Egg binding.",
+   "Seed diet.",
+   "Avian influenza."
+  ],
+  "course": "veterinary",
+  "lesson": "Reptiles and birds in practice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Reptiles and birds in practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-bva-schemes": {
+  "title": "The BVA/KC hip and elbow schemes",
+  "caption": "Breeders should choose dogs scoring well below the breed median.",
+  "alt": "Two columns. Hips: nine features scored per hip, 0 to 53 each, total 0 to 106, lower is better. Elbows: each graded 0 to 3, overall grade is the higher. Both: dogs at least 12 months old and permanently identified.",
+  "description": [
+   "Hips: 0–106.",
+   "Elbows: 0–3.",
+   "12 months."
+  ],
+  "course": "veterinary",
+  "lesson": "Hip and elbow dysplasia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Hip and elbow dysplasia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cad-plan": {
+  "title": "Managing atopic dermatitis",
+  "caption": "cAD is lifelong: managed, not cured.",
+  "alt": "Four boxes: anti-itch drugs; skin barrier care (shampoos, fatty acids); infection control; allergen-specific immunotherapy. Flare factors such as fleas, infection and food must be controlled.",
+  "description": [
+   "Anti-itch.",
+   "Barrier.",
+   "Infection.",
+   "Immunotherapy."
+  ],
+  "course": "veterinary",
+  "lesson": "Skin and ear disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Skin and ear disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cancer-goals": {
+  "title": "Goals of cancer care",
+  "caption": "Quality-of-life scales help owners and vets track how the animal is doing.",
+  "alt": "Three boxes: cure; control; palliative care. Euthanasia may be kindest when quality of life cannot be maintained.",
+  "description": [
+   "Cure.",
+   "Control.",
+   "Palliative."
+  ],
+  "course": "veterinary",
+  "lesson": "Oncology in practice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Oncology in practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cancer-treatments": {
+  "title": "Treating cancer in animals",
+  "caption": "Chemotherapy drugs are hazardous, so practices follow strict handling rules.",
+  "alt": "Three rows: surgery, often best for local tumours, wide margins for invasive ones; chemotherapy, for lymphoma and to slow spread, usually well tolerated; radiotherapy, for tumours that cannot be fully removed.",
+  "description": [
+   "Surgery.",
+   "Chemotherapy.",
+   "Radiotherapy."
+  ],
+  "course": "veterinary",
+  "lesson": "Oncology in practice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Oncology in practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cardiac-screening": {
+  "title": "Screening for heart disease",
+  "caption": "Breathlessness, open-mouth breathing in a cat, blue gums or collapse are emergencies.",
+  "alt": "Three boxes: Dobermanns, echocardiography and 24-hour Holter for DCM; Cavaliers, breed scheme screening before breeding; cats, NT-proBNP supports a suspicion of cardiomyopathy.",
+  "description": [
+   "Dobermann: echo, Holter.",
+   "Cavalier: breed scheme.",
+   "Cat: NT-proBNP."
+  ],
+  "course": "veterinary",
+  "lesson": "Cardiac disease in dogs and cats",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Cardiac disease in dogs and cats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cat-viruses": {
+  "title": "Feline infections",
+  "caption": "FIP antiviral treatment prescribed by vets is now available in the UK.",
+  "alt": "Five rows: FeLV, close contact, anaemia, immunosuppression, lymphoma; FIV, mainly bites, many live normally; FIP, mutated coronavirus, effusions or dry disease; cat flu, herpesvirus and calicivirus; panleucopenia, a parvovirus prevented by core vaccination.",
+  "description": [
+   "FeLV.",
+   "FIV.",
+   "FIP.",
+   "Cat flu.",
+   "Panleucopenia."
+  ],
+  "course": "veterinary",
+  "lesson": "Infectious diseases of dogs and cats",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Infectious diseases of dogs and cats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ce-response": {
+  "title": "Chronic enteropathy: classed by response",
+  "caption": "Each trial is tried in turn, under veterinary direction.",
+  "alt": "Three boxes: responds to diet; responds to antimicrobials; responds to immunosuppression.",
+  "description": [
+   "Diet.",
+   "Antimicrobials.",
+   "Immunosuppression."
+  ],
+  "course": "veterinary",
+  "lesson": "Vomiting and diarrhoea in dogs and cats",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Vomiting and diarrhoea in dogs and cats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-chronic-gi": {
+  "title": "Investigating chronic diarrhoea step by step",
+  "caption": "Rule out extra-intestinal causes such as kidney or liver disease, pancreatitis and hypoadrenocorticism.",
+  "alt": "A chain: faecal tests; blood tests; imaging; diet trials; biopsy. Chronic enteropathies in dogs are then classed by response to diet, antimicrobials or immunosuppression.",
+  "description": [
+   "Faecal tests.",
+   "Bloods.",
+   "Imaging.",
+   "Diet trial.",
+   "Biopsy."
+  ],
+  "course": "veterinary",
+  "lesson": "Vomiting and diarrhoea in dogs and cats",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Vomiting and diarrhoea in dogs and cats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ckd-management": {
+  "title": "Managing CKD",
+  "caption": "Sudden worsening or not eating needs prompt attention: acute-on-chronic injury.",
+  "alt": "A centre, CKD care, with five arms: renal diet (restricted phosphate); water intake; treat hypertension and proteinuria; manage complications (phosphate, low potassium in cats, anaemia, nausea); regular rechecks.",
+  "description": [
+   "Renal diet.",
+   "Water.",
+   "BP and proteinuria.",
+   "Complications.",
+   "Rechecks."
+  ],
+  "course": "veterinary",
+  "lesson": "Chronic kidney disease",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Chronic kidney disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Renal diet, Water intake, Treat BP, proteinuria, Complications, Recheck"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ckd-signs": {
+  "title": "How CKD shows itself",
+  "caption": "Dehydration can raise creatinine without kidney disease, so tests are repeated.",
+  "alt": "A chain: kidneys lose concentrating ability; polyuria and polydipsia; weight loss and poor appetite; vomiting and poor coat. Diagnosis combines creatinine, SDMA and urine specific gravity.",
+  "description": [
+   "Concentrating ability lost.",
+   "PU/PD.",
+   "Weight loss.",
+   "Vomiting."
+  ],
+  "course": "veterinary",
+  "lesson": "Chronic kidney disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Chronic kidney disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-crcl-disease": {
+  "title": "From degeneration to arthritis",
+  "caption": "Around half of affected dogs later develop disease in the other stifle.",
+  "alt": "A chain: gradual degeneration; partial tear; complete rupture; unstable stifle; osteoarthritis and medial meniscus damage.",
+  "description": [
+   "Degeneration.",
+   "Partial tear.",
+   "Rupture.",
+   "Instability.",
+   "OA, meniscus."
+  ],
+  "course": "veterinary",
+  "lesson": "Cruciate ligament disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Cruciate ligament disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-crcl-jobs": {
+  "title": "What the cranial cruciate ligament does",
+  "caption": "In dogs the ligament usually fails by gradual degeneration, not sudden trauma.",
+  "alt": "Three boxes: stops the tibia sliding forward relative to the femur; limits internal rotation; prevents hyperextension.",
+  "description": [
+   "Stops tibia sliding forward.",
+   "Limits internal rotation.",
+   "Prevents hyperextension."
+  ],
+  "course": "veterinary",
+  "lesson": "Cruciate ligament disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Cruciate ligament disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-crcl-surgery": {
+  "title": "Treating cruciate disease",
+  "caption": "All dogs benefit from weight control and rehabilitation.",
+  "alt": "Four rows: TPLO levels the tibial plateau; TTA advances the tibial tuberosity to neutralise thrust; lateral suture outside the joint, often in small dogs; conservative care with weight loss, controlled exercise, physiotherapy and analgesia.",
+  "description": [
+   "TPLO.",
+   "TTA.",
+   "Lateral suture.",
+   "Conservative."
+  ],
+  "course": "veterinary",
+  "lesson": "Cruciate ligament disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Cruciate ligament disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-crcl-tests": {
+  "title": "Examining the stifle",
+  "caption": "Radiographs show effusion and arthritis; arthroscopy shows the ligament and meniscus.",
+  "alt": "Four rows: cranial drawer test, tibia moves forward on the femur; tibial thrust test, tibia moves forward when the hock is flexed; medial buttress, firm swelling on the inner stifle; a click on walking suggests a meniscal tear.",
+  "description": [
+   "Drawer.",
+   "Tibial thrust.",
+   "Medial buttress.",
+   "Click."
+  ],
+  "course": "veterinary",
+  "lesson": "Cruciate ligament disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Cruciate ligament disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-cushings-tests": {
+  "title": "Testing for Cushing's",
+  "caption": "Abdominal ultrasound examines the adrenals.",
+  "alt": "Three rows: urine cortisol to creatinine ratio, a screening test to rule it out; low-dose dexamethasone suppression test; ACTH stimulation test.",
+  "description": [
+   "UCCR rules out.",
+   "LDDST.",
+   "ACTH stimulation."
+  ],
+  "course": "veterinary",
+  "lesson": "Hyperadrenocorticism and hypoadrenocorticism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Hyperadrenocorticism and hypoadrenocorticism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-dental-procedure": {
+  "title": "A proper dental procedure",
+  "caption": "Anaesthesia-free scaling is not recommended.",
+  "alt": "A chain: general anaesthesia with an intubated, protected airway; dental radiographs; scale above and below the gum line; polish and chart; extract diseased teeth; then daily brushing at home.",
+  "description": [
+   "Anaesthesia.",
+   "Radiographs.",
+   "Scale.",
+   "Polish, chart.",
+   "Extract."
+  ],
+  "course": "veterinary",
+  "lesson": "Dental disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Dental disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-diabetes-emergencies": {
+  "title": "Two diabetic emergencies",
+  "caption": "A diabetic pet that is unwell or not eating must be seen urgently.",
+  "alt": "Two rows. Hypoglycaemia (too much insulin): weakness, wobbliness, seizures, collapse; follow the vet's emergency plan and call. Diabetic ketoacidosis: vomiting, lethargy, dehydration, not eating; life-threatening.",
+  "description": [
+   "Hypoglycaemia.",
+   "DKA."
+  ],
+  "course": "veterinary",
+  "lesson": "Diabetes mellitus",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Diabetes mellitus"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-exotic-zoonoses": {
+  "title": "Zoonoses from reptiles and birds",
+  "caption": "Young children, older people, pregnant women and the immunocompromised are at higher risk.",
+  "alt": "Two rows. Reptiles: Salmonella; wash hands, keep away from kitchens. Birds: psittacosis (Chlamydia psittaci); tell a doctor about birds if flu-like illness develops.",
+  "description": [
+   "Salmonella.",
+   "Psittacosis."
+  ],
+  "course": "veterinary",
+  "lesson": "Reptiles and birds in practice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Reptiles and birds in practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-fb-imaging": {
+  "title": "Finding a foreign body",
+  "caption": "Blood tests show dehydration and electrolyte changes.",
+  "alt": "Two rows. Radiographs: radio-opaque objects, dilated gas-filled small intestine, clustered gas bubbles with plication. Ultrasound: radiolucent objects such as fabric, gut wall and motility.",
+  "description": [
+   "Radiographs.",
+   "Ultrasound."
+  ],
+  "course": "veterinary",
+  "lesson": "Intestinal foreign bodies",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Intestinal foreign bodies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-fb-surgery": {
+  "title": "Removing a foreign body",
+  "caption": "The biggest risk is septic peritonitis if the repair leaks, usually 3 to 5 days after surgery.",
+  "alt": "Three boxes: endoscopy for some objects in the stomach; enterotomy, cutting into healthy intestine next to the object; resection and anastomosis, removing damaged intestine and joining healthy ends.",
+  "description": [
+   "Endoscopy.",
+   "Enterotomy.",
+   "Resection and anastomosis."
+  ],
+  "course": "veterinary",
+  "lesson": "Intestinal foreign bodies",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Intestinal foreign bodies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-feline-dental": {
+  "title": "Feline dental disease",
+  "caption": "Cats hide dental pain but may drool, drop food or chew on one side.",
+  "alt": "Two rows. Tooth resorption: odontoclasts destroy the tooth from the gum line; painful; dental radiographs needed. Chronic gingivostomatitis: severe inflammation at the back of the mouth; often extraction of many or all teeth.",
+  "description": [
+   "Tooth resorption.",
+   "Gingivostomatitis."
+  ],
+  "course": "veterinary",
+  "lesson": "Dental disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Dental disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-fixation": {
+  "title": "Ways to fix a fracture",
+  "caption": "AO principles: reduce joints anatomically, fix stably, preserve blood supply, move early.",
+  "alt": "Four rows: plates and screws (rigid, primary healing); intramedullary pins and interlocking nails; external skeletal fixators; external coaptation with casts and splints for some stable fractures below the elbow or stifle.",
+  "description": [
+   "Plates.",
+   "Pins, nails.",
+   "External fixator.",
+   "Casts."
+  ],
+  "course": "veterinary",
+  "lesson": "Fracture management principles",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Fracture management principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-fracture-forces": {
+  "title": "Forces on a fracture",
+  "caption": "Any repair must resist them all.",
+  "alt": "A centre, fracture repair, with four arms: bending; rotation; compression; tension.",
+  "description": [
+   "Bending.",
+   "Rotation.",
+   "Compression.",
+   "Tension."
+  ],
+  "course": "veterinary",
+  "lesson": "Fracture management principles",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Fracture management principles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Bending, Rotation, Compression, Tension"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-gdv-recognise": {
+  "title": "Recognising GDV",
+  "caption": "Any dog retching without producing anything, with a swollen belly, needs an emergency vet.",
+  "alt": "Three boxes: signs (unproductive retching, swollen abdomen, restlessness, drooling, collapse); risk (large deep-chested breeds, older age, relatives with GDV, one large meal a day); radiograph (double bubble on a right lateral view).",
+  "description": [
+   "Signs.",
+   "Risk factors.",
+   "Double bubble."
+  ],
+  "course": "veterinary",
+  "lesson": "Gastric dilatation and volvulus",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Gastric dilatation and volvulus"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-gdv-treatment": {
+  "title": "Treating GDV",
+  "caption": "Prophylactic gastropexy greatly reduces risk in high-risk breeds.",
+  "alt": "A chain: stabilise with fluids, oxygen and pain relief; decompress the stomach with a tube or needle; surgery untwists it and checks the wall and spleen; gastropexy fixes it to the body wall; ECG monitoring for arrhythmias.",
+  "description": [
+   "Stabilise.",
+   "Decompress.",
+   "Surgery.",
+   "Gastropexy.",
+   "ECG."
+  ],
+  "course": "veterinary",
+  "lesson": "Gastric dilatation and volvulus",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Gastric dilatation and volvulus"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-gi-red-flags": {
+  "title": "Vomiting and diarrhoea: red flags",
+  "caption": "Any of these means the animal should see a vet urgently.",
+  "alt": "A centre, see a vet urgently, with five arms: repeated vomiting with no faeces (obstruction); haematemesis or melaena; lethargy, collapse, pale gums or pain; bloody diarrhoea in a young unvaccinated dog (parvovirus); very young, old or chronically ill patients.",
+  "description": [
+   "Obstruction.",
+   "Blood.",
+   "Collapse, pale gums.",
+   "Parvovirus.",
+   "Vulnerable patients."
+  ],
+  "course": "veterinary",
+  "lesson": "Vomiting and diarrhoea in dogs and cats",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Vomiting and diarrhoea in dogs and cats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Repeated vomiting, Haematemesis or melaena, Collapse, pale gums, Puppy, bloody diarrhoea, Very young, old, ill"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-glucose-curve": {
+  "title": "Reading a blood glucose curve",
+  "caption": "Illustrative. Insulin type and amount are always chosen by the vet.",
+  "alt": "Illustrative blood glucose over 12 hours after an insulin injection at time 0: it falls from 20 to a lowest point (nadir) of 6 mmol/L at 6 hours, then rises again. A dashed level near 3.5 marks the hypoglycaemia danger zone.",
+  "description": [
+   "Falls after insulin.",
+   "Nadir at 6 h.",
+   "Rises again."
+  ],
+  "course": "veterinary",
+  "lesson": "Diabetes mellitus",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Diabetes mellitus"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "nadir 6 at 6 h",
+    "ok": true,
+    "detail": "20-14*(x/6)*exp(1-x/6) at 6 = 6; expected 5.9–6.1"
+   },
+   {
+    "name": "starts at 20",
+    "ok": true,
+    "detail": "20-14*(x/6)*exp(1-x/6) at 0 = 20; expected 19.9–20.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "vet-heart-diseases": {
+  "title": "Common heart diseases of dogs and cats",
+  "caption": "Many cats with HCM have no murmur.",
+  "alt": "Three rows. MMVD: small-breed dogs such as Cavaliers; left apical systolic murmur. DCM: large breeds such as Dobermanns; weak enlarged heart, arrhythmias, sudden death. HCM: cats; thickened left ventricular walls; may have no murmur; ATE.",
+  "description": [
+   "MMVD: small dogs.",
+   "DCM: large dogs.",
+   "HCM: cats."
+  ],
+  "course": "veterinary",
+  "lesson": "Cardiac disease in dogs and cats",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Cardiac disease in dogs and cats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-hf-signs": {
+  "title": "Signs of heart failure",
+  "caption": "Cats with heart failure rarely cough: they breathe fast, often with an open mouth.",
+  "alt": "Three boxes. Left-sided congestive failure: pulmonary oedema, fast breathing, cough in dogs. Right-sided failure: ascites and pleural effusion. Low output: weakness, exercise intolerance, syncope.",
+  "description": [
+   "Left: pulmonary oedema.",
+   "Right: ascites, effusion.",
+   "Low output: syncope."
+  ],
+  "course": "veterinary",
+  "lesson": "Cardiac disease in dogs and cats",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Cardiac disease in dogs and cats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-hip-dysplasia": {
+  "title": "How hip dysplasia develops",
+  "caption": "Rapid growth, overfeeding and obesity in young large-breed dogs make it worse.",
+  "alt": "A chain: joint laxity; the socket stays shallow and the femoral head misshapen; abnormal wear; osteoarthritis, with lameness, stiffness after rest and a bunny-hopping gait.",
+  "description": [
+   "Laxity.",
+   "Shallow socket.",
+   "Osteoarthritis."
+  ],
+  "course": "veterinary",
+  "lesson": "Hip and elbow dysplasia",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Hip and elbow dysplasia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-hyperthyroid-tx": {
+  "title": "Treating feline hyperthyroidism",
+  "caption": "The choice depends on the cat's health, kidney function, cost and owner preference.",
+  "alt": "Four rows: anti-thyroid drugs (lifelong, monitoring); radioiodine (often curative, specialist centre, hospital stay); thyroidectomy (risk of low calcium); iodine-restricted diet (only if fed exclusively).",
+  "description": [
+   "Drugs.",
+   "Radioiodine.",
+   "Surgery.",
+   "Diet."
+  ],
+  "course": "veterinary",
+  "lesson": "Hyperthyroidism and hypothyroidism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Hyperthyroidism and hypothyroidism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-hyperthyroid": {
+  "title": "Feline hyperthyroidism",
+  "caption": "Diagnosis is usually a raised total T4.",
+  "alt": "A chain: benign adenomatous hyperplasia of the thyroid; excess thyroid hormone; weight loss despite good appetite, hyperactivity, fast heart rate; complications: hypertension and thyroid heart disease.",
+  "description": [
+   "Hyperplasia.",
+   "Excess hormone.",
+   "Signs.",
+   "Complications."
+  ],
+  "course": "veterinary",
+  "lesson": "Hyperthyroidism and hypothyroidism",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Hyperthyroidism and hypothyroidism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-hypothyroid": {
+  "title": "Canine hypothyroidism",
+  "caption": "Non-thyroidal illness and many drugs lower TT4, so testing sick dogs can mislead.",
+  "alt": "Three rows. Cause: lymphocytic thyroiditis or idiopathic atrophy. Signs: lethargy, weight gain, heat seeking, symmetrical hair loss, skin infections. Tests: low TT4 with high TSH.",
+  "description": [
+   "Cause.",
+   "Signs.",
+   "Low TT4, high TSH."
+  ],
+  "course": "veterinary",
+  "lesson": "Hyperthyroidism and hypothyroidism",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Hyperthyroidism and hypothyroidism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-imported-disease": {
+  "title": "Diseases in imported dogs",
+  "caption": "Brucella canis is zoonotic and UK cases must be reported to APHA.",
+  "alt": "Five boxes: leishmaniosis; babesiosis; ehrlichiosis; heartworm; Brucella canis (zoonotic, report to APHA).",
+  "description": [
+   "Leishmaniosis.",
+   "Babesiosis.",
+   "Ehrlichiosis.",
+   "Heartworm.",
+   "Brucella canis."
+  ],
+  "course": "veterinary",
+  "lesson": "Infectious diseases of dogs and cats",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Infectious diseases of dogs and cats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "5 of 5 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-iris-cat": {
+  "title": "IRIS stages of CKD in cats (creatinine)",
+  "caption": "Stage on fasting creatinine and SDMA in a stable, hydrated cat; then substage.",
+  "alt": "Four stages on a creatinine scale in micromol per litre: stage 1 under 140; stage 2, 140 to 250; stage 3, 251 to 440; stage 4 over 440.",
+  "description": [
+   "1: under 140.",
+   "2: 140–250.",
+   "3: 251–440.",
+   "4: over 440."
+  ],
+  "course": "veterinary",
+  "lesson": "Chronic kidney disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Chronic kidney disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-iris-substage": {
+  "title": "IRIS substaging",
+  "caption": "Hypertension damages eyes, brain, heart and kidneys.",
+  "alt": "Two boxes: proteinuria, measured by the urine protein to creatinine ratio (UPC); systolic blood pressure.",
+  "description": [
+   "Proteinuria: UPC.",
+   "Systolic blood pressure."
+  ],
+  "course": "veterinary",
+  "lesson": "Chronic kidney disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Chronic kidney disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-itch-workup": {
+  "title": "Working up the itchy dog",
+  "caption": "Allergy tests help choose allergens for immunotherapy; they do not diagnose cAD.",
+  "alt": "A chain: rule out ectoparasites; treat secondary infection found on cytology; strict elimination diet trial for about eight weeks; canine atopic dermatitis is a clinical diagnosis once others are excluded.",
+  "description": [
+   "Parasites.",
+   "Infection.",
+   "Diet trial.",
+   "cAD."
+  ],
+  "course": "veterinary",
+  "lesson": "Skin and ear disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Skin and ear disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ivetf-tiers": {
+  "title": "IVETF confidence tiers for idiopathic epilepsy",
+  "caption": "A normal examination between seizures supports idiopathic epilepsy.",
+  "alt": "Three tiers, each adding to the one below: tier I, age at onset, normal examination and normal blood and urine tests; tier II, adds normal MRI and cerebrospinal fluid; tier III, adds EEG changes.",
+  "description": [
+   "Tier I.",
+   "Tier II: MRI, CSF.",
+   "Tier III: EEG."
+  ],
+  "course": "veterinary",
+  "lesson": "Seizures and neurological disease",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Seizures and neurological disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Tier III > Tier II > Tier I"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "3 layers"
+   },
+   {
+    "name": "the lesson names 3 layers",
+    "ok": true,
+    "detail": "3 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-linear-fb": {
+  "title": "Why a linear foreign body is so dangerous",
+  "caption": "Always check under the tongue of a vomiting cat for string.",
+  "alt": "A chain: one end of string catches under the tongue or at the pylorus; the gut keeps contracting along it; the intestine bunches up (plication); the string saws through the gut wall; peritonitis.",
+  "description": [
+   "Anchored.",
+   "Peristalsis.",
+   "Plication.",
+   "Cuts wall."
+  ],
+  "course": "veterinary",
+  "lesson": "Intestinal foreign bodies",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Intestinal foreign bodies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-lump-pathway": {
+  "title": "See something, do something",
+  "caption": "Appearance alone cannot tell benign from malignant.",
+  "alt": "A chain: measure the lump; aspirate it if larger than a pea or present for a month; fine needle aspirate cytology identifies common tumours; biopsy and histopathology confirm and grade; knowing the type plans surgical margins.",
+  "description": [
+   "Measure.",
+   "Aspirate.",
+   "Cytology.",
+   "Biopsy and grade.",
+   "Plan margins."
+  ],
+  "course": "veterinary",
+  "lesson": "Oncology in practice",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Oncology in practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-masked-ckd": {
+  "title": "How hyperthyroidism masks CKD",
+  "caption": "Recheck kidney values once the cat is treated.",
+  "alt": "A chain: hyperthyroidism increases kidney blood flow; filtration rises; creatinine looks lower; treatment removes the effect; underlying CKD can appear.",
+  "description": [
+   "More kidney blood flow.",
+   "Creatinine looks lower.",
+   "CKD unmasked after treatment."
+  ],
+  "course": "veterinary",
+  "lesson": "Hyperthyroidism and hypothyroidism",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Hyperthyroidism and hypothyroidism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-mbd": {
+  "title": "Metabolic bone disease in reptiles",
+  "caption": "Correct UVB, calcium and diet prevent it.",
+  "alt": "A chain: no UVB light; no vitamin D3 made; calcium poorly absorbed; nutritional secondary hyperparathyroidism; soft bent bones, swollen jaws, tremors and fractures.",
+  "description": [
+   "No UVB.",
+   "No D3.",
+   "Low calcium.",
+   "Hyperparathyroidism.",
+   "Soft bones."
+  ],
+  "course": "veterinary",
+  "lesson": "Reptiles and birds in practice",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Reptiles and birds in practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-neutering-balance": {
+  "title": "Neutering: benefits and risks",
+  "caption": "Decisions should be individual and based on current evidence.",
+  "alt": "Two columns. Benefits: prevents pyometra; lower mammary tumour risk if spayed early (evidence questioned); prevents testicular tumours. Risks: weight gain; urinary incontinence in bitches; joint disorders such as cruciate disease in some large breeds neutered young.",
+  "description": [
+   "Benefits.",
+   "Risks."
+  ],
+  "course": "veterinary",
+  "lesson": "Neutering",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Neutering"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-neutering-ops": {
+  "title": "Neutering operations",
+  "caption": "Neutering is an act of veterinary surgery under the Veterinary Surgeons Act 1966.",
+  "alt": "Four rows: ovariohysterectomy removes ovaries and uterus; ovariectomy removes ovaries only; castration removes the testes; chemical castration with a hormone implant is temporary and reversible in male dogs.",
+  "description": [
+   "Ovariohysterectomy.",
+   "Ovariectomy.",
+   "Castration.",
+   "Chemical castration."
+  ],
+  "course": "veterinary",
+  "lesson": "Neutering",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Neutering"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-otitis-pspp": {
+  "title": "Otitis externa: four kinds of cause",
+  "caption": "Treat the infection, but find the primary cause or it recurs.",
+  "alt": "A centre, otitis externa, with four arms: primary causes (allergy, foreign bodies, ear mites); secondary (bacteria, yeast); predisposing (narrow or hairy canals, swimming); perpetuating (chronic canal changes).",
+  "description": [
+   "Primary.",
+   "Secondary.",
+   "Predisposing.",
+   "Perpetuating."
+  ],
+  "course": "veterinary",
+  "lesson": "Skin and ear disease",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Skin and ear disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Primary, Secondary, Predisposing, Perpetuating"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-parvo": {
+  "title": "Canine parvovirus",
+  "caption": "Diagnose with a faecal antigen test; treat in isolation.",
+  "alt": "A chain: virus attacks rapidly dividing cells; gut lining damaged, causing vomiting and bloody diarrhoea; bone marrow damaged, causing low white cell counts; intensive supportive care in isolation.",
+  "description": [
+   "Dividing cells.",
+   "Gut: bloody diarrhoea.",
+   "Marrow: low white cells.",
+   "Isolation care."
+  ],
+  "course": "veterinary",
+  "lesson": "Infectious diseases of dogs and cats",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Infectious diseases of dogs and cats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-pdh": {
+  "title": "Pituitary-dependent hyperadrenocorticism",
+  "caption": "About 80 to 85 percent of natural cases; the rest are adrenal tumours.",
+  "alt": "A chain: a pituitary tumour; excess ACTH; both adrenal glands overstimulated; excess cortisol; signs: polyuria and polydipsia, polyphagia, pot belly, panting, thin skin, hair loss, raised ALP.",
+  "description": [
+   "Pituitary tumour.",
+   "Excess ACTH.",
+   "Adrenals.",
+   "Excess cortisol."
+  ],
+  "course": "veterinary",
+  "lesson": "Hyperadrenocorticism and hypoadrenocorticism",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Hyperadrenocorticism and hypoadrenocorticism"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-periodontal": {
+  "title": "How periodontal disease progresses",
+  "caption": "Most of the disease is below the gum line, so tartar alone misleads.",
+  "alt": "A chain: plaque, a bacterial biofilm; gingivitis within days (reversible); plaque mineralises into calculus; the periodontal ligament and alveolar bone are destroyed, forming pockets and attachment loss; loose teeth and tooth loss.",
+  "description": [
+   "Plaque.",
+   "Gingivitis.",
+   "Calculus.",
+   "Attachment loss.",
+   "Tooth loss."
+  ],
+  "course": "veterinary",
+  "lesson": "Dental disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Dental disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-poison-firstaid": {
+  "title": "A possible poisoning: what the owner does",
+  "caption": "Never make the pet vomit at home: salt and home remedies can be fatal.",
+  "alt": "A chain: contact a vet immediately even if the pet seems well; bring the packet or plant; note the time and amount; the vet may induce vomiting, give activated charcoal, antidotes and supportive care, and can call the VPIS.",
+  "description": [
+   "Call a vet.",
+   "Bring packet.",
+   "Time and amount.",
+   "Vet treats."
+  ],
+  "course": "veterinary",
+  "lesson": "Common poisonings",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Common poisonings"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-rabbit-dental": {
+  "title": "How a low-fibre diet ruins rabbit teeth",
+  "caption": "A rabbit should eat about its own body size in hay or grass each day.",
+  "alt": "A chain: low-fibre diet such as muesli; teeth not worn down; overgrown cheek teeth form spurs that cut tongue and cheeks; roots grow into jaw and eye socket; abscesses and weeping eyes.",
+  "description": [
+   "Low fibre.",
+   "Less wear.",
+   "Spurs.",
+   "Roots grow.",
+   "Abscesses."
+  ],
+  "course": "veterinary",
+  "lesson": "Rabbit medicine",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Rabbit medicine"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-rabbit-emergencies": {
+  "title": "Rabbit emergencies",
+  "caption": "Rabbits hide illness and pain, so subtle changes matter.",
+  "alt": "Two rows. Gastrointestinal stasis: stops eating or passing droppings; vet the same day. Flystrike: maggots eat into soiled skin within hours; check rear ends at least twice daily in warm weather.",
+  "description": [
+   "GI stasis.",
+   "Flystrike."
+  ],
+  "course": "veterinary",
+  "lesson": "Rabbit medicine",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Rabbit medicine"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-rabbit-infections": {
+  "title": "Rabbit infections and protection",
+  "caption": "Vaccination protects against myxomatosis and both RHD strains.",
+  "alt": "Three rows: myxomatosis, spread by fleas and mosquitoes, swollen eyes and genitals; rabbit haemorrhagic disease (RHDV1 and RHDV2), sudden death; Encephalitozoon cuniculi, head tilt, kidney disease, cataracts.",
+  "description": [
+   "Myxomatosis.",
+   "RHD.",
+   "E. cuniculi."
+  ],
+  "course": "veterinary",
+  "lesson": "Rabbit medicine",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Rabbit medicine"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-reptile-gradient": {
+  "title": "A reptile's temperature gradient",
+  "caption": "Each species needs its own preferred optimum temperature zone (POTZ).",
+  "alt": "Three boxes across the vivarium: cool end; the preferred optimum temperature zone between; warm basking spot. The reptile moves along the gradient to control its body temperature.",
+  "description": [
+   "Cool end.",
+   "POTZ.",
+   "Basking spot."
+  ],
+  "course": "veterinary",
+  "lesson": "Reptiles and birds in practice",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Reptiles and birds in practice"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-resp-conditions": {
+  "title": "Matching the patient to the condition",
+  "caption": "Kennel cough follows mixing with other dogs; cat flu also causes mouth ulcers.",
+  "alt": "Five rows: BOAS in flat-faced breeds; feline asthma with cough and expiratory effort; kennel cough, harsh cough after mixing; tracheal collapse, honking cough in small breeds; laryngeal paralysis, stridor in older large dogs, worse in heat.",
+  "description": [
+   "BOAS.",
+   "Feline asthma.",
+   "Kennel cough.",
+   "Tracheal collapse.",
+   "Laryngeal paralysis."
+  ],
+  "course": "veterinary",
+  "lesson": "Respiratory disease in dogs and cats",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Respiratory disease in dogs and cats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-resp-localise": {
+  "title": "The breathing pattern localises disease",
+  "caption": "Cyanosis means severe hypoxaemia and is an emergency.",
+  "alt": "Four rows. Upper airway: stertor or stridor, worse on inspiration. Lower airway: expiratory effort, wheezes, cough. Pulmonary parenchyma: fast breathing, crackles. Pleural space: rapid shallow breathing, quiet lung sounds.",
+  "description": [
+   "Upper: noisy, inspiratory.",
+   "Lower: expiratory.",
+   "Parenchyma: crackles.",
+   "Pleural: quiet, shallow."
+  ],
+  "course": "veterinary",
+  "lesson": "Respiratory disease in dogs and cats",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Respiratory disease in dogs and cats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-sb-lb": {
+  "title": "Small bowel or large bowel diarrhoea?",
+  "caption": "Weight loss suggests small bowel disease; straining suggests large bowel.",
+  "alt": "Two columns. Small bowel: large volumes, slightly increased frequency, weight loss. Large bowel: small amounts, very frequent, mucus, fresh blood (haematochezia) and tenesmus.",
+  "description": [
+   "Small bowel: volume, weight loss.",
+   "Large bowel: frequency, mucus, blood, tenesmus."
+  ],
+  "course": "veterinary",
+  "lesson": "Vomiting and diarrhoea in dogs and cats",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Vomiting and diarrhoea in dogs and cats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-seizure-emergencies": {
+  "title": "When seizures are an emergency",
+  "caption": "Owners should contact a vet immediately and keep a seizure diary.",
+  "alt": "Two rows. Status epilepticus: a seizure over five minutes, or repeated seizures without recovery between. Cluster seizures: two or more seizures within 24 hours.",
+  "description": [
+   "Status epilepticus.",
+   "Cluster seizures."
+  ],
+  "course": "veterinary",
+  "lesson": "Seizures and neurological disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Seizures and neurological disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-toxins": {
+  "title": "Common household poisons",
+  "caption": "Dark chocolate is the most dangerous; there is no known safe amount of grapes.",
+  "alt": "Five rows: chocolate (theobromine: vomiting, fast heart, seizures); grapes and raisins (acute kidney injury); xylitol (hypoglycaemia, liver failure); anticoagulant rodenticides (bleeding days later); lilies in cats (acute kidney failure).",
+  "description": [
+   "Chocolate.",
+   "Grapes.",
+   "Xylitol.",
+   "Rodenticide.",
+   "Lilies."
+  ],
+  "course": "veterinary",
+  "lesson": "Common poisonings",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Common poisonings"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-vomit-regurg": {
+  "title": "Vomiting or regurgitation?",
+  "caption": "Regurgitation points to oesophageal disease such as megaoesophagus.",
+  "alt": "Two columns. Vomiting: active, with nausea and abdominal effort; from the stomach or upper small intestine. Regurgitation: passive, without abdominal effort; from the oesophagus; food often undigested and tube-shaped.",
+  "description": [
+   "Vomiting: active.",
+   "Regurgitation: passive.",
+   "Oesophageal source."
+  ],
+  "course": "veterinary",
+  "lesson": "Vomiting and diarrhoea in dogs and cats",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u09.js: Vomiting and diarrhoea in dogs and cats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
    },
    {
     "name": "every term on the diagram is in the lesson",

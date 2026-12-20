@@ -1,0 +1,54 @@
+{
+ "id": "vet-ckd-management",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Chronic kidney disease",
+ "title": "Managing CKD",
+ "caption": "Sudden worsening or not eating needs prompt attention: acute-on-chronic injury.",
+ "alt": "A centre, CKD care, with five arms: renal diet (restricted phosphate); water intake; treat hypertension and proteinuria; manage complications (phosphate, low potassium in cats, anaemia, nausea); regular rechecks.",
+ "description": [
+  "Renal diet.",
+  "Water.",
+  "BP and proteinuria.",
+  "Complications.",
+  "Rechecks."
+ ],
+ "terms": [
+  "renal diet",
+  "water intake",
+  "hyperphosphataemia",
+  "hypokalaemia"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "CKD care"
+ },
+ "arms": [
+  {
+   "label": "Renal diet",
+   "note": "less phosphate",
+   "dir": 0
+  },
+  {
+   "label": "Water intake",
+   "note": "wet food, fountains",
+   "dir": 72
+  },
+  {
+   "label": "Treat BP, proteinuria",
+   "dir": 144
+  },
+  {
+   "label": "Complications",
+   "note": "phosphate, K+, anaemia",
+   "dir": 216
+  },
+  {
+   "label": "Recheck",
+   "note": "bloods, urine, BP",
+   "dir": 288
+  }
+ ]
+}

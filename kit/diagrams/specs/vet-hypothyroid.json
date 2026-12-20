@@ -1,0 +1,64 @@
+{
+ "id": "vet-hypothyroid",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Hyperthyroidism and hypothyroidism",
+ "title": "Canine hypothyroidism",
+ "caption": "Non-thyroidal illness and many drugs lower TT4, so testing sick dogs can mislead.",
+ "alt": "Three rows. Cause: lymphocytic thyroiditis or idiopathic atrophy. Signs: lethargy, weight gain, heat seeking, symmetrical hair loss, skin infections. Tests: low TT4 with high TSH.",
+ "description": [
+  "Cause.",
+  "Signs.",
+  "Low TT4, high TSH."
+ ],
+ "terms": [
+  "lymphocytic thyroiditis",
+  "symmetrical hair loss",
+  "non-thyroidal illness"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cause",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lymphocytic thyroiditis, atrophy",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Signs",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lethargy, weight gain, hair loss",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Tests",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Low TT4 + high TSH",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

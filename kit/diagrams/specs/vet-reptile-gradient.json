@@ -1,0 +1,47 @@
+{
+ "id": "vet-reptile-gradient",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Reptiles and birds in practice",
+ "title": "A reptile's temperature gradient",
+ "caption": "Each species needs its own preferred optimum temperature zone (POTZ).",
+ "alt": "Three boxes across the vivarium: cool end; the preferred optimum temperature zone between; warm basking spot. The reptile moves along the gradient to control its body temperature.",
+ "description": [
+  "Cool end.",
+  "POTZ.",
+  "Basking spot."
+ ],
+ "terms": [
+  "ectotherms",
+  "temperature gradient",
+  "preferred optimum temperature zone",
+  "basking spot"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Cool end",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "POTZ",
+   "note": "moves along gradient",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Basking spot",
+   "note": "warm",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

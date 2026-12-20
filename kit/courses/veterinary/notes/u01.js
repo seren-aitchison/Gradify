@@ -442,8 +442,8 @@ H: Testing them
 - **Pupillary light reflex**: light in one eye constricts both pupils; afferent II, efferent III (parasympathetic). A blind animal with an intact reflex may have a lesion beyond the optic tracts, in the forebrain.
 - **Palpebral reflex**: touching the eyelids causes a blink; afferent V, efferent VII.
 - **Horner's syndrome**: loss of sympathetic supply to the eye causes miosis, ptosis, enophthalmos and third eyelid protrusion; the pathway runs from the brainstem down the cord to T1–T3, back up the neck in the vagosympathetic trunk and through the middle ear.
-D: vet-horner
 D: vet-cn-reflexes
+D: vet-horner
 X: A horse has nosebleeds, difficulty swallowing and a drooping upper eyelid on the left. Why might the guttural pouch be involved?
 > The guttural pouches are paired air-filled diverticula of the auditory tubes, found in horses and a few related species, lying in the caudal head.
 > Their walls carry cranial nerves IX, X, XI and XII, the sympathetic trunk and the internal carotid artery.
@@ -746,8 +746,8 @@ H: Digestive and urogenital tracts
 - The stomach has two parts: the glandular **proventriculus**, secreting acid and pepsin, and the muscular **ventriculus** (gizzard), which grinds food, often with grit.
 - The intestine leads to paired **caeca** (large in the chicken, where fibre is fermented) and a short colon ending in the **cloaca**: the **coprodeum** (faeces), **urodeum** (ureters and genital ducts open here) and **proctodeum**, whose dorsal wall carries the **bursa of Fabricius**, where B lymphocytes mature in young birds.
 - The hen has only a **left ovary and oviduct**; the right regresses. The oviduct has the infundibulum (fertilisation), magnum (albumen), isthmus (shell membranes), uterus or **shell gland** (shell, about 20 hours) and vagina. An egg takes about 24–26 hours to pass.
-D: vet-oviduct
 D: vet-avian-gut
+D: vet-oviduct
 X: A pet budgerigar hen is fluffed up, straining and has a swollen abdomen. Explain the anatomy of egg binding.
 > The egg is made as it passes down the single left oviduct, and the shell is added in the shell gland.
 > If the egg cannot be laid (from calcium deficiency weakening oviduct contraction, an oversized or malformed egg, obesity or lack of exercise) it lodges in the caudal oviduct or cloaca.
@@ -794,8 +794,8 @@ P: Mammary glands are modified apocrine skin glands. Each gland has secretory al
 - **Cow**: four quarters, each a separate gland, in one udder supported by the **median and lateral suspensory ligaments**. The **teat canal** (streak canal) is closed by a sphincter and lined by keratin, the main barrier to bacteria; the rosette of Fürstenberg lies at its inner end. Each quarter can be infected independently, which is why mastitis is assessed quarter by quarter.
 - **Mare**: two glands, each teat with two (sometimes three) separate duct systems. **Ewe and goat**: two glands. **Sow**: usually 12–14 glands in two rows.
 - **Bitch**: usually five pairs (thoracic, abdominal and inguinal); **queen**: usually four pairs. Lymph from the cranial glands drains to the axillary nodes and from the caudal glands to the superficial inguinal nodes, which guides the extent of surgery for mammary tumours.
-D: vet-teat-path
 D: vet-mammary-species
+D: vet-teat-path
 X: A dairy cow's milk from one quarter contains clots, and that quarter is hot and swollen. Why can the other three quarters be normal?
 > Each quarter is a separate gland with its own teat canal, cisterns and ducts, separated by connective tissue.
 > Bacteria enter through the teat canal of one quarter, usually between milkings or when the canal is open after milking.

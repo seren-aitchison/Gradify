@@ -1,0 +1,113 @@
+{
+ "id": "vet-glucose-curve",
+ "renderer": "graph",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Diabetes mellitus",
+ "title": "Reading a blood glucose curve",
+ "caption": "Illustrative. Insulin type and amount are always chosen by the vet.",
+ "alt": "Illustrative blood glucose over 12 hours after an insulin injection at time 0: it falls from 20 to a lowest point (nadir) of 6 mmol/L at 6 hours, then rises again. A dashed level near 3.5 marks the hypoglycaemia danger zone.",
+ "description": [
+  "Falls after insulin.",
+  "Nadir at 6 h.",
+  "Rises again."
+ ],
+ "terms": [
+  "blood glucose curves",
+  "Hypoglycaemia"
+ ],
+ "range": {
+  "x": [
+   0,
+   12
+  ],
+  "y": [
+   0,
+   22
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   3,
+   6,
+   9,
+   12
+  ],
+  [
+   0,
+   5,
+   10,
+   15,
+   20
+  ]
+ ],
+ "height": 270,
+ "axisLabels": [
+  "hours after insulin (illustrative)",
+  "glucose (mmol/L)"
+ ],
+ "xLabelBelow": true,
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "20-14*(x/6)*exp(1-x/6)",
+   "domain": [
+    0,
+    12
+   ],
+   "colour": "a1",
+   "width": 3,
+   "label": "glucose",
+   "labelAt": [
+    2.2,
+    17
+   ]
+  },
+  {
+   "expr": "3.5",
+   "domain": [
+    0,
+    12
+   ],
+   "colour": "bad",
+   "width": 2,
+   "label": "hypoglycaemia",
+   "labelAt": [
+    9.5,
+    2
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 6,
+   "y": 6,
+   "label": "nadir",
+   "dy": -14,
+   "colour": "a3"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "20-14*(x/6)*exp(1-x/6)",
+   "x": 6,
+   "between": [
+    5.9,
+    6.1
+   ],
+   "name": "nadir 6 at 6 h"
+  },
+  {
+   "type": "value",
+   "expr": "20-14*(x/6)*exp(1-x/6)",
+   "x": 0,
+   "between": [
+    19.9,
+    20.1
+   ],
+   "name": "starts at 20"
+  }
+ ]
+}

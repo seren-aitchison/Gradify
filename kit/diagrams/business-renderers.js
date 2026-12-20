@@ -254,7 +254,7 @@ function process(spec, W, narrow) {
     boxes.slice(1).forEach((b, i) => { s += arrow(b.cx, boxes[i].bot + 2, b.cx, b.top - 2, { stroke: C.line, w: 2, head: 8 }); });
     if (cycle) { const a = boxes[0], z = boxes.at(-1), lx = 18; s += `<path d="M${f1(x)} ${f1(z.cy)} L${lx} ${f1(z.cy)} L${lx} ${f1(a.cy)} L${f1(x - 3)} ${f1(a.cy)}" fill="none" stroke="${C.a2}" stroke-width="2.4"/><path d="M${f1(x - 2)} ${f1(a.cy)} l-9 -4.5 l0 9 z" fill="${C.a2}"/>`; }
     y -= 22;
-    if (spec.end) { s += arrow(W / 2, y + 2, W / 2, y + 20, { stroke: C.line, w: 2, head: 8 }) + card(10, y + 24, W - 20, spec.end, null, { size, colour: "good", fill: 0.14 }).s; y += 24 + 40; }
+    if (spec.end) { s += arrow(W / 2, y + 2, W / 2, y + 20, { stroke: C.line, w: 2, head: 8 }) + card(10, y + 24, W - 20, spec.end, null, { size, colour: spec.endColour || "good", fill: 0.14 }).s; y += 24 + 40; }
     return { s, H: y + 10 };
   }
   if (cycle) {
@@ -283,7 +283,7 @@ function process(spec, W, narrow) {
   const boxes = spec.steps.map((st, i) => { const x = 8 + i * (w + gap); s += card(x, y, w, st.label, st.note, { size, colour: st.colour || ["a1", "a5", "a4", "a3", "a2"][i % 5], h }).s; return { cx: x + w / 2, cy: y + h / 2, w, h }; });
   boxes.slice(1).forEach((b, i) => { s += arrow(boxes[i].cx + w / 2 + 2, y + h / 2, b.cx - w / 2 - 2, y + h / 2, { stroke: C.line, w: 2, head: 8 }); });
   y += h;
-  if (spec.end) { const e = card(8, y + 16, W - 16, spec.end, null, { size, colour: "good", fill: 0.14 }); s += e.s; y += 16 + e.h; }
+  if (spec.end) { const e = card(8, y + 16, W - 16, spec.end, null, { size, colour: spec.endColour || "good", fill: 0.14 }); s += e.s; y += 16 + e.h; }
   return { s, H: y + 12 };
 }
 function processChecks(spec, lessonText) {

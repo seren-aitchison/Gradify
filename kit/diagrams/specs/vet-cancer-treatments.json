@@ -1,0 +1,65 @@
+{
+ "id": "vet-cancer-treatments",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Oncology in practice",
+ "title": "Treating cancer in animals",
+ "caption": "Chemotherapy drugs are hazardous, so practices follow strict handling rules.",
+ "alt": "Three rows: surgery, often best for local tumours, wide margins for invasive ones; chemotherapy, for lymphoma and to slow spread, usually well tolerated; radiotherapy, for tumours that cannot be fully removed.",
+ "description": [
+  "Surgery.",
+  "Chemotherapy.",
+  "Radiotherapy."
+ ],
+ "terms": [
+  "Surgery",
+  "Chemotherapy",
+  "Radiotherapy",
+  "lymphoma"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Surgery",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Local tumours; wide margins",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Chemotherapy",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lymphoma; usually well tolerated",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Radiotherapy",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Tumours not fully removable",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

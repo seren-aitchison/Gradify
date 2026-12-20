@@ -1,0 +1,77 @@
+{
+ "id": "vet-neutering-balance",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Neutering",
+ "title": "Neutering: benefits and risks",
+ "caption": "Decisions should be individual and based on current evidence.",
+ "alt": "Two columns. Benefits: prevents pyometra; lower mammary tumour risk if spayed early (evidence questioned); prevents testicular tumours. Risks: weight gain; urinary incontinence in bitches; joint disorders such as cruciate disease in some large breeds neutered young.",
+ "description": [
+  "Benefits.",
+  "Risks."
+ ],
+ "terms": [
+  "pyometra",
+  "mammary tumour",
+  "weight gain",
+  "urinary incontinence",
+  "joint disorders"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Benefits",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Risks",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Prevents pyometra",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Weight gain",
+   "col": 1,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Fewer mammary tumours?",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Urinary incontinence (bitches)",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "No testicular tumours",
+   "col": 0,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Joint disease: large breeds",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "vet-crcl-disease",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Cruciate ligament disease",
+ "title": "From degeneration to arthritis",
+ "caption": "Around half of affected dogs later develop disease in the other stifle.",
+ "alt": "A chain: gradual degeneration; partial tear; complete rupture; unstable stifle; osteoarthritis and medial meniscus damage.",
+ "description": [
+  "Degeneration.",
+  "Partial tear.",
+  "Rupture.",
+  "Instability.",
+  "OA, meniscus."
+ ],
+ "terms": [
+  "gradual degeneration",
+  "partial tear",
+  "osteoarthritis",
+  "medial meniscus"
+ ],
+ "kind": "chain",
+ "end": "Osteoarthritis, meniscal tear",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Degeneration"
+  },
+  {
+   "label": "Partial tear"
+  },
+  {
+   "label": "Complete rupture"
+  },
+  {
+   "label": "Unstable stifle"
+  }
+ ]
+}

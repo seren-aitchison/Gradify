@@ -1,0 +1,61 @@
+{
+ "id": "vet-imported-disease",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Infectious diseases of dogs and cats",
+ "title": "Diseases in imported dogs",
+ "caption": "Brucella canis is zoonotic and UK cases must be reported to APHA.",
+ "alt": "Five boxes: leishmaniosis; babesiosis; ehrlichiosis; heartworm; Brucella canis (zoonotic, report to APHA).",
+ "description": [
+  "Leishmaniosis.",
+  "Babesiosis.",
+  "Ehrlichiosis.",
+  "Heartworm.",
+  "Brucella canis."
+ ],
+ "terms": [
+  "leishmaniosis",
+  "babesiosis",
+  "ehrlichiosis",
+  "heartworm",
+  "Brucella canis"
+ ],
+ "cols": 5,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Leishmaniosis",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Babesiosis",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Ehrlichiosis",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Heartworm",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  },
+  {
+   "label": "Brucella canis",
+   "note": "report to APHA",
+   "col": 4,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

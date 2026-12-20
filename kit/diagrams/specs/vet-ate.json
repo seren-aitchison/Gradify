@@ -1,0 +1,40 @@
+{
+ "id": "vet-ate",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Cardiac disease in dogs and cats",
+ "title": "Aortic thromboembolism in a cat",
+ "caption": "ATE is an emergency: the cat needs a vet immediately.",
+ "alt": "A chain: cardiomyopathy such as HCM; a clot forms in the heart; it travels down the aorta; it lodges where the aorta divides to the hind limbs; sudden painful hind limb paralysis with cold limbs and no pulses.",
+ "description": [
+  "HCM.",
+  "Clot.",
+  "Lodges.",
+  "Cold, pulseless hind limbs."
+ ],
+ "terms": [
+  "aortic thromboembolism",
+  "hind limb paralysis",
+  "no pulses"
+ ],
+ "kind": "chain",
+ "end": "Painful paralysis, cold limbs, no pulses",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Cardiomyopathy",
+   "note": "such as HCM"
+  },
+  {
+   "label": "Clot forms",
+   "note": "in the heart"
+  },
+  {
+   "label": "Travels in the aorta"
+  },
+  {
+   "label": "Lodges at hind limb split"
+  }
+ ]
+}

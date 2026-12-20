@@ -1,0 +1,66 @@
+{
+ "id": "vet-addisons",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Hyperadrenocorticism and hypoadrenocorticism",
+ "title": "Hypoadrenocorticism: the great pretender",
+ "caption": "The ACTH stimulation test confirms it.",
+ "alt": "Three rows. Who: young to middle-aged female dogs, Standard Poodles, Bearded Collies. Signs: vague, waxing and waning lethargy, vomiting, diarrhoea, weight loss. Bloods: low sodium, high potassium, low Na:K ratio, no stress leukogram.",
+ "description": [
+  "Who.",
+  "Vague signs.",
+  "Low Na, high K."
+ ],
+ "terms": [
+  "Standard Poodles",
+  "the great pretender",
+  "hyponatraemia",
+  "hyperkalaemia",
+  "stress leukogram"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Who",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Young female dogs; Poodles",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Signs",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Vague, wax and wane",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Bloods",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Low Na+, high K+, no stress leukogram",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

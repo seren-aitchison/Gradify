@@ -1,0 +1,38 @@
+{
+ "id": "vet-addisonian-crisis",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Hyperadrenocorticism and hypoadrenocorticism",
+ "title": "An Addisonian crisis",
+ "caption": "A life-threatening emergency: the dog needs a vet immediately.",
+ "alt": "A chain: lack of cortisol and aldosterone; sodium lost, potassium retained; dehydration and shock; high potassium slows the heart; collapse. Treatment: intravenous fluids and replacement hormones.",
+ "description": [
+  "No aldosterone.",
+  "High K+.",
+  "Slow heart, shock.",
+  "Collapse."
+ ],
+ "terms": [
+  "Addisonian crisis",
+  "slow heart rate",
+  "intravenous fluids"
+ ],
+ "kind": "chain",
+ "end": "Collapse: IV fluids, hormones",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Lack of cortisol, aldosterone"
+  },
+  {
+   "label": "Na+ lost, K+ retained"
+  },
+  {
+   "label": "Dehydration, shock"
+  },
+  {
+   "label": "High K+: slow heart"
+  }
+ ]
+}

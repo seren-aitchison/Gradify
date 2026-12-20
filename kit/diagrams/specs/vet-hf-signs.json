@@ -1,0 +1,48 @@
+{
+ "id": "vet-hf-signs",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Cardiac disease in dogs and cats",
+ "title": "Signs of heart failure",
+ "caption": "Cats with heart failure rarely cough: they breathe fast, often with an open mouth.",
+ "alt": "Three boxes. Left-sided congestive failure: pulmonary oedema, fast breathing, cough in dogs. Right-sided failure: ascites and pleural effusion. Low output: weakness, exercise intolerance, syncope.",
+ "description": [
+  "Left: pulmonary oedema.",
+  "Right: ascites, effusion.",
+  "Low output: syncope."
+ ],
+ "terms": [
+  "Left-sided congestive heart failure",
+  "Right-sided failure",
+  "Low output",
+  "syncope"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Left-sided",
+   "note": "pulmonary oedema: fast breathing",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Right-sided",
+   "note": "ascites, pleural effusion",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Low output",
+   "note": "weakness, syncope",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

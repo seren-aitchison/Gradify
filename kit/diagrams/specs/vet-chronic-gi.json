@@ -1,0 +1,44 @@
+{
+ "id": "vet-chronic-gi",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Vomiting and diarrhoea in dogs and cats",
+ "title": "Investigating chronic diarrhoea step by step",
+ "caption": "Rule out extra-intestinal causes such as kidney or liver disease, pancreatitis and hypoadrenocorticism.",
+ "alt": "A chain: faecal tests; blood tests; imaging; diet trials; biopsy. Chronic enteropathies in dogs are then classed by response to diet, antimicrobials or immunosuppression.",
+ "description": [
+  "Faecal tests.",
+  "Bloods.",
+  "Imaging.",
+  "Diet trial.",
+  "Biopsy."
+ ],
+ "terms": [
+  "step-wise investigation",
+  "faecal tests",
+  "diet trials",
+  "biopsy",
+  "Chronic enteropathies"
+ ],
+ "kind": "chain",
+ "end": "Class by response to treatment",
+ "steps": [
+  {
+   "label": "Faecal tests"
+  },
+  {
+   "label": "Blood tests",
+   "note": "extra-intestinal causes"
+  },
+  {
+   "label": "Imaging"
+  },
+  {
+   "label": "Diet trial"
+  },
+  {
+   "label": "Biopsy"
+  }
+ ]
+}

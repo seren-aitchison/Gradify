@@ -1,0 +1,47 @@
+{
+ "id": "vet-crcl-jobs",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Cruciate ligament disease",
+ "title": "What the cranial cruciate ligament does",
+ "caption": "In dogs the ligament usually fails by gradual degeneration, not sudden trauma.",
+ "alt": "Three boxes: stops the tibia sliding forward relative to the femur; limits internal rotation; prevents hyperextension.",
+ "description": [
+  "Stops tibia sliding forward.",
+  "Limits internal rotation.",
+  "Prevents hyperextension."
+ ],
+ "terms": [
+  "cranial cruciate ligament",
+  "internal rotation",
+  "hyperextension"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Stops forward slide",
+   "note": "of tibia on femur",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Limits rotation",
+   "note": "internal",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Prevents",
+   "note": "hyperextension",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

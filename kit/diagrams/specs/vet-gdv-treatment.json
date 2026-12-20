@@ -1,0 +1,42 @@
+{
+ "id": "vet-gdv-treatment",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Gastric dilatation and volvulus",
+ "title": "Treating GDV",
+ "caption": "Prophylactic gastropexy greatly reduces risk in high-risk breeds.",
+ "alt": "A chain: stabilise with fluids, oxygen and pain relief; decompress the stomach with a tube or needle; surgery untwists it and checks the wall and spleen; gastropexy fixes it to the body wall; ECG monitoring for arrhythmias.",
+ "description": [
+  "Stabilise.",
+  "Decompress.",
+  "Surgery.",
+  "Gastropexy.",
+  "ECG."
+ ],
+ "terms": [
+  "Stabilise first",
+  "Decompress",
+  "gastropexy",
+  "ECG monitoring"
+ ],
+ "kind": "chain",
+ "end": "ECG monitoring after surgery",
+ "steps": [
+  {
+   "label": "Stabilise",
+   "note": "fluids, oxygen, analgesia"
+  },
+  {
+   "label": "Decompress",
+   "note": "tube or needle"
+  },
+  {
+   "label": "Surgery",
+   "note": "untwist, check wall, spleen"
+  },
+  {
+   "label": "Gastropexy"
+  }
+ ]
+}

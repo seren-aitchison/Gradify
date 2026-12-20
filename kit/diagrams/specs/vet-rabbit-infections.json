@@ -1,0 +1,64 @@
+{
+ "id": "vet-rabbit-infections",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Rabbit medicine",
+ "title": "Rabbit infections and protection",
+ "caption": "Vaccination protects against myxomatosis and both RHD strains.",
+ "alt": "Three rows: myxomatosis, spread by fleas and mosquitoes, swollen eyes and genitals; rabbit haemorrhagic disease (RHDV1 and RHDV2), sudden death; Encephalitozoon cuniculi, head tilt, kidney disease, cataracts.",
+ "description": [
+  "Myxomatosis.",
+  "RHD.",
+  "E. cuniculi."
+ ],
+ "terms": [
+  "Myxomatosis",
+  "Rabbit haemorrhagic disease",
+  "Encephalitozoon cuniculi"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Myxomatosis",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Fleas, mosquitoes; vaccinate",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "RHDV1 and RHDV2",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sudden death; vaccinate",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "E. cuniculi",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Head tilt, kidneys, cataracts",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

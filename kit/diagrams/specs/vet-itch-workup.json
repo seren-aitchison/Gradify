@@ -1,0 +1,39 @@
+{
+ "id": "vet-itch-workup",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Skin and ear disease",
+ "title": "Working up the itchy dog",
+ "caption": "Allergy tests help choose allergens for immunotherapy; they do not diagnose cAD.",
+ "alt": "A chain: rule out ectoparasites; treat secondary infection found on cytology; strict elimination diet trial for about eight weeks; canine atopic dermatitis is a clinical diagnosis once others are excluded.",
+ "description": [
+  "Parasites.",
+  "Infection.",
+  "Diet trial.",
+  "cAD."
+ ],
+ "terms": [
+  "ectoparasites",
+  "cytology",
+  "elimination diet trial",
+  "eight weeks",
+  "clinical diagnosis"
+ ],
+ "kind": "chain",
+ "end": "Then: canine atopic dermatitis",
+ "steps": [
+  {
+   "label": "Rule out parasites",
+   "note": "fleas, mites"
+  },
+  {
+   "label": "Treat infection",
+   "note": "cytology"
+  },
+  {
+   "label": "Diet trial",
+   "note": "about 8 weeks"
+  }
+ ]
+}

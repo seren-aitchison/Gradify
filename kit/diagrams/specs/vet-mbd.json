@@ -1,0 +1,41 @@
+{
+ "id": "vet-mbd",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Reptiles and birds in practice",
+ "title": "Metabolic bone disease in reptiles",
+ "caption": "Correct UVB, calcium and diet prevent it.",
+ "alt": "A chain: no UVB light; no vitamin D3 made; calcium poorly absorbed; nutritional secondary hyperparathyroidism; soft bent bones, swollen jaws, tremors and fractures.",
+ "description": [
+  "No UVB.",
+  "No D3.",
+  "Low calcium.",
+  "Hyperparathyroidism.",
+  "Soft bones."
+ ],
+ "terms": [
+  "ultraviolet B",
+  "vitamin D3",
+  "metabolic bone disease",
+  "nutritional secondary hyperparathyroidism"
+ ],
+ "kind": "chain",
+ "end": "Soft bones, tremors, fractures",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "No UVB"
+  },
+  {
+   "label": "No vitamin D3"
+  },
+  {
+   "label": "Calcium poorly absorbed"
+  },
+  {
+   "label": "Parathyroid overactive",
+   "note": "secondary"
+  }
+ ]
+}

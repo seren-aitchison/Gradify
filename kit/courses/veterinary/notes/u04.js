@@ -260,8 +260,8 @@ H: Scoring tools
 - **Grimace scales** score facial expressions: for mice (the first, in 2010), rats, rabbits, horses, sheep and the **Feline Grimace Scale**, scoring ear position, eye tightening, muzzle tension, whisker change and head position.
 - The WSAVA guidelines on pain recommend regular, structured pain assessment before and after procedures.
 - Scores guide analgesia and are reassessed to check that treatment works.
-D: vet-pain-loop
 D: vet-feline-grimace
+D: vet-pain-loop
 X: Scoring a cat after surgery.
 > A cat is assessed two hours after neutering.
 > It sits hunched at the back of its cage, eyes partly closed, ears rotated outwards and whiskers held straight.
@@ -487,8 +487,8 @@ H: Laying hens
 - A large share of UK eggs now comes from free-range hens.
 - Key issues include **feather-pecking** and **cannibalism**, **keel bone fractures**, **parasites** such as red mite, and disease risks outdoors, including avian influenza.
 - **Beak trimming** with infrared technology is used to reduce injurious pecking but is itself a welfare concern.
-D: vet-hen-issues
 D: vet-hen-systems
+D: vet-hen-issues
 H: Improving welfare
 - Enrichment such as pecking objects, perches and dust-bathing areas.
 - Good litter management and lighting.
@@ -718,8 +718,8 @@ H: Rules of good feeding
 - Provide constant access to **clean water**.
 - Add concentrates only if energy needs cannot be met by forage, in small meals.
 - Feed according to body condition and workload, and weigh feed rather than using scoops.
-D: vet-forage-ration
 D: vet-horse-feeding-rules
+D: vet-forage-ration
 H: Diet-related problems
 - **Colic**: linked to sudden diet changes, reduced water intake and large concentrate meals.
 - **Gastric ulcers**: linked to restricted forage, high-starch diets and stress.
@@ -807,8 +807,8 @@ H: Scoring systems
 - **Horses**: the **Henneke 1 to 9** scale scores fat over the neck, withers, loin, tailhead, ribs and shoulder; about 5 is ideal for most.
 - **Dairy cattle**: usually a **1 to 5** scale, with targets varying through lactation, for example around 3 at calving.
 - **Sheep**: a 1 to 5 scale assessed over the loin, with target scores at mating and lambing.
-D: vet-bcs-dog
 D: vet-bcs-scales
+D: vet-bcs-dog
 H: Using scores
 - Adjust feeding to move animals towards their target.
 - Track scores over time and alongside weight.

@@ -1,0 +1,49 @@
+{
+ "id": "vet-otitis-pspp",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Skin and ear disease",
+ "title": "Otitis externa: four kinds of cause",
+ "caption": "Treat the infection, but find the primary cause or it recurs.",
+ "alt": "A centre, otitis externa, with four arms: primary causes (allergy, foreign bodies, ear mites); secondary (bacteria, yeast); predisposing (narrow or hairy canals, swimming); perpetuating (chronic canal changes).",
+ "description": [
+  "Primary.",
+  "Secondary.",
+  "Predisposing.",
+  "Perpetuating."
+ ],
+ "terms": [
+  "primary causes",
+  "secondary causes",
+  "Predisposing factors",
+  "perpetuating factors"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Otitis externa"
+ },
+ "arms": [
+  {
+   "label": "Primary",
+   "note": "allergy, foreign body, mites",
+   "dir": 45
+  },
+  {
+   "label": "Secondary",
+   "note": "bacteria, yeast",
+   "dir": 135
+  },
+  {
+   "label": "Predisposing",
+   "note": "narrow canal, swimming",
+   "dir": 225
+  },
+  {
+   "label": "Perpetuating",
+   "note": "chronic canal changes",
+   "dir": 315
+  }
+ ]
+}

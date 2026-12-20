@@ -1,0 +1,52 @@
+{
+ "id": "vet-fb-imaging",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Intestinal foreign bodies",
+ "title": "Finding a foreign body",
+ "caption": "Blood tests show dehydration and electrolyte changes.",
+ "alt": "Two rows. Radiographs: radio-opaque objects, dilated gas-filled small intestine, clustered gas bubbles with plication. Ultrasound: radiolucent objects such as fabric, gut wall and motility.",
+ "description": [
+  "Radiographs.",
+  "Ultrasound."
+ ],
+ "terms": [
+  "Radiographs",
+  "radio-opaque",
+  "Ultrasound",
+  "radiolucent"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Radiographs",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Radio-opaque objects; gas-filled loops",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ultrasound",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Fabric; gut wall and motility",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

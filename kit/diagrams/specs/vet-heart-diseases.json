@@ -1,0 +1,66 @@
+{
+ "id": "vet-heart-diseases",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Cardiac disease in dogs and cats",
+ "title": "Common heart diseases of dogs and cats",
+ "caption": "Many cats with HCM have no murmur.",
+ "alt": "Three rows. MMVD: small-breed dogs such as Cavaliers; left apical systolic murmur. DCM: large breeds such as Dobermanns; weak enlarged heart, arrhythmias, sudden death. HCM: cats; thickened left ventricular walls; may have no murmur; ATE.",
+ "description": [
+  "MMVD: small dogs.",
+  "DCM: large dogs.",
+  "HCM: cats."
+ ],
+ "terms": [
+  "myxomatous mitral valve disease",
+  "Cavalier King Charles Spaniel",
+  "dilated cardiomyopathy",
+  "Dobermann",
+  "hypertrophic cardiomyopathy"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "MMVD: small dogs",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Left apical systolic murmur",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "DCM: large dogs",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Weak enlarged heart, arrhythmias",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "HCM: cats",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Thick LV walls; often no murmur",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

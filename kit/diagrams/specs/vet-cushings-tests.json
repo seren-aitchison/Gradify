@@ -1,0 +1,64 @@
+{
+ "id": "vet-cushings-tests",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Hyperadrenocorticism and hypoadrenocorticism",
+ "title": "Testing for Cushing's",
+ "caption": "Abdominal ultrasound examines the adrenals.",
+ "alt": "Three rows: urine cortisol to creatinine ratio, a screening test to rule it out; low-dose dexamethasone suppression test; ACTH stimulation test.",
+ "description": [
+  "UCCR rules out.",
+  "LDDST.",
+  "ACTH stimulation."
+ ],
+ "terms": [
+  "urine cortisol to creatinine ratio",
+  "low-dose dexamethasone suppression test",
+  "ACTH stimulation test"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Urine cortisol:creatinine",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Screen: rules it out",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Low-dose dexamethasone",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Diagnostic test",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "ACTH stimulation",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Diagnostic test",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

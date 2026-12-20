@@ -1,0 +1,47 @@
+{
+ "id": "vet-cardiac-screening",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u09",
+ "lesson": "Cardiac disease in dogs and cats",
+ "title": "Screening for heart disease",
+ "caption": "Breathlessness, open-mouth breathing in a cat, blue gums or collapse are emergencies.",
+ "alt": "Three boxes: Dobermanns, echocardiography and 24-hour Holter for DCM; Cavaliers, breed scheme screening before breeding; cats, NT-proBNP supports a suspicion of cardiomyopathy.",
+ "description": [
+  "Dobermann: echo, Holter.",
+  "Cavalier: breed scheme.",
+  "Cat: NT-proBNP."
+ ],
+ "terms": [
+  "echocardiography",
+  "24-hour Holter",
+  "NT-proBNP"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Dobermann",
+   "note": "echo + 24-h Holter",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cavalier",
+   "note": "breed scheme before breeding",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Cat",
+   "note": "NT-proBNP",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}
