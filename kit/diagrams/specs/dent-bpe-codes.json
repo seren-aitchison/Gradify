@@ -1,0 +1,105 @@
+{
+ "id": "dent-bpe-codes",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Periodontal examination: BPE and charting",
+ "title": "BPE codes",
+ "caption": "WHO 621 probe: black band 3.5–5.5 mm. Record the highest code per sextant; a sextant needs at least two teeth.",
+ "alt": "Six rows: 0 healthy; 1 bleeding; 2 calculus or retentive factor, pockets under 3.5 mm; 3 pockets 3.5–5.5 mm, band partly visible; 4 over 5.5 mm, band disappears; asterisk, furcation involvement.",
+ "description": [
+  "0.",
+  "1.",
+  "2.",
+  "3.",
+  "4.",
+  "*."
+ ],
+ "terms": [
+  "WHO 621 probe",
+  "black band",
+  "sextants",
+  "highest code",
+  "furcation involvement"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "0",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Healthy",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "1",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Bleeding on probing",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "2",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Calculus or overhang; <3.5 mm",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "3",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "3.5–5.5 mm: band partly seen",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "4",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": ">5.5 mm: band disappears",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "*",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Furcation involvement",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

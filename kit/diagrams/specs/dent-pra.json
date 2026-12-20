@@ -1,0 +1,55 @@
+{
+ "id": "dent-pra",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Supportive periodontal care",
+ "title": "Periodontal risk assessment (Lang and Tonetti)",
+ "caption": "SPC intervals are 3 to 12 months, tailored to risk; often 3 months to start.",
+ "alt": "Centre: recurrence risk. Arms: bleeding; residual pockets of 5 mm or more; tooth loss; bone loss relative to age; systemic conditions; smoking.",
+ "description": [
+  "Bleeding.",
+  "Residual pockets.",
+  "Tooth loss.",
+  "Bone loss/age.",
+  "Systemic.",
+  "Smoking."
+ ],
+ "terms": [
+  "periodontal risk assessment",
+  "residual pockets of 5 mm or more",
+  "3 to 12 months"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Recurrence risk"
+ },
+ "arms": [
+  {
+   "label": "Bleeding",
+   "dir": 0
+  },
+  {
+   "label": "Pockets ≥5 mm",
+   "dir": 60
+  },
+  {
+   "label": "Tooth loss",
+   "dir": 120
+  },
+  {
+   "label": "Bone loss / age",
+   "dir": 180
+  },
+  {
+   "label": "Systemic",
+   "note": "diabetes",
+   "dir": 240
+  },
+  {
+   "label": "Smoking",
+   "dir": 300
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "dent-interdental-aids",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Oral hygiene instruction and behaviour change",
+ "title": "Choosing an interdental aid",
+ "caption": "Interdental brushes are most effective where they fit.",
+ "alt": "Four rows: interdental brushes, sized to the space, open embrasures; floss, tight contacts, weak evidence; single-tufted brushes, furcations, last molars, implants; wooden sticks and water flossers, alternatives.",
+ "description": [
+  "Interdental brushes.",
+  "Floss.",
+  "Single-tufted.",
+  "Alternatives."
+ ],
+ "terms": [
+  "Interdental brushes",
+  "Floss",
+  "Single-tufted brushes",
+  "water flossers"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Interdental brushes",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Open spaces; most effective",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Floss",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Tight contacts; weak evidence",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Single-tufted brush",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Furcations, implants",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sticks, water flossers",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Some evidence",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

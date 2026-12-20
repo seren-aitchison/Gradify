@@ -1,0 +1,35 @@
+{
+ "id": "dent-instrumentation-healing",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Non-surgical periodontal therapy",
+ "title": "How pockets heal after instrumentation",
+ "caption": "Deeper pockets reduce more; smokers respond less well.",
+ "alt": "A chain: biofilm and calculus removed, cementum not deliberately removed; inflammation resolves; a long junctional epithelium forms; recession and some attachment gain reduce probing depth.",
+ "description": [
+  "Biofilm removed.",
+  "Inflammation resolves.",
+  "Long junctional epithelium.",
+  "Shallower."
+ ],
+ "terms": [
+  "long junctional epithelium",
+  "gingival recession",
+  "root planing"
+ ],
+ "kind": "chain",
+ "end": "Recession + attachment gain",
+ "steps": [
+  {
+   "label": "Biofilm, calculus removed",
+   "note": "not cementum"
+  },
+  {
+   "label": "Inflammation resolves"
+  },
+  {
+   "label": "Long junctional epithelium"
+  }
+ ]
+}

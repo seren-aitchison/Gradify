@@ -1,0 +1,46 @@
+{
+ "id": "dent-spc-visit",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Supportive periodontal care",
+ "title": "A supportive care visit",
+ "caption": "Pocket charts over time separate stability from recurrence.",
+ "alt": "A sequence: update history and risk factors; plaque and bleeding scores and pocket chart; reinforce hygiene; PMPR and re-instrument bleeding or deepened sites; check caries and sensitivity; agree recall.",
+ "description": [
+  "History.",
+  "Scores, chart.",
+  "Hygiene.",
+  "PMPR.",
+  "Caries.",
+  "Recall."
+ ],
+ "terms": [
+  "medical history",
+  "pocket chart",
+  "PMPR",
+  "root caries"
+ ],
+ "kind": "sequence",
+ "end": "Agree recall interval",
+ "steps": [
+  {
+   "label": "Update history, risks"
+  },
+  {
+   "label": "Scores and pocket chart",
+   "note": "compare"
+  },
+  {
+   "label": "Reinforce hygiene"
+  },
+  {
+   "label": "PMPR, re-instrument",
+   "note": "bleeding, deeper sites"
+  },
+  {
+   "label": "Check caries",
+   "note": "root caries, sensitivity"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "dent-perio-systemic",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Periodontitis and systemic health",
+ "title": "What the evidence shows",
+ "caption": "Associations are not proof that treatment prevents disease.",
+ "alt": "Three rows: diabetes, bidirectional, treatment modestly lowers HbA1c; cardiovascular disease, more events in observational studies, no trials showing fewer heart attacks; pregnancy, linked to preterm birth, treatment has not consistently helped.",
+ "description": [
+  "Diabetes.",
+  "Cardiovascular.",
+  "Pregnancy."
+ ],
+ "terms": [
+  "Diabetes",
+  "Atherosclerotic cardiovascular disease",
+  "Adverse pregnancy outcomes",
+  "surrogate markers"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Diabetes",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Treatment lowers HbA1c a little",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cardiovascular",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Surrogates improve; events unproven",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pregnancy",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Treatment: inconsistent benefit",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "dent-abscess-compare",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Necrotising periodontal diseases and periodontal abscess",
+ "title": "Periodontal or periapical abscess?",
+ "caption": "Endodontic–periodontal lesions combine both.",
+ "alt": "Two columns. Periodontal: in a pre-existing pocket, deep pocket with pus, tooth responds to sensibility tests. Periapical: from a non-vital pulp, swelling near the apex, tooth does not respond, periapical radiolucency.",
+ "description": [
+  "Periodontal: vital, pocket.",
+  "Periapical: non-vital, apex."
+ ],
+ "terms": [
+  "periodontal abscess",
+  "periapical abscess",
+  "pulp sensibility tests",
+  "periapical radiolucency"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Periodontal",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Periapical",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "In a deep pocket",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "From non-vital pulp",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Tooth responds",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Tooth does not respond",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Pus on probing",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Apical radiolucency",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

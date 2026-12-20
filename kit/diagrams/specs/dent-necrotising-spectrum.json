@@ -1,0 +1,65 @@
+{
+ "id": "dent-necrotising-spectrum",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Necrotising periodontal diseases and periodontal abscess",
+ "title": "Necrotising gingivitis, periodontitis, stomatitis",
+ "caption": "Features: painful punched-out papillae, grey slough, bleeding, halitosis.",
+ "alt": "Three rows: necrotising gingivitis, confined to the gingiva; necrotising periodontitis, adds attachment and bone loss; necrotising stomatitis, spreads beyond the gingiva.",
+ "description": [
+  "NG.",
+  "NP.",
+  "NS."
+ ],
+ "terms": [
+  "necrotising gingivitis (NG)",
+  "necrotising periodontitis (NP)",
+  "necrotising stomatitis (NS)",
+  "punched-out, ulcerated papillae"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Necrotising gingivitis",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Gingiva: punched-out papillae",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Necrotising periodontitis",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "+ attachment, bone loss",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Necrotising stomatitis",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Beyond the gingiva",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

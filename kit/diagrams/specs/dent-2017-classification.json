@@ -1,0 +1,78 @@
+{
+ "id": "dent-2017-classification",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "The 2017 classification of periodontal diseases",
+ "title": "The 2017 classification",
+ "caption": "Peri-implant conditions are classified alongside periodontal ones.",
+ "alt": "Four rows: health and gingival diseases; periodontitis (necrotising, systemic manifestation, periodontitis by stage, grade and extent); other conditions (abscess, endo-perio, mucogingival, occlusal trauma); peri-implant diseases.",
+ "description": [
+  "Health, gingival.",
+  "Periodontitis.",
+  "Other.",
+  "Peri-implant."
+ ],
+ "terms": [
+  "necrotising periodontal diseases",
+  "periodontitis as a manifestation of systemic disease",
+  "Peri-implant diseases and conditions",
+  "mucogingival deformities"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Health, gingival diseases",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Intact or reduced",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Periodontitis",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Stage, grade, extent",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Other conditions",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Abscess, endo-perio, recession",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Peri-implant",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Mucositis, peri-implantitis",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

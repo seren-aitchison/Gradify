@@ -250126,5 +250126,2451 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "dent-1999-vs-2017": {
+  "title": "Why the classification changed",
+  "caption": "Many 1999 cases overlapped between chronic and aggressive.",
+  "alt": "Two columns. 1999: chronic and aggressive as separate diseases, by age and rate. 2017: one disease described by stage (severity, complexity), grade (rate, risk) and extent.",
+  "description": [
+   "1999: chronic or aggressive.",
+   "2017: one disease, staged and graded."
+  ],
+  "course": "dentistry",
+  "lesson": "The 2017 classification of periodontal diseases",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: The 2017 classification of periodontal diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-2017-classification": {
+  "title": "The 2017 classification",
+  "caption": "Peri-implant conditions are classified alongside periodontal ones.",
+  "alt": "Four rows: health and gingival diseases; periodontitis (necrotising, systemic manifestation, periodontitis by stage, grade and extent); other conditions (abscess, endo-perio, mucogingival, occlusal trauma); peri-implant diseases.",
+  "description": [
+   "Health, gingival.",
+   "Periodontitis.",
+   "Other.",
+   "Peri-implant."
+  ],
+  "course": "dentistry",
+  "lesson": "The 2017 classification of periodontal diseases",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: The 2017 classification of periodontal diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-abscess-compare": {
+  "title": "Periodontal or periapical abscess?",
+  "caption": "Endodontic–periodontal lesions combine both.",
+  "alt": "Two columns. Periodontal: in a pre-existing pocket, deep pocket with pus, tooth responds to sensibility tests. Periapical: from a non-vital pulp, swelling near the apex, tooth does not respond, periapical radiolucency.",
+  "description": [
+   "Periodontal: vital, pocket.",
+   "Periapical: non-vital, apex."
+  ],
+  "course": "dentistry",
+  "lesson": "Necrotising periodontal diseases and periodontal abscess",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Necrotising periodontal diseases and periodontal abscess"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-adjunct-weighing": {
+  "title": "Weighing any adjunct",
+  "caption": "The UK action plan asks all prescribers, including dentists, to reduce antimicrobial use.",
+  "alt": "Three boxes: cost; side effects; for antimicrobials, the risk of resistance.",
+  "description": [
+   "Cost.",
+   "Side effects.",
+   "Resistance."
+  ],
+  "course": "dentistry",
+  "lesson": "Adjuncts to periodontal therapy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Adjuncts to periodontal therapy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-bpe-children": {
+  "title": "Simplified BPE for children",
+  "caption": "Index teeth: 16, 11, 26, 36, 31, 46.",
+  "alt": "Two rows: ages 7 to 11, codes 0 to 2 only, to avoid false pockets from erupting teeth; ages 12 to 17, the full codes.",
+  "description": [
+   "7–11: 0–2.",
+   "12–17: full."
+  ],
+  "course": "dentistry",
+  "lesson": "Periodontal examination: BPE and charting",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Periodontal examination: BPE and charting"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-bpe-codes": {
+  "title": "BPE codes",
+  "caption": "WHO 621 probe: black band 3.5–5.5 mm. Record the highest code per sextant; a sextant needs at least two teeth.",
+  "alt": "Six rows: 0 healthy; 1 bleeding; 2 calculus or retentive factor, pockets under 3.5 mm; 3 pockets 3.5–5.5 mm, band partly visible; 4 over 5.5 mm, band disappears; asterisk, furcation involvement.",
+  "description": [
+   "0.",
+   "1.",
+   "2.",
+   "3.",
+   "4.",
+   "*."
+  ],
+  "course": "dentistry",
+  "lesson": "Periodontal examination: BPE and charting",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Periodontal examination: BPE and charting"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-brushing-method": {
+  "title": "Modified Bass technique",
+  "caption": "Powered oscillating–rotating brushes reduce plaque slightly more than manual.",
+  "alt": "Three boxes: bristles at about 45 degrees into the sulcus; short vibratory strokes; every surface systematically, two minutes twice daily.",
+  "description": [
+   "45 degrees.",
+   "Short strokes.",
+   "Systematic."
+  ],
+  "course": "dentistry",
+  "lesson": "Oral hygiene instruction and behaviour change",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Oral hygiene instruction and behaviour change"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-cal": {
+  "title": "Probing depth, recession and attachment (illustrative)",
+  "caption": "Clinical attachment level is probing depth plus recession: here 4 + 2 = 6 mm from the CEJ to the pocket base.",
+  "alt": "Bar chart for one illustrative site: probing depth 4 mm, recession 2 mm, clinical attachment level 6 mm.",
+  "description": [
+   "Probing depth 4 mm.",
+   "Recession 2 mm.",
+   "CAL 6 mm."
+  ],
+  "course": "dentistry",
+  "lesson": "Periodontal examination: BPE and charting",
+  "also": [],
+  "renderer": "barchart",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Periodontal examination: BPE and charting"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "CAL is the largest: probing depth plus recession",
+    "ok": true,
+    "detail": "computed CAL"
+   },
+   {
+    "name": "wide: every label inside the picture",
+    "ok": true,
+    "detail": "12 labels in 640×340"
+   },
+   {
+    "name": "wide: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "narrow: every label inside the picture",
+    "ok": true,
+    "detail": "12 labels in 380×300"
+   },
+   {
+    "name": "narrow: no two labels overprint",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "640px wide, shown at 110% (labels 16.6px)"
+   }
+  ]
+ },
+ "dent-calculus-role": {
+  "title": "Why calculus is removed",
+  "caption": "Calculus itself is not directly harmful.",
+  "alt": "A chain: calculus is mineralised plaque; its rough porous surface is always covered by living plaque; cleaning is impossible; so it is removed.",
+  "description": [
+   "Mineralised plaque.",
+   "Covered by plaque.",
+   "Cannot clean."
+  ],
+  "course": "dentistry",
+  "lesson": "Professional mechanical plaque removal",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Professional mechanical plaque removal"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-describe-periodontitis": {
+  "title": "Three descriptors of periodontitis",
+  "caption": "Extent: localised, generalised or molar–incisor pattern.",
+  "alt": "Centre: periodontitis. Arms: stage, severity and complexity; grade, rate and risk; extent.",
+  "description": [
+   "Stage.",
+   "Grade.",
+   "Extent."
+  ],
+  "course": "dentistry",
+  "lesson": "The 2017 classification of periodontal diseases",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: The 2017 classification of periodontal diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Stage, Grade, Extent"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-diabetes-perio": {
+  "title": "Diabetes and periodontitis: two ways",
+  "caption": "Periodontal treatment produces a modest reduction in HbA1c.",
+  "alt": "A loop: poor glycaemic control; advanced glycation end products bind RAGE, raising cytokines; worse periodontitis; periodontal inflammation worsens glycaemic control.",
+  "description": [
+   "Poor control.",
+   "AGEs bind RAGE.",
+   "Worse periodontitis.",
+   "Worse control."
+  ],
+  "course": "dentistry",
+  "lesson": "Risk factors for periodontitis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Risk factors for periodontitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-gingival-defences": {
+  "title": "Host defences at the gingival margin",
+  "caption": "Neutrophil defects such as leukocyte adhesion deficiency cause severe early periodontitis.",
+  "alt": "Centre: the sulcus. Arms: junctional epithelium turnover; gingival crevicular fluid with antibodies and complement; neutrophil traffic; saliva.",
+  "description": [
+   "Turnover.",
+   "Crevicular fluid.",
+   "Neutrophils.",
+   "Saliva."
+  ],
+  "course": "dentistry",
+  "lesson": "The periodontium in health",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: The periodontium in health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Epithelial turnover, Crevicular fluid, Neutrophils, Saliva"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-gingival-health": {
+  "title": "Clinical gingival health (2017)",
+  "caption": "Health can also exist on a reduced periodontium after successful treatment.",
+  "alt": "Three rows on an intact periodontium: bleeding on probing at fewer than 10% of sites; probing depths 3 mm or less; no attachment or bone loss.",
+  "description": [
+   "BOP under 10%.",
+   "Depths 3 mm or less.",
+   "No loss."
+  ],
+  "course": "dentistry",
+  "lesson": "The periodontium in health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: The periodontium in health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-gingival-lesion": {
+  "title": "From initial lesion to periodontitis",
+  "caption": "Page and Schroeder (1976). The established lesion is still reversible.",
+  "alt": "A sequence: initial lesion at 2–4 days, vasodilation and neutrophils; early lesion at about a week, lymphocytes and collagen loss; established lesion, plasma cells, reversible; advanced lesion with attachment and bone loss is periodontitis.",
+  "description": [
+   "Initial.",
+   "Early.",
+   "Established.",
+   "Advanced."
+  ],
+  "course": "dentistry",
+  "lesson": "Gingivitis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Gingivitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-gingivitis-extent": {
+  "title": "Gingivitis case (2017)",
+  "caption": "Bleeding is the most reliable sign, and it is usually painless.",
+  "alt": "Two rows on an intact periodontium with no attachment loss: localised, bleeding at 10–30% of sites; generalised, more than 30%.",
+  "description": [
+   "Localised 10–30%.",
+   "Generalised over 30%."
+  ],
+  "course": "dentistry",
+  "lesson": "Gingivitis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Gingivitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-gingivitis-modifiers": {
+  "title": "Factors that amplify gingivitis",
+  "caption": "Smoking reduces bleeding and can mask disease.",
+  "alt": "Centre: plaque response. Arms: hormones (puberty, pregnancy); poorly controlled diabetes; smoking; retentive factors; medicines (phenytoin, ciclosporin, calcium channel blockers).",
+  "description": [
+   "Hormones.",
+   "Diabetes.",
+   "Smoking.",
+   "Retentive factors.",
+   "Medicines."
+  ],
+  "course": "dentistry",
+  "lesson": "Gingivitis",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Gingivitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Hormones, Diabetes, Smoking, Retentive factors, Medicines"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-grade-modifiers": {
+  "title": "Grade modifiers",
+  "caption": "Lighter smoking or milder hyperglycaemia moves a case towards grade B.",
+  "alt": "Two rows: smoking 10 or more cigarettes a day, towards grade C; HbA1c 7.0% (53 mmol/mol) or more, towards grade C.",
+  "description": [
+   "Smoking 10+ a day.",
+   "HbA1c 53+."
+  ],
+  "course": "dentistry",
+  "lesson": "Staging and grading periodontitis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Staging and grading periodontitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-grading": {
+  "title": "Grade from bone loss and age",
+  "caption": "The grade index is % bone loss at the worst site ÷ age. Example: 30% at age 50 gives 0.6, grade B. Heavy smoking or HbA1c ≥ 53 mmol/mol pushes towards grade C.",
+  "alt": "Graph of percentage bone loss against age. A line at index 0.5 (y = 0.5 × age) separates grade A below from grade B; a line at index 1.0 (y = age) separates grade B from grade C above. A point at age 50, 30% sits between them, in grade B.",
+  "description": [
+   "Below the 0.5 line: grade A.",
+   "Between the lines: grade B.",
+   "Above the 1.0 line: grade C.",
+   "Example: 50 years, 30%: index 0.6, grade B."
+  ],
+  "course": "dentistry",
+  "lesson": "Staging and grading periodontitis",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Staging and grading periodontitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "on the lower line, 30% at age 60 is index 0.5",
+    "ok": true,
+    "detail": "y(60) = 30"
+   },
+   {
+    "name": "on the upper line, 50% at age 50 is index 1.0",
+    "ok": true,
+    "detail": "y(50) = 50"
+   },
+   {
+    "name": "30% at age 50 is index 0.6: between the lines, grade B",
+    "ok": true,
+    "detail": "y(50) = 30"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "dent-instrumentation-healing": {
+  "title": "How pockets heal after instrumentation",
+  "caption": "Deeper pockets reduce more; smokers respond less well.",
+  "alt": "A chain: biofilm and calculus removed, cementum not deliberately removed; inflammation resolves; a long junctional epithelium forms; recession and some attachment gain reduce probing depth.",
+  "description": [
+   "Biofilm removed.",
+   "Inflammation resolves.",
+   "Long junctional epithelium.",
+   "Shallower."
+  ],
+  "course": "dentistry",
+  "lesson": "Non-surgical periodontal therapy",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Non-surgical periodontal therapy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-interdental-aids": {
+  "title": "Choosing an interdental aid",
+  "caption": "Interdental brushes are most effective where they fit.",
+  "alt": "Four rows: interdental brushes, sized to the space, open embrasures; floss, tight contacts, weak evidence; single-tufted brushes, furcations, last molars, implants; wooden sticks and water flossers, alternatives.",
+  "description": [
+   "Interdental brushes.",
+   "Floss.",
+   "Single-tufted.",
+   "Alternatives."
+  ],
+  "course": "dentistry",
+  "lesson": "Oral hygiene instruction and behaviour change",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Oral hygiene instruction and behaviour change"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-necrotising-predisposing": {
+  "title": "What predisposes to necrotising disease",
+  "caption": "Organisms: fusiforms, spirochaetes (Treponema) and Prevotella intermedia.",
+  "alt": "Centre: necrotising gingivitis. Arms: poor oral hygiene; smoking; psychological stress; sleep deprivation; malnutrition; immunosuppression including HIV.",
+  "description": [
+   "Hygiene.",
+   "Smoking.",
+   "Stress.",
+   "Sleep.",
+   "Malnutrition.",
+   "Immunosuppression."
+  ],
+  "course": "dentistry",
+  "lesson": "Necrotising periodontal diseases and periodontal abscess",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Necrotising periodontal diseases and periodontal abscess"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Poor oral hygiene, Smoking, Stress, Sleep deprivation, Malnutrition, Immunosuppression"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-necrotising-spectrum": {
+  "title": "Necrotising gingivitis, periodontitis, stomatitis",
+  "caption": "Features: painful punched-out papillae, grey slough, bleeding, halitosis.",
+  "alt": "Three rows: necrotising gingivitis, confined to the gingiva; necrotising periodontitis, adds attachment and bone loss; necrotising stomatitis, spreads beyond the gingiva.",
+  "description": [
+   "NG.",
+   "NP.",
+   "NS."
+  ],
+  "course": "dentistry",
+  "lesson": "Necrotising periodontal diseases and periodontal abscess",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Necrotising periodontal diseases and periodontal abscess"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-ohi-behaviour": {
+  "title": "Instruction that changes behaviour",
+  "caption": "Knowing what to do is not enough.",
+  "alt": "A chain: explore the patient's goals; specific planning of when and where; self-monitoring; feedback with plaque and bleeding scores; review.",
+  "description": [
+   "Goals.",
+   "Planning.",
+   "Self-monitoring.",
+   "Feedback.",
+   "Review."
+  ],
+  "course": "dentistry",
+  "lesson": "Oral hygiene instruction and behaviour change",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Oral hygiene instruction and behaviour change"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-peri-implant-prevention": {
+  "title": "Preventing peri-implant disease",
+  "caption": "Baseline records are what later diagnosis depends on.",
+  "alt": "Four boxes: treat periodontitis first; cleansable restorations; baseline probing and radiographs; supportive care with home cleaning.",
+  "description": [
+   "Treat first.",
+   "Cleansable.",
+   "Baseline.",
+   "Supportive care."
+  ],
+  "course": "dentistry",
+  "lesson": "Peri-implant health and disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Peri-implant health and disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-peri-implant-spectrum": {
+  "title": "Peri-implant health to peri-implantitis",
+  "caption": "Without a baseline: BOP or pus, depth 6 mm or more and bone 3 mm or more below the intraosseous top.",
+  "alt": "A sequence: health, no inflammation or bone loss beyond remodelling; mucositis, bleeding without bone loss, reversible; peri-implantitis, inflammation with progressive bone loss.",
+  "description": [
+   "Health.",
+   "Mucositis.",
+   "Peri-implantitis."
+  ],
+  "course": "dentistry",
+  "lesson": "Peri-implant health and disease",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Peri-implant health and disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-perio-adjuncts": {
+  "title": "Adjuncts and their place",
+  "caption": "Antibiotics are no substitute for mechanical treatment.",
+  "alt": "Five rows: chlorhexidine mouthwash, short-term, stains; local antimicrobials, small gains; systemic amoxicillin with metronidazole, not routine; host modulation, limited, diabetes and smoking control matter most; lasers and photodynamic therapy, insufficient evidence.",
+  "description": [
+   "Chlorhexidine.",
+   "Local antimicrobials.",
+   "Systemic antibiotics.",
+   "Host modulation.",
+   "Lasers."
+  ],
+  "course": "dentistry",
+  "lesson": "Adjuncts to periodontal therapy",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Adjuncts to periodontal therapy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-perio-consent": {
+  "title": "Warnings before therapy",
+  "caption": "Also explain the likely consequences of not treating.",
+  "alt": "Centre: consent. Arms: recession; dentine sensitivity; black triangles; lifelong maintenance.",
+  "description": [
+   "Recession.",
+   "Sensitivity.",
+   "Black triangles.",
+   "Maintenance."
+  ],
+  "course": "dentistry",
+  "lesson": "Non-surgical periodontal therapy",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Non-surgical periodontal therapy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Recession, Sensitivity, Black triangles, Lifelong maintenance"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-perio-links": {
+  "title": "Possible mechanisms",
+  "caption": "Shared risk factors can produce an association with no direct causal link.",
+  "alt": "Centre: periodontitis and systemic disease. Arms: bacteraemia through ulcerated pocket epithelium; systemic inflammation (CRP, cytokines); molecular mimicry; shared risk factors (confounding).",
+  "description": [
+   "Bacteraemia.",
+   "Inflammation.",
+   "Mimicry.",
+   "Confounding."
+  ],
+  "course": "dentistry",
+  "lesson": "Periodontitis and systemic health",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Periodontitis and systemic health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Bacteraemia, Systemic inflammation, Molecular mimicry, Shared risk factors"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-perio-pathogenesis": {
+  "title": "How periodontitis destroys tissue",
+  "caption": "Page and Kornman: bacteria are essential but not sufficient; the host response decides the outcome.",
+  "alt": "A chain: dysbiotic biofilm with keystone pathogens; LPS triggers neutrophils and macrophages; cytokines (IL-1β, TNF-α, IL-6) and PGE2; MMPs degrade collagen and the junctional epithelium migrates, forming a pocket; RANKL outweighs OPG and osteoclasts resorb bone.",
+  "description": [
+   "Dysbiosis.",
+   "Immune activation.",
+   "Cytokines.",
+   "Pocket.",
+   "Bone loss."
+  ],
+  "course": "dentistry",
+  "lesson": "Pathogenesis of periodontitis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Pathogenesis of periodontitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-perio-risk": {
+  "title": "Risk factors for periodontitis",
+  "caption": "Smoking is the most important modifiable factor.",
+  "alt": "Three rows. Modifiable: smoking, poorly controlled diabetes, plaque, stress, obesity. Non-modifiable: age, genetics, family history, Down syndrome. Social: lower socioeconomic position.",
+  "description": [
+   "Modifiable.",
+   "Non-modifiable.",
+   "Social."
+  ],
+  "course": "dentistry",
+  "lesson": "Risk factors for periodontitis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Risk factors for periodontitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-perio-steps": {
+  "title": "The four steps of periodontal therapy",
+  "caption": "All patients receive step 1; supportive care is for life.",
+  "alt": "A sequence: step 1, behaviour change, risk factors, supragingival PMPR; step 2, subgingival instrumentation; step 3, re-evaluation, then repeat instrumentation or surgery for pockets 6 mm or more; step 4, supportive periodontal care.",
+  "description": [
+   "Step 1.",
+   "Step 2.",
+   "Step 3.",
+   "Step 4."
+  ],
+  "course": "dentistry",
+  "lesson": "Non-surgical periodontal therapy",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Non-surgical periodontal therapy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-perio-surgery-types": {
+  "title": "Types of periodontal surgery",
+  "caption": "Considered at step 3 for residual pockets of 6 mm or more with good plaque control.",
+  "alt": "Five rows: access flap, see and instrument the root; resective, recontour bone, apical flap, recession; regenerative, deep intrabony defects with enamel matrix derivative or GTR; mucogingival, root coverage grafts; crown lengthening, respecting the supracrestal attachment.",
+  "description": [
+   "Access flap.",
+   "Resective.",
+   "Regenerative.",
+   "Mucogingival.",
+   "Crown lengthening."
+  ],
+  "course": "dentistry",
+  "lesson": "Periodontal surgery: an overview",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Periodontal surgery: an overview"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-perio-systemic": {
+  "title": "What the evidence shows",
+  "caption": "Associations are not proof that treatment prevents disease.",
+  "alt": "Three rows: diabetes, bidirectional, treatment modestly lowers HbA1c; cardiovascular disease, more events in observational studies, no trials showing fewer heart attacks; pregnancy, linked to preterm birth, treatment has not consistently helped.",
+  "description": [
+   "Diabetes.",
+   "Cardiovascular.",
+   "Pregnancy."
+  ],
+  "course": "dentistry",
+  "lesson": "Periodontitis and systemic health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Periodontitis and systemic health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-perio-team-actions": {
+  "title": "What the dental team does",
+  "caption": "Good mouth care in frail residents reduces aspiration pneumonia risk.",
+  "alt": "Three boxes: ask about diabetes and cardiovascular disease; very brief advice on shared risks; liaise with medical teams, for example suggesting diabetes screening.",
+  "description": [
+   "Ask.",
+   "Advise.",
+   "Liaise."
+  ],
+  "course": "dentistry",
+  "lesson": "Periodontitis and systemic health",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Periodontitis and systemic health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-periodontium": {
+  "title": "The four tissues of the periodontium",
+  "caption": "The junctional epithelium forms the seal around the tooth.",
+  "alt": "Centre: periodontium. Arms: gingiva with the junctional epithelium; periodontal ligament; cementum with Sharpey's fibres; alveolar bone, the lamina dura.",
+  "description": [
+   "Gingiva.",
+   "PDL.",
+   "Cementum.",
+   "Alveolar bone."
+  ],
+  "course": "dentistry",
+  "lesson": "The periodontium in health",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: The periodontium in health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Gingiva, Periodontal ligament, Cementum, Alveolar bone"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-pra": {
+  "title": "Periodontal risk assessment (Lang and Tonetti)",
+  "caption": "SPC intervals are 3 to 12 months, tailored to risk; often 3 months to start.",
+  "alt": "Centre: recurrence risk. Arms: bleeding; residual pockets of 5 mm or more; tooth loss; bone loss relative to age; systemic conditions; smoking.",
+  "description": [
+   "Bleeding.",
+   "Residual pockets.",
+   "Tooth loss.",
+   "Bone loss/age.",
+   "Systemic.",
+   "Smoking."
+  ],
+  "course": "dentistry",
+  "lesson": "Supportive periodontal care",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Supportive periodontal care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Bleeding, Pockets ≥5 mm, Tooth loss, Bone loss / age, Systemic, Smoking"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-rankl-opg": {
+  "title": "The bone balance",
+  "caption": "Osteoclasts are activated when RANKL wins.",
+  "alt": "Two rows: RANKL drives osteoclast activation and bone loss; OPG is its decoy receptor, protecting bone.",
+  "description": [
+   "RANKL: resorption.",
+   "OPG: decoy."
+  ],
+  "course": "dentistry",
+  "lesson": "Pathogenesis of periodontitis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Pathogenesis of periodontitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-red-complex": {
+  "title": "The red complex",
+  "caption": "Socransky (1998): most strongly associated with deep pockets.",
+  "alt": "Three rows: Porphyromonas gingivalis, a keystone pathogen; Tannerella forsythia; Treponema denticola.",
+  "description": [
+   "P. gingivalis.",
+   "T. forsythia.",
+   "T. denticola."
+  ],
+  "course": "dentistry",
+  "lesson": "Pathogenesis of periodontitis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Pathogenesis of periodontitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-retentive-factors": {
+  "title": "Plaque-retentive factors",
+  "caption": "Correcting them is part of step 1 therapy; found, they score BPE code 2.",
+  "alt": "Four boxes: overhanging or deficient margins; open contacts trapping food; poorly designed partial dentures; crowding.",
+  "description": [
+   "Overhangs.",
+   "Open contacts.",
+   "Dentures.",
+   "Crowding."
+  ],
+  "course": "dentistry",
+  "lesson": "Professional mechanical plaque removal",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Professional mechanical plaque removal"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-scaling-instruments": {
+  "title": "Hand or powered instruments",
+  "caption": "Clinical outcomes are similar; choose by site, deposits and patient.",
+  "alt": "Two columns. Hand: sickles supragingivally, curettes such as Gracey, fine tactile control. Powered: ultrasonic or sonic, water spray, efficient and gentle, but aerosols.",
+  "description": [
+   "Hand: tactile.",
+   "Powered: aerosols."
+  ],
+  "course": "dentistry",
+  "lesson": "Professional mechanical plaque removal",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Professional mechanical plaque removal"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-smoking-perio": {
+  "title": "How smoking harms the periodontium",
+  "caption": "Former smokers' risk falls towards that of never-smokers.",
+  "alt": "Centre: smoking. Arms: impaired neutrophils and antibodies; reduced blood flow masking bleeding; pathogenic flora; impaired healing and poorer treatment response.",
+  "description": [
+   "Neutrophils.",
+   "Blood flow.",
+   "Flora.",
+   "Healing."
+  ],
+  "course": "dentistry",
+  "lesson": "Risk factors for periodontitis",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Risk factors for periodontitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Immunity impaired, Blood flow reduced, Pathogenic flora, Healing impaired"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-spc-roles": {
+  "title": "Who does what",
+  "caption": "Hygienists and therapists work within their scope.",
+  "alt": "Two rows: dentist, responsible for diagnosis and treatment plan; hygienist and therapist, deliver much supportive care.",
+  "description": [
+   "Dentist.",
+   "Hygienist, therapist."
+  ],
+  "course": "dentistry",
+  "lesson": "Supportive periodontal care",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Supportive periodontal care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-spc-visit": {
+  "title": "A supportive care visit",
+  "caption": "Pocket charts over time separate stability from recurrence.",
+  "alt": "A sequence: update history and risk factors; plaque and bleeding scores and pocket chart; reinforce hygiene; PMPR and re-instrument bleeding or deepened sites; check caries and sensitivity; agree recall.",
+  "description": [
+   "History.",
+   "Scores, chart.",
+   "Hygiene.",
+   "PMPR.",
+   "Caries.",
+   "Recall."
+  ],
+  "course": "dentistry",
+  "lesson": "Supportive periodontal care",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Supportive periodontal care"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-staging": {
+  "title": "Stage by bone loss at the worst site (BSP)",
+  "caption": "Tooth loss and complexity can raise the stage.",
+  "alt": "From top: stage I, under 15% (or under 2 mm attachment loss); stage II, coronal third (15–33%); stage III, middle third; stage IV, apical third.",
+  "description": [
+   "Stage I.",
+   "Stage II.",
+   "Stage III.",
+   "Stage IV."
+  ],
+  "course": "dentistry",
+  "lesson": "Staging and grading periodontitis",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Staging and grading periodontitis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Stage I > Stage II > Stage III > Stage IV"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-supracrestal": {
+  "title": "The supracrestal tissue attachment",
+  "caption": "Restorations that invade it cause chronic inflammation and bone loss, so crown margins are not placed too deep.",
+  "alt": "From the gingival margin down: sulcus; junctional epithelium; supracrestal connective tissue fibres; the alveolar crest. The middle two together are about 2 mm, formerly called biologic width.",
+  "description": [
+   "Sulcus.",
+   "Junctional epithelium.",
+   "Connective tissue.",
+   "Alveolar crest."
+  ],
+  "course": "dentistry",
+  "lesson": "The periodontium in health",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: The periodontium in health"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Gingival sulcus > Junctional epithelium > Supracrestal fibres > Alveolar crest"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "4 layers"
+   },
+   {
+    "name": "the lesson names 4 layers",
+    "ok": true,
+    "detail": "4 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-surgery-prerequisites": {
+  "title": "Before surgery is considered",
+  "caption": "After surgery: pain, swelling, bleeding, recession, sensitivity; short-term chlorhexidine.",
+  "alt": "Three boxes: residual pockets of 6 mm or more after non-surgical therapy; good plaque control; controlled risk factors.",
+  "description": [
+   "Residual 6 mm.",
+   "Good plaque control.",
+   "Risk factors controlled."
+  ],
+  "course": "dentistry",
+  "lesson": "Periodontal surgery: an overview",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Periodontal surgery: an overview"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "dent-tooth-vs-implant": {
+  "title": "Tooth or implant: why implants fare worse",
+  "caption": "Rough implant surfaces, once exposed, are hard to decontaminate.",
+  "alt": "Two columns. Tooth: periodontal ligament, cementum, fibres insert into the root. Implant: no PDL or cementum, fibres run parallel, poorer blood supply, inflammation spreads into bone.",
+  "description": [
+   "Tooth: PDL.",
+   "Implant: no PDL."
+  ],
+  "course": "dentistry",
+  "lesson": "Peri-implant health and disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/dentistry/notes/u05.js: Peri-implant health and disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

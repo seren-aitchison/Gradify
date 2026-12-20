@@ -1,0 +1,45 @@
+{
+ "id": "dent-perio-consent",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Non-surgical periodontal therapy",
+ "title": "Warnings before therapy",
+ "caption": "Also explain the likely consequences of not treating.",
+ "alt": "Centre: consent. Arms: recession; dentine sensitivity; black triangles; lifelong maintenance.",
+ "description": [
+  "Recession.",
+  "Sensitivity.",
+  "Black triangles.",
+  "Maintenance."
+ ],
+ "terms": [
+  "recession",
+  "sensitivity",
+  "black triangles",
+  "lifelong maintenance"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Consent"
+ },
+ "arms": [
+  {
+   "label": "Recession",
+   "dir": 45
+  },
+  {
+   "label": "Sensitivity",
+   "dir": 135
+  },
+  {
+   "label": "Black triangles",
+   "dir": 225
+  },
+  {
+   "label": "Lifelong maintenance",
+   "dir": 315
+  }
+ ]
+}

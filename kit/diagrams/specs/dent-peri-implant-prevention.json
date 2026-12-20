@@ -1,0 +1,52 @@
+{
+ "id": "dent-peri-implant-prevention",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Peri-implant health and disease",
+ "title": "Preventing peri-implant disease",
+ "caption": "Baseline records are what later diagnosis depends on.",
+ "alt": "Four boxes: treat periodontitis first; cleansable restorations; baseline probing and radiographs; supportive care with home cleaning.",
+ "description": [
+  "Treat first.",
+  "Cleansable.",
+  "Baseline.",
+  "Supportive care."
+ ],
+ "terms": [
+  "Treat periodontitis before placing implants",
+  "baseline probing and radiographs",
+  "supportive care"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Treat periodontitis first",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cleansable design",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Baseline records",
+   "note": "probing, radiographs",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Supportive care",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

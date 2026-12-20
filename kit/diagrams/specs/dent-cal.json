@@ -1,0 +1,56 @@
+{
+ "id": "dent-cal",
+ "renderer": "barchart",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Periodontal examination: BPE and charting",
+ "title": "Probing depth, recession and attachment (illustrative)",
+ "caption": "Clinical attachment level is probing depth plus recession: here 4 + 2 = 6 mm from the CEJ to the pocket base.",
+ "alt": "Bar chart for one illustrative site: probing depth 4 mm, recession 2 mm, clinical attachment level 6 mm.",
+ "description": [
+  "Probing depth 4 mm.",
+  "Recession 2 mm.",
+  "CAL 6 mm."
+ ],
+ "terms": [
+  "clinical attachment level (CAL)",
+  "Recession",
+  "Probing depth"
+ ],
+ "categories": [
+  "probing depth",
+  "recession",
+  "CAL"
+ ],
+ "values": [
+  4,
+  2,
+  6
+ ],
+ "range": {
+  "y": [
+   0,
+   7
+  ]
+ },
+ "ticks": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "axisLabels": [
+  "measurement",
+  "mm"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "CAL",
+   "name": "CAL is the largest: probing depth plus recession"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "dent-gingival-lesion",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Gingivitis",
+ "title": "From initial lesion to periodontitis",
+ "caption": "Page and Schroeder (1976). The established lesion is still reversible.",
+ "alt": "A sequence: initial lesion at 2–4 days, vasodilation and neutrophils; early lesion at about a week, lymphocytes and collagen loss; established lesion, plasma cells, reversible; advanced lesion with attachment and bone loss is periodontitis.",
+ "description": [
+  "Initial.",
+  "Early.",
+  "Established.",
+  "Advanced."
+ ],
+ "terms": [
+  "Initial lesion",
+  "Early lesion",
+  "Established lesion",
+  "advanced lesion",
+  "Page and Schroeder"
+ ],
+ "kind": "sequence",
+ "end": "Advanced: periodontitis",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Initial (2–4 days)",
+   "note": "vasodilation, neutrophils"
+  },
+  {
+   "label": "Early (~1 week)",
+   "note": "lymphocytes, collagen loss"
+  },
+  {
+   "label": "Established",
+   "note": "plasma cells; reversible"
+  }
+ ]
+}

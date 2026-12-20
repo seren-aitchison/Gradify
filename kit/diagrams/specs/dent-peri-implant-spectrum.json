@@ -1,0 +1,37 @@
+{
+ "id": "dent-peri-implant-spectrum",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Peri-implant health and disease",
+ "title": "Peri-implant health to peri-implantitis",
+ "caption": "Without a baseline: BOP or pus, depth 6 mm or more and bone 3 mm or more below the intraosseous top.",
+ "alt": "A sequence: health, no inflammation or bone loss beyond remodelling; mucositis, bleeding without bone loss, reversible; peri-implantitis, inflammation with progressive bone loss.",
+ "description": [
+  "Health.",
+  "Mucositis.",
+  "Peri-implantitis."
+ ],
+ "terms": [
+  "Peri-implant health",
+  "Peri-implant mucositis",
+  "Peri-implantitis",
+  "reversible"
+ ],
+ "kind": "sequence",
+ "end": "Peri-implantitis: progressive bone loss",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Peri-implant health",
+   "note": "no bleeding, no loss"
+  },
+  {
+   "label": "Mucositis",
+   "note": "bleeding; reversible"
+  },
+  {
+   "label": "Bone loss beyond remodelling"
+  }
+ ]
+}

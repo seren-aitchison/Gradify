@@ -1,0 +1,76 @@
+{
+ "id": "dent-1999-vs-2017",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "The 2017 classification of periodontal diseases",
+ "title": "Why the classification changed",
+ "caption": "Many 1999 cases overlapped between chronic and aggressive.",
+ "alt": "Two columns. 1999: chronic and aggressive as separate diseases, by age and rate. 2017: one disease described by stage (severity, complexity), grade (rate, risk) and extent.",
+ "description": [
+  "1999: chronic or aggressive.",
+  "2017: one disease, staged and graded."
+ ],
+ "terms": [
+  "chronic",
+  "aggressive",
+  "severity and complexity",
+  "rate of progression"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "1999",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "2017",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Chronic vs aggressive",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "One disease",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Split by age, rate",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Stage: severity",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Overlapping cases",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Grade: rate; plus extent",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

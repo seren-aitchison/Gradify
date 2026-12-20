@@ -1,0 +1,48 @@
+{
+ "id": "dent-smoking-perio",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Risk factors for periodontitis",
+ "title": "How smoking harms the periodontium",
+ "caption": "Former smokers' risk falls towards that of never-smokers.",
+ "alt": "Centre: smoking. Arms: impaired neutrophils and antibodies; reduced blood flow masking bleeding; pathogenic flora; impaired healing and poorer treatment response.",
+ "description": [
+  "Neutrophils.",
+  "Blood flow.",
+  "Flora.",
+  "Healing."
+ ],
+ "terms": [
+  "neutrophil function",
+  "masking bleeding",
+  "impairs healing",
+  "dose-dependent"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Smoking"
+ },
+ "arms": [
+  {
+   "label": "Immunity impaired",
+   "note": "neutrophils, antibodies",
+   "dir": 45
+  },
+  {
+   "label": "Blood flow reduced",
+   "note": "masks bleeding",
+   "dir": 135
+  },
+  {
+   "label": "Pathogenic flora",
+   "dir": 225
+  },
+  {
+   "label": "Healing impaired",
+   "note": "poorer response",
+   "dir": 315
+  }
+ ]
+}

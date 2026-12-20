@@ -1,0 +1,75 @@
+{
+ "id": "dent-tooth-vs-implant",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Peri-implant health and disease",
+ "title": "Tooth or implant: why implants fare worse",
+ "caption": "Rough implant surfaces, once exposed, are hard to decontaminate.",
+ "alt": "Two columns. Tooth: periodontal ligament, cementum, fibres insert into the root. Implant: no PDL or cementum, fibres run parallel, poorer blood supply, inflammation spreads into bone.",
+ "description": [
+  "Tooth: PDL.",
+  "Implant: no PDL."
+ ],
+ "terms": [
+  "no periodontal ligament",
+  "parallel",
+  "blood supply"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Tooth",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Implant",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Periodontal ligament",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "No PDL, no cementum",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Fibres insert",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fibres run parallel",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Good blood supply",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Poorer blood supply",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "dent-brushing-method",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Oral hygiene instruction and behaviour change",
+ "title": "Modified Bass technique",
+ "caption": "Powered oscillating–rotating brushes reduce plaque slightly more than manual.",
+ "alt": "Three boxes: bristles at about 45 degrees into the sulcus; short vibratory strokes; every surface systematically, two minutes twice daily.",
+ "description": [
+  "45 degrees.",
+  "Short strokes.",
+  "Systematic."
+ ],
+ "terms": [
+  "modified Bass technique",
+  "45 degrees",
+  "two minutes"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "45° into the sulcus",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Short vibratory strokes",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Every surface",
+   "note": "2 min, twice daily",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "id": "dent-gingival-defences",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "The periodontium in health",
+ "title": "Host defences at the gingival margin",
+ "caption": "Neutrophil defects such as leukocyte adhesion deficiency cause severe early periodontitis.",
+ "alt": "Centre: the sulcus. Arms: junctional epithelium turnover; gingival crevicular fluid with antibodies and complement; neutrophil traffic; saliva.",
+ "description": [
+  "Turnover.",
+  "Crevicular fluid.",
+  "Neutrophils.",
+  "Saliva."
+ ],
+ "terms": [
+  "gingival crevicular fluid",
+  "neutrophils",
+  "leukocyte adhesion deficiency"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Gingival sulcus"
+ },
+ "arms": [
+  {
+   "label": "Epithelial turnover",
+   "note": "shedding",
+   "dir": 45
+  },
+  {
+   "label": "Crevicular fluid",
+   "note": "antibodies, complement",
+   "dir": 135
+  },
+  {
+   "label": "Neutrophils",
+   "note": "constant traffic",
+   "dir": 225
+  },
+  {
+   "label": "Saliva",
+   "dir": 315
+  }
+ ]
+}

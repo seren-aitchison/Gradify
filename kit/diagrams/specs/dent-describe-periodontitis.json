@@ -1,0 +1,43 @@
+{
+ "id": "dent-describe-periodontitis",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "The 2017 classification of periodontal diseases",
+ "title": "Three descriptors of periodontitis",
+ "caption": "Extent: localised, generalised or molar–incisor pattern.",
+ "alt": "Centre: periodontitis. Arms: stage, severity and complexity; grade, rate and risk; extent.",
+ "description": [
+  "Stage.",
+  "Grade.",
+  "Extent."
+ ],
+ "terms": [
+  "stage",
+  "grade",
+  "extent",
+  "molar–incisor pattern"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "Periodontitis"
+ },
+ "arms": [
+  {
+   "label": "Stage",
+   "note": "severity, complexity",
+   "dir": 90
+  },
+  {
+   "label": "Grade",
+   "note": "rate, risk",
+   "dir": 210
+  },
+  {
+   "label": "Extent",
+   "note": "localised, generalised, MIP",
+   "dir": 330
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "dent-perio-risk",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Risk factors for periodontitis",
+ "title": "Risk factors for periodontitis",
+ "caption": "Smoking is the most important modifiable factor.",
+ "alt": "Three rows. Modifiable: smoking, poorly controlled diabetes, plaque, stress, obesity. Non-modifiable: age, genetics, family history, Down syndrome. Social: lower socioeconomic position.",
+ "description": [
+  "Modifiable.",
+  "Non-modifiable.",
+  "Social."
+ ],
+ "terms": [
+  "Modifiable",
+  "Non-modifiable",
+  "Social",
+  "smoking"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Modifiable",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Smoking, diabetes, plaque",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Non-modifiable",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Age, genetics, Down syndrome",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Social",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Lower socioeconomic position",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "dent-scaling-instruments",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Professional mechanical plaque removal",
+ "title": "Hand or powered instruments",
+ "caption": "Clinical outcomes are similar; choose by site, deposits and patient.",
+ "alt": "Two columns. Hand: sickles supragingivally, curettes such as Gracey, fine tactile control. Powered: ultrasonic or sonic, water spray, efficient and gentle, but aerosols.",
+ "description": [
+  "Hand: tactile.",
+  "Powered: aerosols."
+ ],
+ "terms": [
+  "sickle scalers",
+  "Gracey curettes",
+  "ultrasonic",
+  "aerosols"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Hand",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Powered",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sickle (supragingival)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Ultrasonic or sonic",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Curettes (Gracey)",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Water spray",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fine tactile control",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Produces aerosols",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

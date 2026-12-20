@@ -1,0 +1,51 @@
+{
+ "id": "dent-bpe-children",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Periodontal examination: BPE and charting",
+ "title": "Simplified BPE for children",
+ "caption": "Index teeth: 16, 11, 26, 36, 31, 46.",
+ "alt": "Two rows: ages 7 to 11, codes 0 to 2 only, to avoid false pockets from erupting teeth; ages 12 to 17, the full codes.",
+ "description": [
+  "7–11: 0–2.",
+  "12–17: full."
+ ],
+ "terms": [
+  "simplified BPE",
+  "six index teeth",
+  "false pockets"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Age 7–11",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Codes 0–2 only",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Age 12–17",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Full codes",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "dent-perio-links",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Periodontitis and systemic health",
+ "title": "Possible mechanisms",
+ "caption": "Shared risk factors can produce an association with no direct causal link.",
+ "alt": "Centre: periodontitis and systemic disease. Arms: bacteraemia through ulcerated pocket epithelium; systemic inflammation (CRP, cytokines); molecular mimicry; shared risk factors (confounding).",
+ "description": [
+  "Bacteraemia.",
+  "Inflammation.",
+  "Mimicry.",
+  "Confounding."
+ ],
+ "terms": [
+  "bacteraemia",
+  "systemic inflammation",
+  "molecular mimicry",
+  "confounding"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Mouth–body link"
+ },
+ "arms": [
+  {
+   "label": "Bacteraemia",
+   "note": "ulcerated pockets",
+   "dir": 45
+  },
+  {
+   "label": "Systemic inflammation",
+   "note": "CRP, cytokines",
+   "dir": 135
+  },
+  {
+   "label": "Molecular mimicry",
+   "dir": 225
+  },
+  {
+   "label": "Shared risk factors",
+   "note": "confounding",
+   "dir": 315
+  }
+ ]
+}

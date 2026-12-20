@@ -16,11 +16,15 @@ H: Components
 - **Cementum**: covering the root and anchoring Sharpey's fibres.
 - **Alveolar bone**: the bone proper lining the socket, seen as the lamina dura.
 P: Coronal to the alveolar crest, the junctional epithelium and a zone of gingival connective tissue fibres together form the **supracrestal tissue attachment** (formerly "biologic width"), classically about 2 mm in total. Restorations that invade it tend to cause chronic inflammation and bone loss, which is why crown margins are not placed too deep.
+D: dent-periodontium
+D: dent-supracrestal
 H: What health looks like
 P: Healthy gingiva is pink (with racial pigmentation in many people), firm, stippled in some, with a knife-edge margin and pointed papillae filling the embrasures. It does not bleed on gentle probing. The **2017 classification** defines **clinical gingival health on an intact periodontium** as bleeding on probing at fewer than 10% of sites, probing depths of 3 mm or less and no attachment or bone loss. Health can also exist on a **reduced periodontium**, for example in a successfully treated periodontitis patient whose attachment loss remains but who no longer has inflammation.
+D: dent-gingival-health
 K: Periodontal health is not the absence of bacteria: a biofilm is always present, and health is a balanced state in which the host's defences keep it in check without destructive inflammation.
 H: Host defences
 P: Defences include the rapid turnover and shedding of junctional epithelium, the outward flow of **gingival crevicular fluid** (carrying antibodies and complement), a constant traffic of **neutrophils** through the junctional epithelium into the sulcus, saliva and a low-grade "physiological" inflammation. People with defects of neutrophil number or function (for example in leukocyte adhesion deficiency) develop severe periodontitis early, showing how central these cells are.
+D: dent-gingival-defences
 X: A patient has 4 mm probing depths but no bleeding, after treatment for periodontitis two years ago. Is this health?
 > Attachment and bone were lost in the past, so the periodontium is reduced.
 > There is no bleeding on probing and no pocket deeper than 4 mm with bleeding.
@@ -52,6 +56,7 @@ O: Identify modifying factors and non-plaque-induced gingival conditions
 H: Plaque-induced gingivitis
 P: Gingivitis presents with redness, swelling, loss of stippling, rolled margins and, most reliably, **bleeding on probing** or brushing. It is usually painless, which is why many people ignore bleeding gums. Under the **2017 classification**, a gingivitis case on an intact periodontium has bleeding on probing at **10% of sites or more**, with no attachment loss: **localised** if 10–30% of sites, **generalised** if more than 30%.
 P: In the classic **experimental gingivitis** study (Löe, Theilade and Jensen, 1965), dental students with healthy gingiva stopped all oral hygiene; gingivitis developed in about 10 to 21 days as plaque accumulated and shifted towards more Gram-negative and motile organisms, and resolved within about a week of restarting cleaning.
+D: dent-gingivitis-extent
 K: Gingivitis is reversible; it is a necessary precursor of periodontitis, but most gingivitis does not progress, and whether it does depends on host susceptibility.
 H: The gingival lesion and modifiers
 - **Initial lesion** (2–4 days): vasodilation, increased crevicular fluid and neutrophil migration.
@@ -59,6 +64,8 @@ H: The gingival lesion and modifiers
 - **Established lesion**: plasma cell-dominated chronic inflammation; still reversible.
 - The **advanced lesion**, with attachment and bone loss, is periodontitis (Page and Schroeder, 1976).
 P: **Modifying factors** amplify the response to plaque: hormones (puberty, pregnancy), poorly controlled diabetes, smoking (which reduces bleeding and can mask disease), mouth breathing, plaque-retentive factors (overhangs, crowding, appliances) and medicines. **Drug-influenced gingival enlargement** occurs with phenytoin, ciclosporin and calcium channel blockers such as nifedipine and amlodipine. **Non-plaque-induced** gingival conditions include viral infections (primary herpetic gingivostomatitis), lichen planus, pemphigoid, trauma and, rarely, malignancy or leukaemic infiltration.
+D: dent-gingival-lesion
+D: dent-gingivitis-modifiers
 X: A 28-year-old who is 6 months pregnant reports bleeding, swollen gums despite brushing as before.
 > Pregnancy hormones increase the vascular and inflammatory response to the same plaque.
 > Examine for plaque and probe for attachment loss to confirm gingivitis rather than periodontitis.
@@ -89,10 +96,13 @@ O: Explain how the host inflammatory response causes connective tissue and bone 
 O: Evaluate the relative roles of bacteria and host in periodontitis
 H: The microbial side
 P: As plaque matures subgingivally, the community shifts towards Gram-negative anaerobes. Socransky (1998) grouped subgingival species into **complexes**, with the **red complex**, *Porphyromonas gingivalis*, *Tannerella forsythia* and *Treponema denticola*, most strongly associated with deep pockets. The newer **polymicrobial synergy and dysbiosis** model describes disease as a dysbiotic community in which **keystone pathogens** such as *P. gingivalis*, even in low numbers, subvert host defences (for example complement), allowing the whole community to thrive on the nutrients released by inflammation, such as tissue breakdown products and blood.
+D: dent-red-complex
 K: Inflammation and dysbiosis reinforce each other: the dysbiotic biofilm drives inflammation, and inflammation supplies the nutrients (crevicular fluid, haem) that favour the pathogenic community.
 H: The host side
 P: Bacterial products such as lipopolysaccharide activate the innate and adaptive immune systems. **Neutrophils** arrive first; in periodontitis their activity, along with macrophages, releases **proteases** and reactive oxygen species. Cytokines such as **IL-1β, TNF-α and IL-6** and prostaglandin **PGE2** amplify inflammation. **Matrix metalloproteinases (MMPs)** from fibroblasts and inflammatory cells degrade collagen, and junctional epithelium migrates apically along the root, forming a **periodontal pocket**. Bone loss follows when **RANKL** expression outweighs its decoy receptor **osteoprotegerin (OPG)**, activating osteoclasts.
 - Page and Kornman's model (1997): bacteria are essential but not sufficient; the host response, modified by genetic, environmental and acquired risk factors, determines the outcome.
+D: dent-perio-pathogenesis
+D: dent-rankl-opg
 X: Why can two people with similar amounts of plaque have very different periodontal outcomes?
 > Both have a biofilm that triggers inflammation.
 > One smokes and has poorly controlled diabetes, which impair neutrophil function and amplify inflammatory mediators and bone resorption.
@@ -125,9 +135,12 @@ H: Risk factors
 - **Modifiable**: **smoking** (the most important modifiable factor), **poorly controlled diabetes**, plaque control, stress, obesity and diet, and some medicines.
 - **Non-modifiable**: age (cumulative attachment loss), genetic susceptibility, family history and some systemic conditions (for example Down syndrome and neutrophil disorders).
 - **Social**: lower socioeconomic position is associated with more periodontitis, partly through smoking, diabetes and access to care.
+D: dent-perio-risk
 H: Smoking and diabetes
 P: **Smoking** increases the risk of periodontitis several-fold in a dose-dependent way. It impairs neutrophil function and antibody production, reduces gingival blood flow (masking bleeding), favours a pathogenic subgingival flora and impairs healing, so smokers respond less well to treatment. Former smokers' risk falls towards that of never-smokers over time.
 P: **Diabetes** with poor glycaemic control increases periodontitis risk and severity. Advanced glycation end products bind receptors (RAGE) on inflammatory cells, increasing inflammatory cytokines, and wound healing is impaired. The relationship is **bidirectional**: periodontitis worsens glycaemic control, and periodontal treatment produces a modest reduction in HbA1c.
+D: dent-smoking-perio
+D: dent-diabetes-perio
 K: In the 2017 grading system, heavy smoking (10 or more cigarettes a day) and poorly controlled diabetes (HbA1c of 7.0% or more, 53 mmol/mol) shift a patient towards grade C, rapid progression.
 X: Give very brief advice (VBA) to a patient with periodontitis who smokes.
 > **Ask** and record smoking status.
@@ -162,8 +175,10 @@ H: The associations
 - **Atherosclerotic cardiovascular disease**: people with periodontitis have a higher risk of cardiovascular events in observational studies; periodontal treatment improves surrogate markers such as endothelial function and systemic inflammation, but trials showing fewer heart attacks or strokes are lacking.
 - **Adverse pregnancy outcomes**: periodontitis is associated with preterm birth and low birthweight, but treatment during pregnancy has not consistently reduced these outcomes.
 - Other associations: chronic kidney disease, rheumatoid arthritis, aspiration pneumonia in frail older people, Alzheimer's disease and some cancers, with varying strength of evidence.
+D: dent-perio-systemic
 H: Mechanisms
 P: Plausible links include **bacteraemia** (oral bacteria entering the bloodstream through ulcerated pocket epithelium during chewing and brushing), **systemic inflammation** (raised C-reactive protein and cytokines from the inflamed periodontal tissues, whose ulcerated pocket surface area in severe disease can be substantial), molecular mimicry and **shared risk factors** such as smoking, diabetes, obesity and deprivation, which can produce associations without a direct causal link (confounding).
+D: dent-perio-links
 K: An association, even a consistent one, does not prove that treating periodontitis will prevent another disease; this is established for diabetes control (modestly), but not for heart attacks, strokes or preterm birth.
 X: A patient asks: "If I treat my gums, will it stop me having a heart attack?"
 > Explain that people with gum disease do have more heart disease, and that inflammation may be a link.
@@ -172,6 +187,7 @@ X: A patient asks: "If I treat my gums, will it stop me having a heart attack?"
 !: Overstating the systemic benefits of periodontal treatment to motivate patients. It is misleading and inconsistent with the GDC's requirement to give patients honest information; the oral benefits are reason enough.
 H: Clinical implications
 P: Dental teams ask about diabetes and cardiovascular disease, give very brief advice on shared risk factors, liaise with medical teams (for example suggesting diabetes screening for patients with periodontitis and risk factors), and ensure frail or care home residents have good mouth care, which reduces aspiration pneumonia risk.
+D: dent-perio-team-actions
 EV: established | Periodontitis and diabetes have a bidirectional relationship, and periodontal treatment modestly improves glycaemic control.
 EV: contested | Whether periodontitis causes cardiovascular disease, rather than sharing risk factors with it, has not been established by intervention trials.
 T: Bacteraemia | The presence of bacteria in the bloodstream, which occurs transiently with chewing and brushing in periodontitis
@@ -204,6 +220,8 @@ P: The BPE uses a **WHO 621 probe**, with a 0.5 mm ball end and a black band fro
 - **4**: deep pockets over 5.5 mm (black band disappears).
 - **Asterisk**: furcation involvement, recorded with the code (for example 3 with an asterisk).
 P: In children and adolescents aged 7 to 17, a simplified BPE is recorded on six index teeth (16, 11, 26, 36, 31, 46), with codes 0 to 2 only for 7 to 11 year olds (to avoid false pockets from erupting teeth) and the full codes from 12.
+D: dent-bpe-codes
+D: dent-bpe-children
 K: Following British Society of Periodontology guidance: codes 0 to 2 lead to prevention and plaque removal; code 3 to treatment and a detailed chart of that sextant after initial therapy; code 4 (or an asterisk) in any sextant to a full six-point pocket chart, radiographs and consideration of referral.
 H: Full periodontal examination
 - **Probing depth**: gingival margin to the base of the pocket, six sites per tooth.
@@ -211,6 +229,7 @@ H: Full periodontal examination
 - **Bleeding on probing** and suppuration; **plaque scores**.
 - **Mobility** (graded I to III) and **furcation involvement** (graded by horizontal probe penetration).
 - **Radiographs** to assess bone levels, selected by need.
+D: dent-cal
 X: A sextant has a 6 mm pocket on the mesial of 46 and calculus elsewhere.
 > The deepest finding decides the sextant code: the black band disappears at 6 mm, so the sextant scores 4.
 > A code 4 means a full six-point pocket chart for the whole mouth and radiographs are needed.
@@ -244,9 +263,12 @@ H: The main categories
 - **Periodontitis**: **necrotising periodontal diseases**; **periodontitis as a manifestation of systemic disease** (for example in some genetic disorders); and **periodontitis**, described by stage, grade and extent.
 - **Other conditions affecting the periodontium**: systemic diseases affecting the supporting tissues, periodontal abscesses and endodontic–periodontal lesions, mucogingival deformities (such as recession), traumatic occlusal forces, and tooth- and prosthesis-related factors.
 - **Peri-implant diseases and conditions**: peri-implant health, peri-implant mucositis, peri-implantitis and soft and hard tissue deficiencies.
+D: dent-2017-classification
 H: Why change?
 P: The 1999 classification separated **chronic** and **aggressive** periodontitis, but evidence did not support them as distinct diseases with different causes; the distinction relied on age and rate, and many cases overlapped. The 2017 system treats periodontitis as one disease that varies in **severity and complexity** (stage) and **rate of progression and risk** (grade), and describes its **extent** (localised, generalised or a molar–incisor pattern).
 P: The classification also defines a **periodontitis case** for the first time: interdental attachment loss detectable at two or more non-adjacent teeth, or buccal or oral attachment loss of 3 mm or more with pocketing over 3 mm at two or more teeth, not explained by other causes such as trauma, a vertical root fracture or a third molar position.
+D: dent-1999-vs-2017
+D: dent-describe-periodontitis
 K: A 2017 diagnosis of periodontitis has three parts: stage (I to IV), grade (A to C) and extent; in the UK implementation the current status (stable, in remission or unstable) is added.
 X: Describe a patient using the 2017 framework.
 > Periodontitis affects more than 30% of teeth: generalised.
@@ -284,8 +306,11 @@ P: In the BSP implementation, stage is based on **radiographic bone loss at the 
 - **Stage III**: bone loss extending to the middle third of the root.
 - **Stage IV**: bone loss extending to the apical third of the root.
 P: In the original World Workshop criteria, tooth loss due to periodontitis and complexity factors (deep vertical defects, furcation involvement, masticatory dysfunction, fewer than 20 remaining teeth) also distinguish stage III from stage IV.
+D: dent-staging
 H: Grading
 P: Grade estimates the rate of progression using the **percentage bone loss at the worst site divided by the patient's age**:
+D: dent-grading
+D: dent-grade-modifiers
 E: Grade index = % bone loss at worst site ÷ age in years :: under 0.5 grade A (slow); 0.5 to 1.0 grade B (moderate); over 1.0 grade C (rapid)
 P: In the World Workshop criteria, **smoking 10 or more cigarettes a day** or **HbA1c of 7.0% (53 mmol/mol) or more** moves a case towards grade C, and lighter smoking or less severe hyperglycaemia towards grade B.
 K: Stage answers "how bad is it and how hard to treat?"; grade answers "how fast is it going and how much risk is there?". Extent (localised under 30% of teeth, generalised, or molar–incisor pattern) and current status (stable, in remission, unstable) complete the diagnosis.
@@ -322,8 +347,11 @@ H: Necrotising periodontal diseases
 P: The group includes **necrotising gingivitis (NG)**, **necrotising periodontitis (NP)** and **necrotising stomatitis (NS)**. Features are rapid-onset **painful** gingiva, **punched-out, ulcerated papillae** covered by a grey slough, **bleeding**, a characteristic **halitosis** and sometimes fever and lymphadenopathy. NP adds attachment and bone loss; NS spreads beyond the gingiva.
 - Predisposing factors: **poor oral hygiene**, **smoking**, **psychological stress**, sleep deprivation, **malnutrition** and **immunosuppression**, including HIV infection.
 - Microbiology: fusiform bacteria, spirochaetes (*Treponema*) and *Prevotella intermedia*.
+D: dent-necrotising-predisposing
+D: dent-necrotising-spectrum
 H: Periodontal abscess
 P: A **periodontal abscess** is a localised collection of pus in the periodontal tissues, usually in a pre-existing pocket, presenting with swelling, pain, tenderness, a deep pocket and often pus on probing. The tooth usually responds to pulp sensibility tests. A **periapical abscess** arises from a non-vital pulp, with the swelling near the apex, a non-responsive tooth and often a periapical radiolucency. **Endodontic–periodontal lesions** combine both.
+D: dent-abscess-compare
 K: Pulp sensibility testing distinguishes the two: periodontal abscess, usually vital tooth with a deep pocket; periapical abscess, non-vital tooth.
 X: Manage a student with NG during exams, who smokes and is otherwise well.
 > Gentle debridement (often ultrasonic) under local anaesthetic, with oral hygiene instruction and a soft toothbrush.
@@ -355,14 +383,17 @@ O: Summarise the evidence comparing powered and manual brushes and interdental a
 O: Apply behaviour change techniques to oral hygiene instruction
 H: Toothbrushing
 P: Patients brush twice daily for about two minutes with fluoride toothpaste, systematically covering every surface, with the bristles angled towards the gingival margin, as in the **modified Bass technique** (short vibratory strokes at about 45 degrees into the sulcus). **Powered toothbrushes** with an oscillating–rotating action reduce plaque and gingivitis slightly more than manual brushes in systematic reviews. Hard brushing with abrasive pastes can contribute to recession and abrasion.
+D: dent-brushing-method
 H: Interdental cleaning
 - **Interdental brushes**, sized to fill each space, are the most effective aid where they fit, especially in periodontitis patients with open embrasures.
 - **Floss** suits tight contacts but is difficult to use well; evidence for its benefit over brushing alone is weak.
 - **Single-tufted brushes** for difficult areas such as furcations, distal surfaces of last molars and around implants and appliances.
 - Wooden sticks and water flossers are alternatives with some evidence.
+D: dent-interdental-aids
 K: Instruction is personalised: show the patient their own plaque (disclosing), demonstrate in their mouth, let them practise, and choose aids that suit their mouth, dexterity and motivation.
 H: Behaviour change
 P: Knowing what to do is not enough. Effective instruction uses **behaviour change techniques**: exploring the patient's goals (motivational interviewing), **specific planning** of when and where they will clean ("after brushing at night, interdental brushes in the bathroom drawer"), **self-monitoring**, feedback with **plaque and bleeding scores**, and **review**. Trials of such approaches show improved plaque control compared with standard advice.
+D: dent-ohi-behaviour
 X: A patient with periodontitis says interdental cleaning "takes too long" and makes gums bleed.
 > Explain that bleeding is a sign of inflammation, which usually reduces within one to two weeks of daily cleaning.
 > Start with one or two sizes of interdental brush in the areas most affected, after brushing at night.
@@ -393,12 +424,15 @@ O: Compare hand and powered (ultrasonic and sonic) instruments
 O: Identify plaque-retentive factors and explain why they are corrected
 H: What PMPR is
 P: In the EFP S3 guideline terminology, **PMPR** removes supragingival plaque and calculus and the plaque just below the margin; **subgingival instrumentation** (step 2) treats periodontal pockets. Calculus itself is mineralised plaque; it is not directly harmful, but its rough, porous surface is always covered by living plaque and makes cleaning impossible, so it is removed.
+D: dent-calculus-role
 H: Instruments
 - **Hand instruments**: sickle scalers (supragingival), universal and area-specific **curettes** (for example Gracey curettes, each designed for particular surfaces) with fine tactile control.
 - **Powered instruments**: **ultrasonic** (magnetostrictive or piezoelectric) and **sonic** scalers vibrate the tip and use water spray for cooling and flushing; they are efficient and gentle on root surfaces when used with light pressure, but produce **aerosols**.
 P: Evidence suggests hand and powered instrumentation give similar clinical outcomes; the choice depends on the site, deposits and patient. Powered scalers are used with caution where aerosol control matters and avoided over unprotected restorations or near some implant surfaces unless designed for them.
+D: dent-scaling-instruments
 H: Plaque-retentive factors
 P: Overhanging or deficient restoration margins, open contacts that trap food, poorly designed partial dentures, crowding and calculus all hold plaque. Correcting them, for example by removing overhangs or replacing defective restorations, is part of PMPR and step 1 therapy, and is recorded as BPE code 2 when found.
+D: dent-retentive-factors
 K: PMPR alone does not treat periodontitis; it controls supragingival plaque and the factors that hold it, while the patient's own daily cleaning sustains the result.
 X: A patient has bleeding gingiva around a lower molar with a large amalgam overhang detected with floss.
 > The overhang traps plaque and prevents cleaning, so inflammation persists despite brushing.
@@ -433,8 +467,10 @@ H: The steps
 - **Step 2**: **subgingival instrumentation** of pockets to disrupt the biofilm and remove calculus, with or without adjuncts, usually under local anaesthesia, by quadrant or full-mouth approaches.
 - **Step 3**: **re-evaluation** after healing; persistent pockets are treated by repeated instrumentation or, for deeper pockets (6 mm or more), periodontal surgery.
 - **Step 4**: **supportive periodontal care** for life.
+D: dent-perio-steps
 H: What instrumentation achieves
 P: Subgingival instrumentation removes the biofilm and calculus from the root surface without deliberately removing cementum (the older idea of "root planing" to remove "contaminated" cementum is no longer thought necessary). Healing is mainly by a **long junctional epithelium** and resolution of inflammation, with **gingival recession** and some gain in clinical attachment. Deeper pockets show greater reductions in depth, and smokers respond less well.
+D: dent-instrumentation-healing
 K: Step 1 is not optional: subgingival instrumentation without patient plaque control and risk factor management gives poor and short-lived results.
 X: Re-evaluate a patient three months after step 2 therapy.
 > Record a full six-point chart and compare with baseline: most 5 mm pockets now 3 to 4 mm without bleeding.
@@ -443,6 +479,7 @@ X: Re-evaluate a patient three months after step 2 therapy.
 !: Promising that treatment will make the gums "grow back". Lost bone and attachment do not regenerate with non-surgical therapy; the goal is to stop inflammation and progression, and recession is a normal consequence of healing.
 H: Risks and consent
 P: Patients are warned of **recession**, dentine **sensitivity**, more visible spaces ("black triangles") and the need for lifelong maintenance; they are also told the likely consequences of not treating. Consent follows the principles in School 12.
+D: dent-perio-consent
 EV: established | Subgingival instrumentation reduces probing depths and bleeding and improves attachment levels in periodontitis.
 EV: contested | Full-mouth approaches completed within 24 hours and quadrant-wise treatment give broadly similar outcomes; neither has been shown clearly superior.
 T: Subgingival instrumentation | Mechanical disruption and removal of subgingival biofilm and calculus from root surfaces
@@ -468,6 +505,7 @@ O: Summarise the EFP S3 recommendations on systemic and local antimicrobials
 O: Evaluate adjunct use in the context of antimicrobial resistance and stewardship
 H: Why consider adjuncts?
 P: Subgingival instrumentation cannot reach every part of a deep pocket or furcation, and some patients respond poorly despite good self-care. Adjuncts aim to reduce the remaining bacterial load or to damp the destructive host response. Each must be judged against its cost, side effects and, for antimicrobials, the risk of resistance, which the UK national action plan on antimicrobial resistance asks all prescribers, including dentists, to reduce.
+D: dent-adjunct-weighing
 H: The main adjuncts
 - **Antiseptic mouthwashes**, notably **chlorhexidine**: reduce plaque and gingivitis as an adjunct to brushing, useful short-term (for example after surgery or when brushing is painful); long-term use causes staining and taste disturbance.
 - **Local antimicrobials** placed in pockets (for example chlorhexidine chips or tetracycline-family gels): small additional pocket reductions in some studies.
@@ -475,6 +513,7 @@ H: The main adjuncts
 - **Host modulation**: sub-antimicrobial doxycycline (an MMP inhibitor) and other agents have limited roles; controlling diabetes and smoking are the most powerful forms of host modulation.
 - **Lasers and photodynamic therapy**: insufficient evidence of added benefit.
 P: In the UK, dental antibiotic prescribing follows SDCEP's Drug Prescribing for Dentistry and the Faculty of General Dental Practice's antimicrobial prescribing guidance; both stress that antibiotics are not a substitute for local mechanical treatment.
+D: dent-perio-adjuncts
 K: Mechanical biofilm disruption and patient self-care are the treatment; adjuncts give at most a small additional benefit, so systemic antibiotics are reserved for selected cases because of resistance and side effects.
 X: A 25-year-old non-smoker has generalised stage III periodontitis, grade C. Should systemic antibiotics be added to subgingival instrumentation?
 > The EFP S3 guideline allows considering systemic antimicrobials for specific groups such as young adults with generalised stage III periodontitis.
@@ -506,6 +545,7 @@ O: Distinguish access, resective, regenerative and mucogingival surgery
 O: Identify patient factors that influence surgical outcomes and referral
 H: Indications
 P: Surgery is considered at **step 3** for **residual pockets of 6 mm or more** after non-surgical therapy in a patient with good plaque control and controlled risk factors. Other indications include gingival enlargement, recession needing coverage, crown lengthening for restorative dentistry and preparation of sites for implants.
+D: dent-surgery-prerequisites
 H: Types of surgery
 - **Access flap surgery**: raising a flap to see and instrument the root directly, then replacing it.
 - **Resective surgery**: reducing pockets by recontouring bone and repositioning the flap apically; may expose roots and furcations, causing recession and sensitivity.
@@ -513,6 +553,7 @@ H: Types of surgery
 - **Mucogingival surgery**: root coverage for recession using connective tissue grafts or flap advancement; frenectomy.
 - **Crown lengthening**: removing gingiva and bone to expose sound tooth for restoration while respecting the supracrestal tissue attachment.
 P: After surgery patients are warned about pain, swelling, bleeding, recession and sensitivity, and usually use a chlorhexidine mouthwash for a short period while brushing the surgical site is difficult. Outcomes are re-evaluated after healing and the patient continues supportive care.
+D: dent-perio-surgery-types
 K: Surgery succeeds only on a foundation of excellent plaque control and controlled risk factors; smokers have poorer outcomes, particularly in regenerative surgery.
 X: A patient after non-surgical therapy has one 7 mm pocket with a narrow, deep intrabony defect on the mesial of a lower first molar; plaque control is excellent and they do not smoke.
 > A deep, contained intrabony defect is the classic indication for regenerative surgery.
@@ -550,9 +591,12 @@ H: The visit
 - **PMPR** and re-instrumentation of sites that bleed or have deepened.
 - Check for **caries**, especially root caries, and for sensitivity; fluoride as needed.
 - Agree the next recall interval.
+D: dent-spc-visit
 H: How often
 P: The EFP S3 guideline recommends supportive periodontal care at intervals of **3 to 12 months**, tailored to risk; many patients after treatment of periodontitis start at about **3 months**. Risk assessment tools such as the **periodontal risk assessment (PRA)** of Lang and Tonetti consider bleeding, residual pockets of 5 mm or more, tooth loss, bone loss relative to age, systemic conditions and smoking.
 P: Much supportive care is delivered by **dental hygienists and therapists** within their scope of practice, working with the dentist, who remains responsible for diagnosis and the treatment plan. Clear records of pocket charts over time are what allow the team to tell stability from recurrence.
+D: dent-pra
+D: dent-spc-roles
 K: Patients who attend supportive care regularly lose far fewer teeth than those who do not; compliance is as important as the initial treatment.
 X: At a supportive care visit, a patient stable for two years has a new 6 mm bleeding pocket and has started smoking again.
 > Recurrence at this site, with a returned risk factor, changes the status to unstable.
@@ -586,8 +630,10 @@ H: Definitions (2017 classification)
 - **Peri-implant health**: no erythema, bleeding on probing, swelling or suppuration, and no bone loss beyond initial remodelling.
 - **Peri-implant mucositis**: bleeding on gentle probing (and other signs of inflammation) **without** bone loss beyond initial remodelling. It is **reversible**.
 - **Peri-implantitis**: inflammation in the peri-implant mucosa **with progressive bone loss**. Without baseline records, it is diagnosed by bleeding or suppuration with probing depths of 6 mm or more and bone levels 3 mm or more apical to the most coronal part of the implant's intraosseous portion.
+D: dent-peri-implant-spectrum
 H: Why implants differ
 P: Implants have **no periodontal ligament** and no cementum; collagen fibres in the peri-implant mucosa run parallel to the implant rather than inserting into it, and the blood supply is poorer. Inflammation therefore spreads more readily into bone, and lesions in peri-implantitis are larger than in periodontitis. Rough implant surfaces, once exposed, are hard to decontaminate.
+D: dent-tooth-vs-implant
 K: The strongest risk factors for peri-implantitis are a **history of periodontitis**, **poor plaque control** and **lack of regular maintenance**; smoking, diabetes and excess cement left under the mucosa also contribute.
 X: An implant crown placed two years ago bleeds on probing with 7 mm pockets, and the radiograph shows bone loss compared with the baseline radiograph taken at placement.
 > Bleeding with progressive bone loss compared with baseline is peri-implantitis.
@@ -596,6 +642,7 @@ X: An implant crown placed two years ago bleeds on probing with 7 mm pockets, an
 !: Probing implants is harmful. Gentle probing is safe and essential; without baseline and regular probing records, peri-implant disease is detected late.
 H: Prevention
 P: Treat periodontitis before placing implants; design restorations that can be cleaned; record **baseline probing and radiographs** at restoration; and provide supportive care with home cleaning (interdental brushes, single-tufted brushes) and professional review.
+D: dent-peri-implant-prevention
 EV: established | A history of periodontitis, poor plaque control and lack of maintenance increase the risk of peri-implantitis.
 EV: contested | No single treatment protocol for peri-implantitis has been shown to be superior, and long-term outcomes of surgical treatment are variable.
 T: Peri-implant mucositis | Reversible inflammation of the soft tissue around an implant without bone loss beyond initial remodelling

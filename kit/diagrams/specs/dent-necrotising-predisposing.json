@@ -1,0 +1,57 @@
+{
+ "id": "dent-necrotising-predisposing",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Necrotising periodontal diseases and periodontal abscess",
+ "title": "What predisposes to necrotising disease",
+ "caption": "Organisms: fusiforms, spirochaetes (Treponema) and Prevotella intermedia.",
+ "alt": "Centre: necrotising gingivitis. Arms: poor oral hygiene; smoking; psychological stress; sleep deprivation; malnutrition; immunosuppression including HIV.",
+ "description": [
+  "Hygiene.",
+  "Smoking.",
+  "Stress.",
+  "Sleep.",
+  "Malnutrition.",
+  "Immunosuppression."
+ ],
+ "terms": [
+  "poor oral hygiene",
+  "psychological stress",
+  "malnutrition",
+  "immunosuppression",
+  "Prevotella intermedia"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Necrotising disease"
+ },
+ "arms": [
+  {
+   "label": "Poor oral hygiene",
+   "dir": 0
+  },
+  {
+   "label": "Smoking",
+   "dir": 60
+  },
+  {
+   "label": "Stress",
+   "dir": 120
+  },
+  {
+   "label": "Sleep deprivation",
+   "dir": 180
+  },
+  {
+   "label": "Malnutrition",
+   "dir": 240
+  },
+  {
+   "label": "Immunosuppression",
+   "note": "incl. HIV",
+   "dir": 300
+  }
+ ]
+}

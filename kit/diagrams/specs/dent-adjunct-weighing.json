@@ -1,0 +1,45 @@
+{
+ "id": "dent-adjunct-weighing",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Adjuncts to periodontal therapy",
+ "title": "Weighing any adjunct",
+ "caption": "The UK action plan asks all prescribers, including dentists, to reduce antimicrobial use.",
+ "alt": "Three boxes: cost; side effects; for antimicrobials, the risk of resistance.",
+ "description": [
+  "Cost.",
+  "Side effects.",
+  "Resistance."
+ ],
+ "terms": [
+  "cost",
+  "side effects",
+  "resistance"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Cost",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Side effects",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Resistance risk",
+   "note": "antimicrobials",
+   "col": 2,
+   "row": 0,
+   "colour": "bad"
+  }
+ ]
+}

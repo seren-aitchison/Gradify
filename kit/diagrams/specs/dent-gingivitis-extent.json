@@ -1,0 +1,51 @@
+{
+ "id": "dent-gingivitis-extent",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Gingivitis",
+ "title": "Gingivitis case (2017)",
+ "caption": "Bleeding is the most reliable sign, and it is usually painless.",
+ "alt": "Two rows on an intact periodontium with no attachment loss: localised, bleeding at 10–30% of sites; generalised, more than 30%.",
+ "description": [
+  "Localised 10–30%.",
+  "Generalised over 30%."
+ ],
+ "terms": [
+  "bleeding on probing",
+  "localised",
+  "generalised"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Localised",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "BOP 10–30% of sites",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Generalised",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "BOP >30% of sites",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

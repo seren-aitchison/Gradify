@@ -1,0 +1,46 @@
+{
+ "id": "dent-surgery-prerequisites",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Periodontal surgery: an overview",
+ "title": "Before surgery is considered",
+ "caption": "After surgery: pain, swelling, bleeding, recession, sensitivity; short-term chlorhexidine.",
+ "alt": "Three boxes: residual pockets of 6 mm or more after non-surgical therapy; good plaque control; controlled risk factors.",
+ "description": [
+  "Residual 6 mm.",
+  "Good plaque control.",
+  "Risk factors controlled."
+ ],
+ "terms": [
+  "residual pockets of 6 mm or more",
+  "good plaque control",
+  "controlled risk factors"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Residual pocket ≥6 mm",
+   "note": "after step 2",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Good plaque control",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Risk factors controlled",
+   "note": "smoking, diabetes",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

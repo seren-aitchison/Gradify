@@ -1,0 +1,92 @@
+{
+ "id": "dent-perio-surgery-types",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Periodontal surgery: an overview",
+ "title": "Types of periodontal surgery",
+ "caption": "Considered at step 3 for residual pockets of 6 mm or more with good plaque control.",
+ "alt": "Five rows: access flap, see and instrument the root; resective, recontour bone, apical flap, recession; regenerative, deep intrabony defects with enamel matrix derivative or GTR; mucogingival, root coverage grafts; crown lengthening, respecting the supracrestal attachment.",
+ "description": [
+  "Access flap.",
+  "Resective.",
+  "Regenerative.",
+  "Mucogingival.",
+  "Crown lengthening."
+ ],
+ "terms": [
+  "Access flap surgery",
+  "Resective surgery",
+  "Regenerative surgery",
+  "Mucogingival surgery",
+  "Crown lengthening"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Access flap",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "See and clean root",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Resective",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Recontour bone; recession",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Regenerative",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Intrabony ≥3 mm: EMD, GTR",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mucogingival",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Root coverage grafts",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Crown lengthening",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Expose sound tooth",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

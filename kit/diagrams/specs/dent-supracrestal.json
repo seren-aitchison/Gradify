@@ -1,0 +1,53 @@
+{
+ "id": "dent-supracrestal",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "The periodontium in health",
+ "title": "The supracrestal tissue attachment",
+ "caption": "Restorations that invade it cause chronic inflammation and bone loss, so crown margins are not placed too deep.",
+ "alt": "From the gingival margin down: sulcus; junctional epithelium; supracrestal connective tissue fibres; the alveolar crest. The middle two together are about 2 mm, formerly called biologic width.",
+ "description": [
+  "Sulcus.",
+  "Junctional epithelium.",
+  "Connective tissue.",
+  "Alveolar crest."
+ ],
+ "terms": [
+  "supracrestal tissue attachment",
+  "biologic width",
+  "2 mm",
+  "junctional epithelium"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "",
+ "expect": [
+  "Gingival sulcus",
+  "Junctional epithelium",
+  "Supracrestal fibres",
+  "Alveolar crest"
+ ],
+ "items": [
+  {
+   "label": "Gingival sulcus",
+   "detail": "above the attachment",
+   "colour": "a1"
+  },
+  {
+   "label": "Junctional epithelium",
+   "detail": "part of ~2 mm",
+   "colour": "a3"
+  },
+  {
+   "label": "Supracrestal fibres",
+   "detail": "part of ~2 mm",
+   "colour": "a4"
+  },
+  {
+   "label": "Alveolar crest",
+   "detail": "bone",
+   "colour": "a5"
+  }
+ ]
+}

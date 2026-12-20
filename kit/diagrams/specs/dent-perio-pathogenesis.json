@@ -1,0 +1,45 @@
+{
+ "id": "dent-perio-pathogenesis",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Pathogenesis of periodontitis",
+ "title": "How periodontitis destroys tissue",
+ "caption": "Page and Kornman: bacteria are essential but not sufficient; the host response decides the outcome.",
+ "alt": "A chain: dysbiotic biofilm with keystone pathogens; LPS triggers neutrophils and macrophages; cytokines (IL-1β, TNF-α, IL-6) and PGE2; MMPs degrade collagen and the junctional epithelium migrates, forming a pocket; RANKL outweighs OPG and osteoclasts resorb bone.",
+ "description": [
+  "Dysbiosis.",
+  "Immune activation.",
+  "Cytokines.",
+  "Pocket.",
+  "Bone loss."
+ ],
+ "terms": [
+  "keystone pathogens",
+  "lipopolysaccharide",
+  "Matrix metalloproteinases",
+  "periodontal pocket",
+  "RANKL",
+  "osteoprotegerin"
+ ],
+ "kind": "chain",
+ "end": "RANKL > OPG: bone loss",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Dysbiotic biofilm",
+   "note": "keystone P. gingivalis"
+  },
+  {
+   "label": "LPS activates immunity",
+   "note": "neutrophils, macrophages"
+  },
+  {
+   "label": "IL-1β, TNF-α, IL-6, PGE2"
+  },
+  {
+   "label": "MMPs degrade collagen",
+   "note": "pocket forms"
+  }
+ ]
+}

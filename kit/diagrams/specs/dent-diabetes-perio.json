@@ -1,0 +1,37 @@
+{
+ "id": "dent-diabetes-perio",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Risk factors for periodontitis",
+ "title": "Diabetes and periodontitis: two ways",
+ "caption": "Periodontal treatment produces a modest reduction in HbA1c.",
+ "alt": "A loop: poor glycaemic control; advanced glycation end products bind RAGE, raising cytokines; worse periodontitis; periodontal inflammation worsens glycaemic control.",
+ "description": [
+  "Poor control.",
+  "AGEs bind RAGE.",
+  "Worse periodontitis.",
+  "Worse control."
+ ],
+ "terms": [
+  "bidirectional",
+  "Advanced glycation end products",
+  "RAGE",
+  "HbA1c"
+ ],
+ "kind": "chain",
+ "end": "Inflammation worsens glycaemic control",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Poor glycaemic control"
+  },
+  {
+   "label": "AGEs bind RAGE",
+   "note": "more cytokines"
+  },
+  {
+   "label": "Worse periodontitis"
+  }
+ ]
+}

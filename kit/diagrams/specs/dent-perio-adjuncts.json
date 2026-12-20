@@ -1,0 +1,92 @@
+{
+ "id": "dent-perio-adjuncts",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Adjuncts to periodontal therapy",
+ "title": "Adjuncts and their place",
+ "caption": "Antibiotics are no substitute for mechanical treatment.",
+ "alt": "Five rows: chlorhexidine mouthwash, short-term, stains; local antimicrobials, small gains; systemic amoxicillin with metronidazole, not routine; host modulation, limited, diabetes and smoking control matter most; lasers and photodynamic therapy, insufficient evidence.",
+ "description": [
+  "Chlorhexidine.",
+  "Local antimicrobials.",
+  "Systemic antibiotics.",
+  "Host modulation.",
+  "Lasers."
+ ],
+ "terms": [
+  "chlorhexidine",
+  "Local antimicrobials",
+  "Systemic antibiotics",
+  "Host modulation",
+  "photodynamic therapy"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Chlorhexidine rinse",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Short-term; stains",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Local antimicrobials",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Small extra gain",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Systemic antibiotics",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Not routine (EFP S3)",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Host modulation",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Best: diabetes, smoking",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Lasers, PDT",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Insufficient evidence",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

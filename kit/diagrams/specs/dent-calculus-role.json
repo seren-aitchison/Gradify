@@ -1,0 +1,34 @@
+{
+ "id": "dent-calculus-role",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Professional mechanical plaque removal",
+ "title": "Why calculus is removed",
+ "caption": "Calculus itself is not directly harmful.",
+ "alt": "A chain: calculus is mineralised plaque; its rough porous surface is always covered by living plaque; cleaning is impossible; so it is removed.",
+ "description": [
+  "Mineralised plaque.",
+  "Covered by plaque.",
+  "Cannot clean."
+ ],
+ "terms": [
+  "Calculus",
+  "mineralised plaque",
+  "rough, porous surface"
+ ],
+ "kind": "chain",
+ "end": "Remove it",
+ "steps": [
+  {
+   "label": "Mineralised plaque"
+  },
+  {
+   "label": "Rough, porous surface",
+   "note": "always plaque-covered"
+  },
+  {
+   "label": "Cleaning impossible"
+  }
+ ]
+}

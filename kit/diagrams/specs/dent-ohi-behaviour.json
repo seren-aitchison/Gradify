@@ -1,0 +1,42 @@
+{
+ "id": "dent-ohi-behaviour",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Oral hygiene instruction and behaviour change",
+ "title": "Instruction that changes behaviour",
+ "caption": "Knowing what to do is not enough.",
+ "alt": "A chain: explore the patient's goals; specific planning of when and where; self-monitoring; feedback with plaque and bleeding scores; review.",
+ "description": [
+  "Goals.",
+  "Planning.",
+  "Self-monitoring.",
+  "Feedback.",
+  "Review."
+ ],
+ "terms": [
+  "motivational interviewing",
+  "specific planning",
+  "self-monitoring",
+  "plaque and bleeding scores"
+ ],
+ "kind": "chain",
+ "end": "Review",
+ "steps": [
+  {
+   "label": "Explore goals",
+   "note": "motivational interviewing"
+  },
+  {
+   "label": "Specific plan",
+   "note": "when, where"
+  },
+  {
+   "label": "Self-monitoring"
+  },
+  {
+   "label": "Feedback",
+   "note": "plaque, bleeding scores"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": "dent-perio-steps",
+ "renderer": "process",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Non-surgical periodontal therapy",
+ "title": "The four steps of periodontal therapy",
+ "caption": "All patients receive step 1; supportive care is for life.",
+ "alt": "A sequence: step 1, behaviour change, risk factors, supragingival PMPR; step 2, subgingival instrumentation; step 3, re-evaluation, then repeat instrumentation or surgery for pockets 6 mm or more; step 4, supportive periodontal care.",
+ "description": [
+  "Step 1.",
+  "Step 2.",
+  "Step 3.",
+  "Step 4."
+ ],
+ "terms": [
+  "Step 1",
+  "Step 2",
+  "Step 3",
+  "Step 4",
+  "supportive periodontal care"
+ ],
+ "kind": "sequence",
+ "end": "Step 4: supportive care for life",
+ "steps": [
+  {
+   "label": "Step 1",
+   "note": "OHI, risk factors, PMPR"
+  },
+  {
+   "label": "Step 2",
+   "note": "subgingival instrumentation"
+  },
+  {
+   "label": "Step 3",
+   "note": "re-evaluate; ≥6 mm: surgery"
+  }
+ ]
+}

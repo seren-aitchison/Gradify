@@ -1,0 +1,55 @@
+{
+ "id": "dent-gingivitis-modifiers",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Gingivitis",
+ "title": "Factors that amplify gingivitis",
+ "caption": "Smoking reduces bleeding and can mask disease.",
+ "alt": "Centre: plaque response. Arms: hormones (puberty, pregnancy); poorly controlled diabetes; smoking; retentive factors; medicines (phenytoin, ciclosporin, calcium channel blockers).",
+ "description": [
+  "Hormones.",
+  "Diabetes.",
+  "Smoking.",
+  "Retentive factors.",
+  "Medicines."
+ ],
+ "terms": [
+  "Modifying factors",
+  "pregnancy",
+  "phenytoin, ciclosporin and calcium channel blockers",
+  "plaque-retentive factors"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Response to plaque"
+ },
+ "arms": [
+  {
+   "label": "Hormones",
+   "note": "puberty, pregnancy",
+   "dir": 0
+  },
+  {
+   "label": "Diabetes",
+   "note": "poorly controlled",
+   "dir": 72
+  },
+  {
+   "label": "Smoking",
+   "note": "masks bleeding",
+   "dir": 144
+  },
+  {
+   "label": "Retentive factors",
+   "note": "overhangs, crowding",
+   "dir": 216
+  },
+  {
+   "label": "Medicines",
+   "note": "enlargement: phenytoin, nifedipine",
+   "dir": 288
+  }
+ ]
+}

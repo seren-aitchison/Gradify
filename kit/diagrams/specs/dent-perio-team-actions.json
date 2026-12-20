@@ -1,0 +1,47 @@
+{
+ "id": "dent-perio-team-actions",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Periodontitis and systemic health",
+ "title": "What the dental team does",
+ "caption": "Good mouth care in frail residents reduces aspiration pneumonia risk.",
+ "alt": "Three boxes: ask about diabetes and cardiovascular disease; very brief advice on shared risks; liaise with medical teams, for example suggesting diabetes screening.",
+ "description": [
+  "Ask.",
+  "Advise.",
+  "Liaise."
+ ],
+ "terms": [
+  "very brief advice",
+  "diabetes screening",
+  "aspiration pneumonia"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Ask",
+   "note": "diabetes, CVD",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Advise",
+   "note": "shared risk factors",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Liaise",
+   "note": "diabetes screening",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "dent-grade-modifiers",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Staging and grading periodontitis",
+ "title": "Grade modifiers",
+ "caption": "Lighter smoking or milder hyperglycaemia moves a case towards grade B.",
+ "alt": "Two rows: smoking 10 or more cigarettes a day, towards grade C; HbA1c 7.0% (53 mmol/mol) or more, towards grade C.",
+ "description": [
+  "Smoking 10+ a day.",
+  "HbA1c 53+."
+ ],
+ "terms": [
+  "10 or more cigarettes a day",
+  "53 mmol/mol"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Smoking ≥10 a day",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Towards grade C",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "HbA1c ≥53 mmol/mol",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Towards grade C",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

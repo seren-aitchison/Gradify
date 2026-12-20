@@ -1,0 +1,55 @@
+{
+ "id": "dent-retentive-factors",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Professional mechanical plaque removal",
+ "title": "Plaque-retentive factors",
+ "caption": "Correcting them is part of step 1 therapy; found, they score BPE code 2.",
+ "alt": "Four boxes: overhanging or deficient margins; open contacts trapping food; poorly designed partial dentures; crowding.",
+ "description": [
+  "Overhangs.",
+  "Open contacts.",
+  "Dentures.",
+  "Crowding."
+ ],
+ "terms": [
+  "Overhanging",
+  "open contacts",
+  "partial dentures",
+  "crowding"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "Overhangs",
+   "note": "deficient margins",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Open contacts",
+   "note": "food trap",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Partial dentures",
+   "note": "poor design",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Crowding",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

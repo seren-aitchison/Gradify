@@ -1,0 +1,51 @@
+{
+ "id": "dent-rankl-opg",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Pathogenesis of periodontitis",
+ "title": "The bone balance",
+ "caption": "Osteoclasts are activated when RANKL wins.",
+ "alt": "Two rows: RANKL drives osteoclast activation and bone loss; OPG is its decoy receptor, protecting bone.",
+ "description": [
+  "RANKL: resorption.",
+  "OPG: decoy."
+ ],
+ "terms": [
+  "RANKL",
+  "osteoprotegerin (OPG)",
+  "osteoclasts"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "RANKL",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Activates osteoclasts",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "OPG (decoy)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Blocks RANKL, protects bone",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

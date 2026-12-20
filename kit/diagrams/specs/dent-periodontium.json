@@ -1,0 +1,49 @@
+{
+ "id": "dent-periodontium",
+ "renderer": "radial",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "The periodontium in health",
+ "title": "The four tissues of the periodontium",
+ "caption": "The junctional epithelium forms the seal around the tooth.",
+ "alt": "Centre: periodontium. Arms: gingiva with the junctional epithelium; periodontal ligament; cementum with Sharpey's fibres; alveolar bone, the lamina dura.",
+ "description": [
+  "Gingiva.",
+  "PDL.",
+  "Cementum.",
+  "Alveolar bone."
+ ],
+ "terms": [
+  "Gingiva",
+  "Periodontal ligament",
+  "Cementum",
+  "Alveolar bone"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Periodontium"
+ },
+ "arms": [
+  {
+   "label": "Gingiva",
+   "note": "junctional epithelium seal",
+   "dir": 45
+  },
+  {
+   "label": "Periodontal ligament",
+   "note": "fibres to bone",
+   "dir": 135
+  },
+  {
+   "label": "Cementum",
+   "note": "Sharpey's fibres",
+   "dir": 225
+  },
+  {
+   "label": "Alveolar bone",
+   "note": "lamina dura",
+   "dir": 315
+  }
+ ]
+}

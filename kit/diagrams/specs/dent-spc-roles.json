@@ -1,0 +1,50 @@
+{
+ "id": "dent-spc-roles",
+ "renderer": "blocks",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Supportive periodontal care",
+ "title": "Who does what",
+ "caption": "Hygienists and therapists work within their scope.",
+ "alt": "Two rows: dentist, responsible for diagnosis and treatment plan; hygienist and therapist, deliver much supportive care.",
+ "description": [
+  "Dentist.",
+  "Hygienist, therapist."
+ ],
+ "terms": [
+  "dental hygienists and therapists",
+  "diagnosis and the treatment plan"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Dentist",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Diagnosis, treatment plan",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hygienist, therapist",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Much of supportive care",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

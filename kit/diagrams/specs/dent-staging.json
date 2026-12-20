@@ -1,0 +1,54 @@
+{
+ "id": "dent-staging",
+ "renderer": "layers",
+ "course": "dentistry",
+ "unit": "u05",
+ "lesson": "Staging and grading periodontitis",
+ "title": "Stage by bone loss at the worst site (BSP)",
+ "caption": "Tooth loss and complexity can raise the stage.",
+ "alt": "From top: stage I, under 15% (or under 2 mm attachment loss); stage II, coronal third (15–33%); stage III, middle third; stage IV, apical third.",
+ "description": [
+  "Stage I.",
+  "Stage II.",
+  "Stage III.",
+  "Stage IV."
+ ],
+ "terms": [
+  "Stage I",
+  "Stage II",
+  "Stage III",
+  "Stage IV",
+  "radiographic bone loss"
+ ],
+ "shape": "stack",
+ "count": 4,
+ "arrowLabel": "",
+ "expect": [
+  "Stage I",
+  "Stage II",
+  "Stage III",
+  "Stage IV"
+ ],
+ "items": [
+  {
+   "label": "Stage I",
+   "detail": "<15% bone loss",
+   "colour": "a1"
+  },
+  {
+   "label": "Stage II",
+   "detail": "coronal third, 15–33%",
+   "colour": "a3"
+  },
+  {
+   "label": "Stage III",
+   "detail": "middle third",
+   "colour": "a4"
+  },
+  {
+   "label": "Stage IV",
+   "detail": "apical third",
+   "colour": "a5"
+  }
+ ]
+}
