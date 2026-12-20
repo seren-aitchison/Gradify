@@ -21,6 +21,7 @@
  ],
  "kind": "chain",
  "end": "bleeding, often into the chest",
+ "endColour": "bad",
  "steps": [
   {
    "label": "Rodenticide"

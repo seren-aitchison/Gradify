@@ -23,6 +23,7 @@
  ],
  "kind": "chain",
  "end": "colic, laminitis",
+ "endColour": "bad",
  "steps": [
   {
    "label": "Large starch meal"

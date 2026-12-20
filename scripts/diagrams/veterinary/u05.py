@@ -28,8 +28,9 @@ def row(lesson, id, title, caption, alt, desc, terms, items, rowH=120):
          blocks=[{"label": l, **({"note": n} if n else {}), "col": i, "row": 0, "colour": c or CS[i % 6]} for i, (l, n, c) in enumerate(items)])
 
 
-def chain(lesson, id, title, caption, alt, desc, terms, steps, end, kind="chain"):
+def chain(lesson, id, title, caption, alt, desc, terms, steps, end, kind="chain", endColour=None):
     B.mk(lesson, id, "process", title, caption, alt, desc, terms=terms, kind=kind, end=end,
+         **({"endColour": endColour} if endColour else {}),
          steps=[{"label": l, **({"note": n} if n else {})} for l, n in steps])
 
 
@@ -124,7 +125,7 @@ chain("u05-04", "vet-fate", "Feline aortic thromboembolism",
       ["Cardiomyopathy.", "Atrial thrombus.", "Embolus.", "Bifurcation.", "Paralysis."],
       ["Feline aortic thromboembolism", "left atrium", "aortic bifurcation", "hindlimb paralysis", "embolus"],
       [("Cardiomyopathy", None), ("Left atrial thrombus", None), ("Embolus", "down the aorta")],
-      "lodges at bifurcation: hindlimb paralysis")
+      "lodges at bifurcation: hindlimb paralysis", endColour="bad")
 
 B.mk("u05-04", "vet-shock-types", "radial", "Three kinds of shock",
      "Pale membranes, slow capillary refill, tachycardia, weak pulse: an emergency.",
@@ -197,7 +198,7 @@ chain("u05-08", "vet-mmvd-path", "Myxomatous mitral valve disease",
       ["Leaflets degenerate.", "Fail to close.", "Regurgitation.", "Left atrium enlarges.", "Pulmonary oedema."],
       ["Myxomatous mitral valve disease", "mitral regurgitation", "left atrium", "ACVIM", "Cavalier King Charles Spaniel"],
       [("Myxomatous leaflets", "Cavaliers"), ("Valve leaks", "murmur"), ("Left atrium enlarges", None)],
-      "left-sided failure: pulmonary oedema")
+      "left-sided failure: pulmonary oedema", endColour="bad")
 
 table("u05-08", "vet-cardiomyopathies", "DCM against HCM",
       "HCM can cause left atrial enlargement and thromboembolism.",
@@ -247,7 +248,7 @@ chain("u05-10", "vet-gdv", "Gastric dilatation and volvulus",
       ["Distends.", "Twists.", "Blood flow cut.", "Shock.", "Necrosis."],
       ["Gastric dilatation and volvulus", "deep-chested", "venous return", "shock", "gastric wall necrosis"],
       [("Gas distension", None), ("Volvulus", "twist"), ("Venous return cut", None), ("Shock", None)],
-      "gastric wall necrosis")
+      "gastric wall necrosis", endColour="bad")
 
 table("u05-10", "vet-colic-types", "Equine colic: three mechanisms",
       "Rolling, pawing, sweating and a high heart rate need urgent attention.",
@@ -271,7 +272,7 @@ chain("u05-11", "vet-shunt-path", "Portosystemic shunt to encephalopathy",
       ["Shunt.", "Ammonia bypasses liver.", "Encephalopathy.", "Urate stones."],
       ["portosystemic shunt", "ammonia", "hepatic encephalopathy", "head pressing", "urate stones"],
       [("Shunt vessel", "bypasses liver"), ("Ammonia not cleared", None), ("Hepatic encephalopathy", "after meals")],
-      "head pressing, seizures; urate stones")
+      "head pressing, seizures; urate stones", endColour="bad")
 
 table("u05-11", "vet-liver-diseases", "Liver diseases by species",
       "The liver regenerates well, but chronic injury leads to fibrosis and cirrhosis.",
@@ -311,7 +312,7 @@ chain("u05-12", "vet-blocked-cat", "A blocked male cat",
       ["Obstruction.", "No urine.", "Hyperkalaemia.", "Fatal."],
       ["Urethral obstruction", "hyperkalaemia", "feline idiopathic cystitis", "FLUTD"],
       [("Urethral obstruction", "male cat"), ("No urine out", None), ("Hyperkalaemia", "heart slows")],
-      "fatal within days: emergency")
+      "fatal within days: emergency", endColour="bad")
 
 # u05-13 Skin
 table("u05-13", "vet-itch-causes", "Causes of itchy skin",

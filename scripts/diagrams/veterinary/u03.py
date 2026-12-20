@@ -28,8 +28,9 @@ def row(lesson, id, title, caption, alt, desc, terms, items, rowH=120):
          blocks=[{"label": l, **({"note": n} if n else {}), "col": i, "row": 0, "colour": c or CS[i % 6]} for i, (l, n, c) in enumerate(items)])
 
 
-def chain(lesson, id, title, caption, alt, desc, terms, steps, end, kind="chain"):
+def chain(lesson, id, title, caption, alt, desc, terms, steps, end, kind="chain", endColour=None):
     B.mk(lesson, id, "process", title, caption, alt, desc, terms=terms, kind=kind, end=end,
+         **({"endColour": endColour} if endColour else {}),
          steps=[{"label": l, **({"note": n} if n else {})} for l, n in steps])
 
 
@@ -443,7 +444,7 @@ chain("u03-16", "vet-freemartin", "How a freemartin forms",
       ["Placentas fuse.", "Male hormones reach her.", "Tract undeveloped.", "Chimera, infertile."],
       ["anastomose", "anti-Müllerian hormone", "freemartins", "chimera", "nine in ten"],
       [("Twin placentas fuse", "vessels anastomose"), ("AMH, testosterone, cells", "from the bull"), ("Ovaries, tract suppressed", None)],
-      "infertile XX/XY chimera (~9 in 10)")
+      "infertile XX/XY chimera (~9 in 10)", endColour="bad")
 
 row("u03-16", "vet-outbreak-clues", "Investigating a cluster of defects",
     "Schmallenberg emerged in 2011, spread by biting midges; bluetongue is notifiable.",

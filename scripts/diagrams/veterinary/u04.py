@@ -28,8 +28,9 @@ def row(lesson, id, title, caption, alt, desc, terms, items, rowH=120):
          blocks=[{"label": l, **({"note": n} if n else {}), "col": i, "row": 0, "colour": c or CS[i % 6]} for i, (l, n, c) in enumerate(items)])
 
 
-def chain(lesson, id, title, caption, alt, desc, terms, steps, end, kind="chain"):
+def chain(lesson, id, title, caption, alt, desc, terms, steps, end, kind="chain", endColour=None):
     B.mk(lesson, id, "process", title, caption, alt, desc, terms=terms, kind=kind, end=end,
+         **({"endColour": endColour} if endColour else {}),
          steps=[{"label": l, **({"note": n} if n else {})} for l, n in steps])
 
 
@@ -159,7 +160,7 @@ chain("u04-05", "vet-frustration", "From thwarted motivation to abnormal behavio
       ["Motivation.", "Prevented.", "Frustration.", "Abnormal behaviour."],
       ["motivated", "frustrated", "barren"],
       [("Strong motivation", "root, dust-bathe, graze"), ("Prevented", "barren environment"), ("Frustration", "physical needs met")],
-      "stereotypies, redirected behaviour")
+      "stereotypies, redirected behaviour", endColour="bad")
 
 # u04-06 Pain
 table("u04-06", "vet-pain-signs", "Pain signs by species",
@@ -418,7 +419,7 @@ chain("u04-17", "vet-sara-path", "How SARA develops",
       ["Starch up, fibre down.", "Less saliva.", "pH falls.", "SARA."],
       ["rapidly fermentable starch", "Effective fibre", "subacute ruminal acidosis", "reduced milk fat"],
       [("Starch ↑, fibre ↓", None), ("Less rumination", "less saliva buffer"), ("Rumen pH ↓", None)],
-      "SARA: low milk fat, lameness")
+      "SARA: low milk fat, lameness", endColour="bad")
 
 table("u04-17", "vet-forage-concentrate", "Forage against concentrates",
       "Dry matter intake limits what a cow can eat.",

@@ -23,6 +23,7 @@
  ],
  "kind": "chain",
  "end": "lodges at bifurcation: hindlimb paralysis",
+ "endColour": "bad",
  "steps": [
   {
    "label": "Cardiomyopathy"

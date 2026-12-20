@@ -23,6 +23,7 @@
  ],
  "kind": "chain",
  "end": "gastric wall necrosis",
+ "endColour": "bad",
  "steps": [
   {
    "label": "Gas distension"

@@ -28,8 +28,9 @@ def row(lesson, id, title, caption, alt, desc, terms, items, rowH=120):
          blocks=[{"label": l, **({"note": n} if n else {}), "col": i, "row": 0, "colour": c or CS[i % 6]} for i, (l, n, c) in enumerate(items)])
 
 
-def chain(lesson, id, title, caption, alt, desc, terms, steps, end, kind="chain"):
+def chain(lesson, id, title, caption, alt, desc, terms, steps, end, kind="chain", endColour=None):
     B.mk(lesson, id, "process", title, caption, alt, desc, terms=terms, kind=kind, end=end,
+         **({"endColour": endColour} if endColour else {}),
          steps=[{"label": l, **({"note": n} if n else {})} for l, n in steps])
 
 
@@ -95,7 +96,7 @@ chain("u07-03", "vet-mdr1", "The MDR1 mutation",
       ["MDR1 mutation.", "No P-glycoprotein.", "Drug enters brain.", "Neurological signs."],
       ["MDR1", "P-glycoprotein", "blood-brain barrier", "macrocyclic lactones", "Collies"],
       [("MDR1 mutation", "Collies, Aussies"), ("No P-glycoprotein", "blood-brain barrier"), ("Ivermectin enters brain", None)],
-      "severe neurological signs")
+      "severe neurological signs", endColour="bad")
 
 chain("u07-03", "vet-permethrin-cat", "A cat given a dog flea product",
       "Suspected permethrin poisoning needs urgent veterinary treatment.",

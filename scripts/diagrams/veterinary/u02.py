@@ -28,8 +28,9 @@ def row(lesson, id, title, caption, alt, desc, terms, items, rowH=120):
          blocks=[{"label": l, **({"note": n} if n else {}), "col": i, "row": 0, "colour": c or CS[i % 6]} for i, (l, n, c) in enumerate(items)])
 
 
-def chain(lesson, id, title, caption, alt, desc, terms, steps, end, kind="chain"):
+def chain(lesson, id, title, caption, alt, desc, terms, steps, end, kind="chain", endColour=None):
     B.mk(lesson, id, "process", title, caption, alt, desc, terms=terms, kind=kind, end=end,
+         **({"endColour": endColour} if endColour else {}),
          steps=[{"label": l, **({"note": n} if n else {})} for l, n in steps])
 
 
@@ -226,7 +227,7 @@ chain("u02-07", "vet-rodenticide", "Why rodenticide bleeding is delayed",
       ["Vitamin K recycling blocked.", "II, VII, IX, X not made active.", "Stores run out.", "Bleeding."],
       ["Anticoagulant rodenticides", "vitamin K", "II, VII, IX and X", "a few days"],
       [("Rodenticide", None), ("Vitamin K recycling blocked", None), ("Factors II, VII, IX, X", "not activated"), ("Existing factors run out", "a few days")],
-      "bleeding, often into the chest")
+      "bleeding, often into the chest", endColour="bad")
 
 table("u02-07", "vet-blood-groups", "Blood groups that matter",
       "Every cat must be typed before transfusion.",
@@ -331,7 +332,7 @@ chain("u02-11", "vet-starch-overload", "Starch overload in the horse",
       ["Overflow.", "Lactic acid.", "pH falls, endotoxin.", "Leaky gut.", "Laminitis."],
       ["starch", "lactic acid", "endotoxin", "laminitis", "colic"],
       [("Large starch meal", None), ("Hindgut overflow", None), ("Lactic acid", "pH falls"), ("Endotoxin", "leaky gut wall")],
-      "colic, laminitis")
+      "colic, laminitis", endColour="bad")
 
 # u02-12 Thermoregulation
 row("u02-12", "vet-heat-routes", "Four ways to exchange heat",

@@ -22,6 +22,7 @@
  ],
  "kind": "chain",
  "end": "severe neurological signs",
+ "endColour": "bad",
  "steps": [
   {
    "label": "MDR1 mutation",

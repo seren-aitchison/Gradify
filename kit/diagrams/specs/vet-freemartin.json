@@ -22,6 +22,7 @@
  ],
  "kind": "chain",
  "end": "infertile XX/XY chimera (~9 in 10)",
+ "endColour": "bad",
  "steps": [
   {
    "label": "Twin placentas fuse",

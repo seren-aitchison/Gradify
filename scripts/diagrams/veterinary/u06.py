@@ -28,8 +28,9 @@ def row(lesson, id, title, caption, alt, desc, terms, items, rowH=120):
          blocks=[{"label": l, **({"note": n} if n else {}), "col": i, "row": 0, "colour": c or CS[i % 6]} for i, (l, n, c) in enumerate(items)])
 
 
-def chain(lesson, id, title, caption, alt, desc, terms, steps, end, kind="chain"):
+def chain(lesson, id, title, caption, alt, desc, terms, steps, end, kind="chain", endColour=None):
     B.mk(lesson, id, "process", title, caption, alt, desc, terms=terms, kind=kind, end=end,
+         **({"endColour": endColour} if endColour else {}),
          steps=[{"label": l, **({"note": n} if n else {})} for l, n in steps])
 
 
@@ -109,7 +110,7 @@ chain("u06-03", "vet-prion-path", "How prions cause disease",
       ["Misfolded PrP.", "Converts normal PrP.", "Accumulates.", "Spongiform brain."],
       ["Prions", "prion protein", "spongiform", "scrapie", "variant Creutzfeldt-Jakob disease"],
       [("Misfolded PrP", "no nucleic acid"), ("Converts normal PrP", None), ("Accumulates in brain", None)],
-      "spongiform vacuoles: BSE, scrapie")
+      "spongiform vacuoles: BSE, scrapie", endColour="bad")
 
 # u06-04 AMR
 B.reuse("u06-04", "bio-resistance-selection", "Treatment kills susceptible bacteria and the resistant survivors multiply.")

@@ -23,6 +23,7 @@
  ],
  "kind": "chain",
  "end": "left-sided failure: pulmonary oedema",
+ "endColour": "bad",
  "steps": [
   {
    "label": "Myxomatous leaflets",

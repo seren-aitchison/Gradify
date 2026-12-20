@@ -22,6 +22,7 @@
  ],
  "kind": "chain",
  "end": "spongiform vacuoles: BSE, scrapie",
+ "endColour": "bad",
  "steps": [
   {
    "label": "Misfolded PrP",

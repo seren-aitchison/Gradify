@@ -21,6 +21,7 @@
  ],
  "kind": "chain",
  "end": "fatal within days: emergency",
+ "endColour": "bad",
  "steps": [
   {
    "label": "Urethral obstruction",

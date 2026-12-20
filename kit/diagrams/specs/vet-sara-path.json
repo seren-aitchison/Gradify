@@ -21,6 +21,7 @@
  ],
  "kind": "chain",
  "end": "SARA: low milk fat, lameness",
+ "endColour": "bad",
  "steps": [
   {
    "label": "Starch ↑, fibre ↓"
