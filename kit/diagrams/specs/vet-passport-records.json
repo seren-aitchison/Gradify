@@ -1,0 +1,64 @@
+{
+ "id": "vet-passport-records",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Equine passports and medicines records",
+ "title": "Recording medicines",
+ "caption": "Competition horses must also meet FEI or BHA rules.",
+ "alt": "Three rows: food-chain horses, record product, date and withdrawal in the passport medicines section; no passport available, treat as food-producing; clinical, passport and practice records must all match.",
+ "description": [
+  "Record in passport.",
+  "No passport: food-producing.",
+  "Records match."
+ ],
+ "terms": [
+  "passport medicines section",
+  "withdrawal period",
+  "food-producing"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Food-chain horse",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Product, date, withdrawal in passport",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "No passport",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Treat as food-producing",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "All records",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Must match",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "vet-soft-tissue-lameness",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Common causes of lameness",
+ "title": "Joints, tendons and ligaments",
+ "caption": "Re-injury is common if horses return to work too soon.",
+ "alt": "Four rows: bone spavin, osteoarthritis of distal tarsal joints, hind stiffness; SDFT injury, racehorses and eventers, swelling behind the cannon; suspensory desmitis, dressage horses; palmar foot pain including navicular syndrome, best imaged by MRI.",
+ "description": [
+  "Spavin.",
+  "SDFT.",
+  "Suspensory.",
+  "Palmar foot pain."
+ ],
+ "terms": [
+  "bone spavin",
+  "Superficial digital flexor tendon",
+  "Suspensory ligament desmitis",
+  "navicular syndrome"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Bone spavin",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hock OA; hind stiffness",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "SDFT injury",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Racehorses, eventers",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Suspensory desmitis",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Dressage horses",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Palmar foot pain",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Navicular; MRI best",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

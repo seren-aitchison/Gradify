@@ -1,0 +1,64 @@
+{
+ "id": "vet-aaep",
+ "renderer": "layers",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Lameness diagnosis in the horse",
+ "title": "The AAEP lameness scale",
+ "caption": "Recording the grade lets responses to blocks be measured.",
+ "alt": "Six grades from 0, sound, to 5, non-weight-bearing. 1: difficult to see, inconsistent. 2: hard to see at walk or straight trot but consistent in some circumstances. 3: consistently visible at the trot. 4: obvious at the walk. 5: minimal or no weight bearing.",
+ "description": [
+  "0 sound.",
+  "1 inconsistent.",
+  "3 visible at trot.",
+  "5 non-weight-bearing."
+ ],
+ "terms": [
+  "AAEP scale",
+  "non-weight-bearing",
+  "consistently visible at the trot"
+ ],
+ "shape": "stack",
+ "count": 6,
+ "arrowLabel": "higher grade = more lame",
+ "expect": [
+  "5",
+  "4",
+  "3",
+  "2",
+  "1",
+  "0"
+ ],
+ "items": [
+  {
+   "label": "5",
+   "detail": "non-weight-bearing: urgent",
+   "colour": "a1"
+  },
+  {
+   "label": "4",
+   "detail": "obvious at the walk",
+   "colour": "a3"
+  },
+  {
+   "label": "3",
+   "detail": "consistently visible at trot",
+   "colour": "a4"
+  },
+  {
+   "label": "2",
+   "detail": "consistent only in some conditions",
+   "colour": "a5"
+  },
+  {
+   "label": "1",
+   "detail": "difficult to see, inconsistent",
+   "colour": "a2"
+  },
+  {
+   "label": "0",
+   "detail": "sound",
+   "colour": "muted"
+  }
+ ]
+}

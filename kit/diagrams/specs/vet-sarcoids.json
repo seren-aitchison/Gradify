@@ -1,0 +1,77 @@
+{
+ "id": "vet-sarcoids",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Equine skin disease",
+ "title": "Sarcoids",
+ "caption": "Interference such as partial removal can make sarcoids worse.",
+ "alt": "Three rows. Cause: linked to bovine papillomavirus. Types: occult, verrucose, nodular, fibroblastic, mixed. Behaviour: face, groin and girth; rarely spread internally but locally aggressive and recur. Treatment by a vet: laser, topical, radiotherapy.",
+ "description": [
+  "Papillomavirus.",
+  "Five types.",
+  "Locally aggressive."
+ ],
+ "terms": [
+  "Sarcoids",
+  "bovine papillomavirus",
+  "fibroblastic",
+  "locally aggressive"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cause",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Bovine papillomavirus",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Types",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Occult, verrucose, nodular, fibroblastic",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Behaviour",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Locally aggressive; recur",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Treatment",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Laser, topical, radiotherapy",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

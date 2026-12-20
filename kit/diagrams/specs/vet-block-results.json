@@ -1,0 +1,78 @@
+{
+ "id": "vet-block-results",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Diagnostic analgesia",
+ "title": "Reading a block",
+ "caption": "Results guide imaging: radiography, ultrasound, MRI or scintigraphy.",
+ "alt": "Four rows: complete improvement localises pain to the region; partial improvement suggests several sources or an incomplete block; diffusion upward can mislead; no improvement can mean mechanical lameness.",
+ "description": [
+  "Complete.",
+  "Partial.",
+  "Diffusion.",
+  "None."
+ ],
+ "terms": [
+  "Complete improvement",
+  "Partial improvement",
+  "diffuse",
+  "mechanical lameness"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Complete",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pain is in the blocked region",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Partial",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Several sources or incomplete",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Diffusion upward",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Can mislead",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "No change",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Maybe mechanical",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

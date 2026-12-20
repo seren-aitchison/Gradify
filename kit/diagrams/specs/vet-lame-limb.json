@@ -1,0 +1,52 @@
+{
+ "id": "vet-lame-limb",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Lameness diagnosis in the horse",
+ "title": "Which leg is lame?",
+ "caption": "Lameness from foot pain often worsens on hard ground and circles.",
+ "alt": "Two rows. Forelimb: the head rises when the lame leg lands and drops when the sound leg lands, down on sound. Hind limb: the pelvis on the lame side rises more (hip hike) or moves more.",
+ "description": [
+  "Forelimb: down on sound.",
+  "Hind limb: hip hike."
+ ],
+ "terms": [
+  "forelimb lameness",
+  "down on sound",
+  "hind limb lameness",
+  "hip hike"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Forelimb",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Head drops as sound leg lands",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Hind limb",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lame-side hip hikes higher",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

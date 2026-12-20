@@ -1,0 +1,79 @@
+{
+ "id": "vet-equine-skin-parasites",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Equine skin disease",
+ "title": "Infections and parasites of horse skin",
+ "caption": "Ringworm spreads on tack and is zoonotic.",
+ "alt": "Four rows: ringworm (Trichophyton equinum), circular hair loss; lice (Bovicola equi), itch and scurf in winter; chorioptic mange, leg stamping, itchy feathers; photosensitisation of white skin from plants or liver disease such as ragwort poisoning.",
+ "description": [
+  "Ringworm.",
+  "Lice.",
+  "Chorioptes.",
+  "Photosensitisation."
+ ],
+ "terms": [
+  "Ringworm",
+  "Lice",
+  "Chorioptic mange",
+  "Photosensitisation",
+  "ragwort"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Ringworm",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Circles of hair loss; zoonotic",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lice",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Winter itch, scurf",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Chorioptic mange",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Leg stamping, feathers",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Photosensitisation",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "White skin; plants, liver",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

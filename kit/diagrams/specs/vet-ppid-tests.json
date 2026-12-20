@@ -1,0 +1,78 @@
+{
+ "id": "vet-ppid-tests",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Pituitary pars intermedia dysfunction",
+ "title": "Diagnosing and managing PPID",
+ "caption": "ACTH rises naturally in autumn, so seasonal reference ranges are used.",
+ "alt": "Four rows: basal ACTH with seasonal reference ranges; TRH stimulation test for early cases; insulin testing for laminitis risk; dopamine agonist prescribed by the vet controls but does not cure, with periodic retesting.",
+ "description": [
+  "Basal ACTH.",
+  "TRH test.",
+  "Insulin.",
+  "Dopamine agonist."
+ ],
+ "terms": [
+  "basal ACTH",
+  "seasonal reference ranges",
+  "TRH stimulation test",
+  "dopamine agonist"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Basal ACTH",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Seasonal reference ranges",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "TRH stimulation",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Detects early cases",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Insulin",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Laminitis risk",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Dopamine agonist",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Controls, not cures; retest",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "vet-colic-refer",
+ "renderer": "decision-tree",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Colic",
+ "title": "Medical or refer?",
+ "caption": "Delay reduces survival: refer critical cases early.",
+ "alt": "Is pain controlled by pain relief? If no, refer to a surgical hospital. Is the heart rate settling, with good membrane colour and no nasogastric reflux? If no, refer. If yes to both, continue medical treatment with close monitoring.",
+ "description": [
+  "Uncontrolled pain: refer.",
+  "High heart rate, poor membranes or reflux: refer.",
+  "Else medical, monitor."
+ ],
+ "terms": [
+  "early referral",
+  "nasogastric reflux",
+  "pain relief"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Pain controlled by pain relief?",
+   "yes": "b",
+   "no": "x1"
+  },
+  "x1": {
+   "outcome": "Refer to surgical hospital",
+   "tone": "bad"
+  },
+  "b": {
+   "q": "Heart rate settling, good membranes, no reflux?",
+   "yes": "ok",
+   "no": "x2"
+  },
+  "x2": {
+   "outcome": "Refer to surgical hospital",
+   "tone": "bad"
+  },
+  "ok": {
+   "outcome": "Medical treatment, monitor closely",
+   "tone": "good"
+  }
+ }
+}

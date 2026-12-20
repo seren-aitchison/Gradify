@@ -1,0 +1,42 @@
+{
+ "id": "vet-ems",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Laminitis and equine metabolic syndrome",
+ "title": "Equine metabolic syndrome",
+ "caption": "Insulin dysregulation is tested with the oral sugar test or fasting insulin.",
+ "alt": "A centre, EMS, with three arms: insulin dysregulation; obesity or regional adiposity such as a cresty neck; laminitis risk. Management: weight loss, exercise when sound, restricted grazing, low-sugar low-starch diet.",
+ "description": [
+  "Insulin dysregulation.",
+  "Obesity, cresty neck.",
+  "Laminitis risk."
+ ],
+ "terms": [
+  "Equine metabolic syndrome",
+  "insulin dysregulation",
+  "regional adiposity",
+  "oral sugar test"
+ ],
+ "count": 4,
+ "inward": true,
+ "centre": {
+  "label": "EMS"
+ },
+ "arms": [
+  {
+   "label": "Insulin dysregulation",
+   "note": "oral sugar test",
+   "dir": 0
+  },
+  {
+   "label": "Obesity",
+   "note": "cresty neck",
+   "dir": 120
+  },
+  {
+   "label": "Laminitis risk",
+   "dir": 240
+  }
+ ]
+}

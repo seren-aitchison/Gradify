@@ -8,6 +8,7 @@ O: Explain the clinical assessment of a colicking horse
 O: Identify signs that indicate a critical case needing urgent referral
 H: Causes
 P: **Colic** is a sign, not a diagnosis: it means **abdominal pain**, usually from the gut. The horse's long, mobile intestine, small stomach that cannot vomit and large **hindgut** make it prone to problems. **Spasmodic colic** (gut spasm) and **gas colic** are common and usually respond to medical treatment. **Impactions**, often of the **pelvic flexure** of the large colon, follow reduced water intake, poor teeth or a sudden change to stabling. **Displacements** of the large colon may be medical or surgical. **Strangulating lesions**, such as a **pedunculated lipoma** in older horses or **epiploic foramen entrapment**, cut off blood supply and are fatal without surgery. Risk factors include changes in diet, management and exercise, and dental disease.
+D: vet-colic-types
 H: Assessment
 - Signs: pawing, rolling, flank watching, sweating, lying down and not eating.
 - **Heart rate** is a key indicator: a persistently high rate suggests a severe problem.
@@ -15,12 +16,15 @@ H: Assessment
 - Gut sounds, rectal temperature and the amount of faeces are noted.
 - **Rectal examination** and **nasogastric intubation** check for distended gut and reflux.
 - **Abdominal ultrasound** and **abdominocentesis** (peritoneal fluid) add information.
+D: vet-colic-exam
 H: Critical cases and owner advice
 - Signs of a critical case include severe or persistent pain despite pain relief, a high heart rate, poor membrane colour and **nasogastric reflux**.
 - Critical cases need **early referral** to a surgical hospital; delay reduces survival.
 - The **REACT** campaign teaches owners to recognise early colic signs and call the vet.
 - Owners should call a vet immediately for any horse showing colic signs, and keep themselves safe.
 - Remove feed, and walk the horse gently only if safe; do not give any medicine without veterinary advice.
+D: vet-colic-refer
+D: vet-colic-owner
 X: Deciding to refer.
 > A 20-year-old pony has colic and has not responded to pain relief given an hour ago.
 > The heart rate has risen, the membranes are dark and there is reflux on nasogastric intubation.
@@ -54,18 +58,22 @@ O: Identify important infectious respiratory diseases of horses
 O: Recognise common upper airway disorders
 H: Equine asthma
 P: **Equine asthma** is lower airway inflammation caused by inhaled **dust**, **moulds** and **endotoxins**, mostly from **hay and straw**. **Mild to moderate asthma** (formerly inflammatory airway disease) affects horses of any age and causes poor performance, occasional cough and mucus in the trachea. **Severe asthma** (formerly recurrent airway obstruction, or **heaves**) affects older horses, causing laboured breathing at rest with a **heave line** from use of the abdominal muscles. Diagnosis uses clinical signs, **endoscopy** and **bronchoalveolar lavage (BAL)** cytology. The most important treatment is **environmental management**: turnout, soaked or steamed hay or haylage, dust-free bedding and good ventilation. Medicines prescribed by the vet control inflammation and open the airways.
+D: vet-equine-asthma
+D: vet-asthma-environment
 H: Infectious disease
 - **Equine influenza**: fever, harsh cough and rapid spread; vaccination reduces disease.
 - **Equine herpesvirus-1 and 4**: fever and nasal discharge; EHV-1 can cause abortion and neurological disease.
 - **Strangles** (*Streptococcus equi*): fever, nasal discharge and lymph node abscesses.
 - Carriers of strangles harbour bacteria in the **guttural pouches**, so screening matters.
 - New arrivals should be **isolated** and monitored, following HBLB Codes of Practice.
+D: vet-equine-infections
 H: Upper airway disorders
 - **Recurrent laryngeal neuropathy** (roaring) paralyses the left side of the larynx, causing noise at exercise.
 - **Dorsal displacement of the soft palate** causes gurgling and sudden loss of performance.
 - **Overground endoscopy** during exercise helps diagnose dynamic disorders.
 - Surgery can improve some conditions, such as a laryngoplasty for roaring.
 - A horse struggling to breathe at rest needs a vet urgently.
+D: vet-upper-airway
 X: A coughing older horse.
 > A 16-year-old horse coughs when fed hay and breathes hard at rest every winter.
 > The vet sees a heave line and finds excess mucus on endoscopy.
@@ -99,6 +107,8 @@ O: Describe the HBLB Codes of Practice for important infections
 O: Apply biosecurity measures on a yard
 H: Notifiable diseases
 P: A **notifiable disease** must be reported to the **Animal and Plant Health Agency (APHA)** as soon as it is suspected, even if the vet is not sure. Notifiable equine diseases in Great Britain include **equine infectious anaemia (EIA)**, **glanders**, **African horse sickness**, **dourine**, **equine viral arteritis (EVA)** in certain cases, **contagious equine metritis (CEM)**, **West Nile virus**, **equine viral encephalomyelitis**, **anthrax** and **rabies**. Several are absent from the UK, so cases are most likely in **imported horses**. EIA is a lifelong viral infection spread by biting flies and needles, diagnosed by the **Coggins** test. CEM is a venereal bacterial infection caused by *Taylorella equigenitalis*, controlled by swabbing breeding animals.
+D: vet-notifiable
+D: vet-notifiable-equine
 H: HBLB Codes of Practice
 - The **Horserace Betting Levy Board** publishes Codes of Practice for CEM, EVA, EHV, EIA, strangles and other diseases.
 - The codes recommend **swabbing** of mares and stallions for CEM before the breeding season.
@@ -111,6 +121,7 @@ H: Biosecurity on a yard
 - Use separate equipment, buckets and staff for isolated horses.
 - Use a **traffic-light system** to group horses as infected, in contact and not exposed.
 - Communicate openly with owners and neighbouring yards.
+D: vet-traffic-light
 X: A suspected notifiable disease.
 > A horse recently imported from Europe has fever, weight loss and anaemia.
 > The vet suspects equine infectious anaemia.
@@ -144,6 +155,8 @@ O: Explain equine metabolic syndrome and insulin dysregulation
 O: Apply emergency and long-term management to a laminitic horse
 H: What laminitis is
 P: **Laminitis** is failure of the **laminae** that attach the **pedal bone** (distal phalanx) to the inner hoof wall. In severe cases the pedal bone **rotates** or **sinks** within the hoof. There are three main types. **Endocrinopathic laminitis**, linked to **insulin dysregulation** from **equine metabolic syndrome (EMS)** or **PPID**, is the most common, causing most cases seen in UK practice. **Sepsis-associated laminitis** follows severe systemic illness, such as colitis or a retained placenta. **Supporting limb laminitis** occurs in the opposite limb when a horse cannot bear weight on an injured leg. High blood **insulin** appears to damage the laminae directly.
+D: vet-laminitis-types
+D: vet-laminitis-path
 H: Signs and emergency care
 - Lameness, often in both forelimbs, with a **leaning-back stance** to take weight onto the heels.
 - Reluctance to walk, especially on hard ground or turning.
@@ -151,6 +164,7 @@ H: Signs and emergency care
 - Laminitis is a **welfare emergency**: call a vet straight away.
 - Remove the horse from grass, confine it on deep, soft bedding and support the feet.
 - Radiographs assess pedal bone position and guide farriery.
+D: vet-laminitis-signs
 H: EMS and prevention
 - **Equine metabolic syndrome** combines insulin dysregulation, **obesity** or **regional adiposity** (such as a cresty neck) and laminitis risk.
 - Native ponies and some breeds are predisposed.
@@ -158,6 +172,7 @@ H: EMS and prevention
 - Management is **weight loss**, exercise when sound, restricted grazing and a low-sugar, low-starch diet.
 - Body condition and cresty neck scoring help owners track progress.
 - Horses with PPID should be tested and treated, because PPID also causes laminitis.
+D: vet-ems
 X: A laminitic pony in spring.
 > An overweight native pony on spring grass is reluctant to walk and leans back on its heels.
 > The vet finds strong digital pulses and diagnoses laminitis.
@@ -192,6 +207,7 @@ O: Recognise the clinical signs of PPID
 O: Describe the diagnosis and long-term management of PPID
 H: What PPID is
 P: **Pituitary pars intermedia dysfunction (PPID)** is a slowly progressive disease of older horses, usually over **15 years** old. It is caused by **degeneration of dopaminergic neurons** in the hypothalamus that normally inhibit the **pars intermedia** of the pituitary gland. Without this inhibition, the pars intermedia enlarges and produces too much **adrenocorticotropic hormone (ACTH)** and other hormones. PPID is very common, affecting a large proportion of horses over 15. It increases the risk of **laminitis**, infections and poor body condition, so early diagnosis improves welfare.
+D: vet-ppid
 H: Signs
 - **Hypertrichosis**: a long, curly coat that fails to shed normally, often the most recognised sign.
 - **Muscle loss** along the topline and a pot belly.
@@ -199,6 +215,7 @@ H: Signs
 - Increased thirst and urination, abnormal sweating and lethargy.
 - Recurrent infections such as foot abscesses, skin infections and dental disease.
 - Early signs are subtle, such as delayed coat shedding and reduced performance.
+D: vet-ppid-signs
 H: Diagnosis and management
 - Diagnosis uses a **basal ACTH** blood test interpreted with **seasonal reference ranges**, as ACTH rises naturally in autumn.
 - A **TRH stimulation test** can detect early cases.
@@ -206,6 +223,7 @@ H: Diagnosis and management
 - Treatment with a **dopamine agonist** prescribed by the vet controls the disease but does not cure it.
 - Management also includes clipping, dental and farriery care, parasite control and weight management.
 - Horses are retested periodically to check control.
+D: vet-ppid-tests
 X: An older pony with a long coat.
 > A 22-year-old pony still has a thick, curly coat in late spring and has lost topline muscle.
 > It has had two foot abscesses this year.
@@ -239,12 +257,15 @@ O: Explain the causes of environmental and parasitic skin disease
 O: Describe the diagnosis and management of sarcoids
 H: Environmental and allergic disease
 P: **Insect bite hypersensitivity (sweet itch)** is an allergic reaction to the saliva of **Culicoides** biting midges, causing intense itching of the **mane, tail and belly** in spring and summer. It is managed by avoiding midges: fly rugs, stabling at dawn and dusk, fans and repellents. **Pastern dermatitis (mud fever)** is a scabby inflammation of the lower legs, often in horses with white legs and feathers kept in wet, muddy conditions; it has many causes, including bacteria, mites and photosensitisation. **Rain scald**, caused by the bacterium *Dermatophilus congolensis*, causes crusts with tufts of hair along the back after prolonged wet weather. Keeping skin dry and clean is key to both.
+D: vet-equine-skin-env
+D: vet-midge-avoid
 H: Infections and parasites
 - **Ringworm** (*Trichophyton equinum*) causes circular hair loss, spreads on tack and is **zoonotic**.
 - **Lice** (*Bovicola equi*) cause itching and a scurfy coat in winter.
 - **Chorioptic mange** (*Chorioptes*) causes leg stamping and itchy feathered legs.
 - **Photosensitisation** of white skin can be caused by plants or **liver disease**, such as ragwort poisoning.
 - Diagnosis uses skin scrapes, hair plucks, cytology, culture and biopsy.
+D: vet-equine-skin-parasites
 H: Sarcoids
 - **Sarcoids** are the most common skin tumours of horses and are linked to **bovine papillomavirus**.
 - Types include occult, verrucose, nodular, fibroblastic and mixed.
@@ -253,6 +274,7 @@ H: Sarcoids
 - Interference, such as biopsy or partial removal, can make them worse, so they should be assessed by a vet.
 - Treatments include laser removal, topical treatment by a vet and radiotherapy.
 - **Melanomas** are common in grey horses, often around the tail and anus.
+D: vet-sarcoids
 X: A horse with itchy mane and tail.
 > A cob rubs its mane and tail raw every summer.
 > Signs ease in winter and are worst when the horse is turned out at dusk.
@@ -286,18 +308,21 @@ O: Recognise forelimb and hind limb lameness at the trot
 O: Grade lameness and decide on further tests
 H: The examination
 P: A **lameness examination** starts with the **history**, including onset, duration, work and shoeing. The vet observes the horse at rest for **conformation**, posture, muscle symmetry and swellings, then **palpates** each limb for heat, swelling, pain and **digital pulses**, and uses **hoof testers** on the feet. The horse is then trotted in hand in a straight line on a **firm, level surface**, and often **lunged** in both directions on hard and soft ground. **Flexion tests** hold a joint flexed and then trot the horse away to see whether lameness worsens. Findings then guide **diagnostic analgesia** and imaging.
+D: vet-lameness-exam
 H: Recognising the lame limb
 - In **forelimb lameness**, the head rises when the lame leg lands and drops when the sound leg lands: **down on sound**.
 - In **hind limb lameness**, the pelvis on the lame side rises more, a **hip hike**, or shows greater movement.
 - Lameness from foot pain often worsens on hard ground and on circles.
 - Some horses are lame on more than one limb.
 - **Objective gait analysis** with inertial sensors helps measure subtle lameness.
+D: vet-lame-limb
 H: Grading
 - The **AAEP scale** grades lameness from **0** (sound) to **5** (non-weight-bearing).
 - Grade 1 is difficult to see and inconsistent; grade 3 is consistently visible at the trot.
 - A horse that will not bear weight needs urgent veterinary attention, as fractures and sepsis are possible.
 - Recording the grade allows response to treatment or nerve blocks to be measured.
 - Lameness is a sign of pain and a welfare issue.
+D: vet-aaep
 X: Finding the lame leg.
 > A riding horse is reported as uneven.
 > When trotted in a straight line, the head drops each time the left fore lands.
@@ -331,6 +356,8 @@ O: Explain the systematic order of nerve blocks
 O: Evaluate the results and limitations of diagnostic analgesia
 H: Principles
 P: **Diagnostic analgesia** temporarily blocks pain in a region of the limb with **local anaesthetic**. If the lameness improves after a block, the source of pain lies within the region that was numbed. **Perineural analgesia** blocks nerves at specific sites, such as the **palmar digital nerve block** for the back of the foot and the **abaxial sesamoid block** for the whole foot and pastern. **Intrasynovial analgesia** places anaesthetic into a joint, tendon sheath or bursa, such as the **distal interphalangeal joint** or **navicular bursa**. Blocks are usually performed from **distal to proximal**, starting at the foot and moving up the limb, so that each block narrows the region. The response is assessed after a set time by trotting the horse again.
+D: vet-block-sequence
+D: vet-block-types
 H: Safety and technique
 - **Aseptic preparation** of the skin is essential, especially for joint injections, to avoid **synovial sepsis**.
 - The horse may be restrained or sedated, and handlers stay safe from kicks.
@@ -343,6 +370,7 @@ H: Interpreting results
 - Local anaesthetic can **diffuse** proximally and block areas above the intended site, causing false conclusions.
 - Some lameness is not improved by blocks, for example mechanical lameness.
 - Results guide **imaging**, such as radiography, ultrasound, MRI or scintigraphy.
+D: vet-block-results
 X: Localising foot pain.
 > A horse is grade 3 out of 5 lame on the left fore.
 > After a palmar digital nerve block, the lameness improves to grade 1.
@@ -376,18 +404,21 @@ O: Explain common joint, tendon and ligament injuries
 O: Recognise developmental orthopaedic disease in young horses
 H: Foot lameness
 P: Most equine lameness originates in the **foot**. A **subsolar abscess** is the commonest cause of sudden, severe lameness: bacteria enter through a crack or the white line, pus builds up under the sole, and the horse may be almost non-weight-bearing with a strong digital pulse. It is treated by the vet or farrier opening a drainage hole, poulticing and checking **tetanus** vaccination. **Palmar foot pain**, including **navicular syndrome**, causes chronic, often bilateral forelimb lameness, worse on hard ground and circles, and involves the navicular bone, deep digital flexor tendon, navicular bursa and ligaments. **MRI** is the best imaging for palmar foot pain. Poor **hoof balance** and conformation contribute to many foot problems.
+D: vet-foot-abscess
 H: Joints, tendons and ligaments
 - **Osteoarthritis** of the distal tarsal joints (**bone spavin**) is a common cause of hind limb stiffness.
 - **Superficial digital flexor tendon (SDFT) injury** is common in racehorses and eventers, causing swelling at the back of the cannon.
 - **Suspensory ligament desmitis** affects both fore and hind limbs, especially in dressage horses.
 - Tendon injuries are assessed with **ultrasound** and need long, controlled rehabilitation.
 - Re-injury is common if horses return to work too soon.
+D: vet-soft-tissue-lameness
 H: Developmental orthopaedic disease
 - **Osteochondrosis (OCD)** is abnormal cartilage development, causing fragments and joint swelling in young horses.
 - Common sites include the stifle, hock and fetlock.
 - Causes include genetics, rapid growth, diet and exercise.
 - **Angular limb deformities** in foals are deviations of the limb, often corrected if treated early.
 - Many OCD lesions are treated by **arthroscopic** removal.
+D: vet-dod
 X: A horse suddenly very lame.
 > A horse is suddenly almost unable to bear weight on its right fore after wet weather.
 > The vet finds a strong digital pulse and pain on hoof testers over the toe.
@@ -421,6 +452,7 @@ O: Explain how synovial sepsis is diagnosed
 O: Recognise when a wound needs emergency treatment
 H: Wound assessment
 P: Horses frequently suffer **lacerations**, **puncture wounds** and kicks. The vet assesses the wound's **location**, depth, contamination and whether it involves **synovial structures** (joints, tendon sheaths and bursae), bone or tendons. Wounds on the lower limb heal slowly, are prone to **exuberant granulation tissue** (proud flesh) and may need bandaging. Fresh, clean wounds may be sutured (**primary closure**), while contaminated wounds heal by **second intention**. Small puncture wounds can look harmless but may enter a joint or tendon sheath, so **any wound near a synovial structure** must be assessed by a vet promptly.
+D: vet-wound-synovial
 H: Synovial sepsis
 - **Synovial sepsis** is infection of a joint, tendon sheath or bursa.
 - It causes severe lameness that worsens over hours, with swelling and heat.
@@ -428,6 +460,7 @@ H: Synovial sepsis
 - Injecting sterile fluid at a distant site and seeing it leak from the wound shows the wound communicates with the structure.
 - Ultrasound and radiographs help assess damage.
 - Treatment is urgent **lavage** of the structure, often under general anaesthesia, with antimicrobials chosen by the vet.
+D: vet-synovial-sepsis
 H: First aid and escalation
 - Keep the owner and horse safe, and call a vet promptly for any wound near a joint or tendon sheath.
 - Control bleeding with firm pressure and a clean dressing.
@@ -435,6 +468,7 @@ H: First aid and escalation
 - Clean superficial dirt with clean water, and keep the horse still.
 - Check **tetanus** vaccination status for every wound.
 - Early treatment of synovial sepsis greatly improves the chance of return to work.
+D: vet-wound-firstaid
 X: A small wound near the fetlock.
 > A horse has a small puncture wound over the fetlock after catching it on wire.
 > It is only mildly lame at first, but much lamer a few hours later.
@@ -467,18 +501,21 @@ O: Recognise the main complications of castration
 O: Explain the diagnosis and management of cryptorchidism
 H: Techniques and law
 P: **Castration** removes both testes to stop breeding and reduce stallion behaviour. In the UK it must be performed with **anaesthesia** and is an act of veterinary surgery, so it is done by a **vet**. It can be done **standing** under sedation and local anaesthesia, or under **general anaesthesia**, which allows better asepsis and visibility. In an **open** castration the vaginal tunic is opened; in a **closed** castration the tunic is left intact and ligated, reducing the risk of herniation; a **semi-closed** technique combines both. An **emasculator** crushes and cuts the spermatic cord to control bleeding. Wounds are usually left open to drain, and the horse needs **tetanus** cover and gentle exercise afterwards.
+D: vet-castration-tech
 H: Complications
 - **Haemorrhage**: some dripping is normal, but a steady stream needs the vet immediately.
 - **Eventration**: intestine or omentum protruding from the wound is an **emergency**; keep the horse still and call the vet at once.
 - **Swelling** is common and reduced by exercise.
 - **Infection**, including a chronic infected cord (**scirrhous cord**).
 - **Persistent stallion-like behaviour** may be learned or from retained testicular tissue.
+D: vet-castration-comp
 H: Cryptorchidism
 - A **cryptorchid** horse has one or both testes retained in the abdomen or inguinal canal.
 - Retained testes still produce testosterone, so the horse behaves like a stallion.
 - Hormone tests such as **anti-Müllerian hormone (AMH)** help confirm retained testicular tissue.
 - Retained abdominal testes are removed by surgery, often by **laparoscopy** or under general anaesthesia.
 - Cryptorchidism may be inherited, so affected horses should not be bred.
+D: vet-cryptorchid
 X: A horse after castration.
 > A two-year-old colt is castrated standing under sedation and local anaesthesia.
 > The next morning the owner sees a loop of pink tissue hanging from the wound.
@@ -511,12 +548,15 @@ O: Explain pregnancy diagnosis and the management of twins
 O: Apply biosecurity and breeding management principles
 H: The mare's cycle
 P: Mares are **seasonally polyoestrous long-day breeders**: they cycle in spring and summer as **day length** increases, which reduces **melatonin** from the pineal gland. The **oestrous cycle** lasts about **21 days**, with **oestrus** (heat) lasting about **5 to 7 days**. **Ovulation** occurs towards the **end of oestrus**, around 24 to 48 hours before the mare goes out of heat. Mares in oestrus show to the stallion by raising the tail, urinating and **winking** the vulva. In the **transitional period** in early spring, cycles are irregular. Because Thoroughbred foals all share a 1 January birthday, breeders often use **artificial lighting** from late autumn to bring the breeding season forward.
+D: vet-mare-season
+D: vet-mare-cycle
 H: Pregnancy and twins
 - **Gestation** in the mare is about **340 days**, with a wide normal range.
 - Pregnancy is diagnosed by **transrectal ultrasound** from about **14 to 16 days** after ovulation.
 - Mares are scanned early so that **twin** pregnancies can be identified.
 - Twins in mares usually end in abortion or weak foals, so one embryo is reduced by the vet early in pregnancy.
 - Repeat scans confirm pregnancy and the heartbeat.
+D: vet-mare-scan
 H: Breeding management and biosecurity
 - Mares are monitored by **teasing**, rectal palpation and ultrasound to time mating or **artificial insemination**.
 - **CEM** swabbing and EVA testing are carried out under the HBLB Codes of Practice.
@@ -555,6 +595,8 @@ O: Recognise common neonatal diseases
 O: Explain the importance of early veterinary assessment
 H: Normal milestones
 P: A healthy foal should follow the **1-2-3 rule**: **stand within 1 hour**, **suck within 2 hours**, and the mare should **pass the placenta within 3 hours** of birth. The foal should pass **meconium** (the first, dark faeces) within a few hours. Foals are born with almost no antibodies and depend on absorbing **colostrum** in the first hours, so a blood **IgG test** at 12 to 24 hours is recommended. The **placenta** should be kept and checked by the vet to make sure it is complete, because retained placenta can cause serious illness and laminitis in the mare. A normal foal sleeps often but is bright, sucks frequently and follows the mare.
+D: vet-123-rule
+D: vet-foal-colostrum
 H: Neonatal diseases
 - **Meconium impaction**: straining, tail swishing and colic, more common in colts.
 - **Neonatal sepsis**: bacteria enter via the gut, navel or lungs, often in foals with poor colostrum intake.
@@ -562,6 +604,7 @@ H: Neonatal diseases
 - **Ruptured bladder**: more common in colts, causing straining, abdominal swelling and dullness.
 - **Angular limb deformities** and **contracted tendons**.
 - **Neonatal isoerythrolysis**: jaundice and weakness from colostral antibodies.
+D: vet-foal-diseases
 H: When to call the vet
 - If the foal has not stood within 1 hour or sucked within 2 hours.
 - If the placenta has not been passed within 3 hours.
@@ -600,6 +643,8 @@ O: Recognise common equine dental disorders
 O: Explain the legal framework for equine dental care
 H: Anatomy
 P: Horses have **hypsodont** teeth that **erupt continuously** throughout life and are worn down by grinding fibrous forage. The upper **cheek teeth** are wider than the lower ones (**anisognathism**), so chewing in a sideways motion wears them at an angle. The **modified Triadan system** numbers each tooth: the first digit gives the quadrant (1 upper right, 2 upper left, 3 lower left, 4 lower right) and the next two digits give the tooth, from **01** (central incisor) to **11** (last molar). **Wolf teeth** are small first premolars (05) that may interfere with the bit. Teeth change shape with age, but ageing horses by teeth is only approximate.
+D: vet-triadan-quadrants
+D: vet-triadan-teeth
 H: Common problems
 - **Sharp enamel points** form on the outer edges of the upper cheek teeth and inner edges of the lower teeth, causing ulcers of the cheeks and tongue.
 - **Diastemata** (gaps between teeth) trap food and cause painful periodontal disease.
@@ -607,12 +652,14 @@ H: Common problems
 - **Fractured teeth** and **apical infections**, which can cause sinusitis and nasal discharge.
 - **Equine odontoclastic tooth resorption and hypercementosis (EOTRH)** affects incisors of older horses.
 - Signs include quidding (dropping food), weight loss, head shaking and bitting problems.
+D: vet-enamel-points
 H: Who may do what
 - All horses should have a dental examination at least **once a year**.
 - A full examination uses a **gag**, good light and a dental mirror.
 - Under the **Veterinary Surgeons (Exemption) Order 2015**, qualified **equine dental technicians** may carry out certain procedures.
 - More invasive procedures, such as extractions of cheek teeth, are reserved for vets.
 - **Sedation** uses prescription-only medicines, so it must be given by a vet.
+D: vet-equine-dental-law
 X: A horse dropping food.
 > A 14-year-old horse is dropping balls of half-chewed hay and losing weight.
 > The vet examines the mouth with a gag and finds sharp enamel points and a deep diastema between 309 and 310 with packed food.
@@ -646,18 +693,21 @@ O: Explain the food chain declaration and its effect on medicines
 O: Apply medicines recording rules for horses
 H: Identification
 P: In England, the **Equine Identification (England) Regulations 2018** require every horse, pony and donkey to have a **passport** and a **microchip**, recorded on the **Central Equine Database**. The passport identifies the animal by its markings and microchip and must stay with it, including when it is moved or treated. Foals must be identified while young, within the time limits in the regulations, and older horses without a microchip had to be chipped by **February 2021**. A vet should **check the passport and microchip** before treating a horse. Horses are classed as **food-producing animals** in the UK unless signed out of the food chain.
+D: vet-equine-id
 H: The food chain declaration
 - The passport contains a declaration about whether the horse is **intended for slaughter for human consumption**.
 - Signing the horse out of the food chain is **permanent** and cannot be reversed.
 - Horses signed out may receive medicines not allowed in food animals, such as **phenylbutazone**.
 - Food-chain horses may receive only medicines with **maximum residue limits** or listed substances.
 - Some substances on the **essential substances list** may be used in food-chain horses, but then carry a **six-month withdrawal** recorded in the passport.
+D: vet-food-chain
 H: Records
 - Vets must record medicines given to food-chain horses in the passport medicines section.
 - Records include the product, date and withdrawal period.
 - If no passport is available, the vet must treat the horse as **food-producing**.
 - Clinical records, passports and practice medicine records must all match.
 - Competition horses must also meet **FEI** or **BHA** rules on medication and vaccination records.
+D: vet-passport-records
 X: Treating a horse with no passport available.
 > A vet is called to a lame horse at a livery yard, but the owner cannot find the passport.
 > The vet must treat the horse as food-producing.

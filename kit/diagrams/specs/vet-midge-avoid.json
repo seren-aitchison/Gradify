@@ -1,0 +1,53 @@
+{
+ "id": "vet-midge-avoid",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Equine skin disease",
+ "title": "Keeping midges off a sweet itch horse",
+ "caption": "Sweet itch is managed mainly by avoiding midges.",
+ "alt": "Four boxes: fly rugs; stabling at dawn and dusk; fans; repellents.",
+ "description": [
+  "Fly rugs.",
+  "Stable at dawn and dusk.",
+  "Fans.",
+  "Repellents."
+ ],
+ "terms": [
+  "fly rugs",
+  "stabling at dawn and dusk",
+  "fans",
+  "repellents"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 90,
+ "blocks": [
+  {
+   "label": "Fly rugs",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Stable",
+   "note": "dawn and dusk",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Fans",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Repellents",
+   "col": 3,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "vet-castration-tech",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Castration in the horse",
+ "title": "Castration techniques",
+ "caption": "Castration is an act of veterinary surgery done by a vet under anaesthesia.",
+ "alt": "Three rows: open, the vaginal tunic is opened; closed, the tunic is left intact and ligated, reducing herniation risk; semi-closed combines both. An emasculator crushes and cuts the cord.",
+ "description": [
+  "Open.",
+  "Closed.",
+  "Semi-closed."
+ ],
+ "terms": [
+  "open",
+  "closed",
+  "semi-closed",
+  "emasculator",
+  "vaginal tunic"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Open",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Tunic opened",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Closed",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Tunic intact, ligated",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Semi-closed",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Combines both",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

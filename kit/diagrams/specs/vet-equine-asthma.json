@@ -1,0 +1,76 @@
+{
+ "id": "vet-equine-asthma",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Equine respiratory disease",
+ "title": "Two forms of equine asthma",
+ "caption": "Environmental management is the most important treatment.",
+ "alt": "Two columns. Mild to moderate (formerly IAD): any age, poor performance, occasional cough, tracheal mucus. Severe (formerly RAO, heaves): older horses, laboured breathing at rest, heave line.",
+ "description": [
+  "Mild–moderate.",
+  "Severe: heaves."
+ ],
+ "terms": [
+  "Mild to moderate asthma",
+  "Severe asthma",
+  "heaves",
+  "heave line"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Mild to moderate",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Severe (heaves)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Any age",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Older horses",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Poor performance, cough",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Laboured breathing at rest",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mucus in trachea",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Heave line",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

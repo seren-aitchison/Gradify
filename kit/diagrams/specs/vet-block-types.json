@@ -1,0 +1,52 @@
+{
+ "id": "vet-block-types",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Diagnostic analgesia",
+ "title": "Two kinds of block",
+ "caption": "Aseptic preparation is essential, especially for joints, to avoid synovial sepsis.",
+ "alt": "Two rows. Perineural: local anaesthetic around nerves at specific sites. Intrasynovial: into a joint, tendon sheath or bursa, such as the distal interphalangeal joint or navicular bursa.",
+ "description": [
+  "Perineural.",
+  "Intrasynovial."
+ ],
+ "terms": [
+  "Perineural analgesia",
+  "Intrasynovial analgesia",
+  "navicular bursa",
+  "synovial sepsis"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Perineural",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Around nerves at set sites",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Intrasynovial",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Into joint, sheath or bursa",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

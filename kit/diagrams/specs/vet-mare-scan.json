@@ -1,0 +1,37 @@
+{
+ "id": "vet-mare-scan",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Equine reproduction",
+ "title": "Scanning for pregnancy and twins",
+ "caption": "Gestation is about 340 days, with a wide normal range.",
+ "alt": "A chain: transrectal ultrasound from about 14 to 16 days after ovulation; identify twins early; the vet reduces one embryo; repeat scans confirm pregnancy and heartbeat.",
+ "description": [
+  "Scan at 14–16 days.",
+  "Find twins.",
+  "Reduce one.",
+  "Confirm heartbeat."
+ ],
+ "terms": [
+  "transrectal ultrasound",
+  "14 to 16 days",
+  "twin",
+  "heartbeat"
+ ],
+ "kind": "chain",
+ "end": "Repeat scans: heartbeat",
+ "steps": [
+  {
+   "label": "Scan 14–16 days",
+   "note": "transrectal"
+  },
+  {
+   "label": "Twins?"
+  },
+  {
+   "label": "Reduce one embryo",
+   "note": "by the vet"
+  }
+ ]
+}

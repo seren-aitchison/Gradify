@@ -1,0 +1,48 @@
+{
+ "id": "vet-123-rule",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "The neonatal foal",
+ "title": "The 1-2-3 rule",
+ "caption": "Every foal should have a veterinary check and IgG test in its first day.",
+ "alt": "Three boxes: foal stands within 1 hour; foal sucks within 2 hours; mare passes the placenta within 3 hours.",
+ "description": [
+  "Stand: 1 h.",
+  "Suck: 2 h.",
+  "Placenta: 3 h."
+ ],
+ "terms": [
+  "1-2-3 rule",
+  "stand within 1 hour",
+  "suck within 2 hours",
+  "within 3 hours"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "blocks": [
+  {
+   "label": "1 hour",
+   "note": "foal stands",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "2 hours",
+   "note": "foal sucks",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "3 hours",
+   "note": "placenta passed",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

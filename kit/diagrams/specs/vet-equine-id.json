@@ -1,0 +1,35 @@
+{
+ "id": "vet-equine-id",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Equine passports and medicines records",
+ "title": "Identifying a horse",
+ "caption": "A vet should check the passport and microchip before treating.",
+ "alt": "A chain: microchip; passport identifying markings and chip; recorded on the Central Equine Database; passport stays with the horse when moved or treated.",
+ "description": [
+  "Microchip.",
+  "Passport.",
+  "Database.",
+  "Stays with horse."
+ ],
+ "terms": [
+  "passport",
+  "microchip",
+  "Central Equine Database"
+ ],
+ "kind": "chain",
+ "end": "Passport stays with horse",
+ "steps": [
+  {
+   "label": "Microchip"
+  },
+  {
+   "label": "Passport",
+   "note": "markings, chip"
+  },
+  {
+   "label": "Central Equine Database"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "vet-ppid-signs",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Pituitary pars intermedia dysfunction",
+ "title": "Signs of PPID",
+ "caption": "Early signs are subtle: delayed coat shedding and reduced performance.",
+ "alt": "A centre, PPID, with five arms: hypertrichosis (long curly coat); topline muscle loss and pot belly; laminitis; increased thirst and urination, abnormal sweating; recurrent infections.",
+ "description": [
+  "Long coat.",
+  "Muscle loss.",
+  "Laminitis.",
+  "Thirst, sweating.",
+  "Infections."
+ ],
+ "terms": [
+  "Hypertrichosis",
+  "Muscle loss",
+  "Laminitis",
+  "Recurrent infections"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "PPID"
+ },
+ "arms": [
+  {
+   "label": "Hypertrichosis",
+   "note": "long curly coat",
+   "dir": 0
+  },
+  {
+   "label": "Muscle loss",
+   "note": "topline, pot belly",
+   "dir": 72
+  },
+  {
+   "label": "Laminitis",
+   "dir": 144
+  },
+  {
+   "label": "Thirst, sweating",
+   "dir": 216
+  },
+  {
+   "label": "Infections",
+   "note": "abscesses, skin, teeth",
+   "dir": 288
+  }
+ ]
+}

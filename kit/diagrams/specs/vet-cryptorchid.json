@@ -1,0 +1,37 @@
+{
+ "id": "vet-cryptorchid",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Castration in the horse",
+ "title": "The cryptorchid horse",
+ "caption": "Cryptorchidism may be inherited, so affected horses should not be bred.",
+ "alt": "A chain: testis retained in abdomen or inguinal canal; it still makes testosterone; stallion-like behaviour; AMH test confirms retained tissue; surgical removal, often by laparoscopy.",
+ "description": [
+  "Retained testis.",
+  "Testosterone.",
+  "AMH test.",
+  "Surgery."
+ ],
+ "terms": [
+  "cryptorchid",
+  "testosterone",
+  "anti-Müllerian hormone",
+  "laparoscopy"
+ ],
+ "kind": "chain",
+ "end": "Surgery, often laparoscopic",
+ "steps": [
+  {
+   "label": "Testis retained",
+   "note": "abdomen or inguinal"
+  },
+  {
+   "label": "Still makes testosterone",
+   "note": "stallion behaviour"
+  },
+  {
+   "label": "AMH test"
+  }
+ ]
+}

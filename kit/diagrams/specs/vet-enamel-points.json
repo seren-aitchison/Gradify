@@ -1,0 +1,39 @@
+{
+ "id": "vet-enamel-points",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Equine dentistry",
+ "title": "How sharp enamel points form",
+ "caption": "Signs include quidding, weight loss, head shaking and bitting problems.",
+ "alt": "A chain: upper cheek teeth are wider than lower (anisognathism); sideways chewing wears them at an angle; points form on the outer upper and inner lower edges; ulcers of cheeks and tongue.",
+ "description": [
+  "Anisognathism.",
+  "Angled wear.",
+  "Points.",
+  "Ulcers."
+ ],
+ "terms": [
+  "anisognathism",
+  "Sharp enamel points",
+  "ulcers",
+  "quidding"
+ ],
+ "kind": "chain",
+ "end": "Cheek and tongue ulcers",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Uppers wider",
+   "note": "anisognathism"
+  },
+  {
+   "label": "Sideways chewing",
+   "note": "angled wear"
+  },
+  {
+   "label": "Sharp points",
+   "note": "outer upper, inner lower"
+  }
+ ]
+}

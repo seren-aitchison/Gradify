@@ -221018,16 +221018,17 @@
   ]
  },
  "vet-colic-types": {
-  "title": "Equine colic: three mechanisms",
-  "caption": "Rolling, pawing, sweating and a high heart rate need urgent attention.",
-  "alt": "Three types. Strangulating: a pedunculated lipoma around the small intestine in older horses, ischaemic necrosis. Impaction: pelvic flexure of the large colon. Large colon volvulus: severe surgical emergency.",
+  "title": "Kinds of colic",
+  "caption": "Colic is a sign, not a diagnosis: it means abdominal pain.",
+  "alt": "Four rows. Spasmodic and gas colic: common, usually medical. Impaction, often of the pelvic flexure: reduced water, poor teeth, sudden stabling. Displacement of the large colon: medical or surgical. Strangulating lesions such as a pedunculated lipoma or epiploic foramen entrapment: fatal without surgery.",
   "description": [
-   "Strangulating lipoma.",
-   "Pelvic flexure impaction.",
-   "Colon volvulus."
+   "Spasmodic, gas: medical.",
+   "Impaction.",
+   "Displacement.",
+   "Strangulating: surgery."
   ],
   "course": "veterinary",
-  "lesson": "Pathology of the alimentary system",
+  "lesson": "Colic",
   "also": [],
   "renderer": "blocks",
   "status": "validated",
@@ -221036,7 +221037,7 @@
    {
     "name": "the lesson exists",
     "ok": true,
-    "detail": "kit/courses/veterinary/notes/u05.js: Pathology of the alimentary system"
+    "detail": "kit/courses/veterinary/notes/u10.js: Colic"
    },
    {
     "name": "the lesson places this diagram (D: line)",
@@ -221054,12 +221055,12 @@
    {
     "name": "the blocks cover the whole grid",
     "ok": true,
-    "detail": "6 of 6 cells"
+    "detail": "8 of 8 cells"
    },
    {
     "name": "every term on the diagram is in the lesson",
     "ok": true,
-    "detail": "4 terms found in the lesson text"
+    "detail": "5 terms found in the lesson text"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
@@ -230817,6 +230818,2518 @@
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-123-rule": {
+  "title": "The 1-2-3 rule",
+  "caption": "Every foal should have a veterinary check and IgG test in its first day.",
+  "alt": "Three boxes: foal stands within 1 hour; foal sucks within 2 hours; mare passes the placenta within 3 hours.",
+  "description": [
+   "Stand: 1 h.",
+   "Suck: 2 h.",
+   "Placenta: 3 h."
+  ],
+  "course": "veterinary",
+  "lesson": "The neonatal foal",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: The neonatal foal"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-aaep": {
+  "title": "The AAEP lameness scale",
+  "caption": "Recording the grade lets responses to blocks be measured.",
+  "alt": "Six grades from 0, sound, to 5, non-weight-bearing. 1: difficult to see, inconsistent. 2: hard to see at walk or straight trot but consistent in some circumstances. 3: consistently visible at the trot. 4: obvious at the walk. 5: minimal or no weight bearing.",
+  "description": [
+   "0 sound.",
+   "1 inconsistent.",
+   "3 visible at trot.",
+   "5 non-weight-bearing."
+  ],
+  "course": "veterinary",
+  "lesson": "Lameness diagnosis in the horse",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Lameness diagnosis in the horse"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "5 > 4 > 3 > 2 > 1 > 0"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "6 layers"
+   },
+   {
+    "name": "the lesson names 6 layers",
+    "ok": true,
+    "detail": "6 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-asthma-environment": {
+  "title": "Cleaning the air for an asthmatic horse",
+  "caption": "Dust, moulds and endotoxins mostly come from hay and straw.",
+  "alt": "A centre, less dust, with four arms: turnout; soaked or steamed hay, or haylage; dust-free bedding; good ventilation.",
+  "description": [
+   "Turnout.",
+   "Soaked or steamed hay.",
+   "Dust-free bedding.",
+   "Ventilation."
+  ],
+  "course": "veterinary",
+  "lesson": "Equine respiratory disease",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Equine respiratory disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "5 elements including the hub",
+    "ok": true,
+    "detail": "4 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Turnout, Soaked or steamed hay, Dust-free bedding, Good ventilation"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-block-results": {
+  "title": "Reading a block",
+  "caption": "Results guide imaging: radiography, ultrasound, MRI or scintigraphy.",
+  "alt": "Four rows: complete improvement localises pain to the region; partial improvement suggests several sources or an incomplete block; diffusion upward can mislead; no improvement can mean mechanical lameness.",
+  "description": [
+   "Complete.",
+   "Partial.",
+   "Diffusion.",
+   "None."
+  ],
+  "course": "veterinary",
+  "lesson": "Diagnostic analgesia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Diagnostic analgesia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-block-sequence": {
+  "title": "Nerve blocks: distal to proximal",
+  "caption": "Each block narrows the region; the horse is trotted again after a set time.",
+  "alt": "A chain from the foot up: palmar digital nerve block (back of the foot); abaxial sesamoid block (whole foot and pastern); higher blocks up the limb; lameness that improves localises pain to the region blocked.",
+  "description": [
+   "Palmar digital.",
+   "Abaxial sesamoid.",
+   "Higher blocks.",
+   "Localise."
+  ],
+  "course": "veterinary",
+  "lesson": "Diagnostic analgesia",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Diagnostic analgesia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-block-types": {
+  "title": "Two kinds of block",
+  "caption": "Aseptic preparation is essential, especially for joints, to avoid synovial sepsis.",
+  "alt": "Two rows. Perineural: local anaesthetic around nerves at specific sites. Intrasynovial: into a joint, tendon sheath or bursa, such as the distal interphalangeal joint or navicular bursa.",
+  "description": [
+   "Perineural.",
+   "Intrasynovial."
+  ],
+  "course": "veterinary",
+  "lesson": "Diagnostic analgesia",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Diagnostic analgesia"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-castration-comp": {
+  "title": "Castration complications",
+  "caption": "Eventration is an emergency: keep the horse still and call the vet at once.",
+  "alt": "Four rows: haemorrhage, a steady stream needs the vet now; eventration, intestine through the wound, emergency; swelling, common, reduced by exercise; infection including scirrhous cord.",
+  "description": [
+   "Haemorrhage.",
+   "Eventration.",
+   "Swelling.",
+   "Infection."
+  ],
+  "course": "veterinary",
+  "lesson": "Castration in the horse",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Castration in the horse"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-castration-tech": {
+  "title": "Castration techniques",
+  "caption": "Castration is an act of veterinary surgery done by a vet under anaesthesia.",
+  "alt": "Three rows: open, the vaginal tunic is opened; closed, the tunic is left intact and ligated, reducing herniation risk; semi-closed combines both. An emasculator crushes and cuts the cord.",
+  "description": [
+   "Open.",
+   "Closed.",
+   "Semi-closed."
+  ],
+  "course": "veterinary",
+  "lesson": "Castration in the horse",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Castration in the horse"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-colic-exam": {
+  "title": "Assessing a colic case",
+  "caption": "A persistently high heart rate suggests a severe problem.",
+  "alt": "A centre, colic assessment, with six arms: heart rate; mucous membranes and capillary refill (endotoxaemia); gut sounds, temperature and faeces; rectal examination; nasogastric intubation for reflux; ultrasound and abdominocentesis.",
+  "description": [
+   "Heart rate.",
+   "Membranes.",
+   "Gut sounds.",
+   "Rectal.",
+   "Nasogastric tube.",
+   "Ultrasound, belly tap."
+  ],
+  "course": "veterinary",
+  "lesson": "Colic",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Colic"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Heart rate, Membranes, CRT, Gut sounds, Rectal exam, Nasogastric tube, Ultrasound"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-colic-owner": {
+  "title": "Colic: what the owner does",
+  "caption": "The REACT campaign teaches owners to recognise early colic signs.",
+  "alt": "A chain: recognise signs such as pawing, rolling, flank watching and sweating; call a vet immediately; keep people safe; remove feed and walk gently only if safe; give no medicine without veterinary advice.",
+  "description": [
+   "Recognise.",
+   "Call vet.",
+   "Stay safe.",
+   "Remove feed."
+  ],
+  "course": "veterinary",
+  "lesson": "Colic",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Colic"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-colic-refer": {
+  "title": "Medical or refer?",
+  "caption": "Delay reduces survival: refer critical cases early.",
+  "alt": "Is pain controlled by pain relief? If no, refer to a surgical hospital. Is the heart rate settling, with good membrane colour and no nasogastric reflux? If no, refer. If yes to both, continue medical treatment with close monitoring.",
+  "description": [
+   "Uncontrolled pain: refer.",
+   "High heart rate, poor membranes or reflux: refer.",
+   "Else medical, monitor."
+  ],
+  "course": "veterinary",
+  "lesson": "Colic",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Colic"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "vet-cryptorchid": {
+  "title": "The cryptorchid horse",
+  "caption": "Cryptorchidism may be inherited, so affected horses should not be bred.",
+  "alt": "A chain: testis retained in abdomen or inguinal canal; it still makes testosterone; stallion-like behaviour; AMH test confirms retained tissue; surgical removal, often by laparoscopy.",
+  "description": [
+   "Retained testis.",
+   "Testosterone.",
+   "AMH test.",
+   "Surgery."
+  ],
+  "course": "veterinary",
+  "lesson": "Castration in the horse",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Castration in the horse"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-dod": {
+  "title": "Developmental orthopaedic disease",
+  "caption": "Many OCD lesions are treated by arthroscopic removal.",
+  "alt": "Three boxes: osteochondrosis, abnormal cartilage development causing fragments in stifle, hock and fetlock; causes include genetics, rapid growth, diet and exercise; angular limb deformities in foals, often corrected if treated early.",
+  "description": [
+   "OCD.",
+   "Causes.",
+   "Angular deformities."
+  ],
+  "course": "veterinary",
+  "lesson": "Common causes of lameness",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Common causes of lameness"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ems": {
+  "title": "Equine metabolic syndrome",
+  "caption": "Insulin dysregulation is tested with the oral sugar test or fasting insulin.",
+  "alt": "A centre, EMS, with three arms: insulin dysregulation; obesity or regional adiposity such as a cresty neck; laminitis risk. Management: weight loss, exercise when sound, restricted grazing, low-sugar low-starch diet.",
+  "description": [
+   "Insulin dysregulation.",
+   "Obesity, cresty neck.",
+   "Laminitis risk."
+  ],
+  "course": "veterinary",
+  "lesson": "Laminitis and equine metabolic syndrome",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Laminitis and equine metabolic syndrome"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "4 elements including the hub",
+    "ok": true,
+    "detail": "3 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Insulin dysregulation, Obesity, Laminitis risk"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-enamel-points": {
+  "title": "How sharp enamel points form",
+  "caption": "Signs include quidding, weight loss, head shaking and bitting problems.",
+  "alt": "A chain: upper cheek teeth are wider than lower (anisognathism); sideways chewing wears them at an angle; points form on the outer upper and inner lower edges; ulcers of cheeks and tongue.",
+  "description": [
+   "Anisognathism.",
+   "Angled wear.",
+   "Points.",
+   "Ulcers."
+  ],
+  "course": "veterinary",
+  "lesson": "Equine dentistry",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Equine dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-equine-asthma": {
+  "title": "Two forms of equine asthma",
+  "caption": "Environmental management is the most important treatment.",
+  "alt": "Two columns. Mild to moderate (formerly IAD): any age, poor performance, occasional cough, tracheal mucus. Severe (formerly RAO, heaves): older horses, laboured breathing at rest, heave line.",
+  "description": [
+   "Mild–moderate.",
+   "Severe: heaves."
+  ],
+  "course": "veterinary",
+  "lesson": "Equine respiratory disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Equine respiratory disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-equine-dental-law": {
+  "title": "Who may do what in a horse's mouth",
+  "caption": "Every horse needs a dental examination at least once a year.",
+  "alt": "Three rows: qualified equine dental technicians may do certain procedures under the 2015 Exemption Order; vets only for invasive procedures such as cheek tooth extraction; sedation uses prescription-only medicines, so a vet gives it.",
+  "description": [
+   "EDTs: some procedures.",
+   "Vets: invasive.",
+   "Sedation: vet."
+  ],
+  "course": "veterinary",
+  "lesson": "Equine dentistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Equine dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-equine-id": {
+  "title": "Identifying a horse",
+  "caption": "A vet should check the passport and microchip before treating.",
+  "alt": "A chain: microchip; passport identifying markings and chip; recorded on the Central Equine Database; passport stays with the horse when moved or treated.",
+  "description": [
+   "Microchip.",
+   "Passport.",
+   "Database.",
+   "Stays with horse."
+  ],
+  "course": "veterinary",
+  "lesson": "Equine passports and medicines records",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Equine passports and medicines records"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-equine-infections": {
+  "title": "Infectious respiratory disease",
+  "caption": "Isolate and monitor new arrivals, following the HBLB Codes of Practice.",
+  "alt": "Three rows. Equine influenza: fever, harsh cough, rapid spread; vaccinate. EHV-1 and 4: fever, nasal discharge; EHV-1 abortion and neurological disease. Strangles: fever, nasal discharge, lymph node abscesses; carriers in guttural pouches.",
+  "description": [
+   "Influenza.",
+   "EHV.",
+   "Strangles."
+  ],
+  "course": "veterinary",
+  "lesson": "Equine respiratory disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Equine respiratory disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-equine-skin-env": {
+  "title": "Itch, mud and rain",
+  "caption": "Keeping skin dry and clean is key to mud fever and rain scald.",
+  "alt": "Three rows. Sweet itch: allergy to Culicoides midge saliva, itchy mane, tail and belly; avoid midges. Mud fever (pastern dermatitis): scabby lower legs in wet, muddy conditions, many causes. Rain scald: Dermatophilus congolensis, crusts with hair tufts along the back.",
+  "description": [
+   "Sweet itch.",
+   "Mud fever.",
+   "Rain scald."
+  ],
+  "course": "veterinary",
+  "lesson": "Equine skin disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Equine skin disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-equine-skin-parasites": {
+  "title": "Infections and parasites of horse skin",
+  "caption": "Ringworm spreads on tack and is zoonotic.",
+  "alt": "Four rows: ringworm (Trichophyton equinum), circular hair loss; lice (Bovicola equi), itch and scurf in winter; chorioptic mange, leg stamping, itchy feathers; photosensitisation of white skin from plants or liver disease such as ragwort poisoning.",
+  "description": [
+   "Ringworm.",
+   "Lice.",
+   "Chorioptes.",
+   "Photosensitisation."
+  ],
+  "course": "veterinary",
+  "lesson": "Equine skin disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Equine skin disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-foal-colostrum": {
+  "title": "Why colostrum matters",
+  "caption": "Neonatal sepsis is more likely in foals with poor colostrum intake.",
+  "alt": "A chain: the foal is born with almost no antibodies; it absorbs colostrum antibodies in the first hours; blood IgG test at 12 to 24 hours; low IgG raises the risk of neonatal sepsis.",
+  "description": [
+   "No antibodies.",
+   "Colostrum.",
+   "IgG test."
+  ],
+  "course": "veterinary",
+  "lesson": "The neonatal foal",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: The neonatal foal"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-foal-diseases": {
+  "title": "Neonatal foal diseases",
+  "caption": "Sick foals deteriorate very quickly, so they are emergencies.",
+  "alt": "Five rows: meconium impaction, straining and colic, more in colts; neonatal sepsis via gut, navel or lungs; maladjustment syndrome (dummy foal), poor suck, loss of affinity for mare; ruptured bladder, colts, straining and swelling; neonatal isoerythrolysis, jaundice from colostral antibodies.",
+  "description": [
+   "Meconium.",
+   "Sepsis.",
+   "Dummy foal.",
+   "Bladder.",
+   "Isoerythrolysis."
+  ],
+  "course": "veterinary",
+  "lesson": "The neonatal foal",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: The neonatal foal"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-food-chain": {
+  "title": "Can this medicine be given?",
+  "caption": "Signing out of the food chain is permanent.",
+  "alt": "Is the horse signed out of the food chain in its passport? If yes, medicines such as phenylbutazone may be used. If no (or no passport), it is food-producing: only medicines with MRLs or listed substances, or essential-list substances with a six-month withdrawal recorded in the passport.",
+  "description": [
+   "Signed out: wider choice.",
+   "Food chain: MRL products.",
+   "Essential list: 6 months."
+  ],
+  "course": "veterinary",
+  "lesson": "Equine passports and medicines records",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Equine passports and medicines records"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "vet-foot-abscess": {
+  "title": "A subsolar abscess",
+  "caption": "Commonest cause of sudden, severe lameness; check tetanus vaccination.",
+  "alt": "A chain: bacteria enter via a crack or the white line; pus builds under the sole; severe lameness and strong digital pulse; the vet or farrier opens a drainage hole and poultices.",
+  "description": [
+   "Entry.",
+   "Pus.",
+   "Severe lameness.",
+   "Drain, poultice."
+  ],
+  "course": "veterinary",
+  "lesson": "Common causes of lameness",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Common causes of lameness"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-lame-limb": {
+  "title": "Which leg is lame?",
+  "caption": "Lameness from foot pain often worsens on hard ground and circles.",
+  "alt": "Two rows. Forelimb: the head rises when the lame leg lands and drops when the sound leg lands, down on sound. Hind limb: the pelvis on the lame side rises more (hip hike) or moves more.",
+  "description": [
+   "Forelimb: down on sound.",
+   "Hind limb: hip hike."
+  ],
+  "course": "veterinary",
+  "lesson": "Lameness diagnosis in the horse",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Lameness diagnosis in the horse"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-lameness-exam": {
+  "title": "The lameness examination",
+  "caption": "Findings guide diagnostic analgesia and imaging.",
+  "alt": "A chain: history; observe at rest for conformation and swellings; palpate limbs and hoof testers; trot in hand on a firm level surface; lunge both ways on hard and soft ground; flexion tests.",
+  "description": [
+   "History.",
+   "Observe.",
+   "Palpate.",
+   "Trot up.",
+   "Lunge.",
+   "Flexion tests."
+  ],
+  "course": "veterinary",
+  "lesson": "Lameness diagnosis in the horse",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Lameness diagnosis in the horse"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-laminitis-path": {
+  "title": "How laminitis damages the foot",
+  "caption": "High blood insulin appears to damage the laminae directly.",
+  "alt": "A chain: high insulin or systemic illness; the laminae fail; they no longer hold the pedal bone to the hoof wall; the pedal bone rotates or sinks.",
+  "description": [
+   "Insulin.",
+   "Laminae fail.",
+   "Bone loose.",
+   "Rotates or sinks."
+  ],
+  "course": "veterinary",
+  "lesson": "Laminitis and equine metabolic syndrome",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Laminitis and equine metabolic syndrome"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-laminitis-signs": {
+  "title": "Recognising and handling laminitis",
+  "caption": "Laminitis is a welfare emergency: call a vet straight away.",
+  "alt": "Two columns. Signs: lameness often in both forelimbs, leaning-back stance, reluctance to walk or turn, increased digital pulses, hot feet. Immediate care: off grass, confined on deep soft bedding, feet supported, radiographs to guide farriery.",
+  "description": [
+   "Signs.",
+   "Immediate care."
+  ],
+  "course": "veterinary",
+  "lesson": "Laminitis and equine metabolic syndrome",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Laminitis and equine metabolic syndrome"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-laminitis-types": {
+  "title": "Three types of laminitis",
+  "caption": "Endocrinopathic laminitis causes most cases seen in UK practice.",
+  "alt": "Three boxes: endocrinopathic (insulin dysregulation from EMS or PPID), the commonest; sepsis-associated (after colitis or retained placenta); supporting limb (opposite an injured leg).",
+  "description": [
+   "Endocrinopathic.",
+   "Sepsis-associated.",
+   "Supporting limb."
+  ],
+  "course": "veterinary",
+  "lesson": "Laminitis and equine metabolic syndrome",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Laminitis and equine metabolic syndrome"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-mare-cycle": {
+  "title": "The mare's 21-day cycle",
+  "caption": "Ovulation is 24 to 48 hours before the mare goes out of heat.",
+  "alt": "A 21-day bar: oestrus for about 5 to 7 days, with ovulation near its end; then dioestrus for the rest of the cycle, about two weeks.",
+  "description": [
+   "Oestrus 5–7 days.",
+   "Ovulation late in oestrus.",
+   "Dioestrus."
+  ],
+  "course": "veterinary",
+  "lesson": "Equine reproduction",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Equine reproduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-mare-scan": {
+  "title": "Scanning for pregnancy and twins",
+  "caption": "Gestation is about 340 days, with a wide normal range.",
+  "alt": "A chain: transrectal ultrasound from about 14 to 16 days after ovulation; identify twins early; the vet reduces one embryo; repeat scans confirm pregnancy and heartbeat.",
+  "description": [
+   "Scan at 14–16 days.",
+   "Find twins.",
+   "Reduce one.",
+   "Confirm heartbeat."
+  ],
+  "course": "veterinary",
+  "lesson": "Equine reproduction",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Equine reproduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-mare-season": {
+  "title": "Why mares cycle in spring",
+  "caption": "Artificial lighting from late autumn brings the breeding season forward.",
+  "alt": "A chain: day length increases; the pineal gland makes less melatonin; the reproductive axis switches on; cycles every 21 days, after an irregular transitional period.",
+  "description": [
+   "Longer days.",
+   "Less melatonin.",
+   "Cycles begin."
+  ],
+  "course": "veterinary",
+  "lesson": "Equine reproduction",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Equine reproduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-midge-avoid": {
+  "title": "Keeping midges off a sweet itch horse",
+  "caption": "Sweet itch is managed mainly by avoiding midges.",
+  "alt": "Four boxes: fly rugs; stabling at dawn and dusk; fans; repellents.",
+  "description": [
+   "Fly rugs.",
+   "Stable at dawn and dusk.",
+   "Fans.",
+   "Repellents."
+  ],
+  "course": "veterinary",
+  "lesson": "Equine skin disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Equine skin disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-notifiable-equine": {
+  "title": "Examples of notifiable equine diseases",
+  "caption": "Strangles and EHV-1 neurological disease are not notifiable, but codes of practice apply.",
+  "alt": "Four rows: equine infectious anaemia, lifelong virus spread by biting flies and needles, Coggins test; contagious equine metritis, venereal, Taylorella equigenitalis, swab breeding animals; equine viral arteritis in certain cases; glanders, African horse sickness, West Nile virus, rabies and others.",
+  "description": [
+   "EIA: Coggins.",
+   "CEM: swabs.",
+   "EVA.",
+   "Others."
+  ],
+  "course": "veterinary",
+  "lesson": "Equine infectious and notifiable diseases",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Equine infectious and notifiable diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-notifiable": {
+  "title": "Suspect a notifiable disease",
+  "caption": "Several are absent from the UK, so cases are most likely in imported horses.",
+  "alt": "A chain: suspicion, even if unsure; report to APHA straight away; isolate and stop movements; APHA investigates and tests.",
+  "description": [
+   "Suspect.",
+   "Report to APHA.",
+   "Isolate.",
+   "APHA investigates."
+  ],
+  "course": "veterinary",
+  "lesson": "Equine infectious and notifiable diseases",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Equine infectious and notifiable diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-passport-records": {
+  "title": "Recording medicines",
+  "caption": "Competition horses must also meet FEI or BHA rules.",
+  "alt": "Three rows: food-chain horses, record product, date and withdrawal in the passport medicines section; no passport available, treat as food-producing; clinical, passport and practice records must all match.",
+  "description": [
+   "Record in passport.",
+   "No passport: food-producing.",
+   "Records match."
+  ],
+  "course": "veterinary",
+  "lesson": "Equine passports and medicines records",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Equine passports and medicines records"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ppid-signs": {
+  "title": "Signs of PPID",
+  "caption": "Early signs are subtle: delayed coat shedding and reduced performance.",
+  "alt": "A centre, PPID, with five arms: hypertrichosis (long curly coat); topline muscle loss and pot belly; laminitis; increased thirst and urination, abnormal sweating; recurrent infections.",
+  "description": [
+   "Long coat.",
+   "Muscle loss.",
+   "Laminitis.",
+   "Thirst, sweating.",
+   "Infections."
+  ],
+  "course": "veterinary",
+  "lesson": "Pituitary pars intermedia dysfunction",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Pituitary pars intermedia dysfunction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Hypertrichosis, Muscle loss, Laminitis, Thirst, sweating, Infections"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ppid-tests": {
+  "title": "Diagnosing and managing PPID",
+  "caption": "ACTH rises naturally in autumn, so seasonal reference ranges are used.",
+  "alt": "Four rows: basal ACTH with seasonal reference ranges; TRH stimulation test for early cases; insulin testing for laminitis risk; dopamine agonist prescribed by the vet controls but does not cure, with periodic retesting.",
+  "description": [
+   "Basal ACTH.",
+   "TRH test.",
+   "Insulin.",
+   "Dopamine agonist."
+  ],
+  "course": "veterinary",
+  "lesson": "Pituitary pars intermedia dysfunction",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Pituitary pars intermedia dysfunction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ppid": {
+  "title": "What goes wrong in PPID",
+  "caption": "Usually horses over 15 years old.",
+  "alt": "A chain: dopaminergic neurons in the hypothalamus degenerate; less dopamine inhibition of the pars intermedia; the pars intermedia enlarges; too much ACTH and other hormones; long coat, muscle loss, laminitis and infections.",
+  "description": [
+   "Neurons degenerate.",
+   "Inhibition lost.",
+   "Pars intermedia enlarges.",
+   "Excess ACTH."
+  ],
+  "course": "veterinary",
+  "lesson": "Pituitary pars intermedia dysfunction",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Pituitary pars intermedia dysfunction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-sarcoids": {
+  "title": "Sarcoids",
+  "caption": "Interference such as partial removal can make sarcoids worse.",
+  "alt": "Three rows. Cause: linked to bovine papillomavirus. Types: occult, verrucose, nodular, fibroblastic, mixed. Behaviour: face, groin and girth; rarely spread internally but locally aggressive and recur. Treatment by a vet: laser, topical, radiotherapy.",
+  "description": [
+   "Papillomavirus.",
+   "Five types.",
+   "Locally aggressive."
+  ],
+  "course": "veterinary",
+  "lesson": "Equine skin disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Equine skin disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-soft-tissue-lameness": {
+  "title": "Joints, tendons and ligaments",
+  "caption": "Re-injury is common if horses return to work too soon.",
+  "alt": "Four rows: bone spavin, osteoarthritis of distal tarsal joints, hind stiffness; SDFT injury, racehorses and eventers, swelling behind the cannon; suspensory desmitis, dressage horses; palmar foot pain including navicular syndrome, best imaged by MRI.",
+  "description": [
+   "Spavin.",
+   "SDFT.",
+   "Suspensory.",
+   "Palmar foot pain."
+  ],
+  "course": "veterinary",
+  "lesson": "Common causes of lameness",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Common causes of lameness"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-synovial-sepsis": {
+  "title": "Confirming and treating synovial sepsis",
+  "caption": "Early treatment greatly improves the chance of return to work.",
+  "alt": "A chain: severe lameness worsening over hours; synoviocentesis for total nucleated cell count and total protein; distant injection of sterile fluid leaking from the wound shows communication; urgent lavage with antimicrobials.",
+  "description": [
+   "Worsening lameness.",
+   "Synoviocentesis.",
+   "Leak test.",
+   "Lavage."
+  ],
+  "course": "veterinary",
+  "lesson": "Wounds and synovial sepsis",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Wounds and synovial sepsis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-traffic-light": {
+  "title": "The traffic-light system on a yard",
+  "caption": "Take rectal temperatures twice daily during outbreaks to find early cases.",
+  "alt": "Three groups. Red: infected horses. Amber: in contact. Green: not exposed. Each group has separate equipment, buckets and staff.",
+  "description": [
+   "Red: infected.",
+   "Amber: in contact.",
+   "Green: not exposed."
+  ],
+  "course": "veterinary",
+  "lesson": "Equine infectious and notifiable diseases",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Equine infectious and notifiable diseases"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-triadan-quadrants": {
+  "title": "Triadan quadrants",
+  "caption": "As seen facing the horse: its right side is on your left.",
+  "alt": "Four quadrants, viewed facing the horse: 1 upper right and 2 upper left on top; 4 lower right and 3 lower left below.",
+  "description": [
+   "1 upper right.",
+   "2 upper left.",
+   "3 lower left.",
+   "4 lower right."
+  ],
+  "course": "veterinary",
+  "lesson": "Equine dentistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Equine dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-triadan-teeth": {
+  "title": "Triadan tooth numbers",
+  "caption": "Tooth 105 is a wolf tooth in the upper right quadrant.",
+  "alt": "Four rows: 01 to 03 incisors; 04 canine; 05 wolf tooth, a small first premolar; 06 to 08 premolars and 09 to 11 molars, the cheek teeth.",
+  "description": [
+   "01–03 incisors.",
+   "04 canine.",
+   "05 wolf tooth.",
+   "06–11 cheek teeth."
+  ],
+  "course": "veterinary",
+  "lesson": "Equine dentistry",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Equine dentistry"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-upper-airway": {
+  "title": "Upper airway noises at exercise",
+  "caption": "Overground endoscopy during exercise diagnoses dynamic disorders.",
+  "alt": "Two rows. Recurrent laryngeal neuropathy (roaring): left side of larynx paralysed, noise at exercise; laryngoplasty. Dorsal displacement of the soft palate: gurgling and sudden loss of performance.",
+  "description": [
+   "Roaring.",
+   "DDSP."
+  ],
+  "course": "veterinary",
+  "lesson": "Equine respiratory disease",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Equine respiratory disease"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-wound-firstaid": {
+  "title": "Wound first aid",
+  "caption": "Check tetanus vaccination status for every wound.",
+  "alt": "Four boxes: control bleeding with firm pressure and a clean dressing; leave deeply embedded objects for the vet; clean superficial dirt with clean water; keep the horse still and call the vet.",
+  "description": [
+   "Pressure.",
+   "Leave embedded objects.",
+   "Clean water.",
+   "Keep still."
+  ],
+  "course": "veterinary",
+  "lesson": "Wounds and synovial sepsis",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Wounds and synovial sepsis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-wound-synovial": {
+  "title": "Could this wound involve a synovial structure?",
+  "caption": "Small puncture wounds can look harmless but enter a joint.",
+  "alt": "Is the wound near a joint, tendon sheath or bursa? If yes, call a vet promptly: synoviocentesis may be needed. If no, is it fresh and clean? If yes, primary closure may be possible. If no, it heals by second intention.",
+  "description": [
+   "Near synovial structure: vet promptly.",
+   "Fresh, clean: suture.",
+   "Contaminated: second intention."
+  ],
+  "course": "veterinary",
+  "lesson": "Wounds and synovial sepsis",
+  "also": [],
+  "renderer": "decision-tree",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u10.js: Wounds and synovial sepsis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every path ends in an outcome",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no unreachable nodes",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every authority cited on the diagram is in the lesson",
+    "ok": true,
+    "detail": "0 citations found in the lesson text"
+   },
+   {
+    "name": "every \"no\" leads straight to an outcome (the drawing cannot continue a \"no\" branch)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  }

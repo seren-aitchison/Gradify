@@ -1,0 +1,52 @@
+{
+ "id": "vet-upper-airway",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Equine respiratory disease",
+ "title": "Upper airway noises at exercise",
+ "caption": "Overground endoscopy during exercise diagnoses dynamic disorders.",
+ "alt": "Two rows. Recurrent laryngeal neuropathy (roaring): left side of larynx paralysed, noise at exercise; laryngoplasty. Dorsal displacement of the soft palate: gurgling and sudden loss of performance.",
+ "description": [
+  "Roaring.",
+  "DDSP."
+ ],
+ "terms": [
+  "Recurrent laryngeal neuropathy",
+  "Dorsal displacement of the soft palate",
+  "Overground endoscopy",
+  "laryngoplasty"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Roaring",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Left larynx paralysed; laryngoplasty",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Soft palate displaced",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Gurgling; sudden loss of performance",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

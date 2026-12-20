@@ -1,0 +1,76 @@
+{
+ "id": "vet-laminitis-signs",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Laminitis and equine metabolic syndrome",
+ "title": "Recognising and handling laminitis",
+ "caption": "Laminitis is a welfare emergency: call a vet straight away.",
+ "alt": "Two columns. Signs: lameness often in both forelimbs, leaning-back stance, reluctance to walk or turn, increased digital pulses, hot feet. Immediate care: off grass, confined on deep soft bedding, feet supported, radiographs to guide farriery.",
+ "description": [
+  "Signs.",
+  "Immediate care."
+ ],
+ "terms": [
+  "leaning-back stance",
+  "digital pulses",
+  "welfare emergency",
+  "soft bedding"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Signs",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Immediate care",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Leaning-back stance",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Call a vet now",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Strong digital pulses",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Off grass; deep soft bed",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hot feet, won't turn",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Support feet; radiographs",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

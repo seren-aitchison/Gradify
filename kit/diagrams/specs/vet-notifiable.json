@@ -1,0 +1,37 @@
+{
+ "id": "vet-notifiable",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Equine infectious and notifiable diseases",
+ "title": "Suspect a notifiable disease",
+ "caption": "Several are absent from the UK, so cases are most likely in imported horses.",
+ "alt": "A chain: suspicion, even if unsure; report to APHA straight away; isolate and stop movements; APHA investigates and tests.",
+ "description": [
+  "Suspect.",
+  "Report to APHA.",
+  "Isolate.",
+  "APHA investigates."
+ ],
+ "terms": [
+  "notifiable disease",
+  "Animal and Plant Health Agency",
+  "as soon as it is suspected"
+ ],
+ "kind": "chain",
+ "end": "APHA investigates",
+ "steps": [
+  {
+   "label": "Suspect it",
+   "note": "even if unsure"
+  },
+  {
+   "label": "Report to APHA",
+   "note": "straight away"
+  },
+  {
+   "label": "Isolate",
+   "note": "stop movements"
+  }
+ ]
+}

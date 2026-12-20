@@ -1,0 +1,62 @@
+{
+ "id": "vet-colic-exam",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Colic",
+ "title": "Assessing a colic case",
+ "caption": "A persistently high heart rate suggests a severe problem.",
+ "alt": "A centre, colic assessment, with six arms: heart rate; mucous membranes and capillary refill (endotoxaemia); gut sounds, temperature and faeces; rectal examination; nasogastric intubation for reflux; ultrasound and abdominocentesis.",
+ "description": [
+  "Heart rate.",
+  "Membranes.",
+  "Gut sounds.",
+  "Rectal.",
+  "Nasogastric tube.",
+  "Ultrasound, belly tap."
+ ],
+ "terms": [
+  "Heart rate",
+  "endotoxaemia",
+  "Rectal examination",
+  "nasogastric intubation",
+  "abdominocentesis"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Colic assessment"
+ },
+ "arms": [
+  {
+   "label": "Heart rate",
+   "note": "key indicator",
+   "dir": 0
+  },
+  {
+   "label": "Membranes, CRT",
+   "note": "endotoxaemia",
+   "dir": 60
+  },
+  {
+   "label": "Gut sounds",
+   "note": "temp, faeces",
+   "dir": 120
+  },
+  {
+   "label": "Rectal exam",
+   "note": "distended gut",
+   "dir": 180
+  },
+  {
+   "label": "Nasogastric tube",
+   "note": "reflux",
+   "dir": 240
+  },
+  {
+   "label": "Ultrasound",
+   "note": "abdominocentesis",
+   "dir": 300
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "id": "vet-ppid",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Pituitary pars intermedia dysfunction",
+ "title": "What goes wrong in PPID",
+ "caption": "Usually horses over 15 years old.",
+ "alt": "A chain: dopaminergic neurons in the hypothalamus degenerate; less dopamine inhibition of the pars intermedia; the pars intermedia enlarges; too much ACTH and other hormones; long coat, muscle loss, laminitis and infections.",
+ "description": [
+  "Neurons degenerate.",
+  "Inhibition lost.",
+  "Pars intermedia enlarges.",
+  "Excess ACTH."
+ ],
+ "terms": [
+  "dopaminergic neurons",
+  "pars intermedia",
+  "adrenocorticotropic hormone"
+ ],
+ "kind": "chain",
+ "end": "Long coat, laminitis, infections",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "Dopamine neurons degenerate"
+  },
+  {
+   "label": "Less inhibition"
+  },
+  {
+   "label": "Pars intermedia enlarges"
+  },
+  {
+   "label": "Excess ACTH"
+  }
+ ]
+}

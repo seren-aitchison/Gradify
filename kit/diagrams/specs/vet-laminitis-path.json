@@ -1,0 +1,38 @@
+{
+ "id": "vet-laminitis-path",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Laminitis and equine metabolic syndrome",
+ "title": "How laminitis damages the foot",
+ "caption": "High blood insulin appears to damage the laminae directly.",
+ "alt": "A chain: high insulin or systemic illness; the laminae fail; they no longer hold the pedal bone to the hoof wall; the pedal bone rotates or sinks.",
+ "description": [
+  "Insulin.",
+  "Laminae fail.",
+  "Bone loose.",
+  "Rotates or sinks."
+ ],
+ "terms": [
+  "laminae",
+  "pedal bone",
+  "rotates",
+  "sinks"
+ ],
+ "kind": "chain",
+ "end": "Rotates or sinks",
+ "endColour": "bad",
+ "steps": [
+  {
+   "label": "High insulin",
+   "note": "or severe illness"
+  },
+  {
+   "label": "Laminae fail"
+  },
+  {
+   "label": "Pedal bone loose",
+   "note": "from hoof wall"
+  }
+ ]
+}

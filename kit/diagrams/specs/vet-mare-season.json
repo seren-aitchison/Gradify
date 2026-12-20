@@ -1,0 +1,37 @@
+{
+ "id": "vet-mare-season",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Equine reproduction",
+ "title": "Why mares cycle in spring",
+ "caption": "Artificial lighting from late autumn brings the breeding season forward.",
+ "alt": "A chain: day length increases; the pineal gland makes less melatonin; the reproductive axis switches on; cycles every 21 days, after an irregular transitional period.",
+ "description": [
+  "Longer days.",
+  "Less melatonin.",
+  "Cycles begin."
+ ],
+ "terms": [
+  "long-day breeders",
+  "day length",
+  "melatonin",
+  "transitional period",
+  "artificial lighting"
+ ],
+ "kind": "chain",
+ "end": "Regular 21-day cycles",
+ "steps": [
+  {
+   "label": "Longer days"
+  },
+  {
+   "label": "Less melatonin",
+   "note": "pineal gland"
+  },
+  {
+   "label": "Transitional period",
+   "note": "irregular cycles"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "vet-block-sequence",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Diagnostic analgesia",
+ "title": "Nerve blocks: distal to proximal",
+ "caption": "Each block narrows the region; the horse is trotted again after a set time.",
+ "alt": "A chain from the foot up: palmar digital nerve block (back of the foot); abaxial sesamoid block (whole foot and pastern); higher blocks up the limb; lameness that improves localises pain to the region blocked.",
+ "description": [
+  "Palmar digital.",
+  "Abaxial sesamoid.",
+  "Higher blocks.",
+  "Localise."
+ ],
+ "terms": [
+  "distal to proximal",
+  "palmar digital nerve block",
+  "abaxial sesamoid block"
+ ],
+ "kind": "chain",
+ "end": "Improvement localises pain",
+ "steps": [
+  {
+   "label": "Palmar digital block",
+   "note": "back of foot"
+  },
+  {
+   "label": "Abaxial sesamoid",
+   "note": "whole foot, pastern"
+  },
+  {
+   "label": "Higher blocks",
+   "note": "up the limb"
+  }
+ ]
+}

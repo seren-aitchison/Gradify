@@ -1,0 +1,79 @@
+{
+ "id": "vet-notifiable-equine",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Equine infectious and notifiable diseases",
+ "title": "Examples of notifiable equine diseases",
+ "caption": "Strangles and EHV-1 neurological disease are not notifiable, but codes of practice apply.",
+ "alt": "Four rows: equine infectious anaemia, lifelong virus spread by biting flies and needles, Coggins test; contagious equine metritis, venereal, Taylorella equigenitalis, swab breeding animals; equine viral arteritis in certain cases; glanders, African horse sickness, West Nile virus, rabies and others.",
+ "description": [
+  "EIA: Coggins.",
+  "CEM: swabs.",
+  "EVA.",
+  "Others."
+ ],
+ "terms": [
+  "equine infectious anaemia",
+  "Coggins",
+  "contagious equine metritis",
+  "Taylorella equigenitalis",
+  "equine viral arteritis"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "EIA",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Biting flies, needles; Coggins test",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "CEM",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Venereal; swab breeding animals",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "EVA",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "In certain cases",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Glanders, AHS, WNV",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Rabies, anthrax, dourine",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

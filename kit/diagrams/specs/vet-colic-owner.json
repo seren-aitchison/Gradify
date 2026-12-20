@@ -1,0 +1,35 @@
+{
+ "id": "vet-colic-owner",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Colic",
+ "title": "Colic: what the owner does",
+ "caption": "The REACT campaign teaches owners to recognise early colic signs.",
+ "alt": "A chain: recognise signs such as pawing, rolling, flank watching and sweating; call a vet immediately; keep people safe; remove feed and walk gently only if safe; give no medicine without veterinary advice.",
+ "description": [
+  "Recognise.",
+  "Call vet.",
+  "Stay safe.",
+  "Remove feed."
+ ],
+ "terms": [
+  "REACT",
+  "call a vet immediately",
+  "Remove feed"
+ ],
+ "kind": "chain",
+ "end": "Remove feed; no medicines unadvised",
+ "steps": [
+  {
+   "label": "Recognise signs",
+   "note": "pawing, rolling, sweating"
+  },
+  {
+   "label": "Call a vet now"
+  },
+  {
+   "label": "Keep people safe"
+  }
+ ]
+}

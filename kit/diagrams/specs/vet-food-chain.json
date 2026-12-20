@@ -1,0 +1,46 @@
+{
+ "id": "vet-food-chain",
+ "renderer": "decision-tree",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Equine passports and medicines records",
+ "title": "Can this medicine be given?",
+ "caption": "Signing out of the food chain is permanent.",
+ "alt": "Is the horse signed out of the food chain in its passport? If yes, medicines such as phenylbutazone may be used. If no (or no passport), it is food-producing: only medicines with MRLs or listed substances, or essential-list substances with a six-month withdrawal recorded in the passport.",
+ "description": [
+  "Signed out: wider choice.",
+  "Food chain: MRL products.",
+  "Essential list: 6 months."
+ ],
+ "terms": [
+  "intended for slaughter for human consumption",
+  "phenylbutazone",
+  "essential substances list",
+  "six-month withdrawal"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "In the food chain (or no passport)?",
+   "yes": "b",
+   "no": "ok"
+  },
+  "ok": {
+   "outcome": "Wider choice, e.g. phenylbutazone",
+   "tone": "good"
+  },
+  "b": {
+   "q": "Product has an MRL or is listed?",
+   "yes": "x2",
+   "no": "x3"
+  },
+  "x2": {
+   "outcome": "Use; record with withdrawal",
+   "tone": "a3"
+  },
+  "x3": {
+   "outcome": "Essential list: 6-month withdrawal",
+   "tone": "bad"
+  }
+ }
+}

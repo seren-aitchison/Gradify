@@ -1,0 +1,78 @@
+{
+ "id": "vet-triadan-teeth",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Equine dentistry",
+ "title": "Triadan tooth numbers",
+ "caption": "Tooth 105 is a wolf tooth in the upper right quadrant.",
+ "alt": "Four rows: 01 to 03 incisors; 04 canine; 05 wolf tooth, a small first premolar; 06 to 08 premolars and 09 to 11 molars, the cheek teeth.",
+ "description": [
+  "01–03 incisors.",
+  "04 canine.",
+  "05 wolf tooth.",
+  "06–11 cheek teeth."
+ ],
+ "terms": [
+  "central incisor",
+  "Wolf teeth",
+  "first premolars",
+  "last molar"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "01–03",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Incisors",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "04",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Canine",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "05",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Wolf tooth (first premolar)",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "06–11",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Cheek teeth: premolars, molars",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

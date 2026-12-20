@@ -1,0 +1,47 @@
+{
+ "id": "vet-laminitis-types",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Laminitis and equine metabolic syndrome",
+ "title": "Three types of laminitis",
+ "caption": "Endocrinopathic laminitis causes most cases seen in UK practice.",
+ "alt": "Three boxes: endocrinopathic (insulin dysregulation from EMS or PPID), the commonest; sepsis-associated (after colitis or retained placenta); supporting limb (opposite an injured leg).",
+ "description": [
+  "Endocrinopathic.",
+  "Sepsis-associated.",
+  "Supporting limb."
+ ],
+ "terms": [
+  "Endocrinopathic laminitis",
+  "Sepsis-associated laminitis",
+  "Supporting limb laminitis"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Endocrinopathic",
+   "note": "insulin: EMS, PPID",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sepsis-associated",
+   "note": "colitis, retained placenta",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Supporting limb",
+   "note": "opposite injured leg",
+   "col": 2,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

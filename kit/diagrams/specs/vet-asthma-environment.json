@@ -1,0 +1,47 @@
+{
+ "id": "vet-asthma-environment",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Equine respiratory disease",
+ "title": "Cleaning the air for an asthmatic horse",
+ "caption": "Dust, moulds and endotoxins mostly come from hay and straw.",
+ "alt": "A centre, less dust, with four arms: turnout; soaked or steamed hay, or haylage; dust-free bedding; good ventilation.",
+ "description": [
+  "Turnout.",
+  "Soaked or steamed hay.",
+  "Dust-free bedding.",
+  "Ventilation."
+ ],
+ "terms": [
+  "environmental management",
+  "turnout",
+  "steamed hay",
+  "dust-free bedding",
+  "ventilation"
+ ],
+ "count": 5,
+ "inward": true,
+ "centre": {
+  "label": "Less inhaled dust"
+ },
+ "arms": [
+  {
+   "label": "Turnout",
+   "dir": 45
+  },
+  {
+   "label": "Soaked or steamed hay",
+   "note": "or haylage",
+   "dir": 135
+  },
+  {
+   "label": "Dust-free bedding",
+   "dir": 225
+  },
+  {
+   "label": "Good ventilation",
+   "dir": 315
+  }
+ ]
+}

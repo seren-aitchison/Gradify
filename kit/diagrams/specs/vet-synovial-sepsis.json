@@ -1,0 +1,38 @@
+{
+ "id": "vet-synovial-sepsis",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Wounds and synovial sepsis",
+ "title": "Confirming and treating synovial sepsis",
+ "caption": "Early treatment greatly improves the chance of return to work.",
+ "alt": "A chain: severe lameness worsening over hours; synoviocentesis for total nucleated cell count and total protein; distant injection of sterile fluid leaking from the wound shows communication; urgent lavage with antimicrobials.",
+ "description": [
+  "Worsening lameness.",
+  "Synoviocentesis.",
+  "Leak test.",
+  "Lavage."
+ ],
+ "terms": [
+  "Synovial sepsis",
+  "synoviocentesis",
+  "total nucleated cell count",
+  "lavage"
+ ],
+ "kind": "chain",
+ "end": "Urgent lavage, antimicrobials",
+ "steps": [
+  {
+   "label": "Lameness worsens",
+   "note": "over hours"
+  },
+  {
+   "label": "Synoviocentesis",
+   "note": "cell count, protein"
+  },
+  {
+   "label": "Leak test",
+   "note": "fluid exits wound"
+  }
+ ]
+}

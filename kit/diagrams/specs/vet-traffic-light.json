@@ -1,0 +1,49 @@
+{
+ "id": "vet-traffic-light",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Equine infectious and notifiable diseases",
+ "title": "The traffic-light system on a yard",
+ "caption": "Take rectal temperatures twice daily during outbreaks to find early cases.",
+ "alt": "Three groups. Red: infected horses. Amber: in contact. Green: not exposed. Each group has separate equipment, buckets and staff.",
+ "description": [
+  "Red: infected.",
+  "Amber: in contact.",
+  "Green: not exposed."
+ ],
+ "terms": [
+  "traffic-light system",
+  "infected",
+  "in contact",
+  "not exposed"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "narrowGrid": true,
+ "blocks": [
+  {
+   "label": "Red",
+   "note": "infected",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Amber",
+   "note": "in contact",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Green",
+   "note": "not exposed",
+   "col": 2,
+   "row": 0,
+   "colour": "good"
+  }
+ ]
+}

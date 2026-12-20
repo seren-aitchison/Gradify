@@ -1,0 +1,45 @@
+{
+ "id": "vet-wound-synovial",
+ "renderer": "decision-tree",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Wounds and synovial sepsis",
+ "title": "Could this wound involve a synovial structure?",
+ "caption": "Small puncture wounds can look harmless but enter a joint.",
+ "alt": "Is the wound near a joint, tendon sheath or bursa? If yes, call a vet promptly: synoviocentesis may be needed. If no, is it fresh and clean? If yes, primary closure may be possible. If no, it heals by second intention.",
+ "description": [
+  "Near synovial structure: vet promptly.",
+  "Fresh, clean: suture.",
+  "Contaminated: second intention."
+ ],
+ "terms": [
+  "synovial structures",
+  "primary closure",
+  "second intention"
+ ],
+ "start": "a",
+ "nodes": {
+  "a": {
+   "q": "Away from joints and tendon sheaths?",
+   "yes": "b",
+   "no": "x1"
+  },
+  "x1": {
+   "outcome": "Vet promptly: check for sepsis",
+   "tone": "bad"
+  },
+  "b": {
+   "q": "Fresh and clean?",
+   "yes": "ok",
+   "no": "x2"
+  },
+  "x2": {
+   "outcome": "Heal by second intention",
+   "tone": "a4"
+  },
+  "ok": {
+   "outcome": "Primary closure possible",
+   "tone": "good"
+  }
+ }
+}

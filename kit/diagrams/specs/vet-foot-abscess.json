@@ -1,0 +1,38 @@
+{
+ "id": "vet-foot-abscess",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Common causes of lameness",
+ "title": "A subsolar abscess",
+ "caption": "Commonest cause of sudden, severe lameness; check tetanus vaccination.",
+ "alt": "A chain: bacteria enter via a crack or the white line; pus builds under the sole; severe lameness and strong digital pulse; the vet or farrier opens a drainage hole and poultices.",
+ "description": [
+  "Entry.",
+  "Pus.",
+  "Severe lameness.",
+  "Drain, poultice."
+ ],
+ "terms": [
+  "subsolar abscess",
+  "white line",
+  "digital pulse",
+  "poulticing",
+  "tetanus"
+ ],
+ "kind": "chain",
+ "end": "Drain, poultice, check tetanus",
+ "steps": [
+  {
+   "label": "Bacteria enter",
+   "note": "crack, white line"
+  },
+  {
+   "label": "Pus under sole"
+  },
+  {
+   "label": "Severe lameness",
+   "note": "strong digital pulse"
+  }
+ ]
+}

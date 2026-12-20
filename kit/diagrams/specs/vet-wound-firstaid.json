@@ -1,0 +1,55 @@
+{
+ "id": "vet-wound-firstaid",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Wounds and synovial sepsis",
+ "title": "Wound first aid",
+ "caption": "Check tetanus vaccination status for every wound.",
+ "alt": "Four boxes: control bleeding with firm pressure and a clean dressing; leave deeply embedded objects for the vet; clean superficial dirt with clean water; keep the horse still and call the vet.",
+ "description": [
+  "Pressure.",
+  "Leave embedded objects.",
+  "Clean water.",
+  "Keep still."
+ ],
+ "terms": [
+  "firm pressure",
+  "deeply embedded objects",
+  "clean water",
+  "tetanus"
+ ],
+ "cols": 4,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Firm pressure",
+   "note": "clean dressing",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Leave embedded objects",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Rinse dirt",
+   "note": "clean water",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Keep still",
+   "note": "call the vet",
+   "col": 3,
+   "row": 0,
+   "colour": "a4"
+  }
+ ]
+}

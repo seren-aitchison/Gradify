@@ -1,0 +1,78 @@
+{
+ "id": "vet-castration-comp",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Castration in the horse",
+ "title": "Castration complications",
+ "caption": "Eventration is an emergency: keep the horse still and call the vet at once.",
+ "alt": "Four rows: haemorrhage, a steady stream needs the vet now; eventration, intestine through the wound, emergency; swelling, common, reduced by exercise; infection including scirrhous cord.",
+ "description": [
+  "Haemorrhage.",
+  "Eventration.",
+  "Swelling.",
+  "Infection."
+ ],
+ "terms": [
+  "Haemorrhage",
+  "Eventration",
+  "Swelling",
+  "scirrhous cord"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Steady bleeding",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Vet immediately",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Eventration",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Emergency: keep still",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Swelling",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Common; exercise helps",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Infection",
+   "col": 0,
+   "row": 3,
+   "colour": "a4"
+  },
+  {
+   "label": "Scirrhous cord",
+   "col": 1,
+   "row": 3,
+   "colour": "a4"
+  }
+ ]
+}

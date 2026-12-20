@@ -1,0 +1,48 @@
+{
+ "id": "vet-lameness-exam",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Lameness diagnosis in the horse",
+ "title": "The lameness examination",
+ "caption": "Findings guide diagnostic analgesia and imaging.",
+ "alt": "A chain: history; observe at rest for conformation and swellings; palpate limbs and hoof testers; trot in hand on a firm level surface; lunge both ways on hard and soft ground; flexion tests.",
+ "description": [
+  "History.",
+  "Observe.",
+  "Palpate.",
+  "Trot up.",
+  "Lunge.",
+  "Flexion tests."
+ ],
+ "terms": [
+  "history",
+  "conformation",
+  "hoof testers",
+  "lunged",
+  "Flexion tests"
+ ],
+ "kind": "chain",
+ "end": "Flexion tests, then blocks",
+ "steps": [
+  {
+   "label": "History"
+  },
+  {
+   "label": "Observe at rest",
+   "note": "conformation"
+  },
+  {
+   "label": "Palpate",
+   "note": "hoof testers"
+  },
+  {
+   "label": "Trot in hand",
+   "note": "firm, level"
+  },
+  {
+   "label": "Lunge",
+   "note": "both ways, hard, soft"
+  }
+ ]
+}

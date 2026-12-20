@@ -1,0 +1,36 @@
+{
+ "id": "vet-foal-colostrum",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "The neonatal foal",
+ "title": "Why colostrum matters",
+ "caption": "Neonatal sepsis is more likely in foals with poor colostrum intake.",
+ "alt": "A chain: the foal is born with almost no antibodies; it absorbs colostrum antibodies in the first hours; blood IgG test at 12 to 24 hours; low IgG raises the risk of neonatal sepsis.",
+ "description": [
+  "No antibodies.",
+  "Colostrum.",
+  "IgG test."
+ ],
+ "terms": [
+  "almost no antibodies",
+  "colostrum",
+  "IgG test",
+  "Neonatal sepsis"
+ ],
+ "kind": "chain",
+ "end": "Low IgG: sepsis risk",
+ "steps": [
+  {
+   "label": "Born without antibodies"
+  },
+  {
+   "label": "Absorbs colostrum",
+   "note": "first hours"
+  },
+  {
+   "label": "IgG test",
+   "note": "12–24 hours"
+  }
+ ]
+}

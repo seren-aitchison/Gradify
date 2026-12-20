@@ -1,0 +1,92 @@
+{
+ "id": "vet-foal-diseases",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "The neonatal foal",
+ "title": "Neonatal foal diseases",
+ "caption": "Sick foals deteriorate very quickly, so they are emergencies.",
+ "alt": "Five rows: meconium impaction, straining and colic, more in colts; neonatal sepsis via gut, navel or lungs; maladjustment syndrome (dummy foal), poor suck, loss of affinity for mare; ruptured bladder, colts, straining and swelling; neonatal isoerythrolysis, jaundice from colostral antibodies.",
+ "description": [
+  "Meconium.",
+  "Sepsis.",
+  "Dummy foal.",
+  "Bladder.",
+  "Isoerythrolysis."
+ ],
+ "terms": [
+  "Meconium impaction",
+  "Neonatal sepsis",
+  "Neonatal maladjustment syndrome",
+  "Ruptured bladder",
+  "Neonatal isoerythrolysis"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Meconium impaction",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Straining, colic; colts",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Neonatal sepsis",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Gut, navel, lungs",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Dummy foal",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Poor suck, ignores mare",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Ruptured bladder",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Colts; swollen belly",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Isoerythrolysis",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Jaundice, weakness",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

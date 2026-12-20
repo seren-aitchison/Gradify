@@ -1,0 +1,52 @@
+{
+ "id": "vet-triadan-quadrants",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Equine dentistry",
+ "title": "Triadan quadrants",
+ "caption": "As seen facing the horse: its right side is on your left.",
+ "alt": "Four quadrants, viewed facing the horse: 1 upper right and 2 upper left on top; 4 lower right and 3 lower left below.",
+ "description": [
+  "1 upper right.",
+  "2 upper left.",
+  "3 lower left.",
+  "4 lower right."
+ ],
+ "terms": [
+  "modified Triadan system",
+  "1 upper right",
+  "3 lower left"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "narrowGrid": true,
+ "blocks": [
+  {
+   "label": "1: upper right",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "2: upper left",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "4: lower right",
+   "col": 0,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "3: lower left",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  }
+ ]
+}

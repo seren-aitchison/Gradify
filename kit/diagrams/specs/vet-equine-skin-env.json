@@ -1,0 +1,66 @@
+{
+ "id": "vet-equine-skin-env",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Equine skin disease",
+ "title": "Itch, mud and rain",
+ "caption": "Keeping skin dry and clean is key to mud fever and rain scald.",
+ "alt": "Three rows. Sweet itch: allergy to Culicoides midge saliva, itchy mane, tail and belly; avoid midges. Mud fever (pastern dermatitis): scabby lower legs in wet, muddy conditions, many causes. Rain scald: Dermatophilus congolensis, crusts with hair tufts along the back.",
+ "description": [
+  "Sweet itch.",
+  "Mud fever.",
+  "Rain scald."
+ ],
+ "terms": [
+  "sweet itch",
+  "Culicoides",
+  "mud fever",
+  "Rain scald",
+  "Dermatophilus congolensis"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Sweet itch",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Culicoides midges; mane, tail",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Mud fever",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lower legs; wet, mud",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Rain scald",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Dermatophilus; crusts on back",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "vet-mare-cycle",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Equine reproduction",
+ "title": "The mare's 21-day cycle",
+ "caption": "Ovulation is 24 to 48 hours before the mare goes out of heat.",
+ "alt": "A 21-day bar: oestrus for about 5 to 7 days, with ovulation near its end; then dioestrus for the rest of the cycle, about two weeks.",
+ "description": [
+  "Oestrus 5–7 days.",
+  "Ovulation late in oestrus.",
+  "Dioestrus."
+ ],
+ "terms": [
+  "21 days",
+  "5 to 7 days",
+  "end of oestrus"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 100,
+ "narrowGrid": true,
+ "blocks": [
+  {
+   "label": "Oestrus",
+   "note": "5–7 days",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ovulation",
+   "note": "end of oestrus",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Dioestrus",
+   "note": "about 2 weeks",
+   "col": 2,
+   "row": 0,
+   "colour": "muted"
+  }
+ ]
+}

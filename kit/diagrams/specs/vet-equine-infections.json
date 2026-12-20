@@ -1,0 +1,65 @@
+{
+ "id": "vet-equine-infections",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Equine respiratory disease",
+ "title": "Infectious respiratory disease",
+ "caption": "Isolate and monitor new arrivals, following the HBLB Codes of Practice.",
+ "alt": "Three rows. Equine influenza: fever, harsh cough, rapid spread; vaccinate. EHV-1 and 4: fever, nasal discharge; EHV-1 abortion and neurological disease. Strangles: fever, nasal discharge, lymph node abscesses; carriers in guttural pouches.",
+ "description": [
+  "Influenza.",
+  "EHV.",
+  "Strangles."
+ ],
+ "terms": [
+  "Equine influenza",
+  "Equine herpesvirus",
+  "Strangles",
+  "guttural pouches"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Equine influenza",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Harsh cough, rapid spread",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "EHV-1 and 4",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "EHV-1: abortion, neuro",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Strangles",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Abscesses; guttural pouch carriers",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

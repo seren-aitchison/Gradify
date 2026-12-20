@@ -1,0 +1,64 @@
+{
+ "id": "vet-equine-dental-law",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u10",
+ "lesson": "Equine dentistry",
+ "title": "Who may do what in a horse's mouth",
+ "caption": "Every horse needs a dental examination at least once a year.",
+ "alt": "Three rows: qualified equine dental technicians may do certain procedures under the 2015 Exemption Order; vets only for invasive procedures such as cheek tooth extraction; sedation uses prescription-only medicines, so a vet gives it.",
+ "description": [
+  "EDTs: some procedures.",
+  "Vets: invasive.",
+  "Sedation: vet."
+ ],
+ "terms": [
+  "Veterinary Surgeons (Exemption) Order 2015",
+  "equine dental technicians",
+  "Sedation"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Equine dental technician",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Listed procedures (2015 Order)",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Vet only",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Extractions of cheek teeth",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sedation",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Prescription-only: vet gives",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}
