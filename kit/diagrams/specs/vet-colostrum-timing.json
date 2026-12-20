@@ -1,0 +1,83 @@
+{
+ "id": "vet-colostrum-timing",
+ "renderer": "graph",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Maternally derived immunity and colostrum",
+ "title": "Why colostrum must come early",
+ "caption": "The newborn gut absorbs whole antibody only for the first day or so.",
+ "alt": "Schematic: the newborn gut's ability to absorb whole IgG is highest at birth and falls to near zero by about 24 hours. Calves should receive colostrum within the first 2 hours.",
+ "description": [
+  "High at birth.",
+  "Falls by 24 h.",
+  "Feed within 2 h."
+ ],
+ "terms": [
+  "colostrum",
+  "2 hours",
+  "Failure of passive transfer"
+ ],
+ "range": {
+  "x": [
+   0,
+   30
+  ],
+  "y": [
+   0,
+   110
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   2,
+   6,
+   12,
+   24
+  ],
+  [
+   0,
+   50,
+   100
+  ]
+ ],
+ "height": 260,
+ "axisLabels": [
+  "hours after birth",
+  "absorption (% of maximum, schematic)"
+ ],
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "100*(1-x/24)*(1+abs(1-x/24))/2+0*x",
+   "domain": [
+    0,
+    24
+   ],
+   "colour": "a1",
+   "width": 3
+  }
+ ],
+ "points": [
+  {
+   "x": 2,
+   "y": 87.8,
+   "label": "feed by 2 h",
+   "dx": 14,
+   "dy": -8,
+   "colour": "good"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "100*(1-x/24)*(1+abs(1-x/24))/2+0*x",
+   "x": 24,
+   "between": [
+    -0.1,
+    0.1
+   ],
+   "name": "zero at 24 h"
+  }
+ ]
+}

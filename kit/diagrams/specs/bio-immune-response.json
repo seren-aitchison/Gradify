@@ -38,6 +38,11 @@
    "course": "medicine",
    "lesson": "Vaccination and immunisation",
    "unit": "u08"
+  },
+  {
+   "course": "veterinary",
+   "lesson": "Adaptive immunity",
+   "unit": "u06"
   }
  ],
  "range": {

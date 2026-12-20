@@ -88,6 +88,11 @@
    "course": "pharmacy",
    "lesson": "Microbiology for pharmacists",
    "unit": "u11"
+  },
+  {
+   "course": "veterinary",
+   "lesson": "Bacteria of veterinary importance",
+   "unit": "u06"
   }
  ]
 }

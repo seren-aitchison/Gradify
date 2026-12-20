@@ -1,0 +1,79 @@
+{
+ "id": "vet-ectoparasite-diagnosis",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Ectoparasites: fleas, lice, mites and ticks",
+ "title": "Signs and how to confirm",
+ "caption": "Use the wet paper test for flea dirt.",
+ "alt": "Four. Flea allergy: lumbosacral itch; flea comb, wet paper test. Sarcoptic mange: ear margins, elbows, hocks; pinnal-pedal reflex; skin scrape. Demodicosis: hair loss in young dogs; deep skin scrape. Sheep scab: intense itch, wool loss; skin scrape or ELISA.",
+ "description": [
+  "Fleas: comb.",
+  "Sarcoptes: pinnal-pedal.",
+  "Demodex: deep scrape.",
+  "Sheep scab: ELISA."
+ ],
+ "terms": [
+  "Flea allergy dermatitis",
+  "pinnal-pedal reflex",
+  "deep skin scrapes",
+  "Sheep scab",
+  "wet paper test"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Flea allergy",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Lumbosacral; comb, wet paper",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Sarcoptic mange",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Ear margins; pinnal-pedal reflex",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Demodicosis",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Young dogs; deep scrape",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sheep scab",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Wool loss; scrape or ELISA",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

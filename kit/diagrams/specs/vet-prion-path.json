@@ -1,0 +1,37 @@
+{
+ "id": "vet-prion-path",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Fungi and prions",
+ "title": "How prions cause disease",
+ "caption": "Prions resist disinfection and cooking: control relies on feed bans and safe disposal.",
+ "alt": "A chain: misfolded prion protein (no nucleic acid) contacts normal PrP; converts it to the misfolded form; misfolded protein accumulates in the brain; spongiform vacuoles: BSE, scrapie (both notifiable).",
+ "description": [
+  "Misfolded PrP.",
+  "Converts normal PrP.",
+  "Accumulates.",
+  "Spongiform brain."
+ ],
+ "terms": [
+  "Prions",
+  "prion protein",
+  "spongiform",
+  "scrapie",
+  "variant Creutzfeldt-Jakob disease"
+ ],
+ "kind": "chain",
+ "end": "spongiform vacuoles: BSE, scrapie",
+ "steps": [
+  {
+   "label": "Misfolded PrP",
+   "note": "no nucleic acid"
+  },
+  {
+   "label": "Converts normal PrP"
+  },
+  {
+   "label": "Accumulates in brain"
+  }
+ ]
+}

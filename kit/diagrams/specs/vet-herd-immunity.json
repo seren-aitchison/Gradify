@@ -1,0 +1,63 @@
+{
+ "id": "vet-herd-immunity",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Principles of vaccination",
+ "title": "Herd immunity",
+ "caption": "DIVA marker vaccines allow testing alongside vaccination.",
+ "alt": "When enough animals are immune, transmission falls and unvaccinated animals are protected. Low coverage: infection passes from one susceptible animal to the next. High coverage: most contacts are immune, so chains of transmission break and the unvaccinated are shielded.",
+ "description": [
+  "Low coverage: spreads.",
+  "High coverage: chains break.",
+  "Unvaccinated protected."
+ ],
+ "terms": [
+  "Herd immunity",
+  "DIVA"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Low coverage",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Infected → susceptible → susceptible: spreads",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "High coverage",
+   "col": 0,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Infected → immune: chain breaks",
+   "col": 1,
+   "row": 1,
+   "colour": "good"
+  },
+  {
+   "label": "Unvaccinated animal",
+   "col": 0,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Protected by immune neighbours",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  }
+ ]
+}

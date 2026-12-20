@@ -1,0 +1,106 @@
+{
+ "id": "vet-key-bacteria",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Bacteria of veterinary importance",
+ "title": "Bacteria in UK practice",
+ "caption": "Bovine TB is notifiable: report to APHA.",
+ "alt": "Six. Staphylococcus pseudintermedius: pyoderma, otitis, MRSP. Streptococcus equi: strangles. E. coli and Salmonella: enteric disease, mastitis. Clostridium perfringens: enterotoxaemia in sheep, vaccinate. Mycobacterium bovis: bovine TB. Leptospira: zoonotic spirochaete.",
+ "description": [
+  "S. pseudintermedius.",
+  "S. equi.",
+  "E. coli, Salmonella.",
+  "C. perfringens.",
+  "M. bovis.",
+  "Leptospira."
+ ],
+ "terms": [
+  "Staphylococcus pseudintermedius",
+  "MRSP",
+  "strangles",
+  "enterotoxaemia",
+  "Mycobacterium bovis",
+  "Leptospira"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "S. pseudintermedius",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Pyoderma, otitis; MRSP",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Streptococcus equi",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Strangles",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "E. coli, Salmonella",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Enteric, mastitis",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Clostridium perfringens",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Enterotoxaemia: vaccinate",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Mycobacterium bovis",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Bovine TB: notifiable",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Leptospira",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Zoonotic spirochaete",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "vet-nematodes-by-host",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Nematodes of domestic animals",
+ "title": "Key nematodes by host",
+ "caption": "Toxocara passes to puppies across the placenta and in milk.",
+ "alt": "Five hosts. Dogs and cats: Toxocara. Dogs: Angiostrongylus vasorum (lungworm, bleeding). Cattle: Ostertagia ostertagi, Dictyocaulus viviparus (husk). Sheep: Teladorsagia, Haemonchus contortus (anaemia), Nematodirus battus. Horses: cyathostomins, Parascaris.",
+ "description": [
+  "Toxocara.",
+  "Angiostrongylus.",
+  "Ostertagia, Dictyocaulus.",
+  "Haemonchus, Nematodirus.",
+  "Cyathostomins."
+ ],
+ "terms": [
+  "Toxocara canis",
+  "Angiostrongylus vasorum",
+  "Ostertagia ostertagi",
+  "Haemonchus contortus",
+  "Nematodirus battus",
+  "cyathostomins"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Dog, cat",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Toxocara: placenta, milk",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dog",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Angiostrongylus: lungworm, bleeding",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cattle",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Ostertagia; Dictyocaulus (husk)",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sheep",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Haemonchus (anaemia), Nematodirus",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Horse",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Cyathostomins; Parascaris",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

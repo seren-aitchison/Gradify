@@ -76,5 +76,12 @@
    "from": "v3",
    "to": "v4"
   }
+ ],
+ "also": [
+  {
+   "course": "veterinary",
+   "lesson": "Viruses of veterinary importance",
+   "unit": "u06"
+  }
  ]
 }

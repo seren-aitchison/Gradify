@@ -151,5 +151,12 @@
    "to": "inf",
    "via": "C5a"
   }
+ ],
+ "also": [
+  {
+   "course": "veterinary",
+   "lesson": "Innate immunity",
+   "unit": "u06"
+  }
  ]
 }

@@ -1,0 +1,68 @@
+{
+ "id": "vet-resistance-ladder",
+ "renderer": "layers",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Disinfection and sterilisation",
+ "title": "Resistance to disinfection, most to least",
+ "caption": "Organic matter inactivates many disinfectants: clean first.",
+ "alt": "From most resistant to least: prions; bacterial spores; mycobacteria; non-enveloped viruses; fungi; vegetative bacteria and enveloped viruses.",
+ "description": [
+  "Prions.",
+  "Spores.",
+  "Mycobacteria.",
+  "Non-enveloped viruses.",
+  "Fungi.",
+  "Vegetative bacteria, enveloped viruses."
+ ],
+ "terms": [
+  "prions",
+  "bacterial spores",
+  "mycobacteria",
+  "non-enveloped viruses",
+  "fungi"
+ ],
+ "shape": "stack",
+ "count": 6,
+ "arrowLabel": "most → least resistant",
+ "expect": [
+  "Prions",
+  "Bacterial spores",
+  "Mycobacteria",
+  "Non-enveloped viruses",
+  "Fungi",
+  "Vegetative bacteria"
+ ],
+ "items": [
+  {
+   "label": "Prions",
+   "detail": "most resistant",
+   "colour": "a1"
+  },
+  {
+   "label": "Bacterial spores",
+   "detail": null,
+   "colour": "a3"
+  },
+  {
+   "label": "Mycobacteria",
+   "detail": null,
+   "colour": "a4"
+  },
+  {
+   "label": "Non-enveloped viruses",
+   "detail": "parvovirus",
+   "colour": "a5"
+  },
+  {
+   "label": "Fungi",
+   "detail": null,
+   "colour": "a2"
+  },
+  {
+   "label": "Vegetative bacteria",
+   "detail": "and enveloped viruses: easiest",
+   "colour": "muted"
+  }
+ ]
+}

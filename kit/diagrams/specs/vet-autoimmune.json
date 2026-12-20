@@ -1,0 +1,79 @@
+{
+ "id": "vet-autoimmune",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Hypersensitivity and autoimmunity",
+ "title": "Autoimmune diseases",
+ "caption": "Sudden pale gums, weakness or collapse needs urgent attention.",
+ "alt": "Four. IMHA: red cells destroyed (ACVIM consensus). Immune-mediated thrombocytopenia: bleeding. Pemphigus foliaceus: crusting skin. Acquired myasthenia gravis: acetylcholine receptor antibodies, weakness, megaoesophagus.",
+ "description": [
+  "IMHA.",
+  "ITP.",
+  "Pemphigus.",
+  "Myasthenia."
+ ],
+ "terms": [
+  "Immune-mediated haemolytic anaemia",
+  "Immune-mediated thrombocytopenia",
+  "Pemphigus foliaceus",
+  "Acquired myasthenia gravis",
+  "tolerance"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "IMHA",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Red cells destroyed",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Immune-mediated thrombocytopenia",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Low platelets: bleeding",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Pemphigus foliaceus",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Crusting skin",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Myasthenia gravis",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "ACh receptor antibodies",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

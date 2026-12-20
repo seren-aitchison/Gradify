@@ -1,0 +1,92 @@
+{
+ "id": "vet-disinfectant-classes",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Disinfection and sterilisation",
+ "title": "Which disinfectant for which job",
+ "caption": "After parvovirus, use an oxidising agent: quats are weak against non-enveloped viruses.",
+ "alt": "Four classes. Oxidising agents (peroxygens, hypochlorite): kill parvovirus. Quaternary ammonium compounds: bacteria and enveloped viruses, weak on non-enveloped. Alcohols: fast on skin, no spores. Aldehydes: broad but irritant. Defra-approved products at approved dilution in outbreaks.",
+ "description": [
+  "Oxidisers: parvo.",
+  "Quats: weak on parvo.",
+  "Alcohols.",
+  "Aldehydes."
+ ],
+ "terms": [
+  "Oxidising agents",
+  "hypochlorite",
+  "Quaternary ammonium compounds",
+  "Alcohols",
+  "Aldehydes",
+  "Defra-approved disinfectants"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Oxidisers (bleach, peroxygens)",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Kill parvovirus",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Quats",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Weak vs non-enveloped",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Alcohols",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Fast on skin; no spores",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Aldehydes",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Broad; irritant",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Defra-approved",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Outbreaks, approved dilution",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

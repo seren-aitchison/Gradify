@@ -1,0 +1,79 @@
+{
+ "id": "vet-horse-vaccines",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Vaccination of farm animals and horses",
+ "title": "Horse vaccines",
+ "caption": "Vaccination dates must be recorded in the passport by a vet.",
+ "alt": "Four. Equine influenza: required by the BHA for racing and FEI for competition. Tetanus: strongly recommended for all horses. Equine herpesvirus: respiratory disease and abortion. Strangles: part of yard biosecurity.",
+ "description": [
+  "Influenza.",
+  "Tetanus.",
+  "EHV.",
+  "Strangles."
+ ],
+ "terms": [
+  "Equine influenza",
+  "British Horseracing Authority",
+  "Tetanus",
+  "Equine herpesvirus",
+  "strangles"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Equine influenza",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "BHA, FEI rules",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Tetanus",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "All horses",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Equine herpesvirus",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Respiratory, abortion",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Strangles",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Yard biosecurity",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

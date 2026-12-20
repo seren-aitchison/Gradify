@@ -1,0 +1,92 @@
+{
+ "id": "vet-notifiable-viruses",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Viruses of veterinary importance",
+ "title": "Notifiable and controlled viral diseases",
+ "caption": "Report any suspected notifiable disease to APHA immediately.",
+ "alt": "Five. Foot-and-mouth disease (picornavirus): notifiable. Avian influenza: notifiable. Rabies (lyssavirus): notifiable; pet travel rules. Bluetongue (orbivirus, Culicoides midges): notifiable. BVD (pestivirus): not notifiable in England; national schemes.",
+ "description": [
+  "FMD.",
+  "Avian influenza.",
+  "Rabies.",
+  "Bluetongue.",
+  "BVD: schemes."
+ ],
+ "terms": [
+  "Foot-and-mouth disease",
+  "Avian influenza",
+  "Rabies",
+  "Bluetongue",
+  "Bovine viral diarrhoea"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Foot-and-mouth",
+   "col": 0,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Notifiable",
+   "col": 1,
+   "row": 0,
+   "colour": "bad"
+  },
+  {
+   "label": "Avian influenza",
+   "col": 0,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Notifiable",
+   "col": 1,
+   "row": 1,
+   "colour": "bad"
+  },
+  {
+   "label": "Rabies",
+   "col": 0,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "Notifiable; pet travel",
+   "col": 1,
+   "row": 2,
+   "colour": "bad"
+  },
+  {
+   "label": "Bluetongue",
+   "col": 0,
+   "row": 3,
+   "colour": "bad"
+  },
+  {
+   "label": "Notifiable; midges",
+   "col": 1,
+   "row": 3,
+   "colour": "bad"
+  },
+  {
+   "label": "BVD",
+   "col": 0,
+   "row": 4,
+   "colour": "a3"
+  },
+  {
+   "label": "Not notifiable; schemes",
+   "col": 1,
+   "row": 4,
+   "colour": "a3"
+  }
+ ]
+}

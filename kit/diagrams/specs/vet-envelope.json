@@ -1,0 +1,40 @@
+{
+ "id": "vet-envelope",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Viruses of veterinary importance",
+ "title": "Enveloped against non-enveloped viruses",
+ "caption": "Parvovirus survives for months in the environment.",
+ "alt": "Two kinds. Enveloped viruses (influenza) have a lipid envelope from the host membrane: fragile, destroyed by detergents and drying. Non-enveloped viruses (canine parvovirus) have only a capsid: tough, survive for months.",
+ "description": [
+  "Enveloped: fragile.",
+  "Non-enveloped: tough."
+ ],
+ "terms": [
+  "Enveloped viruses",
+  "non-enveloped viruses",
+  "canine parvovirus",
+  "envelope"
+ ],
+ "cols": 2,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Enveloped",
+   "note": "influenza: detergent and drying kill it",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Non-enveloped",
+   "note": "parvovirus: survives months",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  }
+ ]
+}

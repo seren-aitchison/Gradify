@@ -1,0 +1,92 @@
+{
+ "id": "vet-t-subsets",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Adaptive immunity",
+ "title": "T cell subsets",
+ "caption": "Regulatory T cells prevent autoimmunity.",
+ "alt": "Five subsets. Th1: activate macrophages; intracellular pathogens such as mycobacteria. Th2: help B cells; parasites, allergy. Th17: neutrophils; extracellular bacteria, fungi. Cytotoxic T cells: kill infected and tumour cells. Regulatory T cells: dampen responses.",
+ "description": [
+  "Th1.",
+  "Th2.",
+  "Th17.",
+  "Cytotoxic.",
+  "Regulatory."
+ ],
+ "terms": [
+  "Th1",
+  "Th2",
+  "Th17",
+  "Cytotoxic T cells",
+  "Regulatory T cells"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Th1",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Macrophages: mycobacteria",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Th2",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "B cells: parasites, allergy",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Th17",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Neutrophils: bacteria, fungi",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cytotoxic (CD8)",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Kill infected cells",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Regulatory",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Dampen; tolerance",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

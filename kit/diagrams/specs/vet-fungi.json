@@ -1,0 +1,66 @@
+{
+ "id": "vet-fungi",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Fungi and prions",
+ "title": "Fungi in practice",
+ "caption": "Ergosterol in the fungal membrane is the target of many antifungals.",
+ "alt": "Three. Dermatophytes (Microsporum canis, Trichophyton verrucosum): ringworm, zoonotic. Malassezia pachydermatis: yeast overgrowth in canine otitis and dermatitis, usually secondary to allergy. Aspergillus: opportunistic mould, sinonasal disease.",
+ "description": [
+  "Dermatophytes.",
+  "Malassezia.",
+  "Aspergillus."
+ ],
+ "terms": [
+  "Dermatophytes",
+  "Microsporum canis",
+  "Malassezia pachydermatis",
+  "Aspergillus",
+  "ergosterol"
+ ],
+ "cols": 2,
+ "rows": 3,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Dermatophytes",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Ringworm: zoonosis",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Malassezia",
+   "col": 0,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "Yeast in otitis; secondary to allergy",
+   "col": 1,
+   "row": 1,
+   "colour": "a5"
+  },
+  {
+   "label": "Aspergillus",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Opportunistic mould: sinonasal",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  }
+ ]
+}

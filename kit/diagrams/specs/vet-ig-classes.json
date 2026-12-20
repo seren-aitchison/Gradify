@@ -1,0 +1,79 @@
+{
+ "id": "vet-ig-classes",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Antibodies and the humoral response",
+ "title": "Antibody classes",
+ "caption": "IgG is the main antibody in the colostrum of most domestic species.",
+ "alt": "Four classes. IgM: first in a primary response, pentamer, activates complement. IgG: main in blood and colostrum. IgA: mucosal; milk, saliva, gut. IgE: on mast cells; parasites and allergy.",
+ "description": [
+  "IgM: first.",
+  "IgG: blood, colostrum.",
+  "IgA: mucosa.",
+  "IgE: mast cells."
+ ],
+ "terms": [
+  "IgM",
+  "IgG",
+  "IgA",
+  "IgE",
+  "pentamer"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "IgM",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "First made; pentamer",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "IgG",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Blood; colostrum",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "IgA",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Mucosa, milk, saliva",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "IgE",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Mast cells: parasites, allergy",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

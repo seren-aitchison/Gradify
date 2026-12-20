@@ -1,0 +1,106 @@
+{
+ "id": "vet-protozoal-diseases",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Protozoa",
+ "title": "Protozoal diseases",
+ "caption": "Dogs are definitive hosts of Neospora; cats of Toxoplasma.",
+ "alt": "Six. Coccidiosis: lambs, calves, poultry, rabbits. Cryptosporidiosis: calf scour, zoonosis. Neosporosis: cattle abortion; dog definitive host. Toxoplasmosis: sheep abortion; cat definitive host. Babesiosis: tick-borne, anaemia and red urine. Giardiasis: diarrhoea.",
+ "description": [
+  "Eimeria.",
+  "Cryptosporidium.",
+  "Neospora.",
+  "Toxoplasma.",
+  "Babesia.",
+  "Giardia."
+ ],
+ "terms": [
+  "Coccidiosis",
+  "Cryptosporidiosis",
+  "Neosporosis",
+  "Toxoplasmosis",
+  "Babesiosis",
+  "Giardiasis"
+ ],
+ "cols": 2,
+ "rows": 6,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Coccidiosis",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Young stock, rabbits",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cryptosporidiosis",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Calf scour; zoonosis",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Neosporosis",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cattle abortion; dog host",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Toxoplasmosis",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Sheep abortion; cat host",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Babesiosis",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Tick-borne; red urine",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Giardiasis",
+   "col": 0,
+   "row": 5,
+   "colour": "muted"
+  },
+  {
+   "label": "Diarrhoea",
+   "col": 1,
+   "row": 5,
+   "colour": "muted"
+  }
+ ]
+}

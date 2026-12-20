@@ -1,0 +1,79 @@
+{
+ "id": "vet-nematode-risks",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Nematodes of domestic animals",
+ "title": "Nematode disease and diagnosis",
+ "caption": "SCOPS issues spring Nematodirus hatch forecasts.",
+ "alt": "Four. Larval cyathostominosis: encysted larvae emerge together, severe diarrhoea. Toxocara: visceral or ocular larva migrans in children. Nematodirus: hatches after cold then warm weather. Diagnosis: faecal egg counts; Baermann for lungworm larvae; blood tests.",
+ "description": [
+  "Cyathostominosis.",
+  "Larva migrans.",
+  "Nematodirus timing.",
+  "FEC, Baermann."
+ ],
+ "terms": [
+  "Larval cyathostominosis",
+  "larva migrans",
+  "SCOPS",
+  "faecal egg counts",
+  "Baermann"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Larval cyathostominosis",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Mass emergence: severe diarrhoea",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Toxocara in children",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Visceral, ocular larva migrans",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Nematodirus",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Cold spell then warm: hatch",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Diagnosis",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "FEC; Baermann; blood tests",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "vet-responsible-use",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Antimicrobial resistance",
+ "title": "Responsible antimicrobial use",
+ "caption": "HP-CIAs (fluoroquinolones, 3rd/4th generation cephalosporins) are a last resort.",
+ "alt": "Responsible use in the centre with six principles: clear indication, ideally culture and sensitivity; narrow spectrum and topical where suitable; BSAVA PROTECT ME and RUMA guidance; infection control, vaccination, husbandry; no routine group prevention; record and review.",
+ "description": [
+  "Culture.",
+  "Narrow spectrum.",
+  "PROTECT ME, RUMA.",
+  "Prevention.",
+  "No routine group use.",
+  "Record."
+ ],
+ "terms": [
+  "culture and sensitivity",
+  "narrow-spectrum",
+  "PROTECT ME",
+  "RUMA",
+  "Highest-priority critically important antimicrobials"
+ ],
+ "count": 7,
+ "inward": true,
+ "centre": {
+  "label": "Responsible use"
+ },
+ "arms": [
+  {
+   "label": "Culture and sensitivity",
+   "dir": 0
+  },
+  {
+   "label": "Narrow spectrum",
+   "dir": 60
+  },
+  {
+   "label": "PROTECT ME, RUMA",
+   "dir": 120
+  },
+  {
+   "label": "Infection control",
+   "dir": 180
+  },
+  {
+   "label": "No routine group use",
+   "dir": 240
+  },
+  {
+   "label": "Record, review",
+   "dir": 300
+  }
+ ]
+}

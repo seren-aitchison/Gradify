@@ -1,0 +1,79 @@
+{
+ "id": "vet-ringworm-tests",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Fungi and prions",
+ "title": "Diagnosing ringworm",
+ "caption": "Many Microsporum canis strains do not fluoresce.",
+ "alt": "Four tests. Wood's lamp: some M. canis fluoresces apple-green. Trichogram: spores and hyphae on plucked hairs. Culture on dermatophyte test medium or PCR: confirms. Tape-strip cytology: peanut-shaped Malassezia.",
+ "description": [
+  "Wood's lamp.",
+  "Trichogram.",
+  "Culture, PCR.",
+  "Tape strip."
+ ],
+ "terms": [
+  "Wood's lamp",
+  "Trichogram",
+  "dermatophyte test medium",
+  "PCR",
+  "Tape-strip cytology"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Wood's lamp",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Apple-green; many negative",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Trichogram",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Spores, hyphae on hairs",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Culture or PCR",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Confirms ringworm",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Tape strip",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Peanut-shaped Malassezia",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

@@ -8,6 +8,7 @@ O: Explain the main bacterial virulence factors
 O: Identify important bacterial pathogens of domestic species
 H: Classifying bacteria
 P: Bacteria are single-celled **prokaryotes** with no nucleus. They are first classified by the **Gram stain**: **Gram-positive** bacteria have a thick peptidoglycan wall and stain purple, while **Gram-negative** bacteria have a thin wall plus an **outer membrane** containing **lipopolysaccharide (LPS, endotoxin)** and stain pink. Shape matters too: **cocci** are spherical, **bacilli** are rods and **spirochaetes** are spiral. Oxygen requirements divide bacteria into **obligate aerobes**, **facultative anaerobes** and **obligate anaerobes** such as *Clostridium*. Some genera, such as *Mycobacterium*, have waxy walls and are identified by the **Ziehl-Neelsen (acid-fast) stain**. Final identification uses culture, biochemical tests, **MALDI-TOF** mass spectrometry or **PCR**.
+D: bio-gram-walls
 H: Virulence factors
 - **Adhesins** and **fimbriae** let bacteria attach to host cells, such as the F4 (K88) fimbriae of piglet *E. coli*.
 - **Capsules** resist phagocytosis, as in *Streptococcus equi*.
@@ -15,6 +16,7 @@ H: Virulence factors
 - **Endotoxin** (LPS) from Gram-negative walls triggers fever, shock and endotoxaemia, important in equine colic.
 - **Spores** let *Clostridium* and *Bacillus anthracis* survive for years in soil.
 - **Intracellular survival** lets *Mycobacterium bovis* and *Brucella* hide inside macrophages.
+D: vet-virulence-factors
 H: Important pathogens in UK practice
 - *Staphylococcus pseudintermedius*: canine pyoderma and otitis, with methicillin-resistant strains (MRSP).
 - *Streptococcus equi* subspecies *equi*: strangles in horses.
@@ -22,6 +24,7 @@ H: Important pathogens in UK practice
 - *Clostridium perfringens*: enterotoxaemia in sheep, preventable by vaccination.
 - *Mycobacterium bovis*: bovine tuberculosis, a notifiable disease reported to APHA.
 - *Leptospira*: a zoonotic spirochaete affecting dogs, cattle and people.
+D: vet-key-bacteria
 X: Identifying a cause of strangles.
 > A young horse has fever, nasal discharge and swollen submandibular lymph nodes.
 > A nasopharyngeal swab or guttural pouch wash is taken.
@@ -55,6 +58,8 @@ O: Explain how viruses are classified
 O: Identify important viral diseases of domestic animals, including notifiable diseases
 H: Structure and replication
 P: A virus consists of a **genome** of either **DNA or RNA**, surrounded by a protein coat called the **capsid**. Many viruses also have a lipid **envelope** taken from the host cell membrane. Viruses cannot replicate on their own: they **attach** to receptors, **penetrate** the cell, **uncoat**, use host machinery to make new genomes and proteins, **assemble** new virions and are **released** by lysis or budding. **Enveloped viruses**, such as influenza, are fragile and easily destroyed by detergents and drying, while **non-enveloped viruses**, such as **canine parvovirus**, survive for months in the environment. RNA viruses mutate rapidly, which helps them evade immunity.
+D: vet-envelope
+D: bio-viral-replication
 H: Classification
 - The **Baltimore classification** groups viruses by genome type and how they make messenger RNA.
 - Families are defined by the International Committee on Taxonomy of Viruses (ICTV).
@@ -62,6 +67,7 @@ H: Classification
 - **Herpesviridae**: enveloped DNA viruses that cause **latent** infection, such as equine herpesvirus and feline herpesvirus.
 - **Retroviridae**: RNA viruses that use reverse transcriptase, such as feline leukaemia virus (FeLV) and feline immunodeficiency virus (FIV).
 - **Orthomyxoviridae**: influenza viruses, including avian influenza.
+D: vet-virus-families
 H: Notifiable and important viral diseases
 - **Foot-and-mouth disease** (a picornavirus) in cloven-hoofed animals: notifiable.
 - **Avian influenza** in birds: notifiable, with housing and culling measures.
@@ -69,6 +75,7 @@ H: Notifiable and important viral diseases
 - **Bluetongue** (an orbivirus spread by Culicoides midges): notifiable.
 - **Bovine viral diarrhoea** (a pestivirus): not notifiable in England but controlled by national schemes.
 - Suspicion of any notifiable disease must be reported to APHA immediately.
+D: vet-notifiable-viruses
 X: Suspecting a notifiable disease.
 > A farmer reports dairy cows that are drooling, lame and have blisters on the tongue and feet.
 > The vet recognises signs consistent with foot-and-mouth disease.
@@ -101,12 +108,14 @@ O: Explain what prions are and how they cause disease
 O: Recognise the control measures for transmissible spongiform encephalopathies
 H: Fungi of veterinary importance
 P: Fungi are **eukaryotes** with a cell wall containing **chitin** and a membrane containing **ergosterol**, which is the target of many antifungal drugs. They grow as **yeasts** (single cells) or **moulds** (branching filaments called **hyphae**). **Dermatophytes** such as *Microsporum canis* and *Trichophyton verrucosum* infect keratin in hair and skin, causing **ringworm**, a common **zoonosis**. *Malassezia pachydermatis* is a yeast that overgrows in canine otitis and dermatitis, usually secondary to allergy. *Aspergillus* is an **opportunistic** mould that causes sinonasal disease in dogs, guttural pouch mycosis in horses and respiratory disease in birds. *Cryptococcus* causes nasal and neurological disease, especially in cats.
+D: vet-fungi
 H: Diagnosing fungal infection
 - **Wood's lamp**: some *Microsporum canis* strains fluoresce apple-green, but many do not.
 - **Trichogram**: plucked hairs are examined for fungal spores and hyphae.
 - **Fungal culture** on dermatophyte test medium, or **PCR**, confirms ringworm.
 - **Tape-strip cytology** shows *Malassezia* as peanut-shaped yeasts.
 - **Histopathology**, **serology** and endoscopy help with deep fungal infections.
+D: vet-ringworm-tests
 H: Prions and TSEs
 - **Prions** are misfolded forms of the normal host **prion protein (PrP)**, with no nucleic acid.
 - They convert normal PrP into the misfolded form, which accumulates in the brain and causes **spongiform** vacuoles.
@@ -114,6 +123,7 @@ H: Prions and TSEs
 - BSE is linked to **variant Creutzfeldt-Jakob disease** in people, so specified risk material is removed at slaughter.
 - Prions resist normal disinfection and cooking, so control relies on feed bans, surveillance and safe disposal.
 - Sheep **PRNP genotype** influences susceptibility to classical scrapie.
+D: vet-prion-path
 X: Ringworm in a kitten.
 > A new kitten has circular patches of hair loss and the owner's child develops an itchy ring on the arm.
 > Some hairs fluoresce under a Wood's lamp, and fungal culture grows *Microsporum canis*.
@@ -147,6 +157,8 @@ O: Describe how resistance spreads within and between species
 O: Apply responsible use principles to veterinary prescribing
 H: How resistance arises
 P: **Antimicrobial resistance (AMR)** is the ability of a microorganism to survive an antimicrobial that would normally kill it or stop its growth. Some bacteria are **intrinsically resistant**, for example Gram-negative bacteria to penicillin G. Others **acquire resistance** through **mutation** or by gaining genes through **horizontal gene transfer**: **conjugation** (via **plasmids**), **transformation** (uptake of free DNA) and **transduction** (via bacteriophages). Resistance mechanisms include **enzymes** that destroy the drug, such as **beta-lactamases**, **altered targets**, as in **methicillin resistance** via the *mecA* gene, **efflux pumps** and **reduced permeability**. Every use of an antimicrobial applies **selection pressure** that favours resistant bacteria.
+D: vet-gene-transfer
+D: bio-resistance-selection
 H: Spread and One Health
 - Resistant bacteria and genes spread between animals, people and the environment, a **One Health** problem.
 - Examples include **MRSA** and **MRSP** in companion animals and **ESBL-producing** *E. coli* in livestock.
@@ -160,6 +172,7 @@ H: Responsible use
 - Improve **infection control**, vaccination and husbandry to reduce the need for antimicrobials.
 - Do not use antimicrobials for prevention in groups of animals as routine.
 - Record use and review outcomes.
+D: vet-responsible-use
 X: Treating a dog with recurrent pyoderma.
 > A dog has a skin infection that has not responded to a first-line antimicrobial.
 > The vet takes a swab for culture and sensitivity rather than switching straight to a fluoroquinolone.
@@ -193,18 +206,21 @@ O: Describe the main methods of sterilisation and classes of disinfectant
 O: Choose an appropriate method for a given organism and setting
 H: Key definitions
 P: **Cleaning** removes dirt and organic matter, which is essential because **organic matter inactivates** many disinfectants. **Disinfection** reduces the number of microorganisms on surfaces to a safe level but may not kill spores. **Antisepsis** is disinfection of living tissue, such as surgical skin preparation with **chlorhexidine** or **povidone-iodine**. **Sterilisation** destroys all microorganisms, including **bacterial spores**. Organisms differ in resistance: **prions** are the most resistant, followed by **bacterial spores**, mycobacteria, **non-enveloped viruses**, fungi and vegetative bacteria, with **enveloped viruses** the easiest to kill.
+D: vet-resistance-ladder
 H: Sterilisation methods
 - **Autoclaving** (moist heat under pressure) is the standard method for surgical instruments and drapes.
 - **Dry heat** is used for glassware and items that tolerate high temperatures.
 - **Ethylene oxide** gas sterilises heat-sensitive items but is toxic and needs aeration.
 - **Gamma irradiation** is used commercially for single-use items such as needles and syringes.
 - **Indicators** (tape, chemical and biological) confirm that sterilising conditions were reached.
+D: vet-sterilisation-methods
 H: Disinfectant classes
 - **Oxidising agents** such as peroxygens and **hypochlorite** (bleach) kill parvovirus when used correctly.
 - **Quaternary ammonium compounds** work against many bacteria and enveloped viruses but are weak against non-enveloped viruses.
 - **Alcohols** act fast on skin but do not kill spores.
 - **Aldehydes** such as glutaraldehyde are broad-spectrum but irritant.
 - On farms, **Defra-approved disinfectants** must be used at the approved dilution during notifiable disease outbreaks.
+D: vet-disinfectant-classes
 X: Cleaning a kennel after a parvovirus case.
 > A puppy with confirmed parvovirus is moved to the isolation ward.
 > Staff wear protective clothing and remove all faeces and bedding first.
@@ -237,18 +253,21 @@ O: Identify important nematodes of each domestic species
 O: Explain the disease and zoonotic risks they cause
 H: Nematode biology
 P: **Nematodes** are unsegmented roundworms with separate sexes and a complete gut. Most have a life cycle with **eggs** and **four larval stages** (L1 to L4) before adults, with **moults** between stages. **Direct life cycles** need only one host, as in most **trichostrongyles** of ruminants, where eggs pass in faeces and **L3** larvae on pasture are eaten. **Indirect life cycles** involve an **intermediate host**, such as the slug or snail for *Angiostrongylus vasorum*. Some larvae **arrest** in the host tissues (**hypobiosis**) and resume development later, causing disease such as **type II ostertagiosis** in young cattle in late winter or spring.
+D: vet-trichostrongyle-cycle
 H: Key species by host
 - **Dogs and cats**: *Toxocara canis* and *Toxocara cati* (roundworms), passed to puppies across the placenta and in milk.
 - **Dogs**: *Angiostrongylus vasorum* (lungworm), causing respiratory signs and bleeding disorders.
 - **Cattle**: *Ostertagia ostertagi* in the abomasum and *Dictyocaulus viviparus* (lungworm, husk).
 - **Sheep**: *Teladorsagia circumcincta*, *Haemonchus contortus* (a blood-feeding worm causing anaemia) and *Nematodirus battus* in lambs.
 - **Horses**: **cyathostomins** (small redworms) and *Parascaris* in foals.
+D: vet-nematodes-by-host
 H: Disease and zoonotic risk
 - Heavy burdens cause **weight loss**, **diarrhoea**, **anaemia** and reduced growth.
 - **Larval cyathostominosis** is a severe, sometimes fatal diarrhoea when encysted larvae emerge together.
 - *Toxocara* eggs in soil can infect children, causing **visceral** or **ocular larva migrans**.
 - *Nematodirus* hatching follows a cold spell then warm weather, and **SCOPS** issues spring hatch forecasts.
 - Diagnosis uses **faecal egg counts**, the **Baermann** technique for lungworm larvae and blood tests.
+D: vet-nematode-risks
 X: Lungworm in a young dog.
 > A young dog that eats slugs develops a cough and bruising after a minor injury.
 > A Baermann test on faeces shows first-stage larvae, and an antigen test confirms *Angiostrongylus vasorum*.
@@ -282,18 +301,21 @@ O: Identify important tapeworms and flukes of UK domestic animals
 O: Explain the zoonotic and economic risks they pose
 H: Flatworm biology
 P: **Cestodes** (tapeworms) and **trematodes** (flukes) are **platyhelminths**, or flatworms. Adult **tapeworms** live in the gut of a **definitive host**, attaching by a **scolex** with suckers and often hooks, and have a body of segments (**proglottids**) full of eggs. Their larval stages develop in an **intermediate host**, often as cysts. **Flukes** are leaf-shaped, mostly **hermaphrodite**, and need a **snail** as an intermediate host. The liver fluke *Fasciola hepatica* lays eggs that hatch into **miracidia**, which infect the mud snail *Galba truncatula*; **cercariae** leave the snail and form **metacercariae** on grass, which are eaten by sheep and cattle.
+D: vet-fluke-cycle
 H: Important tapeworms
 - *Dipylidium caninum* in dogs and cats, transmitted by eating **fleas**.
 - *Taenia* species in dogs, with cysts in sheep, cattle or rabbits.
 - *Echinococcus granulosus* in dogs, with **hydatid cysts** in sheep and people, endemic in parts of Wales.
 - *Echinococcus multilocularis* is absent from the UK; the **pet travel** tapeworm treatment rule keeps it out.
 - *Anoplocephala perfoliata* in horses, linked to ileocaecal colic.
+D: vet-tapeworms
 H: Flukes and their impact
 - **Acute fasciolosis** in sheep in autumn: sudden death as immature flukes migrate through the liver.
 - **Chronic fasciolosis**: anaemia, weight loss and **bottle jaw**, with reduced productivity.
 - Wet summers increase snail habitat and fluke risk, so **fluke forecasts** guide control.
 - **Rumen fluke** (*Calicophoron daubneyi*) is increasingly found in the UK.
 - Liver condemnation at slaughter causes major economic loss.
+D: vet-fasciolosis
 X: Sudden deaths in a flock.
 > In October, after a wet summer, several ewes on wet grazing die suddenly.
 > Post-mortem examination shows swollen, haemorrhagic livers with tracks and immature flukes.
@@ -327,18 +349,21 @@ O: Recognise the clinical signs and diagnosis of ectoparasite infestations
 O: Explain the role of ectoparasites as vectors of disease
 H: Insects and arachnids
 P: **Fleas** and **lice** are **insects** with six legs, while **mites** and **ticks** are **arachnids** with eight legs as adults. The cat flea, *Ctenocephalides felis*, is the commonest flea on both cats and dogs. Adult fleas live on the host, but **eggs, larvae and pupae** develop in the **environment**, which holds most of the population. **Lice** spend their whole life on one host and are species-specific; they are either **chewing** or **sucking** lice. **Mites** include burrowing species such as *Sarcoptes scabiei* and surface species such as *Otodectes cynotis*. **Ticks**, such as *Ixodes ricinus*, take long blood meals and drop off to moult in vegetation.
+D: vet-ectoparasite-groups
 H: Clinical signs and diagnosis
 - **Flea allergy dermatitis**: itching and papules over the lumbosacral area of dogs and cats.
 - **Sarcoptic mange**: intense itching of ear margins, elbows and hocks; a **pinnal-pedal reflex** may be present.
 - **Demodicosis**: hair loss, often in young dogs, linked to immune status; seen on **deep skin scrapes**.
 - **Sheep scab** (*Psoroptes ovis*): intense itching and wool loss; diagnosed by skin scrape or **ELISA** blood test.
 - **Coat brushing**, **flea combing**, the **wet paper test** for flea dirt, **tape strips** and **skin scrapes** confirm diagnosis.
+D: vet-ectoparasite-diagnosis
 H: Ectoparasites as vectors
 - Fleas transmit *Dipylidium caninum* and *Bartonella henselae* (cat scratch disease).
 - *Ixodes ricinus* transmits **Lyme borreliosis**, **tick-borne fever** and **louping ill**.
 - *Dermacentor reticulatus* transmits **babesiosis**, now found in parts of England.
 - Mites can carry infection between animals and some, such as *Sarcoptes*, cause transient itching in people.
 - Pet travel rules and preventive treatment reduce entry of exotic tick-borne diseases.
+D: vet-vector-diseases
 X: An itchy dog with crusted ears.
 > A dog from a rescue centre is intensely itchy, with crusts on the ear margins and elbows.
 > Rubbing the ear margin makes the dog scratch with a hind leg: a positive pinnal-pedal reflex.
@@ -371,6 +396,7 @@ O: Identify important protozoal diseases of UK domestic animals
 O: Explain the zoonotic risks of protozoa
 H: Protozoal groups
 P: **Protozoa** are single-celled **eukaryotes**. The **Apicomplexa** include *Eimeria*, *Cryptosporidium*, *Toxoplasma*, *Neospora* and *Babesia*, many of which have complex cycles of **asexual** and **sexual** reproduction. *Eimeria* species cause **coccidiosis**, multiplying in gut cells and passing **oocysts** in faeces, which **sporulate** in the environment and become infective. **Flagellates** include *Giardia*, which causes diarrhoea in dogs, cats and calves. Many protozoa are **host-specific**, but some, such as *Toxoplasma gondii*, infect almost all warm-blooded animals.
+D: vet-eimeria-cycle
 H: Important protozoal diseases
 - **Coccidiosis** (*Eimeria*): diarrhoea and poor growth in lambs, calves, poultry and rabbits.
 - **Cryptosporidiosis** (*Cryptosporidium parvum*): scour in young calves and a **zoonosis**.
@@ -378,12 +404,14 @@ H: Important protozoal diseases
 - **Toxoplasmosis** (*Toxoplasma gondii*): abortion in sheep, with **cats** as definitive hosts.
 - **Babesiosis** (*Babesia*): tick-borne destruction of red blood cells, causing anaemia and red urine.
 - **Giardiasis**: chronic or intermittent diarrhoea in dogs and cats.
+D: vet-protozoal-diseases
 H: Zoonotic and public health risks
 - *Toxoplasma* can harm the unborn child if a pregnant woman is infected for the first time.
 - Cat litter should be changed daily, because oocysts take more than a day to sporulate.
 - Pregnant women should avoid lambing ewes, because of *Toxoplasma*, *Chlamydia* and other abortion agents.
 - *Cryptosporidium* causes outbreaks in children visiting farms, so hand washing is vital.
 - Oocysts resist many disinfectants, so hygiene and cleaning are key.
+D: vet-protozoa-public
 X: Abortions in a dairy herd.
 > A dairy herd has several abortions at five to six months of pregnancy.
 > Fetal brain and heart samples are sent to the laboratory, and lesions and PCR confirm *Neospora caninum*.
@@ -417,12 +445,14 @@ O: Explain how anthelmintic resistance develops and is detected
 O: Apply sustainable parasite control principles to a farm or yard
 H: Anthelmintic classes and resistance
 P: In UK ruminants, broad-spectrum wormers fall into five groups: **1-BZ** (benzimidazoles, white drenches), **2-LM** (levamisole and morantel, yellow), **3-ML** (macrocyclic lactones such as ivermectin, clear), **4-AD** (monepantel, orange) and **5-SI** (derquantel, purple). **Anthelmintic resistance** is the heritable ability of worms to survive a treatment that would normally kill them. Every treatment kills susceptible worms, so survivors pass on resistance genes. Resistance is widespread in sheep nematodes such as *Teladorsagia* and *Haemonchus* and in cyathostomins of horses, and multi-drug resistance is increasing. The key idea for slowing it is **refugia**: the part of the worm population not exposed to treatment, such as larvae on pasture and worms in untreated animals, which keeps susceptible genes in the population.
+D: vet-wormer-groups
 H: Detecting resistance
 - The **faecal egg count reduction test (FECRT)** compares egg counts before and after treatment.
 - A reduction below about 95 percent suggests resistance in sheep and cattle, with group-specific thresholds in horses.
 - A **post-drench check** on a few animals is a quick screen for treatment failure.
 - Failure may also come from **under-dosing**, poor technique or the wrong product, so these must be ruled out.
 - Laboratory tests such as larval development assays support investigation.
+D: vet-fecrt
 H: Sustainable control
 - **SCOPS** (sheep) and **COWS** (cattle) give UK guidance on sustainable parasite control.
 - Use **faecal egg counts** to decide when and which animals to treat (**targeted selective treatment**).
@@ -430,6 +460,7 @@ H: Sustainable control
 - **Quarantine** treatments for bought-in sheep prevent importing resistant worms.
 - Treat with the correct product for the parasite and weigh animals rather than guessing.
 - Use grazing management, rotating groups and pasture use, and keep records.
+D: vet-scops
 X: Reviewing a sheep flock's worming.
 > A farmer treats all lambs every three weeks with the same group of wormer, but lambs still scour and grow poorly.
 > The vet arranges a faecal egg count reduction test, which shows only a 70 percent fall after treatment.
@@ -464,18 +495,21 @@ O: Explain the roles of innate immune cells and pattern recognition receptors
 O: Describe the functions of the complement system
 H: Barriers and recognition
 P: **Innate immunity** acts within minutes to hours, does not need prior exposure and does not create memory. The first line is **physical and chemical barriers**: intact **skin**, **mucus**, the **mucociliary escalator** of the airways, **stomach acid**, **lysozyme** in tears and the normal **microbiota**, which competes with pathogens. When microbes break through, innate cells detect **pathogen-associated molecular patterns (PAMPs)**, such as bacterial LPS, using **pattern recognition receptors** such as **Toll-like receptors (TLRs)**. Recognition triggers release of **cytokines** such as interleukin-1, interleukin-6 and **tumour necrosis factor**, which drive inflammation and **fever**.
+D: vet-barriers
 H: Innate cells
 - **Neutrophils**: the first cells to arrive, phagocytosing and killing bacteria.
 - **Macrophages**: phagocytose, release cytokines and present antigen to T cells.
 - **Dendritic cells**: capture antigen and carry it to lymph nodes, linking innate and adaptive immunity.
 - **Natural killer (NK) cells**: kill virus-infected and tumour cells.
 - **Mast cells** and **eosinophils**: important against parasites and in allergy.
+D: vet-innate-cells
 H: Complement and the acute phase response
 - **Complement** is a cascade of plasma proteins activated by the classical, lectin or alternative pathways.
 - It **opsonises** microbes with C3b, making phagocytosis easier.
 - It attracts cells through **anaphylatoxins** such as C5a.
 - It forms the **membrane attack complex**, which punches holes in some bacteria.
 - The liver produces **acute phase proteins**, such as C-reactive protein in dogs and serum amyloid A in horses, used as markers of inflammation.
+D: bio-complement-cascade
 X: Defence against a skin wound.
 > A dog cuts its paw, and soil bacteria enter the wound.
 > Macrophages in the tissue recognise LPS via Toll-like receptors and release cytokines.
@@ -508,18 +542,21 @@ O: Explain the roles of helper, cytotoxic and regulatory T cells
 O: Explain primary and secondary immune responses and memory
 H: Antigen presentation
 P: **Adaptive immunity** is carried out by **lymphocytes**: **T cells**, which mature in the **thymus**, and **B cells**, which mature in the bone marrow or, in birds, the **bursa of Fabricius**. Each lymphocyte has a receptor for one specific **antigen**. T cells recognise antigen only when it is presented on **major histocompatibility complex (MHC)** molecules. **MHC class I** is on almost all nucleated cells and presents peptides from inside the cell, such as viral proteins, to **CD8+ cytotoxic T cells**. **MHC class II** is on **antigen-presenting cells** (dendritic cells, macrophages and B cells) and presents peptides from engulfed microbes to **CD4+ helper T cells**. **Clonal selection** means that only lymphocytes matching the antigen multiply.
+D: bio-mhc-pathways
 H: T cell subsets
 - **Th1 cells** activate macrophages and support cell-mediated immunity against intracellular pathogens such as mycobacteria.
 - **Th2 cells** help B cells and drive responses against parasites, and are involved in allergy.
 - **Th17 cells** recruit neutrophils against extracellular bacteria and fungi.
 - **Cytotoxic T cells** kill virus-infected and tumour cells.
 - **Regulatory T cells** dampen responses and prevent autoimmunity.
+D: vet-t-subsets
 H: Primary and secondary responses
 - The **primary response** to a new antigen takes about one to two weeks to peak.
 - **Memory B and T cells** persist after infection or vaccination.
 - The **secondary response** is faster, larger and longer-lasting, with better antibodies.
 - This is the basis of **booster vaccination**.
 - Cell-mediated immunity is measured in cattle by the **tuberculin skin test** and the **interferon-gamma** blood test.
+D: bio-immune-response
 X: Responding to a virus.
 > A cat is infected with feline calicivirus, which replicates inside cells of the mouth.
 > Infected cells display viral peptides on MHC class I, and CD8+ cytotoxic T cells kill them.
@@ -553,12 +590,14 @@ O: Explain how B cells are activated and produce antibodies
 O: Interpret the use of antibodies in serological tests
 H: Antibody structure and classes
 P: An **antibody**, or **immunoglobulin (Ig)**, is a Y-shaped protein of two **heavy chains** and two **light chains**. The two **Fab** arms carry **variable regions** that bind a specific **epitope** on an antigen, while the **Fc** region interacts with cells and complement. **IgM** is the first antibody made in a primary response and is a large pentamer that activates complement well. **IgG** is the main antibody in blood and the main antibody in colostrum of most domestic species. **IgA** protects mucosal surfaces and is secreted in milk, saliva and gut fluids. **IgE** binds mast cells and is involved in **parasite defence** and **allergy**. **IgD** acts mainly as a B cell receptor.
+D: vet-ig-classes
 H: B cell activation
 - B cells bind antigen through their surface antibody.
 - With help from **CD4+ helper T cells**, they multiply and become **plasma cells**, which secrete antibody.
 - **Class switching** changes production from IgM to IgG, IgA or IgE.
 - **Affinity maturation** in germinal centres produces antibodies that bind more strongly over time.
 - Some B cells become **memory B cells**.
+D: bio-clonal-selection
 H: How antibodies protect and are used in tests
 - **Neutralisation**: blocking viruses and toxins from binding cells.
 - **Opsonisation**: coating microbes for phagocytosis via Fc receptors.
@@ -566,6 +605,7 @@ H: How antibodies protect and are used in tests
 - **ELISA** tests detect antibody or antigen; examples include FIV antibody and BVD antigen tests.
 - **Paired sera** taken two to four weeks apart showing a fourfold rise in titre suggest recent infection.
 - Positive antibody results can reflect **vaccination** or **maternal antibody**, not just infection.
+D: vet-paired-sera
 X: Interpreting paired sera.
 > A herd of calves has a respiratory outbreak, and the vet takes blood from several calves.
 > Samples are repeated three weeks later.
@@ -598,12 +638,14 @@ O: Identify veterinary examples of each type
 O: Recognise common autoimmune diseases and when to escalate
 H: The four types
 P: The **Gell and Coombs classification** describes four types of **hypersensitivity**. **Type I** (immediate) is mediated by **IgE** on mast cells, which release **histamine** within minutes, causing allergy and **anaphylaxis**. **Type II** (cytotoxic) is caused by antibodies binding antigens on cells, leading to their destruction, as in **neonatal isoerythrolysis** and **immune-mediated haemolytic anaemia**. **Type III** (immune complex) occurs when antibody-antigen complexes deposit in vessels, joints or kidneys, causing inflammation. **Type IV** (delayed) is mediated by **T cells** and takes 24 to 72 hours, as in **allergic contact dermatitis** and the **tuberculin test**.
+D: vet-hypersensitivity
 H: Veterinary examples
 - **Type I**: canine **atopic dermatitis**, insect bite hypersensitivity (**sweet itch**) in horses, and vaccine or drug anaphylaxis.
 - **Type II**: neonatal isoerythrolysis in foals and kittens when maternal colostral antibodies attack the newborn's red cells.
 - **Type III**: immune complex **glomerulonephritis**, and **purpura haemorrhagica** after strangles in horses.
 - **Type IV**: allergic contact dermatitis and the tuberculin skin reaction.
 - Type I reactions and anaphylaxis are emergencies needing immediate veterinary treatment.
+D: vet-ni-path
 H: Autoimmune disease
 - **Autoimmunity** is an immune response against self antigens, from failure of **tolerance**.
 - **Immune-mediated haemolytic anaemia (IMHA)**: destruction of red cells, often in dogs, with an **ACVIM consensus statement** guiding diagnosis.
@@ -611,6 +653,7 @@ H: Autoimmune disease
 - **Pemphigus foliaceus**: crusting skin disease in dogs, cats and horses.
 - **Acquired myasthenia gravis**: antibodies against acetylcholine receptors, causing weakness and megaoesophagus.
 - Sudden pale gums, weakness or collapse needs urgent veterinary attention.
+D: vet-autoimmune
 X: A foal with neonatal isoerythrolysis.
 > A healthy Thoroughbred foal becomes weak and jaundiced at 36 hours old.
 > The mare had been sensitised to the foal's red cell antigens in an earlier pregnancy.
@@ -644,18 +687,21 @@ O: Describe colostrum management and the detection of failure of passive transfe
 O: Explain how maternal antibody interferes with vaccination
 H: Placenta type and antibody transfer
 P: **Passive immunity** is protection from antibodies made by another animal. The amount of **IgG** crossing the placenta depends on the number of tissue layers between maternal and fetal blood. In the **epitheliochorial** placenta of **horses, pigs** and **ruminants** (synepitheliochorial in ruminants), almost no antibody crosses, so newborns are born with very little IgG and depend entirely on **colostrum**. In the **endotheliochorial** placenta of **dogs and cats**, a small proportion of antibody crosses, but colostrum still provides most of it. Newborn guts can absorb whole antibodies only for a short time: **gut closure** happens within about **24 hours** of birth, with absorption falling fast after the first few hours.
+D: vet-colostrum-timing
 H: Colostrum management
 - AHDB advice for dairy calves uses the **"3 Qs"**: **quality**, **quantity** and **quickness**.
 - Calves should receive good-quality colostrum equal to about **10 percent of body weight** within the first **2 hours**.
 - Colostrum quality can be checked with a **Brix refractometer** or colostrometer.
 - Clean collection and storage reduce bacterial contamination, which reduces absorption.
 - Foals should stand and suck within about two hours, and failure to suck needs prompt veterinary attention.
+D: vet-three-qs
 H: Failure of passive transfer and vaccination
 - **Failure of passive transfer (FPT)** leaves neonates prone to septicaemia, scour and pneumonia.
 - FPT is detected by serum **total protein**, **Brix** or a direct **IgG** test, usually at one to seven days old.
 - Maternal antibody declines over weeks to months.
 - While present, maternal antibody can **neutralise** vaccine, causing vaccine failure.
 - This is why puppies and kittens receive several vaccine doses, with the last at **16 weeks or older**, as WSAVA advises.
+D: vet-maternal-interference
 X: Checking a newborn foal.
 > A foal is born overnight and seen sucking by morning, but the mare ran milk for a day before foaling.
 > The vet takes a blood sample from the foal at 12 to 24 hours old for an IgG test.
@@ -695,12 +741,15 @@ H: Vaccine types
 - **Toxoids**: inactivated toxins, as in clostridial and tetanus vaccines.
 - **Subunit** and **recombinant** vaccines: only key antigens, including **vectored** vaccines that use a harmless virus to carry genes.
 - **Autogenous vaccines**: made from organisms isolated on a farm, used under Veterinary Medicines Directorate rules.
+D: vet-vaccine-types
 H: Herd immunity, DIVA and safety
 - **Herd immunity**: when enough animals are immune, transmission falls and unvaccinated animals are protected.
 - **DIVA** (differentiating infected from vaccinated animals) vaccines, such as marker IBR vaccines, allow testing alongside vaccination.
 - Adverse events range from mild lethargy to rare anaphylaxis and **feline injection site sarcoma**.
 - Suspected adverse reactions should be reported to the **Veterinary Medicines Directorate** through its adverse event reporting scheme.
 - Vaccination decisions balance benefit, risk and lifestyle, following data sheets and guidance such as **WSAVA**.
+D: vet-adverse-events
+D: vet-herd-immunity
 X: Choosing a vaccine for a pregnant herd.
 > A suckler herd needs protection against a viral disease during the breeding season.
 > Some of the cows are already pregnant.
@@ -734,6 +783,7 @@ O: Describe primary vaccination and booster schedules recommended by WSAVA
 O: Apply a lifestyle-based risk assessment to vaccination decisions
 H: Core and non-core vaccines
 P: The **WSAVA Vaccination Guidelines Group** defines **core vaccines** as those every animal should receive, because they protect against severe, widespread diseases. For **dogs**, core vaccines protect against **canine distemper virus**, **canine adenovirus** (infectious canine hepatitis) and **canine parvovirus**, plus **rabies** where it is endemic or required. For **cats**, core vaccines protect against **feline panleucopenia virus**, **feline herpesvirus-1** and **feline calicivirus**. **Non-core vaccines** are given depending on lifestyle and risk, such as **leptospirosis** and **kennel cough** (*Bordetella bronchiseptica* and canine parainfluenza) in dogs and **feline leukaemia virus** in cats. In the UK, leptospirosis vaccination is widely recommended for dogs. **Rabbits** are vaccinated against **myxomatosis** and **rabbit haemorrhagic disease** (RHDV1 and RHDV2).
+D: vet-core-vaccines
 H: Schedules
 - Puppies and kittens start at about **6 to 8 weeks**, with doses every **2 to 4 weeks** until **16 weeks or older**.
 - WSAVA now recommends a further dose at about **26 weeks** to catch animals still blocked by maternal antibody.
@@ -741,6 +791,7 @@ H: Schedules
 - Non-core vaccines such as leptospirosis usually need **annual** boosters.
 - **Titre testing** can show protection against core viral diseases in dogs.
 - Rabies vaccination is required for pet travel, under Defra pet travel rules.
+D: vet-puppy-schedule
 H: The annual health check
 - An annual consultation is more than vaccination: it includes examination, parasite control and advice.
 - Lifestyle questions decide non-core vaccines: kennels, travel, contact with water or wildlife.
@@ -780,18 +831,21 @@ O: Describe the vaccines recommended or required for horses
 O: Plan vaccination within a herd health plan
 H: Farm animal vaccines
 P: On farms, vaccination is part of a **herd or flock health plan** agreed with the vet. **Cattle** are commonly vaccinated against **bovine viral diarrhoea (BVD)**, **infectious bovine rhinotracheitis (IBR)**, **leptospirosis**, **clostridial diseases** and the viruses and bacteria of **bovine respiratory disease**, while **dam vaccination** against rotavirus, coronavirus and *E. coli* protects calves through colostrum. **Sheep** receive **clostridial and pasteurella** vaccines, with **enzootic abortion** and **toxoplasmosis** vaccines before tupping. **Pigs** are vaccinated against **porcine circovirus 2**, **erysipelas** and **parvovirus**. **Poultry** are vaccinated against **Marek's disease** and, in laying flocks under the **British Lion Code**, against **Salmonella**. Vaccinating cattle against bovine tuberculosis is not currently permitted outside trials, because it can interfere with the tuberculin test.
+D: vet-farm-vaccines
 H: Horse vaccines
 - **Equine influenza** vaccination is required for racing under **British Horseracing Authority** rules and for competition under **FEI** rules, with set booster intervals.
 - **Tetanus** vaccination is strongly recommended for all horses, which are very susceptible.
 - **Equine herpesvirus** vaccines reduce respiratory disease and abortion in pregnant mares.
 - A **strangles** vaccine is available and can be part of yard biosecurity plans.
 - Vaccination dates must be recorded in the horse's **passport** by a vet.
+D: vet-horse-vaccines
 H: Planning vaccination
 - Identify the diseases present and the risks on the farm, using testing and history.
 - Time vaccines before risk periods, such as before housing, tupping or lambing.
 - Follow the data sheet, store vaccines in the fridge and record use.
 - Combine vaccination with biosecurity, colostrum management and husbandry.
 - Review outcomes each year in the health plan.
+D: vet-vaccine-plan
 X: A sheep vaccination plan.
 > A lowland flock has had abortions and losses of lambs to clostridial disease.
 > Laboratory tests on aborted lambs confirm enzootic abortion.

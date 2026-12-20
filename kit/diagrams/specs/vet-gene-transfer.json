@@ -1,0 +1,58 @@
+{
+ "id": "vet-gene-transfer",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Antimicrobial resistance",
+ "title": "How bacteria gain resistance genes",
+ "caption": "Beta-lactamases destroy penicillins; altered targets explain methicillin resistance.",
+ "alt": "Mutation, or horizontal gene transfer by three routes: conjugation (plasmids passed between cells); transformation (uptake of free DNA); transduction (carried by bacteriophages).",
+ "description": [
+  "Mutation.",
+  "Conjugation.",
+  "Transformation.",
+  "Transduction."
+ ],
+ "terms": [
+  "mutation",
+  "horizontal gene transfer",
+  "conjugation",
+  "plasmids",
+  "transformation",
+  "transduction"
+ ],
+ "cols": 3,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "blocks": [
+  {
+   "label": "Horizontal gene transfer",
+   "col": 0,
+   "row": 0,
+   "cs": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "Conjugation",
+   "note": "plasmids, cell to cell",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Transformation",
+   "note": "free DNA taken up",
+   "col": 1,
+   "row": 1,
+   "colour": "a4"
+  },
+  {
+   "label": "Transduction",
+   "note": "via bacteriophage",
+   "col": 2,
+   "row": 1,
+   "colour": "a5"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "vet-tapeworms",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Cestodes and trematodes",
+ "title": "Tapeworms and their intermediate hosts",
+ "caption": "The pet travel tapeworm rule keeps Echinococcus multilocularis out of the UK.",
+ "alt": "Five. Dipylidium caninum: dogs and cats, via fleas. Taenia: dogs, cysts in sheep, cattle, rabbits. Echinococcus granulosus: dogs, hydatid cysts in sheep and people (parts of Wales). E. multilocularis: absent from UK. Anoplocephala perfoliata: horses, ileocaecal colic.",
+ "description": [
+  "Dipylidium: fleas.",
+  "Taenia.",
+  "E. granulosus: hydatid.",
+  "E. multilocularis: absent.",
+  "Anoplocephala: colic."
+ ],
+ "terms": [
+  "Dipylidium caninum",
+  "Taenia",
+  "Echinococcus granulosus",
+  "hydatid cysts",
+  "Echinococcus multilocularis",
+  "Anoplocephala perfoliata"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Dipylidium",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Eaten flea",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Taenia",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Cysts in sheep, cattle, rabbits",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "E. granulosus",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Hydatid cysts: sheep, people",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "E. multilocularis",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Absent: pet travel rule",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Anoplocephala",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Horse: ileocaecal colic",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

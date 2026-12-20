@@ -1,0 +1,63 @@
+{
+ "id": "vet-virulence-factors",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Bacteria of veterinary importance",
+ "title": "Bacterial virulence factors",
+ "caption": "Endotoxin matters in equine colic.",
+ "alt": "Virulence in the centre with six factors: adhesins and fimbriae (F4 of piglet E. coli); capsules (Streptococcus equi); exotoxins (tetanus, botulinum); endotoxin (LPS); spores (Clostridium, Bacillus anthracis); intracellular survival (Mycobacterium bovis, Brucella).",
+ "description": [
+  "Adhesins.",
+  "Capsules.",
+  "Exotoxins.",
+  "Endotoxin.",
+  "Spores.",
+  "Intracellular."
+ ],
+ "terms": [
+  "Adhesins",
+  "Capsules",
+  "Exotoxins",
+  "Endotoxin",
+  "Spores",
+  "Intracellular survival"
+ ],
+ "count": 7,
+ "inward": false,
+ "centre": {
+  "label": "Virulence"
+ },
+ "arms": [
+  {
+   "label": "Adhesins",
+   "note": "F4 fimbriae",
+   "dir": 0
+  },
+  {
+   "label": "Capsule",
+   "note": "S. equi",
+   "dir": 60
+  },
+  {
+   "label": "Exotoxins",
+   "note": "tetanus, botulism",
+   "dir": 120
+  },
+  {
+   "label": "Endotoxin",
+   "note": "LPS: colic",
+   "dir": 180
+  },
+  {
+   "label": "Spores",
+   "note": "Clostridium, anthrax",
+   "dir": 240
+  },
+  {
+   "label": "Intracellular",
+   "note": "M. bovis, Brucella",
+   "dir": 300
+  }
+ ]
+}

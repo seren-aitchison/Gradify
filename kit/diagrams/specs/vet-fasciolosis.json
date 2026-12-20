@@ -1,0 +1,54 @@
+{
+ "id": "vet-fasciolosis",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Cestodes and trematodes",
+ "title": "Acute against chronic fasciolosis",
+ "caption": "Rumen fluke (Calicophoron daubneyi) is increasingly found in the UK.",
+ "alt": "Acute fasciolosis: sheep in autumn, sudden death as immature flukes migrate through the liver. Chronic fasciolosis: anaemia, weight loss, bottle jaw, reduced productivity. Both cost money through liver condemnation.",
+ "description": [
+  "Acute: autumn, sudden death.",
+  "Chronic: anaemia, bottle jaw."
+ ],
+ "terms": [
+  "Acute fasciolosis",
+  "Chronic fasciolosis",
+  "bottle jaw",
+  "Liver condemnation"
+ ],
+ "cols": 2,
+ "rows": 2,
+ "cover": true,
+ "rowH": 80,
+ "narrowGrid": true,
+ "narrowRowH": 90,
+ "blocks": [
+  {
+   "label": "Acute fasciolosis",
+   "note": "autumn; immature flukes migrate",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Chronic fasciolosis",
+   "note": "adult flukes in bile ducts",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Sudden death",
+   "col": 0,
+   "row": 1,
+   "colour": "a2"
+  },
+  {
+   "label": "Anaemia, weight loss, bottle jaw",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  }
+ ]
+}

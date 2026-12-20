@@ -26,5 +26,12 @@
    "outcome": "MHC class II: endosomes break down the protein, and the peptides are shown to helper CD4⁺ T cells",
    "tone": "good"
   }
- }
+ },
+ "also": [
+  {
+   "course": "veterinary",
+   "lesson": "Adaptive immunity",
+   "unit": "u06"
+  }
+ ]
 }

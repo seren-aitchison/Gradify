@@ -1,0 +1,43 @@
+{
+ "id": "vet-trichostrongyle-cycle",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Nematodes of domestic animals",
+ "title": "A direct nematode life cycle",
+ "caption": "Arrested larvae (hypobiosis) can emerge together and cause disease later.",
+ "alt": "A cycle: adult worms in the gut lay eggs; eggs pass in faeces; larvae develop L1 to L3 on pasture; infective L3 larvae are eaten; they develop through L4 to adults.",
+ "description": [
+  "Adults.",
+  "Eggs in faeces.",
+  "L1–L3 on pasture.",
+  "L3 eaten.",
+  "L4 to adult."
+ ],
+ "terms": [
+  "Direct life cycles",
+  "L3",
+  "four larval stages",
+  "hypobiosis"
+ ],
+ "kind": "cycle",
+ "end": "",
+ "steps": [
+  {
+   "label": "Adults in gut"
+  },
+  {
+   "label": "Eggs in faeces"
+  },
+  {
+   "label": "L1 → L3 on pasture"
+  },
+  {
+   "label": "L3 eaten",
+   "note": "infective"
+  },
+  {
+   "label": "L4 → adult"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "vet-vaccine-plan",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Vaccination of farm animals and horses",
+ "title": "Planning farm vaccination",
+ "caption": "Review outcomes each year in the health plan.",
+ "alt": "A chain: identify diseases and risks (testing, history); time vaccines before risk periods (housing, tupping, lambing); follow the data sheet, refrigerate, record; combine with biosecurity, colostrum and husbandry; review annually.",
+ "description": [
+  "Identify risks.",
+  "Time before risk.",
+  "Data sheet, fridge.",
+  "Combine.",
+  "Review."
+ ],
+ "terms": [
+  "herd or flock health plan",
+  "before housing, tupping or lambing",
+  "data sheet",
+  "biosecurity"
+ ],
+ "kind": "chain",
+ "end": "review each year",
+ "steps": [
+  {
+   "label": "Identify risks",
+   "note": "testing, history"
+  },
+  {
+   "label": "Time it",
+   "note": "before housing, tupping"
+  },
+  {
+   "label": "Store, record",
+   "note": "fridge, data sheet"
+  },
+  {
+   "label": "Combine",
+   "note": "biosecurity, colostrum"
+  }
+ ]
+}

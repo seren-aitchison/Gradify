@@ -59,6 +59,11 @@
    "course": "medicine",
    "lesson": "Adaptive immunity",
    "unit": "u01"
+  },
+  {
+   "course": "veterinary",
+   "lesson": "Antibodies and the humoral response",
+   "unit": "u06"
   }
  ]
 }

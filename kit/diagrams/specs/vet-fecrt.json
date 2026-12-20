@@ -1,0 +1,96 @@
+{
+ "id": "vet-fecrt",
+ "renderer": "graph",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Parasite control and anthelmintic resistance",
+ "title": "Reading a faecal egg count reduction test",
+ "caption": "Rule out under-dosing, poor technique and the wrong product first.",
+ "alt": "Percentage reduction in faecal egg count after treatment. A reduction of about 95% or more suggests the drug worked; below about 95% suggests resistance in sheep and cattle. Illustrative example: 600 eggs per gram before, 90 after, is a 85% reduction: resistance likely.",
+ "description": [
+  "≥95%: effective.",
+  "<95%: resistance.",
+  "Example 85%."
+ ],
+ "terms": [
+  "faecal egg count reduction test",
+  "95 percent"
+ ],
+ "range": {
+  "x": [
+   0,
+   100
+  ],
+  "y": [
+   0,
+   2
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   50,
+   85,
+   95
+  ],
+  []
+ ],
+ "grid": false,
+ "height": 200,
+ "axisLabels": [
+  "reduction in egg count (%)",
+  ""
+ ],
+ "xLabelBelow": true,
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "1",
+   "domain": [
+    0,
+    95
+   ],
+   "colour": "a2",
+   "width": 14,
+   "label": "resistance suspected",
+   "labelAt": [
+    45,
+    1.5
+   ]
+  },
+  {
+   "expr": "1",
+   "domain": [
+    95,
+    100
+   ],
+   "colour": "good",
+   "width": 14,
+   "label": "effective",
+   "labelAt": [
+    94,
+    0.45
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 85,
+   "y": 1,
+   "label": "600 → 90 epg = 85%",
+   "dy": -26
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "100*(600-90)/600",
+   "x": 0,
+   "between": [
+    84.9,
+    85.1
+   ],
+   "name": "600 to 90 is 85%"
+  }
+ ]
+}

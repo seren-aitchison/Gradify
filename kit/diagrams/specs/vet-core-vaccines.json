@@ -1,0 +1,78 @@
+{
+ "id": "vet-core-vaccines",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Vaccination of companion animals",
+ "title": "Core vaccines for dogs and cats",
+ "caption": "Non-core (leptospirosis, kennel cough) depend on lifestyle and risk.",
+ "alt": "Dogs: canine distemper virus, canine adenovirus (infectious hepatitis), canine parvovirus, plus rabies where endemic or required. Cats: feline panleucopenia virus, feline herpesvirus-1, feline calicivirus.",
+ "description": [
+  "Dog: distemper, adenovirus, parvovirus.",
+  "Cat: panleucopenia, herpesvirus, calicivirus."
+ ],
+ "terms": [
+  "core vaccines",
+  "canine distemper virus",
+  "canine adenovirus",
+  "canine parvovirus",
+  "feline panleucopenia virus",
+  "feline calicivirus"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 64,
+ "blocks": [
+  {
+   "label": "Dog core",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Cat core",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Distemper",
+   "col": 0,
+   "row": 1,
+   "colour": "a1"
+  },
+  {
+   "label": "Panleucopenia",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Adenovirus (hepatitis)",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Herpesvirus-1",
+   "col": 1,
+   "row": 2,
+   "colour": "a3"
+  },
+  {
+   "label": "Parvovirus",
+   "col": 0,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "Calicivirus",
+   "col": 1,
+   "row": 3,
+   "colour": "a3"
+  }
+ ]
+}

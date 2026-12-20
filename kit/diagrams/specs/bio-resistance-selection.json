@@ -33,6 +33,11 @@
    "course": "nursing",
    "lesson": "Antimicrobial resistance",
    "unit": "u08"
+  },
+  {
+   "course": "veterinary",
+   "lesson": "Antimicrobial resistance",
+   "unit": "u06"
   }
  ],
  "layout": "line",

@@ -1,0 +1,92 @@
+{
+ "id": "vet-innate-cells",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Innate immunity",
+ "title": "Innate cells and their jobs",
+ "caption": "Dendritic cells link innate and adaptive immunity.",
+ "alt": "Five. Neutrophils: first to arrive, phagocytose bacteria. Macrophages: phagocytose, cytokines, present antigen. Dendritic cells: carry antigen to lymph nodes. NK cells: kill virus-infected and tumour cells. Mast cells and eosinophils: parasites, allergy.",
+ "description": [
+  "Neutrophils.",
+  "Macrophages.",
+  "Dendritic cells.",
+  "NK cells.",
+  "Mast cells, eosinophils."
+ ],
+ "terms": [
+  "Neutrophils",
+  "Macrophages",
+  "Dendritic cells",
+  "Natural killer (NK) cells",
+  "Mast cells"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Neutrophils",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "First; kill bacteria",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Macrophages",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Phagocytose; present antigen",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Dendritic cells",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Antigen to lymph nodes",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "NK cells",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Kill infected, tumour cells",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Mast cells, eosinophils",
+   "col": 0,
+   "row": 4,
+   "colour": "a2"
+  },
+  {
+   "label": "Parasites, allergy",
+   "col": 1,
+   "row": 4,
+   "colour": "a2"
+  }
+ ]
+}

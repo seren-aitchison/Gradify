@@ -1,0 +1,45 @@
+{
+ "id": "vet-eimeria-cycle",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Protozoa",
+ "title": "The coccidial cycle",
+ "caption": "Oocysts resist many disinfectants, so cleaning matters.",
+ "alt": "A cycle: sporulated oocysts are eaten; parasites multiply asexually in gut cells; sexual stages form new oocysts; unsporulated oocysts pass in faeces; they sporulate in the environment and become infective.",
+ "description": [
+  "Eaten.",
+  "Asexual multiplication.",
+  "Sexual stage.",
+  "Oocysts in faeces.",
+  "Sporulate."
+ ],
+ "terms": [
+  "Eimeria",
+  "coccidiosis",
+  "oocysts",
+  "sporulate",
+  "asexual"
+ ],
+ "kind": "cycle",
+ "end": "",
+ "steps": [
+  {
+   "label": "Sporulated oocyst eaten"
+  },
+  {
+   "label": "Asexual multiplication",
+   "note": "gut cells"
+  },
+  {
+   "label": "Sexual stage"
+  },
+  {
+   "label": "Oocysts in faeces"
+  },
+  {
+   "label": "Sporulate outside",
+   "note": "infective"
+  }
+ ]
+}

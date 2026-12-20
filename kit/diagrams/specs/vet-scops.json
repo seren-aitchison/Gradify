@@ -1,0 +1,51 @@
+{
+ "id": "vet-scops",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Parasite control and anthelmintic resistance",
+ "title": "Sustainable worm control",
+ "caption": "Refugia: leave some animals untreated so susceptible worms survive.",
+ "alt": "SCOPS and COWS guidance in the centre with five practices: faecal egg counts and targeted selective treatment; refugia; quarantine treatments for bought-in sheep; correct product and dose by weight; grazing management and records.",
+ "description": [
+  "FEC, TST.",
+  "Refugia.",
+  "Quarantine.",
+  "Weigh and dose.",
+  "Grazing management."
+ ],
+ "terms": [
+  "SCOPS",
+  "COWS",
+  "targeted selective treatment",
+  "refugia",
+  "Quarantine"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "SCOPS, COWS"
+ },
+ "arms": [
+  {
+   "label": "FEC, targeted treatment",
+   "dir": 0
+  },
+  {
+   "label": "Refugia",
+   "dir": 72
+  },
+  {
+   "label": "Quarantine drench",
+   "dir": 144
+  },
+  {
+   "label": "Weigh, dose right",
+   "dir": 216
+  },
+  {
+   "label": "Grazing, records",
+   "dir": 288
+  }
+ ]
+}

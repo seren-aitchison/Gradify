@@ -1,0 +1,48 @@
+{
+ "id": "vet-adverse-events",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Principles of vaccination",
+ "title": "Vaccine adverse events",
+ "caption": "Report suspected reactions to the Veterinary Medicines Directorate.",
+ "alt": "From common to rare: mild lethargy; anaphylaxis; feline injection site sarcoma. Decisions balance benefit, risk and lifestyle.",
+ "description": [
+  "Mild lethargy.",
+  "Anaphylaxis.",
+  "Injection site sarcoma."
+ ],
+ "terms": [
+  "lethargy",
+  "anaphylaxis",
+  "feline injection site sarcoma",
+  "Veterinary Medicines Directorate"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Mild lethargy",
+   "note": "common",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Anaphylaxis",
+   "note": "rare",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Injection site sarcoma",
+   "note": "rare, cats",
+   "col": 2,
+   "row": 0,
+   "colour": "a5"
+  }
+ ]
+}

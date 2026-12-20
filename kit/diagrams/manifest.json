@@ -222833,5 +222833,2424 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "vet-adverse-events": {
+  "title": "Vaccine adverse events",
+  "caption": "Report suspected reactions to the Veterinary Medicines Directorate.",
+  "alt": "From common to rare: mild lethargy; anaphylaxis; feline injection site sarcoma. Decisions balance benefit, risk and lifestyle.",
+  "description": [
+   "Mild lethargy.",
+   "Anaphylaxis.",
+   "Injection site sarcoma."
+  ],
+  "course": "veterinary",
+  "lesson": "Principles of vaccination",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Principles of vaccination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-autoimmune": {
+  "title": "Autoimmune diseases",
+  "caption": "Sudden pale gums, weakness or collapse needs urgent attention.",
+  "alt": "Four. IMHA: red cells destroyed (ACVIM consensus). Immune-mediated thrombocytopenia: bleeding. Pemphigus foliaceus: crusting skin. Acquired myasthenia gravis: acetylcholine receptor antibodies, weakness, megaoesophagus.",
+  "description": [
+   "IMHA.",
+   "ITP.",
+   "Pemphigus.",
+   "Myasthenia."
+  ],
+  "course": "veterinary",
+  "lesson": "Hypersensitivity and autoimmunity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Hypersensitivity and autoimmunity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-barriers": {
+  "title": "Barriers: the first line",
+  "caption": "Innate immunity needs no prior exposure and leaves no memory.",
+  "alt": "First-line barriers in the centre: intact skin; mucus and the mucociliary escalator; stomach acid; lysozyme in tears; normal microbiota competing with pathogens.",
+  "description": [
+   "Skin.",
+   "Mucociliary escalator.",
+   "Stomach acid.",
+   "Lysozyme.",
+   "Microbiota."
+  ],
+  "course": "veterinary",
+  "lesson": "Innate immunity",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Innate immunity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Skin, Mucociliary escalator, Stomach acid, Lysozyme, Microbiota"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-colostrum-timing": {
+  "title": "Why colostrum must come early",
+  "caption": "The newborn gut absorbs whole antibody only for the first day or so.",
+  "alt": "Schematic: the newborn gut's ability to absorb whole IgG is highest at birth and falls to near zero by about 24 hours. Calves should receive colostrum within the first 2 hours.",
+  "description": [
+   "High at birth.",
+   "Falls by 24 h.",
+   "Feed within 2 h."
+  ],
+  "course": "veterinary",
+  "lesson": "Maternally derived immunity and colostrum",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Maternally derived immunity and colostrum"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "zero at 24 h",
+    "ok": true,
+    "detail": "100*(1-x/24)*(1+abs(1-x/24))/2+0*x at 24 = 0; expected -0.1–0.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "vet-core-vaccines": {
+  "title": "Core vaccines for dogs and cats",
+  "caption": "Non-core (leptospirosis, kennel cough) depend on lifestyle and risk.",
+  "alt": "Dogs: canine distemper virus, canine adenovirus (infectious hepatitis), canine parvovirus, plus rabies where endemic or required. Cats: feline panleucopenia virus, feline herpesvirus-1, feline calicivirus.",
+  "description": [
+   "Dog: distemper, adenovirus, parvovirus.",
+   "Cat: panleucopenia, herpesvirus, calicivirus."
+  ],
+  "course": "veterinary",
+  "lesson": "Vaccination of companion animals",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Vaccination of companion animals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-disinfectant-classes": {
+  "title": "Which disinfectant for which job",
+  "caption": "After parvovirus, use an oxidising agent: quats are weak against non-enveloped viruses.",
+  "alt": "Four classes. Oxidising agents (peroxygens, hypochlorite): kill parvovirus. Quaternary ammonium compounds: bacteria and enveloped viruses, weak on non-enveloped. Alcohols: fast on skin, no spores. Aldehydes: broad but irritant. Defra-approved products at approved dilution in outbreaks.",
+  "description": [
+   "Oxidisers: parvo.",
+   "Quats: weak on parvo.",
+   "Alcohols.",
+   "Aldehydes."
+  ],
+  "course": "veterinary",
+  "lesson": "Disinfection and sterilisation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Disinfection and sterilisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ectoparasite-diagnosis": {
+  "title": "Signs and how to confirm",
+  "caption": "Use the wet paper test for flea dirt.",
+  "alt": "Four. Flea allergy: lumbosacral itch; flea comb, wet paper test. Sarcoptic mange: ear margins, elbows, hocks; pinnal-pedal reflex; skin scrape. Demodicosis: hair loss in young dogs; deep skin scrape. Sheep scab: intense itch, wool loss; skin scrape or ELISA.",
+  "description": [
+   "Fleas: comb.",
+   "Sarcoptes: pinnal-pedal.",
+   "Demodex: deep scrape.",
+   "Sheep scab: ELISA."
+  ],
+  "course": "veterinary",
+  "lesson": "Ectoparasites: fleas, lice, mites and ticks",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Ectoparasites: fleas, lice, mites and ticks"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ectoparasite-groups": {
+  "title": "Insects against arachnids",
+  "caption": "Most of the flea population lives in the environment as eggs, larvae and pupae.",
+  "alt": "Insects (six legs): fleas (Ctenocephalides felis, commonest on cats and dogs) and lice (whole life on one host, chewing or sucking). Arachnids (eight legs as adults): mites (burrowing Sarcoptes, surface Otodectes) and ticks (Ixodes).",
+  "description": [
+   "Fleas.",
+   "Lice.",
+   "Mites.",
+   "Ticks."
+  ],
+  "course": "veterinary",
+  "lesson": "Ectoparasites: fleas, lice, mites and ticks",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Ectoparasites: fleas, lice, mites and ticks"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "7 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-eimeria-cycle": {
+  "title": "The coccidial cycle",
+  "caption": "Oocysts resist many disinfectants, so cleaning matters.",
+  "alt": "A cycle: sporulated oocysts are eaten; parasites multiply asexually in gut cells; sexual stages form new oocysts; unsporulated oocysts pass in faeces; they sporulate in the environment and become infective.",
+  "description": [
+   "Eaten.",
+   "Asexual multiplication.",
+   "Sexual stage.",
+   "Oocysts in faeces.",
+   "Sporulate."
+  ],
+  "course": "veterinary",
+  "lesson": "Protozoa",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Protozoa"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Sporulate outside → Sporulated oocyst eaten"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-envelope": {
+  "title": "Enveloped against non-enveloped viruses",
+  "caption": "Parvovirus survives for months in the environment.",
+  "alt": "Two kinds. Enveloped viruses (influenza) have a lipid envelope from the host membrane: fragile, destroyed by detergents and drying. Non-enveloped viruses (canine parvovirus) have only a capsid: tough, survive for months.",
+  "description": [
+   "Enveloped: fragile.",
+   "Non-enveloped: tough."
+  ],
+  "course": "veterinary",
+  "lesson": "Viruses of veterinary importance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Viruses of veterinary importance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "2 of 2 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-farm-vaccines": {
+  "title": "Common farm vaccines",
+  "caption": "Dam vaccination protects calves through colostrum.",
+  "alt": "Three species. Cattle: BVD, IBR, leptospirosis, clostridial, respiratory; dam vaccines for rotavirus, coronavirus, E. coli. Sheep: clostridial and pasteurella; enzootic abortion and toxoplasmosis before tupping.",
+  "description": [
+   "Cattle.",
+   "Dam vaccines.",
+   "Sheep.",
+   "Before tupping."
+  ],
+  "course": "veterinary",
+  "lesson": "Vaccination of farm animals and horses",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Vaccination of farm animals and horses"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-fasciolosis": {
+  "title": "Acute against chronic fasciolosis",
+  "caption": "Rumen fluke (Calicophoron daubneyi) is increasingly found in the UK.",
+  "alt": "Acute fasciolosis: sheep in autumn, sudden death as immature flukes migrate through the liver. Chronic fasciolosis: anaemia, weight loss, bottle jaw, reduced productivity. Both cost money through liver condemnation.",
+  "description": [
+   "Acute: autumn, sudden death.",
+   "Chronic: anaemia, bottle jaw."
+  ],
+  "course": "veterinary",
+  "lesson": "Cestodes and trematodes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Cestodes and trematodes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "4 of 4 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-fecrt": {
+  "title": "Reading a faecal egg count reduction test",
+  "caption": "Rule out under-dosing, poor technique and the wrong product first.",
+  "alt": "Percentage reduction in faecal egg count after treatment. A reduction of about 95% or more suggests the drug worked; below about 95% suggests resistance in sheep and cattle. Illustrative example: 600 eggs per gram before, 90 after, is a 85% reduction: resistance likely.",
+  "description": [
+   "≥95%: effective.",
+   "<95%: resistance.",
+   "Example 85%."
+  ],
+  "course": "veterinary",
+  "lesson": "Parasite control and anthelmintic resistance",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Parasite control and anthelmintic resistance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "600 to 90 is 85%",
+    "ok": true,
+    "detail": "100*(600-90)/600 at 0 = 85; expected 84.9–85.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "vet-fluke-cycle": {
+  "title": "The liver fluke life cycle",
+  "caption": "Wet summers increase snail habitat, so fluke forecasts guide control.",
+  "alt": "A cycle: adult Fasciola hepatica in the bile ducts lays eggs; eggs hatch into miracidia; miracidia infect the mud snail Galba truncatula; cercariae leave the snail and encyst on grass as metacercariae; eaten by sheep or cattle; immature flukes migrate through the liver.",
+  "description": [
+   "Eggs.",
+   "Miracidia.",
+   "Mud snail.",
+   "Cercariae, metacercariae.",
+   "Eaten.",
+   "Liver migration."
+  ],
+  "course": "veterinary",
+  "lesson": "Cestodes and trematodes",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Cestodes and trematodes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "Eaten → Adult fluke"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-fungi": {
+  "title": "Fungi in practice",
+  "caption": "Ergosterol in the fungal membrane is the target of many antifungals.",
+  "alt": "Three. Dermatophytes (Microsporum canis, Trichophyton verrucosum): ringworm, zoonotic. Malassezia pachydermatis: yeast overgrowth in canine otitis and dermatitis, usually secondary to allergy. Aspergillus: opportunistic mould, sinonasal disease.",
+  "description": [
+   "Dermatophytes.",
+   "Malassezia.",
+   "Aspergillus."
+  ],
+  "course": "veterinary",
+  "lesson": "Fungi and prions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Fungi and prions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-gene-transfer": {
+  "title": "How bacteria gain resistance genes",
+  "caption": "Beta-lactamases destroy penicillins; altered targets explain methicillin resistance.",
+  "alt": "Mutation, or horizontal gene transfer by three routes: conjugation (plasmids passed between cells); transformation (uptake of free DNA); transduction (carried by bacteriophages).",
+  "description": [
+   "Mutation.",
+   "Conjugation.",
+   "Transformation.",
+   "Transduction."
+  ],
+  "course": "veterinary",
+  "lesson": "Antimicrobial resistance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Antimicrobial resistance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-herd-immunity": {
+  "title": "Herd immunity",
+  "caption": "DIVA marker vaccines allow testing alongside vaccination.",
+  "alt": "When enough animals are immune, transmission falls and unvaccinated animals are protected. Low coverage: infection passes from one susceptible animal to the next. High coverage: most contacts are immune, so chains of transmission break and the unvaccinated are shielded.",
+  "description": [
+   "Low coverage: spreads.",
+   "High coverage: chains break.",
+   "Unvaccinated protected."
+  ],
+  "course": "veterinary",
+  "lesson": "Principles of vaccination",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Principles of vaccination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "6 of 6 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-horse-vaccines": {
+  "title": "Horse vaccines",
+  "caption": "Vaccination dates must be recorded in the passport by a vet.",
+  "alt": "Four. Equine influenza: required by the BHA for racing and FEI for competition. Tetanus: strongly recommended for all horses. Equine herpesvirus: respiratory disease and abortion. Strangles: part of yard biosecurity.",
+  "description": [
+   "Influenza.",
+   "Tetanus.",
+   "EHV.",
+   "Strangles."
+  ],
+  "course": "veterinary",
+  "lesson": "Vaccination of farm animals and horses",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Vaccination of farm animals and horses"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-hypersensitivity": {
+  "title": "The four types of hypersensitivity",
+  "caption": "Type I reactions and anaphylaxis are emergencies.",
+  "alt": "Type I (immediate, IgE on mast cells): atopic dermatitis, sweet itch, anaphylaxis. Type II (cytotoxic antibody on cells): neonatal isoerythrolysis, IMHA. Type III (immune complexes): glomerulonephritis, purpura haemorrhagica after strangles. Type IV (delayed, T cells): contact dermatitis, tuberculin reaction.",
+  "description": [
+   "I: IgE.",
+   "II: cytotoxic.",
+   "III: complexes.",
+   "IV: T cells."
+  ],
+  "course": "veterinary",
+  "lesson": "Hypersensitivity and autoimmunity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Hypersensitivity and autoimmunity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ig-classes": {
+  "title": "Antibody classes",
+  "caption": "IgG is the main antibody in the colostrum of most domestic species.",
+  "alt": "Four classes. IgM: first in a primary response, pentamer, activates complement. IgG: main in blood and colostrum. IgA: mucosal; milk, saliva, gut. IgE: on mast cells; parasites and allergy.",
+  "description": [
+   "IgM: first.",
+   "IgG: blood, colostrum.",
+   "IgA: mucosa.",
+   "IgE: mast cells."
+  ],
+  "course": "veterinary",
+  "lesson": "Antibodies and the humoral response",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Antibodies and the humoral response"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-innate-cells": {
+  "title": "Innate cells and their jobs",
+  "caption": "Dendritic cells link innate and adaptive immunity.",
+  "alt": "Five. Neutrophils: first to arrive, phagocytose bacteria. Macrophages: phagocytose, cytokines, present antigen. Dendritic cells: carry antigen to lymph nodes. NK cells: kill virus-infected and tumour cells. Mast cells and eosinophils: parasites, allergy.",
+  "description": [
+   "Neutrophils.",
+   "Macrophages.",
+   "Dendritic cells.",
+   "NK cells.",
+   "Mast cells, eosinophils."
+  ],
+  "course": "veterinary",
+  "lesson": "Innate immunity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Innate immunity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-key-bacteria": {
+  "title": "Bacteria in UK practice",
+  "caption": "Bovine TB is notifiable: report to APHA.",
+  "alt": "Six. Staphylococcus pseudintermedius: pyoderma, otitis, MRSP. Streptococcus equi: strangles. E. coli and Salmonella: enteric disease, mastitis. Clostridium perfringens: enterotoxaemia in sheep, vaccinate. Mycobacterium bovis: bovine TB. Leptospira: zoonotic spirochaete.",
+  "description": [
+   "S. pseudintermedius.",
+   "S. equi.",
+   "E. coli, Salmonella.",
+   "C. perfringens.",
+   "M. bovis.",
+   "Leptospira."
+  ],
+  "course": "veterinary",
+  "lesson": "Bacteria of veterinary importance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Bacteria of veterinary importance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-maternal-interference": {
+  "title": "Maternal antibody and vaccine failure",
+  "caption": "WSAVA: the last puppy or kitten dose at 16 weeks or older.",
+  "alt": "A chain: maternal antibody from colostrum protects the neonate; it declines over weeks to months; while it lasts it neutralises vaccine; so several doses are given, the last at 16 weeks or older.",
+  "description": [
+   "Maternal antibody.",
+   "Declines.",
+   "Neutralises vaccine.",
+   "Last dose ≥16 weeks."
+  ],
+  "course": "veterinary",
+  "lesson": "Maternally derived immunity and colostrum",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Maternally derived immunity and colostrum"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-nematode-risks": {
+  "title": "Nematode disease and diagnosis",
+  "caption": "SCOPS issues spring Nematodirus hatch forecasts.",
+  "alt": "Four. Larval cyathostominosis: encysted larvae emerge together, severe diarrhoea. Toxocara: visceral or ocular larva migrans in children. Nematodirus: hatches after cold then warm weather. Diagnosis: faecal egg counts; Baermann for lungworm larvae; blood tests.",
+  "description": [
+   "Cyathostominosis.",
+   "Larva migrans.",
+   "Nematodirus timing.",
+   "FEC, Baermann."
+  ],
+  "course": "veterinary",
+  "lesson": "Nematodes of domestic animals",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Nematodes of domestic animals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-nematodes-by-host": {
+  "title": "Key nematodes by host",
+  "caption": "Toxocara passes to puppies across the placenta and in milk.",
+  "alt": "Five hosts. Dogs and cats: Toxocara. Dogs: Angiostrongylus vasorum (lungworm, bleeding). Cattle: Ostertagia ostertagi, Dictyocaulus viviparus (husk). Sheep: Teladorsagia, Haemonchus contortus (anaemia), Nematodirus battus. Horses: cyathostomins, Parascaris.",
+  "description": [
+   "Toxocara.",
+   "Angiostrongylus.",
+   "Ostertagia, Dictyocaulus.",
+   "Haemonchus, Nematodirus.",
+   "Cyathostomins."
+  ],
+  "course": "veterinary",
+  "lesson": "Nematodes of domestic animals",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Nematodes of domestic animals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ni-path": {
+  "title": "Neonatal isoerythrolysis in a foal",
+  "caption": "The foal is normal at birth and becomes weak and jaundiced after suckling.",
+  "alt": "A chain: the mare is sensitised to red cell antigens the foal inherits from the stallion; she makes antibodies; they concentrate in colostrum; the foal absorbs them; they destroy its red cells (type II).",
+  "description": [
+   "Mare sensitised.",
+   "Antibodies in colostrum.",
+   "Foal absorbs.",
+   "Red cells destroyed."
+  ],
+  "course": "veterinary",
+  "lesson": "Hypersensitivity and autoimmunity",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Hypersensitivity and autoimmunity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "2 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-notifiable-viruses": {
+  "title": "Notifiable and controlled viral diseases",
+  "caption": "Report any suspected notifiable disease to APHA immediately.",
+  "alt": "Five. Foot-and-mouth disease (picornavirus): notifiable. Avian influenza: notifiable. Rabies (lyssavirus): notifiable; pet travel rules. Bluetongue (orbivirus, Culicoides midges): notifiable. BVD (pestivirus): not notifiable in England; national schemes.",
+  "description": [
+   "FMD.",
+   "Avian influenza.",
+   "Rabies.",
+   "Bluetongue.",
+   "BVD: schemes."
+  ],
+  "course": "veterinary",
+  "lesson": "Viruses of veterinary importance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Viruses of veterinary importance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-paired-sera": {
+  "title": "Paired sera: a fourfold rise",
+  "caption": "A positive titre alone may reflect vaccination or maternal antibody.",
+  "alt": "Illustrative antibody titres: the acute sample at week 0 is 1:40; the convalescent sample 2–4 weeks later is 1:160, a fourfold rise, suggesting recent infection.",
+  "description": [
+   "Acute 1:40.",
+   "Convalescent 1:160.",
+   "Fourfold rise."
+  ],
+  "course": "veterinary",
+  "lesson": "Antibodies and the humoral response",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Antibodies and the humoral response"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "fourfold at 3 weeks",
+    "ok": true,
+    "detail": "40+40*x at 3 = 160; expected 159–161"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "vet-prion-path": {
+  "title": "How prions cause disease",
+  "caption": "Prions resist disinfection and cooking: control relies on feed bans and safe disposal.",
+  "alt": "A chain: misfolded prion protein (no nucleic acid) contacts normal PrP; converts it to the misfolded form; misfolded protein accumulates in the brain; spongiform vacuoles: BSE, scrapie (both notifiable).",
+  "description": [
+   "Misfolded PrP.",
+   "Converts normal PrP.",
+   "Accumulates.",
+   "Spongiform brain."
+  ],
+  "course": "veterinary",
+  "lesson": "Fungi and prions",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Fungi and prions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "3 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-protozoa-public": {
+  "title": "Protecting people",
+  "caption": "Pregnant women should avoid lambing ewes.",
+  "alt": "Three precautions: change cat litter daily (Toxoplasma oocysts take more than a day to sporulate); pregnant women avoid lambing ewes (Toxoplasma, Chlamydia); hand washing after farm visits (Cryptosporidium).",
+  "description": [
+   "Litter daily.",
+   "Avoid lambing.",
+   "Hand washing."
+  ],
+  "course": "veterinary",
+  "lesson": "Protozoa",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Protozoa"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "3 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-protozoal-diseases": {
+  "title": "Protozoal diseases",
+  "caption": "Dogs are definitive hosts of Neospora; cats of Toxoplasma.",
+  "alt": "Six. Coccidiosis: lambs, calves, poultry, rabbits. Cryptosporidiosis: calf scour, zoonosis. Neosporosis: cattle abortion; dog definitive host. Toxoplasmosis: sheep abortion; cat definitive host. Babesiosis: tick-borne, anaemia and red urine. Giardiasis: diarrhoea.",
+  "description": [
+   "Eimeria.",
+   "Cryptosporidium.",
+   "Neospora.",
+   "Toxoplasma.",
+   "Babesia.",
+   "Giardia."
+  ],
+  "course": "veterinary",
+  "lesson": "Protozoa",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Protozoa"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "12 of 12 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-puppy-schedule": {
+  "title": "A puppy vaccination timeline",
+  "caption": "Core boosters for adult dogs: no more often than every three years.",
+  "alt": "Doses at about 8, 12 and 16 weeks (every 2–4 weeks from 6–8 weeks until 16 weeks or older), then about 26 weeks to catch any blocked by maternal antibody.",
+  "description": [
+   "8 wk.",
+   "12 wk.",
+   "16 wk.",
+   "26 wk."
+  ],
+  "course": "veterinary",
+  "lesson": "Vaccination of companion animals",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Vaccination of companion animals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "course line",
+    "ok": true,
+    "detail": "1 at 12 = 1; expected 0.9–1.1"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "vet-resistance-ladder": {
+  "title": "Resistance to disinfection, most to least",
+  "caption": "Organic matter inactivates many disinfectants: clean first.",
+  "alt": "From most resistant to least: prions; bacterial spores; mycobacteria; non-enveloped viruses; fungi; vegetative bacteria and enveloped viruses.",
+  "description": [
+   "Prions.",
+   "Spores.",
+   "Mycobacteria.",
+   "Non-enveloped viruses.",
+   "Fungi.",
+   "Vegetative bacteria, enveloped viruses."
+  ],
+  "course": "veterinary",
+  "lesson": "Disinfection and sterilisation",
+  "also": [],
+  "renderer": "layers",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Disinfection and sterilisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "layers appear in the order the lesson gives them",
+    "ok": true,
+    "detail": "Prions > Bacterial spores > Mycobacteria > Non-enveloped viruses > Fungi > Vegetative bacteria"
+   },
+   {
+    "name": "every layer is named and distinct",
+    "ok": true,
+    "detail": "6 layers"
+   },
+   {
+    "name": "the lesson names 6 layers",
+    "ok": true,
+    "detail": "6 drawn"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-responsible-use": {
+  "title": "Responsible antimicrobial use",
+  "caption": "HP-CIAs (fluoroquinolones, 3rd/4th generation cephalosporins) are a last resort.",
+  "alt": "Responsible use in the centre with six principles: clear indication, ideally culture and sensitivity; narrow spectrum and topical where suitable; BSAVA PROTECT ME and RUMA guidance; infection control, vaccination, husbandry; no routine group prevention; record and review.",
+  "description": [
+   "Culture.",
+   "Narrow spectrum.",
+   "PROTECT ME, RUMA.",
+   "Prevention.",
+   "No routine group use.",
+   "Record."
+  ],
+  "course": "veterinary",
+  "lesson": "Antimicrobial resistance",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Antimicrobial resistance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Culture and sensitivity, Narrow spectrum, PROTECT ME, RUMA, Infection control, No routine group use, Record, review"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-ringworm-tests": {
+  "title": "Diagnosing ringworm",
+  "caption": "Many Microsporum canis strains do not fluoresce.",
+  "alt": "Four tests. Wood's lamp: some M. canis fluoresces apple-green. Trichogram: spores and hyphae on plucked hairs. Culture on dermatophyte test medium or PCR: confirms. Tape-strip cytology: peanut-shaped Malassezia.",
+  "description": [
+   "Wood's lamp.",
+   "Trichogram.",
+   "Culture, PCR.",
+   "Tape strip."
+  ],
+  "course": "veterinary",
+  "lesson": "Fungi and prions",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Fungi and prions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-scops": {
+  "title": "Sustainable worm control",
+  "caption": "Refugia: leave some animals untreated so susceptible worms survive.",
+  "alt": "SCOPS and COWS guidance in the centre with five practices: faecal egg counts and targeted selective treatment; refugia; quarantine treatments for bought-in sheep; correct product and dose by weight; grazing management and records.",
+  "description": [
+   "FEC, TST.",
+   "Refugia.",
+   "Quarantine.",
+   "Weigh and dose.",
+   "Grazing management."
+  ],
+  "course": "veterinary",
+  "lesson": "Parasite control and anthelmintic resistance",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Parasite control and anthelmintic resistance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "6 elements including the hub",
+    "ok": true,
+    "detail": "5 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "FEC, targeted treatment, Refugia, Quarantine drench, Weigh, dose right, Grazing, records"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-sterilisation-methods": {
+  "title": "Sterilisation methods",
+  "caption": "Tape, chemical and biological indicators confirm conditions were reached.",
+  "alt": "Four methods. Autoclaving: moist heat under pressure, standard for instruments and drapes. Dry heat: glassware. Ethylene oxide: heat-sensitive items, toxic, needs aeration. Gamma irradiation: commercial single-use items.",
+  "description": [
+   "Autoclave.",
+   "Dry heat.",
+   "Ethylene oxide.",
+   "Gamma."
+  ],
+  "course": "veterinary",
+  "lesson": "Disinfection and sterilisation",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Disinfection and sterilisation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-t-subsets": {
+  "title": "T cell subsets",
+  "caption": "Regulatory T cells prevent autoimmunity.",
+  "alt": "Five subsets. Th1: activate macrophages; intracellular pathogens such as mycobacteria. Th2: help B cells; parasites, allergy. Th17: neutrophils; extracellular bacteria, fungi. Cytotoxic T cells: kill infected and tumour cells. Regulatory T cells: dampen responses.",
+  "description": [
+   "Th1.",
+   "Th2.",
+   "Th17.",
+   "Cytotoxic.",
+   "Regulatory."
+  ],
+  "course": "veterinary",
+  "lesson": "Adaptive immunity",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Adaptive immunity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-tapeworms": {
+  "title": "Tapeworms and their intermediate hosts",
+  "caption": "The pet travel tapeworm rule keeps Echinococcus multilocularis out of the UK.",
+  "alt": "Five. Dipylidium caninum: dogs and cats, via fleas. Taenia: dogs, cysts in sheep, cattle, rabbits. Echinococcus granulosus: dogs, hydatid cysts in sheep and people (parts of Wales). E. multilocularis: absent from UK. Anoplocephala perfoliata: horses, ileocaecal colic.",
+  "description": [
+   "Dipylidium: fleas.",
+   "Taenia.",
+   "E. granulosus: hydatid.",
+   "E. multilocularis: absent.",
+   "Anoplocephala: colic."
+  ],
+  "course": "veterinary",
+  "lesson": "Cestodes and trematodes",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Cestodes and trematodes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-three-qs": {
+  "title": "Colostrum: the 3 Qs",
+  "caption": "Check quality with a Brix refractometer.",
+  "alt": "AHDB's 3 Qs for dairy calves: quality (Brix refractometer or colostrometer); quantity (about 10% of body weight); quickness (within the first 2 hours). Clean collection and storage.",
+  "description": [
+   "Quality.",
+   "Quantity: 10%.",
+   "Quickness: 2 h."
+  ],
+  "course": "veterinary",
+  "lesson": "Maternally derived immunity and colostrum",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Maternally derived immunity and colostrum"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "3 of 3 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-trichostrongyle-cycle": {
+  "title": "A direct nematode life cycle",
+  "caption": "Arrested larvae (hypobiosis) can emerge together and cause disease later.",
+  "alt": "A cycle: adult worms in the gut lay eggs; eggs pass in faeces; larvae develop L1 to L3 on pasture; infective L3 larvae are eaten; they develop through L4 to adults.",
+  "description": [
+   "Adults.",
+   "Eggs in faeces.",
+   "L1–L3 on pasture.",
+   "L3 eaten.",
+   "L4 to adult."
+  ],
+  "course": "veterinary",
+  "lesson": "Nematodes of domestic animals",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Nematodes of domestic animals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "5 steps"
+   },
+   {
+    "name": "a cycle returns from its last step to its first",
+    "ok": true,
+    "detail": "L4 → adult → Adults in gut"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-vaccine-plan": {
+  "title": "Planning farm vaccination",
+  "caption": "Review outcomes each year in the health plan.",
+  "alt": "A chain: identify diseases and risks (testing, history); time vaccines before risk periods (housing, tupping, lambing); follow the data sheet, refrigerate, record; combine with biosecurity, colostrum and husbandry; review annually.",
+  "description": [
+   "Identify risks.",
+   "Time before risk.",
+   "Data sheet, fridge.",
+   "Combine.",
+   "Review."
+  ],
+  "course": "veterinary",
+  "lesson": "Vaccination of farm animals and horses",
+  "also": [],
+  "renderer": "process",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Vaccination of farm animals and horses"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "steps are distinct and there are at least three",
+    "ok": true,
+    "detail": "4 steps"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "4 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-vaccine-types": {
+  "title": "Vaccine types",
+  "caption": "Autogenous vaccines are made under Veterinary Medicines Directorate rules.",
+  "alt": "Five types. Modified live: strong, often one dose, cell-mediated; unsuitable for some pregnant animals. Inactivated: safe, needs adjuvant and boosters. Toxoids: clostridial, tetanus. Subunit and recombinant, including vectored. Autogenous: from the farm's own isolates.",
+  "description": [
+   "Modified live.",
+   "Inactivated.",
+   "Toxoid.",
+   "Subunit, vectored.",
+   "Autogenous."
+  ],
+  "course": "veterinary",
+  "lesson": "Principles of vaccination",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Principles of vaccination"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-vector-diseases": {
+  "title": "Ectoparasites as vectors",
+  "caption": "Babesiosis is now found in parts of England.",
+  "alt": "Four. Fleas: Dipylidium, Bartonella henselae (cat scratch disease). Ixodes ricinus: Lyme borreliosis, tick-borne fever, louping ill. Dermacentor reticulatus: babesiosis. Sarcoptes: transient itching in people.",
+  "description": [
+   "Fleas.",
+   "Ixodes.",
+   "Dermacentor.",
+   "Sarcoptes."
+  ],
+  "course": "veterinary",
+  "lesson": "Ectoparasites: fleas, lice, mites and ticks",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Ectoparasites: fleas, lice, mites and ticks"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-virulence-factors": {
+  "title": "Bacterial virulence factors",
+  "caption": "Endotoxin matters in equine colic.",
+  "alt": "Virulence in the centre with six factors: adhesins and fimbriae (F4 of piglet E. coli); capsules (Streptococcus equi); exotoxins (tetanus, botulinum); endotoxin (LPS); spores (Clostridium, Bacillus anthracis); intracellular survival (Mycobacterium bovis, Brucella).",
+  "description": [
+   "Adhesins.",
+   "Capsules.",
+   "Exotoxins.",
+   "Endotoxin.",
+   "Spores.",
+   "Intracellular."
+  ],
+  "course": "veterinary",
+  "lesson": "Bacteria of veterinary importance",
+  "also": [],
+  "renderer": "radial",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Bacteria of veterinary importance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "7 elements including the hub",
+    "ok": true,
+    "detail": "6 arms plus the hub"
+   },
+   {
+    "name": "arms are distinct and none repeats the hub",
+    "ok": true,
+    "detail": "Adhesins, Capsule, Exotoxins, Endotoxin, Spores, Intracellular"
+   },
+   {
+    "name": "no two arms share a side",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-virus-families": {
+  "title": "Virus families that matter",
+  "caption": "Herpesviruses become latent and can reactivate.",
+  "alt": "Four families. Parvoviridae: small non-enveloped DNA (canine parvovirus, feline panleucopenia). Herpesviridae: enveloped DNA, latent (equine and feline herpesvirus). Retroviridae: RNA with reverse transcriptase (FeLV, FIV). Orthomyxoviridae: influenza, including avian.",
+  "description": [
+   "Parvo.",
+   "Herpes: latent.",
+   "Retro: FeLV, FIV.",
+   "Orthomyxo: influenza."
+  ],
+  "course": "veterinary",
+  "lesson": "Viruses of veterinary importance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Viruses of veterinary importance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "8 of 8 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "5 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "vet-wormer-groups": {
+  "title": "The five anthelmintic groups",
+  "caption": "Resistance is widespread in Teladorsagia, Haemonchus and cyathostomins.",
+  "alt": "Five groups: 1-BZ benzimidazoles (white); 2-LM levamisole and morantel (yellow); 3-ML macrocyclic lactones such as ivermectin (clear); 4-AD monepantel (orange); 5-SI derquantel (purple).",
+  "description": [
+   "1-BZ white.",
+   "2-LM yellow.",
+   "3-ML clear.",
+   "4-AD orange.",
+   "5-SI purple."
+  ],
+  "course": "veterinary",
+  "lesson": "Parasite control and anthelmintic resistance",
+  "also": [],
+  "renderer": "blocks",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/veterinary/notes/u06.js: Parasite control and anthelmintic resistance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "no two blocks overlap and all fit the grid",
+    "ok": true,
+    "detail": "0 overlaps, 0 outside"
+   },
+   {
+    "name": "the blocks cover the whole grid",
+    "ok": true,
+    "detail": "10 of 10 cells"
+   },
+   {
+    "name": "every term on the diagram is in the lesson",
+    "ok": true,
+    "detail": "6 terms found in the lesson text"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

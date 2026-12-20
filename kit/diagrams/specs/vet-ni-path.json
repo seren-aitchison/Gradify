@@ -1,0 +1,35 @@
+{
+ "id": "vet-ni-path",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Hypersensitivity and autoimmunity",
+ "title": "Neonatal isoerythrolysis in a foal",
+ "caption": "The foal is normal at birth and becomes weak and jaundiced after suckling.",
+ "alt": "A chain: the mare is sensitised to red cell antigens the foal inherits from the stallion; she makes antibodies; they concentrate in colostrum; the foal absorbs them; they destroy its red cells (type II).",
+ "description": [
+  "Mare sensitised.",
+  "Antibodies in colostrum.",
+  "Foal absorbs.",
+  "Red cells destroyed."
+ ],
+ "terms": [
+  "neonatal isoerythrolysis",
+  "colostral antibodies"
+ ],
+ "kind": "chain",
+ "end": "red cells destroyed: type II",
+ "steps": [
+  {
+   "label": "Mare sensitised",
+   "note": "to stallion's antigens"
+  },
+  {
+   "label": "Antibodies in colostrum"
+  },
+  {
+   "label": "Foal sucks",
+   "note": "absorbs IgG"
+  }
+ ]
+}

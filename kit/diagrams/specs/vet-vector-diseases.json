@@ -1,0 +1,80 @@
+{
+ "id": "vet-vector-diseases",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Ectoparasites: fleas, lice, mites and ticks",
+ "title": "Ectoparasites as vectors",
+ "caption": "Babesiosis is now found in parts of England.",
+ "alt": "Four. Fleas: Dipylidium, Bartonella henselae (cat scratch disease). Ixodes ricinus: Lyme borreliosis, tick-borne fever, louping ill. Dermacentor reticulatus: babesiosis. Sarcoptes: transient itching in people.",
+ "description": [
+  "Fleas.",
+  "Ixodes.",
+  "Dermacentor.",
+  "Sarcoptes."
+ ],
+ "terms": [
+  "Bartonella henselae",
+  "Ixodes ricinus",
+  "Lyme borreliosis",
+  "louping ill",
+  "Dermacentor reticulatus",
+  "babesiosis"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Fleas",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dipylidium; Bartonella",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Ixodes ricinus",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Lyme, tick-borne fever, louping ill",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Dermacentor reticulatus",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Babesiosis",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Sarcoptes",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Transient itch in people",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

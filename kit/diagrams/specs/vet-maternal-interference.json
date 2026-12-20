@@ -1,0 +1,36 @@
+{
+ "id": "vet-maternal-interference",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Maternally derived immunity and colostrum",
+ "title": "Maternal antibody and vaccine failure",
+ "caption": "WSAVA: the last puppy or kitten dose at 16 weeks or older.",
+ "alt": "A chain: maternal antibody from colostrum protects the neonate; it declines over weeks to months; while it lasts it neutralises vaccine; so several doses are given, the last at 16 weeks or older.",
+ "description": [
+  "Maternal antibody.",
+  "Declines.",
+  "Neutralises vaccine.",
+  "Last dose ≥16 weeks."
+ ],
+ "terms": [
+  "Maternal antibody",
+  "neutralise",
+  "16 weeks or older"
+ ],
+ "kind": "chain",
+ "end": "repeat doses; last ≥ 16 weeks",
+ "steps": [
+  {
+   "label": "Maternal antibody",
+   "note": "protects"
+  },
+  {
+   "label": "Declines",
+   "note": "weeks to months"
+  },
+  {
+   "label": "Blocks vaccine"
+  }
+ ]
+}

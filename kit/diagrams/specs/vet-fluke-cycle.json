@@ -1,0 +1,48 @@
+{
+ "id": "vet-fluke-cycle",
+ "renderer": "process",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Cestodes and trematodes",
+ "title": "The liver fluke life cycle",
+ "caption": "Wet summers increase snail habitat, so fluke forecasts guide control.",
+ "alt": "A cycle: adult Fasciola hepatica in the bile ducts lays eggs; eggs hatch into miracidia; miracidia infect the mud snail Galba truncatula; cercariae leave the snail and encyst on grass as metacercariae; eaten by sheep or cattle; immature flukes migrate through the liver.",
+ "description": [
+  "Eggs.",
+  "Miracidia.",
+  "Mud snail.",
+  "Cercariae, metacercariae.",
+  "Eaten.",
+  "Liver migration."
+ ],
+ "terms": [
+  "Fasciola hepatica",
+  "miracidia",
+  "Galba truncatula",
+  "cercariae",
+  "snail"
+ ],
+ "kind": "cycle",
+ "end": "",
+ "steps": [
+  {
+   "label": "Adult fluke",
+   "note": "bile ducts"
+  },
+  {
+   "label": "Eggs → miracidia"
+  },
+  {
+   "label": "Mud snail",
+   "note": "Galba truncatula"
+  },
+  {
+   "label": "Cercariae",
+   "note": "encyst on grass"
+  },
+  {
+   "label": "Eaten",
+   "note": "immature flukes migrate"
+  }
+ ]
+}

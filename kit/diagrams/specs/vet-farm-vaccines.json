@@ -1,0 +1,79 @@
+{
+ "id": "vet-farm-vaccines",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Vaccination of farm animals and horses",
+ "title": "Common farm vaccines",
+ "caption": "Dam vaccination protects calves through colostrum.",
+ "alt": "Three species. Cattle: BVD, IBR, leptospirosis, clostridial, respiratory; dam vaccines for rotavirus, coronavirus, E. coli. Sheep: clostridial and pasteurella; enzootic abortion and toxoplasmosis before tupping.",
+ "description": [
+  "Cattle.",
+  "Dam vaccines.",
+  "Sheep.",
+  "Before tupping."
+ ],
+ "terms": [
+  "bovine viral diarrhoea",
+  "infectious bovine rhinotracheitis",
+  "Dam vaccination",
+  "clostridial and pasteurella",
+  "enzootic abortion"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Cattle",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "BVD, IBR, lepto, clostridia, BRD",
+   "col": 1,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Dam vaccine",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Rota, corona, E. coli → colostrum",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Sheep",
+   "col": 0,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Clostridial, pasteurella",
+   "col": 1,
+   "row": 2,
+   "colour": "a4"
+  },
+  {
+   "label": "Before tupping",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Enzootic abortion, toxoplasmosis",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

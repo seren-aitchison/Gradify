@@ -1,0 +1,104 @@
+{
+ "id": "vet-puppy-schedule",
+ "renderer": "graph",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Vaccination of companion animals",
+ "title": "A puppy vaccination timeline",
+ "caption": "Core boosters for adult dogs: no more often than every three years.",
+ "alt": "Doses at about 8, 12 and 16 weeks (every 2–4 weeks from 6–8 weeks until 16 weeks or older), then about 26 weeks to catch any blocked by maternal antibody.",
+ "description": [
+  "8 wk.",
+  "12 wk.",
+  "16 wk.",
+  "26 wk."
+ ],
+ "terms": [
+  "6 to 8 weeks",
+  "2 to 4 weeks",
+  "16 weeks or older",
+  "26 weeks",
+  "three years"
+ ],
+ "range": {
+  "x": [
+   0,
+   30
+  ],
+  "y": [
+   0,
+   2
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   8,
+   12,
+   16,
+   26
+  ],
+  []
+ ],
+ "grid": false,
+ "height": 200,
+ "axisLabels": [
+  "age (weeks)",
+  ""
+ ],
+ "xLabelBelow": true,
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "1",
+   "domain": [
+    6,
+    16
+   ],
+   "colour": "a1",
+   "width": 4,
+   "label": "primary course",
+   "labelAt": [
+    11,
+    1.5
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 8,
+   "y": 1,
+   "label": ""
+  },
+  {
+   "x": 12,
+   "y": 1,
+   "label": ""
+  },
+  {
+   "x": 16,
+   "y": 1,
+   "label": "≥16 wk",
+   "dy": 18
+  },
+  {
+   "x": 26,
+   "y": 1,
+   "label": "26 wk",
+   "dy": -16,
+   "colour": "a2"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "1",
+   "x": 12,
+   "between": [
+    0.9,
+    1.1
+   ],
+   "name": "course line"
+  }
+ ]
+}

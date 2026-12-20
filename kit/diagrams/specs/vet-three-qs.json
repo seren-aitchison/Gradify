@@ -1,0 +1,49 @@
+{
+ "id": "vet-three-qs",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Maternally derived immunity and colostrum",
+ "title": "Colostrum: the 3 Qs",
+ "caption": "Check quality with a Brix refractometer.",
+ "alt": "AHDB's 3 Qs for dairy calves: quality (Brix refractometer or colostrometer); quantity (about 10% of body weight); quickness (within the first 2 hours). Clean collection and storage.",
+ "description": [
+  "Quality.",
+  "Quantity: 10%.",
+  "Quickness: 2 h."
+ ],
+ "terms": [
+  "quality",
+  "quantity",
+  "quickness",
+  "10 percent of body weight",
+  "Brix refractometer"
+ ],
+ "cols": 3,
+ "rows": 1,
+ "cover": true,
+ "rowH": 120,
+ "blocks": [
+  {
+   "label": "Quality",
+   "note": "Brix refractometer",
+   "col": 0,
+   "row": 0,
+   "colour": "a1"
+  },
+  {
+   "label": "Quantity",
+   "note": "≈ 10% of body weight",
+   "col": 1,
+   "row": 0,
+   "colour": "a4"
+  },
+  {
+   "label": "Quickness",
+   "note": "within 2 hours",
+   "col": 2,
+   "row": 0,
+   "colour": "a3"
+  }
+ ]
+}

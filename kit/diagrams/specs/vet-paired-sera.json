@@ -1,0 +1,92 @@
+{
+ "id": "vet-paired-sera",
+ "renderer": "graph",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Antibodies and the humoral response",
+ "title": "Paired sera: a fourfold rise",
+ "caption": "A positive titre alone may reflect vaccination or maternal antibody.",
+ "alt": "Illustrative antibody titres: the acute sample at week 0 is 1:40; the convalescent sample 2–4 weeks later is 1:160, a fourfold rise, suggesting recent infection.",
+ "description": [
+  "Acute 1:40.",
+  "Convalescent 1:160.",
+  "Fourfold rise."
+ ],
+ "terms": [
+  "Paired sera",
+  "fourfold rise",
+  "two to four weeks"
+ ],
+ "range": {
+  "x": [
+   0,
+   4
+  ],
+  "y": [
+   0,
+   200
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  [
+   0,
+   40,
+   80,
+   120,
+   160,
+   200
+  ]
+ ],
+ "height": 260,
+ "axisLabels": [
+  "weeks after first sample",
+  "reciprocal titre"
+ ],
+ "labelHalo": true,
+ "curves": [
+  {
+   "expr": "40+40*x",
+   "domain": [
+    0,
+    3
+   ],
+   "colour": "a1",
+   "width": 3
+  }
+ ],
+ "points": [
+  {
+   "x": 0,
+   "y": 40,
+   "label": "acute 1:40",
+   "dx": 16,
+   "dy": -12
+  },
+  {
+   "x": 3,
+   "y": 160,
+   "label": "1:160 (×4)",
+   "dy": -12,
+   "colour": "a2"
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "40+40*x",
+   "x": 3,
+   "between": [
+    159,
+    161
+   ],
+   "name": "fourfold at 3 weeks"
+  }
+ ]
+}

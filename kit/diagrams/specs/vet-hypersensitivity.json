@@ -1,0 +1,81 @@
+{
+ "id": "vet-hypersensitivity",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Hypersensitivity and autoimmunity",
+ "title": "The four types of hypersensitivity",
+ "caption": "Type I reactions and anaphylaxis are emergencies.",
+ "alt": "Type I (immediate, IgE on mast cells): atopic dermatitis, sweet itch, anaphylaxis. Type II (cytotoxic antibody on cells): neonatal isoerythrolysis, IMHA. Type III (immune complexes): glomerulonephritis, purpura haemorrhagica after strangles. Type IV (delayed, T cells): contact dermatitis, tuberculin reaction.",
+ "description": [
+  "I: IgE.",
+  "II: cytotoxic.",
+  "III: complexes.",
+  "IV: T cells."
+ ],
+ "terms": [
+  "Gell and Coombs",
+  "Type I",
+  "Type II",
+  "Type III",
+  "Type IV",
+  "purpura haemorrhagica"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 60,
+ "narrowGrid": true,
+ "narrowRowH": 74,
+ "blocks": [
+  {
+   "label": "I: IgE, mast cells",
+   "note": "minutes",
+   "col": 0,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "Atopy, sweet itch, anaphylaxis",
+   "col": 1,
+   "row": 0,
+   "colour": "a2"
+  },
+  {
+   "label": "II: antibody on cells",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Neonatal isoerythrolysis, IMHA",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "III: immune complexes",
+   "col": 0,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Glomerulonephritis, purpura",
+   "col": 1,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "IV: T cells, delayed",
+   "col": 0,
+   "row": 3,
+   "colour": "a1"
+  },
+  {
+   "label": "Contact dermatitis, tuberculin",
+   "col": 1,
+   "row": 3,
+   "colour": "a1"
+  }
+ ]
+}

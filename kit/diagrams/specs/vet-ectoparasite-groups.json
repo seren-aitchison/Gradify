@@ -1,0 +1,81 @@
+{
+ "id": "vet-ectoparasite-groups",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Ectoparasites: fleas, lice, mites and ticks",
+ "title": "Insects against arachnids",
+ "caption": "Most of the flea population lives in the environment as eggs, larvae and pupae.",
+ "alt": "Insects (six legs): fleas (Ctenocephalides felis, commonest on cats and dogs) and lice (whole life on one host, chewing or sucking). Arachnids (eight legs as adults): mites (burrowing Sarcoptes, surface Otodectes) and ticks (Ixodes).",
+ "description": [
+  "Fleas.",
+  "Lice.",
+  "Mites.",
+  "Ticks."
+ ],
+ "terms": [
+  "Fleas",
+  "lice",
+  "insects",
+  "mites",
+  "ticks",
+  "arachnids",
+  "Ctenocephalides felis"
+ ],
+ "cols": 2,
+ "rows": 4,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "Fleas (insect)",
+   "col": 0,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "C. felis; stages in environment",
+   "col": 1,
+   "row": 0,
+   "colour": "a3"
+  },
+  {
+   "label": "Lice (insect)",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Whole life on host; chewing, sucking",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Mites (arachnid)",
+   "col": 0,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Sarcoptes burrows; Otodectes surface",
+   "col": 1,
+   "row": 2,
+   "colour": "a5"
+  },
+  {
+   "label": "Ticks (arachnid)",
+   "col": 0,
+   "row": 3,
+   "colour": "a5"
+  },
+  {
+   "label": "Ixodes",
+   "col": 1,
+   "row": 3,
+   "colour": "a5"
+  }
+ ]
+}

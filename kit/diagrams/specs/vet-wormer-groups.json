@@ -1,0 +1,93 @@
+{
+ "id": "vet-wormer-groups",
+ "renderer": "blocks",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Parasite control and anthelmintic resistance",
+ "title": "The five anthelmintic groups",
+ "caption": "Resistance is widespread in Teladorsagia, Haemonchus and cyathostomins.",
+ "alt": "Five groups: 1-BZ benzimidazoles (white); 2-LM levamisole and morantel (yellow); 3-ML macrocyclic lactones such as ivermectin (clear); 4-AD monepantel (orange); 5-SI derquantel (purple).",
+ "description": [
+  "1-BZ white.",
+  "2-LM yellow.",
+  "3-ML clear.",
+  "4-AD orange.",
+  "5-SI purple."
+ ],
+ "terms": [
+  "1-BZ",
+  "2-LM",
+  "3-ML",
+  "4-AD",
+  "5-SI",
+  "white drenches"
+ ],
+ "cols": 2,
+ "rows": 5,
+ "cover": true,
+ "rowH": 54,
+ "narrowGrid": true,
+ "narrowRowH": 66,
+ "blocks": [
+  {
+   "label": "1-BZ",
+   "col": 0,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "Benzimidazoles: white",
+   "col": 1,
+   "row": 0,
+   "colour": "muted"
+  },
+  {
+   "label": "2-LM",
+   "col": 0,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "Levamisole, morantel: yellow",
+   "col": 1,
+   "row": 1,
+   "colour": "a3"
+  },
+  {
+   "label": "3-ML",
+   "col": 0,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "Ivermectin etc: clear",
+   "col": 1,
+   "row": 2,
+   "colour": "a1"
+  },
+  {
+   "label": "4-AD",
+   "col": 0,
+   "row": 3,
+   "colour": "a3"
+  },
+  {
+   "label": "Monepantel: orange",
+   "col": 1,
+   "row": 3,
+   "colour": "a3"
+  },
+  {
+   "label": "5-SI",
+   "col": 0,
+   "row": 4,
+   "colour": "a5"
+  },
+  {
+   "label": "Derquantel: purple",
+   "col": 1,
+   "row": 4,
+   "colour": "a5"
+  }
+ ]
+}

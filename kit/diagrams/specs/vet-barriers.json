@@ -1,0 +1,52 @@
+{
+ "id": "vet-barriers",
+ "renderer": "radial",
+ "course": "veterinary",
+ "unit": "u06",
+ "lesson": "Innate immunity",
+ "title": "Barriers: the first line",
+ "caption": "Innate immunity needs no prior exposure and leaves no memory.",
+ "alt": "First-line barriers in the centre: intact skin; mucus and the mucociliary escalator; stomach acid; lysozyme in tears; normal microbiota competing with pathogens.",
+ "description": [
+  "Skin.",
+  "Mucociliary escalator.",
+  "Stomach acid.",
+  "Lysozyme.",
+  "Microbiota."
+ ],
+ "terms": [
+  "skin",
+  "mucociliary escalator",
+  "stomach acid",
+  "lysozyme",
+  "microbiota"
+ ],
+ "count": 6,
+ "inward": true,
+ "centre": {
+  "label": "Barriers"
+ },
+ "arms": [
+  {
+   "label": "Skin",
+   "dir": 0
+  },
+  {
+   "label": "Mucociliary escalator",
+   "dir": 72
+  },
+  {
+   "label": "Stomach acid",
+   "dir": 144
+  },
+  {
+   "label": "Lysozyme",
+   "note": "tears",
+   "dir": 216
+  },
+  {
+   "label": "Microbiota",
+   "dir": 288
+  }
+ ]
+}
